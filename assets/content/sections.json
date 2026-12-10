@@ -1,0 +1,697 @@
+{
+  "families": [
+    {
+      "id": "start",
+      "name": "Getting started"
+    },
+    {
+      "id": "quran",
+      "name": "Quran"
+    },
+    {
+      "id": "hadith",
+      "name": "Hadith and sira"
+    },
+    {
+      "id": "law",
+      "name": "Law"
+    },
+    {
+      "id": "belief",
+      "name": "Belief"
+    },
+    {
+      "id": "history",
+      "name": "History"
+    },
+    {
+      "id": "reference",
+      "name": "Reference"
+    }
+  ],
+  "sections": [
+    {
+      "id": "foundations",
+      "order": 1,
+      "title": "Foundations",
+      "short": "Basics",
+      "family": "start",
+      "color": "#475569",
+      "tint": "#EEF1F5",
+      "description": "Start here: what Islam is, its core vocabulary, and how its groups and disciplines fit together.",
+      "modules": [
+        {
+          "id": "core-beliefs",
+          "title": "Core beliefs and practices",
+          "lessons": [
+            "foundations.core-beliefs.1",
+            "foundations.core-beliefs.2",
+            "foundations.core-beliefs.3"
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "title": "Core vocabulary",
+          "lessons": [
+            "foundations.vocabulary.1"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "Map of groups and disciplines",
+          "lessons": [
+            "foundations.map.1",
+            "foundations.map.2"
+          ]
+        },
+        {
+          "id": "choosing-tradition",
+          "title": "Choosing a tradition",
+          "lessons": [
+            "foundations.choosing-tradition.1",
+            "foundations.choosing-tradition.2",
+            "foundations.choosing-tradition.3"
+          ]
+        },
+        {
+          "id": "schools-intro",
+          "title": "What a madhab and an aqeedah are",
+          "lessons": [
+            "foundations.schools-intro.1",
+            "foundations.schools-intro.2",
+            "foundations.schools-intro.3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic",
+      "order": 2,
+      "title": "Arabic for learners",
+      "short": "Arabic",
+      "family": "start",
+      "color": "#4338CA",
+      "tint": "#E8EDFF",
+      "description": "Enough Arabic to read terms and short phrases, and to follow how words are built from roots.",
+      "modules": [
+        {
+          "id": "alphabet",
+          "title": "Alphabet and transliteration",
+          "lessons": [
+            "arabic.alphabet.1",
+            "arabic.alphabet.2"
+          ]
+        },
+        {
+          "id": "roots",
+          "title": "Roots and patterns",
+          "lessons": [
+            "arabic.roots.1",
+            "arabic.roots.2"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "Reading a verse word by word",
+          "lessons": [
+            "arabic.reading.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quran",
+      "order": 3,
+      "title": "Quran",
+      "short": "Quran",
+      "family": "quran",
+      "color": "#047857",
+      "tint": "#E6F4EF",
+      "description": "The text itself: its structure, themes and key passages, in Arabic with transliteration and translation.",
+      "modules": [
+        {
+          "id": "structure",
+          "title": "Structure of the Quran",
+          "lessons": [
+            "quran.structure.1",
+            "quran.structure.2"
+          ]
+        },
+        {
+          "id": "themes",
+          "title": "Key themes",
+          "lessons": [
+            "quran.themes.1"
+          ]
+        },
+        {
+          "id": "translations",
+          "title": "English translations",
+          "lessons": [
+            "quran.translations.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quranic-sciences",
+      "order": 4,
+      "title": "Quranic sciences",
+      "short": "Ulum",
+      "family": "quran",
+      "color": "#0F766E",
+      "tint": "#E5F4F2",
+      "description": "How the tradition studies the text: compilation, readings, occasions of revelation and abrogation.",
+      "modules": [
+        {
+          "id": "compilation",
+          "title": "Compilation",
+          "lessons": [
+            "quranic-sciences.compilation.1"
+          ]
+        },
+        {
+          "id": "qiraat",
+          "title": "The readings (qira'at)",
+          "lessons": [
+            "quranic-sciences.qiraat.1"
+          ]
+        },
+        {
+          "id": "asbab",
+          "title": "Occasions of revelation",
+          "lessons": [
+            "quranic-sciences.asbab.1"
+          ]
+        },
+        {
+          "id": "naskh",
+          "title": "Abrogation",
+          "lessons": [
+            "quranic-sciences.naskh.1"
+          ]
+        },
+        {
+          "id": "muhkam",
+          "title": "Clear and ambiguous verses",
+          "lessons": [
+            "quranic-sciences.muhkam.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tafsir",
+      "order": 5,
+      "title": "Tafsir",
+      "short": "Tafsir",
+      "family": "quran",
+      "color": "#0E7490",
+      "tint": "#E6F5F8",
+      "description": "Interpretation of the Quran: the types of tafsir and how the major commentators differ.",
+      "modules": [
+        {
+          "id": "types",
+          "title": "Types of tafsir",
+          "lessons": [
+            "tafsir.types.1",
+            "tafsir.types.2"
+          ]
+        },
+        {
+          "id": "comparing",
+          "title": "Comparing tafsirs",
+          "lessons": [
+            "tafsir.comparing.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hadith-collections",
+      "order": 6,
+      "title": "Hadith collections",
+      "short": "Hadith",
+      "family": "hadith",
+      "color": "#B45309",
+      "tint": "#FDF1E4",
+      "description": "The hadith literature: what a hadith is and the major Sunni and Shia collections.",
+      "modules": [
+        {
+          "id": "basics",
+          "title": "What a hadith is",
+          "lessons": [
+            "hadith-collections.basics.1"
+          ]
+        },
+        {
+          "id": "sunni",
+          "title": "The Sunni Six Books",
+          "lessons": [
+            "hadith-collections.sunni.1"
+          ]
+        },
+        {
+          "id": "shia",
+          "title": "The Shia Four Books",
+          "lessons": [
+            "hadith-collections.shia.1"
+          ]
+        },
+        {
+          "id": "genres",
+          "title": "Kinds of collections",
+          "lessons": [
+            "hadith-collections.genres.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hadith-sciences",
+      "order": 7,
+      "title": "Hadith sciences",
+      "short": "Mustalah",
+      "family": "hadith",
+      "color": "#C2410C",
+      "tint": "#FDEEE6",
+      "description": "How hadith are judged: chains, gradings, narrator criticism, and Sunni and Shia criteria.",
+      "modules": [
+        {
+          "id": "isnad",
+          "title": "Chain and text",
+          "lessons": [
+            "hadith-sciences.isnad.1"
+          ]
+        },
+        {
+          "id": "grading",
+          "title": "Grading",
+          "lessons": [
+            "hadith-sciences.grading.1"
+          ]
+        },
+        {
+          "id": "rijal",
+          "title": "Narrator criticism",
+          "lessons": [
+            "hadith-sciences.rijal.1"
+          ]
+        },
+        {
+          "id": "transmission",
+          "title": "Mass and solitary reports",
+          "lessons": [
+            "hadith-sciences.transmission.1"
+          ]
+        },
+        {
+          "id": "criteria",
+          "title": "Sunni and Shia criteria",
+          "lessons": [
+            "hadith-sciences.criteria.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sira",
+      "order": 8,
+      "title": "Sira",
+      "short": "Sira",
+      "family": "hadith",
+      "color": "#A16207",
+      "tint": "#FBF3DC",
+      "description": "The life of Muhammad as the tradition tells it, and how those accounts were written.",
+      "modules": [
+        {
+          "id": "mecca",
+          "title": "Mecca",
+          "lessons": [
+            "sira.mecca.1"
+          ]
+        },
+        {
+          "id": "medina",
+          "title": "Medina",
+          "lessons": [
+            "sira.medina.1"
+          ]
+        },
+        {
+          "id": "sources",
+          "title": "Sira sources",
+          "lessons": [
+            "sira.sources.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiqh",
+      "order": 9,
+      "title": "Fiqh",
+      "short": "Fiqh",
+      "family": "law",
+      "color": "#1D4ED8",
+      "tint": "#E8EEFD",
+      "description": "Rulings from worship to state, with every madhab side by side.",
+      "modules": [
+        {
+          "id": "purity",
+          "title": "Purity",
+          "lessons": [
+            "fiqh.purity.1"
+          ]
+        },
+        {
+          "id": "prayer",
+          "title": "Prayer",
+          "lessons": [
+            "fiqh.prayer.1"
+          ]
+        },
+        {
+          "id": "fasting",
+          "title": "Fasting",
+          "lessons": [
+            "fiqh.fasting.1"
+          ]
+        },
+        {
+          "id": "zakat",
+          "title": "Zakat",
+          "lessons": [
+            "fiqh.zakat.1"
+          ]
+        },
+        {
+          "id": "hajj",
+          "title": "Hajj",
+          "lessons": [
+            "fiqh.hajj.1"
+          ]
+        },
+        {
+          "id": "food",
+          "title": "Food and drink",
+          "lessons": [
+            "fiqh.food.1"
+          ]
+        },
+        {
+          "id": "family",
+          "title": "Family",
+          "lessons": [
+            "fiqh.family.1"
+          ]
+        },
+        {
+          "id": "trade",
+          "title": "Trade",
+          "lessons": [
+            "fiqh.trade.1"
+          ]
+        },
+        {
+          "id": "crime",
+          "title": "Crime and punishment",
+          "lessons": [
+            "fiqh.crime.1"
+          ]
+        },
+        {
+          "id": "jihad",
+          "title": "Jihad",
+          "lessons": [
+            "fiqh.jihad.1"
+          ]
+        },
+        {
+          "id": "non-muslims",
+          "title": "Non-Muslims",
+          "lessons": [
+            "fiqh.non-muslims.1"
+          ]
+        },
+        {
+          "id": "apostasy",
+          "title": "Apostasy and blasphemy",
+          "lessons": [
+            "fiqh.apostasy.1"
+          ]
+        },
+        {
+          "id": "governance",
+          "title": "Caliphate and imamate",
+          "lessons": [
+            "fiqh.governance.1"
+          ]
+        },
+        {
+          "id": "akhlaq",
+          "title": "Ethics and manners",
+          "lessons": [
+            "fiqh.akhlaq.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "usul-al-fiqh",
+      "order": 10,
+      "title": "Usul al-fiqh",
+      "short": "Usul",
+      "family": "law",
+      "color": "#0369A1",
+      "tint": "#E5F2F8",
+      "description": "How rulings are derived: the sources each madhab accepts and the methods it uses.",
+      "modules": [
+        {
+          "id": "sources",
+          "title": "Sources of law",
+          "lessons": [
+            "usul-al-fiqh.sources.1",
+            "usul-al-fiqh.sources.2"
+          ]
+        },
+        {
+          "id": "methods",
+          "title": "Methods",
+          "lessons": [
+            "usul-al-fiqh.methods.1",
+            "usul-al-fiqh.methods.2"
+          ]
+        },
+        {
+          "id": "maxims",
+          "title": "Legal maxims",
+          "lessons": [
+            "usul-al-fiqh.maxims.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqeedah",
+      "order": 11,
+      "title": "Aqeedah and kalam",
+      "short": "Aqeedah",
+      "family": "belief",
+      "color": "#7E22CE",
+      "tint": "#F3E8FD",
+      "description": "Theology: God's attributes, predestination, faith, prophethood, the afterlife and the imamate.",
+      "modules": [
+        {
+          "id": "attributes",
+          "title": "God's attributes",
+          "lessons": [
+            "aqeedah.attributes.1"
+          ]
+        },
+        {
+          "id": "qadar",
+          "title": "Predestination",
+          "lessons": [
+            "aqeedah.qadar.1"
+          ]
+        },
+        {
+          "id": "iman",
+          "title": "Faith and works",
+          "lessons": [
+            "aqeedah.iman.1"
+          ]
+        },
+        {
+          "id": "quran-created",
+          "title": "The Quran: created or uncreated",
+          "lessons": [
+            "aqeedah.quran-created.1"
+          ]
+        },
+        {
+          "id": "prophethood",
+          "title": "Prophethood",
+          "lessons": [
+            "aqeedah.prophethood.1"
+          ]
+        },
+        {
+          "id": "eschatology",
+          "title": "The last day",
+          "lessons": [
+            "aqeedah.eschatology.1"
+          ]
+        },
+        {
+          "id": "imamate",
+          "title": "Imamate as doctrine",
+          "lessons": [
+            "aqeedah.imamate.1"
+          ]
+        },
+        {
+          "id": "religions",
+          "title": "Other religions",
+          "lessons": [
+            "aqeedah.religions.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sects",
+      "order": 12,
+      "title": "Sects and groups",
+      "short": "Sects",
+      "family": "belief",
+      "color": "#A21CAF",
+      "tint": "#F9E8FB",
+      "description": "Who the groups are, how they split, and how they describe each other.",
+      "modules": [
+        {
+          "id": "early",
+          "title": "Early splits",
+          "lessons": [
+            "sects.early.1"
+          ]
+        },
+        {
+          "id": "shia-branches",
+          "title": "Shia branches",
+          "lessons": [
+            "sects.shia-branches.1"
+          ]
+        },
+        {
+          "id": "modern",
+          "title": "Modern movements",
+          "lessons": [
+            "sects.modern.1"
+          ]
+        },
+        {
+          "id": "heresiography",
+          "title": "Books about sects",
+          "lessons": [
+            "sects.heresiography.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tasawwuf",
+      "order": 13,
+      "title": "Tasawwuf",
+      "short": "Sufism",
+      "family": "belief",
+      "color": "#BE185D",
+      "tint": "#FCE7F1",
+      "description": "Sufism: its concepts, orders, supporters and critics within the tradition.",
+      "modules": [
+        {
+          "id": "concepts",
+          "title": "Concepts",
+          "lessons": [
+            "tasawwuf.concepts.1"
+          ]
+        },
+        {
+          "id": "orders",
+          "title": "Major orders",
+          "lessons": [
+            "tasawwuf.orders.1"
+          ]
+        },
+        {
+          "id": "debate",
+          "title": "Supporters and critics",
+          "lessons": [
+            "tasawwuf.debate.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "order": 14,
+      "title": "History",
+      "short": "History",
+      "family": "history",
+      "color": "#B91C1C",
+      "tint": "#FCE9E9",
+      "description": "From the first caliphs to modern states.",
+      "modules": [
+        {
+          "id": "rashidun",
+          "title": "The first caliphs",
+          "lessons": [
+            "history.rashidun.1"
+          ]
+        },
+        {
+          "id": "fitna",
+          "title": "The first civil war",
+          "lessons": [
+            "history.fitna.1"
+          ]
+        },
+        {
+          "id": "empires",
+          "title": "Empires",
+          "lessons": [
+            "history.empires.1",
+            "history.empires.2"
+          ]
+        },
+        {
+          "id": "modern",
+          "title": "Modern era",
+          "lessons": [
+            "history.modern.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "order": 15,
+      "title": "Library: scholars and books",
+      "short": "Library",
+      "family": "reference",
+      "color": "#374151",
+      "tint": "#EEF0F3",
+      "description": "Profiles of scholars and books: why each matters, how much it is used, strengths and weaknesses.",
+      "modules": [
+        {
+          "id": "how-to",
+          "title": "Using the Library",
+          "lessons": [
+            "library.how-to.1"
+          ]
+        }
+      ]
+    }
+  ]
+}

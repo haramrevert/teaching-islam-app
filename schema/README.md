@@ -1,0 +1,61 @@
+# Lesson format
+
+Every piece of content in the app is a small file kept apart from the code. Four kinds of file exist:
+
+| Kind | One file per | Example id |
+| --- | --- | --- |
+| Lesson | lesson | `foundations.core-beliefs.1` |
+| Scholar | scholar in the Library | `ibn-kathir` |
+| Book | book in the Library | `tafsir-ibn-kathir` |
+| Term | glossary entry | `shahada` |
+
+The exact rules are in `content.schema.json`. The app checks every file against it, so a lesson missing a source or a translation is caught before it ships.
+
+## What a lesson is made of
+
+A lesson has a title, a one-line summary, the step of the learning path it belongs to, and a list of **blocks** shown top to bottom:
+
+| Block | What the learner sees |
+| --- | --- |
+| text | A paragraph, with sources |
+| arabic | Arabic script on its own line, then the transliteration on a new line, then the English on a new line (never run together); each word links to the glossary |
+| quran | A verse or range, pulled from the app's Quran data in the learner's chosen translation; every word is tappable for meaning, root and occurrences |
+| hadith | Arabic, transliteration and translation, each on its own line, then the reference, who graded it and how, and which traditions accept the collection |
+| positions | A side-by-side table of views on one question: who holds each, their evidence and reasoning. The learner's own track is listed first |
+| consistencyNote | The consistency flag box: the standard, who it was applied to, where it was not applied, and the sources for each. If the scholar gave a reason for the difference, that is shown instead of a flag |
+| note | A marked aside: disputed point, historical context, or tip |
+| libraryLink | A link to a scholar or book profile |
+
+Any block can carry `showFor`, so it only appears to learners on a given track (for example a Twelver-only phrase). Everything else is shown to everyone.
+
+Every lesson also has a **review status**: placeholder, draft, sourced or reviewed, plus a list of open issues. The app skeleton will use placeholder lessons, and nothing marked draft ships in a public release.
+
+## Scholar and book profiles
+
+A **scholar** profile holds the name in Arabic, transliteration and common English form; birth and death years in both calendars (marked when disputed); tradition, madhab and aqeedah; fields; and an **importance** rating per field (foundational, major, notable, minor) with the reason, and within which tradition that holds.
+
+A **book** profile holds the author, field, genre, method and focus; a **usage** rating (standard, widely used, specialist, rarely used) with the reason; **strengths** and **weaknesses**, each credited to named scholars who made the assessment; and **comparisons** with peer books (this is where Tabari vs. Ibn Kathir vs. Qurtubi lives).
+
+## The example
+
+`example-lesson.json` is the shahada lesson. Read as the app would show it:
+
+> **The shahada: the declaration of faith**
+>
+> The shahada (testimony) is the sentence by which a person declares that they are Muslim...
+>
+> أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا ٱللَّٰهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ ٱللَّٰهِ
+>
+> *Ashhadu an lā ilāha illā-llāh, wa ashhadu anna Muḥammadan rasūlu-llāh*
+>
+> I testify that there is no god but God, and I testify that Muhammad is the messenger of God.
+>
+> Quran 47:19 and 48:29 (where each half echoes the Quran)
+>
+> Hadith: "Islam is built on five..." (al-Bukhari 8, graded sahih by inclusion in al-Bukhari's collection; accepted by Sunnis)
+>
+> **Is anything added to the shahada?** Sunni: no. Twelver Shia: often adds a line about Ali; jurists differ on its status.
+>
+> *(Twelver track only)* أَشْهَدُ أَنَّ عَلِيًّا وَلِيُّ ٱللَّٰهِ
+
+It is marked **draft** because three references still need checking; those are listed in the file.

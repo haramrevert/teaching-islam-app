@@ -1,0 +1,57 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../main.dart';
+import '../models/content.dart';
+import 'lesson_screen.dart';
+
+class SectionScreen extends StatelessWidget {
+  const SectionScreen({super.key, required this.section});
+
+  final Section section;
+
+  @override
+  Widget build(BuildContext context) {
+    final content = ContentScope.of(context);
+    return Scaffold(
+      backgroundColor: section.tint,
+      appBar: AppBar(
+        backgroundColor: section.color,
+        foregroundColor: Colors.white,
+        title: Text(section.title),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+        children: [
+          Text(section.description, style: const TextStyle(fontSize: 14, height: 1.5)),
+          for (final module in section.modules) ...[
+            Padding(
+              padding: const EdgeInsets.only(top: 20, bottom: 8),
+              child: Text(module.title,
+                  style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: section.color)),
+            ),
+            for (final id in module.lessonIds)
+              FutureBuilder<Lesson>(
+                future: content.lesson(id),
+                builder: (context, snap) {
+                  final lesson = snap.data;
+                  if (lesson == null) return const SizedBox(height: 56);
+                  return Card(
+                    elevation: 0,
+                    color: Colors.white,
+                    margin: const EdgeInsets.only(bottom: 8),
+                    child: ListTile(
+                      title: Text(lesson.title),
+                      subtitle: lesson.isPlaceholder ? const Text('Not written yet') : null,
+                      trailing: Icon(Icons.chevron_right, color: section.color),
+                      onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                          builder: (_) => LessonScreen(section: section, lesson: lesson))),
+                    ),
+                  );
+                },
+              ),
+          ],
+        ],
+      ),
+    );
+  }
+}

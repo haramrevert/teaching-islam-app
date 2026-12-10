@@ -1,0 +1,149 @@
+{
+  "kind": "lesson",
+  "id": "foundations.core-beliefs.1",
+  "section": "foundations",
+  "module": "core-beliefs",
+  "order": 1,
+  "stage": "foundations",
+  "title": "The shahada: the declaration of faith",
+  "summary": "The two-part sentence that Muslims of every group recite to declare their faith, what it says, and where Sunni and Shia practice adds to it.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "The **shahada** (testimony) is the sentence by which a person declares that they are Muslim. Muslim scholars of all major groups describe it as the first of the five pillars of Islam."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا ٱللَّٰهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ ٱللَّٰهِ",
+        "transliteration": "Ashhadu an lā ilāha illā-llāh, wa ashhadu anna Muḥammadan rasūlu-llāh",
+        "translation": "I testify that there is no god but God, and I testify that Muhammad is the messenger of God."
+      },
+      "terms": [
+        "shahada",
+        "ilah",
+        "rasul"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The two halves each echo wording found in the Quran:"
+    },
+    {
+      "type": "quran",
+      "surah": 47,
+      "ayah": "19",
+      "comment": "\"There is no god but God\" (lā ilāha illā-llāh)."
+    },
+    {
+      "type": "quran",
+      "surah": 48,
+      "ayah": "29",
+      "comment": "\"Muhammad is the messenger of God\" (Muḥammadun rasūlu-llāh)."
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "8"
+      },
+      "narrator": "Ibn Umar",
+      "text": {
+        "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+        "transliteration": "Buniya al-islāmu ʿalā khams: shahādati an lā ilāha illā-llāh wa anna Muḥammadan rasūlu-llāh, wa iqāmi al-ṣalāh, wa ītāʾi al-zakāh, wa al-ḥajj, wa ṣawmi Ramaḍān",
+        "translation": "Islam is built on five: testifying that there is no god but God and that Muhammad is the messenger of God, establishing prayer, giving zakat, the pilgrimage, and fasting in Ramadan."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "al-bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "8"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is anything added to the shahada?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "The shahada is the two testimonies only.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sahih-bukhari",
+              "number": "8"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "The two testimonies are what make someone Muslim. Many Twelver Shia add a third line, \"I testify that Ali is the wali (friend, guardian) of God\", especially in the call to prayer. Twelver jurists differ on its status: the early scholar al-Saduq condemned adding it to the call to prayer, while most modern jurists allow it if it is not treated as a required part.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "man-la-yahduruhu-al-faqih",
+              "volume": "1",
+              "page": "290"
+            }
+          ],
+          "scholars": [
+            "al-saduq"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "showFor": [
+        {
+          "tradition": "twelver"
+        }
+      ],
+      "phrase": {
+        "arabic": "أَشْهَدُ أَنَّ عَلِيًّا وَلِيُّ ٱللَّٰهِ",
+        "transliteration": "Ashhadu anna ʿAliyyan waliyyu-llāh",
+        "translation": "I testify that Ali is the wali of God."
+      },
+      "terms": [
+        "wali"
+      ]
+    },
+    {
+      "type": "libraryLink",
+      "ref": "book:sahih-bukhari",
+      "why": "Where the \"five pillars\" hadith above comes from."
+    }
+  ],
+  "terms": [
+    "shahada",
+    "ilah",
+    "rasul",
+    "wali"
+  ],
+  "review": {
+    "status": "draft",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Verify the page reference for al-Saduq in Man la yahduruhu al-faqih (vol. 1, chapter on the adhan) against a named edition.",
+      "Add a source for the modern Twelver jurists' position, e.g. a current marja's ruling collection.",
+      "Add Twelver hadith evidence for the two testimonies (e.g. from al-Kafi) so both traditions are cited equally."
+    ]
+  }
+}

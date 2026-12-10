@@ -1,0 +1,119 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../main.dart';
+import '../models/content.dart';
+import '../state/track.dart';
+import '../widgets/blocks.dart';
+import 'home_screen.dart';
+import 'word_screen.dart';
+
+class LessonScreen extends StatelessWidget {
+  const LessonScreen({super.key, required this.section, required this.lesson});
+
+  final Section section;
+  final Lesson lesson;
+
+  @override
+  Widget build(BuildContext context) {
+    final track = TrackScope.of(context);
+    final content = ContentScope.of(context);
+    final module = section.modules.firstWhere((m) => m.id == lesson.module);
+    final visible = lesson.blocks.where((b) {
+      final showFor = ((b['showFor'] as List?) ?? const [])
+          .map((g) => Group.fromJson(g as Map<String, dynamic>))
+          .toList();
+      return track.canSee(showFor);
+    }).toList();
+
+    return Scaffold(
+      backgroundColor: section.tint,
+      body: CustomScrollView(
+        slivers: [
+          SliverAppBar(
+            pinned: true,
+            expandedHeight: 196,
+            backgroundColor: section.color,
+            foregroundColor: Colors.white,
+            flexibleSpace: FlexibleSpaceBar(
+              titlePadding: const EdgeInsetsDirectional.only(start: 56, bottom: 14, end: 16),
+              title: Text(lesson.title,
+                  maxLines: 2,
+                  style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: Colors.white)),
+              background: Padding(
+                padding: const EdgeInsets.fromLTRB(56, 56, 16, 0),
+                child: Align(
+                  alignment: Alignment.topLeft,
+                  child: Wrap(spacing: 8, children: [
+                    SubjectChip(section: section, onDark: true),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2),
+                      decoration: BoxDecoration(
+                        border: Border.all(color: Colors.white),
+                        borderRadius: BorderRadius.circular(999),
+                      ),
+                      child: Text('${module.title} · Lesson ${lesson.order}',
+                          style: const TextStyle(fontSize: 12, color: Colors.white)),
+                    ),
+                  ]),
+                ),
+              ),
+            ),
+          ),
+          SliverPadding(
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+            sliver: SliverList.list(children: [
+              if (lesson.status != 'reviewed') _StatusBanner(status: lesson.status),
+              Text(lesson.summary, style: const TextStyle(fontSize: 15, height: 1.5)),
+              const SizedBox(height: 16),
+              for (final block in visible) ...[
+                LessonBlock(block: block, section: section, track: track, content: content),
+                const SizedBox(height: 16),
+              ],
+              if (lesson.terms.isNotEmpty) ...[
+                const Text('Words in this lesson',
+                    style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: Color(0xFF475569))),
+                const SizedBox(height: 8),
+                Wrap(spacing: 8, runSpacing: 8, children: [
+                  for (final t in lesson.terms)
+                    ActionChip(
+                      label: Text(t),
+                      backgroundColor: const Color(0xFFE8EDFF),
+                      labelStyle: const TextStyle(color: Color(0xFF3730A3), fontWeight: FontWeight.w600),
+                      side: BorderSide.none,
+                      onPressed: () => Navigator.of(context)
+                          .push(MaterialPageRoute<void>(builder: (_) => WordScreen(termId: t))),
+                    ),
+                ]),
+              ],
+            ]),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _StatusBanner extends StatelessWidget {
+  const _StatusBanner({required this.status});
+
+  final String status;
+
+  @override
+  Widget build(BuildContext context) {
+    final text = switch (status) {
+      'placeholder' => 'Placeholder: this lesson is not written yet.',
+      'draft' => 'Draft: some sources in this lesson still need checking.',
+      _ => 'Sourced, awaiting final review.',
+    };
+    return Container(
+      margin: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: const Color(0xFFCBD5E1)),
+      ),
+      child: Text(text, style: const TextStyle(fontSize: 13, color: Color(0xFF475569))),
+    );
+  }
+}

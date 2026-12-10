@@ -1,0 +1,338 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/haramrevert/teaching-islam-app/content.schema.json",
+  "title": "Islam learning app content",
+  "description": "Format for lessons, Library profiles (scholars and books) and glossary terms. One JSON file per item.",
+  "oneOf": [
+    { "$ref": "#/$defs/lesson" },
+    { "$ref": "#/$defs/scholar" },
+    { "$ref": "#/$defs/book" },
+    { "$ref": "#/$defs/term" }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$",
+      "description": "Stable lowercase id, e.g. foundations.shahada or ibn-kathir. Never change it once published: progress and links depend on it."
+    },
+    "arabicTriad": {
+      "type": "object",
+      "description": "Arabic script (with harakat for verses and formulas), transliteration, English translation.",
+      "required": ["arabic", "transliteration", "translation"],
+      "properties": {
+        "arabic": { "type": "string" },
+        "transliteration": { "type": "string" },
+        "translation": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "name": {
+      "type": "object",
+      "required": ["arabic", "transliteration", "common"],
+      "properties": {
+        "arabic": { "type": "string" },
+        "transliteration": { "type": "string" },
+        "common": { "type": "string", "description": "Name as English readers usually see it, e.g. Ibn Kathir." }
+      },
+      "additionalProperties": false
+    },
+    "date": {
+      "type": "object",
+      "description": "A year in both calendars. Set disputed=true and add a note when sources disagree.",
+      "properties": {
+        "ah": { "type": "integer" },
+        "ce": { "type": "integer" },
+        "disputed": { "type": "boolean", "default": false },
+        "note": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "tradition": { "enum": ["all", "sunni", "twelver", "zaydi", "ismaili", "ibadi", "other"] },
+    "madhab": { "enum": ["hanafi", "maliki", "shafii", "hanbali", "zahiri", "non-madhhab", "jafari", "zaydi", "ismaili", "ibadi"] },
+    "aqeedah": { "enum": ["ashari", "maturidi", "athari", "mutazili", "twelver", "zaydi", "ismaili", "ibadi"] },
+    "group": {
+      "type": "object",
+      "description": "Who holds a position or who a block is shown to. Leave a field out to mean 'any'.",
+      "properties": {
+        "tradition": { "$ref": "#/$defs/tradition" },
+        "madhab": { "$ref": "#/$defs/madhab" },
+        "aqeedah": { "$ref": "#/$defs/aqeedah" },
+        "label": { "type": "string", "description": "Free text when the enums do not fit, e.g. 'early Kufan jurists'." }
+      },
+      "additionalProperties": false
+    },
+    "citation": {
+      "type": "object",
+      "description": "Where a claim comes from. Every claim in a lesson needs one.",
+      "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["quran", "hadith", "book", "web"] },
+        "surah": { "type": "integer", "minimum": 1, "maximum": 114 },
+        "ayah": { "type": "string", "description": "Single verse '255' or range '1-5'." },
+        "collection": { "type": "string", "description": "Book id of the hadith collection, e.g. sahih-bukhari." },
+        "number": { "type": "string" },
+        "numbering": { "type": "string", "description": "Numbering system, e.g. 'Dar Tawq al-Najat'. Defaults per collection are set in the app." },
+        "book": { "type": "string", "description": "Book id in the Library." },
+        "edition": { "type": "string" },
+        "volume": { "type": "string" },
+        "page": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "quote": { "type": "string", "description": "Short quotation, Arabic or English, when the exact wording matters." }
+      },
+      "additionalProperties": false
+    },
+    "grading": {
+      "type": "object",
+      "required": ["grade", "by"],
+      "properties": {
+        "grade": { "type": "string", "description": "e.g. sahih, hasan, da'if, mawdu', or a Shia grading such as muwaththaq." },
+        "by": { "type": "string", "description": "Scholar id or name of who gave the grading." },
+        "source": { "$ref": "#/$defs/citation" }
+      },
+      "additionalProperties": false
+    },
+    "block": {
+      "type": "object",
+      "description": "One piece of lesson content. showFor limits it to learners on a given track.",
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["text", "arabic", "quran", "hadith", "positions", "consistencyNote", "note", "libraryLink"] },
+        "showFor": { "type": "array", "items": { "$ref": "#/$defs/group" } }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "text" } } },
+          "then": {
+            "required": ["markdown"],
+            "properties": { "markdown": { "type": "string" }, "sources": { "type": "array", "items": { "$ref": "#/$defs/citation" } } }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "arabic" } } },
+          "then": {
+            "required": ["phrase"],
+            "properties": { "phrase": { "$ref": "#/$defs/arabicTriad" }, "terms": { "type": "array", "items": { "type": "string" } }, "sources": { "type": "array", "items": { "$ref": "#/$defs/citation" } } }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "quran" } } },
+          "then": {
+            "required": ["surah", "ayah"],
+            "description": "Arabic text and translations are pulled from the bundled Quran data, never typed into lessons.",
+            "properties": { "surah": { "type": "integer" }, "ayah": { "type": "string" }, "comment": { "type": "string" } }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "hadith" } } },
+          "then": {
+            "required": ["source", "text", "gradings"],
+            "properties": {
+              "source": { "$ref": "#/$defs/citation" },
+              "text": { "$ref": "#/$defs/arabicTriad" },
+              "narrator": { "type": "string" },
+              "gradings": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/grading" } },
+              "acceptedBy": { "type": "array", "items": { "$ref": "#/$defs/tradition" }, "description": "Which traditions accept this collection as a source." }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "positions" } } },
+          "then": {
+            "required": ["question", "positions"],
+            "description": "Side-by-side table of differing views. The app lists the learner's own track first.",
+            "properties": {
+              "question": { "type": "string" },
+              "positions": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "object",
+                  "required": ["heldBy", "position", "evidence"],
+                  "properties": {
+                    "heldBy": { "type": "array", "items": { "$ref": "#/$defs/group" }, "minItems": 1 },
+                    "position": { "type": "string" },
+                    "evidence": { "type": "array", "items": { "$ref": "#/$defs/citation" }, "minItems": 1 },
+                    "reasoning": { "type": "string" },
+                    "scholars": { "type": "array", "items": { "type": "string" }, "description": "Scholar ids." }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "consistencyNote" } } },
+          "then": {
+            "required": ["scholar", "standard", "appliedTo", "notAppliedTo"],
+            "description": "Only when all four criteria in the content rules hold. If the scholar gives a reason for the difference, use statedException and do not flag.",
+            "properties": {
+              "scholar": { "type": "string" },
+              "standard": { "$ref": "#/$defs/claim" },
+              "appliedTo": { "$ref": "#/$defs/claim" },
+              "notAppliedTo": { "$ref": "#/$defs/claim" },
+              "statedException": { "$ref": "#/$defs/claim" }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "note" } } },
+          "then": {
+            "required": ["kind", "markdown"],
+            "properties": { "kind": { "enum": ["disputed", "tip", "historical"] }, "markdown": { "type": "string" }, "sources": { "type": "array", "items": { "$ref": "#/$defs/citation" } } }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "libraryLink" } } },
+          "then": {
+            "required": ["ref"],
+            "properties": { "ref": { "type": "string", "pattern": "^(scholar|book):[a-z0-9-]+$" }, "why": { "type": "string" } }
+          }
+        }
+      ]
+    },
+    "claim": {
+      "type": "object",
+      "required": ["text", "source"],
+      "properties": { "text": { "type": "string" }, "source": { "$ref": "#/$defs/citation" } },
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["placeholder", "draft", "sourced", "reviewed"] },
+        "updated": { "type": "string", "format": "date" },
+        "openIssues": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "lesson": {
+      "type": "object",
+      "required": ["kind", "id", "section", "module", "order", "stage", "title", "summary", "blocks", "review"],
+      "properties": {
+        "kind": { "const": "lesson" },
+        "id": { "$ref": "#/$defs/id" },
+        "section": {
+          "enum": ["foundations", "arabic", "quran", "quranic-sciences", "tafsir", "hadith-collections", "hadith-sciences", "sira", "fiqh", "usul-al-fiqh", "aqeedah", "sects", "tasawwuf", "history", "library"]
+        },
+        "module": { "type": "string" },
+        "order": { "type": "integer", "minimum": 1 },
+        "stage": {
+          "enum": ["foundations", "choosing-tradition", "sources", "schools-intro", "choosing-school", "specialist"],
+          "description": "Step of the learning path this lesson belongs to."
+        },
+        "title": { "type": "string" },
+        "summary": { "type": "string", "description": "One or two sentences shown on the lesson card." },
+        "prerequisites": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "appliesTo": { "type": "array", "items": { "$ref": "#/$defs/group" }, "description": "Leave out for lessons meant for everyone." },
+        "blocks": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/block" } },
+        "terms": { "type": "array", "items": { "$ref": "#/$defs/id" }, "description": "Glossary terms introduced here." },
+        "review": { "$ref": "#/$defs/review" }
+      },
+      "additionalProperties": false
+    },
+    "importance": {
+      "type": "object",
+      "required": ["field", "rank", "why"],
+      "properties": {
+        "field": { "type": "string", "description": "Section id, e.g. tafsir." },
+        "rank": { "enum": ["foundational", "major", "notable", "minor"] },
+        "why": { "type": "string" },
+        "within": { "$ref": "#/$defs/group", "description": "Importance is often within one tradition or school." }
+      },
+      "additionalProperties": false
+    },
+    "assessment": {
+      "type": "object",
+      "required": ["text", "according"],
+      "description": "A strength or weakness, always as reported by named people in the tradition.",
+      "properties": {
+        "text": { "type": "string" },
+        "according": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "source": { "$ref": "#/$defs/citation" }
+      },
+      "additionalProperties": false
+    },
+    "scholar": {
+      "type": "object",
+      "required": ["kind", "id", "name", "died", "group", "fields", "importance", "profile", "review"],
+      "properties": {
+        "kind": { "const": "scholar" },
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/name" },
+        "fullName": { "type": "string" },
+        "born": { "$ref": "#/$defs/date" },
+        "died": { "$ref": "#/$defs/date" },
+        "places": { "type": "array", "items": { "type": "string" } },
+        "group": { "$ref": "#/$defs/group" },
+        "fields": { "type": "array", "items": { "type": "string" } },
+        "importance": { "type": "array", "items": { "$ref": "#/$defs/importance" }, "minItems": 1 },
+        "teachers": { "type": "array", "items": { "type": "string" } },
+        "students": { "type": "array", "items": { "type": "string" } },
+        "works": { "type": "array", "items": { "type": "string" }, "description": "Book ids." },
+        "profile": { "type": "string", "description": "Markdown." },
+        "assessments": { "type": "array", "items": { "$ref": "#/$defs/assessment" } },
+        "review": { "$ref": "#/$defs/review" }
+      },
+      "additionalProperties": false
+    },
+    "book": {
+      "type": "object",
+      "required": ["kind", "id", "title", "author", "field", "genre", "usage", "review"],
+      "properties": {
+        "kind": { "const": "book" },
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/name" },
+        "author": { "type": "string", "description": "Scholar id." },
+        "field": { "type": "string" },
+        "genre": { "type": "string", "description": "e.g. tafsir bi'l-ma'thur, sahih collection, mukhtasar, sharh." },
+        "written": { "$ref": "#/$defs/date" },
+        "volumes": { "type": "integer" },
+        "editions": { "type": "array", "items": { "type": "string" } },
+        "method": { "type": "string" },
+        "focus": { "type": "string" },
+        "usage": {
+          "type": "object",
+          "required": ["level", "why"],
+          "properties": {
+            "level": { "enum": ["standard", "widely-used", "specialist", "rarely-used"] },
+            "why": { "type": "string" },
+            "within": { "$ref": "#/$defs/group" }
+          },
+          "additionalProperties": false
+        },
+        "strengths": { "type": "array", "items": { "$ref": "#/$defs/assessment" } },
+        "weaknesses": { "type": "array", "items": { "$ref": "#/$defs/assessment" } },
+        "comparisons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["book", "difference"],
+            "properties": { "book": { "type": "string" }, "difference": { "type": "string" }, "source": { "$ref": "#/$defs/citation" } },
+            "additionalProperties": false
+          }
+        },
+        "review": { "$ref": "#/$defs/review" }
+      },
+      "additionalProperties": false
+    },
+    "term": {
+      "type": "object",
+      "required": ["kind", "id", "term", "definition"],
+      "properties": {
+        "kind": { "const": "term" },
+        "id": { "$ref": "#/$defs/id" },
+        "term": { "$ref": "#/$defs/arabicTriad" },
+        "root": { "type": "string", "description": "Arabic root letters, e.g. ش ه د." },
+        "definition": { "type": "string" },
+        "usageByGroup": {
+          "type": "array",
+          "items": { "type": "object", "required": ["group", "meaning"], "properties": { "group": { "$ref": "#/$defs/group" }, "meaning": { "type": "string" } }, "additionalProperties": false }
+        },
+        "related": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+      },
+      "additionalProperties": false
+    }
+  }
+}
