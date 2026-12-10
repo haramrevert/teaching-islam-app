@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
+  al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
+  abridgment, as the site's copy shows.
 - Page links added for Mu'id al-Ni'am (ketabonline.com) and Sahih al-Bukhari (sunnah.com); al-Kafi's
   book record links to thaqalayn.com.
 - Five school-of-law lessons on the path: "Following no madhab: the debate" (Ibn al-Qayyim against
