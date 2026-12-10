@@ -6,14 +6,242 @@
   "order": 5,
   "stage": "choosing-school",
   "title": "Twelver (Imami) theology",
-  "summary": "Part of “The schools of theology” in Aqeedah and kalam.",
+  "summary": "How Twelver theologians describe God's attributes, how they read verses that seem to describe God bodily, and their answer to whether the Quran is created.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Twelver theology is the creed of the **Imamiyya**, the Shia who follow twelve imams (see \"What makes someone Shia\"). This lesson quotes two of its early authorities: the hadith scholar al-Shaykh al-Saduq (d. 381 AH / 991 CE), whose short creed *al-I'tiqadat* begins each article with \"our belief is\", and his student, the theologian al-Shaykh al-Mufid (d. 413 AH / 1022 CE)."
+    },
+    {
+      "type": "text",
+      "markdown": "**God's attributes.** Al-Mufid says that God is living, powerful and knowing by himself, not through attributes added to him. He names who agrees: all the Imamiyya, and the Mu'tazila apart from one of them. He also names who disagrees: the \"people of the attributes\".",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "awail-al-maqalat",
+          "page": "52",
+          "quote": "وأقول: إن الله عز وجل اسمه حي لنفسه لا بحياة، وأنه قادر لنفسه و عالم لنفسه لا بمعنى كما ذهب إليه المشبهة من أصحاب الصفات ولا الأحوال المختلفات كما أبدعه أبو هاشم الجبائي وفارق به سائر أهل التوحيد وارتكب أشنع من مقال أهل الصفات، وهذا مذهب الإمامية كافة والمعتزلة إلا من سميناه وأكثر المرجئة وجمهور الزيدية وجماعة من أصحاب الحديث والمحكمة",
+          "quoteTranslation": "I say: God is living by himself, not by a life [added to him], and powerful by himself and knowing by himself, not by a \"meaning\" (ma'na), as the anthropomorphists among the people of the attributes held, nor by differing \"states\" (ahwal), as Abu Hashim al-Jubba'i invented, parting with all who hold God's unity and saying something worse than the people of the attributes. This is the view of all the Imamiyya, of the Mu'tazila except the one I named, of most of the Murji'a, of most of the Zaydiyya, of a group of the people of hadith, and of the Muhakkima."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَيٌّ لِنَفْسِهِ",
+        "transliteration": "ḥayyun li-nafsihi",
+        "translation": "living by himself"
+      },
+      "terms": [
+        "tawhid"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Verses that seem to describe God bodily.** Al-Saduq reads such texts in line with other Quran passages. For example, God's \"face\" means his religion:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "23",
+          "quote": "والأخبار التي يتوهمها الجهال تشبيها لله تعالى بخلقه فمعانيها محمولة على ما في القرآن من نظائرها. لأن في القرآن: ﴿كل شي هالك إلا وجهه﴾ ومعنى الوجه: الدين والدين هو الوجه الذي يؤتى الله منه ويتوجه به إليه",
+          "quoteTranslation": "The reports that the ignorant take as likening God to his creation are to be read in line with their parallels in the Quran. For the Quran says: \"Everything will perish except his face\" [28:88], and the meaning of \"face\" is religion: religion is the face through which one comes to God and turns towards him."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Compare this with the Athari formula \"without how\" in the Athari theology lesson. There, Ahmad ibn Hanbal is quoted as accepting such reports without explaining them."
+    },
+    {
+      "type": "text",
+      "markdown": "**One question, many answers.** The schools differ on many questions. The Ash'ari heresiographer al-Shahrastani (d. 548 AH / 1153 CE) sorted them under four great principles. The first is God's attributes; whether the Quran, God's speech, is created belongs there. This one question is used in each theology-school lesson to compare the schools.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "12–13",
+          "url": "https://shamela.ws/book/11812/10",
+          "quote": "حتى حصرتها في أربع قواعد، هي الأصول الكبار. القاعدة الأولى: الصفات والتوحيد فيها ... القاعدة الثانية: القدر والعدل فيه ... القاعدة الثالثة: الوعد، والوعيد، والأسماء، والأحكام ... القاعدة الرابعة: السمع والعقل، والرسالة، والإمامة",
+          "quoteTranslation": "... until I narrowed them down to four rules, which are the great principles. The first rule: the attributes, and God's unity in them ... The second rule: predestination, and God's justice in it ... The third rule: the promise, the threat, the names and the rulings ... The fourth rule: revealed report and reason, messengership, and the imamate."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is the Quran created?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "The Quran is God's speech and revelation, and God originated it (muhdath). Al-Mufid refuses to call it \"created\" without qualification, though he holds that it is originated.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "83",
+              "quote": "اعتقادنا في القرآن أنه كلام الله، ووحيه، وتنزيله، وقوله، وكتابه. وأنه لا يأتيه الباطل من بين يديه ولا من خلفه. وأنه القصص الحق. وأنه قول فصل، وما هو بالهزل. وأن الله تعالى محدثه، ومنزله، وحافظه، وربه",
+              "quoteTranslation": "Our belief about the Quran is that it is God's speech, his revelation, his sending-down, his word and his book; that falsehood does not come to it from before it or from behind it; that it is the true account; that it is a decisive word and no jest; and that God is its originator (muhdith), the one who sent it down, its guardian and its Lord."
+            },
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "53",
+              "quote": "وأقول: إن القرآن كلام الله ووحيه، وأنه محدث كما وصفه الله تعالى وامنع من إطلاق القول عليه بأنه مخلوق وبهذا جاءت الآثار عن الصادقين (ع)، وعليه كافة الإمامية إلا من شذ منهم وهو قول جمهور البغداديين من المعتزلة وكثير من المرجئة والزيدية وأصحاب الحديث",
+              "quoteTranslation": "I say: the Quran is God's speech and his revelation, and it is originated (muhdath), as God described it. I refuse to call it \"created\" (makhluq) without qualification. This is what the reports from the truthful ones [the imams] say. All the Imamiyya hold it, except a few who deviate, and it is the view of most of the Baghdadi Mu'tazila and of many of the Murji'a, the Zaydiyya and the people of hadith."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari"
+            }
+          ],
+          "position": "The Quran is God's speech and is not created. In al-Ibana, al-Ash'ari calls anyone who says it is created an unbeliever.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-ibana",
+              "volume": "1",
+              "page": "25",
+              "url": "https://shamela.ws/book/8178/19",
+              "quote": "ونقول: إن كلام الله غير مخلوق، وأن من قال بخلق القرآن فهو كافر",
+              "quoteTranslation": "We say: God's speech is not created, and whoever says the Quran is created is an unbeliever (kafir)."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "maturidi"
+            }
+          ],
+          "position": "God's speech is not other than God, so it is not created. What people hear and recite may be called God's speech, but the sounds and letters heard are created. When God spoke to Moses, he made him hear his uncreated speech through letters and a sound that God created.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "volume": "1",
+              "page": "58",
+              "url": "https://shamela.ws/book/6365/56",
+              "quote": "ثم لا يخلو من أن يكون غيره فيزول عنه ما ذكرنا من الآفة بغيره وذلك علم الحاجة وأمارة الحدث أو ليس غيره فيكون بنفسه متكلما قادرا عالما",
+              "quoteTranslation": "Then [his speech] is either other than him, in which case the defect we mentioned would be removed from him by something other than him, and that is the mark of need and the sign of being originated; or it is not other than him, and so he is speaking, powerful and knowing by himself."
+            },
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "volume": "1",
+              "page": "58",
+              "url": "https://shamela.ws/book/6365/56",
+              "quote": "ويجوز القول بما يسمع من الخلق كلام الله على الموافقة كما يقال في الرسائل والقصائد والأقاويل دليله أن ذلك خلق من الخلق",
+              "quoteTranslation": "It is permissible to call what is heard from creatures \"God's speech\" by way of correspondence, as is said of letters, poems and sayings. The proof of this is that that [which is heard] is one of the created things."
+            },
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "volume": "1",
+              "page": "59",
+              "url": "https://shamela.ws/book/6365/57",
+              "quote": "فإن قال قائل هل أسمع الله كلامه موسى حيث قال {وكلم الله موسى تكليما} قيل أسمعه بلسان موسى وبحروف خلقها وصوت أنشأه فهو أسمعه ما ليس بمخلوق",
+              "quoteTranslation": "If someone asks: did God make Moses hear his speech, where he says \"and God spoke to Moses directly\" [4:164]? The answer is: he made him hear it in Moses' language, by letters he created and a sound he brought into being; so he made him hear what is not created."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari"
+            }
+          ],
+          "position": "The Quran is God's speech, sent down and not created. That includes its suras, verses, letters and words, as it is recited, memorised, heard and written.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "volume": "1",
+              "page": "18",
+              "url": "https://shamela.ws/book/30855/14",
+              "quote": "ومن كلام الله سبحانه القرآن العظيم، وهو كتاب الله المبين وحبله المتين وصراطه المستقيم وتنزيل رب العالمين نزل به الروح الأمين على قلب سيد المرسلين بلسان عربي مبين، منزل غير مخلوق، منه بدأ وإليه يعود",
+              "quoteTranslation": "Part of God's speech is the mighty Quran. It is God's clear book, his firm rope, his straight path and the revelation of the Lord of the worlds, which the Trustworthy Spirit brought down upon the heart of the master of the messengers in a clear Arabic tongue: sent down, not created. From him it began and to him it will return."
+            },
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "volume": "1",
+              "page": "18",
+              "url": "https://shamela.ws/book/30855/14",
+              "quote": "وهو سور محكمات وآيات بينات وحروف وكلمات من قرأه فأعربه فله بكل حرف عشر حسنات، له أول وآخر وأجزاء وأبعاض، متلو بالألسنة محفوظ في الصدور، مسموع بالآذان مكتوب في المصاحف",
+              "quoteTranslation": "It is suras that are clear and verses that are plain, letters and words. Whoever recites it with correct grammar has ten good deeds for every letter. It has a beginning and an end, parts and portions. It is recited by tongues, kept in hearts, heard by ears and written in the copies of the Quran (masahif)."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili"
+            }
+          ],
+          "position": "The Quran is God's speech and revelation, and it is created and originated in time. What we recite today is truly attributed to God, the way a poem recited today is truly attributed to its poet.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "357",
+              "quote": "وأما مذهبنا في ذلك ، فهو أن القرآن كلام الله تعالى ووحيه ، وهو مخلوق محدث ، أنزله الله على نبيه ليكون علما ودالا على نبوته",
+              "quoteTranslation": "As for our school's view on this: the Quran is God's speech and his revelation, and it is created and originated in time (muhdath). God sent it down to his prophet as a sign and a proof of his prophethood."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "357",
+              "quote": "وإذن هو الذي نسمعه اليوم ونتلوه ، وإن لم يكن محدثا من جهة الله تعالى فهو مضاف إليه على الحقيقة ، كما يضاف ما ننشده اليوم من قصيدة امرئ القيس على الحقيقة ، وإن لم يكن محدثا لها من جهته الآن",
+              "quoteTranslation": "So it is what we hear and recite today. Even though [what we recite] is not brought into being by God [now], it is truly attributed to him, just as a poem of Imru' al-Qays that we recite today is truly attributed to him, even though he is not bringing it into being now."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "zaydi"
+            }
+          ],
+          "position": "God created and originated the Quran, and he could take it away and bring another.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-majmua-al-fakhira",
+              "volume": "1",
+              "page": "154 (Kitab Usul al-Din)",
+              "quote": "وأن القرآن أنزله على نبيه عليه السلام، وأنشأه وخلقه، ووصله وفصله، وألفه وأحدثه، وأنه يقدر أن يذهب به ويجيء بغيره",
+              "quoteTranslation": "... and that he sent the Quran down to his prophet, brought it into being and created it, joined it and divided it, composed it and originated it; and that he is able to take it away and bring another."
+            }
+          ]
+        }
+      ]
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "The later Twelver list of five principles of religion (tawhid, 'adl, nubuwwa, imama, ma'ad) is not yet quoted from a source.",
+      "Al-I'tiqadat and Awa'il al-Maqalat are not on Shamela; quotes are from the shiaonlinelibrary copies with no stable page link.",
+      "\"The truthful ones\" (al-sadiqayn or al-sadiqin) in al-Mufid is read here as the imams; the vocalisation needs a check.",
+      "The Quran question is compared from one book per school; later manuals of each school may word it differently."
+    ]
+  },
+  "terms": [
+    "tawhid",
+    "adl",
+    "kalam",
+    "aqeedah"
+  ]
 }

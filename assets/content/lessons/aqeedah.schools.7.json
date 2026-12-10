@@ -6,14 +6,183 @@
   "order": 7,
   "stage": "choosing-school",
   "title": "Ismaili doctrine",
-  "summary": "Part of “The schools of theology” in Aqeedah and kalam.",
+  "summary": "Who the Isma'ilis are, the seven pillars with devotion to the imam first, and how the outward law relates to its inner meaning.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The **Isma'iliyya** are the Shia who continued the line of imams through Isma'il, a son of Ja'far al-Sadiq, rather than through Musa as the Twelvers do. Al-Shahrastani, an Ash'ari outsider, explains the split and the name:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "191",
+          "url": "https://shamela.ws/book/11812/222",
+          "quote": "قد ذكرنا أن الإسماعيلية امتازت عن الموسوية وعن الاثنى عشرية بإثبات الإمامة لإسماعيل بن جعفر. وهو ابنه الأكبر المنصوص عليه في بدء الأمر",
+          "quoteTranslation": "We have said that the Isma'iliyya are set apart from the Musawiyya and the Twelvers by affirming the imamate of Isma'il ibn Ja'far, his [Ja'far's] eldest son, who was designated at the start."
+        },
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "192",
+          "url": "https://shamela.ws/book/11812/223",
+          "quote": "وهم يقولون نحن الإسماعيلية لأنا تميزنا عن فرق الشيعة بهذا الاسم، وهذا الشخص",
+          "quoteTranslation": "They themselves say: we are the Isma'iliyya, because we are set apart from the other Shia groups by this name and this person [Isma'il]."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الإِسْمَاعِيلِيَّة",
+        "transliteration": "al-ismāʿīliyya",
+        "translation": "the Isma'ilis, followers of Isma'il ibn Ja'far"
+      },
+      "terms": [
+        "ismaili"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The outward and the inward.** Their opponents called them **al-Batiniyya**, \"the people of the inward\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "192",
+          "url": "https://shamela.ws/book/11812/223",
+          "quote": "وأشهر ألقابهم: الباطنية، وإنما لزمهم هذا اللقب لحكمهم بأن لكل ظاهر باطنا، ولكل تنزيل تأويلا",
+          "quoteTranslation": "Their best-known name is al-Batiniyya. The name stuck to them because they hold that every outward (zahir) has an inward (batin), and every revelation (tanzil) an interpretation (ta'wil)."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ظَاهِر / بَاطِن",
+        "transliteration": "ẓāhir / bāṭin",
+        "translation": "outward / inward"
+      },
+      "terms": [
+        "batin"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The seven pillars.** The Fatimid judge al-Qadi al-Nu'man (d. 363 AH / 974 CE) wrote the Isma'ili state's law manual, *Da'a'im al-Islam*. He opens it with a report from Muhammad al-Baqir that lists seven pillars of Islam, with devotion to the imams first:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "daaim-al-islam",
+          "volume": "1",
+          "page": "2",
+          "quote": "بنى الاسلام على سبع دعائم: الولاية وهي أفضلها وبها وبالولي يوصل إلى معرفتها. والطهارة والصلاة والزكاة والصوم والحج والجهاد",
+          "quoteTranslation": "Islam is built on seven pillars: walaya (devotion to the imams), which is the most excellent of them, and through it and through the one who holds it [the imam] one reaches knowledge of the others; purity; prayer; alms; fasting; pilgrimage; and jihad."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الوَلَايَة",
+        "transliteration": "al-walāya",
+        "translation": "devotion to (and authority of) the imam"
+      },
+      "terms": [
+        "walaya"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does knowing the inner meaning free a person from the outward law?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "ismaili"
+            }
+          ],
+          "position": "No. Al-Qadi al-Nu'man quotes a letter of Ja'far al-Sadiq: the outward and the inward both bind, and neither is enough without the other.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "daaim-al-islam",
+              "volume": "1",
+              "page": "52",
+              "quote": "فظاهر الحرام وباطنه حرام كله، وظاهر الحلال وباطنه حلال كله، وإنما جعل الظاهر دليلا على الباطن، والباطن دليلا على الظاهر",
+              "quoteTranslation": "The outward of what is forbidden and its inward are all forbidden, and the outward of what is lawful and its inward are all lawful. The outward was made a pointer to the inward, and the inward a pointer to the outward."
+            },
+            {
+              "kind": "book",
+              "book": "daaim-al-islam",
+              "volume": "1",
+              "page": "53",
+              "quote": "لا يجزى إقامة ظاهر منها دون باطن ولا باطن دون ظاهر، ولا تجوز صلاة الظاهر مع ترك صلاة الباطن، ولا صلاة الباطن مع ترك صلاة الظاهر",
+              "quoteTranslation": "Performing the outward of them without the inward is not enough, nor the inward without the outward. One may not pray the outward prayer and leave the inward prayer, nor pray the inward prayer and leave the outward one."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "People condemned in the same letter"
+            }
+          ],
+          "position": "As the letter describes them: the rites are really a man, and whoever knows that man no longer needs to perform them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "daaim-al-islam",
+              "volume": "1",
+              "page": "51",
+              "quote": "وذكرت أنه بلغك أنهم يزعمون أن الصلاة والزكاة وصوم شهر رمضان، والحج والعمرة، والمسجد الحرام، والبيت الحرام، والمشاعر العظام، والشهر الحرام إنما هو رجل",
+              "quoteTranslation": "You mentioned that you had heard they claim that prayer, alms, the fast of Ramadan, the pilgrimage and the lesser pilgrimage, the Sacred Mosque, the Sacred House, the great rites and the sacred month are only a man."
+            },
+            {
+              "kind": "book",
+              "book": "daaim-al-islam",
+              "volume": "1",
+              "page": "51",
+              "quote": "وأنهم ذكروا أن من عرف ذلك الرجل فقد اكتفى بعلمه عن ذلك من غير عمل",
+              "quoteTranslation": "... and that they said whoever knows that man has, by knowing him, no need of these, without doing anything."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**God beyond description.** Al-Shahrastani reports that the early Isma'ili writers, drawing on philosophy, refused to give God any attribute, or even its opposite. This is an outsider's summary:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "193",
+          "url": "https://shamela.ws/book/11812/224",
+          "quote": "فقالوا في الباري تعالى: إنا لا نقول: هو موجود، ولا لا موجود، ولا عالم ولا جاهل، ولا قادر ولا عاجز",
+          "quoteTranslation": "They said of the Creator: we do not say that he exists, nor that he does not exist; nor that he is knowing, nor ignorant; nor powerful, nor powerless."
+        }
+      ]
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "The Isma'ili view on whether the Quran is created is not yet sourced, so this lesson has no Quran comparison.",
+      "Da'a'im al-Islam is quoted from the shiaonlinelibrary copy (ed. Asaf Fyzee); no Shamela link.",
+      "The negative theology is quoted only from al-Shahrastani; an Isma'ili author (e.g. Abu Ya'qub al-Sijistani) is still needed. The available digital copy of his Kitab al-Iftikhar is uncorrected OCR.",
+      "Today's branches (Nizari, Musta'li/Bohra) are not covered until they can be sourced.",
+      "The Quran question is compared from one book per school; later manuals of each school may word it differently."
+    ]
+  },
+  "terms": [
+    "ismaili",
+    "batin",
+    "walaya",
+    "aqeedah"
+  ]
 }
