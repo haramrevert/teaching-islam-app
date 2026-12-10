@@ -18,7 +18,11 @@ This is the skeleton: every section and module exists, with placeholder lessons,
 
 ## Getting the app on a phone
 
-Every push to `main` builds an Android app file automatically. Open the **Actions** tab, pick the latest **Build app** run, and download **learn-islam-apk** from its Artifacts. Unzip it and open `app-release.apk` on the phone (Android asks you to allow installs from that source).
+**Tested versions:** download the APK from the [Releases](../../releases) page and open it on the phone (Android asks you to allow installs from that source).
+
+**Latest work in progress:** every merge to `main` and every pull request also builds an APK. Open the **Actions** tab, pick a **Build app** run, and download **learn-islam-apk** from its Artifacts.
+
+How changes, reviews and releases work: see [CONTRIBUTING.md](CONTRIBUTING.md). What changed in each version: see [CHANGELOG.md](CHANGELOG.md).
 
 Until a permanent signing key is set up, each build is signed differently, so uninstall the previous version before installing a new one.
 

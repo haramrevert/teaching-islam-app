@@ -56,8 +56,18 @@ class SettingsScreen extends StatelessWidget {
               }
             },
           ),
+          const Divider(),
+          const ListTile(
+            leading: Icon(Icons.info_outline),
+            title: Text('App version'),
+            subtitle: Text(appVersion),
+          ),
         ],
       ),
     );
   }
 }
+
+/// Set by the build (see .github/workflows/build.yml): the version from pubspec.yaml,
+/// plus the commit for builds that are not a release.
+const appVersion = String.fromEnvironment('APP_VERSION', defaultValue: 'development build');
