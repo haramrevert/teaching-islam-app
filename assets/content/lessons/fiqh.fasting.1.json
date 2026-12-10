@@ -6,14 +6,223 @@
   "order": 1,
   "stage": "specialist",
   "title": "Fasting in Ramadan",
-  "summary": "Part of “Fasting” in Fiqh.",
+  "summary": "What fasting is, and whether eating or drinking forgetfully breaks the fast in the four Sunni schools and Ja'fari fiqh, quoted from each school's own manual.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Fasting means holding back from food, drink and sex from dawn to sunset. The Hanafi manual al-Hidaya defines it this way:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "120",
+          "url": "https://shamela.ws/book/11820/172",
+          "quote": "والصوم هو الإمساك عن الأكل والشرب والجماع نهارا مع النية",
+          "quoteTranslation": "Fasting is holding back from eating, drinking and sexual intercourse during the day, with the intention [to fast]."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "120",
+          "url": "https://shamela.ws/book/11820/172",
+          "quote": "ووقت الصوم من حين طلوع الفجر الثاني إلى غروب الشمس",
+          "quoteTranslation": "The time of the fast is from the rising of the second [true] dawn until sunset."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "صَوْم",
+        "transliteration": "ṣawm",
+        "translation": "fasting"
+      },
+      "terms": [
+        "sawm"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The schools then work out what spoils a fast and what follows from it: a make-up day (**qada'**), and for some acts a heavier expiation (**kaffara**). One test case divides them: someone who eats or drinks having simply forgotten that they are fasting."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قَضَاء",
+        "transliteration": "qaḍāʾ",
+        "translation": "making up a missed fast"
+      },
+      "terms": [
+        "qada"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does eating or drinking forgetfully break the fast?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No. Al-Hidaya admits that analogy points the other way (and names Malik as holding it), but sets analogy aside for the hadith \"Complete your fast, for it was God who fed you\". This is called istihsan.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "120",
+              "url": "https://shamela.ws/book/11820/173",
+              "quote": "وإذا أكل الصائم أو شرب أو جامع نهارا ناسيا لم يفطر والقياس أن يفطر وهو قول مالك رحمه الله لوجود ما يضاد الصوم فصار كالكلام ناسيا في الصلاة ووجه الاستحسان قوله عليه الصلاة والسلام الذي أكل وشرب ناسيا تم على صومك فإنما أطعمك الله وسقاك",
+              "quoteTranslation": "If the fasting person eats, drinks or has intercourse during the day forgetfully, he has not broken his fast. Analogy (qiyas) says he has, and that is Malik's view, because something contrary to fasting has happened, just as speaking forgetfully in prayer [invalidates it]. The basis for setting analogy aside (istihsan) is what the Prophet said to the man who ate and drank forgetfully: \"Complete your fast, for it was God who fed you and gave you drink.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, in Ramadan or another obligatory fast: the day must be made up. No expiation is due, because it was not deliberate.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "volume": "1",
+              "page": "61",
+              "url": "https://shamela.ws/book/11373/75",
+              "quote": "ومن أفطر في نهار رمضان ناسيا فعليه القضاء فقط",
+              "quoteTranslation": "Whoever breaks his fast during a day of Ramadan forgetfully owes only a make-up day."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "62",
+              "url": "https://shamela.ws/book/11355/91",
+              "quote": "وقضى في الفرض مطلقا",
+              "quoteTranslation": "He makes up [the day] in an obligatory fast in every case."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "62",
+              "url": "https://shamela.ws/book/11355/91",
+              "quote": "لا إن أفطر ناسيا",
+              "quoteTranslation": "[Expiation is due] ... but not if he broke the fast forgetfully."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. The base text al-Nawawi abridged said a lot of eating does break the fast; al-Nawawi corrects this: it does not, however much.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "volume": "1",
+              "page": "76",
+              "url": "https://shamela.ws/book/12096/89",
+              "quote": "وإن أكل ناسيا لم يفطر إلا أن يكثر في الأصح قلت: الأصح لا يفطر والله أعلم",
+              "quoteTranslation": "If he eats forgetfully he does not break his fast, unless he eats a lot, according to the sounder view. I [al-Nawawi] say: the sounder view is that he does not break it [even then]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. The things that spoil the fast do so only when done deliberately and while remembering the fast; forgetting or coercion does not spoil it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "volume": "1",
+              "page": "42",
+              "url": "https://shamela.ws/book/11315/57",
+              "quote": "ومن أكل أو شرب أو استعط أو أوصل إلى جوفه شيئا من أي موضع كان أو استقاء فقاء أو استمنى أو قبل أو لمس فأمنى أو أمذى أو كرر النظر حتى أنزل أو احتجم عامدا ذاكرا لصومه فسد وإن فعله ناسيا أو مكرها لم يفسد صومه",
+              "quoteTranslation": "Whoever eats, drinks, takes something through the nose, or gets anything into his body cavity by any route; or makes himself vomit and vomits; or masturbates; or kisses or touches and ejaculates or emits pre-seminal fluid; or looks repeatedly until he ejaculates; or is cupped, doing so deliberately and remembering that he is fasting, has spoiled his fast. If he does it forgetfully or under coercion, his fast is not spoiled."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, for obligatory and voluntary fasts alike. Only a deliberate act spoils the fast, even if the person did not know the rule.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "141",
+              "quote": "كل ما ذكرنا أنه يفسد الصيام إنما يفسده إذا وقع عمدا، سواء كان عالما أو جاهلا. ولو كان سهوا لم يفسد، سواء كان الصوم واجبا أو ندبا. وكذا لو أكره على الإفطار، أو وجر في حلقه",
+              "quoteTranslation": "Everything we have said spoils the fast spoils it only when done deliberately, whether the person knew [the rule] or not. If it was by forgetting, it does not spoil it, whether the fast was obligatory or voluntary. The same applies if he was coerced into breaking the fast, or [food or drink] was poured down his throat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "اِسْتِحْسَان",
+        "transliteration": "istiḥsān",
+        "translation": "setting analogy aside for a stronger reason"
+      },
+      "terms": [
+        "istihsan"
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "How to read the Minhaj: sentences that begin with \"I say\" (qultu) are al-Nawawi's own additions and corrections to the book he abridged, al-Rafi'i's al-Muharrar. Later Shafi'is usually follow al-Nawawi's corrections.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "volume": "1",
+          "page": "8",
+          "url": "https://shamela.ws/book/12096/2",
+          "quote": "ومنها مسائل نفيسة أضمها إليه ينبغي أن لا يخلى الكتاب منها وأقول في أولها: قلت: وفي آخرها والله أعلم",
+          "quoteTranslation": "Among [my additions] are valuable questions that I add to it, which the book should not be without. At their beginning I say \"I say\" (qultu) and at their end \"and God knows best\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** All five schools agree that a deliberate act spoils the fast. Four schools hold that forgetting does not. The Malikis hold that the day is still owed, though without expiation. The Hanafi manual names the reason for the split: the Hanafis follow the hadith against analogy here, and the Hidaya says Malik follows the analogy."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "The Maliki reason (and how Malikis read the hadith \"Complete your fast\") is given only through the Hanafi al-Hidaya; a Maliki commentary (e.g. al-Kharashi or al-Dardir on Khalil) should give it in the school's own words.",
+      "\"Later Shafi'is usually follow al-Nawawi's corrections\" is not yet quoted from a source.",
+      "Other things that break the fast (and which ones need expiation) are not yet compared.",
+      "Shara'i' al-Islam is not on Shamela; no stable online page link."
+    ]
+  },
+  "terms": [
+    "sawm",
+    "qada",
+    "kaffara",
+    "istihsan",
+    "qiyas"
+  ]
 }
