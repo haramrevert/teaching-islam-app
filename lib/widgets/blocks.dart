@@ -26,16 +26,148 @@ class LessonBlock extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return switch (block['type']) {
-      'text' => RichMarkdown(block['markdown'] as String),
-      'arabic' => _card(ArabicTriad(phrase: block['phrase'] as Map<String, dynamic>)),
+      'text' => _withSources(RichMarkdown(block['markdown'] as String), block, content),
+      'arabic' => _withSources(
+          _card(ArabicTriad(phrase: block['phrase'] as Map<String, dynamic>)), block, content),
       'quran' => _QuranRef(block: block, quranColor: content.section('quran').color),
       'hadith' => _Hadith(block: block, hadithColor: content.section('hadith-collections').color),
-      'positions' => _Positions(block: block, section: section, track: track),
+      'positions' => _Positions(block: block, section: section, track: track, content: content),
       'consistencyNote' => _ConsistencyNote(block: block),
-      'note' => _card(RichMarkdown(block['markdown'] as String)),
+      'note' => _Note(block: block, content: content),
       'libraryLink' => _LibraryLink(block: block, color: content.section('library').color),
       _ => const SizedBox.shrink(),
     };
+  }
+}
+
+/// A block followed by the quotations it rests on, if it lists any.
+Widget _withSources(Widget child, Map<String, dynamic> block, ContentRepository content) {
+  final sources = ((block['sources'] as List?) ?? const []).cast<Map<String, dynamic>>();
+  if (sources.isEmpty) return child;
+  return Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      child,
+      for (final c in sources) ...[
+        const SizedBox(height: 10),
+        CitationView(citation: c, content: content),
+      ],
+    ],
+  );
+}
+
+/// One line naming where a claim comes from, e.g. "al-Nawawi (d. 676 AH), Minhaj al-Talibin, 1/10".
+String citationLabel(Map<String, dynamic> c, ContentRepository content) {
+  String where() {
+    final volume = c['volume'] as String?;
+    final page = c['page'] as String?;
+    if (page == null) return volume == null ? '' : 'vol. $volume';
+    if (page.startsWith('§')) return page;
+    return volume == null ? 'p. $page' : '$volume/$page';
+  }
+
+  switch (c['kind']) {
+    case 'quran':
+      return 'Quran ${c['surah']}:${c['ayah']}';
+    case 'hadith':
+      final id = c['collection'] as String? ?? '';
+      final name = content.books[id]?.title ?? id;
+      return [name, c['number']].whereType<String>().join(' ');
+    case 'book':
+      final id = c['book'] as String? ?? '';
+      final book = content.books[id];
+      final head = book == null
+          ? id
+          : '${book.author}${book.died == null ? '' : ' (d. ${book.died} AH)'}, ${book.title}';
+      final w = where();
+      return w.isEmpty ? head : '$head, $w';
+    default:
+      return c['url'] as String? ?? '';
+  }
+}
+
+/// A source line, then the quotation in Arabic, its transliteration if given,
+/// and its English translation, each on its own line.
+class CitationView extends StatelessWidget {
+  const CitationView({super.key, required this.citation, required this.content});
+
+  final Map<String, dynamic> citation;
+  final ContentRepository content;
+
+  @override
+  Widget build(BuildContext context) {
+    final quote = citation['quote'] as String?;
+    final translit = citation['quoteTransliteration'] as String?;
+    final translation = citation['quoteTranslation'] as String?;
+    final book = content.books[citation['book']];
+    final edition = citation['edition'] as String? ?? book?.edition;
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+      decoration: BoxDecoration(
+        color: const Color(0xFFF8FAFC),
+        borderRadius: BorderRadius.circular(10),
+        border: const Border(left: BorderSide(color: Color(0xFF94A3B8), width: 3)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(citationLabel(citation, content),
+              style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: _muted)),
+          if (quote != null && edition != null)
+            Text(edition, style: const TextStyle(fontSize: 11, color: _muted)),
+          if (quote != null) ...[
+            const SizedBox(height: 8),
+            Text(quote,
+                textDirection: TextDirection.rtl,
+                textAlign: TextAlign.right,
+                style: const TextStyle(
+                    fontFamily: 'NotoNaskhArabic', fontSize: 19, height: 1.9, color: _ink)),
+          ],
+          if (translit != null) ...[
+            const SizedBox(height: 6),
+            Text(translit,
+                style: const TextStyle(fontSize: 14, fontStyle: FontStyle.italic, color: Color(0xFF334155))),
+          ],
+          if (translation != null) ...[
+            const SizedBox(height: 6),
+            Text(translation, style: const TextStyle(fontSize: 14, height: 1.5, color: _ink)),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _Note extends StatelessWidget {
+  const _Note({required this.block, required this.content});
+
+  final Map<String, dynamic> block;
+  final ContentRepository content;
+
+  @override
+  Widget build(BuildContext context) {
+    final (label, color, tint) = switch (block['kind']) {
+      'disputed' => ('Disputed', const Color(0xFF9F1239), const Color(0xFFFFF1F2)),
+      'historical' => ('Background', const Color(0xFF7C2D12), const Color(0xFFFFF7ED)),
+      _ => ('Tip', const Color(0xFF155E75), const Color(0xFFECFEFF)),
+    };
+    return _card(
+      _withSources(
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(label, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: color)),
+            const SizedBox(height: 4),
+            RichMarkdown(block['markdown'] as String),
+          ],
+        ),
+        block,
+        content,
+      ),
+      border: color.withValues(alpha: 0.35),
+      color: tint,
+    );
   }
 }
 
@@ -158,11 +290,13 @@ class _Hadith extends StatelessWidget {
 }
 
 class _Positions extends StatefulWidget {
-  const _Positions({required this.block, required this.section, required this.track});
+  const _Positions(
+      {required this.block, required this.section, required this.track, required this.content});
 
   final Map<String, dynamic> block;
   final Section section;
   final Track track;
+  final ContentRepository content;
 
   @override
   State<_Positions> createState() => _PositionsState();
@@ -170,10 +304,53 @@ class _Positions extends StatefulWidget {
 
 class _PositionsState extends State<_Positions> {
   bool _showOthers = false;
+  final Set<int> _open = {};
+
+  static const _names = {
+    'sunni': 'Sunni', 'twelver': 'Twelver Shia', 'zaydi': 'Zaydi', 'ismaili': "Isma'ili",
+    'ibadi': 'Ibadi', 'hanafi': 'Hanafi', 'maliki': 'Maliki', 'shafii': "Shafi'i",
+    'hanbali': 'Hanbali', 'zahiri': 'Zahiri', 'non-madhhab': 'no single madhab',
+    'jafari': "Ja'fari", 'ashari': "Ash'ari", 'maturidi': 'Maturidi', 'athari': 'Athari',
+    'mutazili': "Mu'tazili", 'all': 'All',
+  };
 
   String _who(List<Group> groups) => groups
-      .map((g) => [g.tradition, g.madhab, g.aqeedah, g.label].whereType<String>().join(' '))
+      .map((g) => [g.tradition, g.madhab, g.aqeedah, g.label]
+          .whereType<String>()
+          .map((v) => _names[v] ?? v)
+          .join(' · '))
       .join(', ');
+
+  List<Widget> _evidence(Map<String, dynamic> p, int key) {
+    final evidence = ((p['evidence'] as List?) ?? const []).cast<Map<String, dynamic>>();
+    if (evidence.isEmpty) return const [];
+    final quoted = evidence.where((c) => c['quote'] != null).length;
+    final open = _open.contains(key);
+    if (quoted == 0) {
+      return [
+        const SizedBox(height: 4),
+        Text('Source: ${evidence.map((c) => citationLabel(c, widget.content)).join('; ')}',
+            style: const TextStyle(fontSize: 12, color: _muted)),
+      ];
+    }
+    return [
+      Align(
+        alignment: Alignment.centerLeft,
+        child: TextButton.icon(
+          style: TextButton.styleFrom(padding: EdgeInsets.zero, foregroundColor: widget.section.color),
+          onPressed: () => setState(() => open ? _open.remove(key) : _open.add(key)),
+          icon: Icon(open ? Icons.expand_less : Icons.menu_book_outlined, size: 18),
+          label: Text(open ? 'Hide the texts' : 'Read the texts (${evidence.length})'),
+        ),
+      ),
+      if (open)
+        for (final c in evidence)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: CitationView(citation: c, content: widget.content),
+          ),
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -183,9 +360,11 @@ class _PositionsState extends State<_Positions> {
       final groups =
           (p['heldBy'] as List).map((g) => Group.fromJson(g as Map<String, dynamic>)).toList();
       final score = groups.map(track.matchScore).fold<int>(0, (a, b) => a > b ? a : b);
-      return (p: p, groups: groups, score: score);
+      return (p: p, groups: groups, score: score, key: identityHashCode(p));
     }).toList()
       ..sort((a, b) => b.score.compareTo(a.score));
+
+    final best = all.isEmpty ? 0 : all.first.score;
 
     // "Only my school": keep the positions of the learner's own madhab or aqeedah,
     // unless none of them matches, in which case everything is shown.
@@ -220,12 +399,18 @@ class _PositionsState extends State<_Positions> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    _who(e.groups) + (e.score > 0 ? ' (your path)' : ''),
+                    _who(e.groups) + (e.score > 0 && e.score == best ? ' (your path)' : ''),
                     style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: _ink),
                   ),
                   const SizedBox(height: 4),
                   Text(e.p['position'] as String,
                       style: const TextStyle(fontSize: 14, height: 1.45, color: _ink)),
+                  if (e.p['reasoning'] != null) ...[
+                    const SizedBox(height: 4),
+                    Text(e.p['reasoning'] as String,
+                        style: const TextStyle(fontSize: 13, height: 1.45, color: _muted)),
+                  ],
+                  ..._evidence(e.p, e.key),
                 ],
               ),
             ),

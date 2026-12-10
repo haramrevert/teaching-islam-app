@@ -59,3 +59,10 @@ A **book** profile holds the author, field, genre, method and focus; a **usage**
 > *(Twelver track only)* أَشْهَدُ أَنَّ عَلِيًّا وَلِيُّ ٱللَّٰهِ
 
 It is marked **draft** because three references still need checking; those are listed in the file.
+
+## Quoting sources
+
+- A citation can carry `quote` (the exact words, cut from the named edition, never typed from memory), `quoteTranslation` (required for Arabic) and, for short phrases, `quoteTransliteration`. The app shows the source line, then the Arabic, transliteration and English, each on its own line.
+- Book citations use an id from `assets/content/books.json`, which holds the author, death date, school and edition used.
+- In a `positions` block the quotes sit behind a "Read the texts" button under each view, so the views stay easy to compare.
+- A lesson whose claims are all quoted is `sourced`; one with unsourced overview paragraphs stays `draft`, and `openIssues` says what is still unchecked.

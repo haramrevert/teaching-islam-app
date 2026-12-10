@@ -14,6 +14,7 @@ class ContentRepository {
   late final List<Family> families;
   late final List<Section> sections;
   late final List<RoadmapStage> roadmap;
+  late final Map<String, Book> books;
 
   Future<void> load() async {
     final raw = jsonDecode(await _bundle.loadString('assets/content/sections.json'))
@@ -30,6 +31,12 @@ class ContentRepository {
     roadmap = (road['stages'] as List)
         .map((s) => RoadmapStage.fromJson(s as Map<String, dynamic>))
         .toList();
+    final bookRaw = jsonDecode(await _bundle.loadString('assets/content/books.json'))
+        as Map<String, dynamic>;
+    books = {
+      for (final b in bookRaw['books'] as List)
+        (b as Map<String, dynamic>)['id'] as String: Book.fromJson(b),
+    };
     await Future.wait([
       for (final s in sections)
         for (final m in s.modules)

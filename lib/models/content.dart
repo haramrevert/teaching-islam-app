@@ -171,3 +171,26 @@ class RoadmapStage {
   final List<String> optionalFor;
   final List<RoadmapStep> steps;
 }
+
+/// A short book record, used to format citations until full Library profiles exist.
+class Book {
+  Book({required this.id, required this.title, required this.author, this.died, this.school, this.edition, this.url});
+
+  factory Book.fromJson(Map<String, dynamic> json) => Book(
+        id: json['id'] as String,
+        title: json['title'] as String,
+        author: json['author'] as String,
+        died: json['died'] as int?,
+        school: json['school'] as String?,
+        edition: json['edition'] as String?,
+        url: json['url'] as String?,
+      );
+
+  final String id;
+  final String title;
+  final String author;
+  final int? died;
+  final String? school;
+  final String? edition;
+  final String? url;
+}

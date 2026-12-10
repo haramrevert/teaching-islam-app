@@ -77,7 +77,9 @@
         "volume": { "type": "string" },
         "page": { "type": "string" },
         "url": { "type": "string", "format": "uri" },
-        "quote": { "type": "string", "description": "Short quotation, Arabic or English, when the exact wording matters." }
+        "quote": { "type": "string", "description": "Exact quotation in the original language, cut from the named edition. Never typed from memory." },
+        "quoteTransliteration": { "type": "string", "description": "Optional transliteration of a short quote. Shown on its own line." },
+        "quoteTranslation": { "type": "string", "description": "English translation of the quote. Shown on its own line under the Arabic. Required whenever quote is Arabic." }
       },
       "additionalProperties": false
     },

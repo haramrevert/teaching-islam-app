@@ -62,6 +62,34 @@ void main() {
         }
       }
     });
+    test('every quote has a translation and every book citation a known book', () {
+      final books = {
+        for (final b in (jsonDecode(File('assets/content/books.json').readAsStringSync())
+                as Map<String, dynamic>)['books'] as List)
+          (b as Map<String, dynamic>)['id'] as String,
+      };
+      void check(Object? node, String path) {
+        if (node is Map) {
+          if (node['kind'] == 'book') {
+            expect(books, contains(node['book']), reason: '$path cites unknown book ${node['book']}');
+          }
+          if (node['quote'] is String && RegExp(r'[\u0600-\u06FF]').hasMatch(node['quote'] as String)) {
+            expect(node['quoteTranslation'], isA<String>(), reason: '$path has a quote with no translation');
+          }
+          for (final v in node.values) {
+            check(v, path);
+          }
+        } else if (node is List) {
+          for (final v in node) {
+            check(v, path);
+          }
+        }
+      }
+
+      for (final f in Directory('assets/content/lessons').listSync().whereType<File>()) {
+        check(jsonDecode(f.readAsStringSync()), f.path);
+      }
+    });
   });
 
   group('track', () {
@@ -219,5 +247,31 @@ void main() {
     await tester.tap(find.text('Show other views (1)'));
     await tester.pump();
     expect(find.text('Hanafi view'), findsOneWidget);
+  });
+
+  testWidgets('a view\'s source texts open with Arabic and English on separate lines', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final track = Track()..muslim = 'yes';
+    final lesson = await tester.runAsync(() => content.lesson('fiqh.purity.1'));
+    await tester.pumpWidget(ContentScope(
+      content: content,
+      child: TrackScope(
+        track: track,
+        child: MaterialApp(home: LessonScreen(section: content.section('fiqh'), lesson: lesson!)),
+      ),
+    ));
+    final button = find.text('Read the texts (4)');
+    await tester.scrollUntilVisible(button, 300, scrollable: find.byType(Scrollable).first);
+    await tester.ensureVisible(button);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('The things that break wudu'), findsNothing);
+    await tester.tap(button);
+    await tester.pump();
+    expect(find.textContaining('al-Marghinani (d. 593 AH), al-Hidaya fi Sharh Bidayat al-Mubtadi, 1/17'),
+        findsOneWidget);
+    expect(find.textContaining('المعاني الناقضة للوضوء'), findsOneWidget);
+    expect(find.textContaining('The things that break wudu'), findsOneWidget);
   });
 }

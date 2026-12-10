@@ -6,14 +6,309 @@
   "order": 1,
   "stage": "sources",
   "title": "Wudu: what breaks it",
-  "summary": "Part of “Purity” in Fiqh.",
+  "summary": "What ends the state of wudu in the four Sunni schools and in Ja'fari fiqh, quoted from each school's own standard manual, and the verse behind the biggest disagreement.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "**Wudu** (ablution) is the washing of the face, arms, head and feet that the schools require before prayer. Once done, it stays valid until something ends it. Sunni manuals call these things **nawaqid al-wudu** (what breaks wudu). The Ja'fari manual quoted here calls them **al-ahdath al-mujiba lil-wudu** (the events that make wudu necessary)."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نَوَاقِضُ ٱلْوُضُوءِ",
+        "transliteration": "nawāqiḍ al-wuḍūʾ",
+        "translation": "the things that break wudu"
+      },
+      "terms": [
+        "wudu",
+        "naqid"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Below, each school's list is quoted from one standard manual of that school. A manual gives the school's relied-upon position in short form. Later scholars inside each school discuss details and disagreements that are not shown here."
+    },
+    {
+      "type": "positions",
+      "question": "What breaks wudu? (each school's list, from its own manual)",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Anything that comes out of the front or back passage; blood or pus that comes out of the body and flows to a place that must be washed; vomit that fills the mouth; sleep lying down, reclining, or leaning on something so that one would fall if it were removed; losing one's reason through fainting or insanity; and loud laughter during a prayer that has bowing and prostration. Touching a woman or one's own private part is not on al-Hidaya's list.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "17",
+              "quote": "المعاني الناقضة للوضوء كل ما يخرج من السبيلين ... والدم والقيح إذا خرجا من البدن فتجاوزا إلى موضع يلحقه حكم التطهير والقي ملء الفم",
+              "quoteTranslation": "The things that break wudu: everything that comes out of the two passages ... and blood and pus when they come out of the body and flow on to a place that falls under the ruling of purification [a place that must be washed], and vomit that fills the mouth."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "18",
+              "quote": "والنوم مضطجعا أو متطئا أو مستندا إلى شيء لو أزيل عنه لسقط",
+              "quoteTranslation": "And sleep lying down, reclining, or leaning against something such that he would fall if it were removed."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "18",
+              "quote": "والغلبة على العقل بالإغماء والجنون",
+              "quoteTranslation": "And reason being overcome by fainting or insanity."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "18",
+              "quote": "والقهقهة في كل صلاة ذات ركوع وسجود",
+              "quoteTranslation": "And loud laughter in any prayer that has bowing and prostration."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The usual discharges of a healthy body; losing one's reason, including deep sleep even if short (light sleep does not, though renewing wudu is recommended if it was long); touching someone in a way that normally gives pleasure, and a kiss on the mouth in every case; any touching of one's own penis with the palm, the side of the hand or a finger; apostasy; and doubt about whether something broke a wudu one knows one had. Not broken by touching the anus or testicles, vomit, eating camel meat, cupping, bloodletting or laughter in prayer.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "21",
+              "quote": "نقض الوضوء بحدث وهو الخارج المعتاد في الصحة",
+              "quoteTranslation": "Wudu is broken by a hadath, which is the usual discharge [from the body] in a state of health."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "21",
+              "quote": "وبسببه وهو زوال عقل وإن بنوم ثقل ولو قصر لاخف وندب إن طال ولمس يلتذ صاحبه به عادة",
+              "quoteTranslation": "And by its cause, which is loss of reason, even by sleep that is heavy, even if short; not light [sleep], though [wudu] is recommended if it was long; and by touching from which the one touching customarily takes pleasure."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "21",
+              "quote": "إلا القبلة بفم مطلقا",
+              "quoteTranslation": "... except a kiss on the mouth, [which breaks it] in every case."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "22",
+              "quote": "ومطلق مس ذكره المتصل ولو خنثى مشكلا ببطن أو جنب لكف أو أصبع",
+              "quoteTranslation": "And any touching of his own attached penis, even by an intersex person whose sex is unclear, with the inner surface or the side of the palm or a finger."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "22",
+              "quote": "وبردة وبشك في حدث بعد طهر علم",
+              "quoteTranslation": "And by apostasy, and by doubt about a hadath after a purity that was known."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "22",
+              "quote": "لا بمس دبر أو أنثيين أو فرج صغيرة وقيء وأكل لحم جزور وذبح وحجامة وصد وقهقهة بصلاة",
+              "quoteTranslation": "Not by touching the anus, the testicles or the private part of a young girl, nor by vomit, eating camel meat, slaughtering, cupping, bloodletting, or loud laughter in prayer."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Four things: anything that comes out of the front or back passage except semen; losing one's reason, except sleep while sitting firmly on the ground; skin contact between a man and a woman, except a mahram (a close relative one may not marry); and touching a human's front private part with the inner palm. Touching a young girl, hair, teeth or nails does not break it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "volume": "1",
+              "page": "10",
+              "quote": "هي أربعة: أحدها: خروج شيء من قبله أو دبره إلا المنى ... الثاني: زوال العقل إلا نوم ممكن مقعده الثالث: التقاء بشرتي الرجل والمرأة إلا محرما في الأظهر ... ولا تنقض صغيرة وشعر وسن وظفر في الأصح الرابع: مس قبل الآدمي ببطن الكف",
+              "quoteTranslation": "They are four. The first: anything coming out of his front or back passage, except semen ... The second: loss of reason, except the sleep of one whose seat is firmly settled. The third: the meeting of the skin of a man and a woman, except a mahram, according to the more evident view ... A young girl, hair, teeth and nails do not break it, according to the soundest view. The fourth: touching the front private part of a human with the inner palm."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Seven things: what comes out of the front or back passage; impure matter from elsewhere in the body when it is a large amount; losing one's reason, except light sleep while sitting or standing; touching the penis with the hand; touching a woman with desire; apostasy from Islam; and eating camel meat.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "volume": "1",
+              "page": "16-17",
+              "quote": "هي سبعة: الخارج من السبيلين والخارج النجس من غيرهما إذا فحش وزوال العقل إلا النوم اليسير جالسا أو قائما ولمس الذكر بيده ولمس امرأة بشهوة والردة عن الإسلام وأكل لحم الإبل",
+              "quoteTranslation": "They are seven: what comes out of the two passages; impure matter coming out from elsewhere when it is excessive; loss of reason, except light sleep sitting or standing; touching the penis with one's hand; touching a woman with desire; apostasy from Islam; and eating camel meat."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Six things: urine, faeces and wind from the usual place; sleep that overcomes hearing and sight; anything else that removes reason, such as fainting, insanity or intoxication; and light istihada (irregular bleeding outside the menstrual period). Not broken by other genital fluids such as madhy, by blood (except the three kinds of women's bleeding), vomit, phlegm, touching the penis or either private part, touching a woman, or eating food cooked by fire.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "13",
+              "quote": "وهي ستة: خروج البول والغايط والريح، من الموضع المعتاد ... والنوم الغالب على الحاستين. وفي معناه: كل ما أزال العقل من إغماء أو جنون أو سكر. والاستحاضة القليلة",
+              "quoteTranslation": "They are six: the exit of urine, faeces and wind from the usual place ... and sleep that overcomes the two senses [hearing and sight]. In the same category is anything that removes reason: fainting, insanity or intoxication. And light istihada."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "13-14",
+              "quote": "ولا ينقض الطهارة: مذي ولا وذي ولا ودي. ولا دم: ولو خرج من أحد السبيلين عدا الدماء الثلاثة.. ولا قي ولا نخامة ... ولامس ذكر ولا قبل ولا دبر ولا لمس امرأة ولا أكل ما مسته النار",
+              "quoteTranslation": "Purity is not broken by madhy, wadhy or wady [kinds of discharge], nor by blood, even if it comes out of one of the two passages, apart from the three kinds of [women's] bleeding, nor by vomit or phlegm ... nor by touching the penis, the front or the back passage, nor by touching a woman, nor by eating what fire has touched."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where the lists agree and differ.** All five count urine, faeces and wind, and the loss of reason (with different rules for sleep). They split on:\n\n**Touching the other sex:** Shafi'i, any skin contact except with a mahram; Maliki, touching that normally gives pleasure; Hanbali, touching with desire; not on the Hanafi list; the Ja'fari manual says it does not break wudu.\n\n**Touching one's private part:** breaks wudu for Maliki, Shafi'i and Hanbali; the Ja'fari manual says it does not; not on the Hanafi list.\n\n**Blood, pus and vomit:** Hanafi, when they flow or fill the mouth; Hanbali, impure matter in large amounts; the Maliki and Ja'fari manuals say vomit does not.\n\n**Only on one of these lists:** laughter in prayer (Hanafi), eating camel meat (Hanbali), and light istihada (Ja'fari). Apostasy is on both the Maliki and the Hanbali lists."
+    },
+    {
+      "type": "text",
+      "markdown": "**Why the schools split on touching.** The disagreement goes back to one phrase in Quran 4:43, **aw lāmastum al-nisāʾ**, \"or you have touched women\". The phrase comes in a list of things after which someone who finds no water should do tayammum (dry ablution with clean earth). The question is whether \"touched\" here means sexual intercourse or physical touching."
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "43",
+      "comment": "\"... or one of you comes from the place of relieving himself, or you have touched women (lāmastum al-nisāʾ), and you find no water, then seek clean earth ...\""
+    },
+    {
+      "type": "positions",
+      "question": "What does \"touched women\" in 4:43 mean?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi"
+            },
+            {
+              "label": "al-Tabari"
+            }
+          ],
+          "position": "Intercourse only. Touching with the hand is not mentioned in the verse, so it is not a hadath.",
+          "reasoning": "The Hanafi view is given here as al-Qurtubi, a Maliki, reports it. Al-Tabari, who had his own school, reaches the same reading because he judges sound a report that Muhammad kissed one of his wives and then prayed without renewing wudu.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "5",
+              "page": "223-224",
+              "quote": "وقال أبو حنيفة عكس هذا القول، فقال: الملامسة هنا مختصة باللمس الذي هو الجماع. فالجنب يتيمم واللامس بيده لم يجر له ذكر، فليس بحدث ولا هو ناقص لوضوئه",
+              "quoteTranslation": "Abu Hanifa said the opposite of this view. He said: the touching here is specifically the touching that is intercourse. So the one in a state of janaba does tayammum, while the one who touches with his hand is not mentioned at all, so it is not a hadath and it does not break his wudu."
+            },
+            {
+              "kind": "book",
+              "book": "jami-al-bayan",
+              "volume": "8",
+              "page": "396",
+              "quote": "وأولى القولين في ذلك بالصواب، قول من قال:\"عنى الله بقوله:\"أو لامستم النساء\"، الجماع دون غيره من معاني اللمس\"، لصحة الخبر عن رسول الله صلى الله عليه وسلم، أنه قبل بعض نسائه ثم صلى ولم يتوضأ",
+              "quoteTranslation": "The more correct of the two views is the view of those who said: \"By 'or you have touched women' God meant intercourse, and none of the other meanings of touching\", because of the soundness of the report from the Messenger of God that he kissed one of his wives and then prayed without doing wudu."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "maliki"
+            },
+            {
+              "tradition": "sunni",
+              "madhab": "shafii"
+            },
+            {
+              "tradition": "sunni",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Touching short of intercourse is included, so touching can break wudu. The three schools then differ on the conditions, as the lists above show.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "5",
+              "page": "224",
+              "quote": "فهذه خمسة مذاهب أسدها مذهب مالك، وهو مروي عن عمر وابنه عبد الله، وهو قول عبد الله بن مسعود أن الملامسة ما دون الجماع، وأن الوضوء يجب بذلك، وإلى هذا ذهب أكثر الفقهاء",
+              "quoteTranslation": "These are five views. The soundest of them is the view of Malik, which is reported from Umar and his son Abd Allah and is the view of Abd Allah ibn Mas'ud: that the touching is what falls short of intercourse, and that wudu becomes obligatory because of it. Most jurists hold this."
+            },
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "2",
+              "page": "277-278",
+              "quote": "والقول بوجوب الوضوء من المس، هو قول الشافعي وأصحابه، ومالك، والمشهور عن أحمد بن حنبل",
+              "quoteTranslation": "The view that wudu is obligatory because of touching is the view of al-Shafi'i and his followers, of Malik, and the well-known view reported from Ahmad ibn Hanbal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The lesson **al-Tabari, Ibn Kathir and al-Qurtubi compared** (Tafsir section) follows this verse through three commentaries: the two readings of the word, the report about the kiss, and how each commentator judges its chain."
     }
   ],
+  "terms": [
+    "wudu",
+    "naqid",
+    "hadath",
+    "tayammum",
+    "istihada",
+    "mahram"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Hanafi: al-Hidaya's list does not include touching, but an explicit Hanafi statement that touching does not break wudu has not been quoted yet; the Hanafi reading of 4:43 is given as reported by al-Qurtubi.",
+      "Later dissent inside each school (for example later Hanafi discussion of intimate contact) is not covered.",
+      "Quotes were cut from OpenITI digital copies of the named Shamela editions; page links still to be checked in a browser.",
+      "Verse text and word study for 4:43 will come from the Quran data once it is added."
+    ]
   }
 }
