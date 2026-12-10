@@ -6,14 +6,363 @@
   "order": 1,
   "stage": "specialist",
   "title": "The five daily prayers",
-  "summary": "Part of “Prayer” in Fiqh.",
+  "summary": "The five daily prayers and their times in the four Sunni schools and Ja'fari fiqh, quoted from each school's own manual: when Zuhr ends and Asr begins, and when two prayers may be combined.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Every school counts five obligatory prayers a day. The Shafi'i manual opens its prayer chapter with this, and the Ja'fari manual adds the number of rak'as:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "volume": "1",
+          "page": "21",
+          "url": "https://shamela.ws/book/12096/21",
+          "quote": "المكتوبات خمس الظهر وأول وقته زوال الشمس وآخره مصير ظل الشيء مثله سوى ظل استواء الشمس وهو أول وقت العصر ويبقى حتى تغرب والاختيار أن لا تؤخر عن مصير الظل مثلين",
+          "quoteTranslation": "The obligatory prayers are five. Zuhr: its time begins when the sun passes the meridian and ends when a thing's shadow equals it, apart from the shadow when the sun is at its height. That is the start of the time of Asr, which lasts until sunset; the preferred practice is not to delay it past the shadow becoming twice the length."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "46",
+          "quote": "وصلاة اليوم والليلة خمس: وهي سبع عشرة ركعة في الحضر: الصبح ركعتان، والمغرب ثلاث، وكل واحدة من البواقي أربع",
+          "quoteTranslation": "The prayers of the day and night are five, seventeen rak'as when at home: Subh two, Maghrib three, and each of the others four."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الصَّلَوَاتُ الخَمْس",
+        "transliteration": "al-ṣalawāt al-khams",
+        "translation": "the five prayers"
+      },
+      "terms": [
+        "salat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The five are **Fajr** (or Subh, at dawn), **Zuhr** (after midday), **Asr** (afternoon), **Maghrib** (after sunset) and **Isha** (night). The manuals measure the midday and afternoon times by the sun and by the length of shadows. Midday starts at **zawal**, when the sun passes its highest point:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "47",
+          "quote": "ويعلم الزوال: بزيادة الظل بعد نقصانه",
+          "quoteTranslation": "Noon (zawal) is known by the shadow growing longer after it has been growing shorter."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "زَوَال",
+        "transliteration": "zawāl",
+        "translation": "the sun's passing the meridian (just after midday)"
+      },
+      "terms": [
+        "zawal"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "After zawal, shadows grow longer. The schools disagree on how long a shadow must become before Zuhr's time ends and Asr's begins."
+    },
+    {
+      "type": "positions",
+      "question": "When does the time of Zuhr end and Asr begin?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Abu Hanifa: when a thing's shadow is twice its length (not counting the noon shadow); Asr begins then. His two leading students, Abu Yusuf and al-Shaybani, say once its length, and this is also reported from Abu Hanifa.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "40",
+              "url": "https://shamela.ws/book/11820/46",
+              "quote": "وآخر وقتها عند أبي حنيفة رحمه الله إذا صار ظل كل شيء مثليه سوى فيء الزوال وقالا إذا صار الظل مثله وهو رواية عن أبي حنيفة رحمه الله",
+              "quoteTranslation": "Its [Zuhr's] time ends, according to Abu Hanifa, when the shadow of each thing becomes twice its length, not counting the shadow at noon. The two [Abu Yusuf and Muhammad al-Shaybani] said: when the shadow becomes equal to it. This is also a report from Abu Hanifa."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "40",
+              "url": "https://shamela.ws/book/11820/46",
+              "quote": "وأول وقت العصر إذ خرج وقت الظهر على القولين",
+              "quoteTranslation": "The time of Asr begins when the time of Zuhr ends, on both views."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "When the shadow equals the thing's length (not counting the noon shadow); that is the start of Asr. Zuhr and Asr share a short span at that point.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "27",
+              "url": "https://shamela.ws/book/11355/27",
+              "quote": "الوقت المختار للظهر: من زوال الشمس لآخر القامة بغير ظل الزوال وهو أول وقت العصر للإصفرار واشتركا بقدر إحداهما",
+              "quoteTranslation": "The chosen time for Zuhr runs from the sun's passing the meridian to the end of one [shadow-]length, not counting the noon shadow. That is the start of the time of Asr, which runs until the sun yellows. The two share a span as long as one of them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "When the shadow equals the thing's length (not counting the noon shadow); Asr begins then and lasts until sunset, though it should not be delayed past twice the length.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "volume": "1",
+              "page": "21",
+              "url": "https://shamela.ws/book/12096/21",
+              "quote": "المكتوبات خمس الظهر وأول وقته زوال الشمس وآخره مصير ظل الشيء مثله سوى ظل استواء الشمس وهو أول وقت العصر ويبقى حتى تغرب والاختيار أن لا تؤخر عن مصير الظل مثلين",
+              "quoteTranslation": "The obligatory prayers are five. Zuhr: its time begins when the sun passes the meridian and ends when a thing's shadow equals it, apart from the shadow when the sun is at its height. That is the start of the time of Asr, which lasts until sunset; the preferred practice is not to delay it past the shadow becoming twice the length."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "When the shadow equals the thing's length; Asr then runs until the sun yellows, and after that only those with a need may pray it, until sunset.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "volume": "1",
+              "page": "22",
+              "url": "https://shamela.ws/book/11315/19",
+              "quote": "ووقت الظهر من زوال الشمس إلى أن يصير ظل كل شيء مثله ووقت العصر وهي الوسطى من آخر وقت الظهر إلى أن تصفر الشمس ثم يذهب وقت الاختيار ويبقى وقت الضرورة إلى غروب الشمس",
+              "quoteTranslation": "The time of Zuhr is from the sun's passing the meridian until the shadow of each thing equals it. The time of Asr, which is the middle prayer, is from the end of Zuhr's time until the sun yellows; then the time of choice ends and the time of necessity remains until sunset."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "From zawal to sunset is one time shared by Zuhr and Asr. Only the first few minutes belong to Zuhr alone and the last few to Asr alone. The shadow limits that others give are, for al-Muhaqqiq al-Hilli, only the times of greater merit.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "47",
+              "quote": "فما بين زوال الشمس إلى غروبها وقت للظهر والعصر. وتختص الظهر من أوله بمقدار أدائها، وكذلك العصر من آخره، وما بينهما من الوقت مشترك",
+              "quoteTranslation": "From the sun's passing the meridian until sunset is the time of Zuhr and Asr. Zuhr alone has, at its beginning, as long as it takes to pray it, and likewise Asr at its end; the time between them is shared."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "47–48",
+              "quote": "وقال آخرون: ما بين الزوال حتى يصير ظل كل شئ مثله، وقت للظهر. والعصر من حين يمكن الفراغ من الظهر حتى يصير ظل كل شئ مثليه ... هذا للمختار، وما زاد على ذلك حتى تغرب الشمس وقت لذوي الأعذار ... وعندي أن ذلك كله للفضيلة",
+              "quoteTranslation": "Others said: from noon until the shadow of each thing equals it is the time of Zuhr, and Asr is from when one could have finished Zuhr until the shadow of each thing is twice it ... This is for one who has a choice, and what goes beyond that until sunset is time for those with an excuse ... In my view all of that is [only] about merit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** All five schools start Zuhr at zawal. The four Sunni manuals set a fixed end for Zuhr, then a preferred time for Asr followed by a later time that is still valid. The Sunni schools differ on the end of Zuhr (one shadow-length, or two for Abu Hanifa). The Ja'fari manual treats the whole afternoon as shared."
+    },
+    {
+      "type": "text",
+      "markdown": "**Combining two prayers.** Praying two prayers one after the other in the time of one of them is called **jam'**. The schools' rules on the time decide how freely they allow it."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الجَمْع بَيْنَ الصَّلَاتَيْن",
+        "transliteration": "al-jamʿ bayna al-ṣalātayn",
+        "translation": "combining the two prayers"
+      },
+      "terms": [
+        "jam"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May two prayers be combined in the time of one of them?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, at home or travelling, except for pilgrims at Arafa and Muzdalifa. Abu Hanifa's reason: keeping each prayer in its time is required by the texts, so the exception is limited to what the law itself brought.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mabsut",
+              "volume": "1",
+              "page": "149",
+              "url": "https://shamela.ws/book/5423/148",
+              "quote": "ولا يجمع بين صلاتين في وقت إحداهما في حضر ولا في سفر ما خلا عرفة ومزدلفة فإن الحاج يجمع بين الظهر والعصر بعرفات فيؤديهما في وقت الظهر وبين المغرب والعشاء بمزدلفة",
+              "quoteTranslation": "Two prayers are not combined in the time of one of them, at home or on a journey, except at Arafa and Muzdalifa: the pilgrim combines Zuhr and Asr at Arafat, praying both in the time of Zuhr, and Maghrib and Isha at Muzdalifa."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "141",
+              "url": "https://shamela.ws/book/11820/198",
+              "quote": "ولأبي حنيفة رحمه الله أن المحافظة على الوقت فرض بالنصوص فلا يجوز تركه إلا فيما ورد الشرع به وهو الجمع بالجماعة مع الإمام",
+              "quoteTranslation": "Abu Hanifa's argument is that keeping to the time is an obligation established by the texts, so it may not be given up except where the revealed law came with it, and that is combining in congregation with the imam [at Arafa]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, Zuhr with Asr for a traveller by land, even on a short journey; and Maghrib with Isha in any mosque because of rain, or mud with darkness.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "44",
+              "url": "https://shamela.ws/book/11355/57",
+              "quote": "ورخص له جمع الظهرين ببر وإن قصر",
+              "quoteTranslation": "He [the traveller] is allowed to combine the two midday prayers [Zuhr and Asr] when travelling by land, even if the journey is short."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "volume": "1",
+              "page": "44",
+              "url": "https://shamela.ws/book/11355/57",
+              "quote": "وفي جمع العشاءين فقط بكل مسجد لمطر أو طين مع ظلمة",
+              "quoteTranslation": "... and [it is allowed] in combining the two evening prayers only, in every mosque, because of rain, or mud together with darkness."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, on a long journey, in the time of either prayer (a short journey too, on one view); and because of rain, but only in the time of the first prayer.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "volume": "1",
+              "page": "45",
+              "url": "https://shamela.ws/book/12096/48",
+              "quote": "يجوز الجمع بين الظهر والعصر تقديما وتأخيرا والمغرب والعشاء كذلك في السفر الطويل وكذا القصير في قول",
+              "quoteTranslation": "It is permitted to combine Zuhr and Asr, by bringing the second forward or delaying the first, and Maghrib and Isha likewise, on a long journey; and on a short one too, according to one view."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "volume": "1",
+              "page": "46",
+              "url": "https://shamela.ws/book/12096/49",
+              "quote": "ويجوز الجمع بالمطر تقديما والجديد منعه تأخيرا",
+              "quoteTranslation": "Combining because of rain is permitted by bringing the second prayer forward. The new school [al-Shafi'i's later teaching] forbids it by delaying the first."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, for a sick person who finds each prayer in its time hard, for a traveller who may shorten his prayers, and Maghrib with Isha because of rain.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "volume": "1",
+              "page": "29",
+              "url": "https://shamela.ws/book/11315/33",
+              "quote": "وإن شق عليه فعل كل صلاة في وقتها فله الجمع بين الظهر والعصر وبين العشائين في وقت إحداهما",
+              "quoteTranslation": "If praying each prayer in its own time is hard for him [the sick person], he may combine Zuhr with Asr, and Maghrib with Isha, in the time of one of them."
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "volume": "1",
+              "page": "29",
+              "url": "https://shamela.ws/book/11315/33",
+              "quote": "ويجوز الجمع للمسافر الذي له القصر ويجوز في المطر بين العشائين",
+              "quoteTranslation": "Combining is permitted for a traveller who is allowed to shorten his prayers, and because of rain between Maghrib and Isha."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, at home or travelling and in any situation, because the time after zawal and after sunset is shared.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-khilaf",
+              "volume": "1",
+              "page": "588–589",
+              "quote": "يجوز الجمع بين الصلاتين، بين الظهر والعصر، وبين المغرب والعشاء الآخرة، في السفر والحضر وعلى كل حال. ولا فرق بين أن يجمع بينهما في وقت الأولة منهما أو في وقت الثانية، لأن الوقت مشترك بعد الزوال وبعد المغرب على ما بيناه",
+              "quoteTranslation": "It is permitted to combine two prayers, Zuhr with Asr and Maghrib with Isha, when travelling and at home and in every situation. It makes no difference whether one combines them in the time of the first or of the second, because the time is shared after noon and after sunset, as we have shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Combining (jam') is not the same as shortening (qasr), which reduces the four-rak'a prayers to two on a journey. Shortening has its own lesson."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Which Hanafi view on the end of Zuhr later Hanafi manuals give fatwa by (Abu Hanifa's or his two students') is not yet checked.",
+      "Fajr, Maghrib and Isha times are quoted in passing only; the disagreement on the end of Maghrib (Hanafi and the old Shafi'i view against the new) is not yet a position block.",
+      "Maliki and Shafi'i internal disagreements on rain combining (e.g. Khalil's 'two interpretations' on the evening prayers when travelling) are not covered.",
+      "Shara'i' al-Islam and al-Khilaf are not on Shamela; no stable online page link."
+    ]
+  },
+  "terms": [
+    "salat",
+    "zawal",
+    "jam",
+    "qasr"
+  ]
 }
