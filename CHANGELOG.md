@@ -19,6 +19,8 @@ an APK on the GitHub Releases page.
   in the four Sunni schools and Ja'fari fiqh, each quoted from its own manual.
 - "Fasting in Ramadan": whether eating or drinking forgetfully breaks the fast, in the five schools,
   with the Hanafi analogy-versus-hadith reasoning and al-Nawawi's correction in the Minhaj.
+- Quotes from al-Muhaqqiq al-Hilli's Shara'i' al-Islam now follow the Isma'iliyan printing on
+  ketabonline.com and link to its pages.
 - Quotes from Shia hadith books on thaqalayn.com now link to the hadith there (first: al-Saduq's
   comment on the adhan in Man la yahduruhu al-faqih).
 
