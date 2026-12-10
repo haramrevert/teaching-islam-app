@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Page links added for Mu'id al-Ni'am (ketabonline.com) and Sahih al-Bukhari (sunnah.com); al-Kafi's
+  book record links to thaqalayn.com.
 - Five school-of-law lessons on the path: "Following no madhab: the debate" (Ibn al-Qayyim against
   Ibn Rajab), "The Ja'fari madhab" (al-Mufid, al-Kafi), "Taqlid and the marja'" (al-Kafi, Kamal al-Din,
   al-Sistani's Minhaj al-Salihin), "Zaydi fiqh" (al-Hadi ila al-Haqq, al-Shahrastani) and
