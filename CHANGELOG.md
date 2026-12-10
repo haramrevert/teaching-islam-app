@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "The five pillars": the Sunni five (al-Bukhari, the hadith of Jibril in Sahih Muslim), the Twelver
+  five with walaya (al-Kafi, with al-Majlisi's gradings) and the Isma'ili seven (Da'a'im al-Islam).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.

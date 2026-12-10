@@ -6,14 +6,365 @@
   "order": 2,
   "stage": "foundations",
   "title": "The five pillars",
-  "summary": "Part of “Core beliefs and practices” in Foundations.",
+  "summary": "The acts that Sunni, Twelver Shia and Isma'ili books each name as the pillars of Islam, quoted from each tradition's own hadith and law books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Muslims of every group agree that certain acts are the **pillars** (arkan, singular rukn) on which the religion stands. Sunni hadith collections name five. Twelver Shia collections also speak of five, but not quite the same five, and the Isma'ili law book of the Fatimid state names seven. This lesson sets the lists side by side, each from the tradition's own books."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَرْكَانُ ٱلْإِسْلَامِ",
+        "transliteration": "arkān al-islām",
+        "translation": "the pillars of Islam"
+      },
+      "terms": [
+        "arkan-al-islam"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The Sunni list\n\nThe best-known wording is a report of Ibn Umar, which the previous lesson on the shahada also uses:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "8",
+        "url": "https://sunnah.com/bukhari:8"
+      },
+      "narrator": "Ibn Umar",
+      "text": {
+        "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+        "transliteration": "Buniya al-islāmu ʿalā khams: shahādati an lā ilāha illā-llāh wa anna Muḥammadan rasūlu-llāh, wa iqāmi al-ṣalāh, wa ītāʾi al-zakāh, wa al-ḥajj, wa ṣawmi Ramaḍān",
+        "translation": "Islam is built on five: testifying that there is no god but God and that Muhammad is the messenger of God, establishing prayer, giving zakat, the pilgrimage, and fasting in Ramadan."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "al-bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "8",
+            "url": "https://sunnah.com/bukhari:8"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Muslim's *Sahih* opens with a longer scene, reported by 'Umar ibn al-Khattab: a stranger in very white clothes sits down in front of Muhammad and asks him what Islam is, then what faith (iman) is, then what excellence (ihsan) is. Muhammad's answer to the first question gives the same five acts, and adds the condition for the pilgrimage:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-muslim",
+        "number": "8",
+        "url": "https://sunnah.com/muslim:8"
+      },
+      "narrator": "'Umar ibn al-Khattab",
+      "text": {
+        "arabic": "يا محمد أخبرني عن الإسلام، فقال رسول الله صلى الله عليه وسلم: «الإسلام أن تشهد أن لا إله إلا الله وأن محمدا رسول الله صلى الله عليه وسلم، وتقيم الصلاة، وتؤتي الزكاة، وتصوم رمضان، وتحج البيت إن استطعت إليه سبيلا",
+        "transliteration": "Yā Muḥammad, akhbirnī ʿan al-islām. Fa-qāla rasūlu-llāh: «al-islāmu an tashhada an lā ilāha illā-llāh wa anna Muḥammadan rasūlu-llāh, wa tuqīma al-ṣalāh, wa tuʾtiya al-zakāh, wa taṣūma Ramaḍān, wa taḥujja al-bayta ini-staṭaʿta ilayhi sabīlā»",
+        "translation": "\"Muhammad, tell me about Islam.\" The messenger of God (God bless him and grant him peace) said: \"Islam is that you testify that there is no god but God and that Muhammad is the messenger of God (God bless him and grant him peace), that you establish the prayer, give zakat, fast Ramadan, and make the pilgrimage to the House if you are able to find a way to it.\""
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "muslim",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-muslim",
+            "number": "8",
+            "url": "https://sunnah.com/muslim:8"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "At the end of the report Muhammad tells 'Umar who the stranger was. This is why the report is known as the **hadith of Jibril** (Gabriel). Its answer about faith is the subject of the next lesson, on the six articles of faith.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "8",
+          "url": "https://sunnah.com/muslim:8",
+          "quote": "يا عمر أتدري من السائل؟» قلت: الله ورسوله أعلم، قال: «فإنه جبريل أتاكم يعلمكم دينكم",
+          "quoteTranslation": "\"'Umar, do you know who the questioner was?\" I said: God and His messenger know best. He said: \"That was Jibril. He came to you to teach you your religion.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The Twelver Shia list\n\nAl-Kulayni's *al-Kafi*, one of the four main Twelver hadith collections, has a chapter called \"The pillars of Islam\" (Bab Da'a'im al-Islam). Its first report, from the fifth imam Muhammad al-Baqir, also counts five, but the list is different:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "al-kafi",
+        "number": "vol. 2, Bab Da'a'im al-Islam, no. 1",
+        "url": "https://thaqalayn.com/hadith/2/1/13/1"
+      },
+      "narrator": "Abu Hamza al-Thumali, from Abu Ja'far (Muhammad al-Baqir)",
+      "text": {
+        "arabic": "بني الاسلام على خمس: على الصلاة والزكاة والصوم والحج والولاية ولم يناد بشئ كما نودي بالولاية",
+        "transliteration": "Buniya al-islāmu ʿalā khams: ʿalā al-ṣalāti wa-l-zakāti wa-l-ṣawmi wa-l-ḥajji wa-l-walāya, wa lam yunāda bi-shayʾin kamā nūdiya bi-l-walāya",
+        "translation": "Islam is built on five: on prayer, zakat, fasting, the pilgrimage and walaya; and nothing was proclaimed as walaya was proclaimed."
+      },
+      "gradings": [
+        {
+          "grade": "da'if 'ala al-mashhur (weak by the common standard)",
+          "by": "al-majlisi",
+          "source": {
+            "kind": "hadith",
+            "collection": "al-kafi",
+            "number": "vol. 2, Bab Da'a'im al-Islam, no. 1",
+            "url": "https://thaqalayn.com/hadith/2/1/13/1"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "twelver"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْوَلَايَة",
+        "transliteration": "al-walāya (often also said al-wilāya)",
+        "translation": "devotion to the imams of the Prophet's family, and acceptance of their authority"
+      },
+      "terms": [
+        "walaya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The same chapter has a report from Zurara in which the imam ranks the five and calls walaya their \"key\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "18-19",
+          "url": "https://thaqalayn.com/hadith/2/1/13/5",
+          "quote": "بني الاسلام على خمسة أشياء: على الصلاة والزكاة والحج والصوم والولاية، قال زرارة: فقلت: وأي شئ من ذلك أفضل؟ فقال: الولاية أفضل، لأنها مفتاحهن والوالي هو الدليل عليهن، قلت: ثم الذي يلي ذلك في الفضل؟ فقال: الصلاة",
+          "quoteTranslation": "Islam is built on five things: on prayer, zakat, the pilgrimage, fasting and walaya. Zurara said: I asked, \"Which of these is the most excellent?\" He said: \"Walaya is the most excellent, because it is their key, and the one who holds it [the imam] is the guide to them.\" I asked, \"And what comes next in excellence?\" He said: \"Prayer.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "How the Twelver hadith scholars grade these reports: al-Majlisi (d. 1110 AH), in *Mir'at al-'Uqul* 7/100-102, grades the first report \"weak by the common standard\" (da'if 'ala al-mashhur), the third (with the line about the people taking four) \"reliable, like sound\" (muwaththaq ka-l-sahih), and the second and the fifth (Zurara's) \"sound\" (sahih). Al-Behbudi did not include any of the four in his *Sahih al-Kafi*. Both gradings are shown on the linked pages.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "18-19",
+          "url": "https://thaqalayn.com/hadith/2/1/13/5",
+          "quote": "بني الاسلام على خمسة أشياء: على الصلاة والزكاة والحج والصوم والولاية، قال زرارة: فقلت: وأي شئ من ذلك أفضل؟ فقال: الولاية أفضل، لأنها مفتاحهن والوالي هو الدليل عليهن، قلت: ثم الذي يلي ذلك في الفضل؟ فقال: الصلاة",
+          "quoteTranslation": "Islam is built on five things: on prayer, zakat, the pilgrimage, fasting and walaya. Zurara said: I asked, \"Which of these is the most excellent?\" He said: \"Walaya is the most excellent, because it is their key, and the one who holds it [the imam] is the guide to them.\" I asked, \"And what comes next in excellence?\" He said: \"Prayer.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A report in the same chapter lists the \"boundaries of faith\" instead of the pillars of Islam. It names the two testimonies and the four acts of worship together with walaya:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "18",
+          "url": "https://thaqalayn.com/hadith/2/1/13/2",
+          "quote": "أوقفني على حدود الايمان، فقال: شهادة أن لا إله إلا الله وأن محمدا رسول الله والاقرار بما جاء به من عند الله وصلاة الخمس وأداء الزكاة وصوم شهر رمضان وحج البيت وولاية ولينا وعداوة عدونا والدخول مع الصادقين",
+          "quoteTranslation": "\"Show me the boundaries of faith (iman).\" He said: \"Testifying that there is no god but God and that Muhammad is the messenger of God; affirming what he brought from God; the five prayers; paying zakat; fasting the month of Ramadan; pilgrimage to the House; walaya to our wali and enmity to our enemy; and entering in with the truthful.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The Isma'ili list\n\nAl-Qadi al-Nu'man (d. 363 AH), the chief judge of the Fatimid state, opens his law book *Da'a'im al-Islam* (\"The Pillars of Islam\") with a list of seven. It puts walaya first and adds purity and jihad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "daaim-al-islam",
+          "volume": "1",
+          "page": "2",
+          "url": "https://lib.eshia.ir/71542/1/2",
+          "quote": "بنى الاسلام على سبع دعائم: الولاية وهي أفضلها وبها وبالولي يوصل إلى معرفتها. والطهارة والصلاة والزكاة والصوم والحج والجهاد",
+          "quoteTranslation": "Islam is built on seven pillars: walaya (devotion to the imams), which is the most excellent of them, and through it and through the one who holds it [the imam] one reaches knowledge of the others; purity; prayer; alms; fasting; pilgrimage; and jihad."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What is Islam built on?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Five pillars: the two testimonies (shahada), prayer, zakat, fasting in Ramadan, and the pilgrimage for those able to make it.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sahih-bukhari",
+              "number": "8",
+              "url": "https://sunnah.com/bukhari:8"
+            },
+            {
+              "kind": "hadith",
+              "collection": "sahih-muslim",
+              "number": "8",
+              "url": "https://sunnah.com/muslim:8"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "In the reports of al-Kafi, five: prayer, zakat, fasting, the pilgrimage and walaya, with walaya the most excellent and the key to the other four. One report adds that most people kept the four and left walaya.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "18-19",
+              "url": "https://thaqalayn.com/hadith/2/1/13/5",
+              "quote": "بني الاسلام على خمسة أشياء: على الصلاة والزكاة والحج والصوم والولاية، قال زرارة: فقلت: وأي شئ من ذلك أفضل؟ فقال: الولاية أفضل، لأنها مفتاحهن والوالي هو الدليل عليهن، قلت: ثم الذي يلي ذلك في الفضل؟ فقال: الصلاة",
+              "quoteTranslation": "Islam is built on five things: on prayer, zakat, the pilgrimage, fasting and walaya. Zurara said: I asked, \"Which of these is the most excellent?\" He said: \"Walaya is the most excellent, because it is their key, and the one who holds it [the imam] is the guide to them.\" I asked, \"And what comes next in excellence?\" He said: \"Prayer.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "18",
+              "url": "https://thaqalayn.com/hadith/2/1/13/3",
+              "quote": "بني الاسلام على خمس: على الصلاة والزكاة والصوم والحج والولاية ولم يناد بشئ كما نودي بالولاية، فأخذ الناس بأربع وتركوا هذه يعني الولاية",
+              "quoteTranslation": "Islam is built on five: on prayer, zakat, fasting, the pilgrimage and walaya; and nothing was proclaimed as walaya was proclaimed. But the people took up four and left this one, meaning walaya."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "ismaili"
+            }
+          ],
+          "position": "Seven pillars in al-Qadi al-Nu'man's Da'a'im al-Islam: walaya (the most excellent), purity, prayer, zakat, fasting, the pilgrimage and jihad.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "daaim-al-islam",
+              "volume": "1",
+              "page": "2",
+              "url": "https://lib.eshia.ir/71542/1/2",
+              "quote": "بنى الاسلام على سبع دعائم: الولاية وهي أفضلها وبها وبالولي يوصل إلى معرفتها. والطهارة والصلاة والزكاة والصوم والحج والجهاد",
+              "quoteTranslation": "Islam is built on seven pillars: walaya (devotion to the imams), which is the most excellent of them, and through it and through the one who holds it [the imam] one reaches knowledge of the others; purity; prayer; alms; fasting; pilgrimage; and jihad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Prayer, zakat, fasting and the pilgrimage are in every list. The difference is the remaining item. The Sunni reports open with the two testimonies. The five-item reports in *al-Kafi* have walaya in that place and do not mention the testimonies, while the \"boundaries of faith\" report in the same chapter names both. So the Twelver reports do not leave out the testimonies; they add walaya as a foundation beside the four acts, and the Isma'ili list does the same and adds purity and jihad."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Each pillar has its own lesson. **The shahada: the declaration of faith** is in this module. **The five daily prayers**, **Fasting in Ramadan**, **Who pays zakat and how much** and **The rites of hajj** are in Fiqh, where the schools' rulings are compared."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلصَّلَاة",
+        "transliteration": "al-ṣalāh",
+        "translation": "the ritual prayer"
+      },
+      "terms": [
+        "salat"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلزَّكَاة",
+        "transliteration": "al-zakāh",
+        "translation": "the obligatory alms"
+      },
+      "terms": [
+        "zakat"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلصَّوْم",
+        "transliteration": "al-ṣawm",
+        "translation": "fasting"
+      },
+      "terms": [
+        "sawm"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْحَجّ",
+        "transliteration": "al-ḥajj",
+        "translation": "the pilgrimage to Mecca"
+      },
+      "terms": [
+        "hajj"
+      ]
+    },
+    {
+      "type": "libraryLink",
+      "ref": "book:sahih-muslim",
+      "why": "Where the hadith of Jibril comes from."
+    },
+    {
+      "type": "libraryLink",
+      "ref": "book:al-kafi",
+      "why": "Where the Twelver reports on the pillars come from."
     }
   ],
+  "terms": [
+    "arkan-al-islam",
+    "shahada",
+    "salat",
+    "zakat",
+    "sawm",
+    "hajj",
+    "walaya"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "Add the later Twelver division into usul al-din (roots of religion) and furu' al-din (branches, including khums and jihad), sourced from a Twelver catechism or a marja's book.",
+      "Add a Zaydi and an Ibadi source for the pillars."
+    ]
   }
 }
