@@ -6,14 +6,60 @@
   "order": 4,
   "stage": "choosing-school",
   "title": "The Hanbali madhab",
-  "summary": "Part of “The schools of law” in Fiqh.",
+  "summary": "The school of Ahmad ibn Hanbal, a hadith scholar, which leans on reports over analogy wherever it can.",
+  "appliesTo": [
+    {
+      "tradition": "sunni"
+    }
+  ],
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The **Hanbali** school is named after **Ahmad ibn Hanbal** of Baghdad, best known as a hadith scholar. Ibn Khaldun describes the school as staying close to reports and supporting one report with another, and so having fewer followers than the others in his day.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "وجاء من بعدهما أحمد بن حنبل رحمه الله. وكان من علية المحدثين وقرأ أصحابه على أصحاب الإمام أبي حنيفة مع وفور بضاعتهم من الحديث فاختصوا بمذهب آخر",
+          "quoteTranslation": "After them came Ahmad ibn Hanbal. He was one of the foremost hadith scholars. His students studied with the students of Abu Hanifa, while having a large stock of hadith of their own, and so they had another school."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "فأما أحمد بن حنبل فمقلده قليل لبعد مذهبه عن الاجتهاد وأصالته في معاضدة الرواية وللأخبار بعضها ببعض. وأكثرهم بالشام والعراق",
+          "quoteTranslation": "As for Ahmad ibn Hanbal, his followers are few, because his school stays far from independent reasoning and is rooted in supporting one report with another. Most of them are in Syria and Iraq."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "Ibn Khaldun (d. 808 AH / 1406 CE) was a Maliki judge and historian. His *Muqaddima* is the first volume of his history; he describes the schools as they stood in his own time, the late 1300s. His remark that the Hanbalis are few was true of his time and region; it is his description, not a ranking."
+    },
+    {
+      "type": "text",
+      "markdown": "**Books quoted in this app.** **'Umdat al-Fiqh** by Ibn Qudama (d. 620 AH), a short manual; al-Saffarini (d. 1188 AH) on creed."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "To see this school next to the others on a concrete question, open **Wudu: what breaks it** in Fiqh."
     }
   ],
+  "terms": [
+    "madhab"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Add a Hanbali source of its own on the school's method (e.g. Ibn Qudama's Rawdat al-Nazir)."
+    ]
   }
 }

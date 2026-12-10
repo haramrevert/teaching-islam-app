@@ -6,14 +6,146 @@
   "order": 1,
   "stage": "schools-intro",
   "title": "What is a madhab?",
-  "summary": "Part of “What a madhab and an aqeedah are” in Foundations.",
+  "summary": "What a school of law is, how the Sunni schools grew out of two early methods, and why most Sunnis follow one of four.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "A **madhab** (school of law) is a body of rulings and methods built up around a founding jurist and developed by his students over centuries. Following a school, instead of working out every ruling yourself, is called **taqlid**."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَذْهَب",
+        "transliteration": "madhhab",
+        "translation": "school of law (literally: a way that is followed)"
+      },
+      "terms": [
+        "madhab"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَقْلِيد",
+        "transliteration": "taqlīd",
+        "translation": "following a school or jurist without deriving the rulings oneself"
+      },
+      "terms": [
+        "taqlid"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two early methods.** The historian Ibn Khaldun describes how early Sunni law grew from two approaches: one that relied more on reasoning by analogy, centred in Iraq, and one that relied more on reports, centred in Mecca and Medina (the Hijaz). A third group rejected analogy altogether.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "564",
+          "url": "https://shamela.ws/book/12320/562",
+          "quote": "وانقسم الفقه فيهم إلى طريقتين: طريقة أهل الرأي والقياس وهم أهل العراق وطريقة أهل الحديث وهم أهل الحجاز",
+          "quoteTranslation": "Fiqh among them split into two methods: the method of the people of opinion and analogy (ra'y and qiyas), who were the people of Iraq, and the method of the people of hadith, who were the people of the Hijaz."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "564",
+          "url": "https://shamela.ws/book/12320/562",
+          "quote": "ثم أنكر القياس طائفة من العلماء وأبطلوا العمل به وهم الظاهرية",
+          "quoteTranslation": "Then a group of scholars rejected analogy and declared acting on it invalid: these are the Zahiris."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "Ibn Khaldun (d. 808 AH / 1406 CE) was a Maliki judge and historian. His *Muqaddima* is the first volume of his history; he describes the schools as they stood in his own time, the late 1300s."
+    },
+    {
+      "type": "text",
+      "markdown": "**The four founders.** Abu Hanifa (d. 150 AH) led the Iraqi method. Malik (d. 179 AH) led the Hijazi method in Medina and added the practice of Medina as a source. Al-Shafi'i (d. 204 AH) studied with both sides and combined them. Ahmad ibn Hanbal (d. 241 AH) was above all a hadith scholar. Each has a lesson of its own next.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "565",
+          "url": "https://shamela.ws/book/12320/563",
+          "quote": "فأما أهل العراق فإمامهم الذي استقرت عنده مذاهبهم أبو حنيفة النعمان بن ثابت",
+          "quoteTranslation": "As for the people of Iraq, their imam, in whom their teachings settled, was Abu Hanifa al-Nu'man ibn Thabit."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "565",
+          "url": "https://shamela.ws/book/12320/563",
+          "quote": "وأما أهل الحجاز فكان إمامهم مالك ابن أنس الأصبحي إمام دار الهجرة رحمه الله تعالى واختص بزيادة مدرك آخر للأحكام غير المدارك المعتبرة عند غيره وهو عمل أهل المدينة",
+          "quoteTranslation": "As for the people of the Hijaz, their imam was Malik ibn Anas al-Asbahi, the imam of the Abode of the Emigration [Medina]. He alone added another source of rulings beyond the sources that others accept: the practice of the people of Medina."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "رحل إلى العراق من بعد مالك ولقي أصحاب الإمام أبي حنيفة وأخذ عنهم ومزج طريقة أهل الحجاز بطريقة أهل العراق واختص بمذهب",
+          "quoteTranslation": "[al-Shafi'i] travelled to Iraq after Malik, met the students of Abu Hanifa and learned from them. He blended the method of the people of the Hijaz with the method of the people of Iraq, and had a school of his own."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "وجاء من بعدهما أحمد بن حنبل رحمه الله. وكان من علية المحدثين وقرأ أصحابه على أصحاب الإمام أبي حنيفة مع وفور بضاعتهم من الحديث فاختصوا بمذهب آخر",
+          "quoteTranslation": "After them came Ahmad ibn Hanbal. He was one of the foremost hadith scholars. His students studied with the students of Abu Hanifa, while having a large stock of hadith of their own, and so they had another school."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why four.** Other early schools existed, but by Ibn Khaldun's time following had settled on these four, and a learner was expected to follow one of them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم",
+          "quoteTranslation": "Following [of schools] in the cities came to a halt at these four, and the followers of anyone else died out."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "وعمل كل مقلد بمذهب من قلده منهم بعد تصحيح الأصول واتصال سندها بالرواية لا محصول اليوم للفقه غير هذا",
+          "quoteTranslation": "Each follower acts on the school of the imam he follows, once its foundations are verified and their chain of transmission is connected. Today fiqh amounts to nothing other than this."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Shia Muslims have their own schools of law: the Ja'fari school for Twelvers, and Zaydi and Isma'ili law for the other branches. They have their own lessons. Ibn Khaldun, as a Sunni author, treats them only briefly and dismissively, so they are not quoted from him here."
     }
   ],
+  "terms": [
+    "madhab",
+    "taqlid",
+    "qiyas",
+    "ray"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Death dates of the four founders are standard dates not yet quoted from a source; add them from the Library profiles."
+    ]
   }
 }

@@ -6,14 +6,66 @@
   "order": 3,
   "stage": "choosing-school",
   "title": "The Shafi'i madhab",
-  "summary": "Part of “The schools of law” in Fiqh.",
+  "summary": "The school of al-Shafi'i, who studied with both the Medinan and the Iraqi jurists and combined their methods.",
+  "appliesTo": [
+    {
+      "tradition": "sunni"
+    }
+  ],
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The **Shafi'i** school is named after **Muhammad ibn Idris al-Shafi'i**. Ibn Khaldun places him after Malik: he went to Iraq, learned from Abu Hanifa's students, and built a method that combined the Hijazi and Iraqi approaches.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "رحل إلى العراق من بعد مالك ولقي أصحاب الإمام أبي حنيفة وأخذ عنهم ومزج طريقة أهل الحجاز بطريقة أهل العراق واختص بمذهب",
+          "quoteTranslation": "[al-Shafi'i] travelled to Iraq after Malik, met the students of Abu Hanifa and learned from them. He blended the method of the people of the Hijaz with the method of the people of Iraq, and had a school of his own."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where it spread.** In Ibn Khaldun's day its heartland was Egypt; he names al-Nawawi, whose manual this app quotes, among its leading scholars.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "567",
+          "url": "https://shamela.ws/book/12320/565",
+          "quote": "وأما الشافعي فمقلدوه بمصر أكثر مما سواها",
+          "quoteTranslation": "As for al-Shafi'i, his followers are more numerous in Egypt than anywhere else."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "Ibn Khaldun (d. 808 AH / 1406 CE) was a Maliki judge and historian. His *Muqaddima* is the first volume of his history; he describes the schools as they stood in his own time, the late 1300s."
+    },
+    {
+      "type": "text",
+      "markdown": "**Books quoted in this app.** **Minhaj al-Talibin** by al-Nawawi (d. 676 AH), the standard manual of later Shafi'i law; **Tafsir al-Quran al-'Azim** by Ibn Kathir (d. 774 AH), a Shafi'i commentator."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "To see this school next to the others on a concrete question, open **Wudu: what breaks it** in Fiqh."
     }
   ],
+  "terms": [
+    "madhab"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Add a quote from al-Shafi'i's own al-Risala on his method."
+    ]
   }
 }

@@ -6,14 +6,90 @@
   "order": 1,
   "stage": "choosing-school",
   "title": "The Hanafi madhab",
-  "summary": "Part of “The schools of law” in Fiqh.",
+  "summary": "The school of Abu Hanifa: born in Iraq, known for reasoning by analogy and juristic preference, and for open disagreement among its founders.",
+  "appliesTo": [
+    {
+      "tradition": "sunni"
+    }
+  ],
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The **Hanafi** school is named after **Abu Hanifa** al-Nu'man ibn Thabit of Kufa in Iraq. It grew out of the Iraqi method that leaned on reasoning by analogy (**qiyas**) and juristic preference (**istihsan**).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "564",
+          "url": "https://shamela.ws/book/12320/562",
+          "quote": "وانقسم الفقه فيهم إلى طريقتين: طريقة أهل الرأي والقياس وهم أهل العراق وطريقة أهل الحديث وهم أهل الحجاز",
+          "quoteTranslation": "Fiqh among them split into two methods: the method of the people of opinion and analogy (ra'y and qiyas), who were the people of Iraq, and the method of the people of hadith, who were the people of the Hijaz."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "565",
+          "url": "https://shamela.ws/book/12320/563",
+          "quote": "فأما أهل العراق فإمامهم الذي استقرت عنده مذاهبهم أبو حنيفة النعمان بن ثابت",
+          "quoteTranslation": "As for the people of Iraq, their imam, in whom their teachings settled, was Abu Hanifa al-Nu'man ibn Thabit."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three founders, not one.** Hanafi books report the views of Abu Hanifa and of his two students **Abu Yusuf** and **Muhammad al-Shaybani**, who often disagree with him. The school's later scholars then say which view is followed. One example from purity law: on 'intimate contact', Abu Hanifa and Abu Yusuf say it breaks wudu by istihsan, while Muhammad follows analogy and says it does not.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "badai-al-sanai",
+          "volume": "1",
+          "page": "29",
+          "url": "https://shamela.ws/book/8183/28",
+          "quote": "فعند أبي حنيفة، وأبي يوسف يكون حدثا استحسانا والقياس أن لا يكون حدثا، وهو قول محمد",
+          "quoteTranslation": "For Abu Hanifa and Abu Yusuf it is a hadath, by juristic preference (istihsan); by analogy (qiyas) it would not be a hadath, and that is the view of Muhammad."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where it spread.** In Ibn Khaldun's day it was the school of Iraq and of the eastern lands:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566-567",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "وأما أبو حنيفة فقلده اليوم أهل العراق ومسلمة الهند والصين وما وراء النهر وبلاد العجم كلها",
+          "quoteTranslation": "As for Abu Hanifa, today the people of Iraq follow him, and the Muslims of India, China, Transoxania and all the Persian lands."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "Ibn Khaldun (d. 808 AH / 1406 CE) was a Maliki judge and historian. His *Muqaddima* is the first volume of his history; he describes the schools as they stood in his own time, the late 1300s."
+    },
+    {
+      "type": "text",
+      "markdown": "**Books quoted in this app.** **al-Hidaya** by al-Marghinani (d. 593 AH), a standard teaching text; **al-Mabsut** by al-Sarakhsi (d. 483 AH), a long commentary; **Bada'i' al-Sana'i'** by al-Kasani (d. 587 AH), a systematic work."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "To see this school next to the others on a concrete question, open **Wudu: what breaks it** in Fiqh."
     }
   ],
+  "terms": [
+    "madhab"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Add a quote that defines istihsan from a Hanafi usul work."
+    ]
   }
 }

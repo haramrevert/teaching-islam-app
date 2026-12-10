@@ -6,14 +6,84 @@
   "order": 2,
   "stage": "schools-intro",
   "title": "What is an aqeedah school?",
-  "summary": "Part of “What a madhab and an aqeedah are” in Foundations.",
+  "summary": "What a school of theology is, which questions divide the schools, and which schools Sunni and Shia authors count.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "**Aqeedah** means creed: what a Muslim believes about God, prophethood, the afterlife and, for the Shia, the imamate. A school of aqeedah is a tradition of answering those questions in a particular way. The discipline that argues for these answers with reasoning is called **kalam**."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَقِيدَة",
+        "transliteration": "ʿaqīda",
+        "translation": "creed, a firmly held belief"
+      },
+      "terms": [
+        "aqeedah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِلْمُ ٱلْكَلَامِ",
+        "transliteration": "ʿilm al-kalām",
+        "translation": "the science of kalam (speculative theology)"
+      },
+      "terms": [
+        "kalam"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The questions that divide them.** The schools disagree on questions such as: how to read verses that describe God with a face, hands or a throne; whether the Quran is created; whether humans create their own acts or God does; whether reason alone can tell good from bad; and what faith (iman) consists of. Each of these has a lesson in the Aqeedah section."
+    },
+    {
+      "type": "text",
+      "markdown": "**The Sunni schools.** Sunni authors usually count three schools: Athari, Ash'ari and Maturidi.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lawami-al-anwar",
+          "volume": "1",
+          "page": "73",
+          "url": "https://shamela.ws/book/8353/73",
+          "quote": "أهل السنة والجماعة ثلاث فرق: الأثرية وإمامهم أحمد بن حنبل رضي الله عنه، والأشعرية وإمامهم أبو الحسن الأشعري رحمه الله، والماتريدية وإمامهم أبو منصور الماتريدي",
+          "quoteTranslation": "Ahl al-sunna wa-l-jama'a are three groups: the Athariyya, whose imam is Ahmad ibn Hanbal; the Ash'ariyya, whose imam is Abu al-Hasan al-Ash'ari; and the Maturidiyya, whose imam is Abu Mansur al-Maturidi."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Mu'tazila and the Shia.** The Mu'tazila were an early school known for putting God's justice and unity (**'adl** and **tawhid**) first and for giving reason a large role. Sunni creeds reject them, but on several questions Twelver theology is close to them. The Twelver theologian al-Shaykh al-Mufid wrote a whole book on where the two agree and differ:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "awail-al-maqalat",
+          "page": "33",
+          "quote": "فإني بتوفيق الله ومشيته مثبت في هذا الكتاب ما آثر إثباته من فرق ما بين الشيعة والمعتزلة، وفصل ما بين العدلية من الشيعة، ومن ذهب إلى العدل من المعتزلة",
+          "quoteTranslation": "With God's help and will, I set down in this book what I wish to record of the difference between the Shia and the Mu'tazila, and the distinction between the Shia who hold God's justice and those of the Mu'tazila who hold it."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Your choice of aqeedah school on My path decides which school's view is listed first in the belief lessons. All views stay visible unless you choose to see only your own."
     }
   ],
+  "terms": [
+    "aqeedah",
+    "kalam",
+    "adl",
+    "tawhid"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "The list of dividing questions and the description of the Mu'tazila are an overview; each question will be sourced in its own Aqeedah lesson.",
+      "Awa'il al-Maqalat is not on Shamela; no stable online page link yet."
+    ]
   }
 }

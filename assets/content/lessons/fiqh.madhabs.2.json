@@ -6,14 +6,86 @@
   "order": 2,
   "stage": "choosing-school",
   "title": "The Maliki madhab",
-  "summary": "Part of “The schools of law” in Fiqh.",
+  "summary": "The school of Malik ibn Anas of Medina, which treats the practice of the people of Medina as a source of law.",
+  "appliesTo": [
+    {
+      "tradition": "sunni"
+    }
+  ],
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The **Maliki** school is named after **Malik ibn Anas** of Medina. It grew out of the Hijazi method that leaned on reports. Its best-known feature is that it treats the inherited practice of the people of Medina (**'amal ahl al-Madina**) as evidence in its own right.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "564",
+          "url": "https://shamela.ws/book/12320/562",
+          "quote": "وانقسم الفقه فيهم إلى طريقتين: طريقة أهل الرأي والقياس وهم أهل العراق وطريقة أهل الحديث وهم أهل الحجاز",
+          "quoteTranslation": "Fiqh among them split into two methods: the method of the people of opinion and analogy (ra'y and qiyas), who were the people of Iraq, and the method of the people of hadith, who were the people of the Hijaz."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "565",
+          "url": "https://shamela.ws/book/12320/563",
+          "quote": "وأما أهل الحجاز فكان إمامهم مالك ابن أنس الأصبحي إمام دار الهجرة رحمه الله تعالى واختص بزيادة مدرك آخر للأحكام غير المدارك المعتبرة عند غيره وهو عمل أهل المدينة",
+          "quoteTranslation": "As for the people of the Hijaz, their imam was Malik ibn Anas al-Asbahi, the imam of the Abode of the Emigration [Medina]. He alone added another source of rulings beyond the sources that others accept: the practice of the people of Medina."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَمَلُ أَهْلِ ٱلْمَدِينَةِ",
+        "transliteration": "ʿamal ahl al-Madīna",
+        "translation": "the practice of the people of Medina"
+      },
+      "terms": [
+        "amal-ahl-al-madina"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where it spread.** In Ibn Khaldun's day North Africa and al-Andalus followed Malik almost exclusively:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "568",
+          "url": "https://shamela.ws/book/12320/566",
+          "quote": "وأما مالك رحمه الله تعالى فاختص بمذهبه أهل المغرب والأندلس",
+          "quoteTranslation": "As for Malik, the people of North Africa and al-Andalus followed his school almost exclusively."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "Ibn Khaldun (d. 808 AH / 1406 CE) was a Maliki judge and historian. His *Muqaddima* is the first volume of his history; he describes the schools as they stood in his own time, the late 1300s."
+    },
+    {
+      "type": "text",
+      "markdown": "**Books quoted in this app.** **Mukhtasar Khalil** by Khalil ibn Ishaq (d. 776 AH), the standard short manual of later Maliki law; **al-Jami' li-Ahkam al-Quran** by al-Qurtubi (d. 671 AH), a Maliki commentary on the legal verses."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "To see this school next to the others on a concrete question, open **Wudu: what breaks it** in Fiqh."
     }
   ],
+  "terms": [
+    "madhab"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Add a Maliki usul source on how 'amal ahl al-Madina is weighed against single reports."
+    ]
   }
 }
