@@ -17,6 +17,8 @@ an APK on the GitHub Releases page.
 - "What is an aqeedah school?" now sources its list of dividing questions (al-Shahrastani).
 - "The five daily prayers": when Zuhr ends and Asr begins, and when two prayers may be combined,
   in the four Sunni schools and Ja'fari fiqh, each quoted from its own manual.
+- "Fasting in Ramadan": whether eating or drinking forgetfully breaks the fast, in the five schools,
+  with the Hanafi analogy-versus-hadith reasoning and al-Nawawi's correction in the Minhaj.
 - Quotes from Shia hadith books on thaqalayn.com now link to the hadith there (first: al-Saduq's
   comment on the adhan in Man la yahduruhu al-faqih).
 
