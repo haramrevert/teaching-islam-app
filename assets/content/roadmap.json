@@ -1,0 +1,154 @@
+{
+  "stages": [
+    {
+      "id": "start",
+      "title": "Starting out",
+      "summary": "What Islam is, its core beliefs and words, and a first map of its groups and fields of study.",
+      "optionalFor": ["basics", "advanced"],
+      "steps": [
+        { "lesson": "foundations.core-beliefs.1" },
+        { "lesson": "foundations.core-beliefs.2" },
+        { "lesson": "foundations.core-beliefs.3" },
+        { "lesson": "foundations.vocabulary.1" },
+        { "lesson": "foundations.map.1" },
+        { "lesson": "foundations.map.2" }
+      ]
+    },
+    {
+      "id": "sunni-shia",
+      "title": "Sunni and Shia",
+      "summary": "What defines each tradition, where they agree and where they split. At the end you choose which one to follow on this path.",
+      "steps": [
+        { "lesson": "foundations.choosing-tradition.1" },
+        { "lesson": "foundations.choosing-tradition.2" },
+        { "lesson": "foundations.choosing-tradition.3" },
+        { "choice": "family" }
+      ]
+    },
+    {
+      "id": "shia-branch",
+      "title": "The Shia branches",
+      "summary": "Twelvers, Zaydis and Ismailis. Your branch also settles your school of law and theology.",
+      "when": { "family": "shia" },
+      "steps": [
+        { "lesson": "sects.shia-branches.1" },
+        { "choice": "branch" }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "The sources",
+      "summary": "The Quran, the hadith collections your tradition relies on, and how law is drawn from them.",
+      "optionalFor": ["advanced"],
+      "steps": [
+        { "lesson": "quran.structure.1" },
+        { "lesson": "quran.structure.2" },
+        { "lesson": "hadith-collections.basics.1" },
+        { "lesson": "hadith-collections.sunni.1", "when": { "family": "sunni" } },
+        { "lesson": "hadith-collections.shia.1", "when": { "family": "shia" } },
+        { "lesson": "usul-al-fiqh.sources.1" }
+      ]
+    },
+    {
+      "id": "aqeedah",
+      "title": "Schools of theology",
+      "summary": "What an aqeedah school is and how the schools differ. Sunni learners choose one at the end.",
+      "steps": [
+        { "lesson": "foundations.schools-intro.2" },
+        { "lesson": "aqeedah.schools.1", "when": { "family": "sunni" } },
+        { "lesson": "aqeedah.schools.2", "when": { "family": "sunni" } },
+        { "lesson": "aqeedah.schools.3", "when": { "family": "sunni" } },
+        { "lesson": "aqeedah.schools.4", "when": { "family": "sunni" } },
+        { "lesson": "aqeedah.schools.5", "when": { "tradition": "twelver" } },
+        { "lesson": "aqeedah.schools.6", "when": { "tradition": "zaydi" } },
+        { "lesson": "aqeedah.schools.7", "when": { "tradition": "ismaili" } },
+        { "choice": "aqeedah", "when": { "family": "sunni" } }
+      ]
+    },
+    {
+      "id": "madhab",
+      "title": "Schools of law",
+      "summary": "What a madhab is, which choices are tied together, and the schools themselves. Sunni learners choose one at the end.",
+      "steps": [
+        { "lesson": "foundations.schools-intro.1" },
+        { "lesson": "foundations.schools-intro.3" },
+        { "lesson": "fiqh.madhabs.1", "when": { "family": "sunni" } },
+        { "lesson": "fiqh.madhabs.2", "when": { "family": "sunni" } },
+        { "lesson": "fiqh.madhabs.3", "when": { "family": "sunni" } },
+        { "lesson": "fiqh.madhabs.4", "when": { "family": "sunni" } },
+        { "lesson": "fiqh.madhabs.5", "when": { "family": "sunni" } },
+        { "lesson": "fiqh.madhabs.6", "when": { "tradition": "twelver" } },
+        { "lesson": "fiqh.madhabs.7", "when": { "tradition": "zaydi" } },
+        { "lesson": "fiqh.madhabs.8", "when": { "tradition": "ismaili" } },
+        { "choice": "madhab", "when": { "family": "sunni" } }
+      ]
+    },
+    {
+      "id": "rulings-view",
+      "title": "How you see rulings",
+      "summary": "Choose whether rulings show only your own school, or your school first and the others below it.",
+      "steps": [
+        { "choice": "rulingsView" }
+      ]
+    },
+    {
+      "id": "further-choices",
+      "title": "Further choices",
+      "summary": "Optional: Sufism for Sunni learners, and following a marja' for Twelver learners.",
+      "steps": [
+        { "lesson": "tasawwuf.concepts.1", "when": { "family": "sunni" } },
+        { "choice": "sufism", "when": { "family": "sunni" } },
+        { "lesson": "fiqh.madhabs.9", "when": { "tradition": "twelver" } }
+      ]
+    },
+    {
+      "id": "worship",
+      "title": "Worship in your school",
+      "summary": "Purity, prayer, fasting, zakat and hajj, as your school rules on them.",
+      "steps": [
+        { "lesson": "fiqh.purity.1" },
+        { "lesson": "fiqh.prayer.1" },
+        { "lesson": "fiqh.fasting.1" },
+        { "lesson": "fiqh.zakat.1" },
+        { "lesson": "fiqh.hajj.1" }
+      ]
+    },
+    {
+      "id": "belief",
+      "title": "Belief in depth",
+      "summary": "God's attributes, predestination, faith and the afterlife, as your school teaches them.",
+      "steps": [
+        { "lesson": "aqeedah.attributes.1" },
+        { "lesson": "aqeedah.qadar.1" },
+        { "lesson": "aqeedah.iman.1" },
+        { "lesson": "aqeedah.prophethood.1" },
+        { "lesson": "aqeedah.eschatology.1" },
+        { "lesson": "aqeedah.imamate.1", "when": { "family": "shia" } }
+      ]
+    },
+    {
+      "id": "judging-sources",
+      "title": "How the sources are judged",
+      "summary": "Hadith grading, the compilation of the Quran, and how the commentators differ.",
+      "steps": [
+        { "lesson": "hadith-sciences.isnad.1" },
+        { "lesson": "hadith-sciences.grading.1" },
+        { "lesson": "hadith-sciences.criteria.1" },
+        { "lesson": "quranic-sciences.compilation.1" },
+        { "lesson": "tafsir.types.1" },
+        { "lesson": "tafsir.comparing.1" }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History",
+      "summary": "The life of Muhammad, the first caliphs and the first civil war.",
+      "steps": [
+        { "lesson": "sira.mecca.1" },
+        { "lesson": "sira.medina.1" },
+        { "lesson": "history.rashidun.1" },
+        { "lesson": "history.fitna.1" }
+      ]
+    }
+  ]
+}

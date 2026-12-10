@@ -126,3 +126,48 @@ class Lesson {
 
   bool get isPlaceholder => status == 'placeholder';
 }
+
+class RoadmapStep {
+  RoadmapStep({this.lessonId, this.choice, this.when});
+
+  factory RoadmapStep.fromJson(Map<String, dynamic> json) => RoadmapStep(
+        lessonId: json['lesson'] as String?,
+        choice: json['choice'] as String?,
+        when: json['when'] as Map<String, dynamic>?,
+      );
+
+  final String? lessonId;
+  final String? choice;
+  final Map<String, dynamic>? when;
+}
+
+class RoadmapStage {
+  RoadmapStage({
+    required this.id,
+    required this.title,
+    required this.summary,
+    required this.steps,
+    this.when,
+    this.optionalFor = const [],
+  });
+
+  factory RoadmapStage.fromJson(Map<String, dynamic> json) => RoadmapStage(
+        id: json['id'] as String,
+        title: json['title'] as String,
+        summary: json['summary'] as String,
+        when: json['when'] as Map<String, dynamic>?,
+        optionalFor: ((json['optionalFor'] as List?) ?? const []).cast<String>(),
+        steps: (json['steps'] as List)
+            .map((s) => RoadmapStep.fromJson(s as Map<String, dynamic>))
+            .toList(),
+      );
+
+  final String id;
+  final String title;
+  final String summary;
+  final Map<String, dynamic>? when;
+
+  /// Knowledge levels for which this stage is marked optional.
+  final List<String> optionalFor;
+  final List<RoadmapStep> steps;
+}

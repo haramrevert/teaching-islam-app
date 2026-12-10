@@ -4,7 +4,7 @@ import '../main.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 import '../widgets/blocks.dart';
-import 'home_screen.dart';
+import 'explore_screen.dart';
 import 'word_screen.dart';
 
 class LessonScreen extends StatelessWidget {
@@ -85,11 +85,41 @@ class LessonScreen extends StatelessWidget {
                     ),
                 ]),
               ],
+              const SizedBox(height: 24),
+              _DoneButton(lessonId: lesson.id, color: section.color),
             ]),
           ),
         ],
       ),
     );
+  }
+}
+
+class _DoneButton extends StatelessWidget {
+  const _DoneButton({required this.lessonId, required this.color});
+
+  final String lessonId;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    final track = TrackScope.of(context);
+    final done = track.done.contains(lessonId);
+    return done
+        ? OutlinedButton.icon(
+            onPressed: () => track.toggleDone(lessonId),
+            icon: Icon(Icons.check_circle, color: color),
+            label: const Text('Done. Tap to mark as not done'),
+          )
+        : FilledButton.icon(
+            style: FilledButton.styleFrom(backgroundColor: color),
+            onPressed: () async {
+              await track.toggleDone(lessonId);
+              if (context.mounted) Navigator.of(context).maybePop();
+            },
+            icon: const Icon(Icons.check),
+            label: const Text('Mark as done'),
+          );
   }
 }
 

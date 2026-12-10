@@ -8,9 +8,11 @@ The app describes the tradition from within. It reports what each group, school 
 
 This is the skeleton: every section and module exists, with placeholder lessons, so the structure can be tried on a phone before content is written.
 
-- 15 sections in colour-coded families (Quran green, hadith amber, law blue, belief purple, history red)
-- Learning track: choose Sunni, Twelver Shia or "compare all", then a madhab and aqeedah, with the tied and usual pairings explained
-- Lesson screen with Arabic, transliteration and English on separate lines, Quran and hadith references, side-by-side positions (your track listed first) and consistency notes where a lesson has one
+- First launch asks a few questions (Muslim or not, tradition, branch, madhab, aqeedah, how much you know) and places you on your path
+- **My path**: stages in order, split by choices: Sunni or Shia, Shia branch, aqeedah (Ash'ari, Maturidi, Athari, Mu'tazili), madhab, how rulings are shown, and Sufism. Stages after an open choice wait until it is made; stages you probably know are marked optional
+- **Explore**: all 15 sections in colour-coded families (Quran green, hadith amber, law blue, belief purple, history red), open to everyone whatever their path
+- Rulings can show only your own school (others one tap away) or every school with yours first
+- Lesson screen with Arabic, transliteration and English on separate lines, Quran and hadith references, side-by-side positions and consistency notes where a lesson has one
 - Word pages (layout only for now)
 - Everything is bundled in the app, so it works offline
 
@@ -22,7 +24,7 @@ Until a permanent signing key is set up, each build is signed differently, so un
 
 ## Content
 
-Lessons are JSON files in `assets/content/lessons/`, one per lesson, described in [`schema/README.md`](schema/README.md) and checked against [`schema/content.schema.json`](schema/content.schema.json). The list of sections and modules lives in `tool/curriculum.py`; after changing it run:
+Lessons are JSON files in `assets/content/lessons/`, one per lesson, described in [`schema/README.md`](schema/README.md) and checked against [`schema/content.schema.json`](schema/content.schema.json). The path is defined in `assets/content/roadmap.json`. The list of sections and modules lives in `tool/curriculum.py`; after changing it run:
 
 ```
 python3 tool/generate_content.py

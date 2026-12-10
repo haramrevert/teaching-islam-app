@@ -157,12 +157,19 @@ class _Hadith extends StatelessWidget {
   }
 }
 
-class _Positions extends StatelessWidget {
+class _Positions extends StatefulWidget {
   const _Positions({required this.block, required this.section, required this.track});
 
   final Map<String, dynamic> block;
   final Section section;
   final Track track;
+
+  @override
+  State<_Positions> createState() => _PositionsState();
+}
+
+class _PositionsState extends State<_Positions> {
+  bool _showOthers = false;
 
   String _who(List<Group> groups) => groups
       .map((g) => [g.tradition, g.madhab, g.aqeedah, g.label].whereType<String>().join(' '))
@@ -170,13 +177,22 @@ class _Positions extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final positions = (block['positions'] as List).cast<Map<String, dynamic>>().map((p) {
+    final section = widget.section;
+    final track = widget.track;
+    final all = (widget.block['positions'] as List).cast<Map<String, dynamic>>().map((p) {
       final groups =
           (p['heldBy'] as List).map((g) => Group.fromJson(g as Map<String, dynamic>)).toList();
       final score = groups.map(track.matchScore).fold<int>(0, (a, b) => a > b ? a : b);
       return (p: p, groups: groups, score: score);
     }).toList()
       ..sort((a, b) => b.score.compareTo(a.score));
+
+    // "Only my school": keep the positions of the learner's own madhab or aqeedah,
+    // unless none of them matches, in which case everything is shown.
+    final mine = all.where((e) => e.score >= 2).toList();
+    final hiding = track.onlyMine && mine.isNotEmpty && !_showOthers;
+    final shown = hiding ? mine : all;
+    final hidden = all.length - shown.length;
 
     return Container(
       decoration: BoxDecoration(
@@ -191,10 +207,10 @@ class _Positions extends StatelessWidget {
           Container(
             color: section.color.withValues(alpha: 0.14),
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
-            child: Text(block['question'] as String,
+            child: Text(widget.block['question'] as String,
                 style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: section.color)),
           ),
-          for (final (i, e) in positions.indexed)
+          for (final (i, e) in shown.indexed)
             Container(
               padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
               decoration: BoxDecoration(
@@ -204,7 +220,7 @@ class _Positions extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    _who(e.groups) + (e.score > 0 ? ' (your track)' : ''),
+                    _who(e.groups) + (e.score > 0 ? ' (your path)' : ''),
                     style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: _ink),
                   ),
                   const SizedBox(height: 4),
@@ -212,6 +228,11 @@ class _Positions extends StatelessWidget {
                       style: const TextStyle(fontSize: 14, height: 1.45, color: _ink)),
                 ],
               ),
+            ),
+          if (hiding || (track.onlyMine && _showOthers && mine.isNotEmpty))
+            TextButton(
+              onPressed: () => setState(() => _showOthers = !_showOthers),
+              child: Text(hiding ? 'Show other views ($hidden)' : 'Show only my school'),
             ),
         ],
       ),

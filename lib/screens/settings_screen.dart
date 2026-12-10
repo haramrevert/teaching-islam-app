@@ -1,0 +1,63 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../state/choices.dart';
+import '../state/track.dart';
+import 'choice_screen.dart';
+
+class SettingsScreen extends StatelessWidget {
+  const SettingsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = TrackScope.of(context);
+    final keys = [
+      'family',
+      if (t.family == 'shia') 'branch',
+      if (t.family == 'sunni') ...['aqeedah', 'madhab', 'sufism'],
+      'rulingsView',
+    ];
+    return Scaffold(
+      appBar: AppBar(title: const Text('Settings')),
+      body: ListView(
+        padding: const EdgeInsets.symmetric(vertical: 8),
+        children: [
+          const Padding(
+            padding: EdgeInsets.fromLTRB(16, 8, 16, 4),
+            child: Text('Your choices', style: TextStyle(fontWeight: FontWeight.w700)),
+          ),
+          for (final k in keys)
+            ListTile(
+              title: Text(choices[k]!.title),
+              subtitle: Text(choices[k]!.currentLabel(t) ?? 'Not chosen yet'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context)
+                  .push(MaterialPageRoute<void>(builder: (_) => ChoiceScreen(choiceKey: k))),
+            ),
+          const Divider(),
+          ListTile(
+            title: const Text('Start over'),
+            subtitle: const Text('Answer the starting questions again. Your progress is cleared.'),
+            leading: const Icon(Icons.restart_alt),
+            onTap: () async {
+              final ok = await showDialog<bool>(
+                context: context,
+                builder: (c) => AlertDialog(
+                  title: const Text('Start over?'),
+                  content: const Text('Your choices and the lessons you marked as done will be cleared.'),
+                  actions: [
+                    TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Cancel')),
+                    FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Start over')),
+                  ],
+                ),
+              );
+              if (ok == true && context.mounted) {
+                await t.reset();
+                if (context.mounted) Navigator.of(context).popUntil((r) => r.isFirst);
+              }
+            },
+          ),
+        ],
+      ),
+    );
+  }
+}

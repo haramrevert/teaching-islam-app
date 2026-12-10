@@ -13,6 +13,7 @@ class ContentRepository {
 
   late final List<Family> families;
   late final List<Section> sections;
+  late final List<RoadmapStage> roadmap;
 
   Future<void> load() async {
     final raw = jsonDecode(await _bundle.loadString('assets/content/sections.json'))
@@ -24,7 +25,22 @@ class ContentRepository {
         .map((s) => Section.fromJson(s as Map<String, dynamic>))
         .toList()
       ..sort((a, b) => a.order.compareTo(b.order));
+    final road = jsonDecode(await _bundle.loadString('assets/content/roadmap.json'))
+        as Map<String, dynamic>;
+    roadmap = (road['stages'] as List)
+        .map((s) => RoadmapStage.fromJson(s as Map<String, dynamic>))
+        .toList();
+    await Future.wait([
+      for (final s in sections)
+        for (final m in s.modules)
+          for (final id in m.lessonIds) lesson(id),
+    ]);
   }
+
+  /// A lesson already loaded at start-up.
+  Lesson lessonNow(String id) => _lessons[id]!;
+
+  Section sectionOfLesson(String lessonId) => section(lessonId.split('.').first);
 
   Section section(String id) => sections.firstWhere((s) => s.id == id);
 

@@ -1,7 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
-import 'screens/home_screen.dart';
+import 'screens/explore_screen.dart';
+import 'screens/onboarding_screen.dart';
+import 'screens/roadmap_screen.dart';
+import 'screens/settings_screen.dart';
 import 'state/track.dart';
 
 Future<void> main() async {
@@ -34,7 +37,7 @@ class TeachingIslamApp extends StatelessWidget {
             ),
             scaffoldBackgroundColor: const Color(0xFFF8FAFC),
           ),
-          home: const HomeScreen(),
+          home: const AppShell(),
         ),
       ),
     );
@@ -51,4 +54,48 @@ class ContentScope extends InheritedWidget {
 
   @override
   bool updateShouldNotify(ContentScope oldWidget) => content != oldWidget.content;
+}
+
+/// Two tabs: the learner's path, and everything else. Shows the starting questions first.
+class AppShell extends StatefulWidget {
+  const AppShell({super.key});
+
+  @override
+  State<AppShell> createState() => _AppShellState();
+}
+
+class _AppShellState extends State<AppShell> {
+  int _tab = 0;
+
+  @override
+  Widget build(BuildContext context) {
+    final track = TrackScope.of(context);
+    if (!track.onboarded) {
+      return OnboardingScreen(onDone: () => setState(() => _tab = 0));
+    }
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: const Color(0xFFF8FAFC),
+        title: Text(_tab == 0 ? 'My path' : 'Explore',
+            style: const TextStyle(fontWeight: FontWeight.w700)),
+        actions: [
+          IconButton(
+            tooltip: 'Settings',
+            icon: const Icon(Icons.settings_outlined),
+            onPressed: () => Navigator.of(context)
+                .push(MaterialPageRoute<void>(builder: (_) => const SettingsScreen())),
+          ),
+        ],
+      ),
+      body: IndexedStack(index: _tab, children: const [RoadmapScreen(), ExploreScreen()]),
+      bottomNavigationBar: NavigationBar(
+        selectedIndex: _tab,
+        onDestinationSelected: (i) => setState(() => _tab = i),
+        destinations: const [
+          NavigationDestination(icon: Icon(Icons.route_outlined), selectedIcon: Icon(Icons.route), label: 'My path'),
+          NavigationDestination(icon: Icon(Icons.explore_outlined), selectedIcon: Icon(Icons.explore), label: 'Explore'),
+        ],
+      ),
+    );
+  }
 }

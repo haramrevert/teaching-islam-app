@@ -7,6 +7,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/models/content.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
+import 'package:teaching_islam/state/choices.dart';
+import 'package:teaching_islam/state/roadmap_logic.dart';
 import 'package:teaching_islam/state/track.dart';
 
 void main() {
@@ -63,49 +67,157 @@ void main() {
   group('track', () {
     setUp(() => SharedPreferences.setMockInitialValues({}));
 
-    test('a tied madhab sets its aqeedah', () async {
-      final t = Track();
-      await t.set(tradition: 'twelver', madhab: 'jafari', aqeedah: null);
+    test('a Shia branch sets its school of law and theology', () {
+      final t = Track()..setBranch('twelver');
+      expect(t.madhab, 'jafari');
       expect(t.aqeedah, 'twelver');
+      expect(t.family, 'shia');
     });
 
-    test('positions from the learner\'s own school rank first', () async {
-      final t = Track();
-      await t.set(tradition: 'sunni', madhab: 'shafii', aqeedah: 'ashari');
+    test('positions from the learner\'s own school rank first', () {
+      final t = Track()
+        ..setFamily('sunni')
+        ..madhab = 'shafii';
       expect(t.matchScore(const Group(tradition: 'sunni', madhab: 'shafii')),
           greaterThan(t.matchScore(const Group(tradition: 'sunni', madhab: 'hanafi'))));
     });
 
-    test('track-only blocks are hidden from other tracks', () async {
-      final t = Track();
-      await t.set(tradition: 'sunni');
+    test('track-only blocks are hidden from other paths', () {
+      final t = Track()..setFamily('sunni');
       expect(t.canSee(const [Group(tradition: 'twelver')]), isFalse);
-      await t.set(tradition: 'compare');
+      t.setFamily('other');
       expect(t.canSee(const [Group(tradition: 'twelver')]), isTrue);
+    });
+
+    test('profile survives a restart', () async {
+      final t = Track()
+        ..muslim = 'yes'
+        ..setFamily('sunni')
+        ..aqeedah = 'mutazili'
+        ..madhab = 'hanafi'
+        ..rulingsView = 'mine';
+      await t.toggleDone('foundations.core-beliefs.1');
+      final again = Track();
+      await again.load();
+      expect(again.aqeedah, 'mutazili');
+      expect(again.onlyMine, isTrue);
+      expect(again.done, contains('foundations.core-beliefs.1'));
     });
   });
 
-  testWidgets('home lists every section and opens the shahada lesson', (tester) async {
+  group('roadmap', () {
+    late ContentRepository repo;
+    setUpAll(() async {
+      repo = ContentRepository();
+      await repo.load();
+    });
+
+    test('every roadmap lesson and choice exists', () {
+      for (final stage in repo.roadmap) {
+        for (final step in stage.steps) {
+          if (step.lessonId != null) expect(() => repo.lessonNow(step.lessonId!), returnsNormally);
+          if (step.choice != null) expect(choices.containsKey(step.choice), isTrue);
+        }
+      }
+    });
+
+    test('a newcomer starts at the first lesson, later stages wait on the Sunni/Shia choice', () {
+      final t = Track()..muslim = 'no';
+      final views = buildRoadmap(repo.roadmap, t);
+      expect(nextStep(views, t)!.lessonId, 'foundations.core-beliefs.1');
+      expect(views.firstWhere((v) => v.stage.id == 'sources').status, StageStatus.locked);
+      expect(views.any((v) => v.stage.id == 'shia-branch'), isFalse);
+    });
+
+    test('someone who knows the basics and is Hanafi Maturidi skips ahead', () {
+      final t = Track()
+        ..muslim = 'yes'
+        ..knowledge = 'basics'
+        ..setFamily('sunni')
+        ..aqeedah = 'maturidi'
+        ..madhab = 'hanafi';
+      final views = buildRoadmap(repo.roadmap, t);
+      expect(views.first.status, StageStatus.optional);
+      expect(nextStep(views, t)!.lessonId, 'foundations.choosing-tradition.1');
+      final steps = views.expand((v) => v.steps).toList();
+      expect(steps.where((s) => s.choice == 'aqeedah' || s.choice == 'madhab'), hasLength(2));
+      expect(steps.any((s) => s.lessonId == 'aqeedah.schools.4'), isTrue, reason: 'Mu\'tazili lesson on Sunni path');
+    });
+
+    test('a Twelver gets no Sunni school choices, but the marja\' lesson', () {
+      final t = Track()
+        ..muslim = 'yes'
+        ..setBranch('twelver');
+      final steps = buildRoadmap(repo.roadmap, t).expand((v) => v.steps).toList();
+      expect(steps.any((s) => s.choice == 'madhab'), isFalse);
+      expect(steps.any((s) => s.lessonId == 'fiqh.madhabs.9'), isTrue);
+      expect(steps.any((s) => s.lessonId == 'fiqh.madhabs.1'), isFalse);
+    });
+  });
+
+  testWidgets('first launch asks questions, then shows the path and Explore', (tester) async {
     SharedPreferences.setMockInitialValues({});
     final content = ContentRepository();
     final track = Track();
     await tester.runAsync(() async {
       await content.load();
       await track.load();
-      await content.lesson('foundations.core-beliefs.1');
     });
     await tester.pumpWidget(TeachingIslamApp(content: content, track: track));
+    expect(find.text('Are you Muslim?'), findsOneWidget);
 
+    await tester.tap(find.text('No'));
+    await tester.pump();
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Little or nothing'));
+    await tester.pump();
+    await tester.tap(find.text('Start my path'));
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Continue with'), findsOneWidget);
+    expect(find.text('The shahada: the declaration of faith'), findsWidgets);
+
+    await tester.tap(find.text('Explore'));
+    await tester.pumpAndSettle();
     expect(find.text('Foundations'), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Usul al-fiqh'), 200);
-    expect(find.text('Usul al-fiqh'), findsOneWidget);
+  });
 
-    await tester.scrollUntilVisible(find.text('Foundations'), -200);
-    await tester.tap(find.text('Foundations'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('The shahada: the declaration of faith'));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('Ashhadu an lā ilāha'), findsWidgets);
-    expect(find.text('Consistency note'), findsNothing);
+  testWidgets('"only my school" hides other madhabs until asked', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final track = Track()
+      ..muslim = 'yes'
+      ..setFamily('sunni')
+      ..madhab = 'shafii'
+      ..rulingsView = 'mine';
+    final lesson = Lesson.fromJson({
+      'id': 'x', 'section': 'fiqh', 'module': 'purity', 'order': 1, 'stage': 'specialist',
+      'title': 'Test', 'summary': 'Test', 'review': {'status': 'draft'},
+      'blocks': [
+        {
+          'type': 'positions',
+          'question': 'Does touching break wudu?',
+          'positions': [
+            {'heldBy': [{'madhab': 'hanafi'}], 'position': 'Hanafi view', 'evidence': []},
+            {'heldBy': [{'madhab': 'shafii'}], 'position': 'Shafii view', 'evidence': []},
+          ],
+        },
+      ],
+    });
+    await tester.pumpWidget(ContentScope(
+      content: content,
+      child: TrackScope(
+        track: track,
+        child: MaterialApp(home: LessonScreen(section: content.section('fiqh'), lesson: lesson)),
+      ),
+    ));
+    expect(find.text('Shafii view'), findsOneWidget);
+    expect(find.text('Hanafi view'), findsNothing);
+    await tester.tap(find.text('Show other views (1)'));
+    await tester.pump();
+    expect(find.text('Hanafi view'), findsOneWidget);
   });
 }

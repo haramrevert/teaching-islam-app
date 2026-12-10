@@ -3,104 +3,131 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/content.dart';
 
-class Option {
-  const Option(this.id, this.label, this.description);
-  final String id;
-  final String label;
-  final String description;
-}
-
-const traditions = [
-  Option('sunni', 'Sunni', 'The majority tradition. Main focus of this app.'),
-  Option('twelver', 'Twelver Shia', 'The largest Shia branch.'),
-  Option('compare', 'Compare all', 'No choice yet: every group is shown equally.'),
-];
-
-const madhabsByTradition = {
-  'sunni': [
-    Option('hanafi', 'Hanafi', 'Usually paired with Maturidi aqeedah.'),
-    Option('maliki', 'Maliki', 'Usually paired with Ash\'ari aqeedah.'),
-    Option('shafii', 'Shafi\'i', 'Usually paired with Ash\'ari aqeedah.'),
-    Option('hanbali', 'Hanbali', 'Usually paired with Athari aqeedah.'),
-    Option('non-madhhab', 'No madhab (Salafi approach)', 'Usually paired with Athari aqeedah.'),
-  ],
-  'twelver': [
-    Option('jafari', 'Ja\'fari', 'Tied to Twelver theology.'),
-  ],
+/// Branches whose school of law and theology are fixed by the branch itself.
+const branchSchools = {
+  'twelver': (madhab: 'jafari', aqeedah: 'twelver'),
+  'zaydi': (madhab: 'zaydi', aqeedah: 'zaydi'),
+  'ismaili': (madhab: 'ismaili', aqeedah: 'ismaili'),
 };
 
-const aqeedahsByTradition = {
-  'sunni': [
-    Option('ashari', 'Ash\'ari', 'Most Maliki and Shafi\'i scholars historically.'),
-    Option('maturidi', 'Maturidi', 'Most Hanafi scholars historically.'),
-    Option('athari', 'Athari', 'Most Hanbali scholars historically.'),
-  ],
-  'twelver': [
-    Option('twelver', 'Twelver (Imami) theology', 'Tied to Ja\'fari fiqh.'),
-  ],
-};
-
-/// Pairs that are tied, not just usual: choosing one fixes the other.
-const tiedPairs = {
-  'jafari': 'twelver',
-};
-
-/// Why the usual pairings exist, shown on the choice screen.
-const pairingNotes = {
-  'hanafi': 'Historically mostly Maturidi; Athari and earlier Mu\'tazili Hanafis also existed. You can combine it with any Sunni aqeedah.',
-  'maliki': 'Mostly Ash\'ari since the classical period. You can combine it with any Sunni aqeedah.',
-  'shafii': 'Mostly Ash\'ari; Athari Shafi\'is also existed. You can combine it with any Sunni aqeedah.',
-  'hanbali': 'Mostly Athari; some Hanbalis took Ash\'ari positions. You can combine it with any Sunni aqeedah.',
-  'non-madhhab': 'The approach rejects binding adherence to one madhab and in practice goes with Athari creed.',
-  'jafari': 'Legal authority runs through the twelve Imams, which is itself a point of creed, so Ja\'fari fiqh and Twelver theology come together.',
-};
-
-/// The learner's chosen tradition, madhab and aqeedah. Saved on the device.
+/// Everything the learner has told the app and done in it. Saved on the device.
 class Track extends ChangeNotifier {
+  /// 'yes', 'no' or 'skip'. Null until the starting questions are answered.
+  String? muslim;
+
+  /// 'new', 'basics' or 'advanced'.
+  String knowledge = 'new';
+
+  /// 'sunni', 'shia' or 'other'. Null until chosen.
+  String? family;
+
+  /// 'sunni', 'twelver', 'zaydi', 'ismaili', or 'compare' when nothing is chosen.
   String tradition = 'compare';
   String? madhab;
   String? aqeedah;
 
-  static const _kTradition = 'track.tradition';
-  static const _kMadhab = 'track.madhab';
-  static const _kAqeedah = 'track.aqeedah';
+  /// 'mine' shows only the learner's own school in rulings; 'all' lists every school, theirs first.
+  String? rulingsView;
+
+  /// Sunni learners: whether Sufi material is part of their path. Null until chosen.
+  bool? sufism;
+
+  final Set<String> done = {};
+
+  bool get onboarded => muslim != null;
+  bool get onlyMine => rulingsView == 'mine';
+
+  static const _key = 'profile.v1';
 
   Future<void> load() async {
-    final prefs = await SharedPreferences.getInstance();
-    tradition = prefs.getString(_kTradition) ?? 'compare';
-    madhab = prefs.getString(_kMadhab);
-    aqeedah = prefs.getString(_kAqeedah);
+    final p = await SharedPreferences.getInstance();
+    final list = p.getStringList(_key);
+    if (list == null) return;
+    final m = {for (final e in list) e.split('=').first: e.substring(e.indexOf('=') + 1)};
+    String? s(String k) => (m[k] == null || m[k]!.isEmpty) ? null : m[k];
+    muslim = s('muslim');
+    knowledge = s('knowledge') ?? 'new';
+    family = s('family');
+    tradition = s('tradition') ?? 'compare';
+    madhab = s('madhab');
+    aqeedah = s('aqeedah');
+    rulingsView = s('rulingsView');
+    sufism = s('sufism') == null ? null : s('sufism') == 'true';
+    done
+      ..clear()
+      ..addAll((s('done') ?? '').split(',').where((e) => e.isNotEmpty));
     notifyListeners();
   }
 
-  Future<void> set({required String tradition, String? madhab, String? aqeedah}) async {
-    this.tradition = tradition;
-    this.madhab = madhab;
-    this.aqeedah = madhab != null && tiedPairs.containsKey(madhab) ? tiedPairs[madhab] : aqeedah;
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(_kTradition, tradition);
-    await _setOrRemove(prefs, _kMadhab, this.madhab);
-    await _setOrRemove(prefs, _kAqeedah, this.aqeedah);
+  Future<void> save() async {
+    final p = await SharedPreferences.getInstance();
+    await p.setStringList(_key, [
+      'muslim=${muslim ?? ''}',
+      'knowledge=$knowledge',
+      'family=${family ?? ''}',
+      'tradition=$tradition',
+      'madhab=${madhab ?? ''}',
+      'aqeedah=${aqeedah ?? ''}',
+      'rulingsView=${rulingsView ?? ''}',
+      'sufism=${sufism ?? ''}',
+      'done=${done.join(',')}',
+    ]);
     notifyListeners();
   }
 
-  static Future<void> _setOrRemove(SharedPreferences p, String key, String? value) =>
-      value == null ? p.remove(key) : p.setString(key, value);
-
-  String get label {
-    if (tradition == 'compare') return 'Comparing all groups';
-    final parts = [
-      _labelOf(traditions, tradition),
-      if (madhab != null) _labelOf(madhabsByTradition[tradition] ?? const [], madhab!),
-      if (aqeedah != null) _labelOf(aqeedahsByTradition[tradition] ?? const [], aqeedah!),
-    ];
-    return parts.join(' · ');
+  /// Sets the tradition family and clears choices that depended on the old one.
+  void setFamily(String? value) {
+    if (value == family) return;
+    family = value;
+    madhab = null;
+    aqeedah = null;
+    tradition = value == 'sunni' ? 'sunni' : 'compare';
   }
 
-  static String _labelOf(List<Option> options, String id) =>
-      options.firstWhere((o) => o.id == id, orElse: () => Option(id, id, '')).label;
+  /// Sets a Shia branch, which also fixes school of law and theology.
+  void setBranch(String? branch) {
+    final schools = branchSchools[branch];
+    family = 'shia';
+    tradition = schools == null ? 'compare' : branch!;
+    madhab = schools?.madhab;
+    aqeedah = schools?.aqeedah;
+  }
 
-  /// How closely a group matches this track: higher is listed first.
+  Future<void> reset() async {
+    muslim = null;
+    knowledge = 'new';
+    family = null;
+    tradition = 'compare';
+    madhab = null;
+    aqeedah = null;
+    rulingsView = null;
+    sufism = null;
+    done.clear();
+    await save();
+  }
+
+  Future<void> toggleDone(String lessonId) async {
+    if (!done.remove(lessonId)) done.add(lessonId);
+    await save();
+  }
+
+  /// Whether a roadmap `when` condition holds for this learner.
+  bool matches(Map<String, dynamic>? when) {
+    if (when == null) return true;
+    for (final e in when.entries) {
+      final actual = switch (e.key) {
+        'family' => family,
+        'tradition' => tradition,
+        'madhab' => madhab,
+        'aqeedah' => aqeedah,
+        _ => null,
+      };
+      if (actual != e.value) return false;
+    }
+    return true;
+  }
+
+  /// How closely a group matches this learner: higher is listed first.
   int matchScore(Group g) {
     var score = 0;
     if (g.tradition != null && g.tradition == tradition) score += 1;
@@ -109,7 +136,7 @@ class Track extends ChangeNotifier {
     return score;
   }
 
-  /// Whether a block limited by `showFor` is visible on this track.
+  /// Whether a block limited by `showFor` is visible to this learner.
   bool canSee(List<Group> showFor) {
     if (showFor.isEmpty || tradition == 'compare') return true;
     return showFor.any((g) =>
@@ -119,7 +146,7 @@ class Track extends ChangeNotifier {
   }
 }
 
-/// Makes the track and content available to every screen.
+/// Makes the learner's profile available to every screen.
 class TrackScope extends InheritedNotifier<Track> {
   const TrackScope({super.key, required Track track, required super.child})
       : super(notifier: track);

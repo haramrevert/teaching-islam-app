@@ -2,71 +2,39 @@ import 'package:material_ui/material_ui.dart';
 
 import '../main.dart';
 import '../models/content.dart';
-import '../state/track.dart';
 import 'section_screen.dart';
-import 'track_screen.dart';
 
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+/// Every section, grouped by colour family. Open to everyone, whatever their path.
+class ExploreScreen extends StatelessWidget {
+  const ExploreScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final content = ContentScope.of(context);
-    final track = TrackScope.of(context);
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Learn Islam', style: TextStyle(fontWeight: FontWeight.w700)),
-        backgroundColor: const Color(0xFFF8FAFC),
-      ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
-        children: [
-          _TrackCard(label: track.label),
-          for (final family in content.families) ...[
-            Padding(
-              padding: const EdgeInsets.only(top: 20, bottom: 8),
-              child: Text(
-                family.name.toUpperCase(),
-                style: const TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600,
-                  letterSpacing: 0.8,
-                  color: Color(0xFF64748B),
-                ),
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
+      children: [
+        const Text(
+          'Every lesson for every group, outside your path.',
+          style: TextStyle(fontSize: 14, color: Color(0xFF475569)),
+        ),
+        for (final family in content.families) ...[
+          Padding(
+            padding: const EdgeInsets.only(top: 20, bottom: 8),
+            child: Text(
+              family.name.toUpperCase(),
+              style: const TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w600,
+                letterSpacing: 0.8,
+                color: Color(0xFF64748B),
               ),
             ),
-            for (final s in content.sections.where((s) => s.family == family.id))
-              _SectionTile(section: s),
-          ],
+          ),
+          for (final s in content.sections.where((s) => s.family == family.id))
+            _SectionTile(section: s),
         ],
-      ),
-    );
-  }
-}
-
-class _TrackCard extends StatelessWidget {
-  const _TrackCard({required this.label});
-
-  final String label;
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      elevation: 0,
-      color: Colors.white,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
-        side: const BorderSide(color: Color(0xFFE2E8F0)),
-      ),
-      child: ListTile(
-        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-        title: const Text('Your track', style: TextStyle(fontSize: 12, color: Color(0xFF64748B))),
-        subtitle: Text(label,
-            style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: Color(0xFF0F172A))),
-        trailing: const Icon(Icons.tune),
-        onTap: () => Navigator.of(context)
-            .push(MaterialPageRoute<void>(builder: (_) => const TrackScreen())),
-      ),
+      ],
     );
   }
 }

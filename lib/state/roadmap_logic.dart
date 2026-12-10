@@ -1,0 +1,55 @@
+import '../models/content.dart';
+import 'choices.dart';
+import 'track.dart';
+
+enum StageStatus { done, active, optional, locked }
+
+class StageView {
+  StageView(this.stage, this.steps, this.status);
+
+  final RoadmapStage stage;
+  final List<RoadmapStep> steps;
+  final StageStatus status;
+}
+
+bool stepDone(RoadmapStep step, Track t) {
+  if (step.choice != null) return choices[step.choice]!.isMade(t);
+  return t.done.contains(step.lessonId);
+}
+
+/// Works out which stages this learner sees and where they are on them.
+/// A stage is locked while an earlier stage still has a choice to make.
+List<StageView> buildRoadmap(List<RoadmapStage> stages, Track t) {
+  final views = <StageView>[];
+  var blocked = false;
+  for (final stage in stages) {
+    if (!t.matches(stage.when)) continue;
+    final steps = stage.steps.where((s) => t.matches(s.when)).toList();
+    if (steps.isEmpty) continue;
+    final allDone = steps.every((s) => stepDone(s, t));
+    final StageStatus status;
+    if (blocked) {
+      status = StageStatus.locked;
+    } else if (allDone) {
+      status = StageStatus.done;
+    } else if (stage.optionalFor.contains(t.knowledge)) {
+      status = StageStatus.optional;
+    } else {
+      status = StageStatus.active;
+    }
+    views.add(StageView(stage, steps, status));
+    if (steps.any((s) => s.choice != null && !stepDone(s, t))) blocked = true;
+  }
+  return views;
+}
+
+/// The first step still to do, skipping stages marked optional for this learner.
+RoadmapStep? nextStep(List<StageView> views, Track t) {
+  for (final v in views) {
+    if (v.status != StageStatus.active) continue;
+    for (final s in v.steps) {
+      if (!stepDone(s, t)) return s;
+    }
+  }
+  return null;
+}

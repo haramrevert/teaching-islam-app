@@ -17,6 +17,8 @@ FOUNDATION_STAGES = {"choosing-tradition": "choosing-tradition", "schools-intro"
 
 
 def stage_for(section_id, module_index, module_id):
+    if module_id in ("schools", "madhabs"):
+        return "choosing-school"
     if section_id == "foundations":
         return FOUNDATION_STAGES.get(module_id, "foundations")
     return "sources" if module_index == 0 else "specialist"
