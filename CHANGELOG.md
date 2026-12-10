@@ -1,0 +1,31 @@
+# Changelog
+
+All notable changes to the app and its lessons. Versions follow
+[semantic versioning](https://semver.org): while the app is in development
+the version stays at 0.x. Each release gets a tag (for example `v0.1.0`) and
+an APK on the GitHub Releases page.
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-10
+
+First test release.
+
+### App
+- Two tabs: "My path" (a roadmap split by your choices) and "Explore" (every section).
+- First-launch questions set your tradition, branch, schools and level.
+- Colour coding per subject; Arabic, transliteration and English always on separate lines.
+- Lessons show each school's view side by side, with "Read the texts" opening the exact
+  quotes (source, Arabic, English) and a link to the page on Shamela.
+- "Only my school" or "all views" for rulings.
+- App version shown in Settings.
+
+### Lessons
+- The shahada; what makes someone Sunni; what makes someone Shia; Sunni and Shia side by side.
+- What is a madhab; the Hanafi, Maliki, Shafi'i and Hanbali madhabs.
+- What is an aqeedah school; which choices are tied together.
+- Wudu: what breaks it, in five schools.
+- al-Tabari, Ibn Kathir and al-Qurtubi compared on Quran 4:43.
+
+### Fixed
+- A closed stage on My path no longer reopens after scrolling away.
