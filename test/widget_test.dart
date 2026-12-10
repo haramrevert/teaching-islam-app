@@ -13,6 +13,7 @@ import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/state/choices.dart';
 import 'package:teaching_islam/state/roadmap_logic.dart';
 import 'package:teaching_islam/state/track.dart';
+import 'package:teaching_islam/widgets/blocks.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -328,5 +329,22 @@ void main() {
     expect(find.textContaining('quoted from its own books'), findsOneWidget);
     await tester.scrollUntilVisible(find.textContaining('GPL v3'), 200, scrollable: find.byType(Scrollable).first);
     expect(find.textContaining('GPL v3'), findsOneWidget);
+  });
+
+  testWidgets('a quote with a page link shows "Open page"', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: CitationView(content: content, citation: const {
+          'kind': 'book',
+          'book': 'sahih-bukhari',
+          'quote': 'نص',
+          'quoteTranslation': 'text',
+          'url': 'https://shamela.ws/book/1/2',
+        }),
+      ),
+    ));
+    expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
   });
 }

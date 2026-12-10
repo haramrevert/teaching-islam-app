@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content_repository.dart';
 import '../models/content.dart';
@@ -99,8 +100,9 @@ class CitationView extends StatelessWidget {
     final quote = citation['quote'] as String?;
     final translit = citation['quoteTransliteration'] as String?;
     final translation = citation['quoteTranslation'] as String?;
-    final book = content.books[citation['book']];
+    final book = content.books[citation['book'] ?? citation['collection']];
     final edition = citation['edition'] as String? ?? book?.edition;
+    final url = citation['url'] as String? ?? book?.url;
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
@@ -133,7 +135,45 @@ class CitationView extends StatelessWidget {
             const SizedBox(height: 6),
             Text(translation, style: const TextStyle(fontSize: 14, height: 1.5, color: _ink)),
           ],
+          if (url != null) OpenPageLink(url: url),
         ],
+      ),
+    );
+  }
+}
+
+/// A small "Open page" link that opens a source page in the browser.
+class OpenPageLink extends StatelessWidget {
+  const OpenPageLink({super.key, required this.url, this.label = 'Open page'});
+
+  final String url;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final uri = Uri.tryParse(url);
+    if (uri == null || !uri.hasScheme) return const SizedBox.shrink();
+    return Align(
+      alignment: Alignment.centerLeft,
+      child: Semantics(
+        link: true,
+        hint: uri.host,
+        child: TextButton.icon(
+          style: TextButton.styleFrom(
+            minimumSize: const Size(48, 48),
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            foregroundColor: const Color(0xFF1D4ED8),
+          ),
+          onPressed: () async {
+            final ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
+            if (!ok && context.mounted) {
+              ScaffoldMessenger.maybeOf(context)
+                  ?.showSnackBar(SnackBar(content: Text('Could not open $url')));
+            }
+          },
+          icon: const Icon(Icons.open_in_new, size: 16),
+          label: Text('$label · ${uri.host.replaceFirst('www.', '')}', style: const TextStyle(fontSize: 13)),
+        ),
       ),
     );
   }

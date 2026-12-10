@@ -10,6 +10,8 @@ an APK on the GitHub Releases page.
 ### App
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.
+- Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
+  lib.eshia.ir, thaqalayn, sunnah.com).
 
 ### Lessons
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
