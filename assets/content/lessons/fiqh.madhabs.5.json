@@ -5,15 +5,254 @@
   "module": "madhabs",
   "order": 5,
   "stage": "choosing-school",
-  "title": "Following no madhab: the Salafi approach",
-  "summary": "Part of “The schools of law” in Fiqh.",
+  "title": "Following no madhab: the debate",
+  "summary": "Must someone who is not a scholar keep to one of the four Sunni schools? Two Hanbali scholars of the 1300s, Ibn al-Qayyim and Ibn Rajab, give opposite answers.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Once the four Sunni schools were established, a question followed: must an ordinary believer keep to one of them, or may he take each ruling from whoever has the strongest evidence? This app's \"No madhab\" option is for learners who hold that no school is binding. This lesson shows the classical form of the debate, between two Hanbali scholars of the 700s AH (1300s CE)."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَقْلِيد",
+        "transliteration": "taqlīd",
+        "translation": "following a scholar's ruling without knowing his evidence"
+      },
+      "terms": [
+        "taqlid"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَمَذْهُب",
+        "transliteration": "tamadhhub",
+        "translation": "adopting one school and keeping to it"
+      },
+      "terms": [
+        "tamadhhub"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn al-Qayyim** (d. 751 AH), a Hanbali and student of Ibn Taymiyya, spends a large part of *I'lam al-Muwaqqi'in* on taqlid. He does not ban it outright. He splits it into three kinds: forbidden, required and allowed.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "2",
+          "page": "129",
+          "url": "https://shamela.ws/book/11496/428",
+          "quote": "ذكر تفصيل القول في التقليد وانقسامه إلى ما يحرم القول فيه والإفتاء به، وإلى ما يجب المصير إليه، وإلى ما يسوغ من غير إيجاب",
+          "quoteTranslation": "A detailed account of taqlid and how it divides into what it is forbidden to hold and to give fatwas by, what one must turn to, and what is allowed without being required."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The forbidden kinds are following forefathers instead of revelation, following someone you cannot tell is qualified, and holding on to a view after the evidence against it has become clear:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "2",
+          "page": "129",
+          "url": "https://shamela.ws/book/11496/428",
+          "quote": "أحدها: الإعراض عما أنزل الله وعدم الالتفات إليه اكتفاء بتقليد الآباء. الثاني: تقليد من لا يعلم المقلد أنه أهل لأن يؤخذ بقوله. الثالث: التقليد بعد قيام الحجة وظهور الدليل على خلاف قول المقلد",
+          "quoteTranslation": "The first: turning away from what God revealed and paying it no attention, content with following one's forefathers. The second: following someone whom the follower does not know to be qualified to be followed. The third: following [someone] after the proof has been established and the evidence has become clear against the view of the one followed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Taqlid by someone who tried and could not work a point out is, for him, praiseworthy:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "2",
+          "page": "130",
+          "url": "https://shamela.ws/book/11496/429",
+          "quote": "وأما تقليد من بذل جهده في اتباع ما أنزل الله وخفي عليه بعضه فقلد فيه من هو أعلم منه فهذا محمود غير مذموم، ومأجور غير مأزور",
+          "quoteTranslation": "As for the taqlid of someone who did his utmost to follow what God revealed, part of it was hidden from him, and so he followed someone more learned than himself in that part: this is praiseworthy, not blameworthy; rewarded, not sinful."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "On keeping to one school, he is blunt. Nothing makes it obligatory, and a layperson who calls himself \"a Shafi'i\" or \"a Hanbali\" does not really have a school at all:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "4",
+          "page": "201",
+          "url": "https://shamela.ws/book/11496/1108",
+          "quote": "وهل يلزم العامي أن يتمذهب ببعض المذاهب المعروفة أم لا؟ فيه مذهبان: ... أحدهما: لا يلزمه، وهو الصواب المقطوع به؛ إذ لا واجب إلا ما أوجبه الله ورسوله، ولم يوجب الله ولا رسوله على أحد من الناس أن يتمذهب بمذهب رجل من الأمة فيقلده دينه دون غيره",
+          "quoteTranslation": "Must the layperson adopt one of the known schools or not? There are two views. ... The first: he need not. This is the correct view, and it is certain, since nothing is obligatory except what God and His Messenger made obligatory, and neither God nor His Messenger obliged anyone to adopt the school of one man of the community and follow him in his religion to the exclusion of others."
+        },
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "4",
+          "page": "201",
+          "url": "https://shamela.ws/book/11496/1108",
+          "quote": "بل لا يصح للعامي مذهب ولو تمذهب به؛ فالعامي لا مذهب له؛ لأن المذهب إنما يكون لمن له نوع نظر واستدلال",
+          "quoteTranslation": "Rather, a layperson cannot have a school even if he adopts one. The layperson has no school, because a school belongs only to someone capable of some study and reasoning from evidence."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn Rajab** (d. 795 AH), also a Hanbali, wrote a short treatise against people who followed views outside the four schools. He argues that God preserved the law by gathering people around a few agreed imams:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-rasail-ibn-rajab",
+          "volume": "2",
+          "page": "624",
+          "url": "https://shamela.ws/book/95735/670",
+          "quote": "فاقتضت حكمة الله سبحانه أن ضبط الدين وحفظه: بأن نصب للناس أئمة مجتمعا على علمهم ودرايتهم وبلوغهم الغاية المقصودة في مرتبة العلم بالأحكام والفتوى، من أهل الرأي والحديث. فصار الناس كلهم يعولون في الفتاوى عليهم، ويرجعون في معرفة الأحكام إليهم",
+          "quoteTranslation": "God's wisdom required that He fix and preserve the religion by setting up for people imams whose knowledge and understanding were agreed upon, and who had reached the highest rank of knowledge of rulings and fatwas, from among the people of reasoning and the people of hadith. So all people came to rely on them for fatwas and to turn to them to know the rulings."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "For anyone who is not a mujtahid, there is no choice:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-rasail-ibn-rajab",
+          "volume": "2",
+          "page": "624",
+          "url": "https://shamela.ws/book/95735/670",
+          "quote": "وأما سائر الناس ممن لم يصل إلى هذه الدرجة فلا يسعه إلا تقليد أولئك الأئمة، والدخول فيما دخل فيه سائر الأمة",
+          "quoteTranslation": "As for everyone else, who has not reached this rank [of ijtihad], he has no option but to follow those imams and to enter into what the rest of the community has entered into."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He grounds this on a precedent. The Companions gathered people on one reading of the Quran and banned the others, for the common good. Law, he says, is the same:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-rasail-ibn-rajab",
+          "volume": "2",
+          "page": "625",
+          "url": "https://shamela.ws/book/95735/671",
+          "quote": "كما جمع الصحابة رضي الله عنهم الناس على حرف واحد من حروف القرآن، ومنعوا الناس من القراءة بغيره في سائر البلدان؛ لما رأوا أن المصلحة لا تتم إلا بذلك، وأن الناس إذا تركوا يقرءون على حروف شتى وقعوا في أعظم المهالك. فكذلك مسائل الأحكام وفتاوى الحلال والحرام، لو لم تضبط الناس فيها بأقوال أئمة معدودين؛ لأدى ذلك إلى فساد الدين",
+          "quoteTranslation": "Just as the Companions gathered people on one harf of the harfs of the Quran and stopped people from reciting by any other in all the lands, because they saw that the common good could only be achieved that way, and that if people were left to recite by different harfs they would fall into the greatest ruin: so too with questions of law and fatwas on the lawful and the forbidden. If people were not held in them to the views of a limited number of imams, that would lead to the corruption of the religion."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He still allows that some people really do reach ijtihad and may then reason for themselves:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-rasail-ibn-rajab",
+          "volume": "2",
+          "page": "624",
+          "url": "https://shamela.ws/book/95735/670",
+          "quote": "ومع هذا فلم يزل يظهر من يدعى بلوغ درجة الاجتهاد ... فمنهم من يسوغ له ذلك؛ لظهور صدقه فيما ادعاه، ومنهم من رد عليه قوله وكذب في دعواه",
+          "quoteTranslation": "Even so, people have kept appearing who claim to have reached the rank of ijtihad ... For some of them this is allowed, because the truth of their claim is evident; for others, their view is rejected and their claim is called false."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Must someone who is not a mujtahid keep to one established school?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Ibn al-Qayyim (Hanbali, d. 751 AH)"
+            }
+          ],
+          "position": "No. Nothing obliges it. A layperson asks the most qualified scholar he can find, and should leave a view once the evidence against it is clear to him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "4",
+              "page": "201",
+              "url": "https://shamela.ws/book/11496/1108",
+              "quote": "وهل يلزم العامي أن يتمذهب ببعض المذاهب المعروفة أم لا؟ فيه مذهبان: ... أحدهما: لا يلزمه، وهو الصواب المقطوع به؛ إذ لا واجب إلا ما أوجبه الله ورسوله، ولم يوجب الله ولا رسوله على أحد من الناس أن يتمذهب بمذهب رجل من الأمة فيقلده دينه دون غيره",
+              "quoteTranslation": "Must the layperson adopt one of the known schools or not? There are two views. ... The first: he need not. This is the correct view, and it is certain, since nothing is obligatory except what God and His Messenger made obligatory, and neither God nor His Messenger obliged anyone to adopt the school of one man of the community and follow him in his religion to the exclusion of others."
+            },
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "2",
+              "page": "129",
+              "url": "https://shamela.ws/book/11496/428",
+              "quote": "أحدها: الإعراض عما أنزل الله وعدم الالتفات إليه اكتفاء بتقليد الآباء. الثاني: تقليد من لا يعلم المقلد أنه أهل لأن يؤخذ بقوله. الثالث: التقليد بعد قيام الحجة وظهور الدليل على خلاف قول المقلد",
+              "quoteTranslation": "The first: turning away from what God revealed and paying it no attention, content with following one's forefathers. The second: following someone whom the follower does not know to be qualified to be followed. The third: following [someone] after the proof has been established and the evidence has become clear against the view of the one followed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Ibn Rajab (Hanbali, d. 795 AH)"
+            }
+          ],
+          "position": "Yes. Ordinary people must follow the four imams. Leaving them opens the door to anyone who claims ijtihad and would corrupt the law.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-rasail-ibn-rajab",
+              "volume": "2",
+              "page": "624",
+              "url": "https://shamela.ws/book/95735/670",
+              "quote": "وأما سائر الناس ممن لم يصل إلى هذه الدرجة فلا يسعه إلا تقليد أولئك الأئمة، والدخول فيما دخل فيه سائر الأمة",
+              "quoteTranslation": "As for everyone else, who has not reached this rank [of ijtihad], he has no option but to follow those imams and to enter into what the rest of the community has entered into."
+            },
+            {
+              "kind": "book",
+              "book": "majmu-rasail-ibn-rajab",
+              "volume": "2",
+              "page": "625",
+              "url": "https://shamela.ws/book/95735/671",
+              "quote": "كما جمع الصحابة رضي الله عنهم الناس على حرف واحد من حروف القرآن، ومنعوا الناس من القراءة بغيره في سائر البلدان؛ لما رأوا أن المصلحة لا تتم إلا بذلك، وأن الناس إذا تركوا يقرءون على حروف شتى وقعوا في أعظم المهالك. فكذلك مسائل الأحكام وفتاوى الحلال والحرام، لو لم تضبط الناس فيها بأقوال أئمة معدودين؛ لأدى ذلك إلى فساد الدين",
+              "quoteTranslation": "Just as the Companions gathered people on one harf of the harfs of the Quran and stopped people from reciting by any other in all the lands, because they saw that the common good could only be achieved that way, and that if people were left to recite by different harfs they would fall into the greatest ruin: so too with questions of law and fatwas on the lawful and the forbidden. If people were not held in them to the views of a limited number of imams, that would lead to the corruption of the religion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "The two answers rest on different grounds. Ibn al-Qayyim argues from obligation: only God and the Prophet can make something binding, and they did not make any one school binding. Ibn Rajab argues from the common good (maslaha): without fixed schools the law would fall apart, as the Quran would have without one agreed text. Neither denies that a real mujtahid may reason for himself."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "To see what \"following a school\" means in practice, compare how each school answers one question in **Wudu: what breaks it** or **The five daily prayers** in Fiqh."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Add a modern non-madhhabi source, e.g. al-Albani's introduction to Asl Sifat Salat al-Nabi (shamela.ws/book/9875/22): its text could not be read word for word from here.",
+      "Add a modern defence of the schools, e.g. al-Buti, al-La-madhhabiyya."
+    ]
+  },
+  "appliesTo": [
+    {
+      "tradition": "sunni"
+    }
+  ],
+  "terms": [
+    "taqlid",
+    "tamadhhub",
+    "ijtihad",
+    "madhab"
+  ]
 }
