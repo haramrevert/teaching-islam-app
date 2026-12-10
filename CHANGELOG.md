@@ -8,6 +8,10 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "The six articles of faith": the Sunni six (hadith of Jibril, al-Tahawi) next to the five Twelver roots
+  of religion (al-'Allama al-Hilli's al-Bab al-Hadi 'Ashar, with Ibn Makhdum's commentary), and al-Kafi's
+  "neither compulsion nor delegation".
+- Fixed a quotation from al-Shahrastani in "Zaydi fiqh" (a dropped "wa-" and a spelling).
 - "The five pillars": the Sunni five (al-Bukhari, the hadith of Jibril in Sahih Muslim), the Twelver
   five with walaya (al-Kafi, with al-Majlisi's gradings) and the Isma'ili seven (Da'a'im al-Islam).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
