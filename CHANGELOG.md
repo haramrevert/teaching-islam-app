@@ -8,6 +8,10 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Five school-of-law lessons on the path: "Following no madhab: the debate" (Ibn al-Qayyim against
+  Ibn Rajab), "The Ja'fari madhab" (al-Mufid, al-Kafi), "Taqlid and the marja'" (al-Kafi, Kamal al-Din,
+  al-Sistani's Minhaj al-Salihin), "Zaydi fiqh" (al-Hadi ila al-Haqq, al-Shahrastani) and
+  "Ismaili fiqh" (Da'a'im al-Islam).
 - Four theology-school lessons, each quoted from the school's own book: Ash'ari (al-Ibana),
   Maturidi (Kitab al-Tawhid), Athari (Lum'at al-I'tiqad) and Mu'tazili (Sharh al-Usul al-Khamsa).
 - Three Shia theology lessons: Twelver (al-Saduq, al-Mufid), Zaydi (al-Hadi ila al-Haqq) and

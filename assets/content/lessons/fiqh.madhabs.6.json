@@ -6,14 +6,158 @@
   "order": 6,
   "stage": "choosing-school",
   "title": "The Ja'fari madhab",
-  "summary": "Part of “The schools of law” in Fiqh.",
+  "summary": "The law school of Twelver Shia Muslims, named after Ja'far al-Sadiq. It takes its law from the Quran, the Prophet and the imams, and rejects analogy.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The **Ja'fari** school is the law of Twelver Shia Muslims. It is named after **Ja'far al-Sadiq** (d. 148 AH), the sixth of the twelve imams. For the school, the imams' sayings are a source of law in their own right. Al-Shaykh al-Mufid (d. 413 AH), an early Twelver theologian and jurist, lists the sources this way:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tadhkira-bi-usul-al-fiqh",
+          "page": "28",
+          "quote": "إعلم أن أصول الأحكام الشرعية ثلاثة أشياء: كتاب الله سبحانه، وسنة نبيه صلى الله عليه وآله، وأقوال الأئمة الطاهرين من بعده صلوات الله عليهم وسلامه",
+          "quoteTranslation": "Know that the roots of the rulings of the Law are three things: the Book of God, the Sunna of His Prophet, and the sayings of the pure imams after him."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَقْوَال الأَئِمَّة",
+        "transliteration": "aqwāl al-aʾimma",
+        "translation": "the sayings of the imams"
+      },
+      "terms": [
+        "imam"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Mufid only accepts a report as proof when it brings knowledge: a mass-transmitted report, a single report backed by some supporting sign, or one that the community agrees on acting upon:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tadhkira-bi-usul-al-fiqh",
+          "page": "28",
+          "quote": "والأخبار الموصلة إلى العلم بما ذكرناه ثلاثة أخبار: خبر متواتر، وخبر واحد معه قرينة تشهد بصدقه، وخبر مرسل في الإسناد يعمل به أهل الحق على الاتفاق",
+          "quoteTranslation": "The reports that lead to knowledge of what we have mentioned are of three kinds: a mass-transmitted (mutawatir) report; a single report accompanied by some indication that testifies to its truth; and a report with a broken chain that the people of truth [the Imamis] agree in acting upon."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**No analogy.** Unlike the four Sunni schools, the Ja'fari school rejects analogy (qiyas) and personal opinion (ra'y) as sources. Al-Mufid:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tadhkira-bi-usul-al-fiqh",
+          "page": "38",
+          "quote": "فأما القياس والرأي: فإنهما عندنا في الشريعة ساقطان لا يثمران علما، ولا يخصان عاما، ولا يعممان خاصا، ولا يدلان على حقيقة",
+          "quoteTranslation": "As for analogy and personal opinion: for us they are void in the Law. They produce no knowledge, do not restrict a general text, do not generalise a specific one, and do not point to any truth."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Kulayni's *al-Kafi*, one of the four main Twelver hadith collections, reports Ja'far al-Sadiq arguing the point from the rules of menstruation:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "57",
+          "url": "https://thaqalayn.com/hadith/1/2/19/15",
+          "quote": "إن السنة لا تقاس ألا ترى أن امرأة تقضي صومها ولا تقضي صلاتها يا أبان! إن السنة إذا قيست محق الدين",
+          "quoteTranslation": "The Sunna is not to be reasoned about by analogy. Do you not see that a woman [after menstruation] makes up her fasts but does not make up her prayers? Aban, if the Sunna is reasoned about by analogy, the religion is wiped out."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قِيَاس",
+        "transliteration": "qiyās",
+        "translation": "analogy: extending a ruling to a new case because of a shared cause"
+      },
+      "terms": [
+        "qiyas"
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Majlisi (d. 1110 AH) grades this report \"unknown, like sound\" (majhul ka-l-sahih) in *Mir'at al-'Uqul* 1/197; al-Behbudi includes it in his *Sahih al-Kafi* as sound. Both gradings are shown on the linked page.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "57",
+          "url": "https://thaqalayn.com/hadith/1/2/19/15",
+          "quote": "إن السنة لا تقاس ألا ترى أن امرأة تقضي صومها ولا تقضي صلاتها يا أبان! إن السنة إذا قيست محق الدين",
+          "quoteTranslation": "The Sunna is not to be reasoned about by analogy. Do you not see that a woman [after menstruation] makes up her fasts but does not make up her prayers? Aban, if the Sunna is reasoned about by analogy, the religion is wiped out."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Conflicting reports.** When two reports from the imams disagree, the school uses a report from Ja'far al-Sadiq related by 'Umar ibn Hanzala. After asking which report is better known and which narrator is more reliable, it says to prefer the report that agrees with the Quran and Sunna and differs from the Sunni majority (the 'amma):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "68",
+          "url": "https://thaqalayn.com/hadith/1/2/21/10",
+          "quote": "ينظر فما وافق حكمه حكم الكتاب والسنة وخالف العامة فيؤخذ به ويترك ما خالف حكمه حكم الكتاب والسنة ووافق العامة",
+          "quoteTranslation": "One looks: the [report] whose ruling agrees with the ruling of the Book and the Sunna and differs from the 'amma [the Sunni majority] is taken, and the one whose ruling differs from the Book and the Sunna and agrees with the 'amma is left."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Majlisi grades this report \"reliable, and the [Shia] scholars received it with acceptance\" (muwaththaq talaqqahu al-ashab bi-l-qabul) in *Mir'at al-'Uqul* 1/221. Al-Behbudi leaves it out of his *Sahih al-Kafi*. Both gradings are shown on the linked page.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "68",
+          "url": "https://thaqalayn.com/hadith/1/2/21/10",
+          "quote": "ينظر فما وافق حكمه حكم الكتاب والسنة وخالف العامة فيؤخذ به ويترك ما خالف حكمه حكم الكتاب والسنة ووافق العامة",
+          "quoteTranslation": "One looks: the [report] whose ruling agrees with the ruling of the Book and the Sunna and differs from the 'amma [the Sunni majority] is taken, and the one whose ruling differs from the Book and the Sunna and agrees with the 'amma is left."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Books quoted in this app.** **Shara'i' al-Islam** by al-Muhaqqiq al-Hilli (d. 676 AH), a standard manual, and **al-Khilaf** by al-Shaykh al-Tusi (d. 460 AH), which compares Shia rulings with the Sunni schools question by question."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "To see this school next to the four Sunni schools on concrete questions, open **Wudu: what breaks it**, **The five daily prayers** or **Fasting in Ramadan** in Fiqh. How a Twelver Shia follows the law today, through a living mujtahid, is the subject of **Taqlid and the marja'**."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "al-Mufid's al-Tadhkira bi-Usul al-Fiqh is not on Shamela; no stable online page link.",
+      "Add al-Tusi's al-'Udda on acting on single reports (khabar al-wahid), to compare with al-Mufid."
+    ]
+  },
+  "appliesTo": [
+    {
+      "tradition": "twelver"
+    }
+  ],
+  "terms": [
+    "madhab",
+    "imam",
+    "qiyas",
+    "ijtihad"
+  ]
 }

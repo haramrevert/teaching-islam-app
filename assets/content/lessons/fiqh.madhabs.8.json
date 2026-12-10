@@ -6,14 +6,117 @@
   "order": 8,
   "stage": "choosing-school",
   "title": "Ismaili fiqh",
-  "summary": "Part of “The schools of law” in Fiqh.",
+  "summary": "The law of the Isma'ili Shia, set down by al-Qadi al-Nu'man for the Fatimid state in Da'a'im al-Islam: the Quran, the Sunna and the imam, and no analogy.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Isma'ili law was set down by **al-Qadi al-Nu'man** (d. 363 AH), chief judge of the Fatimid caliphs in North Africa and Egypt. His **Da'a'im al-Islam** (\"The Pillars of Islam\") became the state's law book: Ismail Poonawala, a historian of Isma'ili law, writes that it \"was officially promulgated as the Fatimid code\".",
+      "sources": [
+        {
+          "kind": "web",
+          "url": "https://www.iis.ac.uk/scholarly-contributions/ismaili-jurisprudence/",
+          "quote": "was officially promulgated as the Fatimid code"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Like the Ja'fari school, the Da'a'im rejects analogy and personal opinion. It reports Ja'far al-Sadiq telling Abu Hanifa (whose name was al-Nu'man):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "daaim-al-islam",
+          "volume": "1",
+          "page": "91",
+          "quote": "فاتق الله يا نعمان، ولا تقس، فإنا نقف غدا، نحن وأنت ومن خالفنا، بين يدي الله، فيسألنا عن قولنا، ويسألكم عن قولكم، فنقول: قلنا: قال الله وقال رسول الله، وتقول أنت وأصحابك: رأينا وقسنا",
+          "quoteTranslation": "So fear God, Nu'man, and do not use analogy. Tomorrow we will stand, we and you and those who differ from us, before God, and He will ask us about what we said and ask you about what you said. We will say: we said, God said and the Messenger of God said. And you and your companions will say: we thought and we used analogy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In its chapter on judges, everything a judge needs is said to be in the Book and the Sunna:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "daaim-al-islam",
+          "volume": "2",
+          "page": "535",
+          "quote": "وعن جعفر بن محمد (ع) أنه سئل عما يقضى به القاضي، قال: بالكتاب، قيل: فما لم يكن في الكتاب؟ قال بالسنة، قيل: فما لم يكن في الكتاب ولا في السنة؟ قال ليس شئ من دين الله إلا وهو في الكتاب والسنة، قد أكمل الله الدين",
+          "quoteTranslation": "From Ja'far ibn Muhammad: he was asked what a judge should rule by. He said: by the Book. He was asked: and what is not in the Book? He said: by the Sunna. He was asked: and what is in neither the Book nor the Sunna? He said: there is nothing of God's religion that is not in the Book and the Sunna. God has perfected the religion."
+        },
+        {
+          "kind": "book",
+          "book": "daaim-al-islam",
+          "volume": "2",
+          "page": "535",
+          "quote": "نهى رسول الله (صلع) عن الحكم بالرأي والقياس، وقال: إن أول من قاس إبليس، ومن حكم في شئ من دين الله (ع ج) برأيه خرج من دينه",
+          "quoteTranslation": "The Messenger of God forbade ruling by personal opinion and analogy, and said: the first to use analogy was Iblis, and whoever rules on anything of God's religion by his own opinion has left his religion."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رَأْي",
+        "transliteration": "raʾy",
+        "translation": "personal opinion in law"
+      },
+      "terms": [
+        "ray"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The imam.** For the Isma'ilis the living imam is the final authority. Poonawala notes that the Da'a'im does not cover the day-to-day affairs of state, \"where the ultimate authority was the ruling Imam\".",
+      "sources": [
+        {
+          "kind": "web",
+          "url": "https://www.iis.ac.uk/scholarly-contributions/ismaili-jurisprudence/",
+          "quote": "where the ultimate authority was the ruling Imam"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Today.** Isma'ilis split after the Fatimids. For the Musta'li-Tayyibi branch (the Bohras), Poonawala writes that the Da'a'im \"has remained until today a source of supreme authority for them in legal matters\".",
+      "sources": [
+        {
+          "kind": "web",
+          "url": "https://www.iis.ac.uk/scholarly-contributions/ismaili-jurisprudence/",
+          "quote": "has remained until today a source of supreme authority for them in legal matters"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "The Nizari branch, the other main Isma'ili community today, is not covered in this lesson yet."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The menstruation argument against analogy in the Da'a'im is also reported in the Twelver *al-Kafi*. Compare **The Ja'fari madhab**."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Da'a'im al-Islam is quoted from the Fyzee edition (OpenITI copy); no stable online page link.",
+      "Add a Nizari source on the imam's role in law.",
+      "al-Qadi al-Nu'man's Ikhtilaf Usul al-Madhahib (his work against analogy) exists only as uncorrected OCR in OpenITI; quote it once a clean copy is found."
+    ]
+  },
+  "appliesTo": [
+    {
+      "tradition": "ismaili"
+    }
+  ],
+  "terms": [
+    "madhab",
+    "qiyas",
+    "ray",
+    "imam"
+  ]
 }
