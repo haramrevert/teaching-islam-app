@@ -7,6 +7,15 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### Lessons
+- Four theology-school lessons, each quoted from the school's own book: Ash'ari (al-Ibana),
+  Maturidi (Kitab al-Tawhid), Athari (Lum'at al-I'tiqad) and Mu'tazili (Sharh al-Usul al-Khamsa).
+- Three Shia theology lessons: Twelver (al-Saduq, al-Mufid), Zaydi (al-Hadi ila al-Haqq) and
+  Isma'ili (al-Qadi al-Nu'man's Da'a'im al-Islam, with al-Shahrastani's outsider account).
+- The theology lessons compare six answers to "Is the Quran created?" (Ash'ari, Maturidi,
+  Athari, Mu'tazili, Twelver, Zaydi).
+- "What is an aqeedah school?" now sources its list of dividing questions (al-Shahrastani).
+
 ## [0.1.0] - 2026-12-10
 
 First test release.
