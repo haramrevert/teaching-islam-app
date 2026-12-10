@@ -22,7 +22,7 @@ SECTIONS = [
      [("core-beliefs", "Core beliefs and practices", ["The shahada: the declaration of faith", "The five pillars", "The six articles of faith"]),
       ("vocabulary", "Core vocabulary", ["Twenty words every learner meets first"]),
       ("map", "Map of groups and disciplines", ["Who are the Sunni, Shia and Ibadi?", "The disciplines of Islamic learning"]),
-      ("choosing-tradition", "Choosing a tradition", ["What makes someone Sunni", "What makes someone Shia", "Other groups: Ibadi and beyond"]),
+      ("choosing-tradition", "Choosing a tradition", ["What makes someone Sunni", "What makes someone Shia", "Sunni and Shia side by side", "Other groups: Ibadi and beyond"]),
       ("schools-intro", "What a madhab and an aqeedah are", ["What is a madhab?", "What is an aqeedah school?", "Which choices are tied together"])]),
     ("arabic", "Arabic for learners", "Arabic", "start", "#4338CA", "#E8EDFF",
      "Enough Arabic to read terms and short phrases, and to follow how words are built from roots.",

@@ -5,15 +5,206 @@
   "module": "choosing-tradition",
   "order": 3,
   "stage": "choosing-tradition",
-  "title": "Other groups: Ibadi and beyond",
-  "summary": "Part of “Choosing a tradition” in Foundations.",
+  "title": "Sunni and Shia side by side",
+  "summary": "The main points where Sunni and Twelver Shia teaching differ, each side quoted from its own books, so you can compare them before you choose.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The last two lessons described each tradition on its own terms. Here the same questions are put to both, side by side. Each answer is quoted from a book of that tradition. The Shia side uses Twelver books, because the Shia path in this app starts with them; the Zaydi and Isma'ili views come later if you choose the Shia path."
+    },
+    {
+      "type": "positions",
+      "question": "Who led the community after Muhammad?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Abu Bakr, then Umar, then Uthman, then Ali: the four \"rightly guided caliphs\", in the order they ruled.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "81, §94",
+              "quote": "ونثبت الخلافة بعد رسول الله صلى الله عليه وسلم أولا لأبي بكر الصديق رضي الله عنه تفضيلا له وتقديما على جميع الأمة ثم لعمر بن الخطاب رضي الله عنه ثم لعثمان رضي الله عنه ثم لعلي بن أبي طالب رضي الله عنه وهم الخلفاء الراشدون والأئمة المهديون",
+              "quoteTranslation": "We affirm the caliphate after the Messenger of God first for Abu Bakr al-Siddiq, preferring him and placing him ahead of the whole community, then for Umar ibn al-Khattab, then for Uthman, then for Ali ibn Abi Talib. They are the rightly guided caliphs and the guided imams.",
+              "url": "https://shamela.ws/book/9568/111"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "Ali, then eleven imams from his descendants, ending with Muhammad ibn al-Hasan. The imams are God's proofs and are protected from error.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "93",
+              "quote": "واعتقادنا أن حجج الله تعالى على خلقه بعد نبيه محمد صلى الله عليه وآله وسلم الأئمة الاثنا عشر: أولهم أمير المؤمنين علي بن أبي طالب، ثم الحسن، ثم الحسين، ثم علي بن الحسين، ثم محمد بن علي، ثم جعفر بن محمد، ثم موسى بن جعفر، ثم علي بن موسى، ثم محمد بن علي، ثم علي بن محمد، ثم الحسن بن علي، ثم محمد بن الحسن الحجة القائم صاحب الزمان",
+              "quoteTranslation": "Our belief is that God's proofs over his creation after his prophet Muhammad are the twelve imams: the first of them is the Commander of the Faithful, Ali ibn Abi Talib, then al-Hasan, then al-Husayn, then Ali ibn al-Husayn, then Muhammad ibn Ali, then Ja'far ibn Muhammad, then Musa ibn Ja'far, then Ali ibn Musa, then Muhammad ibn Ali, then Ali ibn Muhammad, then al-Hasan ibn Ali, then Muhammad ibn al-Hasan, the Proof, the one who will rise (al-Qa'im), the Master of the Age."
+            },
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "94",
+              "quote": "واعتقادنا فيهم: أنهم أولوا الأمر الذين أمر الله تعالى بطاعتهم ... وأنهم معصومون من الخطأ والزلل",
+              "quoteTranslation": "Our belief about them is that they are \"those in authority\" whom God commanded to be obeyed ... and that they are protected (ma'sum) from error and from slips."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why it matters beyond history.** The answer to this question decides whose reports count. Sunni hadith comes through the Companions, whom Sunni creeds respect as a whole. Twelver hadith gives a central place to reports from the imams. So the two traditions build their law and belief from partly different collections, and the differences below follow from that."
+    },
+    {
+      "type": "positions",
+      "question": "In wudu, are the feet washed or wiped?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi"
+            },
+            {
+              "tradition": "sunni",
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Washed, up to and including the ankles.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "13",
+              "url": "https://shamela.ws/book/12096/9",
+              "quote": "الخامس: غسل رجليه مع كعبيه",
+              "quoteTranslation": "The fifth [obligatory act of wudu]: washing his feet together with his ankles.",
+              "volume": "1"
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "page": "15",
+              "url": "https://shamela.ws/book/11820/11",
+              "quote": "ففرض الطهارة غسل الأعضاء الثلاثة ومسح الرأس ... والمرفقان والكعبان يدخلان في الغسل",
+              "quoteTranslation": "The obligatory acts of purification are washing the three parts [face, arms, feet] and wiping the head ... The elbows and the ankles are included in the washing.",
+              "volume": "1"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Wiped, from the tips of the toes to the ankles.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "page": "17",
+              "quote": "الفرض الخامس: مسح الرجلين: ويجب: مسح القدمين من رؤوس الأصابع إلى الكعبين",
+              "quoteTranslation": "The fifth obligatory act: wiping the feet. It is obligatory to wipe the feet from the tips of the toes to the ankles.",
+              "volume": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Both sides read the same verse, Quran 5:6, which mentions washing the face and arms, wiping the head, and then the feet. They differ on whether \"your feet\" goes with \"wash\" or with \"wipe\". A planned lesson on that verse will show the two readings."
+    },
+    {
+      "type": "positions",
+      "question": "Is temporary marriage (mut'a) allowed?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No. It was once allowed and then abrogated; the contract is void.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "page": "190",
+              "url": "https://shamela.ws/book/11820/260",
+              "quote": "ونكاح المتعة باطل \" وهو أن يقول لامرأة أتمتع بك كذا مدة بكذا من المال",
+              "quoteTranslation": "Mut'a marriage is void: that is, for a man to say to a woman, \"I will enjoy you for such-and-such a period for such-and-such an amount of money\".",
+              "volume": "1"
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "page": "190",
+              "url": "https://shamela.ws/book/11820/260",
+              "quote": "قلنا ثبت النسخ باجماع الصحابة رضي الله عنهم وابن عباس رضي الله عنهما صح رجوعه إلى قولهم فتقرر الإجماع",
+              "quoteTranslation": "We say: its abrogation is established by the consensus of the Companions, and it is soundly reported that Ibn Abbas went back to their view, so the consensus became settled.",
+              "volume": "1"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes. Temporary marriage, for a set period and a set dower, is a valid kind of marriage.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "2",
+              "page": "528",
+              "quote": "القسم الثاني في النكاح المنقطع وهو سائغ في دين الإسلام، لتحقق شرعيته",
+              "quoteTranslation": "The second kind: temporary marriage (al-nikah al-munqati'). It is permitted in the religion of Islam, because its having been legislated is established."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The declaration of faith.** Both say the same two testimonies. Many Twelvers add a line about Ali, especially in the call to prayer; the lesson on the shahada (Starting out) shows how their own jurists rate it."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Next comes your choice. Pick the tradition you want to follow on your path, or the one you want to study first. You can change it at any time in Settings, and everything stays open in Explore."
     }
   ],
+  "terms": [
+    "imama",
+    "sahaba",
+    "mut-a",
+    "wudu"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-10",
+    "openIssues": [
+      "Washing the feet is quoted from the Hanafi and Shafi'i manuals only; Maliki and Hanbali quotes still to add.",
+      "Mut'a is quoted from the Hanafi manual only on the Sunni side. al-Hidaya's next line attributes permission to Malik; that attribution has not been checked against Maliki books, so it is left out here.",
+      "Shara'i' al-Islam and al-Saduq are not on Shamela; no stable online page link yet.",
+      "The paragraph on whose reports count is an overview; it will be sourced in the hadith-collection lessons."
+    ]
   }
 }

@@ -31,9 +31,10 @@
         {
           "kind": "book",
           "book": "al-aqida-al-tahawiyya",
-          "page": "§94",
+          "page": "81, §94",
           "quote": "ونثبت الخلافة بعد رسول الله صلى الله عليه وسلم أولا لأبي بكر الصديق رضي الله عنه تفضيلا له وتقديما على جميع الأمة ثم لعمر بن الخطاب رضي الله عنه ثم لعثمان رضي الله عنه ثم لعلي بن أبي طالب رضي الله عنه وهم الخلفاء الراشدون والأئمة المهديون",
-          "quoteTranslation": "We affirm the caliphate after the Messenger of God first for Abu Bakr al-Siddiq, preferring him and placing him ahead of the whole community, then for Umar ibn al-Khattab, then for Uthman, then for Ali ibn Abi Talib. They are the rightly guided caliphs and the guided imams."
+          "quoteTranslation": "We affirm the caliphate after the Messenger of God first for Abu Bakr al-Siddiq, preferring him and placing him ahead of the whole community, then for Umar ibn al-Khattab, then for Uthman, then for Ali ibn Abi Talib. They are the rightly guided caliphs and the guided imams.",
+          "url": "https://shamela.ws/book/9568/111"
         }
       ]
     },
@@ -44,15 +45,46 @@
         {
           "kind": "book",
           "book": "al-aqida-al-tahawiyya",
-          "page": "§93",
+          "page": "81, §93",
           "quote": "ونحب أصحاب رسول الله صلى الله عليه وسلم ولا نفرط في حب أحد منهم ولا نتبرأ من أحد منهم",
-          "quoteTranslation": "We love the Companions of the Messenger of God. We do not go to excess in loving any one of them, and we do not disown any one of them."
+          "quoteTranslation": "We love the Companions of the Messenger of God. We do not go to excess in loving any one of them, and we do not disown any one of them.",
+          "url": "https://shamela.ws/book/9568/109"
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**Schools inside Sunni Islam.** Being Sunni does not mean holding one set of rulings. Sunnis follow one of four schools of law (madhab): **Hanafi, Maliki, Shafi'i, Hanbali**. Some today follow no single school (often called Salafi). In belief (aqeedah), three schools are counted as Sunni: **Ash'ari, Maturidi and Athari**. The Mu'tazila are a historical school of belief that Sunni creeds reject, but the app covers them because their arguments shaped the others. Later lessons explain each school and how they combine."
+      "markdown": "**Schools of law.** Being Sunni does not mean holding one set of rulings. Sunni law settled into four schools (madhab): **Hanafi, Maliki, Shafi'i and Hanbali**. The historian Ibn Khaldun (d. 808 AH / 1406 CE) describes how the other early schools faded:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "566",
+          "url": "https://shamela.ws/book/12320/564",
+          "quote": "ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم",
+          "quoteTranslation": "Following [of schools] in the cities came to a halt at these four, and the followers of anyone else died out."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Schools of belief.** In belief (aqeedah), Sunni authors usually count three schools as Sunni: **Athari, Ash'ari and Maturidi**. The Hanbali scholar al-Saffarini (d. 1188 AH / 1774 CE) puts it like this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lawami-al-anwar",
+          "volume": "1",
+          "page": "73",
+          "url": "https://shamela.ws/book/8353/73",
+          "quote": "أهل السنة والجماعة ثلاث فرق: الأثرية وإمامهم أحمد بن حنبل رضي الله عنه، والأشعرية وإمامهم أبو الحسن الأشعري رحمه الله، والماتريدية وإمامهم أبو منصور الماتريدي",
+          "quoteTranslation": "Ahl al-sunna wa-l-jama'a are three groups: the Athariyya, whose imam is Ahmad ibn Hanbal; the Ash'ariyya, whose imam is Abu al-Hasan al-Ash'ari; and the Maturidiyya, whose imam is Abu Mansur al-Maturidi."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Some Sunnis today do not bind themselves to one school of law, and the app also covers the Mu'tazila, a historical school of belief whose arguments shaped the others. Later lessons explain each school and how they combine."
     },
     {
       "type": "note",
@@ -67,13 +99,11 @@
     "khalifa"
   ],
   "review": {
-    "status": "draft",
+    "status": "sourced",
     "updated": "2026-12-10",
     "openIssues": [
-      "The al-Tahawiyya text is quoted from the matn printed in al-Albani's edition (no page numbers in the digital copy, so sections are cited as §93 and §94). Footnote numbers from the edition were removed; the words are unchanged.",
-      "The paragraph on the schools (four madhabs, three aqeedah schools) is an overview without a source yet; add a source for which schools Sunni authors count as ahl al-sunna.",
-      "Add a Sunni hadith-collection paragraph (the Six Books) with a source.",
-      "Quotes were cut from OpenITI digital copies of the named editions; page links still to be checked in a browser."
+      "The al-Tahawiyya text is quoted from the matn printed with al-Albani's takhrij (pages from the Shamela copy). Footnote numbers from the edition were removed; the words are unchanged.",
+      "Al-Saffarini's three-group statement is one Sunni author's count; add a second Sunni author's count for comparison."
     ]
   }
 }

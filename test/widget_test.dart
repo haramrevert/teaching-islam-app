@@ -262,7 +262,7 @@ void main() {
         child: MaterialApp(home: LessonScreen(section: content.section('fiqh'), lesson: lesson!)),
       ),
     ));
-    final button = find.text('Read the texts (4)');
+    final button = find.text('Read the texts (7)');
     await tester.scrollUntilVisible(button, 300, scrollable: find.byType(Scrollable).first);
     await tester.ensureVisible(button);
     await tester.pumpAndSettle();
@@ -273,5 +273,42 @@ void main() {
         findsOneWidget);
     expect(find.textContaining('المعاني الناقضة للوضوء'), findsOneWidget);
     expect(find.textContaining('The things that break wudu'), findsOneWidget);
+  });
+
+  testWidgets('a closed stage stays closed after scrolling it off screen', (tester) async {
+    tester.view.physicalSize = const Size(390, 500);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    SharedPreferences.setMockInitialValues({'flutter.profile.v1': ['muslim=no', 'knowledge=new']});
+    final content = ContentRepository();
+    final track = Track();
+    await tester.runAsync(() async {
+      await content.load();
+      await track.load();
+    });
+    await tester.pumpWidget(TeachingIslamApp(content: content, track: track));
+    await tester.pumpAndSettle();
+    final stage = find.text('Starting out');
+    expect(find.text('Core vocabulary').hitTestable(), findsNothing);
+    final lessonTitle = find.text('The shahada: the declaration of faith');
+    expect(lessonTitle, findsNWidgets(2)); // the Continue card and the open stage
+    await tester.tap(stage);
+    await tester.pumpAndSettle();
+    expect(lessonTitle, findsOneWidget);
+    // Opening another stage must not change what the first one remembers.
+    final list = find.byType(Scrollable).first;
+    final other = find.text('Sunni and Shia');
+    await tester.scrollUntilVisible(other, 100, scrollable: list);
+    await tester.ensureVisible(other);
+    await tester.pumpAndSettle();
+    await tester.tap(other);
+    await tester.pumpAndSettle();
+
+    await tester.drag(list, const Offset(0, -3000));
+    await tester.pumpAndSettle();
+    expect(stage, findsNothing, reason: 'the first stage card should be scrolled away and disposed');
+    await tester.drag(list, const Offset(0, 3000));
+    await tester.pumpAndSettle();
+    expect(lessonTitle, findsOneWidget);
   });
 }

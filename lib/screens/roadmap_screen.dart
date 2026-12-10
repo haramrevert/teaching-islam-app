@@ -97,6 +97,10 @@ class _NextCard extends StatelessWidget {
   }
 }
 
+/// Which stage cards the learner opened or closed during this session. Without this,
+/// a card scrolled off screen is rebuilt in its default state and pops open again.
+final Map<String, bool> _openStages = {};
+
 class _StageCard extends StatelessWidget {
   const _StageCard({required this.view, required this.number});
 
@@ -127,7 +131,9 @@ class _StageCard extends StatelessWidget {
         child: Theme(
           data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
           child: ExpansionTile(
-            initiallyExpanded: view.status == StageStatus.active,
+            key: PageStorageKey('stage-${view.stage.id}'),
+            initiallyExpanded: _openStages[view.stage.id] ?? view.status == StageStatus.active,
+            onExpansionChanged: (open) => _openStages[view.stage.id] = open,
             leading: CircleAvatar(
               radius: 16,
               backgroundColor: view.status == StageStatus.done ? _accent : const Color(0xFFF3E8FD),
