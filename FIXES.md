@@ -1,7 +1,29 @@
 # Fix list from the audit
 
 Audit of `main` at commit 1cc6544 (2026-12-10), plus the open branches named below.
-Last updated 2026-12-11 01:25 Berlin: F1, F2 fixed in #11; F13 fixed on the lessons branch.
+Last updated 2026-12-11 01:45 Berlin.
+
+## Status board
+
+| Item | Fix | State |
+| --- | --- | --- |
+| F1 | #11 (merged), follow-up #22 | merged; #22 reviewed, covers the two gaps |
+| F2 | #11 | merged |
+| F3, F13, F14, F15 | #12 | merged; F3 rewording checked on main |
+| F4 | #20 (writer) | reviewed: al-Baqillani's al-Insaf now leads the Ash'ari row; all 14 new quotes found on the linked ketabonline pages |
+| F5 | #13 | reviewed: terms.json entries correct; two definitions to refine (F20) |
+| F6, F7 | #14 | open, CI green |
+| F8, F17 | #15 | reviewed: "Keep comparing" path and Shia scoring logic correct |
+| F9 | #16 | open, CI green; adds tool/check_content.py to CI |
+| F10, F11 | #17 | reviewed; F11 decided overnight as recommended (a), logged as reversible; **owner to confirm** |
+| F12 | #21 (writer) | reviewed: the Nanji (IIS) quotes are confirmed on the PDF; the Nizari constitution quotes can't be read word for word from here (simerg.com is blocked; the fetch tool only paraphrases it) |
+| F16, F18 | #19 | open, CI green |
+| F19 | #19 | left as is (judgment call, logged) |
+| F20 | new | see below |
+
+New lessons on #18 (pillars, articles of faith, vocabulary, map 1 and 2): schema valid; every quote
+from a book in OpenITI matches, including new books al-Bab al-Hadi 'Ashar and Miftah al-Bab (9),
+al-Dalil wa-l-Burhan (2) and Tahrim al-Nazar (1).
 Each item has an id (F1, F2, ...) so the fixer can refer to it in commits. Tick an item
 (`[x]`) in the pull request that fixes it, with the PR number.
 
@@ -195,6 +217,16 @@ Shia branch match as 2.
 everywhere else. Pick one for display (the README of `arabic.alphabet.2` will define the system).
 
 ---
+
+### F20. Two glossary definitions narrower than the lessons' use (fixer, P3; terms.json from #13)
+- `mursal`: "a report whose chain skips the Companion" is the hadith scholars' definition. The
+  tafsir lesson uses it as al-Qurtubi does, for a chain with a gap anywhere (Habib to 'Urwa), so the
+  definition contradicts that lesson. Suggest: "a report with a gap in its chain (for hadith scholars,
+  specifically a missing Companion)".
+- `hadath`: "ritual impurity that wudu removes" covers only the minor kind; major hadath (janaba)
+  needs ghusl. Suggest: "a state of ritual impurity (minor: removed by wudu; major: by ghusl)".
+- When #21 merges, the Isma'ili option text from #17 ("the lessons so far quote the Fatimid line ...
+  not the Nizari community") becomes out of date.
 
 ## Open branches checked
 
