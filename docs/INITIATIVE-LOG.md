@@ -515,6 +515,26 @@ Each entry names the audit item it closes.
   - App bars keep their subject colour with white text in both modes.
   - The setting sits under Reading rather than its own page, next to the other comfort settings.
 
+### Quran root cards from MASAQ (improvements thread)
+- **What:** the root card on word pages is back, built from MASAQ v5 (CC BY 4.0), which the owner
+  downloaded because the site's download sits behind a browser check. Credit is on the About page
+  and in assets/quran/README.md.
+- **Owner's call:** MASAQ has no root column. Asked on a card; the owner chose hand-checked roots for
+  lesson words only (over leaving cards off, or asking the QAC team).
+- **Judgment calls:**
+  - Candidate stems were found by rule, then every stem was accepted or rejected by its gloss. Where
+    one stem spelling covers two roots, a rule narrows it by tag or by the vowelled word: ṣallā
+    (pray, ṣ-l-w) vs yaṣlā (burn, ṣ-l-y) by the doubled l; sunna vs sana (year) and sinn (tooth) by
+    the doubled n; awlā "nearer" (w-l-y) vs ūlā "first" (ʾ-w-l) by tag.
+  - Totals were compared with the Quranic Arabic Corpus counts we had before: r-s-l 513, k-f-r 525,
+    ʿ-m-l 360, ʾ-l-h 2851 match exactly; w-l-y is 232 against 233.
+  - kāfūr (camphor) is kept under k-f-r, as the dictionaries list it.
+  - Forms are shown as written in the Quran, without attached "and", "the" or pronouns, and verbs in
+    the perfect where one occurs. Forms that read the same are merged.
+  - New lesson terms whose root is already checked now get the card too (hadith, ijma, haram,
+    masum, mujtahid, athar, quran). Other new terms (hajj, zakat, iman...) need their roots checked
+    first; that is the next batch.
+
 ## Lessons batch 6 (2026-12-11, morning)
 
 - **What:** four lessons drawn from the forum-questions report (docs/forum-questions-report.md):
@@ -580,3 +600,34 @@ Each entry names the audit item it closes.
 - **Next uses** (after batch 7, PR #48, merges): "Islam bans all music with no exceptions"
   (the manuals allow the frame drum at weddings) and "the schools agree a woman's face is awra"
   (in prayer every manual quoted excepts the face).
+## Lessons batch 7 (2026-12-11, afternoon)
+
+- **What:** two lessons from the forum-questions report: "Awra and hijab across the schools"
+  (fiqh, new module "Dress and covering", on My path after the prayer lessons) and "Music and
+  singing: a disputed matter" (fiqh, new module "Music and entertainment", on My path at the
+  end of "How the sources are judged", since half of it is about judging one hadith's chain).
+  New terms.json records: awra, khimar, ama, maazif, ghina, daff, muallaq. New book records:
+  Fath al-Bari, Mawahib al-Jalil.
+- **Judgment calls:**
+  - *Scope of the music lesson:* the forum list grouped music with images and other disputed
+    matters; this lesson covers music and singing only, and images are left for their own lesson.
+  - *Ibn Hazm as a sixth position:* the four Sunni manuals and al-Hilli are joined by the Zahiri
+    view, because the best-known dissent on instruments is his, and the hadith masters' replies
+    to him (Ibn al-Salah, Ibn Hajar) show how a suspended (mu'allaq) report is judged.
+  - *Ibn Taymiyya's "no dispute among the followers of the imams"* is reported as his claim, in
+    a "disputed" note listing the differences the manuals themselves record.
+  - *Ketabonline volumes:* the Shara'i' edition on ketabonline is split into six 500-page parts
+    and its page labels restart in each part; quotes are cited as part/label (e.g. 6/13), with
+    the part in the link.
+- **Shamela ids:** every link was fetched; Fath al-Bari's ids do not follow the OpenITI index
+  (10/52 = 5813), Muhalla and Mawahib are index -1. The ids are in project memory.
+- **Independent review:** a reviewer agent re-read all 31 quotes in context and raised 6
+  must-fix points and 11 others; all were checked against the texts and applied. The ones
+  that changed meaning: al-Nawawi allows looking for a need and recommends it for a suitor;
+  Ibn Qudama's two reports on hands and feet concern the suitor only; al-Hidaya's "even singing
+  to the beat of a stick"; the Mawahib passage is Ibn Rushd quoted by al-Hattab; al-Hilli's
+  book of testimony rules directly on singing and instruments (the frame drum is only disliked,
+  at marriage contracts and circumcisions); Ibn Hazm's own conclusion that instruments are
+  lawful is now quoted, not inferred from his sale rule (Abu Hanifa allows the sale too). Ja'fari
+  and Maliki texts on looking were added, with Ibn Qudama's reports on the hands in prayer and on
+  a man's awra.

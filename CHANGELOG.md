@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Music and singing: a disputed matter" (Fiqh, new module "Music and entertainment"): instruments and
+  singing in al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama's al-Kafi and Shara'i' al-Islam, Ibn Hazm's
+  permission, and the argument over whether al-Bukhari's ma'azif hadith is connected (Ibn al-Salah, Ibn Hajar).
+- New lesson "Awra and hijab across the schools" (Fiqh, new module "Dress and covering"): what a man and a woman
+  must cover in prayer, the different rule for slave women, and whether a man may look at an unrelated woman's face
+  and hands, from al-Hidaya, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni' and Shara'i' al-Islam.
 - New lesson "Angels, jinn and the unseen" (Aqeedah, new module): what angels and jinn are made of, whether Iblis was
   an angel (al-Qurtubi, Ibn Kathir, al-Zamakhshari, and al-Tusi against al-Mufid as reported by al-Tabarsi), and
   whether a jinni can enter a human body (Ibn Taymiyya, al-Ash'ari, al-Qurtubi, the Mu'tazila, al-Tabarsi).
@@ -39,6 +45,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Word pages show the Quran root card again, now from MASAQ (CC BY 4.0, credited on the About page):
+  the root's word forms with counts and every verse, for the 45 roots that lesson terms are built on.
+  Each root's words were matched by hand, since MASAQ lists stems but not roots.
 - Dark mode. Settings > Reading > Appearance: follow the phone (default), light or dark. Subject colours
   are adjusted in dark mode so text in them stays readable (4.5:1).
 - "You may have heard..." boxes: a lesson can now correct a commonly heard claim, showing the claim, what the
