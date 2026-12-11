@@ -1,0 +1,119 @@
+{
+  "kind": "lesson",
+  "id": "foundations.method.1",
+  "section": "foundations",
+  "module": "method",
+  "order": 1,
+  "stage": "foundations",
+  "title": "How this app describes Islam",
+  "summary": "Four habits behind every lesson: views are attributed to the people who hold them, each school is quoted from its own books, technical terms stay in Arabic, and no school is called right. Also what a consistency note is, and what it is not.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Before the lessons on belief and law, it helps to know how they are written. This short lesson explains four habits you will meet everywhere in the app. It is about method, not about any ruling."
+    },
+    {
+      "type": "text",
+      "markdown": "**1. Every view is attributed.** A lesson does not say \"Islam says\" or \"Muslims believe\". It says who holds the view: \"the Shafi'i manual al-Minhaj counts...\", \"al-Hilli holds...\", \"most Hanafis...\". The reason is simple: the schools disagree, often on everyday questions. Does touching a woman break wudu? Al-Nawawi's Shafi'i manual says skin contact with a woman who is not a close relative does, on the more evident view; al-Sarakhsi's Hanafi *Mabsut* holds that it does not, apart from intimate contact.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "volume": "1",
+          "page": "10",
+          "quote": "هي أربعة: أحدها: خروج شيء من قبله أو دبره إلا المنى ... الثاني: زوال العقل إلا نوم ممكن مقعده الثالث: التقاء بشرتي الرجل والمرأة إلا محرما في الأظهر ... ولا تنقض صغيرة وشعر وسن وظفر في الأصح الرابع: مس قبل الآدمي ببطن الكف",
+          "quoteTranslation": "They are four. The first: anything coming out of his front or back passage, except semen ... The second: loss of reason, except the sleep of one whose seat is firmly settled. The third: the meeting of the skin of a man and a woman, except a mahram, according to the more evident view ... A young girl, hair, teeth and nails do not break it, according to the soundest view. The fourth: touching the front private part of a human with the inner palm.",
+          "url": "https://shamela.ws/book/12096/5"
+        },
+        {
+          "kind": "book",
+          "book": "al-mabsut",
+          "volume": "1",
+          "page": "67",
+          "url": "https://shamela.ws/book/5423/66",
+          "quote": "ولا يجب الوضوء من القبلة، ومس المرأة بشهوة، أو غير شهوة",
+          "quoteTranslation": "Wudu is not required because of a kiss, or because of touching a woman, with desire or without desire. (The base text that al-Sarakhsi comments on.)"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**2. Each school speaks from its own books.** A school's view is quoted from a book that school itself relies on, in Arabic with an English translation and, wherever an online copy exists, a link to the page of the edition used. A school is described first from its own books; an opponent's account may come after, labelled as a report. A word one school uses for another school (for example calling a practice an innovation) is shown as that school's word, not used as the app's own."
+    },
+    {
+      "type": "text",
+      "markdown": "**3. Technical terms stay in Arabic.** English words such as \"law\", \"prayer\" or \"charity\" bring in meanings from other religions and legal systems. So a lesson gives each term once in Arabic, with its transliteration and an English gloss, and then uses the term itself. Tap a term to open its page."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "فِقْه",
+        "transliteration": "fiqh",
+        "translation": "understanding; the jurists' knowledge of the rulings on acts"
+      },
+      "terms": [
+        "fiqh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَذْهَب",
+        "transliteration": "madhhab",
+        "translation": "a school of law (literally: a way of going)"
+      },
+      "terms": [
+        "madhab"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**4. No school is called right.** The app does not assume that any position, Islamic or otherwise, is true. Lessons give each school's view and its own reasons, side by side, and leave the judgement to you. The scholars themselves disagree on what such disagreement means. Al-Ghazali held that in questions of probability every qualified jurist is right; Ibn Qudama and al-Hilli held that only one is right, and that the one who errs is excused in points of law that have no decisive proof.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "352",
+          "url": "https://shamela.ws/book/5459/350",
+          "quote": "هذا تفصيل المذاهب والمختار عندنا وهو الذي نقطع به ونخطئ المخالف فيه أن كل مجتهد في الظنيات مصيب وأنها ليس فيها حكم معين لله تعالى",
+          "quoteTranslation": "That is the detail of the views. The one we choose, which we hold with certainty and hold the opponent to be wrong in, is that every mujtahid in questions of probability is right, and that in them God has no particular ruling."
+        },
+        {
+          "kind": "book",
+          "book": "rawdat-al-nazir",
+          "volume": "2",
+          "page": "347",
+          "url": "https://shamela.ws/book/12010/1053",
+          "quote": "الحق في قول واحد من المجتهدين، ومن عداه مخطئ، سواء كان في فروع الدين، أو أصوله. لكنه إن كان في فروع الدين، مما ليس فيه دليل قاطع -من نص أو إجماع- فهو معذور غير آثم، وله أجر على اجتهاده",
+          "quoteTranslation": "The truth lies in the view of one of the mujtahids, and everyone else is mistaken, whether in the branches of religion or its foundations. But if it is in the branches, in a matter with no decisive proof from a text or consensus, he is excused, not sinful, and has a reward for his ijtihad."
+        },
+        {
+          "kind": "book",
+          "book": "mabadi-al-wusul",
+          "page": "244",
+          "quote": "الحق!! أن المصيب واحد، وأن لله تعالى في كل واقعة حكما معينا، وأن عليه دليلا ظاهرا لا قطعيا. والمخطئ بعد الاجتهاد غير مأثوم",
+          "quoteTranslation": "The truth is that only one is right; that God has a particular ruling for every case, with evidence for it that is apparent but not decisive; and that whoever errs after ijtihad is not sinful."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Consistency notes.** The one judgement the app does make is about internal consistency. A consistency note appears only where a scholar applies a standard of reasoning to other schools or views and then drops it for his own position. If the scholar gives a reason for the difference himself, the lesson reports his reason instead of a flag. A consistency note says nothing about whether the position is true, and it never appears as a filler, so few lessons have one."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**What is still being checked.** Every quote is checked word for word against a digital text of the edition it names. Anything not yet checked, such as a page link that could not be opened, is listed at the end of the lesson under \"Still being checked\", so you can see what rests on what."
+    }
+  ],
+  "terms": [
+    "fiqh",
+    "madhab"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": []
+  }
+}

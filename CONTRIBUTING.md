@@ -135,3 +135,18 @@ lessons it directly builds on (not everything before it). The app shows them as
 "Builds on" and "Leads to" links; they never lock a lesson. The content check
 fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
 it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
+
+### What lessons never do
+
+These come from comparing the app with established curricula
+(`docs/curricula-report.md`, part 5.6):
+
+- Never grade or ask about the learner's own belief or practice.
+- Never use one school's word for another school as the neutral word (for
+  example *shirk* for visiting graves); quote it as that school's word.
+- Describe a group from its own texts before its opponents' texts.
+- Never say which view is strongest; give each school's own reasons.
+- Keep hard rulings whole and attributed: do not soften them, and do not
+  present them as the reader's duty.
+- No honorifics, blessings or appeals to reward and punishment in the app's
+  own voice; inside quotes they stay as written.

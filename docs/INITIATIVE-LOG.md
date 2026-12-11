@@ -612,3 +612,28 @@ Each entry names the audit item it closes.
   lawful is now quoted, not inferred from his sale rule (Abu Hanifa allows the sale too). Ja'fari
   and Maliki texts on looking were added, with Ibn Qudama's reports on the hands in prayer and on
   a man's awra.
+
+## Lessons batch 8: method and scholars' training (2026-12-11, afternoon)
+
+- **What:** the two lessons proposed in docs/curricula-report.md part 5.2, which the owner chose
+  in the curricula thread. "How this app describes Islam" (foundations.method.1, new module "How
+  the lessons work", on My path right after the shahada) and "How scholars are trained"
+  (foundations.authority.2, after "Sharia, fiqh and fatwa", in "The sources" before the sources
+  of law). New terms.json records: sharh, hashiya, mukhtasar, ijaza, hawza; the matn and marja
+  glosses were widened. CONTRIBUTING.md gets the report's "What lessons never do" list.
+- **Judgment calls:**
+  - *Primary texts where possible:* the genres are shown from the books themselves (Khalil's
+    own introduction and its codes, al-Marghinani on why he wrote al-Hidaya, al-Suyuti's
+    commentary wrapped around al-Nawawi's base text, Ibn Khaldun on abridgements and on three
+    passes of teaching). The institutions (Dars-i Nizami, hawza levels, al-Azhar) rest on
+    encyclopedia and teaching-site pages for now, with short exact quotes; replacing them with
+    the institutions' own syllabi is an open issue. Medina is left out until its texts can be checked.
+  - *No outside historians' dating:* left out, as the owner decided.
+  - *library.how-to.1 not a prerequisite:* the report suggested it, but that lesson is still a
+    placeholder, so authority.2 builds on authority.1 only.
+- **Independent review:** a reviewer agent checked all 25 citations (book quotes in OpenITI, web
+  quotes on their pages). Its 8 must-fix points were applied: a Tadrib page (447, not 448), the
+  method lesson's claims narrowed to match the About screen ("wherever an online copy exists",
+  Ibn Qudama's excuse limited to points without decisive proof), Khalil's "a group" (not "students")
+  and his disputed death date, unsupported wording on al-Azhar and the hawza removed, and a claim
+  about a Library feature that does not exist replaced with Ibn Khaldun's account of graded teaching.

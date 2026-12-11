@@ -8,6 +8,11 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
+  attributed, why each school is quoted from its own books, why terms stay in Arabic, why no school is called
+  right, and what a consistency note is.
+- New lesson "How scholars are trained" (Foundations, authority): base text, commentary, glosses and abridgement
+  (Khalil, al-Hidaya, Tadrib al-Rawi), the ijaza, the Dars-i Nizami, the Twelver hawza levels and al-Azhar.
 - New lesson "Music and singing: a disputed matter" (Fiqh, new module "Music and entertainment"): instruments and
   singing in al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama's al-Kafi and Shara'i' al-Islam, Ibn Hazm's
   permission, and the argument over whether al-Bukhari's ma'azif hadith is connected (Ibn al-Salah, Ibn Hajar).
