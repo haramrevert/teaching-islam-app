@@ -13,6 +13,10 @@ an APK on the GitHub Releases page.
   right, and what a consistency note is.
 - New lesson "How scholars are trained" (Foundations, authority): base text, commentary, glosses and abridgement
   (Khalil, al-Hidaya, Tadrib al-Rawi), the ijaza, the Dars-i Nizami, the Twelver hawza levels and al-Azhar.
+- "You may have heard..." boxes in the music lesson ("every school forbids all music" and "forbidding
+  instruments is a modern idea") and the awra lesson ("the schools never required covering the hair" and
+  "the schools agree the face is awra"), each answered from quotes already in the lesson. The music summary
+  no longer says al-Hidaya allows the frame drum at weddings; its passage does not mention it.
 - New lesson "Music and singing: a disputed matter" (Fiqh, new module "Music and entertainment"): instruments and
   singing in al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama's al-Kafi and Shara'i' al-Islam, Ibn Hazm's
   permission, and the argument over whether al-Bukhari's ma'azif hadith is connected (Ibn al-Salah, Ibn Hajar).
