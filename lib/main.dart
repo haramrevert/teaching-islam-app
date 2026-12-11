@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import 'data/content_repository.dart';
 import 'features/grid/rulings_grid.dart';
 import 'features/practice/practice_screen.dart';
+import 'features/quran/quran_data.dart';
+import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/review/review_store.dart';
@@ -58,6 +60,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
+  final QuranData _quran = QuranData();
 
   @override
   Widget build(BuildContext context) {
@@ -91,7 +94,10 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
             store: _review,
             child: BankScope(
               bank: _bank,
-              child: GridScope(bank: _grids, child: app),
+              child: GridScope(
+                bank: _grids,
+                child: QuranScope(data: _quran, child: app),
+              ),
             ),
           ),
         ),

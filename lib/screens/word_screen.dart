@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/quran/root_screen.dart';
+
 /// Word study page. The glossary and Quran word data are not bundled yet,
 /// so this shows the layout every word page will follow.
 class WordScreen extends StatelessWidget {
@@ -27,6 +29,7 @@ class WordScreen extends StatelessWidget {
           const Text('This word page is not filled in yet.',
               style: TextStyle(fontSize: 14, color: Color(0xFF475569))),
           const SizedBox(height: 12),
+          QuranRootSection(termId: termId),
           for (final (title, body) in _parts)
             Card(
               elevation: 0,

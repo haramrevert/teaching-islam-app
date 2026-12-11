@@ -9,6 +9,8 @@ import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
+import 'package:teaching_islam/features/quran/quran_data.dart';
+import 'package:teaching_islam/features/quran/root_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/main.dart';
@@ -265,6 +267,60 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Hanbali · Eating camel meat'), findsOneWidget);
       expect(find.textContaining('وأكل لحم الإبل'), findsOneWidget);
+    });
+  });
+
+  group('quran data', () {
+    test('root t-h-r: 31 words in 18 suras, 11 forms; 56:79 is one of them', () async {
+      final data = QuranData();
+      final r = (await data.root('طهر'))!;
+      expect(r.transliteration, 'ṭ-h-r');
+      expect(r.occurrences.length, 31);
+      expect(r.suraCount, 18);
+      expect(r.forms.length, 11);
+      expect(r.forms.first.transliteration, 'ṭahhara');
+      final o = r.occurrences.firstWhere((o) => o.ref == '56:79');
+      final verse = (await data.verse('56:79'))!;
+      final word = verse.split(' ')[o.word - 1].replaceAll(RegExp('[\u064B-\u0652\u0670]'), '');
+      expect(word, 'ٱلمطهرون');
+      expect(r.bySura().first, (2, 6));
+    });
+
+    test('every glossary term with a root points at a root in the data', () async {
+      final data = QuranData();
+      final map = (jsonDecode(File('assets/quran/term_roots.json').readAsStringSync())
+          as Map<String, dynamic>)['roots'] as Map<String, dynamic>;
+      for (final e in map.entries) {
+        final r = await data.root(e.value as String);
+        expect(r, isNotNull, reason: '${e.key} -> ${e.value}');
+        expect(r!.meaning, isNotNull, reason: '${e.value} has no meaning');
+      }
+      expect(await data.rootOfTerm('salat'), 'صلو');
+    });
+
+    test('every verse of the Quran is present', () async {
+      final lines = File('assets/quran/verses.tsv').readAsLinesSync();
+      expect(lines.length, 6236);
+      expect(lines.first, startsWith('1\t1\t'));
+      expect(lines.last, startsWith('114\t6\t'));
+    });
+
+    testWidgets('the root page shows counts, forms and verses', (tester) async {
+      final data = QuranData();
+      await tester.runAsync(() async {
+        await data.root('طهر');
+        await data.verse('1:1');
+      });
+      await tester.pumpWidget(QuranScope(
+        data: data,
+        child: const MaterialApp(home: RootScreen(root: 'طهر')),
+      ));
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+      await tester.pump();
+      await tester.pump();
+      expect(find.text('31'), findsOneWidget);
+      expect(find.text('ṭahhara'), findsOneWidget);
+      expect(find.text('be clean, be pure'), findsOneWidget);
     });
   });
 }
