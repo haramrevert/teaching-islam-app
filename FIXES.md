@@ -271,6 +271,23 @@ writer, not a correctness problem.
 and Shifa' al-Ghalil aren't quoted yet. The charge is already reported as his claim and listed in
 openIssues. The writer will add the note once those passages are cut and checked.
 
+### F24. Four prerequisite links to add or reorder (writer, P3)
+`assets/content/prerequisites.json` passes its own checks (every id exists, no loops, My path never puts
+a lesson before one it builds on; `tool/check_content.py` 0 errors, 0 warnings). Read for sense against
+each lesson's text, the order holds up, with four suggestions. Each one keeps the stage rule, so the
+check still passes:
+1. `usul-al-fiqh.sources.2` talks about "solitary" reports and mursal reports but builds on neither
+   hadith lesson. Add `hadith-sciences.isnad.1` (same stage, no change of level), and add `ahad` to the
+   lesson's `terms` so the word opens its glossary page. `hadith-sciences.transmission.1` can't be a
+   prerequisite, because it is a specialist lesson.
+2. `aqeedah.schools.4` (Mu'tazili theology) does not list `sects.early.1`, the sourced lesson on how
+   the Mu'tazila began. Add it (level 5 to 6; nothing below moves past its stage).
+3. `hadith-sciences.grading.1` comes before `hadith-sciences.rijal.1`, but grading a report (sahih,
+   hasan, da'if) rests on judging its narrators (jarh wa ta'dil). Both are placeholders, so swapping
+   them costs nothing now: rijal.1 <- isnad.1, grading.1 <- rijal.1.
+4. `aqeedah.quran-created.1` (placeholder, the mihna) lists the Mu'tazili lesson but not
+   `aqeedah.schools.3` (Athari), the side Ahmad ibn Hanbal stood for. Add it when the lesson is written.
+
 ## Open branches checked
 
 - PR #35 (lessons batch 5: hadith-sciences.transmission.1, tafsir.comparing.2, usul-al-fiqh.methods.1,
