@@ -8,6 +8,7 @@ import 'dart:io';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/quran/quran_data.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
@@ -344,6 +345,34 @@ void main() {
         expect(ids, contains('fiqh.purity.1'), reason: q);
       }
       expect(index.search('zzzqqq'), isEmpty);
+    });
+  });
+
+  group('progress map', () {
+    test('question ids name their lesson', () {
+      expect(lessonOfQuestion('q:fiqh.purity.1:sleep'), 'fiqh.purity.1');
+      expect(lessonOfQuestion('p:fiqh.purity.1:4'), 'fiqh.purity.1');
+      expect(lessonOfQuestion('odd'), isNull);
+    });
+
+    testWidgets('shows lessons read and marks each lesson by state', (tester) async {
+      SharedPreferences.setMockInitialValues({});
+      final content = ContentRepository();
+      await tester.runAsync(content.load);
+      final track = Track()
+        ..muslim = 'yes'
+        ..done.add('fiqh.purity.1');
+      await tester.pumpWidget(ContentScope(
+        content: content,
+        child: TrackScope(track: track, child: const MaterialApp(home: ProgressScreen())),
+      ));
+      await tester.pumpAndSettle();
+      expect(find.text('1'), findsOneWidget);
+      expect(find.text('lessons read'), findsOneWidget);
+      final wudu = find.bySemanticsLabel('Wudu: what breaks it, read');
+      await tester.scrollUntilVisible(wudu, 300);
+      expect(wudu, findsOneWidget);
+      expect(find.textContaining('days in a row'), findsNothing);
     });
   });
 }
