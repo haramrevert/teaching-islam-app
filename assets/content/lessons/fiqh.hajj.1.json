@@ -5,15 +5,460 @@
   "module": "hajj",
   "order": 1,
   "stage": "specialist",
-  "title": "The rites of hajj",
-  "summary": "Part of “Hajj” in Fiqh.",
+  "title": "The rites of hajj: pillars and duties",
+  "summary": "Which rites of hajj are pillars and which are duties, whether the sa'y is a pillar, and what happens if a pilgrim misses Muzdalifa, in the four Sunni schools and Ja'fari fiqh, quoted from each school's own manual.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Hajj is made up of many acts: entering the state of ihram, standing at 'Arafa, the night at Muzdalifa, stoning at Mina, sacrifice, shaving the head, circling the Ka'ba (tawaf) and walking between al-Safa and al-Marwa (sa'y). The manuals sort these acts into ranks, and the rank decides what happens if one is missed. The Hanbali 'Umdat al-Fiqh puts it in one line: a missing pillar must be done (and someone who misses 'Arafa has lost that year's hajj), a missing duty is made up with an animal sacrifice, and a missing sunna costs nothing.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "50–51",
+          "url": "https://shamela.ws/book/11315/72",
+          "quote": "أركان الحج الوقوف بعرفة وطواف الزيارة وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع ... فمن ترك ركنا لم يتم نسكه إلا به ومن ترك واجبا جبره بدم ومن ترك سنة فلا شيء عليه ومن لم يقف بعرفة حتى طلع الفجر يوم النحر فقد فاته الحج فيتحلل بطواف وسعي وينحر هديا إن كان معه وعليه القضاء",
+          "quoteTranslation": "The pillars of hajj are standing at 'Arafa and the tawaf of visiting (ziyara). Its duties are: entering ihram from the miqat, standing at 'Arafa until nightfall, spending the night at Muzdalifa until midnight, the sa'y, spending the nights at Mina, the stoning, shaving the head, and the farewell tawaf ... Whoever omits a pillar has not completed his rite until he does it. Whoever omits a duty makes up for it with a blood sacrifice. Whoever omits a sunna owes nothing. Whoever has not stood at 'Arafa by dawn on the Day of Sacrifice has missed the hajj: he leaves ihram by a tawaf and a sa'y, slaughters a sacrificial animal if he has one with him, and must make the hajj up later."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَجّ",
+        "transliteration": "ḥajj",
+        "translation": "the pilgrimage to Mecca"
+      },
+      "terms": [
+        "hajj"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رُكْن",
+        "transliteration": "rukn",
+        "translation": "a pillar: an act without which the rite is not complete"
+      },
+      "terms": [
+        "rukn"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وَاجِب",
+        "transliteration": "wājib",
+        "translation": "a duty: an act that, if missed, is made up with a sacrifice"
+      },
+      "terms": [
+        "wajib"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The pillars, school by school.** Ibn Abi Zayd (Maliki) calls the intention, the tawaf of ifada, the sa'y and standing at 'Arafa obligatory (farida). Al-Nawawi (Shafi'i) counts five pillars: ihram, standing at 'Arafa, tawaf, sa'y, and shaving the head, if shaving counts as a rite. The later Hanbali manual Zad al-Mustaqni' counts four: ihram, standing at 'Arafa, the tawaf of visiting, and sa'y. Al-Muhaqqiq al-Hilli (Ja'fari) rules act by act: standing at 'Arafa, tawaf and sa'y are each a pillar, and deliberately leaving one out voids the hajj. Al-Hidaya (Hanafi) calls the tawaf of ifada the obligatory pillar.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "148–149",
+          "url": "https://shamela.ws/book/11373/175",
+          "quote": "وحج البيت فريضة والعمرة سنة واجبة والتلبية سنة واجبة والنية بالحج فريضة والطواف للإفاضة فريضة والسعي بين الصفا والمروة فريضة والطواف المتصل به واجب وطواف الإفاضة آكد منه والطواف للوداع سنة والمبيت بمنى ليلة يوم عرفة سنة والجمع بعرفة واجب والوقوف بعرفة فريضة ومبيت المزدلفة سنة واجبة ووقوف المشعر الحرام مأمور به",
+          "quoteTranslation": "Hajj to the House is obligatory (farida). The 'umra is a binding sunna. The talbiya is a binding sunna. The intention of hajj is obligatory. The tawaf of ifada is obligatory. The sa'y between al-Safa and al-Marwa is obligatory. The tawaf joined to it is required (wajib), and the tawaf of ifada is more emphatic than it. The farewell tawaf is a sunna. Spending the night at Mina on the eve of the day of 'Arafa is a sunna. Combining [the prayers] at 'Arafa is required. Standing at 'Arafa is obligatory. Spending the night at Muzdalifa is a binding sunna. Standing at al-Mash'ar al-Haram is commanded."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "90",
+          "url": "https://shamela.ws/book/12096/107",
+          "quote": "أركان الحج خمسة: الإحرام، والوقوف، والطواف، والسعي، والحلق، إذا جعلناه نسكا ولا تجبر",
+          "quoteTranslation": "The pillars of hajj are five: ihram, standing [at 'Arafa], tawaf, sa'y, and shaving the head, if we count it as a rite. They cannot be made up [with a sacrifice]."
+        },
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "94",
+          "url": "https://shamela.ws/book/11230/105",
+          "quote": "وأركان الحج: الإحرام والوقوف وطواف الزيارة والسعي",
+          "quoteTranslation": "The pillars of hajj are: ihram, standing [at 'Arafa], the tawaf of visiting, and the sa'y."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "556",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=555",
+          "quote": "الوقوف بعرفات ركن . من تركه عامدا فلا حج له . ومن تركه ناسيا ، تداركه ما دام وقته باقيا . ولو فاته الوقوف به ، اجتزأ بالوقوف بالمشعر",
+          "quoteTranslation": "Standing at 'Arafat is a pillar. Whoever omits it deliberately has no hajj. Whoever omits it by forgetting makes it up while its time remains, and if he misses standing there, standing at al-Mash'ar is enough."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "579",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=578",
+          "quote": "الطواف ركن ، من تركه عامدا بطل حجه . ومن تركه ناسيا ، قضاه ولو بعد المناسك . ولو تعذر العود استناب فيه",
+          "quoteTranslation": "Tawaf is a pillar: whoever omits it deliberately, his hajj is void. Whoever omits it by forgetting makes it up, even after the other rites, and if he cannot return, he appoints someone to do it for him."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "589",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=588",
+          "quote": "السعي ركن : من تركه عامدا ، بطل حجه . ولو كان ناسيا وجب عليه الإتيان به . فإن خرج ، عاد ليأتي به . فإن تعذر عليه ، استناب فيه",
+          "quoteTranslation": "Sa'y is a pillar: whoever omits it deliberately, his hajj is void. If he forgot it, he must perform it; if he has left, he goes back to perform it; and if that is impossible for him, he appoints someone to do it."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "146",
+          "url": "https://shamela.ws/book/11820/203",
+          "quote": "وهذا الطواف هو المفروض في الحج وهو ركن فيه إذ هو المأمور به في قوله تعالى: {وليطوفوا بالبيت العتيق} [الحج: 29] ويسمى طواف الإفاضة وطواف يوم النحر",
+          "quoteTranslation": "This tawaf is the one that is obligatory (fard) in hajj, and it is a pillar of it, since it is what is commanded in the verse \"and let them circle the Ancient House\" [Q 22:29]. It is called the tawaf of ifada and the tawaf of the Day of Sacrifice."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سَعْي",
+        "transliteration": "saʿy",
+        "translation": "walking seven times between al-Safa and al-Marwa"
+      },
+      "terms": [
+        "say"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "158",
+      "comment": "The Hanafi argument rests on the wording \"there is no blame on him\", which al-Hidaya reads as the language of permission."
+    },
+    {
+      "type": "positions",
+      "question": "Is the sa'y between al-Safa and al-Marwa a pillar of hajj?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No. It is a duty (wajib), not a pillar. Al-Hidaya argues from the wording of Q 2:158 and adds that pillar status needs decisive proof. It reports al-Shafi'i as holding the opposite on the strength of a hadith.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "139–140",
+              "url": "https://shamela.ws/book/11820/196",
+              "quote": "ثم السعي بين الصفا والمروة واجب وليس بركن وقال الشافعي رحمه الله إنه ركن لقوله عليه الصلاة والسلام إن الله تعالى كتب عليكم السعي فاسعوا . ولنا قوله تعالى: {فلا جناح عليه أن يطوف بهما} [البقرة: 158] ومثله يستعمل للإباحة فينفي الركنية والإيجاب إلا أنا عدلنا عنه في الإيجاب ولأن الركنية لا تثبت إلا بدليل مقطوع به ولم يوجد",
+              "quoteTranslation": "Then the sa'y between al-Safa and al-Marwa is obligatory (wajib) but not a pillar. Al-Shafi'i said it is a pillar, because the Prophet said: \"God has prescribed the sa'y for you, so perform it.\" Our argument is the verse \"there is no blame on him if he goes between them\" [Q 2:158]. Such wording is used for what is permitted, which rules out both its being a pillar and its being obligatory, except that we have departed from that as regards obligation. Also, pillar status can only be established by decisive proof, and there is none."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. Ibn Abi Zayd lists it as obligatory (farida), with the tawaf of ifada and standing at 'Arafa.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "148–149",
+              "url": "https://shamela.ws/book/11373/175",
+              "quote": "وحج البيت فريضة والعمرة سنة واجبة والتلبية سنة واجبة والنية بالحج فريضة والطواف للإفاضة فريضة والسعي بين الصفا والمروة فريضة والطواف المتصل به واجب وطواف الإفاضة آكد منه والطواف للوداع سنة والمبيت بمنى ليلة يوم عرفة سنة والجمع بعرفة واجب والوقوف بعرفة فريضة ومبيت المزدلفة سنة واجبة ووقوف المشعر الحرام مأمور به",
+              "quoteTranslation": "Hajj to the House is obligatory (farida). The 'umra is a binding sunna. The talbiya is a binding sunna. The intention of hajj is obligatory. The tawaf of ifada is obligatory. The sa'y between al-Safa and al-Marwa is obligatory. The tawaf joined to it is required (wajib), and the tawaf of ifada is more emphatic than it. The farewell tawaf is a sunna. Spending the night at Mina on the eve of the day of 'Arafa is a sunna. Combining [the prayers] at 'Arafa is required. Standing at 'Arafa is obligatory. Spending the night at Muzdalifa is a binding sunna. Standing at al-Mash'ar al-Haram is commanded."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes. It is one of the five pillars, which cannot be made up with a sacrifice.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "90",
+              "url": "https://shamela.ws/book/12096/107",
+              "quote": "أركان الحج خمسة: الإحرام، والوقوف، والطواف، والسعي، والحلق، إذا جعلناه نسكا ولا تجبر",
+              "quoteTranslation": "The pillars of hajj are five: ihram, standing [at 'Arafa], tawaf, sa'y, and shaving the head, if we count it as a rite. They cannot be made up [with a sacrifice]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes in the later manual Zad al-Mustaqni'. Ibn Qudama records two reports from Ahmad, and his 'Umda lists the sa'y among the duties, not the pillars.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "94",
+              "url": "https://shamela.ws/book/11230/105",
+              "quote": "وأركان الحج: الإحرام والوقوف وطواف الزيارة والسعي",
+              "quoteTranslation": "The pillars of hajj are: ihram, standing [at 'Arafa], the tawaf of visiting, and the sa'y."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "1",
+              "page": "531",
+              "url": "https://shamela.ws/book/21731/514",
+              "quote": "أركان الحج: الوقوف بعرفة، وطواف الزيارة، وفي الإحرام والسعي روايتان",
+              "quoteTranslation": "The pillars of hajj are standing at 'Arafa and the tawaf of visiting. On ihram and the sa'y there are two reports [from Ahmad]."
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "50–51",
+              "url": "https://shamela.ws/book/11315/72",
+              "quote": "أركان الحج الوقوف بعرفة وطواف الزيارة وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع ... فمن ترك ركنا لم يتم نسكه إلا به ومن ترك واجبا جبره بدم ومن ترك سنة فلا شيء عليه ومن لم يقف بعرفة حتى طلع الفجر يوم النحر فقد فاته الحج فيتحلل بطواف وسعي وينحر هديا إن كان معه وعليه القضاء",
+              "quoteTranslation": "The pillars of hajj are standing at 'Arafa and the tawaf of visiting (ziyara). Its duties are: entering ihram from the miqat, standing at 'Arafa until nightfall, spending the night at Muzdalifa until midnight, the sa'y, spending the nights at Mina, the stoning, shaving the head, and the farewell tawaf ... Whoever omits a pillar has not completed his rite until he does it. Whoever omits a duty makes up for it with a blood sacrifice. Whoever omits a sunna owes nothing. Whoever has not stood at 'Arafa by dawn on the Day of Sacrifice has missed the hajj: he leaves ihram by a tawaf and a sa'y, slaughters a sacrificial animal if he has one with him, and must make the hajj up later."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes. Leaving it out deliberately voids the hajj; someone who forgot must go back and do it, or appoint someone if they cannot.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "589",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=588",
+              "quote": "السعي ركن : من تركه عامدا ، بطل حجه . ولو كان ناسيا وجب عليه الإتيان به . فإن خرج ، عاد ليأتي به . فإن تعذر عليه ، استناب فيه",
+              "quoteTranslation": "Sa'y is a pillar: whoever omits it deliberately, his hajj is void. If he forgot it, he must perform it; if he has left, he goes back to perform it; and if that is impossible for him, he appoints someone to do it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**Layers inside one school.** The Hanbali answer depends on which book you read. Ibn Qudama (d. 620) names only two pillars in the 'Umda and reports two views on ihram and sa'y in al-Kafi. Al-Hajjawi (d. 968), whose Zad al-Mustaqni' became the standard short Hanbali text, names four.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "50–51",
+          "url": "https://shamela.ws/book/11315/72",
+          "quote": "أركان الحج الوقوف بعرفة وطواف الزيارة وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع ... فمن ترك ركنا لم يتم نسكه إلا به ومن ترك واجبا جبره بدم ومن ترك سنة فلا شيء عليه ومن لم يقف بعرفة حتى طلع الفجر يوم النحر فقد فاته الحج فيتحلل بطواف وسعي وينحر هديا إن كان معه وعليه القضاء",
+          "quoteTranslation": "The pillars of hajj are standing at 'Arafa and the tawaf of visiting (ziyara). Its duties are: entering ihram from the miqat, standing at 'Arafa until nightfall, spending the night at Muzdalifa until midnight, the sa'y, spending the nights at Mina, the stoning, shaving the head, and the farewell tawaf ... Whoever omits a pillar has not completed his rite until he does it. Whoever omits a duty makes up for it with a blood sacrifice. Whoever omits a sunna owes nothing. Whoever has not stood at 'Arafa by dawn on the Day of Sacrifice has missed the hajj: he leaves ihram by a tawaf and a sa'y, slaughters a sacrificial animal if he has one with him, and must make the hajj up later."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi-fi-fiqh-ahmad",
+          "volume": "1",
+          "page": "531",
+          "url": "https://shamela.ws/book/21731/514",
+          "quote": "أركان الحج: الوقوف بعرفة، وطواف الزيارة، وفي الإحرام والسعي روايتان",
+          "quoteTranslation": "The pillars of hajj are standing at 'Arafa and the tawaf of visiting. On ihram and the sa'y there are two reports [from Ahmad]."
+        },
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "94",
+          "url": "https://shamela.ws/book/11230/105",
+          "quote": "وأركان الحج: الإحرام والوقوف وطواف الزيارة والسعي",
+          "quoteTranslation": "The pillars of hajj are: ihram, standing [at 'Arafa], the tawaf of visiting, and the sa'y."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُزْدَلِفَة",
+        "transliteration": "muzdalifa",
+        "translation": "the place between 'Arafa and Mina where pilgrims spend the night after 'Arafa"
+      }
+    },
+    {
+      "type": "positions",
+      "question": "What if a pilgrim misses Muzdalifa?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "The standing at Muzdalifa is a duty, not a pillar. Missing it without an excuse costs a blood sacrifice. Al-Hidaya argues that the Prophet sent the weak of his family ahead by night, which he would not have done if it were a pillar.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "143",
+              "url": "https://shamela.ws/book/11820/200",
+              "quote": "ثم هذا الوقوف واجب عندنا وليس بركن حتى لو تركه بغير عذر يلزمه الدم وقال الشافعي رحمه الله إنه ركن لقوله تعالى: {فاذكروا الله عند المشعر الحرام} [البقرة: 198] وبمثله تثبت الركنية. ولنا ما روى أنه عليه الصلاة والسلام قدم ضعفة أهله بالليل ولو كان ركنا لما فعل ذلك",
+              "quoteTranslation": "This standing [at Muzdalifa] is obligatory in our view, not a pillar, so that if someone omits it without an excuse he owes a blood sacrifice (dam). Al-Shafi'i said it is a pillar, because of the verse \"remember God at al-Mash'ar al-Haram\" [Q 2:198], and pillar status is established by such [a text]. Our argument is the report that the Prophet sent the weak members of his family ahead during the night; had it been a pillar, he would not have done that."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Ibn Abi Zayd calls the night at Muzdalifa a binding sunna and the standing at al-Mash'ar al-Haram \"commanded\"; neither is in his list of obligatory acts.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "148–149",
+              "url": "https://shamela.ws/book/11373/175",
+              "quote": "وحج البيت فريضة والعمرة سنة واجبة والتلبية سنة واجبة والنية بالحج فريضة والطواف للإفاضة فريضة والسعي بين الصفا والمروة فريضة والطواف المتصل به واجب وطواف الإفاضة آكد منه والطواف للوداع سنة والمبيت بمنى ليلة يوم عرفة سنة والجمع بعرفة واجب والوقوف بعرفة فريضة ومبيت المزدلفة سنة واجبة ووقوف المشعر الحرام مأمور به",
+              "quoteTranslation": "Hajj to the House is obligatory (farida). The 'umra is a binding sunna. The talbiya is a binding sunna. The intention of hajj is obligatory. The tawaf of ifada is obligatory. The sa'y between al-Safa and al-Marwa is obligatory. The tawaf joined to it is required (wajib), and the tawaf of ifada is more emphatic than it. The farewell tawaf is a sunna. Spending the night at Mina on the eve of the day of 'Arafa is a sunna. Combining [the prayers] at 'Arafa is required. Standing at 'Arafa is obligatory. Spending the night at Muzdalifa is a binding sunna. Standing at al-Mash'ar al-Haram is commanded."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Not a pillar. Someone absent for the whole second half of the night sacrifices an animal; al-Nawawi refers to the same two views as for leaving 'Arafa early on whether that sacrifice is obligatory, and gives no preference here.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "89",
+              "url": "https://shamela.ws/book/12096/106",
+              "quote": "ويبيتون بمزدلفة ومن دفع منها بعد نصف الليل أو قبله وعاد قبل الفجر فلا شيء عليه ومن لم يكن بها في النصف الثاني أراق دما وفي وجوبه القولان",
+              "quoteTranslation": "They spend the night at Muzdalifa. Whoever leaves it after midnight, or before midnight and comes back before dawn, owes nothing. Whoever was not there in the second half of the night sacrifices an animal, and on whether that is obligatory there are the two views [given just before, for leaving 'Arafa before sunset]."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "90",
+              "url": "https://shamela.ws/book/12096/107",
+              "quote": "أركان الحج خمسة: الإحرام، والوقوف، والطواف، والسعي، والحلق، إذا جعلناه نسكا ولا تجبر",
+              "quoteTranslation": "The pillars of hajj are five: ihram, standing [at 'Arafa], tawaf, sa'y, and shaving the head, if we count it as a rite. They cannot be made up [with a sacrifice]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "A duty: the night at Muzdalifa until midnight. A missed duty is made up with a blood sacrifice.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "50–51",
+              "url": "https://shamela.ws/book/11315/72",
+              "quote": "أركان الحج الوقوف بعرفة وطواف الزيارة وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع ... فمن ترك ركنا لم يتم نسكه إلا به ومن ترك واجبا جبره بدم ومن ترك سنة فلا شيء عليه ومن لم يقف بعرفة حتى طلع الفجر يوم النحر فقد فاته الحج فيتحلل بطواف وسعي وينحر هديا إن كان معه وعليه القضاء",
+              "quoteTranslation": "The pillars of hajj are standing at 'Arafa and the tawaf of visiting (ziyara). Its duties are: entering ihram from the miqat, standing at 'Arafa until nightfall, spending the night at Muzdalifa until midnight, the sa'y, spending the nights at Mina, the stoning, shaving the head, and the farewell tawaf ... Whoever omits a pillar has not completed his rite until he does it. Whoever omits a duty makes up for it with a blood sacrifice. Whoever omits a sunna owes nothing. Whoever has not stood at 'Arafa by dawn on the Day of Sacrifice has missed the hajj: he leaves ihram by a tawaf and a sa'y, slaughters a sacrificial animal if he has one with him, and must make the hajj up later."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Missing the standing at al-Mash'ar (Muzdalifa) on purpose voids the hajj. Missing it by forgetting does not, if the pilgrim stood at 'Arafa; missing both voids the hajj even by forgetting.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "561",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=560",
+              "quote": "من لم يقف بالمشعر ، ليلا ولا بعد الفجر ، عامدا بطل حجه . ولو ترك ذلك ناسيا لم يبطل إن كان وقف بعرفة ولو تركها جميعا بطل حجه ، عمدا أو نسيانا",
+              "quoteTranslation": "Whoever deliberately does not stand at al-Mash'ar, either at night or after dawn, his hajj is void. If he omitted it by forgetting, it is not void, provided he stood at 'Arafa. If he omitted both, his hajj is void, whether deliberately or by forgetting."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "556",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=555",
+              "quote": "الوقوف بعرفات ركن . من تركه عامدا فلا حج له . ومن تركه ناسيا ، تداركه ما دام وقته باقيا . ولو فاته الوقوف به ، اجتزأ بالوقوف بالمشعر",
+              "quoteTranslation": "Standing at 'Arafat is a pillar. Whoever omits it deliberately has no hajj. Whoever omits it by forgetting makes it up while its time remains, and if he misses standing there, standing at al-Mash'ar is enough."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "Al-Hidaya reports al-Shafi'i as holding that the standing at Muzdalifa is a pillar. The Shafi'i Minhaj does not list it among the five pillars and treats a missed night as made up with a sacrifice.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "143",
+          "url": "https://shamela.ws/book/11820/200",
+          "quote": "ثم هذا الوقوف واجب عندنا وليس بركن حتى لو تركه بغير عذر يلزمه الدم وقال الشافعي رحمه الله إنه ركن لقوله تعالى: {فاذكروا الله عند المشعر الحرام} [البقرة: 198] وبمثله تثبت الركنية. ولنا ما روى أنه عليه الصلاة والسلام قدم ضعفة أهله بالليل ولو كان ركنا لما فعل ذلك",
+          "quoteTranslation": "This standing [at Muzdalifa] is obligatory in our view, not a pillar, so that if someone omits it without an excuse he owes a blood sacrifice (dam). Al-Shafi'i said it is a pillar, because of the verse \"remember God at al-Mash'ar al-Haram\" [Q 2:198], and pillar status is established by such [a text]. Our argument is the report that the Prophet sent the weak members of his family ahead during the night; had it been a pillar, he would not have done that."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "90",
+          "url": "https://shamela.ws/book/12096/107",
+          "quote": "أركان الحج خمسة: الإحرام، والوقوف، والطواف، والسعي، والحلق، إذا جعلناه نسكا ولا تجبر",
+          "quoteTranslation": "The pillars of hajj are five: ihram, standing [at 'Arafa], tawaf, sa'y, and shaving the head, if we count it as a rite. They cannot be made up [with a sacrifice]."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "89",
+          "url": "https://shamela.ws/book/12096/106",
+          "quote": "ويبيتون بمزدلفة ومن دفع منها بعد نصف الليل أو قبله وعاد قبل الفجر فلا شيء عليه ومن لم يكن بها في النصف الثاني أراق دما وفي وجوبه القولان",
+          "quoteTranslation": "They spend the night at Muzdalifa. Whoever leaves it after midnight, or before midnight and comes back before dawn, owes nothing. Whoever was not there in the second half of the night sacrifices an animal, and on whether that is obligatory there are the two views [given just before, for leaving 'Arafa before sunset]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** Every manual quoted here treats the main tawaf as essential, and the four that are quoted on it call standing at 'Arafa a pillar (the Ja'fari manual lets the standing at Muzdalifa make up for an 'Arafa missed by forgetting). The Maliki, Shafi'i, later Hanbali and Ja'fari manuals make the sa'y a pillar; al-Hidaya does not, and Ibn Qudama reports two views. Muzdalifa divides them most. For the Hanafis the duty is the standing there after dawn, and missing it without an excuse costs a sacrifice; for the Hanbalis the duty is the night until midnight. Ibn Abi Zayd calls the night a binding sunna, and al-Nawawi does not count it as a pillar. For the Ja'faris, missing it on purpose voids the hajj, and the standing there can even stand in for a missed 'Arafa."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The Hanafi list of pillars is not quoted as a list; al-Hidaya is quoted only on the tawaf of ifada, the sa'y and Muzdalifa. Standing at 'Arafa as a Hanafi pillar needs a quote.",
+      "Whether any Shafi'i scholar held the standing at Muzdalifa to be a pillar, as al-Hidaya reports of al-Shafi'i, is not yet checked in a Shafi'i source.",
+      "The order of the rites day by day (8th to 13th Dhu al-Hijja) is left for a later lesson.",
+      "Mukhtasar Khalil is not quoted; the Maliki position comes from Ibn Abi Zayd's Risala."
+    ]
+  },
+  "terms": [
+    "hajj",
+    "rukn",
+    "wajib",
+    "say"
+  ]
 }

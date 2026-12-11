@@ -63,6 +63,19 @@ an APK on the GitHub Releases page.
   al-Tabarsi's report of 114 surahs and 6,236 verses.
 - "Hadith, sunna and athar": the terms in al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya,
   al-Shawkani on sunna, and al-Mufid's three roots of the law (Book, Prophet's sunna, sayings of the imams).
+- "Quran, sunna, consensus and analogy": al-Shafi'i's four sources (al-Risala), al-Muhaqqiq al-Hilli's
+  Twelver list with reason in place of analogy (al-Mu'tabar), Ibn Hazm's rejection of analogy and
+  al-Hadi's conditional acceptance.
+- "How each madhab ranks its sources": Abu Hanifa (Tarikh Baghdad), Malik (Ibn Khaldun, Ibn al-Qayyim),
+  al-Shafi'i (al-Risala), Ahmad's five principles (I'lam al-Muwaqqi'in) and al-Kulayni's rules for
+  conflicting Twelver reports (al-Kafi introduction).
+- "Dhikr, nafs and tariqa": Sufism, remembrance, the self and the path in al-Qushayri's Risala, with his
+  rule that the path stays bound to the Law and his complaint that it had decayed in his day.
+- "Who pays zakat and how much": the conditions in al-Hidaya, 'Umdat al-Fiqh and Shara'i' al-Islam,
+  whether a child's or insane person's wealth owes zakat (five schools, with Ibn Qudama's al-Kafi for
+  the Hanbalis), and the nisab and rate for gold and silver.
+- "The rites of hajj: pillars and duties": which rites each school counts as pillars, whether the sa'y
+  is one (al-Hidaya's argument from Q 2:158, two Hanbali layers), and what missing Muzdalifa costs.
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
   sections, with Ibn Qudama's rejection of kalam.
 - "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the

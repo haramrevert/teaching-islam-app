@@ -6,14 +6,374 @@
   "order": 1,
   "stage": "specialist",
   "title": "Who pays zakat and how much",
-  "summary": "Part of “Zakat” in Fiqh.",
+  "summary": "Who owes zakat, whether a child's or insane person's wealth is liable, and the nisab and rate for gold and silver, in the four Sunni schools and Ja'fari fiqh, quoted from each school's own manual.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Zakat is a payment owed on certain kinds of wealth once they reach a minimum amount (the **nisab**). For most kinds, including gold and silver, the wealth must also have been owned for a full year (the **hawl**); crops are an exception. The Hanafi manual al-Hidaya opens its book of zakat with the conditions, and the Hanbali manual 'Umdat al-Fiqh with almost the same sentence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "95",
+          "url": "https://shamela.ws/book/11820/133",
+          "quote": "الزكاة واجبة على الحر العاقل البالغ المسلم إذا ملك نصابا ملكا تاما وحال عليه الحول",
+          "quoteTranslation": "Zakat is obligatory on a free, sane, adult Muslim when he owns a nisab in full ownership and a year has passed over it."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "35",
+          "url": "https://shamela.ws/book/11315/42",
+          "quote": "وهي واجبة على كل مسلم حر ملك نصابا ملكا تاما. ولا زكاة في مال حتى يحول عليه الحول إلا في الخارج من الأرض ونماء النصب من النتاج والربح فإن حولهما حول أصلهما",
+          "quoteTranslation": "It is obligatory on every free Muslim who owns a nisab in full ownership. There is no zakat on wealth until a year has passed over it, except for what comes out of the earth, and the growth of a nisab through offspring and profit, whose year is the year of what they grew from."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "زَكَاة",
+        "transliteration": "zakāh",
+        "translation": "the obligatory alms on wealth"
+      },
+      "terms": [
+        "zakat"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نِصَاب",
+        "transliteration": "niṣāb",
+        "translation": "the minimum amount on which zakat is due"
+      },
+      "terms": [
+        "nisab"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَوْل",
+        "transliteration": "ḥawl",
+        "translation": "a full year of ownership"
+      },
+      "terms": [
+        "hawl"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Ja'fari manual Shara'i' al-Islam lists five conditions: adulthood, sanity, freedom, ownership, and being able to dispose of the wealth.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "276",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=275",
+          "quote": "أما الأول : فتجب الزكاة على : البالغ ، العاقل ، الحر ، المالك ، المتمكن من التصرف . فالبلوغ يعتبر في الذهب والفضة ، إجماعا . نعم ، إذا اتجر له من إليه النظر ، استحب له إخراج الزكاة من مال الطفل . وإن ضمنه واتجر لنفسه ، وكان مليا ، كان الربح له ، ويستحب [ له ] الزكاة . وأما لو لم يكن مليا ، أو لم يكن وليا ، كان ضامنا ولليتيم الربح ، ولا زكاة [ ها ] هنا . ويستحب الزكاة في غلات الطفل ومواشيه ، وقيل : تجب ، وكيف قلنا فالتكليف بالإخراج يتناول الوالي عليه ، وقيل : حكم المجنون حكم الطفل ، والأصح أنه لا زكاة في ماله ، إلا في الصامت ، إذا اتجر له الوالي استحبابا",
+          "quoteTranslation": "As for the first [who owes zakat]: zakat is obligatory on the one who is adult, sane, free, the owner, and able to dispose [of the wealth]. Adulthood is a condition for gold and silver, by consensus. However, if the person in charge of a child trades with the child's wealth for him, it is recommended that he pay zakat from the child's wealth. If he takes it on his own liability and trades for himself, and he is solvent, the profit is his and zakat is recommended [for him]. But if he is not solvent, or is not the guardian, he is liable [for the capital], the profit belongs to the orphan, and there is no zakat here. Zakat is recommended on a child's crops and livestock, and some say it is obligatory; whichever view we take, the duty to pay it out falls on the guardian. Some say the insane person is treated like the child, but the soundest view is that there is no zakat on his wealth, except on gold and silver (al-samit) when the guardian trades with it for him, as a recommendation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Hidaya names adulthood and sanity as conditions, and the Shafi'i Minhaj names only Islam and freedom. So the first question that divides the schools is what happens to wealth that belongs to a child or to someone who is insane."
+    },
+    {
+      "type": "positions",
+      "question": "Is zakat due on the wealth of a child or an insane person?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No. Zakat is an act of worship, and worship needs choice, which a child or insane person lacks. Al-Hidaya separates this from the land tax and the tithe on crops, which it treats mainly as charges on the land.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "95",
+              "url": "https://shamela.ws/book/11820/133",
+              "quote": "وليس على الصبي والمجنون زكاة خلافا للشافعي رحمه الله فإنه يقول هي غرامة مالية فتعتبر بسائر المؤن كنفقة الزوجات وصار كالعشر والخراج. ولنا أنها عبادة فلا تتأدى إلا بالاختيار تحقيقا لمعنى الابتلاء ولا اختيار لهما لعدم العقل بخلاف الخراج لأنه مؤنة الأرض وكذلك الغالب في العشر معنى المؤنة ومعنى العبادة تابع",
+              "quoteTranslation": "There is no zakat on a child or an insane person. This is against al-Shafi'i, who says it is a financial charge, so it is treated like other financial obligations, such as the maintenance of wives, and is like the tithe ('ushr) and the land tax (kharaj). Our argument is that it is an act of worship, so it can only be performed by choice, so that the meaning of being tested is realised; and they have no choice, since they lack reason. The land tax is different, because it is a charge on the land; likewise in the tithe the main element is that of a charge, and the element of worship is secondary."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. Khalil's rule for gold and silver adds \"even if [the owner is] a child or an insane person\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "55",
+              "url": "https://shamela.ws/book/11355/79",
+              "quote": "وفي مائتي درهم شرعي أو عشرين دينارا فأكثر أو مجمع منهما بالجزء: ربع العشر وإن لطفل أو مجنون",
+              "quoteTranslation": "On two hundred legal dirhams, or twenty dinars or more, or a combination of the two by proportion: a quarter of a tenth, even if [the owner is] a child or an insane person."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes. The conditions are Islam and freedom, and the Minhaj says outright that zakat is due on the wealth of a child and of an insane person.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "71",
+              "url": "https://shamela.ws/book/12096/84",
+              "quote": "شرط وجوب زكاة المال الإسلام والحرية وتلزم المرتد إن أبقينا ملكه دون المكاتب وتجب في مال الصبي والمجنون",
+              "quoteTranslation": "The conditions for zakat on wealth to be obligatory are Islam and freedom. It binds an apostate if we hold that his ownership remains, but not a slave who has a contract to buy his freedom (mukatab). It is due on the wealth of a child and of an insane person."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes. Ibn Qudama cites a hadith telling guardians to trade with orphans' wealth so that zakat does not use it up, notes that its chain is criticised and that it is also reported as 'Umar's words, and adds the argument that zakat is a sharing of wealth that children and the insane can owe.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "1",
+              "page": "381–382",
+              "url": "https://shamela.ws/book/21731/364",
+              "quote": "وتجب الزكاة على مال الصبي والمجنون. لما روي عن النبي صلى الله عليه وسلم أنه قال: «ابتغوا في أموال اليتامى كيلا تأكلها الزكاة» . أخرجه الترمذي وفي إسناده مقال، وروي موقوفا على عمر رضي الله عنه ، ولأن الزكاة تجب مواساة، وهما من أهلها، ولهذا تجب عليهما نفقة القريب، ويعتق عليهما ذو الرحم، وتخرج عنهما زكاة الفطر والعشر، فأشبها البالغ العاقل",
+              "quoteTranslation": "Zakat is due on the wealth of a child and of an insane person, because of what is reported from the Prophet, that he said: \"Trade with the wealth of orphans, so that zakat does not eat it up.\" Al-Tirmidhi recorded it, and its chain has been criticised; it is also reported as the words of 'Umar. And because zakat is owed as a sharing of wealth (muwasat), and they are among those who can owe it. That is why they owe maintenance to a relative, a close relative they come to own is freed on their account, and the zakat of fast-breaking and the tithe are paid on their behalf. So they are like the sane adult."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Not on gold and silver: adulthood is a condition for them \"by consensus\". Paying is recommended if the guardian trades with the child's money. On a child's crops and livestock it is recommended (some say obligatory). For the insane, the soundest view is no zakat, except a recommended payment when the guardian trades with their gold and silver.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "276",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=275",
+              "quote": "أما الأول : فتجب الزكاة على : البالغ ، العاقل ، الحر ، المالك ، المتمكن من التصرف . فالبلوغ يعتبر في الذهب والفضة ، إجماعا . نعم ، إذا اتجر له من إليه النظر ، استحب له إخراج الزكاة من مال الطفل . وإن ضمنه واتجر لنفسه ، وكان مليا ، كان الربح له ، ويستحب [ له ] الزكاة . وأما لو لم يكن مليا ، أو لم يكن وليا ، كان ضامنا ولليتيم الربح ، ولا زكاة [ ها ] هنا . ويستحب الزكاة في غلات الطفل ومواشيه ، وقيل : تجب ، وكيف قلنا فالتكليف بالإخراج يتناول الوالي عليه ، وقيل : حكم المجنون حكم الطفل ، والأصح أنه لا زكاة في ماله ، إلا في الصامت ، إذا اتجر له الوالي استحبابا",
+              "quoteTranslation": "As for the first [who owes zakat]: zakat is obligatory on the one who is adult, sane, free, the owner, and able to dispose [of the wealth]. Adulthood is a condition for gold and silver, by consensus. However, if the person in charge of a child trades with the child's wealth for him, it is recommended that he pay zakat from the child's wealth. If he takes it on his own liability and trades for himself, and he is solvent, the profit is his and zakat is recommended [for him]. But if he is not solvent, or is not the guardian, he is liable [for the capital], the profit belongs to the orphan, and there is no zakat here. Zakat is recommended on a child's crops and livestock, and some say it is obligatory; whichever view we take, the duty to pay it out falls on the guardian. Some say the insane person is treated like the child, but the soundest view is that there is no zakat on his wealth, except on gold and silver (al-samit) when the guardian trades with it for him, as a recommendation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Hidaya names its opponent here: according to al-Hidaya, al-Shafi'i treats zakat as a financial charge (like a husband's maintenance of his wife), and so makes the child's wealth liable. No Shafi'i book is quoted for that reasoning yet. Ibn Qudama gives a related argument in his own words: zakat is a sharing of wealth (muwasat), which children and the insane can owe, as they owe maintenance to relatives.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "95",
+          "url": "https://shamela.ws/book/11820/133",
+          "quote": "وليس على الصبي والمجنون زكاة خلافا للشافعي رحمه الله فإنه يقول هي غرامة مالية فتعتبر بسائر المؤن كنفقة الزوجات وصار كالعشر والخراج. ولنا أنها عبادة فلا تتأدى إلا بالاختيار تحقيقا لمعنى الابتلاء ولا اختيار لهما لعدم العقل بخلاف الخراج لأنه مؤنة الأرض وكذلك الغالب في العشر معنى المؤنة ومعنى العبادة تابع",
+          "quoteTranslation": "There is no zakat on a child or an insane person. This is against al-Shafi'i, who says it is a financial charge, so it is treated like other financial obligations, such as the maintenance of wives, and is like the tithe ('ushr) and the land tax (kharaj). Our argument is that it is an act of worship, so it can only be performed by choice, so that the meaning of being tested is realised; and they have no choice, since they lack reason. The land tax is different, because it is a charge on the land; likewise in the tithe the main element is that of a charge, and the element of worship is secondary."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi-fi-fiqh-ahmad",
+          "volume": "1",
+          "page": "381–382",
+          "url": "https://shamela.ws/book/21731/364",
+          "quote": "وتجب الزكاة على مال الصبي والمجنون. لما روي عن النبي صلى الله عليه وسلم أنه قال: «ابتغوا في أموال اليتامى كيلا تأكلها الزكاة» . أخرجه الترمذي وفي إسناده مقال، وروي موقوفا على عمر رضي الله عنه ، ولأن الزكاة تجب مواساة، وهما من أهلها، ولهذا تجب عليهما نفقة القريب، ويعتق عليهما ذو الرحم، وتخرج عنهما زكاة الفطر والعشر، فأشبها البالغ العاقل",
+          "quoteTranslation": "Zakat is due on the wealth of a child and of an insane person, because of what is reported from the Prophet, that he said: \"Trade with the wealth of orphans, so that zakat does not eat it up.\" Al-Tirmidhi recorded it, and its chain has been criticised; it is also reported as the words of 'Umar. And because zakat is owed as a sharing of wealth (muwasat), and they are among those who can owe it. That is why they owe maintenance to a relative, a close relative they come to own is freed on their account, and the zakat of fast-breaking and the tithe are paid on their behalf. So they are like the sane adult."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How much.** On the two precious metals all five manuals give the same figures as their own position (the Shara'i' also records a minority view that gold owes nothing below forty dinars). The nisab of silver is 200 dirhams and of gold 20 mithqals (also called dinars). What is due is a quarter of a tenth, that is one fortieth: 5 dirhams on 200, and half a mithqal on 20.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "102",
+          "url": "https://shamela.ws/book/11820/145",
+          "quote": "ليس فيما دون مائتي درهم صدقة لقوله عليه الصلاة والسلام ليس فيما دون خمس أواق صدقة والأوقية أربعون درهما فإذا كانت مائتين وحال عليها الحول ففيها خمسة دراهم",
+          "quoteTranslation": "There is no zakat (sadaqa) on less than two hundred dirhams, because the Prophet said: \"There is no zakat on less than five uqiyas\", and an uqiya is forty dirhams. When it reaches two hundred and a year has passed over it, five dirhams are due on it."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "102",
+          "url": "https://shamela.ws/book/11820/146",
+          "quote": "ليس فيما دون عشرين مثقالا من الذهب صدقة فإذا كانت عشرين مثقالا ففيها نصف مثقال",
+          "quoteTranslation": "There is no zakat on less than twenty mithqals of gold. When it reaches twenty mithqals, half a mithqal is due on it."
+        },
+        {
+          "kind": "book",
+          "book": "mukhtasar-khalil",
+          "page": "55",
+          "url": "https://shamela.ws/book/11355/79",
+          "quote": "وفي مائتي درهم شرعي أو عشرين دينارا فأكثر أو مجمع منهما بالجزء: ربع العشر وإن لطفل أو مجنون",
+          "quoteTranslation": "On two hundred legal dirhams, or twenty dinars or more, or a combination of the two by proportion: a quarter of a tenth, even if [the owner is] a child or an insane person."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "68",
+          "url": "https://shamela.ws/book/12096/78",
+          "quote": "نصاب الفضة مائتا درهم والذهب عشرون مثقالا بوزن مكة وزكاتهما ربع عشر",
+          "quoteTranslation": "The nisab of silver is two hundred dirhams, and of gold twenty mithqals, by the weight of Mecca, and the zakat on them is a quarter of a tenth."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "37",
+          "url": "https://shamela.ws/book/11315/46",
+          "quote": "ولا زكاة في الفضة حتى تبلغ مائتي درهم فيجب فيها خمسة دراهم ولا في الذهب حتى يبلغ عشرين مثقالا فيجب فيها نصف مثقال",
+          "quoteTranslation": "There is no zakat on silver until it reaches two hundred dirhams, and then five dirhams are due on it; nor on gold until it reaches twenty mithqals, and then half a mithqal is due on it."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "297",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=296",
+          "quote": "ولا تجب الزكاة في الذهب حتى يبلغ عشرين دينارا ، ففيه عشرة قراريط . ثم ليس في الزائد شيء حتى يبلغ أربعة دنانير ففيها قيراطان ... وقيل لا زكاة في العين حتى تبلغ أربعين دينارا ... والأول أشهر",
+          "quoteTranslation": "Zakat is not obligatory on gold until it reaches twenty dinars, and then ten qirats [half a dinar] are due on it. Then nothing is due on the excess until it reaches four dinars, and on that two qirats are due ... Some say there is no zakat on gold coin until it reaches forty dinars ... The first view is the better known."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "298",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=297",
+          "quote": "ولا زكاة في الفضة حتى تبلغ مائتي درهم ، ففيها خمسة دراهم . ثم كلما زادت أربعين كان فيها درهم . وليس فيما ينقص عن الأربعين زكاة",
+          "quoteTranslation": "There is no zakat on silver until it reaches two hundred dirhams, and then five dirhams are due on it. Then for every further forty, one dirham is due. Nothing is due on less than forty [of the excess]."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رُبُعُ العُشْر",
+        "transliteration": "rubʿ al-ʿushr",
+        "translation": "a quarter of a tenth (one fortieth)"
+      }
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "**Amounts above the nisab.** Abu Hanifa held that nothing is due on the excess until it reaches a further four mithqals of gold (or forty dirhams of silver); his two students Abu Yusuf and Muhammad held that it is due in proportion, and al-Hidaya adds that this is al-Shafi'i's view. The Hanbali 'Umda takes the proportional view. The Ja'fari Shara'i' takes the stepped view, and also records a minority view inside the school that gold owes nothing until forty dinars.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "102",
+          "url": "https://shamela.ws/book/11820/145",
+          "quote": "ولا شيء في الزيادة حتى تبلغ أربعين درهما فيكون فيها درهم ثم في كل أربعين درهما درهم وهذا عند أبي حنيفة رحمه الله وقالا ما زاد على المائتين فزكاته بحسابه وهو قول الشافعي",
+          "quoteTranslation": "Nothing is due on the excess until it reaches forty dirhams, and then one dirham is due on it, and then one dirham on every forty dirhams. This is according to Abu Hanifa. The two [Abu Yusuf and Muhammad] said: whatever exceeds two hundred owes zakat in proportion, and that is al-Shafi'i's view."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "102",
+          "url": "https://shamela.ws/book/11820/146",
+          "quote": "ثم في كل أربعة مثاقيل قيراطان لأن الواجب ربع العشر وذلك فيما قلنا إذ كل مثقال عشرون قيراطا وليس فيما دون أربعة مثاقيل صدقة عند أبي حنيفة رحمه الله، وعندهما تجب بحساب ذلك",
+          "quoteTranslation": "Then on every four mithqals [above that], two qirats, because what is due is a quarter of a tenth, and that is what we have said, since every mithqal is twenty qirats. There is no zakat on less than four mithqals [of the excess], according to Abu Hanifa; according to the two [Abu Yusuf and Muhammad], it is due in proportion."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "35",
+          "url": "https://shamela.ws/book/11315/42",
+          "quote": "ولا تجب الزكاة إلا في أربعة أنواع السائمة من بهيمة الأنعام والخارج من الأرض والأثمان وعروض التجارة. ولا زكاة في شيء من ذلك حتى يبلغ نصابا وتجب فيما زاد على النصاب بحسابه إلا السائمة فلا شيء في أوقاصها",
+          "quoteTranslation": "Zakat is due only on four kinds [of wealth]: grazing livestock, what comes out of the earth, gold and silver (al-athman), and trade goods. There is no zakat on any of these until it reaches a nisab, and it is due on what exceeds the nisab in proportion, except for grazing livestock, where nothing is due on the amounts between the thresholds."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "297",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=296",
+          "quote": "ولا تجب الزكاة في الذهب حتى يبلغ عشرين دينارا ، ففيه عشرة قراريط . ثم ليس في الزائد شيء حتى يبلغ أربعة دنانير ففيها قيراطان ... وقيل لا زكاة في العين حتى تبلغ أربعين دينارا ... والأول أشهر",
+          "quoteTranslation": "Zakat is not obligatory on gold until it reaches twenty dinars, and then ten qirats [half a dinar] are due on it. Then nothing is due on the excess until it reaches four dinars, and on that two qirats are due ... Some say there is no zakat on gold coin until it reaches forty dinars ... The first view is the better known."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "298",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=297",
+          "quote": "ولا زكاة في الفضة حتى تبلغ مائتي درهم ، ففيها خمسة دراهم . ثم كلما زادت أربعين كان فيها درهم . وليس فيما ينقص عن الأربعين زكاة",
+          "quoteTranslation": "There is no zakat on silver until it reaches two hundred dirhams, and then five dirhams are due on it. Then for every further forty, one dirham is due. Nothing is due on less than forty [of the excess]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which kinds of wealth.** The 'Umda limits zakat to four kinds: grazing livestock, crops, gold and silver, and trade goods. The Shara'i' limits the obligation to nine items: camels, cattle, sheep, gold, silver, wheat, barley, dates and raisins. It calls zakat on other crops and on female horses recommended, and on trade goods it gives two views and prefers recommendation.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "35",
+          "url": "https://shamela.ws/book/11315/42",
+          "quote": "ولا تجب الزكاة إلا في أربعة أنواع السائمة من بهيمة الأنعام والخارج من الأرض والأثمان وعروض التجارة. ولا زكاة في شيء من ذلك حتى يبلغ نصابا وتجب فيما زاد على النصاب بحسابه إلا السائمة فلا شيء في أوقاصها",
+          "quoteTranslation": "Zakat is due only on four kinds [of wealth]: grazing livestock, what comes out of the earth, gold and silver (al-athman), and trade goods. There is no zakat on any of these until it reaches a nisab, and it is due on what exceeds the nisab in proportion, except for grazing livestock, where nothing is due on the amounts between the thresholds."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "280",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=279",
+          "quote": "تجب الزكاة في الأنعام [ الثلاث ] : الإبل ، والبقر ، والغنم ، وفي : الذهب ، والفضة ، والغلات الأربع : الحنطة ، والشعير ، والتمر ، والزبيب . ولا تجب فيما عدا ذلك . وتستحب : في كل ما تنبت الأرض مما يكال أو يوزن ، عدا الخضر كالقت والباذنجان والخيار وما شاكله ، وفي مال التجارة قولان : أحدهما الوجوب ، والاستحباب أصح ، وفي الخيل الإناث",
+          "quoteTranslation": "Zakat is obligatory on the three kinds of livestock: camels, cattle and sheep; on gold and silver; and on the four crops: wheat, barley, dates and raisins. It is not obligatory on anything else. It is recommended on everything the earth grows that is measured by volume or weight, except green vegetables such as clover, aubergines, cucumbers and the like; on trade goods there are two views, one that it is obligatory, and recommendation is the sounder; and on female horses."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** All five manuals give the same nisab and rate for gold and silver as their own position: 200 dirhams, 20 mithqals, and one fortieth. The Hanafis and the Ja'faris exempt a child's gold and silver, and the other three schools do not. The Hanbali and Ja'fari manuals also differ on trade goods: obligatory in the 'Umda, recommended on the sounder view in the Shara'i'."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The Maliki and Shafi'i lists of zakatable wealth, and their rulings on trade goods, are not yet compared; only the Hanbali 'Umda and the Ja'fari Shara'i' are quoted on this.",
+      "The Maliki and Shafi'i rulings on amounts above the nisab are not yet quoted from their own manuals (al-Hidaya reports al-Shafi'i as taking the proportional view).",
+      "Khalil also counts a nisab that is short in weight but circulates as full; this detail is not yet explained in the lesson.",
+      "Modern weight equivalents of the nisab (grams of gold and silver) are not given, because they have not yet been sourced.",
+      "Who may receive zakat (the eight categories of Q 9:60) is left for a later lesson."
+    ]
+  },
+  "terms": [
+    "zakat",
+    "nisab",
+    "hawl"
+  ]
 }

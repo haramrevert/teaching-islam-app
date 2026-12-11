@@ -4,16 +4,334 @@
   "section": "usul-al-fiqh",
   "module": "sources",
   "order": 2,
-  "stage": "sources",
   "title": "How each madhab ranks its sources",
-  "summary": "Part of “Sources of law” in Usul al-fiqh.",
+  "summary": "The order in which the Hanafi, Maliki, Shafi'i and Hanbali schools use their sources, and al-Kulayni's rules for conflicting Twelver reports.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The previous lesson showed which sources each school accepts. This one shows the **order** in which the schools use them, in the words of the founders, of their own later scholars, or of outside reporters (named where that is the case). The order matters most when two sources seem to point in different directions."
+    },
+    {
+      "type": "text",
+      "markdown": "**Hanafi: Book, Sunna, then the Companions, then one's own reasoning**\n\nAl-Khatib al-Baghdadi (d. 463 AH) reports, with his chain, what Abu Hanifa said about his method. The report comes from Yahya ibn Durays, who was with a scholar named Sufyan when a man asked Sufyan what he held against Abu Hanifa. It is this unnamed man who answers, quoting Abu Hanifa:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "365",
+          "url": "https://shamela.ws/book/23764/5885",
+          "quote": "سمعته يقول: آخذ بكتاب الله فما لم أجد فبسنة رسول الله صلى الله عليه وسلم، فإن لم أجد في كتاب الله ولا سنة رسول الله صلى الله عليه وسلم، أخذت بقول أصحابه، آخذ بقول من شئت منهم، وأدع من شئت منهم ولا أخرج من قولهم إلى قول غيرهم. فأما إذا انتهى الأمر أو جاء إلى إبراهيم، والشعبي، وابن سيرين، والحسن، وعطاء، وسعيد بن المسيب وعدد رجالا فقوم اجتهدوا فأجتهد كما اجتهدوا",
+          "quoteTranslation": "I heard him [Abu Hanifa] say: I take the Book of God; what I do not find there, I take from the Sunna of the Messenger of God (God bless him and grant him peace). If I find it neither in the Book of God nor in the Sunna of the Messenger of God, I take the view of his Companions: I take the view of whichever of them I wish and leave whichever I wish, but I do not go outside their views to the view of anyone else. But when the matter comes to Ibrahim [al-Nakha'i], al-Sha'bi, Ibn Sirin, al-Hasan, 'Ata' and Sa'id ibn al-Musayyab (and he listed others), these are people who used their own reasoning (ijtihad), so I use mine as they used theirs."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "This is a report about Abu Hanifa, not a passage from a book he wrote. Sufyan does not reply with an objection; after a long silence he says that he and his circle accept what they hear and hold their own opinion suspect. Right after this report, al-Khatib (a Shafi'i) adds that what the hadith transmitters preserved from these early imams about Abu Hanifa is mostly the opposite of praise. His biography of Abu Hanifa collects reports both for and against him.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "365",
+          "url": "https://shamela.ws/book/23764/5885",
+          "quote": "فسكت سفيان طويلا ثم قال: كلمات برأيه ما بقي في المجلس أحد إلا كتبه : نسمع الشديد من الحديث فنخافه، ونسمع اللين فنرجوه، ولا نحاسب الأحياء، ولا نقضي على الأموات، نسلم ما سمعنا، ونكل ما لم نعلم إلى عالمه، ونتهم رأينا لرأيهم",
+          "quoteTranslation": "Sufyan was silent for a long time. Then he said some words of his own, which everyone present wrote down: \"We hear the harsh [reports] and fear them, and we hear the gentle ones and hope by them. We do not call the living to account, nor pass judgement on the dead. We accept what we have heard, leave what we do not know to the one who knows it, and hold our own opinion suspect against theirs.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "365",
+          "url": "https://shamela.ws/book/23764/5885",
+          "quote": "والمحفوظ عند نقلة الحديث عن الأئمة المتقدمين وهؤلاء المذكورون منهم في أبي حنيفة خلاف ذلك",
+          "quoteTranslation": "What the transmitters of hadith have preserved from the early imams, including those just named, about Abu Hanifa is the opposite of that [praise]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Maliki: the practice of Medina**\n\nIbn Khaldun (d. 808 AH), himself a Maliki, names what sets Malik apart:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "565",
+          "url": "https://shamela.ws/book/12320/563",
+          "quote": "وأما أهل الحجاز فكان إمامهم مالك ابن أنس الأصبحي إمام دار الهجرة رحمه الله تعالى واختص بزيادة مدرك آخر للأحكام غير المدارك المعتبرة عند غيره وهو عمل أهل المدينة",
+          "quoteTranslation": "As for the people of the Hijaz, their imam was Malik ibn Anas al-Asbahi, the imam of the Abode of the Emigration [Medina]. He alone added another source of rulings beyond the sources that others accept: the practice of the people of Medina."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn al-Qayyim, a Hanbali, also notes where Malik places weaker reports and the Companions' views:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "26",
+          "url": "https://shamela.ws/book/11496/24",
+          "quote": "وأما مالك فإنه يقدم الحديث المرسل والمنقطع والبلاغات وقول الصحابي على القياس",
+          "quoteTranslation": "As for Malik, he puts the mursal and munqati' hadith, the balaghat [reports he says reached him without a chain] and the view of a Companion ahead of analogy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Shafi'i: Book, Sunna, consensus, analogy**\n\nAl-Shafi'i gives the order himself, in *al-Risala*. On one page he lists the Companions' reports (athar) with consensus; two pages later, describing what a jurist must know before he may use analogy, he gives the order step by step:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "508",
+          "url": "https://shamela.ws/book/8180/593",
+          "quote": "وجهة العلم بعد الكتاب والسنة والإجماع والآثار، وما وصفت من القياس عليها",
+          "quoteTranslation": "The sources of knowledge, after that, are the Book, the Sunna, consensus and the reports [of the Companions] (athar), and analogy upon them as I have described."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "510",
+          "url": "https://shamela.ws/book/8180/595",
+          "quote": "ويستدل على ما احتمل التاويل منه بسنن رسول الله، فإذا لم يجد سنة فبإجماع المسلمين ... فبالقياس",
+          "quoteTranslation": "And he [the jurist] uses the sunna of the Messenger of God to find the meaning of what in it [the Book] is open to interpretation. If he finds no sunna, then [he goes] by the consensus of the Muslims; ... [if there is no consensus,] by analogy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Hanbali: five principles**\n\nIbn al-Qayyim (d. 751 AH) sets out the five principles of Ahmad ibn Hanbal's fatwas:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "24",
+          "url": "https://shamela.ws/book/11496/22",
+          "quote": "وكان فتاويه مبنية على خمسة أصول: ... أحدها: النصوص، فإذا وجد النص أفتى بموجبه، ولم يلتفت إلى ما خالفه ولا من خالفه كائنا من كان",
+          "quoteTranslation": "His [Ahmad ibn Hanbal's] fatwas were built on five principles ... The first: the texts. When he found a text, he gave his fatwa according to it and paid no attention to whatever or whoever went against it, whoever that might be."
+        },
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "25",
+          "url": "https://shamela.ws/book/11496/23",
+          "quote": "الأصل الثاني من أصل فتاوى الإمام أحمد: ما أفتى به الصحابة، فإنه إذا وجد لبعضهم فتوى لا يعرف له مخالف منهم فيها لم يعدها إلى غيرها، ولم يقل إن ذلك إجماع",
+          "quoteTranslation": "The second principle of Imam Ahmad's fatwas: the fatwas of the Companions. When he found a fatwa from one of them with no known opponent among them, he did not go past it to anything else, but he did not call it consensus."
+        },
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "25",
+          "url": "https://shamela.ws/book/11496/23",
+          "quote": "الأصل الثالث من أصوله: إذا اختلف الصحابة تخير من أقوالهم ما كان أقربها إلى الكتاب والسنة، ولم يخرج عن أقوالهم",
+          "quoteTranslation": "The third of his principles: when the Companions disagreed, he chose from their views the one closest to the Book and the Sunna, and did not go outside their views."
+        },
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "25",
+          "url": "https://shamela.ws/book/11496/23",
+          "quote": "الأصل الرابع: الأخذ بالمرسل والحديث الضعيف، إذا لم يكن في الباب شيء يدفعه، وهو الذي رجحه على القياس، وليس المراد بالضعيف عنده الباطل ولا المنكر ولا ما في روايته متهم بحيث لا يسوغ الذهاب إليه فالعمل به؛ بل الحديث الضعيف عنده قسيم الصحيح وقسم من أقسام الحسن",
+          "quoteTranslation": "The fourth principle: taking the mursal and the weak (da'if) hadith, when there is nothing on the subject that rules it out; this is what he preferred over analogy. By \"weak\" he did not mean the false, the denounced (munkar), or a report with a suspect narrator, such that it may not be followed and acted on. Rather, the weak hadith for him is the counterpart of the sound (sahih) and one of the kinds of the good (hasan)."
+        },
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "26",
+          "url": "https://shamela.ws/book/11496/24",
+          "quote": "فإذا لم يكن عند الإمام أحمد في المسألة نص ولا قول الصحابة أو واحد منهم ولا أثر مرسل أو ضعيف عدل إلى الأصل الخامس وهو القياس فاستعمله للضرورة",
+          "quoteTranslation": "When Imam Ahmad had no text on the question, no view of the Companions or of one of them, and no mursal or weak report, he turned to the fifth principle, analogy, and used it out of necessity."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُرْسَل",
+        "transliteration": "mursal",
+        "translation": "a hadith in which a Successor reports from the Prophet without naming the Companion in between"
+      },
+      "terms": [
+        "mursal"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Twelver: measuring reports against the Book**\n\nFor Twelvers, the first problem is often conflicting reports from the imams. Al-Kulayni (d. 329 AH) states the rules for them in the introduction to *al-Kafi*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "8-9",
+          "url": "https://lib.eshia.ir/11005/1/8",
+          "quote": "فاعلم يا أخي أرشدك الله أنه لا يسع أحدا تمييز شئ مما اختلف الرواية فيه عن العلماء عليهم السلام برأيه، إلا على ما أطلقه العالم بقوله عليه السلام: \" اعرضوها على كتاب الله فما وافى كتاب الله عز وجل فخذوه، وما خالف كتاب الله فردوه \" و قوله عليه السلام: \" دعوا ما وافق القوم فإن الرشد في خلافهم \" وقوله عليه السلام \" خذوا بالمجمع عليه، فإن المجمع عليه لا ريب فيه \" ونحن لا نعرف من جميع ذلك إلا أقله ولا نجد شيئا أحوط ولا أوسع من رد علم ذلك كله إلى العالم عليه السلام وقبول ما وسع من الأمر فيه بقوله عليه السلام: \" بأيما أخذتم من باب التسليم وسعكم",
+          "quoteTranslation": "Know, my brother, God guide you, that no one may sort out by his own opinion anything on which the reports from the scholars [the imams] (peace be upon them) differ, except by what the scholar [the imam] (peace be upon him) laid down in his words: \"Measure them against the Book of God: take what agrees with the Book of God, and reject what goes against the Book of God\"; and his words: \"Leave what agrees with the people (al-qawm) [usually understood as the Sunnis], for right guidance lies in differing from them\"; and his words: \"Take what is agreed upon, for there is no doubt in what is agreed upon.\" We know only the smallest part of all that, and we find nothing more cautious or more generous than to refer knowledge of all of it back to the scholar [the imam] (peace be upon him) and to accept the latitude he allowed in his words: \"Whichever of them you take in submission, it is permitted to you.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Kulayni gives three rules from the imams (agreement with the Quran, difference from \"the people\", usually read as the Sunnis, and agreement among the reports), then says he knows how to apply only a little of them, and falls back on the latitude the imam allowed."
+    },
+    {
+      "type": "positions",
+      "question": "Where does a weak or broken-chained report stand against analogy?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Ahead of analogy, if nothing on the subject rules it out; analogy is used only out of necessity (Ibn al-Qayyim on Ahmad). Ibn al-Qayyim stresses that Ahmad's \"weak\" is not the later sense: it includes reports later called hasan.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "1",
+              "page": "25",
+              "url": "https://shamela.ws/book/11496/23",
+              "quote": "الأصل الرابع: الأخذ بالمرسل والحديث الضعيف، إذا لم يكن في الباب شيء يدفعه، وهو الذي رجحه على القياس، وليس المراد بالضعيف عنده الباطل ولا المنكر ولا ما في روايته متهم بحيث لا يسوغ الذهاب إليه فالعمل به؛ بل الحديث الضعيف عنده قسيم الصحيح وقسم من أقسام الحسن",
+              "quoteTranslation": "The fourth principle: taking the mursal and the weak (da'if) hadith, when there is nothing on the subject that rules it out; this is what he preferred over analogy. By \"weak\" he did not mean the false, the denounced (munkar), or a report with a suspect narrator, such that it may not be followed and acted on. Rather, the weak hadith for him is the counterpart of the sound (sahih) and one of the kinds of the good (hasan)."
+            },
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "1",
+              "page": "26",
+              "url": "https://shamela.ws/book/11496/24",
+              "quote": "فإذا لم يكن عند الإمام أحمد في المسألة نص ولا قول الصحابة أو واحد منهم ولا أثر مرسل أو ضعيف عدل إلى الأصل الخامس وهو القياس فاستعمله للضرورة",
+              "quoteTranslation": "When Imam Ahmad had no text on the question, no view of the Companions or of one of them, and no mursal or weak report, he turned to the fifth principle, analogy, and used it out of necessity."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "In Ibn al-Qayyim's account, Abu Hanifa too put weak reports ahead of analogy, for example the hadith on laughing aloud in prayer.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "1",
+              "page": "26",
+              "url": "https://shamela.ws/book/11496/24",
+              "quote": "وليس أحد من الأئمة إلا وهو موافقه على هذا الأصل من حيث الجملة، فإنه ما منهم أحد إلا وقد قدم الحديث الضعيف على القياس",
+              "quoteTranslation": "There is none of the imams who does not agree with him on this principle in broad terms, for every one of them has put a weak hadith ahead of analogy."
+            },
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "1",
+              "page": "26",
+              "url": "https://shamela.ws/book/11496/24",
+              "quote": "فقدم أبو حنيفة حديث القهقهة في الصلاة على محض القياس، وأجمع أهل الحديث على ضعفه",
+              "quoteTranslation": "Abu Hanifa put the hadith on laughing aloud in prayer ahead of pure analogy, though the hadith scholars agree that it is weak."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Mursal and munqati' reports, Malik's balaghat and a Companion's view come ahead of analogy (in Ibn al-Qayyim's account).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "1",
+              "page": "26",
+              "url": "https://shamela.ws/book/11496/24",
+              "quote": "وأما مالك فإنه يقدم الحديث المرسل والمنقطع والبلاغات وقول الصحابي على القياس",
+              "quoteTranslation": "As for Malik, he puts the mursal and munqati' hadith, the balaghat [reports he says reached him without a chain] and the view of a Companion ahead of analogy."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "In Ibn al-Qayyim's account, al-Shafi'i also put weak and mursal reports ahead of analogy in particular cases. Al-Shafi'i's own general order puts analogy last.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "1",
+              "page": "26",
+              "url": "https://shamela.ws/book/11496/24",
+              "quote": "وليس أحد من الأئمة إلا وهو موافقه على هذا الأصل من حيث الجملة، فإنه ما منهم أحد إلا وقد قدم الحديث الضعيف على القياس",
+              "quoteTranslation": "There is none of the imams who does not agree with him on this principle in broad terms, for every one of them has put a weak hadith ahead of analogy."
+            },
+            {
+              "kind": "book",
+              "book": "ilam-al-muwaqqiin",
+              "volume": "1",
+              "page": "26",
+              "url": "https://shamela.ws/book/11496/24",
+              "quote": "وقدم الشافعي خبر تحريم صيد وج مع ضعفه على القياس، وقدم خبر جواز الصلاة بمكة في وقت النهي مع ضعفه ومخالفته لقياس غيرها من البلاد، وقدم في أحد قوليه حديث «من قاء أو رعف فليتوضأ وليبن على صلاته» على القياس مع ضعف الخبر وإرساله",
+              "quoteTranslation": "Al-Shafi'i put the report forbidding hunting in Wajj ahead of analogy, though it is weak; he put the report allowing prayer in Mecca at the forbidden times ahead [of analogy], though it is weak and goes against the analogy of other towns; and in one of his two views he put the hadith \"Whoever vomits or has a nosebleed should perform wudu and continue his prayer\" ahead of analogy, though the report is weak and mursal."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala-al-shafii",
+              "page": "510",
+              "url": "https://shamela.ws/book/8180/595",
+              "quote": "ويستدل على ما احتمل التاويل منه بسنن رسول الله، فإذا لم يجد سنة فبإجماع المسلمين ... فبالقياس",
+              "quoteTranslation": "And he [the jurist] uses the sunna of the Messenger of God to find the meaning of what in it [the Book] is open to interpretation. If he finds no sunna, then [he goes] by the consensus of the Muslims; ... [if there is no consensus,] by analogy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Ibn al-Qayyim says that every imam agrees with Ahmad on this principle \"in broad terms\". The positions above therefore differ in how often and in which cases a weak report wins, not in whether it ever does. This is a Hanbali author's account of the other schools; their own usul works should be checked.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "26",
+          "url": "https://shamela.ws/book/11496/24",
+          "quote": "وليس أحد من الأئمة إلا وهو موافقه على هذا الأصل من حيث الجملة، فإنه ما منهم أحد إلا وقد قدم الحديث الضعيف على القياس",
+          "quoteTranslation": "There is none of the imams who does not agree with him on this principle in broad terms, for every one of them has put a weak hadith ahead of analogy."
+        }
+      ]
     }
   ],
+  "terms": [
+    "mursal"
+  ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The Hanafi order rests on a report about Abu Hanifa; add a Hanafi usul manual (e.g. al-Sarakhsi's Usul) in its own words.",
+      "The Maliki position is given by Ibn Khaldun and Ibn al-Qayyim; add a Maliki usul work.",
+      "Add al-Shafi'i's own position on mursal reports (al-Risala); the Hanafi and Shafi'i positions on weak reports are given only in Ibn al-Qayyim's account.",
+      "Add the Zaydi, Ibadi and Zahiri orders.",
+      "The opening paragraph is an overview without a source yet."
+    ]
+  },
+  "stage": "sources"
 }
