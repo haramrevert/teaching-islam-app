@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../theme/app_colors.dart';
 
 /// First-launch questions. They place the learner on the roadmap:
 /// what they already follow is filled in, and what they already know is marked optional.
@@ -154,7 +155,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           children: [
             Text(
               'Question ${_index + 1} of $count',
-              style: const TextStyle(fontSize: 13, color: Color(0xFF64748B)),
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
             ),
             const SizedBox(height: 8),
             Text(
@@ -164,10 +168,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             const SizedBox(height: 6),
             Text(
               q.help,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 14,
                 height: 1.5,
-                color: Color(0xFF475569),
+                color: AppColors.of(context).muted,
               ),
             ),
             const SizedBox(height: 16),
@@ -179,7 +183,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   for (final o in q.options)
                     Card(
                       elevation: 0,
-                      color: Colors.white,
+                      color: AppColors.of(context).card,
                       margin: const EdgeInsets.only(bottom: 8),
                       child: RadioListTile<String>(
                         value: o.id,

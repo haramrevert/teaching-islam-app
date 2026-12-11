@@ -9,6 +9,7 @@ import 'features/practice/question.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
+import 'theme/app_colors.dart';
 import 'features/review/review_store.dart';
 import 'features/review/review_widgets.dart';
 import 'screens/explore_screen.dart';
@@ -85,26 +86,25 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
 
   @override
   Widget build(BuildContext context) {
-    final app = MaterialApp(
-      builder: (context, child) {
-        final scale = ReadingScope.of(context).textScale;
-        if (scale == null) return child!;
-        return MediaQuery(
-          data: MediaQuery.of(context)
-              .copyWith(textScaler: TextScaler.linear(scale)),
-          child: child!,
-        );
-      },
-      title: 'Learn Islam',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF475569),
-          surface: const Color(0xFFF8FAFC),
-        ),
-        scaffoldBackgroundColor: const Color(0xFFF8FAFC),
+    final app = ListenableBuilder(
+      listenable: _reading,
+      builder: (context, _) => MaterialApp(
+        builder: (context, child) {
+          final scale = ReadingScope.of(context).textScale;
+          if (scale == null) return child!;
+          return MediaQuery(
+            data: MediaQuery.of(context)
+                .copyWith(textScaler: TextScaler.linear(scale)),
+            child: child!,
+          );
+        },
+        title: 'Learn Islam',
+        debugShowCheckedModeBanner: false,
+        theme: appTheme(AppColors.light),
+        darkTheme: appTheme(AppColors.dark),
+        themeMode: _reading.themeMode,
+        home: const AppShell(),
       ),
-      home: const AppShell(),
     );
     return ContentScope(
       content: widget.content,
@@ -163,7 +163,7 @@ class _AppShellState extends State<AppShell> {
     }
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFFF8FAFC),
+        backgroundColor: AppColors.of(context).canvas,
         title: Text(
           _tab == 0 ? 'My path' : 'Explore',
           style: const TextStyle(fontWeight: FontWeight.w700),
@@ -208,3 +208,16 @@ class _AppShellState extends State<AppShell> {
     );
   }
 }
+
+/// The app theme for light or dark mode, with the app's own colours attached.
+ThemeData appTheme(AppColors c) => ThemeData(
+  colorScheme: ColorScheme.fromSeed(
+    seedColor: const Color(0xFF475569),
+    brightness: c.isDark ? Brightness.dark : Brightness.light,
+    surface: c.canvas,
+  ),
+  scaffoldBackgroundColor: c.canvas,
+  cardColor: c.card,
+  dividerColor: c.line,
+  extensions: [c],
+);

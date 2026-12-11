@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../theme/app_colors.dart';
 
 /// Asks one roadmap question and saves the answer.
 class ChoiceScreen extends StatefulWidget {
@@ -38,10 +39,10 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
         children: [
           Text(
             _def.intro,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 15,
               height: 1.5,
-              color: Color(0xFF334155),
+              color: AppColors.of(context).body,
             ),
           ),
           const SizedBox(height: 12),
@@ -53,7 +54,7 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
                 for (final o in _def.options(track))
                   Card(
                     elevation: 0,
-                    color: Colors.white,
+                    color: AppColors.of(context).card,
                     margin: const EdgeInsets.only(bottom: 8),
                     child: RadioListTile<String>(
                       value: o.id,
@@ -72,7 +73,8 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
               margin: const EdgeInsets.only(top: 4),
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: const Color(0xFFF3E8FD),
+                color: AppColors.of(context)
+                    .tint(const Color(0xFF7E22CE), const Color(0xFFF3E8FD)),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Text(
@@ -92,10 +94,10 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
             child: const Text('Save my choice'),
           ),
           const SizedBox(height: 8),
-          const Text(
+          Text(
             'You can change this at any time in Settings. Lessons about every other group stay open in Explore.',
             textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 12, color: Color(0xFF64748B)),
+            style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
           ),
         ],
       ),
