@@ -347,4 +347,21 @@ void main() {
     ));
     expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
   });
+
+  testWidgets('lesson text shows italics, bold and headings without markdown marks', (tester) async {
+    await tester.pumpWidget(const MaterialApp(
+      home: Scaffold(
+        body: RichMarkdown("## The Sunni list\n\nAl-Kulayni's *al-Kafi* and **the *Muqaddima* of Ibn Khaldun**.\n\n- one\n- two"),
+      ),
+    ));
+    final all = tester
+        .widgetList<RichText>(find.byType(RichText))
+        .map((r) => r.text.toPlainText())
+        .join('|');
+    expect(all, contains('The Sunni list'));
+    expect(all, contains("Al-Kulayni's al-Kafi and the Muqaddima of Ibn Khaldun."));
+    expect(all, isNot(contains('*')));
+    expect(all, isNot(contains('#')));
+    expect(all, contains('two'));
+  });
 }

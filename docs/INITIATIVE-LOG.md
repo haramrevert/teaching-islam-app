@@ -14,6 +14,9 @@ Each entry names the audit item it closes.
   browser. A quote without its own link falls back to the book's link. Added the
   `url_launcher` package and the Android entry that lets the app open https links on
   Android 11 and later. The About page's GitHub address uses the same link.
+- **F2, italics and headings:** lesson text now renders `*italic*` (book titles),
+  `## ` headings and `- ` lists instead of showing the raw marks. Checked every
+  markdown field in all lessons: no stray `*` is left after rendering.
 
 ### "About this app" page (suggested by the lesson-writing thread)
 - **What:** Settings now has an "About this app" entry. The page says in plain words
