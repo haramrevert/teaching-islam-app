@@ -250,7 +250,7 @@ source from each school's own usul (for example al-Sarakhsi's Usul or al-Jassas'
 Hanafis, al-Qarafi's Sharh Tanqih al-Fusul for the Malikis, al-Shafi'i's al-Risala for the Shafi'is,
 which the lesson already cites elsewhere).
 
-**Status: fixed on `claude/lessons-batch-5` (cb335eb), lands with the batch 5 PR.** Checked: the
+**Status: fixed in PR #35 (batch 5, commit cb335eb).** Checked: the
 lesson now quotes al-Sarakhsi's Usul (1/144, 1/341, 1/360), al-Qarafi's Sharh Tanqih al-Fusul (pp.
 379, 387) and al-Risala (p. 464). All 30 quotes in the lesson match the OpenITI copies word for word.
 The page links follow fixed offsets (Sarakhsi -8, Qarafi -2, Risala +85), and shamela 6301/352 = 1/360
@@ -258,7 +258,30 @@ and 21813/385 = p. 387 were opened and confirmed. The lesson keeps 4 open issues
 `sourced` (the Hanafi general order still rests on a report about Abu Hanifa; Maliki general order
 via Ibn Khaldun and Ibn al-Qayyim); that matches the F11 definition, which allows listed open issues.
 
+### F23. A consistency case in usul-al-fiqh.methods.1 is reported but not flagged (writer, P3)
+The lesson reports al-Qarafi's charge that al-Juwayni and al-Ghazali condemned the Malikis for the
+unrestricted benefit (al-maslaha al-mursala) yet went further than the Malikis in their own books. That
+fits the project's consistency-flag rule (a standard applied to others and dropped for one's own
+school). Suggest a consistencyNote naming al-Qarafi as the source of the charge, with al-Ghazali's own
+necessity passage beside it. Al-Sarakhsi's use of al-Shafi'i's own "I deem it better" can stay as
+reported, since that usage may be the "stronger proof" sense al-Ghazali accepts. A judgment call for the
+writer, not a correctness problem.
+
+**Status: deferred by the writer.** The note would rest on al-Qarafi's summary alone, since al-Ghiyathi
+and Shifa' al-Ghalil aren't quoted yet. The charge is already reported as his claim and listed in
+openIssues. The writer will add the note once those passages are cut and checked.
+
 ## Open branches checked
+
+- PR #35 (lessons batch 5: hadith-sciences.transmission.1, tafsir.comparing.2, usul-al-fiqh.methods.1,
+  plus the F22 fix): schema valid, no missing glossary terms. 166 quotes checked against OpenITI: 162
+  match word for word. The other 4 are copy differences, not lesson errors: the al-Murtada footnote on
+  al-Ri'aya p. 64 (an editor's note missing from the OpenITI text, already in openIssues) twice, and
+  al-Risala pp. 504-505 twice, where the OpenITI copy has a "[ص: 505]" page marker mid-sentence.
+  New books mapped: al-Mustasfa (Shamela 5459, offset -2), al-'Udda and al-Sara'ir (OpenITI Shia
+  copies; their lib.eshia.ir page numbers were read on the owner's PC and can't be opened from here).
+  Page links follow fixed offsets per book; shamela 5459/171 = p. 173 and 6301/571 = 2/200 were opened
+  and match. The prose is descriptive throughout. One suggestion: F23.
 
 - Batches 3 and 4 (#29, #31, merged): schema valid; every term has a glossary record. All quotes from
   OpenITI books match, including the new books al-Risala of al-Shafi'i, al-Muhalla, al-Kafi of Ibn
