@@ -63,11 +63,8 @@ ones marked ✓; run it locally before pushing.
   rules on top of `flutter_lints` (single quotes, relative imports, `final` locals,
   awaited futures, declared return types, no dynamic calls). Fix a lint rather than
   silencing it; an `// ignore:` needs a comment saying why.
-- ✓ **New Dart files** must be formatted with `dart format` (the build check fails
-  otherwise). Older files predate the rule and are not formatted yet: don't run
-  `dart format` on them in a feature branch, because a whole-file reformat
-  conflicts with every other open branch. They will be formatted in one
-  formatting-only pull request when no other work is open.
+- ✓ **All Dart files** are formatted with `dart format lib test` (the build check
+  fails otherwise). Format before committing, so diffs stay small.
 - **Layout**: screens of a feature live together in `lib/features/<feature>/`;
   shared models in `lib/models/`, loading in `lib/data/`, app state in
   `lib/state/`, reusable widgets in `lib/widgets/`. File names are `snake_case.dart`.
@@ -81,8 +78,8 @@ ones marked ✓; run it locally before pushing.
 
 | Check | What it runs | Required to merge |
 |---|---|---|
-| **build** | lesson content check, `flutter analyze`, format of new Dart files, `flutter test`, APK | yes |
-| **conventions** | `tool/check_conventions.py`: branch, title, description, CHANGELOG, forbidden files | shown on the pull request |
+| **build** | lesson content check, `flutter analyze`, `dart format` of all Dart files, `flutter test`, APK | yes |
+| **conventions** | `tool/check_conventions.py`: branch, title, description, CHANGELOG, forbidden files | yes (once added to the main ruleset) |
 
 Before pushing, run locally:
 
@@ -90,7 +87,7 @@ Before pushing, run locally:
 python3 tool/check_content.py        # lessons (pip install jsonschema)
 python3 tool/check_conventions.py    # files vs origin/main
 flutter analyze && flutter test
-dart format <new .dart files>
+dart format lib test
 ```
 
 ## Versions and releases

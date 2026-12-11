@@ -6,6 +6,12 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### All Dart code formatted
+- With no other pull request open and no other thread working, ran `dart format lib test` once over the whole
+  codebase (layout only; two `if` statements in a test got braces because the new layout needed them), and the
+  build check now fails on unformatted Dart files. Branches made before this should merge `main` and run
+  `dart format lib test`, then keep their own version of each conflict.
+
 ### Written conventions and a conventions check
 - Owner asked for one agent to make sure git procedure and coding conventions are followed. Wrote the conventions
   that the first 40 pull requests already followed into `CONTRIBUTING.md`, and added `tool/check_conventions.py`

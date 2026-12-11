@@ -178,10 +178,12 @@ void main() {
     test('every roadmap lesson and choice exists', () {
       for (final stage in repo.roadmap) {
         for (final step in stage.steps) {
-          if (step.lessonId != null)
+          if (step.lessonId != null) {
             expect(() => repo.lessonNow(step.lessonId!), returnsNormally);
-          if (step.choice != null)
+          }
+          if (step.choice != null) {
             expect(choices.containsKey(step.choice), isTrue);
+          }
         }
       }
     });
