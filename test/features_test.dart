@@ -261,7 +261,7 @@ void main() {
         ),
       ));
       expect(find.text('Eating camel meat'), findsOneWidget);
-      await tester.tap(find.bySemanticsLabel(RegExp(r"^Hanbali, Eating camel meat")));
+      await tester.tap(find.bySemanticsLabel(RegExp(r"^Hanbali, Eating camel meat: Breaks wudu")));
       await tester.pumpAndSettle();
       expect(find.text('Hanbali · Eating camel meat'), findsOneWidget);
       expect(find.textContaining('وأكل لحم الإبل'), findsOneWidget);

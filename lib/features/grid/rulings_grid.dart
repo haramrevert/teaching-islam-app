@@ -54,6 +54,7 @@ class RulingsGrid {
     required this.note,
     required this.schools,
     required this.rows,
+    this.labels = const {},
   });
 
   factory RulingsGrid.fromJson(Map<String, dynamic> json) => RulingsGrid(
@@ -63,6 +64,7 @@ class RulingsGrid {
     note: json['note'] as String?,
     schools: (json['schools'] as List).cast<String>(),
     rows: (json['rows'] as List).map((r) => GridRow.fromJson(r as Map<String, dynamic>)).toList(),
+    labels: ((json['labels'] as Map?) ?? const {}).cast<String, String>(),
   );
 
   final String lessonId;
@@ -75,6 +77,11 @@ class RulingsGrid {
   /// Madhab ids, in column order.
   final List<String> schools;
   final List<GridRow> rows;
+
+  /// What each mark means for this topic, e.g. 'yes' -> 'Breaks wudu'.
+  final Map<String, String> labels;
+
+  String label(String verdict) => labels[verdict] ?? _verdictLong[verdict] ?? verdict;
 
   /// The quote behind a cell, from the lesson's positions block.
   Map<String, dynamic>? citation(Lesson lesson, String school, GridCell cell) {
@@ -215,7 +222,7 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   _Mark(verdict: cell.verdict, color: widget.section.color),
                   const SizedBox(width: 8),
                   Text(
-                    _verdictLong[cell.verdict] ?? cell.verdict,
+                    widget.grid.label(cell.verdict),
                     style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: _ink),
                   ),
                 ],
@@ -282,7 +289,7 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   children: [
                     _Mark(verdict: v, color: color, small: true),
                     const SizedBox(width: 4),
-                    Text(_verdictLong[v]!, style: const TextStyle(fontSize: 12, color: _muted)),
+                    Text(grid.label(v), style: const TextStyle(fontSize: 12, color: _muted)),
                   ],
                 ),
             ],
@@ -339,7 +346,7 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                           button: true,
                           label:
                               '${schoolNames[s]}, ${row.label}: '
-                              '${_verdictLong[row.cells[s]?.verdict ?? 'none']}',
+                              '${grid.label(row.cells[s]?.verdict ?? 'none')}',
                           child: InkWell(
                             onTap: () => _open(s, row),
                             child: ExcludeSemantics(
