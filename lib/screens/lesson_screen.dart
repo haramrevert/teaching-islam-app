@@ -85,6 +85,10 @@ class LessonScreen extends StatelessWidget {
                     ),
                 ]),
               ],
+              if (lesson.openIssues.isNotEmpty && !lesson.isPlaceholder) ...[
+                const SizedBox(height: 8),
+                _OpenIssues(issues: lesson.openIssues),
+              ],
               const SizedBox(height: 24),
               _DoneButton(lessonId: lesson.id, color: section.color),
             ]),
@@ -133,8 +137,8 @@ class _StatusBanner extends StatelessWidget {
     final text = switch (status) {
       'placeholder' => 'Placeholder: this lesson is not written yet.',
       'broken' => 'This lesson could not be loaded.',
-      'draft' => 'Draft: some sources in this lesson still need checking.',
-      _ => 'Sourced, awaiting final review.',
+      'draft' => 'Draft: some quotes in this lesson still need checking.',
+      _ => 'Sourced: every quote is checked against its edition. What is still open is listed at the end.',
     };
     return Container(
       margin: const EdgeInsets.only(bottom: 16),
@@ -169,6 +173,38 @@ class _TermLabel extends StatelessWidget {
             style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 17, height: 1.5)),
         Text(t.transliteration, style: const TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic)),
       ],
+    );
+  }
+}
+
+/// The lesson's open issues, so the learner can see what has not been checked yet.
+class _OpenIssues extends StatelessWidget {
+  const _OpenIssues({required this.issues});
+
+  final List<String> issues;
+
+  @override
+  Widget build(BuildContext context) {
+    const muted = Color(0xFF475569);
+    return Theme(
+      data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+      child: ExpansionTile(
+        tilePadding: EdgeInsets.zero,
+        childrenPadding: const EdgeInsets.only(bottom: 8),
+        leading: const Icon(Icons.fact_check_outlined, color: muted),
+        title: Text('Still being checked (${issues.length})',
+            style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: muted)),
+        children: [
+          for (final i in issues)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const Text('•  ', style: TextStyle(color: muted)),
+                Expanded(child: Text(i, style: const TextStyle(fontSize: 13, height: 1.45, color: muted))),
+              ]),
+            ),
+        ],
+      ),
     );
   }
 }

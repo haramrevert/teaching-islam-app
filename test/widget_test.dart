@@ -304,6 +304,26 @@ void main() {
     expect(find.textContaining('The things that break wudu'), findsOneWidget);
   });
 
+  testWidgets('a sourced lesson lists what is still being checked at the end', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('fiqh.purity.1'));
+    expect(lesson!.openIssues, isNotEmpty);
+    await tester.pumpWidget(ContentScope(
+      content: content,
+      child: TrackScope(
+        track: Track()..muslim = 'yes',
+        child: MaterialApp(home: LessonScreen(section: content.section('fiqh'), lesson: lesson)),
+      ),
+    ));
+    final label = find.text('Still being checked (${lesson.openIssues.length})');
+    await tester.scrollUntilVisible(label, 400, scrollable: find.byType(Scrollable).first);
+    await tester.tap(label);
+    await tester.pumpAndSettle();
+    expect(find.text(lesson.openIssues.first), findsOneWidget);
+  });
+
   testWidgets('a closed stage stays closed after scrolling it off screen', (tester) async {
     tester.view.physicalSize = const Size(390, 500);
     tester.view.devicePixelRatio = 1;
