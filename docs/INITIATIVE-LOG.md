@@ -6,6 +6,25 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Merging pull requests overnight (merge steward)
+- **What:** at the owner's request, one Claude thread merged the overnight pull requests so
+  they did not pile up. Rule followed: squash-merge only when the "build" check is green;
+  before merging, bring the branch up to date with `main` by a merge (never a force-push),
+  then run `flutter analyze` and `flutter test` locally.
+- **Merged so far (in order):** #11, #12, #10, #22, #13, #20, #24, #14, #21, #15, #18, #16, #23.
+  The running list with times is in the project folder (`overnight/merge-log.md`).
+- **Judgment calls:**
+  - The fixer's stacked PRs (#12 to #19) were merged one at a time in the fixer's order,
+    so each fix stays its own commit on `main`.
+  - Conflicts in `CHANGELOG.md` and this log: both sides' lines kept.
+  - The al-Shahrastani quote in `fiqh.madhabs.7` had been corrected twice with different
+    spellings. Kept the one that matches the linked Shamela page (book 11812, page 191):
+    a comma after بالقذة and الاعتزال without a hamza.
+  - **Mistake, fixed here:** an automatic conflict resolution while updating #15 and #16
+    repeated the line "Collection accepted by: ..." under hadith blocks, so it showed
+    three times. This PR removes the copies and adds a test that fails if it happens again.
+    Code conflicts are now resolved by hand only.
+
 ### Build: cache Gradle downloads
 - Two APK builds failed tonight because Maven Central answered "429 Too Many Requests"
   while Gradle downloaded its plugins. The build now caches Gradle downloads
