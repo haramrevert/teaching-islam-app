@@ -16,6 +16,8 @@ an APK on the GitHub Releases page.
   headings and bullet lists.
 
 ### Lessons
+- "Twelvers, Zaydis and Ismailis": how the Shia branches split over the imamate, with al-Hadi ila al-Haqq
+  on the Zaydi imam, al-Shahrastani on Isma'il, al-Saduq's list of the twelve and al-Kafi on the occultation.
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
