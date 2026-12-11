@@ -366,6 +366,7 @@ class _Hadith extends StatelessWidget {
         if (accepted.isNotEmpty)
           Text('Collection accepted by: ${accepted.join(', ')}',
               style: const TextStyle(fontSize: 13, color: _muted)),
+        if (source['url'] is String) OpenPageLink(url: source['url'] as String),
       ],
     ));
   }
@@ -413,6 +414,11 @@ class _PositionsState extends State<_Positions> {
         const SizedBox(height: 4),
         Text('Source: ${evidence.map((c) => citationLabel(c, widget.content)).join('; ')}',
             style: const TextStyle(fontSize: 12, color: _muted)),
+        for (final url in {
+          for (final c in evidence)
+            if ((c['url'] ?? widget.content.books[c['book'] ?? c['collection']]?.url) case final String u) u,
+        })
+          OpenPageLink(url: url),
       ];
     }
     return [
