@@ -14,20 +14,29 @@ const _line = Color(0xFFE2E8F0);
 
 /// One cell: what a school's manual says about one item.
 class GridCell {
-  const GridCell({required this.verdict, this.source, this.note});
+  const GridCell({required this.verdict, this.source, this.block, this.note, this.find});
 
   factory GridCell.fromJson(Map<String, dynamic> json) => GridCell(
     verdict: json['v'] as String,
     source: json['source'] as int?,
+    block: json['block'] as int?,
     note: json['note'] as String?,
+    find: json['find'] as String?,
   );
 
   /// 'yes', 'if' (under conditions), 'no', or 'none' (not on the manual's list).
   final String verdict;
 
-  /// Index of the quote in the school's position, in the positions block.
+  /// Index of the quote: in the school's position of the positions block, or in the
+  /// `sources` of [block] when that block is not a positions block.
   final int? source;
+
+  /// The block the quote is in, when it is not the block the grid sits above.
+  final int? block;
   final String? note;
+
+  /// Words the quote contains; a test checks them so a lesson edit cannot move the quote unseen.
+  final String? find;
 }
 
 class GridRow {
@@ -83,11 +92,17 @@ class RulingsGrid {
 
   String label(String verdict) => labels[verdict] ?? _verdictLong[verdict] ?? verdict;
 
-  /// The quote behind a cell, from the lesson's positions block.
+  /// The quote behind a cell: from the school's position in a positions block, or from a
+  /// block's `sources`.
   Map<String, dynamic>? citation(Lesson lesson, String school, GridCell cell) {
-    if (cell.source == null || block >= lesson.blocks.length) return null;
-    final positions = ((lesson.blocks[block]['positions'] as List?) ?? const [])
-        .cast<Map<String, dynamic>>();
+    final at = cell.block ?? block;
+    if (cell.source == null || at >= lesson.blocks.length) return null;
+    final b = lesson.blocks[at];
+    if (b['positions'] == null) {
+      final sources = ((b['sources'] as List?) ?? const []).cast<Map<String, dynamic>>();
+      return cell.source! < sources.length ? sources[cell.source!] : null;
+    }
+    final positions = (b['positions'] as List).cast<Map<String, dynamic>>();
     for (final p in positions) {
       final held = (p['heldBy'] as List).cast<Map<String, dynamic>>();
       if (held.any((g) => g['madhab'] == school)) {
