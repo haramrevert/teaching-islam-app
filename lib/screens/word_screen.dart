@@ -4,6 +4,7 @@ import '../features/quran/root_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../widgets/blocks.dart';
+import '../theme/app_colors.dart';
 
 /// Word study page. Shows the word in Arabic, transliteration and English
 /// (from assets/content/terms.json), its root and its place in the Quran;
@@ -27,7 +28,8 @@ class WordScreen extends StatelessWidget {
     const indigo = Color(0xFF4338CA);
     final term = ContentScope.of(context).terms[termId];
     return Scaffold(
-      backgroundColor: const Color(0xFFE8EDFF),
+      backgroundColor: AppColors.of(context)
+          .tint(indigo, const Color(0xFFE8EDFF)),
       appBar: AppBar(
         backgroundColor: indigo,
         foregroundColor: Colors.white,
@@ -39,7 +41,7 @@ class WordScreen extends StatelessWidget {
           if (term != null)
             Card(
               elevation: 0,
-              color: Colors.white,
+              color: AppColors.of(context).card,
               margin: const EdgeInsets.only(bottom: 16),
               child: Padding(
                 padding: const EdgeInsets.all(16),
@@ -53,22 +55,23 @@ class WordScreen extends StatelessWidget {
               ),
             ),
           QuranRootSection(termId: termId),
-          const Text(
+          Text(
             'The rest of this word page is not filled in yet.',
-            style: TextStyle(fontSize: 14, color: Color(0xFF475569)),
+            style: TextStyle(fontSize: 14, color: AppColors.of(context).muted),
           ),
           const SizedBox(height: 12),
           for (final (title, body) in _parts)
             Card(
               elevation: 0,
-              color: Colors.white,
+              color: AppColors.of(context).card,
               margin: const EdgeInsets.only(bottom: 10),
               child: ListTile(
                 title: Text(
                   title,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontWeight: FontWeight.w700,
-                    color: indigo,
+                    color: AppColors.of(context)
+                        .readable(indigo, const Color(0xFFE8EDFF)),
                   ),
                 ),
                 subtitle: Text(body),

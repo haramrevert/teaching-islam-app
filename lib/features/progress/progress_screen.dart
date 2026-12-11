@@ -5,9 +5,7 @@ import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
 import '../../state/track.dart';
 import '../review/review_store.dart';
-
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF64748B);
+import '../../theme/app_colors.dart';
 
 /// The lesson id inside a question id (`q:<lesson>:<n>` or `p:<lesson>:<n>`).
 String? lessonOfQuestion(String questionId) {
@@ -87,24 +85,30 @@ class _Stat extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: const Color(0xFFF8FAFC),
+        color: AppColors.of(context).subtle,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: const Color(0xFFE2E8F0)),
+        border: Border.all(color: AppColors.of(context).line),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
             value,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 28,
               fontWeight: FontWeight.w700,
-              color: _ink,
+              color: AppColors.of(context).ink,
             ),
           ),
-          Text(label, style: const TextStyle(fontSize: 14, color: _ink)),
-          const SizedBox(height: 2),
-          Text(of, style: const TextStyle(fontSize: 12, color: _muted)),
+          Text(
+            label,
+            style: TextStyle(fontSize: 14, color: AppColors.of(context).ink),
+          ),
+          SizedBox(height: 2),
+          Text(
+            of,
+            style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
+          ),
         ],
       ),
     );
@@ -117,8 +121,8 @@ class _Legend extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const c = Color(0xFF475569);
-    return const Wrap(
+    final c = AppColors.of(context).muted;
+    return Wrap(
       spacing: 16,
       runSpacing: 6,
       children: [
@@ -151,7 +155,10 @@ class _Key extends StatelessWidget {
     children: [
       tile,
       const SizedBox(width: 6),
-      Text(text, style: const TextStyle(fontSize: 12, color: _muted)),
+      Text(
+        text,
+        style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
+      ),
     ],
   );
 }
@@ -174,7 +181,7 @@ class _Tile extends StatelessWidget {
         color: state == _State.read ? color : Colors.transparent,
         borderRadius: BorderRadius.circular(4),
         border: Border.all(
-          color: state == _State.planned ? color.withValues(alpha: 0.3) : color,
+          color: state == _State.planned ? color.withValues(alpha: 0.4) : color,
           width: state == _State.planned ? 1 : 2,
         ),
       ),
@@ -206,9 +213,9 @@ class _SectionMap extends StatelessWidget {
       margin: const EdgeInsets.only(top: 10),
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.of(context).card,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: section.tint),
+        border: Border.all(color: section.tintIn(context)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -227,16 +234,19 @@ class _SectionMap extends StatelessWidget {
               Expanded(
                 child: Text(
                   section.title,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w600,
-                    color: _ink,
+                    color: AppColors.of(context).ink,
                   ),
                 ),
               ),
               Text(
                 '$read of ${ids.length} read',
-                style: const TextStyle(fontSize: 13, color: _muted),
+                style: TextStyle(
+                  fontSize: 13,
+                  color: AppColors.of(context).muted,
+                ),
               ),
             ],
           ),
@@ -257,7 +267,10 @@ class _SectionMap extends StatelessWidget {
             const SizedBox(height: 8),
             Text(
               '$known ${known == 1 ? 'question' : 'questions'} you know from here',
-              style: const TextStyle(fontSize: 12, color: _muted),
+              style: TextStyle(
+                fontSize: 12,
+                color: AppColors.of(context).muted,
+              ),
             ),
           ],
         ],
@@ -304,7 +317,11 @@ class _LessonTile extends StatelessWidget {
           // few rows; every lesson is also reachable from Explore with full-size rows.
           child: Padding(
             padding: const EdgeInsets.all(3),
-            child: _Tile(color: section.color, state: state, size: 26),
+            child: _Tile(
+              color: AppColors.of(context).readable(section.color),
+              state: state,
+              size: 26,
+            ),
           ),
         ),
       ),

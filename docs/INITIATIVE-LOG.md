@@ -503,6 +503,18 @@ Each entry names the audit item it closes.
   - Grid cells may now point at a quote in another block of the lesson, and each cell stores the
     words it was matched on so a test catches a lesson edit that moves the quote.
 
+### Dark mode (improvements thread)
+- **What:** every screen now takes its neutral colours (page, card, text, lines) from one place,
+  `lib/theme/app_colors.dart`, with a light and a dark set. Settings > Reading has an Appearance
+  choice: Phone (default), Light, Dark.
+- **Judgment calls:**
+  - Default is to follow the phone, so nobody's app changes look unless their phone is in dark mode.
+  - The subject colours the owner approved are kept as they are for bars, dots and buttons. Where a
+    subject colour is used for text or icons in dark mode, it is lightened just enough to reach
+    4.5:1 contrast; a test checks this for every subject.
+  - App bars keep their subject colour with white text in both modes.
+  - The setting sits under Reading rather than its own page, next to the other comfort settings.
+
 ## Lessons batch 6 (2026-12-11, morning)
 
 - **What:** four lessons drawn from the forum-questions report (docs/forum-questions-report.md):

@@ -39,6 +39,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Dark mode. Settings > Reading > Appearance: follow the phone (default), light or dark. Subject colours
+  are adjusted in dark mode so text in them stays readable (4.5:1).
 - Library: a list of every book the lessons quote (oldest first, filter by school), a page for each
   book (author, death date in AH and CE, school, edition cited, link to read it online, and every
   lesson that quotes it), and a side-by-side comparison of any two books. "Library" cards in lessons

@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../widgets/blocks.dart';
 import 'reading_prefs.dart';
+import '../../theme/app_colors.dart';
 
 /// Settings for how lessons read, with a live preview of the Arabic, transliteration
 /// and English lines.
@@ -28,16 +29,19 @@ class ReadingScreen extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
-              color: Colors.white,
+              color: AppColors.of(context).card,
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: const Color(0xFFE2E8F0)),
+              border: Border.all(color: AppColors.of(context).line),
             ),
-            child: const Column(
+            child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
                   'Preview',
-                  style: TextStyle(fontSize: 12, color: Color(0xFF475569)),
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: AppColors.of(context).muted,
+                  ),
                 ),
                 SizedBox(height: 4),
                 ArabicTriad(phrase: _preview),
@@ -55,10 +59,10 @@ class ReadingScreen extends StatelessWidget {
             semanticFormatterCallback: (v) => 'Arabic size ${_percent(v)}',
             onChanged: prefs.setArabicScale,
           ),
-          const Text(
+          Text(
             'Arabic script needs to be larger than English to be as easy to read. '
             'This changes only the Arabic lines.',
-            style: TextStyle(fontSize: 13, color: Color(0xFF475569)),
+            style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
           ),
           const SizedBox(height: 24),
           SwitchListTile(
@@ -87,6 +91,38 @@ class ReadingScreen extends StatelessWidget {
               onChanged: prefs.setTextScale,
             ),
           ],
+          const SizedBox(height: 24),
+          const Text(
+            'Appearance',
+            style: TextStyle(fontWeight: FontWeight.w700),
+          ),
+          const SizedBox(height: 8),
+          SegmentedButton<ThemeMode>(
+            segments: const [
+              ButtonSegment(
+                value: ThemeMode.system,
+                label: Text('Phone'),
+                icon: Icon(Icons.brightness_auto),
+              ),
+              ButtonSegment(
+                value: ThemeMode.light,
+                label: Text('Light'),
+                icon: Icon(Icons.light_mode),
+              ),
+              ButtonSegment(
+                value: ThemeMode.dark,
+                label: Text('Dark'),
+                icon: Icon(Icons.dark_mode),
+              ),
+            ],
+            selected: {prefs.themeMode},
+            onSelectionChanged: (s) => prefs.setThemeMode(s.single),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            '"Phone" follows the light or dark setting of your phone.',
+            style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
+          ),
           const SizedBox(height: 16),
           Align(
             alignment: Alignment.centerLeft,
@@ -114,7 +150,7 @@ class _Heading extends StatelessWidget {
       Expanded(
         child: Text(title, style: const TextStyle(fontWeight: FontWeight.w700)),
       ),
-      Text(value, style: const TextStyle(color: Color(0xFF475569))),
+      Text(value, style: TextStyle(color: AppColors.of(context).muted)),
     ],
   );
 }

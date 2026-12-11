@@ -3,10 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/content_repository.dart';
 import '../../main.dart';
 import '../../models/content.dart';
+import '../../theme/app_colors.dart';
 import 'library.dart';
-
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF475569);
 
 /// One author on the timeline, with the books of theirs the lessons quote.
 class TimelineEntry {
@@ -107,7 +105,7 @@ class _TimelineScreenState extends State<TimelineScreen> {
     }
 
     return Scaffold(
-      backgroundColor: library.tint,
+      backgroundColor: library.tintIn(context),
       appBar: AppBar(
         backgroundColor: library.color,
         foregroundColor: Colors.white,
@@ -148,7 +146,10 @@ class _TimelineScreenState extends State<TimelineScreen> {
             child: Text(
               '${shown.length} ${shown.length == 1 ? 'scholar' : 'scholars'} by year of death. '
               'The colour is the field where the lessons quote them most.',
-              style: const TextStyle(fontSize: 13, color: _muted),
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
             ),
           ),
           Expanded(
@@ -180,10 +181,10 @@ class _CenturyHeader extends StatelessWidget {
         header: true,
         child: Text(
           '${centuryLabel(century)}  ·  c. $ce CE',
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 13,
             fontWeight: FontWeight.w700,
-            color: _muted,
+            color: AppColors.of(context).muted,
           ),
         ),
       ),
@@ -203,7 +204,9 @@ class _EntryTile extends StatelessWidget {
     final color = main == null
         ? const Color(0xFF94A3B8)
         : content.section(main).color;
-    final textColor = main == null ? _muted : content.section(main).ink;
+    final textColor = main == null
+        ? AppColors.of(context).muted
+        : content.section(main).inkIn(context);
     final fieldNames = [
       for (final id
           in (entry.sectionQuotes.keys.toList()..sort(
@@ -223,10 +226,10 @@ class _EntryTile extends StatelessWidget {
               child: Text(
                 '${entry.died}',
                 textAlign: TextAlign.right,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 13,
                   fontWeight: FontWeight.w600,
-                  color: _ink,
+                  color: AppColors.of(context).ink,
                 ),
               ),
             ),
@@ -236,7 +239,7 @@ class _EntryTile extends StatelessWidget {
             child: Stack(
               alignment: Alignment.topCenter,
               children: [
-                Container(width: 2, color: const Color(0xFFCBD5E1)),
+                Container(width: 2, color: AppColors.of(context).line),
                 Padding(
                   padding: const EdgeInsets.only(top: 16),
                   child: Container(
@@ -245,7 +248,10 @@ class _EntryTile extends StatelessWidget {
                     decoration: BoxDecoration(
                       color: color,
                       shape: BoxShape.circle,
-                      border: Border.all(color: Colors.white, width: 2),
+                      border: Border.all(
+                        color: AppColors.of(context).card,
+                        width: 2,
+                      ),
                     ),
                   ),
                 ),
@@ -255,7 +261,7 @@ class _EntryTile extends StatelessWidget {
           Expanded(
             child: Card(
               elevation: 0,
-              color: Colors.white,
+              color: AppColors.of(context).card,
               margin: const EdgeInsets.only(bottom: 8),
               child: InkWell(
                 borderRadius: BorderRadius.circular(12),
@@ -269,15 +275,18 @@ class _EntryTile extends StatelessWidget {
                     children: [
                       Text(
                         entry.author,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 15,
                           fontWeight: FontWeight.w700,
-                          color: _ink,
+                          color: AppColors.of(context).ink,
                         ),
                       ),
                       Text(
                         'd. ${entry.died} AH (${ceYears(entry.died)} CE)',
-                        style: const TextStyle(fontSize: 12.5, color: _muted),
+                        style: TextStyle(
+                          fontSize: 12.5,
+                          color: AppColors.of(context).muted,
+                        ),
                       ),
                       const SizedBox(height: 4),
                       for (final b in entry.books)
@@ -291,7 +300,10 @@ class _EntryTile extends StatelessWidget {
                       if (entry.books.first.school != null)
                         Text(
                           entry.books.first.school!,
-                          style: const TextStyle(fontSize: 12.5, color: _muted),
+                          style: TextStyle(
+                            fontSize: 12.5,
+                            color: AppColors.of(context).muted,
+                          ),
                         ),
                       if (fieldNames.isNotEmpty)
                         Text(

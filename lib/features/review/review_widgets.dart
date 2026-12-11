@@ -4,6 +4,7 @@ import '../../state/track.dart';
 import '../practice/practice_screen.dart';
 import '../practice/question.dart';
 import 'review_store.dart';
+import '../../theme/app_colors.dart';
 
 const _accent = Color(0xFF7E22CE);
 const _tint = Color(0xFFF3E8FD);
@@ -66,10 +67,14 @@ class ReviewEntryCard extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(top: 12),
       child: Material(
-        color: due > 0 ? Colors.white : _tint,
+        color: due > 0
+            ? AppColors.of(context).card
+            : AppColors.of(context).tint(_accent, _tint),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(16),
-          side: const BorderSide(color: Color(0xFFE9D5FF)),
+          side: BorderSide(
+            color: AppColors.of(context).tint(_accent, const Color(0xFFE9D5FF)),
+          ),
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(16),
@@ -78,7 +83,10 @@ class ReviewEntryCard extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
             child: Row(
               children: [
-                const Icon(Icons.replay, color: _accent),
+                Icon(
+                  Icons.replay,
+                  color: AppColors.of(context).readable(_accent, _tint),
+                ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(
@@ -88,25 +96,29 @@ class ReviewEntryCard extends StatelessWidget {
                         due > 0
                             ? 'Review $due question${due == 1 ? '' : 's'}'
                             : 'Review: all done for now',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontWeight: FontWeight.w700,
                           fontSize: 15,
-                          color: Color(0xFF0F172A),
+                          color: AppColors.of(context).ink,
                         ),
                       ),
                       Text(
                         due > 0
                             ? '${reviewMinutes(due)} · brings back what you learned before it fades'
                             : 'New questions come back here when they are due.',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 13,
-                          color: Color(0xFF475569),
+                          color: AppColors.of(context).muted,
                         ),
                       ),
                     ],
                   ),
                 ),
-                if (due > 0) const Icon(Icons.arrow_forward, color: _accent),
+                if (due > 0)
+                  Icon(
+                    Icons.arrow_forward,
+                    color: AppColors.of(context).readable(_accent, _tint),
+                  ),
               ],
             ),
           ),
@@ -137,7 +149,7 @@ class CheckYourselfCard extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Material(
-        color: Colors.white,
+        color: AppColors.of(context).card,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(14),
           side: BorderSide(color: color.withValues(alpha: 0.4)),
@@ -158,7 +170,10 @@ class CheckYourselfCard extends StatelessWidget {
             padding: const EdgeInsets.all(16),
             child: Row(
               children: [
-                Icon(Icons.quiz_outlined, color: color),
+                Icon(
+                  Icons.quiz_outlined,
+                  color: AppColors.of(context).readable(color),
+                ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(
@@ -169,21 +184,24 @@ class CheckYourselfCard extends StatelessWidget {
                         style: TextStyle(
                           fontWeight: FontWeight.w700,
                           fontSize: 15,
-                          color: color,
+                          color: AppColors.of(context).readable(color),
                         ),
                       ),
                       Text(
                         '${questions.length} question${questions.length == 1 ? '' : 's'}, '
                         '${reviewMinutes(questions.length)}. Optional, and it makes the lesson stick.',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 13,
-                          color: Color(0xFF475569),
+                          color: AppColors.of(context).muted,
                         ),
                       ),
                     ],
                   ),
                 ),
-                Icon(Icons.arrow_forward, color: color),
+                Icon(
+                  Icons.arrow_forward,
+                  color: AppColors.of(context).readable(color),
+                ),
               ],
             ),
           ),

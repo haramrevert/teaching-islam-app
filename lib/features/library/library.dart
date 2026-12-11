@@ -5,9 +5,7 @@ import '../../main.dart';
 import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
 import '../../widgets/blocks.dart';
-
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF475569);
+import '../../theme/app_colors.dart';
 
 /// The Common Era years a hijri year falls in. A hijri year is about 354 days, so it
 /// usually spans two CE years: 593 AH is "1196–97".
@@ -153,7 +151,10 @@ class _LibraryScreenState extends State<LibraryScreen> {
             padding: const EdgeInsets.fromLTRB(16, 0, 16, 4),
             child: Text(
               '${books.length} ${books.length == 1 ? 'book' : 'books'}, oldest first',
-              style: const TextStyle(fontSize: 13, color: _muted),
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
             ),
           ),
           Expanded(
@@ -222,19 +223,25 @@ class _BookTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       elevation: 0,
-      color: Colors.white,
+      color: AppColors.of(context).card,
       margin: const EdgeInsets.only(bottom: 8),
       child: ListTile(
         onTap: onTap,
         leading: picked == null
-            ? Icon(Icons.menu_book, color: color)
+            ? Icon(
+                Icons.menu_book,
+                color: AppColors.of(context).readable(color),
+              )
             : Icon(
                 picked! ? Icons.check_box : Icons.check_box_outline_blank,
-                color: color,
+                color: AppColors.of(context).readable(color),
               ),
         title: Text(
           book.title,
-          style: const TextStyle(fontWeight: FontWeight.w600, color: _ink),
+          style: TextStyle(
+            fontWeight: FontWeight.w600,
+            color: AppColors.of(context).ink,
+          ),
         ),
         subtitle: Text(
           [
@@ -274,7 +281,7 @@ class BookScreen extends StatelessWidget {
     final uses = bookUses(content)[bookId] ?? const <BookUse>[];
     final quotes = uses.fold<int>(0, (n, u) => n + u.quotes);
     return Scaffold(
-      backgroundColor: content.section('library').tint,
+      backgroundColor: content.section('library').tintIn(context),
       appBar: AppBar(
         backgroundColor: color,
         foregroundColor: Colors.white,
@@ -285,10 +292,10 @@ class BookScreen extends StatelessWidget {
         children: [
           Text(
             book.title,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 22,
               fontWeight: FontWeight.w700,
-              color: _ink,
+              color: AppColors.of(context).ink,
             ),
           ),
           const SizedBox(height: 12),
@@ -313,16 +320,16 @@ class BookScreen extends StatelessWidget {
             style: TextStyle(
               fontSize: 15,
               fontWeight: FontWeight.w700,
-              color: color,
+              color: AppColors.of(context).readable(color),
             ),
           ),
           const SizedBox(height: 8),
           for (final u in uses) _LessonUseTile(use: u),
           const SizedBox(height: 16),
-          const Text(
+          Text(
             'A fuller profile (why the book matters, how it is used, its strengths and '
             'weaknesses) is still to be written.',
-            style: TextStyle(fontSize: 13, color: _muted),
+            style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
           ),
         ],
       ),
@@ -381,10 +388,17 @@ class _Fact extends StatelessWidget {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: const TextStyle(fontSize: 12, color: _muted)),
+        Text(
+          label,
+          style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
+        ),
         Text(
           value,
-          style: const TextStyle(fontSize: 15, color: _ink, height: 1.4),
+          style: TextStyle(
+            fontSize: 15,
+            color: AppColors.of(context).ink,
+            height: 1.4,
+          ),
         ),
       ],
     ),
@@ -404,7 +418,7 @@ class _LessonUseTile extends StatelessWidget {
     final lesson = content.lessonNow(use.lessonId);
     return Card(
       elevation: 0,
-      color: Colors.white,
+      color: AppColors.of(context).card,
       margin: const EdgeInsets.only(bottom: 8),
       child: ListTile(
         leading: Container(
@@ -455,11 +469,16 @@ class CompareBooksScreen extends StatelessWidget {
         ? (ba.died! - bb.died!).abs()
         : null;
 
-    TableRow row(String label, String x, String y) =>
-        TableRow(children: [_cell(label, header: true), _cell(x), _cell(y)]);
+    TableRow row(String label, String x, String y) => TableRow(
+      children: [
+        _cell(context, label, header: true),
+        _cell(context, x),
+        _cell(context, y),
+      ],
+    );
 
     return Scaffold(
-      backgroundColor: content.section('library').tint,
+      backgroundColor: content.section('library').tintIn(context),
       appBar: AppBar(
         backgroundColor: color,
         foregroundColor: Colors.white,
@@ -470,9 +489,9 @@ class CompareBooksScreen extends StatelessWidget {
         children: [
           Container(
             decoration: BoxDecoration(
-              color: Colors.white,
+              color: AppColors.of(context).card,
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: const Color(0xFFE2E8F0)),
+              border: Border.all(color: AppColors.of(context).line),
             ),
             child: Table(
               columnWidths: const {
@@ -480,15 +499,15 @@ class CompareBooksScreen extends StatelessWidget {
                 1: FlexColumnWidth(1),
                 2: FlexColumnWidth(1),
               },
-              border: const TableBorder(
-                horizontalInside: BorderSide(color: Color(0xFFE2E8F0)),
+              border: TableBorder(
+                horizontalInside: BorderSide(color: AppColors.of(context).line),
               ),
               children: [
                 TableRow(
                   children: [
-                    _cell(''),
-                    _cell(ba.title, title: true),
-                    _cell(bb.title, title: true),
+                    _cell(context, ''),
+                    _cell(context, ba.title, title: true),
+                    _cell(context, bb.title, title: true),
                   ],
                 ),
                 row('Author', ba.author, bb.author),
@@ -509,7 +528,10 @@ class CompareBooksScreen extends StatelessWidget {
               gap == 0
                   ? 'Both authors died in the same hijri year.'
                   : 'The authors died $gap hijri years apart.',
-              style: const TextStyle(fontSize: 13, color: _muted),
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
             ),
           ],
           _group(context, 'Lessons that quote both', both, (id) {
@@ -546,17 +568,21 @@ class CompareBooksScreen extends StatelessWidget {
     );
   }
 
-  static Widget _cell(String text, {bool header = false, bool title = false}) =>
-      Padding(
-        padding: const EdgeInsets.all(10),
-        child: Text(
-          text,
-          style: TextStyle(
-            fontSize: header ? 12 : 13.5,
-            color: header ? _muted : _ink,
-            fontWeight: title ? FontWeight.w700 : FontWeight.normal,
-            height: 1.35,
-          ),
-        ),
-      );
+  static Widget _cell(
+    BuildContext context,
+    String text, {
+    bool header = false,
+    bool title = false,
+  }) => Padding(
+    padding: const EdgeInsets.all(10),
+    child: Text(
+      text,
+      style: TextStyle(
+        fontSize: header ? 12 : 13.5,
+        color: header ? AppColors.of(context).muted : AppColors.of(context).ink,
+        fontWeight: title ? FontWeight.w700 : FontWeight.normal,
+        height: 1.35,
+      ),
+    ),
+  );
 }

@@ -2,12 +2,10 @@ import 'package:material_ui/material_ui.dart';
 
 import '../reading/reading_prefs.dart';
 import 'quran_data.dart';
+import '../../theme/app_colors.dart';
 
-const _indigo = Color(0xFF4338CA);
-const _tint = Color(0xFFE8EDFF);
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF475569);
-const _line = Color(0xFFE2E8F0);
+const _indigoBase = Color(0xFF4338CA);
+const _tintBase = Color(0xFFE8EDFF);
 
 /// Makes the Quran data available to every screen.
 class QuranScope extends InheritedWidget {
@@ -48,7 +46,7 @@ class QuranRootSection extends StatelessWidget {
         final inQuran = r.occurrences.isNotEmpty;
         return Card(
           elevation: 0,
-          color: Colors.white,
+          color: AppColors.of(context).card,
           margin: const EdgeInsets.only(bottom: 10),
           child: InkWell(
             borderRadius: BorderRadius.circular(12),
@@ -60,11 +58,12 @@ class QuranRootSection extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  const Text(
+                  Text(
                     'Root and the Quran',
                     style: TextStyle(
                       fontWeight: FontWeight.w700,
-                      color: _indigo,
+                      color: AppColors.of(context)
+                          .readable(_indigoBase, _tintBase),
                     ),
                   ),
                   const SizedBox(height: 8),
@@ -76,21 +75,30 @@ class QuranRootSection extends StatelessWidget {
                               '${r.suraCount} sura${r.suraCount == 1 ? '' : 's'}, in '
                               '${r.forms.length} form${r.forms.length == 1 ? '' : 's'}.'
                         : 'No word from this root occurs in the Quran.',
-                    style: const TextStyle(fontSize: 14, color: _ink),
+                    style: TextStyle(
+                      fontSize: 14,
+                      color: AppColors.of(context).ink,
+                    ),
                   ),
                   if (inQuran) ...[
                     const SizedBox(height: 6),
-                    const Row(
+                    Row(
                       children: [
                         Text(
                           'See every verse',
                           style: TextStyle(
-                            color: _indigo,
+                            color: AppColors.of(context)
+                                .readable(_indigoBase, _tintBase),
                             fontWeight: FontWeight.w600,
                           ),
                         ),
                         SizedBox(width: 4),
-                        Icon(Icons.arrow_forward, size: 18, color: _indigo),
+                        Icon(
+                          Icons.arrow_forward,
+                          size: 18,
+                          color: AppColors.of(context)
+                              .readable(_indigoBase, _tintBase),
+                        ),
                       ],
                     ),
                   ],
@@ -127,23 +135,23 @@ class _RootLines extends StatelessWidget {
             fontFamily: 'NotoNaskhArabic',
             fontSize: arabicSize(context, 30),
             height: 1.6,
-            color: _ink,
+            color: AppColors.of(context).ink,
           ),
         ),
         Text(
           root.transliteration,
           textAlign: align,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 15,
             fontStyle: FontStyle.italic,
-            color: Color(0xFF334155),
+            color: AppColors.of(context).body,
           ),
         ),
         if (root.meaning != null)
           Text(
             root.meaning!,
             textAlign: align,
-            style: const TextStyle(fontSize: 15, color: _ink),
+            style: TextStyle(fontSize: 15, color: AppColors.of(context).ink),
           ),
       ],
     );
@@ -181,9 +189,9 @@ class _RootScreenState extends State<RootScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: _tint,
+      backgroundColor: AppColors.of(context).tint(_indigoBase, _tintBase),
       appBar: AppBar(
-        backgroundColor: _indigo,
+        backgroundColor: _indigoBase,
         foregroundColor: Colors.white,
         title: Text(
           'Root ${widget.root}',
@@ -210,7 +218,7 @@ class _RootScreenState extends State<RootScreen> {
     margin: const EdgeInsets.only(bottom: 12),
     padding: const EdgeInsets.all(16),
     decoration: BoxDecoration(
-      color: Colors.white,
+      color: AppColors.of(context).card,
       borderRadius: BorderRadius.circular(12),
     ),
     child: Column(
@@ -223,10 +231,10 @@ class _RootScreenState extends State<RootScreen> {
     padding: const EdgeInsets.only(bottom: 8),
     child: Text(
       text,
-      style: const TextStyle(
+      style: TextStyle(
         fontWeight: FontWeight.w700,
         fontSize: 15,
-        color: _indigo,
+        color: AppColors.of(context).readable(_indigoBase, _tintBase),
       ),
     ),
   );
@@ -263,22 +271,26 @@ class _RootScreenState extends State<RootScreen> {
                     ),
                     padding: const EdgeInsets.symmetric(vertical: 10),
                     decoration: BoxDecoration(
-                      color: Colors.white,
+                      color: AppColors.of(context).card,
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Column(
                       children: [
                         Text(
                           '$n',
-                          style: const TextStyle(
+                          style: TextStyle(
                             fontSize: 22,
                             fontWeight: FontWeight.w800,
-                            color: _indigo,
+                            color: AppColors.of(context)
+                                .readable(_indigoBase, _tintBase),
                           ),
                         ),
                         Text(
                           label,
-                          style: const TextStyle(fontSize: 13, color: _muted),
+                          style: TextStyle(
+                            fontSize: 13,
+                            color: AppColors.of(context).muted,
+                          ),
                         ),
                       ],
                     ),
@@ -292,8 +304,10 @@ class _RootScreenState extends State<RootScreen> {
             for (final f in forms)
               Container(
                 padding: const EdgeInsets.symmetric(vertical: 8),
-                decoration: const BoxDecoration(
-                  border: Border(bottom: BorderSide(color: _line)),
+                decoration: BoxDecoration(
+                  border: Border(
+                    bottom: BorderSide(color: AppColors.of(context).line),
+                  ),
                 ),
                 child: Row(
                   children: [
@@ -309,15 +323,15 @@ class _RootScreenState extends State<RootScreen> {
                               fontFamily: 'NotoNaskhArabic',
                               fontSize: arabicSize(context, 20),
                               height: 1.6,
-                              color: _ink,
+                              color: AppColors.of(context).ink,
                             ),
                           ),
                           Text(
                             f.transliteration,
-                            style: const TextStyle(
+                            style: TextStyle(
                               fontSize: 14,
                               fontStyle: FontStyle.italic,
-                              color: Color(0xFF334155),
+                              color: AppColors.of(context).body,
                             ),
                           ),
                         ],
@@ -326,9 +340,10 @@ class _RootScreenState extends State<RootScreen> {
                     const SizedBox(width: 16),
                     Text(
                       '×${f.count}',
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontWeight: FontWeight.w700,
-                        color: _indigo,
+                        color: AppColors.of(context)
+                            .readable(_indigoBase, _tintBase),
                         fontSize: 15,
                       ),
                     ),
@@ -348,10 +363,13 @@ class _RootScreenState extends State<RootScreen> {
                 ),
               ),
             const SizedBox(height: 4),
-            const Text(
+            Text(
               'Forms are the dictionary forms (lemmas) the corpus assigns to each word. '
               'The general sense above is for the root as a whole.',
-              style: TextStyle(fontSize: 12, color: _muted),
+              style: TextStyle(
+                fontSize: 12,
+                color: AppColors.of(context).muted,
+              ),
             ),
           ]),
           _card([
@@ -366,7 +384,10 @@ class _RootScreenState extends State<RootScreen> {
                       child: Text(
                         '$sura ${suraNames[sura]}',
                         overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(fontSize: 13, color: _ink),
+                        style: TextStyle(
+                          fontSize: 13,
+                          color: AppColors.of(context).ink,
+                        ),
                       ),
                     ),
                     Expanded(
@@ -377,7 +398,8 @@ class _RootScreenState extends State<RootScreen> {
                             width: c.maxWidth * n / maxCount,
                             height: 10,
                             decoration: BoxDecoration(
-                              color: _indigo,
+                              color: AppColors.of(context)
+                                  .readable(_indigoBase, _tintBase),
                               borderRadius: BorderRadius.circular(3),
                             ),
                           ),
@@ -389,9 +411,9 @@ class _RootScreenState extends State<RootScreen> {
                       child: Text(
                         '$n',
                         textAlign: TextAlign.right,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontWeight: FontWeight.w700,
-                          color: _ink,
+                          color: AppColors.of(context).ink,
                         ),
                       ),
                     ),
@@ -403,7 +425,10 @@ class _RootScreenState extends State<RootScreen> {
                 padding: const EdgeInsets.only(top: 4),
                 child: Text(
                   'and ${bySura.length - top.length} other suras',
-                  style: const TextStyle(fontSize: 12.5, color: _muted),
+                  style: TextStyle(
+                    fontSize: 12.5,
+                    color: AppColors.of(context).muted,
+                  ),
                 ),
               ),
           ]),
@@ -420,7 +445,10 @@ class _RootScreenState extends State<RootScreen> {
           ]),
           Text(
             'Source: ${data.source}',
-            style: const TextStyle(fontSize: 11.5, color: _muted),
+            style: TextStyle(
+              fontSize: 11.5,
+              color: AppColors.of(context).muted,
+            ),
           ),
         ],
       ],
@@ -447,22 +475,24 @@ class _OccurrenceTile extends StatelessWidget {
           fontFamily: 'NotoNaskhArabic',
           fontSize: arabicSize(context, 19),
           height: 1.9,
-          color: _ink,
+          color: AppColors.of(context).ink,
         );
         return Container(
           padding: const EdgeInsets.symmetric(vertical: 10),
-          decoration: const BoxDecoration(
-            border: Border(bottom: BorderSide(color: _line)),
+          decoration: BoxDecoration(
+            border: Border(
+              bottom: BorderSide(color: AppColors.of(context).line),
+            ),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Text(
                 '${suraNames[occurrence.sura]} ${occurrence.ref}',
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 12.5,
                   fontWeight: FontWeight.w700,
-                  color: _muted,
+                  color: AppColors.of(context).muted,
                 ),
               ),
               Text.rich(
@@ -472,8 +502,9 @@ class _OccurrenceTile extends StatelessWidget {
                       TextSpan(
                         text: j == words.length - 1 ? w : '$w ',
                         style: j == i
-                            ? const TextStyle(
-                                color: _indigo,
+                            ? TextStyle(
+                                color: AppColors.of(context)
+                                    .readable(_indigoBase, _tintBase),
                                 fontWeight: FontWeight.w700,
                               )
                             : null,
