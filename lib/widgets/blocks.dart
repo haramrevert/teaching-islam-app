@@ -9,6 +9,15 @@ const _ink = Color(0xFF0F172A);
 const _muted = Color(0xFF475569);
 const _border = Color(0xFFE2E8F0);
 
+/// Display names for tradition, madhab and aqeedah ids.
+const groupNames = {
+  'sunni': 'Sunni', 'twelver': 'Twelver Shia', 'zaydi': 'Zaydi', 'ismaili': "Isma'ili",
+  'ibadi': 'Ibadi', 'hanafi': 'Hanafi', 'maliki': 'Maliki', 'shafii': "Shafi'i",
+  'hanbali': 'Hanbali', 'zahiri': 'Zahiri', 'non-madhhab': 'no single madhab',
+  'jafari': "Ja'fari", 'ashari': "Ash'ari", 'maturidi': 'Maturidi', 'athari': 'Athari',
+  'mutazili': "Mu'tazili", 'all': 'All',
+};
+
 /// Renders one lesson block by its `type`.
 class LessonBlock extends StatelessWidget {
   const LessonBlock({
@@ -31,11 +40,11 @@ class LessonBlock extends StatelessWidget {
       'arabic' => _withSources(
           _card(ArabicTriad(phrase: block['phrase'] as Map<String, dynamic>)), block, content),
       'quran' => _QuranRef(block: block, quranColor: content.section('quran').color),
-      'hadith' => _Hadith(block: block, hadithColor: content.section('hadith-collections').color),
+      'hadith' => _Hadith(block: block, hadithColor: content.section('hadith-collections').color, content: content),
       'positions' => _Positions(block: block, section: section, track: track, content: content),
       'consistencyNote' => _ConsistencyNote(block: block),
       'note' => _Note(block: block, content: content),
-      'libraryLink' => _LibraryLink(block: block, color: content.section('library').color),
+      'libraryLink' => _LibraryLink(block: block, color: content.section('library').color, content: content),
       _ => const SizedBox.shrink(),
     };
   }
@@ -342,10 +351,11 @@ class _QuranRef extends StatelessWidget {
 }
 
 class _Hadith extends StatelessWidget {
-  const _Hadith({required this.block, required this.hadithColor});
+  const _Hadith({required this.block, required this.hadithColor, required this.content});
 
   final Map<String, dynamic> block;
   final Color hadithColor;
+  final ContentRepository content;
 
   @override
   Widget build(BuildContext context) {
@@ -355,16 +365,17 @@ class _Hadith extends StatelessWidget {
     return _card(Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _pill('Hadith · ${source['collection']} ${source['number']}', hadithColor, const Color(0xFFFDF1E4)),
+        _pill('Hadith · ${citationLabel(source, content)}', hadithColor, const Color(0xFFFDF1E4)),
         const SizedBox(height: 12),
         ArabicTriad(phrase: block['text'] as Map<String, dynamic>),
         const SizedBox(height: 12),
         if (block['narrator'] != null)
           Text('Narrated by ${block['narrator']}', style: const TextStyle(fontSize: 13, color: _muted)),
         for (final g in gradings)
-          Text('Graded ${g['grade']} by ${g['by']}', style: const TextStyle(fontSize: 13, color: _muted)),
+          Text('Graded ${g['grade']} by ${displayName(g['by'] as String)}',
+              style: const TextStyle(fontSize: 13, color: _muted)),
         if (accepted.isNotEmpty)
-          Text('Collection accepted by: ${accepted.join(', ')}',
+          Text('Collection accepted by: ${accepted.map((a) => groupNames[a] ?? displayName(a)).join(', ')}',
               style: const TextStyle(fontSize: 13, color: _muted)),
       ],
     ));
@@ -388,18 +399,11 @@ class _PositionsState extends State<_Positions> {
   bool _showOthers = false;
   final Set<int> _open = {};
 
-  static const _names = {
-    'sunni': 'Sunni', 'twelver': 'Twelver Shia', 'zaydi': 'Zaydi', 'ismaili': "Isma'ili",
-    'ibadi': 'Ibadi', 'hanafi': 'Hanafi', 'maliki': 'Maliki', 'shafii': "Shafi'i",
-    'hanbali': 'Hanbali', 'zahiri': 'Zahiri', 'non-madhhab': 'no single madhab',
-    'jafari': "Ja'fari", 'ashari': "Ash'ari", 'maturidi': 'Maturidi', 'athari': 'Athari',
-    'mutazili': "Mu'tazili", 'all': 'All',
-  };
 
   String _who(List<Group> groups) => groups
       .map((g) => [g.tradition, g.madhab, g.aqeedah, g.label]
           .whereType<String>()
-          .map((v) => _names[v] ?? v)
+          .map((v) => groupNames[v] ?? v)
           .join(' · '))
       .join(', ');
 
@@ -536,14 +540,16 @@ class _ConsistencyNote extends StatelessWidget {
 }
 
 class _LibraryLink extends StatelessWidget {
-  const _LibraryLink({required this.block, required this.color});
+  const _LibraryLink({required this.block, required this.color, required this.content});
 
   final Map<String, dynamic> block;
   final Color color;
+  final ContentRepository content;
 
   @override
   Widget build(BuildContext context) {
     final ref = (block['ref'] as String).split(':');
+    final name = ref.first == 'book' ? content.books[ref.last]?.title ?? displayName(ref.last) : displayName(ref.last);
     return _card(Row(
       children: [
         Icon(ref.first == 'book' ? Icons.menu_book : Icons.person, color: color),
@@ -552,7 +558,7 @@ class _LibraryLink extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Library: ${ref.last}', style: TextStyle(fontWeight: FontWeight.w600, color: color)),
+              Text('Library: $name', style: TextStyle(fontWeight: FontWeight.w600, color: color)),
               if (block['why'] != null)
                 Text(block['why'] as String, style: const TextStyle(fontSize: 13, color: _muted)),
               const Text('Profile coming soon.', style: TextStyle(fontSize: 12, color: _muted)),

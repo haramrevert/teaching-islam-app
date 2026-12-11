@@ -14,6 +14,9 @@ an APK on the GitHub Releases page.
   lib.eshia.ir, thaqalayn, sunnah.com).
 - Book titles in lesson text show in italics instead of between asterisks; lessons can have
   headings and bullet lists.
+- Names instead of internal ids: hadith collections, graders, groups and library links show readable
+  names, and the "Words in this lesson" chips show each word in Arabic and transliteration, with its
+  meaning on the word page.
 
 ### Lessons
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first
