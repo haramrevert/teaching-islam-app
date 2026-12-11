@@ -107,6 +107,12 @@ void main() {
             final c = q.ref!.citationIn(lesson);
             expect(c, isNotNull, reason: '${q.id} points at nothing');
             expect(c!['quote'] ?? c['url'], isNotNull, reason: '${q.id} points at a citation with no quote');
+            final find = (raw['ref'] as Map)['find'] as String?;
+            if (find != null) {
+              final text = '${c['quote'] ?? ''}${c['quoteTranslation'] ?? ''}';
+              expect(text.contains(find), isTrue,
+                  reason: '${q.id}: the lesson changed and the quote moved; rebuild the checks');
+            }
           }
         }
       }
