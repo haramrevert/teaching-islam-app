@@ -1,4 +1,6 @@
-import 'package:material_ui/material_ui.dart' show Color;
+import 'dart:math' as math;
+
+import 'package:material_ui/material_ui.dart' show Color, Colors, HSLColor;
 
 Color parseHex(String hex) {
   final value = int.parse(hex.replaceFirst('#', ''), radix: 16);
@@ -55,6 +57,10 @@ class Section {
             .map((m) => Module.fromJson(m as Map<String, dynamic>))
             .toList(),
       );
+
+  /// The section colour, darkened where needed so that text in it stays readable
+  /// (WCAG AA, 4.5:1) on the section's tint and on its 14% wash over white.
+  late final Color ink = readableOn([tint, Color.alphaBlend(color.withValues(alpha: 0.14), Colors.white)], color);
 
   final String id;
   final int order;
@@ -222,4 +228,20 @@ String displayName(String id) {
     if (i < words.length - 1) out.write(article ? '-' : ' ');
   }
   return out.toString();
+}
+
+double _contrast(Color a, Color b) {
+  final la = a.computeLuminance(), lb = b.computeLuminance();
+  return (math.max(la, lb) + 0.05) / (math.min(la, lb) + 0.05);
+}
+
+/// [color], darkened step by step until it reaches 4.5:1 contrast on every background.
+Color readableOn(List<Color> backgrounds, Color color, {double ratio = 4.6}) {
+  var hsl = HSLColor.fromColor(color);
+  var c = color;
+  while (backgrounds.any((b) => _contrast(c, b) < ratio) && hsl.lightness > 0.02) {
+    hsl = hsl.withLightness(math.max(0, hsl.lightness - 0.02));
+    c = hsl.toColor();
+  }
+  return c;
 }
