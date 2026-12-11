@@ -65,3 +65,13 @@ Each entry names the audit item it closes.
   school position on the Quran as eternal speech (kalam nafsi) directly.
 - **F12.** The Nizari Isma'ili present-day imamate is sourced from the IIS and from the Nizari
   constitution's preamble (both web sources), not from memory.
+- **Independent review of batch 2.** One reviewer agent read every quote of the four lessons in context.
+  I checked each finding against the sources before changing anything. Applied: the Shia are now defined
+  by al-Shahrastani and from the inside by al-Mufid (Awa'il al-Maqalat p. 35, checked on the owner's PC;
+  the printed "لا تباع" is noted in the translation), with al-Shahrastani's note that some Zaydis differ
+  and his report that Zayd accepted Abu Bakr; Isma'il's death is reported, not asserted; al-Hadi's full
+  list of conditions is restored; the Fil/Li-ilaf pairing and the Companion codex counts (112, 116) from
+  al-Itqan are added; Ibn Hajar's hedge is kept; al-Tabarsi's "ahl al-'asabiyya" is translated without
+  softening; the "apply to every believer" line is attributed to al-Qummi's tafsir (checked in the
+  OpenITI copy), not to al-Tabarsi; al-Ri'aya's two views on athar are separated. Not applied yet: a
+  Sunni author arguing in his own words that al-Insan is Meccan (listed as an open issue).
