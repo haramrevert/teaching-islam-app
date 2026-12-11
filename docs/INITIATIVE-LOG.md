@@ -75,3 +75,15 @@ Each entry names the audit item it closes.
   softening; the "apply to every believer" line is attributed to al-Qummi's tafsir (checked in the
   OpenITI copy), not to al-Tabarsi; al-Ri'aya's two views on athar are separated. Not applied yet: a
   Sunni author arguing in his own words that al-Insan is Meccan (listed as an open issue).
+
+### Lessons, batch 3 (lesson-writing thread, branch claude/lessons-batch-3)
+- **Order.** Continued along the path: sources of law and how each madhab ranks them (usul al-fiqh),
+  Sufi vocabulary, then the fiqh of zakat. Each school is quoted from its own book, as before.
+- **Zakat lesson scope.** Limited to who owes zakat, a child's or insane person's wealth, and the
+  figures for gold and silver. The Hanbali position on children is quoted from Ibn Qudama's al-Kafi,
+  because 'Umdat al-Fiqh only implies it (it names Islam and freedom as conditions, not adulthood).
+  Ibn Qudama's own note that the hadith's chain is criticised is kept in the quote.
+- **Quote checker extended.** The word-for-word checker now also covers al-Hidaya, Mukhtasar Khalil,
+  Minhaj al-Talibin, 'Umdat al-Fiqh and Ibn Abi Zayd's Risala. It found one slip in an older lesson:
+  in "The Zaydi school", al-Shahrastani's sentence read "أما" for "وأما" and "الإعتزال" for "الاعتزال".
+  Both now match the Shamela page (11812/191, fetched).
