@@ -10,7 +10,7 @@
   "blocks": [
     {
       "type": "text",
-      "markdown": "Almost all Muslims today belong to one of three traditions: **Sunni**, **Shia** and **Ibadi**. They took shape in the first Islamic century, in disputes over who should lead the community after Muhammad and over whether a Muslim who commits a grave sin is still a believer. This lesson is a first map; the lessons in **Choosing a tradition** go into each one."
+      "markdown": "Almost all Muslims today belong to one of three traditions: **Sunni**, **Shia** and **Ibadi**. They divided over who should lead the community after Muhammad and over whether a Muslim who commits a grave sin is still a believer. This lesson is a first map; the lessons in **Choosing a tradition** go into each one."
     },
     {
       "type": "text",
@@ -58,7 +58,7 @@
           "book": "al-aqida-al-tahawiyya",
           "url": "https://shamela.ws/book/9568/1",
           "quote": "هذا ذكر بيان عقيدة أهل السنة والجماعة على مذهب فقهاء الملة أبي حنيفة النعمان بن ثابت الكوفي وأبي يوسف يعقوب بن إبراهيم الأنصاري وأبي عبد الله محمد بن الحسن الشيباني",
-          "quoteTranslation": "This is a statement of the creed of the people of the Sunna and the community (ahl al-sunna wa-l-jama'a), according to the school of the jurists of the community, Abu Hanifa al-Nu'man ibn Thabit of Kufa, Abu Yusuf Ya'qub ibn Ibrahim al-Ansari and Abu 'Abd Allah Muhammad ibn al-Hasan al-Shaybani."
+          "quoteTranslation": "This is a statement of the creed of the people of the Sunna and the community (ahl al-sunna wa-l-jama'a), according to the school of the jurists of the religion (milla), Abu Hanifa al-Nu'man ibn Thabit of Kufa, Abu Yusuf Ya'qub ibn Ibrahim al-Ansari and Abu 'Abd Allah Muhammad ibn al-Hasan al-Shaybani."
         }
       ]
     },
@@ -105,8 +105,8 @@
           "volume": "1",
           "page": "146",
           "url": "https://shamela.ws/book/11812/173",
-          "quote": "الشيعة هم الذين شايعوا عليا رضي الله عنه على الخصوص. وقالوا بإمامته وخلافته نصا ووصية، إما جليا، وإما خفيا. واعتقدوا أن الإمامة لا تخرج من أولاده",
-          "quoteTranslation": "The Shia are those who followed Ali in particular. They held that his imamate and caliphate rest on an explicit designation and appointment, either openly or implicitly, and they believed that the imamate does not leave his descendants."
+          "quote": "الشيعة هم الذين شايعوا عليا رضي الله عنه على الخصوص. وقالوا بإمامته وخلافته نصا ووصية، إما جليا، وإما خفيا. واعتقدوا أن الإمامة لا تخرج من أولاده، وإن خرجت فبظلم يكون من غيره، أو بتقية من عنده",
+          "quoteTranslation": "The Shia are those who followed Ali in particular. They held that his imamate and caliphate rest on an explicit designation and appointment, either openly or implicitly, and they believed that the imamate does not leave his descendants, and if it does leave them, that is through wrongdoing by someone else or through precautionary concealment (taqiyya) on their part."
         }
       ]
     },
@@ -131,7 +131,7 @@
     },
     {
       "type": "text",
-      "markdown": "The Ibadis come from the early group that rejected the arbitration between Ali and Mu'awiya after the battle of Siffin. Al-Shahrastani, writing from outside, lists them among the Khawarij and reports two of their teachings: that other Muslims are kuffar but not polytheists, so marriage and inheritance with them are allowed, and that grave sinners are not \"believers\":",
+      "markdown": "Al-Shahrastani, writing from outside, lists the Ibadis among the Khawarij and reports their teachings: that other Muslims are kuffar but not polytheists, so marriage and inheritance with them are allowed, and that grave sinners are not \"believers\". He explains which kufr they mean:",
       "sources": [
         {
           "kind": "book",
@@ -140,7 +140,7 @@
           "page": "134",
           "url": "https://shamela.ws/book/11812/157",
           "quote": "قال: إن مخالفينا من أهل القبلة كفار غير مشركين، ومناكحتهم جائزة، وموارتهم حلال",
-          "quoteTranslation": "He said: our opponents among the people of the qibla [other Muslims] are kuffar but not mushrikun [unbelievers, not polytheists]; marrying them is allowed and inheriting from them is lawful."
+          "quoteTranslation": "He said: our opponents among the people of the qibla [other Muslims] are kuffar but not mushrikun [polytheists]; marrying them is allowed and inheriting from them is lawful."
         },
         {
           "kind": "book",
@@ -150,6 +150,15 @@
           "url": "https://shamela.ws/book/11812/157",
           "quote": "وقالوا في مرتكبي الكبائر: إنهم موحدون لا مؤمنون",
           "quoteTranslation": "And they said of those who commit major sins: they are believers in one God (muwahhidun), not believers (mu'minun)."
+        },
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "135",
+          "url": "https://shamela.ws/book/11812/158",
+          "quote": "وأجمعوا على أن من ارتكب كبيرة من الكبائر كفر، كفر النعمة، لا كفر الملة",
+          "quoteTranslation": "And they agreed that whoever commits one of the major sins commits kufr: kufr of ingratitude for a blessing (kufr al-ni'ma), not kufr that puts him outside the religion (kufr al-milla)."
         }
       ]
     },
@@ -162,14 +171,14 @@
           "book": "al-dalil-wa-al-burhan",
           "volume": "1",
           "page": "22",
-          "quote": "زلة علي في التحكيم : نهى أول مرة عن التحكيم فقال : ( إنه كفر ) ، ثم رجع عوده على بدئه وقال : ( من أبى التحكيم فهو كافر ) ، وقتل أصحاب معاوية وقد دعوه إلى التحكيم حياة عمار ، وقتل أهل النهروان وقد نهوه عن التحكيم فقتل منهم أربعة آلاف أواب",
-          "quoteTranslation": "The slip of Ali in the arbitration: at first he forbade arbitration and said, \"It is unbelief\"; then he went back on it and said, \"Whoever refuses arbitration is an unbeliever.\" He fought Mu'awiya's men while they were calling him to arbitration, in 'Ammar's lifetime, and he fought the people of Nahrawan while they were forbidding him arbitration, and killed four thousand of them, men who turned to God in repentance."
+          "quote": "زلة علي في التحكيم : نهى أول مرة عن التحكيم فقال : ( إنه كفر ) ، ثم رجع عوده على بدئه وقال : ( من أبى التحكيم فهو كافر ) ، وقتل أصحاب معاوية وقد دعوه إلى التحكيم حياة عمار ، وقتل أهل النهروان وقد نهوه عن التحكيم فقتل منهم أربعة آلاف أواب كما قال ابن عباس : ( قتل المحق منهم والمبطل )",
+          "quoteTranslation": "The slip of Ali in the arbitration: at first he forbade arbitration and said, \"It is unbelief\"; then he went back on it and said, \"Whoever refuses arbitration is an unbeliever.\" He fought Mu'awiya's men while they were calling him to arbitration, in 'Ammar's lifetime, and he fought the people of Nahrawan while they were forbidding him arbitration, and killed four thousand of them, men who turned to God in repentance, as Ibn 'Abbas said: \"The one in the right among them was killed, and the one in the wrong.\""
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "In the same list he names the Khawarij of Nafi' ibn al-Azraq as a separate group that went wrong, for calling Muslims polytheists over any sin. This is why Ibadis reject the name Khawarij for themselves:",
+      "markdown": "In the same list this Ibadi author treats the Khawarij of Nafi' ibn al-Azraq as a group that went wrong, for calling Muslims polytheists over any sin:",
       "sources": [
         {
           "kind": "book",
@@ -184,7 +193,7 @@
     {
       "type": "note",
       "kind": "disputed",
-      "markdown": "Sunni and Shia sources regard Ali's acceptance of the arbitration as legitimate and the people of Nahrawan as rebels; the Ibadi account above regards Ali as having slipped and the people of Nahrawan as right to refuse. The lesson **Other groups: Ibadi and beyond** sets out each side from its own books."
+      "markdown": "Al-Warjalani counts Ali's reversal on the arbitration as a slip. Sunni and Shia books tell the story of Siffin, the arbitration and Nahrawan differently. The lesson **Other groups: Ibadi and beyond** sets out each side from its own books."
     },
     {
       "type": "note",
