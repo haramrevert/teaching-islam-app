@@ -20,6 +20,9 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- Every pull request is checked against the written conventions (CONTRIBUTING.md): branch name, title,
+  description, CHANGELOG line, and files that must not be committed. New Dart files must be formatted, and a few more
+  code rules apply (all already met by the existing code).
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
