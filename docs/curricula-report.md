@@ -27,7 +27,6 @@ current document in this research. Everything else is checked against the source
 | 7 | An optional **stage review** at the end of each stage, like the end-of-level exams of the madrasa boards and SeekersGuidance. It is drawn from the stage's existing checks and never locks anything. | Feature | Small |
 | 8 | Make the spiral explicit: tag each lesson as *overview*, *core* or *specialist* depth, as al-Sadr's three graded *Halaqat* and Indonesia's phases A to F do. | Data | Small |
 | 9 | Write down a "never" list for lesson writers, drawn from part 3: never grade belief or practice, never use a single school's word for others as the neutral word, describe a group from its own texts before its opponents'. | Convention | Small |
-| 10 | Support the forum report's open owner call on academic dating, option (b): every academic introduction teaches it, and none of the confessional curricula do. | Owner call | — |
 
 Suggestions 1, 2, 3, 5 and 8 touch only the path or new lessons and do not rewrite existing lessons.
 
@@ -136,10 +135,12 @@ These are the moves the app must not copy. Each comes from a curriculum document
 | **Hard rulings taught to children as norms** | Azhar grade 9 Maliki text: whoever insults the Prophet is killed, even after repenting; grade 7 Hanafi text on beating a child over 10 who does not pray (both from the INSS/IMPACT-se review). | These rulings are described, attributed and quoted in full, in lessons for adults, without being softened or presented as the reader's duty. |
 | **Hostility to other religions or groups** | Saudi grade 5: whoever doubts that Jews and Christians are unbelievers "is himself an unbeliever" (since revised); Dutch *Al Amana* part 2 on Jews and homosexuality. | `aqeedah.religions.1` describes how each school classifies other religions, quoting the texts, as a doctrine held by those schools. |
 | **Leaving out internal disagreement** | Al-Sadr's *Halaqat* deliberately "avoid differing views" to keep the textbook simple. | The app simplifies by cutting detail, never by cutting the other side. |
-| **Leaving out how outsiders date the sources** | No confessional curriculum mentions it. | Owner call 2 in the forum report: Claude recommends describing it, option (b). |
 | **A state's political agenda** | UAE "tolerance and national identity in every lesson"; Indonesia's "neither radicalism nor liberalism"; Saudi revisions after 2016. | The app has no national or political aim. Where a modern state shaped a curriculum, a lesson may describe that as history. |
 | **Devotional language in the narration** | Honorifics and blessings in the narrating voice; fear of hell as motivation. | The app's narration has none (checked: no honorific in any lesson's own text; they appear only inside quoted sources, where they belong). |
 | **Memorisation without understanding** | Recitation drills and memorised matns tested by recall alone. | Memorising terms is fine and the review deck does it, but every term opens a word page with its meaning, root and how the schools read it. |
+
+Academic introductions also teach how historians outside the tradition date the sources. The owner decided on
+11 December 2026 to leave that out of the app, so it is not proposed here.
 
 ---
 
@@ -213,7 +214,7 @@ Ids are suggestions; the lesson-writing thread decides.
 
 | Proposed id | Title | Builds on | Content |
 |---|---|---|---|
-| `foundations.method.1` | How this app describes Islam | `foundations.core-beliefs.1` | Attribution ("the Shafi'is hold", never "Islam says"); insider terms kept in Arabic; why no school is called right; what a consistency note is and isn't; the difference between a school's claim about its history and a historian's dating. Short; the academic week-1 lesson. |
+| `foundations.method.1` | How this app describes Islam | `foundations.core-beliefs.1` | Attribution ("the Shafi'is hold", never "Islam says"); insider terms kept in Arabic; why no school is called right; what a consistency note is and isn't. Short; the academic week-1 lesson. |
 | `foundations.authority.2` | How scholars are trained | `foundations.authority.1`, `library.how-to.1` | The madrasa (Dars-i Nizami), the hawza levels, Al-Azhar, Medina; the *ijaza*; *taqlid* vs *ijtihad*; why the marja' system needs the hawza. How the books are built (*matn*, *sharh*, *hashiya*, *mukhtasar*) and the book ladders as examples. Each described from its own documents. |
 
 The forum report's `foundations.calendar.1` (Ramadan, the Eids, Ashura, Mawlid) matches the UK exam's festivals
