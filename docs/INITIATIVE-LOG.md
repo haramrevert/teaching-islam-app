@@ -34,8 +34,9 @@ Each entry names the audit item it closes.
   this lesson" (54 terms) its Arabic, transliteration and short English meaning; the word
   chips show the Arabic above the transliteration, and the word page opens with the
   three lines. The Arabic and meanings were written by Claude from the lessons' own
-  phrases where they had one, otherwise from standard usage; a test fails if a lesson
-  lists a word with no record. Shape for other threads: `{"terms": [{"id", "arabic",
+  phrases where they had one, otherwise from standard usage. A word a lesson lists
+  without a record shows a readable name, and the content check warns about it. After the audit's review (F20), "mursal" and "hadath"
+  were widened to match how the lessons use them. Shape for other threads: `{"terms": [{"id", "arabic",
   "transliteration", "translation"}]}`.
 - **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
   on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
