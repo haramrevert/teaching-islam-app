@@ -104,6 +104,13 @@ def check_prose(lid, where, text):
 
 
 def main():
+    # A file merged from two branches can hold the same id twice; the app keeps only one.
+    for name, key in (("books.json", "books"), ("terms.json", "terms")):
+        if os.path.exists(os.path.join(CONTENT, name)):
+            ids = collections.Counter(x["id"] for x in load(name)[key])
+            for i, n in sorted(ids.items()):
+                if n > 1:
+                    errors[name].append(f'id "{i}" appears {n} times')
     listed = {}
     for s in sections["sections"]:
         for m in s["modules"]:
