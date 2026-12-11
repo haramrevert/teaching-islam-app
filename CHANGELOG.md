@@ -19,6 +19,8 @@ an APK on the GitHub Releases page.
   meaning on the word page.
 - Accessibility: subject-coloured text is dark enough to read on its tinted background, and screen
   readers read Arabic text with an Arabic voice.
+- "Keep comparing" learners now get every tradition's school lessons on their path (Sunni first,
+  then Shia), and "only my school" works for Shia learners in theology comparisons.
 
 ### Lessons
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first
