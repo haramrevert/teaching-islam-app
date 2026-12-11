@@ -194,3 +194,32 @@ class Book {
   final String? edition;
   final String? url;
 }
+
+/// The display form of a term listed under "Words in this lesson".
+class Term {
+  const Term({required this.id, required this.arabic, required this.transliteration, required this.translation});
+
+  factory Term.fromJson(Map<String, dynamic> json) => Term(
+        id: json['id'] as String,
+        arabic: json['arabic'] as String,
+        transliteration: json['transliteration'] as String,
+        translation: json['translation'] as String,
+      );
+
+  final String id;
+  final String arabic;
+  final String transliteration;
+  final String translation;
+}
+
+/// A readable name for an id such as `al-bukhari` ("al-Bukhari") or `ibn-kathir` ("Ibn Kathir").
+String displayName(String id) {
+  final out = StringBuffer();
+  final words = id.split('-').where((w) => w.isNotEmpty).toList();
+  for (final (i, w) in words.indexed) {
+    final article = w == 'al' && i < words.length - 1;
+    out.write(article ? 'al' : w[0].toUpperCase() + w.substring(1));
+    if (i < words.length - 1) out.write(article ? '-' : ' ');
+  }
+  return out.toString();
+}
