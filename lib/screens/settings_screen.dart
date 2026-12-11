@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import 'about_screen.dart';
 import 'choice_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
@@ -57,11 +58,14 @@ class SettingsScreen extends StatelessWidget {
             },
           ),
           const Divider(),
-          const ListTile(
-            leading: Icon(Icons.info_outline),
-            title: Text('App version'),
-            subtitle: Text(appVersion),
+          ListTile(
+            leading: const Icon(Icons.menu_book_outlined),
+            title: const Text('About this app'),
+            subtitle: const Text('How the lessons are written, corrections and licence'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const AboutScreen())),
           ),
+          const ListTile(leading: Icon(Icons.info_outline), title: Text('App version'), subtitle: Text(appVersion)),
         ],
       ),
     );

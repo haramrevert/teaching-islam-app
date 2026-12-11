@@ -7,6 +7,14 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### App
+- New "About this app" page in Settings: how the lessons are written, how to report a
+  correction, and the licence.
+- Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
+  lib.eshia.ir, thaqalayn, sunnah.com).
+- Book titles in lesson text show in italics instead of between asterisks; lessons can have
+  headings and bullet lists.
+
 ### Lessons
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
   sections, with Ibn Qudama's rejection of kalam.
