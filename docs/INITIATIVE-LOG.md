@@ -319,3 +319,38 @@ Each entry names the audit item it closes.
   checked al-Kafi (book 11005) and al-Hilli (12178) page by page. The Mahdi Muhaqqiq
   edition of al-Bab al-Hadi 'Ashar with its commentaries is not on the site, so the
   commentary quote has no page link yet (open issue in the lesson).
+
+## Lessons batch 4 (2026-12-11, overnight)
+
+- **What:** four lessons: "Compilation under Abu Bakr and Uthman", "Isnad and matn",
+  "Khawarij, Murji'a and Mu'tazila", "How the schools read God's attributes", with 13 new
+  terms.json records and a book record for al-Juwayni's Luma' al-Adilla.
+- **Judgment calls:**
+  - *Compilation:* the Twelver side is labelled "al-Murtada, as reported by al-Tabarsi",
+    not "the Twelver view", because al-Tabarsi gives the completed-in-his-lifetime
+    argument as al-Murtada's, while his school-level claim is only that nothing is missing.
+  - *Early sects:* no Murji'i text is quoted (the lesson says so); the Murji'a appear as
+    al-Shahrastani and the Mu'tazili handbook describe them. al-Shahrastani files the
+    Ibadiyya among the Khawarij, al-Warjalani lists them apart; both are shown. Both
+    stories of how the Mu'tazila got their name are shown in a "disputed" note.
+  - *Attributes:* Ibn Qudama's tafwid and Ibn Taymiyya's "meaning known, how unknown" are
+    shown as two Athari readings; al-Ibana and al-Juwayni as two Ash'ari layers. Ibn
+    Taymiyya's consistency argument against those who affirm some attributes and
+    interpret others is reported as his argument, beside al-Juwayni's own stated reason,
+    not as the app's own consistency flag.
+  - al-Albani's footnote to al-Tahawi §62 is quoted from the Shamela page (footnotes are
+    not in the digital text), first sentence only.
+- **Page checks through the owner's PC:** Majma' al-Bayan 1/42-43, al-Ri'aya 1/50, 52, 53,
+  al-Kafi 1/10 (with its Mir'at al-'Uqul footnote) and al-I'tiqadat 27 and 45.
+  al-I'tiqadat p. 45 reads "al-'arsh" where the OpenITI copy has the slip "al-'ard".
+- **Independent review:** a reviewer agent re-read every quote in context and raised 21
+  points. All were checked against the texts and applied, among them: the Throne's second
+  meaning (knowledge) restored in al-Saduq; al-Ibana's explicit rejection of "took
+  control" added; al-Saduq's sentence on originated attributes of action quoted; Ibn
+  Taymiyya's Tadmuriyya named for 3/25-26; al-Tahawi's grave sinner described as a
+  believer, with §61 and the rest of §68; the Ibadi view tied to the Fire; al-Shahid
+  al-Thani's "sanad and isnad are two things" and "hadith from the imam" passages added;
+  'Ali's "'an mala' minna" translated as "in consultation with a group of us".
+- **Tools:** qcheck.py now also covers al-Ibana, Lum'at al-I'tiqad, Kitab al-Tawhid,
+  Luma' al-Adilla, al-I'tiqadat and Sharh al-Usul al-Khamsa, ignores HTML and markdown
+  markup in the digital texts, and treats hamza-seat spellings as equal.
