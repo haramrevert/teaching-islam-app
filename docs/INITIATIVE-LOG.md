@@ -37,6 +37,14 @@ Each entry names the audit item it closes.
   phrases where they had one, otherwise from standard usage; a test fails if a lesson
   lists a word with no record. Shape for other threads: `{"terms": [{"id", "arabic",
   "transliteration", "translation"}]}`.
+- **F6, contrast:** text drawn in a section colour on its tint (positions question line,
+  subject chips, module headings in a section, "Read the texts" buttons) now uses a
+  shade of the colour that the app darkens until it reaches 4.5:1. Colours that already
+  pass are unchanged; quran, tafsir, hadith, hadith sciences and sira get slightly
+  darker text. A test checks every section.
+- **F7, Arabic read with an English voice:** all Arabic text (phrases, quotes, word
+  chips) is now tagged as Arabic, so TalkBack switches to an Arabic voice. A test checks
+  the tag reaches the screen reader.
 - **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
   on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
   the accurate transliteration; "madhab" is the everyday English spelling used in

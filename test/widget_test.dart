@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show LocaleStringAttribute;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -399,5 +400,28 @@ void main() {
     ));
     expect(find.textContaining('sahih-bukhari'), findsNothing);
     expect(find.textContaining('al-Bukhari'), findsWidgets);
+  });
+
+  testWidgets('Arabic text is tagged as Arabic for screen readers', (tester) async {
+    final handle = tester.ensureSemantics();
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: ArabicText('بسم الله'))));
+    final data = tester.getSemantics(find.byType(ArabicText)).getSemanticsData();
+    expect(
+      data.attributedLabel.attributes.whereType<LocaleStringAttribute>().map((a) => a.locale.languageCode),
+      contains('ar'),
+    );
+    handle.dispose();
+  });
+
+  test('section text colours reach 4.5:1 contrast on their tints', () async {
+    final repo = ContentRepository();
+    await repo.load();
+    for (final s in repo.sections) {
+      for (final bg in [s.tint, Color.alphaBlend(s.color.withValues(alpha: 0.14), Colors.white)]) {
+        final la = s.ink.computeLuminance(), lb = bg.computeLuminance();
+        final ratio = (la > lb ? la + 0.05 : lb + 0.05) / (la > lb ? lb + 0.05 : la + 0.05);
+        expect(ratio, greaterThanOrEqualTo(4.5), reason: s.id);
+      }
+    }
   });
 }

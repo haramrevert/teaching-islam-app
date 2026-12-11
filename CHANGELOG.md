@@ -17,6 +17,8 @@ an APK on the GitHub Releases page.
 - Names instead of internal ids: hadith collections, graders, groups and library links show readable
   names, and the "Words in this lesson" chips show each word in Arabic and transliteration, with its
   meaning on the word page.
+- Accessibility: subject-coloured text is dark enough to read on its tinted background, and screen
+  readers read Arabic text with an Arabic voice.
 
 ### Lessons
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first

@@ -129,11 +129,7 @@ class CitationView extends StatelessWidget {
             Text(edition, style: const TextStyle(fontSize: 11, color: _muted)),
           if (quote != null) ...[
             const SizedBox(height: 8),
-            Text(quote,
-                textDirection: TextDirection.rtl,
-                textAlign: TextAlign.right,
-                style: const TextStyle(
-                    fontFamily: 'NotoNaskhArabic', fontSize: 19, height: 1.9, color: _ink)),
+            ArabicText(quote, fontSize: 19, height: 1.9),
           ],
           if (translit != null) ...[
             const SizedBox(height: 6),
@@ -298,6 +294,28 @@ class RichMarkdown extends StatelessWidget {
   }
 }
 
+/// Arabic text, right to left, tagged as Arabic so that screen readers
+/// (TalkBack) read it with an Arabic voice rather than an English one.
+class ArabicText extends StatelessWidget {
+  const ArabicText(this.text, {super.key, this.fontSize = 19, this.height = 1.9, this.textAlign = TextAlign.right});
+
+  final String text;
+  final double fontSize;
+  final double height;
+  final TextAlign textAlign;
+
+  static const locale = Locale('ar');
+
+  @override
+  Widget build(BuildContext context) => Text.rich(
+        TextSpan(text: text, locale: locale),
+        locale: locale,
+        textDirection: TextDirection.rtl,
+        textAlign: textAlign,
+        style: TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: fontSize, height: height, color: _ink),
+      );
+}
+
 /// Arabic, transliteration and English, each on its own line.
 class ArabicTriad extends StatelessWidget {
   const ArabicTriad({super.key, required this.phrase});
@@ -309,12 +327,7 @@ class ArabicTriad extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(
-          phrase['arabic'] as String,
-          textDirection: TextDirection.rtl,
-          textAlign: TextAlign.right,
-          style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 26, height: 1.8, color: _ink),
-        ),
+        ArabicText(phrase['arabic'] as String, fontSize: 26, height: 1.8),
         const SizedBox(height: 8),
         Text(phrase['transliteration'] as String,
             style: const TextStyle(fontSize: 15, fontStyle: FontStyle.italic, color: Color(0xFF334155))),
@@ -423,7 +436,7 @@ class _PositionsState extends State<_Positions> {
       Align(
         alignment: Alignment.centerLeft,
         child: TextButton.icon(
-          style: TextButton.styleFrom(padding: EdgeInsets.zero, foregroundColor: widget.section.color),
+          style: TextButton.styleFrom(padding: EdgeInsets.zero, foregroundColor: widget.section.ink),
           onPressed: () => setState(() => open ? _open.remove(key) : _open.add(key)),
           icon: Icon(open ? Icons.expand_less : Icons.menu_book_outlined, size: 18),
           label: Text(open ? 'Hide the texts' : 'Read the texts (${evidence.length})'),
@@ -473,7 +486,7 @@ class _PositionsState extends State<_Positions> {
             color: section.color.withValues(alpha: 0.14),
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
             child: Text(widget.block['question'] as String,
-                style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: section.color)),
+                style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: section.ink)),
           ),
           for (final (i, e) in shown.indexed)
             Container(
