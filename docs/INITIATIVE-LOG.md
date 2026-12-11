@@ -32,6 +32,14 @@ Newest first. The owner can reverse any of these.
     repeated the line "Collection accepted by: ..." under hadith blocks, so it showed
     three times. This PR removes the copies and adds a test that fails if it happens again.
     Code conflicts are now resolved by hand only.
+  - **Second merge slip, fixed:** #27 (fixer) and #29 (lesson writer) both added glossary
+    records for hadith, hajj, tasawwuf, usul-al-fiqh and zakat, so `terms.json` held five
+    ids twice after both merged (the app silently kept one). Kept one record each: the
+    plain form without the article, and for hadith and tasawwuf the fuller meaning
+    ("a report of what Muhammad (or, for the Shia, an imam) said, did or approved";
+    "Sufism: the discipline of the inner life"). `tool/check_content.py` (run in CI) now
+    fails on a repeated id in `books.json` or `terms.json`.
+- **Merged later:** #25, #26, #27, #17, #19, #29.
 
 ### Build: cache Gradle downloads
 - Two APK builds failed tonight because Maven Central answered "429 Too Many Requests"

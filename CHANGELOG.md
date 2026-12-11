@@ -14,6 +14,7 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Five glossary words that were listed twice now have one record each; the content check catches repeated ids.
 - Hadith blocks show "Collection accepted by" once (it was repeated after a merge).
 - Learning features (PR #23):
   - "Check yourself" questions at the end of 26 sourced lessons (optional). Each answer shows the
