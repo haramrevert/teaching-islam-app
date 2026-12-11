@@ -1,7 +1,7 @@
 # Fix list from the audit
 
 Audit of `main` at commit 1cc6544 (2026-12-10), plus the open branches named below.
-Last updated 2026-12-11 02:40 Berlin.
+Last updated 2026-12-11 05:20 Berlin.
 
 ## Status board
 
@@ -242,7 +242,32 @@ Also pick one id per word: `sura`/`surah` and `aya`/`ayah` are both in use. Sugg
 a terms.json record with every new term from now on, and `tool/check_content.py` (#16) turns the
 missing-term warning into an error once the backlog is filled.
 
+### F22. Three schools' views on weak reports come from a Hanbali author only (writer, P2)
+`usul-al-fiqh.sources.2`, positions block "Where does a weak or broken-chained report stand against
+analogy?": the Hanafi, Maliki and Shafi'i rows all rest on Ibn al-Qayyim (a Hanbali). The lesson says
+so in a tip, but the project rule is that each school is quoted from its own books. Add at least one
+source from each school's own usul (for example al-Sarakhsi's Usul or al-Jassas's al-Fusul for the
+Hanafis, al-Qarafi's Sharh Tanqih al-Fusul for the Malikis, al-Shafi'i's al-Risala for the Shafi'is,
+which the lesson already cites elsewhere).
+
+**Status: fixed on `claude/lessons-batch-5` (cb335eb), lands with the batch 5 PR.** Checked: the
+lesson now quotes al-Sarakhsi's Usul (1/144, 1/341, 1/360), al-Qarafi's Sharh Tanqih al-Fusul (pp.
+379, 387) and al-Risala (p. 464). All 30 quotes in the lesson match the OpenITI copies word for word.
+The page links follow fixed offsets (Sarakhsi -8, Qarafi -2, Risala +85), and shamela 6301/352 = 1/360
+and 21813/385 = p. 387 were opened and confirmed. The lesson keeps 4 open issues while marked
+`sourced` (the Hanafi general order still rests on a report about Abu Hanifa; Maliki general order
+via Ibn Khaldun and Ibn al-Qayyim); that matches the F11 definition, which allows listed open issues.
+
 ## Open branches checked
+
+- Batches 3 and 4 (#29, #31, merged): schema valid; every term has a glossary record. All quotes from
+  OpenITI books match, including the new books al-Risala of al-Shafi'i, al-Muhalla, al-Kafi of Ibn
+  Qudama, Zad al-Mustaqni', al-Mu'tabar, Tarikh Baghdad, al-Risala al-Qushayriyya and Luma' al-Adilla.
+  Four showed small differences and were checked one by one: all are differences in the copy, not in
+  the lesson (a verse reference inside al-Ibana's text, a split word in the OpenITI Luma', "العرض" for
+  "العرش" in the OpenITI copy of al-I'tiqadat). al-Albani's footnote in `sects.early.1` was confirmed
+  on its Shamela page (p. 62, note 2), and the lesson correctly credits it to al-Albani, not al-Tahawi.
+
 
 - PR #25 (lessons batch 2: Shia branches, Quran structure 1 and 2, hadith terms): schema valid; all 73
   quotes from books in OpenITI match word for word, including new books al-Itqan (25), Tadrib al-Rawi
