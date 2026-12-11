@@ -88,9 +88,14 @@ class _PracticeScreenState extends State<PracticeScreen> {
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(widget.title, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 18)),
             Text(
-              done ? widget.subtitle : '${widget.subtitle} · ${_index + 1} of $total',
+              widget.title,
+              style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 18),
+            ),
+            Text(
+              done
+                  ? widget.subtitle
+                  : '${widget.subtitle} · ${_index + 1} of $total',
               style: const TextStyle(fontSize: 12.5),
             ),
           ],
@@ -106,7 +111,12 @@ class _PracticeScreenState extends State<PracticeScreen> {
         ),
       ),
       body: done
-          ? _Summary(right: _right, total: _firstTries, missed: _missed, color: widget.color)
+          ? _Summary(
+              right: _right,
+              total: _firstTries,
+              missed: _missed,
+              color: widget.color,
+            )
           : ListView(
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
               children: [
@@ -127,7 +137,9 @@ class _PracticeScreenState extends State<PracticeScreen> {
                       minimumSize: const Size.fromHeight(48),
                     ),
                     onPressed: _next,
-                    child: Text(_index + 1 < total ? 'Next question' : 'Finish'),
+                    child: Text(
+                      _index + 1 < total ? 'Next question' : 'Finish',
+                    ),
                   ),
                 ],
               ],
@@ -154,13 +166,23 @@ class _SubjectLine extends StatelessWidget {
       children: [
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-          decoration: BoxDecoration(color: section.tint, borderRadius: BorderRadius.circular(999)),
+          decoration: BoxDecoration(
+            color: section.tint,
+            borderRadius: BorderRadius.circular(999),
+          ),
           child: Text(
             section.short,
-            style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: section.color),
+            style: TextStyle(
+              fontSize: 12,
+              fontWeight: FontWeight.w700,
+              color: section.color,
+            ),
           ),
         ),
-        Text(lesson.title, style: const TextStyle(fontSize: 12.5, color: Color(0xFF475569))),
+        Text(
+          lesson.title,
+          style: const TextStyle(fontSize: 12.5, color: Color(0xFF475569)),
+        ),
       ],
     );
   }
@@ -205,7 +227,11 @@ class _Summary extends StatelessWidget {
               : 'The ${missed.length == 1 ? 'one' : '${missed.length}'} you missed '
                     'will come back in your daily review sooner than the others.',
           textAlign: TextAlign.center,
-          style: const TextStyle(fontSize: 15, height: 1.5, color: Color(0xFF475569)),
+          style: const TextStyle(
+            fontSize: 15,
+            height: 1.5,
+            color: Color(0xFF475569),
+          ),
         ),
         if (tomorrow > 0) ...[
           const SizedBox(height: 8),

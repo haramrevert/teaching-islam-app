@@ -36,7 +36,12 @@ String fold(String input) {
     if ('ʿʾ\'’‘`ʼ'.contains(ch)) continue;
     // Arabic vowel marks, shadda, sukun, dagger alif, tatweel.
     final c = ch.codeUnitAt(0);
-    if ((c >= 0x064B && c <= 0x065F) || c == 0x0670 || c == 0x0640 || c == 0x06E1) continue;
+    if ((c >= 0x064B && c <= 0x065F) ||
+        c == 0x0670 ||
+        c == 0x0640 ||
+        c == 0x06E1) {
+      continue;
+    }
     b.write(latin[ch] ?? ch);
   }
   s = b.toString();
@@ -67,7 +72,12 @@ String fold(String input) {
 enum HitKind { lesson, word }
 
 class SearchHit {
-  const SearchHit({required this.kind, required this.id, required this.score, this.snippet});
+  const SearchHit({
+    required this.kind,
+    required this.id,
+    required this.score,
+    this.snippet,
+  });
 
   final HitKind kind;
 
@@ -145,7 +155,13 @@ class SearchIndex {
     final parts = <String>[];
     void phrase(Object? p) {
       if (p is Map) {
-        parts.addAll([p['arabic'], p['transliteration'], p['translation']].whereType<String>());
+        parts.addAll(
+          [
+            p['arabic'],
+            p['transliteration'],
+            p['translation'],
+          ].whereType<String>(),
+        );
       }
     }
 
@@ -160,11 +176,18 @@ class SearchIndex {
         parts.addAll([m['position'], m['reasoning']].whereType<String>());
       }
     }
-    return parts.join(' ').replaceAll('**', '').replaceAll('*', '').replaceAll('## ', '');
+    return parts
+        .join(' ')
+        .replaceAll('**', '')
+        .replaceAll('*', '')
+        .replaceAll('## ', '');
   }
 
   List<SearchHit> search(String query, {int limit = 40}) {
-    final words = fold(query).split(' ').where((w) => w.length > 1 || _isArabic(w)).toList();
+    final words = fold(query)
+        .split(' ')
+        .where((w) => w.length > 1 || _isArabic(w))
+        .toList();
     if (words.isEmpty) return const [];
     final hits = <SearchHit>[];
     for (final d in _docs) {
@@ -181,7 +204,10 @@ class SearchIndex {
         score += inTitle ? 10 : (inExtra ? 4 : 1);
       }
       if (!all) continue;
-      if (d.kind == HitKind.word && d.title.split(' ').contains(words.join(' '))) score += 20;
+      if (d.kind == HitKind.word &&
+          d.title.split(' ').contains(words.join(' '))) {
+        score += 20;
+      }
       hits.add(
         SearchHit(
           kind: d.kind,
@@ -198,7 +224,8 @@ class SearchIndex {
   static bool _isArabic(String w) => RegExp('[ء-ي]').hasMatch(w);
 
   /// Whether a word of [text] starts with [w].
-  static bool _hasWord(String text, String w) => text.startsWith(w) || text.contains(' $w');
+  static bool _hasWord(String text, String w) =>
+      text.startsWith(w) || text.contains(' $w');
 
   /// About a dozen words of the lesson around the first word of the query.
   static String? _snippet(String raw, String query) {

@@ -26,15 +26,21 @@ class SettingsScreen extends StatelessWidget {
         children: [
           const Padding(
             padding: EdgeInsets.fromLTRB(16, 8, 16, 4),
-            child: Text('Your choices', style: TextStyle(fontWeight: FontWeight.w700)),
+            child: Text(
+              'Your choices',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
           ),
           for (final k in keys)
             ListTile(
               title: Text(choices[k]!.title),
               subtitle: Text(choices[k]!.currentLabel(t) ?? 'Not chosen yet'),
               trailing: const Icon(Icons.chevron_right),
-              onTap: () => Navigator.of(context)
-                  .push(MaterialPageRoute<void>(builder: (_) => ChoiceScreen(choiceKey: k))),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => ChoiceScreen(choiceKey: k),
+                ),
+              ),
             ),
           const Divider(),
           ListTile(
@@ -42,30 +48,45 @@ class SettingsScreen extends StatelessWidget {
             title: const Text('Reading'),
             subtitle: const Text('Arabic size and text size'),
             trailing: const Icon(Icons.chevron_right),
-            onTap: () => Navigator.of(context)
-                .push(MaterialPageRoute<void>(builder: (_) => const ReadingScreen())),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
+            ),
           ),
           const Divider(),
           ListTile(
             title: const Text('Start over'),
-            subtitle: const Text('Answer the starting questions again. Your progress is cleared.'),
+            subtitle: const Text(
+              'Answer the starting questions again. Your progress is cleared.',
+            ),
             leading: const Icon(Icons.restart_alt),
             onTap: () async {
               final ok = await showDialog<bool>(
                 context: context,
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
-                  content: const Text('Your choices and the lessons you marked as done will be cleared.'),
+                  content: const Text(
+                    'Your choices and the lessons you marked as done will be cleared.',
+                  ),
                   actions: [
-                    TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Cancel')),
-                    FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Start over')),
+                    TextButton(
+                      onPressed: () => Navigator.pop(c, false),
+                      child: const Text('Cancel'),
+                    ),
+                    FilledButton(
+                      onPressed: () => Navigator.pop(c, true),
+                      child: const Text('Start over'),
+                    ),
                   ],
                 ),
               );
               if (ok == true && context.mounted) {
                 await t.reset();
-                if (context.mounted) await ReviewScope.maybeOf(context)?.reset();
-                if (context.mounted) Navigator.of(context).popUntil((r) => r.isFirst);
+                if (context.mounted) {
+                  await ReviewScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
+                  Navigator.of(context).popUntil((r) => r.isFirst);
+                }
               }
             },
           ),
@@ -73,11 +94,19 @@ class SettingsScreen extends StatelessWidget {
           ListTile(
             leading: const Icon(Icons.menu_book_outlined),
             title: const Text('About this app'),
-            subtitle: const Text('How the lessons are written, corrections and licence'),
+            subtitle: const Text(
+              'How the lessons are written, corrections and licence',
+            ),
             trailing: const Icon(Icons.chevron_right),
-            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const AboutScreen())),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
+            ),
           ),
-          const ListTile(leading: Icon(Icons.info_outline), title: Text('App version'), subtitle: Text(appVersion)),
+          const ListTile(
+            leading: Icon(Icons.info_outline),
+            title: Text('App version'),
+            subtitle: Text(appVersion),
+          ),
         ],
       ),
     );
@@ -86,4 +115,7 @@ class SettingsScreen extends StatelessWidget {
 
 /// Set by the build (see .github/workflows/build.yml): the version from pubspec.yaml,
 /// plus the commit for builds that are not a release.
-const appVersion = String.fromEnvironment('APP_VERSION', defaultValue: 'development build');
+const appVersion = String.fromEnvironment(
+  'APP_VERSION',
+  defaultValue: 'development build',
+);

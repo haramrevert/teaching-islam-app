@@ -22,7 +22,11 @@ class TimelineEntry {
   String? get mainSection {
     if (sectionQuotes.isEmpty) return null;
     final e = sectionQuotes.entries.toList()
-      ..sort((a, b) => b.value != a.value ? b.value.compareTo(a.value) : a.key.compareTo(b.key));
+      ..sort(
+        (a, b) => b.value != a.value
+            ? b.value.compareTo(a.value)
+            : a.key.compareTo(b.key),
+      );
     return e.first.key;
   }
 }
@@ -33,7 +37,10 @@ List<TimelineEntry> buildTimeline(ContentRepository content) {
   final byAuthor = <String, TimelineEntry>{};
   for (final b in content.books.values) {
     if (b.died == null) continue;
-    final e = byAuthor.putIfAbsent('${b.author}|${b.died}', () => TimelineEntry(b.author, b.died!));
+    final e = byAuthor.putIfAbsent(
+      '${b.author}|${b.died}',
+      () => TimelineEntry(b.author, b.died!),
+    );
     e.books.add(b);
     for (final u in uses[b.id] ?? const <BookUse>[]) {
       final s = content.sectionOfLesson(u.lessonId).id;
@@ -41,7 +48,11 @@ List<TimelineEntry> buildTimeline(ContentRepository content) {
     }
   }
   final list = byAuthor.values.toList()
-    ..sort((a, b) => a.died != b.died ? a.died.compareTo(b.died) : a.author.compareTo(b.author));
+    ..sort(
+      (a, b) => a.died != b.died
+          ? a.died.compareTo(b.died)
+          : a.author.compareTo(b.author),
+    );
   return list;
 }
 
@@ -77,7 +88,9 @@ class _TimelineScreenState extends State<TimelineScreen> {
     final library = content.section('library');
     final all = buildTimeline(content);
     final fields = <String>{for (final e in all) ...e.sectionQuotes.keys};
-    final sections = content.sections.where((s) => fields.contains(s.id)).toList();
+    final sections = content.sections
+        .where((s) => fields.contains(s.id))
+        .toList();
     final shown = _field == null
         ? all
         : all.where((e) => e.sectionQuotes.containsKey(_field)).toList();
@@ -123,7 +136,8 @@ class _TimelineScreenState extends State<TimelineScreen> {
                       avatar: CircleAvatar(backgroundColor: s.color, radius: 6),
                       label: Text(s.short),
                       selected: _field == s.id,
-                      onSelected: (_) => setState(() => _field = _field == s.id ? null : s.id),
+                      onSelected: (_) =>
+                          setState(() => _field = _field == s.id ? null : s.id),
                     ),
                   ),
               ],
@@ -138,7 +152,10 @@ class _TimelineScreenState extends State<TimelineScreen> {
             ),
           ),
           Expanded(
-            child: ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 32), children: children),
+            child: ListView(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
+              children: children,
+            ),
           ),
         ],
       ),
@@ -155,14 +172,19 @@ class _CenturyHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     final first = (century - 1) * 100 + 1;
     final last = century * 100;
-    final ce = '${ceYears(first).split('–').first}–${ceYears(last).split('–').first}';
+    final ce =
+        '${ceYears(first).split('–').first}–${ceYears(last).split('–').first}';
     return Padding(
       padding: const EdgeInsets.only(top: 16, bottom: 6),
       child: Semantics(
         header: true,
         child: Text(
           '${centuryLabel(century)}  ·  c. $ce CE',
-          style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: _muted),
+          style: const TextStyle(
+            fontSize: 13,
+            fontWeight: FontWeight.w700,
+            color: _muted,
+          ),
         ),
       ),
     );
@@ -178,12 +200,16 @@ class _EntryTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final main = entry.mainSection;
-    final color = main == null ? const Color(0xFF94A3B8) : content.section(main).color;
+    final color = main == null
+        ? const Color(0xFF94A3B8)
+        : content.section(main).color;
     final textColor = main == null ? _muted : content.section(main).ink;
     final fieldNames = [
       for (final id
-          in (entry.sectionQuotes.keys.toList()
-            ..sort((a, b) => entry.sectionQuotes[b]!.compareTo(entry.sectionQuotes[a]!))))
+          in (entry.sectionQuotes.keys.toList()..sort(
+            (a, b) =>
+                entry.sectionQuotes[b]!.compareTo(entry.sectionQuotes[a]!),
+          )))
         content.section(id).short,
     ];
     return IntrinsicHeight(
@@ -197,7 +223,11 @@ class _EntryTile extends StatelessWidget {
               child: Text(
                 '${entry.died}',
                 textAlign: TextAlign.right,
-                style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: _ink),
+                style: const TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w600,
+                  color: _ink,
+                ),
               ),
             ),
           ),
@@ -253,7 +283,10 @@ class _EntryTile extends StatelessWidget {
                       for (final b in entry.books)
                         Text(
                           b.title,
-                          style: const TextStyle(fontSize: 13.5, fontStyle: FontStyle.italic),
+                          style: const TextStyle(
+                            fontSize: 13.5,
+                            fontStyle: FontStyle.italic,
+                          ),
                         ),
                       if (entry.books.first.school != null)
                         Text(

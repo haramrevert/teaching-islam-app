@@ -16,11 +16,19 @@ class AboutScreen extends StatelessWidget {
     final theme = Theme.of(context);
     Widget heading(String text) => Padding(
       padding: const EdgeInsets.fromLTRB(0, 20, 0, 6),
-      child: Text(text, style: theme.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+      child: Text(
+        text,
+        style: theme.textTheme.titleMedium?.copyWith(
+          fontWeight: FontWeight.w700,
+        ),
+      ),
     );
     Widget para(String text) => Padding(
       padding: const EdgeInsets.only(bottom: 10),
-      child: Text(text, style: theme.textTheme.bodyLarge?.copyWith(height: 1.45)),
+      child: Text(
+        text,
+        style: theme.textTheme.bodyLarge?.copyWith(height: 1.45),
+      ),
     );
     Widget bullet(String text) => Padding(
       padding: const EdgeInsets.only(bottom: 8, left: 4),
@@ -28,7 +36,12 @@ class AboutScreen extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text('•  ', style: theme.textTheme.bodyLarge),
-          Expanded(child: Text(text, style: theme.textTheme.bodyLarge?.copyWith(height: 1.45))),
+          Expanded(
+            child: Text(
+              text,
+              style: theme.textTheme.bodyLarge?.copyWith(height: 1.45),
+            ),
+          ),
         ],
       ),
     );
@@ -63,7 +76,9 @@ class AboutScreen extends StatelessWidget {
             'to others and drops it for his own view. A scholar\'s own stated exception is '
             'reported, not flagged.',
           ),
-          bullet('Anything not yet checked against its source is listed in the lesson\'s open issues.'),
+          bullet(
+            'Anything not yet checked against its source is listed in the lesson\'s open issues.',
+          ),
           heading('Corrections'),
           para(
             'The content is open for correction. If a quote, page link, translation or summary '

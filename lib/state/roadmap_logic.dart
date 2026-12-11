@@ -31,7 +31,11 @@ List<StageView> buildRoadmap(List<RoadmapStage> stages, Track t) {
     final stageMatches = t.matches(stage.when);
     if (!stageMatches && !comparing) continue;
     final steps = stage.steps
-        .where((s) => stageMatches && t.matches(s.when) || comparing && s.lessonId != null)
+        .where(
+          (s) =>
+              stageMatches && t.matches(s.when) ||
+              comparing && s.lessonId != null,
+        )
         .toList();
     if (steps.isEmpty) continue;
     final allDone = steps.every((s) => stepDone(s, t));
@@ -54,7 +58,11 @@ List<StageView> buildRoadmap(List<RoadmapStage> stages, Track t) {
 /// The first step still to do, skipping stages marked optional for this learner.
 /// Lessons for which [ready] says false (not written yet) are skipped, so an
 /// unwritten lesson never stands in the way of the next one.
-RoadmapStep? nextStep(List<StageView> views, Track t, {bool Function(String lessonId)? ready}) {
+RoadmapStep? nextStep(
+  List<StageView> views,
+  Track t, {
+  bool Function(String lessonId)? ready,
+}) {
   for (final v in views) {
     if (v.status != StageStatus.active) continue;
     for (final s in v.steps) {

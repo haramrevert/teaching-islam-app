@@ -18,13 +18,15 @@ String ceYears(int ah) {
   final last = (start + 354.367 / 365.2425).floor();
   if (first == last) return '$first';
   final a = '$first', b = '$last';
-  return a.length == b.length && a.substring(0, a.length - 2) == b.substring(0, b.length - 2)
+  return a.length == b.length &&
+          a.substring(0, a.length - 2) == b.substring(0, b.length - 2)
       ? '$a–${b.substring(b.length - 2)}'
       : '$a–$b';
 }
 
-String deathLine(Book b) =>
-    b.died == null ? 'Death date not recorded' : 'd. ${b.died} AH (${ceYears(b.died!)} CE)';
+String deathLine(Book b) => b.died == null
+    ? 'Death date not recorded'
+    : 'd. ${b.died} AH (${ceYears(b.died!)} CE)';
 
 /// How often a lesson quotes a book.
 class BookUse {
@@ -107,8 +109,9 @@ class _LibraryScreenState extends State<LibraryScreen> {
     final content = ContentScope.of(context);
     final color = content.section('library').color;
     final uses = bookUses(content);
-    final books = content.books.values.where((b) => matchesFilter(b, _filter)).toList()
-      ..sort((a, b) => (a.died ?? 99999).compareTo(b.died ?? 99999));
+    final books =
+        content.books.values.where((b) => matchesFilter(b, _filter)).toList()
+          ..sort((a, b) => (a.died ?? 99999).compareTo(b.died ?? 99999));
 
     return Scaffold(
       appBar: AppBar(
@@ -163,7 +166,9 @@ class _LibraryScreenState extends State<LibraryScreen> {
                     lessons: uses[b.id]?.length ?? 0,
                     color: color,
                     picked: _comparing ? _picked.contains(b.id) : null,
-                    onTap: () => _comparing ? _pick(context, b.id) : openBook(context, b.id),
+                    onTap: () => _comparing
+                        ? _pick(context, b.id)
+                        : openBook(context, b.id),
                   ),
               ],
             ),
@@ -193,7 +198,8 @@ class _LibraryScreenState extends State<LibraryScreen> {
 }
 
 void openBook(BuildContext context, String id) =>
-    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => BookScreen(bookId: id)));
+    Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => BookScreen(bookId: id)));
 
 class _BookTile extends StatelessWidget {
   const _BookTile({
@@ -222,7 +228,10 @@ class _BookTile extends StatelessWidget {
         onTap: onTap,
         leading: picked == null
             ? Icon(Icons.menu_book, color: color)
-            : Icon(picked! ? Icons.check_box : Icons.check_box_outline_blank, color: color),
+            : Icon(
+                picked! ? Icons.check_box : Icons.check_box_outline_blank,
+                color: color,
+              ),
         title: Text(
           book.title,
           style: const TextStyle(fontWeight: FontWeight.w600, color: _ink),
@@ -276,14 +285,19 @@ class BookScreen extends StatelessWidget {
         children: [
           Text(
             book.title,
-            style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: _ink),
+            style: const TextStyle(
+              fontSize: 22,
+              fontWeight: FontWeight.w700,
+              color: _ink,
+            ),
           ),
           const SizedBox(height: 12),
           _Fact('Author', book.author),
           _Fact('Died', deathLine(book)),
           if (book.school != null) _Fact('School', book.school!),
           if (book.edition != null) _Fact('Edition cited', book.edition!),
-          if (book.url != null) OpenPageLink(url: book.url!, label: 'Open the book online'),
+          if (book.url != null)
+            OpenPageLink(url: book.url!, label: 'Open the book online'),
           const SizedBox(height: 8),
           OutlinedButton.icon(
             onPressed: () => _pickOther(context),
@@ -296,7 +310,11 @@ class BookScreen extends StatelessWidget {
                 ? 'Not quoted in a lesson yet.'
                 : 'Quoted $quotes ${quotes == 1 ? 'time' : 'times'} in ${uses.length} '
                       '${uses.length == 1 ? 'lesson' : 'lessons'}',
-            style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: color),
+            style: TextStyle(
+              fontSize: 15,
+              fontWeight: FontWeight.w700,
+              color: color,
+            ),
           ),
           const SizedBox(height: 8),
           for (final u in uses) _LessonUseTile(use: u),
@@ -364,7 +382,10 @@ class _Fact extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(label, style: const TextStyle(fontSize: 12, color: _muted)),
-        Text(value, style: const TextStyle(fontSize: 15, color: _ink, height: 1.4)),
+        Text(
+          value,
+          style: const TextStyle(fontSize: 15, color: _ink, height: 1.4),
+        ),
       ],
     ),
   );
@@ -389,12 +410,16 @@ class _LessonUseTile extends StatelessWidget {
         leading: Container(
           width: 10,
           height: 10,
-          decoration: BoxDecoration(color: section.color, shape: BoxShape.circle),
+          decoration: BoxDecoration(
+            color: section.color,
+            shape: BoxShape.circle,
+          ),
         ),
         minLeadingWidth: 10,
         title: Text(lesson.title),
         subtitle: Text(
-          note ?? '${section.short} · ${use.quotes} ${use.quotes == 1 ? 'quote' : 'quotes'}',
+          note ??
+              '${section.short} · ${use.quotes} ${use.quotes == 1 ? 'quote' : 'quotes'}',
         ),
         trailing: const Icon(Icons.chevron_right),
         onTap: () => Navigator.of(context).push(
@@ -426,7 +451,9 @@ class CompareBooksScreen extends StatelessWidget {
     final both = ua.keys.where(ub.containsKey).toList();
     final onlyA = ua.keys.where((k) => !ub.containsKey(k)).toList();
     final onlyB = ub.keys.where((k) => !ua.containsKey(k)).toList();
-    final gap = (ba.died != null && bb.died != null) ? (ba.died! - bb.died!).abs() : null;
+    final gap = (ba.died != null && bb.died != null)
+        ? (ba.died! - bb.died!).abs()
+        : null;
 
     TableRow row(String label, String x, String y) =>
         TableRow(children: [_cell(label, header: true), _cell(x), _cell(y)]);
@@ -453,16 +480,26 @@ class CompareBooksScreen extends StatelessWidget {
                 1: FlexColumnWidth(1),
                 2: FlexColumnWidth(1),
               },
-              border: const TableBorder(horizontalInside: BorderSide(color: Color(0xFFE2E8F0))),
+              border: const TableBorder(
+                horizontalInside: BorderSide(color: Color(0xFFE2E8F0)),
+              ),
               children: [
                 TableRow(
-                  children: [_cell(''), _cell(ba.title, title: true), _cell(bb.title, title: true)],
+                  children: [
+                    _cell(''),
+                    _cell(ba.title, title: true),
+                    _cell(bb.title, title: true),
+                  ],
                 ),
                 row('Author', ba.author, bb.author),
                 row('Died', deathLine(ba), deathLine(bb)),
                 row('School', ba.school ?? '–', bb.school ?? '–'),
                 row('Edition cited', ba.edition ?? '–', bb.edition ?? '–'),
-                row('Quoted in', '${ua.length} lessons', '${ub.length} lessons'),
+                row(
+                  'Quoted in',
+                  '${ua.length} lessons',
+                  '${ub.length} lessons',
+                ),
               ],
             ),
           ),
@@ -498,23 +535,28 @@ class CompareBooksScreen extends StatelessWidget {
       children: [
         Padding(
           padding: const EdgeInsets.only(top: 20, bottom: 8),
-          child: Text(title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700)),
+          child: Text(
+            title,
+            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+          ),
         ),
-        for (final id in ids) _LessonUseTile(use: source[id]!, note: note?.call(id)),
+        for (final id in ids)
+          _LessonUseTile(use: source[id]!, note: note?.call(id)),
       ],
     );
   }
 
-  static Widget _cell(String text, {bool header = false, bool title = false}) => Padding(
-    padding: const EdgeInsets.all(10),
-    child: Text(
-      text,
-      style: TextStyle(
-        fontSize: header ? 12 : 13.5,
-        color: header ? _muted : _ink,
-        fontWeight: title ? FontWeight.w700 : FontWeight.normal,
-        height: 1.35,
-      ),
-    ),
-  );
+  static Widget _cell(String text, {bool header = false, bool title = false}) =>
+      Padding(
+        padding: const EdgeInsets.all(10),
+        child: Text(
+          text,
+          style: TextStyle(
+            fontSize: header ? 12 : 13.5,
+            color: header ? _muted : _ink,
+            fontWeight: title ? FontWeight.w700 : FontWeight.normal,
+            height: 1.35,
+          ),
+        ),
+      );
 }

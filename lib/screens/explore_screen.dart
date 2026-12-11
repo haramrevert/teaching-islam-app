@@ -46,7 +46,10 @@ class _SectionTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final lessons = section.modules.fold<int>(0, (n, m) => n + m.lessonIds.length);
+    final lessons = section.modules.fold<int>(
+      0,
+      (n, m) => n + m.lessonIds.length,
+    );
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: Material(
@@ -55,40 +58,60 @@ class _SectionTile extends StatelessWidget {
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(builder: (_) => SectionScreen(section: section))),
+            MaterialPageRoute<void>(
+              builder: (_) => SectionScreen(section: section),
+            ),
+          ),
           // The colour bar stretches to the card's height, whatever the text size.
           child: IntrinsicHeight(
             child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Container(width: 8, color: section.color),
-              Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Row(children: [
-                        Expanded(
-                          child: Text(section.title,
-                              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Container(width: 8, color: section.color),
+                Expanded(
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            Expanded(
+                              child: Text(
+                                section.title,
+                                style: const TextStyle(
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                            ),
+                            SubjectChip(section: section),
+                          ],
                         ),
-                        SubjectChip(section: section),
-                      ]),
-                      const SizedBox(height: 4),
-                      Text(section.description,
+                        const SizedBox(height: 4),
+                        Text(
+                          section.description,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(fontSize: 13, color: Color(0xFF475569))),
-                      const SizedBox(height: 4),
-                      Text('${section.modules.length} modules · $lessons lessons',
-                          style: const TextStyle(fontSize: 12, color: Color(0xFF64748B))),
-                    ],
+                          style: const TextStyle(
+                            fontSize: 13,
+                            color: Color(0xFF475569),
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          '${section.modules.length} modules · $lessons lessons',
+                          style: const TextStyle(
+                            fontSize: 12,
+                            color: Color(0xFF64748B),
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
-              ),
-            ],
-          ),
+              ],
+            ),
           ),
         ),
       ),
@@ -111,8 +134,14 @@ class SubjectChip extends StatelessWidget {
         color: onDark ? Colors.white : section.tint,
         borderRadius: BorderRadius.circular(999),
       ),
-      child: Text(section.short,
-          style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: section.ink)),
+      child: Text(
+        section.short,
+        style: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w600,
+          color: section.ink,
+        ),
+      ),
     );
   }
 }

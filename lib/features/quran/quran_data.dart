@@ -1,6 +1,7 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show AssetBundle, AssetManifest, rootBundle;
+import 'package:flutter/services.dart'
+    show AssetBundle, AssetManifest, rootBundle;
 
 /// One word form built from a root, e.g. ṭahhara, with how often it occurs.
 class RootForm {
@@ -51,7 +52,9 @@ class QuranRoot {
       counts[o.sura] = (counts[o.sura] ?? 0) + 1;
     }
     final list = counts.entries.map((e) => (e.key, e.value)).toList()
-      ..sort((a, b) => b.$2 != a.$2 ? b.$2.compareTo(a.$2) : a.$1.compareTo(b.$1));
+      ..sort(
+        (a, b) => b.$2 != a.$2 ? b.$2.compareTo(a.$2) : a.$1.compareTo(b.$1),
+      );
     return list;
   }
 }
@@ -78,14 +81,16 @@ class QuranData {
       _termRoots = const {};
       return;
     }
-    final raw =
-        jsonDecode(await _bundle.loadString('assets/quran/roots.json')) as Map<String, dynamic>;
+    final raw = jsonDecode(
+      await _bundle.loadString('assets/quran/roots.json'),
+    ) as Map<String, dynamic>;
     source = raw['source'] as String? ?? '';
     _roots = raw['roots'] as Map<String, dynamic>;
     final terms = jsonDecode(
       await _bundle.loadString('assets/quran/term_roots.json'),
     ) as Map<String, dynamic>;
-    _termRoots = (terms['roots'] as Map<String, dynamic>).cast<String, String>();
+    _termRoots = (terms['roots'] as Map<String, dynamic>)
+        .cast<String, String>();
   }
 
   /// The root a glossary term is built on, if the app knows it.
@@ -125,7 +130,8 @@ class QuranData {
       final raw = await _bundle.loadString('assets/quran/verses.tsv');
       _verses = {
         for (final line in const LineSplitter().convert(raw))
-          if (line.split('\t') case [final s, final a, final text]) '$s:$a': text,
+          if (line.split('\t') case [final s, final a, final text])
+            '$s:$a': text,
       };
     }
     return _verses![ref];
