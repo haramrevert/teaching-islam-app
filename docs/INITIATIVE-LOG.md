@@ -362,3 +362,16 @@ Each entry names the audit item it closes.
 - **Tools:** qcheck.py now also covers al-Ibana, Lum'at al-I'tiqad, Kitab al-Tawhid,
   Luma' al-Adilla, al-I'tiqadat and Sharh al-Usul al-Khamsa, ignores HTML and markdown
   markup in the digital texts, and treats hamza-seat spellings as equal.
+
+## Audit F22: each school's own usul on weak reports and analogy (2026-12-11)
+
+- **What:** in "How each madhab ranks its sources", the Hanafi, Maliki and Shafi'i rows now quote
+  al-Sarakhsi's Usul (1/144, 341, 360), al-Qarafi's Sharh Tanqih al-Fusul (pp. 379, 387) and
+  al-Shafi'i's Risala (p. 464) beside Ibn al-Qayyim. Two new book records.
+- **Judgment call:** the schools' own books qualify Ibn al-Qayyim's picture, and the lesson now
+  says so: al-Sarakhsi lets sound analogy win against a non-jurist narrator such as Abu Hurayra
+  when the community has not accepted the report, and al-Qarafi reports Malik as putting analogy
+  ahead of a solitary report, with two views in the school (Qadi 'Iyad, Ibn Rushd). The tip note
+  was rewritten to match instead of keeping "every imam agrees in broad terms" unqualified.
+- al-Risala p. 465 ("I know none of them whose mursal is accepted") was left out: the Shamela page
+  reads "a'laman" where the digital text has "a'lamu", and it was not needed for the row.

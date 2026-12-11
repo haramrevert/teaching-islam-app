@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "How each madhab ranks its sources": the Hanafi, Maliki and Shafi'i rows on weak reports against analogy now
+  quote each school's own usul (al-Sarakhsi, al-Qarafi, al-Shafi'i's Risala), not only Ibn al-Qayyim (audit F22).
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
