@@ -7,6 +7,9 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### Build
+- The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
+
 ### App
 - Learning features (PR #23):
   - "Check yourself" questions at the end of 26 sourced lessons (optional). Each answer shows the
@@ -31,8 +34,12 @@ an APK on the GitHub Releases page.
 - Names instead of internal ids: hadith collections, graders, groups and library links show readable
   names, and the "Words in this lesson" chips show each word in Arabic and transliteration, with its
   meaning on the word page.
+- Accessibility: subject-coloured text is dark enough to read on its tinted background, and screen
+  readers read Arabic text with an Arabic voice.
 
 ### Lessons
+- Isma'ili lessons now cover today's branches: the Nizaris with a present imam (Aga Khan V, named 2025)
+  and the Tayyibis with a hidden imam and a deputy, plus the Nizari constitution on the imam's authority.
 - Theology lessons: the Ash'ari answer to "Is the Quran created?" is now quoted from an Ash'ari manual,
   al-Baqillani's al-Insaf (eternal attribute; the reading is not the thing read), with al-Ibana second.
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first

@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/content_repository.dart';
 import '../../models/content.dart';
 import '../../widgets/blocks.dart';
-import '../reading/reading_prefs.dart';
 import 'question.dart';
 
 const _ink = Color(0xFF0F172A);
@@ -185,17 +184,7 @@ class _PhraseWithoutMeaning extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(
-          phrase['arabic'] as String,
-          textDirection: TextDirection.rtl,
-          textAlign: TextAlign.right,
-          style: TextStyle(
-            fontFamily: 'NotoNaskhArabic',
-            fontSize: arabicSize(context, 26),
-            height: 1.8,
-            color: _ink,
-          ),
-        ),
+        ArabicText(phrase['arabic'] as String, fontSize: 26, height: 1.8),
         const SizedBox(height: 8),
         Text(
           phrase['transliteration'] as String,

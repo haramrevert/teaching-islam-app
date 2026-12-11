@@ -4,6 +4,7 @@ import '../../main.dart';
 import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
 import '../../screens/word_screen.dart';
+import '../../widgets/blocks.dart';
 import 'search_index.dart';
 
 class SearchScope extends InheritedWidget {
@@ -200,12 +201,7 @@ class _WordTile extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(
-                term.arabic,
-                textDirection: TextDirection.rtl,
-                textAlign: TextAlign.right,
-                style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 20, height: 1.6),
-              ),
+              ArabicText(term.arabic, fontSize: 20, height: 1.6),
               Text(
                 term.transliteration,
                 style: const TextStyle(
