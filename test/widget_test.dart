@@ -9,9 +9,11 @@ import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/models/content.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
+import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/state/choices.dart';
 import 'package:teaching_islam/state/roadmap_logic.dart';
 import 'package:teaching_islam/state/track.dart';
+import 'package:teaching_islam/widgets/blocks.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -310,5 +312,71 @@ void main() {
     await tester.drag(list, const Offset(0, 3000));
     await tester.pumpAndSettle();
     expect(lessonTitle, findsOneWidget);
+  });
+
+  testWidgets('Settings opens the About page, which says how lessons are written', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final track = Track()..muslim = 'no';
+    await tester.pumpWidget(
+      TrackScope(
+        track: track,
+        child: const MaterialApp(home: SettingsScreen()),
+      ),
+    );
+    await tester.tap(find.text('About this app'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('does not assume'), findsOneWidget);
+    expect(find.textContaining('quoted from its own books'), findsOneWidget);
+    await tester.scrollUntilVisible(find.textContaining('GPL v3'), 200, scrollable: find.byType(Scrollable).first);
+    expect(find.textContaining('GPL v3'), findsOneWidget);
+  });
+
+  testWidgets('a quote with a page link shows "Open page"', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: CitationView(content: content, citation: const {
+          'kind': 'book',
+          'book': 'sahih-bukhari',
+          'quote': 'نص',
+          'quoteTranslation': 'text',
+          'url': 'https://shamela.ws/book/1/2',
+        }),
+      ),
+    ));
+    expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
+  });
+
+  testWidgets('a hadith block links to its page', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('foundations.core-beliefs.1'));
+    final block = lesson!.blocks.firstWhere((b) => b['type'] == 'hadith');
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(block: block, section: content.sections.first, track: Track(), content: content),
+        ),
+      ),
+    ));
+    expect(find.textContaining('Open page · sunnah.com'), findsOneWidget);
+  });
+
+  testWidgets('lesson text shows italics, bold and headings without markdown marks', (tester) async {
+    await tester.pumpWidget(const MaterialApp(
+      home: Scaffold(
+        body: RichMarkdown("## The Sunni list\n\nAl-Kulayni's *al-Kafi* and **the *Muqaddima* of Ibn Khaldun**.\n\n- one\n- two"),
+      ),
+    ));
+    final all = tester
+        .widgetList<RichText>(find.byType(RichText))
+        .map((r) => r.text.toPlainText())
+        .join('|');
+    expect(all, contains('The Sunni list'));
+    expect(all, contains("Al-Kulayni's al-Kafi and the Muqaddima of Ibn Khaldun."));
+    expect(all, isNot(contains('*')));
+    expect(all, isNot(contains('#')));
+    expect(all, contains('two'));
   });
 }
