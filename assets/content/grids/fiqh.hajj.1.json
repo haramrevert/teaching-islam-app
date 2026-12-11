@@ -1,0 +1,214 @@
+{
+  "lesson": "fiqh.hajj.1",
+  "block": 7,
+  "title": "Which rites are pillars, school by school",
+  "note": "Each cell is taken from a manual quoted in this lesson. A dash means the quoted text does not say; it is not the same as the school saying no. Ibn Abi Zayd (Maliki) uses the word farida, obligatory, rather than rukn, pillar.",
+  "labels": {
+    "yes": "A pillar (or obligatory)",
+    "if": "Depends: see the note",
+    "no": "Not a pillar",
+    "none": "Not in the quoted text"
+  },
+  "schools": [
+    "hanafi",
+    "maliki",
+    "shafii",
+    "hanbali",
+    "jafari"
+  ],
+  "rows": [
+    {
+      "label": "Intention or ihram",
+      "cells": {
+        "hanafi": {
+          "v": "none"
+        },
+        "maliki": {
+          "v": "yes",
+          "source": 0,
+          "note": "Ibn Abi Zayd: the intention of hajj is obligatory (farida).",
+          "find": "والنية بالحج فريضة"
+        },
+        "shafii": {
+          "v": "yes",
+          "source": 0,
+          "find": "الإحرام"
+        },
+        "hanbali": {
+          "v": "if",
+          "source": 0,
+          "note": "A pillar in Zad al-Mustaqni'. Ibn Qudama's al-Kafi reports two views from Ahmad; his 'Umda counts entering ihram from the miqat as a duty.",
+          "find": "الإحرام"
+        },
+        "jafari": {
+          "v": "none"
+        }
+      }
+    },
+    {
+      "label": "Standing at 'Arafa",
+      "cells": {
+        "hanafi": {
+          "v": "none"
+        },
+        "maliki": {
+          "v": "yes",
+          "source": 0,
+          "note": "Ibn Abi Zayd: obligatory (farida).",
+          "find": "والوقوف بعرفة فريضة"
+        },
+        "shafii": {
+          "v": "yes",
+          "source": 0,
+          "find": "والوقوف"
+        },
+        "hanbali": {
+          "v": "yes",
+          "source": 0,
+          "find": "والوقوف"
+        },
+        "jafari": {
+          "v": "yes",
+          "source": 1,
+          "block": 10,
+          "note": "Omitted deliberately: no hajj. Missed by forgetting: standing at al-Mash'ar (Muzdalifa) is enough.",
+          "find": "الوقوف بعرفات ركن"
+        }
+      }
+    },
+    {
+      "label": "The tawaf of ifada (visiting)",
+      "cells": {
+        "hanafi": {
+          "v": "yes",
+          "source": 6,
+          "block": 4,
+          "find": "وهو ركن فيه"
+        },
+        "maliki": {
+          "v": "yes",
+          "source": 0,
+          "note": "Ibn Abi Zayd: obligatory (farida).",
+          "find": "والطواف للإفاضة فريضة"
+        },
+        "shafii": {
+          "v": "yes",
+          "source": 0,
+          "find": "والطواف"
+        },
+        "hanbali": {
+          "v": "yes",
+          "source": 0,
+          "find": "وطواف الزيارة"
+        },
+        "jafari": {
+          "v": "yes",
+          "source": 4,
+          "block": 4,
+          "note": "Omitted deliberately: the hajj is void. Forgotten: made up later, or by a proxy.",
+          "find": "الطواف ركن"
+        }
+      }
+    },
+    {
+      "label": "The sa'y between al-Safa and al-Marwa",
+      "cells": {
+        "hanafi": {
+          "v": "no",
+          "source": 0,
+          "note": "A duty (wajib), not a pillar.",
+          "find": "وليس بركن"
+        },
+        "maliki": {
+          "v": "yes",
+          "source": 0,
+          "note": "Ibn Abi Zayd: obligatory (farida).",
+          "find": "والسعي بين الصفا والمروة فريضة"
+        },
+        "shafii": {
+          "v": "yes",
+          "source": 0,
+          "find": "والسعي"
+        },
+        "hanbali": {
+          "v": "if",
+          "source": 0,
+          "note": "A pillar in Zad al-Mustaqni'. Ibn Qudama's al-Kafi reports two views; his 'Umda lists it among the duties.",
+          "find": "والسعي"
+        },
+        "jafari": {
+          "v": "yes",
+          "source": 0,
+          "note": "Omitted deliberately: the hajj is void. Forgotten: go back and do it, or appoint someone.",
+          "find": "السعي ركن"
+        }
+      }
+    },
+    {
+      "label": "Muzdalifa (the night or the standing at al-Mash'ar)",
+      "cells": {
+        "hanafi": {
+          "v": "no",
+          "source": 0,
+          "block": 10,
+          "note": "A duty: missing the standing without an excuse costs a blood sacrifice.",
+          "find": "وليس بركن"
+        },
+        "maliki": {
+          "v": "no",
+          "source": 0,
+          "block": 10,
+          "note": "The night is a binding sunna; the standing at al-Mash'ar is \"commanded\".",
+          "find": "ومبيت المزدلفة سنة واجبة"
+        },
+        "shafii": {
+          "v": "no",
+          "source": 0,
+          "block": 10,
+          "note": "Not among the five pillars. Absent the whole second half of the night: sacrifice an animal (two views on whether that is required).",
+          "find": "أراق دما"
+        },
+        "hanbali": {
+          "v": "no",
+          "source": 0,
+          "block": 10,
+          "note": "A duty: the night until midnight. A missed duty is made up with a sacrifice.",
+          "find": "والمبيت بمزدلفة"
+        },
+        "jafari": {
+          "v": "if",
+          "source": 0,
+          "block": 10,
+          "note": "Missing it deliberately voids the hajj. Missing it by forgetting does not, if the pilgrim stood at 'Arafa.",
+          "find": "بطل حجه"
+        }
+      }
+    },
+    {
+      "label": "Shaving the head",
+      "cells": {
+        "hanafi": {
+          "v": "none"
+        },
+        "maliki": {
+          "v": "none"
+        },
+        "shafii": {
+          "v": "if",
+          "source": 0,
+          "note": "A pillar \"if we count it as a rite\".",
+          "find": "والحلق"
+        },
+        "hanbali": {
+          "v": "no",
+          "source": 2,
+          "note": "'Umdat al-Fiqh lists shaving among the duties; Zad al-Mustaqni' does not list it as a pillar.",
+          "find": "والحلق"
+        },
+        "jafari": {
+          "v": "none"
+        }
+      }
+    }
+  ]
+}

@@ -29,6 +29,8 @@ an APK on the GitHub Releases page.
   now open the book's page.
 - Library > Scholars through time: the authors the lessons quote, by year of death and grouped by
   hijri century, coloured by the field where the lessons quote them most, with a filter by field.
+- Rulings grid for hajj: which rites are pillars (ihram, 'Arafa, tawaf, sa'y, Muzdalifa, shaving),
+  school by school, above the sa'y comparison. A grid cell can now quote from any block of the lesson.
 - Learning path: every lesson shows the lessons it builds on (with a tick for each one done) and the
   lessons it leads to. Nothing is locked. The links come from `assets/content/prerequisites.json`;
   the content check fails on loops and on a path that puts a lesson before what it builds on.

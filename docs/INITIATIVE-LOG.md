@@ -471,4 +471,18 @@ Each entry names the audit item it closes.
   - Authors whose death year is not recorded are left off the timeline rather than placed by guess.
   - Only authors the app quotes are shown. A general timeline of scholars needs sourced dates for
     people the lessons do not cite yet, and is left for later.
+### Rulings grid for hajj (improvements thread)
+- **What:** a second grid, in "The rites of hajj": six rites by five schools, each cell from a quote
+  already in the lesson.
+- **Judgment calls:**
+  - Grids were checked for the other comparison questions too. Most are a single yes/no question
+    (forgetful eating, zakat on a child's wealth), which the school list already shows, or would be
+    mostly dashes because the quoted texts don't address every row (combining prayers by reason).
+    A grid that is mostly "not in the quoted text" would mislead more than help, so only hajj got one.
+  - Ibn Abi Zayd (Maliki) says farida (obligatory), not rukn (pillar); the grid's "yes" reads
+    "a pillar (or obligatory)" and each Maliki cell says which word he uses.
+  - The Hanbali cells for ihram and sa'y are "depends" because the school's own books differ
+    (Zad al-Mustaqni' vs Ibn Qudama's 'Umda and al-Kafi), as the lesson explains.
+  - Grid cells may now point at a quote in another block of the lesson, and each cell stores the
+    words it was matched on so a test catches a lesson edit that moves the quote.
 
