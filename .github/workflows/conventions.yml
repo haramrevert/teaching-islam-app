@@ -1,0 +1,31 @@
+name: Conventions
+
+# Fast check (no Flutter) of a pull request against CONTRIBUTING.md: branch name,
+# title, description headings, CHANGELOG line, and files that must not be committed.
+# Runs again when the title or description is edited, so fixing them clears the check.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: conventions-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  conventions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The pull request's merge commit and its first parent (main), enough to list the changes.
+          fetch-depth: 2
+
+      - name: Check conventions
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_BRANCH: ${{ github.head_ref }}
+        run: python3 tool/check_conventions.py --base HEAD^1

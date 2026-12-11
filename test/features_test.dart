@@ -237,6 +237,11 @@ void main() {
             } else {
               final c = grid.citation(lesson, e.key, e.value);
               expect(c?['quote'], isA<String>(), reason: '${row.label}/${e.key} has no quote');
+              final find = e.value.find;
+              if (find != null) {
+                expect('${c!['quote']}${c['quoteTranslation'] ?? ''}', contains(find),
+                    reason: '${row.label}/${e.key}: the lesson changed and the quote moved');
+              }
             }
           }
         }
@@ -273,10 +278,44 @@ void main() {
         ),
       ));
       expect(find.text('Eating camel meat'), findsOneWidget);
-      await tester.tap(find.bySemanticsLabel(RegExp(r"^Hanbali, Eating camel meat: Breaks wudu")));
+      await tester.tap(find.bySemanticsLabel(RegExp(r'^Hanbali, Eating camel meat: Breaks wudu')));
       await tester.pumpAndSettle();
       expect(find.text('Hanbali · Eating camel meat'), findsOneWidget);
       expect(find.textContaining('وأكل لحم الإبل'), findsOneWidget);
+    });
+
+    testWidgets('a cell can quote from another block of the lesson (hajj: Hanafi tawaf)',
+        (tester) async {
+      SharedPreferences.setMockInitialValues({});
+      final content = ContentRepository();
+      final grids = GridBank();
+      await tester.runAsync(() async {
+        await content.load();
+        await grids.load();
+      });
+      final track = Track()..muslim = 'yes';
+      final grid = grids.before('fiqh.hajj.1', 7)!;
+      await tester.pumpWidget(ContentScope(
+        content: content,
+        child: TrackScope(
+          track: track,
+          child: MaterialApp(
+            home: Scaffold(
+              body: SingleChildScrollView(
+                child: RulingsGridView(
+                    grid: grid,
+                    lesson: content.lessonNow('fiqh.hajj.1'),
+                    section: content.section('fiqh'),
+                    track: track,
+                    content: content),
+              ),
+            ),
+          ),
+        ),
+      ));
+      await tester.tap(find.bySemanticsLabel(RegExp(r'^Hanafi, The tawaf of ifada')));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('وهو ركن فيه'), findsOneWidget);
     });
   });
 

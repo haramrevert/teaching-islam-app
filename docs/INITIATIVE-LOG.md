@@ -6,6 +6,17 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Written conventions and a conventions check
+- Owner asked for one agent to make sure git procedure and coding conventions are followed. Wrote the conventions
+  that the first 40 pull requests already followed into `CONTRIBUTING.md`, and added `tool/check_conventions.py`
+  with a fast **conventions** check on every pull request, `.gitattributes` (LF endings, also from Windows), more
+  analyzer rules, and a format check for new Dart files.
+- Judgment calls: only rules the existing code and recent pull requests already met are errors, so no open work
+  breaks. The existing Dart files are not reformatted now, because a whole-file reformat would conflict with every
+  parallel branch; that is left for one formatting-only pull request at a quiet moment. The new check is not yet
+  in the ruleset's required checks: it only exists on branches made after this merges, so requiring it at once
+  would block older open pull requests.
+
 ### Prerequisite path (lesson links and path order)
 - Owner asked for "an incremental path where knowledge builds upon knowledge". Added a prerequisite
   graph for all 100 lessons (`assets/content/prerequisites.json`, direct prerequisites only), "Builds on"
@@ -442,6 +453,49 @@ Each entry names the audit item it closes.
   al-Suyuti and al-Shahid al-Thani; the istihsan glossary entry made neutral.
 - **Tools:** qcheck.py now covers al-Mustasfa, al-Tabari, al-Qurtubi and al-Khilaf, drops
   «N» footnote markers and a space before a closing bracket.
+
+### Library: book pages and comparing two books (improvements thread)
+- **What:** Library > All books lists the 61 books in books.json, oldest first, with school filters;
+  each book has a page; any two can be compared side by side, with the lessons that quote both or
+  only one of them.
+- **Why:** owner asked overnight to continue on what can be done without them; this was on the
+  improvements list. The Library section had no way to see the books the lessons rest on.
+- **Judgment calls:**
+  - Only facts already in books.json are shown (author, death year, school label, edition, link).
+    The "why it matters / strengths and weaknesses" profile the curriculum calls for is left as
+    "still to be written" rather than filled with unsourced text.
+  - "Quoted in" counts quotes and hadith blocks that name the book; "see also" Library cards are not
+    counted as quotes.
+  - Death years show both CE years a hijri year can fall in (593 AH = 1196–97 CE), computed from
+    the mean hijri year, so a date near the turn of a CE year can be off by a few days.
+  - School filters match words in the existing school labels ("Shafi'i, Ash'ari" appears under
+    both Shafi'i and Creed). The labels themselves were not changed.
+
+### Scholars through time (improvements thread)
+- **What:** a timeline in the Library of the 48 authors whose death year is in books.json, grouped
+  by hijri century, with a filter by field.
+- **Judgment calls:**
+  - "Field" is worked out from where the lessons quote an author (the section of each quoting
+    lesson), not from a label someone assigned. So al-Bukhari shows under the fields that quote
+    him today; the picture grows as lessons are added. The dot colour is the field with the most
+    quotes; the card lists every field, so colour is never the only signal.
+  - Authors whose death year is not recorded are left off the timeline rather than placed by guess.
+  - Only authors the app quotes are shown. A general timeline of scholars needs sourced dates for
+    people the lessons do not cite yet, and is left for later.
+### Rulings grid for hajj (improvements thread)
+- **What:** a second grid, in "The rites of hajj": six rites by five schools, each cell from a quote
+  already in the lesson.
+- **Judgment calls:**
+  - Grids were checked for the other comparison questions too. Most are a single yes/no question
+    (forgetful eating, zakat on a child's wealth), which the school list already shows, or would be
+    mostly dashes because the quoted texts don't address every row (combining prayers by reason).
+    A grid that is mostly "not in the quoted text" would mislead more than help, so only hajj got one.
+  - Ibn Abi Zayd (Maliki) says farida (obligatory), not rukn (pillar); the grid's "yes" reads
+    "a pillar (or obligatory)" and each Maliki cell says which word he uses.
+  - The Hanbali cells for ihram and sa'y are "depends" because the school's own books differ
+    (Zad al-Mustaqni' vs Ibn Qudama's 'Umda and al-Kafi), as the lesson explains.
+  - Grid cells may now point at a quote in another block of the lesson, and each cell stores the
+    words it was matched on so a test catches a lesson edit that moves the quote.
 
 ## Lessons batch 6 (2026-12-11, morning)
 

@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content_repository.dart';
+import '../features/library/library.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -622,10 +623,11 @@ class _LibraryLink extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ref = (block['ref'] as String).split(':');
-    final name = ref.first == 'book' ? content.books[ref.last]?.title ?? displayName(ref.last) : displayName(ref.last);
-    return _card(Row(
+    final isBook = ref.first == 'book';
+    final name = isBook ? content.books[ref.last]?.title ?? displayName(ref.last) : displayName(ref.last);
+    final card = _card(Row(
       children: [
-        Icon(ref.first == 'book' ? Icons.menu_book : Icons.person, color: color),
+        Icon(isBook ? Icons.menu_book : Icons.person, color: color),
         const SizedBox(width: 12),
         Expanded(
           child: Column(
@@ -634,11 +636,15 @@ class _LibraryLink extends StatelessWidget {
               Text('Library: $name', style: TextStyle(fontWeight: FontWeight.w600, color: color)),
               if (block['why'] != null)
                 Text(block['why'] as String, style: const TextStyle(fontSize: 13, color: _muted)),
-              const Text('Profile coming soon.', style: TextStyle(fontSize: 12, color: _muted)),
+              Text(isBook && content.books.containsKey(ref.last) ? 'Open the book record' : 'Profile coming soon.',
+                  style: const TextStyle(fontSize: 12, color: _muted)),
             ],
           ),
         ),
+        if (isBook && content.books.containsKey(ref.last)) Icon(Icons.chevron_right, color: color),
       ],
     ));
+    if (!isBook || !content.books.containsKey(ref.last)) return card;
+    return InkWell(onTap: () => openBook(context, ref.last), child: card);
   }
 }
