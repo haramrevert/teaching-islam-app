@@ -71,6 +71,7 @@ class AboutScreen extends StatelessWidget {
             'against the source and fixed:',
           ),
           const OpenPageLink(url: repoUrl, label: 'Report a correction'),
+          const SelectableText(repoUrl),
           heading('Licence'),
           para(
             'The app\'s code is free software under the GNU General Public License, version 3 '
