@@ -9,6 +9,7 @@ import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/models/content.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
+import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/state/choices.dart';
 import 'package:teaching_islam/state/roadmap_logic.dart';
 import 'package:teaching_islam/state/track.dart';
@@ -310,5 +311,22 @@ void main() {
     await tester.drag(list, const Offset(0, 3000));
     await tester.pumpAndSettle();
     expect(lessonTitle, findsOneWidget);
+  });
+
+  testWidgets('Settings opens the About page, which says how lessons are written', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final track = Track()..muslim = 'no';
+    await tester.pumpWidget(
+      TrackScope(
+        track: track,
+        child: const MaterialApp(home: SettingsScreen()),
+      ),
+    );
+    await tester.tap(find.text('About this app'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('does not assume'), findsOneWidget);
+    expect(find.textContaining('quoted from its own books'), findsOneWidget);
+    await tester.scrollUntilVisible(find.textContaining('GPL v3'), 200, scrollable: find.byType(Scrollable).first);
+    expect(find.textContaining('GPL v3'), findsOneWidget);
   });
 }

@@ -7,6 +7,10 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### App
+- New "About this app" page in Settings: how the lessons are written, how to report a
+  correction, and the licence.
+
 ### Lessons
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
