@@ -6,14 +6,301 @@
   "order": 1,
   "stage": "sources",
   "title": "Isnad and matn",
-  "summary": "Part of “Chain and text” in Hadith sciences.",
+  "summary": "What isnad, sanad and matn mean, with an example chain from Sahih al-Bukhari and from al-Kafi, and the definitions in al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Every hadith comes in two parts. First the chain of people who passed it on, each naming the one they heard it from; then the words that were passed on. The chain is the **isnad** (or **sanad**), and the words are the **matn**. Hadith critics judge a report mainly by its chain."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِسْنَاد",
+        "transliteration": "isnād",
+        "translation": "the chain of transmitters of a hadith"
+      },
+      "terms": [
+        "isnad"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَتْن",
+        "transliteration": "matn",
+        "translation": "the text of a hadith, the words the chain leads to"
+      },
+      "terms": [
+        "matn"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An example from Sahih al-Bukhari.** The first hadith in al-Bukhari's collection runs through six links before it reaches the Prophet: al-Humaydi, Sufyan [ibn 'Uyayna], Yahya ibn Sa'id, Muhammad ibn Ibrahim, 'Alqama, and 'Umar. The words in quotation marks at the end are the matn.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1",
+          "url": "https://sunnah.com/bukhari:1",
+          "quote": "حدثنا الحميدي عبد الله بن الزبير، قال: حدثنا سفيان، قال: حدثنا يحيى بن سعيد الأنصاري، قال: أخبرني محمد بن إبراهيم التيمي، أنه سمع علقمة بن وقاص الليثي، يقول: سمعت عمر بن الخطاب رضي الله عنه على المنبر قال: سمعت رسول الله صلى الله عليه وسلم يقول: «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى، فمن كانت هجرته إلى دنيا يصيبها، أو إلى امرأة ينكحها، فهجرته إلى ما هاجر إليه»",
+          "quoteTranslation": "Al-Humaydi 'Abd Allah ibn al-Zubayr told us: Sufyan told us: Yahya ibn Sa'id al-Ansari told us: Muhammad ibn Ibrahim al-Taymi informed me that he heard 'Alqama ibn Waqqas al-Laythi say: I heard 'Umar ibn al-Khattab say on the pulpit: I heard the Messenger of God say: \"Actions are only by intentions, and each person has only what he intended. So whoever emigrated for some worldly thing he would gain, or for a woman he would marry, his emigration is for what he emigrated for.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An example from al-Kafi.** The first report in al-Kulayni's al-Kafi, the main Twelver collection, runs through a chain of narrators that ends with the fifth imam, Muhammad al-Baqir, not with the Prophet:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "10",
+          "url": "https://lib.eshia.ir/11005/1/10",
+          "quote": "أخبرنا أبو جعفر محمد بن يعقوب قال: حدثني عدة من أصحابنا منهم محمد بن يحيى العطار، عن أحمد بن محمد، عن الحسن بن محبوب، عن العلاء بن رزين، عن محمد بن مسلم، عن أبي جعفر عليه السلام قال: لما خلق الله العقل استنطقه ثم قال له: أقبل فأقبل ثم قال له: أدبر فأدبر",
+          "quoteTranslation": "Abu Ja'far Muhammad ibn Ya'qub [al-Kulayni] informed us [the speaker is probably a later transmitter of al-Kafi]: a number of our companions told me, among them Muhammad ibn Yahya al-'Attar, from Ahmad ibn Muhammad, from al-Hasan ibn Mahbub, from al-'Ala' ibn Razin, from Muhammad ibn Muslim, from Abu Ja'far [the fifth imam, Muhammad al-Baqir] (peace be upon him), who said: \"When God created reason, He made it speak, then said to it: 'Come forward', and it came forward; then He said to it: 'Go back', and it went back ...\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The chain starts with \"informed us\" before al-Kulayni's own name. The note to this page in the Tehran edition, taken from al-Majlisi's *Mir'at al-'Uqul*, says the speaker is most likely one of the later transmitters of al-Kafi, though it may be al-Kulayni himself, as early authors did."
+    },
+    {
+      "type": "text",
+      "markdown": "**The Sunni definitions.** Al-Suyuti's *Tadrib al-Rawi* gives the standard definitions. The sanad is the report of the route, and the isnad is raising the hadith to the one who said it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "27",
+          "url": "https://shamela.ws/book/9329/5",
+          "quote": "وأما السند فقال البدر بن جماعة والطيبي: هو الإخبار عن طريق المتن. قال ابن جماعة: وأخذه إما من السند، وهو ما ارتفع وعلا من سفح الجبل؛ لأن المسند يرفعه إلى قائله، أو من قولهم: فلان سند، أي معتمد، فسمى الإخبار عن طريق المتن سندا لاعتماد الحفاظ في صحة الحديث وضعفه عليه. وأما الإسناد فهو رفع الحديث إلى قائله",
+          "quoteTranslation": "As for the sanad, Badr al-Din ibn Jama'a and al-Tibi said: it is the report of the route by which the matn came. Ibn Jama'a said: it is taken either from sanad, meaning what rises up from the foot of a mountain, because the transmitter raises the report to the one who said it; or from the saying \"so-and-so is a sanad\", meaning someone relied on. So the report of the route of the matn was called a sanad because the hadith masters rely on it in judging a hadith sound or weak. As for the isnad, it is raising the hadith to the one who said it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Jama'a adds that in practice the two words are used for the same thing, and al-Suyuti gives two definitions of the matn:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "28",
+          "url": "https://shamela.ws/book/9329/6",
+          "quote": "وقال ابن جماعة: المحدثون يستعملون السند والإسناد لشيء واحد",
+          "quoteTranslation": "Ibn Jama'a said: the hadith scholars use sanad and isnad for one and the same thing."
+        },
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "28",
+          "url": "https://shamela.ws/book/9329/6",
+          "quote": "وأما المتن فهو: ألفاظ الحديث التي تتقوم بها المعاني، قاله الطيبي. وقال ابن جماعة: هو ما ينتهي إليه غاية السند من الكلام",
+          "quoteTranslation": "As for the matn, it is the wording of the hadith that carries its meaning; al-Tibi said this. Ibn Jama'a said: it is the speech at which the sanad ends."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver definitions.** Al-Shahid al-Thani (d. 965 AH) defines the same terms in *al-Ri'aya fi 'Ilm al-Diraya*, the Twelver handbook of hadith terms:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "52",
+          "url": "https://lib.eshia.ir/10982/1/52",
+          "quote": "فمتن كل شئ: لفظ الحديث، الذي يتقوم به المعنى.، وهو: مقول النبي (صلى الله عليه وآله)، وما في معناه",
+          "quoteTranslation": "So the matn of every [hadith] is the wording of the hadith that carries its meaning; it is what the Prophet said, and what has the same standing [the editor's note glosses this as the sayings of the imams]."
+        },
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "53",
+          "url": "https://lib.eshia.ir/10982/1/53",
+          "quote": "والسند: طريق المتن.، وهو: جملة من رواه.، من قولهم: فلان سند.، أي: معتمد. فسمي الطريق سندا ، لاعتماد العلماء في صحة الحديث وضعفه عليه. وقيل: إن السند: هو الاخبار عن طريقه.، أي: طريق المتن والأول: أظهر، لان الصحة والضعف، إنما ينسبان إلى الطريق، باعتبار رواته لا باعتبار الاخبار",
+          "quoteTranslation": "The sanad is the route of the matn, that is, all those who narrated it, from the saying \"so-and-so is a sanad\", meaning someone relied on. The route was called a sanad because scholars rely on it in judging a hadith sound or weak. Some said that the sanad is the report of its route, that is, of the route of the matn. The first is the more evident, because soundness and weakness are attributed to the route on account of its narrators, not on account of the report [of it]."
+        },
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "53",
+          "url": "https://lib.eshia.ir/10982/1/53",
+          "quote": "والاسناد: رفع الحديث إلى قائله.، من: نبي، أو إمام، أو ما في معناهما",
+          "quoteTranslation": "The isnad is raising the hadith to the one who said it: a prophet, an imam, or one who has the same standing as them [the editor's note: such as a Companion or a Successor]."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What exactly is the sanad?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Jama'a and al-Tibi, in al-Suyuti's Tadrib"
+            }
+          ],
+          "position": "The report of the route: the statement \"so-and-so told us from so-and-so\". Ibn Jama'a adds that hadith scholars use sanad and isnad for the same thing.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "27",
+              "url": "https://shamela.ws/book/9329/5",
+              "quote": "وأما السند فقال البدر بن جماعة والطيبي: هو الإخبار عن طريق المتن. قال ابن جماعة: وأخذه إما من السند، وهو ما ارتفع وعلا من سفح الجبل؛ لأن المسند يرفعه إلى قائله، أو من قولهم: فلان سند، أي معتمد، فسمى الإخبار عن طريق المتن سندا لاعتماد الحفاظ في صحة الحديث وضعفه عليه. وأما الإسناد فهو رفع الحديث إلى قائله",
+              "quoteTranslation": "As for the sanad, Badr al-Din ibn Jama'a and al-Tibi said: it is the report of the route by which the matn came. Ibn Jama'a said: it is taken either from sanad, meaning what rises up from the foot of a mountain, because the transmitter raises the report to the one who said it; or from the saying \"so-and-so is a sanad\", meaning someone relied on. So the report of the route of the matn was called a sanad because the hadith masters rely on it in judging a hadith sound or weak. As for the isnad, it is raising the hadith to the one who said it."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "28",
+              "url": "https://shamela.ws/book/9329/6",
+              "quote": "وقال ابن جماعة: المحدثون يستعملون السند والإسناد لشيء واحد",
+              "quoteTranslation": "Ibn Jama'a said: the hadith scholars use sanad and isnad for one and the same thing."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shahid al-Thani (Twelver)"
+            }
+          ],
+          "position": "The route itself, that is, the narrators. He rejects \"the report of the route\" as the definition, because soundness and weakness belong to the narrators, not to the report about them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "53",
+              "url": "https://lib.eshia.ir/10982/1/53",
+              "quote": "والسند: طريق المتن.، وهو: جملة من رواه.، من قولهم: فلان سند.، أي: معتمد. فسمي الطريق سندا ، لاعتماد العلماء في صحة الحديث وضعفه عليه. وقيل: إن السند: هو الاخبار عن طريقه.، أي: طريق المتن والأول: أظهر، لان الصحة والضعف، إنما ينسبان إلى الطريق، باعتبار رواته لا باعتبار الاخبار",
+              "quoteTranslation": "The sanad is the route of the matn, that is, all those who narrated it, from the saying \"so-and-so is a sanad\", meaning someone relied on. The route was called a sanad because scholars rely on it in judging a hadith sound or weak. Some said that the sanad is the report of its route, that is, of the route of the matn. The first is the more evident, because soundness and weakness are attributed to the route on account of its narrators, not on account of the report [of it]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Whom can an isnad lead back to?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Suyuti's Tadrib"
+            }
+          ],
+          "position": "\"The one who said it\": in the Sunni collections, the Prophet, or a Companion or later figure for a report about them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "27",
+              "url": "https://shamela.ws/book/9329/5",
+              "quote": "وأما السند فقال البدر بن جماعة والطيبي: هو الإخبار عن طريق المتن. قال ابن جماعة: وأخذه إما من السند، وهو ما ارتفع وعلا من سفح الجبل؛ لأن المسند يرفعه إلى قائله، أو من قولهم: فلان سند، أي معتمد، فسمى الإخبار عن طريق المتن سندا لاعتماد الحفاظ في صحة الحديث وضعفه عليه. وأما الإسناد فهو رفع الحديث إلى قائله",
+              "quoteTranslation": "As for the sanad, Badr al-Din ibn Jama'a and al-Tibi said: it is the report of the route by which the matn came. Ibn Jama'a said: it is taken either from sanad, meaning what rises up from the foot of a mountain, because the transmitter raises the report to the one who said it; or from the saying \"so-and-so is a sanad\", meaning someone relied on. So the report of the route of the matn was called a sanad because the hadith masters rely on it in judging a hadith sound or weak. As for the isnad, it is raising the hadith to the one who said it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shahid al-Thani (Twelver)"
+            }
+          ],
+          "position": "\"A prophet, an imam, or one who has the same standing\" (the editor's note gives a Companion or a Successor as examples). A report that ends with one of the imams is a hadith in the full sense; his matn definition likewise covers what the imams said, as the editor notes.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "53",
+              "url": "https://lib.eshia.ir/10982/1/53",
+              "quote": "والاسناد: رفع الحديث إلى قائله.، من: نبي، أو إمام، أو ما في معناهما",
+              "quoteTranslation": "The isnad is raising the hadith to the one who said it: a prophet, an imam, or one who has the same standing as them [the editor's note: such as a Companion or a Successor]."
+            },
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "52",
+              "url": "https://lib.eshia.ir/10982/1/52",
+              "quote": "فمتن كل شئ: لفظ الحديث، الذي يتقوم به المعنى.، وهو: مقول النبي (صلى الله عليه وآله)، وما في معناه",
+              "quoteTranslation": "So the matn of every [hadith] is the wording of the hadith that carries its meaning; it is what the Prophet said, and what has the same standing [the editor's note glosses this as the sayings of the imams]."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "1",
+              "page": "10",
+              "url": "https://lib.eshia.ir/11005/1/10",
+              "quote": "أخبرنا أبو جعفر محمد بن يعقوب قال: حدثني عدة من أصحابنا منهم محمد بن يحيى العطار، عن أحمد بن محمد، عن الحسن بن محبوب، عن العلاء بن رزين، عن محمد بن مسلم، عن أبي جعفر عليه السلام قال: لما خلق الله العقل استنطقه ثم قال له: أقبل فأقبل ثم قال له: أدبر فأدبر",
+              "quoteTranslation": "Abu Ja'far Muhammad ibn Ya'qub [al-Kulayni] informed us [the speaker is probably a later transmitter of al-Kafi]: a number of our companions told me, among them Muhammad ibn Yahya al-'Attar, from Ahmad ibn Muhammad, from al-Hasan ibn Mahbub, from al-'Ala' ibn Razin, from Muhammad ibn Muslim, from Abu Ja'far [the fifth imam, Muhammad al-Baqir] (peace be upon him), who said: \"When God created reason, He made it speak, then said to it: 'Come forward', and it came forward; then He said to it: 'Go back', and it went back ...\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "Sunni hadith scholars saw the isnad as part of the religion itself. Al-Suyuti quotes Ibn al-Mubarak's saying, which Muslim recorded, and Abu 'Ali al-Jayyani's claim that the isnad is one of three things given only to this community.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "2",
+          "page": "605",
+          "url": "https://shamela.ws/book/9329/582",
+          "quote": "قال ابن المبارك: الإسناد من الدين، لولا الإسناد لقال من شاء ما شاء، أخرجه مسلم",
+          "quoteTranslation": "Ibn al-Mubarak said: \"The isnad is part of religion. Were it not for the isnad, anyone could say whatever he wished.\" Muslim recorded it."
+        },
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "2",
+          "page": "605",
+          "url": "https://shamela.ws/book/9329/582",
+          "quote": "وقال أبو علي الجياني: خص الله تعالى هذه الأمة بثلاثة أشياء، لم يعطها من قبلها: الإسناد، والأنساب، والإعراب",
+          "quoteTranslation": "Abu 'Ali al-Jayyani said: God singled out this community with three things that He did not give to those before it: the isnad, genealogies, and grammatical inflection (i'rab)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** Both traditions split a hadith into chain and text, judge soundness by the chain's narrators, and use the same words, sanad, isnad and matn. They differ in two ways: in whether a chain that ends with one of the imams carries a hadith in the full sense (yes for the Twelvers), and in a fine point of definition, whether the sanad is the narrators themselves or the report naming them."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The opening paragraph and \"Hadith critics judge a report mainly by its chain\" are an overview; the definitions quoted below support them, but the second claim needs a quote on how much weight the matn gets.",
+      "\"In the Sunni collections, the Prophet, or a Companion or later figure for a report about them\" glosses \"the one who said it\" and is not yet quoted; the lesson on hadith, sunna and athar covers the terms.",
+      "How the Zaydi, Isma'ili and Ibadi traditions define the terms is not covered.",
+      "The tip on who says \"informed us\" in al-Kafi rests on the editor's footnote (from Mir'at al-'Uqul) on lib.eshia.ir 11005/1/10, read from the owner's PC; the footnote itself is not quoted."
+    ]
+  },
+  "terms": [
+    "isnad",
+    "matn"
+  ]
 }

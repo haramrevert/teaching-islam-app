@@ -78,6 +78,9 @@ an APK on the GitHub Releases page.
   is one (al-Hidaya's argument from Q 2:158, two Hanbali layers), and what missing Muzdalifa costs.
 - "Compilation under Abu Bakr and Uthman": the Sunni account in Sahih al-Bukhari (4986-4988) and al-Itqan,
   and the Twelver view in Majma' al-Bayan that the Quran was already complete in the Prophet's lifetime.
+- "Isnad and matn": how al-Suyuti's Tadrib and al-Shahid al-Thani's al-Ri'aya define chain and text,
+  where they differ (the sanad as report or as route; Companions and Successors as the chain's end),
+  with Bukhari no. 1 and the first hadith of al-Kafi as worked examples.
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
   sections, with Ibn Qudama's rejection of kalam.
 - "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the
