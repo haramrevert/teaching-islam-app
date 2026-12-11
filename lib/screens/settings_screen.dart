@@ -4,6 +4,7 @@ import '../state/choices.dart';
 import '../state/track.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/review/review_store.dart';
+import '../features/update/update_widgets.dart';
 import 'about_screen.dart';
 import 'choice_screen.dart';
 
@@ -102,6 +103,7 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
             ),
           ),
+          const UpdateSettings(),
           const ListTile(
             leading: Icon(Icons.info_outline),
             title: Text('App version'),

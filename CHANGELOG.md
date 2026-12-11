@@ -43,6 +43,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- Every signed build of `main` is published as a "Build N" pre-release on GitHub (the five newest are kept), and
+  the build number is the Android version code, so each build installs over the one before.
 - All Dart code is formatted with `dart format`, and the build check now keeps it that way (no code changes).
 - Every pull request is checked against the written conventions (CONTRIBUTING.md): branch name, title,
   description, CHANGELOG line, and files that must not be committed. New Dart files must be formatted, and a few more
@@ -50,11 +52,16 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Updates from inside the app: Settings > Check for updates downloads the newest build and opens Android's
+  installer, and the app looks once a day by itself (can be turned off). No more downloading zips from GitHub.
 - Word pages show the Quran root card again, now from MASAQ (CC BY 4.0, credited on the About page):
   the root's word forms with counts and every verse, for the 45 roots that lesson terms are built on.
   Each root's words were matched by hand, since MASAQ lists stems but not roots.
 - Dark mode. Settings > Reading > Appearance: follow the phone (default), light or dark. Subject colours
   are adjusted in dark mode so text in them stays readable (4.5:1).
+- "You may have heard..." boxes: a lesson can now correct a commonly heard claim, showing the claim, what the
+  sources say, and the sources. First uses: whether touching a woman always breaks wudu (purity) and whether
+  praying with the arms at the sides is only a Shia practice (how prayer is performed).
 - Library: a list of every book the lessons quote (oldest first, filter by school), a page for each
   book (author, death date in AH and CE, school, edition cited, link to read it online, and every
   lesson that quotes it), and a side-by-side comparison of any two books. "Library" cards in lessons

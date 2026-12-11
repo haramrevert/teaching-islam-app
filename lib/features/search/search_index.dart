@@ -166,7 +166,7 @@ class SearchIndex {
     }
 
     for (final b in lesson.blocks) {
-      for (final k in ['markdown', 'question', 'comment']) {
+      for (final k in ['markdown', 'question', 'comment', 'claim']) {
         if (b[k] is String) parts.add(b[k] as String);
       }
       phrase(b['phrase']);

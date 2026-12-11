@@ -6,6 +6,17 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### In-app updates
+- Owner asked to install updates from inside the app instead of downloading a zip from GitHub. Each signed `main`
+  build is now a "Build N" pre-release; the app checks GitHub's release list, downloads the APK into its cache and
+  opens Android's installer (FileProvider + `REQUEST_INSTALL_PACKAGES`, plus `INTERNET`, which release builds
+  did not have).
+- Judgment calls: the version code is the workflow run number (always rising, no manual bumping); builds are
+  pre-releases so a `vX.Y.Z` release stays "Latest" on the Releases page; only the five newest builds are kept;
+  debug-signed builds are never published, because they cannot install over a signed app. The automatic check is
+  on by default, at most once a day, and can be switched off; it is the app's only network use. Claude generated
+  the signing key and gave it to the owner privately to add as Actions secrets; no third party holds it.
+
 ### All Dart code formatted
 - With no other pull request open and no other thread working, ran `dart format lib test` once over the whole
   codebase (layout only; eleven one-line `if` statements got braces, because once split over two lines the analyzer requires them), and the
@@ -581,6 +592,25 @@ Each entry names the audit item it closes.
   al-Islamiyyin and Tafsir Ibn Kathir (the seven earlier Ibn Kathir quotes now pass a
   machine check too); it also accepts a footnote digit before "؛" or "." and ignores "-".
 
+## "You may have heard..." boxes (2026-12-11, afternoon)
+
+- **What:** the owner approved boxes that correct common myths. They are a new note kind,
+  `myth`, with `claim` (the commonly heard statement) and `markdown` (what the sources say).
+  The schema requires at least one source, and the app shows the box in indigo under the
+  headings "You may have heard…" and "What the sources say". Claims are included in lesson
+  search. First two uses: "Touching a woman always breaks wudu" (fiqh.purity.1) and "Every Sunni
+  prays with the hands folded; praying with the arms at the sides is only a Shia practice"
+  (fiqh.prayer.3). Both are answered only from quotes already in those lessons.
+- **Judgment calls:**
+  - *Rules for writing them* (CONTRIBUTING.md): only for a claim that is commonly made and
+    that the lesson's own quotes settle; the correction describes the books school by school
+    and takes no side; never about Muslims as people; no outside historians' dating (the
+    owner declined that).
+  - *Colour:* indigo, so the box does not clash with any subject colour or with the red
+    "Disputed" and cyan "Tip" notes.
+- **Next uses** (after batch 7, PR #48, merges): "Islam bans all music with no exceptions"
+  (the manuals allow the frame drum at weddings) and "the schools agree a woman's face is awra"
+  (in prayer every manual quoted excepts the face).
 ## Lessons batch 7 (2026-12-11, afternoon)
 
 - **What:** two lessons from the forum-questions report: "Awra and hijab across the schools"
