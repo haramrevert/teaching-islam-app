@@ -16,6 +16,8 @@ an APK on the GitHub Releases page.
   headings and bullet lists.
 
 ### Lessons
+- Theology lessons: the Ash'ari answer to "Is the Quran created?" is now quoted from an Ash'ari manual,
+  al-Baqillani's al-Insaf (eternal attribute; the reading is not the thing read), with al-Ibana second.
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
