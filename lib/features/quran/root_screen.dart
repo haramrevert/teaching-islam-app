@@ -171,8 +171,9 @@ class _RootScreenState extends State<RootScreen> {
     final data = QuranScope.maybeOf(context) ?? QuranData();
     _future ??= () async {
       final r = await data.root(widget.root);
-      if (r != null && r.occurrences.isNotEmpty)
+      if (r != null && r.occurrences.isNotEmpty) {
         await data.verse('1:1'); // loads all verses
+      }
       return (r, data);
     }();
   }
@@ -192,11 +193,13 @@ class _RootScreenState extends State<RootScreen> {
       body: FutureBuilder<(QuranRoot?, QuranData)>(
         future: _future,
         builder: (context, snap) {
-          if (!snap.hasData)
+          if (!snap.hasData) {
             return const Center(child: CircularProgressIndicator());
+          }
           final (r, data) = snap.data!;
-          if (r == null)
+          if (r == null) {
             return const Center(child: Text('This root is not in the data.'));
+          }
           return _content(r, data);
         },
       ),

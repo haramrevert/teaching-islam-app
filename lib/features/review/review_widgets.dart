@@ -59,8 +59,9 @@ class ReviewEntryCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final store = ReviewScope.maybeOf(context);
     final bank = BankScope.maybeOf(context);
-    if (store == null || bank == null || store.total == 0)
+    if (store == null || bank == null || store.total == 0) {
       return const SizedBox.shrink();
+    }
     final due = store.due().where((id) => bank.byId(id) != null).length;
     return Padding(
       padding: const EdgeInsets.only(top: 12),

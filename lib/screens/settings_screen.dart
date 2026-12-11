@@ -81,10 +81,12 @@ class SettingsScreen extends StatelessWidget {
               );
               if (ok == true && context.mounted) {
                 await t.reset();
-                if (context.mounted)
+                if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
-                if (context.mounted)
+                }
+                if (context.mounted) {
                   Navigator.of(context).popUntil((r) => r.isFirst);
+                }
               }
             },
           ),

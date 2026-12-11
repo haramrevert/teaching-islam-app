@@ -39,8 +39,9 @@ String fold(String input) {
     if ((c >= 0x064B && c <= 0x065F) ||
         c == 0x0670 ||
         c == 0x0640 ||
-        c == 0x06E1)
+        c == 0x06E1) {
       continue;
+    }
     b.write(latin[ch] ?? ch);
   }
   s = b.toString();
@@ -204,8 +205,9 @@ class SearchIndex {
       }
       if (!all) continue;
       if (d.kind == HitKind.word &&
-          d.title.split(' ').contains(words.join(' ')))
+          d.title.split(' ').contains(words.join(' '))) {
         score += 20;
+      }
       hits.add(
         SearchHit(
           kind: d.kind,
