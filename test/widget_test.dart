@@ -349,6 +349,21 @@ void main() {
     expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
   });
 
+  testWidgets('a hadith block links to its page', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('foundations.core-beliefs.1'));
+    final block = lesson!.blocks.firstWhere((b) => b['type'] == 'hadith');
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(block: block, section: content.sections.first, track: Track(), content: content),
+        ),
+      ),
+    ));
+    expect(find.textContaining('Open page · sunnah.com'), findsOneWidget);
+  });
+
   testWidgets('lesson text shows italics, bold and headings without markdown marks', (tester) async {
     await tester.pumpWidget(const MaterialApp(
       home: Scaffold(
