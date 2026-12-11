@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'section_screen.dart';
+import '../theme/app_colors.dart';
 
 /// Every section, grouped by colour family. Open to everyone, whatever their path.
 class ExploreScreen extends StatelessWidget {
@@ -14,20 +15,20 @@ class ExploreScreen extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
       children: [
-        const Text(
+        Text(
           'Every lesson for every group, outside your path.',
-          style: TextStyle(fontSize: 14, color: Color(0xFF475569)),
+          style: TextStyle(fontSize: 14, color: AppColors.of(context).muted),
         ),
         for (final family in content.families) ...[
           Padding(
             padding: const EdgeInsets.only(top: 20, bottom: 8),
             child: Text(
               family.name.toUpperCase(),
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 12,
                 fontWeight: FontWeight.w600,
                 letterSpacing: 0.8,
-                color: Color(0xFF64748B),
+                color: AppColors.of(context).muted,
               ),
             ),
           ),
@@ -53,7 +54,7 @@ class _SectionTile extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: Material(
-        color: Colors.white,
+        color: AppColors.of(context).card,
         borderRadius: BorderRadius.circular(12),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
@@ -93,17 +94,17 @@ class _SectionTile extends StatelessWidget {
                           section.description,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
+                          style: TextStyle(
                             fontSize: 13,
-                            color: Color(0xFF475569),
+                            color: AppColors.of(context).muted,
                           ),
                         ),
                         const SizedBox(height: 4),
                         Text(
                           '${section.modules.length} modules · $lessons lessons',
-                          style: const TextStyle(
+                          style: TextStyle(
                             fontSize: 12,
-                            color: Color(0xFF64748B),
+                            color: AppColors.of(context).muted,
                           ),
                         ),
                       ],
@@ -131,7 +132,7 @@ class SubjectChip extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
       decoration: BoxDecoration(
-        color: onDark ? Colors.white : section.tint,
+        color: onDark ? Colors.white : section.tintIn(context),
         borderRadius: BorderRadius.circular(999),
       ),
       child: Text(
@@ -139,7 +140,7 @@ class SubjectChip extends StatelessWidget {
         style: TextStyle(
           fontSize: 12,
           fontWeight: FontWeight.w600,
-          color: section.ink,
+          color: onDark ? section.ink : section.inkIn(context),
         ),
       ),
     );

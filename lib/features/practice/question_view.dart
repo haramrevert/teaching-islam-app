@@ -4,13 +4,12 @@ import '../../data/content_repository.dart';
 import '../../models/content.dart';
 import '../../widgets/blocks.dart';
 import 'question.dart';
+import '../../theme/app_colors.dart';
 
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF475569);
-const _right = Color(0xFF047857);
-const _rightTint = Color(0xFFE6F4EF);
-const _wrong = Color(0xFFB91C1C);
-const _wrongTint = Color(0xFFFCE9E9);
+const _rightBase = Color(0xFF047857);
+const _rightTintBase = Color(0xFFE6F4EF);
+const _wrongBase = Color(0xFFB91C1C);
+const _wrongTintBase = Color(0xFFFCE9E9);
 
 /// One question: the prompt, the options, and once answered, which were right, why,
 /// and the quote it rests on.
@@ -68,11 +67,11 @@ class _QuestionViewState extends State<QuestionView> {
       children: [
         Text(
           q.prompt,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight.w700,
             height: 1.35,
-            color: _ink,
+            color: AppColors.of(context).ink,
           ),
         ),
         if (q.phrase != null) ...[
@@ -80,9 +79,9 @@ class _QuestionViewState extends State<QuestionView> {
           Container(
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
-              color: Colors.white,
+              color: AppColors.of(context).card,
               borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: const Color(0xFFE2E8F0)),
+              border: Border.all(color: AppColors.of(context).line),
             ),
             child: _PhraseWithoutMeaning(phrase: q.phrase!),
           ),
@@ -90,7 +89,7 @@ class _QuestionViewState extends State<QuestionView> {
         const SizedBox(height: 6),
         Text(
           q.multiple ? 'Pick all that apply' : 'Pick one',
-          style: const TextStyle(fontSize: 13, color: _muted),
+          style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
         ),
         const SizedBox(height: 10),
         for (final (i, option) in q.options.indexed) ...[
@@ -114,6 +113,7 @@ class _QuestionViewState extends State<QuestionView> {
             child: FilledButton(
               style: FilledButton.styleFrom(
                 backgroundColor: widget.color,
+                foregroundColor: Colors.white,
                 minimumSize: const Size.fromHeight(48),
               ),
               onPressed: _picked.isEmpty ? null : _check,
@@ -127,7 +127,9 @@ class _QuestionViewState extends State<QuestionView> {
             child: Container(
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(
-                color: right ? _rightTint : _wrongTint,
+                color: right
+                    ? AppColors.of(context).tint(_rightBase, _rightTintBase)
+                    : AppColors.of(context).tint(_wrongBase, _wrongTintBase),
                 borderRadius: BorderRadius.circular(12),
               ),
               child: Column(
@@ -138,17 +140,21 @@ class _QuestionViewState extends State<QuestionView> {
                     style: TextStyle(
                       fontWeight: FontWeight.w700,
                       fontSize: 15,
-                      color: right ? _right : _wrong,
+                      color: right
+                          ? AppColors.of(context)
+                                .readable(_rightBase, _rightTintBase)
+                          : AppColors.of(context)
+                                .readable(_wrongBase, _wrongTintBase),
                     ),
                   ),
                   if (q.explain != null) ...[
                     const SizedBox(height: 6),
                     Text(
                       q.explain!,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 14,
                         height: 1.5,
-                        color: _ink,
+                        color: AppColors.of(context).ink,
                       ),
                     ),
                   ],
@@ -156,10 +162,10 @@ class _QuestionViewState extends State<QuestionView> {
                     const SizedBox(height: 6),
                     Text(
                       '${q.phrase!['transliteration']}: ${q.phrase!['translation']}',
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 14,
                         height: 1.5,
-                        color: _ink,
+                        color: AppColors.of(context).ink,
                       ),
                     ),
                   ],
@@ -197,10 +203,10 @@ class _PhraseWithoutMeaning extends StatelessWidget {
         const SizedBox(height: 8),
         Text(
           phrase['transliteration'] as String,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 15,
             fontStyle: FontStyle.italic,
-            color: Color(0xFF334155),
+            color: AppColors.of(context).body,
           ),
         ),
       ],
@@ -230,19 +236,19 @@ class _Option extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final border = state == true
-        ? _right
+        ? AppColors.of(context).readable(_rightBase, _rightTintBase)
         : state == false
-        ? _wrong
+        ? AppColors.of(context).readable(_wrongBase, _wrongTintBase)
         : selected
         ? color
-        : const Color(0xFFE2E8F0);
+        : AppColors.of(context).line;
     final fill = state == true
-        ? _rightTint
+        ? AppColors.of(context).tint(_rightBase, _rightTintBase)
         : state == false
-        ? _wrongTint
+        ? AppColors.of(context).tint(_wrongBase, _wrongTintBase)
         : selected
         ? color.withValues(alpha: 0.08)
-        : Colors.white;
+        : AppColors.of(context).card;
     final icon = state == true
         ? Icons.check_circle
         : state == false
@@ -253,9 +259,9 @@ class _Option extends StatelessWidget {
               ? Icons.radio_button_checked
               : Icons.radio_button_unchecked);
     final iconColor = state == true
-        ? _right
+        ? AppColors.of(context).readable(_rightBase, _rightTintBase)
         : state == false
-        ? _wrong
+        ? AppColors.of(context).readable(_wrongBase, _wrongTintBase)
         : selected
         ? color
         : const Color(0xFF94A3B8);
@@ -283,10 +289,10 @@ class _Option extends StatelessWidget {
                   Expanded(
                     child: Text(
                       text,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 15,
                         height: 1.35,
-                        color: _ink,
+                        color: AppColors.of(context).ink,
                       ),
                     ),
                   ),

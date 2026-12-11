@@ -1,4 +1,4 @@
-import 'package:flutter/widgets.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// How the learner likes to read: Arabic size and overall text size. Saved on the device.
@@ -9,6 +9,9 @@ class ReadingPrefs extends ChangeNotifier {
   /// Overall text size. Null follows the phone's own setting.
   double? textScale;
 
+  /// Light, dark, or following the phone.
+  ThemeMode themeMode = ThemeMode.system;
+
   static const minArabic = 0.8;
   static const maxArabic = 1.6;
   static const minText = 0.85;
@@ -16,13 +19,25 @@ class ReadingPrefs extends ChangeNotifier {
 
   static const _arabicKey = 'reading.arabicScale';
   static const _textKey = 'reading.textScale';
+  static const _modeKey = 'reading.themeMode';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
     arabicScale = (p.getDouble(_arabicKey) ?? 1.0).clamp(minArabic, maxArabic);
     final t = p.getDouble(_textKey);
     textScale = t?.clamp(minText, maxText);
+    themeMode = ThemeMode.values.firstWhere(
+      (m) => m.name == p.getString(_modeKey),
+      orElse: () => ThemeMode.system,
+    );
     notifyListeners();
+  }
+
+  Future<void> setThemeMode(ThemeMode mode) async {
+    themeMode = mode;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setString(_modeKey, mode.name);
   }
 
   Future<void> setArabicScale(double value) async {

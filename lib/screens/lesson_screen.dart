@@ -8,6 +8,7 @@ import '../state/track.dart';
 import '../widgets/blocks.dart';
 import 'explore_screen.dart';
 import 'word_screen.dart';
+import '../theme/app_colors.dart';
 
 class LessonScreen extends StatelessWidget {
   const LessonScreen({super.key, required this.section, required this.lesson});
@@ -28,7 +29,7 @@ class LessonScreen extends StatelessWidget {
     }).toList();
 
     return Scaffold(
-      backgroundColor: section.tint,
+      backgroundColor: section.tintIn(context),
       body: CustomScrollView(
         slivers: [
           SliverAppBar(
@@ -130,12 +131,12 @@ class LessonScreen extends StatelessWidget {
                   const SizedBox(height: 16),
                 ],
                 if (lesson.terms.isNotEmpty) ...[
-                  const Text(
+                  Text(
                     'Words in this lesson',
                     style: TextStyle(
                       fontSize: 13,
                       fontWeight: FontWeight.w600,
-                      color: Color(0xFF475569),
+                      color: AppColors.of(context).muted,
                     ),
                   ),
                   const SizedBox(height: 8),
@@ -146,9 +147,15 @@ class LessonScreen extends StatelessWidget {
                       for (final t in lesson.terms)
                         ActionChip(
                           label: _TermLabel(term: content.terms[t], id: t),
-                          backgroundColor: const Color(0xFFE8EDFF),
-                          labelStyle: const TextStyle(
-                            color: Color(0xFF3730A3),
+                          backgroundColor: AppColors.of(context).tint(
+                            const Color(0xFF3730A3),
+                            const Color(0xFFE8EDFF),
+                          ),
+                          labelStyle: TextStyle(
+                            color: AppColors.of(context).readable(
+                              const Color(0xFF3730A3),
+                              const Color(0xFFE8EDFF),
+                            ),
                             fontWeight: FontWeight.w600,
                           ),
                           side: BorderSide.none,
@@ -206,11 +213,17 @@ class _DoneButton extends StatelessWidget {
     return done
         ? OutlinedButton.icon(
             onPressed: () => track.toggleDone(lessonId),
-            icon: Icon(Icons.check_circle, color: color),
+            icon: Icon(
+              Icons.check_circle,
+              color: AppColors.of(context).readable(color),
+            ),
             label: const Text('Done. Tap to mark as not done'),
           )
         : FilledButton.icon(
-            style: FilledButton.styleFrom(backgroundColor: color),
+            style: FilledButton.styleFrom(
+              backgroundColor: color,
+              foregroundColor: Colors.white,
+            ),
             onPressed: () async {
               await track.toggleDone(lessonId);
               if (context.mounted) Navigator.of(context).maybePop();
@@ -238,13 +251,13 @@ class _StatusBanner extends StatelessWidget {
       margin: const EdgeInsets.only(bottom: 16),
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.of(context).card,
         borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: const Color(0xFFCBD5E1)),
+        border: Border.all(color: AppColors.of(context).line),
       ),
       child: Text(
         text,
-        style: const TextStyle(fontSize: 13, color: Color(0xFF475569)),
+        style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
       ),
     );
   }
@@ -291,16 +304,16 @@ class _OpenIssues extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const muted = Color(0xFF475569);
+    final muted = AppColors.of(context).muted;
     return Theme(
       data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
       child: ExpansionTile(
         tilePadding: EdgeInsets.zero,
         childrenPadding: const EdgeInsets.only(bottom: 8),
-        leading: const Icon(Icons.fact_check_outlined, color: muted),
+        leading: Icon(Icons.fact_check_outlined, color: muted),
         title: Text(
           'Still being checked (${issues.length})',
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
             color: muted,
@@ -313,11 +326,11 @@ class _OpenIssues extends StatelessWidget {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('•  ', style: TextStyle(color: muted)),
+                  Text('•  ', style: TextStyle(color: muted)),
                   Expanded(
                     child: Text(
                       i,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 13,
                         height: 1.45,
                         color: muted,
@@ -353,13 +366,13 @@ class LessonLinks extends StatelessWidget {
   Widget build(BuildContext context) {
     final content = ContentScope.of(context);
     final track = TrackScope.of(context);
-    const muted = Color(0xFF475569);
+    final muted = AppColors.of(context).muted;
     final done = lessonIds.where(track.done.contains).length;
     return Material(
-      color: Colors.white,
+      color: AppColors.of(context).card,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(10),
-        side: const BorderSide(color: Color(0xFFCBD5E1)),
+        side: BorderSide(color: AppColors.of(context).line),
       ),
       child: Padding(
         padding: const EdgeInsets.fromLTRB(12, 10, 4, 4),
@@ -368,12 +381,16 @@ class LessonLinks extends StatelessWidget {
           children: [
             Row(
               children: [
-                Icon(icon, size: 18, color: color),
+                Icon(
+                  icon,
+                  size: 18,
+                  color: AppColors.of(context).readable(color),
+                ),
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
                     title,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 14,
                       fontWeight: FontWeight.w600,
                       color: muted,
@@ -385,7 +402,7 @@ class LessonLinks extends StatelessWidget {
                     padding: const EdgeInsets.only(right: 8),
                     child: Text(
                       '$done of ${lessonIds.length} done',
-                      style: const TextStyle(fontSize: 12.5, color: muted),
+                      style: TextStyle(fontSize: 12.5, color: muted),
                     ),
                   ),
               ],
@@ -412,9 +429,15 @@ class LessonLinks extends StatelessWidget {
                       lesson.isPlaceholder
                           ? '${section.short} · Not written yet'
                           : section.short,
-                      style: TextStyle(fontSize: 12, color: section.ink),
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: section.inkIn(context),
+                      ),
                     ),
-                    trailing: Icon(Icons.chevron_right, color: section.color),
+                    trailing: Icon(
+                      Icons.chevron_right,
+                      color: AppColors.of(context).readable(section.color),
+                    ),
                     onTap: () => Navigator.of(context).push(
                       MaterialPageRoute<void>(
                         builder: (_) =>

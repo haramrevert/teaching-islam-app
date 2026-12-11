@@ -6,6 +6,7 @@ import '../../screens/lesson_screen.dart';
 import '../../screens/word_screen.dart';
 import '../../widgets/blocks.dart';
 import 'search_index.dart';
+import '../../theme/app_colors.dart';
 
 class SearchScope extends InheritedWidget {
   const SearchScope({super.key, required this.index, required super.child});
@@ -75,7 +76,7 @@ class _SearchScreenState extends State<SearchScreen> {
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
           if (_query.trim().isEmpty)
-            const Padding(
+            Padding(
               padding: EdgeInsets.only(top: 24),
               child: Text(
                 'Type a word in English, in transliteration or in Arabic. '
@@ -83,16 +84,19 @@ class _SearchScreenState extends State<SearchScreen> {
                 style: TextStyle(
                   fontSize: 15,
                   height: 1.5,
-                  color: Color(0xFF475569),
+                  color: AppColors.of(context).muted,
                 ),
               ),
             )
           else if (hits.isEmpty)
-            const Padding(
+            Padding(
               padding: EdgeInsets.only(top: 24),
               child: Text(
                 'Nothing found.',
-                style: TextStyle(fontSize: 15, color: Color(0xFF475569)),
+                style: TextStyle(
+                  fontSize: 15,
+                  color: AppColors.of(context).muted,
+                ),
               ),
             ),
           if (words.isNotEmpty) ...[
@@ -108,7 +112,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   final section = content.sectionOfLesson(h.id);
                   return Card(
                     elevation: 0,
-                    color: Colors.white,
+                    color: AppColors.of(context).card,
                     margin: const EdgeInsets.only(bottom: 8),
                     child: InkWell(
                       borderRadius: BorderRadius.circular(12),
@@ -129,7 +133,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                 vertical: 2,
                               ),
                               decoration: BoxDecoration(
-                                color: section.tint,
+                                color: section.tintIn(context),
                                 borderRadius: BorderRadius.circular(999),
                               ),
                               child: Text(
@@ -137,7 +141,8 @@ class _SearchScreenState extends State<SearchScreen> {
                                 style: TextStyle(
                                   fontSize: 12,
                                   fontWeight: FontWeight.w700,
-                                  color: section.color,
+                                  color: AppColors.of(context)
+                                      .readable(section.color),
                                 ),
                               ),
                             ),
@@ -150,11 +155,11 @@ class _SearchScreenState extends State<SearchScreen> {
                               ),
                             ),
                             if (lesson.isPlaceholder)
-                              const Text(
+                              Text(
                                 'Not written yet',
                                 style: TextStyle(
                                   fontSize: 13,
-                                  color: Color(0xFF475569),
+                                  color: AppColors.of(context).muted,
                                 ),
                               )
                             else if (h.snippet != null)
@@ -162,9 +167,9 @@ class _SearchScreenState extends State<SearchScreen> {
                                 h.snippet!,
                                 maxLines: 2,
                                 overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(
+                                style: TextStyle(
                                   fontSize: 13,
-                                  color: Color(0xFF475569),
+                                  color: AppColors.of(context).muted,
                                 ),
                               ),
                           ],
@@ -191,10 +196,10 @@ class _Heading extends StatelessWidget {
     padding: const EdgeInsets.fromLTRB(4, 16, 4, 8),
     child: Text(
       text,
-      style: const TextStyle(
+      style: TextStyle(
         fontSize: 13,
         fontWeight: FontWeight.w700,
-        color: Color(0xFF475569),
+        color: AppColors.of(context).muted,
       ),
     ),
   );
@@ -210,7 +215,7 @@ class _WordTile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       elevation: 0,
-      color: Colors.white,
+      color: AppColors.of(context).card,
       margin: const EdgeInsets.only(bottom: 8),
       child: InkWell(
         borderRadius: BorderRadius.circular(12),
@@ -225,10 +230,10 @@ class _WordTile extends StatelessWidget {
               ArabicText(term.arabic, fontSize: 20, height: 1.6),
               Text(
                 term.transliteration,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 15,
                   fontStyle: FontStyle.italic,
-                  color: Color(0xFF334155),
+                  color: AppColors.of(context).body,
                 ),
               ),
               Text(term.translation, style: const TextStyle(fontSize: 14)),

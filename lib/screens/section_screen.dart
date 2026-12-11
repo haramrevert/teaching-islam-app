@@ -5,6 +5,7 @@ import '../features/library/timeline.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'lesson_screen.dart';
+import '../theme/app_colors.dart';
 
 class SectionScreen extends StatelessWidget {
   const SectionScreen({super.key, required this.section});
@@ -15,7 +16,7 @@ class SectionScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final content = ContentScope.of(context);
     return Scaffold(
-      backgroundColor: section.tint,
+      backgroundColor: section.tintIn(context),
       appBar: AppBar(
         backgroundColor: section.color,
         foregroundColor: Colors.white,
@@ -32,14 +33,20 @@ class SectionScreen extends StatelessWidget {
             const SizedBox(height: 16),
             Card(
               elevation: 0,
-              color: Colors.white,
+              color: AppColors.of(context).card,
               child: ListTile(
-                leading: Icon(Icons.menu_book, color: section.color),
+                leading: Icon(
+                  Icons.menu_book,
+                  color: AppColors.of(context).readable(section.color),
+                ),
                 title: Text('All books (${content.books.length})'),
                 subtitle: const Text(
                   'Every book the lessons quote, oldest first. Compare any two.',
                 ),
-                trailing: Icon(Icons.chevron_right, color: section.color),
+                trailing: Icon(
+                  Icons.chevron_right,
+                  color: AppColors.of(context).readable(section.color),
+                ),
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (_) => const LibraryScreen(),
@@ -73,7 +80,7 @@ class SectionScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 15,
                   fontWeight: FontWeight.w700,
-                  color: section.ink,
+                  color: section.inkIn(context),
                 ),
               ),
             ),
@@ -85,14 +92,17 @@ class SectionScreen extends StatelessWidget {
                   if (lesson == null) return const SizedBox(height: 56);
                   return Card(
                     elevation: 0,
-                    color: Colors.white,
+                    color: AppColors.of(context).card,
                     margin: const EdgeInsets.only(bottom: 8),
                     child: ListTile(
                       title: Text(lesson.title),
                       subtitle: lesson.isPlaceholder
                           ? const Text('Not written yet')
                           : null,
-                      trailing: Icon(Icons.chevron_right, color: section.color),
+                      trailing: Icon(
+                        Icons.chevron_right,
+                        color: AppColors.of(context).readable(section.color),
+                      ),
                       onTap: () => Navigator.of(context).push(
                         MaterialPageRoute<void>(
                           builder: (_) =>

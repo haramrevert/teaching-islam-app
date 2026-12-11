@@ -6,10 +6,7 @@ import '../features/library/library.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
-
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF475569);
-const _border = Color(0xFFE2E8F0);
+import '../theme/app_colors.dart';
 
 /// Display names for tradition, madhab and aqeedah ids.
 const groupNames = {
@@ -162,7 +159,7 @@ class CitationView extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
       decoration: BoxDecoration(
-        color: const Color(0xFFF8FAFC),
+        color: AppColors.of(context).subtle,
         borderRadius: BorderRadius.circular(10),
         border: const Border(
           left: BorderSide(color: Color(0xFF94A3B8), width: 3),
@@ -173,14 +170,20 @@ class CitationView extends StatelessWidget {
         children: [
           Text(
             citationLabel(citation, content),
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 12.5,
               fontWeight: FontWeight.w700,
-              color: _muted,
+              color: AppColors.of(context).muted,
             ),
           ),
           if (quote != null && edition != null)
-            Text(edition, style: const TextStyle(fontSize: 11, color: _muted)),
+            Text(
+              edition,
+              style: TextStyle(
+                fontSize: 11,
+                color: AppColors.of(context).muted,
+              ),
+            ),
           if (quote != null) ...[
             const SizedBox(height: 8),
             ArabicText(quote, fontSize: 19, height: 1.9),
@@ -189,10 +192,10 @@ class CitationView extends StatelessWidget {
             const SizedBox(height: 6),
             Text(
               translit,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 14,
                 fontStyle: FontStyle.italic,
-                color: Color(0xFF334155),
+                color: AppColors.of(context).body,
               ),
             ),
           ],
@@ -200,7 +203,11 @@ class CitationView extends StatelessWidget {
             const SizedBox(height: 6),
             Text(
               translation,
-              style: const TextStyle(fontSize: 14, height: 1.5, color: _ink),
+              style: TextStyle(
+                fontSize: 14,
+                height: 1.5,
+                color: AppColors.of(context).ink,
+              ),
             ),
           ],
           if (url != null) OpenPageLink(url: url),
@@ -230,7 +237,7 @@ class OpenPageLink extends StatelessWidget {
           style: TextButton.styleFrom(
             minimumSize: const Size(48, 48),
             padding: const EdgeInsets.symmetric(horizontal: 4),
-            foregroundColor: const Color(0xFF1D4ED8),
+            foregroundColor: AppColors.of(context).link,
           ),
           onPressed: () async {
             final ok = await launchUrl(
@@ -285,7 +292,7 @@ class _Note extends StatelessWidget {
               style: TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.w700,
-                color: color,
+                color: AppColors.of(context).readable(color, tint),
               ),
             ),
             const SizedBox(height: 4),
@@ -296,36 +303,46 @@ class _Note extends StatelessWidget {
         content,
       ),
       border: color.withValues(alpha: 0.35),
-      color: tint,
+      color: AppColors.of(context).tint(color, tint),
     );
   }
 }
 
-Widget _card(
-  Widget child, {
-  Color border = _border,
-  Color color = Colors.white,
-}) => Container(
-  width: double.infinity,
-  padding: const EdgeInsets.all(16),
-  decoration: BoxDecoration(
-    color: color,
-    borderRadius: BorderRadius.circular(12),
-    border: Border.all(color: border),
-  ),
-  child: child,
+Widget _card(Widget child, {Color? border, Color? color}) => Builder(
+  builder: (context) {
+    final c = AppColors.of(context);
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: color ?? c.card,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: border ?? c.line),
+      ),
+      child: child,
+    );
+  },
 );
 
-Widget _pill(String text, Color color, Color tint) => Container(
-  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-  decoration: BoxDecoration(
-    color: tint,
-    borderRadius: BorderRadius.circular(999),
-  ),
-  child: Text(
-    text,
-    style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color),
-  ),
+Widget _pill(String text, Color color, Color tint) => Builder(
+  builder: (context) {
+    final c = AppColors.of(context);
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+      decoration: BoxDecoration(
+        color: c.tint(color, tint),
+        borderRadius: BorderRadius.circular(999),
+      ),
+      child: Text(
+        text,
+        style: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w600,
+          color: c.readable(color, tint),
+        ),
+      ),
+    );
+  },
 );
 
 /// Minimal markdown: paragraphs, `## ` headings, `- ` list items, **bold** and *italic*.
@@ -334,7 +351,6 @@ class RichMarkdown extends StatelessWidget {
 
   final String source;
 
-  static const _base = TextStyle(fontSize: 15, height: 1.55, color: _ink);
   static final _inline = RegExp(
     r'\*\*(.+?)\*\*|(?<![\w*])\*(?=\S)(.+?)(?<=\S)\*(?![\w*])',
   );
@@ -365,6 +381,11 @@ class RichMarkdown extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final base = TextStyle(
+      fontSize: 15,
+      height: 1.55,
+      color: AppColors.of(context).ink,
+    );
     final paragraphs = source.split(RegExp(r'\n\s*\n'));
     final children = <Widget>[];
     for (final raw in paragraphs) {
@@ -377,7 +398,7 @@ class RichMarkdown extends StatelessWidget {
             header: true,
             child: Text.rich(
               TextSpan(children: spans(para.replaceFirst(RegExp(r'^#+ '), ''))),
-              style: _base.copyWith(
+              style: base.copyWith(
                 fontSize: 17,
                 fontWeight: FontWeight.w700,
                 height: 1.35,
@@ -396,11 +417,11 @@ class RichMarkdown extends StatelessWidget {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('•  ', style: _base),
+                  Text('•  ', style: base),
                   Expanded(
                     child: Text.rich(
                       TextSpan(children: spans(l.trimLeft().substring(2))),
-                      style: _base,
+                      style: base,
                     ),
                   ),
                 ],
@@ -410,7 +431,7 @@ class RichMarkdown extends StatelessWidget {
         }
         continue;
       }
-      children.add(Text.rich(TextSpan(children: spans(para)), style: _base));
+      children.add(Text.rich(TextSpan(children: spans(para)), style: base));
     }
     if (children.length == 1) return children.single;
     return Column(
@@ -449,7 +470,7 @@ class ArabicText extends StatelessWidget {
       fontFamily: 'NotoNaskhArabic',
       fontSize: arabicSize(context, fontSize),
       height: height,
-      color: _ink,
+      color: AppColors.of(context).ink,
     ),
   );
 }
@@ -469,16 +490,16 @@ class ArabicTriad extends StatelessWidget {
         const SizedBox(height: 8),
         Text(
           phrase['transliteration'] as String,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 15,
             fontStyle: FontStyle.italic,
-            color: Color(0xFF334155),
+            color: AppColors.of(context).body,
           ),
         ),
         const SizedBox(height: 8),
         Text(
           phrase['translation'] as String,
-          style: const TextStyle(fontSize: 15, color: _ink),
+          style: TextStyle(fontSize: 15, color: AppColors.of(context).ink),
         ),
       ],
     );
@@ -507,13 +528,17 @@ class _QuranRef extends StatelessWidget {
             const SizedBox(height: 10),
             Text(
               comment,
-              style: const TextStyle(fontSize: 15, height: 1.5, color: _ink),
+              style: TextStyle(
+                fontSize: 15,
+                height: 1.5,
+                color: AppColors.of(context).ink,
+              ),
             ),
           ],
           const SizedBox(height: 8),
-          const Text(
+          Text(
             'The verse text and word-by-word study will appear here once the Quran data is added.',
-            style: TextStyle(fontSize: 12, color: _muted),
+            style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
           ),
         ],
       ),
@@ -553,17 +578,26 @@ class _Hadith extends StatelessWidget {
           if (block['narrator'] != null)
             Text(
               'Narrated by ${block['narrator']}',
-              style: const TextStyle(fontSize: 13, color: _muted),
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
             ),
           for (final g in gradings)
             Text(
               'Graded ${g['grade']} by ${displayName(g['by'] as String)}',
-              style: const TextStyle(fontSize: 13, color: _muted),
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
             ),
           if (accepted.isNotEmpty)
             Text(
               'Collection accepted by: ${accepted.map((a) => groupNames[a] ?? displayName(a)).join(', ')}',
-              style: const TextStyle(fontSize: 13, color: _muted),
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
             ),
           if (source['url'] is String)
             OpenPageLink(url: source['url'] as String),
@@ -616,7 +650,7 @@ class _PositionsState extends State<_Positions> {
         const SizedBox(height: 4),
         Text(
           'Source: ${evidence.map((c) => citationLabel(c, widget.content)).join('; ')}',
-          style: const TextStyle(fontSize: 12, color: _muted),
+          style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
         ),
         for (final url in {
           for (final c in evidence)
@@ -634,7 +668,7 @@ class _PositionsState extends State<_Positions> {
         child: TextButton.icon(
           style: TextButton.styleFrom(
             padding: EdgeInsets.zero,
-            foregroundColor: widget.section.ink,
+            foregroundColor: widget.section.inkIn(context),
           ),
           onPressed: () =>
               setState(() => open ? _open.remove(key) : _open.add(key)),
@@ -684,9 +718,9 @@ class _PositionsState extends State<_Positions> {
 
     return Container(
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.of(context).card,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: section.tint),
+        border: Border.all(color: section.tintIn(context)),
       ),
       clipBehavior: Clip.antiAlias,
       child: Column(
@@ -700,7 +734,7 @@ class _PositionsState extends State<_Positions> {
               style: TextStyle(
                 fontSize: 14,
                 fontWeight: FontWeight.w700,
-                color: section.ink,
+                color: section.inkIn(context),
               ),
             ),
           ),
@@ -710,7 +744,9 @@ class _PositionsState extends State<_Positions> {
               decoration: BoxDecoration(
                 border: i == 0
                     ? null
-                    : const Border(top: BorderSide(color: _border)),
+                    : Border(
+                        top: BorderSide(color: AppColors.of(context).line),
+                      ),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -718,29 +754,29 @@ class _PositionsState extends State<_Positions> {
                   Text(
                     _who(e.groups) +
                         (e.score > 0 && e.score == best ? ' (your path)' : ''),
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 13,
                       fontWeight: FontWeight.w700,
-                      color: _ink,
+                      color: AppColors.of(context).ink,
                     ),
                   ),
                   const SizedBox(height: 4),
                   Text(
                     e.p['position'] as String,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 14,
                       height: 1.45,
-                      color: _ink,
+                      color: AppColors.of(context).ink,
                     ),
                   ),
                   if (e.p['reasoning'] != null) ...[
                     const SizedBox(height: 4),
                     Text(
                       e.p['reasoning'] as String,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 13,
                         height: 1.45,
-                        color: _muted,
+                        color: AppColors.of(context).muted,
                       ),
                     ),
                   ],
@@ -777,7 +813,8 @@ class _ConsistencyNote extends StatefulWidget {
 class _ConsistencyNoteState extends State<_ConsistencyNote> {
   bool _open = false;
 
-  static const _brown = Color(0xFF713F12);
+  static const _brownBase = Color(0xFF713F12);
+  static const _amberTint = Color(0xFFFFF7E6);
 
   @override
   Widget build(BuildContext context) {
@@ -802,7 +839,9 @@ class _ConsistencyNoteState extends State<_ConsistencyNote> {
         ...((p.$2['sources'] as List?) ?? const [])
             .cast<Map<String, dynamic>>(),
     ];
-    const style = TextStyle(fontSize: 14, height: 1.5, color: _brown);
+    final colors = AppColors.of(context);
+    final brown = colors.readable(_brownBase, _amberTint);
+    final style = TextStyle(fontSize: 14, height: 1.5, color: brown);
     return _card(
       Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -811,19 +850,19 @@ class _ConsistencyNoteState extends State<_ConsistencyNote> {
             exception == null
                 ? 'Consistency note'
                 : 'A difference with a stated reason',
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w700,
-              color: _brown,
+              color: brown,
             ),
           ),
           if (scholar.isNotEmpty)
             Text(
               scholar,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
-                color: _brown,
+                color: brown,
               ),
             ),
           const SizedBox(height: 6),
@@ -849,7 +888,7 @@ class _ConsistencyNoteState extends State<_ConsistencyNote> {
               child: TextButton.icon(
                 style: TextButton.styleFrom(
                   padding: EdgeInsets.zero,
-                  foregroundColor: _brown,
+                  foregroundColor: brown,
                 ),
                 onPressed: () => setState(() => _open = !_open),
                 icon: Icon(
@@ -873,7 +912,7 @@ class _ConsistencyNoteState extends State<_ConsistencyNote> {
         ],
       ),
       border: const Color(0xFFF2C46D),
-      color: const Color(0xFFFFF7E6),
+      color: colors.tint(const Color(0xFFD97706), _amberTint),
     );
   }
 }
@@ -899,7 +938,10 @@ class _LibraryLink extends StatelessWidget {
     final card = _card(
       Row(
         children: [
-          Icon(isBook ? Icons.menu_book : Icons.person, color: color),
+          Icon(
+            isBook ? Icons.menu_book : Icons.person,
+            color: AppColors.of(context).readable(color),
+          ),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -907,24 +949,36 @@ class _LibraryLink extends StatelessWidget {
               children: [
                 Text(
                   'Library: $name',
-                  style: TextStyle(fontWeight: FontWeight.w600, color: color),
+                  style: TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: AppColors.of(context).readable(color),
+                  ),
                 ),
                 if (block['why'] != null)
                   Text(
                     block['why'] as String,
-                    style: const TextStyle(fontSize: 13, color: _muted),
+                    style: TextStyle(
+                      fontSize: 13,
+                      color: AppColors.of(context).muted,
+                    ),
                   ),
                 Text(
                   isBook && content.books.containsKey(ref.last)
                       ? 'Open the book record'
                       : 'Profile coming soon.',
-                  style: const TextStyle(fontSize: 12, color: _muted),
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: AppColors.of(context).muted,
+                  ),
                 ),
               ],
             ),
           ),
           if (isBook && content.books.containsKey(ref.last))
-            Icon(Icons.chevron_right, color: color),
+            Icon(
+              Icons.chevron_right,
+              color: AppColors.of(context).readable(color),
+            ),
         ],
       ),
     );
