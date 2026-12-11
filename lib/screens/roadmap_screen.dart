@@ -9,9 +9,8 @@ import '../state/roadmap_logic.dart';
 import '../state/track.dart';
 import 'choice_screen.dart';
 import 'lesson_screen.dart';
+import '../theme/app_colors.dart';
 
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF64748B);
 const _accent = Color(0xFF7E22CE);
 
 /// The learner's path: stages in order, split by the choices they make.
@@ -55,7 +54,10 @@ class RoadmapScreen extends StatelessWidget {
             Expanded(
               child: Text(
                 '$doneCount of $total steps done',
-                style: const TextStyle(fontSize: 13, color: _muted),
+                style: TextStyle(
+                  fontSize: 13,
+                  color: AppColors.of(context).muted,
+                ),
               ),
             ),
             TextButton.icon(
@@ -74,7 +76,8 @@ class RoadmapScreen extends StatelessWidget {
             value: total == 0 ? 0 : doneCount / total,
             minHeight: 8,
             color: _accent,
-            backgroundColor: const Color(0xFFE9D5FF),
+            backgroundColor: AppColors.of(context)
+                .tint(_accent, const Color(0xFFE9D5FF)),
           ),
         ),
         const SizedBox(height: 16),
@@ -87,9 +90,9 @@ class RoadmapScreen extends StatelessWidget {
           )
         else if (views.isNotEmpty &&
             views.every((v) => v.status == StageStatus.done))
-          const Text(
+          Text(
             'You have finished every stage on your path. Explore has the rest of the app.',
-            style: TextStyle(fontSize: 14, color: _ink),
+            style: TextStyle(fontSize: 14, color: AppColors.of(context).ink),
           ),
         const ReviewEntryCard(),
         const SizedBox(height: 8),
@@ -195,11 +198,11 @@ class _StageCard extends StatelessWidget {
     // Locked stages use a lock icon and muted (still readable) colours, not transparency.
     return Card(
       elevation: 0,
-      color: Colors.white,
+      color: AppColors.of(context).card,
       margin: const EdgeInsets.only(top: 12),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(14),
-        side: const BorderSide(color: Color(0xFFE2E8F0)),
+        side: BorderSide(color: AppColors.of(context).line),
       ),
       child: Theme(
         data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
@@ -212,21 +215,25 @@ class _StageCard extends StatelessWidget {
             radius: 16,
             backgroundColor: view.status == StageStatus.done
                 ? _accent
-                : (locked ? const Color(0xFFF1F5F9) : const Color(0xFFF3E8FD)),
+                : (locked
+                      ? AppColors.of(context).subtle
+                      : AppColors.of(context)
+                            .tint(_accent, const Color(0xFFF3E8FD))),
             child: view.status == StageStatus.done
                 ? const Icon(Icons.check, size: 18, color: Colors.white)
                 : locked
-                ? const Icon(
+                ? Icon(
                     Icons.lock_outline,
                     size: 18,
-                    color: _muted,
+                    color: AppColors.of(context).muted,
                     semanticLabel: 'Locked',
                   )
                 : Text(
                     '$number',
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontWeight: FontWeight.w700,
-                      color: _accent,
+                      color: AppColors.of(context)
+                          .readable(_accent, const Color(0xFFF3E8FD)),
                     ),
                   ),
           ),
@@ -234,7 +241,9 @@ class _StageCard extends StatelessWidget {
             view.stage.title,
             style: TextStyle(
               fontWeight: FontWeight.w700,
-              color: locked ? _muted : _ink,
+              color: locked
+                  ? AppColors.of(context).muted
+                  : AppColors.of(context).ink,
             ),
           ),
           subtitle: Column(
@@ -242,7 +251,10 @@ class _StageCard extends StatelessWidget {
             children: [
               Text(
                 view.stage.summary,
-                style: const TextStyle(fontSize: 13, color: _muted),
+                style: TextStyle(
+                  fontSize: 13,
+                  color: AppColors.of(context).muted,
+                ),
               ),
               if (badge != null)
                 Padding(
@@ -252,7 +264,10 @@ class _StageCard extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 12,
                       fontWeight: FontWeight.w600,
-                      color: locked ? _muted : _accent,
+                      color: locked
+                          ? AppColors.of(context).muted
+                          : AppColors.of(context)
+                                .readable(_accent, const Color(0xFFF3E8FD)),
                     ),
                   ),
                 ),
@@ -296,13 +311,13 @@ class _StepTile extends StatelessWidget {
         done
             ? Icons.check_circle
             : (isChoice ? Icons.call_split : Icons.circle_outlined),
-        color: color,
+        color: AppColors.of(context).readable(color),
       ),
       title: Text(
         stepTitle(context, step),
         style: TextStyle(
           fontWeight: isChoice ? FontWeight.w700 : FontWeight.w500,
-          color: _ink,
+          color: AppColors.of(context).ink,
         ),
       ),
       subtitle: chosen != null

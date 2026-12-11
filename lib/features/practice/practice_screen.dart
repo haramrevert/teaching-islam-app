@@ -4,6 +4,7 @@ import '../../main.dart';
 import '../review/review_store.dart';
 import 'question.dart';
 import 'question_view.dart';
+import '../../theme/app_colors.dart';
 
 /// Makes the question bank available to every screen.
 class BankScope extends InheritedWidget {
@@ -105,7 +106,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
           child: LinearProgressIndicator(
             value: total == 0 ? 1 : (_index + (_answered ? 1 : 0)) / total,
             minHeight: 4,
-            color: Colors.white,
+            color: AppColors.of(context).card,
             backgroundColor: Colors.white24,
           ),
         ),
@@ -134,6 +135,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                   FilledButton(
                     style: FilledButton.styleFrom(
                       backgroundColor: widget.color,
+                      foregroundColor: Colors.white,
                       minimumSize: const Size.fromHeight(48),
                     ),
                     onPressed: _next,
@@ -167,7 +169,7 @@ class _SubjectLine extends StatelessWidget {
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
           decoration: BoxDecoration(
-            color: section.tint,
+            color: section.tintIn(context),
             borderRadius: BorderRadius.circular(999),
           ),
           child: Text(
@@ -175,13 +177,13 @@ class _SubjectLine extends StatelessWidget {
             style: TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w700,
-              color: section.color,
+              color: AppColors.of(context).readable(section.color),
             ),
           ),
         ),
         Text(
           lesson.title,
-          style: const TextStyle(fontSize: 12.5, color: Color(0xFF475569)),
+          style: TextStyle(fontSize: 12.5, color: AppColors.of(context).muted),
         ),
       ],
     );
@@ -208,15 +210,19 @@ class _Summary extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.all(24),
       children: [
-        Icon(Icons.check_circle, size: 56, color: color),
+        Icon(
+          Icons.check_circle,
+          size: 56,
+          color: AppColors.of(context).readable(color),
+        ),
         const SizedBox(height: 12),
         Text(
           '$right of $total right',
           textAlign: TextAlign.center,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 26,
             fontWeight: FontWeight.w800,
-            color: Color(0xFF0F172A),
+            color: AppColors.of(context).ink,
           ),
         ),
         const SizedBox(height: 8),
@@ -227,10 +233,10 @@ class _Summary extends StatelessWidget {
               : 'The ${missed.length == 1 ? 'one' : '${missed.length}'} you missed '
                     'will come back in your daily review sooner than the others.',
           textAlign: TextAlign.center,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 15,
             height: 1.5,
-            color: Color(0xFF475569),
+            color: AppColors.of(context).muted,
           ),
         ),
         if (tomorrow > 0) ...[
@@ -238,13 +244,14 @@ class _Summary extends StatelessWidget {
           Text(
             'Still due today: $tomorrow',
             textAlign: TextAlign.center,
-            style: const TextStyle(color: Color(0xFF475569)),
+            style: TextStyle(color: AppColors.of(context).muted),
           ),
         ],
         const SizedBox(height: 24),
         FilledButton(
           style: FilledButton.styleFrom(
             backgroundColor: color,
+            foregroundColor: Colors.white,
             minimumSize: const Size.fromHeight(48),
           ),
           onPressed: () => Navigator.of(context).pop(),

@@ -8,10 +8,7 @@ import '../../data/content_repository.dart';
 import '../../models/content.dart';
 import '../../state/track.dart';
 import '../../widgets/blocks.dart';
-
-const _ink = Color(0xFF0F172A);
-const _muted = Color(0xFF475569);
-const _line = Color(0xFFE2E8F0);
+import '../../theme/app_colors.dart';
 
 /// One cell: what a school's manual says about one item.
 class GridCell {
@@ -243,10 +240,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
             children: [
               Text(
                 '${schoolNames[school] ?? school} · ${row.label}',
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 17,
                   fontWeight: FontWeight.w700,
-                  color: _ink,
+                  color: AppColors.of(context).ink,
                 ),
               ),
               const SizedBox(height: 6),
@@ -256,10 +253,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   const SizedBox(width: 8),
                   Text(
                     widget.grid.label(cell.verdict),
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 15,
                       fontWeight: FontWeight.w600,
-                      color: _ink,
+                      color: AppColors.of(context).ink,
                     ),
                   ),
                 ],
@@ -268,10 +265,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                 const SizedBox(height: 8),
                 Text(
                   cell.note!,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 15,
                     height: 1.5,
-                    color: _ink,
+                    color: AppColors.of(context).ink,
                   ),
                 ),
               ],
@@ -281,10 +278,13 @@ class _RulingsGridViewState extends State<RulingsGridView> {
               ],
               if (cell.verdict == 'none') ...[
                 const SizedBox(height: 8),
-                const Text(
+                Text(
                   'The manual quoted in this lesson does not list it. That does not by itself '
                   'mean the school holds that it does not break wudu.',
-                  style: TextStyle(fontSize: 13, color: _muted),
+                  style: TextStyle(
+                    fontSize: 13,
+                    color: AppColors.of(context).muted,
+                  ),
                 ),
               ],
             ],
@@ -305,9 +305,9 @@ class _RulingsGridViewState extends State<RulingsGridView> {
 
     return Container(
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.of(context).card,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: _line),
+        border: Border.all(color: AppColors.of(context).line),
       ),
       padding: const EdgeInsets.fromLTRB(12, 12, 12, 8),
       child: Column(
@@ -315,16 +315,19 @@ class _RulingsGridViewState extends State<RulingsGridView> {
         children: [
           Text(
             grid.title,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 16,
               fontWeight: FontWeight.w700,
-              color: _ink,
+              color: AppColors.of(context).ink,
             ),
           ),
           const SizedBox(height: 2),
-          const Text(
+          Text(
             'Tap a cell to read the text behind it.',
-            style: TextStyle(fontSize: 12.5, color: _muted),
+            style: TextStyle(
+              fontSize: 12.5,
+              color: AppColors.of(context).muted,
+            ),
           ),
           const SizedBox(height: 8),
           Wrap(
@@ -339,7 +342,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                     const SizedBox(width: 4),
                     Text(
                       grid.label(v),
-                      style: const TextStyle(fontSize: 12, color: _muted),
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: AppColors.of(context).muted,
+                      ),
                     ),
                   ],
                 ),
@@ -370,7 +376,9 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                             style: TextStyle(
                               fontSize: 12,
                               fontWeight: FontWeight.w700,
-                              color: s == mine ? color : _muted,
+                              color: s == mine
+                                  ? color
+                                  : AppColors.of(context).muted,
                             ),
                           ),
                         ),
@@ -380,18 +388,20 @@ class _RulingsGridViewState extends State<RulingsGridView> {
               ),
               for (final row in grid.rows)
                 TableRow(
-                  decoration: const BoxDecoration(
-                    border: Border(top: BorderSide(color: _line)),
+                  decoration: BoxDecoration(
+                    border: Border(
+                      top: BorderSide(color: AppColors.of(context).line),
+                    ),
                   ),
                   children: [
                     Padding(
                       padding: const EdgeInsets.symmetric(vertical: 8),
                       child: Text(
                         row.label,
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 13,
                           height: 1.3,
-                          color: _ink,
+                          color: AppColors.of(context).ink,
                         ),
                       ),
                     ),
@@ -427,7 +437,11 @@ class _RulingsGridViewState extends State<RulingsGridView> {
             const SizedBox(height: 8),
             Text(
               grid.note!,
-              style: const TextStyle(fontSize: 12, height: 1.4, color: _muted),
+              style: TextStyle(
+                fontSize: 12,
+                height: 1.4,
+                color: AppColors.of(context).muted,
+              ),
             ),
           ],
           if (canFilter && widget.track.onlyMine)
@@ -479,9 +493,11 @@ class _Mark extends StatelessWidget {
       alignment: Alignment.center,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: filled ? color : Colors.white,
+        color: filled ? color : AppColors.of(context).card,
         border: Border.all(
-          color: verdict == 'no' ? const Color(0xFF64748B) : color,
+          color: verdict == 'no'
+              ? AppColors.of(context).muted
+              : AppColors.of(context).readable(color),
           width: 1.5,
         ),
       ),
@@ -492,7 +508,9 @@ class _Mark extends StatelessWidget {
           fontWeight: FontWeight.w700,
           color: filled
               ? Colors.white
-              : (verdict == 'no' ? const Color(0xFF475569) : color),
+              : (verdict == 'no'
+                    ? AppColors.of(context).muted
+                    : AppColors.of(context).readable(color)),
         ),
       ),
     );
