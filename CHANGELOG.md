@@ -22,6 +22,8 @@ an APK on the GitHub Releases page.
   meaning on the word page.
 - Accessibility: subject-coloured text is dark enough to read on its tinted background, and screen
   readers read Arabic text with an Arabic voice.
+- "Keep comparing" learners now get every tradition's school lessons on their path (Sunni first,
+  then Shia), and "only my school" works for Shia learners in theology comparisons.
 
 ### Lessons
 - Isma'ili lessons now cover today's branches: the Nizaris with a present imam (Aga Khan V, named 2025)

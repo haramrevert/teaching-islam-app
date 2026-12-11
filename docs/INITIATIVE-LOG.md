@@ -53,6 +53,14 @@ Each entry names the audit item it closes.
 - **F7, Arabic read with an English voice:** all Arabic text (phrases, quotes, word
   chips) is now tagged as Arabic, so TalkBack switches to an Arabic voice. A test checks
   the tag reaches the screen reader.
+- **F8, "Keep comparing" learners had no school lessons (judgment call):** their path now
+  includes every tradition's lessons, Sunni first and then the Shia branches (the
+  owner's Sunni-then-Shia order), but none of the choices that belong to one tradition
+  (madhab, aqeedah, Shia branch, Sufism). Chosen over a "go to Explore" note because
+  a comparing learner is exactly the one who wants every school side by side.
+- **F17, "only my school" for Shia learners:** matching a Shia branch now counts as much
+  as matching a Sunni learner's madhab or aqeedah (the branch fixes both), so theology
+  rows tagged only "Twelver" are kept and the others hidden, as for Sunni learners.
 - **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
   on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
   the accurate transliteration; "madhab" is the everyday English spelling used in
