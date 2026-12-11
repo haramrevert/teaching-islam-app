@@ -68,8 +68,9 @@ Each entry names the audit item it closes.
   Africa and al-Andalus"; al-Subki on who follows al-Ash'ari) and names the lesson to
   read. The madhab/aqeedah pairing note now says "historically paired" and points to
   "Which choices are tied together"; Mu'tazili is listed as historically paired with
-  Hanafis and Shafi'is, following al-Subki's quote. The Isma'ili option now says the
-  lessons quote the Fatimid line, not the Nizari community (relates to F12).
+  Hanafis and Shafi'is, following al-Subki's quote. The Isma'ili option names al-Qadi
+  al-Nu'man and points to "Ismaili fiqh" (kept general so it stays true once the
+  Nizari material in the writer's PR lands; F12, F20).
 - **F11, what "sourced" means (owner decision taken overnight, as the owner asked):**
   followed the audit's recommendation (a). A lesson is "sourced" when every quote is
   checked against its edition; overview paragraphs not yet backed by a quote are

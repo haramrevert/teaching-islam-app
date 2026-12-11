@@ -55,7 +55,7 @@ const branchOptions = [
   Option('zaydi', 'Zaydi Shia',
       'Zaydi law; al-Shahrastani, a Sunni outsider, describes the Zaydis as Mu\'tazili in belief. See "Zaydi fiqh".'),
   Option('ismaili', 'Ismaili Shia',
-      'Ismaili law and doctrine. The lessons so far quote the Fatimid line (al-Qadi al-Nu\'man), not the Nizari community.'),
+      'Ismaili law and doctrine, set down by al-Qadi al-Nu\'man for the Fatimids. See "Ismaili fiqh".'),
 ];
 
 const sunniAqeedahOptions = [
