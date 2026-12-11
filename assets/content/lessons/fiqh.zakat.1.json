@@ -10,7 +10,7 @@
   "blocks": [
     {
       "type": "text",
-      "markdown": "Zakat is a yearly payment owed on certain kinds of wealth once they reach a minimum amount (the **nisab**) and have been owned for a full year (the **hawl**). The Hanafi manual al-Hidaya opens its book of zakat with the conditions, and the Hanbali manual 'Umdat al-Fiqh with almost the same sentence:",
+      "markdown": "Zakat is a payment owed on certain kinds of wealth once they reach a minimum amount (the **nisab**). For most kinds, including gold and silver, the wealth must also have been owned for a full year (the **hawl**); crops are an exception. The Hanafi manual al-Hidaya opens its book of zakat with the conditions, and the Hanbali manual 'Umdat al-Fiqh with almost the same sentence:",
       "sources": [
         {
           "kind": "book",
@@ -185,7 +185,7 @@
     {
       "type": "note",
       "kind": "tip",
-      "markdown": "Al-Hidaya names its opponent here: it reports al-Shafi'i as treating zakat like a financial charge (such as a husband's maintenance of his wife), which is why the Shafi'is make the child's wealth liable. Ibn Qudama's own argument, that zakat is a sharing of wealth, makes the same move from the Hanbali side.",
+      "markdown": "Al-Hidaya names its opponent here: according to al-Hidaya, al-Shafi'i treats zakat as a financial charge (like a husband's maintenance of his wife), and so makes the child's wealth liable. No Shafi'i book is quoted for that reasoning yet. Ibn Qudama gives a related argument in his own words: zakat is a sharing of wealth (muwasat), which children and the insane can owe, as they owe maintenance to relatives.",
       "sources": [
         {
           "kind": "book",
@@ -209,7 +209,7 @@
     },
     {
       "type": "text",
-      "markdown": "**How much.** On the two precious metals all five manuals give the same figures. The nisab of silver is 200 dirhams and of gold 20 mithqals (also called dinars). What is due is a quarter of a tenth, that is one fortieth: 5 dirhams on 200, and half a mithqal on 20.",
+      "markdown": "**How much.** On the two precious metals all five manuals give the same figures as their own position (the Shara'i' also records a minority view that gold owes nothing below forty dinars). The nisab of silver is 200 dirhams and of gold 20 mithqals (also called dinars). What is due is a quarter of a tenth, that is one fortieth: 5 dirhams on 200, and half a mithqal on 20.",
       "sources": [
         {
           "kind": "book",
@@ -284,8 +284,17 @@
     {
       "type": "note",
       "kind": "disputed",
-      "markdown": "**Amounts above the nisab.** Abu Hanifa held that nothing is due on the excess until it reaches a further four mithqals of gold (or forty dirhams of silver); his two students Abu Yusuf and Muhammad held that it is due in proportion. The Hanbali 'Umda takes the proportional view. The Ja'fari Shara'i' takes the stepped view, and also records a minority view inside the school that gold owes nothing until forty dinars.",
+      "markdown": "**Amounts above the nisab.** Abu Hanifa held that nothing is due on the excess until it reaches a further four mithqals of gold (or forty dirhams of silver); his two students Abu Yusuf and Muhammad held that it is due in proportion, and al-Hidaya adds that this is al-Shafi'i's view. The Hanbali 'Umda takes the proportional view. The Ja'fari Shara'i' takes the stepped view, and also records a minority view inside the school that gold owes nothing until forty dinars.",
       "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "102",
+          "url": "https://shamela.ws/book/11820/145",
+          "quote": "ولا شيء في الزيادة حتى تبلغ أربعين درهما فيكون فيها درهم ثم في كل أربعين درهما درهم وهذا عند أبي حنيفة رحمه الله وقالا ما زاد على المائتين فزكاته بحسابه وهو قول الشافعي",
+          "quoteTranslation": "Nothing is due on the excess until it reaches forty dirhams, and then one dirham is due on it, and then one dirham on every forty dirhams. This is according to Abu Hanifa. The two [Abu Yusuf and Muhammad] said: whatever exceeds two hundred owes zakat in proportion, and that is al-Shafi'i's view."
+        },
         {
           "kind": "book",
           "book": "al-hidaya",
@@ -348,7 +357,7 @@
     },
     {
       "type": "text",
-      "markdown": "**What they agree on and where they differ.** All five manuals give the same nisab and rate for gold and silver: 200 dirhams, 20 mithqals, and one fortieth. The Hanafis and the Ja'faris exempt a child's gold and silver, and the other three schools do not. The Hanbali and Ja'fari manuals also differ on trade goods: obligatory in the 'Umda, recommended on the sounder view in the Shara'i'."
+      "markdown": "**What they agree on and where they differ.** All five manuals give the same nisab and rate for gold and silver as their own position: 200 dirhams, 20 mithqals, and one fortieth. The Hanafis and the Ja'faris exempt a child's gold and silver, and the other three schools do not. The Hanbali and Ja'fari manuals also differ on trade goods: obligatory in the 'Umda, recommended on the sounder view in the Shara'i'."
     }
   ],
   "review": {
@@ -356,7 +365,8 @@
     "updated": "2026-12-11",
     "openIssues": [
       "The Maliki and Shafi'i lists of zakatable wealth, and their rulings on trade goods, are not yet compared; only the Hanbali 'Umda and the Ja'fari Shara'i' are quoted on this.",
-      "The Maliki and Shafi'i rulings on amounts above the nisab are not yet quoted.",
+      "The Maliki and Shafi'i rulings on amounts above the nisab are not yet quoted from their own manuals (al-Hidaya reports al-Shafi'i as taking the proportional view).",
+      "Khalil also counts a nisab that is short in weight but circulates as full; this detail is not yet explained in the lesson.",
       "Modern weight equivalents of the nisab (grams of gold and silver) are not given, because they have not yet been sourced.",
       "Who may receive zakat (the eight categories of Q 9:60) is left for a later lesson."
     ]

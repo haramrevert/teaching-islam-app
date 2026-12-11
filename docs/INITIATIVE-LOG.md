@@ -87,3 +87,22 @@ Each entry names the audit item it closes.
   Minhaj al-Talibin, 'Umdat al-Fiqh and Ibn Abi Zayd's Risala. It found one slip in an older lesson:
   in "The Zaydi school", al-Shahrastani's sentence read "أما" for "وأما" and "الإعتزال" for "الاعتزال".
   Both now match the Shamela page (11812/191, fetched).
+- **Independent review of batch 3.** One reviewer agent read every quote of the five lessons in context
+  and reported 4 must-fix and 14 should-consider points. I checked each against the source before
+  changing anything. Applied:
+  - Ibn al-Qayyim's definition of Ahmad's "weak" hadith (close to hasan) and his statement that every
+    imam put some weak reports ahead of analogy, with his Abu Hanifa and al-Shafi'i examples, now in
+    the ranking lesson.
+  - The Abu Hanifa report is now credited to the unnamed man who spoke, and Sufyan's reply and
+    al-Khatib's own comment are quoted.
+  - The opening says some orders come from outside reporters.
+  - The 'Umda quote now includes its rule that a missed 'Arafa loses the hajj.
+  - Smaller fixes: al-Shafi'i's athar (Risala p. 508), the editor's heading removed from an I'lam quote,
+    "al-qawm" marked as an interpretation, "Al-Shafi'i's list" heading, a Qushayri translation,
+    al-Hidaya's report of al-Shafi'i on the silver excess, the Minhaj's "the two views", the hajj
+    summary, and al-Muhaqqiq's warning against claiming consensus from five or ten jurists.
+  - Not applied: the suggestion that "أخرجه الترمذي وفي إسناده مقال" in Ibn Qudama's al-Kafi may be an
+    editor's insertion. Both other OpenITI copies (al-Maktab al-Islami edition, and JK000254) carry it
+    in the running text, so it stays as Ibn Qudama's.
+  - Not applied yet: the printing year of al-Mu'tabar (1407 AH on lib.eshia.ir, 1364 Sh. in the
+    OpenITI metadata); left as the lib.eshia.ir record, whose pages we link.
