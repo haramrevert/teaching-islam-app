@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the
+  Ibadis' own theologian al-Warjalani tells the arbitration story, next to al-Shahrastani's outside account.
 - "Twenty words every learner meets first": belief, sources, law and people, each word in Arabic,
   transliteration and English, with the Quran verses that use sura, shari'a and ahl al-bayt.
 - "The six articles of faith": the Sunni six (hadith of Jibril, al-Tahawi) next to the five Twelver roots
