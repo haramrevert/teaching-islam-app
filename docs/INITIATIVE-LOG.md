@@ -96,6 +96,23 @@ Each entry names the audit item it closes.
   without a page link, Arabic inside English text and impossible Quran references,
   and prints warnings for style points and for words missing from terms.json (a
   warning, not an error, so lessons written in parallel are not blocked).
+- **F10, unsourced facts in the choice screens:** the option texts no longer state
+  population shares ("85 to 90 percent") or modern regions ("Saudi Arabia and Qatar").
+  Each now says only what a lesson quotes (for example "In Ibn Khaldun's day, North
+  Africa and al-Andalus"; al-Subki on who follows al-Ash'ari) and names the lesson to
+  read. The madhab/aqeedah pairing note now says "historically paired" and points to
+  "Which choices are tied together"; Mu'tazili is listed as historically paired with
+  Hanafis and Shafi'is, following al-Subki's quote. The Isma'ili option names al-Qadi
+  al-Nu'man and points to "Ismaili fiqh" (kept general so it stays true once the
+  Nizari material in the writer's PR lands; F12, F20).
+- **F11, what "sourced" means (owner decision taken overnight, as the owner asked):**
+  followed the audit's recommendation (a). A lesson is "sourced" when every quote is
+  checked against its edition; overview paragraphs not yet backed by a quote are
+  listed in its open issues. The app now shows those open issues at the end of each
+  lesson under "Still being checked", and the banner explains the status. The
+  alternative (b), relabelling 25 lessons as draft, would have blocked a public
+  release under the rule that nothing draft ships. Easy to reverse in
+  `schema/README.md`.
 - **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
   on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
   the accurate transliteration; "madhab" is the everyday English spelling used in

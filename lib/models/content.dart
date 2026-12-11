@@ -102,6 +102,7 @@ class Lesson {
     required this.blocks,
     required this.status,
     required this.terms,
+    this.openIssues = const [],
   });
 
   /// Stands in for a lesson file that is missing or malformed, so one bad file
@@ -137,6 +138,7 @@ class Lesson {
         blocks: (json['blocks'] as List).cast<Map<String, dynamic>>(),
         status: (json['review'] as Map<String, dynamic>)['status'] as String,
         terms: ((json['terms'] as List?) ?? const []).cast<String>(),
+        openIssues: (((json['review'] as Map<String, dynamic>)['openIssues'] as List?) ?? const []).cast<String>(),
       );
 
   final String id;
@@ -150,6 +152,9 @@ class Lesson {
   /// Raw blocks; rendered by type in the lesson screen.
   final List<Map<String, dynamic>> blocks;
   final String status;
+
+  /// What is still unchecked in this lesson; shown to the learner at the end.
+  final List<String> openIssues;
   final List<String> terms;
 
   bool get isPlaceholder => status == 'placeholder';

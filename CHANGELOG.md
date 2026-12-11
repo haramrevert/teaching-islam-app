@@ -44,6 +44,9 @@ an APK on the GitHub Releases page.
   then Shia), and "only my school" works for Shia learners in theology comparisons.
 - A lesson file that cannot be read no longer stops the app from starting; the build check now
   validates every lesson against the content schema.
+- The starting choices only state what the lessons quote, and point to the lesson to read.
+- Each lesson lists what is still being checked at its end; "sourced" now means every quote has
+  been checked against its edition.
 
 ### Lessons
 - "Twelvers, Zaydis and Ismailis": how the Shia branches split over the imamate, with al-Hadi ila al-Haqq
