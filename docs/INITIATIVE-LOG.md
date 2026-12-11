@@ -18,6 +18,15 @@ Newest first. The owner can reverse any of these.
   the path pointing at a placeholder that cannot be marked done. The graph itself is Claude's judgment
   and is easy to edit (one line per lesson). Details: `docs/forum-questions-report.md`, part 4.
 
+### Forum-questions research and lesson gaps (report)
+- Owner asked for research on what people ask about Islam on forums and how lessons could fill those gaps.
+  Report: `docs/forum-questions-report.md` (20 question clusters, 18 common mistakes, coverage map, 14 proposed
+  lessons, prerequisite path).
+- Judgment calls: Stack Exchange and Quora could not be reached (network policy / robots), so frequency rests
+  on curated FAQ lists, view counts and Pew items; ratings from forum snapshots are marked "inferred".
+  New lessons are proposals only; the lesson-writing thread picks ids and writes them. Two owner calls are left
+  open in the report: "You may have heard..." misconception blocks, and whether to describe academic dating.
+
 ### Word records for the new foundation lessons (audit F21)
 - Added 31 terms.json records for words the new foundation lessons list (pillars,
   articles of faith, vocabulary, map lessons), taken from each lesson's own Arabic
