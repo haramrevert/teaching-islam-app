@@ -1,0 +1,431 @@
+import 'dart:convert';
+
+import 'package:flutter/services.dart' show AssetBundle, AssetManifest, rootBundle;
+import 'package:material_ui/material_ui.dart';
+
+import '../../data/content_repository.dart';
+import '../../models/content.dart';
+import '../../state/track.dart';
+import '../../widgets/blocks.dart';
+
+const _ink = Color(0xFF0F172A);
+const _muted = Color(0xFF475569);
+const _line = Color(0xFFE2E8F0);
+
+/// One cell: what a school's manual says about one item.
+class GridCell {
+  const GridCell({required this.verdict, this.source, this.note});
+
+  factory GridCell.fromJson(Map<String, dynamic> json) => GridCell(
+    verdict: json['v'] as String,
+    source: json['source'] as int?,
+    note: json['note'] as String?,
+  );
+
+  /// 'yes', 'if' (under conditions), 'no', or 'none' (not on the manual's list).
+  final String verdict;
+
+  /// Index of the quote in the school's position, in the positions block.
+  final int? source;
+  final String? note;
+}
+
+class GridRow {
+  GridRow({required this.label, required this.cells});
+
+  factory GridRow.fromJson(Map<String, dynamic> json) => GridRow(
+    label: json['label'] as String,
+    cells: {
+      for (final e in (json['cells'] as Map<String, dynamic>).entries)
+        e.key: GridCell.fromJson(e.value as Map<String, dynamic>),
+    },
+  );
+
+  final String label;
+  final Map<String, GridCell> cells;
+}
+
+/// A summary of one positions block as a table: items as rows, schools as columns.
+class RulingsGrid {
+  RulingsGrid({
+    required this.lessonId,
+    required this.block,
+    required this.title,
+    required this.note,
+    required this.schools,
+    required this.rows,
+    this.labels = const {},
+  });
+
+  factory RulingsGrid.fromJson(Map<String, dynamic> json) => RulingsGrid(
+    lessonId: json['lesson'] as String,
+    block: json['block'] as int,
+    title: json['title'] as String,
+    note: json['note'] as String?,
+    schools: (json['schools'] as List).cast<String>(),
+    rows: (json['rows'] as List).map((r) => GridRow.fromJson(r as Map<String, dynamic>)).toList(),
+    labels: ((json['labels'] as Map?) ?? const {}).cast<String, String>(),
+  );
+
+  final String lessonId;
+
+  /// Index of the positions block this grid summarises; the grid is shown just above it.
+  final int block;
+  final String title;
+  final String? note;
+
+  /// Madhab ids, in column order.
+  final List<String> schools;
+  final List<GridRow> rows;
+
+  /// What each mark means for this topic, e.g. 'yes' -> 'Breaks wudu'.
+  final Map<String, String> labels;
+
+  String label(String verdict) => labels[verdict] ?? _verdictLong[verdict] ?? verdict;
+
+  /// The quote behind a cell, from the lesson's positions block.
+  Map<String, dynamic>? citation(Lesson lesson, String school, GridCell cell) {
+    if (cell.source == null || block >= lesson.blocks.length) return null;
+    final positions = ((lesson.blocks[block]['positions'] as List?) ?? const [])
+        .cast<Map<String, dynamic>>();
+    for (final p in positions) {
+      final held = (p['heldBy'] as List).cast<Map<String, dynamic>>();
+      if (held.any((g) => g['madhab'] == school)) {
+        final evidence = ((p['evidence'] as List?) ?? const []).cast<Map<String, dynamic>>();
+        return cell.source! < evidence.length ? evidence[cell.source!] : null;
+      }
+    }
+    return null;
+  }
+}
+
+/// All grids in `assets/content/grids/`.
+class GridBank {
+  GridBank({AssetBundle? bundle}) : _bundle = bundle ?? rootBundle;
+
+  final AssetBundle _bundle;
+  final Map<String, List<RulingsGrid>> _byLesson = {};
+
+  Future<void> load() async {
+    final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
+    const dir = 'assets/content/grids/';
+    for (final path in manifest.listAssets().where(
+      (a) => a.startsWith(dir) && a.endsWith('.json'),
+    )) {
+      final raw = jsonDecode(await _bundle.loadString(path));
+      final list = raw is List ? raw : [raw];
+      for (final g in list.cast<Map<String, dynamic>>()) {
+        final grid = RulingsGrid.fromJson(g);
+        (_byLesson[grid.lessonId] ??= []).add(grid);
+      }
+    }
+  }
+
+  /// The grid that goes above block [index] of a lesson, if there is one.
+  RulingsGrid? before(String lessonId, int index) {
+    for (final g in _byLesson[lessonId] ?? const <RulingsGrid>[]) {
+      if (g.block == index) return g;
+    }
+    return null;
+  }
+}
+
+class GridScope extends InheritedWidget {
+  const GridScope({super.key, required this.bank, required super.child});
+
+  final GridBank bank;
+
+  static GridBank? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<GridScope>()?.bank;
+
+  @override
+  bool updateShouldNotify(GridScope oldWidget) => bank != oldWidget.bank;
+}
+
+const schoolNames = {
+  'hanafi': 'Hanafi',
+  'maliki': 'Maliki',
+  'shafii': "Shafi'i",
+  'hanbali': 'Hanbali',
+  'jafari': "Ja'fari",
+  'zaydi': 'Zaydi',
+  'ismaili': "Isma'ili",
+  'zahiri': 'Zahiri',
+};
+
+const _short = {
+  'hanafi': 'Han.',
+  'maliki': 'Mal.',
+  'shafii': 'Sha.',
+  'hanbali': 'Hbl.',
+  'jafari': "Ja'f.",
+  'zaydi': 'Zay.',
+  'ismaili': 'Ism.',
+  'zahiri': 'Zah.',
+};
+
+const _verdictText = {'yes': 'Yes', 'if': 'If', 'no': 'No', 'none': '–'};
+
+const _verdictLong = {
+  'yes': 'Yes',
+  'if': 'Under conditions',
+  'no': 'No',
+  'none': 'Not on this manual\'s list',
+};
+
+/// The grid as the learner sees it, above the full positions block.
+class RulingsGridView extends StatefulWidget {
+  const RulingsGridView({
+    super.key,
+    required this.grid,
+    required this.lesson,
+    required this.section,
+    required this.track,
+    required this.content,
+  });
+
+  final RulingsGrid grid;
+  final Lesson lesson;
+  final Section section;
+  final Track track;
+  final ContentRepository content;
+
+  @override
+  State<RulingsGridView> createState() => _RulingsGridViewState();
+}
+
+class _RulingsGridViewState extends State<RulingsGridView> {
+  bool _showAll = false;
+
+  void _open(String school, GridRow row) {
+    final cell = row.cells[school];
+    if (cell == null) return;
+    final citation = widget.grid.citation(widget.lesson, school, cell);
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (c) => SafeArea(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: MediaQuery.of(c).size.height * 0.8),
+          child: ListView(
+            shrinkWrap: true,
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
+            children: [
+              Text(
+                '${schoolNames[school] ?? school} · ${row.label}',
+                style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: _ink),
+              ),
+              const SizedBox(height: 6),
+              Row(
+                children: [
+                  _Mark(verdict: cell.verdict, color: widget.section.color),
+                  const SizedBox(width: 8),
+                  Text(
+                    widget.grid.label(cell.verdict),
+                    style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: _ink),
+                  ),
+                ],
+              ),
+              if (cell.note != null) ...[
+                const SizedBox(height: 8),
+                Text(cell.note!, style: const TextStyle(fontSize: 15, height: 1.5, color: _ink)),
+              ],
+              if (citation != null) ...[
+                const SizedBox(height: 12),
+                CitationView(citation: citation, content: widget.content),
+              ],
+              if (cell.verdict == 'none') ...[
+                const SizedBox(height: 8),
+                const Text(
+                  'The manual quoted in this lesson does not list it. That does not by itself '
+                  'mean the school holds that it does not break wudu.',
+                  style: TextStyle(fontSize: 13, color: _muted),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final grid = widget.grid;
+    final mine = widget.track.madhab;
+    final canFilter = mine != null && grid.schools.contains(mine);
+    final onlyMine = canFilter && widget.track.onlyMine && !_showAll;
+    final columns = onlyMine ? [mine] : grid.schools;
+    final color = widget.section.color;
+
+    return Container(
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: _line),
+      ),
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            grid.title,
+            style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: _ink),
+          ),
+          const SizedBox(height: 2),
+          const Text(
+            'Tap a cell to read the text behind it.',
+            style: TextStyle(fontSize: 12.5, color: _muted),
+          ),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 12,
+            runSpacing: 4,
+            children: [
+              for (final v in ['yes', 'if', 'no', 'none'])
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    _Mark(verdict: v, color: color, small: true),
+                    const SizedBox(width: 4),
+                    Text(grid.label(v), style: const TextStyle(fontSize: 12, color: _muted)),
+                  ],
+                ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Table(
+            columnWidths: {
+              0: const FlexColumnWidth(2.4),
+              for (var i = 1; i <= columns.length; i++) i: const FlexColumnWidth(1),
+            },
+            defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+            children: [
+              TableRow(
+                children: [
+                  const SizedBox.shrink(),
+                  for (final s in columns)
+                    Container(
+                      color: s == mine ? color.withValues(alpha: 0.10) : null,
+                      padding: const EdgeInsets.symmetric(vertical: 6),
+                      child: Semantics(
+                        label: schoolNames[s],
+                        child: ExcludeSemantics(
+                          child: Text(
+                            onlyMine ? (schoolNames[s] ?? s) : (_short[s] ?? s),
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: s == mine ? color : _muted,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+              for (final row in grid.rows)
+                TableRow(
+                  decoration: const BoxDecoration(
+                    border: Border(top: BorderSide(color: _line)),
+                  ),
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 8),
+                      child: Text(
+                        row.label,
+                        style: const TextStyle(fontSize: 13, height: 1.3, color: _ink),
+                      ),
+                    ),
+                    for (final s in columns)
+                      Container(
+                        color: s == mine ? color.withValues(alpha: 0.10) : null,
+                        child: Semantics(
+                          button: true,
+                          label:
+                              '${schoolNames[s]}, ${row.label}: '
+                              '${grid.label(row.cells[s]?.verdict ?? 'none')}',
+                          child: InkWell(
+                            onTap: () => _open(s, row),
+                            child: ExcludeSemantics(
+                              child: SizedBox(
+                                height: 48,
+                                child: Center(
+                                  child: _Mark(
+                                    verdict: row.cells[s]?.verdict ?? 'none',
+                                    color: color,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+            ],
+          ),
+          if (grid.note != null) ...[
+            const SizedBox(height: 8),
+            Text(grid.note!, style: const TextStyle(fontSize: 12, height: 1.4, color: _muted)),
+          ],
+          if (canFilter && widget.track.onlyMine)
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                style: TextButton.styleFrom(foregroundColor: color),
+                onPressed: () => setState(() => _showAll = !_showAll),
+                child: Text(_showAll ? 'Show only my school' : 'Show the other schools'),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A round mark with a word in it, so the verdict never depends on colour alone.
+class _Mark extends StatelessWidget {
+  const _Mark({required this.verdict, required this.color, this.small = false});
+
+  final String verdict;
+  final Color color;
+  final bool small;
+
+  @override
+  Widget build(BuildContext context) {
+    final size = small ? 20.0 : 30.0;
+    final text = _verdictText[verdict] ?? '?';
+    if (verdict == 'none') {
+      return SizedBox(
+        width: size,
+        child: Text(
+          text,
+          textAlign: TextAlign.center,
+          style: TextStyle(fontSize: small ? 13 : 16, color: const Color(0xFF94A3B8)),
+        ),
+      );
+    }
+    final filled = verdict == 'yes';
+    return Container(
+      width: size,
+      height: size,
+      alignment: Alignment.center,
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: filled ? color : Colors.white,
+        border: Border.all(color: verdict == 'no' ? const Color(0xFF64748B) : color, width: 1.5),
+      ),
+      child: Text(
+        text,
+        style: TextStyle(
+          fontSize: small ? 8.5 : 11,
+          fontWeight: FontWeight.w700,
+          color: filled ? Colors.white : (verdict == 'no' ? const Color(0xFF475569) : color),
+        ),
+      ),
+    );
+  }
+}

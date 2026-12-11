@@ -11,6 +11,20 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Learning features (PR #23):
+  - "Check yourself" questions at the end of 26 sourced lessons (optional). Each answer shows the
+    quote it comes from. Questions ask what a book or school says, never which view is right.
+  - Daily review on My path: questions from finished lessons come back on a spaced schedule (FSRS),
+    20 new ones a day at most.
+  - Rulings grid above the wudu school lists: each school's answer at a glance, in words and marks
+    as well as colour; tap a cell for the quote.
+  - Word pages can show a root card (counts, word forms, every verse with the word marked). The code
+    is in, but the Quran word data is not bundled until a source with a GPL-compatible licence is
+    chosen (see `assets/quran/README.md`).
+  - Search from the top bar that forgives spelling: wudhu, wudoo, wuḍūʾ and وضوء find the same lesson.
+  - "Your map": every lesson as a square in its subject colour, with lessons read and questions
+    known. No streaks.
+  - Reading settings: Arabic size, and text size that can follow the phone or be set here.
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.
 - Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
@@ -24,6 +38,8 @@ an APK on the GitHub Releases page.
   readers read Arabic text with an Arabic voice.
 - "Keep comparing" learners now get every tradition's school lessons on their path (Sunni first,
   then Shia), and "only my school" works for Shia learners in theology comparisons.
+- A lesson file that cannot be read no longer stops the app from starting; the build check now
+  validates every lesson against the content schema.
 
 ### Lessons
 - "Twelvers, Zaydis and Ismailis": how the Shia branches split over the imamate, with al-Hadi ila al-Haqq
