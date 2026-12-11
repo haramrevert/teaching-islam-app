@@ -94,13 +94,19 @@ dart format lib test
 
 - The version lives in `pubspec.yaml` as `version: X.Y.Z+N`.
   - `X.Y.Z` is what people see (shown in Settings).
-  - `N` is the Android version code. It must go up by at least 1 for every
-    release, or phones refuse the update.
+  - The Android version code is the build workflow's run number (`--build-number`),
+    so it goes up by itself with every build; `N` in `pubspec.yaml` only matters
+    for local builds.
 - While in development the version stays at `0.x`: raise `Y` for new features or
   lesson batches, `Z` for fixes only.
 - Every merged pull request adds a line under **Unreleased** in `CHANGELOG.md`.
 
-To publish a release:
+Every push to `main` that is signed with the app's key is published as a
+pre-release **Build N** (tag `build-N`, one APK). The app's *Settings > Check for
+updates* (and a daily check at launch) finds the newest one, downloads it and opens
+Android's installer. Only the five newest builds are kept.
+
+To publish a named release:
 
 1. In a pull request, raise the version in `pubspec.yaml` and move the
    **Unreleased** notes in `CHANGELOG.md` under the new version number. Merge it.
