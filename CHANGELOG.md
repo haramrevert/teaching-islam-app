@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Angels, jinn and the unseen" (Aqeedah, new module): what angels and jinn are made of, whether Iblis was
+  an angel (al-Qurtubi, Ibn Kathir, al-Zamakhshari, and al-Tusi against al-Mufid as reported by al-Tabarsi), and
+  whether a jinni can enter a human body (Ibn Taymiyya, al-Ash'ari, al-Qurtubi, the Mu'tazila, al-Tabarsi).
 - New lesson "How the prayer is performed, school by school" (Fiqh, prayer): the outline of the prayer and the visible
   differences (hands, basmala, amin, raising the hands at the bowing, what the forehead may rest on) in the four Sunni
   schools and Ja'fari fiqh, each from its own manual. Added to My path after the five daily prayers.
