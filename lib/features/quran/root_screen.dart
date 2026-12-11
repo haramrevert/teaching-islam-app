@@ -364,8 +364,8 @@ class _RootScreenState extends State<RootScreen> {
               ),
             const SizedBox(height: 4),
             Text(
-              'Forms are the dictionary forms (lemmas) the corpus assigns to each word. '
-              'The general sense above is for the root as a whole.',
+              'Each form is shown as one place in the Quran writes it, without attached '
+              'words such as "and" or "the". The general sense above is for the root as a whole.',
               style: TextStyle(
                 fontSize: 12,
                 color: AppColors.of(context).muted,
