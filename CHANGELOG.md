@@ -47,6 +47,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- My path now covers all lessons but one (105 of 106), up from 64: the Arabic lessons come in from the second lesson, the
+  source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
+  worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and
+  school curricula order their subjects (docs/curricula-report.md).
 - Updates from inside the app: Settings > Check for updates downloads the newest build and opens Android's
   installer, and the app looks once a day by itself (can be turned off). No more downloading zips from GitHub.
 - Word pages show the Quran root card again, now from MASAQ (CC BY 4.0, credited on the About page):

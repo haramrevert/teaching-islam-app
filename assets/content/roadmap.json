@@ -7,9 +7,11 @@
       "optionalFor": ["basics", "advanced"],
       "steps": [
         { "lesson": "foundations.core-beliefs.1" },
+        { "lesson": "arabic.alphabet.1" },
         { "lesson": "foundations.core-beliefs.2" },
         { "lesson": "foundations.core-beliefs.3" },
         { "lesson": "foundations.vocabulary.1" },
+        { "lesson": "arabic.alphabet.2" },
         { "lesson": "foundations.map.1" },
         { "lesson": "foundations.map.2" },
         { "lesson": "foundations.authority.1" }
@@ -56,9 +58,14 @@
       "steps": [
         { "lesson": "quran.structure.1" },
         { "lesson": "quran.structure.2" },
+        { "lesson": "arabic.roots.1" },
+        { "lesson": "quran.themes.1" },
+        { "lesson": "quran.translations.1" },
         { "lesson": "hadith-collections.basics.1" },
         { "lesson": "hadith-collections.sunni.1", "when": { "family": "sunni" } },
         { "lesson": "hadith-collections.shia.1", "when": { "family": "shia" } },
+        { "lesson": "library.how-to.1" },
+        { "lesson": "arabic.roots.2" },
         { "lesson": "usul-al-fiqh.sources.1" },
         { "lesson": "usul-al-fiqh.rulings.1" }
       ]
@@ -123,6 +130,7 @@
         { "lesson": "fiqh.purity.1" },
         { "lesson": "fiqh.prayer.1" },
         { "lesson": "fiqh.prayer.3" },
+        { "lesson": "fiqh.prayer.2" },
         { "lesson": "fiqh.dress.1" },
         { "lesson": "fiqh.fasting.1" },
         { "lesson": "fiqh.zakat.1" },
@@ -142,7 +150,9 @@
         { "lesson": "aqeedah.prophethood.1" },
         { "lesson": "aqeedah.unseen.1" },
         { "lesson": "aqeedah.eschatology.1" },
-        { "lesson": "aqeedah.imamate.1", "when": { "family": "shia" } }
+        { "lesson": "aqeedah.imamate.1", "when": { "family": "shia" } },
+        { "lesson": "aqeedah.religions.1" },
+        { "lesson": "sects.heresiography.1" }
       ]
     },
     {
@@ -151,13 +161,63 @@
       "summary": "Hadith grading, the compilation of the Quran, and how the commentators differ.",
       "steps": [
         { "lesson": "hadith-sciences.isnad.1" },
+        { "lesson": "hadith-sciences.transmission.1" },
         { "lesson": "hadith-sciences.grading.1" },
         { "lesson": "hadith-sciences.rijal.1" },
         { "lesson": "hadith-sciences.criteria.1" },
+        { "lesson": "hadith-collections.genres.1", "when": { "family": "sunni" } },
+        { "lesson": "sira.sources.1" },
         { "lesson": "fiqh.music.1" },
         { "lesson": "quranic-sciences.compilation.1" },
+        { "lesson": "quranic-sciences.qiraat.1" },
+        { "lesson": "quranic-sciences.asbab.1" },
+        { "lesson": "quranic-sciences.naskh.1" },
         { "lesson": "tafsir.types.1" },
-        { "lesson": "tafsir.comparing.1" }
+        { "lesson": "tafsir.types.2" },
+        { "lesson": "arabic.reading.1" },
+        { "lesson": "tafsir.comparing.1" },
+        { "lesson": "tafsir.comparing.2" }
+      ]
+    },
+    {
+      "id": "law-in-society",
+      "title": "Law beyond worship",
+      "summary": "Trade, food, family, crime, war, non-Muslims, apostasy and government, in the order the classical manuals use, then the methods behind them.",
+      "steps": [
+        { "lesson": "usul-al-fiqh.sources.2" },
+        { "lesson": "fiqh.trade.1" },
+        { "lesson": "fiqh.food.1" },
+        { "lesson": "fiqh.family.1" },
+        { "lesson": "fiqh.crime.1" },
+        { "lesson": "fiqh.jihad.1" },
+        { "lesson": "fiqh.non-muslims.1" },
+        { "lesson": "fiqh.apostasy.1" },
+        { "lesson": "fiqh.governance.1" },
+        { "lesson": "usul-al-fiqh.methods.1" },
+        { "lesson": "usul-al-fiqh.methods.2" },
+        { "lesson": "usul-al-fiqh.maxims.1" }
+      ]
+    },
+    {
+      "id": "inner-life",
+      "title": "Ethics and the inner life",
+      "summary": "The akhlaq literature, the Sufi orders and the debate over Sufism.",
+      "steps": [
+        { "lesson": "fiqh.akhlaq.1" },
+        { "lesson": "tasawwuf.orders.1" },
+        { "lesson": "tasawwuf.debate.1" }
+      ]
+    },
+    {
+      "id": "to-today",
+      "title": "From empires to today",
+      "summary": "The later caliphates and empires, the createdness trial, colonial rule, reform and modern movements.",
+      "steps": [
+        { "lesson": "history.empires.1" },
+        { "lesson": "history.empires.2" },
+        { "lesson": "aqeedah.quran-created.1" },
+        { "lesson": "history.modern.1" },
+        { "lesson": "sects.modern.1" }
       ]
     }
   ]
