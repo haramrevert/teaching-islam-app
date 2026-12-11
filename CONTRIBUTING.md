@@ -4,7 +4,8 @@
 
 `main` always holds the latest reviewed version. Nobody pushes to it directly:
 every change arrives through a **pull request**, and GitHub only allows the merge
-once the automatic **build** check has passed (code check, tests, and a working APK).
+once the automatic **build** check (code check, tests, and a working APK) and the
+**conventions** check (see below) have passed.
 
 ## Making a change
 
@@ -20,7 +21,7 @@ once the automatic **build** check has passed (code check, tests, and a working 
 ## Branches, commits and pull requests
 
 Several Claude threads work in parallel, so these rules keep their work from
-colliding. The **Conventions** check (`tool/check_conventions.py`) enforces the
+colliding. The required **conventions** check (`tool/check_conventions.py`) enforces the
 ones marked ✓; run it locally before pushing.
 
 - ✓ **Branch names**: lowercase words joined by `-` and `/`, normally
@@ -79,7 +80,7 @@ ones marked ✓; run it locally before pushing.
 | Check | What it runs | Required to merge |
 |---|---|---|
 | **build** | lesson content check, `flutter analyze`, `dart format` of all Dart files, `flutter test`, APK | yes |
-| **conventions** | `tool/check_conventions.py`: branch, title, description, CHANGELOG, forbidden files | yes (once added to the main ruleset) |
+| **conventions** | `tool/check_conventions.py`: branch, title, description, CHANGELOG, forbidden files | yes |
 
 Before pushing, run locally:
 

@@ -47,6 +47,7 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- The conventions check is now required: a pull request that breaks the written conventions cannot be merged.
 - Every signed build of `main` is published as a "Build N" pre-release on GitHub (the five newest are kept), and
   the build number is the Android version code, so each build installs over the one before.
 - All Dart code is formatted with `dart format`, and the build check now keeps it that way (no code changes).
