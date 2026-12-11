@@ -32,6 +32,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- Every signed build of `main` is published as a "Build N" pre-release on GitHub (the five newest are kept), and
+  the build number is the Android version code, so each build installs over the one before.
 - All Dart code is formatted with `dart format`, and the build check now keeps it that way (no code changes).
 - Every pull request is checked against the written conventions (CONTRIBUTING.md): branch name, title,
   description, CHANGELOG line, and files that must not be committed. New Dart files must be formatted, and a few more
@@ -39,6 +41,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Updates from inside the app: Settings > Check for updates downloads the newest build and opens Android's
+  installer, and the app looks once a day by itself (can be turned off). No more downloading zips from GitHub.
 - Library: a list of every book the lessons quote (oldest first, filter by school), a page for each
   book (author, death date in AH and CE, school, edition cited, link to read it online, and every
   lesson that quotes it), and a side-by-side comparison of any two books. "Library" cards in lessons

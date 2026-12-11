@@ -1,6 +1,8 @@
 name: Build app
 
 # Runs on every pull request (to check it) and on every push to main.
+# Every push to main that is signed with the app's key is also published as a
+# "Build N" pre-release, which the app's "Check for updates" finds and installs.
 # Pushing a tag such as v0.2.0 (or creating a release on GitHub) also publishes
 # the APK as a download on the Releases page.
 on:
@@ -83,6 +85,7 @@ jobs:
           if [ -n "$KEYSTORE_BASE64" ]; then
             echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
             echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/upload.jks" >> "$GITHUB_ENV"
+            echo "APP_SIGNED=true" >> "$GITHUB_ENV"
           else
             echo "::warning::No signing key secret; this APK uses a temporary debug key."
           fi
@@ -92,8 +95,13 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        # The workflow's run number is the Android version code: it only goes up, so
+        # every build installs over the one before it.
         run: |
-          flutter build apk --release --dart-define=APP_VERSION=${{ steps.version.outputs.label }}
+          flutter build apk --release \
+            --build-number=${{ github.run_number }} \
+            --dart-define=APP_VERSION=${{ steps.version.outputs.label }} \
+            --dart-define=APP_BUILD=${{ github.run_number }}
           mv build/app/outputs/flutter-apk/app-release.apk "learn-islam-${{ steps.version.outputs.label }}.apk"
 
       - name: Upload APK
@@ -108,3 +116,24 @@ jobs:
         with:
           files: learn-islam-*.apk
           generate_release_notes: true
+
+      # The app looks for the newest release tagged build-N and offers to install it.
+      # Only builds signed with the app's key are published: a debug-signed APK
+      # cannot install over the app.
+      - name: Publish build for in-app updates
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.APP_SIGNED == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          N=${{ github.run_number }}
+          cp learn-islam-*.apk "learn-islam-build$N.apk"
+          printf '%s\n\nVersion ${{ steps.version.outputs.label }}, commit ${{ github.sha }}.\n' \
+            "$(printf '%s' "$COMMIT_MESSAGE" | head -n1)" > notes.md
+          gh release create "build-$N" "learn-islam-build$N.apk" \
+            --target "${{ github.sha }}" --title "Build $N" --notes-file notes.md \
+            --prerelease --latest=false
+          # Keep the five newest builds; older ones (and their tags) are deleted.
+          gh api "repos/${{ github.repository }}/releases?per_page=100" \
+            --jq '[.[] | select(.tag_name | startswith("build-"))] | sort_by(.tag_name | ltrimstr("build-") | tonumber) | reverse | .[5:] | .[].tag_name' |
+            while read -r TAG; do gh release delete "$TAG" --yes --cleanup-tag; done

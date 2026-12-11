@@ -6,6 +6,17 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### In-app updates
+- Owner asked to install updates from inside the app instead of downloading a zip from GitHub. Each signed `main`
+  build is now a "Build N" pre-release; the app checks GitHub's release list, downloads the APK into its cache and
+  opens Android's installer (FileProvider + `REQUEST_INSTALL_PACKAGES`, plus `INTERNET`, which release builds
+  did not have).
+- Judgment calls: the version code is the workflow run number (always rising, no manual bumping); builds are
+  pre-releases so a `vX.Y.Z` release stays "Latest" on the Releases page; only the five newest builds are kept;
+  debug-signed builds are never published, because they cannot install over a signed app. The automatic check is
+  on by default, at most once a day, and can be switched off; it is the app's only network use. Claude generated
+  the signing key and gave it to the owner privately to add as Actions secrets; no third party holds it.
+
 ### All Dart code formatted
 - With no other pull request open and no other thread working, ran `dart format lib test` once over the whole
   codebase (layout only; eleven one-line `if` statements got braces, because once split over two lines the analyzer requires them), and the

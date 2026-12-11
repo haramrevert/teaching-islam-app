@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
@@ -11,6 +13,7 @@ import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'features/review/review_store.dart';
 import 'features/review/review_widgets.dart';
+import 'features/update/update_widgets.dart';
 import 'screens/explore_screen.dart';
 import 'screens/onboarding_screen.dart';
 import 'screens/roadmap_screen.dart';
@@ -154,6 +157,15 @@ class AppShell extends StatefulWidget {
 
 class _AppShellState extends State<AppShell> {
   int _tab = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    // Looks for a newer version once a day (Settings > Check for updates).
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) unawaited(offerUpdateIfAny(context));
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
