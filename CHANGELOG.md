@@ -39,6 +39,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Word pages show the Quran root card again, now from MASAQ (CC BY 4.0, credited on the About page):
+  the root's word forms with counts and every verse, for the 45 roots that lesson terms are built on.
+  Each root's words were matched by hand, since MASAQ lists stems but not roots.
 - Dark mode. Settings > Reading > Appearance: follow the phone (default), light or dark. Subject colours
   are adjusted in dark mode so text in them stays readable (4.5:1).
 - Library: a list of every book the lessons quote (oldest first, filter by school), a page for each

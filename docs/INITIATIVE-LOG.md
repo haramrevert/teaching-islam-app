@@ -515,6 +515,26 @@ Each entry names the audit item it closes.
   - App bars keep their subject colour with white text in both modes.
   - The setting sits under Reading rather than its own page, next to the other comfort settings.
 
+### Quran root cards from MASAQ (improvements thread)
+- **What:** the root card on word pages is back, built from MASAQ v5 (CC BY 4.0), which the owner
+  downloaded because the site's download sits behind a browser check. Credit is on the About page
+  and in assets/quran/README.md.
+- **Owner's call:** MASAQ has no root column. Asked on a card; the owner chose hand-checked roots for
+  lesson words only (over leaving cards off, or asking the QAC team).
+- **Judgment calls:**
+  - Candidate stems were found by rule, then every stem was accepted or rejected by its gloss. Where
+    one stem spelling covers two roots, a rule narrows it by tag or by the vowelled word: ṣallā
+    (pray, ṣ-l-w) vs yaṣlā (burn, ṣ-l-y) by the doubled l; sunna vs sana (year) and sinn (tooth) by
+    the doubled n; awlā "nearer" (w-l-y) vs ūlā "first" (ʾ-w-l) by tag.
+  - Totals were compared with the Quranic Arabic Corpus counts we had before: r-s-l 513, k-f-r 525,
+    ʿ-m-l 360, ʾ-l-h 2851 match exactly; w-l-y is 232 against 233.
+  - kāfūr (camphor) is kept under k-f-r, as the dictionaries list it.
+  - Forms are shown as written in the Quran, without attached "and", "the" or pronouns, and verbs in
+    the perfect where one occurs. Forms that read the same are merged.
+  - New lesson terms whose root is already checked now get the card too (hadith, ijma, haram,
+    masum, mujtahid, athar, quran). Other new terms (hajj, zakat, iman...) need their roots checked
+    first; that is the next batch.
+
 ## Lessons batch 6 (2026-12-11, morning)
 
 - **What:** four lessons drawn from the forum-questions report (docs/forum-questions-report.md):

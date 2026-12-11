@@ -1,12 +1,24 @@
-"""Build assets/quran/ from the Quranic Arabic Corpus morphology file (v0.4, GPL).
-Writes roots.json (every root: its forms with counts and every occurrence) and
-verses.tsv (the text of every verse, rebuilt from the corpus' word segments)."""
-import collections, json, os, re, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+"""Build assets/quran/ from MASAQ (Sawalha, Yagi, Alshargi, Hammo, Alshdaifat; CC BY 4.0).
+
+    python3 tool/build_quran.py MASAQ.tsv
+
+MASAQ.tsv is from https://data.mendeley.com/datasets/9yvrzxktmr (version 5). It gives every word
+of the Quran, split into segments with grammar tags and an English gloss, but no roots. Roots come
+from tool/quran_roots_reviewed.json, where each lesson root's word stems were matched by hand.
+
+Writes:
+  roots.json       the reviewed roots: their word forms with counts, and every occurrence
+  verses.tsv       the vowelled text of every verse, as MASAQ gives it
+  term_roots.json  the root of each glossary term
+"""
+import collections, csv, json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 from translit import translit
 
 SRC = sys.argv[1]
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'quran')
+OUT = os.path.join(HERE, '..', 'assets', 'quran')
 ROOT_T = {'ء':'ʾ','أ':'ʾ','إ':'ʾ','ؤ':'ʾ','ئ':'ʾ','ا':'ā','ب':'b','ت':'t','ث':'th','ج':'j','ح':'ḥ','خ':'kh',
           'د':'d','ذ':'dh','ر':'r','ز':'z','س':'s','ش':'sh','ص':'ṣ','ض':'ḍ','ط':'ṭ','ظ':'ẓ','ع':'ʿ','غ':'gh',
           'ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','و':'w','ي':'y'}
@@ -23,55 +35,169 @@ MEANINGS = {
  'شهد':'witness, be present, testify','شيع':'follow; spread; faction','سنن':'way, custom, precedent',
  'فسر':'explain, make clear','فوض':'entrust, hand over','قلد':'put on a collar; follow','وحد':'be one, be alone',
  'يمم':'aim at, intend; sea','ولي':'be near; befriend, protect; be in charge','وضأ':'be clean, be bright',
- 'زول':'cease, move away','طهر':'be clean, be pure',
+ 'زول':'cease, move away',
 }
+# Glossary term -> root. Only roots in quran_roots_reviewed.json may appear here.
+TERM_ROOTS = {
+ 'adl':'عدل','amal-ahl-al-madina':'عمل','aqeedah':'عقد','athar':'أثر','athari':'أثر','batin':'بطن',
+ 'bila-kayf':'كيف','hadath':'حدث','hadith':'حدث','haram':'حرم','ihtiyat':'حوط','ijma':'جمع','ijtihad':'جهد',
+ 'ilah':'أله','imam':'أمم','imama':'أمم','isma':'عصم','isnad':'سند','istihada':'حيض','istihsan':'حسن',
+ 'jam':'جمع','jamaa':'جمع','kaffara':'كفر','kalam':'كلم','khalifa':'خلف','madhab':'ذهب','mahram':'حرم',
+ 'marja':'رجع','masum':'عصم','mujtahid':'جهد','mursal':'رسل','mut-a':'متع','mutazili':'عزل','naqid':'نقض',
+ 'qada':'قضي','qasr':'قصر','qiraat':'قرأ','qiyas':'قيس','quran':'قرأ','rasul':'رسل','ray':'رأي',
+ 'sahaba':'صحب','salat':'صلو','sawm':'صوم','shahada':'شهد','shia':'شيع','sunna':'سنن','tafsir':'فسر',
+ 'tafwid':'فوض','tamadhhub':'ذهب','taqlid':'قلد','tawhid':'وحد','tayammum':'يمم','walaya':'ولي','wali':'ولي',
+ 'wudu':'وضأ','zawal':'زول',
+}
+VERB = {'PV', 'IV', 'CV', 'PV_PASS', 'IV_PASS'}
+# Segments that may sit on a form shown as the word itself (no attached "and", "the", "his"...).
+BARE = re.compile(r'^(IMPERF_PREF|SUBJ_PRON|NSUFF_.*|CASE_.*|None|NOON_.*)$')
+SHORT = 'ًٌٍَُِ'
+
+reviewed = json.load(open(os.path.join(HERE, 'quran_roots_reviewed.json'), encoding='utf8'))['roots']
+for t, r in TERM_ROOTS.items():
+    assert r in reviewed and r in MEANINGS, (t, r)
 
 words = collections.OrderedDict()
-for line in open(SRC, encoding='utf8'):
-    p = line.rstrip('\n').split('\t')
-    if len(p) < 4 or not p[0][:1].isdigit():
-        continue
-    s, a, w, _ = map(int, p[0].split(':'))
-    words.setdefault((s, a, w), []).append(p)
+with open(SRC, encoding='utf8') as f:
+    rows = csv.reader(f, delimiter='\t')
+    head = next(rows)
+    assert head[:6] == ['ID', 'Sura_No', 'Verse_No', 'Word_No', 'Segment_No', 'Word'], head
+    for p in rows:
+        words.setdefault((int(p[1]), int(p[2]), int(p[3])), []).append(p)
 
-roots = collections.defaultdict(lambda: {'forms': collections.Counter(), 'occ': []})
 verses = collections.defaultdict(list)
 for (s, a, w), segs in words.items():
-    verses[(s, a)].append(''.join(x[1] for x in segs))
-    for x in segs:
-        m = re.search(r'ROOT:([^|]+)', x[3])
-        if m:
-            lem = re.search(r'LEM:([^|]+)', x[3])
-            r = roots[m.group(1)]
-            r['forms'][lem.group(1) if lem else '?'] += 1
-            r['occ'].append(f'{s}:{a}:{w}')
-            break
+    verses[(s, a)].append(segs[0][5])
+
+
+LATIN = {'W': 'و', 'B': 'ب', 'L': 'ل', 'M': 'م', 'Lا': 'لا'}
+MARKS = set('\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0670')
+
+
+def letters(word):
+    """Split a vowelled word into letters, each with the marks written on it."""
+    out = []
+    for ch in word:
+        if ch in MARKS and out:
+            out[-1] += ch
+        else:
+            out.append(ch)
+    return out
+
+
+def strip_clitics(segs):
+    """The word without attached particles in front ("and", "the", "for") or pronouns behind
+    ("his", "them"), when MASAQ's segments line up with the written letters; else the word."""
+    word = segs[0][5]
+    ls = letters(word)
+    stem_at = next(i for i, x in enumerate(segs) if x[9] == 'Stem')
+    # A few segments are written with Latin letters (W, B, L, M) in MASAQ.
+    lead = [LATIN.get(x[7], x[7]) for x in segs[:stem_at]
+            if x[8] != 'IMPERF_PREF' and x[7] not in ('None', '(null)')]
+    plain = ''.join(l[0] for l in ls)
+    if not plain.startswith(''.join(lead)):
+        return word
+    front = sum(len(x) for x in lead)
+    noun = segs[stem_at][8] not in VERB
+    tail = [x for x in segs[stem_at + 1:]
+            if x[8].startswith(('OBJ_PRON', 'POSS_PRON', 'PRON_', 'PROTECT_NUN'))
+            or (noun and x[8] == 'SUBJ_PRON')]  # MASAQ tags "my" on a few nouns as SUBJ_PRON
+    back = sum(len(x[7]) for x in tail)
+    if back and not plain.endswith(''.join(x[7] for x in tail)):
+        return word
+    ls = ls[front:len(ls) - back]
+    if not ls:
+        return word
+    if lead and lead[-1] == 'ال' and '\u0651' in ls[0]:
+        ls[0] = ls[0].replace('\u0651', '')  # the sun letter's doubling belongs to "al-"
+    if back:
+        last, prev = ls[-1], (ls[-2] if len(ls) > 1 else '')
+        if last == 'و' and '\u064f' in prev:
+            ls.append('ا')  # the plural verb's alif, written only at the end
+        elif last[0] == 'ت' and any(x[8] == 'NSUFF_FEM_SG' for x in segs):
+            ls[-1] = 'ة' + last[1:]  # ta marbuta before a pronoun is written ta
+        elif (last == 'ا' and '\u064e' in prev and prev[0] not in 'ءأآي'
+              and segs[stem_at + 1] in tail):
+            ls[-1] = 'ى'  # alif maqsura before a pronoun is written alif
+    return ''.join(ls)
+
+
+def rule_matches(rule, seg):
+    if seg[7] != rule['stem']:
+        return False
+    if 'tags' in rule and seg[8] not in rule['tags']:
+        return False
+    if 'gloss' in rule and not re.search(rule['gloss'], seg[18]):
+        return False
+    if 'word' in rule and not re.search(rule['word'], seg[5]):
+        return False
+    return True
+
 
 out = {}
-for root, r in sorted(roots.items()):
-    entry = {
-        't': '-'.join(ROOT_T.get(c, c) for c in root),
-        'forms': [[l, translit(l), n] for l, n in r['forms'].most_common()],
-        'occ': ' '.join(r['occ']),
-    }
-    if root in MEANINGS:
-        entry['m'] = MEANINGS[root]
-    out[root] = entry
-# Roots of lesson terms that never occur in the Quran still get their meaning.
-for root, meaning in MEANINGS.items():
-    if root not in out:
-        out[root] = {'t': '-'.join(ROOT_T.get(c, c) for c in root), 'forms': [], 'occ': '', 'm': meaning}
+used = collections.Counter()
+for root, rules in reviewed.items():
+    groups = collections.OrderedDict()  # (stem, kind) -> {'n', 'bare', 'all'}
+    occ = []
+    for (s, a, w), segs in words.items():
+        for seg in segs:
+            if seg[9] != 'Stem':
+                continue
+            hit = next((i for i, r in enumerate(rules) if rule_matches(r, seg)), None)
+            if hit is None:
+                continue
+            used[(root, hit)] += 1
+            kind = 'verb' if seg[8] in VERB else seg[8]
+            g = groups.setdefault((seg[7], kind), {'n': 0, 'bare': collections.Counter(),
+                                                   'all': collections.Counter()})
+            g['n'] += 1
+            bare = all(x[9] == 'Stem' or BARE.match(x[8]) for x in segs)
+            # Prefer a bare occurrence, and the perfect for verbs, as dictionaries list them.
+            shown = 'اللَّه' if seg[7] == 'له' else strip_clitics(segs)
+            g['bare' if bare else 'all'][(seg[8] == 'PV', shown)] += 1
+            occ.append(f'{s}:{a}:{w}')
+            break
+    forms = []
+    for (stem, kind), g in sorted(groups.items(), key=lambda kv: -kv[1]['n']):
+        pool = g['bare'] or g['all']
+        word = max(pool.items(), key=lambda kv: (kv[0][0], kv[1]))[0][1]
+        if kind != 'verb':
+            word = re.sub('\u064bا$|ا\u064b$', '', word).rstrip(SHORT)  # drop the case ending
+        # The alif after a plural verb's -ū is not pronounced.
+        spoken = word[:-1] if word.endswith('\u064fوا') or word.endswith('وا') else word
+        t = translit(spoken)
+        same = next((f for f in forms if f[1] == t), None)
+        if same:
+            same[2] += g['n']
+        else:
+            forms.append([word, t, g['n']])
+    forms.sort(key=lambda f: -f[2])
+    out[root] = {'t': '-'.join(ROOT_T.get(c, c) for c in root), 'm': MEANINGS[root],
+                 'forms': forms, 'occ': ' '.join(occ)}
+
+for root, rules in reviewed.items():
+    for i, r in enumerate(rules):
+        assert used[(root, i)], f'rule matched nothing: {root} {r}'
 
 meta = {
-    'source': 'Quranic Arabic Corpus, morphology version 0.4 (Kais Dukes, University of Leeds), '
-              'GNU General Public License. https://corpus.quran.com',
+    'source': 'MASAQ, Morphologically-Analyzed and Syntactically-Annotated Quran dataset, version 5 '
+              '(Majdi Sawalha, Sane Yagi, Faisal Alshargi, Bassam Hammo, Abdallah Alshdaifat), '
+              'CC BY 4.0. https://data.mendeley.com/datasets/9yvrzxktmr. Changed: roots were matched '
+              'to word stems by hand for this app, and the data was reshaped.',
     'note': 'Built by tool/build_quran.py. Transliteration of forms is generated; '
             'root meanings are general senses written for the app.',
     'words': len(words),
 }
+os.makedirs(OUT, exist_ok=True)
 with open(f'{OUT}/roots.json', 'w', encoding='utf8') as f:
     json.dump({**meta, 'roots': out}, f, ensure_ascii=False, separators=(',', ':'))
 with open(f'{OUT}/verses.tsv', 'w', encoding='utf8') as f:
     for (s, a), ws in sorted(verses.items()):
         f.write(f'{s}\t{a}\t{" ".join(ws)}\n')
+with open(f'{OUT}/term_roots.json', 'w', encoding='utf8') as f:
+    json.dump({'roots': dict(sorted(TERM_ROOTS.items()))}, f, ensure_ascii=False, indent=1)
 print(len(words), 'words', len(out), 'roots', len(verses), 'verses')
+for root, r in out.items():
+    print(root, r['t'], len(r['occ'].split()) if r['occ'] else 0,
+          ' | '.join(f'{a} {t} {n}' for a, t, n in r['forms']))
