@@ -1,0 +1,212 @@
+"""Checks the bundled lesson content before it ships.
+
+Usage: python3 tool/check_content.py
+Needs: pip install jsonschema
+
+Errors (the build fails): files that do not match schema/content.schema.json, ids that
+do not match sections.json, citations of unknown books, Shamela quotes without a page
+link, Arabic script inside English text, impossible Quran references.
+Warnings (printed only): style points such as em dashes, markdown the app does not
+render, words missing from terms.json, and "reviewed" lessons that still list open
+issues.
+
+Based on the audit script of 2026-12-11 (FIXES.md, item F9).
+"""
+import collections
+import glob
+import json
+import os
+import re
+import sys
+
+from jsonschema import Draft202012Validator
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONTENT = os.path.join(ROOT, "assets", "content")
+ARABIC = re.compile(r"[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]")
+WHEN_KEYS = {"family", "tradition", "madhab", "aqeedah"}
+# Verses per surah, for checking Quran references.
+AYAT = [7, 286, 200, 176, 120, 165, 206, 75, 129, 109, 123, 111, 43, 52, 99, 128, 111, 110, 98, 135,
+        112, 78, 118, 64, 77, 227, 93, 88, 69, 60, 34, 30, 73, 54, 45, 83, 182, 88, 75, 85, 54, 53,
+        89, 59, 37, 35, 38, 29, 18, 45, 60, 49, 62, 55, 78, 96, 29, 22, 24, 13, 14, 11, 11, 18, 12,
+        12, 30, 52, 52, 44, 28, 28, 20, 56, 40, 31, 50, 40, 46, 42, 29, 19, 36, 25, 22, 17, 19, 26,
+        30, 20, 15, 21, 11, 8, 8, 19, 5, 8, 8, 11, 11, 8, 3, 9, 5, 4, 7, 3, 6, 3, 5, 4, 5, 6]
+# Markdown that the app's lesson text renderer does not understand.
+UNSUPPORTED_MD = [
+    (re.compile(r"\[[^\]]+\]\([^)]+\)"), "markdown link"),
+    (re.compile(r"(?<![A-Za-z])_[^_\n]+_(?![A-Za-z])"), "underscore italics"),
+    (re.compile(r"`"), "code"),
+]
+
+errors = collections.defaultdict(list)
+warnings = collections.defaultdict(list)
+
+
+def load(name):
+    with open(os.path.join(CONTENT, name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+books = {b["id"]: b for b in load("books.json")["books"]}
+terms = {t["id"] for t in load("terms.json")["terms"]} if os.path.exists(os.path.join(CONTENT, "terms.json")) else None
+sections = load("sections.json")
+roadmap = load("roadmap.json")
+with open(os.path.join(ROOT, "schema", "content.schema.json"), encoding="utf-8") as f:
+    validator = Draft202012Validator(json.load(f))
+
+
+def check_ayah(lid, where, surah, ayah):
+    if not isinstance(surah, int) or not 1 <= surah <= 114:
+        errors[lid].append(f"{where}: no surah {surah}")
+        return
+    for part in re.split(r"[,;]\s*", str(ayah)):
+        nums = [int(x) for x in re.findall(r"\d+", part)]
+        if not nums:
+            errors[lid].append(f'{where}: cannot read ayah "{ayah}"')
+        elif max(nums) > AYAT[surah - 1]:
+            errors[lid].append(f"{where}: ayah {ayah} is past the end of surah {surah} ({AYAT[surah - 1]} verses)")
+
+
+def check_citation(lid, c, where):
+    kind = c.get("kind")
+    if kind == "book":
+        b = c.get("book")
+        if b not in books:
+            errors[lid].append(f'{where}: book "{b}" is not in books.json')
+        else:
+            book_url = books[b].get("url") or ""
+            if c.get("quote") and "shamela.ws" in book_url and "shamela.ws" not in (c.get("url") or ""):
+                errors[lid].append(f"{where}: quote from {b} (on Shamela) has no shamela.ws page link")
+    elif kind == "hadith":
+        if c.get("collection") not in books:
+            errors[lid].append(f'{where}: hadith collection "{c.get("collection")}" is not in books.json')
+    elif kind == "quran":
+        check_ayah(lid, where, c.get("surah"), c.get("ayah", ""))
+    if c.get("quote") and ARABIC.search(c["quote"]) and not c.get("quoteTranslation"):
+        errors[lid].append(f"{where}: Arabic quote without an English translation")
+    for key in ("quoteTranslation", "quoteTransliteration"):
+        if c.get(key) and ARABIC.search(c[key]):
+            errors[lid].append(f"{where}: Arabic script inside {key}")
+
+
+def check_prose(lid, where, text):
+    if not isinstance(text, str):
+        return
+    if ARABIC.search(text):
+        errors[lid].append(f'{where}: Arabic script inside English text ("{text[:50]}")')
+    if text.count("**") % 2:
+        errors[lid].append(f"{where}: unbalanced ** bold markers")
+    for rx, name in UNSUPPORTED_MD:
+        if rx.search(text):
+            warnings[lid].append(f"{where}: {name} is shown literally")
+    if "—" in text:
+        warnings[lid].append(f"{where}: em dash")
+
+
+def main():
+    listed = {}
+    for s in sections["sections"]:
+        for m in s["modules"]:
+            for i, lid in enumerate(m["lessons"], start=1):
+                listed[lid] = (s["id"], m["id"], i)
+    files = {os.path.basename(f)[:-5]: f for f in glob.glob(os.path.join(CONTENT, "lessons", "*.json"))}
+    for lid in listed.keys() - files.keys():
+        errors["sections.json"].append(f"lists {lid}, which has no file")
+    for lid in files.keys() - listed.keys():
+        errors["sections.json"].append(f"{lid}.json is not listed")
+    path_ids = []
+    for stage in roadmap["stages"]:
+        for key in (stage.get("when") or {}):
+            if key not in WHEN_KEYS:
+                errors["roadmap.json"].append(f"stage {stage.get('id')}: unknown condition {key}")
+        for step in stage["steps"]:
+            if "lesson" in step:
+                path_ids.append(step["lesson"])
+                if step["lesson"] not in files:
+                    errors["roadmap.json"].append(f"step {step['lesson']} has no lesson file")
+            for key in (step.get("when") or {}):
+                if key not in WHEN_KEYS:
+                    errors["roadmap.json"].append(f"step {step}: unknown condition {key}")
+    for lid, n in collections.Counter(path_ids).items():
+        if n > 1:
+            errors["roadmap.json"].append(f"{lid} appears {n} times on the path")
+
+    counts = collections.Counter()
+    for lid, path in sorted(files.items()):
+        try:
+            with open(path, encoding="utf-8") as f:
+                d = json.load(f)
+        except ValueError as e:
+            errors[lid].append(f"not valid JSON: {e}")
+            continue
+        for e in validator.iter_errors(d):
+            errors[lid].append(f"schema: {e.message[:160]} at {list(e.absolute_path)}")
+        if d.get("id") != lid:
+            errors[lid].append(f"id field is {d.get('id')}")
+        if lid in listed:
+            s, m, order = listed[lid]
+            if (d.get("section"), d.get("module"), d.get("order")) != (s, m, order):
+                errors[lid].append(f"section/module/order {d.get('section')}/{d.get('module')}/{d.get('order')}"
+                                   f" differ from sections.json {s}/{m}/{order}")
+        status = (d.get("review") or {}).get("status")
+        counts[status] += 1
+        if terms is not None:
+            for t in d.get("terms") or []:
+                if t not in terms:
+                    warnings[lid].append(f'word "{t}" is not in terms.json (its chip shows a plain name)')
+        if status == "placeholder":
+            continue
+        if status == "reviewed" and (d["review"].get("openIssues") or []):
+            warnings[lid].append(f"marked {status} with {len(d['review']['openIssues'])} open issue(s)")
+        check_prose(lid, "title", d.get("title"))
+        check_prose(lid, "summary", d.get("summary"))
+        for i, b in enumerate(d.get("blocks") or []):
+            w = f"block {i} ({b.get('type')})"
+            t = b.get("type")
+            if t in ("text", "note"):
+                check_prose(lid, w, b.get("markdown"))
+            for j, c in enumerate(b.get("sources") or []):
+                check_citation(lid, c, f"{w} source {j}")
+            if t == "arabic":
+                p = b["phrase"]
+                if not ARABIC.search(p["arabic"]):
+                    errors[lid].append(f"{w}: the arabic line has no Arabic script")
+                if ARABIC.search(p["transliteration"]) or ARABIC.search(p["translation"]):
+                    errors[lid].append(f"{w}: Arabic script in the transliteration or translation line")
+            elif t == "quran":
+                check_ayah(lid, w, b.get("surah"), b.get("ayah"))
+                check_prose(lid, w + " comment", b.get("comment"))
+            elif t == "hadith":
+                check_citation(lid, b["source"], w + " source")
+            elif t == "positions":
+                check_prose(lid, w + " question", b.get("question"))
+                for j, p in enumerate(b["positions"]):
+                    check_prose(lid, f"{w} position {j}", p.get("position"))
+                    check_prose(lid, f"{w} position {j} reasoning", p.get("reasoning"))
+                    for k, c in enumerate(p.get("evidence") or []):
+                        check_citation(lid, c, f"{w} position {j} evidence {k}")
+            elif t == "consistencyNote":
+                for key in ("standard", "appliedTo", "notAppliedTo", "statedException"):
+                    if key in b:
+                        check_prose(lid, f"{w} {key}", b[key].get("text"))
+                        if not b[key].get("sources"):
+                            errors[lid].append(f"{w}: {key} has no sources")
+                        for j, c in enumerate(b[key].get("sources") or []):
+                            check_citation(lid, c, f"{w} {key} source {j}")
+            elif t == "libraryLink":
+                kind, _, ref = b["ref"].partition(":")
+                if kind == "book" and ref not in books:
+                    errors[lid].append(f"{w}: library link to unknown book {ref}")
+
+    print(f"{len(files)} lessons: " + ", ".join(f"{n} {s}" for s, n in sorted(counts.items(), key=str)))
+    for title, found in (("Warnings", warnings), ("Errors", errors)):
+        n = sum(len(v) for v in found.values())
+        print(f"\n{title}: {n}")
+        for key in sorted(found):
+            for msg in found[key]:
+                print(f"  {key}: {msg}")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

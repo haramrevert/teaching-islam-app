@@ -2,6 +2,8 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' show LocaleStringAttribute;
 
+import 'package:flutter/services.dart';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -447,4 +449,31 @@ void main() {
       }
     }
   });
+
+  test('a malformed lesson file is shown as a stand-in instead of stopping the app', () async {
+    final repo = ContentRepository(bundle: _BrokenLessonBundle('fiqh.purity.1'));
+    await repo.load();
+    final lesson = repo.lessonNow('fiqh.purity.1');
+    expect(lesson.status, 'broken');
+    expect(lesson.section, 'fiqh');
+    expect(lesson.module, 'purity');
+    expect(repo.brokenLessons.keys, ['fiqh.purity.1']);
+    expect(repo.lessonNow('fiqh.prayer.1').status, isNot('broken'));
+  });
+}
+
+/// The real assets, except that one lesson file is cut off half way.
+class _BrokenLessonBundle extends CachingAssetBundle {
+  _BrokenLessonBundle(this.brokenId);
+
+  final String brokenId;
+
+  @override
+  Future<ByteData> load(String key) => rootBundle.load(key);
+
+  @override
+  Future<String> loadString(String key, {bool cache = true}) async {
+    final text = await rootBundle.loadString(key, cache: cache);
+    return key.endsWith('/$brokenId.json') ? text.substring(0, text.length ~/ 2) : text;
+  }
 }

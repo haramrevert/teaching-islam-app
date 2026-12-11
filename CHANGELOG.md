@@ -21,6 +21,8 @@ an APK on the GitHub Releases page.
   readers read Arabic text with an Arabic voice.
 - "Keep comparing" learners now get every tradition's school lessons on their path (Sunni first,
   then Shia), and "only my school" works for Shia learners in theology comparisons.
+- A lesson file that cannot be read no longer stops the app from starting; the build check now
+  validates every lesson against the content schema.
 
 ### Lessons
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first
