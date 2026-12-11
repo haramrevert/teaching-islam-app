@@ -39,6 +39,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- My path now covers 103 of the 104 lessons instead of 64: the Arabic lessons come in from the second lesson, the
+  source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
+  worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and
+  school curricula order their subjects (docs/curricula-report.md).
 - Dark mode. Settings > Reading > Appearance: follow the phone (default), light or dark. Subject colours
   are adjusted in dark mode so text in them stays readable (4.5:1).
 - Library: a list of every book the lessons quote (oldest first, filter by school), a page for each
