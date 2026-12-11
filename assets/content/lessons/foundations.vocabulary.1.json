@@ -6,14 +6,324 @@
   "order": 1,
   "stage": "foundations",
   "title": "Twenty words every learner meets first",
-  "summary": "Part of “Core vocabulary” in Foundations.",
+  "summary": "Twenty Arabic words that appear in almost every lesson, in Arabic, transliteration and English, grouped as belief, sources, law and people.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Twenty Arabic words come up in almost every lesson. Each one is given here in Arabic, in transliteration and in English, with a line on how the lessons use it. Tap a word to open its word page."
+    },
+    {
+      "type": "text",
+      "markdown": "**Belief**"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱللَّٰه",
+        "transliteration": "Allāh",
+        "translation": "God"
+      },
+      "terms": [
+        "allah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْإِسْلَام",
+        "transliteration": "al-islām",
+        "translation": "submission; the name of the religion"
+      },
+      "terms": [
+        "islam"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْإِيمَان",
+        "transliteration": "al-īmān",
+        "translation": "faith, belief"
+      },
+      "terms": [
+        "iman"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْعَقِيدَة",
+        "transliteration": "al-ʿaqīda",
+        "translation": "creed: the set of beliefs a school holds"
+      },
+      "terms": [
+        "aqida"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In the hadith of Jibril, islam is answered with the five pillars and iman with the six articles of faith; the two lessons before this one quote it. What exactly counts as iman is disputed between the theology schools, which is the subject of **What counts as faith (iman)**."
+    },
+    {
+      "type": "text",
+      "markdown": "**Sources**"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْقُرْآن",
+        "transliteration": "al-Qurʾān",
+        "translation": "the recitation: the scripture of Islam"
+      },
+      "terms": [
+        "quran"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سُورَة",
+        "transliteration": "sūra",
+        "translation": "a chapter of the Quran (there are 114)"
+      },
+      "terms": [
+        "sura"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "آيَة",
+        "transliteration": "āya",
+        "translation": "a verse of the Quran; also \"sign\""
+      },
+      "terms": [
+        "aya"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَدِيث",
+        "transliteration": "ḥadīth",
+        "translation": "a report of what Muhammad (or, for the Shia, an imam) said, did or approved"
+      },
+      "terms": [
+        "hadith"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سُنَّة",
+        "transliteration": "sunna",
+        "translation": "the established practice of Muhammad, known mainly through hadith"
+      },
+      "terms": [
+        "sunna"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Quran itself uses the word sura when it challenges its hearers to produce one like it:"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "23",
+      "comment": "\"...then produce a sura like it.\""
+    },
+    {
+      "type": "text",
+      "markdown": "Which reports count as sunna, and through whom they must come, is one of the main differences between Sunni and Shia hadith collections; see **What makes someone Shia** and the Hadith collections section."
+    },
+    {
+      "type": "text",
+      "markdown": "**Law**"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلشَّرِيعَة",
+        "transliteration": "al-sharīʿa",
+        "translation": "the path; the body of God's law as Muslims understand it"
+      },
+      "terms": [
+        "sharia"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْفِقْه",
+        "transliteration": "al-fiqh",
+        "translation": "understanding; the scholars' working out of the law"
+      },
+      "terms": [
+        "fiqh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَذْهَب",
+        "transliteration": "madhhab",
+        "translation": "a school of law (also used for a school of thought)"
+      },
+      "terms": [
+        "madhab"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَلَال",
+        "transliteration": "ḥalāl",
+        "translation": "permitted"
+      },
+      "terms": [
+        "halal"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَرَام",
+        "transliteration": "ḥarām",
+        "translation": "forbidden"
+      },
+      "terms": [
+        "haram"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "فَرْض / وَاجِب",
+        "transliteration": "farḍ / wājib",
+        "translation": "obligatory (the Hanafi school draws a distinction between the two words)"
+      },
+      "terms": [
+        "fard"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Sharia is the law as such; fiqh is the scholars' understanding of it, which is where the schools disagree. The lessons **What is a madhab?** and the five-part scale of rulings in Usul al-fiqh go further. The noun shari'a itself appears in one verse of the Quran:"
+    },
+    {
+      "type": "quran",
+      "surah": 45,
+      "ayah": "18",
+      "comment": "\"Then We set you on a path (shari'a) of the command.\""
+    },
+    {
+      "type": "text",
+      "markdown": "**People**"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلنَّبِيّ",
+        "transliteration": "al-nabiyy",
+        "translation": "the prophet"
+      },
+      "terms": [
+        "nabi"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلصَّحَابَة",
+        "transliteration": "al-ṣaḥāba",
+        "translation": "the Companions: Muslims who met Muhammad (the schools define this more exactly)"
+      },
+      "terms": [
+        "sahaba"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَهْلُ ٱلْبَيْت",
+        "transliteration": "ahl al-bayt",
+        "translation": "the people of the house: Muhammad's family"
+      },
+      "terms": [
+        "ahl-al-bayt"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِمَام",
+        "transliteration": "imām",
+        "translation": "leader: of a prayer, of a school, or (for the Shia) of the community"
+      },
+      "terms": [
+        "imam"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عُلَمَاء",
+        "transliteration": "ʿulamāʾ",
+        "translation": "scholars (singular ʿālim)"
+      },
+      "terms": [
+        "ulama"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Who belongs to the ahl al-bayt, and what authority they hold, is disputed between Sunni and Shia; the phrase comes from this verse:"
+    },
+    {
+      "type": "quran",
+      "surah": 33,
+      "ayah": "33",
+      "comment": "\"God wishes only to remove impurity from you, people of the house (ahl al-bayt)...\""
+    },
+    {
+      "type": "text",
+      "markdown": "For Sunnis, \"imam\" is used for a prayer leader and as a title for great scholars such as the founders of the four schools. For Twelver Shia, \"the imams\" are the twelve leaders after Muhammad, beginning with Ali; see **The imamate in Shia theology**."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The app writes Arabic words without dots under letters in running text (hadith, sunna) and with full transliteration on the Arabic lines (ḥadīth, sunna). Both spellings refer to the same word."
     }
   ],
+  "terms": [
+    "allah",
+    "islam",
+    "iman",
+    "aqida",
+    "quran",
+    "sura",
+    "aya",
+    "hadith",
+    "sunna",
+    "sharia",
+    "fiqh",
+    "madhab",
+    "halal",
+    "haram",
+    "fard",
+    "nabi",
+    "sahaba",
+    "ahl-al-bayt",
+    "imam",
+    "ulama"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "draft",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "Add a classical dictionary source (e.g. Lisan al-'Arab) for each word's basic meaning on its word page.",
+      "Source the Hanafi distinction between fard and wajib from a Hanafi usul manual (e.g. Usul al-Sarakhsi) in the usul lesson it points to."
+    ]
   }
 }

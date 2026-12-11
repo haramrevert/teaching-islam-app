@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "Twenty words every learner meets first": belief, sources, law and people, each word in Arabic,
+  transliteration and English, with the Quran verses that use sura, shari'a and ahl al-bayt.
 - "The six articles of faith": the Sunni six (hadith of Jibril, al-Tahawi) next to the five Twelver roots
   of religion (al-'Allama al-Hilli's al-Bab al-Hadi 'Ashar, with Ibn Makhdum's commentary), and al-Kafi's
   "neither compulsion nor delegation".
