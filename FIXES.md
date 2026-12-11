@@ -290,6 +290,13 @@ check still passes:
 
 ## Open branches checked
 
+- PR #54 (myth boxes in fiqh.dress.1 and fiqh.music.1, and the music summary fix): `tool/check_content.py`
+  0 errors. Every quote in the four boxes is one the lessons already used. All 85 quotes in the two
+  lessons match OpenITI, and the Shara'i' quotes match ketabonline. One kverify run showed 3 misses
+  from slow page loads; a re-run gave 0 bad. Each box's answer says only what its quotes say: the death
+  dates are right, the face-veil box marks what later manuals are not yet quoted on, and the summary no
+  longer credits al-Hidaya with the frame drum. No new fix items.
+
 - PR #53 (foundations.method.1, foundations.authority.2): `tool/check_content.py` 0 errors. All 13
   book quotes match their OpenITI copies, and their page links follow each book's offset. The Sistani
   quote (mas'ala 8, with its elision) matches sistani.org 23720/3600; it was already confirmed in batch
