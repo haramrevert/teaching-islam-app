@@ -77,6 +77,17 @@ Each entry names the audit item it closes.
   alternative (b), relabelling 25 lessons as draft, would have blocked a public
   release under the rule that nothing draft ships. Easy to reverse in
   `schema/README.md`.
+- **F16, consistency note box:** now shows the scholar's name, the standard / applied
+  to / not applied to lines with a "Read the texts" button for their sources, and, when
+  the scholar gives a reason for the difference (statedException), it is headed "A
+  difference with a stated reason" with that reason, instead of a flag. No lesson uses
+  the box yet.
+- **F18, smaller UI issues:** the Android back button on the starting questions goes to
+  the previous question; locked stages show a lock icon and muted but readable colours
+  instead of 55% transparency; Explore's colour bar stretches with the card at large
+  text sizes; the lesson header grows with the text size and allows three title lines;
+  lessons that are not written yet have no "Mark as done" button; when only optional
+  stages are left, the path offers the first optional step, and a finished path says so.
 - **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
   on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
   the accurate transliteration; "madhab" is the everyday English spelling used in

@@ -95,12 +95,23 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final picked = _answers[id];
     final last = _index == flow.length - 1;
 
+    // The Android back button goes to the previous question instead of closing the app.
+    return PopScope(
+      canPop: _index == 0,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop && _index > 0) setState(() => _index--);
+      },
+      child: _page(q, id, picked, last, flow.length),
+    );
+  }
+
+  Widget _page(_Question q, String id, String? picked, bool last, int count) {
     return Scaffold(
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 24, 20, 32),
           children: [
-            Text('Question ${_index + 1} of ${flow.length}',
+            Text('Question ${_index + 1} of $count',
                 style: const TextStyle(fontSize: 13, color: Color(0xFF64748B))),
             const SizedBox(height: 8),
             Text(q.title, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700)),

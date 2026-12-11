@@ -22,6 +22,14 @@ class RoadmapScreen extends StatelessWidget {
     final track = TrackScope.of(context);
     final views = buildRoadmap(content.roadmap, track);
     final next = nextStep(views, track);
+    // When only optional stages are left, offer the first optional step rather than nothing.
+    final optionalNext = next != null
+        ? null
+        : views
+            .where((v) => v.status == StageStatus.optional)
+            .expand((v) => v.steps)
+            .where((s) => !stepDone(s, track))
+            .firstOrNull;
     final total = views.fold<int>(0, (n, v) => n + v.steps.length);
     final doneCount = views.fold<int>(0, (n, v) => n + v.steps.where((s) => stepDone(s, track)).length);
 
@@ -40,7 +48,13 @@ class RoadmapScreen extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 16),
-        if (next != null) _NextCard(step: next),
+        if (next != null)
+          _NextCard(step: next)
+        else if (optionalNext != null)
+          _NextCard(step: optionalNext, label: 'Only optional stages are left. Next:')
+        else if (views.isNotEmpty && views.every((v) => v.status == StageStatus.done))
+          const Text('You have finished every stage on your path. Explore has the rest of the app.',
+              style: TextStyle(fontSize: 14, color: _ink)),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],
@@ -65,9 +79,10 @@ String stepTitle(BuildContext context, RoadmapStep step) => step.choice != null
     : ContentScope.of(context).lessonNow(step.lessonId!).title;
 
 class _NextCard extends StatelessWidget {
-  const _NextCard({required this.step});
+  const _NextCard({required this.step, this.label});
 
   final RoadmapStep step;
+  final String? label;
 
   @override
   Widget build(BuildContext context) {
@@ -82,7 +97,7 @@ class _NextCard extends StatelessWidget {
           child: Row(children: [
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(step.choice != null ? 'Next: a choice' : 'Continue with',
+                Text(label ?? (step.choice != null ? 'Next: a choice' : 'Continue with'),
                     style: const TextStyle(fontSize: 12, color: Color(0xFFF3E8FD))),
                 const SizedBox(height: 4),
                 Text(stepTitle(context, step),
@@ -118,9 +133,8 @@ class _StageCard extends StatelessWidget {
       StageStatus.active => null,
     };
 
-    return Opacity(
-      opacity: locked ? 0.55 : 1,
-      child: Card(
+    // Locked stages use a lock icon and muted (still readable) colours, not transparency.
+    return Card(
         elevation: 0,
         color: Colors.white,
         margin: const EdgeInsets.only(top: 12),
@@ -136,19 +150,24 @@ class _StageCard extends StatelessWidget {
             onExpansionChanged: (open) => _openStages[view.stage.id] = open,
             leading: CircleAvatar(
               radius: 16,
-              backgroundColor: view.status == StageStatus.done ? _accent : const Color(0xFFF3E8FD),
+              backgroundColor: view.status == StageStatus.done
+                  ? _accent
+                  : (locked ? const Color(0xFFF1F5F9) : const Color(0xFFF3E8FD)),
               child: view.status == StageStatus.done
                   ? const Icon(Icons.check, size: 18, color: Colors.white)
-                  : Text('$number', style: const TextStyle(fontWeight: FontWeight.w700, color: _accent)),
+                  : locked
+                      ? const Icon(Icons.lock_outline, size: 18, color: _muted, semanticLabel: 'Locked')
+                      : Text('$number', style: const TextStyle(fontWeight: FontWeight.w700, color: _accent)),
             ),
-            title: Text(view.stage.title, style: const TextStyle(fontWeight: FontWeight.w700, color: _ink)),
+            title: Text(view.stage.title,
+                style: TextStyle(fontWeight: FontWeight.w700, color: locked ? _muted : _ink)),
             subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(view.stage.summary, style: const TextStyle(fontSize: 13, color: _muted)),
               if (badge != null)
                 Padding(
                   padding: const EdgeInsets.only(top: 4),
                   child: Text(badge,
-                      style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: _accent)),
+                      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: locked ? _muted : _accent)),
                 ),
             ]),
             children: [
@@ -157,7 +176,6 @@ class _StageCard extends StatelessWidget {
             ],
           ),
         ),
-      ),
     );
   }
 }

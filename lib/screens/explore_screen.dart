@@ -56,9 +56,12 @@ class _SectionTile extends StatelessWidget {
         child: InkWell(
           onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(builder: (_) => SectionScreen(section: section))),
-          child: Row(
+          // The colour bar stretches to the card's height, whatever the text size.
+          child: IntrinsicHeight(
+            child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Container(width: 8, height: 88, color: section.color),
+              Container(width: 8, color: section.color),
               Expanded(
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
@@ -85,6 +88,7 @@ class _SectionTile extends StatelessWidget {
                 ),
               ),
             ],
+          ),
           ),
         ),
       ),

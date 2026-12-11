@@ -26,6 +26,9 @@ an APK on the GitHub Releases page.
 - The starting choices only state what the lessons quote, and point to the lesson to read.
 - Each lesson lists what is still being checked at its end; "sourced" now means every quote has
   been checked against its edition.
+- Smaller fixes: back button on the starting questions, readable locked stages, layout at large
+  text sizes, no "Mark as done" on unwritten lessons, a next step when only optional stages are
+  left, and a complete consistency note box.
 
 ### Lessons
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first
