@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/content_repository.dart';
+import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 
@@ -121,8 +122,11 @@ class CitationView extends StatelessWidget {
             Text(quote,
                 textDirection: TextDirection.rtl,
                 textAlign: TextAlign.right,
-                style: const TextStyle(
-                    fontFamily: 'NotoNaskhArabic', fontSize: 19, height: 1.9, color: _ink)),
+                style: TextStyle(
+                    fontFamily: 'NotoNaskhArabic',
+                    fontSize: arabicSize(context, 19),
+                    height: 1.9,
+                    color: _ink)),
           ],
           if (translit != null) ...[
             const SizedBox(height: 6),
@@ -222,7 +226,8 @@ class ArabicTriad extends StatelessWidget {
           phrase['arabic'] as String,
           textDirection: TextDirection.rtl,
           textAlign: TextAlign.right,
-          style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 26, height: 1.8, color: _ink),
+          style: TextStyle(
+              fontFamily: 'NotoNaskhArabic', fontSize: arabicSize(context, 26), height: 1.8, color: _ink),
         ),
         const SizedBox(height: 8),
         Text(phrase['transliteration'] as String,

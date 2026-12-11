@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/reading/reading_screen.dart';
 import 'choice_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
@@ -33,6 +34,15 @@ class SettingsScreen extends StatelessWidget {
               onTap: () => Navigator.of(context)
                   .push(MaterialPageRoute<void>(builder: (_) => ChoiceScreen(choiceKey: k))),
             ),
+          const Divider(),
+          ListTile(
+            leading: const Icon(Icons.text_fields),
+            title: const Text('Reading'),
+            subtitle: const Text('Arabic size and text size'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context)
+                .push(MaterialPageRoute<void>(builder: (_) => const ReadingScreen())),
+          ),
           const Divider(),
           ListTile(
             title: const Text('Start over'),

@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/reading/reading_prefs.dart';
 import 'screens/explore_screen.dart';
 import 'screens/onboarding_screen.dart';
 import 'screens/roadmap_screen.dart';
@@ -11,15 +12,19 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final content = ContentRepository();
   final track = Track();
-  await Future.wait([content.load(), track.load()]);
-  runApp(TeachingIslamApp(content: content, track: track));
+  final reading = ReadingPrefs();
+  await Future.wait([content.load(), track.load(), reading.load()]);
+  runApp(TeachingIslamApp(content: content, track: track, reading: reading));
 }
 
 class TeachingIslamApp extends StatelessWidget {
-  const TeachingIslamApp({super.key, required this.content, required this.track});
+  const TeachingIslamApp({super.key, required this.content, required this.track, this.reading});
 
   final ContentRepository content;
   final Track track;
+
+  /// Reading preferences; tests may leave this out and get the defaults.
+  final ReadingPrefs? reading;
 
   @override
   Widget build(BuildContext context) {
@@ -27,17 +32,28 @@ class TeachingIslamApp extends StatelessWidget {
       content: content,
       child: TrackScope(
         track: track,
-        child: MaterialApp(
-          title: 'Learn Islam',
-          debugShowCheckedModeBanner: false,
-          theme: ThemeData(
-            colorScheme: ColorScheme.fromSeed(
-              seedColor: const Color(0xFF475569),
-              surface: const Color(0xFFF8FAFC),
+        child: ReadingScope(
+          prefs: reading ?? ReadingPrefs(),
+          child: MaterialApp(
+            builder: (context, child) {
+              final scale = ReadingScope.of(context).textScale;
+              if (scale == null) return child!;
+              return MediaQuery(
+                data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(scale)),
+                child: child!,
+              );
+            },
+            title: 'Learn Islam',
+            debugShowCheckedModeBanner: false,
+            theme: ThemeData(
+              colorScheme: ColorScheme.fromSeed(
+                seedColor: const Color(0xFF475569),
+                surface: const Color(0xFFF8FAFC),
+              ),
+              scaffoldBackgroundColor: const Color(0xFFF8FAFC),
             ),
-            scaffoldBackgroundColor: const Color(0xFFF8FAFC),
+            home: const AppShell(),
           ),
-          home: const AppShell(),
         ),
       ),
     );
