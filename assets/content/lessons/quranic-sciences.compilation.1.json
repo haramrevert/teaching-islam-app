@@ -6,14 +6,280 @@
   "order": 1,
   "stage": "sources",
   "title": "Compilation under Abu Bakr and Uthman",
-  "summary": "Part of “Compilation” in Quranic sciences.",
+  "summary": "How the Quran became one book: the Sunni account of Abu Bakr's and 'Uthman's collections in Sahih al-Bukhari and al-Itqan, and the Twelver account in al-Tabarsi's Majma' al-Bayan, which rejects reports of omission and gives al-Murtada's argument that it was already complete in the Prophet's lifetime.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The Quran was recited, memorised and written down in pieces during the Prophet's lifetime. How and when it became a single book is told differently in the Sunni and the Twelver Shia sources. This lesson sets out both accounts in their own words."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُصْحَف",
+        "transliteration": "muṣḥaf",
+        "translation": "a written copy of the Quran, a codex"
+      },
+      "terms": [
+        "mushaf"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Sunni account: three stages.** Al-Suyuti's *al-Itqan* reports al-Hakim's scheme: the Quran was collected three times. The first was under the Prophet himself, which al-Bayhaqi explains as arranging the verses within their surahs.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "202–203",
+          "url": "https://shamela.ws/book/11728/195",
+          "quote": "وقال الحاكم في المستدرك جمع القرآن ثلاث مرات: إحداها: بحضرة النبي صلى الله عليه وسلم ثم أخرج بسند على شرط الشيخين عن زيد بن ثابت قال: كنا عند رسول الله صلى الله عليه وسلم نؤلف القرآن من الرقاع ... الحديث. قال البيهقي: يشبه أن يكون أن المراد به تأليف ما نزل من الآيات المتفرقة في سورها وجمعها فيها بإشارة النبي صلى الله عليه وسلم",
+          "quoteTranslation": "Al-Hakim said in al-Mustadrak: the Quran was collected three times. The first was in the presence of the Prophet. He then gave, with a chain meeting the conditions of the two Shaykhs [al-Bukhari and Muslim], Zayd ibn Thabit's report: \"We were with the Messenger of God, putting the Quran together from scraps ...\" Al-Bayhaqi said: it seems that what is meant is putting the scattered verses that had come down into their surahs, and gathering them there, at the Prophet's direction."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The second collection, under the first caliph Abu Bakr, is told in Sahih al-Bukhari by Zayd ibn Thabit, one of the Prophet's scribes. After many reciters were killed in the battle of al-Yamama, 'Umar urged Abu Bakr to collect the Quran:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4986",
+          "url": "https://sunnah.com/bukhari:4986",
+          "quote": "قال أبو بكر رضي الله عنه: إن عمر أتاني فقال: إن القتل قد استحر يوم اليمامة بقراء القرآن، وإني أخشى أن يستحر القتل بالقراء بالمواطن، فيذهب كثير من القرآن، وإني أرى أن تأمر بجمع القرآن، قلت لعمر: «كيف تفعل شيئا لم يفعله رسول الله صلى الله عليه وسلم؟» قال عمر: هذا والله خير، «فلم يزل عمر يراجعني حتى شرح الله صدري لذلك، ورأيت في ذلك الذي رأى عمر»",
+          "quoteTranslation": "Abu Bakr said: \"'Umar came to me and said: 'The killing has been fierce among the reciters of the Quran on the day of al-Yamama, and I fear that it will be fierce among the reciters in other places, and that much of the Quran will be lost. I think you should order the Quran to be collected.' I said to 'Umar: 'How can you do something the Messenger of God did not do?' 'Umar said: 'By God, it is good.' 'Umar kept pressing me until God opened my heart to it, and I came to see in it what 'Umar saw.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Abu Bakr then gave the task to Zayd, who describes how he did it and where the sheets went:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4986",
+          "url": "https://sunnah.com/bukhari:4986",
+          "quote": "فتتبعت القرآن أجمعه من العسب واللخاف، وصدور الرجال، حتى وجدت آخر سورة التوبة مع أبي خزيمة الأنصاري لم أجدها مع أحد غيره، {لقد جاءكم رسول من أنفسكم عزيز عليه ما عنتم} [التوبة: 128] حتى خاتمة براءة، فكانت الصحف عند أبي بكر حتى توفاه الله، ثم عند عمر حياته، ثم عند حفصة بنت عمر",
+          "quoteTranslation": "[Zayd ibn Thabit said:] So I searched out the Quran and gathered it from palm stalks, flat stones and the hearts of men, until I found the end of Surat al-Tawba with Abu Khuzayma al-Ansari; I did not find it with anyone else: \"There has come to you a messenger from among yourselves; grievous to him is what you suffer\" [Q 9:128], to the end of Bara'a. The sheets stayed with Abu Bakr until God took him, then with 'Umar for the rest of his life, then with Hafsa, daughter of 'Umar."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The third collection, under the third caliph 'Uthman, is told in the next report in al-Bukhari, from Anas ibn Malik:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4987",
+          "url": "https://sunnah.com/bukhari:4987",
+          "quote": "أن حذيفة بن اليمان، قدم على عثمان وكان يغازي أهل الشأم في فتح أرمينية، وأذربيجان مع أهل العراق، فأفزع حذيفة اختلافهم في القراءة، فقال حذيفة لعثمان: يا أمير المؤمنين، أدرك هذه الأمة، قبل أن يختلفوا في الكتاب اختلاف اليهود والنصارى، فأرسل عثمان إلى حفصة: «أن أرسلي إلينا بالصحف ننسخها في المصاحف، ثم نردها إليك»، فأرسلت بها حفصة إلى عثمان، فأمر زيد بن ثابت، وعبد الله بن الزبير، وسعيد بن العاص، وعبد الرحمن بن الحارث بن هشام فنسخوها في المصاحف، وقال عثمان للرهط القرشيين الثلاثة: «إذا اختلفتم أنتم وزيد بن ثابت في شيء من القرآن فاكتبوه بلسان قريش، فإنما نزل بلسانهم» ففعلوا حتى إذا نسخوا الصحف في المصاحف، رد عثمان الصحف إلى حفصة، وأرسل إلى كل أفق بمصحف مما نسخوا، وأمر بما سواه من القرآن في كل صحيفة أو مصحف، أن يحرق",
+          "quoteTranslation": "Hudhayfa ibn al-Yaman came to 'Uthman. He had been campaigning alongside the people of Syria, with the people of Iraq, in the conquest of Armenia and Azerbaijan, and their differences in reciting [the Quran] alarmed him. Hudhayfa said to 'Uthman: \"Commander of the Faithful, take hold of this community before they differ over the Book as the Jews and the Christians differed.\" So 'Uthman sent to Hafsa: \"Send us the sheets; we will copy them into codices and then return them to you.\" Hafsa sent them to 'Uthman, and he ordered Zayd ibn Thabit, 'Abd Allah ibn al-Zubayr, Sa'id ibn al-'As and 'Abd al-Rahman ibn al-Harith ibn Hisham, and they copied them into codices. 'Uthman said to the three men of Quraysh: \"When you and Zayd ibn Thabit disagree over anything of the Quran, write it in the tongue of Quraysh, for it came down in their tongue.\" They did so. When they had copied the sheets into the codices, 'Uthman returned the sheets to Hafsa, sent a codex of what they had copied to every region, and ordered that whatever else of the Quran was in any sheet or codex be burned."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Zayd adds that during this copying one more verse was found with a single Companion:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4988",
+          "url": "https://sunnah.com/bukhari:4988",
+          "quote": "فقدت آية من الأحزاب حين نسخنا المصحف، قد كنت أسمع رسول الله صلى الله عليه وسلم يقرأ بها، فالتمسناها فوجدناها مع خزيمة بن ثابت الأنصاري: {من المؤمنين رجال صدقوا ما عاهدوا الله عليه} [الأحزاب: 23] فألحقناها في سورتها في المصحف",
+          "quoteTranslation": "[Zayd ibn Thabit said:] I missed a verse of al-Ahzab when we copied the codex; I used to hear the Messenger of God recite it. We looked for it and found it with Khuzayma ibn Thabit al-Ansari: \"Among the believers are men who have been true to what they pledged to God\" [Q 33:23], and we added it to its surah in the codex."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Bukhari includes all three reports in his *Sahih*, one after another, in the book on the virtues of the Quran (Fada'il al-Quran).",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4986",
+          "url": "https://sunnah.com/bukhari:4986",
+          "quote": "قال أبو بكر رضي الله عنه: إن عمر أتاني فقال: إن القتل قد استحر يوم اليمامة بقراء القرآن، وإني أخشى أن يستحر القتل بالقراء بالمواطن، فيذهب كثير من القرآن، وإني أرى أن تأمر بجمع القرآن، قلت لعمر: «كيف تفعل شيئا لم يفعله رسول الله صلى الله عليه وسلم؟» قال عمر: هذا والله خير، «فلم يزل عمر يراجعني حتى شرح الله صدري لذلك، ورأيت في ذلك الذي رأى عمر»",
+          "quoteTranslation": "Abu Bakr said: \"'Umar came to me and said: 'The killing has been fierce among the reciters of the Quran on the day of al-Yamama, and I fear that it will be fierce among the reciters in other places, and that much of the Quran will be lost. I think you should order the Quran to be collected.' I said to 'Umar: 'How can you do something the Messenger of God did not do?' 'Umar said: 'By God, it is good.' 'Umar kept pressing me until God opened my heart to it, and I came to see in it what 'Umar saw.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4987",
+          "url": "https://sunnah.com/bukhari:4987",
+          "quote": "أن حذيفة بن اليمان، قدم على عثمان وكان يغازي أهل الشأم في فتح أرمينية، وأذربيجان مع أهل العراق، فأفزع حذيفة اختلافهم في القراءة، فقال حذيفة لعثمان: يا أمير المؤمنين، أدرك هذه الأمة، قبل أن يختلفوا في الكتاب اختلاف اليهود والنصارى، فأرسل عثمان إلى حفصة: «أن أرسلي إلينا بالصحف ننسخها في المصاحف، ثم نردها إليك»، فأرسلت بها حفصة إلى عثمان، فأمر زيد بن ثابت، وعبد الله بن الزبير، وسعيد بن العاص، وعبد الرحمن بن الحارث بن هشام فنسخوها في المصاحف، وقال عثمان للرهط القرشيين الثلاثة: «إذا اختلفتم أنتم وزيد بن ثابت في شيء من القرآن فاكتبوه بلسان قريش، فإنما نزل بلسانهم» ففعلوا حتى إذا نسخوا الصحف في المصاحف، رد عثمان الصحف إلى حفصة، وأرسل إلى كل أفق بمصحف مما نسخوا، وأمر بما سواه من القرآن في كل صحيفة أو مصحف، أن يحرق",
+          "quoteTranslation": "Hudhayfa ibn al-Yaman came to 'Uthman. He had been campaigning alongside the people of Syria, with the people of Iraq, in the conquest of Armenia and Azerbaijan, and their differences in reciting [the Quran] alarmed him. Hudhayfa said to 'Uthman: \"Commander of the Faithful, take hold of this community before they differ over the Book as the Jews and the Christians differed.\" So 'Uthman sent to Hafsa: \"Send us the sheets; we will copy them into codices and then return them to you.\" Hafsa sent them to 'Uthman, and he ordered Zayd ibn Thabit, 'Abd Allah ibn al-Zubayr, Sa'id ibn al-'As and 'Abd al-Rahman ibn al-Harith ibn Hisham, and they copied them into codices. 'Uthman said to the three men of Quraysh: \"When you and Zayd ibn Thabit disagree over anything of the Quran, write it in the tongue of Quraysh, for it came down in their tongue.\" They did so. When they had copied the sheets into the codices, 'Uthman returned the sheets to Hafsa, sent a codex of what they had copied to every region, and ordered that whatever else of the Quran was in any sheet or codex be burned."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4988",
+          "url": "https://sunnah.com/bukhari:4988",
+          "quote": "فقدت آية من الأحزاب حين نسخنا المصحف، قد كنت أسمع رسول الله صلى الله عليه وسلم يقرأ بها، فالتمسناها فوجدناها مع خزيمة بن ثابت الأنصاري: {من المؤمنين رجال صدقوا ما عاهدوا الله عليه} [الأحزاب: 23] فألحقناها في سورتها في المصحف",
+          "quoteTranslation": "[Zayd ibn Thabit said:] I missed a verse of al-Ahzab when we copied the codex; I used to hear the Messenger of God recite it. We looked for it and found it with Khuzayma ibn Thabit al-Ansari: \"Among the believers are men who have been true to what they pledged to God\" [Q 33:23], and we added it to its surah in the codex."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Suyuti quotes Ibn al-Tin on how the two caliphs' collections differed: Abu Bakr gathered the text so that none of it would be lost, and 'Uthman made one standard codex and one dialect so that people would stop disputing their readings.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "210",
+          "url": "https://shamela.ws/book/11728/203",
+          "quote": "قال ابن التين وغيره: الفرق بين جمع أبي بكر وجمع عثمان أن جمع أبي بكر كان لخشية أن يذهب من القرآن شيء بذهاب جملته لأنه لم يكن مجموعا في موضع واحد فجمعه في صحائف مرتبا لآيات سوره على ما وقفهم عليه النبي صلى الله عليه وسلم وجمع عثمان كان لما كثر الاختلاف في وجوه القراءة حتى قرؤوه بلغاتهم على اتساع اللغات فأدى ذلك بعضهم إلى تخطئة بعض فخشي من تفاقم الأمر في ذلك فنسخ تلك الصحف في مصحف واحد مرتبا لسوره واقتصر من سائر اللغات على لغة قريش محتجا بأنه نزل بلغتهم وإن كان قد وسع قراءته بلغة غيرهم رفعا للحرج والمشقة في ابتداء الأمر فرأى أن الحاجة إلى ذلك قد انتهت فاقتصر على لغة واحدة",
+          "quoteTranslation": "Ibn al-Tin and others said: the difference between Abu Bakr's collection and 'Uthman's is this. Abu Bakr's collection was made for fear that some of the Quran would be lost with the death of those who carried it [the printing reads jumlatihi, \"its whole\"; the sense requires hamalatihi, \"its carriers\"], because it was not gathered in one place; so he gathered it on sheets, with the verses of each surah in the order the Prophet had taught them. 'Uthman's collection was made when differences over the ways of reciting had grown, to the point that people recited it in their own dialects, given how wide the dialects were, and this led some to declare others wrong. Fearing that the matter would get worse, he copied those sheets into a single codex with its surahs in order, and kept, of all the dialects, only that of Quraysh, arguing that it came down in their dialect. Although reciting it in other dialects had been allowed at first, to spare people hardship, he judged that the need for that had ended, and so kept to one dialect."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Suyuti also quotes a report in which 'Ali, the fourth caliph and the first Shia imam, defends what 'Uthman did:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "210",
+          "url": "https://shamela.ws/book/11728/203",
+          "quote": "وأخرج ابن أبي داود بسند صحيح عن سويد بن غفلة قال: قال علي: لا تقولوا في عثمان إلا خيرا فوالله ما فعل الذي فعل في المصاحف إلا عن ملأ منا قال: ما تقولون في هذه القراءة؟ فقد بلغني أن بعضهم يقول: إن قراءتي خير من قراءتك وهذا يكاد يكون كفرا قلنا: فما ترى؟ قال: أرى أن يجمع الناس على مصحف واحد فلا تكون فرقة ولا اختلاف قلنا: نعم ما رأيت",
+          "quoteTranslation": "Ibn Abi Dawud recorded, with a sound chain, from Suwayd ibn Ghafala: 'Ali said: \"Say nothing but good about 'Uthman. By God, what he did with the codices he did only only in consultation with a group of us. He ['Uthman] said: 'What do you say about this reciting? I have heard that some say: \"My reading is better than yours\", and that is close to unbelief.' We said: 'What is your view?' He said: 'My view is that the people should be brought together on one codex, so that there is no division and no difference.' We said: 'What a good view.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Twelver account: al-Murtada, as reported by al-Tabarsi.** The Twelver commentator al-Tabarsi (d. 548 AH) deals with the question in the introduction to *Majma' al-Bayan*. He records that some reports, among both Twelvers and Sunnis, speak of alteration, and that his school's correct position rejects them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "1",
+          "page": "42–43",
+          "url": "https://lib.eshia.ir/12023/1/42",
+          "quote": "ومن ذلك: الكلام في زيادة القرآن ونقصانه فإنه لا يليق بالتفسير. فأما الزيادة فيه: فمجمع على بطلانه. وأما النقصان منه: فقد روى جماعة من أصحابنا، وقوم من حشوية العامة، أن في القرآن تغييرا أو نقصانا، والصحيح من مذهب أصحابنا خلافه، وهو الذي نصره المرتضى",
+          "quoteTranslation": "Among these [topics] is the question of addition to the Quran and omission from it, which does not belong in a tafsir. As for addition to it, there is consensus that it is false. As for omission from it, a group of our companions [Twelver scholars], and some of the literalists (hashwiyya) among the 'amma [the Sunnis], have reported that there is alteration or omission in the Quran. The correct position of our school is the opposite, and that is what al-Murtada defended."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then gives al-Sharif al-Murtada's argument that the Quran was already collected in its present order in the Prophet's time:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "1",
+          "page": "43",
+          "url": "https://lib.eshia.ir/12023/1/43",
+          "quote": "وذكر أيضا (رض) أن القرآن كان على عهد رسول الله صلى الله عليه وآله وسلم مجموعا مؤلفا على ما هو عليه الآن، واستدل على ذلك بأن القرآن كان يدرس ويحفظ جميعه في ذلك الزمان حتى عين على جماعة من الصحابة في حفظهم له، وإن كان يعرض على النبي صلى الله عليه وآله وسلم، ويتلى عليه، وإن جماعة من الصحابة مثل عبد الله بن مسعود، وأبي بن كعب، وغيرهما، ختموا القرآن على النبي صلى الله عليه وآله وسلم عدة ختمات، وكل ذلك يدل بأدنى تأمل على أنه كان مجموعا مرتبا غير مبتور ولا مبثوث. وذكر أن من خالف في ذلك من الامامية والحشوية لا يعتد بخلافهم، فإن الخلاف في ذلك مضاف إلى قوم من أصحاب الحديث، نقلوا أخبارا ضعيفة ظنوا صحتها، لا يرجع بمثلها عن المعلوم المقطوع على صحته",
+          "quoteTranslation": "He [al-Murtada] also said that in the time of the Messenger of God the Quran was collected and put together as it is now. He argued for this from the facts that the whole Quran was studied and memorised in that time, so that a group of Companions were singled out for having memorised it; that it was presented to the Prophet and recited to him; and that a group of Companions, such as 'Abd Allah ibn Mas'ud and Ubayy ibn Ka'b, recited the whole Quran to the Prophet several times. All this shows, with a little reflection, that it was collected and ordered, not cut off or scattered. He said that those among the Imamis and the literalists who disagree on this are not to be counted, because the disagreement goes back to some hadith transmitters who passed on weak reports and thought them sound; such reports cannot overturn what is known with certainty to be sound."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "When was the Quran first gathered into one ordered book?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Sunni reports (al-Bukhari, al-Itqan)"
+            }
+          ],
+          "position": "After the Prophet's death. It was written in his lifetime but not gathered in one place; Abu Bakr had it gathered on sheets, and 'Uthman had standard codices copied from them.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sahih-bukhari",
+              "number": "4986",
+              "url": "https://sunnah.com/bukhari:4986",
+              "quote": "قال أبو بكر رضي الله عنه: إن عمر أتاني فقال: إن القتل قد استحر يوم اليمامة بقراء القرآن، وإني أخشى أن يستحر القتل بالقراء بالمواطن، فيذهب كثير من القرآن، وإني أرى أن تأمر بجمع القرآن، قلت لعمر: «كيف تفعل شيئا لم يفعله رسول الله صلى الله عليه وسلم؟» قال عمر: هذا والله خير، «فلم يزل عمر يراجعني حتى شرح الله صدري لذلك، ورأيت في ذلك الذي رأى عمر»",
+              "quoteTranslation": "Abu Bakr said: \"'Umar came to me and said: 'The killing has been fierce among the reciters of the Quran on the day of al-Yamama, and I fear that it will be fierce among the reciters in other places, and that much of the Quran will be lost. I think you should order the Quran to be collected.' I said to 'Umar: 'How can you do something the Messenger of God did not do?' 'Umar said: 'By God, it is good.' 'Umar kept pressing me until God opened my heart to it, and I came to see in it what 'Umar saw.\""
+            },
+            {
+              "kind": "hadith",
+              "collection": "sahih-bukhari",
+              "number": "4986",
+              "url": "https://sunnah.com/bukhari:4986",
+              "quote": "فتتبعت القرآن أجمعه من العسب واللخاف، وصدور الرجال، حتى وجدت آخر سورة التوبة مع أبي خزيمة الأنصاري لم أجدها مع أحد غيره، {لقد جاءكم رسول من أنفسكم عزيز عليه ما عنتم} [التوبة: 128] حتى خاتمة براءة، فكانت الصحف عند أبي بكر حتى توفاه الله، ثم عند عمر حياته، ثم عند حفصة بنت عمر",
+              "quoteTranslation": "[Zayd ibn Thabit said:] So I searched out the Quran and gathered it from palm stalks, flat stones and the hearts of men, until I found the end of Surat al-Tawba with Abu Khuzayma al-Ansari; I did not find it with anyone else: \"There has come to you a messenger from among yourselves; grievous to him is what you suffer\" [Q 9:128], to the end of Bara'a. The sheets stayed with Abu Bakr until God took him, then with 'Umar for the rest of his life, then with Hafsa, daughter of 'Umar."
+            },
+            {
+              "kind": "hadith",
+              "collection": "sahih-bukhari",
+              "number": "4987",
+              "url": "https://sunnah.com/bukhari:4987",
+              "quote": "أن حذيفة بن اليمان، قدم على عثمان وكان يغازي أهل الشأم في فتح أرمينية، وأذربيجان مع أهل العراق، فأفزع حذيفة اختلافهم في القراءة، فقال حذيفة لعثمان: يا أمير المؤمنين، أدرك هذه الأمة، قبل أن يختلفوا في الكتاب اختلاف اليهود والنصارى، فأرسل عثمان إلى حفصة: «أن أرسلي إلينا بالصحف ننسخها في المصاحف، ثم نردها إليك»، فأرسلت بها حفصة إلى عثمان، فأمر زيد بن ثابت، وعبد الله بن الزبير، وسعيد بن العاص، وعبد الرحمن بن الحارث بن هشام فنسخوها في المصاحف، وقال عثمان للرهط القرشيين الثلاثة: «إذا اختلفتم أنتم وزيد بن ثابت في شيء من القرآن فاكتبوه بلسان قريش، فإنما نزل بلسانهم» ففعلوا حتى إذا نسخوا الصحف في المصاحف، رد عثمان الصحف إلى حفصة، وأرسل إلى كل أفق بمصحف مما نسخوا، وأمر بما سواه من القرآن في كل صحيفة أو مصحف، أن يحرق",
+              "quoteTranslation": "Hudhayfa ibn al-Yaman came to 'Uthman. He had been campaigning alongside the people of Syria, with the people of Iraq, in the conquest of Armenia and Azerbaijan, and their differences in reciting [the Quran] alarmed him. Hudhayfa said to 'Uthman: \"Commander of the Faithful, take hold of this community before they differ over the Book as the Jews and the Christians differed.\" So 'Uthman sent to Hafsa: \"Send us the sheets; we will copy them into codices and then return them to you.\" Hafsa sent them to 'Uthman, and he ordered Zayd ibn Thabit, 'Abd Allah ibn al-Zubayr, Sa'id ibn al-'As and 'Abd al-Rahman ibn al-Harith ibn Hisham, and they copied them into codices. 'Uthman said to the three men of Quraysh: \"When you and Zayd ibn Thabit disagree over anything of the Quran, write it in the tongue of Quraysh, for it came down in their tongue.\" They did so. When they had copied the sheets into the codices, 'Uthman returned the sheets to Hafsa, sent a codex of what they had copied to every region, and ordered that whatever else of the Quran was in any sheet or codex be burned."
+            },
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "210",
+              "url": "https://shamela.ws/book/11728/203",
+              "quote": "قال ابن التين وغيره: الفرق بين جمع أبي بكر وجمع عثمان أن جمع أبي بكر كان لخشية أن يذهب من القرآن شيء بذهاب جملته لأنه لم يكن مجموعا في موضع واحد فجمعه في صحائف مرتبا لآيات سوره على ما وقفهم عليه النبي صلى الله عليه وسلم وجمع عثمان كان لما كثر الاختلاف في وجوه القراءة حتى قرؤوه بلغاتهم على اتساع اللغات فأدى ذلك بعضهم إلى تخطئة بعض فخشي من تفاقم الأمر في ذلك فنسخ تلك الصحف في مصحف واحد مرتبا لسوره واقتصر من سائر اللغات على لغة قريش محتجا بأنه نزل بلغتهم وإن كان قد وسع قراءته بلغة غيرهم رفعا للحرج والمشقة في ابتداء الأمر فرأى أن الحاجة إلى ذلك قد انتهت فاقتصر على لغة واحدة",
+              "quoteTranslation": "Ibn al-Tin and others said: the difference between Abu Bakr's collection and 'Uthman's is this. Abu Bakr's collection was made for fear that some of the Quran would be lost with the death of those who carried it [the printing reads jumlatihi, \"its whole\"; the sense requires hamalatihi, \"its carriers\"], because it was not gathered in one place; so he gathered it on sheets, with the verses of each surah in the order the Prophet had taught them. 'Uthman's collection was made when differences over the ways of reciting had grown, to the point that people recited it in their own dialects, given how wide the dialects were, and this led some to declare others wrong. Fearing that the matter would get worse, he copied those sheets into a single codex with its surahs in order, and kept, of all the dialects, only that of Quraysh, arguing that it came down in their dialect. Although reciting it in other dialects had been allowed at first, to spare people hardship, he judged that the need for that had ended, and so kept to one dialect."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Murtada, as reported by al-Tabarsi (Twelver)"
+            }
+          ],
+          "position": "It was already collected and ordered as it is now in the Prophet's lifetime. Al-Tabarsi adds that reports of alteration exist among both Twelvers and Sunnis, and that the correct position of his school rejects them; al-Murtada calls them weak.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "1",
+              "page": "43",
+              "url": "https://lib.eshia.ir/12023/1/43",
+              "quote": "وذكر أيضا (رض) أن القرآن كان على عهد رسول الله صلى الله عليه وآله وسلم مجموعا مؤلفا على ما هو عليه الآن، واستدل على ذلك بأن القرآن كان يدرس ويحفظ جميعه في ذلك الزمان حتى عين على جماعة من الصحابة في حفظهم له، وإن كان يعرض على النبي صلى الله عليه وآله وسلم، ويتلى عليه، وإن جماعة من الصحابة مثل عبد الله بن مسعود، وأبي بن كعب، وغيرهما، ختموا القرآن على النبي صلى الله عليه وآله وسلم عدة ختمات، وكل ذلك يدل بأدنى تأمل على أنه كان مجموعا مرتبا غير مبتور ولا مبثوث. وذكر أن من خالف في ذلك من الامامية والحشوية لا يعتد بخلافهم، فإن الخلاف في ذلك مضاف إلى قوم من أصحاب الحديث، نقلوا أخبارا ضعيفة ظنوا صحتها، لا يرجع بمثلها عن المعلوم المقطوع على صحته",
+              "quoteTranslation": "He [al-Murtada] also said that in the time of the Messenger of God the Quran was collected and put together as it is now. He argued for this from the facts that the whole Quran was studied and memorised in that time, so that a group of Companions were singled out for having memorised it; that it was presented to the Prophet and recited to him; and that a group of Companions, such as 'Abd Allah ibn Mas'ud and Ubayy ibn Ka'b, recited the whole Quran to the Prophet several times. All this shows, with a little reflection, that it was collected and ordered, not cut off or scattered. He said that those among the Imamis and the literalists who disagree on this are not to be counted, because the disagreement goes back to some hadith transmitters who passed on weak reports and thought them sound; such reports cannot overturn what is known with certainty to be sound."
+            },
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "1",
+              "page": "42–43",
+              "url": "https://lib.eshia.ir/12023/1/42",
+              "quote": "ومن ذلك: الكلام في زيادة القرآن ونقصانه فإنه لا يليق بالتفسير. فأما الزيادة فيه: فمجمع على بطلانه. وأما النقصان منه: فقد روى جماعة من أصحابنا، وقوم من حشوية العامة، أن في القرآن تغييرا أو نقصانا، والصحيح من مذهب أصحابنا خلافه، وهو الذي نصره المرتضى",
+              "quoteTranslation": "Among these [topics] is the question of addition to the Quran and omission from it, which does not belong in a tafsir. As for addition to it, there is consensus that it is false. As for omission from it, a group of our companions [Twelver scholars], and some of the literalists (hashwiyya) among the 'amma [the Sunnis], have reported that there is alteration or omission in the Quran. The correct position of our school is the opposite, and that is what al-Murtada defended."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** Both accounts present the codex in use as the Quran the Prophet taught. They differ on when it was put into one ordered book: after the Prophet's death, according to the Sunni reports in al-Bukhari, or already in his lifetime, according to al-Murtada as al-Tabarsi reports him. Al-Tabarsi also records that there is consensus that nothing was added, and that some Twelver and some Sunni transmitters passed on reports of omission, which the correct position of his school rejects."
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The opening sentence (recited, memorised and written in pieces) is an overview without its own source; al-Hakim's report and Zayd's account support it in part.",
+      "The Sunni positions row rests on the al-Bukhari reports and al-Itqan; al-Hakim's \"first collection\" under the Prophet is a refinement inside the Sunni account, not a disagreement, and could be explained further.",
+      "Other Twelver views (for example al-Khu'i's al-Bayan) and the Zaydi, Isma'ili and Ibadi accounts are not yet covered.",
+      "The reports of Companion codices that differed from 'Uthman's (Ibn Mas'ud, Ubayy) are covered only by count in the lesson on the structure of the Quran."
+    ]
+  },
+  "terms": [
+    "mushaf"
+  ]
 }

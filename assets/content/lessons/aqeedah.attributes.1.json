@@ -6,14 +6,666 @@
   "order": 1,
   "stage": "sources",
   "title": "How the schools read God's attributes",
-  "summary": "Part of “God's attributes” in Aqeedah and kalam.",
+  "summary": "Whether God's knowledge is something beside His essence, and how each school reads \"The Merciful rose over the Throne\": Athari, Ash'ari, Maturidi, Mu'tazili, Twelver and Ibadi, each from its own books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The Quran and hadith describe God as knowing, hearing and seeing, and also as having a face and hands and as \"rising over the Throne\" (Q 20:5). Every school of theology agrees that God is not like His creation. They disagree on two questions: **are attributes such as knowledge something real beside God's essence**, and **how should the words that sound bodily be read?** This lesson lets each school answer from its own books."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "صِفَات",
+        "transliteration": "ṣifāt",
+        "translation": "attributes (of God)"
+      },
+      "terms": [
+        "sifat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Three technical words come up again and again. **Ta'wil** is reading a word in a sense other than its most obvious one (\"hand\" as power). **Tafwid** is affirming the word and leaving its meaning to God. **Tashbih** is likening God to creatures, which every school rejects."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَأْوِيل",
+        "transliteration": "taʾwīl",
+        "translation": "interpreting a text in a non-obvious sense"
+      },
+      "terms": [
+        "tawil"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَفْوِيض",
+        "transliteration": "tafwīḍ",
+        "translation": "consigning the meaning to God"
+      },
+      "terms": [
+        "tafwid"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَشْبِيه",
+        "transliteration": "tashbīh",
+        "translation": "likening God to creatures"
+      },
+      "terms": [
+        "tashbih"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Question 1: Does God know by a knowledge?** Al-Juwayni (d. 478 AH), the leading Ash'ari of his day, says God knows by an eternal knowledge, not by His essence, and reports the Mu'tazili denial. His argument follows: if God knew by His essence, His essence would itself be knowledge.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "luma-al-adilla",
+          "volume": "1",
+          "page": "99–100",
+          "url": "https://shamela.ws/book/6398/15",
+          "quote": "القديم الباري سبحانه وتعالى عالم بعلم قديم قادر بقدرة قديمة حي بحياة قديمة وذهب لمعتزلة إلى أن الباري تعالى عن قولهم حي عالم قادر بنفسه وليس له قدرة ولا علم ولا حياة",
+          "quoteTranslation": "The eternal Creator knows by an eternal knowledge, is powerful by an eternal power, and is living by an eternal life. The Mu'tazila [the printing reads \"li-mu'tazila\"] held that the Creator, exalted is He above what they say, is living, knowing and powerful by Himself, and that He has no power, knowledge or life."
+        },
+        {
+          "kind": "book",
+          "book": "luma-al-adilla",
+          "volume": "1",
+          "page": "100",
+          "url": "https://shamela.ws/book/6398/16",
+          "quote": "دليلنا في المسألة أن نقول قد تقرر في العقول أن ما يعلم به المعلوم علم فلو علم الباري تعالى المعلوم بنفسه لكان نفسه علما",
+          "quoteTranslation": "Our proof in this question is to say: it is established by reason that that by which something known is known is knowledge; so if the Creator knew what He knows by Himself, He Himself would be knowledge."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Mu'tazili handbook *Sharh al-Usul al-Khamsa* gives the reason for the denial: eternal attributes beside God would be eternal things like God Himself.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "127",
+          "quote": "أنه تعالى لو كان يستحق هذه الصفات لمعان قديمة ، وقد ثبت أن القديم إنما يخالف مخالفه بكونه قديما ، وثبت أن الصفة التي تقع بها المخالفة عند الافتراق بها تقع المماثلة عند الاتفاق ، وذلك يوجب أن تكون هذه المعاني مثلا لله تعالى",
+          "quoteTranslation": "If He had these attributes [knowing, powerful, living] by virtue of eternal entities (ma'ani), then, since it is established that the Eternal differs from what differs from Him only by being eternal, and that the attribute by which things differ when they part is the one by which they are alike when they share it, these entities would have to be like God."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "For the Twelver al-Saduq (d. 381 AH), the attributes of God's essence are said in order to deny their opposites: \"knowing\" means He is not ignorant. He separates them from attributes of action, such as creating, which are not eternal:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "27",
+          "url": "https://lib.eshia.ir/71470/1/27",
+          "quote": "كل ما وصفنا الله تعالى به من صفات ذاته فإنما نريد بكل صفة منها نفي ضدها عنه تعالى. ونقول: لم يزل الله تعالى سميعا بصيرا عليما حكيما قادرا عزيزا حيا قيوما واحدا قديما وهذه صفات ذاته. ولا نقول: إنه تعالى لم يزل خلاقا فاعلا شائيا مريدا راضيا ساخطا رازقا وهابا متكلما لأن هذه صفات أفعاله وهي محدثة لا يجوز أن يقال: لم يزل الله تعالى موصوفا بها",
+          "quoteTranslation": "Whenever we describe God with one of the attributes of His essence, by each of them we mean only to deny its opposite of Him. We say: God has always been hearing, seeing, knowing, wise, powerful, mighty, living, self-subsisting, one and eternal; these are the attributes of His essence. We do not say that God has always been creating, acting, willing, desiring, pleased, angry, providing, giving or speaking, because these are attributes of His acts; they are originated, and it cannot be said that God has always been described by them."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is God's knowledge something beside His essence?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "al-Juwayni (Ash'ari)"
+            }
+          ],
+          "position": "God knows by an eternal knowledge, is powerful by an eternal power and living by an eternal life.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "luma-al-adilla",
+              "volume": "1",
+              "page": "99–100",
+              "url": "https://shamela.ws/book/6398/15",
+              "quote": "القديم الباري سبحانه وتعالى عالم بعلم قديم قادر بقدرة قديمة حي بحياة قديمة وذهب لمعتزلة إلى أن الباري تعالى عن قولهم حي عالم قادر بنفسه وليس له قدرة ولا علم ولا حياة",
+              "quoteTranslation": "The eternal Creator knows by an eternal knowledge, is powerful by an eternal power, and is living by an eternal life. The Mu'tazila [the printing reads \"li-mu'tazila\"] held that the Creator, exalted is He above what they say, is living, knowing and powerful by Himself, and that He has no power, knowledge or life."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa (Mu'tazili)"
+            }
+          ],
+          "position": "No. God is knowing, powerful and living by His essence. Eternal attributes beside Him would be further eternal beings like Him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "127",
+              "quote": "أنه تعالى لو كان يستحق هذه الصفات لمعان قديمة ، وقد ثبت أن القديم إنما يخالف مخالفه بكونه قديما ، وثبت أن الصفة التي تقع بها المخالفة عند الافتراق بها تقع المماثلة عند الاتفاق ، وذلك يوجب أن تكون هذه المعاني مثلا لله تعالى",
+              "quoteTranslation": "If He had these attributes [knowing, powerful, living] by virtue of eternal entities (ma'ani), then, since it is established that the Eternal differs from what differs from Him only by being eternal, and that the attribute by which things differ when they part is the one by which they are alike when they share it, these entities would have to be like God."
+            },
+            {
+              "kind": "book",
+              "book": "luma-al-adilla",
+              "volume": "1",
+              "page": "99–100",
+              "url": "https://shamela.ws/book/6398/15",
+              "quote": "القديم الباري سبحانه وتعالى عالم بعلم قديم قادر بقدرة قديمة حي بحياة قديمة وذهب لمعتزلة إلى أن الباري تعالى عن قولهم حي عالم قادر بنفسه وليس له قدرة ولا علم ولا حياة",
+              "quoteTranslation": "The eternal Creator knows by an eternal knowledge, is powerful by an eternal power, and is living by an eternal life. The Mu'tazila [the printing reads \"li-mu'tazila\"] held that the Creator, exalted is He above what they say, is living, knowing and powerful by Himself, and that He has no power, knowledge or life."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "twelver",
+              "label": "al-Saduq, al-I'tiqadat (Twelver)"
+            }
+          ],
+          "position": "God has always been hearing, seeing, knowing, powerful and living, but each attribute of essence is affirmed only to deny its opposite of Him. Attributes of action such as creating, willing and speaking are originated, not eternal.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "27",
+              "url": "https://lib.eshia.ir/71470/1/27",
+              "quote": "كل ما وصفنا الله تعالى به من صفات ذاته فإنما نريد بكل صفة منها نفي ضدها عنه تعالى. ونقول: لم يزل الله تعالى سميعا بصيرا عليما حكيما قادرا عزيزا حيا قيوما واحدا قديما وهذه صفات ذاته. ولا نقول: إنه تعالى لم يزل خلاقا فاعلا شائيا مريدا راضيا ساخطا رازقا وهابا متكلما لأن هذه صفات أفعاله وهي محدثة لا يجوز أن يقال: لم يزل الله تعالى موصوفا بها",
+              "quoteTranslation": "Whenever we describe God with one of the attributes of His essence, by each of them we mean only to deny its opposite of Him. We say: God has always been hearing, seeing, knowing, wise, powerful, mighty, living, self-subsisting, one and eternal; these are the attributes of His essence. We do not say that God has always been creating, acting, willing, desiring, pleased, angry, providing, giving or speaking, because these are attributes of His acts; they are originated, and it cannot be said that God has always been described by them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Question 2: How should \"The Merciful rose over the Throne\" be read?** Here the schools split three ways: affirm the word without asking how, interpret it, or affirm it and leave its meaning open."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ",
+        "transliteration": "ar-raḥmānu ʿalā l-ʿarshi stawā",
+        "translation": "The Merciful rose over (istawa) the Throne (Q 20:5)"
+      },
+      "terms": [
+        "istiwa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Athari.** Ibn Qudama (d. 620 AH), a Hanbali, tells the reader to accept every attribute without ta'wil or tashbih, and to affirm the wording of what is unclear while leaving its meaning to God. He quotes Ahmad ibn Hanbal on the reports about God descending:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "volume": "1",
+          "page": "6",
+          "url": "https://shamela.ws/book/30855/2",
+          "quote": "وكل ما جاء في القرآن أو صح عن المصطفى عليه السلام من صفات الرحمن وجب الإيمان به، وتلقيه بالتسليم والقبول، وترك التعرض له بالرد والتأويل والتشبيه والتمثيل. وما أشكل من ذلك وجب إثباته لفظا، وترك التعرض لمعناه ونرد علمه إلى قائله، ونجعل عهدته على ناقله",
+          "quoteTranslation": "Every attribute of the Merciful that comes in the Quran or is soundly reported from the Chosen One [the Prophet] must be believed and received with acceptance and submission, without engaging with it by rejecting it, interpreting it away (ta'wil), likening it [to creatures] or comparing it. Whatever of it is unclear must be affirmed in its wording, without engaging with its meaning; we refer knowledge of it to the One who said it and leave the responsibility for it to the one who transmitted it."
+        },
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "volume": "1",
+          "page": "7",
+          "url": "https://shamela.ws/book/30855/3",
+          "quote": "نؤمن بها، ونصدق بها بلا كيف، ولا معنى، ولا نرد شيئا منها",
+          "quoteTranslation": "[Ahmad ibn Hanbal, on reports such as \"God descends to the lowest heaven\":] We believe in them and affirm them as true, without how and without meaning, and we reject none of them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Taymiyya (d. 728 AH), also a Hanbali, gives the Athari creed formula in his *al-'Aqida al-Wasitiyya*, and in *al-Risala al-Tadmuriyya* answers the question \"how did He rise?\" with the saying of Rabi'a and Malik:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "3",
+          "page": "129–130",
+          "url": "https://shamela.ws/book/7289/1021",
+          "quote": "ومن الإيمان بالله: الإيمان بما وصف به نفسه في كتابه وبما وصفه به رسوله محمد صلى الله عليه وسلم من غير تحريف ولا تعطيل ومن غير تكييف ولا تمثيل",
+          "quoteTranslation": "Part of faith in God is faith in how He described Himself in His Book and how His Messenger Muhammad described Him, without distortion (tahrif) or stripping away (ta'til), and without asking how (takyif) or likening (tamthil)."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "3",
+          "page": "25",
+          "url": "https://shamela.ws/book/7289/902",
+          "quote": "فإذا قال السائل: كيف استوى على العرش؟ قيل له كما قال ربيعة ومالك وغيرهما رضي الله عنهما الاستواء معلوم والكيف مجهول والإيمان به واجب والسؤال عن الكيفية بدعة لأنه سؤال عما لا يعلمه البشر ولا يمكنهم الإجابة عنه",
+          "quoteTranslation": "If the questioner says: \"How did He rise over the Throne?\", he is told what Rabi'a, Malik and others said: \"The rising (istiwa') is known, the how is unknown, believing in it is obligatory, and asking about the how is an innovation\", because it is a question about what human beings do not know and cannot answer."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "**Two Athari readings.** Ibn Qudama and the words he quotes from Ahmad leave the *meaning* of unclear attributes to God (\"without how and without meaning\"). Ibn Taymiyya holds that the meaning is known and only the *how* is unknown, and he criticises \"many of those who claim to follow the Sunna and the Salaf\" for saying that not even the Prophet knew the meanings of these verses. He does not name Ibn Qudama there; how later Hanbalis reconcile the two is not covered here.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "volume": "1",
+          "page": "6",
+          "url": "https://shamela.ws/book/30855/2",
+          "quote": "وكل ما جاء في القرآن أو صح عن المصطفى عليه السلام من صفات الرحمن وجب الإيمان به، وتلقيه بالتسليم والقبول، وترك التعرض له بالرد والتأويل والتشبيه والتمثيل. وما أشكل من ذلك وجب إثباته لفظا، وترك التعرض لمعناه ونرد علمه إلى قائله، ونجعل عهدته على ناقله",
+          "quoteTranslation": "Every attribute of the Merciful that comes in the Quran or is soundly reported from the Chosen One [the Prophet] must be believed and received with acceptance and submission, without engaging with it by rejecting it, interpreting it away (ta'wil), likening it [to creatures] or comparing it. Whatever of it is unclear must be affirmed in its wording, without engaging with its meaning; we refer knowledge of it to the One who said it and leave the responsibility for it to the one who transmitted it."
+        },
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "volume": "1",
+          "page": "7",
+          "url": "https://shamela.ws/book/30855/3",
+          "quote": "نؤمن بها، ونصدق بها بلا كيف، ولا معنى، ولا نرد شيئا منها",
+          "quoteTranslation": "[Ahmad ibn Hanbal, on reports such as \"God descends to the lowest heaven\":] We believe in them and affirm them as true, without how and without meaning, and we reject none of them."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "3",
+          "page": "25",
+          "url": "https://shamela.ws/book/7289/902",
+          "quote": "فإذا قال السائل: كيف استوى على العرش؟ قيل له كما قال ربيعة ومالك وغيرهما رضي الله عنهما الاستواء معلوم والكيف مجهول والإيمان به واجب والسؤال عن الكيفية بدعة لأنه سؤال عما لا يعلمه البشر ولا يمكنهم الإجابة عنه",
+          "quoteTranslation": "If the questioner says: \"How did He rise over the Throne?\", he is told what Rabi'a, Malik and others said: \"The rising (istiwa') is known, the how is unknown, believing in it is obligatory, and asking about the how is an innovation\", because it is a question about what human beings do not know and cannot answer."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "5",
+          "page": "34",
+          "url": "https://shamela.ws/book/7289/1894",
+          "quote": "أهل التجهيل فهم كثير من المنتسبين إلى السنة واتباع السلف. يقولون: إن الرسول صلى الله عليه وسلم لم يعرف معاني ما أنزل الله إليه من آيات الصفات ولا جبريل يعرف معاني الآيات ولا السابقون الأولون عرفوا ذلك",
+          "quoteTranslation": "[The third group,] the people who make [the texts] unknowable (ahl al-tajhil), are many of those who claim to follow the Sunna and the Salaf. They say that the Messenger did not know the meanings of the verses on the attributes that God sent down to him, that Gabriel did not know the meanings of those verses either, and that neither did the first Muslims."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ash'ari.** *Al-Ibana*, attributed to al-Ash'ari himself (d. 324 AH), affirms a face and hands and the rising \"without how\", and rejects reading istiwa' as \"took control\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ibana",
+          "volume": "1",
+          "page": "22",
+          "url": "https://shamela.ws/book/8178/16",
+          "quote": "وأن له سبحانه وجها بلا كيف، كما قال: (ويبقى وجه ربك ذو الجلال والإكرام) . وأن له سبحانه يدين بلا كيف، كما قال سبحانه: (خلقت بيدي)",
+          "quoteTranslation": "And that He has a face, without how, as He said: \"And the face of your Lord will remain, full of majesty and honour\" [Q 55:27]; and that He has two hands, without how, as He said: \"[what] I created with My two hands\" [Q 38:75]."
+        },
+        {
+          "kind": "book",
+          "book": "al-ibana",
+          "volume": "1",
+          "page": "116–117",
+          "url": "https://shamela.ws/book/8178/107",
+          "quote": "كل ذلك يدل على أنه تعالى ليس في خلقه، ولا خلقه فيه، وأنه مستو على عرشه سبحانه، بلا كيف ولا استقرار",
+          "quoteTranslation": "All of this shows that He is not in His creation, nor is His creation in Him, and that He has risen over His Throne, without how and without settling."
+        },
+        {
+          "kind": "book",
+          "book": "al-ibana",
+          "volume": "1",
+          "page": "108",
+          "url": "https://shamela.ws/book/8178/99",
+          "quote": "وقد قال قائلون من المعتزلة والجهمية والحرورية: إن معنى قول الله تعالى: (الرحمن على العرش استوى) أنه استولى وملك وقهر، وأن الله تعالى في كل مكان، وجحدوا أن يكون الله عز وجل مستو على عرشه، كما قال أهل الحق",
+          "quoteTranslation": "Some of the Mu'tazila, the Jahmiyya and the Haruriyya said that the meaning of \"The Merciful rose over the Throne\" is that He took control, ruled and subdued, and that God is in every place; and they denied that God has risen over His Throne, as the people of truth say."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Later Ash'aris, such as al-Juwayni, adopt the interpretation al-Ibana rejected. His reason is that anything with a direction occupies space and so is originated, which God cannot be:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "luma-al-adilla",
+          "volume": "1",
+          "page": "108",
+          "url": "https://shamela.ws/book/6398/24",
+          "quote": "والدليل على ذلك أن كل مختص بجهة شاغل لها متحيز وكل متحيز قابل لملاقاة الجواهر ومفارقتها وكل ما يقبل الاجتماع والافتراق لا يخلو عنها وما لا يخلو عن الاجتماع والافتراق حادث كالجواهر ... فإن سئلنا عن قوله تعالى {الرحمن على العرش استوى} قلنا المراد بالاستواء القهر والغلبة والعلو ومنه قول العرب استوى فلان على المملكة أي استعلى عليها واطردت له",
+          "quoteTranslation": "The proof of this is that everything confined to a direction occupies it and takes up space; everything that takes up space can meet atoms and separate from them; whatever can be joined and separated is never free of these; and whatever is never free of joining and separation is originated, like atoms. ... If we are asked about the verse \"The Merciful rose over the Throne\" [Q 20:5], we say: istiwa' here means subduing, prevailing and highness. From this is the Arabs' saying \"so-and-so istawa over the kingdom\", meaning he rose above it and it came under his control."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Maturidi.** Al-Maturidi (d. 333 AH) lists the meanings istiwa' can carry:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kitab-al-tawhid",
+          "volume": "1",
+          "page": "72",
+          "url": "https://shamela.ws/book/6365/70",
+          "quote": "والإستواء قيل فيه بأوجه ثلاثة أحدها الإستيلاء كما يقال استوى فلان على كورة كذا بمعنى استولى عليها والثاني العلو والإرتفاع كقوله {فإذا استويت أنت ومن معك على الفلك} والثالث التمام كقوله تعالى {ولما بلغ أشده واستوى}",
+          "quoteTranslation": "Three meanings have been given for istiwa'. The first is taking control, as one says \"so-and-so istawa over such-and-such a district\", meaning he took control of it. The second is height and rising, as in the verse \"When you and those with you are settled on the ship\" [Q 23:28]. The third is completion, as in the verse \"When he reached his full strength and was complete\" [Q 28:14]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "but then declines to fix any one of them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kitab-al-tawhid",
+          "volume": "1",
+          "page": "74",
+          "url": "https://shamela.ws/book/6365/72",
+          "quote": "فيجب القول بالرحمن على العرش استوى على ما جاء به التنزيل وثبت ذلك في العقل ثم لا نقطع تأويله على شيء لاحتماله غيره مما ذكرنا وإحتماله أيضا ما لم يبلغنا مما يعلم أنه غير محتمل شبه الخلق ونؤمن بما اراد الله به",
+          "quoteTranslation": "So one must say \"The Merciful rose over the Throne\" as revelation brought it and as reason confirms it. Then we do not fix its interpretation on any one thing, because it could mean another of the things we have mentioned, and could also mean something that has not reached us, of which we know only that it cannot mean likeness to creatures. And we believe in whatever God meant by it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Mu'tazili.** The Mu'tazili handbook interprets istiwa' as taking control, and argues that revelation cannot settle the question at all, since one must first know that God is not a body before one can trust revelation:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "150–151",
+          "quote": "أولا إن الاستدلال بالسمع على هذه المسألة غير ممكن ، لأن صحة السمع موقوفة عليها ، لأنا ما لم نعلم القديم تعالى عدلا حكيما لا نعلم صحة السمع ، وما لم نعلم أنه غني لا تجوز عليه الحاجة لا نعلمه عدلا ، وما لم نعلم أنه ليس بحسم لا نعلمه غنيا ، فكيف يمكن الاستدلال بالسمع على هذه المسألة ، وهل هذا إلا استدلال بالفرع على الأصل؟ وذلك محال من وجه آخر ، هو أنا ما لم نعلم به عالما لذاته لا نعلمه عدلا ، والجسم يستحيل أن يكون عالما لذاته. ثم يقال لهم : الاستواء هاهنا بمعنى الاستيلاء والغلبة ، وذلك مشهور في اللغة",
+          "quoteTranslation": "First, it is not possible to argue from revelation on this question, because the soundness of revelation depends on it. Unless we know that the Eternal is just and wise, we cannot know that revelation is sound; unless we know that He is self-sufficient and cannot be in need, we cannot know He is just; and unless we know that He is not a body [the printing reads \"hism\"], we cannot know He is self-sufficient. So how can one argue from revelation on this question? Is that not arguing from the branch to the root? It is impossible in another way too: unless we know Him to be knowing by His essence we cannot know He is just, and a body cannot be knowing by its essence. Then they are told: istiwa' here means taking control and prevailing, and that is well known in the language."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Twelver.** Al-Saduq reads the verse through a report from the sixth imam, Ja'far al-Sadiq, and reads bodily words in the reports in line with their Quranic parallels, \"face\" meaning the religion:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "45",
+          "url": "https://lib.eshia.ir/71470/1/45",
+          "quote": "اعتقادنا في العرش أنه جملة جميع الخلق. والعرش في وجه آخر هو العلم. وسئل الصادق عليه السلام عن قوله تعالى: (الرحمن على العرش استوى)؟ فقال: (استوى من كل شيء، فليس شيء أقرب إليه من شيء)",
+          "quoteTranslation": "Our belief about the Throne is that it is the whole of creation. In another respect the Throne is knowledge. Al-Sadiq [the sixth imam] was asked about the verse \"The Merciful rose over the Throne\", and he said: \"He is equally related (istawa) to everything; nothing is nearer to Him than anything else.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "23",
+          "url": "https://lib.eshia.ir/71470/1/23",
+          "quote": "والأخبار التي يتوهمها الجهال تشبيها لله تعالى بخلقه فمعانيها محمولة على ما في القرآن من نظائرها. لأن في القرآن: ﴿كل شي هالك إلا وجهه﴾ ومعنى الوجه: الدين والدين هو الوجه الذي يؤتى الله منه ويتوجه به إليه",
+          "quoteTranslation": "As for the reports that the ignorant take to liken God to His creation, their meanings are to be read in line with their parallels in the Quran. For the Quran says, \"Everything perishes except His face\" [Q 28:88], and \"face\" means the religion; the religion is the face by which one comes to God and turns to Him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibadi.** Al-Warjalani gives Ibadi interpretations of the bodily words and judges both those who take them literally and those who suspend judgement:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-dalil-wa-al-burhan",
+          "volume": "1",
+          "page": "42",
+          "quote": "وهم صنفان : من ذهب إلى ما قلنا صراحا واعتقد أن من نفى عن الله عز وجل هذا التشبيه فقد أبطله . وصنف يتوقفون ولا يصرحون بهذه المعاني ولا بخلافها ، فيمتنعون من مذهب المسلمين الذين صرفوا هذه المعاني إلى ما يليق بالباري سبحانه وموجود في لغة العرب ، أن اليد : النعمة والقدرة . والوجه : ذاته . واليمين : القدرة والقوة . والجنب : الكنف . والساق : الشدة . وفي أمثال هذه . ولم يصرحوا بالمعنى المكروه . والأولون قد ردوا على الله عز وجل قوله : ( ليس كمثله شيء ) فالأولون مشركون ، والآخرون تجاهلوا فهم جاهلون",
+          "quoteTranslation": "[The anthropomorphists] are of two kinds. Some openly hold what we have described and believe that whoever denies this likeness of God has nullified Him. Others suspend judgement: they state neither these meanings nor their opposite, and so hold back from the doctrine of the Muslims [the Ibadis], who turned these meanings to what befits the Creator and is found in the Arabs' language: that the hand is favour and power, the face is His essence, the right hand is power and strength, the side is protection, and the shin is hardship, and so on; yet [the second kind] do not state the objectionable meaning outright. The first kind have rejected God's word \"There is nothing like Him\" [Q 42:11], so they are associators (mushrikun); the second kind have feigned ignorance, so they are ignorant."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How should the verse \"The Merciful rose over the Throne\" be read?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Qudama (Hanbali, Athari)"
+            }
+          ],
+          "position": "Affirm the wording; do not interpret it, liken it or ask how; leave the meaning of what is unclear to God.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "volume": "1",
+              "page": "6",
+              "url": "https://shamela.ws/book/30855/2",
+              "quote": "وكل ما جاء في القرآن أو صح عن المصطفى عليه السلام من صفات الرحمن وجب الإيمان به، وتلقيه بالتسليم والقبول، وترك التعرض له بالرد والتأويل والتشبيه والتمثيل. وما أشكل من ذلك وجب إثباته لفظا، وترك التعرض لمعناه ونرد علمه إلى قائله، ونجعل عهدته على ناقله",
+              "quoteTranslation": "Every attribute of the Merciful that comes in the Quran or is soundly reported from the Chosen One [the Prophet] must be believed and received with acceptance and submission, without engaging with it by rejecting it, interpreting it away (ta'wil), likening it [to creatures] or comparing it. Whatever of it is unclear must be affirmed in its wording, without engaging with its meaning; we refer knowledge of it to the One who said it and leave the responsibility for it to the one who transmitted it."
+            },
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "volume": "1",
+              "page": "7",
+              "url": "https://shamela.ws/book/30855/3",
+              "quote": "نؤمن بها، ونصدق بها بلا كيف، ولا معنى، ولا نرد شيئا منها",
+              "quoteTranslation": "[Ahmad ibn Hanbal, on reports such as \"God descends to the lowest heaven\":] We believe in them and affirm them as true, without how and without meaning, and we reject none of them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Taymiyya (Hanbali, Athari)"
+            }
+          ],
+          "position": "The rising is known and real but unlike creatures'; its how is unknown and asking about it is an innovation.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "3",
+              "page": "129–130",
+              "url": "https://shamela.ws/book/7289/1021",
+              "quote": "ومن الإيمان بالله: الإيمان بما وصف به نفسه في كتابه وبما وصفه به رسوله محمد صلى الله عليه وسلم من غير تحريف ولا تعطيل ومن غير تكييف ولا تمثيل",
+              "quoteTranslation": "Part of faith in God is faith in how He described Himself in His Book and how His Messenger Muhammad described Him, without distortion (tahrif) or stripping away (ta'til), and without asking how (takyif) or likening (tamthil)."
+            },
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "3",
+              "page": "25",
+              "url": "https://shamela.ws/book/7289/902",
+              "quote": "فإذا قال السائل: كيف استوى على العرش؟ قيل له كما قال ربيعة ومالك وغيرهما رضي الله عنهما الاستواء معلوم والكيف مجهول والإيمان به واجب والسؤال عن الكيفية بدعة لأنه سؤال عما لا يعلمه البشر ولا يمكنهم الإجابة عنه",
+              "quoteTranslation": "If the questioner says: \"How did He rise over the Throne?\", he is told what Rabi'a, Malik and others said: \"The rising (istiwa') is known, the how is unknown, believing in it is obligatory, and asking about the how is an innovation\", because it is a question about what human beings do not know and cannot answer."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "al-Ibana (attributed to al-Ash'ari)"
+            }
+          ],
+          "position": "God has risen over His Throne \"without how and without settling\". Reading istiwa' as \"took control\" is the error of the Mu'tazila, the Jahmiyya and the Haruriyya.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-ibana",
+              "volume": "1",
+              "page": "116–117",
+              "url": "https://shamela.ws/book/8178/107",
+              "quote": "كل ذلك يدل على أنه تعالى ليس في خلقه، ولا خلقه فيه، وأنه مستو على عرشه سبحانه، بلا كيف ولا استقرار",
+              "quoteTranslation": "All of this shows that He is not in His creation, nor is His creation in Him, and that He has risen over His Throne, without how and without settling."
+            },
+            {
+              "kind": "book",
+              "book": "al-ibana",
+              "volume": "1",
+              "page": "108",
+              "url": "https://shamela.ws/book/8178/99",
+              "quote": "وقد قال قائلون من المعتزلة والجهمية والحرورية: إن معنى قول الله تعالى: (الرحمن على العرش استوى) أنه استولى وملك وقهر، وأن الله تعالى في كل مكان، وجحدوا أن يكون الله عز وجل مستو على عرشه، كما قال أهل الحق",
+              "quoteTranslation": "Some of the Mu'tazila, the Jahmiyya and the Haruriyya said that the meaning of \"The Merciful rose over the Throne\" is that He took control, ruled and subdued, and that God is in every place; and they denied that God has risen over His Throne, as the people of truth say."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "al-Juwayni (Ash'ari)"
+            }
+          ],
+          "position": "Interpret: istiwa' means subduing, prevailing and highness, because anything in a direction would be a body and originated.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "luma-al-adilla",
+              "volume": "1",
+              "page": "108",
+              "url": "https://shamela.ws/book/6398/24",
+              "quote": "والدليل على ذلك أن كل مختص بجهة شاغل لها متحيز وكل متحيز قابل لملاقاة الجواهر ومفارقتها وكل ما يقبل الاجتماع والافتراق لا يخلو عنها وما لا يخلو عن الاجتماع والافتراق حادث كالجواهر ... فإن سئلنا عن قوله تعالى {الرحمن على العرش استوى} قلنا المراد بالاستواء القهر والغلبة والعلو ومنه قول العرب استوى فلان على المملكة أي استعلى عليها واطردت له",
+              "quoteTranslation": "The proof of this is that everything confined to a direction occupies it and takes up space; everything that takes up space can meet atoms and separate from them; whatever can be joined and separated is never free of these; and whatever is never free of joining and separation is originated, like atoms. ... If we are asked about the verse \"The Merciful rose over the Throne\" [Q 20:5], we say: istiwa' here means subduing, prevailing and highness. From this is the Arabs' saying \"so-and-so istawa over the kingdom\", meaning he rose above it and it came under his control."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "maturidi",
+              "label": "al-Maturidi"
+            }
+          ],
+          "position": "Affirm the verse as revealed; several meanings are possible and none is fixed; believe in what God meant.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "volume": "1",
+              "page": "72",
+              "url": "https://shamela.ws/book/6365/70",
+              "quote": "والإستواء قيل فيه بأوجه ثلاثة أحدها الإستيلاء كما يقال استوى فلان على كورة كذا بمعنى استولى عليها والثاني العلو والإرتفاع كقوله {فإذا استويت أنت ومن معك على الفلك} والثالث التمام كقوله تعالى {ولما بلغ أشده واستوى}",
+              "quoteTranslation": "Three meanings have been given for istiwa'. The first is taking control, as one says \"so-and-so istawa over such-and-such a district\", meaning he took control of it. The second is height and rising, as in the verse \"When you and those with you are settled on the ship\" [Q 23:28]. The third is completion, as in the verse \"When he reached his full strength and was complete\" [Q 28:14]."
+            },
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "volume": "1",
+              "page": "74",
+              "url": "https://shamela.ws/book/6365/72",
+              "quote": "فيجب القول بالرحمن على العرش استوى على ما جاء به التنزيل وثبت ذلك في العقل ثم لا نقطع تأويله على شيء لاحتماله غيره مما ذكرنا وإحتماله أيضا ما لم يبلغنا مما يعلم أنه غير محتمل شبه الخلق ونؤمن بما اراد الله به",
+              "quoteTranslation": "So one must say \"The Merciful rose over the Throne\" as revelation brought it and as reason confirms it. Then we do not fix its interpretation on any one thing, because it could mean another of the things we have mentioned, and could also mean something that has not reached us, of which we know only that it cannot mean likeness to creatures. And we believe in whatever God meant by it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa (Mu'tazili)"
+            }
+          ],
+          "position": "Interpret: istiwa' means taking control. Whether God is a body cannot be settled from revelation, since knowing that revelation is sound depends on first knowing that He is not a body.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "150–151",
+              "quote": "أولا إن الاستدلال بالسمع على هذه المسألة غير ممكن ، لأن صحة السمع موقوفة عليها ، لأنا ما لم نعلم القديم تعالى عدلا حكيما لا نعلم صحة السمع ، وما لم نعلم أنه غني لا تجوز عليه الحاجة لا نعلمه عدلا ، وما لم نعلم أنه ليس بحسم لا نعلمه غنيا ، فكيف يمكن الاستدلال بالسمع على هذه المسألة ، وهل هذا إلا استدلال بالفرع على الأصل؟ وذلك محال من وجه آخر ، هو أنا ما لم نعلم به عالما لذاته لا نعلمه عدلا ، والجسم يستحيل أن يكون عالما لذاته. ثم يقال لهم : الاستواء هاهنا بمعنى الاستيلاء والغلبة ، وذلك مشهور في اللغة",
+              "quoteTranslation": "First, it is not possible to argue from revelation on this question, because the soundness of revelation depends on it. Unless we know that the Eternal is just and wise, we cannot know that revelation is sound; unless we know that He is self-sufficient and cannot be in need, we cannot know He is just; and unless we know that He is not a body [the printing reads \"hism\"], we cannot know He is self-sufficient. So how can one argue from revelation on this question? Is that not arguing from the branch to the root? It is impossible in another way too: unless we know Him to be knowing by His essence we cannot know He is just, and a body cannot be knowing by its essence. Then they are told: istiwa' here means taking control and prevailing, and that is well known in the language."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "twelver",
+              "label": "al-Saduq (Twelver)"
+            }
+          ],
+          "position": "God is equally related to everything (a report from Ja'far al-Sadiq). The Throne is the whole of creation, and in another respect it is knowledge.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "45",
+              "url": "https://lib.eshia.ir/71470/1/45",
+              "quote": "اعتقادنا في العرش أنه جملة جميع الخلق. والعرش في وجه آخر هو العلم. وسئل الصادق عليه السلام عن قوله تعالى: (الرحمن على العرش استوى)؟ فقال: (استوى من كل شيء، فليس شيء أقرب إليه من شيء)",
+              "quoteTranslation": "Our belief about the Throne is that it is the whole of creation. In another respect the Throne is knowledge. Al-Sadiq [the sixth imam] was asked about the verse \"The Merciful rose over the Throne\", and he said: \"He is equally related (istawa) to everything; nothing is nearer to Him than anything else.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ibadi",
+              "label": "al-Warjalani (Ibadi)"
+            }
+          ],
+          "position": "Interpret the bodily words by Arabic usage (hand as favour and power, face as His essence). Those who take them literally are associators; those who suspend judgement are ignorant. (This passage gives no specific Ibadi reading of istiwa' itself; it lists a literal istiwa' among the anthropomorphists' errors.)",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-dalil-wa-al-burhan",
+              "volume": "1",
+              "page": "42",
+              "quote": "وهم صنفان : من ذهب إلى ما قلنا صراحا واعتقد أن من نفى عن الله عز وجل هذا التشبيه فقد أبطله . وصنف يتوقفون ولا يصرحون بهذه المعاني ولا بخلافها ، فيمتنعون من مذهب المسلمين الذين صرفوا هذه المعاني إلى ما يليق بالباري سبحانه وموجود في لغة العرب ، أن اليد : النعمة والقدرة . والوجه : ذاته . واليمين : القدرة والقوة . والجنب : الكنف . والساق : الشدة . وفي أمثال هذه . ولم يصرحوا بالمعنى المكروه . والأولون قد ردوا على الله عز وجل قوله : ( ليس كمثله شيء ) فالأولون مشركون ، والآخرون تجاهلوا فهم جاهلون",
+              "quoteTranslation": "[The anthropomorphists] are of two kinds. Some openly hold what we have described and believe that whoever denies this likeness of God has nullified Him. Others suspend judgement: they state neither these meanings nor their opposite, and so hold back from the doctrine of the Muslims [the Ibadis], who turned these meanings to what befits the Creator and is found in the Arabs' language: that the hand is favour and power, the face is His essence, the right hand is power and strength, the side is protection, and the shin is hardship, and so on; yet [the second kind] do not state the objectionable meaning outright. The first kind have rejected God's word \"There is nothing like Him\" [Q 42:11], so they are associators (mushrikun); the second kind have feigned ignorance, so they are ignorant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A consistency argument between the schools.** In the same passage of *al-Tadmuriyya*, Ibn Taymiyya argues that those who affirm some attributes by reason (such as knowledge and power) but interpret others (such as rising) cannot show a difference between the two, since either kind could be said to imply likeness to creatures:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "3",
+          "page": "26",
+          "url": "https://shamela.ws/book/7289/903",
+          "quote": "وهذا الكلام لازم لهم في العقليات وفي تأويل السمعيات: فإن من أثبت شيئا ونفى شيئا بالعقل إذا ألزم فيما نفاه من الصفات التي جاء بها الكتاب والسنة نظير ما يلزمه فيما أثبته ولو طولب بالفرق بين المحذور في هذا وهذا: لم يجد بينهما فرقا",
+          "quoteTranslation": "This argument binds them both in what they take from reason and in how they interpret what is transmitted. Whoever affirms one thing and denies another by reason, if he is held, for the attributes he denies that come in the Book and the Sunna, to the same consequence that follows from what he affirms, and is asked for the difference between what he fears in the one and in the other, will find no difference between them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Juwayni, writing two and a half centuries earlier, gives his own reason for interpreting istiwa': whatever is confined to a direction occupies space and is originated, so a bodily rising is ruled out by reason.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "luma-al-adilla",
+          "volume": "1",
+          "page": "108",
+          "url": "https://shamela.ws/book/6398/24",
+          "quote": "والدليل على ذلك أن كل مختص بجهة شاغل لها متحيز وكل متحيز قابل لملاقاة الجواهر ومفارقتها وكل ما يقبل الاجتماع والافتراق لا يخلو عنها وما لا يخلو عن الاجتماع والافتراق حادث كالجواهر ... فإن سئلنا عن قوله تعالى {الرحمن على العرش استوى} قلنا المراد بالاستواء القهر والغلبة والعلو ومنه قول العرب استوى فلان على المملكة أي استعلى عليها واطردت له",
+          "quoteTranslation": "The proof of this is that everything confined to a direction occupies it and takes up space; everything that takes up space can meet atoms and separate from them; whatever can be joined and separated is never free of these; and whatever is never free of joining and separation is originated, like atoms. ... If we are asked about the verse \"The Merciful rose over the Throne\" [Q 20:5], we say: istiwa' here means subduing, prevailing and highness. From this is the Arabs' saying \"so-and-so istawa over the kingdom\", meaning he rose above it and it came under his control."
+        }
+      ]
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The definitions of ta'wil, tafwid and tashbih in the third paragraph are an overview, not yet quoted from a source.",
+      "No Athari or Maturidi text is quoted yet for Question 1 (whether knowledge is an attribute beside the essence).",
+      "Al-Juwayni later took a different line (tafwid) in al-'Aqida al-Nizamiyya; that layer of the Ash'ari school is not yet quoted. Al-Ibana's attribution to al-Ash'ari is disputed by some scholars.",
+      "The Zaydi and Isma'ili readings are not covered.",
+      "Sharh al-Usul al-Khamsa is cited from the 1422 AH printing via its Rafed digital copy; no page-level link yet. al-Dalil wa-l-Burhan's printed edition is not yet identified.",
+      "al-I'tiqadat pp. 27 and 45 were checked on lib.eshia.ir (71470) from the owner's PC; the wording matches the printed text apart from punctuation."
+    ]
+  },
+  "terms": [
+    "sifat",
+    "tawil",
+    "tafwid",
+    "tashbih",
+    "istiwa"
+  ]
 }
