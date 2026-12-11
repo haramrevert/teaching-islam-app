@@ -460,3 +460,15 @@ Each entry names the audit item it closes.
   - School filters match words in the existing school labels ("Shafi'i, Ash'ari" appears under
     both Shafi'i and Creed). The labels themselves were not changed.
 
+### Scholars through time (improvements thread)
+- **What:** a timeline in the Library of the 48 authors whose death year is in books.json, grouped
+  by hijri century, with a filter by field.
+- **Judgment calls:**
+  - "Field" is worked out from where the lessons quote an author (the section of each quoting
+    lesson), not from a label someone assigned. So al-Bukhari shows under the fields that quote
+    him today; the picture grows as lessons are added. The dot colour is the field with the most
+    quotes; the card lists every field, so colour is never the only signal.
+  - Authors whose death year is not recorded are left off the timeline rather than placed by guess.
+  - Only authors the app quotes are shown. A general timeline of scholars needs sourced dates for
+    people the lessons do not cite yet, and is left for later.
+
