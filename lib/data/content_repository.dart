@@ -18,6 +18,10 @@ class ContentRepository {
   late final Map<String, Book> books;
   late final Map<String, Term> terms;
 
+  /// Direct prerequisites of each lesson (assets/content/prerequisites.json).
+  /// They advise only: no lesson is ever locked.
+  Map<String, List<String>> prerequisites = const {};
+
   Future<void> load() async {
     final raw = jsonDecode(await _bundle.loadString('assets/content/sections.json'))
         as Map<String, dynamic>;
@@ -45,12 +49,33 @@ class ContentRepository {
       for (final t in termRaw['terms'] as List)
         (t as Map<String, dynamic>)['id'] as String: Term.fromJson(t),
     };
+    try {
+      final pre = jsonDecode(await _bundle.loadString('assets/content/prerequisites.json'))
+          as Map<String, dynamic>;
+      prerequisites = {
+        for (final e in (pre['lessons'] as Map<String, dynamic>).entries)
+          e.key: (e.value as List).cast<String>(),
+      };
+    } catch (e) {
+      // Without the graph the app still works; lessons just show no "Builds on" links.
+      debugPrint('Could not load prerequisites: $e');
+    }
     await Future.wait([
       for (final s in sections)
         for (final m in s.modules)
           for (final id in m.lessonIds) lesson(id),
     ]);
   }
+
+  /// The lessons [id] builds on, in the order listed.
+  List<String> prerequisitesOf(String id) =>
+      [for (final p in prerequisites[id] ?? const <String>[]) if (_lessons.containsKey(p)) p];
+
+  /// The lessons that build on [id].
+  List<String> leadsTo(String id) => [
+        for (final e in prerequisites.entries)
+          if (e.value.contains(id) && _lessons.containsKey(e.key)) e.key,
+      ];
 
   /// A lesson already loaded at start-up.
   Lesson lessonNow(String id) => _lessons[id]!;

@@ -69,6 +69,11 @@ class LessonScreen extends StatelessWidget {
               if (lesson.status != 'reviewed') _StatusBanner(status: lesson.status),
               Text(lesson.summary, style: const TextStyle(fontSize: 15, height: 1.5)),
               const SizedBox(height: 16),
+              if (content.prerequisitesOf(lesson.id) case final before when before.isNotEmpty) ...[
+                LessonLinks(
+                    title: 'Builds on', icon: Icons.foundation, lessonIds: before, color: section.color),
+                const SizedBox(height: 16),
+              ],
               for (final block in visible) ...[
                 if (GridScope.maybeOf(context)?.before(lesson.id, lesson.blocks.indexOf(block))
                     case final grid?) ...[
@@ -98,6 +103,11 @@ class LessonScreen extends StatelessWidget {
               if (lesson.openIssues.isNotEmpty && !lesson.isPlaceholder) ...[
                 const SizedBox(height: 8),
                 _OpenIssues(issues: lesson.openIssues),
+              ],
+              if (content.leadsTo(lesson.id) case final after when after.isNotEmpty) ...[
+                const SizedBox(height: 16),
+                LessonLinks(
+                    title: 'Leads to', icon: Icons.trending_up, lessonIds: after, color: section.color),
               ],
               const SizedBox(height: 24),
               CheckYourselfCard(lessonId: lesson.id, title: lesson.title, color: section.color),
@@ -217,6 +227,72 @@ class _OpenIssues extends StatelessWidget {
               ]),
             ),
         ],
+      ),
+    );
+  }
+}
+
+/// Links to the lessons this one builds on, or that build on it. Advice only:
+/// every lesson stays open whatever has been done.
+class LessonLinks extends StatelessWidget {
+  const LessonLinks(
+      {super.key, required this.title, required this.icon, required this.lessonIds, required this.color});
+
+  final String title;
+  final IconData icon;
+  final List<String> lessonIds;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    final content = ContentScope.of(context);
+    final track = TrackScope.of(context);
+    const muted = Color(0xFF475569);
+    final done = lessonIds.where(track.done.contains).length;
+    return Material(
+      color: Colors.white,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(10),
+        side: const BorderSide(color: Color(0xFFCBD5E1)),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(12, 10, 4, 4),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Icon(icon, size: 18, color: color),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(title,
+                style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: muted)),
+          ),
+          if (title == 'Builds on')
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: Text('$done of ${lessonIds.length} done',
+                  style: const TextStyle(fontSize: 12.5, color: muted)),
+            ),
+        ]),
+        for (final id in lessonIds)
+          Builder(builder: (context) {
+            final lesson = content.lessonNow(id);
+            final section = content.sectionOfLesson(id);
+            final isDone = track.done.contains(id);
+            return ListTile(
+              dense: true,
+              contentPadding: const EdgeInsets.only(left: 0, right: 8),
+              leading: Icon(isDone ? Icons.check_circle : Icons.circle_outlined,
+                  color: isDone ? section.color : const Color(0xFF94A3B8),
+                  semanticLabel: isDone ? 'Done' : 'Not done yet'),
+              title: Text(lesson.title, style: const TextStyle(fontSize: 14)),
+              subtitle: Text(
+                  lesson.isPlaceholder ? '${section.short} · Not written yet' : section.short,
+                  style: TextStyle(fontSize: 12, color: section.ink)),
+              trailing: Icon(Icons.chevron_right, color: section.color),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                  builder: (_) => LessonScreen(section: section, lesson: lesson))),
+            );
+          }),
+        ]),
       ),
     );
   }

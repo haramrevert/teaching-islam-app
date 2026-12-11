@@ -23,7 +23,7 @@ class RoadmapScreen extends StatelessWidget {
     final content = ContentScope.of(context);
     final track = TrackScope.of(context);
     final views = buildRoadmap(content.roadmap, track);
-    final next = nextStep(views, track);
+    final next = nextStep(views, track, ready: (id) => !content.lessonNow(id).isPlaceholder);
     // When only optional stages are left, offer the first optional step rather than nothing.
     final optionalNext = next != null
         ? null
@@ -31,6 +31,7 @@ class RoadmapScreen extends StatelessWidget {
             .where((v) => v.status == StageStatus.optional)
             .expand((v) => v.steps)
             .where((s) => !stepDone(s, track))
+            .where((s) => s.lessonId == null || !content.lessonNow(s.lessonId!).isPlaceholder)
             .firstOrNull;
     final total = views.fold<int>(0, (n, v) => n + v.steps.length);
     final doneCount = views.fold<int>(0, (n, v) => n + v.steps.where((s) => stepDone(s, track)).length);

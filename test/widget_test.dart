@@ -193,6 +193,39 @@ void main() {
           reason: 'Sunni first, then Shia');
     });
 
+    test('every lesson has its prerequisites, and My path never runs ahead of them', () {
+      final ids = [for (final s in repo.sections) for (final m in s.modules) ...m.lessonIds];
+      for (final id in ids) {
+        expect(repo.prerequisites.containsKey(id), isTrue, reason: id);
+      }
+      expect(repo.prerequisitesOf('fiqh.prayer.1'), contains('fiqh.purity.1'));
+      expect(repo.leadsTo('fiqh.purity.1'), contains('fiqh.prayer.1'));
+      final path = [
+        for (final st in repo.roadmap)
+          for (final s in st.steps)
+            if (s.lessonId != null) s.lessonId!,
+      ];
+      for (final (i, id) in path.indexed) {
+        for (final p in repo.prerequisitesOf(id)) {
+          final at = path.indexOf(p);
+          if (at >= 0) expect(at, lessThan(i), reason: '$id builds on $p');
+        }
+      }
+    });
+
+    test('the story comes before the Sunni/Shia choice, and Next skips unwritten lessons', () {
+      final ids = repo.roadmap.map((s) => s.id).toList();
+      expect(ids.indexOf('story'), lessThan(ids.indexOf('sunni-shia')));
+      final t = Track()..muslim = 'no';
+      for (final id in ['foundations.core-beliefs.1', 'foundations.core-beliefs.2',
+          'foundations.core-beliefs.3', 'foundations.vocabulary.1', 'foundations.map.1', 'foundations.map.2']) {
+        t.done.add(id);
+      }
+      final views = buildRoadmap(repo.roadmap, t);
+      final next = nextStep(views, t, ready: (id) => !repo.lessonNow(id).isPlaceholder)!;
+      expect(repo.lessonNow(next.lessonId!).isPlaceholder, isFalse);
+    });
+
     test('for a Twelver, "only my school" keeps the rows tagged Twelver', () {
       final t = Track()..setBranch('twelver');
       expect(t.matchScore(const Group(tradition: 'twelver')), greaterThanOrEqualTo(2));

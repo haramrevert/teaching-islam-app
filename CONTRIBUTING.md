@@ -56,3 +56,9 @@ English translation, and links to its Shamela page when the book is there.
 What is not yet verified goes in the lesson's `review.openIssues`.
 Before pushing lesson changes, run `python3 tool/check_content.py` (it needs
 `pip install jsonschema`); the build check runs it too and fails on errors.
+
+A new lesson also gets one line in `assets/content/prerequisites.json`: the
+lessons it directly builds on (not everything before it). The app shows them as
+"Builds on" and "Leads to" links; they never lock a lesson. The content check
+fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
+it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
