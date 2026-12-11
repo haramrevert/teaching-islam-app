@@ -1,0 +1,455 @@
+{
+ "fiqh.purity.1": [
+  {
+   "id": "touching-woman",
+   "prompt": "Which schools' manuals say that touching a woman does not break wudu?",
+   "options": [
+    "Hanafi",
+    "Maliki",
+    "Shafi'i",
+    "Hanbali",
+    "Ja'fari"
+   ],
+   "answers": [
+    "Hanafi",
+    "Ja'fari"
+   ],
+   "explain": "The Hanafi base text in al-Mabsut says touching a woman, with or without desire, does not require wudu (al-Kasani records one exception for Abu Hanifa and Abu Yusuf: intimate skin-to-skin contact with arousal). The Ja'fari manual lists touching a woman among the things that do not break wudu. The Maliki, Shafi'i and Hanbali manuals count it, each with its own conditions.",
+   "ref": {
+    "block": 3,
+    "who": "hanafi",
+    "find": "ومس المرأة بشهوة"
+   }
+  },
+  {
+   "id": "hanbali-count",
+   "prompt": "How many things break wudu in Ibn Qudama's Hanbali manual, 'Umdat al-Fiqh?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Seven"
+   ],
+   "answers": [
+    "Seven"
+   ],
+   "explain": "Seven. For comparison, al-Nawawi's Shafi'i manual counts four and the Ja'fari manual counts six. The Hanbali list includes eating camel meat and apostasy.",
+   "ref": {
+    "block": 3,
+    "who": "hanbali",
+    "find": "هي سبعة"
+   }
+  },
+  {
+   "id": "laughter",
+   "prompt": "Which school's manual counts loud laughter during a prayer as breaking wudu?",
+   "options": [
+    "Hanafi",
+    "Maliki",
+    "Shafi'i",
+    "Hanbali",
+    "Ja'fari"
+   ],
+   "answers": [
+    "Hanafi"
+   ],
+   "explain": "Al-Hidaya (Hanafi) counts loud laughter in any prayer that has bowing and prostration. The Maliki manual says explicitly that laughter in prayer does not break wudu.",
+   "ref": {
+    "block": 3,
+    "who": "hanafi",
+    "find": "والقهقهة"
+   }
+  },
+  {
+   "id": "mahram",
+   "prompt": "In the Shafi'i manual, skin contact between a man and a woman breaks wudu, except when:",
+   "options": [
+    "She is a mahram (a close relative he may not marry)",
+    "There was no desire",
+    "It happened during prayer"
+   ],
+   "answers": [
+    "She is a mahram (a close relative he may not marry)"
+   ],
+   "explain": "Al-Nawawi's Minhaj counts skin contact between a man and a woman as the third of four things that break wudu, and makes an exception for a mahram, which it calls the more evident view of the school. Desire plays no part in the Shafi'i rule, unlike the Hanbali one.",
+   "ref": {
+    "block": 3,
+    "who": "shafii",
+    "find": "They are four"
+   }
+  },
+  {
+   "id": "touched-hanafi",
+   "prompt": "In 4:43, how do the Hanafis and al-Tabari read \"or you have touched women\"?",
+   "options": [
+    "As intercourse only",
+    "As any touch of the hand",
+    "As touching with desire"
+   ],
+   "answers": [
+    "As intercourse only"
+   ],
+   "explain": "Both read it as intercourse only, so touching with the hand does not break wudu. The Maliki, Shafi'i and Hanbali schools read it as including touching short of intercourse.",
+   "ref": {
+    "block": 7,
+    "who": "hanafi",
+    "find": "عكس هذا القول"
+   }
+  }
+ ],
+ "tafsir.comparing.1": [
+  {
+   "id": "sound-report",
+   "prompt": "Which commentator judges sound the report that Muhammad kissed one of his wives and prayed without renewing wudu?",
+   "options": [
+    "al-Tabari",
+    "al-Qurtubi",
+    "Ibn Kathir"
+   ],
+   "answers": [
+    "al-Tabari"
+   ],
+   "explain": "Al-Tabari calls the report sound and reads the verse as intercourse only. Al-Qurtubi calls it mursal. Ibn Kathir sets out the dispute over its chain from both sides.",
+   "ref": {
+    "block": 3,
+    "who": "al-Tabari",
+    "find": "لصحة الخبر"
+   }
+  },
+  {
+   "id": "qurtubi-reason",
+   "prompt": "The Maliki school accepts mursal reports in general. Why does al-Qurtubi set this one aside?",
+   "options": [
+    "Because of the plain sense of the verse and the practice of the Companions",
+    "Because the Hanafis rely on it",
+    "Because it is not in any hadith collection"
+   ],
+   "answers": [
+    "Because of the plain sense of the verse and the practice of the Companions"
+   ],
+   "explain": "He raises the objection against himself and answers it. Because he names his reason, the app reports it instead of flagging an inconsistency.",
+   "ref": {
+    "block": 5,
+    "find": "تركناه لظاهر الآية"
+   }
+  },
+  {
+   "id": "masail",
+   "prompt": "Which commentary splits each verse into numbered legal questions (masa'il)?",
+   "options": [
+    "al-Qurtubi, al-Jami' li-Ahkam al-Quran",
+    "al-Tabari, Jami' al-Bayan",
+    "Ibn Kathir, Tafsir al-Quran al-'Azim"
+   ],
+   "answers": [
+    "al-Qurtubi, al-Jami' li-Ahkam al-Quran"
+   ],
+   "explain": "Al-Qurtubi focuses on legal rulings; on 4:43 alone he has 44 numbered questions. Al-Tabari gathers reports view by view; Ibn Kathir explains verses by other verses and by hadith."
+  },
+  {
+   "id": "best-method",
+   "prompt": "Ibn Kathir writes that the soundest method of tafsir is to explain the Quran by:",
+   "options": [
+    "The Quran itself",
+    "Reason",
+    "Pre-Islamic poetry",
+    "The rulings of the four imams"
+   ],
+   "answers": [
+    "The Quran itself"
+   ],
+   "explain": "He says so at the start of his commentary, and on 4:43 he reports an argument of exactly that kind: in 6:7 the same verb plainly means touching with the hands.",
+   "ref": {
+    "block": 6,
+    "find": "أن يفسر القرآن بالقرآن"
+   }
+  }
+ ],
+ "foundations.schools-intro.1": [
+  {
+   "id": "taqlid",
+   "prompt": "Following a school, instead of working out every ruling yourself, is called:",
+   "options": [
+    "taqlid",
+    "ijtihad",
+    "tafsir",
+    "kalam"
+   ],
+   "answers": [
+    "taqlid"
+   ],
+   "explain": "Taqlid means following a school or jurist without deriving the rulings oneself. Ijtihad, working rulings out from the sources, is the opposite."
+  },
+  {
+   "id": "iraq",
+   "prompt": "According to Ibn Khaldun, which early method of law was centred in Iraq?",
+   "options": [
+    "Reasoning and analogy (ra'y and qiyas)",
+    "Reliance on reports (hadith)",
+    "Rejecting analogy altogether"
+   ],
+   "answers": [
+    "Reasoning and analogy (ra'y and qiyas)"
+   ],
+   "explain": "Ibn Khaldun names the people of Iraq as the people of opinion and analogy, and the people of the Hijaz as the people of hadith. The Zahiris later rejected analogy altogether.",
+   "ref": {
+    "block": 3,
+    "find": "طريقة أهل الرأي والقياس"
+   }
+  },
+  {
+   "id": "medina",
+   "prompt": "Which founder, in Ibn Khaldun's account, added the practice of the people of Medina as a source of rulings?",
+   "options": [
+    "Malik",
+    "Abu Hanifa",
+    "al-Shafi'i",
+    "Ahmad ibn Hanbal"
+   ],
+   "answers": [
+    "Malik"
+   ],
+   "explain": "Ibn Khaldun says Malik alone added this source beyond those that others accepted.",
+   "ref": {
+    "block": 5,
+    "find": "عمل أهل المدينة"
+   }
+  },
+  {
+   "id": "blended",
+   "prompt": "Who, according to Ibn Khaldun, blended the method of the Hijaz with the method of Iraq?",
+   "options": [
+    "al-Shafi'i",
+    "Malik",
+    "Abu Hanifa",
+    "Ahmad ibn Hanbal"
+   ],
+   "answers": [
+    "al-Shafi'i"
+   ],
+   "explain": "Al-Shafi'i studied with Malik, then travelled to Iraq and learned from the students of Abu Hanifa.",
+   "ref": {
+    "block": 5,
+    "find": "ومزج طريقة"
+   }
+  }
+ ],
+ "foundations.schools-intro.2": [
+  {
+   "id": "three-schools",
+   "prompt": "Which aqeedah schools do Sunni authors usually count as Sunni?",
+   "options": [
+    "Athari",
+    "Ash'ari",
+    "Maturidi",
+    "Mu'tazili"
+   ],
+   "answers": [
+    "Athari",
+    "Ash'ari",
+    "Maturidi"
+   ],
+   "explain": "The Hanbali al-Saffarini names three groups of ahl al-sunna: the Athariyya, the Ash'ariyya and the Maturidiyya. Sunni creeds reject the Mu'tazila.",
+   "ref": {
+    "block": 4,
+    "find": "ثلاث فرق"
+   }
+  },
+  {
+   "id": "kalam",
+   "prompt": "The discipline that argues for a creed with reasoning is called:",
+   "options": [
+    "kalam",
+    "fiqh",
+    "usul al-fiqh",
+    "tafsir"
+   ],
+   "answers": [
+    "kalam"
+   ],
+   "explain": "'Ilm al-kalam is speculative theology. Fiqh is law, usul al-fiqh the method of law, and tafsir commentary on the Quran."
+  },
+  {
+   "id": "mufid",
+   "prompt": "Which Twelver theologian wrote a book on where the Shia and the Mu'tazila agree and differ?",
+   "options": [
+    "al-Shaykh al-Mufid",
+    "al-Kulayni",
+    "al-Muhaqqiq al-Hilli",
+    "al-Shahrastani"
+   ],
+   "answers": [
+    "al-Shaykh al-Mufid"
+   ],
+   "explain": "Al-Mufid's Awa'il al-Maqalat sets out the difference between the Shia and the Mu'tazila. Al-Shahrastani was an Ash'ari heresiographer.",
+   "ref": {
+    "block": 5,
+    "find": "فرق ما بين الشيعة والمعتزلة"
+   }
+  },
+  {
+   "id": "four-rules",
+   "prompt": "Under how many great principles did al-Shahrastani sort the theological disagreements?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answers": [
+    "Four"
+   ],
+   "explain": "God's attributes; predestination and God's justice; faith, sin and their rulings; and reason, prophethood and the imamate.",
+   "ref": {
+    "block": 3,
+    "find": "أربع قواعد"
+   }
+  }
+ ],
+ "fiqh.prayer.1": [
+  {
+   "id": "rakas",
+   "prompt": "According to the Ja'fari manual, how many rak'as do the five daily prayers add up to at home?",
+   "options": [
+    "15",
+    "17",
+    "19",
+    "20"
+   ],
+   "answers": [
+    "17"
+   ],
+   "explain": "Subh two, Maghrib three, and each of the other three four: seventeen.",
+   "ref": {
+    "block": 0,
+    "find": "سبع عشرة ركعة"
+   }
+  },
+  {
+   "id": "abu-hanifa-zuhr",
+   "prompt": "For Abu Hanifa, when does the time of Zuhr end?",
+   "options": [
+    "When a thing's shadow is twice its length",
+    "When a thing's shadow equals its length",
+    "At sunset"
+   ],
+   "answers": [
+    "When a thing's shadow is twice its length"
+   ],
+   "explain": "Abu Hanifa says twice the length (not counting the noon shadow). His students Abu Yusuf and al-Shaybani say once, which is also the view of the other three Sunni manuals.",
+   "ref": {
+    "block": 5,
+    "who": "hanafi"
+   }
+  },
+  {
+   "id": "shared-time",
+   "prompt": "Which school's manual treats the time from zawal to sunset as one time shared by Zuhr and Asr?",
+   "options": [
+    "Ja'fari",
+    "Hanafi",
+    "Maliki",
+    "Shafi'i",
+    "Hanbali"
+   ],
+   "answers": [
+    "Ja'fari"
+   ],
+   "explain": "For al-Muhaqqiq al-Hilli only the first and last few minutes belong to one prayer alone; the shadow limits others give are only the times of greater merit.",
+   "ref": {
+    "block": 5,
+    "who": "jafari"
+   }
+  },
+  {
+   "id": "hanafi-jam",
+   "prompt": "Does the Hanafi manual allow combining two prayers in the time of one?",
+   "options": [
+    "No, except for pilgrims at Arafa and Muzdalifa",
+    "Yes, when travelling",
+    "Yes, because of rain"
+   ],
+   "answers": [
+    "No, except for pilgrims at Arafa and Muzdalifa"
+   ],
+   "explain": "Abu Hanifa's reason: keeping each prayer in its own time is required by the texts, so the exception is limited to what the law itself brought.",
+   "ref": {
+    "block": 9,
+    "who": "hanafi"
+   }
+  }
+ ],
+ "fiqh.fasting.1": [
+  {
+   "id": "maliki-forgot",
+   "prompt": "Which school's manual says a Ramadan day must be made up after eating forgetfully?",
+   "options": [
+    "Maliki",
+    "Hanafi",
+    "Shafi'i",
+    "Hanbali",
+    "Ja'fari"
+   ],
+   "answers": [
+    "Maliki"
+   ],
+   "explain": "The Maliki manual requires a make-up day (qada'), though no expiation, because the act was not deliberate. The other four schools hold that forgetting does not break the fast.",
+   "ref": {
+    "block": 4,
+    "who": "maliki"
+   }
+  },
+  {
+   "id": "istihsan",
+   "prompt": "Al-Hidaya admits that analogy points the other way here, and follows a hadith instead. What is this method called?",
+   "options": [
+    "istihsan",
+    "qiyas",
+    "ijma'",
+    "taqlid"
+   ],
+   "answers": [
+    "istihsan"
+   ],
+   "explain": "Istihsan is setting analogy (qiyas) aside for a stronger reason, here the hadith \"Complete your fast, for it was God who fed you\".",
+   "ref": {
+    "block": 4,
+    "who": "hanafi"
+   }
+  },
+  {
+   "id": "qultu",
+   "prompt": "In al-Nawawi's Minhaj, what do passages that begin with \"I say\" (qultu) mark?",
+   "options": [
+    "al-Nawawi's own additions and corrections",
+    "Quotations from al-Shafi'i",
+    "Weak views of the school"
+   ],
+   "answers": [
+    "al-Nawawi's own additions and corrections"
+   ],
+   "explain": "The Minhaj abridges al-Rafi'i's al-Muharrar. Al-Nawawi marks his additions with \"I say\" at the start and \"and God knows best\" at the end.",
+   "ref": {
+    "block": 6,
+    "find": "قلت"
+   }
+  },
+  {
+   "id": "fast-time",
+   "prompt": "In al-Hidaya, the time of the fast runs:",
+   "options": [
+    "From the second (true) dawn until sunset",
+    "From sunrise until sunset",
+    "From midnight until sunset"
+   ],
+   "answers": [
+    "From the second (true) dawn until sunset"
+   ],
+   "explain": "Al-Hidaya defines fasting as holding back from eating, drinking and intercourse during the day, with the intention, from the second dawn to sunset.",
+   "ref": {
+    "block": 0,
+    "find": "طلوع الفجر الثاني"
+   }
+  }
+ ]
+}

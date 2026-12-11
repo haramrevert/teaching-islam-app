@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/progress/progress_screen.dart';
+import '../features/review/review_widgets.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/choices.dart';
@@ -36,7 +38,20 @@ class RoadmapScreen extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
       children: [
-        Text('$doneCount of $total steps done', style: const TextStyle(fontSize: 13, color: _muted)),
+        Row(
+          children: [
+            Expanded(
+              child: Text('$doneCount of $total steps done',
+                  style: const TextStyle(fontSize: 13, color: _muted)),
+            ),
+            TextButton.icon(
+              onPressed: () => Navigator.of(context)
+                  .push(MaterialPageRoute<void>(builder: (_) => const ProgressScreen())),
+              icon: const Icon(Icons.grid_view_rounded, size: 18),
+              label: const Text('Your map'),
+            ),
+          ],
+        ),
         const SizedBox(height: 6),
         ClipRRect(
           borderRadius: BorderRadius.circular(999),
@@ -55,6 +70,7 @@ class RoadmapScreen extends StatelessWidget {
         else if (views.isNotEmpty && views.every((v) => v.status == StageStatus.done))
           const Text('You have finished every stage on your path. Explore has the rest of the app.',
               style: TextStyle(fontSize: 14, color: _ink)),
+        const ReviewEntryCard(),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],

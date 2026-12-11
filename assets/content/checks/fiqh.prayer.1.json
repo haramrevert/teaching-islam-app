@@ -1,0 +1,80 @@
+{
+  "lesson": "fiqh.prayer.1",
+  "questions": [
+    {
+      "id": "rakas",
+      "prompt": "According to the Ja'fari manual, how many rak'as do the five daily prayers add up to at home?",
+      "options": [
+        "15",
+        "17",
+        "19",
+        "20"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Subh two, Maghrib three, and each of the other three four: seventeen.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "سبع عشرة ركعة"
+      }
+    },
+    {
+      "id": "abu-hanifa-zuhr",
+      "prompt": "For Abu Hanifa, when does the time of Zuhr end?",
+      "options": [
+        "When a thing's shadow is twice its length",
+        "When a thing's shadow equals its length",
+        "At sunset"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Abu Hanifa says twice the length (not counting the noon shadow). His students Abu Yusuf and al-Shaybani say once, which is also the view of the other three Sunni manuals.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 0
+      }
+    },
+    {
+      "id": "shared-time",
+      "prompt": "Which school's manual treats the time from zawal to sunset as one time shared by Zuhr and Asr?",
+      "options": [
+        "Ja'fari",
+        "Hanafi",
+        "Maliki",
+        "Shafi'i",
+        "Hanbali"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For al-Muhaqqiq al-Hilli only the first and last few minutes belong to one prayer alone; the shadow limits others give are only the times of greater merit.",
+      "ref": {
+        "block": 5,
+        "position": 4,
+        "source": 0
+      }
+    },
+    {
+      "id": "hanafi-jam",
+      "prompt": "Does the Hanafi manual allow combining two prayers in the time of one?",
+      "options": [
+        "No, except for pilgrims at Arafa and Muzdalifa",
+        "Yes, when travelling",
+        "Yes, because of rain"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Abu Hanifa's reason: keeping each prayer in its own time is required by the texts, so the exception is limited to what the law itself brought.",
+      "ref": {
+        "block": 9,
+        "position": 0,
+        "source": 0
+      }
+    }
+  ]
+}

@@ -6,14 +6,200 @@
   "order": 2,
   "stage": "foundations",
   "title": "The disciplines of Islamic learning",
-  "summary": "Part of “Map of groups and disciplines” in Foundations.",
+  "summary": "The fields of Islamic scholarship (tafsir, readings, hadith sciences, usul al-fiqh, fiqh, kalam, Arabic, Sufism) as Ibn Khaldun lists them, and where each is in the app.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Muslim scholarship is divided into fields, each with its own books, methods and experts. The sections of this app follow those fields. A well-known description of them comes from the historian Ibn Khaldun (d. 808 AH), a Maliki judge, in the *Muqaddima* (the introduction to his history). He starts by dividing all sciences into two kinds:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "549",
+          "url": "https://shamela.ws/book/12320/547",
+          "quote": "العلوم التي يخوض فيها البشر ويتداولونها في الأمصار تحصيلا وتعليما هي على صنفين: صنف طبيعي للإنسان يهتدي إليه بفكره، وصنف نقلي يأخذه عمن وضعه",
+          "quoteTranslation": "The sciences that people engage in and pass on in the cities, learning and teaching them, are of two kinds: one natural to man, which he finds his way to by his own thinking, and one transmitted, which he takes from the one who laid it down."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The first kind is philosophy and the sciences that reason finds by itself. The religious sciences are the second, transmitted kind. Ibn Khaldun lists them in the order in which a scholar needs them to reach the law:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "550",
+          "url": "https://shamela.ws/book/12320/548",
+          "quote": "فلا بد من النظر بالكتاب ببيان ألفاظه أولا وهذا هو علم التفسير ثم بإسناد نقله وروايته إلى النبي صلى الله عليه وسلم الذي جاء به من عند الله واختلاف روايات القراء في قراءته وهذا هو علم القراءات ثم بإسناد السنة إلى صاحبها والكلام في الرواة الناقلين لها ومعرفة أحوالهم وعدالتهم ليقع الوثوق بأخبارهم بعلم ما يجب العمل بمقتضاه من ذلك، وهذه هي علوم الحديث. ثم لا بد في استنباط هذه الأحكام من أصولها من وجه قانوني يفيد العلم بكيفية هذا الاستنباط وهذا هو أصول الفقه. وبعد هذا تحصل الثمرة بمعرفة أحكام الله تعالى في أفعال المكلفين وهذا هو الفقه",
+          "quoteTranslation": "So the Book must be studied: first by explaining its words, and this is the science of tafsir; then by tracing its transmission back to the Prophet (God bless him and grant him peace), who brought it from God, together with the differences between the reciters' versions of how it is read, and this is the science of the readings (qira'at); then by tracing the Sunna back to the one it belongs to and discussing the narrators who passed it on, their circumstances and their probity, so that their reports can be trusted, through knowing which of them must be acted on: these are the hadith sciences. Then, to derive these rulings from their sources, there must be a rule-governed method that gives knowledge of how the derivation is done: this is usul al-fiqh. After this the fruit is reached, knowledge of God's rulings on the acts of those who are legally responsible: this is fiqh."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِلْمُ ٱلتَّفْسِير",
+        "transliteration": "ʿilm al-tafsīr",
+        "translation": "Quran interpretation"
+      },
+      "terms": [
+        "tafsir"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِلْمُ ٱلْقِرَاءَات",
+        "transliteration": "ʿilm al-qirāʾāt",
+        "translation": "the science of the Quran readings"
+      },
+      "terms": [
+        "qiraat"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عُلُومُ ٱلْحَدِيث",
+        "transliteration": "ʿulūm al-ḥadīth",
+        "translation": "the hadith sciences"
+      },
+      "terms": [
+        "ulum-al-hadith"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أُصُولُ ٱلْفِقْه",
+        "transliteration": "uṣūl al-fiqh",
+        "translation": "the principles (\"roots\") of jurisprudence"
+      },
+      "terms": [
+        "usul-al-fiqh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْفِقْه",
+        "transliteration": "al-fiqh",
+        "translation": "jurisprudence: the rulings themselves"
+      },
+      "terms": [
+        "fiqh"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Next to the law of bodily acts he puts the beliefs of the heart, and the discipline that defends them by argument:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "550",
+          "url": "https://shamela.ws/book/12320/548",
+          "quote": "ثم إن التكاليف منها بدني، ومنها قلبي، وهو المختص بالإيمان وما يجب أن يعتقد مما لا يعتقد. وهذه هي العقائد الإيمانية في الذات والصفات وأمور الحشر والنعيم والعذاب والقدر. والحجاج عن هذه بالأدلة العقلية هو علم الكلام",
+          "quoteTranslation": "Then, of the obligations, some are bodily and some belong to the heart: that is what concerns faith, what must be believed and what must not. These are the articles of faith about [God's] essence and attributes, the gathering [at the resurrection], bliss and punishment, and the decree. Arguing for them with rational proofs is the science of kalam."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِلْمُ ٱلْكَلَام",
+        "transliteration": "ʿilm al-kalām",
+        "translation": "theology by rational argument"
+      },
+      "terms": [
+        "kalam"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Before any of this come the sciences of Arabic:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "550",
+          "url": "https://shamela.ws/book/12320/548",
+          "quote": "ثم النظر في القرآن والحديث لا بد أن تتقدمه العلوم اللسانية لأنه متوقف عليها وهي أصناف. فمنها علم اللغة وعلم النحو وعلم البيان وعلم الآداب",
+          "quoteTranslation": "Then the study of the Quran and hadith must be preceded by the sciences of language, because it depends on them. They are of several kinds: lexicography, grammar, rhetoric (bayan) and literature (adab)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Later in the *Muqaddima* he adds Sufism (tasawwuf) as a religious science that took shape after the first generations, as the way of life of the early ascetics was written down as a discipline:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "611",
+          "url": "https://shamela.ws/book/12320/609",
+          "quote": "هذا العلم من العلوم الشرعية الحادثة في الملة وأصله أن طريقة هؤلاء القوم لم تزل عند سلف الأمة وكبارها من الصحابة والتابعين ومن بعدهم طريقة الحق والهداية",
+          "quoteTranslation": "This science is one of the religious sciences that arose within the community. Its root is that the way of these people had always been, among the early generations of the community and its leading figures, the Companions, the Successors and those after them, the way of truth and guidance."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلتَّصَوُّف",
+        "transliteration": "al-taṣawwuf",
+        "translation": "Sufism: the discipline of the inner life"
+      },
+      "terms": [
+        "tasawwuf"
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**Where these are in the app.** Quran, Quranic sciences (including the readings) and Tafsir are the green family. Hadith collections and Hadith sciences are amber. Fiqh and Usul al-fiqh are blue. Aqeedah (which covers kalam) is purple. Sira and History are red: Ibn Khaldun treats history as its own discipline, to which his whole book is an introduction. Arabic, Sects, Tasawwuf and the Library each have their own section."
+    },
+    {
+      "type": "text",
+      "markdown": "This is one Sunni scholar's map, written in the 8th century AH, and not every scholar agreed with it. Kalam in particular was rejected by some traditionalist scholars. The Hanbali jurist Ibn Qudama (d. 620 AH), in a book titled *The Prohibition of Reading the Books of Kalam*, writes of it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahrim-al-nazar",
+          "page": "42",
+          "url": "https://shamela.ws/book/6467/13",
+          "quote": "وهو علم الكلام الذي ذكرنا عن الأئمة رحمة الله عليهم ذمه وإفضاءه بصاحبه إلى الزندقة والبدعة وعدم الفلاح",
+          "quoteTranslation": "...that is, the science of kalam, which we have reported the imams (God have mercy on them) condemning, and [saying] that it leads the one who pursues it to heresy (zandaqa), innovation and failure."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "How each school regards kalam is part of the Aqeedah lessons, starting with **What is an aqeedah school?**."
     }
   ],
+  "terms": [
+    "tafsir",
+    "qiraat",
+    "ulum-al-hadith",
+    "usul-al-fiqh",
+    "fiqh",
+    "kalam",
+    "tasawwuf"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "Add a Shia account of the fields of learning (e.g. the hawza curriculum) from a Twelver source.",
+      "Add an Ash'ari or Maturidi defence of kalam next to Ibn Qudama's rejection."
+    ]
   }
 }

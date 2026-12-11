@@ -1,6 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/grid/rulings_grid.dart';
+import 'features/practice/practice_screen.dart';
+import 'features/quran/quran_data.dart';
+import 'features/quran/root_screen.dart';
+import 'features/practice/question.dart';
+import 'features/reading/reading_prefs.dart';
+import 'features/search/search_index.dart';
+import 'features/search/search_screen.dart';
+import 'features/review/review_store.dart';
+import 'features/review/review_widgets.dart';
 import 'screens/explore_screen.dart';
 import 'screens/onboarding_screen.dart';
 import 'screens/roadmap_screen.dart';
@@ -11,33 +21,94 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final content = ContentRepository();
   final track = Track();
-  await Future.wait([content.load(), track.load()]);
-  runApp(TeachingIslamApp(content: content, track: track));
+  final reading = ReadingPrefs();
+  final review = ReviewStore();
+  await Future.wait([content.load(), track.load(), reading.load(), review.load()]);
+  final bank = QuestionBank(content);
+  final grids = GridBank();
+  final search = SearchIndex(content);
+  await Future.wait([bank.load(), grids.load(), search.load()]);
+  final sync = ReviewSync(track: track, bank: bank, store: review);
+  await sync.sync();
+  runApp(TeachingIslamApp(
+      content: content, track: track, reading: reading, review: review, bank: bank, grids: grids, search: search));
 }
 
-class TeachingIslamApp extends StatelessWidget {
-  const TeachingIslamApp({super.key, required this.content, required this.track});
+class TeachingIslamApp extends StatefulWidget {
+  const TeachingIslamApp(
+      {super.key,
+      required this.content,
+      required this.track,
+      this.reading,
+      this.review,
+      this.bank,
+      this.grids,
+      this.search});
 
   final ContentRepository content;
   final Track track;
 
+  /// Reading preferences, review memory and questions. Tests may leave these out and
+  /// get empty ones.
+  final ReadingPrefs? reading;
+  final ReviewStore? review;
+  final QuestionBank? bank;
+  final GridBank? grids;
+  final SearchIndex? search;
+
+  @override
+  State<TeachingIslamApp> createState() => _TeachingIslamAppState();
+}
+
+class _TeachingIslamAppState extends State<TeachingIslamApp> {
+  late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
+  late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
+  late final GridBank _grids = widget.grids ?? GridBank();
+  final QuranData _quran = QuranData();
+  late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
+
   @override
   Widget build(BuildContext context) {
+    final app = MaterialApp(
+      builder: (context, child) {
+        final scale = ReadingScope.of(context).textScale;
+        if (scale == null) return child!;
+        return MediaQuery(
+          data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(scale)),
+          child: child!,
+        );
+      },
+      title: 'Learn Islam',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF475569),
+          surface: const Color(0xFFF8FAFC),
+        ),
+        scaffoldBackgroundColor: const Color(0xFFF8FAFC),
+      ),
+      home: const AppShell(),
+    );
     return ContentScope(
-      content: content,
+      content: widget.content,
       child: TrackScope(
-        track: track,
-        child: MaterialApp(
-          title: 'Learn Islam',
-          debugShowCheckedModeBanner: false,
-          theme: ThemeData(
-            colorScheme: ColorScheme.fromSeed(
-              seedColor: const Color(0xFF475569),
-              surface: const Color(0xFFF8FAFC),
+        track: widget.track,
+        child: ReadingScope(
+          prefs: _reading,
+          child: ReviewScope(
+            store: _review,
+            child: BankScope(
+              bank: _bank,
+              child: GridScope(
+                bank: _grids,
+                child: QuranScope(
+                  data: _quran,
+                  child: SearchScope(index: _search, child: app),
+                ),
+              ),
             ),
-            scaffoldBackgroundColor: const Color(0xFFF8FAFC),
           ),
-          home: const AppShell(),
         ),
       ),
     );
@@ -79,6 +150,12 @@ class _AppShellState extends State<AppShell> {
         title: Text(_tab == 0 ? 'My path' : 'Explore',
             style: const TextStyle(fontWeight: FontWeight.w700)),
         actions: [
+          IconButton(
+            tooltip: 'Search',
+            icon: const Icon(Icons.search),
+            onPressed: () => Navigator.of(context)
+                .push(MaterialPageRoute<void>(builder: (_) => const SearchScreen())),
+          ),
           IconButton(
             tooltip: 'Settings',
             icon: const Icon(Icons.settings_outlined),
