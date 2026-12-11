@@ -175,6 +175,30 @@ void main() {
       expect(steps.any((s) => s.lessonId == 'aqeedah.schools.4'), isTrue, reason: 'Mu\'tazili lesson on Sunni path');
     });
 
+    test('a learner who keeps comparing sees every school lesson but no school choices', () {
+      final t = Track()
+        ..muslim = 'no'
+        ..setFamily('other');
+      final steps = buildRoadmap(repo.roadmap, t).expand((v) => v.steps).toList();
+      for (final id in ['aqeedah.schools.1', 'aqeedah.schools.5', 'fiqh.madhabs.1', 'fiqh.madhabs.6',
+          'hadith-collections.sunni.1', 'hadith-collections.shia.1', 'sects.shia-branches.1']) {
+        expect(steps.any((s) => s.lessonId == id), isTrue, reason: id);
+      }
+      final made = steps.map((s) => s.choice).whereType<String>().toSet();
+      expect(made.intersection({'madhab', 'aqeedah', 'branch', 'sufism'}), isEmpty);
+      final ids = steps.map((s) => s.lessonId).whereType<String>().toList();
+      expect(ids.indexOf('aqeedah.schools.1'), lessThan(ids.indexOf('aqeedah.schools.5')),
+          reason: 'Sunni first, then Shia');
+    });
+
+    test('for a Twelver, "only my school" keeps the rows tagged Twelver', () {
+      final t = Track()..setBranch('twelver');
+      expect(t.matchScore(const Group(tradition: 'twelver')), greaterThanOrEqualTo(2));
+      expect(t.matchScore(const Group(tradition: 'sunni')), 0);
+      final s = Track()..setFamily('sunni');
+      expect(s.matchScore(const Group(tradition: 'sunni')), 1);
+    });
+
     test('a Twelver gets no Sunni school choices, but the marja\' lesson', () {
       final t = Track()
         ..muslim = 'yes'

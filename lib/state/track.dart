@@ -130,7 +130,9 @@ class Track extends ChangeNotifier {
   /// How closely a group matches this learner: higher is listed first.
   int matchScore(Group g) {
     var score = 0;
-    if (g.tradition != null && g.tradition == tradition) score += 1;
+    // A Shia branch fixes both school of law and theology, so matching it counts
+    // as much as matching a Sunni learner's madhab or aqeedah.
+    if (g.tradition != null && g.tradition == tradition) score += branchSchools.containsKey(tradition) ? 2 : 1;
     if (g.madhab != null && g.madhab == madhab) score += 2;
     if (g.aqeedah != null && g.aqeedah == aqeedah) score += 2;
     return score;
