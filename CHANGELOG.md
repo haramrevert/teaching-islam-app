@@ -30,6 +30,9 @@ an APK on the GitHub Releases page.
 - "Quran, sunna, consensus and analogy": al-Shafi'i's four sources (al-Risala), al-Muhaqqiq al-Hilli's
   Twelver list with reason in place of analogy (al-Mu'tabar), Ibn Hazm's rejection of analogy and
   al-Hadi's conditional acceptance.
+- "How each madhab ranks its sources": Abu Hanifa (Tarikh Baghdad), Malik (Ibn Khaldun, Ibn al-Qayyim),
+  al-Shafi'i (al-Risala), Ahmad's five principles (I'lam al-Muwaqqi'in) and al-Kulayni's rules for
+  conflicting Twelver reports (al-Kafi introduction).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
