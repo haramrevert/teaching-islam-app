@@ -84,6 +84,9 @@ an APK on the GitHub Releases page.
 - "Khawarij, Murji'a and Mu'tazila": what each said about the grave sinner, from al-Shahrastani's al-Milal,
   the Mu'tazili Sharh al-Usul al-Khamsa, the Ibadi al-Warjalani and al-Tahawi's creed, with both stories
   of how the Mu'tazila got their name.
+- "How the schools read God's attributes": whether God knows by a knowledge beside His essence (al-Juwayni,
+  Sharh al-Usul al-Khamsa, al-Saduq) and how eight voices read Q 20:5, from Ibn Qudama and Ibn Taymiyya to
+  al-Maturidi, the Mu'tazila, al-Saduq and the Ibadi al-Warjalani.
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
   sections, with Ibn Qudama's rejection of kalam.
 - "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the
