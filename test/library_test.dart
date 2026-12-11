@@ -21,7 +21,8 @@ void main() {
   });
 
   test('school filters match combined labels', () {
-    Book b(String? school) => Book(id: 'x', title: 'x', author: 'x', school: school);
+    Book b(String? school) =>
+        Book(id: 'x', title: 'x', author: 'x', school: school);
     expect(matchesFilter(b("Shafi'i, Ash'ari"), "Shafi'i"), isTrue);
     expect(matchesFilter(b("Shafi'i, Ash'ari"), 'Creed'), isTrue);
     expect(matchesFilter(b('Twelver'), 'Shia'), isTrue);
@@ -29,15 +30,25 @@ void main() {
     expect(matchesFilter(b('Hanafi'), 'Other'), isFalse);
   });
 
-  test('every book the lessons quote is in books.json, and al-Hidaya is found', () async {
-    final content = ContentRepository();
-    await content.load();
-    final uses = bookUses(content);
-    expect(uses['al-hidaya']!.map((u) => u.lessonId), contains('fiqh.purity.1'));
-    for (final id in uses.keys) {
-      expect(content.books.containsKey(id), isTrue, reason: '$id is quoted but has no record');
-    }
-  });
+  test(
+    'every book the lessons quote is in books.json, and al-Hidaya is found',
+    () async {
+      final content = ContentRepository();
+      await content.load();
+      final uses = bookUses(content);
+      expect(
+        uses['al-hidaya']!.map((u) => u.lessonId),
+        contains('fiqh.purity.1'),
+      );
+      for (final id in uses.keys) {
+        expect(
+          content.books.containsKey(id),
+          isTrue,
+          reason: '$id is quoted but has no record',
+        );
+      }
+    },
+  );
 
   testWidgets('pick two books and see them side by side', (tester) async {
     SharedPreferences.setMockInitialValues({});
@@ -62,7 +73,9 @@ void main() {
     await tester.tap(find.text('Compare'));
     await tester.pumpAndSettle();
     final hidaya = content.books['al-hidaya']!.title;
-    final mabsut = content.books.values.firstWhere((b) => b.author.contains('Sarakhsi')).title;
+    final mabsut = content.books.values
+        .firstWhere((b) => b.author.contains('Sarakhsi'))
+        .title;
     await tester.tap(find.text(hidaya));
     await tester.pump();
     await tester.tap(find.text(mabsut));
@@ -80,18 +93,21 @@ void main() {
     expect(centuryOf(301), 4);
   });
 
-  test('timeline: oldest first, one entry per author, fields from the lessons', () async {
-    final content = ContentRepository();
-    await content.load();
-    final t = buildTimeline(content);
-    for (var i = 1; i < t.length; i++) {
-      expect(t[i].died, greaterThanOrEqualTo(t[i - 1].died));
-    }
-    final sarakhsi = t.where((e) => e.author == 'al-Sarakhsi').toList();
-    expect(sarakhsi, hasLength(1));
-    expect(sarakhsi.single.books.length, 2); // al-Mabsut and Usul al-Sarakhsi
-    expect(sarakhsi.single.sectionQuotes.keys, contains('fiqh'));
-  });
+  test(
+    'timeline: oldest first, one entry per author, fields from the lessons',
+    () async {
+      final content = ContentRepository();
+      await content.load();
+      final t = buildTimeline(content);
+      for (var i = 1; i < t.length; i++) {
+        expect(t[i].died, greaterThanOrEqualTo(t[i - 1].died));
+      }
+      final sarakhsi = t.where((e) => e.author == 'al-Sarakhsi').toList();
+      expect(sarakhsi, hasLength(1));
+      expect(sarakhsi.single.books.length, 2); // al-Mabsut and Usul al-Sarakhsi
+      expect(sarakhsi.single.sectionQuotes.keys, contains('fiqh'));
+    },
+  );
 
   testWidgets('the timeline filters by field', (tester) async {
     tester.view.physicalSize = const Size(2400, 1600);
@@ -110,7 +126,9 @@ void main() {
     expect(find.textContaining('$all scholars'), findsOneWidget);
     await tester.tap(find.text(content.section('fiqh').short));
     await tester.pumpAndSettle();
-    final fiqh = buildTimeline(content).where((e) => e.sectionQuotes.containsKey('fiqh')).length;
+    final fiqh = buildTimeline(content)
+        .where((e) => e.sectionQuotes.containsKey('fiqh'))
+        .length;
     expect(fiqh, lessThan(all));
     expect(find.textContaining('$fiqh scholars'), findsOneWidget);
   });

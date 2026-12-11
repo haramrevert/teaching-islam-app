@@ -21,7 +21,11 @@ class _Question {
   final List<Option> options;
 }
 
-const _notSure = Option('unsure', 'Not sure yet', 'You can choose later, on your path.');
+const _notSure = Option(
+  'unsure',
+  'Not sure yet',
+  'You can choose later, on your path.',
+);
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
   final Map<String, String> _answers = {};
@@ -35,40 +39,77 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       if (_answers['tradition'] == 'sunni') flow.addAll(['aqeedah', 'madhab']);
     }
     flow.add('knowledge');
-    final hasMadhab = (_answers['madhab'] != null && _answers['madhab'] != 'unsure') ||
+    final hasMadhab =
+        (_answers['madhab'] != null && _answers['madhab'] != 'unsure') ||
         (_answers['branch'] != null && _answers['branch'] != 'unsure');
     if (hasMadhab) flow.add('rulingsView');
     return flow;
   }
 
   _Question _question(String id) => switch (id) {
-        'muslim' => const _Question('Are you Muslim?', 'This only shapes where your path starts. Nothing leaves your phone.', [
-            Option('yes', 'Yes', ''),
-            Option('no', 'No', ''),
-            Option('skip', 'Prefer not to say', ''),
-          ]),
-        'tradition' => const _Question('Which tradition do you follow?', 'If you already follow one, your path skips that choice.', [
-            Option('sunni', 'Sunni', ''),
-            Option('shia', 'Shia', ''),
-            Option('other', 'Another group, or none in particular', ''),
-            _notSure,
-          ]),
-        'branch' => _Question('Which Shia branch?', 'Your branch also sets your school of law and theology.', [...branchOptions, _notSure]),
-        'aqeedah' => _Question('Do you follow an aqeedah school?', 'Your school of theology.', [...sunniAqeedahOptions, _notSure]),
-        'madhab' => _Question('Do you follow a madhab?', 'Your school of law.', [...sunniMadhabOptions, _notSure]),
-        'knowledge' => const _Question('How much do you already know about Islam?', 'Lessons you probably know are marked optional, not removed.', [
-            Option('new', 'Little or nothing', 'Start from the very beginning.'),
-            Option('basics', 'The basics', 'Belief, prayer, fasting and the main groups are familiar.'),
-            Option('advanced', 'A lot', 'I have studied the sources or a madhab before.'),
-          ]),
-        'rulingsView' => _Question('How should rulings be shown?', choices['rulingsView']!.intro, choices['rulingsView']!.options(Track())),
-        _ => throw ArgumentError(id),
-      };
+    'muslim' => const _Question(
+      'Are you Muslim?',
+      'This only shapes where your path starts. Nothing leaves your phone.',
+      [
+        Option('yes', 'Yes', ''),
+        Option('no', 'No', ''),
+        Option('skip', 'Prefer not to say', ''),
+      ],
+    ),
+    'tradition' => const _Question(
+      'Which tradition do you follow?',
+      'If you already follow one, your path skips that choice.',
+      [
+        Option('sunni', 'Sunni', ''),
+        Option('shia', 'Shia', ''),
+        Option('other', 'Another group, or none in particular', ''),
+        _notSure,
+      ],
+    ),
+    'branch' => _Question(
+      'Which Shia branch?',
+      'Your branch also sets your school of law and theology.',
+      [...branchOptions, _notSure],
+    ),
+    'aqeedah' => _Question(
+      'Do you follow an aqeedah school?',
+      'Your school of theology.',
+      [...sunniAqeedahOptions, _notSure],
+    ),
+    'madhab' => _Question('Do you follow a madhab?', 'Your school of law.', [
+      ...sunniMadhabOptions,
+      _notSure,
+    ]),
+    'knowledge' => const _Question(
+      'How much do you already know about Islam?',
+      'Lessons you probably know are marked optional, not removed.',
+      [
+        Option('new', 'Little or nothing', 'Start from the very beginning.'),
+        Option(
+          'basics',
+          'The basics',
+          'Belief, prayer, fasting and the main groups are familiar.',
+        ),
+        Option(
+          'advanced',
+          'A lot',
+          'I have studied the sources or a madhab before.',
+        ),
+      ],
+    ),
+    'rulingsView' => _Question(
+      'How should rulings be shown?',
+      choices['rulingsView']!.intro,
+      choices['rulingsView']!.options(Track()),
+    ),
+    _ => throw ArgumentError(id),
+  };
 
   Future<void> _finish() async {
     final t = TrackScope.of(context);
     final flow = _flow;
-    String? a(String k) => !flow.contains(k) || _answers[k] == 'unsure' ? null : _answers[k];
+    String? a(String k) =>
+        !flow.contains(k) || _answers[k] == 'unsure' ? null : _answers[k];
     t.muslim = _answers['muslim'];
     t.knowledge = _answers['knowledge'] ?? 'new';
     final tradition = a('tradition');
@@ -111,48 +152,72 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 24, 20, 32),
           children: [
-            Text('Question ${_index + 1} of $count',
-                style: const TextStyle(fontSize: 13, color: Color(0xFF64748B))),
+            Text(
+              'Question ${_index + 1} of $count',
+              style: const TextStyle(fontSize: 13, color: Color(0xFF64748B)),
+            ),
             const SizedBox(height: 8),
-            Text(q.title, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700)),
+            Text(
+              q.title,
+              style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700),
+            ),
             const SizedBox(height: 6),
-            Text(q.help, style: const TextStyle(fontSize: 14, height: 1.5, color: Color(0xFF475569))),
+            Text(
+              q.help,
+              style: const TextStyle(
+                fontSize: 14,
+                height: 1.5,
+                color: Color(0xFF475569),
+              ),
+            ),
             const SizedBox(height: 16),
             RadioGroup<String>(
               groupValue: picked,
               onChanged: (v) => setState(() => _answers[id] = v!),
-              child: Column(children: [
-                for (final o in q.options)
-                  Card(
-                    elevation: 0,
-                    color: Colors.white,
-                    margin: const EdgeInsets.only(bottom: 8),
-                    child: RadioListTile<String>(
-                      value: o.id,
-                      title: Text(o.label, style: const TextStyle(fontWeight: FontWeight.w600)),
-                      subtitle: o.description.isEmpty ? null : Text(o.description),
+              child: Column(
+                children: [
+                  for (final o in q.options)
+                    Card(
+                      elevation: 0,
+                      color: Colors.white,
+                      margin: const EdgeInsets.only(bottom: 8),
+                      child: RadioListTile<String>(
+                        value: o.id,
+                        title: Text(
+                          o.label,
+                          style: const TextStyle(fontWeight: FontWeight.w600),
+                        ),
+                        subtitle: o.description.isEmpty
+                            ? null
+                            : Text(o.description),
+                      ),
                     ),
-                  ),
-              ]),
+                ],
+              ),
             ),
             const SizedBox(height: 16),
-            Row(children: [
-              if (_index > 0)
-                TextButton(onPressed: () => setState(() => _index--), child: const Text('Back')),
-              const Spacer(),
-              FilledButton(
-                onPressed: picked == null
-                    ? null
-                    : () {
-                        if (last) {
-                          _finish();
-                        } else {
-                          setState(() => _index++);
-                        }
-                      },
-                child: Text(last ? 'Start my path' : 'Next'),
-              ),
-            ]),
+            Row(
+              children: [
+                if (_index > 0)
+                  TextButton(
+                    onPressed: () => setState(() => _index--),
+                    child: const Text('Back'),
+                  ),
+                const Spacer(),
+                FilledButton(
+                  onPressed: picked == null
+                      ? null
+                      : () {
+                          if (last) {
+                            _finish();
+                          } else {
+                            setState(() => _index++);
+                          }
+                        },
+                  child: Text(last ? 'Start my path' : 'Next'),
+                ),
+              ],
+            ),
           ],
         ),
       ),

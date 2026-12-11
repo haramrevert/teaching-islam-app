@@ -1,6 +1,7 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show AssetBundle, AssetManifest, rootBundle;
+import 'package:flutter/services.dart'
+    show AssetBundle, AssetManifest, rootBundle;
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/content_repository.dart';
@@ -14,7 +15,13 @@ const _line = Color(0xFFE2E8F0);
 
 /// One cell: what a school's manual says about one item.
 class GridCell {
-  const GridCell({required this.verdict, this.source, this.block, this.note, this.find});
+  const GridCell({
+    required this.verdict,
+    this.source,
+    this.block,
+    this.note,
+    this.find,
+  });
 
   factory GridCell.fromJson(Map<String, dynamic> json) => GridCell(
     verdict: json['v'] as String,
@@ -72,7 +79,9 @@ class RulingsGrid {
     title: json['title'] as String,
     note: json['note'] as String?,
     schools: (json['schools'] as List).cast<String>(),
-    rows: (json['rows'] as List).map((r) => GridRow.fromJson(r as Map<String, dynamic>)).toList(),
+    rows: (json['rows'] as List)
+        .map((r) => GridRow.fromJson(r as Map<String, dynamic>))
+        .toList(),
     labels: ((json['labels'] as Map?) ?? const {}).cast<String, String>(),
   );
 
@@ -90,7 +99,8 @@ class RulingsGrid {
   /// What each mark means for this topic, e.g. 'yes' -> 'Breaks wudu'.
   final Map<String, String> labels;
 
-  String label(String verdict) => labels[verdict] ?? _verdictLong[verdict] ?? verdict;
+  String label(String verdict) =>
+      labels[verdict] ?? _verdictLong[verdict] ?? verdict;
 
   /// The quote behind a cell: from the school's position in a positions block, or from a
   /// block's `sources`.
@@ -99,14 +109,16 @@ class RulingsGrid {
     if (cell.source == null || at >= lesson.blocks.length) return null;
     final b = lesson.blocks[at];
     if (b['positions'] == null) {
-      final sources = ((b['sources'] as List?) ?? const []).cast<Map<String, dynamic>>();
+      final sources = ((b['sources'] as List?) ?? const [])
+          .cast<Map<String, dynamic>>();
       return cell.source! < sources.length ? sources[cell.source!] : null;
     }
     final positions = (b['positions'] as List).cast<Map<String, dynamic>>();
     for (final p in positions) {
       final held = (p['heldBy'] as List).cast<Map<String, dynamic>>();
       if (held.any((g) => g['madhab'] == school)) {
-        final evidence = ((p['evidence'] as List?) ?? const []).cast<Map<String, dynamic>>();
+        final evidence = ((p['evidence'] as List?) ?? const [])
+            .cast<Map<String, dynamic>>();
         return cell.source! < evidence.length ? evidence[cell.source!] : null;
       }
     }
@@ -222,14 +234,20 @@ class _RulingsGridViewState extends State<RulingsGridView> {
       showDragHandle: true,
       builder: (c) => SafeArea(
         child: ConstrainedBox(
-          constraints: BoxConstraints(maxHeight: MediaQuery.of(c).size.height * 0.8),
+          constraints: BoxConstraints(
+            maxHeight: MediaQuery.of(c).size.height * 0.8,
+          ),
           child: ListView(
             shrinkWrap: true,
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
             children: [
               Text(
                 '${schoolNames[school] ?? school} · ${row.label}',
-                style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: _ink),
+                style: const TextStyle(
+                  fontSize: 17,
+                  fontWeight: FontWeight.w700,
+                  color: _ink,
+                ),
               ),
               const SizedBox(height: 6),
               Row(
@@ -238,13 +256,24 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   const SizedBox(width: 8),
                   Text(
                     widget.grid.label(cell.verdict),
-                    style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: _ink),
+                    style: const TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w600,
+                      color: _ink,
+                    ),
                   ),
                 ],
               ),
               if (cell.note != null) ...[
                 const SizedBox(height: 8),
-                Text(cell.note!, style: const TextStyle(fontSize: 15, height: 1.5, color: _ink)),
+                Text(
+                  cell.note!,
+                  style: const TextStyle(
+                    fontSize: 15,
+                    height: 1.5,
+                    color: _ink,
+                  ),
+                ),
               ],
               if (citation != null) ...[
                 const SizedBox(height: 12),
@@ -286,7 +315,11 @@ class _RulingsGridViewState extends State<RulingsGridView> {
         children: [
           Text(
             grid.title,
-            style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: _ink),
+            style: const TextStyle(
+              fontSize: 16,
+              fontWeight: FontWeight.w700,
+              color: _ink,
+            ),
           ),
           const SizedBox(height: 2),
           const Text(
@@ -304,7 +337,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   children: [
                     _Mark(verdict: v, color: color, small: true),
                     const SizedBox(width: 4),
-                    Text(grid.label(v), style: const TextStyle(fontSize: 12, color: _muted)),
+                    Text(
+                      grid.label(v),
+                      style: const TextStyle(fontSize: 12, color: _muted),
+                    ),
                   ],
                 ),
             ],
@@ -313,7 +349,8 @@ class _RulingsGridViewState extends State<RulingsGridView> {
           Table(
             columnWidths: {
               0: const FlexColumnWidth(2.4),
-              for (var i = 1; i <= columns.length; i++) i: const FlexColumnWidth(1),
+              for (var i = 1; i <= columns.length; i++)
+                i: const FlexColumnWidth(1),
             },
             defaultVerticalAlignment: TableCellVerticalAlignment.middle,
             children: [
@@ -351,7 +388,11 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                       padding: const EdgeInsets.symmetric(vertical: 8),
                       child: Text(
                         row.label,
-                        style: const TextStyle(fontSize: 13, height: 1.3, color: _ink),
+                        style: const TextStyle(
+                          fontSize: 13,
+                          height: 1.3,
+                          color: _ink,
+                        ),
                       ),
                     ),
                     for (final s in columns)
@@ -384,7 +425,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
           ),
           if (grid.note != null) ...[
             const SizedBox(height: 8),
-            Text(grid.note!, style: const TextStyle(fontSize: 12, height: 1.4, color: _muted)),
+            Text(
+              grid.note!,
+              style: const TextStyle(fontSize: 12, height: 1.4, color: _muted),
+            ),
           ],
           if (canFilter && widget.track.onlyMine)
             Align(
@@ -392,7 +436,9 @@ class _RulingsGridViewState extends State<RulingsGridView> {
               child: TextButton(
                 style: TextButton.styleFrom(foregroundColor: color),
                 onPressed: () => setState(() => _showAll = !_showAll),
-                child: Text(_showAll ? 'Show only my school' : 'Show the other schools'),
+                child: Text(
+                  _showAll ? 'Show only my school' : 'Show the other schools',
+                ),
               ),
             ),
         ],
@@ -419,7 +465,10 @@ class _Mark extends StatelessWidget {
         child: Text(
           text,
           textAlign: TextAlign.center,
-          style: TextStyle(fontSize: small ? 13 : 16, color: const Color(0xFF94A3B8)),
+          style: TextStyle(
+            fontSize: small ? 13 : 16,
+            color: const Color(0xFF94A3B8),
+          ),
         ),
       );
     }
@@ -431,14 +480,19 @@ class _Mark extends StatelessWidget {
       decoration: BoxDecoration(
         shape: BoxShape.circle,
         color: filled ? color : Colors.white,
-        border: Border.all(color: verdict == 'no' ? const Color(0xFF64748B) : color, width: 1.5),
+        border: Border.all(
+          color: verdict == 'no' ? const Color(0xFF64748B) : color,
+          width: 1.5,
+        ),
       ),
       child: Text(
         text,
         style: TextStyle(
           fontSize: small ? 8.5 : 11,
           fontWeight: FontWeight.w700,
-          color: filled ? Colors.white : (verdict == 'no' ? const Color(0xFF475569) : color),
+          color: filled
+              ? Colors.white
+              : (verdict == 'no' ? const Color(0xFF475569) : color),
         ),
       ),
     );

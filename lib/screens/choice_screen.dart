@@ -36,24 +36,36 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
-          Text(_def.intro, style: const TextStyle(fontSize: 15, height: 1.5, color: Color(0xFF334155))),
+          Text(
+            _def.intro,
+            style: const TextStyle(
+              fontSize: 15,
+              height: 1.5,
+              color: Color(0xFF334155),
+            ),
+          ),
           const SizedBox(height: 12),
           RadioGroup<String>(
             groupValue: _picked,
             onChanged: (v) => setState(() => _picked = v),
-            child: Column(children: [
-              for (final o in _def.options(track))
-                Card(
-                  elevation: 0,
-                  color: Colors.white,
-                  margin: const EdgeInsets.only(bottom: 8),
-                  child: RadioListTile<String>(
-                    value: o.id,
-                    title: Text(o.label, style: const TextStyle(fontWeight: FontWeight.w600)),
-                    subtitle: Text(o.description),
+            child: Column(
+              children: [
+                for (final o in _def.options(track))
+                  Card(
+                    elevation: 0,
+                    color: Colors.white,
+                    margin: const EdgeInsets.only(bottom: 8),
+                    child: RadioListTile<String>(
+                      value: o.id,
+                      title: Text(
+                        o.label,
+                        style: const TextStyle(fontWeight: FontWeight.w600),
+                      ),
+                      subtitle: Text(o.description),
+                    ),
                   ),
-                ),
-            ]),
+              ],
+            ),
           ),
           if (note != null)
             Container(
@@ -63,7 +75,10 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
                 color: const Color(0xFFF3E8FD),
                 borderRadius: BorderRadius.circular(10),
               ),
-              child: Text(note, style: const TextStyle(fontSize: 13, height: 1.5)),
+              child: Text(
+                note,
+                style: const TextStyle(fontSize: 13, height: 1.5),
+              ),
             ),
           const SizedBox(height: 16),
           FilledButton(

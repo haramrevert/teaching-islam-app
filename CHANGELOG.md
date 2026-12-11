@@ -38,6 +38,7 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- All Dart code is formatted with `dart format`, and the build check now keeps it that way (no code changes).
 - Every pull request is checked against the written conventions (CONTRIBUTING.md): branch name, title,
   description, CHANGELOG line, and files that must not be committed. New Dart files must be formatted, and a few more
   code rules apply (all already met by the existing code).

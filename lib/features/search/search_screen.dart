@@ -80,7 +80,11 @@ class _SearchScreenState extends State<SearchScreen> {
               child: Text(
                 'Type a word in English, in transliteration or in Arabic. '
                 'Spelling does not have to match: wudu, wudhu and وضوء find the same lessons.',
-                style: TextStyle(fontSize: 15, height: 1.5, color: Color(0xFF475569)),
+                style: TextStyle(
+                  fontSize: 15,
+                  height: 1.5,
+                  color: Color(0xFF475569),
+                ),
               ),
             )
           else if (hits.isEmpty)
@@ -110,7 +114,8 @@ class _SearchScreenState extends State<SearchScreen> {
                       borderRadius: BorderRadius.circular(12),
                       onTap: () => Navigator.of(context).push(
                         MaterialPageRoute<void>(
-                          builder: (_) => LessonScreen(section: section, lesson: lesson),
+                          builder: (_) =>
+                              LessonScreen(section: section, lesson: lesson),
                         ),
                       ),
                       child: Padding(
@@ -119,7 +124,10 @@ class _SearchScreenState extends State<SearchScreen> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Container(
-                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8,
+                                vertical: 2,
+                              ),
                               decoration: BoxDecoration(
                                 color: section.tint,
                                 borderRadius: BorderRadius.circular(999),
@@ -136,19 +144,28 @@ class _SearchScreenState extends State<SearchScreen> {
                             const SizedBox(height: 4),
                             Text(
                               lesson.title,
-                              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+                              style: const TextStyle(
+                                fontSize: 15,
+                                fontWeight: FontWeight.w600,
+                              ),
                             ),
                             if (lesson.isPlaceholder)
                               const Text(
                                 'Not written yet',
-                                style: TextStyle(fontSize: 13, color: Color(0xFF475569)),
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  color: Color(0xFF475569),
+                                ),
                               )
                             else if (h.snippet != null)
                               Text(
                                 h.snippet!,
                                 maxLines: 2,
                                 overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(fontSize: 13, color: Color(0xFF475569)),
+                                style: const TextStyle(
+                                  fontSize: 13,
+                                  color: Color(0xFF475569),
+                                ),
                               ),
                           ],
                         ),
@@ -174,7 +191,11 @@ class _Heading extends StatelessWidget {
     padding: const EdgeInsets.fromLTRB(4, 16, 4, 8),
     child: Text(
       text,
-      style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: Color(0xFF475569)),
+      style: const TextStyle(
+        fontSize: 13,
+        fontWeight: FontWeight.w700,
+        color: Color(0xFF475569),
+      ),
     ),
   );
 }
@@ -193,9 +214,9 @@ class _WordTile extends StatelessWidget {
       margin: const EdgeInsets.only(bottom: 8),
       child: InkWell(
         borderRadius: BorderRadius.circular(12),
-        onTap: () =>
-            Navigator.of(context)
-                .push(MaterialPageRoute<void>(builder: (_) => WordScreen(termId: term.id))),
+        onTap: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => WordScreen(termId: term.id)),
+        ),
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: Column(

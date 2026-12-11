@@ -26,27 +26,44 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('reading settings', () {
-    const phrase = {'arabic': 'سلام', 'transliteration': 'salām', 'translation': 'peace'};
+    const phrase = {
+      'arabic': 'سلام',
+      'transliteration': 'salām',
+      'translation': 'peace',
+    };
 
     double arabicFontSize(WidgetTester tester) =>
         tester.widget<Text>(find.text('سلام')).style!.fontSize!;
 
-    testWidgets('Arabic lines grow with the Arabic size setting, English does not', (tester) async {
-      SharedPreferences.setMockInitialValues({});
-      final prefs = ReadingPrefs();
-      await tester.pumpWidget(ReadingScope(
-        prefs: prefs,
-        child: const MaterialApp(home: Scaffold(body: ArabicTriad(phrase: phrase))),
-      ));
-      final before = arabicFontSize(tester);
-      final englishBefore = tester.widget<Text>(find.text('peace')).style!.fontSize;
+    testWidgets(
+      'Arabic lines grow with the Arabic size setting, English does not',
+      (tester) async {
+        SharedPreferences.setMockInitialValues({});
+        final prefs = ReadingPrefs();
+        await tester.pumpWidget(
+          ReadingScope(
+            prefs: prefs,
+            child: const MaterialApp(
+              home: Scaffold(body: ArabicTriad(phrase: phrase)),
+            ),
+          ),
+        );
+        final before = arabicFontSize(tester);
+        final englishBefore = tester
+            .widget<Text>(find.text('peace'))
+            .style!
+            .fontSize;
 
-      await tester.runAsync(() => prefs.setArabicScale(1.5));
-      await tester.pump();
+        await tester.runAsync(() => prefs.setArabicScale(1.5));
+        await tester.pump();
 
-      expect(arabicFontSize(tester), closeTo(before * 1.5, 0.01));
-      expect(tester.widget<Text>(find.text('peace')).style!.fontSize, englishBefore);
-    });
+        expect(arabicFontSize(tester), closeTo(before * 1.5, 0.01));
+        expect(
+          tester.widget<Text>(find.text('peace')).style!.fontSize,
+          englishBefore,
+        );
+      },
+    );
 
     testWidgets('settings are saved and loaded again', (tester) async {
       SharedPreferences.setMockInitialValues({});
@@ -65,22 +82,29 @@ void main() {
       });
     });
 
-    testWidgets('the reading screen shows a three-line preview and both controls', (tester) async {
-      SharedPreferences.setMockInitialValues({});
-      final prefs = ReadingPrefs();
-      await tester.pumpWidget(ReadingScope(
-        prefs: prefs,
-        child: const MaterialApp(home: ReadingScreen()),
-      ));
-      expect(find.text('ashhadu an lā ilāha illā-llāh'), findsOneWidget);
-      expect(find.text('Arabic size'), findsOneWidget);
-      expect(find.text('Text size'), findsNothing);
+    testWidgets(
+      'the reading screen shows a three-line preview and both controls',
+      (tester) async {
+        SharedPreferences.setMockInitialValues({});
+        final prefs = ReadingPrefs();
+        await tester.pumpWidget(
+          ReadingScope(
+            prefs: prefs,
+            child: const MaterialApp(home: ReadingScreen()),
+          ),
+        );
+        expect(find.text('ashhadu an lā ilāha illā-llāh'), findsOneWidget);
+        expect(find.text('Arabic size'), findsOneWidget);
+        expect(find.text('Text size'), findsNothing);
 
-      await tester.tap(find.byType(Switch));
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
-      await tester.pump();
-      expect(find.text('Text size'), findsOneWidget);
-    });
+        await tester.tap(find.byType(Switch));
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 20)),
+        );
+        await tester.pump();
+        expect(find.text('Text size'), findsOneWidget);
+      },
+    );
   });
 
   group('check yourself', () {
@@ -96,24 +120,45 @@ void main() {
         expect(f.uri.pathSegments.last, '$lessonId.json');
         final lesson = await repo.lesson(lessonId);
         final ids = <String>{};
-        for (final raw in (json['questions'] as List).cast<Map<String, dynamic>>()) {
+        for (final raw
+            in (json['questions'] as List).cast<Map<String, dynamic>>()) {
           final q = Question.fromJson(lessonId, raw);
           expect(ids.add(q.id), isTrue, reason: 'duplicate ${q.id}');
           expect(q.options.length, greaterThanOrEqualTo(2), reason: q.id);
-          expect(q.options.toSet().length, q.options.length, reason: '${q.id} repeats an option');
+          expect(
+            q.options.toSet().length,
+            q.options.length,
+            reason: '${q.id} repeats an option',
+          );
           expect(q.answers, isNotEmpty, reason: q.id);
-          expect(q.answers.every((a) => a >= 0 && a < q.options.length), isTrue, reason: q.id);
-          expect(q.multiple, q.answers.length > 1, reason: '${q.id}: "multiple" must match the answers');
+          expect(
+            q.answers.every((a) => a >= 0 && a < q.options.length),
+            isTrue,
+            reason: q.id,
+          );
+          expect(
+            q.multiple,
+            q.answers.length > 1,
+            reason: '${q.id}: "multiple" must match the answers',
+          );
           expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
           if (raw['ref'] != null) {
             final c = q.ref!.citationIn(lesson);
             expect(c, isNotNull, reason: '${q.id} points at nothing');
-            expect(c!['quote'] ?? c['url'], isNotNull, reason: '${q.id} points at a citation with no quote');
+            expect(
+              c!['quote'] ?? c['url'],
+              isNotNull,
+              reason: '${q.id} points at a citation with no quote',
+            );
             final find = (raw['ref'] as Map)['find'] as String?;
             if (find != null) {
               final text = '${c['quote'] ?? ''}${c['quoteTranslation'] ?? ''}';
-              expect(text.contains(find), isTrue,
-                  reason: '${q.id}: the lesson changed and the quote moved; rebuild the checks');
+              expect(
+                text.contains(find),
+                isTrue,
+                reason:
+                    '${q.id}: the lesson changed and the quote moved; rebuild the checks',
+              );
             }
           }
         }
@@ -137,71 +182,91 @@ void main() {
       expect(bank.byId('q:no.such.lesson:x'), isNull);
     });
 
-    testWidgets('a lesson with questions offers a check, and answers are scored', (tester) async {
-      SharedPreferences.setMockInitialValues({});
-      final content = ContentRepository();
-      final track = Track()
-        ..muslim = 'yes'
-        ..knowledge = 'new';
-      final review = ReviewStore();
-      late QuestionBank bank;
-      await tester.runAsync(() async {
-        await content.load();
-        bank = QuestionBank(content);
-        await bank.load();
-      });
-      await tester.pumpWidget(TeachingIslamApp(
-          content: content, track: track, review: review, bank: bank));
-      await tester.pumpAndSettle();
-      final ctx = tester.element(find.byType(Scaffold).first);
-      Navigator.of(ctx).push(MaterialPageRoute<void>(
-        builder: (_) => PracticeScreen(
-          title: 'Check yourself',
-          subtitle: 'Test',
-          color: Colors.blue,
-          questions: [bank.byId('q:fiqh.purity.1:laughter')!],
-        ),
-      ));
-      await tester.pumpAndSettle();
-      expect(find.text('Which school\'s manual counts loud laughter during a prayer as breaking wudu?'),
-          findsOneWidget);
-      await tester.tap(find.text('Maliki'));
-      await tester.pump();
-      await tester.tap(find.text('Check'));
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
-      await tester.pump();
-      expect(find.text('Not quite: Hanafi'), findsOneWidget);
-      expect(review.has('q:fiqh.purity.1:laughter'), isTrue);
-      await tester.scrollUntilVisible(find.text('Finish'), 200);
-      await tester.tap(find.text('Finish'));
-      await tester.pumpAndSettle();
-      expect(find.text('0 of 1 right'), findsOneWidget);
-    });
+    testWidgets(
+      'a lesson with questions offers a check, and answers are scored',
+      (tester) async {
+        SharedPreferences.setMockInitialValues({});
+        final content = ContentRepository();
+        final track = Track()
+          ..muslim = 'yes'
+          ..knowledge = 'new';
+        final review = ReviewStore();
+        late QuestionBank bank;
+        await tester.runAsync(() async {
+          await content.load();
+          bank = QuestionBank(content);
+          await bank.load();
+        });
+        await tester.pumpWidget(
+          TeachingIslamApp(
+            content: content,
+            track: track,
+            review: review,
+            bank: bank,
+          ),
+        );
+        await tester.pumpAndSettle();
+        final ctx = tester.element(find.byType(Scaffold).first);
+        Navigator.of(ctx).push(
+          MaterialPageRoute<void>(
+            builder: (_) => PracticeScreen(
+              title: 'Check yourself',
+              subtitle: 'Test',
+              color: Colors.blue,
+              questions: [bank.byId('q:fiqh.purity.1:laughter')!],
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(
+          find.text(
+            'Which school\'s manual counts loud laughter during a prayer as breaking wudu?',
+          ),
+          findsOneWidget,
+        );
+        await tester.tap(find.text('Maliki'));
+        await tester.pump();
+        await tester.tap(find.text('Check'));
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 20)),
+        );
+        await tester.pump();
+        expect(find.text('Not quite: Hanafi'), findsOneWidget);
+        expect(review.has('q:fiqh.purity.1:laughter'), isTrue);
+        await tester.scrollUntilVisible(find.text('Finish'), 200);
+        await tester.tap(find.text('Finish'));
+        await tester.pumpAndSettle();
+        expect(find.text('0 of 1 right'), findsOneWidget);
+      },
+    );
   });
 
   group('review', () {
-    test('a remembered card comes back days later, a forgotten one sooner', () async {
-      SharedPreferences.setMockInitialValues({});
-      var now = DateTime.utc(2027, 1, 1, 9);
-      final store = ReviewStore(clock: () => now);
-      await store.enroll(['a', 'b']);
-      expect(store.due(), ['a', 'b']);
-      await store.record('a', remembered: true);
-      await store.record('b', remembered: false);
-      expect(store.due(), isEmpty);
-      final a = store.nextDue('a')!.difference(now);
-      final b = store.nextDue('b')!.difference(now);
-      expect(a.inHours, greaterThanOrEqualTo(24));
-      expect(b, lessThan(a));
+    test(
+      'a remembered card comes back days later, a forgotten one sooner',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        var now = DateTime.utc(2027, 1, 1, 9);
+        final store = ReviewStore(clock: () => now);
+        await store.enroll(['a', 'b']);
+        expect(store.due(), ['a', 'b']);
+        await store.record('a', remembered: true);
+        await store.record('b', remembered: false);
+        expect(store.due(), isEmpty);
+        final a = store.nextDue('a')!.difference(now);
+        final b = store.nextDue('b')!.difference(now);
+        expect(a.inHours, greaterThanOrEqualTo(24));
+        expect(b, lessThan(a));
 
-      now = now.add(const Duration(days: 60));
-      expect(store.due().toSet(), {'a', 'b'});
+        now = now.add(const Duration(days: 60));
+        expect(store.due().toSet(), {'a', 'b'});
 
-      final again = ReviewStore(clock: () => now);
-      await again.load();
-      expect(again.total, 2);
-      expect(again.due().toSet(), {'a', 'b'});
-    });
+        final again = ReviewStore(clock: () => now);
+        await again.load();
+        expect(again.total, 2);
+        expect(again.due().toSet(), {'a', 'b'});
+      },
+    );
 
     test('new cards are capped per session', () async {
       SharedPreferences.setMockInitialValues({});
@@ -222,25 +287,41 @@ void main() {
     test('every grid matches its positions block and every cell points at a quote', () async {
       final repo = ContentRepository();
       await repo.load();
-      final files = Directory('assets/content/grids').listSync().whereType<File>();
+      final files = Directory('assets/content/grids')
+          .listSync()
+          .whereType<File>();
       expect(files, isNotEmpty);
       for (final f in files) {
-        final grid = RulingsGrid.fromJson(jsonDecode(f.readAsStringSync()) as Map<String, dynamic>);
+        final grid = RulingsGrid.fromJson(
+          jsonDecode(f.readAsStringSync()) as Map<String, dynamic>,
+        );
         final lesson = await repo.lesson(grid.lessonId);
         expect(lesson.blocks[grid.block]['type'], 'positions', reason: f.path);
         for (final row in grid.rows) {
-          expect(row.cells.keys.toSet(), grid.schools.toSet(), reason: '${row.label} misses a school');
+          expect(
+            row.cells.keys.toSet(),
+            grid.schools.toSet(),
+            reason: '${row.label} misses a school',
+          );
           for (final e in row.cells.entries) {
             expect(['yes', 'if', 'no', 'none'], contains(e.value.verdict));
             if (e.value.verdict == 'none') {
               expect(e.value.source, isNull, reason: '${row.label}/${e.key}');
             } else {
               final c = grid.citation(lesson, e.key, e.value);
-              expect(c?['quote'], isA<String>(), reason: '${row.label}/${e.key} has no quote');
+              expect(
+                c?['quote'],
+                isA<String>(),
+                reason: '${row.label}/${e.key} has no quote',
+              );
               final find = e.value.find;
               if (find != null) {
-                expect('${c!['quote']}${c['quoteTranslation'] ?? ''}', contains(find),
-                    reason: '${row.label}/${e.key}: the lesson changed and the quote moved');
+                expect(
+                  '${c!['quote']}${c['quoteTranslation'] ?? ''}',
+                  contains(find),
+                  reason:
+                      '${row.label}/${e.key}: the lesson changed and the quote moved',
+                );
               }
             }
           }
@@ -248,75 +329,92 @@ void main() {
       }
     });
 
-    testWidgets('the wudu grid shows above the school lists and opens the quote', (tester) async {
-      SharedPreferences.setMockInitialValues({});
-      final content = ContentRepository();
-      final grids = GridBank();
-      await tester.runAsync(() async {
-        await content.load();
-        await grids.load();
-      });
-      final track = Track()..muslim = 'yes';
-      final lesson = content.lessonNow('fiqh.purity.1');
-      final grid = grids.before('fiqh.purity.1', 3)!;
-      await tester.pumpWidget(ContentScope(
-        content: content,
-        child: TrackScope(
-          track: track,
-          child: MaterialApp(
-            home: Scaffold(
-              body: SingleChildScrollView(
-                child: RulingsGridView(
-                    grid: grid,
-                    lesson: lesson,
-                    section: content.section('fiqh'),
-                    track: track,
-                    content: content),
+    testWidgets(
+      'the wudu grid shows above the school lists and opens the quote',
+      (tester) async {
+        SharedPreferences.setMockInitialValues({});
+        final content = ContentRepository();
+        final grids = GridBank();
+        await tester.runAsync(() async {
+          await content.load();
+          await grids.load();
+        });
+        final track = Track()..muslim = 'yes';
+        final lesson = content.lessonNow('fiqh.purity.1');
+        final grid = grids.before('fiqh.purity.1', 3)!;
+        await tester.pumpWidget(
+          ContentScope(
+            content: content,
+            child: TrackScope(
+              track: track,
+              child: MaterialApp(
+                home: Scaffold(
+                  body: SingleChildScrollView(
+                    child: RulingsGridView(
+                      grid: grid,
+                      lesson: lesson,
+                      section: content.section('fiqh'),
+                      track: track,
+                      content: content,
+                    ),
+                  ),
+                ),
               ),
             ),
           ),
-        ),
-      ));
-      expect(find.text('Eating camel meat'), findsOneWidget);
-      await tester.tap(find.bySemanticsLabel(RegExp(r'^Hanbali, Eating camel meat: Breaks wudu')));
-      await tester.pumpAndSettle();
-      expect(find.text('Hanbali · Eating camel meat'), findsOneWidget);
-      expect(find.textContaining('وأكل لحم الإبل'), findsOneWidget);
-    });
+        );
+        expect(find.text('Eating camel meat'), findsOneWidget);
+        await tester.tap(
+          find.bySemanticsLabel(
+            RegExp(r'^Hanbali, Eating camel meat: Breaks wudu'),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(find.text('Hanbali · Eating camel meat'), findsOneWidget);
+        expect(find.textContaining('وأكل لحم الإبل'), findsOneWidget);
+      },
+    );
 
-    testWidgets('a cell can quote from another block of the lesson (hajj: Hanafi tawaf)',
-        (tester) async {
-      SharedPreferences.setMockInitialValues({});
-      final content = ContentRepository();
-      final grids = GridBank();
-      await tester.runAsync(() async {
-        await content.load();
-        await grids.load();
-      });
-      final track = Track()..muslim = 'yes';
-      final grid = grids.before('fiqh.hajj.1', 7)!;
-      await tester.pumpWidget(ContentScope(
-        content: content,
-        child: TrackScope(
-          track: track,
-          child: MaterialApp(
-            home: Scaffold(
-              body: SingleChildScrollView(
-                child: RulingsGridView(
-                    grid: grid,
-                    lesson: content.lessonNow('fiqh.hajj.1'),
-                    section: content.section('fiqh'),
-                    track: track,
-                    content: content),
+    testWidgets(
+      'a cell can quote from another block of the lesson (hajj: Hanafi tawaf)',
+      (tester) async {
+        SharedPreferences.setMockInitialValues({});
+        final content = ContentRepository();
+        final grids = GridBank();
+        await tester.runAsync(() async {
+          await content.load();
+          await grids.load();
+        });
+        final track = Track()..muslim = 'yes';
+        final grid = grids.before('fiqh.hajj.1', 7)!;
+        await tester.pumpWidget(
+          ContentScope(
+            content: content,
+            child: TrackScope(
+              track: track,
+              child: MaterialApp(
+                home: Scaffold(
+                  body: SingleChildScrollView(
+                    child: RulingsGridView(
+                      grid: grid,
+                      lesson: content.lessonNow('fiqh.hajj.1'),
+                      section: content.section('fiqh'),
+                      track: track,
+                      content: content,
+                    ),
+                  ),
+                ),
               ),
             ),
           ),
-        ),
-      ));
-      await tester.tap(find.bySemanticsLabel(RegExp(r'^Hanafi, The tawaf of ifada')));
-      await tester.pumpAndSettle();
-      expect(find.textContaining('وهو ركن فيه'), findsOneWidget);
-    });
+        );
+        await tester.tap(
+          find.bySemanticsLabel(RegExp(r'^Hanafi, The tawaf of ifada')),
+        );
+        await tester.pumpAndSettle();
+        expect(find.textContaining('وهو ركن فيه'), findsOneWidget);
+      },
+    );
   });
 
   group('quran data', () {
@@ -340,7 +438,8 @@ void main() {
       'assets/quran/term_roots.json': jsonEncode({
         'roots': {'tahara': 'طهر'},
       }),
-      'assets/quran/verses.tsv': '2\t222\tفي الآية\n56\t79\tلا يمسه إلا المطهرون\n',
+      'assets/quran/verses.tsv':
+          '2\t222\tفي الآية\n56\t79\tلا يمسه إلا المطهرون\n',
     });
 
     test('reads roots, counts and verses from the data files', () async {
@@ -354,12 +453,15 @@ void main() {
       expect(await data.verse('56:79'), 'لا يمسه إلا المطهرون');
     });
 
-    test('without the data files, word pages leave the Quran card out', () async {
-      final data = QuranData(bundle: _FakeBundle({}));
-      expect(await data.rootOfTerm('tahara'), isNull);
-      expect(await data.root('طهر'), isNull);
-      expect(await data.verse('1:1'), isNull);
-    });
+    test(
+      'without the data files, word pages leave the Quran card out',
+      () async {
+        final data = QuranData(bundle: _FakeBundle({}));
+        expect(await data.rootOfTerm('tahara'), isNull);
+        expect(await data.root('طهر'), isNull);
+        expect(await data.verse('1:1'), isNull);
+      },
+    );
 
     testWidgets('the root page shows counts, forms and verses', (tester) async {
       final data = QuranData(bundle: fixture);
@@ -367,11 +469,15 @@ void main() {
         await data.root('طهر');
         await data.verse('2:222');
       });
-      await tester.pumpWidget(QuranScope(
-        data: data,
-        child: const MaterialApp(home: RootScreen(root: 'طهر')),
-      ));
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+      await tester.pumpWidget(
+        QuranScope(
+          data: data,
+          child: const MaterialApp(home: RootScreen(root: 'طهر')),
+        ),
+      );
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
       await tester.pump();
       await tester.pump();
       expect(find.text('3'), findsWidgets);
@@ -409,17 +515,24 @@ void main() {
       expect(lessonOfQuestion('odd'), isNull);
     });
 
-    testWidgets('shows lessons read and marks each lesson by state', (tester) async {
+    testWidgets('shows lessons read and marks each lesson by state', (
+      tester,
+    ) async {
       SharedPreferences.setMockInitialValues({});
       final content = ContentRepository();
       await tester.runAsync(content.load);
       final track = Track()
         ..muslim = 'yes'
         ..done.add('fiqh.purity.1');
-      await tester.pumpWidget(ContentScope(
-        content: content,
-        child: TrackScope(track: track, child: const MaterialApp(home: ProgressScreen())),
-      ));
+      await tester.pumpWidget(
+        ContentScope(
+          content: content,
+          child: TrackScope(
+            track: track,
+            child: const MaterialApp(home: ProgressScreen()),
+          ),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(find.text('1'), findsOneWidget);
       expect(find.text('lessons read'), findsOneWidget);
@@ -441,9 +554,10 @@ class _FakeBundle extends CachingAssetBundle {
   Future<ByteData> load(String key) async {
     if (key == 'AssetManifest.bin') {
       final manifest = {
-        for (final f in files.keys) f: [
-          <String, Object>{'asset': f},
-        ],
+        for (final f in files.keys)
+          f: [
+            <String, Object>{'asset': f},
+          ],
       };
       return const StandardMessageCodec().encodeMessage(manifest)!;
     }

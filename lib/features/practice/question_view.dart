@@ -145,14 +145,22 @@ class _QuestionViewState extends State<QuestionView> {
                     const SizedBox(height: 6),
                     Text(
                       q.explain!,
-                      style: const TextStyle(fontSize: 14, height: 1.5, color: _ink),
+                      style: const TextStyle(
+                        fontSize: 14,
+                        height: 1.5,
+                        color: _ink,
+                      ),
                     ),
                   ],
                   if (q.phrase != null) ...[
                     const SizedBox(height: 6),
                     Text(
                       '${q.phrase!['transliteration']}: ${q.phrase!['translation']}',
-                      style: const TextStyle(fontSize: 14, height: 1.5, color: _ink),
+                      style: const TextStyle(
+                        fontSize: 14,
+                        height: 1.5,
+                        color: _ink,
+                      ),
                     ),
                   ],
                 ],
@@ -169,7 +177,8 @@ class _QuestionViewState extends State<QuestionView> {
   }
 
   String _rightAnswers() =>
-      [for (final i in q.answers.toList()..sort()) q.options[i]].join(q.multiple ? ' and ' : ', ');
+      [for (final i in q.answers.toList()..sort()) q.options[i]]
+          .join(q.multiple ? ' and ' : ', ');
 }
 
 /// The Arabic and transliteration lines of a phrase, without its meaning (that is the
@@ -240,7 +249,9 @@ class _Option extends StatelessWidget {
         ? Icons.cancel
         : multiple
         ? (selected ? Icons.check_box : Icons.check_box_outline_blank)
-        : (selected ? Icons.radio_button_checked : Icons.radio_button_unchecked);
+        : (selected
+              ? Icons.radio_button_checked
+              : Icons.radio_button_unchecked);
     final iconColor = state == true
         ? _right
         : state == false
@@ -251,7 +262,9 @@ class _Option extends StatelessWidget {
     return Semantics(
       selected: selected,
       button: true,
-      label: state == true ? '$text, right answer' : (state == false ? '$text, wrong' : null),
+      label: state == true
+          ? '$text, right answer'
+          : (state == false ? '$text, wrong' : null),
       child: Material(
         color: fill,
         shape: RoundedRectangleBorder(
@@ -270,7 +283,11 @@ class _Option extends StatelessWidget {
                   Expanded(
                     child: Text(
                       text,
-                      style: const TextStyle(fontSize: 15, height: 1.35, color: _ink),
+                      style: const TextStyle(
+                        fontSize: 15,
+                        height: 1.35,
+                        color: _ink,
+                      ),
                     ),
                   ),
                   const SizedBox(width: 10),

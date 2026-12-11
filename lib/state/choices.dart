@@ -38,46 +38,96 @@ class ChoiceDef {
   }
 }
 
-String labelOf(List<Option> options, String id) =>
-    options.firstWhere((o) => o.id == id, orElse: () => Option(id, id, '')).label;
+String labelOf(List<Option> options, String id) => options
+    .firstWhere((o) => o.id == id, orElse: () => Option(id, id, ''))
+    .label;
 
 // Option descriptions only say what the lessons quote from sources; each points to its lesson.
 const familyOptions = [
-  Option('sunni', 'Sunni Islam',
-      'Ahl al-sunna wa-l-jama\'a: the tradition of the four Sunni madhabs. See "What makes someone Sunni".'),
-  Option('shia', 'Shia Islam',
-      'Holds that leadership after Muhammad belonged to Ali and his line of imams. See "What makes someone Shia".'),
-  Option('other', 'Keep comparing', 'Stay outside both for now. Every group is shown equally.'),
+  Option(
+    'sunni',
+    'Sunni Islam',
+    'Ahl al-sunna wa-l-jama\'a: the tradition of the four Sunni madhabs. See "What makes someone Sunni".',
+  ),
+  Option(
+    'shia',
+    'Shia Islam',
+    'Holds that leadership after Muhammad belonged to Ali and his line of imams. See "What makes someone Shia".',
+  ),
+  Option(
+    'other',
+    'Keep comparing',
+    'Stay outside both for now. Every group is shown equally.',
+  ),
 ];
 
 const branchOptions = [
-  Option('twelver', 'Twelver Shia', 'Twelve infallible imams. Ja\'fari law and Twelver (Imami) theology.'),
-  Option('zaydi', 'Zaydi Shia',
-      'Zaydi law; al-Shahrastani, a Sunni outsider, describes the Zaydis as Mu\'tazili in belief. See "Zaydi fiqh".'),
-  Option('ismaili', 'Ismaili Shia',
-      'Ismaili law and doctrine, set down by al-Qadi al-Nu\'man for the Fatimids. See "Ismaili fiqh".'),
+  Option(
+    'twelver',
+    'Twelver Shia',
+    'Twelve infallible imams. Ja\'fari law and Twelver (Imami) theology.',
+  ),
+  Option(
+    'zaydi',
+    'Zaydi Shia',
+    'Zaydi law; al-Shahrastani, a Sunni outsider, describes the Zaydis as Mu\'tazili in belief. See "Zaydi fiqh".',
+  ),
+  Option(
+    'ismaili',
+    'Ismaili Shia',
+    'Ismaili law and doctrine, set down by al-Qadi al-Nu\'man for the Fatimids. See "Ismaili fiqh".',
+  ),
 ];
 
 const sunniAqeedahOptions = [
-  Option('ashari', 'Ash\'ari',
-      'Named after al-Ash\'ari (d. 324 AH). Al-Subki, himself an Ash\'ari, says scholars of all four schools follow it. See "Ash\'ari theology".'),
-  Option('maturidi', 'Maturidi', 'Named after Abu Mansur al-Maturidi (d. 333 AH). See "Maturidi theology".'),
-  Option('athari', 'Athari',
-      'Keeps to the reports and affirms God\'s attributes "without how"; linked to Ahmad ibn Hanbal. See "Athari theology".'),
-  Option('mutazili', 'Mu\'tazili',
-      'A rationalist school with five principles. Sunni creeds do not count it as Sunni; al-Subki names a few Hanafis and Shafi\'is drawn to it. See "Mu\'tazili theology".'),
+  Option(
+    'ashari',
+    'Ash\'ari',
+    'Named after al-Ash\'ari (d. 324 AH). Al-Subki, himself an Ash\'ari, says scholars of all four schools follow it. See "Ash\'ari theology".',
+  ),
+  Option(
+    'maturidi',
+    'Maturidi',
+    'Named after Abu Mansur al-Maturidi (d. 333 AH). See "Maturidi theology".',
+  ),
+  Option(
+    'athari',
+    'Athari',
+    'Keeps to the reports and affirms God\'s attributes "without how"; linked to Ahmad ibn Hanbal. See "Athari theology".',
+  ),
+  Option(
+    'mutazili',
+    'Mu\'tazili',
+    'A rationalist school with five principles. Sunni creeds do not count it as Sunni; al-Subki names a few Hanafis and Shafi\'is drawn to it. See "Mu\'tazili theology".',
+  ),
 ];
 
 const sunniMadhabOptions = [
-  Option('hanafi', 'Hanafi',
-      'Abu Hanifa\'s school, born in Iraq: analogy and juristic preference. In Ibn Khaldun\'s day, the school of Iraq and the east.'),
-  Option('maliki', 'Maliki',
-      'Malik\'s school of Medina, which counts the practice of Medina as a source. In Ibn Khaldun\'s day, North Africa and al-Andalus.'),
-  Option('shafii', 'Shafi\'i',
-      'Al-Shafi\'i combined the Medinan and Iraqi methods. In Ibn Khaldun\'s day its heartland was Egypt.'),
-  Option('hanbali', 'Hanbali', 'Ahmad ibn Hanbal\'s school, which prefers reports to analogy wherever it can.'),
-  Option('non-madhhab', 'No madhab (Salafi approach)',
-      'Rulings taken directly from the evidence, without binding loyalty to one school. See "Following no madhab: the debate".'),
+  Option(
+    'hanafi',
+    'Hanafi',
+    'Abu Hanifa\'s school, born in Iraq: analogy and juristic preference. In Ibn Khaldun\'s day, the school of Iraq and the east.',
+  ),
+  Option(
+    'maliki',
+    'Maliki',
+    'Malik\'s school of Medina, which counts the practice of Medina as a source. In Ibn Khaldun\'s day, North Africa and al-Andalus.',
+  ),
+  Option(
+    'shafii',
+    'Shafi\'i',
+    'Al-Shafi\'i combined the Medinan and Iraqi methods. In Ibn Khaldun\'s day its heartland was Egypt.',
+  ),
+  Option(
+    'hanbali',
+    'Hanbali',
+    'Ahmad ibn Hanbal\'s school, which prefers reports to analogy wherever it can.',
+  ),
+  Option(
+    'non-madhhab',
+    'No madhab (Salafi approach)',
+    'Rulings taken directly from the evidence, without binding loyalty to one school. See "Following no madhab: the debate".',
+  ),
 ];
 
 const _usualMadhabs = {
@@ -133,7 +183,7 @@ final choices = <String, ChoiceDef>{
       return usual.contains(id)
           ? 'Historically paired with ${_labels[a]} aqeedah. See "Which choices are tied together".'
           : 'Not historically paired with ${_labels[a]} aqeedah, but not ruled out: Sunni madhabs and aqeedah '
-              'schools are not formally tied. See "Which choices are tied together".';
+                'schools are not formally tied. See "Which choices are tied together".';
     },
   ),
   'rulingsView': ChoiceDef(
@@ -141,8 +191,16 @@ final choices = <String, ChoiceDef>{
     title: 'How rulings are shown',
     intro: 'When a lesson compares rulings, do you want to see the other schools too?',
     options: (_) => const [
-      Option('mine', 'Only my school', 'Other schools are hidden behind a "show other views" button.'),
-      Option('all', 'My school first, then the others', 'Every school is listed, yours at the top.'),
+      Option(
+        'mine',
+        'Only my school',
+        'Other schools are hidden behind a "show other views" button.',
+      ),
+      Option(
+        'all',
+        'My school first, then the others',
+        'Every school is listed, yours at the top.',
+      ),
     ],
     current: (t) => t.rulingsView,
     apply: (t, id) => t.rulingsView = id,
@@ -152,8 +210,16 @@ final choices = <String, ChoiceDef>{
     title: 'Sufism on your path',
     intro: 'Sunni scholars have both practised and criticised Sufism. Should your path include Sufi teachings and orders?',
     options: (_) => const [
-      Option('yes', 'Include Sufism', 'Lessons on Sufi practice and the orders are added to your path.'),
-      Option('no', 'Leave it out', 'Sufism stays available in Explore, but not on your path.'),
+      Option(
+        'yes',
+        'Include Sufism',
+        'Lessons on Sufi practice and the orders are added to your path.',
+      ),
+      Option(
+        'no',
+        'Leave it out',
+        'Sufism stays available in Explore, but not on your path.',
+      ),
     ],
     current: (t) => t.sufism == null ? null : (t.sufism! ? 'yes' : 'no'),
     apply: (t, id) => t.sufism = id == 'yes',

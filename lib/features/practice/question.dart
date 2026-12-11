@@ -1,7 +1,8 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:flutter/services.dart' show AssetBundle, AssetManifest, rootBundle;
+import 'package:flutter/services.dart'
+    show AssetBundle, AssetManifest, rootBundle;
 
 import '../../data/content_repository.dart';
 import '../../models/content.dart';
@@ -29,7 +30,8 @@ class QuestionRef {
     if (position != null) {
       final positions = (b['positions'] as List?) ?? const [];
       if (position! >= positions.length) return null;
-      list = (positions[position!] as Map<String, dynamic>)['evidence'] as List?;
+      list =
+          (positions[position!] as Map<String, dynamic>)['evidence'] as List?;
     } else {
       list = b['sources'] as List?;
     }
@@ -54,16 +56,19 @@ class Question {
     this.phrase,
   });
 
-  factory Question.fromJson(String lessonId, Map<String, dynamic> json) => Question(
-    id: 'q:$lessonId:${json['id']}',
-    lessonId: lessonId,
-    prompt: json['prompt'] as String,
-    options: (json['options'] as List).cast<String>(),
-    answers: (json['answers'] as List).cast<int>().toSet(),
-    multiple: json['multiple'] as bool? ?? false,
-    explain: json['explain'] as String?,
-    ref: json['ref'] == null ? null : QuestionRef.fromJson(json['ref'] as Map<String, dynamic>),
-  );
+  factory Question.fromJson(String lessonId, Map<String, dynamic> json) =>
+      Question(
+        id: 'q:$lessonId:${json['id']}',
+        lessonId: lessonId,
+        prompt: json['prompt'] as String,
+        options: (json['options'] as List).cast<String>(),
+        answers: (json['answers'] as List).cast<int>().toSet(),
+        multiple: json['multiple'] as bool? ?? false,
+        explain: json['explain'] as String?,
+        ref: json['ref'] == null
+            ? null
+            : QuestionRef.fromJson(json['ref'] as Map<String, dynamic>),
+      );
 
   /// Unique across the app, e.g. `q:fiqh.purity.1:laughter` or `p:fiqh.purity.1:1`.
   final String id;
@@ -87,7 +92,8 @@ class Question {
 /// Questions for each lesson: the hand-written ones in `assets/content/checks/`, and one
 /// generated for each Arabic phrase in the lesson ("what does this mean?").
 class QuestionBank {
-  QuestionBank(this.content, {AssetBundle? bundle}) : _bundle = bundle ?? rootBundle;
+  QuestionBank(this.content, {AssetBundle? bundle})
+    : _bundle = bundle ?? rootBundle;
 
   final ContentRepository content;
   final AssetBundle _bundle;
@@ -107,12 +113,15 @@ class QuestionBank {
   Future<void> load() async {
     final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
     const dir = 'assets/content/checks/';
-    final files = manifest.listAssets().where((a) => a.startsWith(dir) && a.endsWith('.json'));
+    final files = manifest.listAssets().where(
+      (a) => a.startsWith(dir) && a.endsWith('.json'),
+    );
     await Future.wait(files.map(_loadWritten));
   }
 
   Future<void> _loadWritten(String path) async {
-    final json = jsonDecode(await _bundle.loadString(path)) as Map<String, dynamic>;
+    final json =
+        jsonDecode(await _bundle.loadString(path)) as Map<String, dynamic>;
     final lessonId = json['lesson'] as String;
     _written[lessonId] = [
       for (final q in (json['questions'] as List).cast<Map<String, dynamic>>())
@@ -180,7 +189,8 @@ class QuestionBank {
 
   /// Up to three other translations, picked the same way every time for the same phrase.
   List<String> _distractors(String right, {required int seed}) {
-    final pool = _allTranslations.where((t) => t != right).toSet().toList()..sort();
+    final pool = _allTranslations.where((t) => t != right).toSet().toList()
+      ..sort();
     pool.shuffle(Random(seed));
     return pool.take(3).toList();
   }

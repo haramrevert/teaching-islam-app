@@ -23,35 +23,41 @@ class ContentRepository {
   Map<String, List<String>> prerequisites = const {};
 
   Future<void> load() async {
-    final raw = jsonDecode(await _bundle.loadString('assets/content/sections.json'))
-        as Map<String, dynamic>;
+    final raw = jsonDecode(
+      await _bundle.loadString('assets/content/sections.json'),
+    ) as Map<String, dynamic>;
     families = (raw['families'] as List)
         .map((f) => Family.fromJson(f as Map<String, dynamic>))
         .toList();
-    sections = (raw['sections'] as List)
-        .map((s) => Section.fromJson(s as Map<String, dynamic>))
-        .toList()
-      ..sort((a, b) => a.order.compareTo(b.order));
-    final road = jsonDecode(await _bundle.loadString('assets/content/roadmap.json'))
-        as Map<String, dynamic>;
+    sections =
+        (raw['sections'] as List)
+            .map((s) => Section.fromJson(s as Map<String, dynamic>))
+            .toList()
+          ..sort((a, b) => a.order.compareTo(b.order));
+    final road = jsonDecode(
+      await _bundle.loadString('assets/content/roadmap.json'),
+    ) as Map<String, dynamic>;
     roadmap = (road['stages'] as List)
         .map((s) => RoadmapStage.fromJson(s as Map<String, dynamic>))
         .toList();
-    final bookRaw = jsonDecode(await _bundle.loadString('assets/content/books.json'))
-        as Map<String, dynamic>;
+    final bookRaw = jsonDecode(
+      await _bundle.loadString('assets/content/books.json'),
+    ) as Map<String, dynamic>;
     books = {
       for (final b in bookRaw['books'] as List)
         (b as Map<String, dynamic>)['id'] as String: Book.fromJson(b),
     };
-    final termRaw = jsonDecode(await _bundle.loadString('assets/content/terms.json'))
-        as Map<String, dynamic>;
+    final termRaw = jsonDecode(
+      await _bundle.loadString('assets/content/terms.json'),
+    ) as Map<String, dynamic>;
     terms = {
       for (final t in termRaw['terms'] as List)
         (t as Map<String, dynamic>)['id'] as String: Term.fromJson(t),
     };
     try {
-      final pre = jsonDecode(await _bundle.loadString('assets/content/prerequisites.json'))
-          as Map<String, dynamic>;
+      final pre = jsonDecode(
+        await _bundle.loadString('assets/content/prerequisites.json'),
+      ) as Map<String, dynamic>;
       prerequisites = {
         for (final e in (pre['lessons'] as Map<String, dynamic>).entries)
           e.key: (e.value as List).cast<String>(),
@@ -68,19 +74,22 @@ class ContentRepository {
   }
 
   /// The lessons [id] builds on, in the order listed.
-  List<String> prerequisitesOf(String id) =>
-      [for (final p in prerequisites[id] ?? const <String>[]) if (_lessons.containsKey(p)) p];
+  List<String> prerequisitesOf(String id) => [
+    for (final p in prerequisites[id] ?? const <String>[])
+      if (_lessons.containsKey(p)) p,
+  ];
 
   /// The lessons that build on [id].
   List<String> leadsTo(String id) => [
-        for (final e in prerequisites.entries)
-          if (e.value.contains(id) && _lessons.containsKey(e.key)) e.key,
-      ];
+    for (final e in prerequisites.entries)
+      if (e.value.contains(id) && _lessons.containsKey(e.key)) e.key,
+  ];
 
   /// A lesson already loaded at start-up.
   Lesson lessonNow(String id) => _lessons[id]!;
 
-  Section sectionOfLesson(String lessonId) => section(lessonId.split('.').first);
+  Section sectionOfLesson(String lessonId) =>
+      section(lessonId.split('.').first);
 
   Section section(String id) => sections.firstWhere((s) => s.id == id);
 
@@ -91,18 +100,28 @@ class ContentRepository {
     final cached = _lessons[id];
     if (cached != null) return cached;
     try {
-      final raw = jsonDecode(await _bundle.loadString('assets/content/lessons/$id.json'))
-          as Map<String, dynamic>;
+      final raw = jsonDecode(
+        await _bundle.loadString('assets/content/lessons/$id.json'),
+      ) as Map<String, dynamic>;
       return _lessons[id] = Lesson.fromJson(raw);
     } catch (e) {
       // One bad file must not blank the whole app: show a stand-in lesson instead.
       debugPrint('Could not load lesson $id: $e');
       brokenLessons[id] = '$e';
-      final section = sections.firstWhere((s) => s.modules.any((m) => m.lessonIds.contains(id)),
-          orElse: () => sections.first);
-      final module = section.modules.firstWhere((m) => m.lessonIds.contains(id), orElse: () => section.modules.first);
-      return _lessons[id] = Lesson.broken(id,
-          section: section.id, module: module.id, order: module.lessonIds.indexOf(id) + 1);
+      final section = sections.firstWhere(
+        (s) => s.modules.any((m) => m.lessonIds.contains(id)),
+        orElse: () => sections.first,
+      );
+      final module = section.modules.firstWhere(
+        (m) => m.lessonIds.contains(id),
+        orElse: () => section.modules.first,
+      );
+      return _lessons[id] = Lesson.broken(
+        id,
+        section: section.id,
+        module: module.id,
+        order: module.lessonIds.indexOf(id) + 1,
+      );
     }
   }
 }
