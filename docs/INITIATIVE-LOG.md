@@ -442,3 +442,49 @@ Each entry names the audit item it closes.
   al-Suyuti and al-Shahid al-Thani; the istihsan glossary entry made neutral.
 - **Tools:** qcheck.py now covers al-Mustasfa, al-Tabari, al-Qurtubi and al-Khilaf, drops
   «N» footnote markers and a space before a closing bracket.
+
+## Lessons batch 6 (2026-12-11, morning)
+
+- **What:** four lessons drawn from the forum-questions report (docs/forum-questions-report.md):
+  "The five rulings: obligatory to forbidden" (usul al-fiqh, new module "rulings"),
+  "Sharia, fiqh and fatwa: who decides?" (foundations, new module "authority"), "How the
+  prayer is performed, school by school" (fiqh, prayer) and "Angels, jinn and the unseen"
+  (aqeedah, new module "unseen"). Each has a roadmap step and a prerequisites.json line.
+  New terms.json records: hukm, mandub, mubah, makruh, nafl, mujtahid, fatwa, mufti, rakah,
+  ruku, sujud, sadl, qabd, fatiha, basmala, amin, ghayb, malak, jinn, iblis. New book
+  records: Rawdat al-Nazir, al-Hilli's Mabadi' al-Wusul, al-Kashshaf, al-Ash'ari's Maqalat
+  al-Islamiyyin.
+- **Judgment calls:**
+  - *Order on My path:* the five rulings come right after the sources lesson, and the prayer
+    lesson lists it as a prerequisite, because the prayer lesson uses the Hanafi fard/wajib
+    split (the Fatiha is wajib, not a pillar). "Sharia, fiqh and fatwa" comes after the map
+    of disciplines. The unseen lesson sits after prophethood in "Belief in depth".
+  - *Twelver sources while the owner's PC is offline:* the Remote Control device did not
+    answer this morning, so lib.eshia.ir pages could not be checked. Twelver usul is quoted
+    from al-Hilli's Mabadi' al-Wusul (OpenITI, no page link yet), fiqh from Shara'i' on
+    ketabonline, and the unseen lesson cites al-Tabarsi with lib.eshia links taken from the
+    OpenITI copy of the same printing; all are listed in openIssues as unchecked.
+  - *al-Tusi and al-Mufid on Iblis* are quoted through al-Tabarsi's report, not their own
+    books; this is said in the position labels.
+  - *Maliki raising of the hands at the bowing* is described from what Khalil and the
+    Risala mention, without claiming they forbid it; a direct Maliki text is in openIssues.
+  - *F23* (al-Qarafi's charge against al-Juwayni and al-Ghazali) is still held back: it rests
+    on an opponent's summary until al-Ghiyathi and Shifa' al-Ghalil are quoted.
+- **Shamela offsets drift:** al-Hidaya's prayer chapter is +11 (not +8), the Minhaj's prayer
+  chapter has id = page (not -1), Khalil splits pages (p. 33 = ids 39 and 40), and the
+  Risala's p. 146 is id 173. Every link in this batch was fetched; the ids are listed in
+  project memory.
+- **Independent review:** a reviewer agent re-read every quote in context. It found no
+  mistranslation and raised 20 overclaim and wording points; all were checked against the
+  texts and applied. The ones that changed meaning: al-Hilli allows a non-mujtahid to relay
+  a living mujtahid's fatwa; al-Sistani's "invalid" means "cannot be relied on unless known
+  to be correct", and his rule when mujtahids are equal; al-Qarafi's own consensus rule
+  (any Muslim, not "a new Muslim") separated from al-Zanati, with his narrowing of "easy
+  rulings"; Malik's layperson taqlid shown as an exception made out of necessity; al-Sarakhsi's
+  "judged astray"; al-Ghazali's fourth meaning of makruh; al-Zamakhshari also allows a
+  disconnected exception; al-Ash'ari's creed no longer counted as saying a jinni enters the
+  body; the Ja'fari list of what one may prostrate on now includes paper and the heat
+  exception. An unsourced line ("no single office whose fatwa binds everyone") was removed.
+- **Tools:** qcheck.py now covers Rawdat al-Nazir, Mabadi' al-Wusul, al-Kashshaf, Maqalat
+  al-Islamiyyin and Tafsir Ibn Kathir (the seven earlier Ibn Kathir quotes now pass a
+  machine check too); it also accepts a footnote digit before "؛" or "." and ignores "-".
