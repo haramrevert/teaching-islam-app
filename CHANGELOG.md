@@ -8,6 +8,11 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
+  attributed, why each school is quoted from its own books, why terms stay in Arabic, why no school is called
+  right, and what a consistency note is.
+- New lesson "How scholars are trained" (Foundations, authority): base text, commentary, glosses and abridgement
+  (Khalil, al-Hidaya, Tadrib al-Rawi), the ijaza, the Dars-i Nizami, the Twelver hawza levels and al-Azhar.
 - "You may have heard..." boxes in the music lesson ("every school forbids all music" and "forbidding
   instruments is a modern idea") and the awra lesson ("the schools never required covering the hair" and
   "the schools agree the face is awra"), each answered from quotes already in the lesson. The music summary
