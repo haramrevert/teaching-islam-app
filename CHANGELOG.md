@@ -7,13 +7,21 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### Build
+- The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
+
 ### App
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.
 - Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
-  lib.eshia.ir, thaqalayn, sunnah.com).
+  lib.eshia.ir, thaqalayn, sunnah.com); hadith blocks and plain source lines link too.
 - Book titles in lesson text show in italics instead of between asterisks; lessons can have
   headings and bullet lists.
+- Names instead of internal ids: hadith collections, graders, groups and library links show readable
+  names, and the "Words in this lesson" chips show each word in Arabic and transliteration, with its
+  meaning on the word page.
+- Accessibility: subject-coloured text is dark enough to read on its tinted background, and screen
+  readers read Arabic text with an Arabic voice.
 
 ### Lessons
 - "Twelvers, Zaydis and Ismailis": how the Shia branches split over the imamate, with al-Hadi ila al-Haqq
@@ -27,6 +35,13 @@ an APK on the GitHub Releases page.
   al-Tabarsi's report of 114 surahs and 6,236 verses.
 - "Hadith, sunna and athar": the terms in al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya,
   al-Shawkani on sunna, and al-Mufid's three roots of the law (Book, Prophet's sunna, sayings of the imams).
+- Isma'ili lessons now cover today's branches: the Nizaris with a present imam (Aga Khan V, named 2025)
+  and the Tayyibis with a hidden imam and a deputy, plus the Nizari constitution on the imam's authority.
+- Theology lessons: the Ash'ari answer to "Is the Quran created?" is now quoted from an Ash'ari manual,
+  al-Baqillani's al-Insaf (eternal attribute; the reading is not the thing read), with al-Ibana second.
+- Corrections from the audit: the shahada lesson no longer says every group counts it as the first
+  pillar; a dropped word restored in an al-Shahrastani quote; Khalil's death date marked as
+  disputed; two lessons that other lessons referred to are now in the curriculum (as placeholders).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.

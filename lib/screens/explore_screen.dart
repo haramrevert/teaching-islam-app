@@ -108,7 +108,7 @@ class SubjectChip extends StatelessWidget {
         borderRadius: BorderRadius.circular(999),
       ),
       child: Text(section.short,
-          style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: section.color)),
+          style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: section.ink)),
     );
   }
 }

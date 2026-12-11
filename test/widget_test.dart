@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show LocaleStringAttribute;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -348,6 +349,21 @@ void main() {
     expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
   });
 
+  testWidgets('a hadith block links to its page', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('foundations.core-beliefs.1'));
+    final block = lesson!.blocks.firstWhere((b) => b['type'] == 'hadith');
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(block: block, section: content.sections.first, track: Track(), content: content),
+        ),
+      ),
+    ));
+    expect(find.textContaining('Open page · sunnah.com'), findsOneWidget);
+  });
+
   testWidgets('lesson text shows italics, bold and headings without markdown marks', (tester) async {
     await tester.pumpWidget(const MaterialApp(
       home: Scaffold(
@@ -363,5 +379,63 @@ void main() {
     expect(all, isNot(contains('*')));
     expect(all, isNot(contains('#')));
     expect(all, contains('two'));
+  });
+
+  test('every word record has an Arabic, transliteration and English form', () async {
+    // Words a lesson lists without a record fall back to a readable name; tool/check_content.py
+    // lists them as warnings so they can be added.
+    final repo = ContentRepository();
+    await repo.load();
+    expect(repo.terms, isNotEmpty);
+    for (final t in repo.terms.values) {
+      expect(RegExp(r'[\u0600-\u06FF]').hasMatch(t.arabic), isTrue, reason: t.id);
+      expect(t.transliteration, isNotEmpty, reason: t.id);
+      expect(t.translation, isNotEmpty, reason: t.id);
+    }
+  });
+
+  test('ids are turned into readable names', () {
+    expect(displayName('al-bukhari'), 'al-Bukhari');
+    expect(displayName('ibn-kathir'), 'Ibn Kathir');
+    expect(displayName('abd-al-rahman'), 'Abd al-Rahman');
+  });
+
+  testWidgets('a hadith block names its collection by title, not by id', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('foundations.core-beliefs.1'));
+    final block = lesson!.blocks.firstWhere((b) => b['type'] == 'hadith');
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(block: block, section: content.sections.first, track: Track(), content: content),
+        ),
+      ),
+    ));
+    expect(find.textContaining('sahih-bukhari'), findsNothing);
+    expect(find.textContaining('al-Bukhari'), findsWidgets);
+  });
+
+  testWidgets('Arabic text is tagged as Arabic for screen readers', (tester) async {
+    final handle = tester.ensureSemantics();
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: ArabicText('بسم الله'))));
+    final data = tester.getSemantics(find.byType(ArabicText)).getSemanticsData();
+    expect(
+      data.attributedLabel.attributes.whereType<LocaleStringAttribute>().map((a) => a.locale.languageCode),
+      contains('ar'),
+    );
+    handle.dispose();
+  });
+
+  test('section text colours reach 4.5:1 contrast on their tints', () async {
+    final repo = ContentRepository();
+    await repo.load();
+    for (final s in repo.sections) {
+      for (final bg in [s.tint, Color.alphaBlend(s.color.withValues(alpha: 0.14), Colors.white)]) {
+        final la = s.ink.computeLuminance(), lb = bg.computeLuminance();
+        final ratio = (la > lb ? la + 0.05 : lb + 0.05) / (la > lb ? lb + 0.05 : la + 0.05);
+        expect(ratio, greaterThanOrEqualTo(4.5), reason: s.id);
+      }
+    }
   });
 }
