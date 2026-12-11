@@ -5,6 +5,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/services.dart';
+
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
@@ -279,45 +281,52 @@ void main() {
   });
 
   group('quran data', () {
-    test('root t-h-r: 31 words in 18 suras, 11 forms; 56:79 is one of them', () async {
-      final data = QuranData();
+    // A small made-up fixture: the real data files are not in the repository (see
+    // assets/quran/README.md), so these tests check the code, not the corpus.
+    final fixture = _FakeBundle({
+      'assets/quran/roots.json': jsonEncode({
+        'source': 'test fixture',
+        'roots': {
+          'طهر': {
+            't': 'ṭ-h-r',
+            'm': 'be clean, be pure',
+            'forms': [
+              ['طَهَّرَ', 'ṭahhara', 2],
+              ['مُطَهَّر', 'muṭahhar', 1],
+            ],
+            'occ': '2:222:10 2:222:15 56:79:4',
+          },
+        },
+      }),
+      'assets/quran/term_roots.json': jsonEncode({
+        'roots': {'tahara': 'طهر'},
+      }),
+      'assets/quran/verses.tsv': '2\t222\tفي الآية\n56\t79\tلا يمسه إلا المطهرون\n',
+    });
+
+    test('reads roots, counts and verses from the data files', () async {
+      final data = QuranData(bundle: fixture);
+      expect(await data.rootOfTerm('tahara'), 'طهر');
       final r = (await data.root('طهر'))!;
-      expect(r.transliteration, 'ṭ-h-r');
-      expect(r.occurrences.length, 31);
-      expect(r.suraCount, 18);
-      expect(r.forms.length, 11);
-      expect(r.forms.first.transliteration, 'ṭahhara');
-      final o = r.occurrences.firstWhere((o) => o.ref == '56:79');
-      final verse = (await data.verse('56:79'))!;
-      final word = verse.split(' ')[o.word - 1].replaceAll(RegExp('[\u064B-\u0652\u0670]'), '');
-      expect(word, 'ٱلمطهرون');
-      expect(r.bySura().first, (2, 6));
+      expect(r.occurrences.length, 3);
+      expect(r.suraCount, 2);
+      expect(r.forms.length, 2);
+      expect(r.bySura().first, (2, 2));
+      expect(await data.verse('56:79'), 'لا يمسه إلا المطهرون');
     });
 
-    test('every glossary term with a root points at a root in the data', () async {
-      final data = QuranData();
-      final map = (jsonDecode(File('assets/quran/term_roots.json').readAsStringSync())
-          as Map<String, dynamic>)['roots'] as Map<String, dynamic>;
-      for (final e in map.entries) {
-        final r = await data.root(e.value as String);
-        expect(r, isNotNull, reason: '${e.key} -> ${e.value}');
-        expect(r!.meaning, isNotNull, reason: '${e.value} has no meaning');
-      }
-      expect(await data.rootOfTerm('salat'), 'صلو');
-    });
-
-    test('every verse of the Quran is present', () async {
-      final lines = File('assets/quran/verses.tsv').readAsLinesSync();
-      expect(lines.length, 6236);
-      expect(lines.first, startsWith('1\t1\t'));
-      expect(lines.last, startsWith('114\t6\t'));
+    test('without the data files, word pages leave the Quran card out', () async {
+      final data = QuranData(bundle: _FakeBundle({}));
+      expect(await data.rootOfTerm('tahara'), isNull);
+      expect(await data.root('طهر'), isNull);
+      expect(await data.verse('1:1'), isNull);
     });
 
     testWidgets('the root page shows counts, forms and verses', (tester) async {
-      final data = QuranData();
+      final data = QuranData(bundle: fixture);
       await tester.runAsync(() async {
         await data.root('طهر');
-        await data.verse('1:1');
+        await data.verse('2:222');
       });
       await tester.pumpWidget(QuranScope(
         data: data,
@@ -326,7 +335,7 @@ void main() {
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
       await tester.pump();
       await tester.pump();
-      expect(find.text('31'), findsOneWidget);
+      expect(find.text('3'), findsWidgets);
       expect(find.text('ṭahhara'), findsOneWidget);
       expect(find.text('be clean, be pure'), findsOneWidget);
     });
@@ -381,4 +390,26 @@ void main() {
       expect(find.textContaining('days in a row'), findsNothing);
     });
   });
+}
+
+/// Serves the given text files, and an asset manifest that lists them.
+class _FakeBundle extends CachingAssetBundle {
+  _FakeBundle(this.files);
+
+  final Map<String, String> files;
+
+  @override
+  Future<ByteData> load(String key) async {
+    if (key == 'AssetManifest.bin') {
+      final manifest = {
+        for (final f in files.keys) f: [
+          <String, Object>{'asset': f},
+        ],
+      };
+      return const StandardMessageCodec().encodeMessage(manifest)!;
+    }
+    final text = files[key];
+    if (text == null) throw FlutterError('missing $key');
+    return ByteData.sublistView(Uint8List.fromList(utf8.encode(text)));
+  }
 }

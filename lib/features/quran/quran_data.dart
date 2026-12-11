@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show AssetBundle, rootBundle;
+import 'package:flutter/services.dart' show AssetBundle, AssetManifest, rootBundle;
 
 /// One word form built from a root, e.g. ṭahhara, with how often it occurs.
 class RootForm {
@@ -56,7 +56,11 @@ class QuranRoot {
   }
 }
 
-/// The bundled Quran data, loaded the first time a word page needs it.
+/// The Quran word data, loaded the first time a word page needs it.
+///
+/// The data files are optional: build them with tool/build_quran.py from a dataset whose
+/// licence allows bundling (see assets/quran/README.md). Without them, word pages simply
+/// leave out the root card.
 class QuranData {
   QuranData({AssetBundle? bundle}) : _bundle = bundle ?? rootBundle;
 
@@ -68,6 +72,12 @@ class QuranData {
 
   Future<void> _loadRoots() async {
     if (_roots != null) return;
+    final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
+    if (!manifest.listAssets().contains('assets/quran/roots.json')) {
+      _roots = const {};
+      _termRoots = const {};
+      return;
+    }
     final raw =
         jsonDecode(await _bundle.loadString('assets/quran/roots.json')) as Map<String, dynamic>;
     source = raw['source'] as String? ?? '';
@@ -110,6 +120,8 @@ class QuranData {
   /// The Arabic text of a verse, e.g. verse('2:222').
   Future<String?> verse(String ref) async {
     if (_verses == null) {
+      await _loadRoots();
+      if (_roots!.isEmpty) return null;
       final raw = await _bundle.loadString('assets/quran/verses.tsv');
       _verses = {
         for (final line in const LineSplitter().convert(raw))

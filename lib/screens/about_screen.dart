@@ -77,12 +77,6 @@ class AboutScreen extends StatelessWidget {
             'The app\'s code is free software under the GNU General Public License, version 3 '
             '(GPL v3). You may use, study, share and change it under that licence.',
           ),
-          heading('Quran data'),
-          para(
-            'Word roots, word forms, counts and the Arabic verse text on word pages come from '
-            'the Quranic Arabic Corpus by Kais Dukes (morphology version 0.4, corpus.quran.com, '
-            'GNU GPL). The transliterations and short root meanings were added for this app.',
-          ),
           heading('Version'),
           para(appVersion),
         ],
