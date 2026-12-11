@@ -54,3 +54,5 @@ Lesson files are in `assets/content/lessons/`; the format is described in
 `schema/README.md`. Every quote is cut from the named edition, carries an
 English translation, and links to its Shamela page when the book is there.
 What is not yet verified goes in the lesson's `review.openIssues`.
+Before pushing lesson changes, run `python3 tool/check_content.py` (it needs
+`pip install jsonschema`); the build check runs it too and fails on errors.

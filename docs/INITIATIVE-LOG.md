@@ -61,6 +61,14 @@ Each entry names the audit item it closes.
 - **F17, "only my school" for Shia learners:** matching a Shia branch now counts as much
   as matching a Sunni learner's madhab or aqeedah (the branch fixes both), so theology
   rows tagged only "Twelver" are kept and the others hidden, as for Sunni learners.
+- **F9, one broken lesson file blanked the app:** a lesson file that is missing or
+  cannot be read now loads as a stand-in lesson ("This lesson could not be loaded")
+  instead of stopping the app at start-up. New `tool/check_content.py` (trimmed from
+  the audit's script) runs in the build check before the tests: it fails the build on
+  schema errors, id mismatches with sections.json, unknown books, Shamela quotes
+  without a page link, Arabic inside English text and impossible Quran references,
+  and prints warnings for style points and for words missing from terms.json (a
+  warning, not an error, so lessons written in parallel are not blocked).
 - **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
   on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
   the accurate transliteration; "madhab" is the everyday English spelling used in

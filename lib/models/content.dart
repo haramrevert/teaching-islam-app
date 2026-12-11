@@ -104,6 +104,28 @@ class Lesson {
     required this.terms,
   });
 
+  /// Stands in for a lesson file that is missing or malformed, so one bad file
+  /// cannot stop the app from starting.
+  factory Lesson.broken(String id, {required String section, required String module, required int order}) =>
+      Lesson(
+        id: id,
+        section: section,
+        module: module,
+        order: order,
+        stage: 'specialist',
+        title: 'Lesson could not be loaded',
+        summary: 'This lesson\'s file could not be read.',
+        blocks: const [
+          {
+            'type': 'text',
+            'markdown': 'This lesson could not be loaded. It will be repaired in an update; '
+                'the rest of the app works as usual.',
+          },
+        ],
+        status: 'broken',
+        terms: const [],
+      );
+
   factory Lesson.fromJson(Map<String, dynamic> json) => Lesson(
         id: json['id'] as String,
         section: json['section'] as String,

@@ -132,6 +132,7 @@ class _StatusBanner extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = switch (status) {
       'placeholder' => 'Placeholder: this lesson is not written yet.',
+      'broken' => 'This lesson could not be loaded.',
       'draft' => 'Draft: some sources in this lesson still need checking.',
       _ => 'Sourced, awaiting final review.',
     };

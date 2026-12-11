@@ -24,6 +24,8 @@ an APK on the GitHub Releases page.
   readers read Arabic text with an Arabic voice.
 - "Keep comparing" learners now get every tradition's school lessons on their path (Sunni first,
   then Shia), and "only my school" works for Shia learners in theology comparisons.
+- A lesson file that cannot be read no longer stops the app from starting; the build check now
+  validates every lesson against the content schema.
 
 ### Lessons
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
