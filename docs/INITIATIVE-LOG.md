@@ -375,3 +375,49 @@ Each entry names the audit item it closes.
   was rewritten to match instead of keeping "every imam agrees in broad terms" unqualified.
 - al-Risala p. 465 ("I know none of them whose mursal is accepted") was left out: the Shamela page
   reads "a'laman" where the digital text has "a'lamu", and it was not needed for the row.
+
+## Lessons batch 5 (2026-12-11, overnight)
+
+- **What:** three lessons: "Mutawatir and ahad" (hadith sciences), "Wash or wipe the feet?
+  Quran 5:6 read two ways" (tafsir) and "Istihsan and maslaha" (usul al-fiqh), with nine
+  new terms.json records (mutawatir, ahad, mashhur, mash, ghasl, nasb, jarr, khuff,
+  maslaha) and book records for al-Mustasfa, al-Tusi's al-'Udda and Ibn Idris's al-Sara'ir.
+  The tip in "Choosing a tradition 3" now points to the Quran 5:6 lesson.
+- **Judgment calls:**
+  - *Mutawatir:* al-Murtada's condition on the hearer is quoted from the editor's footnote
+    in al-Ri'aya (p. 64, citing al-Dhari'a 2/491-492). The footnote is not in the OpenITI
+    copy, so qcheck can't confirm it; it was read on the owner's PC and is listed in
+    openIssues.
+  - *Quran 5:6:* al-Tabari's view is shown in his own words, and a separate note shows how
+    al-Qurtubi, al-Tusi and al-Tabarsi each report it differently. "al-Tabarsi" is spelled
+    as in books.json and the earlier lessons.
+  - *Istihsan:* no Twelver istihsan or maslaha section was found in al-Tusi's al-'Udda or
+    al-Murtada's al-Dhari'a (both scanned in full on the owner's PC). The Twelver row uses
+    al-Tusi's rejection of analogy (al-'Udda 1/8) and Ibn Idris's sentence naming istihsan
+    as void (al-Sara'ir 2/170), and the gap is in openIssues.
+  - al-Qarafi's edition prints "وليس كذلكن", an evident slip for "كذلك" (Shamela page
+    checked). It is quoted as printed, with a note in the translation.
+- **Page checks through the owner's PC (rounds 16-20):** al-Ri'aya 62-71, al-Khilaf 1/89-92,
+  Majma' al-Bayan 3/281-289, al-'Udda (vol. 1 and the istihsan/qiyas chapters),
+  al-Dhari'a 2/199 and al-Sara'ir 2/170. Shamela offsets for al-Sarakhsi (vol. 1 -8,
+  vol. 2 +371), Tadrib vol. 2 (-23), al-Tabari vol. 10 (+5268), al-Qurtubi vol. 6 (+2097,
+  also checked at 6/94), al-Mustasfa (-2), Sharh Tanqih al-Fusul (-2) and the Risala
+  (+85) were confirmed with WebFetch.
+- **Independent review:** a reviewer agent re-read every quote in context and raised 17
+  points. All were checked against the texts and applied. The three that changed meaning:
+  al-Qarafi's "but it is not so" restored (he rejects al-Baji's definition; his own is
+  Abu l-Husayn's); the Risala sentence against istihsan is the interlocutor's, agreeing
+  with al-Shafi'i, and is now labelled so; al-Tabarsi's reply to the hadith evidence
+  (solitary reports can't override the plain Quran; opposing reports; the heels hadith
+  was about urine) added. Others: al-Qurtubi's own list of those who held wiping, al-Nahhas's
+  rejection of case by proximity and al-Qurtubi's "decisive" argument from the soles;
+  al-Tabari's wiping-side reports; the closing paragraphs narrowed to what each author
+  says; "God accepts no prayer" instead of "invalidates"; "our group is agreed on it";
+  al-Zajjaj named for "not allowed in the Quran"; al-Sarakhsi's strength-of-effect rule
+  and the case where analogy beats istihsan; al-Ghazali's "or close to certain"; the
+  mashhur contrast redrawn as Hanafi usul against hadith terminology (Ibn Hajar and
+  al-Bulqini in the Tadrib), with al-Jassas's dissent and the mashhur's use to add to a
+  Quranic ruling; al-Shahid al-Thani's tawatur of meaning; "no fixed number" attributed to
+  al-Suyuti and al-Shahid al-Thani; the istihsan glossary entry made neutral.
+- **Tools:** qcheck.py now covers al-Mustasfa, al-Tabari, al-Qurtubi and al-Khilaf, drops
+  «N» footnote markers and a space before a closing bracket.
