@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Sharia, fiqh and fatwa: who decides?" (Foundations, new module): what fiqh is, who may give a fatwa,
+  whether and whom a layperson must follow, and whether disagreeing jurists can all be right, from al-Ghazali,
+  Ibn Qudama, al-Qarafi, Ibn Hazm, al-Hilli and al-Sistani. Added to My path after the map of disciplines.
 - New lesson "The five rulings: obligatory to forbidden" (Usul al-fiqh, new module): the five rulings in al-Ghazali,
   Ibn Qudama, al-Qarafi and the Twelver al-Hilli, the Hanafi fard/wajib split from al-Sarakhsi, and the meanings of
   "disliked". Added to My path after the sources lesson.
