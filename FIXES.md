@@ -267,6 +267,10 @@ necessity passage beside it. Al-Sarakhsi's use of al-Shafi'i's own "I deem it be
 reported, since that usage may be the "stronger proof" sense al-Ghazali accepts. A judgment call for the
 writer, not a correctness problem.
 
+**Status: deferred by the writer.** The note would rest on al-Qarafi's summary alone, since al-Ghiyathi
+and Shifa' al-Ghalil aren't quoted yet. The charge is already reported as his claim and listed in
+openIssues. The writer will add the note once those passages are cut and checked.
+
 ## Open branches checked
 
 - PR #35 (lessons batch 5: hadith-sciences.transmission.1, tafsir.comparing.2, usul-al-fiqh.methods.1,
