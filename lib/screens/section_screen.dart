@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/library/library.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'lesson_screen.dart';
@@ -23,6 +24,21 @@ class SectionScreen extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
         children: [
           Text(section.description, style: const TextStyle(fontSize: 14, height: 1.5)),
+          if (section.id == 'library') ...[
+            const SizedBox(height: 16),
+            Card(
+              elevation: 0,
+              color: Colors.white,
+              child: ListTile(
+                leading: Icon(Icons.menu_book, color: section.color),
+                title: Text('All books (${content.books.length})'),
+                subtitle: const Text('Every book the lessons quote, oldest first. Compare any two.'),
+                trailing: Icon(Icons.chevron_right, color: section.color),
+                onTap: () => Navigator.of(context)
+                    .push(MaterialPageRoute<void>(builder: (_) => const LibraryScreen())),
+              ),
+            ),
+          ],
           for (final module in section.modules) ...[
             Padding(
               padding: const EdgeInsets.only(top: 20, bottom: 8),
