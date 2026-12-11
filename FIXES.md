@@ -19,7 +19,7 @@ Last updated 2026-12-11 01:45 Berlin.
 | F12 | #21 (writer) | reviewed: the Nanji (IIS) quotes are confirmed on the PDF; the Nizari constitution quotes can't be read word for word from here (simerg.com is blocked; the fetch tool only paraphrases it) |
 | F16, F18 | #19 | open, CI green |
 | F19 | #19 | left as is (judgment call, logged) |
-| F20 | new | see below |
+| F20 | #13, #17 | fixed (mursal, hadath reworded; Isma'ili option text no longer goes stale after #21) |
 
 New lessons on #18 (pillars, articles of faith, vocabulary, map 1 and 2): schema valid; every quote
 from a book in OpenITI matches, including new books al-Bab al-Hadi 'Ashar and Miftah al-Bab (9),
