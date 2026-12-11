@@ -442,3 +442,21 @@ Each entry names the audit item it closes.
   al-Suyuti and al-Shahid al-Thani; the istihsan glossary entry made neutral.
 - **Tools:** qcheck.py now covers al-Mustasfa, al-Tabari, al-Qurtubi and al-Khilaf, drops
   «N» footnote markers and a space before a closing bracket.
+
+### Library: book pages and comparing two books (improvements thread)
+- **What:** Library > All books lists the 61 books in books.json, oldest first, with school filters;
+  each book has a page; any two can be compared side by side, with the lessons that quote both or
+  only one of them.
+- **Why:** owner asked overnight to continue on what can be done without them; this was on the
+  improvements list. The Library section had no way to see the books the lessons rest on.
+- **Judgment calls:**
+  - Only facts already in books.json are shown (author, death year, school label, edition, link).
+    The "why it matters / strengths and weaknesses" profile the curriculum calls for is left as
+    "still to be written" rather than filled with unsourced text.
+  - "Quoted in" counts quotes and hadith blocks that name the book; "see also" Library cards are not
+    counted as quotes.
+  - Death years show both CE years a hijri year can fall in (593 AH = 1196–97 CE), computed from
+    the mean hijri year, so a date near the turn of a CE year can be off by a few days.
+  - School filters match words in the existing school labels ("Shafi'i, Ash'ari" appears under
+    both Shafi'i and Creed). The labels themselves were not changed.
+

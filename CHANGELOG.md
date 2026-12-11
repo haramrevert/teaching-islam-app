@@ -23,6 +23,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Library: a list of every book the lessons quote (oldest first, filter by school), a page for each
+  book (author, death date in AH and CE, school, edition cited, link to read it online, and every
+  lesson that quotes it), and a side-by-side comparison of any two books. "Library" cards in lessons
+  now open the book's page.
 - Learning path: every lesson shows the lessons it builds on (with a tick for each one done) and the
   lessons it leads to. Nothing is locked. The links come from `assets/content/prerequisites.json`;
   the content check fails on loops and on a path that puts a lesson before what it builds on.
