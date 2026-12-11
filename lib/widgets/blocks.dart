@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content_repository.dart';
+import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 
@@ -296,6 +297,7 @@ class RichMarkdown extends StatelessWidget {
 
 /// Arabic text, right to left, tagged as Arabic so that screen readers
 /// (TalkBack) read it with an Arabic voice rather than an English one.
+/// Arabic script; its size follows the learner's Arabic size setting (Settings > Reading).
 class ArabicText extends StatelessWidget {
   const ArabicText(this.text, {super.key, this.fontSize = 19, this.height = 1.9, this.textAlign = TextAlign.right});
 
@@ -312,7 +314,8 @@ class ArabicText extends StatelessWidget {
         locale: locale,
         textDirection: TextDirection.rtl,
         textAlign: textAlign,
-        style: TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: fontSize, height: height, color: _ink),
+        style: TextStyle(
+            fontFamily: 'NotoNaskhArabic', fontSize: arabicSize(context, fontSize), height: height, color: _ink),
       );
 }
 

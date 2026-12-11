@@ -1,0 +1,163 @@
+import 'dart:convert';
+
+import 'package:flutter/widgets.dart';
+import 'package:fsrs/fsrs.dart' as fsrs;
+import 'package:shared_preferences/shared_preferences.dart';
+
+/// Spaced-repetition memory for every question the learner has met. Each card is
+/// scheduled with FSRS (the algorithm Anki uses), and the whole history stays on the
+/// device.
+class ReviewStore extends ChangeNotifier {
+  ReviewStore({DateTime Function()? clock}) : _clock = clock ?? (() => DateTime.now().toUtc());
+
+  final DateTime Function() _clock;
+
+  /// No learning steps: a card answered today comes back on a later day, never in a
+  /// few minutes. Cards forgotten in a session are shown once more at its end instead.
+  final fsrs.Scheduler _scheduler = fsrs.Scheduler(
+    learningSteps: const [],
+    relearningSteps: const [],
+  );
+
+  /// The same, without the random spread FSRS adds to intervals, for showing hints.
+  final fsrs.Scheduler _preview = fsrs.Scheduler(
+    learningSteps: const [],
+    relearningSteps: const [],
+    enableFuzzing: false,
+  );
+
+  final Map<String, fsrs.Card> _cards = {};
+
+  /// How many times each card has been recalled correctly.
+  final Map<String, int> _recalls = {};
+
+  static const _key = 'review.v1';
+  static const maxNewPerDay = 20;
+
+  int _nextCardId = 1;
+
+  Future<void> load() async {
+    final p = await SharedPreferences.getInstance();
+    final raw = p.getString(_key);
+    _cards.clear();
+    _recalls.clear();
+    if (raw != null) {
+      try {
+        final json = jsonDecode(raw) as Map<String, dynamic>;
+        for (final e in (json['cards'] as Map<String, dynamic>).entries) {
+          final m = Map<String, dynamic>.from(e.value as Map);
+          for (final k in ['stability', 'difficulty']) {
+            if (m[k] is num) m[k] = (m[k] as num).toDouble();
+          }
+          _cards[e.key] = fsrs.Card.fromMap(m);
+          _recalls[e.key] = (m['recalls'] as int?) ?? 0;
+        }
+      } catch (_) {
+        // A damaged store is dropped rather than blocking the app.
+        _cards.clear();
+        _recalls.clear();
+      }
+    }
+    _nextCardId = _cards.values.fold<int>(0, (a, c) => c.cardId > a ? c.cardId : a) + 1;
+    notifyListeners();
+  }
+
+  Future<void> _save() async {
+    final p = await SharedPreferences.getInstance();
+    await p.setString(
+      _key,
+      jsonEncode({
+        'cards': {
+          for (final e in _cards.entries)
+            e.key: {...e.value.toMap(), 'recalls': _recalls[e.key] ?? 0},
+        },
+      }),
+    );
+  }
+
+  bool has(String id) => _cards.containsKey(id);
+
+  int get total => _cards.length;
+
+  /// Cards recalled correctly at least twice: what the learner can be said to know.
+  int knownCount({bool Function(String id)? where}) =>
+      _recalls.entries.where((e) => e.value >= 2 && (where == null || where(e.key))).length;
+
+  /// Adds cards the learner has met (for example by finishing a lesson). They are due now.
+  Future<void> enroll(Iterable<String> ids) async {
+    var added = false;
+    final now = _clock();
+    for (final id in ids) {
+      if (_cards.containsKey(id)) continue;
+      _cards[id] = fsrs.Card(cardId: _nextCardId++, due: now);
+      added = true;
+    }
+    if (added) {
+      notifyListeners();
+      await _save();
+    }
+  }
+
+  /// Ids due now, most overdue first. New cards (never reviewed) are capped per session.
+  List<String> due() {
+    final now = _clock();
+    final seen = <String>[];
+    final fresh = <String>[];
+    for (final e in _cards.entries) {
+      if (e.value.due.isAfter(now)) continue;
+      (e.value.lastReview == null ? fresh : seen).add(e.key);
+    }
+    seen.sort((a, b) => _cards[a]!.due.compareTo(_cards[b]!.due));
+    fresh.sort((a, b) => _cards[a]!.cardId.compareTo(_cards[b]!.cardId));
+    return [...seen, ...fresh.take(maxNewPerDay)];
+  }
+
+  int get dueCount => due().length;
+
+  /// When a card comes back next, or null if it isn't in the store.
+  DateTime? nextDue(String id) => _cards[id]?.due;
+
+  /// Records one answer. A card not yet in the store is added first.
+  Future<void> record(String id, {required bool remembered}) async {
+    final card = _cards[id] ?? fsrs.Card(cardId: _nextCardId++, due: _clock());
+    final result = _scheduler.reviewCard(
+      card,
+      remembered ? fsrs.Rating.good : fsrs.Rating.again,
+      reviewDateTime: _clock(),
+    );
+    _cards[id] = result.card;
+    if (remembered) _recalls[id] = (_recalls[id] ?? 0) + 1;
+    notifyListeners();
+    await _save();
+  }
+
+  /// Days until a card answered now would come back, for the buttons' hints.
+  int previewDays(String id, {required bool remembered}) {
+    final card = _cards[id] ?? fsrs.Card(cardId: 0, due: _clock());
+    final r = _preview.reviewCard(
+      card,
+      remembered ? fsrs.Rating.good : fsrs.Rating.again,
+      reviewDateTime: _clock(),
+    );
+    final days = r.card.due.difference(_clock()).inHours / 24;
+    return days < 1 ? 1 : days.round();
+  }
+
+  Future<void> reset() async {
+    _cards.clear();
+    _recalls.clear();
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.remove(_key);
+  }
+}
+
+class ReviewScope extends InheritedNotifier<ReviewStore> {
+  const ReviewScope({super.key, required ReviewStore store, required super.child})
+    : super(notifier: store);
+
+  static ReviewStore? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<ReviewScope>()?.notifier;
+
+  static ReviewStore of(BuildContext context) => maybeOf(context)!;
+}

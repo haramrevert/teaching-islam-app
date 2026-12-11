@@ -2,6 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/reading/reading_screen.dart';
+import '../features/review/review_store.dart';
 import 'about_screen.dart';
 import 'choice_screen.dart';
 
@@ -36,6 +38,15 @@ class SettingsScreen extends StatelessWidget {
             ),
           const Divider(),
           ListTile(
+            leading: const Icon(Icons.text_fields),
+            title: const Text('Reading'),
+            subtitle: const Text('Arabic size and text size'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context)
+                .push(MaterialPageRoute<void>(builder: (_) => const ReadingScreen())),
+          ),
+          const Divider(),
+          ListTile(
             title: const Text('Start over'),
             subtitle: const Text('Answer the starting questions again. Your progress is cleared.'),
             leading: const Icon(Icons.restart_alt),
@@ -53,6 +64,7 @@ class SettingsScreen extends StatelessWidget {
               );
               if (ok == true && context.mounted) {
                 await t.reset();
+                if (context.mounted) await ReviewScope.maybeOf(context)?.reset();
                 if (context.mounted) Navigator.of(context).popUntil((r) => r.isFirst);
               }
             },

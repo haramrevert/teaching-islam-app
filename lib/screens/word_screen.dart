@@ -1,11 +1,13 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/quran/root_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../widgets/blocks.dart';
 
 /// Word study page. Shows the word in Arabic, transliteration and English
-/// (from assets/content/terms.json); the deeper parts are not bundled yet.
+/// (from assets/content/terms.json), its root and its place in the Quran;
+/// the other parts are not bundled yet.
 class WordScreen extends StatelessWidget {
   const WordScreen({super.key, required this.termId});
 
@@ -15,7 +17,6 @@ class WordScreen extends StatelessWidget {
     ('Root', 'The root letters and related forms built from them.'),
     ('Definitions', 'Meanings given in the classical Arabic dictionaries.'),
     ('How the schools read it', 'Where groups or madhabs understand the word differently, and why.'),
-    ('In the Quran', 'How often the word and its root occur, with every verse listed.'),
   ];
 
   @override
@@ -42,6 +43,7 @@ class WordScreen extends StatelessWidget {
                 }),
               ),
             ),
+          QuranRootSection(termId: termId),
           const Text('The rest of this word page is not filled in yet.',
               style: TextStyle(fontSize: 14, color: Color(0xFF475569))),
           const SizedBox(height: 12),

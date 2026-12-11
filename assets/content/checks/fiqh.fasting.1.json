@@ -1,0 +1,80 @@
+{
+  "lesson": "fiqh.fasting.1",
+  "questions": [
+    {
+      "id": "maliki-forgot",
+      "prompt": "Which school's manual says a Ramadan day must be made up after eating forgetfully?",
+      "options": [
+        "Maliki",
+        "Hanafi",
+        "Shafi'i",
+        "Hanbali",
+        "Ja'fari"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Maliki manual requires a make-up day (qada'), though no expiation, because the act was not deliberate. The other four schools hold that forgetting does not break the fast.",
+      "ref": {
+        "block": 4,
+        "position": 1,
+        "source": 0
+      }
+    },
+    {
+      "id": "istihsan",
+      "prompt": "Al-Hidaya admits that analogy points the other way here, and follows a hadith instead. What is this method called?",
+      "options": [
+        "istihsan",
+        "qiyas",
+        "ijma'",
+        "taqlid"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Istihsan is setting analogy (qiyas) aside for a stronger reason, here the hadith \"Complete your fast, for it was God who fed you\".",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 0
+      }
+    },
+    {
+      "id": "qultu",
+      "prompt": "In al-Nawawi's Minhaj, what do passages that begin with \"I say\" (qultu) mark?",
+      "options": [
+        "al-Nawawi's own additions and corrections",
+        "Quotations from al-Shafi'i",
+        "Weak views of the school"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Minhaj abridges al-Rafi'i's al-Muharrar. Al-Nawawi marks his additions with \"I say\" at the start and \"and God knows best\" at the end.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "قلت"
+      }
+    },
+    {
+      "id": "fast-time",
+      "prompt": "In al-Hidaya, the time of the fast runs:",
+      "options": [
+        "From the second (true) dawn until sunset",
+        "From sunrise until sunset",
+        "From midnight until sunset"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya defines fasting as holding back from eating, drinking and intercourse during the day, with the intention, from the second dawn to sunset.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "طلوع الفجر الثاني"
+      }
+    }
+  ]
+}
