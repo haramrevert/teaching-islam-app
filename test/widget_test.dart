@@ -379,4 +379,39 @@ void main() {
     expect(all, isNot(contains('#')));
     expect(all, contains('two'));
   });
+
+  test('every word record has an Arabic, transliteration and English form', () async {
+    // Words a lesson lists without a record fall back to a readable name; tool/check_content.py
+    // lists them as warnings so they can be added.
+    final repo = ContentRepository();
+    await repo.load();
+    expect(repo.terms, isNotEmpty);
+    for (final t in repo.terms.values) {
+      expect(RegExp(r'[\u0600-\u06FF]').hasMatch(t.arabic), isTrue, reason: t.id);
+      expect(t.transliteration, isNotEmpty, reason: t.id);
+      expect(t.translation, isNotEmpty, reason: t.id);
+    }
+  });
+
+  test('ids are turned into readable names', () {
+    expect(displayName('al-bukhari'), 'al-Bukhari');
+    expect(displayName('ibn-kathir'), 'Ibn Kathir');
+    expect(displayName('abd-al-rahman'), 'Abd al-Rahman');
+  });
+
+  testWidgets('a hadith block names its collection by title, not by id', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('foundations.core-beliefs.1'));
+    final block = lesson!.blocks.firstWhere((b) => b['type'] == 'hadith');
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(block: block, section: content.sections.first, track: Track(), content: content),
+        ),
+      ),
+    ));
+    expect(find.textContaining('sahih-bukhari'), findsNothing);
+    expect(find.textContaining('al-Bukhari'), findsWidgets);
+  });
 }

@@ -84,7 +84,7 @@ class LessonScreen extends StatelessWidget {
                 Wrap(spacing: 8, runSpacing: 8, children: [
                   for (final t in lesson.terms)
                     ActionChip(
-                      label: Text(t),
+                      label: _TermLabel(term: content.terms[t], id: t),
                       backgroundColor: const Color(0xFFE8EDFF),
                       labelStyle: const TextStyle(color: Color(0xFF3730A3), fontWeight: FontWeight.w600),
                       side: BorderSide.none,
@@ -153,6 +153,30 @@ class _StatusBanner extends StatelessWidget {
         border: Border.all(color: const Color(0xFFCBD5E1)),
       ),
       child: Text(text, style: const TextStyle(fontSize: 13, color: Color(0xFF475569))),
+    );
+  }
+}
+
+/// A word chip's label: the Arabic word above its transliteration, never a bare id.
+class _TermLabel extends StatelessWidget {
+  const _TermLabel({required this.term, required this.id});
+
+  final Term? term;
+  final String id;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = term;
+    if (t == null) return Text(displayName(id));
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Text(t.arabic,
+            textDirection: TextDirection.rtl,
+            locale: const Locale('ar'),
+            style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 17, height: 1.5)),
+        Text(t.transliteration, style: const TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic)),
+      ],
     );
   }
 }

@@ -51,7 +51,7 @@
     },
     {
       "type": "text",
-      "markdown": "**The book used here.** This lesson quotes *al-Ibana 'an Usul al-Diyana*, a creed attributed to al-Ash'ari himself."
+      "markdown": "**The books used here.** This lesson quotes *al-Ibana 'an Usul al-Diyana*, a creed attributed to al-Ash'ari himself, and, on the question of the Quran, *al-Insaf* by the Ash'ari theologian al-Baqillani (d. 403 AH / 1013 CE)."
     },
     {
       "type": "text",
@@ -78,8 +78,24 @@
               "aqeedah": "ashari"
             }
           ],
-          "position": "The Quran is God's speech and is not created. In al-Ibana, al-Ash'ari calls anyone who says it is created an unbeliever.",
+          "position": "The Quran is God's speech, an eternal attribute of his essence, and is not created. The act of reading, reciting or writing it is distinct from what is read, recited or written. Al-Baqillani's al-Insaf adds that God's speech may not be called an \"expression\" or a \"reproduction\". Al-Ibana, attributed to al-Ash'ari, calls anyone who says the Quran is created an unbeliever.",
           "evidence": [
+            {
+              "kind": "book",
+              "book": "al-insaf-baqillani",
+              "page": "23",
+              "url": "https://ketabonline.com/ar/books/9816/read?part=1&page=23",
+              "quote": "وأن كلامه قديم ليس بمخلوق، ولا مجعول، ولا محدث، بل كلامه قديم صفة من صفات ذاته، كعلمه وقدرته وإرادته ونحو ذلك من صفات الذات. ولا يجوز أن يقال كلام الله عبارة ولا حكاية",
+              "quoteTranslation": "...and that his speech is eternal: not created, not made and not originated. Rather, his speech is eternal, an attribute of his essence, like his knowledge, his power, his will and the other attributes of the essence. It is not permitted to say that God's speech is an \"expression\" ('ibara) or a \"reproduction\" (hikaya)."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-baqillani",
+              "page": "27",
+              "url": "https://ketabonline.com/ar/books/9816/read?part=1&page=27",
+              "quote": "ويجب أن يعلم أن القراءة غير المقروءة. والتلاوة غير المتلو والكتابة غير المكتوب",
+              "quoteTranslation": "It must be known that the reading is other than what is read, the recitation other than what is recited, and the writing other than what is written."
+            },
             {
               "kind": "book",
               "book": "al-ibana",
@@ -230,6 +246,28 @@
     },
     {
       "type": "text",
+      "markdown": "**In an Ash'ari manual.** Al-Baqillani's *al-Insaf* states the school's answer and draws the line between the act of reading and what is read:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-insaf-baqillani",
+          "page": "23",
+          "url": "https://ketabonline.com/ar/books/9816/read?part=1&page=23",
+          "quote": "وأن كلامه قديم ليس بمخلوق، ولا مجعول، ولا محدث، بل كلامه قديم صفة من صفات ذاته، كعلمه وقدرته وإرادته ونحو ذلك من صفات الذات. ولا يجوز أن يقال كلام الله عبارة ولا حكاية",
+          "quoteTranslation": "...and that his speech is eternal: not created, not made and not originated. Rather, his speech is eternal, an attribute of his essence, like his knowledge, his power, his will and the other attributes of the essence. It is not permitted to say that God's speech is an \"expression\" ('ibara) or a \"reproduction\" (hikaya)."
+        },
+        {
+          "kind": "book",
+          "book": "al-insaf-baqillani",
+          "page": "27",
+          "url": "https://ketabonline.com/ar/books/9816/read?part=1&page=27",
+          "quote": "ويجب أن يعلم أن القراءة غير المقروءة. والتلاوة غير المتلو والكتابة غير المكتوب",
+          "quoteTranslation": "It must be known that the reading is other than what is read, the recitation other than what is recited, and the writing other than what is written."
+        }
+      ]
+    },
+    {
+      "type": "text",
       "markdown": "**How a Mu'tazili opponent describes the Ash'ari view.** The Mu'tazili commentary *Sharh al-Usul al-Khamsa* says al-Ash'ari distinguished God's speech itself, a meaning that subsists in God, from the words we hear, which are its \"expression\". This is an opponent's account, so it is labelled as such:",
       "sources": [
         {
@@ -245,15 +283,15 @@
     {
       "type": "note",
       "kind": "tip",
-      "markdown": "The distinction between speech as a meaning in the self (**kalam nafsi**) and the recited words is associated with later Ash'ari manuals. It will be quoted from an Ash'ari manual in the lesson on God's attributes."
+      "markdown": "The Mu'tazili author says al-Ash'ari called the recited Quran the \"expression\" ('ibara) of God's speech, while al-Baqillani's *al-Insaf*, quoted above, says God's speech may not be called an expression. The fuller theory of speech as a meaning in the self (**kalam nafsi**) is associated with later Ash'ari manuals such as al-Juwayni's *al-Irshad*; it will be quoted from such a manual in the lesson on God's attributes."
     }
   ],
   "review": {
     "status": "sourced",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "openIssues": [
       "Al-Ibana's place in the Ash'ari school is debated (whether it reflects al-Ash'ari's final view and how later Ash'aris read it); not yet sourced.",
-      "Kalam nafsi is quoted only from a Mu'tazili opponent here; an Ash'ari manual (e.g. al-Juwayni's al-Irshad) is still needed.",
+      "Kalam nafsi in its later, fuller form (e.g. al-Juwayni's al-Irshad) is still to be quoted from an Ash'ari manual.",
       "Al-Ash'ari's earlier Mu'tazili period is not mentioned until it can be sourced.",
       "The Quran question is compared from one book per school; later manuals of each school may word it differently."
     ]

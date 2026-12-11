@@ -47,7 +47,9 @@ class ProgressScreen extends StatelessWidget {
         children: [
           Row(
             children: [
-              Expanded(child: _Stat(value: '$read', label: 'lessons read', of: 'of $written written')),
+              Expanded(
+                child: _Stat(value: '$read', label: 'lessons read', of: 'of $written written'),
+              ),
               const SizedBox(width: 12),
               Expanded(
                 child: _Stat(
@@ -87,8 +89,10 @@ class _Stat extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(value,
-              style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: _ink)),
+          Text(
+            value,
+            style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: _ink),
+          ),
           Text(label, style: const TextStyle(fontSize: 14, color: _ink)),
           const SizedBox(height: 2),
           Text(of, style: const TextStyle(fontSize: 12, color: _muted)),
@@ -109,9 +113,18 @@ class _Legend extends StatelessWidget {
       spacing: 16,
       runSpacing: 6,
       children: [
-        _Key(tile: _Tile(color: c, state: _State.read), text: 'Read'),
-        _Key(tile: _Tile(color: c, state: _State.open), text: 'Written, not read yet'),
-        _Key(tile: _Tile(color: c, state: _State.planned), text: 'Not written yet'),
+        _Key(
+          tile: _Tile(color: c, state: _State.read),
+          text: 'Read',
+        ),
+        _Key(
+          tile: _Tile(color: c, state: _State.open),
+          text: 'Written, not read yet',
+        ),
+        _Key(
+          tile: _Tile(color: c, state: _State.planned),
+          text: 'Not written yet',
+        ),
       ],
     );
   }
@@ -125,13 +138,13 @@ class _Key extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          tile,
-          const SizedBox(width: 6),
-          Text(text, style: const TextStyle(fontSize: 12, color: _muted)),
-        ],
-      );
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      tile,
+      const SizedBox(width: 6),
+      Text(text, style: const TextStyle(fontSize: 12, color: _muted)),
+    ],
+  );
 }
 
 enum _State { read, open, planned }
@@ -196,11 +209,15 @@ class _SectionMap extends StatelessWidget {
               ),
               const SizedBox(width: 8),
               Expanded(
-                child: Text(section.title,
-                    style: const TextStyle(
-                        fontSize: 15, fontWeight: FontWeight.w600, color: _ink)),
+                child: Text(
+                  section.title,
+                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: _ink),
+                ),
               ),
-              Text('$read of ${ids.length} read', style: const TextStyle(fontSize: 13, color: _muted)),
+              Text(
+                '$read of ${ids.length} read',
+                style: const TextStyle(fontSize: 13, color: _muted),
+              ),
             ],
           ),
           const SizedBox(height: 10),
@@ -218,8 +235,10 @@ class _SectionMap extends StatelessWidget {
           ),
           if (known > 0) ...[
             const SizedBox(height: 8),
-            Text('$known ${known == 1 ? 'question' : 'questions'} you know from here',
-                style: const TextStyle(fontSize: 12, color: _muted)),
+            Text(
+              '$known ${known == 1 ? 'question' : 'questions'} you know from here',
+              style: const TextStyle(fontSize: 12, color: _muted),
+            ),
           ],
         ],
       ),
@@ -236,9 +255,7 @@ class _LessonTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final state = read
-        ? _State.read
-        : (lesson.isPlaceholder ? _State.planned : _State.open);
+    final state = read ? _State.read : (lesson.isPlaceholder ? _State.planned : _State.open);
     final status = switch (state) {
       _State.read => 'read',
       _State.open => 'not read yet',
@@ -252,9 +269,11 @@ class _LessonTile extends StatelessWidget {
         message: lesson.title,
         child: InkWell(
           borderRadius: BorderRadius.circular(6),
-          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-            builder: (_) => LessonScreen(section: section, lesson: lesson),
-          )),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => LessonScreen(section: section, lesson: lesson),
+            ),
+          ),
           // 32 dp targets: smaller than the 48 dp guideline so a whole section fits in a
           // few rows; every lesson is also reachable from Explore with full-size rows.
           child: Padding(

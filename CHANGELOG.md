@@ -14,8 +14,13 @@ an APK on the GitHub Releases page.
   lib.eshia.ir, thaqalayn, sunnah.com); hadith blocks and plain source lines link too.
 - Book titles in lesson text show in italics instead of between asterisks; lessons can have
   headings and bullet lists.
+- Names instead of internal ids: hadith collections, graders, groups and library links show readable
+  names, and the "Words in this lesson" chips show each word in Arabic and transliteration, with its
+  meaning on the word page.
 
 ### Lessons
+- Theology lessons: the Ash'ari answer to "Is the Quran created?" is now quoted from an Ash'ari manual,
+  al-Baqillani's al-Insaf (eternal attribute; the reading is not the thing read), with al-Ibana second.
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first
   pillar; a dropped word restored in an al-Shahrastani quote; Khalil's death date marked as
   disputed; two lessons that other lessons referred to are now in the curriculum (as placeholders).

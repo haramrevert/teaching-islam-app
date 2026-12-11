@@ -1,7 +1,3 @@
-import 'dart:convert';
-
-import 'package:flutter/services.dart' show AssetBundle, AssetManifest, rootBundle;
-
 import '../../data/content_repository.dart';
 import '../../models/content.dart';
 
@@ -68,15 +64,6 @@ String fold(String input) {
   return out.toString().replaceAll(RegExp(r'\s+'), ' ').trim();
 }
 
-class Term {
-  const Term({required this.id, this.arabic, this.transliteration, this.translation});
-
-  final String id;
-  final String? arabic;
-  final String? transliteration;
-  final String? translation;
-}
-
 enum HitKind { lesson, word }
 
 class SearchHit {
@@ -105,15 +92,15 @@ class _Doc {
 
 /// A small search index over lessons and glossary terms, built on the phone at start-up.
 class SearchIndex {
-  SearchIndex(this.content, {AssetBundle? bundle}) : _bundle = bundle ?? rootBundle;
+  SearchIndex(this.content);
 
   final ContentRepository content;
-  final AssetBundle _bundle;
   final List<_Doc> _docs = [];
-  final Map<String, Term> terms = {};
+
+  /// The glossary (assets/content/terms.json), shared with the rest of the app.
+  Map<String, Term> get terms => content.terms;
 
   Future<void> load() async {
-    await _loadTerms();
     for (final s in content.sections) {
       for (final m in s.modules) {
         for (final id in m.lessonIds) {
@@ -137,13 +124,13 @@ class SearchIndex {
       // A word is listed only once the glossary gives its Arabic and meaning:
       // a bare transliteration is never shown as a word.
       final t = terms[id];
-      if (t == null || t.arabic == null || t.translation == null) continue;
+      if (t == null) continue;
       _docs.add(
         _Doc(
           HitKind.word,
           id,
-          fold('${t.transliteration ?? id} ${id.replaceAll('-', ' ')}'),
-          fold('${t.arabic ?? ''} ${t.translation ?? ''}'),
+          fold('${t.transliteration} ${id.replaceAll('-', ' ')}'),
+          fold('${t.arabic} ${t.translation}'),
           '',
           '',
         ),
@@ -153,23 +140,6 @@ class SearchIndex {
 
   /// Every term id used by a lesson.
   final Set<String> termIds = {};
-
-  Future<void> _loadTerms() async {
-    // The glossary file is optional: without it, search finds lessons only.
-    final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
-    const path = 'assets/content/terms.json';
-    if (!manifest.listAssets().contains(path)) return;
-    final raw = jsonDecode(await _bundle.loadString(path)) as Map<String, dynamic>;
-    for (final t in (raw['terms'] as List).cast<Map<String, dynamic>>()) {
-      final id = t['id'] as String;
-      terms[id] = Term(
-        id: id,
-        arabic: t['arabic'] as String?,
-        transliteration: t['transliteration'] as String?,
-        translation: t['translation'] as String?,
-      );
-    }
-  }
 
   static String _text(Lesson lesson) {
     final parts = <String>[];

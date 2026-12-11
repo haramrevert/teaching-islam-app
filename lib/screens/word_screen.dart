@@ -1,35 +1,52 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../features/quran/root_screen.dart';
+import '../main.dart';
+import '../models/content.dart';
+import '../widgets/blocks.dart';
 
-/// Word study page. The glossary and Quran word data are not bundled yet,
-/// so this shows the layout every word page will follow.
+/// Word study page. Shows the word in Arabic, transliteration and English
+/// (from assets/content/terms.json), its root and its place in the Quran;
+/// the other parts are not bundled yet.
 class WordScreen extends StatelessWidget {
   const WordScreen({super.key, required this.termId});
 
   final String termId;
 
   static const _parts = [
-    ('Meaning', 'The word in Arabic, its transliteration and a literal translation, each on its own line.'),
     ('Root', 'The root letters and related forms built from them.'),
     ('Definitions', 'Meanings given in the classical Arabic dictionaries.'),
     ('How the schools read it', 'Where groups or madhabs understand the word differently, and why.'),
-    ('In the Quran', 'How often the word and its root occur, with every verse listed.'),
   ];
 
   @override
   Widget build(BuildContext context) {
     const indigo = Color(0xFF4338CA);
+    final term = ContentScope.of(context).terms[termId];
     return Scaffold(
       backgroundColor: const Color(0xFFE8EDFF),
-      appBar: AppBar(backgroundColor: indigo, foregroundColor: Colors.white, title: Text(termId)),
+      appBar: AppBar(backgroundColor: indigo, foregroundColor: Colors.white, title: Text(term?.transliteration ?? displayName(termId))),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          const Text('This word page is not filled in yet.',
+          if (term != null)
+            Card(
+              elevation: 0,
+              color: Colors.white,
+              margin: const EdgeInsets.only(bottom: 16),
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: ArabicTriad(phrase: {
+                  'arabic': term.arabic,
+                  'transliteration': term.transliteration,
+                  'translation': term.translation,
+                }),
+              ),
+            ),
+          QuranRootSection(termId: termId),
+          const Text('The rest of this word page is not filled in yet.',
               style: TextStyle(fontSize: 14, color: Color(0xFF475569))),
           const SizedBox(height: 12),
-          QuranRootSection(termId: termId),
           for (final (title, body) in _parts)
             Card(
               elevation: 0,

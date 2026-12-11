@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
+import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
 import '../../screens/word_screen.dart';
 import 'search_index.dart';
@@ -91,7 +92,7 @@ class _SearchScreenState extends State<SearchScreen> {
             ),
           if (words.isNotEmpty) ...[
             const _Heading('Words'),
-            for (final h in words) _WordTile(term: index!.terms[h.id] ?? Term(id: h.id)),
+            for (final h in words) _WordTile(term: index!.terms[h.id]!),
           ],
           if (lessons.isNotEmpty) ...[
             const _Heading('Lessons'),
@@ -199,23 +200,21 @@ class _WordTile extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              if (term.arabic != null)
-                Text(
-                  term.arabic!,
-                  textDirection: TextDirection.rtl,
-                  textAlign: TextAlign.right,
-                  style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 20, height: 1.6),
-                ),
               Text(
-                term.transliteration ?? term.id,
+                term.arabic,
+                textDirection: TextDirection.rtl,
+                textAlign: TextAlign.right,
+                style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 20, height: 1.6),
+              ),
+              Text(
+                term.transliteration,
                 style: const TextStyle(
                   fontSize: 15,
                   fontStyle: FontStyle.italic,
                   color: Color(0xFF334155),
                 ),
               ),
-              if (term.translation != null)
-                Text(term.translation!, style: const TextStyle(fontSize: 14)),
+              Text(term.translation, style: const TextStyle(fontSize: 14)),
             ],
           ),
         ),
