@@ -228,7 +228,7 @@ everywhere else. Pick one for display (the README of `arabic.alphabet.2` will de
 - When #21 merges, the Isma'ili option text from #17 ("the lessons so far quote the Fatimid line ...
   not the Nizari community") becomes out of date.
 
-### F21. 34 lesson words have no glossary record (fixer + writer, P2)
+### F21. 34 lesson words have no glossary record (fixer + writer, P2) [fix in #27 for main (31 records, reviewed: Arabic and meanings correct); batch 2 and 3 words come with the writer's batch-3 PR]
 After #13, a word listed under "Words in this lesson" needs a record in `assets/content/terms.json`,
 or its chip falls back to the bare id. Missing on main plus PR #25 (11:00 UTC check):
 - foundations.core-beliefs.2: arkan-al-islam, zakat, hajj
