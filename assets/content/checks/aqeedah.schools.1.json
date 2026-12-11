@@ -1,0 +1,88 @@
+{
+  "lesson": "aqeedah.schools.1",
+  "questions": [
+    {
+      "id": "three-schools",
+      "prompt": "How many Sunni creed schools does the Hanbali scholar al-Saffarini list?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Three: the Athariyya (imam Ahmad ibn Hanbal), the Ash'ariyya (imam al-Ash'ari) and the Maturidiyya (imam al-Maturidi).",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "ثلاث فرق"
+      }
+    },
+    {
+      "id": "ibana-verdict",
+      "prompt": "In al-Ibana, what does al-Ash'ari say about someone who says the Quran is created?",
+      "options": [
+        "He is an unbeliever (kafir)",
+        "He has made an excusable mistake",
+        "He follows a valid school",
+        "He must first be asked what he means"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ibana says God's speech is not created and that whoever says the Quran is created is an unbeliever.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 2,
+        "find": "فهو كافر"
+      }
+    },
+    {
+      "id": "not-created",
+      "prompt": "Which of these schools, as quoted in this lesson, hold that the Quran is not created?",
+      "options": [
+        "Ash'ari",
+        "Maturidi",
+        "Athari",
+        "Mu'tazili",
+        "Zaydi"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The three Sunni creed schools say it is not created, though they explain it differently. The Mu'tazili commentary and the Zaydi imam al-Hadi both say God created it.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 2,
+        "find": "غير مخلوق"
+      }
+    },
+    {
+      "id": "reading",
+      "prompt": "What distinction does al-Baqillani's al-Insaf draw about the Quran?",
+      "options": [
+        "The reading is other than what is read, and the writing other than what is written",
+        "The Arabic text is eternal but its meaning is created",
+        "Only the first revelation is eternal",
+        "The Quran on earth is a separate, created book"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Baqillani says God's speech is eternal, an attribute of his essence, and that one may not call it an \"expression\" or a \"reproduction\". The act of reading or writing is distinct from what is read or written.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 1,
+        "find": "the reading is other"
+      }
+    }
+  ]
+}

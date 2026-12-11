@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/grid/rulings_grid.dart';
+import '../features/review/review_widgets.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -66,6 +68,12 @@ class LessonScreen extends StatelessWidget {
               Text(lesson.summary, style: const TextStyle(fontSize: 15, height: 1.5)),
               const SizedBox(height: 16),
               for (final block in visible) ...[
+                if (GridScope.maybeOf(context)?.before(lesson.id, lesson.blocks.indexOf(block))
+                    case final grid?) ...[
+                  RulingsGridView(
+                      grid: grid, lesson: lesson, section: section, track: track, content: content),
+                  const SizedBox(height: 16),
+                ],
                 LessonBlock(block: block, section: section, track: track, content: content),
                 const SizedBox(height: 16),
               ],
@@ -90,6 +98,7 @@ class LessonScreen extends StatelessWidget {
                 _OpenIssues(issues: lesson.openIssues),
               ],
               const SizedBox(height: 24),
+              CheckYourselfCard(lessonId: lesson.id, title: lesson.title, color: section.color),
               _DoneButton(lessonId: lesson.id, color: section.color),
             ]),
           ),
