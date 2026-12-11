@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Word records for the new foundation lessons (audit F21)
+- Added 31 terms.json records for words the new foundation lessons list (pillars,
+  articles of faith, vocabulary, map lessons), taken from each lesson's own Arabic
+  phrase block. Where a word appears in two lessons, the single-word form was used
+  (for example ٱلْإِيمَان rather than أَرْكَانُ ٱلْإِيمَانِ for "iman").
+- Judgment call: the content check keeps a missing word as a warning, not an error,
+  while lessons are still being written in parallel, so a writer's PR is not blocked
+  by a word record. Worth switching to an error once lesson writing slows down.
 ### Merging pull requests overnight (merge steward)
 - **What:** at the owner's request, one Claude thread merged the overnight pull requests so
   they did not pile up. Rule followed: squash-merge only when the "build" check is green;

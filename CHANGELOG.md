@@ -7,6 +7,9 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### Lessons
+- Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
+
 ### Build
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
