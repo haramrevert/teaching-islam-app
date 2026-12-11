@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Music and singing: a disputed matter" (Fiqh, new module "Music and entertainment"): instruments and
+  singing in al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama's al-Kafi and Shara'i' al-Islam, Ibn Hazm's
+  permission, and the argument over whether al-Bukhari's ma'azif hadith is connected (Ibn al-Salah, Ibn Hajar).
+- New lesson "Awra and hijab across the schools" (Fiqh, new module "Dress and covering"): what a man and a woman
+  must cover in prayer, the different rule for slave women, and whether a man may look at an unrelated woman's face
+  and hands, from al-Hidaya, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni' and Shara'i' al-Islam.
 - New lesson "Angels, jinn and the unseen" (Aqeedah, new module): what angels and jinn are made of, whether Iblis was
   an angel (al-Qurtubi, Ibn Kathir, al-Zamakhshari, and al-Tusi against al-Mufid as reported by al-Tabarsi), and
   whether a jinni can enter a human body (Ibn Taymiyya, al-Ash'ari, al-Qurtubi, the Mu'tazila, al-Tabarsi).
@@ -32,6 +38,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- Every signed build of `main` is published as a "Build N" pre-release on GitHub (the five newest are kept), and
+  the build number is the Android version code, so each build installs over the one before.
 - All Dart code is formatted with `dart format`, and the build check now keeps it that way (no code changes).
 - Every pull request is checked against the written conventions (CONTRIBUTING.md): branch name, title,
   description, CHANGELOG line, and files that must not be committed. New Dart files must be formatted, and a few more
@@ -39,12 +47,20 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
-- My path now covers 103 of the 104 lessons instead of 64: the Arabic lessons come in from the second lesson, the
+- My path now covers all lessons but one (105 of 106), up from 64: the Arabic lessons come in from the second lesson, the
   source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
   worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and
   school curricula order their subjects (docs/curricula-report.md).
+- Updates from inside the app: Settings > Check for updates downloads the newest build and opens Android's
+  installer, and the app looks once a day by itself (can be turned off). No more downloading zips from GitHub.
+- Word pages show the Quran root card again, now from MASAQ (CC BY 4.0, credited on the About page):
+  the root's word forms with counts and every verse, for the 45 roots that lesson terms are built on.
+  Each root's words were matched by hand, since MASAQ lists stems but not roots.
 - Dark mode. Settings > Reading > Appearance: follow the phone (default), light or dark. Subject colours
   are adjusted in dark mode so text in them stays readable (4.5:1).
+- "You may have heard..." boxes: a lesson can now correct a commonly heard claim, showing the claim, what the
+  sources say, and the sources. First uses: whether touching a woman always breaks wudu (purity) and whether
+  praying with the arms at the sides is only a Shia practice (how prayer is performed).
 - Library: a list of every book the lessons quote (oldest first, filter by school), a page for each
   book (author, death date in AH and CE, school, edition cited, link to read it online, and every
   lesson that quotes it), and a side-by-side comparison of any two books. "Library" cards in lessons

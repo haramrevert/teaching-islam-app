@@ -7,6 +7,7 @@ import 'settings_screen.dart' show appVersion;
 /// of app this is before trusting it.
 /// Where corrections and the source code live.
 const repoUrl = 'https://github.com/haramrevert/teaching-islam-app';
+const masaqUrl = 'https://data.mendeley.com/datasets/9yvrzxktmr/5';
 
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
@@ -92,6 +93,16 @@ class AboutScreen extends StatelessWidget {
             'The app\'s code is free software under the GNU General Public License, version 3 '
             '(GPL v3). You may use, study, share and change it under that licence.',
           ),
+          heading('Quran word data'),
+          para(
+            'The Quran text and word forms on word pages come from MASAQ, the '
+            'Morphologically-Analyzed and Syntactically-Annotated Quran dataset, version 5, '
+            'by Majdi Sawalha, Sane Yagi, Faisal Alshargi, Bassam Hammo and Abdallah '
+            'Alshdaifat, under the Creative Commons Attribution 4.0 licence (CC BY 4.0). '
+            'Changes: MASAQ does not list roots, so the roots of lesson words were matched '
+            'to its word stems by hand for this app, and the data was reshaped.',
+          ),
+          const OpenPageLink(url: masaqUrl, label: 'MASAQ dataset'),
           heading('Version'),
           para(appVersion),
         ],

@@ -596,6 +596,33 @@ void main() {
     expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
   });
 
+  testWidgets('a myth box shows the claim, the correction and sources', (
+    tester,
+  ) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('fiqh.prayer.3'));
+    final block = lesson!.blocks.firstWhere((b) => b['kind'] == 'myth');
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: LessonBlock(
+              block: block,
+              section: content.sections.first,
+              track: Track(),
+              content: content,
+            ),
+          ),
+        ),
+      ),
+    );
+    expect(find.text('You may have heard…'), findsOneWidget);
+    expect(find.text('What the sources say'), findsOneWidget);
+    expect(find.textContaining(block['claim'] as String), findsOneWidget);
+    expect(find.textContaining('Open page · shamela.ws'), findsWidgets);
+  });
+
   testWidgets('a hadith block links to its page', (tester) async {
     final content = ContentRepository();
     await tester.runAsync(content.load);

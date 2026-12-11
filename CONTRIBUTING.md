@@ -94,13 +94,19 @@ dart format lib test
 
 - The version lives in `pubspec.yaml` as `version: X.Y.Z+N`.
   - `X.Y.Z` is what people see (shown in Settings).
-  - `N` is the Android version code. It must go up by at least 1 for every
-    release, or phones refuse the update.
+  - The Android version code is the build workflow's run number (`--build-number`),
+    so it goes up by itself with every build; `N` in `pubspec.yaml` only matters
+    for local builds.
 - While in development the version stays at `0.x`: raise `Y` for new features or
   lesson batches, `Z` for fixes only.
 - Every merged pull request adds a line under **Unreleased** in `CHANGELOG.md`.
 
-To publish a release:
+Every push to `main` that is signed with the app's key is published as a
+pre-release **Build N** (tag `build-N`, one APK). The app's *Settings > Check for
+updates* (and a daily check at launch) finds the newest one, downloads it and opens
+Android's installer. Only the five newest builds are kept.
+
+To publish a named release:
 
 1. In a pull request, raise the version in `pubspec.yaml` and move the
    **Unreleased** notes in `CHANGELOG.md` under the new version number. Merge it.
@@ -135,3 +141,19 @@ lessons it directly builds on (not everything before it). The app shows them as
 "Builds on" and "Leads to" links; they never lock a lesson. The content check
 fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
 it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
+
+### "You may have heard..." boxes
+
+A `note` block with `"kind": "myth"` corrects a statement that learners
+commonly hear about the topic. `claim` gives the statement in plain words;
+`markdown` says what the sources actually show, and `sources` cites them (the
+content check fails without at least one). The rules for every other block
+apply: the correction describes what the books say, school by school, and does
+not argue for or against any view. Use it only for a claim that is commonly
+made and that the lesson's own quotes settle. It is about what the texts say,
+never about Muslims as people, and it does not bring in how outside historians
+date the sources.
+
+Adding a block in the middle of a lesson shifts the block numbers that
+"Check yourself" questions use (`assets/content/checks/<lesson>.json`, `ref.block`).
+Update those numbers, or the test that checks every question's quote fails.
