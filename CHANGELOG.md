@@ -11,7 +11,7 @@ an APK on the GitHub Releases page.
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.
 - Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
-  lib.eshia.ir, thaqalayn, sunnah.com).
+  lib.eshia.ir, thaqalayn, sunnah.com); hadith blocks and plain source lines link too.
 - Book titles in lesson text show in italics instead of between asterisks; lessons can have
   headings and bullet lists.
 - Names instead of internal ids: hadith collections, graders, groups and library links show readable
