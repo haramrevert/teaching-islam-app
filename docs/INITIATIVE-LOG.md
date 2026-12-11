@@ -642,3 +642,17 @@ Each entry names the audit item it closes.
   lawful is now quoted, not inferred from his sale rule (Abu Hanifa allows the sale too). Ja'fari
   and Maliki texts on looking were added, with Ibn Qudama's reports on the hands in prayer and on
   a man's awra.
+
+## More "You may have heard..." boxes (2026-12-11, afternoon)
+
+- **What:** two boxes each in fiqh.music.1 and fiqh.dress.1, answered only from quotes the
+  lessons already carry.
+- **Judgment calls:**
+  - *One myth from each direction.* A strict myth and a lenient one in each lesson ("all music is
+    banned" / "the ban is modern"; "the face is awra for all" / "the hair was never required"), so
+    the boxes correct claims on both sides and favour neither.
+  - *No claim beyond the quotes.* The face box says later manuals that discuss covering the face
+    are not yet quoted, instead of describing them from memory.
+  - *Fix found while writing:* the music summary said all Sunni manuals allow the frame drum at a
+    wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
+    sentence now names the Maliki, Shafi'i and Hanbali manuals only.
