@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/grid/rulings_grid.dart';
 import 'features/practice/practice_screen.dart';
 import 'features/practice/question.dart';
 import 'features/reading/reading_prefs.dart';
@@ -20,16 +21,23 @@ Future<void> main() async {
   final review = ReviewStore();
   await Future.wait([content.load(), track.load(), reading.load(), review.load()]);
   final bank = QuestionBank(content);
-  await bank.load();
+  final grids = GridBank();
+  await Future.wait([bank.load(), grids.load()]);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
   runApp(TeachingIslamApp(
-      content: content, track: track, reading: reading, review: review, bank: bank));
+      content: content, track: track, reading: reading, review: review, bank: bank, grids: grids));
 }
 
 class TeachingIslamApp extends StatefulWidget {
   const TeachingIslamApp(
-      {super.key, required this.content, required this.track, this.reading, this.review, this.bank});
+      {super.key,
+      required this.content,
+      required this.track,
+      this.reading,
+      this.review,
+      this.bank,
+      this.grids});
 
   final ContentRepository content;
   final Track track;
@@ -39,6 +47,7 @@ class TeachingIslamApp extends StatefulWidget {
   final ReadingPrefs? reading;
   final ReviewStore? review;
   final QuestionBank? bank;
+  final GridBank? grids;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -48,6 +57,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
+  late final GridBank _grids = widget.grids ?? GridBank();
 
   @override
   Widget build(BuildContext context) {
@@ -79,7 +89,10 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           prefs: _reading,
           child: ReviewScope(
             store: _review,
-            child: BankScope(bank: _bank, child: app),
+            child: BankScope(
+              bank: _bank,
+              child: GridScope(bank: _grids, child: app),
+            ),
           ),
         ),
       ),

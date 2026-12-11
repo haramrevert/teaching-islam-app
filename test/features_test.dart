@@ -6,6 +6,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
@@ -202,6 +203,68 @@ void main() {
       final store = ReviewStore();
       await store.load();
       expect(store.total, 0);
+    });
+  });
+
+  group('rulings grid', () {
+    test('every grid matches its positions block and every cell points at a quote', () async {
+      final repo = ContentRepository();
+      await repo.load();
+      final files = Directory('assets/content/grids').listSync().whereType<File>();
+      expect(files, isNotEmpty);
+      for (final f in files) {
+        final grid = RulingsGrid.fromJson(jsonDecode(f.readAsStringSync()) as Map<String, dynamic>);
+        final lesson = await repo.lesson(grid.lessonId);
+        expect(lesson.blocks[grid.block]['type'], 'positions', reason: f.path);
+        for (final row in grid.rows) {
+          expect(row.cells.keys.toSet(), grid.schools.toSet(), reason: '${row.label} misses a school');
+          for (final e in row.cells.entries) {
+            expect(['yes', 'if', 'no', 'none'], contains(e.value.verdict));
+            if (e.value.verdict == 'none') {
+              expect(e.value.source, isNull, reason: '${row.label}/${e.key}');
+            } else {
+              final c = grid.citation(lesson, e.key, e.value);
+              expect(c?['quote'], isA<String>(), reason: '${row.label}/${e.key} has no quote');
+            }
+          }
+        }
+      }
+    });
+
+    testWidgets('the wudu grid shows above the school lists and opens the quote', (tester) async {
+      SharedPreferences.setMockInitialValues({});
+      final content = ContentRepository();
+      final grids = GridBank();
+      await tester.runAsync(() async {
+        await content.load();
+        await grids.load();
+      });
+      final track = Track()..muslim = 'yes';
+      final lesson = content.lessonNow('fiqh.purity.1');
+      final grid = grids.before('fiqh.purity.1', 3)!;
+      await tester.pumpWidget(ContentScope(
+        content: content,
+        child: TrackScope(
+          track: track,
+          child: MaterialApp(
+            home: Scaffold(
+              body: SingleChildScrollView(
+                child: RulingsGridView(
+                    grid: grid,
+                    lesson: lesson,
+                    section: content.section('fiqh'),
+                    track: track,
+                    content: content),
+              ),
+            ),
+          ),
+        ),
+      ));
+      expect(find.text('Eating camel meat'), findsOneWidget);
+      await tester.tap(find.bySemanticsLabel(RegExp(r"^Hanbali, Eating camel meat")));
+      await tester.pumpAndSettle();
+      expect(find.text('Hanbali · Eating camel meat'), findsOneWidget);
+      expect(find.textContaining('وأكل لحم الإبل'), findsOneWidget);
     });
   });
 }
