@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../widgets/blocks.dart' show OpenPageLink;
 import 'settings_screen.dart' show appVersion;
 
 /// Explains plainly how the lessons are written, so a learner knows what kind
@@ -69,6 +70,7 @@ class AboutScreen extends StatelessWidget {
             'is wrong, please report it on the project\'s GitHub page so it can be checked '
             'against the source and fixed:',
           ),
+          const OpenPageLink(url: repoUrl, label: 'Report a correction'),
           const SelectableText(repoUrl),
           heading('Licence'),
           para(

@@ -6,6 +6,18 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Audit fixes (FIXES.md from the audit thread, PR #10)
+Each entry names the audit item it closes.
+
+- **F1, quote page links:** every quote now shows an "Open page · shamela.ws" (or
+  ketabonline.com, lib.eshia.ir, ...) link under it that opens the cited page in the
+  browser. A quote without its own link falls back to the book's link. Added the
+  `url_launcher` package and the Android entry that lets the app open https links on
+  Android 11 and later. The About page's GitHub address uses the same link.
+- **F2, italics and headings:** lesson text now renders `*italic*` (book titles),
+  `## ` headings and `- ` lists instead of showing the raw marks. Checked every
+  markdown field in all lessons: no stray `*` is left after rendering.
+
 ### Audit of lessons and app (fix list in FIXES.md)
 - **What:** a full check of `main` and the open branches, written up as a numbered,
   prioritised fix list (`FIXES.md`) for the fixing thread to work through. No app code
@@ -40,7 +52,6 @@ Newest first. The owner can reverse any of these.
   correction (with the GitHub address), the licence (GPL v3), and the version.
 - **Why:** a learner should know what kind of app this is before trusting it. The
   app had no page saying so.
-- **Judgment calls:** the address is shown as selectable text rather than a tappable
-  link, to avoid adding a new package for one link. The Quranic Arabic Corpus is not
+- **Judgment calls:** the Quranic Arabic Corpus is not
   credited yet because the app does not use its data yet; add the credit when it does.
   Wording is the owner's to change.
