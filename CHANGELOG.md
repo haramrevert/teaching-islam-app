@@ -43,6 +43,17 @@ an APK on the GitHub Releases page.
   validates every lesson against the content schema.
 
 ### Lessons
+- "Twelvers, Zaydis and Ismailis": how the Shia branches split over the imamate, with al-Hadi ila al-Haqq
+  on the Zaydi imam, al-Shahrastani on Isma'il, al-Saduq's list of the twelve and al-Kafi on the occultation.
+- "Surahs, verses and juz": the surah and verse counts in al-Suyuti's al-Itqan, the Twelver rule that
+  al-Duha/al-Sharh and al-Fil/Quraysh are read as one surah in prayer (Shara'i' al-Islam), and where the
+  hizb and juz' reading portions come from (Abu Dawud 1393, Ibn Taymiyya).
+- "Meccan and Medinan surahs": al-Suyuti's three definitions, al-Baqillani on how the labels are known,
+  the disputed cases of al-Fatiha and al-Insan (with al-Tabarsi's Majma' al-Bayan for the Twelver side),
+  and Ibn Mas'ud's "O you who believe" rule with its critics. "Surahs, verses and juz" now also quotes
+  al-Tabarsi's report of 114 surahs and 6,236 verses.
+- "Hadith, sunna and athar": the terms in al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya,
+  al-Shawkani on sunna, and al-Mufid's three roots of the law (Book, Prophet's sunna, sayings of the imams).
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
   sections, with Ibn Qudama's rejection of kalam.
 - "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the

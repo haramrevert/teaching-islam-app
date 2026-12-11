@@ -4,16 +4,450 @@
   "section": "quran",
   "module": "structure",
   "order": 2,
-  "stage": "sources",
   "title": "Meccan and Medinan surahs",
-  "summary": "Part of “Structure of the Quran” in Quran.",
+  "summary": "What \"Meccan\" and \"Medinan\" mean, how scholars know which is which, and the surahs they disagree about, from al-Suyuti's al-Itqan and al-Tabarsi's Majma' al-Bayan.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Scholars sort the surahs into **Meccan** (makki) and **Medinan** (madani). The words point to the two phases of Muhammad's mission: in Mecca, and in Medina after the **hijra**, his emigration from Mecca to Medina. The surahs themselves do not carry these labels; scholars worked them out from reports, and they disagree over a number of surahs."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَكِّيّ",
+        "transliteration": "makkī",
+        "translation": "Meccan"
+      },
+      "terms": [
+        "makki"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَدَنِيّ",
+        "transliteration": "madanī",
+        "translation": "Medinan"
+      },
+      "terms": [
+        "madani"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْهِجْرَة",
+        "transliteration": "al-hijra",
+        "translation": "the emigration of Muhammad and his followers from Mecca to Medina"
+      },
+      "terms": [
+        "hijra"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three ways to use the terms**\n\nAl-Suyuti (d. 911 AH) opens his *al-Itqan* with this subject. He records three definitions. The best known is by **time**:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "37",
+          "url": "https://shamela.ws/book/11728/30",
+          "quote": "اعلم أن للناس في المكي والمدني اصطلاحات ثلاثة: أشهرها: أن المكي ما نزل قبل الهجرة والمدني ما نزل بعدها سواء نزل بمكة أم بالمدينة عام الفتح أو عام حجة الوداع أم بسفر من الأسفار",
+          "quoteTranslation": "Know that people use 'Meccan' and 'Medinan' in three senses. The best known is that Meccan is what was revealed before the hijra and Medinan what was revealed after it, whether it came down in Mecca or in Medina, in the year of the conquest [of Mecca] or the year of the farewell pilgrimage, or on one of the journeys."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The second is by **place**:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "37",
+          "url": "https://shamela.ws/book/11728/30",
+          "quote": "الثاني: أن المكي ما نزل بمكة ولو بعد الهجرة والمدني ما نزل بالمدينة وعلى هذا تثبت الواسطة فما نزل بالأسفار لا يطلق عليه مكي ولا مدني",
+          "quoteTranslation": "The second: Meccan is what came down in Mecca, even after the hijra, and Medinan what came down in Medina. On this view there is something in between: what came down on journeys is called neither Meccan nor Medinan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The third is by **audience**:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "38",
+          "url": "https://shamela.ws/book/11728/31",
+          "quote": "الثالث: أن المكي ما وقع خطابا لأهل مكة والمدني ما وقع خطابا لأهل المدينة",
+          "quoteTranslation": "The third: Meccan is what addresses the people of Mecca, and Medinan what addresses the people of Medina."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The three definitions can give different answers for the same verse. A verse revealed in Mecca during the farewell pilgrimage, after the hijra, is Medinan by time but Meccan by place. In the rest of the app, Meccan and Medinan follow the first definition, by time, unless a lesson says otherwise.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "37",
+          "url": "https://shamela.ws/book/11728/30",
+          "quote": "اعلم أن للناس في المكي والمدني اصطلاحات ثلاثة: أشهرها: أن المكي ما نزل قبل الهجرة والمدني ما نزل بعدها سواء نزل بمكة أم بالمدينة عام الفتح أو عام حجة الوداع أم بسفر من الأسفار",
+          "quoteTranslation": "Know that people use 'Meccan' and 'Medinan' in three senses. The best known is that Meccan is what was revealed before the hijra and Medinan what was revealed after it, whether it came down in Mecca or in Medina, in the year of the conquest [of Mecca] or the year of the farewell pilgrimage, or on one of the journeys."
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "37",
+          "url": "https://shamela.ws/book/11728/30",
+          "quote": "الثاني: أن المكي ما نزل بمكة ولو بعد الهجرة والمدني ما نزل بالمدينة وعلى هذا تثبت الواسطة فما نزل بالأسفار لا يطلق عليه مكي ولا مدني",
+          "quoteTranslation": "The second: Meccan is what came down in Mecca, even after the hijra, and Medinan what came down in Medina. On this view there is something in between: what came down on journeys is called neither Meccan nor Medinan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How do scholars know?**\n\nAl-Suyuti quotes al-Qadi Abu Bakr (al-Baqillani, an Ash'ari theologian) on where this knowledge comes from:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "38",
+          "url": "https://shamela.ws/book/11728/31",
+          "quote": "قال القاضي أبو بكر في الانتصار: إنما يرجع في معرفة المكي والمدني إلى حفظ الصحابة والتابعين ولم يرد عن النبي صلى الله عليه وسلم في ذلك قول لأنه لم يؤمر به ولم يجعل الله علم ذلك من فرائض الأمة وإن وجب في بعضه على أهل العلم معرفة تاريخ الناسخ والمنسوخ فقد يعرف ذلك بغير نص الرسول",
+          "quoteTranslation": "Al-Qadi Abu Bakr said in *al-Intisar*: Knowing what is Meccan and what is Medinan depends only on what the Companions and their Followers remembered. No statement on it has come from the Prophet (God bless him and grant him peace), because he was not commanded to give one, and God did not make this knowledge one of the community's obligations. Even if scholars must know some of it, to date what abrogates and what is abrogated, that can be known without an explicit statement from the Messenger."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Baqillani's last point shows why the subject matters in law. When two verses seem to give different rulings, the later one can abrogate (cancel) the earlier one, so jurists need to know which came first. The lesson on abrogation (naskh) in Quranic sciences covers this."
+    },
+    {
+      "type": "text",
+      "markdown": "**The lists do not agree**\n\nBecause the classification rests on reports, the counts differ. Al-Suyuti quotes a report from Ubayy ibn Ka'b, through Ibn Sa'd and al-Waqidi:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "38",
+          "url": "https://shamela.ws/book/11728/31",
+          "quote": "قال ابن سعد في الطبقات: أنبأنا الواقدي حدثني قدامة بن موسى عن أبي سلمة الحضرمي سمعت ابن عباس قال: \"سألت أبي بن كعب عما نزل من القرآن بالمدينة فقال نزل بها سبع وعشرون سورة وسائرها بمكة",
+          "quoteTranslation": "Ibn Sa'd said in *al-Tabaqat*: al-Waqidi told us: Qudama ibn Musa told me, from Abu Salama al-Hadrami: I heard Ibn 'Abbas say: \"I asked Ubayy ibn Ka'b what of the Quran came down in Medina. He said: twenty-seven surahs came down there, and the rest in Mecca.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Twelver Shia commentator al-Tabarsi (d. 548 AH), in his tafsir *Majma' al-Bayan*, gives a list in order of revelation from Ibn 'Abbas. It counts eighty-five Meccan surahs and twenty-eight Medinan ones:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "211",
+          "url": "https://lib.eshia.ir/12023/10/211",
+          "quote": "فهذه أنزلت بمكة وهي خمس وثمانون سورة",
+          "quoteTranslation": "These came down in Mecca, and they are eighty-five surahs."
+        },
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "211",
+          "url": "https://lib.eshia.ir/12023/10/211",
+          "quote": "فهذه ثمان وعشرون سورة",
+          "quoteTranslation": "These are twenty-eight surahs."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "These two figures add up to 113. Al-Fatiha is not in this list; al-Tabarsi counts it as Meccan at the head of the surah (below). The total of 114 is in the previous lesson."
+    },
+    {
+      "type": "text",
+      "markdown": "**A disputed case: al-Fatiha**\n\nAl-Suyuti reports four views on the opening surah. Most scholars count it as Meccan:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "46",
+          "url": "https://shamela.ws/book/11728/39",
+          "quote": "سورة الفاتحة: الأكثرون على أنها مكية بل ورد أنها أول ما نزل",
+          "quoteTranslation": "Surat al-Fatiha: most hold that it is Meccan; indeed it is reported that it was the first [surah] to come down."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "But a group of early authorities called it Medinan:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "46",
+          "url": "https://shamela.ws/book/11728/39",
+          "quote": "واشتهر عن مجاهد القول بأنها مدنية أخرجه الفريابي في تفسيره وأبو عبيد في الفضائل بسند صحيح عنه قال الحسين بن الفضل هذه هفوة من مجاهد لأن العلماء على خلاف قوله وقد نقل ابن عطية القول بذلك عن الزهري وعطاء وسوادة بن زياد وعبد الله بن عبيد بن عمير",
+          "quoteTranslation": "The view that it is Medinan is well known from Mujahid; al-Firyabi gives it in his tafsir and Abu 'Ubayd in *al-Fada'il*, with a sound chain to him. Al-Husayn ibn al-Fadl said: this is a slip by Mujahid, because the scholars hold the opposite. Ibn 'Atiyya reports the same view from al-Zuhri, 'Ata', Sawada ibn Ziyad and 'Abd Allah ibn 'Ubayd ibn 'Umayr."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He also gives a report from Abu Hurayra that places it in Medina, and notes that the Medina part may be Mujahid's own addition:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "46",
+          "url": "https://shamela.ws/book/11728/39",
+          "quote": "وورد عن أبي هريرة بإسناد جيد ... أن إبليس رن حين أنزلت فاتحة الكتاب وأنزلت بالمدينة ويحتمل أن الجملة الأخيرة مدرجة من قول مجاهد",
+          "quoteTranslation": "It has come from Abu Hurayra with a good chain ... that Iblis wailed when the Opening of the Book (Fatihat al-Kitab) was sent down, and that it was sent down in Medina. It is possible that the last clause was inserted (mudraj) from Mujahid's own words."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "And two further views try to combine the reports:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "46",
+          "url": "https://shamela.ws/book/11728/39",
+          "quote": "وذهب بعضهم إلى أنها نزلت مرتين مرة بمكة ومرة بالمدينة مبالغة في تشريفها. وفيها قول رابع أنها نزلت نصفين نصفها بمكة ونصفها بالمدينة حكاه أبو الليث السمرقندي",
+          "quoteTranslation": "Some held that it came down twice, once in Mecca and once in Medina, to honour it all the more. There is a fourth view, that it came down in two halves, half in Mecca and half in Medina; Abu al-Layth al-Samarqandi reports it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tabarsi records the same split at the head of the surah in *Majma' al-Bayan*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "1",
+          "page": "47",
+          "url": "https://lib.eshia.ir/12023/1/47",
+          "quote": "سورة الفاتحة مكية وآياتها سبع مكية عن ابن عباس وقتادة، ومدنية عن مجاهد. وقيل: أنزلت مرتين مرة بمكة، ومرة بالمدينة",
+          "quoteTranslation": "Surat al-Fatiha. Meccan; its verses are seven. Meccan according to Ibn 'Abbas and Qatada, and Medinan according to Mujahid. It has also been said that it came down twice, once in Mecca and once in Medina."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A disputed case with a Sunni-Shia side: al-Insan**\n\nSurah 76, al-Insan (also called al-Dahr or Hal Ata), is listed as disputed by both sides. Al-Suyuti records two views and does not choose:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "51",
+          "url": "https://shamela.ws/book/11728/44",
+          "quote": "سورة الإنسان: قيل: مدنية وقيل: مكية إلا آية واحدة: {ولا تطع منهم آثما أو كفورا}",
+          "quoteTranslation": "Surat al-Insan: it has been said to be Medinan, and it has been said to be Meccan except for one verse: \"and do not obey any sinner or ungrateful one among them\" [76:24]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tabarsi heads the surah \"Medinan\", then lists a fuller disagreement, with four views:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "206",
+          "url": "https://lib.eshia.ir/12023/10/206",
+          "quote": "سورة الانسان مدنية وآياتها احدى وثلاثون ... واختلفوا فيها فقيل: مكية كلها. وقيل: مدنية كلها، عن مجاهد، وقتادة. وقيل: إنها مدنية إلا قوله (ولا تطع منهم آثما أو كفورا) فإنه مكي، عن الحسن، وعكرمة، والكلبي. وقيل: إن قوله (إنا نحن نزلنا عليك القرآن تنزيلا) إلى آخر السورة مكي والباقي مدني",
+          "quoteTranslation": "Surat al-Insan. Medinan; its verses are thirty-one ... They differed over it. It has been said that all of it is Meccan. It has been said that all of it is Medinan, according to Mujahid and Qatada. And it has been said that it is Medinan except for his words \"and do not obey any sinner or ungrateful one among them\", which are Meccan, according to al-Hasan, 'Ikrima and al-Kalbi. And it has been said that from \"We have sent down the Quran to you\" [76:23] to the end of the surah is Meccan and the rest Medinan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "For al-Tabarsi the question is tied to a report about the family of Ali. He says verses 5 to 22 came down about them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "209",
+          "url": "https://lib.eshia.ir/12023/10/209",
+          "quote": "قد روى الخاص والعام أن الآيات من هذه السورة، وهي قوله (إن الأبرار يشربون) إلى قوله: (وكان سعيكم مشكورا) نزلت في علي وفاطمة والحسن والحسين عليه السلام، وجارية لهم تسمى فضة، وهو المروي عن ابن عباس، ومجاهد، وأبي صالح",
+          "quoteTranslation": "Both the Shia and the Sunnis (al-khass wa-l-'amm) have reported that the verses of this surah from \"The righteous will drink\" [76:5] to \"and your effort has been appreciated\" [76:22] came down about Ali, Fatima, al-Hasan and al-Husayn (peace be upon them), and a servant girl of theirs called Fidda. This is what is reported from Ibn 'Abbas, Mujahid and Abu Salih."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then retells the story in several versions, one of them from the Sunni commentator al-Wahidi. In the main version, Ali, Fatima and Fidda fast for three days to fulfil a vow made when al-Hasan and al-Husayn fell ill, and each evening they give away their bread, first to a poor man, then to an orphan, then to a captive. The last version he gives is from 'Ali ibn Ibrahim al-Qummi's tafsir, whose report ends by saying the verses \"apply to every believer who does the same for God's sake\". Al-Tabarsi then adds his own conclusion:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "210",
+          "url": "https://lib.eshia.ir/12023/10/210",
+          "quote": "وفي هذا دلالة على أن السورة مدنية",
+          "quoteTranslation": "This shows that the surah is Medinan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He says he gave the full order of revelation because of an opponent who argued the other way round, from the surah's date to the story:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "212",
+          "url": "https://lib.eshia.ir/12023/10/212",
+          "quote": "أن بعض أهل العصبية قد طعن في هذه القصة، بأن قال: هذه السورة مكية، فكيف يتعلق بها ما كان بالمدينة، واستدل بذلك على أنها مخترعة، جرأة على الله سبحانه، وعداوة لأهل بيت رسوله",
+          "quoteTranslation": "...that one of the people of partisan bigotry (ahl al-'asabiyya) attacked this story, saying: this surah is Meccan, so how can something that happened in Medina be connected to it? And he took this as proof that the story was invented, out of audacity against God and enmity toward the family of His Messenger."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is surah al-Insan Meccan or Medinan?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "al-Tabarsi (Twelver)"
+            }
+          ],
+          "position": "Medinan. He links this to the report that verses 5 to 22 came down about Ali, Fatima, al-Hasan and al-Husayn in Medina.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "10",
+              "page": "206",
+              "url": "https://lib.eshia.ir/12023/10/206",
+              "quote": "سورة الانسان مدنية وآياتها احدى وثلاثون ... واختلفوا فيها فقيل: مكية كلها. وقيل: مدنية كلها، عن مجاهد، وقتادة. وقيل: إنها مدنية إلا قوله (ولا تطع منهم آثما أو كفورا) فإنه مكي، عن الحسن، وعكرمة، والكلبي. وقيل: إن قوله (إنا نحن نزلنا عليك القرآن تنزيلا) إلى آخر السورة مكي والباقي مدني",
+              "quoteTranslation": "Surat al-Insan. Medinan; its verses are thirty-one ... They differed over it. It has been said that all of it is Meccan. It has been said that all of it is Medinan, according to Mujahid and Qatada. And it has been said that it is Medinan except for his words \"and do not obey any sinner or ungrateful one among them\", which are Meccan, according to al-Hasan, 'Ikrima and al-Kalbi. And it has been said that from \"We have sent down the Quran to you\" [76:23] to the end of the surah is Meccan and the rest Medinan."
+            },
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "10",
+              "page": "209",
+              "url": "https://lib.eshia.ir/12023/10/209",
+              "quote": "قد روى الخاص والعام أن الآيات من هذه السورة، وهي قوله (إن الأبرار يشربون) إلى قوله: (وكان سعيكم مشكورا) نزلت في علي وفاطمة والحسن والحسين عليه السلام، وجارية لهم تسمى فضة، وهو المروي عن ابن عباس، ومجاهد، وأبي صالح",
+              "quoteTranslation": "Both the Shia and the Sunnis (al-khass wa-l-'amm) have reported that the verses of this surah from \"The righteous will drink\" [76:5] to \"and your effort has been appreciated\" [76:22] came down about Ali, Fatima, al-Hasan and al-Husayn (peace be upon them), and a servant girl of theirs called Fidda. This is what is reported from Ibn 'Abbas, Mujahid and Abu Salih."
+            },
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "10",
+              "page": "210",
+              "url": "https://lib.eshia.ir/12023/10/210",
+              "quote": "وفي هذا دلالة على أن السورة مدنية",
+              "quoteTranslation": "This shows that the surah is Medinan."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Views recorded by al-Suyuti"
+            }
+          ],
+          "position": "Either Medinan, or Meccan except one verse (76:24). Al-Suyuti records both without choosing.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "51",
+              "url": "https://shamela.ws/book/11728/44",
+              "quote": "سورة الإنسان: قيل: مدنية وقيل: مكية إلا آية واحدة: {ولا تطع منهم آثما أو كفورا}",
+              "quoteTranslation": "Surat al-Insan: it has been said to be Medinan, and it has been said to be Meccan except for one verse: \"and do not obey any sinner or ungrateful one among them\" [76:24]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A rule of thumb, and its limits**\n\nAn early report from Ibn Mas'ud offers a quick test based on how a passage addresses its hearers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "68",
+          "url": "https://shamela.ws/book/11728/61",
+          "quote": "عن عبد الله قال: ما كان: {يا أيها الذين آمنوا} أنزل بالمدينة وما كان {يا أيها الناس} فبمكة",
+          "quoteTranslation": "From 'Abd Allah [ibn Mas'ud], who said: whatever has \"O you who believe\" came down in Medina, and whatever has \"O people\" [came down] in Mecca."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Suyuti then quotes scholars who limit the rule:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "68",
+          "url": "https://shamela.ws/book/11728/61",
+          "quote": "قال ابن عطية وابن الفرس وغيرهما: هو في: {يا أيها الذين آمنوا} صحيح وأما: {يا أيها الناس} فقد يأتي في المدني",
+          "quoteTranslation": "Ibn 'Atiyya, Ibn al-Faras and others said: it holds for \"O you who believe\", but \"O people\" can occur in Medinan [passages]."
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "68",
+          "url": "https://shamela.ws/book/11728/61",
+          "quote": "وقال ابن الحصار: قد اعتنى المتشاغلون بالنسخ بهذا الحديث واعتمدوه على ضعفه وقد اتفق الناس على أن \" النساء \" مدنية وأولها: {يا أيها الناس} وعلى أن \" الحج \" مكية وفيها: {يا أيها الذين آمنوا اركعوا واسجدوا}",
+          "quoteTranslation": "Ibn al-Hassar said: those who work on abrogation have paid attention to this report and relied on it, despite its weakness. Yet people agree that al-Nisa' is Medinan, and it opens with \"O people\", and that al-Hajj is Meccan, and it contains \"O you who believe, bow and prostrate\"."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "So the form of address (\"O you who believe\" or \"O people\") is at most a hint. Each surah's label in the classical books rests on reports about that surah."
     }
   ],
+  "terms": [
+    "makki",
+    "madani",
+    "hijra"
+  ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The opening paragraph (two phases of the mission; labels worked out from reports) is an overview: the second half rests on al-Baqillani's statement, the first has no source yet.",
+      "No Sunni author arguing in his own words that al-Insan is Meccan, or that the report about Ali's family is weak, is quoted yet; add one (for example Ibn Taymiyya's Minhaj al-Sunna, if it says so).",
+      "Al-Qadi Abu Bakr is identified as al-Baqillani from the title al-Intisar; cite a work that makes the identification."
+    ]
+  },
+  "stage": "sources"
 }
