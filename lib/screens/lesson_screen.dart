@@ -162,9 +162,9 @@ class _TermLabel extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(t.arabic,
+        Text.rich(TextSpan(text: t.arabic, locale: ArabicText.locale),
             textDirection: TextDirection.rtl,
-            locale: const Locale('ar'),
+            locale: ArabicText.locale,
             style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 17, height: 1.5)),
         Text(t.transliteration, style: const TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic)),
       ],
