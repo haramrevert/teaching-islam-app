@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../features/library/library.dart';
+import '../features/library/timeline.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'lesson_screen.dart';
@@ -36,6 +37,18 @@ class SectionScreen extends StatelessWidget {
                 trailing: Icon(Icons.chevron_right, color: section.color),
                 onTap: () => Navigator.of(context)
                     .push(MaterialPageRoute<void>(builder: (_) => const LibraryScreen())),
+              ),
+            ),
+            Card(
+              elevation: 0,
+              color: Colors.white,
+              child: ListTile(
+                leading: Icon(Icons.timeline, color: section.color),
+                title: const Text('Scholars through time'),
+                subtitle: const Text('The authors the lessons quote, by year of death and field.'),
+                trailing: Icon(Icons.chevron_right, color: section.color),
+                onTap: () => Navigator.of(context)
+                    .push(MaterialPageRoute<void>(builder: (_) => const TimelineScreen())),
               ),
             ),
           ],
