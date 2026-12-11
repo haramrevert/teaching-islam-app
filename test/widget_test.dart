@@ -1,5 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show LocaleStringAttribute;
+
+import 'package:flutter/services.dart';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -172,6 +175,30 @@ void main() {
       final steps = views.expand((v) => v.steps).toList();
       expect(steps.where((s) => s.choice == 'aqeedah' || s.choice == 'madhab'), hasLength(2));
       expect(steps.any((s) => s.lessonId == 'aqeedah.schools.4'), isTrue, reason: 'Mu\'tazili lesson on Sunni path');
+    });
+
+    test('a learner who keeps comparing sees every school lesson but no school choices', () {
+      final t = Track()
+        ..muslim = 'no'
+        ..setFamily('other');
+      final steps = buildRoadmap(repo.roadmap, t).expand((v) => v.steps).toList();
+      for (final id in ['aqeedah.schools.1', 'aqeedah.schools.5', 'fiqh.madhabs.1', 'fiqh.madhabs.6',
+          'hadith-collections.sunni.1', 'hadith-collections.shia.1', 'sects.shia-branches.1']) {
+        expect(steps.any((s) => s.lessonId == id), isTrue, reason: id);
+      }
+      final made = steps.map((s) => s.choice).whereType<String>().toSet();
+      expect(made.intersection({'madhab', 'aqeedah', 'branch', 'sufism'}), isEmpty);
+      final ids = steps.map((s) => s.lessonId).whereType<String>().toList();
+      expect(ids.indexOf('aqeedah.schools.1'), lessThan(ids.indexOf('aqeedah.schools.5')),
+          reason: 'Sunni first, then Shia');
+    });
+
+    test('for a Twelver, "only my school" keeps the rows tagged Twelver', () {
+      final t = Track()..setBranch('twelver');
+      expect(t.matchScore(const Group(tradition: 'twelver')), greaterThanOrEqualTo(2));
+      expect(t.matchScore(const Group(tradition: 'sunni')), 0);
+      final s = Track()..setFamily('sunni');
+      expect(s.matchScore(const Group(tradition: 'sunni')), 1);
     });
 
     test('a Twelver gets no Sunni school choices, but the marja\' lesson', () {
@@ -348,6 +375,22 @@ void main() {
     expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
   });
 
+  testWidgets('a hadith block links to its page', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('foundations.core-beliefs.1'));
+    final block = lesson!.blocks.firstWhere((b) => b['type'] == 'hadith');
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(block: block, section: content.sections.first, track: Track(), content: content),
+        ),
+      ),
+    ));
+    expect(find.textContaining('Open page · sunnah.com'), findsOneWidget);
+    expect(find.textContaining('Collection accepted by').evaluate().length, lessThanOrEqualTo(1));
+  });
+
   testWidgets('lesson text shows italics, bold and headings without markdown marks', (tester) async {
     await tester.pumpWidget(const MaterialApp(
       home: Scaffold(
@@ -364,4 +407,89 @@ void main() {
     expect(all, isNot(contains('#')));
     expect(all, contains('two'));
   });
+
+  test('every word record has an Arabic, transliteration and English form', () async {
+    // Words a lesson lists without a record fall back to a readable name; tool/check_content.py
+    // lists them as warnings so they can be added.
+    final repo = ContentRepository();
+    await repo.load();
+    expect(repo.terms, isNotEmpty);
+    for (final t in repo.terms.values) {
+      expect(RegExp(r'[\u0600-\u06FF]').hasMatch(t.arabic), isTrue, reason: t.id);
+      expect(t.transliteration, isNotEmpty, reason: t.id);
+      expect(t.translation, isNotEmpty, reason: t.id);
+    }
+  });
+
+  test('ids are turned into readable names', () {
+    expect(displayName('al-bukhari'), 'al-Bukhari');
+    expect(displayName('ibn-kathir'), 'Ibn Kathir');
+    expect(displayName('abd-al-rahman'), 'Abd al-Rahman');
+  });
+
+  testWidgets('a hadith block names its collection by title, not by id', (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = await tester.runAsync(() => content.lesson('foundations.core-beliefs.1'));
+    final block = lesson!.blocks.firstWhere((b) => b['type'] == 'hadith');
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(block: block, section: content.sections.first, track: Track(), content: content),
+        ),
+      ),
+    ));
+    expect(find.textContaining('sahih-bukhari'), findsNothing);
+    expect(find.textContaining('al-Bukhari'), findsWidgets);
+  });
+
+  testWidgets('Arabic text is tagged as Arabic for screen readers', (tester) async {
+    final handle = tester.ensureSemantics();
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: ArabicText('بسم الله'))));
+    final data = tester.getSemantics(find.byType(ArabicText)).getSemanticsData();
+    expect(
+      data.attributedLabel.attributes.whereType<LocaleStringAttribute>().map((a) => a.locale.languageCode),
+      contains('ar'),
+    );
+    handle.dispose();
+  });
+
+  test('section text colours reach 4.5:1 contrast on their tints', () async {
+    final repo = ContentRepository();
+    await repo.load();
+    for (final s in repo.sections) {
+      for (final bg in [s.tint, Color.alphaBlend(s.color.withValues(alpha: 0.14), Colors.white)]) {
+        final la = s.ink.computeLuminance(), lb = bg.computeLuminance();
+        final ratio = (la > lb ? la + 0.05 : lb + 0.05) / (la > lb ? lb + 0.05 : la + 0.05);
+        expect(ratio, greaterThanOrEqualTo(4.5), reason: s.id);
+      }
+    }
+  });
+
+  test('a malformed lesson file is shown as a stand-in instead of stopping the app', () async {
+    final repo = ContentRepository(bundle: _BrokenLessonBundle('fiqh.purity.1'));
+    await repo.load();
+    final lesson = repo.lessonNow('fiqh.purity.1');
+    expect(lesson.status, 'broken');
+    expect(lesson.section, 'fiqh');
+    expect(lesson.module, 'purity');
+    expect(repo.brokenLessons.keys, ['fiqh.purity.1']);
+    expect(repo.lessonNow('fiqh.prayer.1').status, isNot('broken'));
+  });
+}
+
+/// The real assets, except that one lesson file is cut off half way.
+class _BrokenLessonBundle extends CachingAssetBundle {
+  _BrokenLessonBundle(this.brokenId);
+
+  final String brokenId;
+
+  @override
+  Future<ByteData> load(String key) => rootBundle.load(key);
+
+  @override
+  Future<String> loadString(String key, {bool cache = true}) async {
+    final text = await rootBundle.loadString(key, cache: cache);
+    return key.endsWith('/$brokenId.json') ? text.substring(0, text.length ~/ 2) : text;
+  }
 }

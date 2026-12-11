@@ -1,0 +1,284 @@
+{
+  "lesson": "fiqh.purity.1",
+  "block": 3,
+  "title": "What breaks wudu, school by school",
+  "note": "Each cell is taken from the manual quoted in this lesson. A dash means the item is not on that manual's list, which is not the same as the manual saying it does not break wudu.",
+  "labels": {
+    "yes": "Breaks wudu",
+    "if": "Breaks wudu under conditions",
+    "no": "Does not break wudu",
+    "none": "Not on this manual's list"
+  },
+  "schools": [
+    "hanafi",
+    "maliki",
+    "shafii",
+    "hanbali",
+    "jafari"
+  ],
+  "rows": [
+    {
+      "label": "Something leaving the front or back passage",
+      "cells": {
+        "hanafi": {
+          "v": "yes",
+          "source": 0
+        },
+        "maliki": {
+          "v": "yes",
+          "source": 0,
+          "note": "The usual discharges, in a state of health."
+        },
+        "shafii": {
+          "v": "yes",
+          "source": 0,
+          "note": "Anything except semen."
+        },
+        "hanbali": {
+          "v": "yes",
+          "source": 0
+        },
+        "jafari": {
+          "v": "if",
+          "source": 0,
+          "note": "Urine, faeces and wind from the usual place. Other fluids such as madhy do not break it."
+        }
+      }
+    },
+    {
+      "label": "Sleep",
+      "cells": {
+        "hanafi": {
+          "v": "if",
+          "source": 1,
+          "note": "Sleep lying down, reclining, or leaning on something so that one would fall if it were removed."
+        },
+        "maliki": {
+          "v": "if",
+          "source": 1,
+          "note": "Heavy sleep, even if short. Light sleep does not, though renewing wudu is recommended if it was long."
+        },
+        "shafii": {
+          "v": "if",
+          "source": 0,
+          "note": "Except the sleep of someone sitting firmly on the ground."
+        },
+        "hanbali": {
+          "v": "if",
+          "source": 0,
+          "note": "Except light sleep while sitting or standing."
+        },
+        "jafari": {
+          "v": "if",
+          "source": 0,
+          "note": "Sleep that overcomes hearing and sight."
+        }
+      }
+    },
+    {
+      "label": "Fainting or insanity",
+      "cells": {
+        "hanafi": {
+          "v": "yes",
+          "source": 2
+        },
+        "maliki": {
+          "v": "yes",
+          "source": 1,
+          "note": "Listed as loss of reason."
+        },
+        "shafii": {
+          "v": "yes",
+          "source": 0,
+          "note": "Listed as loss of reason."
+        },
+        "hanbali": {
+          "v": "yes",
+          "source": 0,
+          "note": "Listed as loss of reason."
+        },
+        "jafari": {
+          "v": "yes",
+          "source": 0,
+          "note": "Anything that removes reason, including intoxication."
+        }
+      }
+    },
+    {
+      "label": "Touching a woman",
+      "cells": {
+        "hanafi": {
+          "v": "no",
+          "source": 4,
+          "note": "With or without desire. Al-Kasani adds one exception for Abu Hanifa and Abu Yusuf: intimate skin-to-skin contact with arousal."
+        },
+        "maliki": {
+          "v": "if",
+          "source": 1,
+          "note": "Touching that normally gives pleasure; a kiss on the mouth in every case."
+        },
+        "shafii": {
+          "v": "if",
+          "source": 0,
+          "note": "Any skin contact between a man and a woman, except a mahram (a close relative one may not marry)."
+        },
+        "hanbali": {
+          "v": "if",
+          "source": 0,
+          "note": "Touching with desire."
+        },
+        "jafari": {
+          "v": "no",
+          "source": 1
+        }
+      }
+    },
+    {
+      "label": "Touching one's own penis",
+      "cells": {
+        "hanafi": {
+          "v": "no",
+          "source": 5
+        },
+        "maliki": {
+          "v": "if",
+          "source": 3,
+          "note": "With the inner surface or side of the palm, or a finger."
+        },
+        "shafii": {
+          "v": "if",
+          "source": 0,
+          "note": "With the inner palm."
+        },
+        "hanbali": {
+          "v": "yes",
+          "source": 0,
+          "note": "Touching it with the hand."
+        },
+        "jafari": {
+          "v": "no",
+          "source": 1
+        }
+      }
+    },
+    {
+      "label": "Blood or other impure matter from the body",
+      "cells": {
+        "hanafi": {
+          "v": "if",
+          "source": 0,
+          "note": "When it flows on to a place that must be washed."
+        },
+        "maliki": {
+          "v": "no",
+          "source": 5,
+          "note": "Cupping and bloodletting do not break it."
+        },
+        "shafii": {
+          "v": "none"
+        },
+        "hanbali": {
+          "v": "if",
+          "source": 0,
+          "note": "When the amount is large."
+        },
+        "jafari": {
+          "v": "no",
+          "source": 1,
+          "note": "Except the three kinds of women's bleeding."
+        }
+      }
+    },
+    {
+      "label": "Vomit",
+      "cells": {
+        "hanafi": {
+          "v": "if",
+          "source": 0,
+          "note": "Vomit that fills the mouth."
+        },
+        "maliki": {
+          "v": "no",
+          "source": 5
+        },
+        "shafii": {
+          "v": "none"
+        },
+        "hanbali": {
+          "v": "none"
+        },
+        "jafari": {
+          "v": "no",
+          "source": 1
+        }
+      }
+    },
+    {
+      "label": "Laughing aloud in prayer",
+      "cells": {
+        "hanafi": {
+          "v": "if",
+          "source": 3,
+          "note": "In a prayer that has bowing and prostration."
+        },
+        "maliki": {
+          "v": "no",
+          "source": 5
+        },
+        "shafii": {
+          "v": "none"
+        },
+        "hanbali": {
+          "v": "none"
+        },
+        "jafari": {
+          "v": "none"
+        }
+      }
+    },
+    {
+      "label": "Eating camel meat",
+      "cells": {
+        "hanafi": {
+          "v": "none"
+        },
+        "maliki": {
+          "v": "no",
+          "source": 5
+        },
+        "shafii": {
+          "v": "none"
+        },
+        "hanbali": {
+          "v": "yes",
+          "source": 0
+        },
+        "jafari": {
+          "v": "none"
+        }
+      }
+    },
+    {
+      "label": "Apostasy",
+      "cells": {
+        "hanafi": {
+          "v": "none"
+        },
+        "maliki": {
+          "v": "yes",
+          "source": 4
+        },
+        "shafii": {
+          "v": "none"
+        },
+        "hanbali": {
+          "v": "yes",
+          "source": 0
+        },
+        "jafari": {
+          "v": "none"
+        }
+      }
+    }
+  ]
+}

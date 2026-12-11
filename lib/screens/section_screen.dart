@@ -27,7 +27,7 @@ class SectionScreen extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 20, bottom: 8),
               child: Text(module.title,
-                  style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: section.color)),
+                  style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: section.ink)),
             ),
             for (final id in module.lessonIds)
               FutureBuilder<Lesson>(

@@ -6,14 +6,456 @@
   "order": 3,
   "stage": "foundations",
   "title": "The six articles of faith",
-  "summary": "Part of “Core beliefs and practices” in Foundations.",
+  "summary": "The six things Sunni creeds say a believer must believe, from the hadith of Jibril and al-Tahawi, and the five Twelver roots of religion from al-Hilli's creed.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The previous lesson ended with the stranger's first question to Muhammad in the **hadith of Jibril**: what is Islam? His second question was: what is faith (iman)? Sunni creeds call the answer the **six articles of faith**. Twelver Shia theology organises its core beliefs differently, as five **roots of religion**. This lesson sets out both, each from its own books."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَرْكَانُ ٱلْإِيمَانِ",
+        "transliteration": "arkān al-īmān",
+        "translation": "the pillars (articles) of faith"
+      },
+      "terms": [
+        "arkan-al-iman",
+        "iman"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Sunni six**\n\nThe answer in Sahih Muslim:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-muslim",
+        "number": "8",
+        "url": "https://sunnah.com/muslim:8"
+      },
+      "narrator": "'Umar ibn al-Khattab",
+      "text": {
+        "arabic": "فأخبرني عن الإيمان، قال: «أن تؤمن بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، وتؤمن بالقدر خيره وشره",
+        "transliteration": "Fa-akhbirnī ʿan al-īmān. Qāla: «an tuʾmina bi-llāhi, wa malāʾikatihi, wa kutubihi, wa rusulihi, wa-l-yawmi al-ākhir, wa tuʾmina bi-l-qadari khayrihi wa sharrihi»",
+        "translation": "\"Then tell me about faith.\" He said: \"That you believe in God, His angels, His books, His messengers and the Last Day, and that you believe in the decree (qadar), its good and its bad.\""
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "muslim",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-muslim",
+            "number": "8",
+            "url": "https://sunnah.com/muslim:8"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The six, one by one:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱللَّٰه",
+        "transliteration": "Allāh",
+        "translation": "God"
+      },
+      "terms": [
+        "allah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْمَلَائِكَة",
+        "transliteration": "al-malāʾika",
+        "translation": "the angels"
+      },
+      "terms": [
+        "malaika"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْكُتُب",
+        "transliteration": "al-kutub",
+        "translation": "the revealed books"
+      },
+      "terms": [
+        "kutub"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلرُّسُل",
+        "transliteration": "al-rusul",
+        "translation": "the messengers"
+      },
+      "terms": [
+        "rasul"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْيَوْمُ ٱلْآخِر",
+        "transliteration": "al-yawm al-ākhir",
+        "translation": "the Last Day"
+      },
+      "terms": [
+        "al-yawm-al-akhir"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْقَدَر",
+        "transliteration": "al-qadar",
+        "translation": "the decree (God's determining of what happens)"
+      },
+      "terms": [
+        "qadar"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The first five are named together in the Quran. One verse lists all five as things whose denial is going far astray:"
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "136",
+      "comment": "God, His angels, His books, His messengers and the Last Day."
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "177",
+      "comment": "Belief in God, the Last Day, the angels, the Book and the prophets, as part of righteousness (birr)."
+    },
+    {
+      "type": "text",
+      "markdown": "The sixth, the decree, is not in these lists. The hadith of Jibril names it, and the Quran uses the word qadar in verses such as this one:"
+    },
+    {
+      "type": "quran",
+      "surah": 54,
+      "ayah": "49",
+      "comment": "\"We have created everything with a measure (bi-qadar).\" The word qadar can mean both \"measure\" and \"decree\"."
+    },
+    {
+      "type": "text",
+      "markdown": "Sunni creeds repeat the six. Al-Tahawi's short creed, much taught among Sunnis, puts it in one sentence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "64, §66",
+          "url": "https://shamela.ws/book/9568/75",
+          "quote": "والإيمان هو الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر خيره وشره وحلوه ومره من الله تعالى",
+          "quoteTranslation": "Faith is faith in God, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad, its sweet and its bitter, [all] from God the Exalted."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver roots of religion**\n\nTwelver theology arranges its core beliefs as the things every adult must know about God, prophecy, the imams and the hereafter. One short Twelver creed is the \"Eleventh Chapter\" (*al-Bab al-Hadi 'Ashar*) of al-'Allama al-Hilli (d. 726 AH). Its heading:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "1",
+          "url": "https://lib.eshia.ir/12178/1/1",
+          "quote": "الباب الحادى عشر فيما يجب على عامة المكلفين من معرفة أصول الدين",
+          "quoteTranslation": "The eleventh chapter: on the knowledge of the roots of religion (usul al-din) that is obligatory for all who are legally responsible."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Hilli claims agreement of all scholars on what must be known:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "1",
+          "url": "https://lib.eshia.ir/12178/1/1",
+          "quote": "أجمع العلماء كافة على وجوب معرفة الله تعالى وصفاته الثبوتية والسلبية ، وما يصح عليه وما يمتنع عنه ، والنبوة والإمامة والمعاد",
+          "quoteTranslation": "The scholars all agree that it is obligatory to know God the Exalted, His positive and negative attributes, what may be true of Him and what is impossible for Him, prophethood, the imamate, and the return [of the dead, at the resurrection]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Makhdum's commentary on this line (see below) points out that the agreement cannot mean all Muslims:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "miftah-al-bab",
+          "page": "72",
+          "quote": "وليس كذلك لأن جمهور المخالفين غير متفقين فى الأصول المذكورة ، ضرورة انهم لا يقولون بوجوب العدل على الله تعالى ولا بوجوب الامامة ، بل ينكرون الامامة بالمعنى المقصود ، وعلى الوجه المذكور هاهنا ، ولا بوجوب المعارف بالدليل بل يعتبرون إيمان المقلد ، فلا بد أن يحمل الاجماع على إجماع الفرقة الناجية",
+          "quoteTranslation": "That is not so, because most of [our] opponents do not agree on these roots: they plainly do not hold that justice is binding on God, nor that the imamate is obligatory (indeed they deny the imamate in the sense meant here), nor that these matters must be known by proof; rather, they accept the faith of one who follows another [muqallid]. So the consensus must be taken as the consensus of the saved sect."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He adds that this knowledge must come from proof, not from following someone, and that ignorance of it puts a person outside the believers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "1",
+          "url": "https://lib.eshia.ir/12178/1/1",
+          "quote": "بالدليل لا بالتقليد",
+          "quoteTranslation": "By proof, not by taqlid [accepting another's word]."
+        },
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "1",
+          "url": "https://lib.eshia.ir/12178/1/1",
+          "quote": "فلا بد من ذكر ما لا يمكن جهله على أحد من المسلمين ، ومن جهل شيئا من ذلك خرج عن ربقة المؤمنين ، واستحق العقاب الدائم",
+          "quoteTranslation": "So we must set out what no Muslim may be ignorant of; whoever is ignorant of any of it has left the bond of the believers and deserves lasting punishment."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A later commentary printed with the book, Abu al-Fath ibn Makhdum al-Husayni's *Miftah al-Bab*, names the five roots of religion:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "miftah-al-bab",
+          "page": "71",
+          "quote": "والمراد باصول الدين هاهنا الأمور الخمسة المذكورة من التوحيد والعدل والنبوة والامامة والمعاد",
+          "quoteTranslation": "What is meant by the roots of religion here are the five matters mentioned: divine unity (tawhid), justice ('adl), prophethood, the imamate and the return."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أُصُولُ ٱلدِّين",
+        "transliteration": "uṣūl al-dīn",
+        "translation": "the roots of religion"
+      },
+      "terms": [
+        "usul-al-din"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلتَّوْحِيد",
+        "transliteration": "al-tawḥīd",
+        "translation": "divine unity"
+      },
+      "terms": [
+        "tawhid"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْعَدْل",
+        "transliteration": "al-ʿadl",
+        "translation": "God's justice"
+      },
+      "terms": [
+        "adl"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلنُّبُوَّة",
+        "transliteration": "al-nubuwwa",
+        "translation": "prophethood"
+      },
+      "terms": [
+        "nubuwwa"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْإِمَامَة",
+        "transliteration": "al-imāma",
+        "translation": "the imamate"
+      },
+      "terms": [
+        "imama"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْمَعَاد",
+        "transliteration": "al-maʿād",
+        "translation": "the return (resurrection and judgement)"
+      },
+      "terms": [
+        "maad"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Twelver list does not name the decree as a separate root; it names God's justice. Twelver books still discuss the decree: *al-Kafi* has a chapter on it, titled:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "155",
+          "url": "https://thaqalayn.com/chapter/1/3/30",
+          "quote": "الجبر والقدر والامر بين الامرين",
+          "quoteTranslation": "Compulsion, the decree (qadar), and the matter between the two matters."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In that chapter, Ja'far al-Sadiq is reported to answer the question of whether people's acts are compelled:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "160",
+          "url": "https://thaqalayn.com/hadith/1/3/30/13",
+          "quote": "لا جبر ولا تفويض ولكن أمر بين أمرين، قال: قلت وما أمر بين أمرين؟ قال مثل ذلك: رجل رأيته على معصية فنهيته فلم ينته فتركته ففعل تلك المعصية فليس حيث لم يقبل منك فتركته كنت أنت الذي أمرته بالمعصية",
+          "quoteTranslation": "\"Neither compulsion nor delegation, but a matter between the two.\" I asked: \"What is a matter between the two?\" He said: \"It is like this: you see a man committing a sin and forbid him, and he does not stop, so you leave him and he commits that sin. Because he did not accept it from you and you left him, it is not you who commanded him to sin.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Majlisi grades this report \"mursal\" (its chain skips a narrator: \"from someone who told him\") in *Mir'at al-'Uqul* 2/195. Al-Behbudi did not include it in his *Sahih al-Kafi*. Both gradings are shown on the linked page.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "160",
+          "url": "https://thaqalayn.com/hadith/1/3/30/13",
+          "quote": "لا جبر ولا تفويض ولكن أمر بين أمرين، قال: قلت وما أمر بين أمرين؟ قال مثل ذلك: رجل رأيته على معصية فنهيته فلم ينته فتركته ففعل تلك المعصية فليس حيث لم يقبل منك فتركته كنت أنت الذي أمرته بالمعصية",
+          "quoteTranslation": "\"Neither compulsion nor delegation, but a matter between the two.\" I asked: \"What is a matter between the two?\" He said: \"It is like this: you see a man committing a sin and forbid him, and he does not stop, so you leave him and he commits that sin. Because he did not accept it from you and you left him, it is not you who commanded him to sin.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Which beliefs are the foundations of the faith?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Six articles of faith: God, the angels, the revealed books, the messengers, the Last Day, and the decree with its good and its bad.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sahih-muslim",
+              "number": "8",
+              "url": "https://sunnah.com/muslim:8"
+            },
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "64, §66",
+              "url": "https://shamela.ws/book/9568/75",
+              "quote": "والإيمان هو الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر خيره وشره وحلوه ومره من الله تعالى",
+              "quoteTranslation": "Faith is faith in God, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad, its sweet and its bitter, [all] from God the Exalted."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "Five roots of religion: divine unity, God's justice, prophethood, the imamate and the return. They must be known by proof, not by taqlid.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "miftah-al-bab",
+              "page": "71",
+              "quote": "والمراد باصول الدين هاهنا الأمور الخمسة المذكورة من التوحيد والعدل والنبوة والامامة والمعاد",
+              "quoteTranslation": "What is meant by the roots of religion here are the five matters mentioned: divine unity (tawhid), justice ('adl), prophethood, the imamate and the return."
+            },
+            {
+              "kind": "book",
+              "book": "al-bab-al-hadi-ashar",
+              "page": "1",
+              "url": "https://lib.eshia.ir/12178/1/1",
+              "quote": "أجمع العلماء كافة على وجوب معرفة الله تعالى وصفاته الثبوتية والسلبية ، وما يصح عليه وما يمتنع عنه ، والنبوة والإمامة والمعاد",
+              "quoteTranslation": "The scholars all agree that it is obligatory to know God the Exalted, His positive and negative attributes, what may be true of Him and what is impossible for Him, prophethood, the imamate, and the return [of the dead, at the resurrection]."
+            },
+            {
+              "kind": "book",
+              "book": "al-bab-al-hadi-ashar",
+              "page": "1",
+              "url": "https://lib.eshia.ir/12178/1/1",
+              "quote": "بالدليل لا بالتقليد",
+              "quoteTranslation": "By proof, not by taqlid [accepting another's word]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The two lists share God, the prophets and the hereafter. The Sunni list names the angels, the books and the decree; the Twelver list names God's justice and the imamate. The lists answer slightly different questions: the hadith of Jibril says what faith consists of, while al-Hilli's chapter says what a responsible adult must know by proof."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Each of these has its own lesson in Aqeedah: **Qadar and free will**, **What counts as faith (iman)** and **The imamate in Shia theology**. The Mu'tazili theologians had their own five principles, two of which (divine unity and justice) are also on the Twelver list; see **Mu'tazili theology**. Twelver law, unlike these roots, may be followed by taqlid: see **Taqlid and the marja'**."
+    },
+    {
+      "type": "libraryLink",
+      "ref": "book:al-aqida-al-tahawiyya",
+      "why": "The short Sunni creed quoted above."
+    },
+    {
+      "type": "libraryLink",
+      "ref": "book:al-bab-al-hadi-ashar",
+      "why": "The short Twelver creed quoted above."
     }
   ],
+  "terms": [
+    "iman",
+    "arkan-al-iman",
+    "malaika",
+    "qadar",
+    "usul-al-din",
+    "tawhid",
+    "adl",
+    "imama",
+    "maad"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "Find an online page link for Miftah al-Bab p. 71 (Mahdi Muhaqqiq edition; not on lib.eshia.ir) and Ibn Makhdum's death date.",
+      "Add Zaydi, Isma'ili and Ibadi lists of core beliefs."
+    ]
   }
 }

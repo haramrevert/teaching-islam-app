@@ -43,12 +43,24 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          # Reuse downloaded Gradle plugins and libraries between builds. Without it every
+          # build fetches them from Maven Central, which rate-limits busy nights (HTTP 429).
+          cache: gradle
 
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
           flutter-version: 3.50.2
           cache: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check lesson content
+        run: |
+          python -m pip install --quiet jsonschema
+          python tool/check_content.py
 
       - name: Install packages
         run: flutter pub get

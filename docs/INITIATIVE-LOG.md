@@ -6,6 +6,30 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Merging pull requests overnight (merge steward)
+- **What:** at the owner's request, one Claude thread merged the overnight pull requests so
+  they did not pile up. Rule followed: squash-merge only when the "build" check is green;
+  before merging, bring the branch up to date with `main` by a merge (never a force-push),
+  then run `flutter analyze` and `flutter test` locally.
+- **Merged so far (in order):** #11, #12, #10, #22, #13, #20, #24, #14, #21, #15, #18, #16, #23.
+  The running list with times is in the project folder (`overnight/merge-log.md`).
+- **Judgment calls:**
+  - The fixer's stacked PRs (#12 to #19) were merged one at a time in the fixer's order,
+    so each fix stays its own commit on `main`.
+  - Conflicts in `CHANGELOG.md` and this log: both sides' lines kept.
+  - The al-Shahrastani quote in `fiqh.madhabs.7` had been corrected twice with different
+    spellings. Kept the one that matches the linked Shamela page (book 11812, page 191):
+    a comma after بالقذة and الاعتزال without a hamza.
+  - **Mistake, fixed here:** an automatic conflict resolution while updating #15 and #16
+    repeated the line "Collection accepted by: ..." under hadith blocks, so it showed
+    three times. This PR removes the copies and adds a test that fails if it happens again.
+    Code conflicts are now resolved by hand only.
+
+### Build: cache Gradle downloads
+- Two APK builds failed tonight because Maven Central answered "429 Too Many Requests"
+  while Gradle downloaded its plugins. The build now caches Gradle downloads
+  (`cache: gradle` in setup-java), so later builds reuse them instead of fetching again.
+
 ### Audit fixes (FIXES.md from the audit thread, PR #10)
 Each entry names the audit item it closes.
 
@@ -13,10 +37,86 @@ Each entry names the audit item it closes.
   ketabonline.com, lib.eshia.ir, ...) link under it that opens the cited page in the
   browser. A quote without its own link falls back to the book's link. Added the
   `url_launcher` package and the Android entry that lets the app open https links on
-  Android 11 and later. The About page's GitHub address uses the same link.
+  Android 11 and later. The About page's GitHub address uses the same link. Follow-up
+  from the audit's review: hadith blocks (sunnah.com) and plain "Source:" lines in
+  comparisons link to their page too.
 - **F2, italics and headings:** lesson text now renders `*italic*` (book titles),
   `## ` headings and `- ` lists instead of showing the raw marks. Checked every
   markdown field in all lessons: no stray `*` is left after rendering.
+- **F3, shahada as "first pillar for all groups":** reworded `foundations.core-beliefs.1`
+  to say it comes first in the best-known Sunni list, that Shia collections list the
+  pillars differently, and to point to the next lesson ("The five pillars").
+- **F13:** restored the dropped و ("وأما في الأصول") in the al-Shahrastani quote in
+  `fiqh.madhabs.7`.
+- **F14:** Khalil ibn Ishaq's death date now reads "d. 776 AH; some sources give 767"
+  in `fiqh.madhabs.2`. `books.json` keeps 776 (the field holds one number).
+- **F15, references to lessons that did not exist:** added two placeholder lessons to the
+  curriculum, "Shortening and combining prayers on a journey" (Fiqh > Prayer) and
+  "Wash or wipe the feet? Quran 5:6 read two ways" (Tafsir > Comparing tafsirs), and
+  the two notes now name them and say they are not written yet.
+- **F5, raw ids on screen:** the hadith label now reads "Sahih al-Bukhari 8" (book title),
+  graders and groups show as names ("al-Bukhari", "Sunni"), and library links show the
+  book's title. New `assets/content/terms.json` gives every word listed under "Words in
+  this lesson" (54 terms) its Arabic, transliteration and short English meaning; the word
+  chips show the Arabic above the transliteration, and the word page opens with the
+  three lines. The Arabic and meanings were written by Claude from the lessons' own
+  phrases where they had one, otherwise from standard usage. A word a lesson lists
+  without a record shows a readable name, and the content check warns about it. After the audit's review (F20), "mursal" and "hadath"
+  were widened to match how the lessons use them. Shape for other threads: `{"terms": [{"id", "arabic",
+  "transliteration", "translation"}]}`.
+- **F6, contrast:** text drawn in a section colour on its tint (positions question line,
+  subject chips, module headings in a section, "Read the texts" buttons) now uses a
+  shade of the colour that the app darkens until it reaches 4.5:1. Colours that already
+  pass are unchanged; quran, tafsir, hadith, hadith sciences and sira get slightly
+  darker text. A test checks every section.
+- **F7, Arabic read with an English voice:** all Arabic text (phrases, quotes, word
+  chips) is now tagged as Arabic, so TalkBack switches to an Arabic voice. A test checks
+  the tag reaches the screen reader.
+- **F8, "Keep comparing" learners had no school lessons (judgment call):** their path now
+  includes every tradition's lessons, Sunni first and then the Shia branches (the
+  owner's Sunni-then-Shia order), but none of the choices that belong to one tradition
+  (madhab, aqeedah, Shia branch, Sufism). Chosen over a "go to Explore" note because
+  a comparing learner is exactly the one who wants every school side by side.
+- **F17, "only my school" for Shia learners:** matching a Shia branch now counts as much
+  as matching a Sunni learner's madhab or aqeedah (the branch fixes both), so theology
+  rows tagged only "Twelver" are kept and the others hidden, as for Sunni learners.
+- **F9, one broken lesson file blanked the app:** a lesson file that is missing or
+  cannot be read now loads as a stand-in lesson ("This lesson could not be loaded")
+  instead of stopping the app at start-up. New `tool/check_content.py` (trimmed from
+  the audit's script) runs in the build check before the tests: it fails the build on
+  schema errors, id mismatches with sections.json, unknown books, Shamela quotes
+  without a page link, Arabic inside English text and impossible Quran references,
+  and prints warnings for style points and for words missing from terms.json (a
+  warning, not an error, so lessons written in parallel are not blocked).
+- **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
+  on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
+  the accurate transliteration; "madhab" is the everyday English spelling used in
+  running text. If the transliteration lesson later picks one system, this line follows it.
+
+### Audit of lessons and app (fix list in FIXES.md)
+- **What:** a full check of `main` and the open branches, written up as a numbered,
+  prioritised fix list (`FIXES.md`) for the fixing thread to work through. No app code
+  or lesson was changed by the audit.
+- **How:** every quote was cut again from the OpenITI copy of its book with a separate
+  script (not the writer's tools), so the check is independent. Page links were checked
+  against the OpenITI page markers and by opening sample pages online.
+- **Judgment calls:**
+  - lib.eshia.ir and sistani.org quotes were not re-checked: those sites only open from
+    the owner's PC, and the writing thread already checked them there.
+  - Placeholder lessons are not listed as missing; the writing thread is filling them in.
+  - "Sourced" lessons that still have unsourced overview paragraphs are reported as one
+    item for the owner to decide (F11), not as 25 separate errors. Recommended: keep the
+    label and redefine it, since relabelling them "draft" would block a release.
+  - Representing the Ash'ari view on the Quran only through al-Ibana is rated P1 (F4),
+    because an Ash'ari learner would otherwise learn their own school's standard doctrine
+    only from a Mu'tazili opponent. This follows the owner's rule that each school is
+    quoted from its own books.
+  - Inline transliterated terms inside English sentences (for example "the imama") are
+    treated as allowed. The owner's separate-lines rule is read as applying to Arabic
+    script and to quoted phrases, which every lesson follows.
+  - The audit scripts were left in the project folder (`overnight/audit/`) rather than
+    added to the repository, since the brief was not to change code. F9 suggests turning
+    one of them into a CI check.
 
 ### "About this app" page (suggested by the lesson-writing thread)
 - **What:** Settings now has an "About this app" entry. The page says in plain words
@@ -86,7 +186,7 @@ Each entry names the audit item it closes.
 - **Quote checker extended.** The word-for-word checker now also covers al-Hidaya, Mukhtasar Khalil,
   Minhaj al-Talibin, 'Umdat al-Fiqh and Ibn Abi Zayd's Risala. It found one slip in an older lesson:
   in "The Zaydi school", al-Shahrastani's sentence read "أما" for "وأما" and "الإعتزال" for "الاعتزال".
-  Both now match the Shamela page (11812/191, fetched).
+  Both now match the Shamela page (11812/191, fetched); the fixer had made the same fix on main.
 - **Independent review of batch 3.** One reviewer agent read every quote of the five lessons in context
   and reported 4 must-fix and 14 should-consider points. I checked each against the source before
   changing anything. Applied:
@@ -106,3 +206,80 @@ Each entry names the audit item it closes.
     in the running text, so it stays as Ibn Qudama's.
   - Not applied yet: the printing year of al-Mu'tabar (1407 AH on lib.eshia.ir, 1364 Sh. in the
     OpenITI metadata); left as the lib.eshia.ir record, whose pages we link.
+### Learning features (improvements thread, PR #23)
+- **What:** built the top proposals from the improvements page
+  (https://claude.ai/artifact/4oUesdv9CuoQ1cP5itL6S9) after the owner said "do it": Check
+  yourself questions, a daily review, a rulings grid for wudu, root and Quran data on word pages,
+  spelling-tolerant search, a progress map, and Reading settings.
+- **Why:** the app could only be read. These let a learner test and keep what they read, compare
+  schools at a glance, and find things, without changing how lessons are written.
+- **Judgment calls:**
+  - Questions are optional, shown as a card before "Done". Finishing a lesson never needs them.
+  - Questions ask what a named book or school says, never which view is right. Every hand-written
+    question points at the quote that answers it, and the answer screen shows that quote. 80 were
+    written by hand for 26 lessons; each lesson's Arabic phrases also give a "What does this mean?"
+    question automatically.
+  - Review is a card on My path, not a third tab, to keep the two-tab structure the owner chose.
+  - Review grades itself from the answer (right = remembered, wrong = forgot) instead of asking the
+    learner to rate themselves, which the mock-up had proposed. It is one tap less and harder to fool.
+  - Schedule: FSRS (package `fsrs`, MIT), no learning steps, at most 20 new questions a day. A wrong
+    answer in a review session comes back once at the end of that session.
+  - No streaks, no daily goals, no reminders. The progress map counts lessons read and questions
+    known (answered right at least twice), nothing about days in a row.
+  - Rulings grid: marks are words plus a symbol, never colour alone. "–" means the school's manual,
+    as quoted in the lesson, does not list the item; it does not claim the school has no view. Every
+    cell was taken from the lesson's own quotes, and tapping it shows that quote. Only the wudu
+    lesson has a grid so far.
+  - Quran data: first built from the Quranic Arabic Corpus morphology 0.4 (from a GitHub mirror),
+    then taken back out before merging. The corpus calls itself GPL, but its FAQ limits use to
+    non-commercial research and the file's terms forbid changing it; a non-commercial limit is not
+    compatible with the app's GPL v3 (raised by the coordinator). The root-card code stays and hides
+    itself when the data files are absent. The coordinator decided overnight (the owner was asleep and can change it): find an openly
+    licensed dataset, and don't ask the corpus for permission. Best candidate so far: MASAQ (Mendeley
+    Data 9yvrzxktmr, version 5, CC BY 4.0), built from the Tanzil text rather than the corpus, with
+    roots and stems for each morpheme. data.mendeley.com is blocked from the build machine, so the
+    owner needs to allow that host before it can be checked and added in a new PR.
+    Word-form transliterations are generated by a script and short root meanings were written for
+    the app.
+  - Search shows a word only once the glossary gives its Arabic and meaning, so it never shows a
+    bare transliteration.
+  - Check questions store the words they were matched on, and a test fails if a lesson edit moves
+    the quote. This caught a real shift when the Ash'ari lesson gained al-Baqillani's quotes.
+  - Deferred: dark mode (touches every screen's colours; better after the fix PRs merge), more grids,
+    lessons in steps, audio.
+## 2026-12-11 (lesson-writing thread, branch claude/overnight-lessons)
+
+### Lessons written in path order
+- **What:** the Foundations lessons that were placeholders: the five pillars, the six
+  articles of faith, twenty core words, the map of Sunni/Shia/Ibadi, and the
+  disciplines of Islamic learning.
+- **Judgment calls:**
+  - *Five pillars:* the Twelver side is not forced into the Sunni five. al-Kafi's
+    chapter on the pillars has a five-item list with walaya, a three-item list and a
+    list with the testimonies; all three are shown with al-Majlisi's gradings rather
+    than picking one.
+  - *Six articles:* the Twelver counterpart is the five "roots of religion" from
+    al-'Allama al-Hilli's creed, with the commentator's own note that al-Hilli's
+    "consensus of all scholars" means the Twelver community.
+  - *Map:* the Ibadis are described twice, once by the outsider al-Shahrastani and once
+    by the Ibadi theologian al-Warjalani. The claim that Ibadis reject the label
+    "Khawarij" was left out until an Ibadi text saying so is found (open issue).
+  - *Vocabulary* is marked "draft", not "sourced": the word meanings are not yet backed
+    by a classical dictionary.
+  - Population figures come from Pew Research (2009), the only figures used.
+
+### Independent review before the PR
+- **What:** a separate reviewer agent re-read every quote of the first four lessons in
+  its full context and checked translations and neutrality. Its findings were checked
+  against the sources and applied (commit "Apply independent review…").
+- **Why:** the owner asked for quality over speed; a reviewer that did not write the
+  lesson catches cut-off qualifiers and wrong speakers that the writer misses.
+
+### Corrected a quote in an earlier lesson
+- "Zaydi fiqh": al-Shahrastani's sentence had lost a "wa-" and a spelling; now exact.
+
+### Page checks through the owner's PC
+- lib.eshia.ir only answers from the owner's PC, so the Remote Control session there
+  checked al-Kafi (book 11005) and al-Hilli (12178) page by page. The Mahdi Muhaqqiq
+  edition of al-Bab al-Hadi 'Ashar with its commentaries is not on the site, so the
+  commentary quote has no page link yet (open issue in the lesson).

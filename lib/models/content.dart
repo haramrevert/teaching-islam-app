@@ -1,4 +1,6 @@
-import 'package:material_ui/material_ui.dart' show Color;
+import 'dart:math' as math;
+
+import 'package:material_ui/material_ui.dart' show Color, Colors, HSLColor;
 
 Color parseHex(String hex) {
   final value = int.parse(hex.replaceFirst('#', ''), radix: 16);
@@ -56,6 +58,10 @@ class Section {
             .toList(),
       );
 
+  /// The section colour, darkened where needed so that text in it stays readable
+  /// (WCAG AA, 4.5:1) on the section's tint and on its 14% wash over white.
+  late final Color ink = readableOn([tint, Color.alphaBlend(color.withValues(alpha: 0.14), Colors.white)], color);
+
   final String id;
   final int order;
   final String title;
@@ -97,6 +103,28 @@ class Lesson {
     required this.status,
     required this.terms,
   });
+
+  /// Stands in for a lesson file that is missing or malformed, so one bad file
+  /// cannot stop the app from starting.
+  factory Lesson.broken(String id, {required String section, required String module, required int order}) =>
+      Lesson(
+        id: id,
+        section: section,
+        module: module,
+        order: order,
+        stage: 'specialist',
+        title: 'Lesson could not be loaded',
+        summary: 'This lesson\'s file could not be read.',
+        blocks: const [
+          {
+            'type': 'text',
+            'markdown': 'This lesson could not be loaded. It will be repaired in an update; '
+                'the rest of the app works as usual.',
+          },
+        ],
+        status: 'broken',
+        terms: const [],
+      );
 
   factory Lesson.fromJson(Map<String, dynamic> json) => Lesson(
         id: json['id'] as String,
@@ -193,4 +221,49 @@ class Book {
   final String? school;
   final String? edition;
   final String? url;
+}
+
+/// The display form of a term listed under "Words in this lesson".
+class Term {
+  const Term({required this.id, required this.arabic, required this.transliteration, required this.translation});
+
+  factory Term.fromJson(Map<String, dynamic> json) => Term(
+        id: json['id'] as String,
+        arabic: json['arabic'] as String,
+        transliteration: json['transliteration'] as String,
+        translation: json['translation'] as String,
+      );
+
+  final String id;
+  final String arabic;
+  final String transliteration;
+  final String translation;
+}
+
+/// A readable name for an id such as `al-bukhari` ("al-Bukhari") or `ibn-kathir` ("Ibn Kathir").
+String displayName(String id) {
+  final out = StringBuffer();
+  final words = id.split('-').where((w) => w.isNotEmpty).toList();
+  for (final (i, w) in words.indexed) {
+    final article = w == 'al' && i < words.length - 1;
+    out.write(article ? 'al' : w[0].toUpperCase() + w.substring(1));
+    if (i < words.length - 1) out.write(article ? '-' : ' ');
+  }
+  return out.toString();
+}
+
+double _contrast(Color a, Color b) {
+  final la = a.computeLuminance(), lb = b.computeLuminance();
+  return (math.max(la, lb) + 0.05) / (math.min(la, lb) + 0.05);
+}
+
+/// [color], darkened step by step until it reaches 4.5:1 contrast on every background.
+Color readableOn(List<Color> backgrounds, Color color, {double ratio = 4.6}) {
+  var hsl = HSLColor.fromColor(color);
+  var c = color;
+  while (backgrounds.any((b) => _contrast(c, b) < ratio) && hsl.lightness > 0.02) {
+    hsl = hsl.withLightness(math.max(0, hsl.lightness - 0.02));
+    c = hsl.toColor();
+  }
+  return c;
 }

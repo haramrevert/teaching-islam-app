@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 
 import '../models/content.dart';
@@ -15,6 +16,7 @@ class ContentRepository {
   late final List<Section> sections;
   late final List<RoadmapStage> roadmap;
   late final Map<String, Book> books;
+  late final Map<String, Term> terms;
 
   Future<void> load() async {
     final raw = jsonDecode(await _bundle.loadString('assets/content/sections.json'))
@@ -37,6 +39,12 @@ class ContentRepository {
       for (final b in bookRaw['books'] as List)
         (b as Map<String, dynamic>)['id'] as String: Book.fromJson(b),
     };
+    final termRaw = jsonDecode(await _bundle.loadString('assets/content/terms.json'))
+        as Map<String, dynamic>;
+    terms = {
+      for (final t in termRaw['terms'] as List)
+        (t as Map<String, dynamic>)['id'] as String: Term.fromJson(t),
+    };
     await Future.wait([
       for (final s in sections)
         for (final m in s.modules)
@@ -51,11 +59,25 @@ class ContentRepository {
 
   Section section(String id) => sections.firstWhere((s) => s.id == id);
 
+  /// Lessons whose file could not be read, with the reason. Empty in a good build.
+  final Map<String, String> brokenLessons = {};
+
   Future<Lesson> lesson(String id) async {
     final cached = _lessons[id];
     if (cached != null) return cached;
-    final raw = jsonDecode(await _bundle.loadString('assets/content/lessons/$id.json'))
-        as Map<String, dynamic>;
-    return _lessons[id] = Lesson.fromJson(raw);
+    try {
+      final raw = jsonDecode(await _bundle.loadString('assets/content/lessons/$id.json'))
+          as Map<String, dynamic>;
+      return _lessons[id] = Lesson.fromJson(raw);
+    } catch (e) {
+      // One bad file must not blank the whole app: show a stand-in lesson instead.
+      debugPrint('Could not load lesson $id: $e');
+      brokenLessons[id] = '$e';
+      final section = sections.firstWhere((s) => s.modules.any((m) => m.lessonIds.contains(id)),
+          orElse: () => sections.first);
+      final module = section.modules.firstWhere((m) => m.lessonIds.contains(id), orElse: () => section.modules.first);
+      return _lessons[id] = Lesson.broken(id,
+          section: section.id, module: module.id, order: module.lessonIds.indexOf(id) + 1);
+    }
   }
 }

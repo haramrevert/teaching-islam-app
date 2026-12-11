@@ -7,13 +7,40 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### Build
+- The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
+
 ### App
+- Hadith blocks show "Collection accepted by" once (it was repeated after a merge).
+- Learning features (PR #23):
+  - "Check yourself" questions at the end of 26 sourced lessons (optional). Each answer shows the
+    quote it comes from. Questions ask what a book or school says, never which view is right.
+  - Daily review on My path: questions from finished lessons come back on a spaced schedule (FSRS),
+    20 new ones a day at most.
+  - Rulings grid above the wudu school lists: each school's answer at a glance, in words and marks
+    as well as colour; tap a cell for the quote.
+  - Word pages can show a root card (counts, word forms, every verse with the word marked). The code
+    is in, but the Quran word data is not bundled until a source with a GPL-compatible licence is
+    chosen (see `assets/quran/README.md`).
+  - Search from the top bar that forgives spelling: wudhu, wudoo, wuḍūʾ and وضوء find the same lesson.
+  - "Your map": every lesson as a square in its subject colour, with lessons read and questions
+    known. No streaks.
+  - Reading settings: Arabic size, and text size that can follow the phone or be set here.
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.
 - Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
-  lib.eshia.ir, thaqalayn, sunnah.com).
+  lib.eshia.ir, thaqalayn, sunnah.com); hadith blocks and plain source lines link too.
 - Book titles in lesson text show in italics instead of between asterisks; lessons can have
   headings and bullet lists.
+- Names instead of internal ids: hadith collections, graders, groups and library links show readable
+  names, and the "Words in this lesson" chips show each word in Arabic and transliteration, with its
+  meaning on the word page.
+- Accessibility: subject-coloured text is dark enough to read on its tinted background, and screen
+  readers read Arabic text with an Arabic voice.
+- "Keep comparing" learners now get every tradition's school lessons on their path (Sunni first,
+  then Shia), and "only my school" works for Shia learners in theology comparisons.
+- A lesson file that cannot be read no longer stops the app from starting; the build check now
+  validates every lesson against the content schema.
 
 ### Lessons
 - "Twelvers, Zaydis and Ismailis": how the Shia branches split over the imamate, with al-Hadi ila al-Haqq
@@ -40,6 +67,25 @@ an APK on the GitHub Releases page.
   the Hanbalis), and the nisab and rate for gold and silver.
 - "The rites of hajj: pillars and duties": which rites each school counts as pillars, whether the sa'y
   is one (al-Hidaya's argument from Q 2:158, two Hanbali layers), and what missing Muzdalifa costs.
+- "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
+  sections, with Ibn Qudama's rejection of kalam.
+- "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the
+  Ibadis' own theologian al-Warjalani tells the arbitration story, next to al-Shahrastani's outside account.
+- "Twenty words every learner meets first": belief, sources, law and people, each word in Arabic,
+  transliteration and English, with the Quran verses that use sura, shari'a and ahl al-bayt.
+- "The six articles of faith": the Sunni six (hadith of Jibril, al-Tahawi) next to the five Twelver roots
+  of religion (al-'Allama al-Hilli's al-Bab al-Hadi 'Ashar, with Ibn Makhdum's commentary), and al-Kafi's
+  "neither compulsion nor delegation".
+- Fixed a quotation from al-Shahrastani in "Zaydi fiqh" (a dropped "wa-" and a spelling).
+- "The five pillars": the Sunni five (al-Bukhari, the hadith of Jibril in Sahih Muslim), the Twelver
+  five with walaya (al-Kafi, with al-Majlisi's gradings) and the Isma'ili seven (Da'a'im al-Islam).
+- Isma'ili lessons now cover today's branches: the Nizaris with a present imam (Aga Khan V, named 2025)
+  and the Tayyibis with a hidden imam and a deputy, plus the Nizari constitution on the imam's authority.
+- Theology lessons: the Ash'ari answer to "Is the Quran created?" is now quoted from an Ash'ari manual,
+  al-Baqillani's al-Insaf (eternal attribute; the reading is not the thing read), with al-Ibana second.
+- Corrections from the audit: the shahada lesson no longer says every group counts it as the first
+  pillar; a dropped word restored in an al-Shahrastani quote; Khalil's death date marked as
+  disputed; two lessons that other lessons referred to are now in the curriculum (as placeholders).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.

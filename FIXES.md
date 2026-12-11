@@ -1,0 +1,263 @@
+# Fix list from the audit
+
+Audit of `main` at commit 1cc6544 (2026-12-10), plus the open branches named below.
+Last updated 2026-12-11 02:40 Berlin.
+
+## Status board
+
+| Item | Fix | State |
+| --- | --- | --- |
+| F1 | #11 (merged), follow-up #22 | merged; #22 reviewed, covers the two gaps |
+| F2 | #11 | merged |
+| F3, F13, F14, F15 | #12 | merged; F3 rewording checked on main |
+| F4 | #20 (writer) | reviewed: al-Baqillani's al-Insaf now leads the Ash'ari row; all 14 new quotes found on the linked ketabonline pages |
+| F5 | #13 | reviewed: terms.json entries correct; two definitions to refine (F20) |
+| F6, F7 | #14 | open, CI green |
+| F8, F17 | #15 | reviewed: "Keep comparing" path and Shia scoring logic correct |
+| F9 | #16 | open, CI green; adds tool/check_content.py to CI |
+| F10, F11 | #17 | reviewed; F11 decided overnight as recommended (a), logged as reversible; **owner to confirm** |
+| F12 | #21 (writer) | reviewed: the Nanji (IIS) quotes are confirmed on the PDF; the Nizari constitution quotes can't be read word for word from here (simerg.com is blocked; the fetch tool only paraphrases it) |
+| F16, F18 | #19 | open, CI green |
+| F19 | #19 | left as is (judgment call, logged) |
+| F20 | #13, #17 | fixed (mursal, hadath reworded; Isma'ili option text no longer goes stale after #21) |
+
+New lessons on #18 (pillars, articles of faith, vocabulary, map 1 and 2): schema valid; every quote
+from a book in OpenITI matches, including new books al-Bab al-Hadi 'Ashar and Miftah al-Bab (9),
+al-Dalil wa-l-Burhan (2) and Tahrim al-Nazar (1).
+Each item has an id (F1, F2, ...) so the fixer can refer to it in commits. Tick an item
+(`[x]`) in the pull request that fixes it, with the PR number.
+
+**Priority**
+- **P1**: the learner sees something wrong or broken, or an owner rule is not met.
+- **P2**: should be fixed before a public release.
+- **P3**: polish, or a risk that has not caused a problem yet.
+
+**Who** says which overnight thread should take it: *fixer* (app code and already-written
+lessons) or *writer* (lesson content that needs new sources).
+
+## What was checked, and what passed
+
+| Check | Result |
+| --- | --- |
+| All 98 lesson files against `schema/content.schema.json` (Draft 2020-12) | all valid |
+| Lesson id, section, module and order match `sections.json`; every roadmap lesson exists | all match |
+| Every book or hadith citation names a record in `books.json` | all do |
+| Every quote from a book that is on Shamela carries a shamela.ws page link | all do |
+| 245 Arabic quotes in the 27 written lessons, re-cut word for word from the OpenITI copy of each book (independently of the writer's tools) | 243 exact; 1 dropped word (F13); 1 differs only by an edition footnote mark (al-I'tiqadat, fine) |
+| Shamela page ids, compared with the OpenITI page markers for every quote | consistent within each book; 4 pages opened on shamela.ws, all show the quoted text on the cited volume/page |
+| ketabonline.com quotes (Shara'i' al-Islam, 10 quotes) | all on the linked pages |
+| thaqalayn.com ('Umar ibn Hanzala report and gradings) and iis.ac.uk (3 Poonawala quotes) | match |
+| Arabic, transliteration and English kept in separate fields; no Arabic script inside English text | all lessons pass |
+| Colour contrast of every section colour (white on colour, colour on tint) | pass WCAG AA, except F6 |
+| lib.eshia.ir and sistani.org quotes | not re-checked: these sites don't open from the cloud. The writer checked them from the owner's PC |
+
+The quoting is in very good shape. Most items below concern the app code, how text is displayed,
+and a few content claims.
+
+---
+
+## P1
+
+### F1. Page links are stored but never shown in the app (fixer) [x] PR #11
+Done in #11 ("Open page" under each quote, url_launcher, Android `<queries>`). Two places still show no link: the hadith block (`_Hadith` ignores `source.url`, e.g. sunnah.com/bukhari:8) and the one-line "Source: ..." summary in a positions view when no evidence has a quote. Smaller remainder, P3.
+
+Original finding:
+Every quote carries a `url` (Shamela, ketabonline, lib.eshia.ir, thaqalayn, sunnah.com), and the
+owner asked that every Shamela quote link to its page. But `CitationView` in
+`lib/widgets/blocks.dart` never displays `url`, and the app has no way to open a link
+(`url_launcher` is not a dependency). `Book.url` in `lib/models/content.dart` is loaded and unused.
+- Add `url_launcher`; in `CitationView`, add a small "Open page" link (icon + text, 48 dp tap area)
+  under the source line when `citation['url']` is set, falling back to the book's `url`.
+- Android 11+ needs a `<queries>` entry for https intents in `AndroidManifest.xml`, or
+  `launchUrl` silently fails.
+- Add a widget test: a citation with a url shows "Open page".
+- Note: PR #9 (About page) already tells learners that quotes link to their pages. That is only true
+  once this is done.
+
+### F2. Italics and headings in lessons show raw `*` and `##` (fixer) [x] PR #11
+Done in #11 (also `- ` lists). Small leftover: a heading followed by text after a single line break (`## Title\nText`) turns the whole paragraph into a heading; lessons so far always leave a blank line, so this is only a note for writers.
+
+Original finding:
+`RichMarkdown` (`lib/widgets/blocks.dart`) only understands `**bold**`. Book titles are written in
+`*italics*` in 23 text blocks across 16 written lessons (for example `*al-Kafi*`, `*Muqaddima*`), so the
+learner sees the asterisks. The new five pillars lesson on `claude/overnight-lessons` also uses
+`## ` headings (blocks 2, 7, 13), which would show as "## The Sunni list".
+- Extend `RichMarkdown` to handle `*italic*` and lines starting with `## ` (render as a bold,
+  slightly larger heading). Keep it small; no new package needed.
+- Add a widget test that `*al-Kafi*` renders without asterisks.
+- Until this ships, the writer could avoid `##` and `*...*` (writer told).
+
+### F3. Wrong claim: "all major groups" call the shahada the first of five pillars (fixer, content)
+`foundations.core-beliefs.1`, block 0: "Muslim scholars of all major groups describe it as the first of
+the five pillars of Islam." The app's own lessons contradict this: the Twelver list in al-Kafi is
+prayer, zakat, fasting, hajj and walaya (no shahada), and the Isma'ili Da'a'im has seven pillars with
+walaya first (`aqeedah.schools.7`, and the new `foundations.core-beliefs.2`).
+- Reword to something the sources support, e.g. "In the Sunni list of the five pillars it comes first.
+  Shia lists count the pillars differently; the next lesson compares them." and point to
+  `foundations.core-beliefs.2`.
+
+### F4. The Ash'ari answer on "Is the Quran created?" is quoted only from al-Ibana (writer)
+The same positions block appears in `aqeedah.schools.1` to `.4` (and is compared against in `.5`, `.6`).
+The Ash'ari row rests only on al-Ibana, whose place in the school is debated (the lesson's own open
+issue says so), and it reads almost the same as the Athari row. The standard later Ash'ari position,
+that God's speech is an eternal attribute (kalam nafsi) while the recited and written expressions are
+created, appears only in a Mu'tazili opponent's words (block 6 of `.1`). An Ash'ari learner would get
+their own school's doctrine from its opponent. Under the project rule "each school quoted from its own
+books", this should be fixed before the theology lessons are called sourced.
+- Add a quote from an Ash'ari manual for the Ash'ari row (al-Juwayni's al-Irshad, al-Baqillani's
+  al-Insaf or al-Ghazali's al-Iqtisad; all on Shamela and OpenITI), keeping al-Ibana as a second,
+  labelled source.
+
+## P2
+
+### F5. Raw ids shown instead of names (fixer)
+- Hadith block pill: "Hadith · sahih-bukhari 8"; grading line: "Graded sahih by al-bukhari". Use
+  `content.books[id].title` (as `citationLabel` already does) and a display name for graders.
+- Library link block: "Library: sahih-bukhari". Use the book title.
+- "Words in this lesson" chips and the word page title show term ids such as `mut-a`, `bila-kayf`,
+  `naqid`. The owner's rule is that a word chip is never a bare transliteration. Until a glossary file
+  exists, show at least a display form (add a small `assets/content/terms.json` with Arabic,
+  transliteration and English per id; the word page shows those three lines).
+
+### F6. Positions header text fails contrast on four colours (fixer)
+The question line in a positions block is the section colour, 14 px bold, on the same colour at 14%
+over white. Contrast: quran 4.49, tafsir 4.42, hadith-collections 4.14, hadith-sciences 4.21, sira
+4.09 (AA needs 4.5 for this size). The sira subject chip (colour on tint, 12 px) is 4.44.
+- Use a darker shade of the section colour for text on tinted backgrounds (or `_ink` text with the
+  colour only in the background/border).
+
+### F7. Arabic is read by the screen reader with an English voice (fixer)
+Arabic `Text` widgets (`ArabicTriad`, `CitationView`) set RTL direction but no locale, so TalkBack
+reads them with the English voice. Add `locale: Locale('ar')` to the Arabic `Text` styles (or wrap in
+`Semantics` with `attributedLabel` using a locale span).
+
+### F8. "Keep comparing" learners skip every school lesson (fixer)
+Choosing "Keep comparing" sets `family: 'other'`. Every school lesson and both hadith-collection
+lessons in `roadmap.json` are limited by `when: {family: sunni|shia}` or `{tradition: ...}`, so this
+learner's path has no school lessons at all, and nothing tells them where to find them. Either show all
+school lessons for `other` (a `when` value meaning "not chosen", or step lists without `when` for that
+case), or add a note card pointing to Explore.
+
+### F9. One broken lesson file blanks the whole app; CI does not run the schema (fixer)
+- `ContentRepository.load()` loads every lesson before `runApp`. A malformed file throws in `main()`
+  and the learner sees a blank screen. Catch per-lesson errors, log them, and show such a lesson as
+  "This lesson could not be loaded" instead.
+- CI runs `flutter test`, which checks that lessons parse, but never validates against
+  `schema/content.schema.json`. Add a CI step that runs a Python checker (jsonschema is preinstalled on
+  ubuntu-latest via pip). The audit script used here, `static.py`, is in the project folder
+  (`overnight/audit/`) and can be trimmed into `tool/check_content.py`: schema, ids, book ids, Shamela
+  links, Arabic in English text, unsupported markdown.
+
+### F10. Unsourced facts in the app's own choice screens (fixer)
+`lib/state/choices.dart` states facts with no source, against the project rule that claims need one:
+"about 85 to 90 percent of Muslims", the regions for each madhab ("Saudi Arabia and Qatar"), the
+Mu'tazili option ("held by many early Hanafis"), and the usual madhab/aqeedah pairings. Either move
+these into a sourced lesson and link to it, or soften them to what the lessons already quote (Ibn
+Khaldun on where each school spread, al-Subki and al-Saffarini on pairings).
+
+### F11. "Sourced" is used for lessons that the README says are "draft" (owner decision)
+`schema/README.md`: "A lesson whose claims are all quoted is sourced; one with unsourced overview
+paragraphs stays draft." All 25 lessons marked sourced have overview paragraphs without sources (for
+example the founders' death dates in `foundations.schools-intro.1`) and 1 to 4 open issues each. The
+README also says nothing marked draft ships in a public release, so relabelling them would block a
+release. Needs the owner's choice: either (a) redefine "sourced" as "every quote checked against its
+edition; overview paragraphs listed in openIssues", or (b) relabel these lessons as draft.
+Recommendation: (a), and keep the open issues visible.
+
+### F12. Isma'ili lessons cover only the Fatimid/Musta'li line (writer)
+The branch option describes Isma'ilis as "followers of a line of living imams", which fits the Nizari
+community (the larger one today), but `aqeedah.schools.7` and `fiqh.madhabs.8` quote only Fatimid
+works and say Nizaris are not covered. A Nizari learner chooses a branch whose lessons do not describe
+them. Already an open issue; listed here so it is not forgotten before release.
+
+## P3
+
+### F13. Dropped word in a Shahrastani quote (fixer) [x] fixed on claude/overnight-lessons (3b5bf4f)
+`fiqh.madhabs.7`, block 4: the quote reads "أما في الأصول"; the edition has "وأما في الأصول" (the
+same sentence is quoted correctly in `aqeedah.schools.6`). Add the و.
+
+### F14. Khalil's death date (fixer)
+`books.json` gives Khalil ibn Ishaq d. 776 AH; OpenITI files him under 767. Both dates are found in the
+sources. Mark it as disputed in the future Library profile, or write "d. 767 or 776 AH" in
+`fiqh.madhabs.2`.
+
+### F15. References to lessons that do not exist (fixer)
+- `fiqh.prayer.1`, block 10: "Shortening has its own lesson." There is no qasr lesson in
+  `tool/curriculum.py`.
+- `foundations.choosing-tradition.3`, block 4: "A planned lesson on that verse [5:6]". Not in the
+  curriculum.
+Add both to the curriculum or reword. Related improvement: lesson titles mentioned in notes (in bold)
+could become tappable links (e.g. a `lessonLink` block, or `[[lesson-id]]` in markdown).
+
+### F16. Consistency note box ignores half its fields (fixer)
+`_ConsistencyNote` shows only standard / applied to / not applied to. It ignores `scholar`, the
+`sources` of each part, and `statedException` (which, per the schema, should replace the flag). No
+lesson uses this block yet, so nothing is wrong on screen today; fix before the first one is written.
+
+### F17. "Only my school" does not filter theology positions for Shia learners (fixer)
+`Track.matchScore` gives 1 point for a tradition match and 2 for madhab or aqeedah. Theology
+positions are tagged `{tradition: twelver}` only, so they score 1 and the "only mine" filter (score 2
+or more) never applies to them. Either tag those rows with `aqeedah: twelver/zaydi` too, or count a
+Shia branch match as 2.
+
+### F18. Smaller UI issues (fixer)
+- Onboarding: the Android back button closes the app instead of going to the previous question
+  (wrap in `PopScope`).
+- Locked stages use 55% opacity, which drops their text below readable contrast; use a lock icon and
+  muted colours instead.
+- Explore: the colour bar has a fixed height of 88, so with large system text the bar is shorter than
+  its card (use `IntrinsicHeight`).
+- Lesson header: the title (max 2 lines) can be clipped at large text sizes in the 196 px header.
+- Placeholder lessons can be marked as done and count towards "x of y steps done". Hide the button
+  on placeholders.
+- When every remaining stage is optional, the "Continue with" card disappears with no message.
+
+### F19. Transliteration spelled two ways (fixer)
+`foundations.schools-intro.1` shows "madhhab" in the Arabic phrase line; the app uses "madhab"
+everywhere else. Pick one for display (the README of `arabic.alphabet.2` will define the system).
+
+---
+
+### F20. Two glossary definitions narrower than the lessons' use (fixer, P3; terms.json from #13)
+- `mursal`: "a report whose chain skips the Companion" is the hadith scholars' definition. The
+  tafsir lesson uses it as al-Qurtubi does, for a chain with a gap anywhere (Habib to 'Urwa), so the
+  definition contradicts that lesson. Suggest: "a report with a gap in its chain (for hadith scholars,
+  specifically a missing Companion)".
+- `hadath`: "ritual impurity that wudu removes" covers only the minor kind; major hadath (janaba)
+  needs ghusl. Suggest: "a state of ritual impurity (minor: removed by wudu; major: by ghusl)".
+- When #21 merges, the Isma'ili option text from #17 ("the lessons so far quote the Fatimid line ...
+  not the Nizari community") becomes out of date.
+
+### F21. 34 lesson words have no glossary record (fixer + writer, P2) [fix in #27 for main (31 records, reviewed: Arabic and meanings correct); batch 2 and 3 words come with the writer's batch-3 PR]
+After #13, a word listed under "Words in this lesson" needs a record in `assets/content/terms.json`,
+or its chip falls back to the bare id. Missing on main plus PR #25 (11:00 UTC check):
+- foundations.core-beliefs.2: arkan-al-islam, zakat, hajj
+- foundations.core-beliefs.3: iman, arkan-al-iman, malaika, qadar, usul-al-din, maad
+- foundations.map.1: ahl-al-sunna, ibadi; foundations.map.2: ulum-al-hadith, usul-al-fiqh, fiqh, tasawwuf
+- foundations.vocabulary.1: allah, islam, iman, quran, sura, aya, hadith, sharia, fiqh, halal, haram,
+  fard, nabi, ahl-al-bayt, ulama
+- PR #25: surah, ayah, juz, hizb (quran.structure.1); makki, madani, hijra (quran.structure.2);
+  ghayba (sects.shia-branches.1); hadith, khabar, athar, masum (hadith-collections.basics.1)
+Also pick one id per word: `sura`/`surah` and `aya`/`ayah` are both in use. Suggest the writer adds
+a terms.json record with every new term from now on, and `tool/check_content.py` (#16) turns the
+missing-term warning into an error once the backlog is filled.
+
+## Open branches checked
+
+- PR #25 (lessons batch 2: Shia branches, Quran structure 1 and 2, hadith terms): schema valid; all 73
+  quotes from books in OpenITI match word for word, including new books al-Itqan (25), Tadrib al-Rawi
+  (11), Majma' al-Bayan (11), al-Ri'aya (4) and Majmu' al-Fatawa (1); the one Irshad al-Fuhul quote
+  was confirmed on its Shamela page (1/95). Only open point: missing glossary words (F21).
+- PR #23 (learning features) is app code from the improvements thread; not audited here.
+
+
+- `claude/overnight-lessons`, commit 1bcb019 (five pillars lesson): schema valid; all 7 book quotes
+  match OpenITI word for word. Uses `##` headings and `*italics*` (see F2).
+- PR #9 (About page): fine as code. Its text promises page links that the app does not yet show (F1).
+
+## How to re-run the checks
+
+Scripts in the project folder `overnight/audit/`:
+- `static.py <repo>`: schema, ids, citations, Arabic in English, markdown, status vs open issues.
+- `cits.py` (run inside `assets/content/`) then `qv.py`: re-cut every quote from the OpenITI copies
+  (needs the sparse OpenITI clones under `/home/user/iti`; `found.json` maps book ids to files).
