@@ -4,16 +4,302 @@
   "section": "usul-al-fiqh",
   "module": "sources",
   "order": 1,
-  "stage": "sources",
   "title": "Quran, sunna, consensus and analogy",
-  "summary": "Part of “Sources of law” in Usul al-fiqh.",
+  "summary": "The sources of law as al-Shafi'i, al-Muhaqqiq al-Hilli, Ibn Hazm and al-Hadi list them, and why Twelvers and Zahiris reject analogy.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Legal theory (**usul al-fiqh**) asks where rulings come from: what a jurist may rely on when he says something is required, allowed or forbidden. All the schools start from the Quran and the Prophet's sunna. They differ over what comes after those two, above all over **consensus** and **analogy**."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أُصُول ٱلْفِقْه",
+        "transliteration": "uṣūl al-fiqh",
+        "translation": "the roots of law: the theory of the sources and methods of Islamic law"
+      },
+      "terms": [
+        "usul-al-fiqh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِجْمَاع",
+        "transliteration": "ijmāʿ",
+        "translation": "consensus"
+      },
+      "terms": [
+        "ijma"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قِيَاس",
+        "transliteration": "qiyās",
+        "translation": "analogy: extending a ruling to a new case that shares its reason"
+      },
+      "terms": [
+        "qiyas"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَقْل",
+        "transliteration": "ʿaql",
+        "translation": "reason, the intellect"
+      },
+      "terms": [
+        "aql"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Sunni list: four sources**\n\nAl-Shafi'i (d. 204 AH), founder of the Shafi'i school, sets out the list in *al-Risala*, his work on legal theory:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "39",
+          "url": "https://shamela.ws/book/8180/132",
+          "quote": "وهذا الصنف من العلم: دليل على ما وصفت قبل هذا على أن ليس لأحد أبدا أن يقول في شيء حل ولا حرم إلا من جهة العلم. وجهة العلم الخبر: في الكتاب، أو السنة، أو الإجماع، أو القياس",
+          "quoteTranslation": "This kind of knowledge is evidence for what I described before: that no one may ever say of anything \"it is lawful\" or \"it is forbidden\" except on the basis of knowledge. And the basis of knowledge is the report (khabar): in the Book, or the Sunna, or consensus (ijma'), or analogy (qiyas)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He ties analogy back to the first two sources:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "40",
+          "url": "https://shamela.ws/book/8180/133",
+          "quote": "والقياس ما طلب بالدلائل على موافقة الخبر المتقدم، من الكتاب أو السنة؛ لأنهما علم الحق المفترض طلبه",
+          "quoteTranslation": "Analogy is what is sought, through indications, in agreement with a prior report from the Book or the Sunna, because these two are the knowledge of the truth that must be sought."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Later legal theorists define consensus more precisely. Al-Shawkani (d. 1250 AH):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "irshad-al-fuhul",
+          "volume": "1",
+          "page": "193",
+          "url": "https://shamela.ws/book/11437/222",
+          "quote": "وأما في الاصطلاح: فهو اتفاق مجتهدي أمة محمد صلى الله عليه وسلم بعد وفاته في عصر من الأعصار على أمر من الأمور",
+          "quoteTranslation": "In technical usage, it [consensus] is the agreement of the mujtahids of the community of Muhammad (God bless him and grant him peace), after his death, in any one age, on any matter."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "What \"Sunna\" covers, and how it reaches us through hadith, is the subject of the lesson **Hadith, sunna and athar** in Hadith collections."
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver list: Book, Sunna, consensus and reason**\n\nThe Twelver jurist al-Muhaqqiq al-Hilli (d. 676 AH) opens his legal commentary *al-Mu'tabar* with a chapter on what rulings rest on. Analogy is not in his list; reason and presumption of continuity are:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mutabar",
+          "volume": "1",
+          "page": "28",
+          "url": "https://lib.eshia.ir/10048/1/28",
+          "quote": "وهي عندنا خمسة: الكتاب، والسنة، والإجماع، ودليل العقل، والاستصحاب",
+          "quoteTranslation": "[What rulings rest on:] for us these are five: the Book, the Sunna, consensus, the proof of reason (dalil al-'aql), and presumption of continuity (istishab)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He accepts consensus, but on a different ground from the Sunni definition above. For him it counts only because the imam's view is inside it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mutabar",
+          "volume": "1",
+          "page": "31",
+          "url": "https://lib.eshia.ir/10048/1/31",
+          "quote": "وأما الإجماع: فعندنا هو حجة بانضمام (المعصوم) فلو خلا المائة من فقهائنا عن قوله لما كان حجة، ولو حصل في اثنين لكان قولهما حجة لا باعتبار اتفاقهما بل باعتبار قوله عليه السلام",
+          "quoteTranslation": "As for consensus: for us it is a proof because the one protected from error (al-ma'sum) is included in it. If a hundred of our jurists agreed without his view among them, it would not be a proof; and if his view were found in two of them, their view would be a proof, not because the two agree, but because of his view (peace be upon him)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "And he rejects analogy outright:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mutabar",
+          "volume": "1",
+          "page": "32",
+          "url": "https://lib.eshia.ir/10048/1/32",
+          "quote": "وأما القياس فلا يعتمد عليه عندنا، لعدم اليقين بثمرته فيكون العمل به عملا بالظن المنهي عنه، ودعوى الإجماع من الصحابة على العمل به لم يثبت، بل أنكره جماعة منهم",
+          "quoteTranslation": "As for analogy, we do not rely on it, because its result is not certain, so acting on it is acting on conjecture (zann), which is forbidden. The claim that the Companions agreed on using it has not been established; rather, a number of them rejected it."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "For Twelvers, \"the Sunna\" also takes in the sayings of the imams, as the lesson **Hadith, sunna and athar** shows from al-Mufid."
+    },
+    {
+      "type": "text",
+      "markdown": "**The Zahiris: no analogy**\n\nSome Sunnis also rejected analogy. Ibn Hazm (d. 456 AH), a Zahiri jurist, states it as a rule in his law book *al-Muhalla*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "1",
+          "page": "78",
+          "url": "https://shamela.ws/book/767/58",
+          "quote": "ولا يحل القول بالقياس في الدين ولا بالرأي لأن أمر الله تعالى عند التنازع بالرد إلى كتابه وإلى رسوله صلى الله عليه وسلم قد صح، فمن رد إلى قياس وإلى تعليل يدعيه أو إلى رأي فقد خالف أمر الله تعالى المعلق بالإيمان ورد إلى غير من أمر الله تعالى بالرد إليه",
+          "quoteTranslation": "It is not permitted to use analogy or personal opinion (ra'y) in religion, because God's command to refer disputes back to his Book and to his Messenger (God bless him and grant him peace) is established. Whoever refers back to an analogy, to a reason (ta'lil) he claims, or to an opinion has gone against God's command, which is tied to faith, and has referred back to something other than what God commanded him to refer to."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Zaydis: analogy under the Book**\n\nThe Zaydi imam al-Hadi ila al-Haqq (d. 298 AH) accepts analogy only when the Book and the Sunna back it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-kutub-al-hadi",
+          "volume": "1",
+          "page": "674",
+          "quote": "فلعمري لا يصح من قياسهم، ولا يجوز من مقالهم، إلا ما يشهد له الكتاب والسنة، وكانت الموافقة لهما منه نيرة بينه، فعند موافقة القياس للكتاب يصح القياس في الألباب، وعند مخالفة القياس للكتاب يبطل ويفسد في جميع الأسباب",
+          "quoteTranslation": "By my life, none of their analogy is sound and none of their sayings is allowed except what the Book and the Sunna testify to, with its agreement with them clear and evident. When an analogy agrees with the Book, it is sound to the intelligent; when it goes against the Book, it is void and corrupt in every respect."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is analogy (qiyas) a source of law?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes: the fourth basis of knowledge, after the Book, the Sunna and consensus, and always tied back to a text.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala-al-shafii",
+              "page": "39",
+              "url": "https://shamela.ws/book/8180/132",
+              "quote": "وهذا الصنف من العلم: دليل على ما وصفت قبل هذا على أن ليس لأحد أبدا أن يقول في شيء حل ولا حرم إلا من جهة العلم. وجهة العلم الخبر: في الكتاب، أو السنة، أو الإجماع، أو القياس",
+              "quoteTranslation": "This kind of knowledge is evidence for what I described before: that no one may ever say of anything \"it is lawful\" or \"it is forbidden\" except on the basis of knowledge. And the basis of knowledge is the report (khabar): in the Book, or the Sunna, or consensus (ijma'), or analogy (qiyas)."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala-al-shafii",
+              "page": "40",
+              "url": "https://shamela.ws/book/8180/133",
+              "quote": "والقياس ما طلب بالدلائل على موافقة الخبر المتقدم، من الكتاب أو السنة؛ لأنهما علم الحق المفترض طلبه",
+              "quoteTranslation": "Analogy is what is sought, through indications, in agreement with a prior report from the Book or the Sunna, because these two are the knowledge of the truth that must be sought."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zaydi"
+            }
+          ],
+          "position": "Only an analogy that the Book and the Sunna clearly support (al-Hadi).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-kutub-al-hadi",
+              "volume": "1",
+              "page": "674",
+              "quote": "فلعمري لا يصح من قياسهم، ولا يجوز من مقالهم، إلا ما يشهد له الكتاب والسنة، وكانت الموافقة لهما منه نيرة بينه، فعند موافقة القياس للكتاب يصح القياس في الألباب، وعند مخالفة القياس للكتاب يبطل ويفسد في جميع الأسباب",
+              "quoteTranslation": "By my life, none of their analogy is sound and none of their sayings is allowed except what the Book and the Sunna testify to, with its agreement with them clear and evident. When an analogy agrees with the Book, it is sound to the intelligent; when it goes against the Book, it is void and corrupt in every respect."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No: its result is only conjecture. Reason (al-'aql) and presumption of continuity take its place in the list (al-Muhaqqiq al-Hilli).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mutabar",
+              "volume": "1",
+              "page": "28",
+              "url": "https://lib.eshia.ir/10048/1/28",
+              "quote": "وهي عندنا خمسة: الكتاب، والسنة، والإجماع، ودليل العقل، والاستصحاب",
+              "quoteTranslation": "[What rulings rest on:] for us these are five: the Book, the Sunna, consensus, the proof of reason (dalil al-'aql), and presumption of continuity (istishab)."
+            },
+            {
+              "kind": "book",
+              "book": "al-mutabar",
+              "volume": "1",
+              "page": "32",
+              "url": "https://lib.eshia.ir/10048/1/32",
+              "quote": "وأما القياس فلا يعتمد عليه عندنا، لعدم اليقين بثمرته فيكون العمل به عملا بالظن المنهي عنه، ودعوى الإجماع من الصحابة على العمل به لم يثبت، بل أنكره جماعة منهم",
+              "quoteTranslation": "As for analogy, we do not rely on it, because its result is not certain, so acting on it is acting on conjecture (zann), which is forbidden. The claim that the Companions agreed on using it has not been established; rather, a number of them rejected it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri"
+            }
+          ],
+          "position": "No: disputes must be referred back to the Quran and the Prophet only (Ibn Hazm).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "1",
+              "page": "78",
+              "url": "https://shamela.ws/book/767/58",
+              "quote": "ولا يحل القول بالقياس في الدين ولا بالرأي لأن أمر الله تعالى عند التنازع بالرد إلى كتابه وإلى رسوله صلى الله عليه وسلم قد صح، فمن رد إلى قياس وإلى تعليل يدعيه أو إلى رأي فقد خالف أمر الله تعالى المعلق بالإيمان ورد إلى غير من أمر الله تعالى بالرد إليه",
+              "quoteTranslation": "It is not permitted to use analogy or personal opinion (ra'y) in religion, because God's command to refer disputes back to his Book and to his Messenger (God bless him and grant him peace) is established. Whoever refers back to an analogy, to a reason (ta'lil) he claims, or to an opinion has gone against God's command, which is tied to faith, and has referred back to something other than what God commanded him to refer to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The next lesson, **How each madhab ranks its sources**, looks at what each school puts first when sources seem to conflict."
     }
   ],
+  "terms": [
+    "usul-al-fiqh",
+    "ijma",
+    "qiyas",
+    "aql"
+  ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "Quote the Hanafi, Maliki and Hanbali manuals on the four sources (only al-Shafi'i is quoted for the Sunni schools).",
+      "Add the Ibadi view of consensus and analogy.",
+      "The opening paragraph is an overview without a source yet.",
+      "Add a page link for al-Hadi's text (Majmu' Kutub al-Hadi 1/674)."
+    ]
+  },
+  "stage": "sources"
 }

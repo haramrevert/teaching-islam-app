@@ -27,6 +27,9 @@ an APK on the GitHub Releases page.
   al-Tabarsi's report of 114 surahs and 6,236 verses.
 - "Hadith, sunna and athar": the terms in al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya,
   al-Shawkani on sunna, and al-Mufid's three roots of the law (Book, Prophet's sunna, sayings of the imams).
+- "Quran, sunna, consensus and analogy": al-Shafi'i's four sources (al-Risala), al-Muhaqqiq al-Hilli's
+  Twelver list with reason in place of analogy (al-Mu'tabar), Ibn Hazm's rejection of analogy and
+  al-Hadi's conditional acceptance.
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
