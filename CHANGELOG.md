@@ -11,7 +11,7 @@ an APK on the GitHub Releases page.
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.
 - Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
-  lib.eshia.ir, thaqalayn, sunnah.com).
+  lib.eshia.ir, thaqalayn, sunnah.com); hadith blocks and plain source lines link too.
 - Book titles in lesson text show in italics instead of between asterisks; lessons can have
   headings and bullet lists.
 
@@ -28,6 +28,9 @@ an APK on the GitHub Releases page.
 - Fixed a quotation from al-Shahrastani in "Zaydi fiqh" (a dropped "wa-" and a spelling).
 - "The five pillars": the Sunni five (al-Bukhari, the hadith of Jibril in Sahih Muslim), the Twelver
   five with walaya (al-Kafi, with al-Majlisi's gradings) and the Isma'ili seven (Da'a'im al-Islam).
+- Corrections from the audit: the shahada lesson no longer says every group counts it as the first
+  pillar; a dropped word restored in an al-Shahrastani quote; Khalil's death date marked as
+  disputed; two lessons that other lessons referred to are now in the curriculum (as placeholders).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
