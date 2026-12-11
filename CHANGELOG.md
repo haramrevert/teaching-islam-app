@@ -25,6 +25,8 @@ an APK on the GitHub Releases page.
   the disputed cases of al-Fatiha and al-Insan (with al-Tabarsi's Majma' al-Bayan for the Twelver side),
   and Ibn Mas'ud's "O you who believe" rule with its critics. "Surahs, verses and juz" now also quotes
   al-Tabarsi's report of 114 surahs and 6,236 verses.
+- "Hadith, sunna and athar": the terms in al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya,
+  al-Shawkani on sunna, and al-Mufid's three roots of the law (Book, Prophet's sunna, sayings of the imams).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
