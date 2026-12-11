@@ -290,6 +290,18 @@ check still passes:
 
 ## Open branches checked
 
+- PR #42 (lessons batch 6: usul-al-fiqh.rulings.1, foundations.authority.1, fiqh.prayer.3,
+  aqeedah.unseen.1): `tool/check_content.py` 0 errors, 0 warnings; schema valid. 140 quotes checked:
+  all 135 from OpenITI books match word for word, including the new books al-Kashshaf, Maqalat
+  al-Islamiyyin, Rawdat al-Nazir and Mabadi' al-Wusul. The other 5 are al-Sistani's Minhaj (mas'ala 1, 2
+  and 8), all confirmed on sistani.org (book 23720/3600). Page links follow one offset per stretch of
+  each book, including the drifts the writer noted (Hidaya prayer chapter, Minhaj, Khalil p. 33 over two
+  ids). Opened and confirmed: Ibn Kathir 23604/3049 = 7/71 (the offset jumps there, the link is right),
+  Rawdat al-Nazir 12010/1053 = 2/347, al-Kashshaf 23627/323 = 1/320. Not checkable from here: the
+  al-Tabarsi links on lib.eshia.ir (vol. 2 of the OpenITI copy is paginated differently, so the page
+  numbers can't be confirmed from it; already in openIssues) and Mabadi' al-Wusul, which has no page
+  link yet (in openIssues). No slanted wording found. No new fix items.
+
 - PR #35 (lessons batch 5: hadith-sciences.transmission.1, tafsir.comparing.2, usul-al-fiqh.methods.1,
   plus the F22 fix): schema valid, no missing glossary terms. 166 quotes checked against OpenITI: 162
   match word for word. The other 4 are copy differences, not lesson errors: the al-Murtada footnote on
