@@ -23,7 +23,7 @@ A lesson has a title, a one-line summary, the step of the learning path it belon
 | hadith | Arabic, transliteration and translation, each on its own line, then the reference, who graded it and how, and which traditions accept the collection |
 | positions | A side-by-side table of views on one question: who holds each, their evidence and reasoning. The learner's own track is listed first |
 | consistencyNote | The consistency flag box: the standard, who it was applied to, where it was not applied, and the sources for each. If the scholar gave a reason for the difference, that is shown instead of a flag |
-| note | A marked aside: disputed point, historical context, or tip |
+| note | A marked aside: disputed point (`disputed`), historical context (`historical`), tip (`tip`), or a "You may have heard..." box (`myth`). A myth box has `claim`, the commonly heard statement, and `markdown`, what the sources actually say, and must cite `sources` |
 | libraryLink | A link to a scholar or book profile |
 
 Any block can carry `showFor`, so it only appears to learners on a given track (for example a Twelver-only phrase). Everything else is shown to everyone.

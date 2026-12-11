@@ -39,6 +39,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- "You may have heard..." boxes: a lesson can now correct a commonly heard claim, showing the claim, what the
+  sources say, and the sources. First uses: whether touching a woman always breaks wudu (purity) and whether
+  praying with the arms at the sides is only a Shia practice (how prayer is performed).
 - Library: a list of every book the lessons quote (oldest first, filter by school), a page for each
   book (author, death date in AH and CE, school, edition cited, link to read it online, and every
   lesson that quotes it), and a side-by-side comparison of any two books. "Library" cards in lessons

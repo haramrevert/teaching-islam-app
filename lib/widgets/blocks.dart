@@ -262,6 +262,7 @@ class _Note extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (block['kind'] == 'myth') return _myth();
     final (label, color, tint) = switch (block['kind']) {
       'disputed' => (
         'Disputed',
@@ -288,6 +289,41 @@ class _Note extends StatelessWidget {
                 color: color,
               ),
             ),
+            const SizedBox(height: 4),
+            RichMarkdown(block['markdown'] as String),
+          ],
+        ),
+        block,
+        content,
+      ),
+      border: color.withValues(alpha: 0.35),
+      color: tint,
+    );
+  }
+
+  /// A "You may have heard..." box: the common claim, then what the
+  /// sources say, then the sources themselves.
+  Widget _myth() {
+    const color = Color(0xFF3730A3);
+    const tint = Color(0xFFEEF2FF);
+    const heading = TextStyle(
+      fontSize: 13,
+      fontWeight: FontWeight.w700,
+      color: color,
+    );
+    return _card(
+      _withSources(
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text('You may have heard…', style: heading),
+            const SizedBox(height: 4),
+            Text(
+              '“${block['claim'] as String? ?? ''}”',
+              style: const TextStyle(fontSize: 15, fontStyle: FontStyle.italic),
+            ),
+            const SizedBox(height: 12),
+            const Text('What the sources say', style: heading),
             const SizedBox(height: 4),
             RichMarkdown(block['markdown'] as String),
           ],

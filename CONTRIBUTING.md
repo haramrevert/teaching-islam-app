@@ -135,3 +135,19 @@ lessons it directly builds on (not everything before it). The app shows them as
 "Builds on" and "Leads to" links; they never lock a lesson. The content check
 fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
 it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
+
+### "You may have heard..." boxes
+
+A `note` block with `"kind": "myth"` corrects a statement that learners
+commonly hear about the topic. `claim` gives the statement in plain words;
+`markdown` says what the sources actually show, and `sources` cites them (the
+content check fails without at least one). The rules for every other block
+apply: the correction describes what the books say, school by school, and does
+not argue for or against any view. Use it only for a claim that is commonly
+made and that the lesson's own quotes settle. It is about what the texts say,
+never about Muslims as people, and it does not bring in how outside historians
+date the sources.
+
+Adding a block in the middle of a lesson shifts the block numbers that
+"Check yourself" questions use (`assets/content/checks/<lesson>.json`, `ref.block`).
+Update those numbers, or the test that checks every question's quote fails.

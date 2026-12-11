@@ -181,7 +181,14 @@
           "if": { "properties": { "type": { "const": "note" } } },
           "then": {
             "required": ["kind", "markdown"],
-            "properties": { "kind": { "enum": ["disputed", "tip", "historical"] }, "markdown": { "type": "string" }, "sources": { "type": "array", "items": { "$ref": "#/$defs/citation" } } }
+            "properties": { "kind": { "enum": ["disputed", "tip", "historical", "myth"] }, "claim": { "type": "string", "description": "Only for kind myth: the commonly heard statement, in plain words." }, "markdown": { "type": "string" }, "sources": { "type": "array", "items": { "$ref": "#/$defs/citation" } } },
+            "allOf": [
+              {
+                "description": "A myth box (\"You may have heard...\") needs the claim and at least one source for the correction.",
+                "if": { "properties": { "kind": { "const": "myth" } } },
+                "then": { "required": ["claim", "sources"], "properties": { "sources": { "minItems": 1 } } }
+              }
+            ]
           }
         },
         {

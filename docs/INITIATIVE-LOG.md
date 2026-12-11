@@ -548,3 +548,23 @@ Each entry names the audit item it closes.
 - **Tools:** qcheck.py now covers Rawdat al-Nazir, Mabadi' al-Wusul, al-Kashshaf, Maqalat
   al-Islamiyyin and Tafsir Ibn Kathir (the seven earlier Ibn Kathir quotes now pass a
   machine check too); it also accepts a footnote digit before "؛" or "." and ignores "-".
+
+## "You may have heard..." boxes (2026-12-11, afternoon)
+
+- **What:** the owner approved boxes that correct common myths. They are a new note kind,
+  `myth`, with `claim` (the commonly heard statement) and `markdown` (what the sources say).
+  The schema requires at least one source, and the app shows the box in indigo under the
+  headings "You may have heard…" and "What the sources say". Claims are included in lesson
+  search. First two uses: "Touching a woman always breaks wudu" (fiqh.purity.1) and "Every Sunni
+  prays with the hands folded; praying with the arms at the sides is only a Shia practice"
+  (fiqh.prayer.3). Both are answered only from quotes already in those lessons.
+- **Judgment calls:**
+  - *Rules for writing them* (CONTRIBUTING.md): only for a claim that is commonly made and
+    that the lesson's own quotes settle; the correction describes the books school by school
+    and takes no side; never about Muslims as people; no outside historians' dating (the
+    owner declined that).
+  - *Colour:* indigo, so the box does not clash with any subject colour or with the red
+    "Disputed" and cyan "Tip" notes.
+- **Next uses** (after batch 7, PR #48, merges): "Islam bans all music with no exceptions"
+  (the manuals allow the frame drum at weddings) and "the schools agree a woman's face is awra"
+  (in prayer every manual quoted excepts the face).
