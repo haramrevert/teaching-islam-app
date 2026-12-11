@@ -192,11 +192,13 @@ meta = {
 os.makedirs(OUT, exist_ok=True)
 with open(f'{OUT}/roots.json', 'w', encoding='utf8') as f:
     json.dump({**meta, 'roots': out}, f, ensure_ascii=False, separators=(',', ':'))
+    f.write('\n')
 with open(f'{OUT}/verses.tsv', 'w', encoding='utf8') as f:
     for (s, a), ws in sorted(verses.items()):
         f.write(f'{s}\t{a}\t{" ".join(ws)}\n')
 with open(f'{OUT}/term_roots.json', 'w', encoding='utf8') as f:
     json.dump({'roots': dict(sorted(TERM_ROOTS.items()))}, f, ensure_ascii=False, indent=1)
+    f.write('\n')
 print(len(words), 'words', len(out), 'roots', len(verses), 'verses')
 for root, r in out.items():
     print(root, r['t'], len(r['occ'].split()) if r['occ'] else 0,
