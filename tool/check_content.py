@@ -143,8 +143,10 @@ def main():
             errors["roadmap.json"].append(f"{lid} appears {n} times on the path")
     graph_errors, graph_warnings = curriculum_order.check(
         curriculum_order.load_graph(), set(files), path_ids)
-    errors["prerequisites.json"].extend(graph_errors)
-    warnings["prerequisites.json"].extend(graph_warnings)
+    if graph_errors:
+        errors["prerequisites.json"].extend(graph_errors)
+    if graph_warnings:
+        warnings["prerequisites.json"].extend(graph_warnings)
 
     counts = collections.Counter()
     for lid, path in sorted(files.items()):
@@ -222,7 +224,7 @@ def main():
         for key in sorted(found):
             for msg in found[key]:
                 print(f"  {key}: {msg}")
-    return 1 if errors else 0
+    return 1 if any(errors.values()) else 0
 
 
 if __name__ == "__main__":
