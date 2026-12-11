@@ -14,6 +14,21 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Hadith blocks show "Collection accepted by" once (it was repeated after a merge).
+- Learning features (PR #23):
+  - "Check yourself" questions at the end of 26 sourced lessons (optional). Each answer shows the
+    quote it comes from. Questions ask what a book or school says, never which view is right.
+  - Daily review on My path: questions from finished lessons come back on a spaced schedule (FSRS),
+    20 new ones a day at most.
+  - Rulings grid above the wudu school lists: each school's answer at a glance, in words and marks
+    as well as colour; tap a cell for the quote.
+  - Word pages can show a root card (counts, word forms, every verse with the word marked). The code
+    is in, but the Quran word data is not bundled until a source with a GPL-compatible licence is
+    chosen (see `assets/quran/README.md`).
+  - Search from the top bar that forgives spelling: wudhu, wudoo, wuḍūʾ and وضوء find the same lesson.
+  - "Your map": every lesson as a square in its subject colour, with lessons read and questions
+    known. No streaks.
+  - Reading settings: Arabic size, and text size that can follow the phone or be set here.
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.
 - Every quote now has an "Open page" link to the cited page of its edition (Shamela, ketabonline,
@@ -27,8 +42,21 @@ an APK on the GitHub Releases page.
   readers read Arabic text with an Arabic voice.
 - "Keep comparing" learners now get every tradition's school lessons on their path (Sunni first,
   then Shia), and "only my school" works for Shia learners in theology comparisons.
+- A lesson file that cannot be read no longer stops the app from starting; the build check now
+  validates every lesson against the content schema.
 
 ### Lessons
+- "Twelvers, Zaydis and Ismailis": how the Shia branches split over the imamate, with al-Hadi ila al-Haqq
+  on the Zaydi imam, al-Shahrastani on Isma'il, al-Saduq's list of the twelve and al-Kafi on the occultation.
+- "Surahs, verses and juz": the surah and verse counts in al-Suyuti's al-Itqan, the Twelver rule that
+  al-Duha/al-Sharh and al-Fil/Quraysh are read as one surah in prayer (Shara'i' al-Islam), and where the
+  hizb and juz' reading portions come from (Abu Dawud 1393, Ibn Taymiyya).
+- "Meccan and Medinan surahs": al-Suyuti's three definitions, al-Baqillani on how the labels are known,
+  the disputed cases of al-Fatiha and al-Insan (with al-Tabarsi's Majma' al-Bayan for the Twelver side),
+  and Ibn Mas'ud's "O you who believe" rule with its critics. "Surahs, verses and juz" now also quotes
+  al-Tabarsi's report of 114 surahs and 6,236 verses.
+- "Hadith, sunna and athar": the terms in al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya,
+  al-Shawkani on sunna, and al-Mufid's three roots of the law (Book, Prophet's sunna, sayings of the imams).
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
   sections, with Ibn Qudama's rejection of kalam.
 - "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the

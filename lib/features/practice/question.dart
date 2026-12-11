@@ -1,0 +1,187 @@
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:flutter/services.dart' show AssetBundle, AssetManifest, rootBundle;
+
+import '../../data/content_repository.dart';
+import '../../models/content.dart';
+
+/// Where in a lesson a question's answer is quoted: a block, and for a positions
+/// block the position, then the index of the source or evidence item.
+class QuestionRef {
+  const QuestionRef({required this.block, this.position, this.source});
+
+  factory QuestionRef.fromJson(Map<String, dynamic> json) => QuestionRef(
+    block: json['block'] as int,
+    position: json['position'] as int?,
+    source: json['source'] as int?,
+  );
+
+  final int block;
+  final int? position;
+  final int? source;
+
+  /// The citation this points at, or null if the lesson has changed and it no longer exists.
+  Map<String, dynamic>? citationIn(Lesson lesson) {
+    if (block < 0 || block >= lesson.blocks.length) return null;
+    final b = lesson.blocks[block];
+    List? list;
+    if (position != null) {
+      final positions = (b['positions'] as List?) ?? const [];
+      if (position! >= positions.length) return null;
+      list = (positions[position!] as Map<String, dynamic>)['evidence'] as List?;
+    } else {
+      list = b['sources'] as List?;
+    }
+    final i = source ?? 0;
+    if (list == null || i >= list.length) return null;
+    return list[i] as Map<String, dynamic>;
+  }
+}
+
+/// A multiple-choice question about one lesson. Questions ask what a school, book or
+/// scholar holds, never which view is correct.
+class Question {
+  Question({
+    required this.id,
+    required this.lessonId,
+    required this.prompt,
+    required this.options,
+    required this.answers,
+    this.multiple = false,
+    this.explain,
+    this.ref,
+    this.phrase,
+  });
+
+  factory Question.fromJson(String lessonId, Map<String, dynamic> json) => Question(
+    id: 'q:$lessonId:${json['id']}',
+    lessonId: lessonId,
+    prompt: json['prompt'] as String,
+    options: (json['options'] as List).cast<String>(),
+    answers: (json['answers'] as List).cast<int>().toSet(),
+    multiple: json['multiple'] as bool? ?? false,
+    explain: json['explain'] as String?,
+    ref: json['ref'] == null ? null : QuestionRef.fromJson(json['ref'] as Map<String, dynamic>),
+  );
+
+  /// Unique across the app, e.g. `q:fiqh.purity.1:laughter` or `p:fiqh.purity.1:1`.
+  final String id;
+  final String lessonId;
+  final String prompt;
+  final List<String> options;
+  final Set<int> answers;
+
+  /// Whether more than one option is right ("pick all that apply").
+  final bool multiple;
+  final String? explain;
+  final QuestionRef? ref;
+
+  /// For questions about an Arabic phrase: the phrase, shown in its three lines.
+  final Map<String, dynamic>? phrase;
+
+  bool isRight(Set<int> picked) =>
+      picked.length == answers.length && picked.every(answers.contains);
+}
+
+/// Questions for each lesson: the hand-written ones in `assets/content/checks/`, and one
+/// generated for each Arabic phrase in the lesson ("what does this mean?").
+class QuestionBank {
+  QuestionBank(this.content, {AssetBundle? bundle}) : _bundle = bundle ?? rootBundle;
+
+  final ContentRepository content;
+  final AssetBundle _bundle;
+  final Map<String, List<Question>> _written = {};
+  final Map<String, Question> _byId = {};
+
+  /// Every Arabic phrase in the app, used as wrong options for phrase questions.
+  late final List<String> _allTranslations = [
+    for (final s in content.sections)
+      for (final m in s.modules)
+        for (final id in m.lessonIds)
+          for (final b in content.lessonNow(id).blocks)
+            if (b['type'] == 'arabic')
+              (b['phrase'] as Map<String, dynamic>)['translation'] as String,
+  ];
+
+  Future<void> load() async {
+    final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
+    const dir = 'assets/content/checks/';
+    final files = manifest.listAssets().where((a) => a.startsWith(dir) && a.endsWith('.json'));
+    await Future.wait(files.map(_loadWritten));
+  }
+
+  Future<void> _loadWritten(String path) async {
+    final json = jsonDecode(await _bundle.loadString(path)) as Map<String, dynamic>;
+    final lessonId = json['lesson'] as String;
+    _written[lessonId] = [
+      for (final q in (json['questions'] as List).cast<Map<String, dynamic>>())
+        Question.fromJson(lessonId, q),
+    ];
+  }
+
+  /// All questions for a lesson: hand-written first, then the phrase questions.
+  List<Question> forLesson(String lessonId) {
+    final lesson = content.lessonNow(lessonId);
+    if (lesson.isPlaceholder) return const [];
+    final list = [...?_written[lessonId], ..._phraseQuestions(lesson)];
+    for (final q in list) {
+      _byId[q.id] = q;
+    }
+    return list;
+  }
+
+  /// Questions for a lesson, or none if the lesson is not part of the app's content.
+  List<Question> questionsIfAny(String lessonId) {
+    try {
+      return forLesson(lessonId);
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  /// A question by its id, or null if its lesson or the question no longer exists.
+  Question? byId(String id) {
+    final cached = _byId[id];
+    if (cached != null) return cached;
+    final parts = id.split(':');
+    if (parts.length < 3) return null;
+    questionsIfAny(parts[1]);
+    return _byId[id];
+  }
+
+  List<Question> _phraseQuestions(Lesson lesson) {
+    final out = <Question>[];
+    for (final (i, b) in lesson.blocks.indexed) {
+      if (b['type'] != 'arabic') continue;
+      final phrase = b['phrase'] as Map<String, dynamic>;
+      final right = phrase['translation'] as String;
+      final wrong = _distractors(right, seed: '${lesson.id}:$i'.hashCode);
+      if (wrong.length < 2) continue;
+      final options = [right, ...wrong];
+      // Shuffle the right answer into a stable place, so it isn't always first.
+      final at = ('${lesson.id}:$i'.hashCode & 0x7fffffff) % options.length;
+      options
+        ..removeAt(0)
+        ..insert(at, right);
+      out.add(
+        Question(
+          id: 'p:${lesson.id}:$i',
+          lessonId: lesson.id,
+          prompt: 'What does this mean?',
+          options: options,
+          answers: {at},
+          phrase: phrase,
+        ),
+      );
+    }
+    return out;
+  }
+
+  /// Up to three other translations, picked the same way every time for the same phrase.
+  List<String> _distractors(String right, {required int seed}) {
+    final pool = _allTranslations.where((t) => t != right).toSet().toList()..sort();
+    pool.shuffle(Random(seed));
+    return pool.take(3).toList();
+  }
+}

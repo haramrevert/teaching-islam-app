@@ -1,7 +1,7 @@
 # Fix list from the audit
 
 Audit of `main` at commit 1cc6544 (2026-12-10), plus the open branches named below.
-Last updated 2026-12-11 01:45 Berlin.
+Last updated 2026-12-11 02:40 Berlin.
 
 ## Status board
 
@@ -228,7 +228,28 @@ everywhere else. Pick one for display (the README of `arabic.alphabet.2` will de
 - When #21 merges, the Isma'ili option text from #17 ("the lessons so far quote the Fatimid line ...
   not the Nizari community") becomes out of date.
 
+### F21. 34 lesson words have no glossary record (fixer + writer, P2) [fix in #27 for main (31 records, reviewed: Arabic and meanings correct); batch 2 and 3 words come with the writer's batch-3 PR]
+After #13, a word listed under "Words in this lesson" needs a record in `assets/content/terms.json`,
+or its chip falls back to the bare id. Missing on main plus PR #25 (11:00 UTC check):
+- foundations.core-beliefs.2: arkan-al-islam, zakat, hajj
+- foundations.core-beliefs.3: iman, arkan-al-iman, malaika, qadar, usul-al-din, maad
+- foundations.map.1: ahl-al-sunna, ibadi; foundations.map.2: ulum-al-hadith, usul-al-fiqh, fiqh, tasawwuf
+- foundations.vocabulary.1: allah, islam, iman, quran, sura, aya, hadith, sharia, fiqh, halal, haram,
+  fard, nabi, ahl-al-bayt, ulama
+- PR #25: surah, ayah, juz, hizb (quran.structure.1); makki, madani, hijra (quran.structure.2);
+  ghayba (sects.shia-branches.1); hadith, khabar, athar, masum (hadith-collections.basics.1)
+Also pick one id per word: `sura`/`surah` and `aya`/`ayah` are both in use. Suggest the writer adds
+a terms.json record with every new term from now on, and `tool/check_content.py` (#16) turns the
+missing-term warning into an error once the backlog is filled.
+
 ## Open branches checked
+
+- PR #25 (lessons batch 2: Shia branches, Quran structure 1 and 2, hadith terms): schema valid; all 73
+  quotes from books in OpenITI match word for word, including new books al-Itqan (25), Tadrib al-Rawi
+  (11), Majma' al-Bayan (11), al-Ri'aya (4) and Majmu' al-Fatawa (1); the one Irshad al-Fuhul quote
+  was confirmed on its Shamela page (1/95). Only open point: missing glossary words (F21).
+- PR #23 (learning features) is app code from the improvements thread; not audited here.
+
 
 - `claude/overnight-lessons`, commit 1bcb019 (five pillars lesson): schema valid; all 7 book quotes
   match OpenITI word for word. Uses `##` headings and `*italics*` (see F2).

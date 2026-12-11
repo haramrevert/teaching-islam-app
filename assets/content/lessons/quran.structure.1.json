@@ -4,16 +4,321 @@
   "section": "quran",
   "module": "structure",
   "order": 1,
-  "stage": "sources",
   "title": "Surahs, verses and juz",
-  "summary": "Part of “Structure of the Quran” in Quran.",
+  "summary": "How the Quran is divided into surahs and verses, why the classical verse counts differ, and where the juz' and hizb reading portions come from.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The Quran is divided into **surahs** (chapters) and **ayahs** (verses). Printed copies also mark portions of roughly equal length, such as the **juz'** and the **hizb**, which let a reader spread the recitation over a number of days. This lesson shows what classical scholars say about each of these divisions and where they disagree."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سُورَة",
+        "transliteration": "sūra",
+        "translation": "a chapter of the Quran"
+      },
+      "terms": [
+        "surah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "آيَة",
+        "transliteration": "āya",
+        "translation": "a verse of the Quran"
+      },
+      "terms": [
+        "ayah"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How many surahs?**\n\nAl-Suyuti (d. 911 AH), a Shafi'i scholar, gathered the Quranic sciences in his handbook *al-Itqan*. He gives the count of the surahs and one dissenting view:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "225",
+          "url": "https://shamela.ws/book/11728/218",
+          "quote": "أما سوره فمائة وأربع عشرة سورة بإجماع من يعتد به وقيل وثلاث عشرة بجعل الأنفال وبراءة سورة واحدة",
+          "quoteTranslation": "As for its surahs, they are one hundred and fourteen, by the consensus of those whose view counts. It has also been said: [one hundred] and thirteen, by making al-Anfal and Bara'a a single surah."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Anfal and Bara'a are surahs 8 and 9. Bara'a is also called al-Tawba."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Suyuti also records different counts in the codices (mushafs) of two Companions:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "226",
+          "url": "https://shamela.ws/book/11728/219",
+          "quote": "وفي مصحف ابن مسعود مائة واثنتا عشرة سورة لأنه لم يكتب المعوذتين وفي مصحف أبي ست عشرة لأنه كتب في آخره سورتي الحفد والخلع",
+          "quoteTranslation": "In Ibn Mas'ud's codex there are one hundred and twelve surahs, because he did not write the two mu'awwidhas [surahs 113 and 114]; and in Ubayy's codex [one hundred and] sixteen, because he wrote at its end the two surahs al-Hafd and al-Khal'."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The Companions' codices, and how the copy used today was put together, are the subject of the lesson on the compilation of the Quran in Quranic sciences."
+    },
+    {
+      "type": "text",
+      "markdown": "**Two surahs that some count as one**\n\nAl-Suyuti also records reports that al-Duha (surah 93) and Alam Nashrah (surah 94, also called al-Sharh) are one surah. He has this second-hand, from al-Hudhali's *al-Kamil* and from al-Razi's tafsir:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "228",
+          "url": "https://shamela.ws/book/11728/221",
+          "quote": "وفي كامل الهذلي عن بعضهم أنه قال الضحى وألم نشرح سورة واحدة نقله الإمام الرازي في تفسيره عن طاووس وعمر بن عبد العزيز",
+          "quoteTranslation": "In al-Hudhali's *al-Kamil* it is reported from one of them that he said al-Duha and Alam Nashrah are a single surah. Al-Razi reports this in his tafsir from Tawus and 'Umar ibn 'Abd al-'Aziz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He also records a second pairing, al-Fil (surah 105) and Li-ilaf (surah 106, also called Quraysh), in Ubayy's codex and in a report from Ja'far al-Sadiq, and rejects it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "228",
+          "url": "https://shamela.ws/book/11728/221",
+          "quote": "تنبيه كذا نقل جماعة عن مصحف أبي أنه ست عشرة سورة [ومائة] , والصواب أنه خمس عشرة فإن سورة الفيل وسورة لإيلاف قريش فيه سورة واحدة ونقل ذلك عن السخاوي في جمال القراء عن جعفر الصادق وأبي نهيك أيضا. قلت: ويرده ما أخرجه الحاكم والطبراني من حديث أم هاني أن رسول الله صلى الله عليه وسلم، قال: \"فضل الله قريشا بسبع ... \" الحديث، وفيه: \"وإن الله أنزل فيهم سورة من القرآن لم يذكر فيها معهم غيرهم لإيلاف قريش",
+          "quoteTranslation": "Note: a number of people report that Ubayy's codex had one hundred and sixteen surahs. The correct figure is one hundred and fifteen, because surat al-Fil and surat Li-ilaf Quraysh are a single surah in it. This is also reported, through al-Sakhawi's *Jamal al-Qurra'*, from Ja'far al-Sadiq and from Abu Nahik. I say: it is refuted by what al-Hakim and al-Tabarani report from Umm Hani': the Messenger of God (God bless him and grant him peace) said, \"God favoured Quraysh with seven things...\", and in it: \"and God sent down about them a surah of the Quran in which no one else is mentioned with them: Li-ilaf Quraysh.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Twelver Shia legal manual *Shara'i' al-Islam* of al-Muhaqqiq al-Hilli (d. 676 AH) reports both pairings and draws a rule for prayer from them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "138",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=137",
+          "quote": "روى أصحابنا أن \"الضحى\" و \"ألم نشرح\" سورة واحدة ، وكذا \"الفيل\" و \"لإيلاف\" فلا يجوز إفراد إحداهما من صاحبتها في كل ركعة . ولا يفتقر إلى البسملة بينهما على الأظهر",
+          "quoteTranslation": "Our companions [the Imami scholars] have reported that al-Duha and Alam Nashrah are a single surah, and likewise al-Fil and Li-ilaf. So it is not allowed to recite one of them without its companion in any rak'a, and, on the more evident view, no basmala is needed between them."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Muhaqqiq gives this as a ruling about how surahs are recited in prayer. In this passage he does not discuss the total count of 114."
+    },
+    {
+      "type": "text",
+      "markdown": "**How many verses?**\n\nHere the early authorities did not agree. Al-Suyuti quotes al-Dani, an authority on the Quran readings:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "232",
+          "url": "https://shamela.ws/book/11728/225",
+          "quote": "قال الداني: أجمعوا على أن عدد آيات القرآن ستة آلاف آية ثم اختلفوا فيما زاد على ذلك فمنهم من لم يزد ومنهم من قال: ومائتا آية وأربع آيات وقيل: وأربع عشرة وقيل: وتسع عشرة وقيل: وخمس وعشرون وقيل: وست وثلاثون",
+          "quoteTranslation": "Al-Dani said: They agreed that the number of the Quran's verses is six thousand. Then they differed over what goes beyond that. Some of them added nothing. Some said: and two hundred and four verses. It was also said: and [two hundred and] fourteen. It was also said: and [two hundred and] nineteen. It was also said: and [two hundred and] twenty-five. It was also said: and [two hundred and] thirty-six."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Read with the bracketed words, the totals in this list are 6,000, 6,204, 6,214, 6,219, 6,225 and 6,236 verses. Just before al-Dani, al-Suyuti gives a report from Ibn 'Abbas with a higher figure still:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "231",
+          "url": "https://shamela.ws/book/11728/224",
+          "quote": "وقد أخرج ابن الضريس من طريق عثمان بن عطاء عن أبيه عن ابن عباس قال: جميع آي القرآن ستة آلاف وستمائة وست عشرة آية",
+          "quoteTranslation": "Ibn al-Durays reports, through 'Uthman ibn 'Ata' from his father from Ibn 'Abbas, that he said: all the verses of the Quran are six thousand six hundred and sixteen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Twelver commentator al-Tabarsi (d. 548 AH) gives a report, from Ahmad al-Zahid's *Kitab al-Idah* with a chain through Sa'id ibn al-Musayyab to Ali, in which Muhammad states both totals. Its verse count is the last figure in al-Dani's list:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "212",
+          "url": "https://lib.eshia.ir/12023/10/212",
+          "quote": "ثم قال النبي صلى الله عليه وآله وسلم جميع سور القرآن مائة وأربع عشرة سورة، وجميع آيات القرآن ستة آلاف ومائتان. وست وثلاثون آية",
+          "quoteTranslation": "Then the Prophet (God bless him and his family and grant them peace) said: All the surahs of the Quran are one hundred and fourteen, and all the verses of the Quran are six thousand two hundred and thirty-six."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Tabarsi gives this report without a grading, and no grading of it has been checked for this lesson. He quotes it in his commentary on surah 76, as part of a list of the surahs in order of revelation (see the next lesson)."
+    },
+    {
+      "type": "text",
+      "markdown": "**Why the verse counts differ**\n\nAl-Suyuti also quotes an explanation from an unnamed scholar. It is about **where** verses end, not about the words of the text:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "231",
+          "url": "https://shamela.ws/book/11728/224",
+          "quote": "وقال غيره: سبب اختلاف السلف في عدد الآي أن النبي صلى الله عليه وسلم كان يقف على رؤوس الآي للتوقيف فإذا علم محلها وصل للتمام فيحسب السامع حينئذ أنها ليست فاصلة",
+          "quoteTranslation": "Someone else said: The reason the early generations (salaf) differed over the number of verses is that the Prophet (God bless him and grant him peace) used to pause at the ends of verses to show where they were. Once their place was known, he would join [the verse to what follows] to complete [the sense], and the listener would then think it was not a verse-ending."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "جُزْء",
+        "transliteration": "juzʾ",
+        "translation": "a part: one of the portions of equal length that the Quran is divided into for reading"
+      },
+      "terms": [
+        "juz"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حِزْب",
+        "transliteration": "ḥizb",
+        "translation": "a portion of the Quran set for reading"
+      },
+      "terms": [
+        "hizb"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Portions for reading: the hizb and the juz'**\n\nA report in *Sunan Abi Dawud* describes how the Companions divided the Quran for reading. It comes from Aws ibn Hudhayfa, who came to Muhammad with the delegation of the tribe of Thaqif. One night Muhammad came to them late and said that his part of the Quran had come up and he had wanted to finish it first. Aws then asked the Companions how they divided the Quran:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sunan-abi-dawud",
+        "number": "1393",
+        "url": "https://sunnah.com/abudawud:1393"
+      },
+      "narrator": "Aws ibn Hudhayfa",
+      "text": {
+        "arabic": "قال أوس: سألت أصحاب رسول الله صلى الله عليه وسلم كيف يحزبون القرآن، قالوا: ثلاث، وخمس، وسبع، وتسع، وإحدى عشرة، وثلاث عشرة، وحزب المفصل وحده",
+        "transliteration": "Qāla Aws: saʾaltu aṣḥāba rasūli-llāh kayfa yuḥazzibūna al-qurʾān. Qālū: thalāth, wa khams, wa sabʿ, wa tisʿ, wa iḥdā ʿashra, wa thalātha ʿashra, wa ḥizbu al-mufaṣṣali waḥdah",
+        "translation": "Aws said: I asked the Companions of the Messenger of God (God bless him and grant him peace) how they divided the Quran into portions. They said: three [surahs], five, seven, nine, eleven, thirteen, and the portion of the mufassal on its own."
+      },
+      "gradings": [
+        {
+          "grade": "da'if",
+          "by": "al-albani",
+          "source": {
+            "kind": "hadith",
+            "collection": "sunan-abi-dawud",
+            "number": "1393",
+            "url": "https://sunnah.com/abudawud:1393"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Albani grades this report weak (da'if), as shown on the linked page. Other scholars cite it as evidence: Ibn Hajar, quoted in *al-Itqan*, uses it to argue that the order of some or most surahs may have been fixed by the Prophet's instruction, while allowing that only the mufassal may have been in order at that time; Ibn Taymiyya builds on it (below). Only al-Albani's grading has been checked for this lesson.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "219",
+          "url": "https://shamela.ws/book/11728/212",
+          "quote": "ومما يدل على أن ترتيبها توقيفي ما أخرجه أحمد وأبو داود عن أوس بن أبي أوس حذيفة الثقفي",
+          "quoteTranslation": "Among what shows that their order was fixed by the Prophet's instruction (tawqifi) is what Ahmad and Abu Dawud report from Aws ibn Abi Aws Hudhayfa al-Thaqafi."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "That makes seven portions counted in whole surahs. In the wording quoted in *al-Itqan*, the last portion, the **mufassal**, runs from surah Qaf (50) to the end:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "219",
+          "url": "https://shamela.ws/book/11728/212",
+          "quote": "نحزبه ثلاث سور وخمس سور وسبع سور وتسع سور وإحدى عشرة وثلاث عشرة وحزب المفصل من \"ق\" حتى نختم",
+          "quoteTranslation": "We divide it into three surahs, five surahs, seven surahs, nine surahs, eleven, thirteen, and the portion of the mufassal, from Qaf until we finish."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Taymiyya (d. 728 AH), a Hanbali scholar, explains why there are seven, and dates the division into thirty parts much later, to the time of al-Hajjaj:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "13",
+          "page": "409",
+          "url": "https://shamela.ws/book/7289/7048",
+          "quote": "وهذا الحديث يوافق معنى حديث عبد الله بن عمرو في أن المسنون كان عندهم قراءته في سبع؛ ولهذا جعلوه سبعة أحزاب ولم يجعلوه ثلاثة ولا خمسة وفيه أنهم حزبوه بالسور وهذا معلوم بالتواتر؛ فإنه قد علم أن أول ما جزئ القرآن بالحروف تجزئة ثمانية وعشرين وثلاثين وستين. هذه التي تكون رءوس الأجزاء والأحزاب في أثناء السورة وأثناء القصة ونحو ذلك كان في زمن الحجاج وما بعده وروي أن الحجاج أمر بذلك. ومن العراق فشا ذلك ولم يكن أهل المدينة يعرفون ذلك",
+          "quoteTranslation": "This report agrees in meaning with the report of 'Abd Allah ibn 'Amr that the established practice (masnun) among them was to recite it [the whole Quran] in seven [days]. That is why they made it seven portions, not three or five. It also shows that they divided it by surahs, and this is known by mass transmission (tawatur). For it is known that the first division of the Quran by letters, into twenty-eight, thirty and sixty [parts], the kind whose part and portion ends fall in the middle of a surah, in the middle of a story and so on, was in the time of al-Hajjaj and after, and it is reported that al-Hajjaj ordered it. It spread from Iraq, and the people of Medina did not know it."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "Ibn Taymiyya states the date as known, but gives al-Hajjaj's order only as something \"reported\" (*ruwiya*). He contrasts two kinds of division: the Companions' portions end where a surah ends, while the later parts are counted by letters and can end in the middle of a surah or a story."
+    },
+    {
+      "type": "text",
+      "markdown": "The thirty parts (juz') in Ibn Taymiyya's list are the division that printed copies of the Quran usually mark today, each split into two hizb, so that the whole can be read in a month at one juz' a day."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The next lesson looks at another way the surahs are grouped: Meccan and Medinan."
     }
   ],
+  "terms": [
+    "surah",
+    "ayah",
+    "juz",
+    "hizb"
+  ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The last text block (thirty parts in printed copies, two hizb each) is an overview without a source yet; cite a printed mushaf or a work on its divisions.",
+      "Only al-Albani's grading of Abu Dawud 1393 was checked; add an opposing or agreeing grading by another critic.",
+      "al-Hudhali's al-Kamil and al-Razi's tafsir are quoted through al-Suyuti and were not checked directly.",
+      "Add sourced identifications for al-Dani and al-Hajjaj (dates, roles)."
+    ]
+  },
+  "stage": "sources"
 }
