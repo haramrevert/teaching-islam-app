@@ -17,6 +17,21 @@ Each entry names the audit item it closes.
 - **F2, italics and headings:** lesson text now renders `*italic*` (book titles),
   `## ` headings and `- ` lists instead of showing the raw marks. Checked every
   markdown field in all lessons: no stray `*` is left after rendering.
+- **F3, shahada as "first pillar for all groups":** reworded `foundations.core-beliefs.1`
+  to say it comes first in the best-known Sunni list, that Shia collections list the
+  pillars differently, and to point to the next lesson ("The five pillars").
+- **F13:** restored the dropped و ("وأما في الأصول") in the al-Shahrastani quote in
+  `fiqh.madhabs.7`.
+- **F14:** Khalil ibn Ishaq's death date now reads "d. 776 AH; some sources give 767"
+  in `fiqh.madhabs.2`. `books.json` keeps 776 (the field holds one number).
+- **F15, references to lessons that did not exist:** added two placeholder lessons to the
+  curriculum, "Shortening and combining prayers on a journey" (Fiqh > Prayer) and
+  "Wash or wipe the feet? Quran 5:6 read two ways" (Tafsir > Comparing tafsirs), and
+  the two notes now name them and say they are not written yet.
+- **F19, "madhhab" vs "madhab" (judgment call):** left as it is. "madhhab" appears only
+  on the transliteration line of the Arabic phrase مَذْهَب, where the dh + h spelling is
+  the accurate transliteration; "madhab" is the everyday English spelling used in
+  running text. If the transliteration lesson later picks one system, this line follows it.
 
 ### Audit of lessons and app (fix list in FIXES.md)
 - **What:** a full check of `main` and the open branches, written up as a numbered,

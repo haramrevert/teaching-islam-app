@@ -16,6 +16,9 @@ an APK on the GitHub Releases page.
   headings and bullet lists.
 
 ### Lessons
+- Corrections from the audit: the shahada lesson no longer says every group counts it as the first
+  pillar; a dropped word restored in an al-Shahrastani quote; Khalil's death date marked as
+  disputed; two lessons that other lessons referred to are now in the curriculum (as placeholders).
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
