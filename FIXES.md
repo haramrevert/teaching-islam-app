@@ -250,6 +250,14 @@ source from each school's own usul (for example al-Sarakhsi's Usul or al-Jassas'
 Hanafis, al-Qarafi's Sharh Tanqih al-Fusul for the Malikis, al-Shafi'i's al-Risala for the Shafi'is,
 which the lesson already cites elsewhere).
 
+**Status: fixed on `claude/lessons-batch-5` (cb335eb), lands with the batch 5 PR.** Checked: the
+lesson now quotes al-Sarakhsi's Usul (1/144, 1/341, 1/360), al-Qarafi's Sharh Tanqih al-Fusul (pp.
+379, 387) and al-Risala (p. 464). All 30 quotes in the lesson match the OpenITI copies word for word.
+The page links follow fixed offsets (Sarakhsi -8, Qarafi -2, Risala +85), and shamela 6301/352 = 1/360
+and 21813/385 = p. 387 were opened and confirmed. The lesson keeps 4 open issues while marked
+`sourced` (the Hanafi general order still rests on a report about Abu Hanifa; Maliki general order
+via Ibn Khaldun and Ibn al-Qayyim); that matches the F11 definition, which allows listed open issues.
+
 ## Open branches checked
 
 - Batches 3 and 4 (#29, #31, merged): schema valid; every term has a glossary record. All quotes from
