@@ -76,6 +76,8 @@ an APK on the GitHub Releases page.
   the Hanbalis), and the nisab and rate for gold and silver.
 - "The rites of hajj: pillars and duties": which rites each school counts as pillars, whether the sa'y
   is one (al-Hidaya's argument from Q 2:158, two Hanbali layers), and what missing Muzdalifa costs.
+- "Compilation under Abu Bakr and Uthman": the Sunni account in Sahih al-Bukhari (4986-4988) and al-Itqan,
+  and the Twelver view in Majma' al-Bayan that the Quran was already complete in the Prophet's lifetime.
 - "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
   sections, with Ibn Qudama's rejection of kalam.
 - "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the
