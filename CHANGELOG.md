@@ -26,6 +26,18 @@ an APK on the GitHub Releases page.
   then Shia), and "only my school" works for Shia learners in theology comparisons.
 
 ### Lessons
+- "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
+  sections, with Ibn Qudama's rejection of kalam.
+- "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the
+  Ibadis' own theologian al-Warjalani tells the arbitration story, next to al-Shahrastani's outside account.
+- "Twenty words every learner meets first": belief, sources, law and people, each word in Arabic,
+  transliteration and English, with the Quran verses that use sura, shari'a and ahl al-bayt.
+- "The six articles of faith": the Sunni six (hadith of Jibril, al-Tahawi) next to the five Twelver roots
+  of religion (al-'Allama al-Hilli's al-Bab al-Hadi 'Ashar, with Ibn Makhdum's commentary), and al-Kafi's
+  "neither compulsion nor delegation".
+- Fixed a quotation from al-Shahrastani in "Zaydi fiqh" (a dropped "wa-" and a spelling).
+- "The five pillars": the Sunni five (al-Bukhari, the hadith of Jibril in Sahih Muslim), the Twelver
+  five with walaya (al-Kafi, with al-Majlisi's gradings) and the Isma'ili seven (Da'a'im al-Islam).
 - Isma'ili lessons now cover today's branches: the Nizaris with a present imam (Aga Khan V, named 2025)
   and the Tayyibis with a hidden imam and a deputy, plus the Nizari constitution on the imam's authority.
 - Theology lessons: the Ash'ari answer to "Is the Quran created?" is now quoted from an Ash'ari manual,
