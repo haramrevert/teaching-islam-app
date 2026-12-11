@@ -6,6 +6,18 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Prerequisite path (lesson links and path order)
+- Owner asked for "an incremental path where knowledge builds upon knowledge". Added a prerequisite
+  graph for all 100 lessons (`assets/content/prerequisites.json`, direct prerequisites only), "Builds on"
+  and "Leads to" links in each lesson, and checks in `tool/check_content.py`.
+- Judgment calls: the graph is a separate file rather than the lessons' own `prerequisites` field, so the
+  lesson-writing thread never conflicts with it (a lesson that uses the field gets a warning). Prerequisites
+  advise and never lock, because Explore stays open (owner decision). The History stage moved to the front
+  as "The story", before the Sunni/Shia choice, because that choice rests on the succession dispute; it is
+  optional for learners who know the basics. "Continue with" now skips unwritten lessons, which also fixes
+  the path pointing at a placeholder that cannot be marked done. The graph itself is Claude's judgment
+  and is easy to edit (one line per lesson). Details: `docs/forum-questions-report.md`, part 4.
+
 ### Word records for the new foundation lessons (audit F21)
 - Added 31 terms.json records for words the new foundation lessons list (pillars,
   articles of faith, vocabulary, map lessons), taken from each lesson's own Arabic

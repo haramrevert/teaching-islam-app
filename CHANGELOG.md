@@ -14,6 +14,13 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Learning path: every lesson shows the lessons it builds on (with a tick for each one done) and the
+  lessons it leads to. Nothing is locked. The links come from `assets/content/prerequisites.json`;
+  the content check fails on loops and on a path that puts a lesson before what it builds on.
+- My path: new stage "The story" (Mecca, Medina, the first caliphs, the first fitna) before the
+  Sunni/Shia choice, replacing the History stage at the end. Clear and ambiguous verses, the early
+  sects and narrator criticism join the path where later lessons build on them. "Continue with"
+  skips lessons that are not written yet.
 - Five glossary words that were listed twice now have one record each; the content check catches repeated ids.
 - Hadith blocks show "Collection accepted by" once (it was repeated after a merge).
 - Learning features (PR #23):

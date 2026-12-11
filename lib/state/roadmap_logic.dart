@@ -52,10 +52,13 @@ List<StageView> buildRoadmap(List<RoadmapStage> stages, Track t) {
 }
 
 /// The first step still to do, skipping stages marked optional for this learner.
-RoadmapStep? nextStep(List<StageView> views, Track t) {
+/// Lessons for which [ready] says false (not written yet) are skipped, so an
+/// unwritten lesson never stands in the way of the next one.
+RoadmapStep? nextStep(List<StageView> views, Track t, {bool Function(String lessonId)? ready}) {
   for (final v in views) {
     if (v.status != StageStatus.active) continue;
     for (final s in v.steps) {
+      if (s.lessonId != null && ready != null && !ready(s.lessonId!)) continue;
       if (!stepDone(s, t)) return s;
     }
   }

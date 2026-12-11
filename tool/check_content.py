@@ -4,7 +4,8 @@ Usage: python3 tool/check_content.py
 Needs: pip install jsonschema
 
 Errors (the build fails): files that do not match schema/content.schema.json, ids that
-do not match sections.json, citations of unknown books, Shamela quotes without a page
+do not match sections.json, prerequisites that loop, name a missing lesson or come
+after the lesson on My path (tool/curriculum_order.py), citations of unknown books, Shamela quotes without a page
 link, Arabic script inside English text, impossible Quran references.
 Warnings (printed only): style points such as em dashes, markdown the app does not
 render, words missing from terms.json, and "reviewed" lessons that still list open
@@ -20,6 +21,9 @@ import re
 import sys
 
 from jsonschema import Draft202012Validator
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import curriculum_order  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "assets", "content")
@@ -137,6 +141,10 @@ def main():
     for lid, n in collections.Counter(path_ids).items():
         if n > 1:
             errors["roadmap.json"].append(f"{lid} appears {n} times on the path")
+    graph_errors, graph_warnings = curriculum_order.check(
+        curriculum_order.load_graph(), set(files), path_ids)
+    errors["prerequisites.json"].extend(graph_errors)
+    warnings["prerequisites.json"].extend(graph_warnings)
 
     counts = collections.Counter()
     for lid, path in sorted(files.items()):
@@ -161,6 +169,8 @@ def main():
             for t in d.get("terms") or []:
                 if t not in terms:
                     warnings[lid].append(f'word "{t}" is not in terms.json (its chip shows a plain name)')
+        if d.get("prerequisites"):
+            warnings[lid].append("lists prerequisites in the lesson file; the app reads them from prerequisites.json")
         if status == "placeholder":
             continue
         if status == "reviewed" and (d["review"].get("openIssues") or []):

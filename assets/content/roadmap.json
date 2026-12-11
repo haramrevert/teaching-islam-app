@@ -15,6 +15,18 @@
       ]
     },
     {
+      "id": "story",
+      "title": "The story",
+      "summary": "Muhammad in Mecca and Medina, the first caliphs and the first civil war: the events that every later split goes back to.",
+      "optionalFor": ["basics", "advanced"],
+      "steps": [
+        { "lesson": "sira.mecca.1" },
+        { "lesson": "sira.medina.1" },
+        { "lesson": "history.rashidun.1" },
+        { "lesson": "history.fitna.1" }
+      ]
+    },
+    {
       "id": "sunni-shia",
       "title": "Sunni and Shia",
       "summary": "What defines each tradition, where they agree and where they split. At the end you choose which one to follow on this path.",
@@ -118,8 +130,10 @@
       "title": "Belief in depth",
       "summary": "God's attributes, predestination, faith and the afterlife, as your school teaches them.",
       "steps": [
+        { "lesson": "quranic-sciences.muhkam.1" },
         { "lesson": "aqeedah.attributes.1" },
         { "lesson": "aqeedah.qadar.1" },
+        { "lesson": "sects.early.1" },
         { "lesson": "aqeedah.iman.1" },
         { "lesson": "aqeedah.prophethood.1" },
         { "lesson": "aqeedah.eschatology.1" },
@@ -133,21 +147,11 @@
       "steps": [
         { "lesson": "hadith-sciences.isnad.1" },
         { "lesson": "hadith-sciences.grading.1" },
+        { "lesson": "hadith-sciences.rijal.1" },
         { "lesson": "hadith-sciences.criteria.1" },
         { "lesson": "quranic-sciences.compilation.1" },
         { "lesson": "tafsir.types.1" },
         { "lesson": "tafsir.comparing.1" }
-      ]
-    },
-    {
-      "id": "history",
-      "title": "History",
-      "summary": "The life of Muhammad, the first caliphs and the first civil war.",
-      "steps": [
-        { "lesson": "sira.mecca.1" },
-        { "lesson": "sira.medina.1" },
-        { "lesson": "history.rashidun.1" },
-        { "lesson": "history.fitna.1" }
       ]
     }
   ]
