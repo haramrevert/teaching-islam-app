@@ -1,6 +1,7 @@
 # Fix list from the audit
 
 Audit of `main` at commit 1cc6544 (2026-12-10), plus the open branches named below.
+Last updated 2026-12-11 01:25 Berlin: F1, F2 fixed in #11; F13 fixed on the lessons branch.
 Each item has an id (F1, F2, ...) so the fixer can refer to it in commits. Tick an item
 (`[x]`) in the pull request that fixes it, with the PR number.
 
@@ -35,7 +36,10 @@ and a few content claims.
 
 ## P1
 
-### F1. Page links are stored but never shown in the app (fixer)
+### F1. Page links are stored but never shown in the app (fixer) [x] PR #11
+Done in #11 ("Open page" under each quote, url_launcher, Android `<queries>`). Two places still show no link: the hadith block (`_Hadith` ignores `source.url`, e.g. sunnah.com/bukhari:8) and the one-line "Source: ..." summary in a positions view when no evidence has a quote. Smaller remainder, P3.
+
+Original finding:
 Every quote carries a `url` (Shamela, ketabonline, lib.eshia.ir, thaqalayn, sunnah.com), and the
 owner asked that every Shamela quote link to its page. But `CitationView` in
 `lib/widgets/blocks.dart` never displays `url`, and the app has no way to open a link
@@ -48,7 +52,10 @@ owner asked that every Shamela quote link to its page. But `CitationView` in
 - Note: PR #9 (About page) already tells learners that quotes link to their pages. That is only true
   once this is done.
 
-### F2. Italics and headings in lessons show raw `*` and `##` (fixer)
+### F2. Italics and headings in lessons show raw `*` and `##` (fixer) [x] PR #11
+Done in #11 (also `- ` lists). Small leftover: a heading followed by text after a single line break (`## Title\nText`) turns the whole paragraph into a heading; lessons so far always leave a blank line, so this is only a note for writers.
+
+Original finding:
 `RichMarkdown` (`lib/widgets/blocks.dart`) only understands `**bold**`. Book titles are written in
 `*italics*` in 23 text blocks across 16 written lessons (for example `*al-Kafi*`, `*Muqaddima*`), so the
 learner sees the asterisks. The new five pillars lesson on `claude/overnight-lessons` also uses
@@ -143,7 +150,7 @@ them. Already an open issue; listed here so it is not forgotten before release.
 
 ## P3
 
-### F13. Dropped word in a Shahrastani quote (fixer)
+### F13. Dropped word in a Shahrastani quote (fixer) [x] fixed on claude/overnight-lessons (3b5bf4f)
 `fiqh.madhabs.7`, block 4: the quote reads "أما في الأصول"; the edition has "وأما في الأصول" (the
 same sentence is quoted correctly in `aqeedah.schools.6`). Add the و.
 
