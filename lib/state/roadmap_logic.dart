@@ -19,12 +19,20 @@ bool stepDone(RoadmapStep step, Track t) {
 
 /// Works out which stages this learner sees and where they are on them.
 /// A stage is locked while an earlier stage still has a choice to make.
+///
+/// A learner who chose "Keep comparing" sees the lessons of every tradition
+/// (Sunni first, then the Shia branches), but none of the choices that belong
+/// to one tradition.
 List<StageView> buildRoadmap(List<RoadmapStage> stages, Track t) {
+  final comparing = t.family == 'other';
   final views = <StageView>[];
   var blocked = false;
   for (final stage in stages) {
-    if (!t.matches(stage.when)) continue;
-    final steps = stage.steps.where((s) => t.matches(s.when)).toList();
+    final stageMatches = t.matches(stage.when);
+    if (!stageMatches && !comparing) continue;
+    final steps = stage.steps
+        .where((s) => stageMatches && t.matches(s.when) || comparing && s.lessonId != null)
+        .toList();
     if (steps.isEmpty) continue;
     final allDone = steps.every((s) => stepDone(s, t));
     final StageStatus status;

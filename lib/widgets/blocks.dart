@@ -390,6 +390,9 @@ class _Hadith extends StatelessWidget {
         if (accepted.isNotEmpty)
           Text('Collection accepted by: ${accepted.map((a) => groupNames[a] ?? displayName(a)).join(', ')}',
               style: const TextStyle(fontSize: 13, color: _muted)),
+        if (accepted.isNotEmpty)
+          Text('Collection accepted by: ${accepted.map((a) => groupNames[a] ?? displayName(a)).join(', ')}',
+              style: const TextStyle(fontSize: 13, color: _muted)),
         if (source['url'] is String) OpenPageLink(url: source['url'] as String),
       ],
     ));
