@@ -290,6 +290,15 @@ check still passes:
 
 ## Open branches checked
 
+- PR #53 (foundations.method.1, foundations.authority.2): `tool/check_content.py` 0 errors. All 13
+  book quotes match their OpenITI copies, and their page links follow each book's offset. The Sistani
+  quote (mas'ala 8, with its elision) matches sistani.org 23720/3600; it was already confirmed in batch
+  6, so the open issue asking for that check can be closed. All 15 web quotes were found on their pages
+  (Wikipedia "Darse Nizami" and "Al-Azhar University", islamic-laws.com on the hawza, WikiShia on
+  Durus fi 'Ilm al-Usul), and the year counts are given to the right hawza levels. One small wording
+  point, not a fix item: "goes back to Nizamuddin Sihalivi ... (1161 AH / 1748 CE)" gives his death
+  year. "(d. 1161 AH / 1748 CE)" would stop the date reading as the syllabus's founding year.
+
 - PR #48 (lessons batch 7: fiqh.dress.1, fiqh.music.1): `tool/check_content.py` 0 errors; schema valid.
   All 62 quotes match: every OpenITI book word for word, including the new books Fath al-Bari and
   Mawahib al-Jalil, and the 12 Shara'i' quotes against the ketabonline pages (kverify: 0 bad, including
