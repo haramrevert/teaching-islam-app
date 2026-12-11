@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "The disciplines of Islamic learning": Ibn Khaldun's list of the religious sciences, mapped to the app's
+  sections, with Ibn Qudama's rejection of kalam.
 - "Who are the Sunni, Shia and Ibadi?": sizes (Pew 2009), each tradition's name for itself, and how the
   Ibadis' own theologian al-Warjalani tells the arbitration story, next to al-Shahrastani's outside account.
 - "Twenty words every learner meets first": belief, sources, law and people, each word in Arabic,
