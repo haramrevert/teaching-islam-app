@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content_repository.dart';
 import '../models/content.dart';
@@ -99,8 +100,9 @@ class CitationView extends StatelessWidget {
     final quote = citation['quote'] as String?;
     final translit = citation['quoteTransliteration'] as String?;
     final translation = citation['quoteTranslation'] as String?;
-    final book = content.books[citation['book']];
+    final book = content.books[citation['book'] ?? citation['collection']];
     final edition = citation['edition'] as String? ?? book?.edition;
+    final url = citation['url'] as String? ?? book?.url;
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
@@ -133,7 +135,45 @@ class CitationView extends StatelessWidget {
             const SizedBox(height: 6),
             Text(translation, style: const TextStyle(fontSize: 14, height: 1.5, color: _ink)),
           ],
+          if (url != null) OpenPageLink(url: url),
         ],
+      ),
+    );
+  }
+}
+
+/// A small "Open page" link that opens a source page in the browser.
+class OpenPageLink extends StatelessWidget {
+  const OpenPageLink({super.key, required this.url, this.label = 'Open page'});
+
+  final String url;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final uri = Uri.tryParse(url);
+    if (uri == null || !uri.hasScheme) return const SizedBox.shrink();
+    return Align(
+      alignment: Alignment.centerLeft,
+      child: Semantics(
+        link: true,
+        hint: uri.host,
+        child: TextButton.icon(
+          style: TextButton.styleFrom(
+            minimumSize: const Size(48, 48),
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            foregroundColor: const Color(0xFF1D4ED8),
+          ),
+          onPressed: () async {
+            final ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
+            if (!ok && context.mounted) {
+              ScaffoldMessenger.maybeOf(context)
+                  ?.showSnackBar(SnackBar(content: Text('Could not open $url')));
+            }
+          },
+          icon: const Icon(Icons.open_in_new, size: 16),
+          label: Text('$label · ${uri.host.replaceFirst('www.', '')}', style: const TextStyle(fontSize: 13)),
+        ),
       ),
     );
   }
@@ -188,22 +228,64 @@ Widget _pill(String text, Color color, Color tint) => Container(
       child: Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color)),
     );
 
-/// Minimal markdown: paragraphs and **bold**.
+/// Minimal markdown: paragraphs, `## ` headings, `- ` list items, **bold** and *italic*.
 class RichMarkdown extends StatelessWidget {
   const RichMarkdown(this.source, {super.key});
 
   final String source;
 
+  static const _base = TextStyle(fontSize: 15, height: 1.55, color: _ink);
+  static final _inline = RegExp(r'\*\*(.+?)\*\*|(?<![\w*])\*(?=\S)(.+?)(?<=\S)\*(?![\w*])');
+
+  /// Splits one paragraph into bold, italic and plain runs.
+  static List<InlineSpan> spans(String text) {
+    final out = <InlineSpan>[];
+    var at = 0;
+    for (final m in _inline.allMatches(text)) {
+      if (m.start > at) out.add(TextSpan(text: text.substring(at, m.start)));
+      final bold = m.group(1);
+      out.add(bold != null
+          ? TextSpan(children: spans(bold), style: const TextStyle(fontWeight: FontWeight.w700))
+          : TextSpan(text: m.group(2), style: const TextStyle(fontStyle: FontStyle.italic)));
+      at = m.end;
+    }
+    if (at < text.length) out.add(TextSpan(text: text.substring(at)));
+    return out;
+  }
+
   @override
   Widget build(BuildContext context) {
-    final spans = <TextSpan>[];
-    final parts = source.split('**');
-    for (var i = 0; i < parts.length; i++) {
-      spans.add(TextSpan(
-          text: parts[i], style: i.isOdd ? const TextStyle(fontWeight: FontWeight.w700) : null));
+    final paragraphs = source.split(RegExp(r'\n\s*\n'));
+    final children = <Widget>[];
+    for (final raw in paragraphs) {
+      final para = raw.trim();
+      if (para.isEmpty) continue;
+      if (children.isNotEmpty) children.add(const SizedBox(height: 10));
+      if (para.startsWith('## ') || para.startsWith('### ')) {
+        children.add(Semantics(
+          header: true,
+          child: Text.rich(TextSpan(children: spans(para.replaceFirst(RegExp(r'^#+ '), ''))),
+              style: _base.copyWith(fontSize: 17, fontWeight: FontWeight.w700, height: 1.35)),
+        ));
+        continue;
+      }
+      final lines = para.split('\n');
+      if (lines.every((l) => l.trimLeft().startsWith('- '))) {
+        for (final l in lines) {
+          children.add(Padding(
+            padding: const EdgeInsets.only(left: 4, bottom: 4),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Text('•  ', style: _base),
+              Expanded(child: Text.rich(TextSpan(children: spans(l.trimLeft().substring(2))), style: _base)),
+            ]),
+          ));
+        }
+        continue;
+      }
+      children.add(Text.rich(TextSpan(children: spans(para)), style: _base));
     }
-    return Text.rich(TextSpan(children: spans),
-        style: const TextStyle(fontSize: 15, height: 1.55, color: _ink));
+    if (children.length == 1) return children.single;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children);
   }
 }
 
