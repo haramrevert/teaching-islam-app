@@ -38,6 +38,8 @@ an APK on the GitHub Releases page.
 - "Who pays zakat and how much": the conditions in al-Hidaya, 'Umdat al-Fiqh and Shara'i' al-Islam,
   whether a child's or insane person's wealth owes zakat (five schools, with Ibn Qudama's al-Kafi for
   the Hanbalis), and the nisab and rate for gold and silver.
+- "The rites of hajj: pillars and duties": which rites each school counts as pillars, whether the sa'y
+  is one (al-Hidaya's argument from Q 2:158, two Hanbali layers), and what missing Muzdalifa costs.
 - Page links to lib.eshia.ir for al-Khilaf, Kamal al-Din, Da'a'im al-Islam, Awa'il al-Maqalat,
   al-I'tiqadat and al-Tadhkira (every cited page checked). al-Tadhkira is now named as al-Karajuki's
   abridgment, as the site's copy shows.
