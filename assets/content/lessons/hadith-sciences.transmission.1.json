@@ -6,14 +6,753 @@
   "order": 1,
   "stage": "specialist",
   "title": "Mutawatir and ahad",
-  "summary": "Part of “Mass and solitary reports” in Hadith sciences.",
+  "summary": "How mass-transmitted (mutawatir) and solitary (ahad) reports are defined, what kind of knowledge each gives, and how many mutawatir hadith there are, from al-Sarakhsi, al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Scholars of hadith and of legal theory sort reports by how many people passed them on at each stage. A report passed on by so many people, at every stage, that they could not have agreed on a lie is **mutawatir** (mass-transmitted). Any report short of that is **ahad** (solitary), even when more than one person passed it on. The difference matters because the schools say the two kinds give different kinds of knowledge, and that changes what can be built on them.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "69",
+          "url": "https://lib.eshia.ir/10982/1/69",
+          "quote": "وهو: ما لم ينته إلى المتواتر منه أي: من الخبر : سواء كان الراوي واحدا، أم أكثر",
+          "quoteTranslation": "[The ahad report] is any report that does not reach [the level of] the mutawatir, whether its narrator is one or more."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُتَوَاتِر",
+        "transliteration": "mutawātir",
+        "translation": "mass-transmitted: passed on by so many at every stage that they could not have agreed on a lie"
+      },
+      "terms": [
+        "mutawatir"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "آحَاد",
+        "transliteration": "āḥād",
+        "translation": "solitary reports: any report short of mass transmission"
+      },
+      "terms": [
+        "ahad"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Hanafi definition.** Al-Sarakhsi (d. c. 483 AH) defines the mutawatir in his *Usul* and gives the obligatory prayers as examples. He then explains why such a report is taken to give certainty:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "282",
+          "url": "https://shamela.ws/book/6301/274",
+          "quote": "المتواتر ما اتصل بنا عن رسول الله صلى الله عليه وسلم بالنقل المتواتر مأخوذ من قول القائل تواترت الكتب إذا اتصلت بعضها ببعض في الورود متتابعا وحد ذلك أن ينقله قوم لا يتوهم اجتماعهم وتواطؤهم على الكذب لكثرة عددهم وتباين أمكنتهم عن قوم مثلهم هكذا إلى أن يتصل برسول الله صلى الله عليه وسلم فيكون أوله كآخره وأوسطه كطرفيه وذلك نحو نقل أعداد الركعات وأعداد الصلوات",
+          "quoteTranslation": "The mutawatir is what has reached us from the Messenger of God by continuous transmission. The word is taken from the expression \"the letters came in succession (tawatarat)\", when they arrived one after another. Its definition is that it is passed on by a group whose coming together and agreeing on a lie cannot be imagined, because of their great number and the distance between their places, from a group like them, and so on until it reaches the Messenger of God, so that its beginning is like its end and its middle like its two ends. Examples are the transmission of the number of rak'as and the number of prayers."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "283",
+          "url": "https://shamela.ws/book/6301/275",
+          "quote": "فإذا انقطعت تهمة الاختراع لكثرة عددهم وتباين أمكنتهم تعين جهة السماع ولهذا كان موجبا علم اليقين عند جمهور الفقهاء",
+          "quoteTranslation": "When the suspicion of invention is cut off by their great number and the distance between their places, only one source is left: hearing [it from the Prophet]. That is why, for the great majority of jurists, it yields certain knowledge ('ilm al-yaqin)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The hadith scholars' definition.** Al-Nawawi's base text, as al-Suyuti comments on it in *Tadrib al-Rawi*, gives the same definition but notes that the term belongs to law and legal theory, and that the hadith scholars do not use it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "2",
+          "page": "621",
+          "url": "https://shamela.ws/book/9329/598",
+          "quote": "ومنه المتواتر المعروف في الفقه وأصوله، ولا يذكره المحدثون، وهو قليل لا يكاد يوجد في رواياتهم، وهو ما نقله من يحصل العلم بصدقهم ضرورة عن مثلهم من أوله إلى آخره، وحديث «من كذب علي متعمدا فليتبوأ مقعده من النار» متواتر، لا حديث «إنما الأعمال بالنيات»",
+          "quoteTranslation": "[al-Nawawi's base text:] Among [the well-known reports] is the mutawatir known in law and legal theory. The hadith scholars do not mention it, and it is rare, hardly found in their narrations. It is what is passed on, from its beginning to its end, by people whose truthfulness is known necessarily, from others like them. The hadith \"Whoever lies about me deliberately, let him take his seat in the Fire\" is mutawatir; the hadith \"Actions are only by intentions\" is not."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver definition.** Al-Shahid al-Thani (d. 965 AH) gives the same definition in *al-Ri'aya fi 'Ilm al-Diraya*, with the same rule that the beginning, middle and end of the chain must all meet it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "62",
+          "url": "https://lib.eshia.ir/10982/1/62",
+          "quote": "هو: ما بلغت رواته في الكثرة مبلغا، أحالت العادة تواطؤهم أي: اتفاقهم على الكذب. واستمر ذلك الوصف، في جميع الطبقات حيث يتعدد.، بأن يرويه قوم عن قوم، و هكذا إلى الأول. فيكون أوله في هذا الوصف كآخره، ووسطه كطرفيه",
+          "quoteTranslation": "[The mutawatir] is a report whose narrators are so many that custom makes it impossible for them to have colluded, that is, agreed on a lie; and this description continues through all the layers, where there is more than one, in that a group narrates it from a group, and so on back to the first. So its beginning is like its end in this description, and its middle like its two ends."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is there a minimum number of transmitters?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Suyuti's Tadrib al-Rawi"
+            }
+          ],
+          "position": "In the soundest view no particular number is required. The Tadrib then lists the numbers others gave: more than four (al-Baqillani, who suspended judgement on five), ten (al-Istakhri, which the Tadrib calls \"the preferred view\"), twelve, twenty, forty, seventy, and three hundred and ten-odd.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "2",
+              "page": "627",
+              "url": "https://shamela.ws/book/9329/604",
+              "quote": "ولذلك يجب العمل به من غير بحث عن رجاله، ولا يعتبر فيه عدد معين في الأصح. قال القاضي الباقلاني: ولا يكفي الأربعة، وما فوقها صالح، وتوقف في الخمسة. وقال الإصطخري: أقله عشرة، وهو المختار، لأنه أول جموع الكثرة. وقيل: اثنا عشر عدة نقباء بني إسرائيل. وقيل: عشرون. وقيل: أربعون. وقيل: سبعون عدة أصحاب موسى عليه الصلاة والسلام. وقيل: ثلاثمائة وبضعة عشر، عدة أصحاب طالوت وأهل بدر",
+              "quoteTranslation": "That is why it must be acted on without any inquiry into its narrators. In the soundest view no particular number is required. Al-Qadi al-Baqillani said: four is not enough, and more than that may do; he suspended judgement on five. Al-Istakhri said: its minimum is ten, and that is the preferred view, because ten is the first of the plurals of multitude. Some said twelve, the number of the chiefs of the Children of Israel; some said twenty; some forty; some seventy, the number of Moses' companions; and some three hundred and ten-odd, the number of Saul's companions and of the men of Badr."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shahid al-Thani (Twelver)"
+            }
+          ],
+          "position": "No particular number, in the soundest view: what counts is whatever number produces knowledge, which may be ten or fewer with some reporters and not even a hundred with others. He dismisses the fixed numbers taken from scripture as arbitrary guesswork.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "62",
+              "url": "https://lib.eshia.ir/10982/1/62",
+              "quote": "ولا ينحصر ذلك: في عدد خاص، على الأصح.، بل، المعتبر: العدد المحصل للوصف.، فقد يحصل في بعض المخبرين بعشرة وأقل، وقد لا يحصل بماءة.، بسبب قربهم إلى وصف الصدق وعدمه",
+              "quoteTranslation": "This is not limited to a particular number, in the soundest view. What counts is the number that produces the description. With some reporters it may come about with ten or fewer, and with others it may not come about with a hundred, according to how near they are to being truthful."
+            },
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "62-63",
+              "url": "https://lib.eshia.ir/10982/1/63",
+              "quote": "وقد خالف في ذلك قوم فاعتبروا: اثني عشر، عدد النقباء.، أو عشرين، لآية العشرين الصابرين.، أو السبعين، لاختيار موسى لهم، ليحصل العلم بخبرهم إذا رجعوا.، أو ثلاثمائة وثلاثة عشر، عدد أهل بدر: ولا يخفى ما في هذه الاختلافات من فنون الجزافات",
+              "quoteTranslation": "Some disagreed on this and required twelve, the number of the chiefs; or twenty, because of the verse of the twenty steadfast men; or seventy, because Moses chose them so that their report would yield knowledge when they returned; or three hundred and thirteen, the number of the men of Badr. The arbitrary guesswork in these disagreements is plain to see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why it matters: the Quran.** For al-Sarakhsi, mass transmission is also what makes a text part of the Quran. A reading passed on by fewer people, such as words found only in Ibn Mas'ud's copy, does not count as Quran, so a prayer recited with them is invalid:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "279",
+          "url": "https://shamela.ws/book/6301/271",
+          "quote": "اعلم بأن الكتاب هو القرآن المنزل على رسول الله صلى الله عليه وسلم المكتوب في دفات المصاحف المنقول إلينا على الأحرف السبعة المشهورة نقلا متواترا لأن ما دون المتواتر لا يبلغ درجة العيان ولا يثبت بمثله القرآن مطلقا ولهذا قالت الأمة لو صلى بكلمات تفرد بها ابن مسعود لم تجز صلاته",
+          "quoteTranslation": "Know that the Book is the Quran sent down to the Messenger of God, written between the covers of the copies, and passed on to us in the seven well-known ahruf by mass transmission; because anything short of mass transmission does not reach the level of eyewitnessing, and the Quran is not established by such at all. That is why the community has said that if someone prayed with words that only Ibn Mas'ud transmitted, his prayer would not be valid."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What kind of knowledge does a mutawatir report give?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi",
+              "label": "al-Sarakhsi (Hanafi), for \"the great majority of jurists\""
+            }
+          ],
+          "position": "Certain knowledge, of the same kind as seeing with one's own eyes. Al-Sarakhsi calls the opposing view worthless: we know that Mecca and Baghdad exist by report just as surely as we know our own town by sight.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "283",
+              "url": "https://shamela.ws/book/6301/275",
+              "quote": "فإذا انقطعت تهمة الاختراع لكثرة عددهم وتباين أمكنتهم تعين جهة السماع ولهذا كان موجبا علم اليقين عند جمهور الفقهاء",
+              "quoteTranslation": "When the suspicion of invention is cut off by their great number and the distance between their places, only one source is left: hearing [it from the Prophet]. That is why, for the great majority of jurists, it yields certain knowledge ('ilm al-yaqin)."
+            },
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "285",
+              "url": "https://shamela.ws/book/6301/277",
+              "quote": "وهذا قول رذل أيضا ... لأنا نعلم أن في الدنيا مكة وبغداد بالخبر على وجه ليس فيه احتمال الشك كما نعلم بلدتنا بالمعاينة",
+              "quoteTranslation": "This too is a worthless view. ... For we know by report, with no possibility of doubt, that there are such places in the world as Mecca and Baghdad, just as we know our own town by seeing it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Unnamed scholars reported by al-Sarakhsi"
+            }
+          ],
+          "position": "Only the knowledge of \"a heart at rest\": strong confidence that leaves the possibility of error or lying open. Their evidence is that Christians and Jews passed on the crucifixion of Jesus by mass transmission, although the Quran denies it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "284",
+              "url": "https://shamela.ws/book/6301/276",
+              "quote": "ومن الناس من يقول إن ما يثبت بالتواتر علم طمأنينة القلب لا علم اليقين ومعنى هذا أنه يثبت العلم به مع بقاء توهم الغلط أو الكذب ولكن لرجحان جانب الصدق تطمئن القلوب إليه ... ألا ترى أن النصارى واليهود اتفقوا على قتل عيسى عليه السلام وصلبه ونقلوا ذلك فيما بينهم نقلا متواترا وقد كانوا أكثر منا عددا ثم كان ذلك كذبا لا أصل له",
+              "quoteTranslation": "Some people say that what tawatur establishes is the knowledge of a heart at rest (tuma'ninat al-qalb), not certain knowledge. This means that knowledge is established by it while the possibility of error or lying remains, but hearts come to rest in it because truthfulness is the more likely side. ... Do you not see that the Christians and the Jews agreed on the killing and crucifixion of Jesus (peace be upon him), and passed it on among themselves by mass transmission, and they were more numerous than us, and yet it was a lie with no basis?"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Murtada, as reported and endorsed by al-Shahid al-Thani (Twelver)"
+            }
+          ],
+          "position": "Knowledge, on one condition that concerns the hearer: no doubt or uncritical belief in the opposite may have reached him first. If it has, the report does not produce knowledge in him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "64",
+              "url": "https://lib.eshia.ir/10982/1/64",
+              "quote": "وأن لا يسبق شبهة إلى السامع أو تقليد ينافي موجب خبره: بان يكون معتقدا نفيه. وهذا شرط أختص به: السيد المرتضى رحمه الله وتبعه عليه جماعة من المحققين.، وهو جيد في موضعه",
+              "quoteTranslation": "[A condition for the hearer to gain knowledge from it] is that no doubt or uncritical following (taqlid) that contradicts what the report establishes has already reached the hearer, in that he believes the opposite. This condition is peculiar to al-Sayyid al-Murtada, and a group of the meticulous scholars followed him in it; it is good in its place."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The crucifixion objection and al-Sarakhsi's answers.** Al-Sarakhsi gives two answers to the argument from the crucifixion. First, the report was never mass-transmitted at its origin. The Christian report goes back to four men and the Jewish report to seven, and so few people can agree on a lie:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "285",
+          "url": "https://shamela.ws/book/6301/277",
+          "quote": "وما استدلوا به من نقل النصارى واليهود قتل المسيح وصلبه فهو وهم لأن النقل المتواتر لم يوجد في ذلك فإن النصارى إنما نقلوا ذلك عن أربعة نفر كانوا مع المسيح في بيت ... واليهود إنما نقلوا ذلك عن سبعة نفر كانوا دخلوا البيت الذي كان فيه المسيح وأولئك يتحقق منهم التواطؤ على الكذب",
+          "quoteTranslation": "As for their argument from the report of the Christians and the Jews about the killing and crucifixion of the Messiah, it is a mistake, because there was no mass transmission in that case. The Christians reported it only from four men who were with the Messiah in a house ... and the Jews reported it only from seven men who had entered the house in which the Messiah was, and such men can agree on a lie."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Second, even if the report was mass-transmitted, what it gives certain knowledge of is that a man was killed whom the witnesses took to be Jesus. The man was someone else, made to look like him, as the Quran says:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "286",
+          "url": "https://shamela.ws/book/6301/278",
+          "quote": "والثاني أن النقل المتواتر منهم في قتل رجل علموه عيسى وصلبه وهذا النقل موجب علم اليقين فيما نقلوه ولكن لم يكن الرجل عيسى وإنما كان مشبها به كما قال تعالى {ولكن شبه لهم}",
+          "quoteTranslation": "The second [answer] is that their mass transmission concerns the killing and crucifixion of a man they took to be Jesus, and this transmission does yield certain knowledge of what they reported; but the man was not Jesus. He was only made to resemble him, as God said: \"but it was made to appear so to them\" [Quran 4:157]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then raises the obvious objection against his own second answer: if God can cast one man's likeness onto another, the same could have happened with reports from Muhammad. He answers that God did this only to people He knew would never believe, and that it cannot be imagined for people who come to a messenger in order to believe:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "286",
+          "url": "https://shamela.ws/book/6301/278",
+          "quote": "فإن قيل هذا القول في نهاية من الفساد لأن فيه قولا بإبطال المعارف أصلا وبتكذيب العيان وإذا جوزتم هذا فما يؤمنكم من مثله فيما ينقل بالتواتر عن رسول الله صلى الله عليه وسلم أن السامعين إنما سمعوا ذلك من رجل كان عندهم أنه محمد صلى الله عليه وسلم ولم يكن إياه وإنما ألقى الله شبهه على غيره",
+          "quoteTranslation": "If it is said: this view is utterly corrupt, because it does away with knowledge altogether and gives the lie to eyewitnessing. If you allow it, what makes you safe from the same thing in what is passed on by mass transmission from the Messenger of God: that those who heard it heard it from a man they took to be Muhammad who was not he, God having cast his likeness on someone else?"
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "286",
+          "url": "https://shamela.ws/book/6301/278",
+          "quote": "قلنا الأمر ليس كما توهمتم فإن إلقاء شبه المسيح على غيره غير مستبعد في القدرة ولا في الحكمة ... والذين قصدوه بالقتل قد علم الله منهم أنهم لا يؤمنون به فألقى شبهه على غيره على سبيل الاستدراج لهم ليزدادوا طغيانا ومرضا إلى مرضهم ومثل ذلك لا يتوهم في حق قوم يأتون الرسل ليؤمنوا به ويتعظوا بوعظه",
+          "quoteTranslation": "We say: the matter is not as you imagine. Casting the Messiah's likeness on someone else is not far-fetched, either for [God's] power or for [His] wisdom. ... God knew of those who set out to kill him that they would not believe in him, so He cast his likeness on someone else to lead them on step by step, so that they would increase in transgression, and in sickness upon their sickness. Nothing like that is to be imagined in the case of people who come to the messengers in order to believe in him and take his counsel."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Murtada's condition on the hearer.** Al-Shahid al-Thani explains what the condition does in debate. It explains why non-Muslims do not come to know of Muhammad's miracles by mass transmission, and why the Twelvers' opponents do not come to know of 'Ali's designation as imam (the *nass*). In both cases, a doubt reached them first:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "64-65",
+          "url": "https://lib.eshia.ir/10982/1/64",
+          "quote": "وبهذا الشرط: يحصل الجواب، لمن خالف الاسلام، من الفرق، إذا ادعى عدم بلوغه التواتر، بدعوى نبينا (صلى الله عليه وآله): النبوة، وظهور المعجزات على يده، موافقة لدعواه.، فإن المانع لحصول العلم لهم بذلك، دون المسلمين، سبق الشبهة إلى نفيه ... ولولا الشرط المذكور، لم يتحقق جوابنا لهم عن غير معجزة القرآن. وبهذا، أجاب السيد، عن نفي من خالفه تواتر النص، على إمامة علي (عليه السلام): حيث أنهم اعتقدوا نفي النص، لشبهة",
+          "quoteTranslation": "This condition supplies the answer to the groups who differ from Islam when they claim that [the report] of our Prophet's claim to prophethood, and of the miracles that appeared at his hands in support of his claim, did not reach the level of tawatur: what prevents them, unlike the Muslims, from gaining knowledge of it is the doubt that reached them first and led them to deny it. ... Without this condition our answer to them would hold only for the miracle of the Quran. With it, too, al-Sayyid [al-Murtada] answered those who opposed him in denying that the designation (nass) of 'Ali (peace be upon him) to the imamate was mass-transmitted: they believed there was no designation because of a doubt."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The editor's footnote on the same page quotes al-Murtada's own reason for adding the condition. He says it was needed because otherwise someone could ask why reports of miracles and of the designation of 'Ali do not give knowledge as automatically as reports of distant cities do:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "64",
+          "url": "https://lib.eshia.ir/10982/1/64",
+          "quote": "وإنما احتجنا إلى هذا الشرط، لئلا يقال لنا: أي فرق بين خبر البلدان، والأخبار الواردة بمعجزات النبي (صلى الله عليه وآله)، سوى القرآن، كحنين الجذع، وانشقاق القمر وتسبيح الحصى، وما أشبه ذلك؟ وأي فرق أيضا بين: أخبار البلدان، وخبر النص الجلي، على أمير المؤمنين علي عليه السلام، الذي تنفرد الامامية بنقله",
+          "quoteTranslation": "[Al-Murtada, quoted in the editor's footnote from his al-Dhari'a, 2/491-492:] We needed this condition only so that it could not be said to us: what difference is there between the report of [distant] cities and the reports of the Prophet's miracles other than the Quran, such as the weeping of the palm trunk, the splitting of the moon, the pebbles glorifying God, and the like? And what difference, too, between the reports of cities and the report of the explicit designation (al-nass al-jali) of the Commander of the Faithful 'Ali (peace be upon him), which the Imamis alone transmit?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Tawatur of wording and tawatur of meaning.** The legal theorists distinguish a report whose wording is mass-transmitted from one where only a shared meaning is. In the stock example, many different stories of Hatim's gifts together establish his generosity. Al-Suyuti applies this to hadith:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "2",
+          "page": "631",
+          "url": "https://shamela.ws/book/9329/608",
+          "quote": "الثاني: قد قسم أهل الأصول المتواتر إلى: لفظي: وهو ما تواتر لفظه. ومعنوي: وهو أن ينقل جماعة يستحيل تواطؤهم على الكذب وقائع مختلفة تشترك في أمر، يتواتر ذلك القدر المشترك. كما إذا نقل رجل عن حاتم مثلا أنه أعطى جملا، وآخر أنه أعطى فرسا، وآخر أنه أعطى دينارا، وهلم جرا؛ فيتواتر القدر المشترك بين أخبارهم، وهو الإعطاء، لأن وجوده مشترك من جميع هذه القضايا. قلت: وذلك أيضا يتأتى في الحديث، فمنه ما تواتر لفظه كالأمثلة السابقة، ومنه ما تواتر معناه كأحاديث رفع اليدين في الدعاء",
+          "quoteTranslation": "Second: the legal theorists divided the mutawatir into verbal (lafzi), whose wording is mass-transmitted, and by meaning (ma'nawi): a group who cannot possibly have agreed on a lie report different events that share something, and that shared element is mass-transmitted. For example, one man reports of Hatim that he gave away a camel, another that he gave away a horse, another that he gave away a dinar, and so on; what their reports share, the giving, is then mass-transmitted, because it is present in all these cases. I say: this is found in hadith too. Some is mass-transmitted in wording, like the examples above, and some in meaning, like the hadith on raising the hands in supplication."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Shahid al-Thani uses the same distinction. Tawatur is common in the foundations of the law, but only as tawatur of meaning:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "66",
+          "url": "https://lib.eshia.ir/10982/1/66",
+          "quote": "وهو أي: التواتر : متحقق في أصول الشرايع.، ك‍: وجوب الصلاة اليومية، و أعداد ركعاتها، والزكاة، والحج.، تحققا كثيرا ... وفي الحقيقة: مرجع إثبات تواترها، إلى المعنوي لا اللفظي، إذ الكلام في الأخبار الدالة عليه كغيرها. وقليل تحققه: في الأحاديث الخاصة، المنقولة بألفاظ مخصوصة.، لعدم اتفاق الطرفين والوسط فيها، وإن تواتر مدلولها، في بعض الموارد.، كالاخبار الدالة على: شجاعة علي (ع)، وكرم حاتم، ونظائرهما",
+          "quoteTranslation": "Tawatur is found, and found often, in the foundations of the religious laws, such as the obligation of the daily prayer and the number of its rak'as, zakat, and the hajj. ... In truth, establishing their tawatur comes down to tawatur of meaning, not of wording, since the reports that point to it are like any others. It is rarely found in particular hadith passed on in specific wording, because the two ends and the middle do not agree in them, even if in some cases what they point to is mass-transmitted, like the reports pointing to the courage of 'Ali (peace be upon him), the generosity of Hatim, and the like."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He applies it to al-Murtada's own claim. Each report of the designation of 'Ali is solitary, and what may be mass-transmitted is only their shared meaning. He adds that al-Murtada himself hinted at this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "66",
+          "url": "https://lib.eshia.ir/10982/1/66",
+          "quote": "وعلى هذا ينزل: ما ادعى المرتضى ومن تبعه تواتره، من الأخبار الدالة على النص وغيره. إذ لا شبهة، في أن كل واحد من تلك الأخبار، آحاد، وقد أوما إلى ذلك، في مسائله التبانيات",
+          "quoteTranslation": "This is how to understand the reports pointing to the designation (nass) and other things, which al-Murtada and those who followed him claimed to be mass-transmitted. For there is no doubt that each one of those reports is solitary (ahad), and he hinted at this in his al-Masa'il al-Tabbaniyyat."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How many hadith are mutawatir?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn al-Salah and al-Nawawi"
+            }
+          ],
+          "position": "Very few. The term is hardly used by hadith scholars and examples are hard to find. \"Whoever lies about me deliberately\" is mutawatir, but \"Actions are only by intentions\" is not.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "2",
+              "page": "621",
+              "url": "https://shamela.ws/book/9329/598",
+              "quote": "ومنه المتواتر المعروف في الفقه وأصوله، ولا يذكره المحدثون، وهو قليل لا يكاد يوجد في رواياتهم، وهو ما نقله من يحصل العلم بصدقهم ضرورة عن مثلهم من أوله إلى آخره، وحديث «من كذب علي متعمدا فليتبوأ مقعده من النار» متواتر، لا حديث «إنما الأعمال بالنيات»",
+              "quoteTranslation": "[al-Nawawi's base text:] Among [the well-known reports] is the mutawatir known in law and legal theory. The hadith scholars do not mention it, and it is rare, hardly found in their narrations. It is what is passed on, from its beginning to its end, by people whose truthfulness is known necessarily, from others like them. The hadith \"Whoever lies about me deliberately, let him take his seat in the Fire\" is mutawatir; the hadith \"Actions are only by intentions\" is not."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "2",
+              "page": "627",
+              "url": "https://shamela.ws/book/9329/604",
+              "quote": "قال ابن الصلاح: رواه اثنان وستون من الصحابة. وقال غيره: رواه أكثر من مائة نفس",
+              "quoteTranslation": "Ibn al-Salah said: sixty-two Companions narrated it. Someone else said: more than a hundred people narrated it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Hajar, quoted in the Tadrib"
+            }
+          ],
+          "position": "Many. The claim that they are rare comes from not knowing the routes well enough. When the famous collections all record a hadith through enough routes, it gives certain knowledge, and this is common.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "2",
+              "page": "629",
+              "url": "https://shamela.ws/book/9329/606",
+              "quote": "قال شيخ الإسلام: ما ادعاه ابن الصلاح من عزة المتواتر، وكذا ما ادعاه غيره من العدم ممنوع؛ لأن ذلك نشأ عن قلة الاطلاع على كثرة الطرق، وأحوال الرجال، وصفاتهم المقتضية لإبعاد العادة أن يتواطئوا على الكذب، أو يحصل منهم اتفاقا. قال: ومن أحسن ما يقرر به كون المتواتر موجودا وجود كثرة في الأحاديث، أن الكتب المشهورة المتداولة بأيدي أهل العلم شرقا وغربا المقطوع عندهم بصحة نسبتها إلى مؤلفيها، إذا اجتمعت على إخراج حديث، وتعددت طرقه تعددا تحيل العادة تواطؤهم على الكذب؛ أفاد العلم اليقيني بصحته إلى قائله. قال: ومثل ذلك في الكتب المشهورة كثير",
+              "quoteTranslation": "Shaykh al-Islam [Ibn Hajar] said: Ibn al-Salah's claim that the mutawatir is rare, and likewise the claim of others that it does not exist, is not accepted. It comes from too little acquaintance with how many routes there are, and with the states and qualities of the narrators that make it far from custom that they should agree on a lie or fall into it by coincidence. He said: one of the best ways to establish that the mutawatir exists in abundance among hadith is this. When the famous books that scholars handle in the east and the west, whose attribution to their authors they hold as certain, agree in recording a hadith, and its routes are so many that custom rules out their agreeing on a lie, it gives certain knowledge that it truly goes back to the one who said it. He said: and there is much of that in the famous books."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Suyuti"
+            }
+          ],
+          "position": "Many. He collected them in a book of his own. His examples include the Pool (fifty-odd Companions), wiping over leather socks (seventy) and raising the hands in prayer (about fifty).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "2",
+              "page": "629",
+              "url": "https://shamela.ws/book/9329/606",
+              "quote": "قلت: قد ألفت في هذا النوع كتابا لم أسبق إلى مثله سميته: الأزهار المتناثرة",
+              "quoteTranslation": "I [al-Suyuti] say: I have written a book on this kind [of hadith], the like of which no one wrote before me, and named it al-Azhar al-Mutanathira."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "2",
+              "page": "630",
+              "url": "https://shamela.ws/book/9329/607",
+              "quote": "ثم لخصته في جزء لطيف سميته: قطف الأزهار، اقتصرت فيه على عزو كل طريق لمن أخرجها من الأئمة، وأوردت فيه أحاديث كثيرة. منها: حديث الحوض من رواية نيف وخمسين صحابيا. وحديث المسح على الخفين من رواية سبعين صحابيا. وحديث رفع اليدين في الصلاة من رواية نحو خمسين",
+              "quoteTranslation": "Then I abridged it in a small volume named Qatf al-Azhar, in which I only say which imam recorded each route, and I included many hadith in it. Among them: the hadith of the Pool, narrated by fifty-odd Companions; the hadith of wiping over leather socks, narrated by seventy Companions; and the hadith of raising the hands in prayer, narrated by about fifty."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shahid al-Thani (Twelver)"
+            }
+          ],
+          "position": "Very few. He accepts Ibn al-Salah's view, calls the claim that they are plentiful \"strange\", and allows only \"Whoever lies about me deliberately\" as a possible case. A report that many people pass on today, such as \"Actions are only by intentions\", does not count if it was narrow at the start.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "66-67",
+              "url": "https://lib.eshia.ir/10982/1/67",
+              "quote": "ولم نتحقق إلى الآن: خبرا خاصا، بلغ حد التواتر، إلا ما سيأتي.، حتى قيل و القائل أبن الصلاح : (من سئل عن ابراز مثال لذلك أعياه طلبه).، هذا مع كثرة رواتهم، قديما وحديثا، وانتشارهم في أقطار الأرض",
+              "quoteTranslation": "Up to now we have not confirmed any particular report that reaches the level of tawatur, except the one that comes below; so much so that it was said (the one who said it is Ibn al-Salah): \"Whoever is asked to produce an example of it will be worn out looking for one\"; and this despite how many their narrators have been, early and late, and how widely spread across the lands."
+            },
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "67-68",
+              "url": "https://lib.eshia.ir/10982/1/68",
+              "quote": "قال: وحديث (إنما الأعمال بالنيات). ليس منه أي: من المتواتر .، وإن نقله الآن عدد التواتر وأكثر.، فإن جميع علماء الاسلام، ورواة الحديث الآن يروونه.، وهم يزيدون عن عدد التواتر، أضعافا مضاعفة. لان ذلك التواتر المدعى: قد طرأ في وسط إسناده إلى الآن، دون أوله",
+              "quoteTranslation": "He said: and the hadith \"Actions are only by intentions\" is not mutawatir, even though a tawatur number and more now pass it on: all the scholars of Islam and transmitters of hadith narrate it now, and they exceed the tawatur number many times over. For the claimed tawatur arose in the middle of its chain and continues to now, but it was not there at the start."
+            },
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "68",
+              "url": "https://lib.eshia.ir/10982/1/68",
+              "quote": "ونازع بعض المتأخرين في ذلك، وادعى وجود المتواتر بكثرة، وهو غريب. ... نعم، حديث: (من كذب علي متعمدا، فليتبوأ مقعده من النار)، يمكن ادعاء تواتره",
+              "quoteTranslation": "Some later scholars disputed this and claimed that the mutawatir exists in abundance, which is strange. ... Yes, the hadith \"Whoever lies about me deliberately, let him take his seat in the Fire\" can be claimed to be mutawatir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A middle category: the mashhur.** The Hanafis have a third class between mutawatir and solitary reports. A **mashhur** (well-known) report begins with too few narrators, but the scholars of the next generations accepted it and acted on it. Al-Sarakhsi records that the Hanafi masters disagreed over what it gives, and sides with 'Isa ibn Aban:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "291-292",
+          "url": "https://shamela.ws/book/6301/283",
+          "quote": "ثم اختلف مشايخنا فيما هو متواتر الفرع آحاد الأصل من الأخبار وهو الذي تسميه الفقهاء في حيز التواتر والمشهور من الأخبار فكان أبو بكر الرازي رحمه الله يقول هذا أحد قسمي المتواتر على معنى أنه يثبت به علم اليقين ولكنه علم اكتساب كما قال أصحاب الشافعي في القسم الآخر وكان عيسى بن أبان رحمه الله يقول لا يكون المتواتر إلا ما يوجب العلم ضروريا فأما النوع الثاني فهو مشهور وليس بمتواتر وهو الصحيح عندنا",
+          "quoteTranslation": "Our masters then differed over reports that are mass-transmitted in their later stages but solitary in their origin, which the jurists call \"within the range of tawatur\" and \"the well-known (mashhur) reports\". Abu Bakr al-Razi [al-Jassas] used to say that this is one of the two kinds of mutawatir, meaning that certain knowledge is established by it, but acquired knowledge, as the companions of al-Shafi'i say of the other kind. 'Isa ibn Aban used to say that only what yields necessary knowledge is mutawatir, and that the second kind is mashhur, not mutawatir. That is the correct view for us."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "292",
+          "url": "https://shamela.ws/book/6301/284",
+          "quote": "وبيان هذا النوع في كل حديث نقله عن رسول الله صلى الله عليه وسلم عدد يتوهم اجتماعهم على الكذب ولكن تلقته العلماء بالقبول والعمل به فباعتبار الأصل هو من الآحاد وباعتبار الفرع هو متواتر وذلك نحو خبر المسح على الخفين وخبر تحريم المتعة بعد الإباحة وخبر تحريم نكاح المرأة على عمتها وعلى خالتها وخبر حرمة التفاضل في الأشياء الستة",
+          "quoteTranslation": "This kind is any hadith passed on from the Messenger of God by a number [of people] who could conceivably agree on a lie, but which the scholars received with acceptance and acted on. In its origin it is solitary, and in its later stages it is mass-transmitted. Examples are the report on wiping over leather socks, the report forbidding mut'a [temporary marriage] after it had been allowed, the report forbidding marriage to a woman together with her paternal or maternal aunt, and the report forbidding unequal exchange in the six commodities."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَشْهُور",
+        "transliteration": "mashhūr",
+        "translation": "well-known: a report solitary at its origin but widely accepted afterwards"
+      },
+      "terms": [
+        "mashhur"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "'Isa ibn Aban's argument turns on what happens to someone who denies a report. Denying a mutawatir report makes one an unbeliever; denying a mashhur report does not. So the two cannot give the same kind of knowledge. He then divides the mashhur reports by how serious it is to deny them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "292",
+          "url": "https://shamela.ws/book/6301/284",
+          "quote": "وجه قول عيسى أن ما يكون موجبا علم اليقين فإنه يكفر جاحده كما في المتواتر الذي يوجب العلم ضرورة وبالاتفاق لا يكفر جاحد المشهور من الأخبار فعرفنا أن الثابت به علم طمأنينة القلب لا علم اليقين",
+          "quoteTranslation": "The reasoning behind 'Isa's view is that whoever denies what yields certain knowledge is judged an unbeliever, as with the mutawatir that yields necessary knowledge; and by agreement whoever denies a mashhur report is not judged an unbeliever. So we know that what it establishes is the knowledge of a heart at rest, not certain knowledge."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "293",
+          "url": "https://shamela.ws/book/6301/285",
+          "quote": "ثم ذكر عيسى رحمه الله أن هذا النوع من الأخبار ينقسم إلى ثلاثة أقسام قسم يضلل جاحده ولا يكفر وذلك نحو خبر الرجم وقسم لا يضلل جاحده ولكن يخطأ ويخشى عليه المأثم وذلك نحو خبر المسح بالخف وخبر حرمة التفاضل وقسم لا يخشى على جاحده المأثم ولكن يخطأ في ذلك وهو الأخبار التي اختلف فيها الفقهاء في باب الأحكام",
+          "quoteTranslation": "Then 'Isa said that reports of this kind fall into three classes. One whose denier is judged misguided but not an unbeliever, such as the report on stoning. One whose denier is not judged misguided but is held to be wrong and feared to be sinning, such as the report on wiping over leather socks and the report forbidding unequal exchange. And one whose denier is not feared to be sinning but is held to be wrong: the reports about which the jurists differed in matters of rulings."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The same report can be classed differently. Al-Sarakhsi gives the report on wiping over leather socks as a mashhur report, solitary at its origin. Al-Suyuti counts it as mutawatir, narrated by seventy Companions.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "292",
+          "url": "https://shamela.ws/book/6301/284",
+          "quote": "وبيان هذا النوع في كل حديث نقله عن رسول الله صلى الله عليه وسلم عدد يتوهم اجتماعهم على الكذب ولكن تلقته العلماء بالقبول والعمل به فباعتبار الأصل هو من الآحاد وباعتبار الفرع هو متواتر وذلك نحو خبر المسح على الخفين وخبر تحريم المتعة بعد الإباحة وخبر تحريم نكاح المرأة على عمتها وعلى خالتها وخبر حرمة التفاضل في الأشياء الستة",
+          "quoteTranslation": "This kind is any hadith passed on from the Messenger of God by a number [of people] who could conceivably agree on a lie, but which the scholars received with acceptance and acted on. In its origin it is solitary, and in its later stages it is mass-transmitted. Examples are the report on wiping over leather socks, the report forbidding mut'a [temporary marriage] after it had been allowed, the report forbidding marriage to a woman together with her paternal or maternal aunt, and the report forbidding unequal exchange in the six commodities."
+        },
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "2",
+          "page": "630",
+          "url": "https://shamela.ws/book/9329/607",
+          "quote": "ثم لخصته في جزء لطيف سميته: قطف الأزهار، اقتصرت فيه على عزو كل طريق لمن أخرجها من الأئمة، وأوردت فيه أحاديث كثيرة. منها: حديث الحوض من رواية نيف وخمسين صحابيا. وحديث المسح على الخفين من رواية سبعين صحابيا. وحديث رفع اليدين في الصلاة من رواية نحو خمسين",
+          "quoteTranslation": "Then I abridged it in a small volume named Qatf al-Azhar, in which I only say which imam recorded each route, and I included many hadith in it. Among them: the hadith of the Pool, narrated by fifty-odd Companions; the hadith of wiping over leather socks, narrated by seventy Companions; and the hadith of raising the hands in prayer, narrated by about fifty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In Twelver terminology, \"mashhur\" (or *mustafid*) is not a third class. It is a kind of solitary report that has more than three narrators, or for some more than two, at every level:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "69-70",
+          "url": "https://lib.eshia.ir/10982/1/69",
+          "quote": "ثم هو: أي خبر الواحد. مستفيض: إن، زادت رواته عن ثلاثة في كل مرتبة، أو زادت عن اثنين عند بعضهم.، مأخوذ من فاض الماء يفيض فيضا. ويقال له: المشهور أيضا",
+          "quoteTranslation": "Then [the single report] is widespread (mustafid) if its narrators number more than three at every level, or, for some, more than two; the word is taken from \"the water overflowed\". It is also called well-known (mashhur)."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What does a solitary (ahad) report oblige?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "\"The jurists of the great cities\", per al-Sarakhsi (Hanafi)"
+            }
+          ],
+          "position": "A report from one upright narrator obliges action in religious matters, but does not give certain knowledge.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "321",
+              "url": "https://shamela.ws/book/6301/313",
+              "quote": "قال فقهاء الأمصار رحمهم الله خبر الواحد العدل حجة للعمل به في أمر الدين ولا يثبت به علم اليقين وقال بعض من لا يعتد بقوله خبر الواحد لا يكون حجة في الدين أصلا وقال بعض أهل الحديث يثبت بخبر الواحد علم اليقين منهم من اعتبر فيه عدد الشهادة ليكون حجة ومنهم من اعتبر أقصى عدد الشهادة وهو الأربعة",
+              "quoteTranslation": "The jurists of the great cities said: the report of a single upright narrator is a proof for acting on it in matters of religion, but certain knowledge is not established by it. Some whose view does not count said: the report of a single narrator is no proof in religion at all. Some of the hadith scholars said: certain knowledge is established by a single narrator's report; some of them required the number of witnesses [two] for it to be a proof, and some the highest number of witnesses, which is four."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Some hadith scholars, per al-Sarakhsi"
+            }
+          ],
+          "position": "It gives certain knowledge. Some of them require two narrators, the number of witnesses, and some require four.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "321",
+              "url": "https://shamela.ws/book/6301/313",
+              "quote": "قال فقهاء الأمصار رحمهم الله خبر الواحد العدل حجة للعمل به في أمر الدين ولا يثبت به علم اليقين وقال بعض من لا يعتد بقوله خبر الواحد لا يكون حجة في الدين أصلا وقال بعض أهل الحديث يثبت بخبر الواحد علم اليقين منهم من اعتبر فيه عدد الشهادة ليكون حجة ومنهم من اعتبر أقصى عدد الشهادة وهو الأربعة",
+              "quoteTranslation": "The jurists of the great cities said: the report of a single upright narrator is a proof for acting on it in matters of religion, but certain knowledge is not established by it. Some whose view does not count said: the report of a single narrator is no proof in religion at all. Some of the hadith scholars said: certain knowledge is established by a single narrator's report; some of them required the number of witnesses [two] for it to be a proof, and some the highest number of witnesses, which is four."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "\"Some whose view does not count\", per al-Sarakhsi"
+            }
+          ],
+          "position": "A solitary report is no proof in religion at all.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "321",
+              "url": "https://shamela.ws/book/6301/313",
+              "quote": "قال فقهاء الأمصار رحمهم الله خبر الواحد العدل حجة للعمل به في أمر الدين ولا يثبت به علم اليقين وقال بعض من لا يعتد بقوله خبر الواحد لا يكون حجة في الدين أصلا وقال بعض أهل الحديث يثبت بخبر الواحد علم اليقين منهم من اعتبر فيه عدد الشهادة ليكون حجة ومنهم من اعتبر أقصى عدد الشهادة وهو الأربعة",
+              "quoteTranslation": "The jurists of the great cities said: the report of a single upright narrator is a proof for acting on it in matters of religion, but certain knowledge is not established by it. Some whose view does not count said: the report of a single narrator is no proof in religion at all. Some of the hadith scholars said: certain knowledge is established by a single narrator's report; some of them required the number of witnesses [two] for it to be a proof, and some the highest number of witnesses, which is four."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shahid al-Thani (Twelver)"
+            }
+          ],
+          "position": "The \"accepted\" solitary report must be acted on according to the majority. That covers a report backed by contextual indications, a sahih report according to most, and a hasan report according to one view. The mutawatir is different: all of it is accepted, because it gives certainty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "volume": "1",
+              "page": "71",
+              "url": "https://lib.eshia.ir/10982/1/71",
+              "quote": "ومنه: المقبول وهو: ما يجب العمل به عند الجمهور.، ك‍: الخبر المحتف بالقرائن، والصحيح عند الأكثر، والحسن على قول. والمردود وهو: الذي لم يترجح صدق المخبر به، لبعض الموانع. بخلاف التواتر: فكله مقبول، لافادته القطع بصدق مخبره",
+              "quoteTranslation": "Among [solitary reports] is the accepted (maqbul): what must be acted on according to the majority, such as a report surrounded by contextual indications (qara'in), the sound (sahih) report according to most, and the good (hasan) report according to one view. And the rejected (mardud): one in which the truthfulness of the reporter is not the more likely side, because of some impediment. The mutawatir is different: all of it is accepted, because it gives certainty that the reporter is truthful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** The Hanafi, Sunni hadith and Twelver handbooks use the same definition of the mutawatir: so many narrators at every stage that a shared lie is impossible by custom, with no fixed number. They disagree on how often it occurs. Ibn al-Salah, al-Nawawi and al-Shahid al-Thani say it is rare; Ibn Hajar and al-Suyuti say it is common. The Hanafis add the mashhur as a separate class, and the Twelver al-Murtada adds a condition on the hearer, which he says he needed in debate about miracles and about the designation of 'Ali.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "62",
+          "url": "https://lib.eshia.ir/10982/1/62",
+          "quote": "هو: ما بلغت رواته في الكثرة مبلغا، أحالت العادة تواطؤهم أي: اتفاقهم على الكذب. واستمر ذلك الوصف، في جميع الطبقات حيث يتعدد.، بأن يرويه قوم عن قوم، و هكذا إلى الأول. فيكون أوله في هذا الوصف كآخره، ووسطه كطرفيه",
+          "quoteTranslation": "[The mutawatir] is a report whose narrators are so many that custom makes it impossible for them to have colluded, that is, agreed on a lie; and this description continues through all the layers, where there is more than one, in that a group narrates it from a group, and so on back to the first. So its beginning is like its end in this description, and its middle like its two ends."
+        },
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "2",
+          "page": "621",
+          "url": "https://shamela.ws/book/9329/598",
+          "quote": "ومنه المتواتر المعروف في الفقه وأصوله، ولا يذكره المحدثون، وهو قليل لا يكاد يوجد في رواياتهم، وهو ما نقله من يحصل العلم بصدقهم ضرورة عن مثلهم من أوله إلى آخره، وحديث «من كذب علي متعمدا فليتبوأ مقعده من النار» متواتر، لا حديث «إنما الأعمال بالنيات»",
+          "quoteTranslation": "[al-Nawawi's base text:] Among [the well-known reports] is the mutawatir known in law and legal theory. The hadith scholars do not mention it, and it is rare, hardly found in their narrations. It is what is passed on, from its beginning to its end, by people whose truthfulness is known necessarily, from others like them. The hadith \"Whoever lies about me deliberately, let him take his seat in the Fire\" is mutawatir; the hadith \"Actions are only by intentions\" is not."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "282",
+          "url": "https://shamela.ws/book/6301/274",
+          "quote": "المتواتر ما اتصل بنا عن رسول الله صلى الله عليه وسلم بالنقل المتواتر مأخوذ من قول القائل تواترت الكتب إذا اتصلت بعضها ببعض في الورود متتابعا وحد ذلك أن ينقله قوم لا يتوهم اجتماعهم وتواطؤهم على الكذب لكثرة عددهم وتباين أمكنتهم عن قوم مثلهم هكذا إلى أن يتصل برسول الله صلى الله عليه وسلم فيكون أوله كآخره وأوسطه كطرفيه وذلك نحو نقل أعداد الركعات وأعداد الصلوات",
+          "quoteTranslation": "The mutawatir is what has reached us from the Messenger of God by continuous transmission. The word is taken from the expression \"the letters came in succession (tawatarat)\", when they arrived one after another. Its definition is that it is passed on by a group whose coming together and agreeing on a lie cannot be imagined, because of their great number and the distance between their places, from a group like them, and so on until it reaches the Messenger of God, so that its beginning is like its end and its middle like its two ends. Examples are the transmission of the number of rak'as and the number of prayers."
+        },
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "2",
+          "page": "629",
+          "url": "https://shamela.ws/book/9329/606",
+          "quote": "قال شيخ الإسلام: ما ادعاه ابن الصلاح من عزة المتواتر، وكذا ما ادعاه غيره من العدم ممنوع؛ لأن ذلك نشأ عن قلة الاطلاع على كثرة الطرق، وأحوال الرجال، وصفاتهم المقتضية لإبعاد العادة أن يتواطئوا على الكذب، أو يحصل منهم اتفاقا. قال: ومن أحسن ما يقرر به كون المتواتر موجودا وجود كثرة في الأحاديث، أن الكتب المشهورة المتداولة بأيدي أهل العلم شرقا وغربا المقطوع عندهم بصحة نسبتها إلى مؤلفيها، إذا اجتمعت على إخراج حديث، وتعددت طرقه تعددا تحيل العادة تواطؤهم على الكذب؛ أفاد العلم اليقيني بصحته إلى قائله. قال: ومثل ذلك في الكتب المشهورة كثير",
+          "quoteTranslation": "Shaykh al-Islam [Ibn Hajar] said: Ibn al-Salah's claim that the mutawatir is rare, and likewise the claim of others that it does not exist, is not accepted. It comes from too little acquaintance with how many routes there are, and with the states and qualities of the narrators that make it far from custom that they should agree on a lie or fall into it by coincidence. He said: one of the best ways to establish that the mutawatir exists in abundance among hadith is this. When the famous books that scholars handle in the east and the west, whose attribution to their authors they hold as certain, agree in recording a hadith, and its routes are so many that custom rules out their agreeing on a lie, it gives certain knowledge that it truly goes back to the one who said it. He said: and there is much of that in the famous books."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "291-292",
+          "url": "https://shamela.ws/book/6301/283",
+          "quote": "ثم اختلف مشايخنا فيما هو متواتر الفرع آحاد الأصل من الأخبار وهو الذي تسميه الفقهاء في حيز التواتر والمشهور من الأخبار فكان أبو بكر الرازي رحمه الله يقول هذا أحد قسمي المتواتر على معنى أنه يثبت به علم اليقين ولكنه علم اكتساب كما قال أصحاب الشافعي في القسم الآخر وكان عيسى بن أبان رحمه الله يقول لا يكون المتواتر إلا ما يوجب العلم ضروريا فأما النوع الثاني فهو مشهور وليس بمتواتر وهو الصحيح عندنا",
+          "quoteTranslation": "Our masters then differed over reports that are mass-transmitted in their later stages but solitary in their origin, which the jurists call \"within the range of tawatur\" and \"the well-known (mashhur) reports\". Abu Bakr al-Razi [al-Jassas] used to say that this is one of the two kinds of mutawatir, meaning that certain knowledge is established by it, but acquired knowledge, as the companions of al-Shafi'i say of the other kind. 'Isa ibn Aban used to say that only what yields necessary knowledge is mutawatir, and that the second kind is mashhur, not mutawatir. That is the correct view for us."
+        },
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "volume": "1",
+          "page": "64",
+          "url": "https://lib.eshia.ir/10982/1/64",
+          "quote": "وإنما احتجنا إلى هذا الشرط، لئلا يقال لنا: أي فرق بين خبر البلدان، والأخبار الواردة بمعجزات النبي (صلى الله عليه وآله)، سوى القرآن، كحنين الجذع، وانشقاق القمر وتسبيح الحصى، وما أشبه ذلك؟ وأي فرق أيضا بين: أخبار البلدان، وخبر النص الجلي، على أمير المؤمنين علي عليه السلام، الذي تنفرد الامامية بنقله",
+          "quoteTranslation": "[Al-Murtada, quoted in the editor's footnote from his al-Dhari'a, 2/491-492:] We needed this condition only so that it could not be said to us: what difference is there between the report of [distant] cities and the reports of the Prophet's miracles other than the Quran, such as the weeping of the palm trunk, the splitting of the moon, the pebbles glorifying God, and the like? And what difference, too, between the reports of cities and the report of the explicit designation (al-nass al-jali) of the Commander of the Faithful 'Ali (peace be upon him), which the Imamis alone transmit?"
+        }
+      ]
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The quote from al-Murtada comes from the editor's footnote on al-Ri'aya p. 64 (citing al-Dhari'a 2/491-492). It was read from the owner's PC and is not in the OpenITI copy, so it has not been checked against al-Dhari'a itself.",
+      "The Tadrib says that \"in the soundest view\" no number is fixed, then calls al-Istakhri's minimum of ten \"the preferred view\". It is not clear whether the second phrase gives al-Suyuti's own view or reports someone else's; the lesson quotes both without resolving this.",
+      "The Twelver debate over whether a solitary report is a proof at all (al-Murtada and Ibn Idris against al-Tusi) is not covered yet; it needs al-Dhari'a and al-Tusi's al-'Udda.",
+      "How the Zaydi, Isma'ili and Ibadi traditions classify reports is not covered."
+    ]
+  },
+  "terms": [
+    "mutawatir",
+    "ahad",
+    "mashhur"
+  ]
 }
