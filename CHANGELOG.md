@@ -8,6 +8,15 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "How each madhab ranks its sources": the Hanafi, Maliki and Shafi'i rows on weak reports against analogy now
+  quote each school's own usul (al-Sarakhsi, al-Qarafi, al-Shafi'i's Risala), not only Ibn al-Qayyim (audit F22).
+- New lesson "Mutawatir and ahad" (Hadith sciences): definitions, minimum numbers, what each kind of report gives,
+  the Hanafi mashhur, al-Murtada's condition on the hearer, and how many hadith are mutawatir, from al-Sarakhsi,
+  al-Suyuti's Tadrib al-Rawi and al-Shahid al-Thani's al-Ri'aya.
+- New lesson "Wash or wipe the feet? Quran 5:6 read two ways" (Tafsir): the accusative and genitive readings in
+  al-Tabari, al-Qurtubi, the Twelver al-Tabrisi (Majma' al-Bayan) and al-Tusi (al-Khilaf), with five new glossary words.
+- New lesson "Istihsan and maslaha" (Usul al-fiqh): al-Shafi'i's Risala, al-Sarakhsi, al-Ghazali's al-Mustasfa,
+  al-Qarafi, and the Twelver al-Tusi and Ibn Idris; three new book records.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build

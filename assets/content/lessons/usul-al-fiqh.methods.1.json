@@ -6,14 +6,721 @@
   "order": 1,
   "stage": "specialist",
   "title": "Istihsan and maslaha",
-  "summary": "Part of “Methods” in Usul al-fiqh.",
+  "summary": "What istihsan (juristic preference) and the unrestricted benefit (al-maslaha al-mursala) are, and how al-Shafi'i, al-Sarakhsi, al-Ghazali, al-Qarafi and the Twelver al-Tusi judge them.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "When a case is not settled by a text, Sunni jurists usually reason by analogy (*qiyas*) from a similar case; Twelver jurists reject analogy, as the end of this lesson shows. Two further methods let a jurist depart from the obvious analogy or go beyond the texts. **Istihsan** (juristic preference) sets aside the obvious analogy in favour of a ruling judged better. **Maslaha** (benefit), in the form called *al-maslaha al-mursala*, the \"unrestricted benefit\", rules on a benefit that no text either confirms or rejects. The schools disagree sharply over both, and over what the words mean."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "اسْتِحْسَان",
+        "transliteration": "istiḥsān",
+        "translation": "juristic preference: judging one ruling better than the one the obvious analogy gives"
+      },
+      "terms": [
+        "istihsan"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الْمَصْلَحَةُ الْمُرْسَلَة",
+        "transliteration": "al-maṣlaḥa al-mursala",
+        "translation": "the unrestricted benefit: a benefit that no specific text confirms or rejects"
+      },
+      "terms": [
+        "maslaha"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Shafi'i attack.** Al-Shafi'i (d. 204 AH) argues in his *Risala*, in a dialogue with an unnamed interlocutor, that a jurist may speak only from a text or by analogy on a text. The interlocutor, agreeing with him, draws the conclusion against istihsan, then asks whether al-Shafi'i allows it without analogy; al-Shafi'i says no one may:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "volume": "1",
+          "page": "504",
+          "url": "https://shamela.ws/book/8180/589",
+          "quote": "وهذا يبين أن حراما على أحد أن يقول بالاستحسان إذا خالف الاستحسان الخبر، والخبر من الكتاب والسنة عين يتأخى معناها المجتهد ليصيبه، كما البيت يتأخاه من غاب عنه ليصيبه، أو قصده بالقياس",
+          "quoteTranslation": "[The interlocutor, agreeing with al-Shafi'i:] This shows that it is forbidden for anyone to rule by istihsan when the istihsan goes against the report; and the report, from the Book and the sunna, is a fixed object whose meaning the jurist aims at in order to hit it, as someone far from the House [the Ka'ba] aims at it in order to face it, or aims at it by analogy."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "volume": "1",
+          "page": "504-505",
+          "url": "https://shamela.ws/book/8180/589",
+          "quote": "فهل تجيز أنت أن يقول الرجل: أستحسن بغير قياس؟ فقلت: لا يجوز هذا عندي والله أعلم لأحد، وإنما كان لأهل العلم أن يقولوا دون غيرهم، لأن يقولوا في الخبر باتباعه فيما ليس فيه الخبر بالقياس على الخبر. ولو جاز تعطيل القياس جاز لأهل العقول من غير أهل العلم أن يقولوا فيما ليس فيه خبر بما يحضرهم من الاستحسان",
+          "quoteTranslation": "[He went on to ask:] \"Do you allow a man to say 'I judge this better' without analogy?\" I said: in my view that is not allowed to anyone, and God knows best. The people of knowledge, and no one else, may speak only because they follow the report where there is one, and, where there is none, use analogy on the report. If it were allowed to set analogy aside, intelligent people who are not people of knowledge could speak, where there is no report, by whatever istihsan occurs to them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He sums up with the line most often quoted against istihsan:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "volume": "1",
+          "page": "507",
+          "url": "https://shamela.ws/book/8180/592",
+          "quote": "فإذا كان هذا هكذا فيما تقل قيمته من المال وييسر الخطأ فيه على المقام له والمقام عليه : كان حلال الله وحرامه أولى أن لا يقال فيهما بالتعسف والاستحسان. وإنما الاستحسان تلذذ",
+          "quoteTranslation": "If that is so for property of little value, where an error is a small matter for the one whose goods are valued and the one they are valued against, then what God has made lawful and unlawful is all the more not to be spoken about by arbitrary guessing and istihsan. Istihsan is nothing but taking one's pleasure (taladhdhudh)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Hanafi reply.** Al-Sarakhsi (d. c. 483 AH) quotes the attack, from \"one jurist ... in a book of his\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "199-200",
+          "url": "https://shamela.ws/book/6301/570",
+          "quote": "وقد طعن بعض الفقهاء في تصنيف له على عبارة علمائنا في الكتب إلا أنا تركنا القياس واستحسنا وقال القائلون بالاستحسان يتركون العمل بالقياس الذي هو حجة شرعية ويزعمون أنهم يستحسنون ذلك وكيف يستحسن ترك الحجة والعمل بما ليس بحجة لاتباع هوى أو شهوة نفس",
+          "quoteTranslation": "One jurist attacked, in a book of his, the expression our scholars use in their books, \"except that we abandoned analogy and judged it better (istahsanna)\". He said: those who hold istihsan abandon acting on analogy, which is a proof in the law, and claim that they judge this better. How can one judge it better to abandon a proof and act on what is no proof, following whim or the desire of the soul?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He answers that, for the jurists, istihsan has two meanings. It is either judgement in matters the law leaves to judgement, or a stronger proof that overrides the obvious analogy:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "200",
+          "url": "https://shamela.ws/book/6301/571",
+          "quote": "فنقول وبالله التوفيق الاستحسان لغة وجود الشيء حسنا ... وهو في لسان الفقهاء نوعان العمل بالاجتهاد وغالب الرأي في تقدير ما جعله الشرع موكولا إلى آرائنا نحو المتعة المذكورة في قوله تعالى {متاعا بالمعروف حقا على المحسنين} ... والنوع الآخر هو الدليل الذي يكون معارضا للقياس الظاهر الذي تسبق إليه الأوهام قبل إنعام التأمل فيه وبعد إنعام التأمل في حكم الحادثة وأشباهها من الأصول يظهر أن الدليل الذي عارضه فوقه في القوة فإن العمل به هو الواجب فسموا ذلك استحسانا",
+          "quoteTranslation": "We say, and success is from God: istihsan in the language is finding a thing good. ... In the usage of the jurists it is of two kinds. [The first is] acting on independent reasoning and one's best judgement in fixing amounts that the law has left to our judgement, such as the gift (mut'a) mentioned in God's words \"a provision in a fitting manner, a duty on those who do good\" [Quran 2:236]. ... The other kind is evidence that runs against the obvious analogy, the one that comes to mind before careful thought. After careful thought about the case and similar cases in the sources, it becomes clear that the evidence opposing that analogy is stronger, and acting on it is then obligatory. They called this istihsan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The word only marks which of two conflicting proofs wins, he says. He then turns al-Shafi'i's own usage against the critics:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "201",
+          "url": "https://shamela.ws/book/6301/572",
+          "quote": "فكذلك استعمال علمائنا عبارة القياس والاستحسان للتمييز بين الدليلين المتعارضين ... ثم استحسان العمل بأقوى الدليلين لا يكون من اتباع الهوى وشهوة النفس في شيء وقد قال الشافعي في نظائر هذا أستحب ذلك وأي فرق بين من يقول أستحسن كذا وبين من يقول أستحبه بل الاستحسان أفصح اللغتين",
+          "quoteTranslation": "Likewise our scholars use the expressions \"analogy\" and \"istihsan\" to tell apart two conflicting proofs. ... Judging it better to act on the stronger of two proofs has nothing to do with following whim and the desire of the soul. Al-Shafi'i says in similar cases, \"I consider that preferable (astahibbu)\". What difference is there between someone who says \"I judge this better (astahsinu)\" and someone who says \"I consider it preferable\"? Istihsan is in fact the more eloquent of the two expressions."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In practice, the stronger proof that overrides analogy is a text, a consensus or a necessity. Al-Sarakhsi gives the advance sale, made-to-order contracts and the purification of wells as examples:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "202",
+          "url": "https://shamela.ws/book/6301/573",
+          "quote": "فالحاصل أن ترك القياس يكون بالنص تارة وبالإجماع أخرى وبالضرورة أخرى",
+          "quoteTranslation": "In sum, analogy is abandoned sometimes because of a text, sometimes because of consensus, and sometimes because of necessity."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "203",
+          "url": "https://shamela.ws/book/6301/574",
+          "quote": "وكذلك القياس يأبى جواز السلم باعتبار أن المعقود عليه معدوم عند العقد تركناه بالنص ... وأما ترك القياس بدليل الإجماع فنحو الاستصناع فيما فيه للناس تعامل فإن القياس يأبى جوازه تركنا القياس للإجماع على التعامل به فيما بين الناس من لدن رسول الله صلى الله عليه وسلم إلى يومنا هذا ... وأما الترك لأجل الضرورة فنحو الحكم بطهارة الآبار والحياض بعدما نجست",
+          "quoteTranslation": "Likewise, analogy would not allow the advance sale (salam), because the thing sold does not exist at the time of the contract; we abandoned it because of a text. ... An example of abandoning analogy because of consensus is a manufacturing contract (istisna') in goods that people customarily order: analogy would not allow it, but we abandoned analogy because of the consensus on people's practice from the time of the Messenger of God to our own day. ... An example of abandoning it for necessity is the ruling that wells and cisterns become pure again after they have been made impure."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He adds that the deciding factor is the strength of a proof's effect, not whether it is obvious or hidden. So istihsan can itself be a less obvious analogy, as in the ruling on water left over by birds of prey, and where the obvious analogy has the stronger effect, it wins and istihsan is dropped, as in a prostration of recitation:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "203",
+          "url": "https://shamela.ws/book/6301/574",
+          "quote": "ثم كل واحد منهما نوعان في الحاصل فأحد نوعي القياس ما ضعف أثره وهو ظاهر جلي والنوع الآخر منه ما ظهر فساده واستتر وجه صحته وأثره وأحد نوعي الاستحسان ما قوي أثره وإن كان خفيا والثاني ما ظهر أثره وخفي وجه الفساد فيه وإنما يكون الترجيح بقوة الأثر لا بالظهور ولا بالخفاء",
+          "quoteTranslation": "Each of the two [analogy and istihsan] is, in the end, of two kinds. One kind of analogy has a weak effect, though it is obvious and plain; the other kind has an evident flaw, while the ground of its soundness and its effect are hidden. One kind of istihsan has a strong effect, even if it is hidden; the other has an evident effect, while the ground of its flaw is hidden. Preference goes by strength of effect, not by being evident or hidden."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "204",
+          "url": "https://shamela.ws/book/6301/575",
+          "quote": "وبيان ما يسقط اعتباره من القياس لقوة الأثر الاستحسان الذي هو القياس المستحسن في سؤر سباع الطير",
+          "quoteTranslation": "An example of analogy that is dropped because [the other proof] has the stronger effect is istihsan that is itself a preferred analogy, in the water left over by birds of prey."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "204",
+          "url": "https://shamela.ws/book/6301/575",
+          "quote": "وبيان الاستحسان الذي يظهر أثره ويخفى فساده مع القياس الذي يستتر أثره ويكون قويا في نفسه حتى يؤخذ فيه بالقياس ويترك الاستحسان فيما يقول في كتاب الصلاة إذا قرأ المصلي سورة في آخرها سجدة فركع بها في القياس تجزيه وفي الاستحسان لا تجزيه عن السجود وبالقياس نأخذ",
+          "quoteTranslation": "An example of istihsan whose effect is evident and whose flaw is hidden, set against an analogy whose effect is hidden but which is strong in itself, so that analogy is followed and istihsan abandoned, is what he says in the Book of Prayer: if someone praying recites a sura that ends with a prostration and bows with it [instead of prostrating], by analogy that counts for him; by istihsan it does not count for the prostration; and we follow analogy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A later Shafi'i verdict.** Al-Ghazali (d. 505 AH) repeats al-Shafi'i's condemnation, then asks what istihsan actually means. When the Hanafis define it as ruling by evidence, he says, the dispute is only about the word:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "171",
+          "url": "https://shamela.ws/book/5459/169",
+          "quote": "وقد قال به أبو حنيفة وقال الشافعي من استحسن فقد شرع، ورد الشيء قبل فهمه محال فلا بد أولا من فهم الاستحسان",
+          "quoteTranslation": "Abu Hanifa held it, and al-Shafi'i said: \"Whoever rules by istihsan has made himself a lawgiver.\" Rejecting something before understanding it is absurd, so we must first understand what istihsan is."
+        },
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "173",
+          "url": "https://shamela.ws/book/5459/171",
+          "quote": "التأويل الثالث: للاستحسان ذكره الكرخي وبعض أصحاب أبي حنيفة ممن عجز عن نصرة الاستحسان وقال: ليس هو عبارة عن قول بغير دليل بل هو بدليل ... وهذا مما لا ينكر، وإنما يرجع الاستنكار إلى اللفظ وتخصيص هذا النوع من الدليل بتسميته استحسانا من بين سائر الأدلة",
+          "quoteTranslation": "The third interpretation of istihsan was given by al-Karkhi and some of Abu Hanifa's followers who could not defend istihsan [in its other senses]. They said: it does not mean speaking without evidence; it is by evidence. ... This cannot be objected to. The objection comes down only to the word, and to singling out this kind of evidence among all the others by calling it istihsan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Maliki view of istihsan.** Al-Qarafi (d. 684 AH) first sets two definitions aside. If istihsan meant \"holding the stronger of two proofs\", as al-Baji said, it would be accepted by consensus, and he says that is not so; if it meant \"ruling without evidence\", it would be forbidden by consensus:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "volume": "1",
+          "page": "451",
+          "url": "https://shamela.ws/book/21813/449",
+          "quote": "الاستحسان قال الباجي هو القول بأقوى الدليلين، وعلى هذا يكون حجة إجماعا وليس كذلكن وقيل هو الحكم بغير دليل وهذا اتباع للهوى فيكون حراما إجماعا",
+          "quoteTranslation": "Istihsan: al-Baji said it is holding the stronger of two proofs; on that definition it would be a proof by consensus, but it is not so [the edition prints kadhalikan, a slip for kadhalika]. Some said it is ruling without evidence; that is following whim, and so forbidden by consensus."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He finds al-Karkhi's definition too wide and gives Abu l-Husayn's: leaving one line of reasoning for a stronger one that bears on it like an exception. On that definition, he says, the Hanafis and some Malikis accept istihsan and other Malikis reject it, and he explains Malik's rulings on liability by it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "volume": "1",
+          "page": "451-452",
+          "url": "https://shamela.ws/book/21813/449",
+          "quote": "وقال الكرخي، هو العدول عما حكم به في نظائر مسألة إلى خلافه لوجه أقوى منه، وهذا يقتضي أن يكون العدول من العموم إلى الخصوص استحسانا ومن الناسخ إلى المنسوخ وقال أبو الحسين هو ترك وجه من وجوه الاجتهاد غير شامل شمول الألفاظ لوجه أقوى منه وهو في حكم الطارئ على الأول",
+          "quoteTranslation": "Al-Karkhi said it is departing from the ruling given in cases similar to a question, to the opposite ruling, for a stronger reason. That would make it istihsan to move from the general to the specific, and from the abrogating to the abrogated. Abu l-Husayn said it is leaving one of the lines of independent reasoning, one that is not comprehensive as words are comprehensive, for a stronger line that stands to the first as something that supervenes on it."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "volume": "1",
+          "page": "452",
+          "url": "https://shamela.ws/book/21813/450",
+          "quote": "وهو حجة عند الحنفية وبعض البصريين منا، وأنكره العراقيون ... وقد قال به مالك رحمه الله في عدة مسائل تضمين الصناع المؤثرين في الأعيان بصنعتهم، وتضمين الحمالين للطعام والإدام دون غيرهم من الحمالين وهو الذي قاله أبو الحسين ترك وجه من وجوه الاجتهاد",
+          "quoteTranslation": "It is a proof for the Hanafis and for some of the Basrans among us [Malikis], and the Iraqis [among the Malikis] rejected it. ... Malik held it in a number of questions: making craftsmen liable for the goods they work on, and making porters liable for food and seasonings, but not other porters. This is what Abu l-Husayn described: leaving one line of reasoning [for a stronger one]."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is istihsan a valid method?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "al-Shafi'i, al-Risala"
+            }
+          ],
+          "position": "No. A jurist may speak only from a text or by analogy on a text. Istihsan without analogy would let anyone legislate by taste: \"istihsan is nothing but taking one's pleasure\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala-al-shafii",
+              "volume": "1",
+              "page": "504-505",
+              "url": "https://shamela.ws/book/8180/589",
+              "quote": "فهل تجيز أنت أن يقول الرجل: أستحسن بغير قياس؟ فقلت: لا يجوز هذا عندي والله أعلم لأحد، وإنما كان لأهل العلم أن يقولوا دون غيرهم، لأن يقولوا في الخبر باتباعه فيما ليس فيه الخبر بالقياس على الخبر. ولو جاز تعطيل القياس جاز لأهل العقول من غير أهل العلم أن يقولوا فيما ليس فيه خبر بما يحضرهم من الاستحسان",
+              "quoteTranslation": "[He went on to ask:] \"Do you allow a man to say 'I judge this better' without analogy?\" I said: in my view that is not allowed to anyone, and God knows best. The people of knowledge, and no one else, may speak only because they follow the report where there is one, and, where there is none, use analogy on the report. If it were allowed to set analogy aside, intelligent people who are not people of knowledge could speak, where there is no report, by whatever istihsan occurs to them."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala-al-shafii",
+              "volume": "1",
+              "page": "507",
+              "url": "https://shamela.ws/book/8180/592",
+              "quote": "فإذا كان هذا هكذا فيما تقل قيمته من المال وييسر الخطأ فيه على المقام له والمقام عليه : كان حلال الله وحرامه أولى أن لا يقال فيهما بالتعسف والاستحسان. وإنما الاستحسان تلذذ",
+              "quoteTranslation": "If that is so for property of little value, where an error is a small matter for the one whose goods are valued and the one they are valued against, then what God has made lawful and unlawful is all the more not to be spoken about by arbitrary guessing and istihsan. Istihsan is nothing but taking one's pleasure (taladhdhudh)."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi",
+              "label": "al-Sarakhsi (Hanafi)"
+            }
+          ],
+          "position": "Yes, rightly understood. It is either judgement where the law leaves amounts to judgement, or a stronger proof (a text, a consensus, a necessity, or a less obvious analogy with stronger effect) that overrides the obvious analogy. Where the obvious analogy is stronger, it wins. It is no more \"following whim\" than al-Shafi'i's own \"I consider it preferable\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "2",
+              "page": "200",
+              "url": "https://shamela.ws/book/6301/571",
+              "quote": "فنقول وبالله التوفيق الاستحسان لغة وجود الشيء حسنا ... وهو في لسان الفقهاء نوعان العمل بالاجتهاد وغالب الرأي في تقدير ما جعله الشرع موكولا إلى آرائنا نحو المتعة المذكورة في قوله تعالى {متاعا بالمعروف حقا على المحسنين} ... والنوع الآخر هو الدليل الذي يكون معارضا للقياس الظاهر الذي تسبق إليه الأوهام قبل إنعام التأمل فيه وبعد إنعام التأمل في حكم الحادثة وأشباهها من الأصول يظهر أن الدليل الذي عارضه فوقه في القوة فإن العمل به هو الواجب فسموا ذلك استحسانا",
+              "quoteTranslation": "We say, and success is from God: istihsan in the language is finding a thing good. ... In the usage of the jurists it is of two kinds. [The first is] acting on independent reasoning and one's best judgement in fixing amounts that the law has left to our judgement, such as the gift (mut'a) mentioned in God's words \"a provision in a fitting manner, a duty on those who do good\" [Quran 2:236]. ... The other kind is evidence that runs against the obvious analogy, the one that comes to mind before careful thought. After careful thought about the case and similar cases in the sources, it becomes clear that the evidence opposing that analogy is stronger, and acting on it is then obligatory. They called this istihsan."
+            },
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "2",
+              "page": "201",
+              "url": "https://shamela.ws/book/6301/572",
+              "quote": "فكذلك استعمال علمائنا عبارة القياس والاستحسان للتمييز بين الدليلين المتعارضين ... ثم استحسان العمل بأقوى الدليلين لا يكون من اتباع الهوى وشهوة النفس في شيء وقد قال الشافعي في نظائر هذا أستحب ذلك وأي فرق بين من يقول أستحسن كذا وبين من يقول أستحبه بل الاستحسان أفصح اللغتين",
+              "quoteTranslation": "Likewise our scholars use the expressions \"analogy\" and \"istihsan\" to tell apart two conflicting proofs. ... Judging it better to act on the stronger of two proofs has nothing to do with following whim and the desire of the soul. Al-Shafi'i says in similar cases, \"I consider that preferable (astahibbu)\". What difference is there between someone who says \"I judge this better (astahsinu)\" and someone who says \"I consider it preferable\"? Istihsan is in fact the more eloquent of the two expressions."
+            },
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "2",
+              "page": "202",
+              "url": "https://shamela.ws/book/6301/573",
+              "quote": "فالحاصل أن ترك القياس يكون بالنص تارة وبالإجماع أخرى وبالضرورة أخرى",
+              "quoteTranslation": "In sum, analogy is abandoned sometimes because of a text, sometimes because of consensus, and sometimes because of necessity."
+            },
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "2",
+              "page": "203",
+              "url": "https://shamela.ws/book/6301/574",
+              "quote": "ثم كل واحد منهما نوعان في الحاصل فأحد نوعي القياس ما ضعف أثره وهو ظاهر جلي والنوع الآخر منه ما ظهر فساده واستتر وجه صحته وأثره وأحد نوعي الاستحسان ما قوي أثره وإن كان خفيا والثاني ما ظهر أثره وخفي وجه الفساد فيه وإنما يكون الترجيح بقوة الأثر لا بالظهور ولا بالخفاء",
+              "quoteTranslation": "Each of the two [analogy and istihsan] is, in the end, of two kinds. One kind of analogy has a weak effect, though it is obvious and plain; the other kind has an evident flaw, while the ground of its soundness and its effect are hidden. One kind of istihsan has a strong effect, even if it is hidden; the other has an evident effect, while the ground of its flaw is hidden. Preference goes by strength of effect, not by being evident or hidden."
+            },
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "2",
+              "page": "204",
+              "url": "https://shamela.ws/book/6301/575",
+              "quote": "وبيان الاستحسان الذي يظهر أثره ويخفى فساده مع القياس الذي يستتر أثره ويكون قويا في نفسه حتى يؤخذ فيه بالقياس ويترك الاستحسان فيما يقول في كتاب الصلاة إذا قرأ المصلي سورة في آخرها سجدة فركع بها في القياس تجزيه وفي الاستحسان لا تجزيه عن السجود وبالقياس نأخذ",
+              "quoteTranslation": "An example of istihsan whose effect is evident and whose flaw is hidden, set against an analogy whose effect is hidden but which is strong in itself, so that analogy is followed and istihsan abandoned, is what he says in the Book of Prayer: if someone praying recites a sura that ends with a prostration and bows with it [instead of prostrating], by analogy that counts for him; by istihsan it does not count for the prostration; and we follow analogy."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "al-Ghazali (Shafi'i)"
+            }
+          ],
+          "position": "As ruling by what a jurist finds good, or by a hunch he cannot put into words, no. As the Hanafis' \"ruling by evidence\", there is nothing to object to except the name.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "volume": "1",
+              "page": "171",
+              "url": "https://shamela.ws/book/5459/169",
+              "quote": "وقد قال به أبو حنيفة وقال الشافعي من استحسن فقد شرع، ورد الشيء قبل فهمه محال فلا بد أولا من فهم الاستحسان",
+              "quoteTranslation": "Abu Hanifa held it, and al-Shafi'i said: \"Whoever rules by istihsan has made himself a lawgiver.\" Rejecting something before understanding it is absurd, so we must first understand what istihsan is."
+            },
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "volume": "1",
+              "page": "173",
+              "url": "https://shamela.ws/book/5459/171",
+              "quote": "التأويل الثالث: للاستحسان ذكره الكرخي وبعض أصحاب أبي حنيفة ممن عجز عن نصرة الاستحسان وقال: ليس هو عبارة عن قول بغير دليل بل هو بدليل ... وهذا مما لا ينكر، وإنما يرجع الاستنكار إلى اللفظ وتخصيص هذا النوع من الدليل بتسميته استحسانا من بين سائر الأدلة",
+              "quoteTranslation": "The third interpretation of istihsan was given by al-Karkhi and some of Abu Hanifa's followers who could not defend istihsan [in its other senses]. They said: it does not mean speaking without evidence; it is by evidence. ... This cannot be objected to. The objection comes down only to the word, and to singling out this kind of evidence among all the others by calling it istihsan."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "maliki",
+              "label": "al-Qarafi (Maliki)"
+            }
+          ],
+          "position": "A proof for the Hanafis and some Malikis (some Basrans), rejected by others (the Iraqis). Al-Qarafi rejects al-Baji's definition, since it would make istihsan a matter of consensus, and al-Karkhi's as too wide. He explains Malik's rulings on the liability of craftsmen and porters by Abu l-Husayn's definition.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-tanqih-al-fusul",
+              "volume": "1",
+              "page": "451",
+              "url": "https://shamela.ws/book/21813/449",
+              "quote": "الاستحسان قال الباجي هو القول بأقوى الدليلين، وعلى هذا يكون حجة إجماعا وليس كذلكن وقيل هو الحكم بغير دليل وهذا اتباع للهوى فيكون حراما إجماعا",
+              "quoteTranslation": "Istihsan: al-Baji said it is holding the stronger of two proofs; on that definition it would be a proof by consensus, but it is not so [the edition prints kadhalikan, a slip for kadhalika]. Some said it is ruling without evidence; that is following whim, and so forbidden by consensus."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-tanqih-al-fusul",
+              "volume": "1",
+              "page": "451-452",
+              "url": "https://shamela.ws/book/21813/449",
+              "quote": "وقال الكرخي، هو العدول عما حكم به في نظائر مسألة إلى خلافه لوجه أقوى منه، وهذا يقتضي أن يكون العدول من العموم إلى الخصوص استحسانا ومن الناسخ إلى المنسوخ وقال أبو الحسين هو ترك وجه من وجوه الاجتهاد غير شامل شمول الألفاظ لوجه أقوى منه وهو في حكم الطارئ على الأول",
+              "quoteTranslation": "Al-Karkhi said it is departing from the ruling given in cases similar to a question, to the opposite ruling, for a stronger reason. That would make it istihsan to move from the general to the specific, and from the abrogating to the abrogated. Abu l-Husayn said it is leaving one of the lines of independent reasoning, one that is not comprehensive as words are comprehensive, for a stronger line that stands to the first as something that supervenes on it."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-tanqih-al-fusul",
+              "volume": "1",
+              "page": "452",
+              "url": "https://shamela.ws/book/21813/450",
+              "quote": "وهو حجة عند الحنفية وبعض البصريين منا، وأنكره العراقيون ... وقد قال به مالك رحمه الله في عدة مسائل تضمين الصناع المؤثرين في الأعيان بصنعتهم، وتضمين الحمالين للطعام والإدام دون غيرهم من الحمالين وهو الذي قاله أبو الحسين ترك وجه من وجوه الاجتهاد",
+              "quoteTranslation": "It is a proof for the Hanafis and for some of the Basrans among us [Malikis], and the Iraqis [among the Malikis] rejected it. ... Malik held it in a number of questions: making craftsmen liable for the goods they work on, and making porters liable for food and seasonings, but not other porters. This is what Abu l-Husayn described: leaving one line of reasoning [for a stronger one]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "madhab": "jafari",
+              "label": "Ibn Idris and al-Tusi (Twelver)"
+            }
+          ],
+          "position": "No. Ibn Idris names istihsan, with analogy and ijtihad, as void \"for us\". Al-Tusi, earlier, says analogy and ijtihad are not proofs and may not be used; he does not discuss istihsan by name.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-sarair",
+              "volume": "2",
+              "page": "170",
+              "url": "https://lib.eshia.ir/10023/2/170",
+              "quote": "ولا ترجيح بغير ذلك عند أصحابنا، والقياس والاستحسان والاجتهاد باطل عندنا، فلم يبق إلا استعمال القرعة، لإجماعهم على أن كل أمر مشكل فيه القرعة",
+              "quoteTranslation": "Our companions allow no other ground for preferring [one claim to the other]. Analogy, istihsan and ijtihad are void for us, so nothing is left but to cast lots, because of their consensus that every unclear matter is settled by lot."
+            },
+            {
+              "kind": "book",
+              "book": "al-udda",
+              "volume": "1",
+              "page": "8",
+              "url": "https://lib.eshia.ir/13087/1/8",
+              "quote": "وأما القياس والاجتهاد فعندنا أنهما ليسا بدليلين، بل محظور استعمالهما",
+              "quoteTranslation": "As for analogy and ijtihad, for us they are not proofs; using them is forbidden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kinds of benefit.** Al-Ghazali and al-Qarafi both divide benefits by whether the law \"testifies\" for them. A benefit the law confirms is the basis of ordinary analogy. A benefit the law rejects may not be used. The disputed case is the third kind, about which the law is silent:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "173",
+          "url": "https://shamela.ws/book/5459/171",
+          "quote": "المصلحة بالإضافة إلى شهادة الشرع ثلاثة أقسام: قسم شهد الشرع لاعتبارها وقسم شهد لبطلانها، وقسم لم يشهد الشرع لا لبطلانها ولا لاعتبارها",
+          "quoteTranslation": "With respect to the law's testimony, a benefit (maslaha) is of three kinds: one that the law has testified to taking into account, one that it has testified to be void, and one for which the law has testified neither that it is void nor that it counts."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "volume": "1",
+          "page": "446",
+          "url": "https://shamela.ws/book/21813/444",
+          "quote": "المصلحة المرسلة والمصالح بالإضافة إلى شهادة الشرع لها بالاعتبار عن ثلاثة أقسام: ما شهد الشرع باعتباره وهو القياس ... وما شهد الشرع بعدم اعتباره نحو المنع من زراعة العنب لئلا يعصر خمرا، وما لم يشهد له باعتبار ولا بإلغاء وهو المصلحة المرسلة وهي عند مالك رحمه الله حجة",
+          "quoteTranslation": "The unrestricted benefit (al-maslaha al-mursala): with respect to the law's testimony that they count, benefits are of three kinds. One the law testifies counts, which is analogy ... one the law testifies does not count, such as forbidding the growing of grapes so that no wine is pressed from them; and one for which it testifies neither that it counts nor that it is void. That is the unrestricted benefit, and for Malik it is a proof."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Ghazali's example of a rejected benefit is a fatwa that went against the Quran's order of expiations for a deterrent effect:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "174",
+          "url": "https://shamela.ws/book/5459/172",
+          "quote": "القسم الثاني: ما شهد الشرع لبطلانها مثاله قول بعض العلماء لبعض الملوك لما جامع في نهار رمضان: إن عليك صوم شهرين متتابعين فلما أنكر عليه حيث لم يأمر بإعتاق رقبة مع اتساع ماله قال: لو أمرته بذلك لسهل عليه واستحقر إعتاق رقبة في جنب قضاء شهوته، فكانت المصلحة في إيجاب الصوم لينزجر به، فهذا قول باطل ومخالف لنص الكتاب بالمصلحة",
+          "quoteTranslation": "The second kind: one the law has testified to be void. An example is what a scholar said to a king who had had intercourse during a day of Ramadan: \"You must fast two consecutive months.\" When he was criticised for not ordering the king to free a slave, since the king was rich, he said: \"Had I ordered him to do that, it would have been easy for him, and he would have thought freeing a slave a small price for satisfying his desire. So the benefit lay in imposing the fast, to deter him.\" This is a void view, which goes against the text of the Book for the sake of a benefit."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Ghazali on the unrestricted benefit.** He allows it only at the level of necessity. His example is an enemy army shielding itself with Muslim captives:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "175-176",
+          "url": "https://shamela.ws/book/5459/173",
+          "quote": "أما الواقع في رتبة الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد، وإن لم يشهد له أصل معين، ومثاله: أن الكفار إذا تترسوا بجماعة من أسارى المسلمين فلو كففنا عنهم لصدمونا وغلبوا على دار الإسلام وقتلوا كافة المسلمين، ولو رمينا الترس لقتلنا مسلما معصوما لم يذنب ذنبا وهذا لا عهد به في الشرع، ولو كففنا لسلطنا الكفار على جميع المسلمين فيقتلونهم ثم يقتلون الأسارى أيضا، فيجوز أن يقول قائل: هذا الأسير مقتول بكل حال فحفظ جميع المسلمين أقرب إلى مقصود الشرع",
+          "quoteTranslation": "As for [a benefit] at the level of necessities, it is not far-fetched that a jurist's reasoning should lead to it, even if no specific source testifies to it. An example: unbelievers shield themselves with a group of Muslim captives. If we hold back from them, they will overrun us, conquer the abode of Islam and kill all the Muslims. If we shoot at the shield, we will kill a protected Muslim who has committed no sin, something for which the law has no precedent. If we hold back, we give the unbelievers power over all the Muslims; they will kill them and then kill the captives too. So someone may say: this captive will be killed in any case, and preserving all the Muslims is closer to the aim of the law."
+        },
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "176",
+          "url": "https://shamela.ws/book/5459/174",
+          "quote": "فهذا مثال مصلحة غير مأخوذة بطريق القياس على أصل معين. وانقدح اعتبارها باعتبار ثلاثة أوصاف أنها ضرورة قطعية كلية",
+          "quoteTranslation": "This is an example of a benefit not reached by analogy on a specific source. Counting it became clear because of three features: it is a necessity, it is certain, and it is universal [it concerns the whole community]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Answering the objection that such a threat is only probable, he relaxes the condition of certainty a little:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "177",
+          "url": "https://shamela.ws/book/5459/175",
+          "quote": "ونحن إنما نجوز ذلك عند القطع أو ظن قريب من القطع",
+          "quoteTranslation": "We allow it only where there is certainty, or a probability close to certainty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He concludes that a benefit which serves an aim known from the texts is not a fifth source but is binding, while any other benefit is \"legislating\", as istihsan is:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "179",
+          "url": "https://shamela.ws/book/5459/177",
+          "quote": "فكل مصلحة لا ترجع إلى حفظ مقصود فهم من الكتاب والسنة والإجماع وكانت من المصالح الغريبة التي لا تلائم تصرفات الشرع فهي باطلة مطرحة، ومن صار إليها فقد شرع كما أن من استحسن فقد شرع ... وإذا فسرنا المصلحة بالمحافظة على مقصود الشرع فلا وجه للخلاف في اتباعها بل يجب القطع بكونها حجة",
+          "quoteTranslation": "Every benefit that does not go back to preserving an aim understood from the Book, the sunna and consensus, and is one of the strange benefits that do not fit the law's ways of acting, is void and discarded. Whoever adopts it has made himself a lawgiver, just as whoever rules by istihsan has made himself a lawgiver. ... If we interpret benefit as preserving the aim of the law, there is no reason to disagree about following it; rather, it must be held with certainty to be a proof."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Qarafi on the unrestricted benefit.** For Malik it is a proof. Al-Qarafi argues that every school uses it in practice, and that the Companions did:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "volume": "1",
+          "page": "446",
+          "url": "https://shamela.ws/book/21813/444",
+          "quote": "قد تقدم أن المصلحة المرسلة في جميع المذاهب عند التحقيق لأنهم يقيسون ويفرقون بالمناسبات ولا يطلبون شاهدا بالاعتبار ولا نعني بالمصلحة المرسلة إلا ذلك ومما يؤكد العمل بالمصلحة المرسلة أن الصحابة رضوان الله عليهم عملوا أمورا لمطلق المصلحة لا لتقدم شاهد بالاعتبار نحو كتابة المصحف ولم يتقدم فيه أمر ولا نظير، وولاية العهد من أبي بكر لعمر رضي الله عنهما ولم يتقدم فيها أمر ولا نظير",
+          "quoteTranslation": "It was said above that the unrestricted benefit is, on close inspection, found in all the schools, because they draw analogies and make distinctions on the basis of suitability, without asking for a text that testifies the benefit counts; and that is all we mean by the unrestricted benefit. What confirms acting on it is that the Companions did things for benefit alone, not because a text testifying for it came first: such as writing the Quran into a single copy, for which there was neither a command nor a precedent, and Abu Bakr's appointment of 'Umar as his successor, for which there was neither a command nor a precedent."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He adds that two leading Shafi'is who condemned the Malikis for it, al-Juwayni and al-Ghazali, went further than the Malikis in their own books:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "volume": "1",
+          "page": "446-447",
+          "url": "https://shamela.ws/book/21813/444",
+          "quote": "وإمام الحرمين قد عمل في كتابه المسمى بالغياثي أمورا وجوزها وأفتى بها والمالكية بعيدون عنها وجسر عليها وقالها للمصلحة المطلقة وكذكل الغزالي في شفاء الغليل مع أن الاثنين شدادا الإنكار علينا في المصلحة المرسلة",
+          "quoteTranslation": "Imam al-Haramayn [al-Juwayni], in his book called al-Ghiyathi, did things, allowed them and gave fatwas for them that the Malikis are far from; he dared to do so and said them for the sake of benefit alone. So did al-Ghazali in Shifa' al-Ghalil. Yet both of them are severe in condemning us [Malikis] over the unrestricted benefit."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is the unrestricted benefit (al-maslaha al-mursala) a valid basis for a ruling?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "maliki",
+              "label": "al-Qarafi (Maliki), for Malik"
+            }
+          ],
+          "position": "Yes. It is a proof for Malik, every school uses it in practice when it reasons from suitability, and the Companions acted on it, for example in compiling the Quran and in Abu Bakr's appointment of 'Umar.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-tanqih-al-fusul",
+              "volume": "1",
+              "page": "446",
+              "url": "https://shamela.ws/book/21813/444",
+              "quote": "المصلحة المرسلة والمصالح بالإضافة إلى شهادة الشرع لها بالاعتبار عن ثلاثة أقسام: ما شهد الشرع باعتباره وهو القياس ... وما شهد الشرع بعدم اعتباره نحو المنع من زراعة العنب لئلا يعصر خمرا، وما لم يشهد له باعتبار ولا بإلغاء وهو المصلحة المرسلة وهي عند مالك رحمه الله حجة",
+              "quoteTranslation": "The unrestricted benefit (al-maslaha al-mursala): with respect to the law's testimony that they count, benefits are of three kinds. One the law testifies counts, which is analogy ... one the law testifies does not count, such as forbidding the growing of grapes so that no wine is pressed from them; and one for which it testifies neither that it counts nor that it is void. That is the unrestricted benefit, and for Malik it is a proof."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-tanqih-al-fusul",
+              "volume": "1",
+              "page": "446",
+              "url": "https://shamela.ws/book/21813/444",
+              "quote": "قد تقدم أن المصلحة المرسلة في جميع المذاهب عند التحقيق لأنهم يقيسون ويفرقون بالمناسبات ولا يطلبون شاهدا بالاعتبار ولا نعني بالمصلحة المرسلة إلا ذلك ومما يؤكد العمل بالمصلحة المرسلة أن الصحابة رضوان الله عليهم عملوا أمورا لمطلق المصلحة لا لتقدم شاهد بالاعتبار نحو كتابة المصحف ولم يتقدم فيه أمر ولا نظير، وولاية العهد من أبي بكر لعمر رضي الله عنهما ولم يتقدم فيها أمر ولا نظير",
+              "quoteTranslation": "It was said above that the unrestricted benefit is, on close inspection, found in all the schools, because they draw analogies and make distinctions on the basis of suitability, without asking for a text that testifies the benefit counts; and that is all we mean by the unrestricted benefit. What confirms acting on it is that the Companions did things for benefit alone, not because a text testifying for it came first: such as writing the Quran into a single copy, for which there was neither a command nor a precedent, and Abu Bakr's appointment of 'Umar as his successor, for which there was neither a command nor a precedent."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "al-Ghazali (Shafi'i)"
+            }
+          ],
+          "position": "Only within limits. A benefit that preserves an aim known from the Book, the sunna and consensus is binding, but it is not a separate source. A benefit not attested by any source may be used only when it is a necessity, certain (or close to certain) and universal, as in the case of the human shield. Any other benefit is \"legislating\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "volume": "1",
+              "page": "175-176",
+              "url": "https://shamela.ws/book/5459/173",
+              "quote": "أما الواقع في رتبة الضرورات فلا بعد في أن يؤدي إليه اجتهاد مجتهد، وإن لم يشهد له أصل معين، ومثاله: أن الكفار إذا تترسوا بجماعة من أسارى المسلمين فلو كففنا عنهم لصدمونا وغلبوا على دار الإسلام وقتلوا كافة المسلمين، ولو رمينا الترس لقتلنا مسلما معصوما لم يذنب ذنبا وهذا لا عهد به في الشرع، ولو كففنا لسلطنا الكفار على جميع المسلمين فيقتلونهم ثم يقتلون الأسارى أيضا، فيجوز أن يقول قائل: هذا الأسير مقتول بكل حال فحفظ جميع المسلمين أقرب إلى مقصود الشرع",
+              "quoteTranslation": "As for [a benefit] at the level of necessities, it is not far-fetched that a jurist's reasoning should lead to it, even if no specific source testifies to it. An example: unbelievers shield themselves with a group of Muslim captives. If we hold back from them, they will overrun us, conquer the abode of Islam and kill all the Muslims. If we shoot at the shield, we will kill a protected Muslim who has committed no sin, something for which the law has no precedent. If we hold back, we give the unbelievers power over all the Muslims; they will kill them and then kill the captives too. So someone may say: this captive will be killed in any case, and preserving all the Muslims is closer to the aim of the law."
+            },
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "volume": "1",
+              "page": "176",
+              "url": "https://shamela.ws/book/5459/174",
+              "quote": "فهذا مثال مصلحة غير مأخوذة بطريق القياس على أصل معين. وانقدح اعتبارها باعتبار ثلاثة أوصاف أنها ضرورة قطعية كلية",
+              "quoteTranslation": "This is an example of a benefit not reached by analogy on a specific source. Counting it became clear because of three features: it is a necessity, it is certain, and it is universal [it concerns the whole community]."
+            },
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "volume": "1",
+              "page": "177",
+              "url": "https://shamela.ws/book/5459/175",
+              "quote": "ونحن إنما نجوز ذلك عند القطع أو ظن قريب من القطع",
+              "quoteTranslation": "We allow it only where there is certainty, or a probability close to certainty."
+            },
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "volume": "1",
+              "page": "179",
+              "url": "https://shamela.ws/book/5459/177",
+              "quote": "فكل مصلحة لا ترجع إلى حفظ مقصود فهم من الكتاب والسنة والإجماع وكانت من المصالح الغريبة التي لا تلائم تصرفات الشرع فهي باطلة مطرحة، ومن صار إليها فقد شرع كما أن من استحسن فقد شرع ... وإذا فسرنا المصلحة بالمحافظة على مقصود الشرع فلا وجه للخلاف في اتباعها بل يجب القطع بكونها حجة",
+              "quoteTranslation": "Every benefit that does not go back to preserving an aim understood from the Book, the sunna and consensus, and is one of the strange benefits that do not fit the law's ways of acting, is void and discarded. Whoever adopts it has made himself a lawgiver, just as whoever rules by istihsan has made himself a lawgiver. ... If we interpret benefit as preserving the aim of the law, there is no reason to disagree about following it; rather, it must be held with certainty to be a proof."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver position.** Twelver legal theory rejects analogy itself, so the question of departing from analogy does not arise in the same way. Al-Tusi (d. 460 AH) states the rule at the start of his *al-'Udda*, and Ibn Idris (d. 598 AH) names istihsan among the methods that are void \"for us\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-udda",
+          "volume": "1",
+          "page": "8",
+          "url": "https://lib.eshia.ir/13087/1/8",
+          "quote": "وأما القياس والاجتهاد فعندنا أنهما ليسا بدليلين، بل محظور استعمالهما",
+          "quoteTranslation": "As for analogy and ijtihad, for us they are not proofs; using them is forbidden."
+        },
+        {
+          "kind": "book",
+          "book": "al-sarair",
+          "volume": "2",
+          "page": "170",
+          "url": "https://lib.eshia.ir/10023/2/170",
+          "quote": "ولا ترجيح بغير ذلك عند أصحابنا، والقياس والاستحسان والاجتهاد باطل عندنا، فلم يبق إلا استعمال القرعة، لإجماعهم على أن كل أمر مشكل فيه القرعة",
+          "quoteTranslation": "Our companions allow no other ground for preferring [one claim to the other]. Analogy, istihsan and ijtihad are void for us, so nothing is left but to cast lots, because of their consensus that every unclear matter is settled by lot."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** Al-Sarakhsi, al-Ghazali and al-Qarafi each accept ruling by a stronger proof against a weaker analogy, and all four Sunni authors quoted here reject ruling by mere personal taste. The disagreement is over which of the two the word *istihsan* names, and over how far a benefit with no specific text behind it may go. Al-Sarakhsi and al-Ghazali each say the other side's position, properly defined, is close to their own. Al-Qarafi says the same of the unrestricted benefit. The Twelver authors quoted here reject analogy itself, and Ibn Idris names istihsan among the void methods.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "volume": "1",
+          "page": "173",
+          "url": "https://shamela.ws/book/5459/171",
+          "quote": "التأويل الثالث: للاستحسان ذكره الكرخي وبعض أصحاب أبي حنيفة ممن عجز عن نصرة الاستحسان وقال: ليس هو عبارة عن قول بغير دليل بل هو بدليل ... وهذا مما لا ينكر، وإنما يرجع الاستنكار إلى اللفظ وتخصيص هذا النوع من الدليل بتسميته استحسانا من بين سائر الأدلة",
+          "quoteTranslation": "The third interpretation of istihsan was given by al-Karkhi and some of Abu Hanifa's followers who could not defend istihsan [in its other senses]. They said: it does not mean speaking without evidence; it is by evidence. ... This cannot be objected to. The objection comes down only to the word, and to singling out this kind of evidence among all the others by calling it istihsan."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "201",
+          "url": "https://shamela.ws/book/6301/572",
+          "quote": "فكذلك استعمال علمائنا عبارة القياس والاستحسان للتمييز بين الدليلين المتعارضين ... ثم استحسان العمل بأقوى الدليلين لا يكون من اتباع الهوى وشهوة النفس في شيء وقد قال الشافعي في نظائر هذا أستحب ذلك وأي فرق بين من يقول أستحسن كذا وبين من يقول أستحبه بل الاستحسان أفصح اللغتين",
+          "quoteTranslation": "Likewise our scholars use the expressions \"analogy\" and \"istihsan\" to tell apart two conflicting proofs. ... Judging it better to act on the stronger of two proofs has nothing to do with following whim and the desire of the soul. Al-Shafi'i says in similar cases, \"I consider that preferable (astahibbu)\". What difference is there between someone who says \"I judge this better (astahsinu)\" and someone who says \"I consider it preferable\"? Istihsan is in fact the more eloquent of the two expressions."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "volume": "1",
+          "page": "446",
+          "url": "https://shamela.ws/book/21813/444",
+          "quote": "قد تقدم أن المصلحة المرسلة في جميع المذاهب عند التحقيق لأنهم يقيسون ويفرقون بالمناسبات ولا يطلبون شاهدا بالاعتبار ولا نعني بالمصلحة المرسلة إلا ذلك ومما يؤكد العمل بالمصلحة المرسلة أن الصحابة رضوان الله عليهم عملوا أمورا لمطلق المصلحة لا لتقدم شاهد بالاعتبار نحو كتابة المصحف ولم يتقدم فيه أمر ولا نظير، وولاية العهد من أبي بكر لعمر رضي الله عنهما ولم يتقدم فيها أمر ولا نظير",
+          "quoteTranslation": "It was said above that the unrestricted benefit is, on close inspection, found in all the schools, because they draw analogies and make distinctions on the basis of suitability, without asking for a text that testifies the benefit counts; and that is all we mean by the unrestricted benefit. What confirms acting on it is that the Companions did things for benefit alone, not because a text testifying for it came first: such as writing the Quran into a single copy, for which there was neither a command nor a precedent, and Abu Bakr's appointment of 'Umar as his successor, for which there was neither a command nor a precedent."
+        },
+        {
+          "kind": "book",
+          "book": "al-sarair",
+          "volume": "2",
+          "page": "170",
+          "url": "https://lib.eshia.ir/10023/2/170",
+          "quote": "ولا ترجيح بغير ذلك عند أصحابنا، والقياس والاستحسان والاجتهاد باطل عندنا، فلم يبق إلا استعمال القرعة، لإجماعهم على أن كل أمر مشكل فيه القرعة",
+          "quoteTranslation": "Our companions allow no other ground for preferring [one claim to the other]. Analogy, istihsan and ijtihad are void for us, so nothing is left but to cast lots, because of their consensus that every unclear matter is settled by lot."
+        }
+      ]
     }
   ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The Hanbali view (e.g. Ibn Qudama's Rawdat al-Nazir) is not quoted.",
+      "Al-Shafi'i's \"whoever rules by istihsan has made himself a lawgiver\" is quoted as al-Ghazali attributes it; the wording is not found in al-Risala, which has \"istihsan is nothing but taking one's pleasure\".",
+      "Al-Sarakhsi's anonymous critic (\"one jurist ... in a book of his\") is not identified in the text; he is not assumed to be al-Shafi'i.",
+      "Al-Qarafi's charge that al-Juwayni (al-Ghiyathi) and al-Ghazali (Shifa' al-Ghalil) used unrestricted benefit is reported as his claim; their own books are not quoted for it.",
+      "No Twelver passage on al-maslaha al-mursala was found: al-Tusi's al-'Udda and al-Murtada's al-Dhari'a were scanned in full on lib.eshia.ir, and neither treats it as a legal source. Neither discusses istihsan by name either; Ibn Idris's sentence comes from a section on conflicting evidence in a lawsuit.",
+      "Al-Qarafi's edition (and its OpenITI copy) prints \"وليس كذلكن\", an evident slip for \"كذلك\"; it is quoted as printed.",
+      "Al-Tusi and Ibn Idris are quoted from lib.eshia.ir pages read from the owner's PC; there is no OpenITI copy to check them against.",
+      "Zaydi, Isma'ili and Ibadi views are not covered."
+    ]
+  },
+  "terms": [
+    "qiyas",
+    "istihsan",
+    "maslaha"
+  ]
 }
