@@ -7,6 +7,9 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### Build
+- The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
+
 ### App
 - New "About this app" page in Settings: how the lessons are written, how to report a
   correction, and the licence.

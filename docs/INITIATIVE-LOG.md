@@ -6,6 +6,11 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Build: cache Gradle downloads
+- Two APK builds failed tonight because Maven Central answered "429 Too Many Requests"
+  while Gradle downloaded its plugins. The build now caches Gradle downloads
+  (`cache: gradle` in setup-java), so later builds reuse them instead of fetching again.
+
 ### Audit fixes (FIXES.md from the audit thread, PR #10)
 Each entry names the audit item it closes.
 
