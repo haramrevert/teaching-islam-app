@@ -4,16 +4,335 @@
   "section": "hadith-collections",
   "module": "basics",
   "order": 1,
-  "stage": "sources",
   "title": "Hadith, sunna and athar",
-  "summary": "Part of “What a hadith is” in Hadith collections.",
+  "summary": "What hadith, khabar, athar and sunna mean in the Sunni and Twelver handbooks, and why the Twelvers' narrow sense of hadith includes the imams.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Four words come up all the time when people talk about the Prophet's teaching outside the Quran: **hadith**, **khabar**, **athar** and **sunna**. They overlap, the classical scholars used them in more than one way, and Sunni and Shia scholars draw some of the lines differently. This lesson sets out the definitions from each side's own handbooks."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَدِيث",
+        "transliteration": "ḥadīth",
+        "translation": "a report; in the technical sense, a report of the words, deeds or approvals of the Prophet (and, for the Twelvers, of the imams)"
+      },
+      "terms": [
+        "hadith"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خَبَر",
+        "transliteration": "khabar",
+        "translation": "a report, a piece of news"
+      },
+      "terms": [
+        "khabar"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَثَر",
+        "transliteration": "athar",
+        "translation": "a trace; a transmitted report, often one from a Companion"
+      },
+      "terms": [
+        "athar"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سُنَّة",
+        "transliteration": "sunna",
+        "translation": "an established practice; in the technical sense, the words, deeds and tacit approvals of the Prophet (for the Twelvers, alongside the sayings of the imams)"
+      },
+      "terms": [
+        "sunna"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Hadith in the Sunni handbooks**\n\nAl-Suyuti (d. 911 AH) wrote *Tadrib al-Rawi*, a commentary on al-Nawawi's handbook of hadith terms. He quotes Ibn Hajar's narrow definition:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "29",
+          "url": "https://shamela.ws/book/9329/7",
+          "quote": "وقال شيخ الإسلام ابن حجر في شرح البخاري: المراد بالحديث في عرف الشرع: ما يضاف إلى النبي صلى الله عليه وسلم",
+          "quoteTranslation": "Ibn Hajar said in his commentary on al-Bukhari: what is meant by hadith in the usage of the Law is what is attributed to the Prophet (God bless him and grant him peace)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "And a broader one from al-Tibi:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "29",
+          "url": "https://shamela.ws/book/9329/7",
+          "quote": "وقال الطيبي: الحديث أعم من أن يكون قول النبي صلى الله عليه وسلم والصحابي والتابعي وفعلهم وتقريرهم",
+          "quoteTranslation": "Al-Tibi said: hadith is broader: it covers the words of the Prophet (God bless him and grant him peace), of a Companion and of a Successor, and their deeds and tacit approvals."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He also quotes Ibn Hajar on the related word **khabar**:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "29",
+          "url": "https://shamela.ws/book/9329/7",
+          "quote": "وقال شيخ الإسلام في شرح النخبة: الخبر عند علماء الفن مرادف للحديث، فيطلقان على المرفوع وعلى الموقوف والمقطوع. وقيل: الحديث ما جاء عن النبي صلى الله عليه وسلم، والخبر ما جاء عن غيره، ومن ثم قيل لمن يشتغل بالسنة: محدث، وبالتواريخ ونحوها أخباري",
+          "quoteTranslation": "Ibn Hajar said in his commentary on *al-Nukhba*: for the specialists, khabar (report) means the same as hadith, and both are used for reports traced to the Prophet (marfu'), to a Companion (mawquf) and to a Successor (maqtu'). It has also been said that hadith is what comes from the Prophet and khabar what comes from others; this is why someone who works on the sunna is called a muhaddith, and someone who works on histories and the like an akhbari."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The three technical terms in that quote describe **whose** words a report ends with. Al-Nawawi defines them in his handbook:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "202",
+          "url": "https://shamela.ws/book/9329/180",
+          "quote": "المرفوع: وهو ما أضيف إلى النبي صلى الله عليه وسلم خاصة لا يقع مطلقه على غيره متصلا كان أو منقطعا",
+          "quoteTranslation": "Marfu' (raised): what is attributed to the Prophet (God bless him and grant him peace) in particular. Used without qualification, the word applies to nothing else, whether the chain is connected or broken."
+        },
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "202",
+          "url": "https://shamela.ws/book/9329/180",
+          "quote": "الموقوف: وهو المروي عن الصحابة قولا لهم أو فعلا أو نحوه متصلا كان أو منقطعا",
+          "quoteTranslation": "Mawquf (stopped): what is reported from the Companions, a saying or deed of theirs or the like, whether the chain is connected or broken."
+        },
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "218",
+          "url": "https://shamela.ws/book/9329/196",
+          "quote": "المقطوع: وجمعه: المقاطع والمقاطيع، وهو الموقوف على التابعي قولا له، أو فعلا",
+          "quoteTranslation": "Maqtu' (cut off), plural maqati' and maqati'i: what stops at a Successor, a saying or deed of his."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then explains the word **athar**:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "202",
+          "url": "https://shamela.ws/book/9329/180",
+          "quote": "وعند فقهاء خراسان تسمية الموقوف بالأثر والمرفوع بالخبر. وعند المحدثين كل هذا يسمى أثرا",
+          "quoteTranslation": "The jurists of Khurasan call the mawquf an athar and the marfu' a khabar. For the hadith scholars, all of this is called athar."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Hadith in the Twelver Shia handbooks**\n\nAl-Shahid al-Thani (d. 965 AH) wrote one of the standard Twelver handbooks of hadith terms, *al-Ri'aya fi 'Ilm al-Diraya*. His broad definition adds a figure the Sunni handbooks do not have, the **imam**:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "50",
+          "url": "https://lib.eshia.ir/10982/1/50",
+          "quote": "وهو: أي الخبر المرادف للحديث.، أعم من أن يكون: قول الرسول (صلى الله عليه وآله) والإمام (ع)، والصحابي، والتابعي، وغيرهم من العلماء والصلحاء ونحوهم.، و في معناه: فعلهم وتقريرهم. هذا، هو الأشهر في الاستعمال، والأوفق لعموم معناه اللغوي",
+          "quoteTranslation": "It, that is, the khabar, which means the same as hadith, is broader: it covers the words of the Messenger (God bless him and his family) and of the imam (peace be upon him), of a Companion, of a Successor, and of others such as scholars and pious people; and in the same category, their deeds and tacit approvals. This is the most common usage, and the one that best fits the general meaning of the word in the language."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then gives the narrower usage, in which hadith means a report from the one protected from error (al-ma'sum): for the Twelvers, the Prophet and the imams:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "50",
+          "url": "https://lib.eshia.ir/10982/1/50",
+          "quote": "وقد يخص الثاني وهو الحديث : بما جاء عن المعصوم.، من النبي، والامام. ويخص الأول: وهو الخبر، بما جاء عن غيره. ومن ثم، قيل لمن يشتغل بالتواريخ وما شاكلها: الاخباري: ولمن يشتغل بالسنة النبوية: المحدث.، وما جاء عن الامام عندنا.، في معناه",
+          "quoteTranslation": "Sometimes the second, hadith, is restricted to what comes from the one who is protected from error (al-ma'sum), that is, the Prophet and the imam, and the first, khabar, to what comes from others. This is why someone who works on histories and the like is called an akhbari, and someone who works on the Prophet's sunna a muhaddith; and for us [the Imamis], what comes from the imam falls in the same category."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "And on athar:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "50-51",
+          "url": "https://lib.eshia.ir/10982/1/50",
+          "quote": "والأثر: أعم منهما مطلقا \".، فيقال لكل منهما: أثر، بأي معنى اعتبر. وقيل إن الأثر مساو للخبر. وقيل: الأثر ما جاء عن الصحابي، والحديث ما جاء عن النبي، والخبر أعم منهما والأعرف: ما اخترناه",
+          "quoteTranslation": "Athar is broader than both without restriction: each of them can be called an athar, in whichever sense it is taken. It has been said that athar is equivalent to khabar. It has also been said that athar is what comes from a Companion, hadith what comes from the Prophet, and khabar is broader than both. The better-known view is the one we have chosen."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْمَعْصُوم",
+        "transliteration": "al-maʿṣūm",
+        "translation": "the one protected from error and sin; in al-Shahid al-Thani's words, the Prophet and the imam"
+      },
+      "terms": [
+        "masum"
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "So both sides use the same words with a similar range, from narrow to broad. The difference is who stands at the end of a report in the narrow sense: for the Sunni handbooks, the Prophet alone; for the Twelver handbooks, the Prophet and the imams. The two sides also weight the senses differently: Ibn Hajar gives the narrow sense as the usage of the Law, while al-Shahid al-Thani prefers the broad sense and gives the narrow one as a usage some have (\"sometimes\")."
+    },
+    {
+      "type": "text",
+      "markdown": "**Sunna**\n\nIn legal theory (usul al-fiqh) the sunna is the second source of law after the Quran. Al-Shawkani (d. 1250 AH) gives the technical definition and three ways the word is used:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "irshad-al-fuhul",
+          "volume": "1",
+          "page": "95",
+          "url": "https://shamela.ws/book/11437/109",
+          "quote": "وأما معناها شرعا: أي: في اصطلاح أهل الشرع فهي: قول النبي صلى الله عليه وسلم وفعله وتقريره، وتطلق بالمعنى العام على الواجب وغيره في عرف أهل اللغة والحديث، وأما في عرف أهل الفقه فإنما يطلقونها على ما ليس بواجب، وتطلق على ما يقابل البدعة كقولهم: فلان من أهل السنة",
+          "quoteTranslation": "As for its meaning in the Law, that is, in the technical usage of its scholars: it is the Prophet's words, deeds and tacit approvals (God bless him and grant him peace). In the usage of the linguists and the hadith scholars it is used in a general sense, for what is obligatory and what is not. In the usage of the jurists, it is used only for what is not obligatory. And it is used for the opposite of innovation (bid'a), as when people say: so-and-so is one of the people of the sunna."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "For Twelver legal theory, the sayings of the imams stand beside the Prophet's sunna. Al-Shaykh al-Mufid (d. 413 AH) opens his short work on legal theory, as abridged by al-Karajuki, with three roots of the law:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tadhkira-bi-usul-al-fiqh",
+          "page": "28",
+          "url": "https://lib.eshia.ir/13004/1/28",
+          "quote": "إعلم أن أصول الأحكام الشرعية ثلاثة أشياء: كتاب الله سبحانه، وسنة نبيه صلى الله عليه وآله، وأقوال الأئمة الطاهرين من بعده صلوات الله عليهم وسلامه",
+          "quoteTranslation": "Know that the roots of the rulings of the Law are three things: the Book of God, the Sunna of His Prophet, and the sayings of the pure imams after him."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Whose words and deeds does a hadith report, in the narrow sense?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "The Prophet's. Reports from Companions and Successors are also called hadith or athar in the broader usage, but are marked as mawquf or maqtu'.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "29",
+              "url": "https://shamela.ws/book/9329/7",
+              "quote": "وقال شيخ الإسلام ابن حجر في شرح البخاري: المراد بالحديث في عرف الشرع: ما يضاف إلى النبي صلى الله عليه وسلم",
+              "quoteTranslation": "Ibn Hajar said in his commentary on al-Bukhari: what is meant by hadith in the usage of the Law is what is attributed to the Prophet (God bless him and grant him peace)."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "202",
+              "url": "https://shamela.ws/book/9329/180",
+              "quote": "المرفوع: وهو ما أضيف إلى النبي صلى الله عليه وسلم خاصة لا يقع مطلقه على غيره متصلا كان أو منقطعا",
+              "quoteTranslation": "Marfu' (raised): what is attributed to the Prophet (God bless him and grant him peace) in particular. Used without qualification, the word applies to nothing else, whether the chain is connected or broken."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "202",
+              "url": "https://shamela.ws/book/9329/180",
+              "quote": "الموقوف: وهو المروي عن الصحابة قولا لهم أو فعلا أو نحوه متصلا كان أو منقطعا",
+              "quoteTranslation": "Mawquf (stopped): what is reported from the Companions, a saying or deed of theirs or the like, whether the chain is connected or broken."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "218",
+              "url": "https://shamela.ws/book/9329/196",
+              "quote": "المقطوع: وجمعه: المقاطع والمقاطيع، وهو الموقوف على التابعي قولا له، أو فعلا",
+              "quoteTranslation": "Maqtu' (cut off), plural maqati' and maqati'i: what stops at a Successor, a saying or deed of his."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "Those of the ma'sum: the Prophet and the imams. Reports from others are khabar or athar.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "page": "50",
+              "url": "https://lib.eshia.ir/10982/1/50",
+              "quote": "وقد يخص الثاني وهو الحديث : بما جاء عن المعصوم.، من النبي، والامام. ويخص الأول: وهو الخبر، بما جاء عن غيره. ومن ثم، قيل لمن يشتغل بالتواريخ وما شاكلها: الاخباري: ولمن يشتغل بالسنة النبوية: المحدث.، وما جاء عن الامام عندنا.، في معناه",
+              "quoteTranslation": "Sometimes the second, hadith, is restricted to what comes from the one who is protected from error (al-ma'sum), that is, the Prophet and the imam, and the first, khabar, to what comes from others. This is why someone who works on histories and the like is called an akhbari, and someone who works on the Prophet's sunna a muhaddith; and for us [the Imamis], what comes from the imam falls in the same category."
+            },
+            {
+              "kind": "book",
+              "book": "al-tadhkira-bi-usul-al-fiqh",
+              "page": "28",
+              "url": "https://lib.eshia.ir/13004/1/28",
+              "quote": "إعلم أن أصول الأحكام الشرعية ثلاثة أشياء: كتاب الله سبحانه، وسنة نبيه صلى الله عليه وآله، وأقوال الأئمة الطاهرين من بعده صلوات الله عليهم وسلامه",
+              "quoteTranslation": "Know that the roots of the rulings of the Law are three things: the Book of God, the Sunna of His Prophet, and the sayings of the pure imams after him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The next lessons in this section look at the great collections themselves: the Six Books for Sunnis and the Four Books for Twelvers."
     }
   ],
+  "terms": [
+    "hadith",
+    "khabar",
+    "athar",
+    "sunna",
+    "masum"
+  ],
   "review": {
-    "status": "placeholder"
-  }
+    "status": "sourced",
+    "updated": "2026-12-11",
+    "openIssues": [
+      "The opening paragraph and the statement that the sunna is the second source of law after the Quran are overview sentences without a source yet.",
+      "Add the Zaydi and Ibadi usage of these terms."
+    ]
+  },
+  "stage": "sources"
 }

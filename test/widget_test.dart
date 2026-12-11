@@ -408,6 +408,7 @@ void main() {
       ),
     ));
     expect(find.textContaining('Open page · sunnah.com'), findsOneWidget);
+    expect(find.textContaining('Collection accepted by').evaluate().length, lessThanOrEqualTo(1));
   });
 
   testWidgets('lesson text shows italics, bold and headings without markdown marks', (tester) async {
