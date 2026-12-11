@@ -486,6 +486,58 @@ void main() {
     });
   });
 
+  group('quran data from MASAQ', () {
+    // The real files in assets/quran/, built by tool/build_quran.py.
+    final bundle = _FileBundle();
+
+    test('every verse is there', () async {
+      final data = QuranData(bundle: bundle);
+      expect(await data.verse('1:1'), startsWith('بِسْمِ'));
+      expect(await data.verse('114:6'), isNotNull);
+      final lines = File('assets/quran/verses.tsv').readAsLinesSync();
+      expect(lines.where((l) => l.isNotEmpty).length, 6236);
+    });
+
+    test('hand-checked roots have the expected counts', () async {
+      final data = QuranData(bundle: bundle);
+      expect(data.source, isEmpty);
+      // Counts that match the Quranic Arabic Corpus for the same roots.
+      for (final (root, n) in [('رسل', 513), ('كفر', 525), ('عمل', 360)]) {
+        expect((await data.root(root))!.occurrences.length, n, reason: root);
+      }
+      expect(data.source, contains('MASAQ'));
+      expect(data.source, contains('CC BY 4.0'));
+    });
+
+    test(
+      'every glossary term with a root points at a root in the data',
+      () async {
+        final data = QuranData(bundle: bundle);
+        Map<String, dynamic> read(String path) =>
+            jsonDecode(File(path).readAsStringSync()) as Map<String, dynamic>;
+        final terms =
+            read('assets/quran/term_roots.json')['roots']
+                as Map<String, dynamic>;
+        final ids = {
+          for (final t in read('assets/content/terms.json')['terms'] as List)
+            (t as Map)['id'],
+        };
+        for (final MapEntry(:key, :value) in terms.entries) {
+          expect(ids, contains(key));
+          final r = await data.root(value as String);
+          expect(r, isNotNull, reason: key);
+          expect(r!.meaning, isNotNull, reason: key);
+        }
+        expect(await data.rootOfTerm('sunna'), 'سنن');
+        final sunna = (await data.root('سنن'))!;
+        expect(sunna.forms.first.transliteration, 'sunna');
+        expect(sunna.occurrences.length, 19);
+        // qiyas is not a Quranic word: its root has a meaning but no verses.
+        expect((await data.root('قيس'))!.occurrences, isEmpty);
+      },
+    );
+  });
+
   group('search', () {
     test('spellings of one word fold to the same key', () {
       expect(fold('wudhu'), fold('wudu'));
@@ -545,6 +597,24 @@ void main() {
 }
 
 /// Serves the given text files, and an asset manifest that lists them.
+class _FileBundle extends CachingAssetBundle {
+  @override
+  Future<ByteData> load(String key) async {
+    if (key == 'AssetManifest.bin') {
+      final manifest = {
+        for (final f in Directory('assets').listSync(recursive: true))
+          if (f is File)
+            f.path: [
+              <String, Object>{'asset': f.path},
+            ],
+      };
+      return const StandardMessageCodec().encodeMessage(manifest)!;
+    }
+    final bytes = File(key).readAsBytesSync();
+    return ByteData.sublistView(bytes);
+  }
+}
+
 class _FakeBundle extends CachingAssetBundle {
   _FakeBundle(this.files);
 
