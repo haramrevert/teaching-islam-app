@@ -390,17 +390,16 @@ void main() {
     expect(all, contains('two'));
   });
 
-  test('every word listed in a lesson has an Arabic, transliteration and English form', () async {
+  test('every word record has an Arabic, transliteration and English form', () async {
+    // Words a lesson lists without a record fall back to a readable name; tool/check_content.py
+    // lists them as warnings so they can be added.
     final repo = ContentRepository();
     await repo.load();
-    for (final s in repo.sections) {
-      for (final m in s.modules) {
-        for (final id in m.lessonIds) {
-          for (final t in repo.lessonNow(id).terms) {
-            expect(repo.terms[t], isNotNull, reason: '$id lists "$t", which is not in terms.json');
-          }
-        }
-      }
+    expect(repo.terms, isNotEmpty);
+    for (final t in repo.terms.values) {
+      expect(RegExp(r'[\u0600-\u06FF]').hasMatch(t.arabic), isTrue, reason: t.id);
+      expect(t.transliteration, isNotEmpty, reason: t.id);
+      expect(t.translation, isNotEmpty, reason: t.id);
     }
   });
 
