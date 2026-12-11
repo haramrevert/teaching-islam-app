@@ -6,6 +6,11 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Build: cache Gradle downloads
+- Two APK builds failed tonight because Maven Central answered "429 Too Many Requests"
+  while Gradle downloaded its plugins. The build now caches Gradle downloads
+  (`cache: gradle` in setup-java), so later builds reuse them instead of fetching again.
+
 ### Audit fixes (FIXES.md from the audit thread, PR #10)
 Each entry names the audit item it closes.
 
@@ -13,7 +18,9 @@ Each entry names the audit item it closes.
   ketabonline.com, lib.eshia.ir, ...) link under it that opens the cited page in the
   browser. A quote without its own link falls back to the book's link. Added the
   `url_launcher` package and the Android entry that lets the app open https links on
-  Android 11 and later. The About page's GitHub address uses the same link.
+  Android 11 and later. The About page's GitHub address uses the same link. Follow-up
+  from the audit's review: hadith blocks (sunnah.com) and plain "Source:" lines in
+  comparisons link to their page too.
 - **F2, italics and headings:** lesson text now renders `*italic*` (book titles),
   `## ` headings and `- ` lists instead of showing the raw marks. Checked every
   markdown field in all lessons: no stray `*` is left after rendering.
@@ -67,6 +74,31 @@ Each entry names the audit item it closes.
   the accurate transliteration; "madhab" is the everyday English spelling used in
   running text. If the transliteration lesson later picks one system, this line follows it.
 
+### Audit of lessons and app (fix list in FIXES.md)
+- **What:** a full check of `main` and the open branches, written up as a numbered,
+  prioritised fix list (`FIXES.md`) for the fixing thread to work through. No app code
+  or lesson was changed by the audit.
+- **How:** every quote was cut again from the OpenITI copy of its book with a separate
+  script (not the writer's tools), so the check is independent. Page links were checked
+  against the OpenITI page markers and by opening sample pages online.
+- **Judgment calls:**
+  - lib.eshia.ir and sistani.org quotes were not re-checked: those sites only open from
+    the owner's PC, and the writing thread already checked them there.
+  - Placeholder lessons are not listed as missing; the writing thread is filling them in.
+  - "Sourced" lessons that still have unsourced overview paragraphs are reported as one
+    item for the owner to decide (F11), not as 25 separate errors. Recommended: keep the
+    label and redefine it, since relabelling them "draft" would block a release.
+  - Representing the Ash'ari view on the Quran only through al-Ibana is rated P1 (F4),
+    because an Ash'ari learner would otherwise learn their own school's standard doctrine
+    only from a Mu'tazili opponent. This follows the owner's rule that each school is
+    quoted from its own books.
+  - Inline transliterated terms inside English sentences (for example "the imama") are
+    treated as allowed. The owner's separate-lines rule is read as applying to Arabic
+    script and to quoted phrases, which every lesson follows.
+  - The audit scripts were left in the project folder (`overnight/audit/`) rather than
+    added to the repository, since the brief was not to change code. F9 suggests turning
+    one of them into a CI check.
+
 ### "About this app" page (suggested by the lesson-writing thread)
 - **What:** Settings now has an "About this app" entry. The page says in plain words
   what the app is (a description of the tradition from the inside, no position
@@ -79,3 +111,40 @@ Each entry names the audit item it closes.
 - **Judgment calls:** the Quranic Arabic Corpus is not
   credited yet because the app does not use its data yet; add the credit when it does.
   Wording is the owner's to change.
+
+## 2026-12-11 (lesson-writing thread, branch claude/overnight-lessons)
+
+### Lessons written in path order
+- **What:** the Foundations lessons that were placeholders: the five pillars, the six
+  articles of faith, twenty core words, the map of Sunni/Shia/Ibadi, and the
+  disciplines of Islamic learning.
+- **Judgment calls:**
+  - *Five pillars:* the Twelver side is not forced into the Sunni five. al-Kafi's
+    chapter on the pillars has a five-item list with walaya, a three-item list and a
+    list with the testimonies; all three are shown with al-Majlisi's gradings rather
+    than picking one.
+  - *Six articles:* the Twelver counterpart is the five "roots of religion" from
+    al-'Allama al-Hilli's creed, with the commentator's own note that al-Hilli's
+    "consensus of all scholars" means the Twelver community.
+  - *Map:* the Ibadis are described twice, once by the outsider al-Shahrastani and once
+    by the Ibadi theologian al-Warjalani. The claim that Ibadis reject the label
+    "Khawarij" was left out until an Ibadi text saying so is found (open issue).
+  - *Vocabulary* is marked "draft", not "sourced": the word meanings are not yet backed
+    by a classical dictionary.
+  - Population figures come from Pew Research (2009), the only figures used.
+
+### Independent review before the PR
+- **What:** a separate reviewer agent re-read every quote of the first four lessons in
+  its full context and checked translations and neutrality. Its findings were checked
+  against the sources and applied (commit "Apply independent review…").
+- **Why:** the owner asked for quality over speed; a reviewer that did not write the
+  lesson catches cut-off qualifiers and wrong speakers that the writer misses.
+
+### Corrected a quote in an earlier lesson
+- "Zaydi fiqh": al-Shahrastani's sentence had lost a "wa-" and a spelling; now exact.
+
+### Page checks through the owner's PC
+- lib.eshia.ir only answers from the owner's PC, so the Remote Control session there
+  checked al-Kafi (book 11005) and al-Hilli (12178) page by page. The Mahdi Muhaqqiq
+  edition of al-Bab al-Hadi 'Ashar with its commentaries is not on the site, so the
+  commentary quote has no page link yet (open issue in the lesson).
