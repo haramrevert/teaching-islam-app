@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "How the prayer is performed, school by school" (Fiqh, prayer): the outline of the prayer and the visible
+  differences (hands, basmala, amin, raising the hands at the bowing, what the forehead may rest on) in the four Sunni
+  schools and Ja'fari fiqh, each from its own manual. Added to My path after the five daily prayers.
 - New lesson "Sharia, fiqh and fatwa: who decides?" (Foundations, new module): what fiqh is, who may give a fatwa,
   whether and whom a layperson must follow, and whether disagreeing jurists can all be right, from al-Ghazali,
   Ibn Qudama, al-Qarafi, Ibn Hazm, al-Hilli and al-Sistani. Added to My path after the map of disciplines.
