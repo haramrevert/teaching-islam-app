@@ -7,6 +7,8 @@ import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
 import 'features/reading/reading_prefs.dart';
+import 'features/search/search_index.dart';
+import 'features/search/search_screen.dart';
 import 'features/review/review_store.dart';
 import 'features/review/review_widgets.dart';
 import 'screens/explore_screen.dart';
@@ -24,11 +26,12 @@ Future<void> main() async {
   await Future.wait([content.load(), track.load(), reading.load(), review.load()]);
   final bank = QuestionBank(content);
   final grids = GridBank();
-  await Future.wait([bank.load(), grids.load()]);
+  final search = SearchIndex(content);
+  await Future.wait([bank.load(), grids.load(), search.load()]);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
   runApp(TeachingIslamApp(
-      content: content, track: track, reading: reading, review: review, bank: bank, grids: grids));
+      content: content, track: track, reading: reading, review: review, bank: bank, grids: grids, search: search));
 }
 
 class TeachingIslamApp extends StatefulWidget {
@@ -39,7 +42,8 @@ class TeachingIslamApp extends StatefulWidget {
       this.reading,
       this.review,
       this.bank,
-      this.grids});
+      this.grids,
+      this.search});
 
   final ContentRepository content;
   final Track track;
@@ -50,6 +54,7 @@ class TeachingIslamApp extends StatefulWidget {
   final ReviewStore? review;
   final QuestionBank? bank;
   final GridBank? grids;
+  final SearchIndex? search;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -61,6 +66,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
   final QuranData _quran = QuranData();
+  late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
   @override
   Widget build(BuildContext context) {
@@ -96,7 +102,10 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
               bank: _bank,
               child: GridScope(
                 bank: _grids,
-                child: QuranScope(data: _quran, child: app),
+                child: QuranScope(
+                  data: _quran,
+                  child: SearchScope(index: _search, child: app),
+                ),
               ),
             ),
           ),
@@ -141,6 +150,12 @@ class _AppShellState extends State<AppShell> {
         title: Text(_tab == 0 ? 'My path' : 'Explore',
             style: const TextStyle(fontWeight: FontWeight.w700)),
         actions: [
+          IconButton(
+            tooltip: 'Search',
+            icon: const Icon(Icons.search),
+            onPressed: () => Navigator.of(context)
+                .push(MaterialPageRoute<void>(builder: (_) => const SearchScreen())),
+          ),
           IconButton(
             tooltip: 'Settings',
             icon: const Icon(Icons.settings_outlined),

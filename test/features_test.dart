@@ -13,6 +13,7 @@ import 'package:teaching_islam/features/quran/quran_data.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
+import 'package:teaching_islam/features/search/search_index.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/state/track.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
@@ -321,6 +322,28 @@ void main() {
       expect(find.text('31'), findsOneWidget);
       expect(find.text('ṭahhara'), findsOneWidget);
       expect(find.text('be clean, be pure'), findsOneWidget);
+    });
+  });
+
+  group('search', () {
+    test('spellings of one word fold to the same key', () {
+      expect(fold('wudhu'), fold('wudu'));
+      expect(fold('wuḍūʾ'), fold('wudu'));
+      expect(fold('Wudoo'), fold('wudu'));
+      expect(fold('وُضُوء'), fold('وضوء'));
+      expect(fold('الصلاة'), fold('الصلاه'));
+    });
+
+    test('finds the wudu lesson under several spellings', () async {
+      final content = ContentRepository();
+      await content.load();
+      final index = SearchIndex(content);
+      await index.load();
+      for (final q in ['wudhu', 'wuḍūʾ', 'wudu breaks', 'وضوء']) {
+        final ids = index.search(q).map((h) => h.id).toList();
+        expect(ids, contains('fiqh.purity.1'), reason: q);
+      }
+      expect(index.search('zzzqqq'), isEmpty);
     });
   });
 }
