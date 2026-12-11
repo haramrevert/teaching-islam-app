@@ -1,7 +1,11 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/practice/practice_screen.dart';
+import 'features/practice/question.dart';
 import 'features/reading/reading_prefs.dart';
+import 'features/review/review_store.dart';
+import 'features/review/review_widgets.dart';
 import 'screens/explore_screen.dart';
 import 'screens/onboarding_screen.dart';
 import 'screens/roadmap_screen.dart';
@@ -13,46 +17,69 @@ Future<void> main() async {
   final content = ContentRepository();
   final track = Track();
   final reading = ReadingPrefs();
-  await Future.wait([content.load(), track.load(), reading.load()]);
-  runApp(TeachingIslamApp(content: content, track: track, reading: reading));
+  final review = ReviewStore();
+  await Future.wait([content.load(), track.load(), reading.load(), review.load()]);
+  final bank = QuestionBank(content);
+  await bank.load();
+  final sync = ReviewSync(track: track, bank: bank, store: review);
+  await sync.sync();
+  runApp(TeachingIslamApp(
+      content: content, track: track, reading: reading, review: review, bank: bank));
 }
 
-class TeachingIslamApp extends StatelessWidget {
-  const TeachingIslamApp({super.key, required this.content, required this.track, this.reading});
+class TeachingIslamApp extends StatefulWidget {
+  const TeachingIslamApp(
+      {super.key, required this.content, required this.track, this.reading, this.review, this.bank});
 
   final ContentRepository content;
   final Track track;
 
-  /// Reading preferences; tests may leave this out and get the defaults.
+  /// Reading preferences, review memory and questions. Tests may leave these out and
+  /// get empty ones.
   final ReadingPrefs? reading;
+  final ReviewStore? review;
+  final QuestionBank? bank;
+
+  @override
+  State<TeachingIslamApp> createState() => _TeachingIslamAppState();
+}
+
+class _TeachingIslamAppState extends State<TeachingIslamApp> {
+  late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
+  late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
 
   @override
   Widget build(BuildContext context) {
+    final app = MaterialApp(
+      builder: (context, child) {
+        final scale = ReadingScope.of(context).textScale;
+        if (scale == null) return child!;
+        return MediaQuery(
+          data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(scale)),
+          child: child!,
+        );
+      },
+      title: 'Learn Islam',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF475569),
+          surface: const Color(0xFFF8FAFC),
+        ),
+        scaffoldBackgroundColor: const Color(0xFFF8FAFC),
+      ),
+      home: const AppShell(),
+    );
     return ContentScope(
-      content: content,
+      content: widget.content,
       child: TrackScope(
-        track: track,
+        track: widget.track,
         child: ReadingScope(
-          prefs: reading ?? ReadingPrefs(),
-          child: MaterialApp(
-            builder: (context, child) {
-              final scale = ReadingScope.of(context).textScale;
-              if (scale == null) return child!;
-              return MediaQuery(
-                data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(scale)),
-                child: child!,
-              );
-            },
-            title: 'Learn Islam',
-            debugShowCheckedModeBanner: false,
-            theme: ThemeData(
-              colorScheme: ColorScheme.fromSeed(
-                seedColor: const Color(0xFF475569),
-                surface: const Color(0xFFF8FAFC),
-              ),
-              scaffoldBackgroundColor: const Color(0xFFF8FAFC),
-            ),
-            home: const AppShell(),
+          prefs: _reading,
+          child: ReviewScope(
+            store: _review,
+            child: BankScope(bank: _bank, child: app),
           ),
         ),
       ),

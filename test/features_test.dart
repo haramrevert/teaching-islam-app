@@ -2,7 +2,16 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
+import 'package:teaching_islam/features/review/review_store.dart';
+import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/state/track.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
 import 'package:teaching_islam/widgets/blocks.dart';
 
@@ -64,6 +73,135 @@ void main() {
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
       await tester.pump();
       expect(find.text('Text size'), findsOneWidget);
+    });
+  });
+
+  group('check yourself', () {
+    test('every hand-written question file is well formed and points at a real quote', () async {
+      final repo = ContentRepository();
+      await repo.load();
+      final dir = Directory('assets/content/checks');
+      final files = dir.listSync().whereType<File>().toList();
+      expect(files, isNotEmpty);
+      for (final f in files) {
+        final json = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+        final lessonId = json['lesson'] as String;
+        expect(f.uri.pathSegments.last, '$lessonId.json');
+        final lesson = await repo.lesson(lessonId);
+        final ids = <String>{};
+        for (final raw in (json['questions'] as List).cast<Map<String, dynamic>>()) {
+          final q = Question.fromJson(lessonId, raw);
+          expect(ids.add(q.id), isTrue, reason: 'duplicate ${q.id}');
+          expect(q.options.length, greaterThanOrEqualTo(2), reason: q.id);
+          expect(q.options.toSet().length, q.options.length, reason: '${q.id} repeats an option');
+          expect(q.answers, isNotEmpty, reason: q.id);
+          expect(q.answers.every((a) => a >= 0 && a < q.options.length), isTrue, reason: q.id);
+          expect(q.multiple, q.answers.length > 1, reason: '${q.id}: "multiple" must match the answers');
+          expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
+          if (raw['ref'] != null) {
+            final c = q.ref!.citationIn(lesson);
+            expect(c, isNotNull, reason: '${q.id} points at nothing');
+            expect(c!['quote'] ?? c['url'], isNotNull, reason: '${q.id} points at a citation with no quote');
+          }
+        }
+      }
+    });
+
+    test('phrase questions offer the right meaning among others', () async {
+      final repo = ContentRepository();
+      await repo.load();
+      final bank = QuestionBank(repo);
+      await bank.load();
+      final qs = bank.forLesson('fiqh.purity.1');
+      final phrase = qs.where((q) => q.phrase != null).toList();
+      expect(phrase, isNotEmpty);
+      for (final q in phrase) {
+        expect(q.options.length, 4);
+        expect(q.options[q.answers.single], q.phrase!['translation']);
+      }
+      expect(bank.byId(phrase.first.id), same(phrase.first));
+      expect(bank.byId('q:fiqh.purity.1:laughter')?.options[0], 'Hanafi');
+      expect(bank.byId('q:no.such.lesson:x'), isNull);
+    });
+
+    testWidgets('a lesson with questions offers a check, and answers are scored', (tester) async {
+      SharedPreferences.setMockInitialValues({});
+      final content = ContentRepository();
+      final track = Track()
+        ..muslim = 'yes'
+        ..knowledge = 'new';
+      final review = ReviewStore();
+      late QuestionBank bank;
+      await tester.runAsync(() async {
+        await content.load();
+        bank = QuestionBank(content);
+        await bank.load();
+      });
+      await tester.pumpWidget(TeachingIslamApp(
+          content: content, track: track, review: review, bank: bank));
+      await tester.pumpAndSettle();
+      final ctx = tester.element(find.byType(Scaffold).first);
+      Navigator.of(ctx).push(MaterialPageRoute<void>(
+        builder: (_) => PracticeScreen(
+          title: 'Check yourself',
+          subtitle: 'Test',
+          color: Colors.blue,
+          questions: [bank.byId('q:fiqh.purity.1:laughter')!],
+        ),
+      ));
+      await tester.pumpAndSettle();
+      expect(find.text('Which school\'s manual counts loud laughter during a prayer as breaking wudu?'),
+          findsOneWidget);
+      await tester.tap(find.text('Maliki'));
+      await tester.pump();
+      await tester.tap(find.text('Check'));
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+      await tester.pump();
+      expect(find.text('Not quite: Hanafi'), findsOneWidget);
+      expect(review.has('q:fiqh.purity.1:laughter'), isTrue);
+      await tester.scrollUntilVisible(find.text('Finish'), 200);
+      await tester.tap(find.text('Finish'));
+      await tester.pumpAndSettle();
+      expect(find.text('0 of 1 right'), findsOneWidget);
+    });
+  });
+
+  group('review', () {
+    test('a remembered card comes back days later, a forgotten one sooner', () async {
+      SharedPreferences.setMockInitialValues({});
+      var now = DateTime.utc(2027, 1, 1, 9);
+      final store = ReviewStore(clock: () => now);
+      await store.enroll(['a', 'b']);
+      expect(store.due(), ['a', 'b']);
+      await store.record('a', remembered: true);
+      await store.record('b', remembered: false);
+      expect(store.due(), isEmpty);
+      final a = store.nextDue('a')!.difference(now);
+      final b = store.nextDue('b')!.difference(now);
+      expect(a.inHours, greaterThanOrEqualTo(24));
+      expect(b, lessThan(a));
+
+      now = now.add(const Duration(days: 60));
+      expect(store.due().toSet(), {'a', 'b'});
+
+      final again = ReviewStore(clock: () => now);
+      await again.load();
+      expect(again.total, 2);
+      expect(again.due().toSet(), {'a', 'b'});
+    });
+
+    test('new cards are capped per session', () async {
+      SharedPreferences.setMockInitialValues({});
+      final store = ReviewStore();
+      await store.enroll([for (var i = 0; i < 50; i++) 'c$i']);
+      expect(store.due().length, ReviewStore.maxNewPerDay);
+    });
+
+    test('a damaged store is dropped instead of blocking the app', () async {
+      SharedPreferences.setMockInitialValues({'review.v1': '{not json'});
+      final store = ReviewStore();
+      await store.load();
+      expect(store.total, 0);
     });
   });
 }

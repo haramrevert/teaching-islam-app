@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
 import '../features/reading/reading_screen.dart';
+import '../features/review/review_store.dart';
 import 'choice_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
@@ -62,6 +63,7 @@ class SettingsScreen extends StatelessWidget {
               );
               if (ok == true && context.mounted) {
                 await t.reset();
+                if (context.mounted) await ReviewScope.maybeOf(context)?.reset();
                 if (context.mounted) Navigator.of(context).popUntil((r) => r.isFirst);
               }
             },

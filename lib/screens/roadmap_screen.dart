@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/review/review_widgets.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/choices.dart';
@@ -41,6 +42,7 @@ class RoadmapScreen extends StatelessWidget {
         ),
         const SizedBox(height: 16),
         if (next != null) _NextCard(step: next),
+        const ReviewEntryCard(),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],

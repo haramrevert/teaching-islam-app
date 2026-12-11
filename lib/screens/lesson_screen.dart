@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/review/review_widgets.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -86,6 +87,7 @@ class LessonScreen extends StatelessWidget {
                 ]),
               ],
               const SizedBox(height: 24),
+              CheckYourselfCard(lessonId: lesson.id, title: lesson.title, color: section.color),
               _DoneButton(lessonId: lesson.id, color: section.color),
             ]),
           ),
