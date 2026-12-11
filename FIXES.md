@@ -290,6 +290,14 @@ check still passes:
 
 ## Open branches checked
 
+- PR #48 (lessons batch 7: fiqh.dress.1, fiqh.music.1): `tool/check_content.py` 0 errors; schema valid.
+  All 62 quotes match: every OpenITI book word for word, including the new books Fath al-Bari and
+  Mawahib al-Jalil, and the 12 Shara'i' quotes against the ketabonline pages (kverify: 0 bad, including
+  parts 2, 3 and 6). Page links follow each book's offset. Opened and confirmed: Fath al-Bari 1673/5813 =
+  10/52 (Shamela ids run about 122 ahead of the OpenITI markers here) and al-Hidaya 11820/1022 = 4/365
+  (+9 in this stretch, against +8 two pages later). Prose reports each school's view without
+  judgement. No new fix items.
+
 - PR #42 (lessons batch 6: usul-al-fiqh.rulings.1, foundations.authority.1, fiqh.prayer.3,
   aqeedah.unseen.1): `tool/check_content.py` 0 errors, 0 warnings; schema valid. 140 quotes checked:
   all 135 from OpenITI books match word for word, including the new books al-Kashshaf, Maqalat
