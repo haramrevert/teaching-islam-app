@@ -24,6 +24,8 @@ an APK on the GitHub Releases page.
   readers read Arabic text with an Arabic voice.
 
 ### Lessons
+- Isma'ili lessons now cover today's branches: the Nizaris with a present imam (Aga Khan V, named 2025)
+  and the Tayyibis with a hidden imam and a deputy, plus the Nizari constitution on the imam's authority.
 - Theology lessons: the Ash'ari answer to "Is the Quran created?" is now quoted from an Ash'ari manual,
   al-Baqillani's al-Insaf (eternal attribute; the reading is not the thing read), with al-Ibana second.
 - Corrections from the audit: the shahada lesson no longer says every group counts it as the first
