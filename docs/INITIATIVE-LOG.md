@@ -6,6 +6,17 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-11
 
+### Written conventions and a conventions check
+- Owner asked for one agent to make sure git procedure and coding conventions are followed. Wrote the conventions
+  that the first 40 pull requests already followed into `CONTRIBUTING.md`, and added `tool/check_conventions.py`
+  with a fast **conventions** check on every pull request, `.gitattributes` (LF endings, also from Windows), more
+  analyzer rules, and a format check for new Dart files.
+- Judgment calls: only rules the existing code and recent pull requests already met are errors, so no open work
+  breaks. The existing Dart files are not reformatted now, because a whole-file reformat would conflict with every
+  parallel branch; that is left for one formatting-only pull request at a quiet moment. The new check is not yet
+  in the ruleset's required checks: it only exists on branches made after this merges, so requiring it at once
+  would block older open pull requests.
+
 ### Prerequisite path (lesson links and path order)
 - Owner asked for "an incremental path where knowledge builds upon knowledge". Added a prerequisite
   graph for all 100 lessons (`assets/content/prerequisites.json`, direct prerequisites only), "Builds on"

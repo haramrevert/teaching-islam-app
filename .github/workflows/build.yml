@@ -22,6 +22,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Two commits, so a pull request's new files can be listed (formatting check).
+          fetch-depth: 2
 
       - name: Read the version from pubspec.yaml
         id: version
@@ -67,6 +70,16 @@ jobs:
 
       - name: Check code
         run: flutter analyze
+
+      # Older files predate this rule and are not formatted yet (CONTRIBUTING.md, "Dart code").
+      - name: Check formatting of new Dart files
+        if: github.event_name == 'pull_request'
+        run: |
+          NEW=$(git diff --diff-filter=A --name-only HEAD^1 HEAD -- '*.dart')
+          if [ -n "$NEW" ]; then
+            dart format --output=none --set-exit-if-changed $NEW || {
+              echo "::error::New Dart files must be formatted: run 'dart format' on them."; exit 1; }
+          fi
 
       - name: Run tests
         run: flutter test
