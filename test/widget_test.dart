@@ -496,6 +496,83 @@ void main() {
     expect(repo.brokenLessons.keys, ['fiqh.purity.1']);
     expect(repo.lessonNow('fiqh.prayer.1').status, isNot('broken'));
   });
+
+  testWidgets('the back button on a starting question goes to the previous question', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final content = ContentRepository();
+    final track = Track();
+    await tester.runAsync(() async {
+      await content.load();
+      await track.load();
+    });
+    await tester.pumpWidget(TeachingIslamApp(content: content, track: track));
+    await tester.tap(find.text('No'));
+    await tester.pump();
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    expect(find.text('How much do you already know about Islam?'), findsOneWidget);
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    expect(find.text('Are you Muslim?'), findsOneWidget);
+  });
+
+  testWidgets('a consistency note names the scholar and reports a stated reason instead of a flag',
+      (tester) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    Map<String, dynamic> part(String text) => {
+          'text': text,
+          'sources': [
+            {'kind': 'book', 'book': 'sahih-bukhari', 'quote': 'نص', 'quoteTranslation': 'text'},
+          ],
+        };
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleChildScrollView(
+          child: LessonBlock(
+            block: {
+              'type': 'consistencyNote',
+              'scholar': 'ibn-hazm',
+              'standard': part('Rejects analogy'),
+              'appliedTo': part('Hanafi rulings'),
+              'notAppliedTo': part('his own ruling'),
+              'statedException': part('he calls it a textual inference'),
+            },
+            section: content.sections.first,
+            track: Track(),
+            content: content,
+          ),
+        ),
+      ),
+    ));
+    expect(find.text('Ibn Hazm'), findsOneWidget);
+    expect(find.text('A difference with a stated reason'), findsOneWidget);
+    expect(find.textContaining('textual inference'), findsOneWidget);
+    expect(find.text('Read the texts (4)'), findsOneWidget);
+  });
+
+  testWidgets('a lesson that is not written yet has no "Mark as done" button', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lesson = Lesson.fromJson({
+      'id': 'fiqh.food.1', 'section': 'fiqh', 'module': 'food', 'order': 1, 'stage': 'specialist',
+      'title': 'Halal and haram food', 'summary': 'Test', 'review': {'status': 'placeholder'},
+      'blocks': [
+        {'type': 'text', 'markdown': 'This lesson has not been written yet.'},
+      ],
+    });
+    await tester.pumpWidget(ContentScope(
+      content: content,
+      child: TrackScope(
+        track: Track()..muslim = 'yes',
+        child: MaterialApp(home: LessonScreen(section: content.section('fiqh'), lesson: lesson)),
+      ),
+    ));
+    await tester.drag(find.byType(Scrollable).first, const Offset(0, -2000));
+    await tester.pumpAndSettle();
+    expect(find.text('Mark as done'), findsNothing);
+  });
 }
 
 /// The real assets, except that one lesson file is cut off half way.

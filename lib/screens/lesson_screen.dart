@@ -33,13 +33,15 @@ class LessonScreen extends StatelessWidget {
         slivers: [
           SliverAppBar(
             pinned: true,
-            expandedHeight: 196,
+            // Grows with the system text size so a two-line title is never clipped.
+            expandedHeight: MediaQuery.textScalerOf(context).scale(196).clamp(196, 340).toDouble(),
             backgroundColor: section.color,
             foregroundColor: Colors.white,
             flexibleSpace: FlexibleSpaceBar(
               titlePadding: const EdgeInsetsDirectional.only(start: 56, bottom: 14, end: 16),
               title: Text(lesson.title,
-                  maxLines: 2,
+                  maxLines: 3,
+                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: Colors.white)),
               background: Padding(
                 padding: const EdgeInsets.fromLTRB(56, 56, 16, 0),
@@ -99,7 +101,9 @@ class LessonScreen extends StatelessWidget {
               ],
               const SizedBox(height: 24),
               CheckYourselfCard(lessonId: lesson.id, title: lesson.title, color: section.color),
-              _DoneButton(lessonId: lesson.id, color: section.color),
+              // A lesson that is not written yet cannot be marked as done.
+              if (!lesson.isPlaceholder && lesson.status != 'broken')
+                _DoneButton(lessonId: lesson.id, color: section.color),
             ]),
           ),
         ],

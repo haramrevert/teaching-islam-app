@@ -43,7 +43,7 @@ class LessonBlock extends StatelessWidget {
       'quran' => _QuranRef(block: block, quranColor: content.section('quran').color),
       'hadith' => _Hadith(block: block, hadithColor: content.section('hadith-collections').color, content: content),
       'positions' => _Positions(block: block, section: section, track: track, content: content),
-      'consistencyNote' => _ConsistencyNote(block: block),
+      'consistencyNote' => _ConsistencyNote(block: block, content: content),
       'note' => _Note(block: block, content: content),
       'libraryLink' => _LibraryLink(block: block, color: content.section('library').color, content: content),
       _ => const SizedBox.shrink(),
@@ -533,26 +533,77 @@ class _PositionsState extends State<_Positions> {
   }
 }
 
-/// Only rendered when a lesson actually contains a flag.
-class _ConsistencyNote extends StatelessWidget {
-  const _ConsistencyNote({required this.block});
+/// Only rendered when a lesson actually contains a flag. Shows the scholar, the standard
+/// he applies, where he applies it and where he does not, each with its sources. If he
+/// gives a reason for the difference (statedException), that is reported instead of a flag.
+class _ConsistencyNote extends StatefulWidget {
+  const _ConsistencyNote({required this.block, required this.content});
 
   final Map<String, dynamic> block;
+  final ContentRepository content;
+
+  @override
+  State<_ConsistencyNote> createState() => _ConsistencyNoteState();
+}
+
+class _ConsistencyNoteState extends State<_ConsistencyNote> {
+  bool _open = false;
+
+  static const _brown = Color(0xFF713F12);
 
   @override
   Widget build(BuildContext context) {
-    String line(String key) => (block[key] as Map<String, dynamic>?)?['text'] as String? ?? '';
-    const style = TextStyle(fontSize: 14, height: 1.5, color: Color(0xFF713F12));
+    final block = widget.block;
+    final raw = block['scholar'] as String? ?? '';
+    final scholar = RegExp(r'^[a-z0-9-]+$').hasMatch(raw) ? displayName(raw) : raw;
+    final exception = block['statedException'] as Map<String, dynamic>?;
+    final parts = [
+      ('Standard', block['standard']),
+      ('Applied to', block['appliedTo']),
+      ('Not applied to', block['notAppliedTo']),
+      if (exception != null) ('His stated reason', exception),
+    ].where((p) => p.$2 is Map<String, dynamic>).map((p) => (p.$1, p.$2 as Map<String, dynamic>)).toList();
+    final sources = [
+      for (final p in parts) ...((p.$2['sources'] as List?) ?? const []).cast<Map<String, dynamic>>(),
+    ];
+    const style = TextStyle(fontSize: 14, height: 1.5, color: _brown);
     return _card(
       Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Consistency note',
-              style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: Color(0xFF713F12))),
+          Text(exception == null ? 'Consistency note' : 'A difference with a stated reason',
+              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: _brown)),
+          if (scholar.isNotEmpty)
+            Text(scholar, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: _brown)),
           const SizedBox(height: 6),
-          Text('Standard: ${line('standard')}', style: style),
-          Text('Applied to: ${line('appliedTo')}', style: style),
-          Text('Not applied to: ${line('notAppliedTo')}', style: style),
+          for (final (label, part) in parts)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 4),
+              child: Text.rich(
+                TextSpan(children: [
+                  TextSpan(text: '$label: ', style: const TextStyle(fontWeight: FontWeight.w700)),
+                  ...RichMarkdown.spans(part['text'] as String? ?? ''),
+                ]),
+                style: style,
+              ),
+            ),
+          if (sources.isNotEmpty) ...[
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton.icon(
+                style: TextButton.styleFrom(padding: EdgeInsets.zero, foregroundColor: _brown),
+                onPressed: () => setState(() => _open = !_open),
+                icon: Icon(_open ? Icons.expand_less : Icons.menu_book_outlined, size: 18),
+                label: Text(_open ? 'Hide the texts' : 'Read the texts (${sources.length})'),
+              ),
+            ),
+            if (_open)
+              for (final c in sources)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: CitationView(citation: c, content: widget.content),
+                ),
+          ],
         ],
       ),
       border: const Color(0xFFF2C46D),
