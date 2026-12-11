@@ -34,87 +34,158 @@ class LessonScreen extends StatelessWidget {
           SliverAppBar(
             pinned: true,
             // Grows with the system text size so a two-line title is never clipped.
-            expandedHeight: MediaQuery.textScalerOf(context).scale(196).clamp(196, 340).toDouble(),
+            expandedHeight: MediaQuery.textScalerOf(context)
+                .scale(196)
+                .clamp(196, 340)
+                .toDouble(),
             backgroundColor: section.color,
             foregroundColor: Colors.white,
             flexibleSpace: FlexibleSpaceBar(
-              titlePadding: const EdgeInsetsDirectional.only(start: 56, bottom: 14, end: 16),
-              title: Text(lesson.title,
-                  maxLines: 3,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: Colors.white)),
+              titlePadding: const EdgeInsetsDirectional.only(
+                start: 56,
+                bottom: 14,
+                end: 16,
+              ),
+              title: Text(
+                lesson.title,
+                maxLines: 3,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  fontSize: 17,
+                  fontWeight: FontWeight.w700,
+                  color: Colors.white,
+                ),
+              ),
               background: Padding(
                 padding: const EdgeInsets.fromLTRB(56, 56, 16, 0),
                 child: Align(
                   alignment: Alignment.topLeft,
-                  child: Wrap(spacing: 8, children: [
-                    SubjectChip(section: section, onDark: true),
-                    Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2),
-                      decoration: BoxDecoration(
-                        border: Border.all(color: Colors.white),
-                        borderRadius: BorderRadius.circular(999),
+                  child: Wrap(
+                    spacing: 8,
+                    children: [
+                      SubjectChip(section: section, onDark: true),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 10,
+                          vertical: 2,
+                        ),
+                        decoration: BoxDecoration(
+                          border: Border.all(color: Colors.white),
+                          borderRadius: BorderRadius.circular(999),
+                        ),
+                        child: Text(
+                          '${module.title} · Lesson ${lesson.order}',
+                          style: const TextStyle(
+                            fontSize: 12,
+                            color: Colors.white,
+                          ),
+                        ),
                       ),
-                      child: Text('${module.title} · Lesson ${lesson.order}',
-                          style: const TextStyle(fontSize: 12, color: Colors.white)),
-                    ),
-                  ]),
+                    ],
+                  ),
                 ),
               ),
             ),
           ),
           SliverPadding(
             padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
-            sliver: SliverList.list(children: [
-              if (lesson.status != 'reviewed') _StatusBanner(status: lesson.status),
-              Text(lesson.summary, style: const TextStyle(fontSize: 15, height: 1.5)),
-              const SizedBox(height: 16),
-              if (content.prerequisitesOf(lesson.id) case final before when before.isNotEmpty) ...[
-                LessonLinks(
-                    title: 'Builds on', icon: Icons.foundation, lessonIds: before, color: section.color),
+            sliver: SliverList.list(
+              children: [
+                if (lesson.status != 'reviewed')
+                  _StatusBanner(status: lesson.status),
+                Text(
+                  lesson.summary,
+                  style: const TextStyle(fontSize: 15, height: 1.5),
+                ),
                 const SizedBox(height: 16),
-              ],
-              for (final block in visible) ...[
-                if (GridScope.maybeOf(context)?.before(lesson.id, lesson.blocks.indexOf(block))
-                    case final grid?) ...[
-                  RulingsGridView(
-                      grid: grid, lesson: lesson, section: section, track: track, content: content),
+                if (content.prerequisitesOf(lesson.id) case final before
+                    when before.isNotEmpty) ...[
+                  LessonLinks(
+                    title: 'Builds on',
+                    icon: Icons.foundation,
+                    lessonIds: before,
+                    color: section.color,
+                  ),
                   const SizedBox(height: 16),
                 ],
-                LessonBlock(block: block, section: section, track: track, content: content),
-                const SizedBox(height: 16),
-              ],
-              if (lesson.terms.isNotEmpty) ...[
-                const Text('Words in this lesson',
-                    style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: Color(0xFF475569))),
-                const SizedBox(height: 8),
-                Wrap(spacing: 8, runSpacing: 8, children: [
-                  for (final t in lesson.terms)
-                    ActionChip(
-                      label: _TermLabel(term: content.terms[t], id: t),
-                      backgroundColor: const Color(0xFFE8EDFF),
-                      labelStyle: const TextStyle(color: Color(0xFF3730A3), fontWeight: FontWeight.w600),
-                      side: BorderSide.none,
-                      onPressed: () => Navigator.of(context)
-                          .push(MaterialPageRoute<void>(builder: (_) => WordScreen(termId: t))),
+                for (final block in visible) ...[
+                  if (GridScope.maybeOf(context)
+                          ?.before(lesson.id, lesson.blocks.indexOf(block))
+                      case final grid?) ...[
+                    RulingsGridView(
+                      grid: grid,
+                      lesson: lesson,
+                      section: section,
+                      track: track,
+                      content: content,
                     ),
-                ]),
+                    const SizedBox(height: 16),
+                  ],
+                  LessonBlock(
+                    block: block,
+                    section: section,
+                    track: track,
+                    content: content,
+                  ),
+                  const SizedBox(height: 16),
+                ],
+                if (lesson.terms.isNotEmpty) ...[
+                  const Text(
+                    'Words in this lesson',
+                    style: TextStyle(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                      color: Color(0xFF475569),
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final t in lesson.terms)
+                        ActionChip(
+                          label: _TermLabel(term: content.terms[t], id: t),
+                          backgroundColor: const Color(0xFFE8EDFF),
+                          labelStyle: const TextStyle(
+                            color: Color(0xFF3730A3),
+                            fontWeight: FontWeight.w600,
+                          ),
+                          side: BorderSide.none,
+                          onPressed: () => Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => WordScreen(termId: t),
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ],
+                if (lesson.openIssues.isNotEmpty && !lesson.isPlaceholder) ...[
+                  const SizedBox(height: 8),
+                  _OpenIssues(issues: lesson.openIssues),
+                ],
+                if (content.leadsTo(lesson.id) case final after
+                    when after.isNotEmpty) ...[
+                  const SizedBox(height: 16),
+                  LessonLinks(
+                    title: 'Leads to',
+                    icon: Icons.trending_up,
+                    lessonIds: after,
+                    color: section.color,
+                  ),
+                ],
+                const SizedBox(height: 24),
+                CheckYourselfCard(
+                  lessonId: lesson.id,
+                  title: lesson.title,
+                  color: section.color,
+                ),
+                // A lesson that is not written yet cannot be marked as done.
+                if (!lesson.isPlaceholder && lesson.status != 'broken')
+                  _DoneButton(lessonId: lesson.id, color: section.color),
               ],
-              if (lesson.openIssues.isNotEmpty && !lesson.isPlaceholder) ...[
-                const SizedBox(height: 8),
-                _OpenIssues(issues: lesson.openIssues),
-              ],
-              if (content.leadsTo(lesson.id) case final after when after.isNotEmpty) ...[
-                const SizedBox(height: 16),
-                LessonLinks(
-                    title: 'Leads to', icon: Icons.trending_up, lessonIds: after, color: section.color),
-              ],
-              const SizedBox(height: 24),
-              CheckYourselfCard(lessonId: lesson.id, title: lesson.title, color: section.color),
-              // A lesson that is not written yet cannot be marked as done.
-              if (!lesson.isPlaceholder && lesson.status != 'broken')
-                _DoneButton(lessonId: lesson.id, color: section.color),
-            ]),
+            ),
           ),
         ],
       ),
@@ -171,7 +242,10 @@ class _StatusBanner extends StatelessWidget {
         borderRadius: BorderRadius.circular(10),
         border: Border.all(color: const Color(0xFFCBD5E1)),
       ),
-      child: Text(text, style: const TextStyle(fontSize: 13, color: Color(0xFF475569))),
+      child: Text(
+        text,
+        style: const TextStyle(fontSize: 13, color: Color(0xFF475569)),
+      ),
     );
   }
 }
@@ -190,11 +264,20 @@ class _TermLabel extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text.rich(TextSpan(text: t.arabic, locale: ArabicText.locale),
-            textDirection: TextDirection.rtl,
-            locale: ArabicText.locale,
-            style: const TextStyle(fontFamily: 'NotoNaskhArabic', fontSize: 17, height: 1.5)),
-        Text(t.transliteration, style: const TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic)),
+        Text.rich(
+          TextSpan(text: t.arabic, locale: ArabicText.locale),
+          textDirection: TextDirection.rtl,
+          locale: ArabicText.locale,
+          style: const TextStyle(
+            fontFamily: 'NotoNaskhArabic',
+            fontSize: 17,
+            height: 1.5,
+          ),
+        ),
+        Text(
+          t.transliteration,
+          style: const TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic),
+        ),
       ],
     );
   }
@@ -215,16 +298,34 @@ class _OpenIssues extends StatelessWidget {
         tilePadding: EdgeInsets.zero,
         childrenPadding: const EdgeInsets.only(bottom: 8),
         leading: const Icon(Icons.fact_check_outlined, color: muted),
-        title: Text('Still being checked (${issues.length})',
-            style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: muted)),
+        title: Text(
+          'Still being checked (${issues.length})',
+          style: const TextStyle(
+            fontSize: 14,
+            fontWeight: FontWeight.w600,
+            color: muted,
+          ),
+        ),
         children: [
           for (final i in issues)
             Padding(
               padding: const EdgeInsets.only(bottom: 6),
-              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                const Text('•  ', style: TextStyle(color: muted)),
-                Expanded(child: Text(i, style: const TextStyle(fontSize: 13, height: 1.45, color: muted))),
-              ]),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text('•  ', style: TextStyle(color: muted)),
+                  Expanded(
+                    child: Text(
+                      i,
+                      style: const TextStyle(
+                        fontSize: 13,
+                        height: 1.45,
+                        color: muted,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ),
         ],
       ),
@@ -235,8 +336,13 @@ class _OpenIssues extends StatelessWidget {
 /// Links to the lessons this one builds on, or that build on it. Advice only:
 /// every lesson stays open whatever has been done.
 class LessonLinks extends StatelessWidget {
-  const LessonLinks(
-      {super.key, required this.title, required this.icon, required this.lessonIds, required this.color});
+  const LessonLinks({
+    super.key,
+    required this.title,
+    required this.icon,
+    required this.lessonIds,
+    required this.color,
+  });
 
   final String title;
   final IconData icon;
@@ -257,42 +363,69 @@ class LessonLinks extends StatelessWidget {
       ),
       child: Padding(
         padding: const EdgeInsets.fromLTRB(12, 10, 4, 4),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Row(children: [
-          Icon(icon, size: 18, color: color),
-          const SizedBox(width: 8),
-          Expanded(
-            child: Text(title,
-                style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: muted)),
-          ),
-          if (title == 'Builds on')
-            Padding(
-              padding: const EdgeInsets.only(right: 8),
-              child: Text('$done of ${lessonIds.length} done',
-                  style: const TextStyle(fontSize: 12.5, color: muted)),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Icon(icon, size: 18, color: color),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    title,
+                    style: const TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      color: muted,
+                    ),
+                  ),
+                ),
+                if (title == 'Builds on')
+                  Padding(
+                    padding: const EdgeInsets.only(right: 8),
+                    child: Text(
+                      '$done of ${lessonIds.length} done',
+                      style: const TextStyle(fontSize: 12.5, color: muted),
+                    ),
+                  ),
+              ],
             ),
-        ]),
-        for (final id in lessonIds)
-          Builder(builder: (context) {
-            final lesson = content.lessonNow(id);
-            final section = content.sectionOfLesson(id);
-            final isDone = track.done.contains(id);
-            return ListTile(
-              dense: true,
-              contentPadding: const EdgeInsets.only(left: 0, right: 8),
-              leading: Icon(isDone ? Icons.check_circle : Icons.circle_outlined,
-                  color: isDone ? section.color : const Color(0xFF94A3B8),
-                  semanticLabel: isDone ? 'Done' : 'Not done yet'),
-              title: Text(lesson.title, style: const TextStyle(fontSize: 14)),
-              subtitle: Text(
-                  lesson.isPlaceholder ? '${section.short} · Not written yet' : section.short,
-                  style: TextStyle(fontSize: 12, color: section.ink)),
-              trailing: Icon(Icons.chevron_right, color: section.color),
-              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                  builder: (_) => LessonScreen(section: section, lesson: lesson))),
-            );
-          }),
-        ]),
+            for (final id in lessonIds)
+              Builder(
+                builder: (context) {
+                  final lesson = content.lessonNow(id);
+                  final section = content.sectionOfLesson(id);
+                  final isDone = track.done.contains(id);
+                  return ListTile(
+                    dense: true,
+                    contentPadding: const EdgeInsets.only(left: 0, right: 8),
+                    leading: Icon(
+                      isDone ? Icons.check_circle : Icons.circle_outlined,
+                      color: isDone ? section.color : const Color(0xFF94A3B8),
+                      semanticLabel: isDone ? 'Done' : 'Not done yet',
+                    ),
+                    title: Text(
+                      lesson.title,
+                      style: const TextStyle(fontSize: 14),
+                    ),
+                    subtitle: Text(
+                      lesson.isPlaceholder
+                          ? '${section.short} · Not written yet'
+                          : section.short,
+                      style: TextStyle(fontSize: 12, color: section.ink),
+                    ),
+                    trailing: Icon(Icons.chevron_right, color: section.color),
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) =>
+                            LessonScreen(section: section, lesson: lesson),
+                      ),
+                    ),
+                  );
+                },
+              ),
+          ],
+        ),
       ),
     );
   }

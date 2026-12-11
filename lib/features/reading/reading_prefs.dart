@@ -55,8 +55,11 @@ class ReadingPrefs extends ChangeNotifier {
 
 /// Makes the reading preferences available to every screen.
 class ReadingScope extends InheritedNotifier<ReadingPrefs> {
-  const ReadingScope({super.key, required ReadingPrefs prefs, required super.child})
-    : super(notifier: prefs);
+  const ReadingScope({
+    super.key,
+    required ReadingPrefs prefs,
+    required super.child,
+  }) : super(notifier: prefs);
 
   /// The preferences, or null outside the app (for example in a widget test that
   /// builds one block on its own). Callers then use the defaults.

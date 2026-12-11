@@ -23,18 +23,29 @@ class RoadmapScreen extends StatelessWidget {
     final content = ContentScope.of(context);
     final track = TrackScope.of(context);
     final views = buildRoadmap(content.roadmap, track);
-    final next = nextStep(views, track, ready: (id) => !content.lessonNow(id).isPlaceholder);
+    final next = nextStep(
+      views,
+      track,
+      ready: (id) => !content.lessonNow(id).isPlaceholder,
+    );
     // When only optional stages are left, offer the first optional step rather than nothing.
     final optionalNext = next != null
         ? null
         : views
-            .where((v) => v.status == StageStatus.optional)
-            .expand((v) => v.steps)
-            .where((s) => !stepDone(s, track))
-            .where((s) => s.lessonId == null || !content.lessonNow(s.lessonId!).isPlaceholder)
-            .firstOrNull;
+              .where((v) => v.status == StageStatus.optional)
+              .expand((v) => v.steps)
+              .where((s) => !stepDone(s, track))
+              .where(
+                (s) =>
+                    s.lessonId == null ||
+                    !content.lessonNow(s.lessonId!).isPlaceholder,
+              )
+              .firstOrNull;
     final total = views.fold<int>(0, (n, v) => n + v.steps.length);
-    final doneCount = views.fold<int>(0, (n, v) => n + v.steps.where((s) => stepDone(s, track)).length);
+    final doneCount = views.fold<int>(
+      0,
+      (n, v) => n + v.steps.where((s) => stepDone(s, track)).length,
+    );
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
@@ -42,12 +53,15 @@ class RoadmapScreen extends StatelessWidget {
         Row(
           children: [
             Expanded(
-              child: Text('$doneCount of $total steps done',
-                  style: const TextStyle(fontSize: 13, color: _muted)),
+              child: Text(
+                '$doneCount of $total steps done',
+                style: const TextStyle(fontSize: 13, color: _muted),
+              ),
             ),
             TextButton.icon(
-              onPressed: () => Navigator.of(context)
-                  .push(MaterialPageRoute<void>(builder: (_) => const ProgressScreen())),
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+              ),
               icon: const Icon(Icons.grid_view_rounded, size: 18),
               label: const Text('Your map'),
             ),
@@ -67,10 +81,16 @@ class RoadmapScreen extends StatelessWidget {
         if (next != null)
           _NextCard(step: next)
         else if (optionalNext != null)
-          _NextCard(step: optionalNext, label: 'Only optional stages are left. Next:')
-        else if (views.isNotEmpty && views.every((v) => v.status == StageStatus.done))
-          const Text('You have finished every stage on your path. Explore has the rest of the app.',
-              style: TextStyle(fontSize: 14, color: _ink)),
+          _NextCard(
+            step: optionalNext,
+            label: 'Only optional stages are left. Next:',
+          )
+        else if (views.isNotEmpty &&
+            views.every((v) => v.status == StageStatus.done))
+          const Text(
+            'You have finished every stage on your path. Explore has the rest of the app.',
+            style: TextStyle(fontSize: 14, color: _ink),
+          ),
         const ReviewEntryCard(),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
@@ -82,12 +102,15 @@ class RoadmapScreen extends StatelessWidget {
 void openStep(BuildContext context, RoadmapStep step) {
   final content = ContentScope.of(context);
   final route = step.choice != null
-      ? MaterialPageRoute<void>(builder: (_) => ChoiceScreen(choiceKey: step.choice!))
+      ? MaterialPageRoute<void>(
+          builder: (_) => ChoiceScreen(choiceKey: step.choice!),
+        )
       : MaterialPageRoute<void>(
           builder: (_) => LessonScreen(
-                section: content.sectionOfLesson(step.lessonId!),
-                lesson: content.lessonNow(step.lessonId!),
-              ));
+            section: content.sectionOfLesson(step.lessonId!),
+            lesson: content.lessonNow(step.lessonId!),
+          ),
+        );
   Navigator.of(context).push(route);
 }
 
@@ -111,18 +134,37 @@ class _NextCard extends StatelessWidget {
         onTap: () => openStep(context, step),
         child: Padding(
           padding: const EdgeInsets.all(18),
-          child: Row(children: [
-            Expanded(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(label ?? (step.choice != null ? 'Next: a choice' : 'Continue with'),
-                    style: const TextStyle(fontSize: 12, color: Color(0xFFF3E8FD))),
-                const SizedBox(height: 4),
-                Text(stepTitle(context, step),
-                    style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: Colors.white)),
-              ]),
-            ),
-            const Icon(Icons.arrow_forward, color: Colors.white),
-          ]),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      label ??
+                          (step.choice != null
+                              ? 'Next: a choice'
+                              : 'Continue with'),
+                      style: const TextStyle(
+                        fontSize: 12,
+                        color: Color(0xFFF3E8FD),
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      stepTitle(context, step),
+                      style: const TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.w700,
+                        color: Colors.white,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.arrow_forward, color: Colors.white),
+            ],
+          ),
         ),
       ),
     );
@@ -152,47 +194,76 @@ class _StageCard extends StatelessWidget {
 
     // Locked stages use a lock icon and muted (still readable) colours, not transparency.
     return Card(
-        elevation: 0,
-        color: Colors.white,
-        margin: const EdgeInsets.only(top: 12),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(14),
-          side: const BorderSide(color: Color(0xFFE2E8F0)),
-        ),
-        child: Theme(
-          data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
-          child: ExpansionTile(
-            key: PageStorageKey('stage-${view.stage.id}'),
-            initiallyExpanded: _openStages[view.stage.id] ?? view.status == StageStatus.active,
-            onExpansionChanged: (open) => _openStages[view.stage.id] = open,
-            leading: CircleAvatar(
-              radius: 16,
-              backgroundColor: view.status == StageStatus.done
-                  ? _accent
-                  : (locked ? const Color(0xFFF1F5F9) : const Color(0xFFF3E8FD)),
-              child: view.status == StageStatus.done
-                  ? const Icon(Icons.check, size: 18, color: Colors.white)
-                  : locked
-                      ? const Icon(Icons.lock_outline, size: 18, color: _muted, semanticLabel: 'Locked')
-                      : Text('$number', style: const TextStyle(fontWeight: FontWeight.w700, color: _accent)),
+      elevation: 0,
+      color: Colors.white,
+      margin: const EdgeInsets.only(top: 12),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: const BorderSide(color: Color(0xFFE2E8F0)),
+      ),
+      child: Theme(
+        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+        child: ExpansionTile(
+          key: PageStorageKey('stage-${view.stage.id}'),
+          initiallyExpanded:
+              _openStages[view.stage.id] ?? view.status == StageStatus.active,
+          onExpansionChanged: (open) => _openStages[view.stage.id] = open,
+          leading: CircleAvatar(
+            radius: 16,
+            backgroundColor: view.status == StageStatus.done
+                ? _accent
+                : (locked ? const Color(0xFFF1F5F9) : const Color(0xFFF3E8FD)),
+            child: view.status == StageStatus.done
+                ? const Icon(Icons.check, size: 18, color: Colors.white)
+                : locked
+                ? const Icon(
+                    Icons.lock_outline,
+                    size: 18,
+                    color: _muted,
+                    semanticLabel: 'Locked',
+                  )
+                : Text(
+                    '$number',
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      color: _accent,
+                    ),
+                  ),
+          ),
+          title: Text(
+            view.stage.title,
+            style: TextStyle(
+              fontWeight: FontWeight.w700,
+              color: locked ? _muted : _ink,
             ),
-            title: Text(view.stage.title,
-                style: TextStyle(fontWeight: FontWeight.w700, color: locked ? _muted : _ink)),
-            subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(view.stage.summary, style: const TextStyle(fontSize: 13, color: _muted)),
+          ),
+          subtitle: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                view.stage.summary,
+                style: const TextStyle(fontSize: 13, color: _muted),
+              ),
               if (badge != null)
                 Padding(
                   padding: const EdgeInsets.only(top: 4),
-                  child: Text(badge,
-                      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: locked ? _muted : _accent)),
+                  child: Text(
+                    badge,
+                    style: TextStyle(
+                      fontSize: 12,
+                      fontWeight: FontWeight.w600,
+                      color: locked ? _muted : _accent,
+                    ),
+                  ),
                 ),
-            ]),
-            children: [
-              for (final step in view.steps)
-                _StepTile(step: step, done: stepDone(step, track)),
             ],
           ),
+          children: [
+            for (final step in view.steps)
+              _StepTile(step: step, done: stepDone(step, track)),
+          ],
         ),
+      ),
     );
   }
 }
@@ -216,18 +287,29 @@ class _StepTile extends StatelessWidget {
       color = ContentScope.of(context).sectionOfLesson(step.lessonId!).color;
       chosen = null;
     }
-    final lesson = isChoice ? null : ContentScope.of(context).lessonNow(step.lessonId!);
+    final lesson = isChoice
+        ? null
+        : ContentScope.of(context).lessonNow(step.lessonId!);
     return ListTile(
       dense: true,
       leading: Icon(
-        done ? Icons.check_circle : (isChoice ? Icons.call_split : Icons.circle_outlined),
+        done
+            ? Icons.check_circle
+            : (isChoice ? Icons.call_split : Icons.circle_outlined),
         color: color,
       ),
-      title: Text(stepTitle(context, step),
-          style: TextStyle(fontWeight: isChoice ? FontWeight.w700 : FontWeight.w500, color: _ink)),
+      title: Text(
+        stepTitle(context, step),
+        style: TextStyle(
+          fontWeight: isChoice ? FontWeight.w700 : FontWeight.w500,
+          color: _ink,
+        ),
+      ),
       subtitle: chosen != null
           ? Text('Your choice: $chosen')
-          : (lesson != null && lesson.isPlaceholder ? const Text('Not written yet') : null),
+          : (lesson != null && lesson.isPlaceholder
+                ? const Text('Not written yet')
+                : null),
       onTap: () => openStep(context, step),
     );
   }

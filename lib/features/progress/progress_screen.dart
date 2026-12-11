@@ -48,7 +48,11 @@ class ProgressScreen extends StatelessWidget {
           Row(
             children: [
               Expanded(
-                child: _Stat(value: '$read', label: 'lessons read', of: 'of $written written'),
+                child: _Stat(
+                  value: '$read',
+                  label: 'lessons read',
+                  of: 'of $written written',
+                ),
               ),
               const SizedBox(width: 12),
               Expanded(
@@ -63,7 +67,8 @@ class ProgressScreen extends StatelessWidget {
           const SizedBox(height: 16),
           const _Legend(),
           const SizedBox(height: 8),
-          for (final s in content.sections) _SectionMap(section: s, review: review),
+          for (final s in content.sections)
+            _SectionMap(section: s, review: review),
         ],
       ),
     );
@@ -91,7 +96,11 @@ class _Stat extends StatelessWidget {
         children: [
           Text(
             value,
-            style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: _ink),
+            style: const TextStyle(
+              fontSize: 28,
+              fontWeight: FontWeight.w700,
+              color: _ink,
+            ),
           ),
           Text(label, style: const TextStyle(fontSize: 14, color: _ink)),
           const SizedBox(height: 2),
@@ -169,7 +178,9 @@ class _Tile extends StatelessWidget {
           width: state == _State.planned ? 1 : 2,
         ),
       ),
-      child: state == _State.read ? Icon(Icons.check, size: size * 0.7, color: Colors.white) : null,
+      child: state == _State.read
+          ? Icon(Icons.check, size: size * 0.7, color: Colors.white)
+          : null,
     );
   }
 }
@@ -187,7 +198,9 @@ class _SectionMap extends StatelessWidget {
     final ids = [for (final m in section.modules) ...m.lessonIds];
     final read = ids.where(track.done.contains).length;
     final idSet = ids.toSet();
-    final known = review?.knownCount(where: (q) => idSet.contains(lessonOfQuestion(q))) ?? 0;
+    final known =
+        review?.knownCount(where: (q) => idSet.contains(lessonOfQuestion(q))) ??
+        0;
 
     return Container(
       margin: const EdgeInsets.only(top: 10),
@@ -205,13 +218,20 @@ class _SectionMap extends StatelessWidget {
               Container(
                 width: 10,
                 height: 10,
-                decoration: BoxDecoration(color: section.color, shape: BoxShape.circle),
+                decoration: BoxDecoration(
+                  color: section.color,
+                  shape: BoxShape.circle,
+                ),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   section.title,
-                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: _ink),
+                  style: const TextStyle(
+                    fontSize: 15,
+                    fontWeight: FontWeight.w600,
+                    color: _ink,
+                  ),
                 ),
               ),
               Text(
@@ -247,7 +267,11 @@ class _SectionMap extends StatelessWidget {
 }
 
 class _LessonTile extends StatelessWidget {
-  const _LessonTile({required this.section, required this.lesson, required this.read});
+  const _LessonTile({
+    required this.section,
+    required this.lesson,
+    required this.read,
+  });
 
   final Section section;
   final Lesson lesson;
@@ -255,7 +279,9 @@ class _LessonTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final state = read ? _State.read : (lesson.isPlaceholder ? _State.planned : _State.open);
+    final state = read
+        ? _State.read
+        : (lesson.isPlaceholder ? _State.planned : _State.open);
     final status = switch (state) {
       _State.read => 'read',
       _State.open => 'not read yet',

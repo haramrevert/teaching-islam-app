@@ -13,11 +13,23 @@ const _border = Color(0xFFE2E8F0);
 
 /// Display names for tradition, madhab and aqeedah ids.
 const groupNames = {
-  'sunni': 'Sunni', 'twelver': 'Twelver Shia', 'zaydi': 'Zaydi', 'ismaili': "Isma'ili",
-  'ibadi': 'Ibadi', 'hanafi': 'Hanafi', 'maliki': 'Maliki', 'shafii': "Shafi'i",
-  'hanbali': 'Hanbali', 'zahiri': 'Zahiri', 'non-madhhab': 'no single madhab',
-  'jafari': "Ja'fari", 'ashari': "Ash'ari", 'maturidi': 'Maturidi', 'athari': 'Athari',
-  'mutazili': "Mu'tazili", 'all': 'All',
+  'sunni': 'Sunni',
+  'twelver': 'Twelver Shia',
+  'zaydi': 'Zaydi',
+  'ismaili': "Isma'ili",
+  'ibadi': 'Ibadi',
+  'hanafi': 'Hanafi',
+  'maliki': 'Maliki',
+  'shafii': "Shafi'i",
+  'hanbali': 'Hanbali',
+  'zahiri': 'Zahiri',
+  'non-madhhab': 'no single madhab',
+  'jafari': "Ja'fari",
+  'ashari': "Ash'ari",
+  'maturidi': 'Maturidi',
+  'athari': 'Athari',
+  'mutazili': "Mu'tazili",
+  'all': 'All',
 };
 
 /// Renders one lesson block by its `type`.
@@ -38,23 +50,51 @@ class LessonBlock extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return switch (block['type']) {
-      'text' => _withSources(RichMarkdown(block['markdown'] as String), block, content),
+      'text' => _withSources(
+        RichMarkdown(block['markdown'] as String),
+        block,
+        content,
+      ),
       'arabic' => _withSources(
-          _card(ArabicTriad(phrase: block['phrase'] as Map<String, dynamic>)), block, content),
-      'quran' => _QuranRef(block: block, quranColor: content.section('quran').color),
-      'hadith' => _Hadith(block: block, hadithColor: content.section('hadith-collections').color, content: content),
-      'positions' => _Positions(block: block, section: section, track: track, content: content),
+        _card(ArabicTriad(phrase: block['phrase'] as Map<String, dynamic>)),
+        block,
+        content,
+      ),
+      'quran' => _QuranRef(
+        block: block,
+        quranColor: content.section('quran').color,
+      ),
+      'hadith' => _Hadith(
+        block: block,
+        hadithColor: content.section('hadith-collections').color,
+        content: content,
+      ),
+      'positions' => _Positions(
+        block: block,
+        section: section,
+        track: track,
+        content: content,
+      ),
       'consistencyNote' => _ConsistencyNote(block: block, content: content),
       'note' => _Note(block: block, content: content),
-      'libraryLink' => _LibraryLink(block: block, color: content.section('library').color, content: content),
+      'libraryLink' => _LibraryLink(
+        block: block,
+        color: content.section('library').color,
+        content: content,
+      ),
       _ => const SizedBox.shrink(),
     };
   }
 }
 
 /// A block followed by the quotations it rests on, if it lists any.
-Widget _withSources(Widget child, Map<String, dynamic> block, ContentRepository content) {
-  final sources = ((block['sources'] as List?) ?? const []).cast<Map<String, dynamic>>();
+Widget _withSources(
+  Widget child,
+  Map<String, dynamic> block,
+  ContentRepository content,
+) {
+  final sources = ((block['sources'] as List?) ?? const [])
+      .cast<Map<String, dynamic>>();
   if (sources.isEmpty) return child;
   return Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -101,7 +141,11 @@ String citationLabel(Map<String, dynamic> c, ContentRepository content) {
 /// A source line, then the quotation in Arabic, its transliteration if given,
 /// and its English translation, each on its own line.
 class CitationView extends StatelessWidget {
-  const CitationView({super.key, required this.citation, required this.content});
+  const CitationView({
+    super.key,
+    required this.citation,
+    required this.content,
+  });
 
   final Map<String, dynamic> citation;
   final ContentRepository content;
@@ -120,13 +164,21 @@ class CitationView extends StatelessWidget {
       decoration: BoxDecoration(
         color: const Color(0xFFF8FAFC),
         borderRadius: BorderRadius.circular(10),
-        border: const Border(left: BorderSide(color: Color(0xFF94A3B8), width: 3)),
+        border: const Border(
+          left: BorderSide(color: Color(0xFF94A3B8), width: 3),
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(citationLabel(citation, content),
-              style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: _muted)),
+          Text(
+            citationLabel(citation, content),
+            style: const TextStyle(
+              fontSize: 12.5,
+              fontWeight: FontWeight.w700,
+              color: _muted,
+            ),
+          ),
           if (quote != null && edition != null)
             Text(edition, style: const TextStyle(fontSize: 11, color: _muted)),
           if (quote != null) ...[
@@ -135,12 +187,21 @@ class CitationView extends StatelessWidget {
           ],
           if (translit != null) ...[
             const SizedBox(height: 6),
-            Text(translit,
-                style: const TextStyle(fontSize: 14, fontStyle: FontStyle.italic, color: Color(0xFF334155))),
+            Text(
+              translit,
+              style: const TextStyle(
+                fontSize: 14,
+                fontStyle: FontStyle.italic,
+                color: Color(0xFF334155),
+              ),
+            ),
           ],
           if (translation != null) ...[
             const SizedBox(height: 6),
-            Text(translation, style: const TextStyle(fontSize: 14, height: 1.5, color: _ink)),
+            Text(
+              translation,
+              style: const TextStyle(fontSize: 14, height: 1.5, color: _ink),
+            ),
           ],
           if (url != null) OpenPageLink(url: url),
         ],
@@ -172,14 +233,21 @@ class OpenPageLink extends StatelessWidget {
             foregroundColor: const Color(0xFF1D4ED8),
           ),
           onPressed: () async {
-            final ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
+            final ok = await launchUrl(
+              uri,
+              mode: LaunchMode.externalApplication,
+            );
             if (!ok && context.mounted) {
-              ScaffoldMessenger.maybeOf(context)
-                  ?.showSnackBar(SnackBar(content: Text('Could not open $url')));
+              ScaffoldMessenger.maybeOf(
+                context,
+              )?.showSnackBar(SnackBar(content: Text('Could not open $url')));
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
-          label: Text('$label · ${uri.host.replaceFirst('www.', '')}', style: const TextStyle(fontSize: 13)),
+          label: Text(
+            '$label · ${uri.host.replaceFirst('www.', '')}',
+            style: const TextStyle(fontSize: 13),
+          ),
         ),
       ),
     );
@@ -195,8 +263,16 @@ class _Note extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final (label, color, tint) = switch (block['kind']) {
-      'disputed' => ('Disputed', const Color(0xFF9F1239), const Color(0xFFFFF1F2)),
-      'historical' => ('Background', const Color(0xFF7C2D12), const Color(0xFFFFF7ED)),
+      'disputed' => (
+        'Disputed',
+        const Color(0xFF9F1239),
+        const Color(0xFFFFF1F2),
+      ),
+      'historical' => (
+        'Background',
+        const Color(0xFF7C2D12),
+        const Color(0xFFFFF7ED),
+      ),
       _ => ('Tip', const Color(0xFF155E75), const Color(0xFFECFEFF)),
     };
     return _card(
@@ -204,7 +280,14 @@ class _Note extends StatelessWidget {
         Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(label, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: color)),
+            Text(
+              label,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w700,
+                color: color,
+              ),
+            ),
             const SizedBox(height: 4),
             RichMarkdown(block['markdown'] as String),
           ],
@@ -218,22 +301,32 @@ class _Note extends StatelessWidget {
   }
 }
 
-Widget _card(Widget child, {Color border = _border, Color color = Colors.white}) => Container(
-      width: double.infinity,
-      padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        color: color,
-        borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: border),
-      ),
-      child: child,
-    );
+Widget _card(
+  Widget child, {
+  Color border = _border,
+  Color color = Colors.white,
+}) => Container(
+  width: double.infinity,
+  padding: const EdgeInsets.all(16),
+  decoration: BoxDecoration(
+    color: color,
+    borderRadius: BorderRadius.circular(12),
+    border: Border.all(color: border),
+  ),
+  child: child,
+);
 
 Widget _pill(String text, Color color, Color tint) => Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-      decoration: BoxDecoration(color: tint, borderRadius: BorderRadius.circular(999)),
-      child: Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color)),
-    );
+  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+  decoration: BoxDecoration(
+    color: tint,
+    borderRadius: BorderRadius.circular(999),
+  ),
+  child: Text(
+    text,
+    style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color),
+  ),
+);
 
 /// Minimal markdown: paragraphs, `## ` headings, `- ` list items, **bold** and *italic*.
 class RichMarkdown extends StatelessWidget {
@@ -242,7 +335,9 @@ class RichMarkdown extends StatelessWidget {
   final String source;
 
   static const _base = TextStyle(fontSize: 15, height: 1.55, color: _ink);
-  static final _inline = RegExp(r'\*\*(.+?)\*\*|(?<![\w*])\*(?=\S)(.+?)(?<=\S)\*(?![\w*])');
+  static final _inline = RegExp(
+    r'\*\*(.+?)\*\*|(?<![\w*])\*(?=\S)(.+?)(?<=\S)\*(?![\w*])',
+  );
 
   /// Splits one paragraph into bold, italic and plain runs.
   static List<InlineSpan> spans(String text) {
@@ -251,9 +346,17 @@ class RichMarkdown extends StatelessWidget {
     for (final m in _inline.allMatches(text)) {
       if (m.start > at) out.add(TextSpan(text: text.substring(at, m.start)));
       final bold = m.group(1);
-      out.add(bold != null
-          ? TextSpan(children: spans(bold), style: const TextStyle(fontWeight: FontWeight.w700))
-          : TextSpan(text: m.group(2), style: const TextStyle(fontStyle: FontStyle.italic)));
+      out.add(
+        bold != null
+            ? TextSpan(
+                children: spans(bold),
+                style: const TextStyle(fontWeight: FontWeight.w700),
+              )
+            : TextSpan(
+                text: m.group(2),
+                style: const TextStyle(fontStyle: FontStyle.italic),
+              ),
+      );
       at = m.end;
     }
     if (at < text.length) out.add(TextSpan(text: text.substring(at)));
@@ -269,30 +372,51 @@ class RichMarkdown extends StatelessWidget {
       if (para.isEmpty) continue;
       if (children.isNotEmpty) children.add(const SizedBox(height: 10));
       if (para.startsWith('## ') || para.startsWith('### ')) {
-        children.add(Semantics(
-          header: true,
-          child: Text.rich(TextSpan(children: spans(para.replaceFirst(RegExp(r'^#+ '), ''))),
-              style: _base.copyWith(fontSize: 17, fontWeight: FontWeight.w700, height: 1.35)),
-        ));
+        children.add(
+          Semantics(
+            header: true,
+            child: Text.rich(
+              TextSpan(children: spans(para.replaceFirst(RegExp(r'^#+ '), ''))),
+              style: _base.copyWith(
+                fontSize: 17,
+                fontWeight: FontWeight.w700,
+                height: 1.35,
+              ),
+            ),
+          ),
+        );
         continue;
       }
       final lines = para.split('\n');
       if (lines.every((l) => l.trimLeft().startsWith('- '))) {
         for (final l in lines) {
-          children.add(Padding(
-            padding: const EdgeInsets.only(left: 4, bottom: 4),
-            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const Text('•  ', style: _base),
-              Expanded(child: Text.rich(TextSpan(children: spans(l.trimLeft().substring(2))), style: _base)),
-            ]),
-          ));
+          children.add(
+            Padding(
+              padding: const EdgeInsets.only(left: 4, bottom: 4),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text('•  ', style: _base),
+                  Expanded(
+                    child: Text.rich(
+                      TextSpan(children: spans(l.trimLeft().substring(2))),
+                      style: _base,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
         }
         continue;
       }
       children.add(Text.rich(TextSpan(children: spans(para)), style: _base));
     }
     if (children.length == 1) return children.single;
-    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: children,
+    );
   }
 }
 
@@ -300,7 +424,13 @@ class RichMarkdown extends StatelessWidget {
 /// (TalkBack) read it with an Arabic voice rather than an English one.
 /// Arabic script; its size follows the learner's Arabic size setting (Settings > Reading).
 class ArabicText extends StatelessWidget {
-  const ArabicText(this.text, {super.key, this.fontSize = 19, this.height = 1.9, this.textAlign = TextAlign.right});
+  const ArabicText(
+    this.text, {
+    super.key,
+    this.fontSize = 19,
+    this.height = 1.9,
+    this.textAlign = TextAlign.right,
+  });
 
   final String text;
   final double fontSize;
@@ -311,13 +441,17 @@ class ArabicText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Text.rich(
-        TextSpan(text: text, locale: locale),
-        locale: locale,
-        textDirection: TextDirection.rtl,
-        textAlign: textAlign,
-        style: TextStyle(
-            fontFamily: 'NotoNaskhArabic', fontSize: arabicSize(context, fontSize), height: height, color: _ink),
-      );
+    TextSpan(text: text, locale: locale),
+    locale: locale,
+    textDirection: TextDirection.rtl,
+    textAlign: textAlign,
+    style: TextStyle(
+      fontFamily: 'NotoNaskhArabic',
+      fontSize: arabicSize(context, fontSize),
+      height: height,
+      color: _ink,
+    ),
+  );
 }
 
 /// Arabic, transliteration and English, each on its own line.
@@ -333,10 +467,19 @@ class ArabicTriad extends StatelessWidget {
       children: [
         ArabicText(phrase['arabic'] as String, fontSize: 26, height: 1.8),
         const SizedBox(height: 8),
-        Text(phrase['transliteration'] as String,
-            style: const TextStyle(fontSize: 15, fontStyle: FontStyle.italic, color: Color(0xFF334155))),
+        Text(
+          phrase['transliteration'] as String,
+          style: const TextStyle(
+            fontSize: 15,
+            fontStyle: FontStyle.italic,
+            color: Color(0xFF334155),
+          ),
+        ),
         const SizedBox(height: 8),
-        Text(phrase['translation'] as String, style: const TextStyle(fontSize: 15, color: _ink)),
+        Text(
+          phrase['translation'] as String,
+          style: const TextStyle(fontSize: 15, color: _ink),
+        ),
       ],
     );
   }
@@ -351,24 +494,39 @@ class _QuranRef extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final comment = block['comment'] as String?;
-    return _card(Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        _pill('Quran ${block['surah']}:${block['ayah']}', quranColor, const Color(0xFFE6F4EF)),
-        if (comment != null) ...[
-          const SizedBox(height: 10),
-          Text(comment, style: const TextStyle(fontSize: 15, height: 1.5, color: _ink)),
+    return _card(
+      Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          _pill(
+            'Quran ${block['surah']}:${block['ayah']}',
+            quranColor,
+            const Color(0xFFE6F4EF),
+          ),
+          if (comment != null) ...[
+            const SizedBox(height: 10),
+            Text(
+              comment,
+              style: const TextStyle(fontSize: 15, height: 1.5, color: _ink),
+            ),
+          ],
+          const SizedBox(height: 8),
+          const Text(
+            'The verse text and word-by-word study will appear here once the Quran data is added.',
+            style: TextStyle(fontSize: 12, color: _muted),
+          ),
         ],
-        const SizedBox(height: 8),
-        const Text('The verse text and word-by-word study will appear here once the Quran data is added.',
-            style: TextStyle(fontSize: 12, color: _muted)),
-      ],
-    ));
+      ),
+    );
   }
 }
 
 class _Hadith extends StatelessWidget {
-  const _Hadith({required this.block, required this.hadithColor, required this.content});
+  const _Hadith({
+    required this.block,
+    required this.hadithColor,
+    required this.content,
+  });
 
   final Map<String, dynamic> block;
   final Color hadithColor;
@@ -378,31 +536,50 @@ class _Hadith extends StatelessWidget {
   Widget build(BuildContext context) {
     final source = block['source'] as Map<String, dynamic>;
     final gradings = (block['gradings'] as List).cast<Map<String, dynamic>>();
-    final accepted = ((block['acceptedBy'] as List?) ?? const []).cast<String>();
-    return _card(Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        _pill('Hadith · ${citationLabel(source, content)}', hadithColor, const Color(0xFFFDF1E4)),
-        const SizedBox(height: 12),
-        ArabicTriad(phrase: block['text'] as Map<String, dynamic>),
-        const SizedBox(height: 12),
-        if (block['narrator'] != null)
-          Text('Narrated by ${block['narrator']}', style: const TextStyle(fontSize: 13, color: _muted)),
-        for (final g in gradings)
-          Text('Graded ${g['grade']} by ${displayName(g['by'] as String)}',
-              style: const TextStyle(fontSize: 13, color: _muted)),
-        if (accepted.isNotEmpty)
-          Text('Collection accepted by: ${accepted.map((a) => groupNames[a] ?? displayName(a)).join(', ')}',
-              style: const TextStyle(fontSize: 13, color: _muted)),
-        if (source['url'] is String) OpenPageLink(url: source['url'] as String),
-      ],
-    ));
+    final accepted = ((block['acceptedBy'] as List?) ?? const [])
+        .cast<String>();
+    return _card(
+      Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          _pill(
+            'Hadith · ${citationLabel(source, content)}',
+            hadithColor,
+            const Color(0xFFFDF1E4),
+          ),
+          const SizedBox(height: 12),
+          ArabicTriad(phrase: block['text'] as Map<String, dynamic>),
+          const SizedBox(height: 12),
+          if (block['narrator'] != null)
+            Text(
+              'Narrated by ${block['narrator']}',
+              style: const TextStyle(fontSize: 13, color: _muted),
+            ),
+          for (final g in gradings)
+            Text(
+              'Graded ${g['grade']} by ${displayName(g['by'] as String)}',
+              style: const TextStyle(fontSize: 13, color: _muted),
+            ),
+          if (accepted.isNotEmpty)
+            Text(
+              'Collection accepted by: ${accepted.map((a) => groupNames[a] ?? displayName(a)).join(', ')}',
+              style: const TextStyle(fontSize: 13, color: _muted),
+            ),
+          if (source['url'] is String)
+            OpenPageLink(url: source['url'] as String),
+        ],
+      ),
+    );
   }
 }
 
 class _Positions extends StatefulWidget {
-  const _Positions(
-      {required this.block, required this.section, required this.track, required this.content});
+  const _Positions({
+    required this.block,
+    required this.section,
+    required this.track,
+    required this.content,
+  });
 
   final Map<String, dynamic> block;
   final Section section;
@@ -417,27 +594,36 @@ class _PositionsState extends State<_Positions> {
   bool _showOthers = false;
   final Set<int> _open = {};
 
-
   String _who(List<Group> groups) => groups
-      .map((g) => [g.tradition, g.madhab, g.aqeedah, g.label]
-          .whereType<String>()
-          .map((v) => groupNames[v] ?? v)
-          .join(' · '))
+      .map(
+        (g) => [
+          g.tradition,
+          g.madhab,
+          g.aqeedah,
+          g.label,
+        ].whereType<String>().map((v) => groupNames[v] ?? v).join(' · '),
+      )
       .join(', ');
 
   List<Widget> _evidence(Map<String, dynamic> p, int key) {
-    final evidence = ((p['evidence'] as List?) ?? const []).cast<Map<String, dynamic>>();
+    final evidence = ((p['evidence'] as List?) ?? const [])
+        .cast<Map<String, dynamic>>();
     if (evidence.isEmpty) return const [];
     final quoted = evidence.where((c) => c['quote'] != null).length;
     final open = _open.contains(key);
     if (quoted == 0) {
       return [
         const SizedBox(height: 4),
-        Text('Source: ${evidence.map((c) => citationLabel(c, widget.content)).join('; ')}',
-            style: const TextStyle(fontSize: 12, color: _muted)),
+        Text(
+          'Source: ${evidence.map((c) => citationLabel(c, widget.content)).join('; ')}',
+          style: const TextStyle(fontSize: 12, color: _muted),
+        ),
         for (final url in {
           for (final c in evidence)
-            if ((c['url'] ?? widget.content.books[c['book'] ?? c['collection']]?.url) case final String u) u,
+            if ((c['url'] ??
+                    widget.content.books[c['book'] ?? c['collection']]?.url)
+                case final String u)
+              u,
         })
           OpenPageLink(url: url),
       ];
@@ -446,10 +632,19 @@ class _PositionsState extends State<_Positions> {
       Align(
         alignment: Alignment.centerLeft,
         child: TextButton.icon(
-          style: TextButton.styleFrom(padding: EdgeInsets.zero, foregroundColor: widget.section.ink),
-          onPressed: () => setState(() => open ? _open.remove(key) : _open.add(key)),
-          icon: Icon(open ? Icons.expand_less : Icons.menu_book_outlined, size: 18),
-          label: Text(open ? 'Hide the texts' : 'Read the texts (${evidence.length})'),
+          style: TextButton.styleFrom(
+            padding: EdgeInsets.zero,
+            foregroundColor: widget.section.ink,
+          ),
+          onPressed: () =>
+              setState(() => open ? _open.remove(key) : _open.add(key)),
+          icon: Icon(
+            open ? Icons.expand_less : Icons.menu_book_outlined,
+            size: 18,
+          ),
+          label: Text(
+            open ? 'Hide the texts' : 'Read the texts (${evidence.length})',
+          ),
         ),
       ),
       if (open)
@@ -465,13 +660,18 @@ class _PositionsState extends State<_Positions> {
   Widget build(BuildContext context) {
     final section = widget.section;
     final track = widget.track;
-    final all = (widget.block['positions'] as List).cast<Map<String, dynamic>>().map((p) {
-      final groups =
-          (p['heldBy'] as List).map((g) => Group.fromJson(g as Map<String, dynamic>)).toList();
-      final score = groups.map(track.matchScore).fold<int>(0, (a, b) => a > b ? a : b);
-      return (p: p, groups: groups, score: score, key: identityHashCode(p));
-    }).toList()
-      ..sort((a, b) => b.score.compareTo(a.score));
+    final all =
+        (widget.block['positions'] as List).cast<Map<String, dynamic>>().map((
+          p,
+        ) {
+          final groups = (p['heldBy'] as List)
+              .map((g) => Group.fromJson(g as Map<String, dynamic>))
+              .toList();
+          final score = groups
+              .map(track.matchScore)
+              .fold<int>(0, (a, b) => a > b ? a : b);
+          return (p: p, groups: groups, score: score, key: identityHashCode(p));
+        }).toList()..sort((a, b) => b.score.compareTo(a.score));
 
     final best = all.isEmpty ? 0 : all.first.score;
 
@@ -495,29 +695,54 @@ class _PositionsState extends State<_Positions> {
           Container(
             color: section.color.withValues(alpha: 0.14),
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
-            child: Text(widget.block['question'] as String,
-                style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: section.ink)),
+            child: Text(
+              widget.block['question'] as String,
+              style: TextStyle(
+                fontSize: 14,
+                fontWeight: FontWeight.w700,
+                color: section.ink,
+              ),
+            ),
           ),
           for (final (i, e) in shown.indexed)
             Container(
               padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
               decoration: BoxDecoration(
-                border: i == 0 ? null : const Border(top: BorderSide(color: _border)),
+                border: i == 0
+                    ? null
+                    : const Border(top: BorderSide(color: _border)),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    _who(e.groups) + (e.score > 0 && e.score == best ? ' (your path)' : ''),
-                    style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: _ink),
+                    _who(e.groups) +
+                        (e.score > 0 && e.score == best ? ' (your path)' : ''),
+                    style: const TextStyle(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w700,
+                      color: _ink,
+                    ),
                   ),
                   const SizedBox(height: 4),
-                  Text(e.p['position'] as String,
-                      style: const TextStyle(fontSize: 14, height: 1.45, color: _ink)),
+                  Text(
+                    e.p['position'] as String,
+                    style: const TextStyle(
+                      fontSize: 14,
+                      height: 1.45,
+                      color: _ink,
+                    ),
+                  ),
                   if (e.p['reasoning'] != null) ...[
                     const SizedBox(height: 4),
-                    Text(e.p['reasoning'] as String,
-                        style: const TextStyle(fontSize: 13, height: 1.45, color: _muted)),
+                    Text(
+                      e.p['reasoning'] as String,
+                      style: const TextStyle(
+                        fontSize: 13,
+                        height: 1.45,
+                        color: _muted,
+                      ),
+                    ),
                   ],
                   ..._evidence(e.p, e.key),
                 ],
@@ -526,7 +751,9 @@ class _PositionsState extends State<_Positions> {
           if (hiding || (track.onlyMine && _showOthers && mine.isNotEmpty))
             TextButton(
               onPressed: () => setState(() => _showOthers = !_showOthers),
-              child: Text(hiding ? 'Show other views ($hidden)' : 'Show only my school'),
+              child: Text(
+                hiding ? 'Show other views ($hidden)' : 'Show only my school',
+              ),
             ),
         ],
       ),
@@ -556,35 +783,63 @@ class _ConsistencyNoteState extends State<_ConsistencyNote> {
   Widget build(BuildContext context) {
     final block = widget.block;
     final raw = block['scholar'] as String? ?? '';
-    final scholar = RegExp(r'^[a-z0-9-]+$').hasMatch(raw) ? displayName(raw) : raw;
+    final scholar = RegExp(r'^[a-z0-9-]+$').hasMatch(raw)
+        ? displayName(raw)
+        : raw;
     final exception = block['statedException'] as Map<String, dynamic>?;
-    final parts = [
-      ('Standard', block['standard']),
-      ('Applied to', block['appliedTo']),
-      ('Not applied to', block['notAppliedTo']),
-      if (exception != null) ('His stated reason', exception),
-    ].where((p) => p.$2 is Map<String, dynamic>).map((p) => (p.$1, p.$2 as Map<String, dynamic>)).toList();
+    final parts =
+        [
+              ('Standard', block['standard']),
+              ('Applied to', block['appliedTo']),
+              ('Not applied to', block['notAppliedTo']),
+              if (exception != null) ('His stated reason', exception),
+            ]
+            .where((p) => p.$2 is Map<String, dynamic>)
+            .map((p) => (p.$1, p.$2 as Map<String, dynamic>))
+            .toList();
     final sources = [
-      for (final p in parts) ...((p.$2['sources'] as List?) ?? const []).cast<Map<String, dynamic>>(),
+      for (final p in parts)
+        ...((p.$2['sources'] as List?) ?? const [])
+            .cast<Map<String, dynamic>>(),
     ];
     const style = TextStyle(fontSize: 14, height: 1.5, color: _brown);
     return _card(
       Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(exception == null ? 'Consistency note' : 'A difference with a stated reason',
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: _brown)),
+          Text(
+            exception == null
+                ? 'Consistency note'
+                : 'A difference with a stated reason',
+            style: const TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w700,
+              color: _brown,
+            ),
+          ),
           if (scholar.isNotEmpty)
-            Text(scholar, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: _brown)),
+            Text(
+              scholar,
+              style: const TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: _brown,
+              ),
+            ),
           const SizedBox(height: 6),
           for (final (label, part) in parts)
             Padding(
               padding: const EdgeInsets.only(bottom: 4),
               child: Text.rich(
-                TextSpan(children: [
-                  TextSpan(text: '$label: ', style: const TextStyle(fontWeight: FontWeight.w700)),
-                  ...RichMarkdown.spans(part['text'] as String? ?? ''),
-                ]),
+                TextSpan(
+                  children: [
+                    TextSpan(
+                      text: '$label: ',
+                      style: const TextStyle(fontWeight: FontWeight.w700),
+                    ),
+                    ...RichMarkdown.spans(part['text'] as String? ?? ''),
+                  ],
+                ),
                 style: style,
               ),
             ),
@@ -592,10 +847,20 @@ class _ConsistencyNoteState extends State<_ConsistencyNote> {
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton.icon(
-                style: TextButton.styleFrom(padding: EdgeInsets.zero, foregroundColor: _brown),
+                style: TextButton.styleFrom(
+                  padding: EdgeInsets.zero,
+                  foregroundColor: _brown,
+                ),
                 onPressed: () => setState(() => _open = !_open),
-                icon: Icon(_open ? Icons.expand_less : Icons.menu_book_outlined, size: 18),
-                label: Text(_open ? 'Hide the texts' : 'Read the texts (${sources.length})'),
+                icon: Icon(
+                  _open ? Icons.expand_less : Icons.menu_book_outlined,
+                  size: 18,
+                ),
+                label: Text(
+                  _open
+                      ? 'Hide the texts'
+                      : 'Read the texts (${sources.length})',
+                ),
               ),
             ),
             if (_open)
@@ -614,7 +879,11 @@ class _ConsistencyNoteState extends State<_ConsistencyNote> {
 }
 
 class _LibraryLink extends StatelessWidget {
-  const _LibraryLink({required this.block, required this.color, required this.content});
+  const _LibraryLink({
+    required this.block,
+    required this.color,
+    required this.content,
+  });
 
   final Map<String, dynamic> block;
   final Color color;
@@ -624,26 +893,41 @@ class _LibraryLink extends StatelessWidget {
   Widget build(BuildContext context) {
     final ref = (block['ref'] as String).split(':');
     final isBook = ref.first == 'book';
-    final name = isBook ? content.books[ref.last]?.title ?? displayName(ref.last) : displayName(ref.last);
-    final card = _card(Row(
-      children: [
-        Icon(isBook ? Icons.menu_book : Icons.person, color: color),
-        const SizedBox(width: 12),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text('Library: $name', style: TextStyle(fontWeight: FontWeight.w600, color: color)),
-              if (block['why'] != null)
-                Text(block['why'] as String, style: const TextStyle(fontSize: 13, color: _muted)),
-              Text(isBook && content.books.containsKey(ref.last) ? 'Open the book record' : 'Profile coming soon.',
-                  style: const TextStyle(fontSize: 12, color: _muted)),
-            ],
+    final name = isBook
+        ? content.books[ref.last]?.title ?? displayName(ref.last)
+        : displayName(ref.last);
+    final card = _card(
+      Row(
+        children: [
+          Icon(isBook ? Icons.menu_book : Icons.person, color: color),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'Library: $name',
+                  style: TextStyle(fontWeight: FontWeight.w600, color: color),
+                ),
+                if (block['why'] != null)
+                  Text(
+                    block['why'] as String,
+                    style: const TextStyle(fontSize: 13, color: _muted),
+                  ),
+                Text(
+                  isBook && content.books.containsKey(ref.last)
+                      ? 'Open the book record'
+                      : 'Profile coming soon.',
+                  style: const TextStyle(fontSize: 12, color: _muted),
+                ),
+              ],
+            ),
           ),
-        ),
-        if (isBook && content.books.containsKey(ref.last)) Icon(Icons.chevron_right, color: color),
-      ],
-    ));
+          if (isBook && content.books.containsKey(ref.last))
+            Icon(Icons.chevron_right, color: color),
+        ],
+      ),
+    );
     if (!isBook || !content.books.containsKey(ref.last)) return card;
     return InkWell(onTap: () => openBook(context, ref.last), child: card);
   }

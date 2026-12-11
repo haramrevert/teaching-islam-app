@@ -43,7 +43,9 @@ class Track extends ChangeNotifier {
     final p = await SharedPreferences.getInstance();
     final list = p.getStringList(_key);
     if (list == null) return;
-    final m = {for (final e in list) e.split('=').first: e.substring(e.indexOf('=') + 1)};
+    final m = {
+      for (final e in list) e.split('=').first: e.substring(e.indexOf('=') + 1),
+    };
     String? s(String k) => (m[k] == null || m[k]!.isEmpty) ? null : m[k];
     muslim = s('muslim');
     knowledge = s('knowledge') ?? 'new';
@@ -132,7 +134,8 @@ class Track extends ChangeNotifier {
     var score = 0;
     // A Shia branch fixes both school of law and theology, so matching it counts
     // as much as matching a Sunni learner's madhab or aqeedah.
-    if (g.tradition != null && g.tradition == tradition) score += branchSchools.containsKey(tradition) ? 2 : 1;
+    if (g.tradition != null && g.tradition == tradition)
+      score += branchSchools.containsKey(tradition) ? 2 : 1;
     if (g.madhab != null && g.madhab == madhab) score += 2;
     if (g.aqeedah != null && g.aqeedah == aqeedah) score += 2;
     return score;
@@ -141,17 +144,21 @@ class Track extends ChangeNotifier {
   /// Whether a block limited by `showFor` is visible to this learner.
   bool canSee(List<Group> showFor) {
     if (showFor.isEmpty || tradition == 'compare') return true;
-    return showFor.any((g) =>
-        (g.tradition == null || g.tradition == tradition || g.tradition == 'all') &&
-        (g.madhab == null || g.madhab == madhab) &&
-        (g.aqeedah == null || g.aqeedah == aqeedah));
+    return showFor.any(
+      (g) =>
+          (g.tradition == null ||
+              g.tradition == tradition ||
+              g.tradition == 'all') &&
+          (g.madhab == null || g.madhab == madhab) &&
+          (g.aqeedah == null || g.aqeedah == aqeedah),
+    );
   }
 }
 
 /// Makes the learner's profile available to every screen.
 class TrackScope extends InheritedNotifier<Track> {
   const TrackScope({super.key, required Track track, required super.child})
-      : super(notifier: track);
+    : super(notifier: track);
 
   static Track of(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<TrackScope>()!.notifier!;

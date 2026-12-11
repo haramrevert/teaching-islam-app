@@ -35,7 +35,10 @@ class ReadingScreen extends StatelessWidget {
             child: const Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text('Preview', style: TextStyle(fontSize: 12, color: Color(0xFF475569))),
+                Text(
+                  'Preview',
+                  style: TextStyle(fontSize: 12, color: Color(0xFF475569)),
+                ),
                 SizedBox(height: 4),
                 ArabicTriad(phrase: _preview),
               ],
@@ -64,10 +67,13 @@ class ReadingScreen extends StatelessWidget {
               'Text size follows my phone',
               style: TextStyle(fontWeight: FontWeight.w700),
             ),
-            subtitle: const Text("Uses the font size set in your phone's settings."),
+            subtitle: const Text(
+              "Uses the font size set in your phone's settings.",
+            ),
             value: followPhone,
-            onChanged: (v) =>
-                prefs.setTextScale(v ? null : MediaQuery.textScalerOf(context).scale(100) / 100),
+            onChanged: (v) => prefs.setTextScale(
+              v ? null : MediaQuery.textScalerOf(context).scale(100) / 100,
+            ),
           ),
           if (!followPhone) ...[
             _Heading('Text size', _percent(prefs.textScale!)),

@@ -8,7 +8,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// scheduled with FSRS (the algorithm Anki uses), and the whole history stays on the
 /// device.
 class ReviewStore extends ChangeNotifier {
-  ReviewStore({DateTime Function()? clock}) : _clock = clock ?? (() => DateTime.now().toUtc());
+  ReviewStore({DateTime Function()? clock})
+    : _clock = clock ?? (() => DateTime.now().toUtc());
 
   final DateTime Function() _clock;
 
@@ -58,7 +59,8 @@ class ReviewStore extends ChangeNotifier {
         _recalls.clear();
       }
     }
-    _nextCardId = _cards.values.fold<int>(0, (a, c) => c.cardId > a ? c.cardId : a) + 1;
+    _nextCardId =
+        _cards.values.fold<int>(0, (a, c) => c.cardId > a ? c.cardId : a) + 1;
     notifyListeners();
   }
 
@@ -80,8 +82,9 @@ class ReviewStore extends ChangeNotifier {
   int get total => _cards.length;
 
   /// Cards recalled correctly at least twice: what the learner can be said to know.
-  int knownCount({bool Function(String id)? where}) =>
-      _recalls.entries.where((e) => e.value >= 2 && (where == null || where(e.key))).length;
+  int knownCount({bool Function(String id)? where}) => _recalls.entries
+      .where((e) => e.value >= 2 && (where == null || where(e.key)))
+      .length;
 
   /// Adds cards the learner has met (for example by finishing a lesson). They are due now.
   Future<void> enroll(Iterable<String> ids) async {
@@ -153,8 +156,11 @@ class ReviewStore extends ChangeNotifier {
 }
 
 class ReviewScope extends InheritedNotifier<ReviewStore> {
-  const ReviewScope({super.key, required ReviewStore store, required super.child})
-    : super(notifier: store);
+  const ReviewScope({
+    super.key,
+    required ReviewStore store,
+    required super.child,
+  }) : super(notifier: store);
 
   static ReviewStore? maybeOf(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<ReviewScope>()?.notifier;

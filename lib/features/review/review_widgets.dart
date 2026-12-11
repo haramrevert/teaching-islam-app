@@ -20,7 +20,8 @@ class ReviewSync {
   final ReviewStore store;
 
   Future<void> sync() => store.enroll([
-    for (final id in track.done.toList()..sort()) ...bank.questionsIfAny(id).map((q) => q.id),
+    for (final id in track.done.toList()..sort())
+      ...bank.questionsIfAny(id).map((q) => q.id),
   ]);
 
   void dispose() => track.removeListener(sync);
@@ -58,7 +59,8 @@ class ReviewEntryCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final store = ReviewScope.maybeOf(context);
     final bank = BankScope.maybeOf(context);
-    if (store == null || bank == null || store.total == 0) return const SizedBox.shrink();
+    if (store == null || bank == null || store.total == 0)
+      return const SizedBox.shrink();
     final due = store.due().where((id) => bank.byId(id) != null).length;
     return Padding(
       padding: const EdgeInsets.only(top: 12),
@@ -95,7 +97,10 @@ class ReviewEntryCard extends StatelessWidget {
                         due > 0
                             ? '${reviewMinutes(due)} · brings back what you learned before it fades'
                             : 'New questions come back here when they are due.',
-                        style: const TextStyle(fontSize: 13, color: Color(0xFF475569)),
+                        style: const TextStyle(
+                          fontSize: 13,
+                          color: Color(0xFF475569),
+                        ),
                       ),
                     ],
                   ),
@@ -125,7 +130,8 @@ class CheckYourselfCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final questions = BankScope.maybeOf(context)?.questionsIfAny(lessonId) ?? const [];
+    final questions =
+        BankScope.maybeOf(context)?.questionsIfAny(lessonId) ?? const [];
     if (questions.isEmpty) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
@@ -159,12 +165,19 @@ class CheckYourselfCard extends StatelessWidget {
                     children: [
                       Text(
                         'Check yourself',
-                        style: TextStyle(fontWeight: FontWeight.w700, fontSize: 15, color: color),
+                        style: TextStyle(
+                          fontWeight: FontWeight.w700,
+                          fontSize: 15,
+                          color: color,
+                        ),
                       ),
                       Text(
                         '${questions.length} question${questions.length == 1 ? '' : 's'}, '
                         '${reviewMinutes(questions.length)}. Optional, and it makes the lesson stick.',
-                        style: const TextStyle(fontSize: 13, color: Color(0xFF475569)),
+                        style: const TextStyle(
+                          fontSize: 13,
+                          color: Color(0xFF475569),
+                        ),
                       ),
                     ],
                   ),

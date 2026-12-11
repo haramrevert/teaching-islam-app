@@ -23,27 +23,42 @@ Future<void> main() async {
   final track = Track();
   final reading = ReadingPrefs();
   final review = ReviewStore();
-  await Future.wait([content.load(), track.load(), reading.load(), review.load()]);
+  await Future.wait([
+    content.load(),
+    track.load(),
+    reading.load(),
+    review.load(),
+  ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
   final search = SearchIndex(content);
   await Future.wait([bank.load(), grids.load(), search.load()]);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
-  runApp(TeachingIslamApp(
-      content: content, track: track, reading: reading, review: review, bank: bank, grids: grids, search: search));
+  runApp(
+    TeachingIslamApp(
+      content: content,
+      track: track,
+      reading: reading,
+      review: review,
+      bank: bank,
+      grids: grids,
+      search: search,
+    ),
+  );
 }
 
 class TeachingIslamApp extends StatefulWidget {
-  const TeachingIslamApp(
-      {super.key,
-      required this.content,
-      required this.track,
-      this.reading,
-      this.review,
-      this.bank,
-      this.grids,
-      this.search});
+  const TeachingIslamApp({
+    super.key,
+    required this.content,
+    required this.track,
+    this.reading,
+    this.review,
+    this.bank,
+    this.grids,
+    this.search,
+  });
 
   final ContentRepository content;
   final Track track;
@@ -75,7 +90,8 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
         final scale = ReadingScope.of(context).textScale;
         if (scale == null) return child!;
         return MediaQuery(
-          data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(scale)),
+          data: MediaQuery.of(context)
+              .copyWith(textScaler: TextScaler.linear(scale)),
           child: child!,
         );
       },
@@ -124,7 +140,8 @@ class ContentScope extends InheritedWidget {
       context.dependOnInheritedWidgetOfExactType<ContentScope>()!.content;
 
   @override
-  bool updateShouldNotify(ContentScope oldWidget) => content != oldWidget.content;
+  bool updateShouldNotify(ContentScope oldWidget) =>
+      content != oldWidget.content;
 }
 
 /// Two tabs: the learner's path, and everything else. Shows the starting questions first.
@@ -147,30 +164,45 @@ class _AppShellState extends State<AppShell> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: const Color(0xFFF8FAFC),
-        title: Text(_tab == 0 ? 'My path' : 'Explore',
-            style: const TextStyle(fontWeight: FontWeight.w700)),
+        title: Text(
+          _tab == 0 ? 'My path' : 'Explore',
+          style: const TextStyle(fontWeight: FontWeight.w700),
+        ),
         actions: [
           IconButton(
             tooltip: 'Search',
             icon: const Icon(Icons.search),
-            onPressed: () => Navigator.of(context)
-                .push(MaterialPageRoute<void>(builder: (_) => const SearchScreen())),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const SearchScreen()),
+            ),
           ),
           IconButton(
             tooltip: 'Settings',
             icon: const Icon(Icons.settings_outlined),
-            onPressed: () => Navigator.of(context)
-                .push(MaterialPageRoute<void>(builder: (_) => const SettingsScreen())),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const SettingsScreen()),
+            ),
           ),
         ],
       ),
-      body: IndexedStack(index: _tab, children: const [RoadmapScreen(), ExploreScreen()]),
+      body: IndexedStack(
+        index: _tab,
+        children: const [RoadmapScreen(), ExploreScreen()],
+      ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tab,
         onDestinationSelected: (i) => setState(() => _tab = i),
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.route_outlined), selectedIcon: Icon(Icons.route), label: 'My path'),
-          NavigationDestination(icon: Icon(Icons.explore_outlined), selectedIcon: Icon(Icons.explore), label: 'Explore'),
+          NavigationDestination(
+            icon: Icon(Icons.route_outlined),
+            selectedIcon: Icon(Icons.route),
+            label: 'My path',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.explore_outlined),
+            selectedIcon: Icon(Icons.explore),
+            label: 'Explore',
+          ),
         ],
       ),
     );

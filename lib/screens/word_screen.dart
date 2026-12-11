@@ -16,7 +16,10 @@ class WordScreen extends StatelessWidget {
   static const _parts = [
     ('Root', 'The root letters and related forms built from them.'),
     ('Definitions', 'Meanings given in the classical Arabic dictionaries.'),
-    ('How the schools read it', 'Where groups or madhabs understand the word differently, and why.'),
+    (
+      'How the schools read it',
+      'Where groups or madhabs understand the word differently, and why.',
+    ),
   ];
 
   @override
@@ -25,7 +28,11 @@ class WordScreen extends StatelessWidget {
     final term = ContentScope.of(context).terms[termId];
     return Scaffold(
       backgroundColor: const Color(0xFFE8EDFF),
-      appBar: AppBar(backgroundColor: indigo, foregroundColor: Colors.white, title: Text(term?.transliteration ?? displayName(termId))),
+      appBar: AppBar(
+        backgroundColor: indigo,
+        foregroundColor: Colors.white,
+        title: Text(term?.transliteration ?? displayName(termId)),
+      ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -36,16 +43,20 @@ class WordScreen extends StatelessWidget {
               margin: const EdgeInsets.only(bottom: 16),
               child: Padding(
                 padding: const EdgeInsets.all(16),
-                child: ArabicTriad(phrase: {
-                  'arabic': term.arabic,
-                  'transliteration': term.transliteration,
-                  'translation': term.translation,
-                }),
+                child: ArabicTriad(
+                  phrase: {
+                    'arabic': term.arabic,
+                    'transliteration': term.transliteration,
+                    'translation': term.translation,
+                  },
+                ),
               ),
             ),
           QuranRootSection(termId: termId),
-          const Text('The rest of this word page is not filled in yet.',
-              style: TextStyle(fontSize: 14, color: Color(0xFF475569))),
+          const Text(
+            'The rest of this word page is not filled in yet.',
+            style: TextStyle(fontSize: 14, color: Color(0xFF475569)),
+          ),
           const SizedBox(height: 12),
           for (final (title, body) in _parts)
             Card(
@@ -53,7 +64,13 @@ class WordScreen extends StatelessWidget {
               color: Colors.white,
               margin: const EdgeInsets.only(bottom: 10),
               child: ListTile(
-                title: Text(title, style: const TextStyle(fontWeight: FontWeight.w700, color: indigo)),
+                title: Text(
+                  title,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w700,
+                    color: indigo,
+                  ),
+                ),
                 subtitle: Text(body),
               ),
             ),
