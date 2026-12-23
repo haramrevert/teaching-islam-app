@@ -703,3 +703,16 @@ Each entry names the audit item it closes.
   - Calmer motion also tells widgets that animations are off. "Back to the default sizes"
     resets spacing too, but not motion or appearance.
 
+## Lessons in steps (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **Why:** from the neurodivergent-learner research (docs/gamification-research.md): long text in
+  sections, and finding one's place again. Lessons have no headings, so a heading list was not
+  possible; steps give the same help.
+- **Judgment calls:**
+  - A setting, off by default; the full page stays the default.
+  - A step closes after about 700 characters, at the next text or note block, so an Arabic line
+    or verse stays with the text that introduces it. A school comparison is a step of its own.
+  - The step is remembered per lesson on the phone; returning after the last step starts over,
+    and a resumed lesson offers "Start from the beginning".
+  - The end of the lesson (words, Leads to, note, Check yourself, Mark as done) comes on the last
+    step only.
+

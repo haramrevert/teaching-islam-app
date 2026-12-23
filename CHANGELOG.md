@@ -67,6 +67,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Lessons in steps (Settings > Reading): a long lesson comes in short parts with Next and Back and a
+  progress bar, and opens again on the step where the learner left it.
 - Reading settings: wider space between letters and words for English and transliteration (Arabic
   stays joined), and Calmer motion, which changes screens without sliding or zooming.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for

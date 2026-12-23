@@ -126,6 +126,19 @@ class ReadingScreen extends StatelessWidget {
             value: prefs.calmMotion,
             onChanged: prefs.setCalmMotion,
           ),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text(
+              'Lessons in steps',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
+            subtitle: const Text(
+              'A long lesson comes in short parts with Next and Back, and opens '
+              'again where you left it.',
+            ),
+            value: prefs.lessonSteps,
+            onChanged: prefs.setLessonSteps,
+          ),
           const SizedBox(height: 24),
           const Text(
             'Appearance',

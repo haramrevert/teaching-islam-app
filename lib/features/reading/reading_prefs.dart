@@ -19,6 +19,9 @@ class ReadingPrefs extends ChangeNotifier {
   /// Screens change without sliding or zooming.
   bool calmMotion = false;
 
+  /// Lessons are shown in short steps with Next and Back, instead of one long page.
+  bool lessonSteps = false;
+
   static const spacingLevels = 3;
 
   /// Extra letter and word spacing, in logical pixels, for a spacing level. The widest
@@ -40,6 +43,7 @@ class ReadingPrefs extends ChangeNotifier {
   static const _modeKey = 'reading.themeMode';
   static const _spacingKey = 'reading.spacing';
   static const _calmKey = 'reading.calmMotion';
+  static const _stepsKey = 'reading.lessonSteps';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -52,6 +56,7 @@ class ReadingPrefs extends ChangeNotifier {
     );
     spacing = (p.getInt(_spacingKey) ?? 0).clamp(0, spacingLevels - 1);
     calmMotion = p.getBool(_calmKey) ?? false;
+    lessonSteps = p.getBool(_stepsKey) ?? false;
     notifyListeners();
   }
 
@@ -74,6 +79,13 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setBool(_calmKey, value);
+  }
+
+  Future<void> setLessonSteps(bool value) async {
+    lessonSteps = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_stepsKey, value);
   }
 
   Future<void> setArabicScale(double value) async {
