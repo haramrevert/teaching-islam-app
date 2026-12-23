@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../theme/app_colors.dart';
+import 'phone_screen.dart';
 
 /// How the learner likes to read: Arabic size and overall text size. Saved on the device.
 class ReadingPrefs extends ChangeNotifier {
@@ -14,8 +15,15 @@ class ReadingPrefs extends ChangeNotifier {
   /// Light, dark, or following the phone.
   ThemeMode themeMode = ThemeMode.system;
 
-  /// In dark mode, a true black background instead of the soft dark one.
-  bool trueBlack = false;
+  /// Whether this phone was recognised as having an OLED screen.
+  bool oledScreen = false;
+
+  /// The learner's own choice for [trueBlack]. Null until they touch the switch.
+  bool? _blackChoice;
+
+  /// In dark mode, a true black background instead of the soft dark one. On by itself on an
+  /// OLED screen; the learner's own choice always wins.
+  bool get trueBlack => _blackChoice ?? oledScreen;
 
   /// The colours that dark mode uses.
   AppColors get darkColors => trueBlack ? AppColors.black : AppColors.dark;
@@ -39,7 +47,8 @@ class ReadingPrefs extends ChangeNotifier {
       (m) => m.name == p.getString(_modeKey),
       orElse: () => ThemeMode.system,
     );
-    trueBlack = p.getBool(_blackKey) ?? false;
+    _blackChoice = p.getBool(_blackKey);
+    oledScreen = (await PhoneScreen.detect()).isOled;
     notifyListeners();
   }
 
@@ -51,7 +60,7 @@ class ReadingPrefs extends ChangeNotifier {
   }
 
   Future<void> setTrueBlack(bool value) async {
-    trueBlack = value;
+    _blackChoice = value;
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setBool(_blackKey, value);

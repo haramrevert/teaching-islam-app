@@ -130,10 +130,14 @@ class ReadingScreen extends StatelessWidget {
               'True black in dark mode',
               style: TextStyle(fontWeight: FontWeight.w700),
             ),
-            subtitle: const Text(
-              'For OLED and AMOLED screens: black parts of the screen switch off, '
-              'which can save some battery. Leave it off on QLED and other LCD '
-              'screens, or if text smears while you scroll.',
+            subtitle: Text(
+              prefs.oledScreen
+                  ? 'Your phone seems to have an OLED or AMOLED screen, where '
+                        'black parts switch off. That can save some battery. Turn '
+                        'this off if text smears while you scroll.'
+                  : 'For OLED and AMOLED screens, where black parts switch off. '
+                        'That can save some battery. The app did not recognise '
+                        'your screen as one of these.',
             ),
             value: prefs.trueBlack,
             onChanged: prefs.themeMode == ThemeMode.light

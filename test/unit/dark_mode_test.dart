@@ -1,10 +1,12 @@
 import 'dart:math' as math;
 
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/reading/phone_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
 
@@ -87,16 +89,67 @@ void main() {
     expect(AppColors.light.page(accent, tint), tint);
   });
 
-  test('true black is off at first, and the choice is saved', () async {
-    SharedPreferences.setMockInitialValues({});
-    final prefs = ReadingPrefs();
-    await prefs.load();
-    expect(prefs.trueBlack, isFalse);
-    expect(prefs.darkColors, AppColors.dark);
-    await prefs.setTrueBlack(true);
-    final again = ReadingPrefs();
-    await again.load();
-    expect(again.darkColors, AppColors.black);
+  test(
+    'true black is off on an unknown screen, and the choice is saved',
+    () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = ReadingPrefs();
+      await prefs.load();
+      expect(prefs.trueBlack, isFalse);
+      expect(prefs.darkColors, AppColors.dark);
+      await prefs.setTrueBlack(true);
+      final again = ReadingPrefs();
+      await again.load();
+      expect(again.darkColors, AppColors.black);
+    },
+  );
+
+  test(
+    'an OLED phone starts in true black, unless the learner chose',
+    () async {
+      const channel = MethodChannel('org.teachingislam/device');
+      final messenger =
+          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+      messenger.setMockMethodCallHandler(
+        channel,
+        (_) async => {
+          'manufacturer': 'samsung',
+          'model': 'SM-S921B',
+          'alwaysOn': false,
+        },
+      );
+      addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+      SharedPreferences.setMockInitialValues({});
+      final prefs = ReadingPrefs();
+      await prefs.load();
+      expect(prefs.trueBlack, isTrue);
+      await prefs.setTrueBlack(false);
+      final again = ReadingPrefs();
+      await again.load();
+      expect(again.oledScreen, isTrue);
+      expect(again.trueBlack, isFalse);
+    },
+  );
+
+  test('phones are recognised by maker, model and always-on display', () {
+    bool oled(String maker, String model, {bool alwaysOn = false}) =>
+        PhoneScreen(
+          manufacturer: maker,
+          model: model,
+          alwaysOn: alwaysOn,
+        ).isOled;
+    expect(oled('Google', 'Pixel 8a'), isTrue);
+    expect(oled('Google', 'Pixel 4a (5G)'), isTrue);
+    expect(oled('Google', 'Pixel Tablet'), isFalse);
+    expect(oled('Google', 'Pixel C'), isFalse);
+    expect(oled('samsung', 'SM-S918B'), isTrue);
+    expect(oled('samsung', 'SM-F741B'), isTrue);
+    expect(oled('samsung', 'SM-A325F'), isTrue, reason: 'A32');
+    expect(oled('samsung', 'SM-A326B'), isFalse, reason: 'A32 5G is LCD');
+    expect(oled('samsung', 'SM-A146P'), isFalse, reason: 'A14 5G is LCD');
+    expect(oled('Xiaomi', 'unknown', alwaysOn: true), isTrue);
+    expect(oled('Xiaomi', 'unknown'), isFalse);
+    expect(const PhoneScreen().isOled, isFalse);
   });
 
   test('the appearance choice is saved', () async {
