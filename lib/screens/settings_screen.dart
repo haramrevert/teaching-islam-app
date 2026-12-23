@@ -65,7 +65,7 @@ class SettingsScreen extends StatelessWidget {
               value: game.on,
               onChanged: game.setOn,
             ),
-          const AppIconSetting(),
+          AppIconSetting(branchTests: GameScope.shownOf(context)?.branchTests),
           const Divider(),
           ListTile(
             title: const Text('Start over'),
