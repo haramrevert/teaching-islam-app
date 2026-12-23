@@ -11,6 +11,7 @@ import 'rules.dart';
 import 'tajweed_data.dart';
 import 'tajweed_store.dart';
 import 'tajweed_text.dart';
+import 'tajweed_xp.dart';
 import 'trainer_screen.dart';
 
 /// Opens a round of passages to read aloud, each with one of [rules] marked.
@@ -88,6 +89,7 @@ class _ReadAloudRoundState extends State<ReadAloudRound> {
       _ratings[passage] = rating;
       _at++;
     });
+    if (_at == _passages.length) unawaited(awardRound(context, 'aloud'));
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
 

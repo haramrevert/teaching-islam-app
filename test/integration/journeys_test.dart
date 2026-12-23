@@ -1,6 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/features/tajweed/rules.dart';
+import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
@@ -167,6 +169,7 @@ void main() {
         ..done.add('fiqh.purity.1'),
     );
     expect(app.review.total, greaterThan(0));
+    await TajweedStore.shared.answer(TajweedRule.izhar, right: true);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('Start over'));
@@ -178,6 +181,7 @@ void main() {
     expect(find.text('Are you Muslim?'), findsOne);
     expect(app.track.done, isEmpty);
     expect(app.review.total, 0);
+    expect(TajweedStore.shared.asked(TajweedRule.izhar), 0);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getStringList('profile.v1'), contains('done='));
   });

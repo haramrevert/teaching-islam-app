@@ -68,7 +68,10 @@ class DrillMaker {
     while (out.length < count) {
       if (queue.isEmpty) queue.addAll(_round(rules, need));
       final rule = queue.removeLast();
-      final kinds = among.toList()..shuffle(_random);
+      // With one rule only, naming it would be no question.
+      final kinds = rules.length == 1 && among.contains(DrillKind.find)
+          ? [DrillKind.find]
+          : (among.toList()..shuffle(_random));
       for (final kind in kinds) {
         final drill = _drill(rule, kind, used);
         if (drill != null) {
@@ -104,6 +107,11 @@ class DrillMaker {
       final (from, to) = _window(verse, verse.wordOf(mark));
       if (kind == DrillKind.find) {
         if (to - from < 3 || !_clearCut(verse, rule, from, to)) continue;
+        // The word that decides whether the last one is right must be in sight.
+        if (to < verse.words.length &&
+            verse.words[to - 1].marks.any((m) => m.rule == rule)) {
+          continue;
+        }
         final right = [
           for (var i = from; i < to; i++)
             if (verse.words[i].marks.any((m) => m.rule == rule)) i,

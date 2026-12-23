@@ -1,11 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/tajweed/drill_screen.dart';
 import 'package:teaching_islam/features/tajweed/read_aloud_screen.dart';
 import 'package:teaching_islam/features/tajweed/rules.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_data.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_text.dart';
+import 'package:teaching_islam/features/tajweed/tajweed_xp.dart';
 
 import '../support/app_driver.dart';
 
@@ -97,6 +99,12 @@ void main() {
     await rate('Not yet');
     expect(find.text('You read 5 passages aloud'), findsOneWidget);
     expect(find.textContaining('worth another look'), findsOneWidget);
+    // XP for the first round of the day.
+    final game = GameScope.maybeOf(tester.element(find.byType(ReadAloudRound)));
+    expect(game!.xp, roundXp);
+    // Until the message about it is gone, it covers the lowest button.
+    await tester.pump(const Duration(seconds: 3));
+    await tester.pumpAndSettle();
 
     await tapAndWait(tester, find.text('Five more'));
     await scrollTo(tester, find.text("I can't speak right now"));
@@ -117,5 +125,33 @@ void main() {
     // The last word of 112:1 ends in a d, on which the reciter stops.
     expect(find.text('Qalqala'), findsOneWidget);
     expect(find.text('aḥad'), findsOneWidget);
+  });
+
+  testWidgets('a rule that occurs twice in a word is explained once', (
+    tester,
+  ) async {
+    await openTrainer(tester);
+    final verse = TajweedData.shared.verse('2:1');
+    expect(verse.words.single.marks.length, 2);
+    await scrollTo(tester, find.text('Read a sura with the rules marked'));
+    await tapAndWait(tester, find.text('Read a sura with the rules marked'));
+    await tapAndWait(tester, find.text('112. al-Ikhlas'));
+    await tester.scrollUntilVisible(
+      find.text('2. al-Baqara'),
+      -300,
+      scrollable: find.byType(Scrollable).last,
+      maxScrolls: 100,
+    );
+    await tapAndWait(tester, find.text('2. al-Baqara'));
+    await tapAndWait(
+      tester,
+      find
+          .descendant(
+            of: find.byType(MarkedVerseText).first,
+            matching: find.byType(InkWell),
+          )
+          .first,
+    );
+    expect(find.text('Necessary madd'), findsOneWidget);
   });
 }

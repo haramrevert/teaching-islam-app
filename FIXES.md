@@ -288,7 +288,7 @@ check still passes:
 4. `aqeedah.quran-created.1` (placeholder, the mihna) lists the Mu'tazili lesson but not
    `aqeedah.schools.3` (Athari), the side Ahmad ibn Hanbal stood for. Add it when the lesson is written.
 
-### F25. Ten small slips in lessons on main (writer, P2)
+### F25. Ten small slips in lessons on main (writer, P2) [items 1-10 fixed in #82 and #88, re-checked; item 11 with the second writer]
 Each was checked against the Arabic it cites. Block numbers count from 0.
 1. `fiqh.hajj.1` b12: "the duty is the standing there after dawn". The Hidaya quote gives no time. Write
    "For the Hanafis the standing there is a duty, and missing it without an excuse costs a sacrifice".
@@ -320,6 +320,26 @@ Each was checked against the Arabic it cites. Block numbers count from 0.
 11. `quranic-sciences.compilation.1` b9: "did only only" in a quoteTranslation (the second writer's area).
 
 ## Open branches checked
+
+- PRs #82 and #88 (F25 items 1-10): every new sentence was checked against the quote in its block,
+  including core-beliefs.3 b20 "Al-Hilli adds". Passed.
+- PR #81 (batch 10: marriage and divorce, afterlife): nothing severe. Six wording fixes were applied and
+  re-checked: consensus establishes the abrogation of mut'a rather than causing it; "not valid at all";
+  "three count as three" was the lesson's own inference; the Mu'tazili view on the timing of the grave;
+  the closing summary claimed every creed agreed; and the Ash'ari "No". Passed.
+- PR #84 (memorizing the Quran 1-2): both al-Kafi reports and their gradings match thaqalayn; all Shamela,
+  ketabonline and study quotes are present. Fixed: "major sin" for كبيرة; the Twelver view now says the
+  reports differ, instead of leading with the one report graded majhul; the reason is credited to
+  al-Juwayni, whom al-Suyuti quotes. Passed.
+- PR #86 (people cards, 60 people): 22 Shamela pages opened. Fixed: Wasil was sent away by al-Hasan;
+  Hanbal is Ahmad's grandfather; claims resting on "it is said" now say so; "great" in the app's own
+  voice; Ibn Taymiyya's card is now sourced. Passed.
+- Arabic stages 2-4 (before their PRs): 16 + 41 Shamela quotes confirmed. Every word item occurs in its
+  cited verse. Found before the PRs open: twelve rules that said "always" where the lessons' own verses
+  break them, two cuts that dropped the "lā" of a prohibition, a verse cited for a word that means
+  something else there (2:96 law, 2:17 mā, 2:48 ʿan, 2:31 hāʾulāʾi), and two contested readings given as
+  the only meaning (lan "never", nazzala "step by step"). Full lists:
+  project files overnight/audit-reports/.
 
 - PR #76 (Arabic path stage 1, nine lessons and their questions): content check 0 errors. Letter
   sounds, joining, vowels, shadda, hamza, tanwin, sun and moon letters, the joining hamza and pausing are

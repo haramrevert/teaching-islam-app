@@ -23,7 +23,7 @@ class _MarkedSuraScreenState extends State<MarkedSuraScreen> {
 
   @override
   Widget build(BuildContext context) => TrainerPage(
-    title: 'Rules marked in a sura',
+    title: 'Read a sura',
     builder: (context, data) {
       final c = AppColors.of(context);
       return ListView.builder(
@@ -169,7 +169,9 @@ class _MarkedSuraScreenState extends State<MarkedSuraScreen> {
                     'None of the rules in this trainer applies in this word.',
                     style: TextStyle(fontSize: 15, color: c.ink),
                   ),
-                for (final m in word.marks) MarkExplained(verse, m),
+                for (final (i, m) in word.marks.indexed)
+                  if (!word.marks.take(i).any((o) => _same(verse, o, m)))
+                    MarkExplained(verse, m),
               ],
             ),
           ),
@@ -178,6 +180,13 @@ class _MarkedSuraScreenState extends State<MarkedSuraScreen> {
     );
   }
 }
+
+/// Whether two marks would be explained in the same words.
+bool _same(MarkedVerse verse, TajweedMark a, TajweedMark b) =>
+    a.rule == b.rule && verse.letterAfter(a) == verse.letterAfter(b) ||
+    a.rule == b.rule &&
+        a.rule.group != RuleGroup.nun &&
+        a.rule.group != RuleGroup.mim;
 
 /// What happens at one mark: the rule, why it applies here, and what to do.
 class MarkExplained extends StatelessWidget {

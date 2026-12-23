@@ -185,6 +185,20 @@ void main() {
     }
   });
 
+  test('a group with one rule asks to find it, not to name it', () {
+    final maker = DrillMaker(data, random: Random(3));
+    for (final group in RuleGroup.values.where((g) => g.rules.length == 1)) {
+      final drills = maker.make(group.rules, 10);
+      expect({for (final d in drills) d.kind}, {DrillKind.find});
+      for (final d in drills) {
+        // Words that depend on a hidden next word are not asked about.
+        if (d.to < d.verse.words.length) {
+          expect(d.isRightWord(d.to - 1), isFalse);
+        }
+      }
+    }
+  });
+
   test('answers are kept, and only the last ten count', () async {
     SharedPreferences.setMockInitialValues({});
     final store = TajweedStore();
@@ -202,5 +216,9 @@ void main() {
     await again.load();
     expect(again.right(TajweedRule.ikhfa), 8);
     expect(again.asked(TajweedRule.ikhfa), 10);
+    await again.reset();
+    final afterReset = TajweedStore();
+    await afterReset.load();
+    expect(afterReset.asked(TajweedRule.ikhfa), 0);
   });
 }

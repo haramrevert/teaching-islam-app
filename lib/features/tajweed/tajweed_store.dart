@@ -29,6 +29,14 @@ class TajweedStore extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Forgets every answer.
+  Future<void> reset() async {
+    _answers.clear();
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.remove(_key);
+  }
+
   int asked(TajweedRule rule) => _answers[rule]?.length ?? 0;
 
   int right(TajweedRule rule) =>

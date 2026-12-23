@@ -10,6 +10,7 @@ import 'rules.dart';
 import 'tajweed_data.dart';
 import 'tajweed_store.dart';
 import 'tajweed_text.dart';
+import 'tajweed_xp.dart';
 import 'trainer_screen.dart';
 
 /// Opens a round of ten exercises on [rules].
@@ -88,6 +89,15 @@ class _DrillRoundState extends State<DrillRound> {
       _at++;
       _answer = null;
     });
+    if (_at == _drills.length) {
+      unawaited(
+        awardRound(
+          context,
+          'round',
+          known: widget.rules.where(TajweedStore.shared.knows),
+        ),
+      );
+    }
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
 
