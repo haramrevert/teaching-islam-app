@@ -5,7 +5,8 @@ import '../game/game_widgets.dart';
 import '../game/rhythm.dart';
 import 'rules.dart';
 
-/// XP for the first finished round of the day. More rounds on one day earn no more.
+/// XP for the first finished round of the day by eye, and for the first one aloud. More
+/// rounds of the same kind on one day earn no more.
 const roundXp = 5;
 
 /// Counts a finished round towards XP and the weekly goal, and the first time each of

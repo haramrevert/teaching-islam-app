@@ -103,7 +103,7 @@ an APK on the GitHub Releases page.
   "Record yourself", and never judges the voice.
 - Tajweed trainer: "Read aloud" on every group of rules. Read five passages with the rule marked, record yourself if
   you like, listen, and rate yourself. Passages rated "Not yet" come back once at the end.
-- Tajweed trainer: the first finished round of a day and every rule you come to know earn XP and count towards your
+- Tajweed trainer: the first round of questions and the first round aloud each day, and every rule you come to know earn XP and count towards your
   weekly goal. "Start over" now clears the trainer's results too.
   "Record yourself", and never judges the voice. The exercises that use it follow.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
