@@ -8,3 +8,8 @@
 *.otf binary
 *.jar binary
 *.jks binary
+
+# Every pull request adds lines at the same place in these two lists. On a merge, keep both
+# sides instead of stopping. (Git does this; the merge button on GitHub does not.)
+CHANGELOG.md merge=union
+docs/INITIATIVE-LOG.md merge=union

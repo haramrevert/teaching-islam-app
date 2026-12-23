@@ -135,6 +135,53 @@ void main() {
       expect(first.intersection(second), isEmpty);
     });
 
+    test(
+      'a second try is at least half new, where a lesson has 8 questions',
+      () {
+        final checks = CheckBuilder(content, bank, random: Random(2));
+        for (final t in trees.all) {
+          for (final x in t.written) {
+            if (bank.questionsIfAny(x.id).length < checkLength + 2) continue;
+            final words = wordQuestions(content, x.id).length;
+            final first = {for (final q in checks.forTopic(x.id)) q.id};
+            final again = {for (final q in checks.forTopic(x.id)) q.id};
+            expect(
+              again.difference(first).length,
+              greaterThanOrEqualTo(words >= 3 ? 4 : 2),
+              reason: x.id,
+            );
+          }
+        }
+      },
+    );
+
+    test('no test asks about the same word twice', () {
+      final checks = CheckBuilder(content, bank, random: Random(3));
+      String word(Question q) => (q.phrase!['arabic'] as String)
+          .replaceAll(RegExp('[\u064B-\u065F\u0670\u0640]'), '')
+          .replaceFirst(RegExp('^\u0627\u0644'), '');
+      final everything = {
+        for (final t in trees.all)
+          for (final x in t.written) x.id,
+      };
+      for (final t in trees.all) {
+        for (final b in t.branches) {
+          for (final passed in [<String>{}, everything]) {
+            final questions = checks.forBranch(b, passed: passed);
+            expect(questions.length, lessThanOrEqualTo(branchTestLength));
+            if (passed.isNotEmpty) {
+              expect(questions.length, branchTestLength, reason: b.title);
+            }
+            final words = [
+              for (final q in questions)
+                if (q.phrase != null && !q.id.startsWith('q:')) word(q),
+            ];
+            expect(words.toSet().length, words.length, reason: '$words');
+          }
+        }
+      }
+    });
+
     test('word questions never offer two meanings that say the same', () {
       for (final t in trees.all) {
         for (final x in t.written) {
