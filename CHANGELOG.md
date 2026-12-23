@@ -57,6 +57,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
+  ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path now covers all lessons but one (105 of 106), up from 64: the Arabic lessons come in from the second lesson, the
   source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
   worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and

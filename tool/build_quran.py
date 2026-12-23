@@ -36,6 +36,78 @@ MEANINGS = {
  'فسر':'explain, make clear','فوض':'entrust, hand over','قلد':'put on a collar; follow','وحد':'be one, be alone',
  'يمم':'aim at, intend; sea','ولي':'be near; befriend, protect; be in charge','وضأ':'be clean, be bright',
  'زول':'cease, move away',
+ 'عقل':'tie, hold back; reason, understand',
+ 'أيي':'sign, mark',
+ 'ذكر':'remember, mention; male',
+ 'غيب':'be absent, be hidden',
+ 'حجج':'aim for, set out to visit; argue, plead',
+ 'حول':'turn, change; year; around; power',
+ 'هجر':'leave, abandon; emigrate',
+ 'حزب':'group, party; portion',
+ 'جزأ':'part, portion',
+ 'خبر':'know well; news, report',
+ 'مدن':'settle; city',
+ 'مكك':'Mecca',
+ 'نفس':'self, soul; breath',
+ 'نصب':'set up, raise; share; toil',
+ 'ركن':'support, pillar; lean on',
+ 'سعي':'run, hurry; strive',
+ 'سور':'wall, enclosure; chapter; bracelet',
+ 'طرق':'knock, strike; road, way',
+ 'صوف':'wool',
+ 'وجب':'fall; be due, be necessary',
+ 'زكو':'grow, increase; be pure',
+ 'فرض':'cut, notch; appoint, make obligatory',
+ 'فقه':'understand',
+ 'حلل':'untie, loosen; be permitted; settle',
+ 'أمن':'be safe, trust; believe',
+ 'سلم':'be safe, sound; peace; submit',
+ 'كتب':'write, prescribe',
+ 'عود':'return',
+ 'ملك':'own, rule; king; angel',
+ 'نبأ':'news; inform; prophet',
+ 'قدر':'measure, determine; be able',
+ 'شرع':'way to water; path, law',
+ 'علم':'know; sign, mark',
+ 'فسق':'go out; transgress',
+ 'سوي':'be equal, level; straighten',
+ 'كبر':'be great, be old; be proud',
+ 'خرج':'go out',
+ 'متن':'be firm, strong; back',
+ 'صحف':'page, sheet; written leaves',
+ 'وصف':'describe',
+ 'شبه':'be like, resemble',
+ 'أول':'go back, return; first; interpret',
+ 'وتر':'single, odd; follow one after another',
+ 'شهر':'make known; month',
+ 'مسح':'wipe, stroke',
+ 'غسل':'wash',
+ 'جرر':'drag, pull',
+ 'خفف':'be light',
+ 'صلح':'be good, sound; put right',
+ 'حكم':'judge, rule; restrain; wisdom',
+ 'ندب':'call, summon to a task',
+ 'بوح':'disclose; be open, allowed',
+ 'سدل':'let hang down',
+ 'عزف':'play music; turn away from',
+ 'دفف':'side; frame drum',
+ 'خصر':'waist; shorten',
+ 'كره':'dislike; compel',
+ 'نفل':'extra gift, surplus',
+ 'ركع':'bow',
+ 'سجد':'bow down, prostrate',
+ 'قبض':'grasp, hold; withhold',
+ 'جنن':'cover, hide; jinn; garden; madness',
+ 'عور':'blind in one eye; flaw; what is exposed',
+ 'خمر':'cover; wine',
+ 'أمو':'slave woman',
+ 'علق':'hang, cling',
+ 'شرح':'open up, expand; explain',
+ 'جوز':'pass, cross; permit',
+ 'حوز':'gather, take possession; join',
+ 'فتح':'open; victory; judge',
+ 'فتي':'youth; give an opinion, explain',
+ 'رجأ':'put off, defer',
 }
 # Glossary term -> root. Only roots in quran_roots_reviewed.json may appear here.
 TERM_ROOTS = {
@@ -48,6 +120,88 @@ TERM_ROOTS = {
  'sahaba':'صحب','salat':'صلو','sawm':'صوم','shahada':'شهد','shia':'شيع','sunna':'سنن','tafsir':'فسر',
  'tafwid':'فوض','tamadhhub':'ذهب','taqlid':'قلد','tawhid':'وحد','tayammum':'يمم','walaya':'ولي','wali':'ولي',
  'wudu':'وضأ','zawal':'زول',
+ 'allah':'أله',
+ 'ama':'أمو',
+ 'amin':'أمن',
+ 'aql':'عقل',
+ 'awra':'عور',
+ 'aya':'أيي',
+ 'ayah':'أيي',
+ 'daff':'دفف',
+ 'dhikr':'ذكر',
+ 'fard':'فرض',
+ 'fasiq':'فسق',
+ 'fatiha':'فتح',
+ 'fatwa':'فتي',
+ 'fiqh':'فقه',
+ 'ghasl':'غسل',
+ 'ghayb':'غيب',
+ 'ghayba':'غيب',
+ 'hajj':'حجج',
+ 'halal':'حلل',
+ 'hawl':'حول',
+ 'hawza':'حوز',
+ 'hijra':'هجر',
+ 'hizb':'حزب',
+ 'hukm':'حكم',
+ 'ijaza':'جوز',
+ 'iman':'أمن',
+ 'irja':'رجأ',
+ 'islam':'سلم',
+ 'istiwa':'سوي',
+ 'jarr':'جرر',
+ 'jinn':'جنن',
+ 'juz':'جزأ',
+ 'kabira':'كبر',
+ 'khabar':'خبر',
+ 'khawarij':'خرج',
+ 'khimar':'خمر',
+ 'khuff':'خفف',
+ 'kutub':'كتب',
+ 'maad':'عود',
+ 'maazif':'عزف',
+ 'madani':'مدن',
+ 'makki':'مكك',
+ 'makruh':'كره',
+ 'malaika':'ملك',
+ 'malak':'ملك',
+ 'mandub':'ندب',
+ 'mash':'مسح',
+ 'mashhur':'شهر',
+ 'maslaha':'صلح',
+ 'matn':'متن',
+ 'muallaq':'علق',
+ 'mubah':'بوح',
+ 'mufti':'فتي',
+ 'mukhtasar':'خصر',
+ 'mushaf':'صحف',
+ 'mutawatir':'وتر',
+ 'nabi':'نبأ',
+ 'nafl':'نفل',
+ 'nafs':'نفس',
+ 'nasb':'نصب',
+ 'nisab':'نصب',
+ 'nubuwwa':'نبأ',
+ 'qabd':'قبض',
+ 'qadar':'قدر',
+ 'rakah':'ركع',
+ 'rukn':'ركن',
+ 'ruku':'ركع',
+ 'sadl':'سدل',
+ 'say':'سعي',
+ 'sharh':'شرح',
+ 'sharia':'شرع',
+ 'sifat':'وصف',
+ 'sujud':'سجد',
+ 'sura':'سور',
+ 'surah':'سور',
+ 'tariqa':'طرق',
+ 'tasawwuf':'صوف',
+ 'tashbih':'شبه',
+ 'tawil':'أول',
+ 'ulama':'علم',
+ 'wajib':'وجب',
+ 'zakat':'زكو',
 }
 VERB = {'PV', 'IV', 'CV', 'PV_PASS', 'IV_PASS'}
 # Segments that may sit on a form shown as the word itself (no attached "and", "the", "his"...).
@@ -94,7 +248,7 @@ def strip_clitics(segs):
     stem_at = next(i for i, x in enumerate(segs) if x[9] == 'Stem')
     # A few segments are written with Latin letters (W, B, L, M) in MASAQ.
     lead = [LATIN.get(x[7], x[7]) for x in segs[:stem_at]
-            if x[8] != 'IMPERF_PREF' and x[7] not in ('None', '(null)')]
+            if not x[8].startswith(('IV', 'IMPERF', 'CV')) and x[7] not in ('None', '(null)')]  # keep the verb's own prefix (ya-, ta-, u-)
     plain = ''.join(l[0] for l in ls)
     if not plain.startswith(''.join(lead)):
         return word
@@ -109,6 +263,8 @@ def strip_clitics(segs):
     ls = ls[front:len(ls) - back]
     if not ls:
         return word
+    if front and '\u0652' in ls[0]:
+        ls.insert(0, 'ا')  # hamzat al-wasl, dropped in writing after a particle
     if lead and lead[-1] == 'ال' and '\u0651' in ls[0]:
         ls[0] = ls[0].replace('\u0651', '')  # the sun letter's doubling belongs to "al-"
     if back:
@@ -149,19 +305,23 @@ for root, rules in reviewed.items():
                 continue
             used[(root, hit)] += 1
             kind = 'verb' if seg[8] in VERB else seg[8]
-            g = groups.setdefault((seg[7], kind), {'n': 0, 'bare': collections.Counter(),
-                                                   'all': collections.Counter()})
+            g = groups.setdefault((seg[7], kind, hit), {'n': 0, 'bare': collections.Counter(),
+                                                        'all': collections.Counter()})
             g['n'] += 1
-            bare = all(x[9] == 'Stem' or BARE.match(x[8]) for x in segs)
-            # Prefer a bare occurrence, and the perfect for verbs, as dictionaries list them.
+            bare = all(x[9] == 'Stem' or BARE.match(x[8]) for x in segs)  # nothing attached
+            # Prefer a bare occurrence, with no ending, and the perfect for verbs, as
+            # dictionaries list them.
+            plain = all(x[9] != 'Suffix' or x[8].startswith(('CASE_', 'NSUFF_'))
+                        or x[7] in ('None', '(null)') for x in segs)
             shown = 'اللَّه' if seg[7] == 'له' else strip_clitics(segs)
-            g['bare' if bare else 'all'][(seg[8] == 'PV', shown)] += 1
+            g['all'][(seg[8] == 'PV', plain and (bare or shown != segs[0][5]), shown)] += 1
             occ.append(f'{s}:{a}:{w}')
             break
     forms = []
-    for (stem, kind), g in sorted(groups.items(), key=lambda kv: -kv[1]['n']):
-        pool = g['bare'] or g['all']
-        word = max(pool.items(), key=lambda kv: (kv[0][0], kv[1]))[0][1]
+    for (stem, kind, _), g in sorted(groups.items(), key=lambda kv: -kv[1]['n']):
+        pool = g['all']
+        word = max(pool.items(), key=lambda kv: (kv[0][0], kv[0][1], kv[1]))[0][2]
+        word = re.sub('\u064c$|\u064d$', '', word)  # tanwin is never part of the form
         if kind != 'verb':
             word = re.sub('\u064bا$|ا\u064b$', '', word).rstrip(SHORT)  # drop the case ending
         # The alif after a plural verb's -ū is not pronounced.

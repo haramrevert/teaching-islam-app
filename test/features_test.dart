@@ -532,6 +532,21 @@ void main() {
         final sunna = (await data.root('سنن'))!;
         expect(sunna.forms.first.transliteration, 'sunna');
         expect(sunna.occurrences.length, 19);
+        // Roots checked in the second batch, against the same QAC totals.
+        for (final (term, n) in [
+          ('iman', 878),
+          ('ulama', 854),
+          ('zakat', 59),
+        ]) {
+          final root = (await data.rootOfTerm(term))!;
+          expect((await data.root(root))!.occurrences.length, n, reason: term);
+        }
+        // One stem spells both jinn and janna (garden); they are listed apart.
+        final jinn = (await data.root((await data.rootOfTerm('jinn'))!))!;
+        expect(
+          jinn.forms.map((f) => f.transliteration),
+          containsAll(['jinn', 'jannāt']),
+        );
         // qiyas is not a Quranic word: its root has a meaning but no verses.
         expect((await data.root('قيس'))!.occurrences, isEmpty);
       },
