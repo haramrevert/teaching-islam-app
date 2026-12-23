@@ -90,7 +90,7 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
                   const SizedBox(height: 12),
                   TextField(
                     decoration: InputDecoration(
-                      hintText: 'Filter: a word, its meaning, or Arabic',
+                      hintText: 'Filter the words',
                       prefixIcon: const Icon(Icons.filter_list),
                       filled: true,
                       fillColor: colors.card,
