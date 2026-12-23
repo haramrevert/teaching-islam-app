@@ -154,6 +154,22 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
   @override
+  void initState() {
+    super.initState();
+    _presentation.addListener(_applyNoMusic);
+    _applyNoMusic();
+  }
+
+  @override
+  void dispose() {
+    _presentation.removeListener(_applyNoMusic);
+    super.dispose();
+  }
+
+  /// "No music" leaves out the sounds that resemble an instrument.
+  void _applyNoMusic() => _feedback.naturalOnly = _presentation.noMusic;
+
+  @override
   Widget build(BuildContext context) {
     final app = ListenableBuilder(
       listenable: _reading,

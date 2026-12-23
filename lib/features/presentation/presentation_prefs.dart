@@ -22,7 +22,7 @@ class PresentationPrefs extends ChangeNotifier {
   /// launch, only show once a feature uses it: set the flag to true here in the
   /// same pull request as the feature (sounds read [noMusic], pictures read
   /// [noLivingImages], celebrations read [quietCelebrations]).
-  static bool musicInUse = false;
+  static bool musicInUse = true;
   static bool imagesInUse = false;
   static bool celebrationsInUse = false;
 

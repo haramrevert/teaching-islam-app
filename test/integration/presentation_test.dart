@@ -14,7 +14,7 @@ void main() {
     PresentationPrefs.celebrationsInUse = true;
   });
   tearDown(() {
-    PresentationPrefs.musicInUse = false;
+    PresentationPrefs.musicInUse = true;
     PresentationPrefs.imagesInUse = false;
     PresentationPrefs.celebrationsInUse = false;
   });
