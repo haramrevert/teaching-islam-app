@@ -1,0 +1,207 @@
+{
+  "lesson": "fiqh.hajj.1",
+  "questions": [
+    {
+      "id": "missed-duty",
+      "prompt": "What happens if a pilgrim leaves out a duty (wajib) of hajj, according to the Hanbali 'Umda?",
+      "options": [
+        "He owes nothing at all for leaving it out",
+        "He makes up for it with a blood sacrifice",
+        "He must appoint someone to do it for him",
+        "His hajj is void and he must repeat it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The 'Umda ranks the acts. A missing pillar must be done, a missing duty is made up with a sacrifice, and a missing sunna costs nothing.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "makes up for it with a blood sacrifice"
+      }
+    },
+    {
+      "id": "rukn",
+      "prompt": "What is a pillar (rukn) of hajj?",
+      "options": [
+        "An act without which the rite is not complete",
+        "An act that costs the pilgrim nothing if missed",
+        "An act that a sacrifice makes up for if missed",
+        "An act that is finished before entering ihram"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The 'Umda says that whoever omits a pillar has not completed his rite until he does it. A sacrifice makes up for a duty, not for a pillar.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "Whoever omits a pillar"
+      }
+    },
+    {
+      "id": "missed-arafa",
+      "prompt": "By dawn on the Day of Sacrifice a pilgrim has not stood at 'Arafa. What does the Hanbali 'Umda say?",
+      "options": [
+        "He stands at Muzdalifa instead and his hajj stands",
+        "He sacrifices an animal and his hajj stands",
+        "He appoints someone to stand at 'Arafa for him",
+        "He has missed the hajj and must make it up later"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "In the 'Umda standing at 'Arafa is a pillar. The pilgrim leaves ihram by a tawaf and a sa'y, and must make the hajj up later.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "Whoever has not stood at 'Arafa by dawn"
+      }
+    },
+    {
+      "id": "nawawi-five",
+      "prompt": "Which of these does al-Nawawi (Shafi'i) count among the pillars of hajj? Pick all that apply.",
+      "options": [
+        "The night at Muzdalifa",
+        "Ihram",
+        "The stoning at Mina",
+        "The sa'y",
+        "Standing at 'Arafa"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "multiple": true,
+      "explain": "Al-Nawawi counts five pillars: ihram, standing at 'Arafa, tawaf, sa'y, and shaving the head if it counts as a rite. The night at Muzdalifa and the stoning are not in his list.",
+      "ref": {
+        "block": 4,
+        "source": 1,
+        "find": "The pillars of hajj are five"
+      }
+    },
+    {
+      "id": "no-blame",
+      "prompt": "Al-Hidaya (Hanafi) argues that the sa'y is not a pillar. Which verse does it rely on?",
+      "options": [
+        "\"Remember God at al-Mash'ar al-Haram\"",
+        "\"And let them circle the Ancient House\"",
+        "\"There is no blame on him if he goes between them\"",
+        "\"Take your adornment at every place of prayer\""
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Hidaya says such wording is used for what is permitted. It adds that pillar status needs decisive proof, so for it the sa'y is a duty (wajib) and not a pillar.",
+      "ref": {
+        "block": 7,
+        "position": 0,
+        "source": 0,
+        "find": "there is no blame on him if he goes between them"
+      }
+    },
+    {
+      "id": "say-pillar",
+      "prompt": "Which of these manuals call the sa'y a pillar of hajj? Pick all that apply.",
+      "options": [
+        "Al-Nawawi's Minhaj (Shafi'i)",
+        "Al-Hidaya (Hanafi)",
+        "Zad al-Mustaqni' (later Hanbali)",
+        "Shara'i' al-Islam (Ja'fari)",
+        "Ibn Qudama's 'Umda (Hanbali)"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya calls it a duty and not a pillar. The 'Umda lists it among the duties, so the two Hanbali manuals differ.",
+      "ref": {
+        "block": 7,
+        "position": 4,
+        "source": 0,
+        "find": "Sa'y is a pillar"
+      }
+    },
+    {
+      "id": "hanbali-layers",
+      "prompt": "How many pillars of hajj do the two Hanbali manuals name?",
+      "options": [
+        "The 'Umda: five. Zad al-Mustaqni': four.",
+        "The 'Umda: four. Zad al-Mustaqni': two.",
+        "The 'Umda: two. Zad al-Mustaqni': four.",
+        "The 'Umda: two. Zad al-Mustaqni': five."
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The 'Umda names standing at 'Arafa and the tawaf of visiting. The later Zad al-Mustaqni' adds ihram and the sa'y. In al-Kafi, Ibn Qudama reports two views from Ahmad on those two.",
+      "ref": {
+        "block": 8,
+        "source": 2,
+        "find": "The pillars of hajj are: ihram"
+      }
+    },
+    {
+      "id": "muzdalifa-hanafi",
+      "prompt": "How does al-Hidaya (Hanafi) argue that the standing at Muzdalifa is not a pillar?",
+      "options": [
+        "The Prophet spent that night at Mina with his family",
+        "The Prophet sent the weak of his family ahead by night",
+        "The Companions agreed that it was only a sunna",
+        "The Quran does not mention any stop after 'Arafa"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Hidaya says the Prophet would not have done that if the standing were a pillar. It counts it as a duty, so missing it without an excuse costs a blood sacrifice.",
+      "ref": {
+        "block": 10,
+        "position": 0,
+        "source": 0,
+        "find": "sent the weak members of his family ahead"
+      }
+    },
+    {
+      "id": "muzdalifa-jafari",
+      "prompt": "A pilgrim deliberately misses the standing at Muzdalifa. What follows, according to the Ja'fari manual Shara'i' al-Islam?",
+      "options": [
+        "He must fast instead",
+        "He owes a blood sacrifice",
+        "His hajj is void",
+        "He owes nothing"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Hilli says missing it on purpose voids the hajj. Missing it by forgetting does not, if the pilgrim stood at 'Arafa. For al-Hidaya and the 'Umda a missed duty costs a sacrifice.",
+      "ref": {
+        "block": 10,
+        "position": 4,
+        "source": 0,
+        "find": "Whoever deliberately does not stand at al-Mash'ar"
+      }
+    },
+    {
+      "id": "reported-shafii",
+      "prompt": "Al-Hidaya reports that al-Shafi'i made the standing at Muzdalifa a pillar. What does al-Nawawi's Shafi'i Minhaj do?",
+      "options": [
+        "It says that missing Muzdalifa voids the hajj",
+        "It leaves Muzdalifa out of its five pillars",
+        "It counts Muzdalifa as one of its five pillars",
+        "It lets Muzdalifa replace a missed 'Arafa"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The Minhaj does not list it, and speaks of a sacrifice for someone absent in the second half of the night.",
+      "ref": {
+        "block": 11,
+        "source": 1,
+        "find": "The pillars of hajj are five"
+      }
+    }
+  ]
+}
