@@ -8,6 +8,18 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
+  al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
+  "deserves lasting punishment".
+- New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
+  how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
+  from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
+  al-Muhalla, with a "You may have heard..." box on combining being only a Shia practice.
+- New lesson "Halal and haram food" (Fiqh, food): meat slaughtered by Jews and Christians, saying God's name at
+  slaughter, sea animals, predators and the horse, from al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama and
+  Shara'i' al-Islam, with two "You may have heard..." boxes.
+- "The shahada" now cites al-Kafi's definition of Islam (Sama'a's report, with al-Majlisi's and al-Behbudi's
+  gradings) and al-Sistani's ruling that the testimony to Ali is recommended but not part of the call to prayer.
 - "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
   2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
@@ -67,11 +79,19 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+<<<<<<< HEAD
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
   number of weeks you kept never goes down.
 - Settings > "XP and levels" hides all of this.
+=======
+- Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
+  ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
+- My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
+  afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
+  faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
+>>>>>>> origin/main
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
