@@ -11,6 +11,10 @@ on:
     tags: ['v*']
   pull_request:
   workflow_dispatch:
+    inputs:
+      times:
+        description: How often to run each end-to-end script (more than 1 shows whether one fails now and then)
+        default: '1'
 
 permissions:
   contents: write
@@ -164,7 +168,7 @@ jobs:
     needs: build
     if: github.event_name != 'push' && needs.build.outputs.app_changed == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     permissions:
       contents: read
     steps:
@@ -202,7 +206,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: true
-          script: bash tool/e2e/run_android.sh apk/*.apk e2e-results
+          script: bash tool/e2e/run_android.sh apk/*.apk e2e-results ${{ inputs.times || 1 }}
 
       - name: Keep the screenshots
         if: always()

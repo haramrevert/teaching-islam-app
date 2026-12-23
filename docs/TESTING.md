@@ -66,7 +66,7 @@ Scripts find things by the text on the screen and must match all of it, so a cha
 button label needs its script changed too. Texts are regular expressions: write `\?` for a
 question mark and `.*` for "anything". Android joins the lines of one
 card or button into one text, and adds "Tab 2 of 2" to a tab, so end such texts with `.*`.
-When a run fails, its log lists every text that was on the last screen.
+When a script fails, the log lists every text that was on the screen and where.
 
 ## Running the tests
 
@@ -91,7 +91,8 @@ export PATH=$PATH:/home/user/flutter/bin
 ## A test that fails now and then
 
 Never repeat a run until it is green, and never skip or delete the test. Find what it
-should wait for and fix that. A failing test is changed only when the app was meant to
+should wait for and fix that. To check the fix, start the workflow by hand with
+*How often to run each end-to-end script* set to 5. A failing test is changed only when the app was meant to
 change, and the pull request says so.
 
 ## Not covered yet
