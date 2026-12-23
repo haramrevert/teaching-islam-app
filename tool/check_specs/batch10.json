@@ -1,0 +1,1023 @@
+{
+  "aqeedah.schools.1": [
+    {
+      "id": "who-agrees",
+      "prompt": "Al-Subki passes on a claim by 'Izz al-Din ibn 'Abd al-Salam. According to it, who has agreed on al-Ash'ari's creed?",
+      "options": [
+        "The Shafi'is, the Malikis, the Hanafis and the best of the Hanbalis",
+        "The Shafi'is and the Malikis, but not the Hanafis or the Hanbalis",
+        "The Shafi'is only, because al-Subki was a Shafi'i judge",
+        "All the law schools, both Sunni and Shia, without exception"
+      ],
+      "answers": [
+        "The Shafi'is, the Malikis, the Hanafis and the best of the Hanbalis"
+      ],
+      "explain": "This is how Ash'ari authors describe their own school: as the creed of most Sunni scholars. Al-Subki, who reports the claim, was an Ash'ari himself.",
+      "ref": {
+        "block": 2,
+        "find": "وفضلاء الحنابلة"
+      }
+    },
+    {
+      "id": "attribute",
+      "prompt": "According to al-Baqillani's al-Insaf, what is God's speech?",
+      "options": [
+        "An eternal attribute of God's essence",
+        "A sound that God creates when he speaks",
+        "A reproduction of an eternal meaning",
+        "An act of God that begins in time"
+      ],
+      "answers": [
+        "An eternal attribute of God's essence"
+      ],
+      "explain": "Al-Baqillani places God's speech beside his knowledge, his power and his will. He says it is not created, not made and not originated.",
+      "ref": {
+        "block": 6,
+        "find": "صفة من صفات ذاته"
+      }
+    },
+    {
+      "id": "first-principle",
+      "prompt": "Al-Shahrastani sorts the schools' disagreements under four principles. Under which one does the question of the created Quran belong?",
+      "options": [
+        "God's attributes and his unity",
+        "Predestination and God's justice",
+        "The promise and the threat",
+        "Messengership and the imamate"
+      ],
+      "answers": [
+        "God's attributes and his unity"
+      ],
+      "explain": "The Quran is God's speech, so the question belongs with God's attributes. That is the first of al-Shahrastani's four principles.",
+      "ref": {
+        "block": 4,
+        "find": "The first rule: the attributes"
+      }
+    },
+    {
+      "id": "expression",
+      "prompt": "The Mu'tazili commentary says al-Ash'ari called what we hear the \"expression\" of God's speech. What does al-Baqillani's al-Insaf say about this word?",
+      "options": [
+        "God's speech may not be called an \"expression\"",
+        "It is the most fitting word for God's speech",
+        "It may be used, but \"reproduction\" may not",
+        "Only scholars may use it of God's speech"
+      ],
+      "answers": [
+        "God's speech may not be called an \"expression\""
+      ],
+      "explain": "Al-Insaf rules out both \"expression\" ('ibara) and \"reproduction\" (hikaya). So an opponent's account of al-Ash'ari and an Ash'ari manual do not match on this word.",
+      "ref": {
+        "block": 6,
+        "find": "It is not permitted to say"
+      }
+    },
+    {
+      "id": "reproduction",
+      "prompt": "According to the Mu'tazili commentary, why did al-Ash'ari avoid calling the recited Quran a \"reproduction\" of God's speech?",
+      "options": [
+        "It would mean that God's speech is originated too",
+        "It would mean that people could change the Quran",
+        "The word is not found in any verse or report",
+        "The word was already used by the Hanbalis"
+      ],
+      "answers": [
+        "It would mean that God's speech is originated too"
+      ],
+      "explain": "The commentary's reasoning is that a reproduction must be of the same kind as what it reproduces. If the recited sounds and letters are originated, God's speech would be as well. This is an opponent's account.",
+      "ref": {
+        "block": 7,
+        "find": "a reproduction must be of the same kind"
+      }
+    },
+    {
+      "id": "originated",
+      "prompt": "Al-Baqillani says God's speech is not originated. Which of these books say that God originated the Quran?",
+      "options": [
+        "The Mu'tazili Sharh al-Usul al-Khamsa",
+        "The Twelver Awa'il al-Maqalat",
+        "The Zaydi al-Majmu'a al-Fakhira",
+        "The Athari Lum'at al-I'tiqad",
+        "The Ash'ari al-Ibana"
+      ],
+      "answers": [
+        "The Mu'tazili Sharh al-Usul al-Khamsa",
+        "The Twelver Awa'il al-Maqalat",
+        "The Zaydi al-Majmu'a al-Fakhira"
+      ],
+      "explain": "The Mu'tazili, Twelver and Zaydi books all call the Quran originated. The Athari and Ash'ari books say that it is not created.",
+      "ref": {
+        "block": 5,
+        "who": "mutazili",
+        "find": "مخلوق محدث"
+      }
+    }
+  ],
+  "aqeedah.schools.2": [
+    {
+      "id": "own-book",
+      "prompt": "Which book on creed did al-Maturidi himself write?",
+      "options": [
+        "Kitab al-Tawhid",
+        "Lum'at al-I'tiqad",
+        "al-Insaf",
+        "al-I'tiqadat"
+      ],
+      "answers": [
+        "Kitab al-Tawhid"
+      ],
+      "explain": "The lesson takes the Maturidi answer from Kitab al-Tawhid, al-Maturidi's own book. The other three are quoted for the Athari, Ash'ari and Twelver answers."
+    },
+    {
+      "id": "not-other",
+      "prompt": "Al-Maturidi argues that God's speech is not something other than God. What would follow, he says, if it were?",
+      "options": [
+        "God would need something else, a mark of being originated",
+        "God would have had no way to speak to Moses at all",
+        "The Quran would have no fixed letters or words",
+        "People would not be allowed to recite the Quran"
+      ],
+      "answers": [
+        "God would need something else, a mark of being originated"
+      ],
+      "explain": "Al-Maturidi calls this \"the mark of need and the sign of being originated\". So he concludes that God's speech is not other than God, and therefore not created.",
+      "ref": {
+        "block": 4,
+        "who": "maturidi",
+        "find": "the mark of need"
+      }
+    },
+    {
+      "id": "recited",
+      "prompt": "According to Kitab al-Tawhid, may what we hear people recite be called \"God's speech\"?",
+      "options": [
+        "Yes, although what is heard is created",
+        "Yes, because what is heard is uncreated",
+        "No, because what is heard is created",
+        "No, only what Moses heard may be called that"
+      ],
+      "answers": [
+        "Yes, although what is heard is created"
+      ],
+      "explain": "Al-Maturidi allows the name, as people also use it for letters, poems and sayings. He adds that what is heard is one of the created things.",
+      "ref": {
+        "block": 4,
+        "who": "maturidi",
+        "find": "It is permissible to call"
+      }
+    },
+    {
+      "id": "letters-athari",
+      "prompt": "What do the Maturidi Kitab al-Tawhid and the Athari Lum'at al-I'tiqad say about the letters of the Quran?",
+      "options": [
+        "Maturidi: the letters we hear are created. Athari: the letters belong to the uncreated Quran.",
+        "Maturidi: the letters belong to the uncreated Quran. Athari: the letters we hear are created.",
+        "Both: the letters we hear are created",
+        "Both: the letters belong to the uncreated Quran"
+      ],
+      "answers": [
+        "Maturidi: the letters we hear are created. Athari: the letters belong to the uncreated Quran."
+      ],
+      "explain": "Both books say that God's speech is not created. They part over the letters: the Athari book says the uncreated Quran is suras, verses, letters and words.",
+      "ref": {
+        "block": 4,
+        "who": "athari",
+        "find": "letters and words"
+      }
+    },
+    {
+      "id": "beside",
+      "prompt": "Al-Saffarini counts the Maturidiyya among the groups of ahl al-sunna wa-l-jama'a. Which others does he list?",
+      "options": [
+        "The Athariyya",
+        "The Ash'ariyya",
+        "The Mu'tazila",
+        "The Zaydiyya"
+      ],
+      "answers": [
+        "The Athariyya",
+        "The Ash'ariyya"
+      ],
+      "explain": "Al-Saffarini lists three groups: the Athariyya, the Ash'ariyya and the Maturidiyya. The Mu'tazila and the Zaydiyya are not on his list.",
+      "ref": {
+        "block": 0,
+        "find": "whose imam is Abu Mansur al-Maturidi"
+      }
+    },
+    {
+      "id": "by-himself",
+      "prompt": "According to Kitab al-Tawhid, how is God speaking, powerful and knowing?",
+      "options": [
+        "By himself",
+        "Through something other than himself",
+        "Through letters and sounds",
+        "Only since he created the world"
+      ],
+      "answers": [
+        "By himself"
+      ],
+      "explain": "Al-Maturidi reaches this by ruling out the alternative, that God's speech is something other than God. That would show need in God.",
+      "ref": {
+        "block": 4,
+        "who": "maturidi",
+        "find": "powerful and knowing by himself"
+      }
+    },
+    {
+      "id": "sorting",
+      "prompt": "How does the Ash'ari author al-Shahrastani bring order to the many disagreements between the schools?",
+      "options": [
+        "He sorts them under four great principles",
+        "He sorts them by the city of each founder",
+        "He sorts them by the school of law",
+        "He sorts them under the five pillars"
+      ],
+      "answers": [
+        "He sorts them under four great principles"
+      ],
+      "explain": "His four principles start with God's attributes, then predestination and justice, then the promise and the threat, and lastly topics such as messengership and the imamate.",
+      "ref": {
+        "block": 3,
+        "find": "أربع قواعد"
+      }
+    }
+  ],
+  "aqeedah.schools.3": [
+    {
+      "id": "imam",
+      "prompt": "Whom does al-Saffarini name as the imam of the Athari school?",
+      "options": [
+        "Ahmad ibn Hanbal",
+        "Abu al-Hasan al-Ash'ari",
+        "Abu Mansur al-Maturidi",
+        "Ibn Qudama"
+      ],
+      "answers": [
+        "Ahmad ibn Hanbal"
+      ],
+      "explain": "Al-Saffarini, himself an Athari Hanbali, names one imam for each Sunni creed school. Ibn Qudama is the later Hanbali jurist whose creed the lesson quotes.",
+      "ref": {
+        "block": 0,
+        "find": "whose imam is Ahmad ibn Hanbal"
+      }
+    },
+    {
+      "id": "bila-kayf",
+      "prompt": "What does the phrase bi-la kayf mean?",
+      "options": [
+        "Without how",
+        "Without doubt",
+        "Without proof",
+        "Without letters"
+      ],
+      "answers": [
+        "Without how"
+      ],
+      "explain": "Ahmad ibn Hanbal, as Ibn Qudama quotes him, uses it for reports such as \"God descends to the lowest heaven\". He accepts them as true \"without how and without meaning\".",
+      "ref": {
+        "block": 3,
+        "find": "without \"how\""
+      }
+    },
+    {
+      "id": "return",
+      "prompt": "What does Lum'at al-I'tiqad say about where the Quran began and where it will return?",
+      "options": [
+        "It began from God and will return to God",
+        "It began from an angel and will return to God",
+        "It began in Muhammad's heart and will stay there",
+        "It began at creation and will end with the world"
+      ],
+      "answers": [
+        "It began from God and will return to God"
+      ],
+      "explain": "Ibn Qudama writes this right after saying the Quran is \"sent down, not created\". The Trustworthy Spirit brought it down, but it began from God.",
+      "ref": {
+        "block": 7,
+        "who": "athari",
+        "find": "منه بدأ وإليه يعود"
+      }
+    },
+    {
+      "id": "sent-down",
+      "prompt": "Which description of the Quran does Ibn Qudama give in Lum'at al-I'tiqad?",
+      "options": [
+        "Sent down, not created",
+        "Sent down and created",
+        "Originated, but not to be called created",
+        "Created first and sent down later"
+      ],
+      "answers": [
+        "Sent down, not created"
+      ],
+      "explain": "For Ibn Qudama, being sent down does not make the Quran created. The Mu'tazili commentary says God sent it down and that it is created.",
+      "ref": {
+        "block": 7,
+        "who": "athari",
+        "find": "منزل غير مخلوق"
+      }
+    },
+    {
+      "id": "created-letters",
+      "prompt": "The Athari creed says the uncreated Quran includes its letters. Which book says instead that Moses heard God's speech through letters God created?",
+      "options": [
+        "The Maturidi Kitab al-Tawhid",
+        "The Ash'ari al-Insaf",
+        "The Ash'ari al-Ibana",
+        "The Twelver al-I'tiqadat"
+      ],
+      "answers": [
+        "The Maturidi Kitab al-Tawhid"
+      ],
+      "explain": "Al-Maturidi says God made Moses hear uncreated speech by means of created letters and a created sound. Both schools still say that God's speech is not created.",
+      "ref": {
+        "block": 7,
+        "who": "maturidi",
+        "find": "by letters he created"
+      }
+    },
+    {
+      "id": "reward",
+      "prompt": "What reward does Lum'at al-I'tiqad name for reciting the Quran with correct grammar?",
+      "options": [
+        "Ten good deeds for every letter",
+        "Ten good deeds for every verse",
+        "One good deed for every word",
+        "One good deed for every sura"
+      ],
+      "answers": [
+        "Ten good deeds for every letter"
+      ],
+      "explain": "Ibn Qudama says this while describing the Quran as suras, verses, letters and words. In his creed the letters are part of the Quran itself.",
+      "ref": {
+        "block": 7,
+        "who": "athari",
+        "find": "ten good deeds for every letter"
+      }
+    },
+    {
+      "id": "plainly-created",
+      "prompt": "Ibn Qudama says the Quran is not created. Which groups' books, as quoted in this lesson, plainly say that it is created?",
+      "options": [
+        "The Mu'tazila",
+        "The Zaydis",
+        "The Ash'aris",
+        "The Twelvers"
+      ],
+      "answers": [
+        "The Mu'tazila",
+        "The Zaydis"
+      ],
+      "explain": "The Mu'tazili commentary and the Zaydi text both say God created the Quran. The Twelver al-Mufid calls it originated but refuses the unqualified word \"created\". The Ash'ari books say it is not created.",
+      "ref": {
+        "block": 7,
+        "who": "mutazili",
+        "find": "it is created and originated in time"
+      }
+    }
+  ],
+  "aqeedah.schools.4": [
+    {
+      "id": "why-five",
+      "prompt": "What reason does Sharh al-Usul al-Khamsa give for naming these five principles?",
+      "options": [
+        "People evidently disagree on each one of them",
+        "The Quran lists them together in one verse",
+        "All Muslims already agree on each of them",
+        "The Mu'tazila had five founding teachers"
+      ],
+      "answers": [
+        "People evidently disagree on each one of them"
+      ],
+      "explain": "The commentary says the five were chosen because people openly disagree about each of them. It also notes that 'Abd al-Jabbar counted the principles differently in other books.",
+      "ref": {
+        "block": 0,
+        "find": "لظهور الخلاف"
+      }
+    },
+    {
+      "id": "among-five",
+      "prompt": "Which of these are among the five principles listed in Sharh al-Usul al-Khamsa?",
+      "options": [
+        "Justice",
+        "The position between the two positions",
+        "Commanding right and forbidding wrong",
+        "Prophecies and revealed laws",
+        "Messengership and the imamate"
+      ],
+      "answers": [
+        "Justice",
+        "The position between the two positions",
+        "Commanding right and forbidding wrong"
+      ],
+      "explain": "The other two are God's unity, and the promise and the threat. Prophecies and revealed laws appear in the list of four in Mukhtasar al-Husna, not in this list of five.",
+      "ref": {
+        "block": 0,
+        "find": "المنزلة بين المنزلتين"
+      }
+    },
+    {
+      "id": "mughni-two",
+      "prompt": "In al-Mughni, 'Abd al-Jabbar names only two principles of religion. Which two?",
+      "options": [
+        "God's unity and justice",
+        "God's unity and prophecies",
+        "Justice and revealed laws",
+        "The promise and the threat"
+      ],
+      "answers": [
+        "God's unity and justice"
+      ],
+      "explain": "The commentary reports this just before giving the list of five. God's unity and justice also open the lists of four and five.",
+      "ref": {
+        "block": 2,
+        "find": "God's unity and justice"
+      }
+    },
+    {
+      "id": "purpose",
+      "prompt": "According to the Mu'tazili commentary, as what did God send the Quran down to his prophet?",
+      "options": [
+        "As a sign and proof of his prophethood",
+        "As an uncreated part of God's own self",
+        "As an expression of a meaning in God",
+        "As a copy of the earlier revelations"
+      ],
+      "answers": [
+        "As a sign and proof of his prophethood"
+      ],
+      "explain": "The commentary says this in the same sentence in which it calls the Quran God's speech, created and originated in time.",
+      "ref": {
+        "block": 5,
+        "who": "mutazili",
+        "find": "a sign and a proof of his prophethood"
+      }
+    },
+    {
+      "id": "truly-attributed",
+      "prompt": "The Mu'tazili commentary says the Quran is created. What does it say about the words we recite today?",
+      "options": [
+        "They are truly attributed to God",
+        "They are attributed to God only as a figure of speech",
+        "They belong to the reciter and not to God",
+        "They are an \"expression\" of uncreated speech"
+      ],
+      "answers": [
+        "They are truly attributed to God"
+      ],
+      "explain": "The commentary compares this to a poem of Imru' al-Qays. When we recite it today, it is still truly his poem.",
+      "ref": {
+        "block": 5,
+        "who": "mutazili",
+        "find": "مضاف إليه على الحقيقة"
+      }
+    },
+    {
+      "id": "same-kind",
+      "prompt": "What does the Mu'tazili commentary object to in al-Ash'ari's use of the word \"expression\"?",
+      "options": [
+        "An expression must be of the same kind as what it expresses",
+        "An expression can only be made by a human speaker",
+        "An expression may never be written down in a book",
+        "An expression is a word that only poets may use"
+      ],
+      "answers": [
+        "An expression must be of the same kind as what it expresses"
+      ],
+      "explain": "The commentary makes the same demand of a \"reproduction\". It argues that changing the word does not free al-Ash'ari from the problem.",
+      "ref": {
+        "block": 6,
+        "find": "العبارة يجب أن تكون من جنس المعبر عنه"
+      }
+    },
+    {
+      "id": "meaning-in-self",
+      "prompt": "According to the Mu'tazili commentary, what did al-Ash'ari say speech is?",
+      "options": [
+        "A meaning that subsists in the self of the speaker",
+        "A set of sounds and letters made by the speaker",
+        "A sign that exists only in the ear of the listener",
+        "A created thing that is separate from the speaker"
+      ],
+      "answers": [
+        "A meaning that subsists in the self of the speaker"
+      ],
+      "explain": "The commentary says al-Ash'ari held this both for the human speaker and for God. This is an opponent's description of the Ash'ari view.",
+      "ref": {
+        "block": 6,
+        "find": "معنى قائم بذات المتكلم"
+      }
+    }
+  ],
+  "aqeedah.schools.5": [
+    {
+      "id": "who-shares",
+      "prompt": "Al-Mufid says God is living, powerful and knowing by himself. Who, according to him, shares this view?",
+      "options": [
+        "All the Imamiyya",
+        "The Mu'tazila, apart from one of them",
+        "Most of the Zaydiyya",
+        "The \"people of the attributes\"",
+        "Abu Hashim al-Jubba'i"
+      ],
+      "answers": [
+        "All the Imamiyya",
+        "The Mu'tazila, apart from one of them",
+        "Most of the Zaydiyya"
+      ],
+      "explain": "Al-Mufid sets this view against two others: the \"people of the attributes\" and the \"states\" of Abu Hashim al-Jubba'i, the one he leaves out of the Mu'tazila.",
+      "ref": {
+        "block": 1,
+        "find": "This is the view of all the Imamiyya"
+      }
+    },
+    {
+      "id": "states",
+      "prompt": "How does al-Mufid judge Abu Hashim al-Jubba'i's teaching of \"states\" (ahwal)?",
+      "options": [
+        "As worse than what the people of the attributes say",
+        "As the same view that the Imamiyya hold",
+        "As a harmless difference in wording",
+        "As the teaching of most of the Mu'tazila"
+      ],
+      "answers": [
+        "As worse than what the people of the attributes say"
+      ],
+      "explain": "Al-Mufid says Abu Hashim invented this view and parted with all who hold God's unity.",
+      "ref": {
+        "block": 1,
+        "find": "أبو هاشم الجبائي"
+      }
+    },
+    {
+      "id": "parallels",
+      "prompt": "Some reports seem to liken God to his creation. How does al-Saduq say they are to be read?",
+      "options": [
+        "In line with their parallels in the Quran",
+        "As they stand, \"without how\"",
+        "As weak reports that must be dropped",
+        "In line with the rulings of the jurists"
+      ],
+      "answers": [
+        "In line with their parallels in the Quran"
+      ],
+      "explain": "Al-Saduq says it is the ignorant who take these reports as likening God to creation. His example is God's \"face\" in 28:88.",
+      "ref": {
+        "block": 3,
+        "find": "in line with their parallels in the Quran"
+      }
+    },
+    {
+      "id": "face-reason",
+      "prompt": "Al-Saduq says God's \"face\" means religion. What reason does he give?",
+      "options": [
+        "Through religion one comes to God and turns to him",
+        "Religion is the first thing that God created",
+        "People pray towards the Kaaba with their faces",
+        "Religion is the only thing that has no beginning"
+      ],
+      "answers": [
+        "Through religion one comes to God and turns to him"
+      ],
+      "explain": "Al-Saduq ties the word \"face\" to turning towards someone. Religion is the face through which one comes to God.",
+      "ref": {
+        "block": 3,
+        "find": "religion is the face through which"
+      }
+    },
+    {
+      "id": "compare-ahmad",
+      "prompt": "How do al-Saduq and Ahmad ibn Hanbal, as the lesson presents them, deal with reports that seem to describe God bodily?",
+      "options": [
+        "Al-Saduq explains what they mean. Ahmad accepts them without explaining them.",
+        "Al-Saduq accepts them without explaining them. Ahmad explains what they mean.",
+        "Both explain what the reports mean",
+        "Both reject the reports"
+      ],
+      "answers": [
+        "Al-Saduq explains what they mean. Ahmad accepts them without explaining them."
+      ],
+      "explain": "Al-Saduq reads such texts through other Quran passages, so that \"face\" means religion. Ahmad's formula in the Athari lesson is \"without how\"."
+    },
+    {
+      "id": "originator",
+      "prompt": "Which of these does al-Saduq's creed say about God and the Quran?",
+      "options": [
+        "God is its originator and its guardian",
+        "God is not its originator, since it is eternal",
+        "God made it, but it is not his speech",
+        "God left its wording to the angels"
+      ],
+      "answers": [
+        "God is its originator and its guardian"
+      ],
+      "explain": "Al-Saduq calls the Quran God's speech, revelation and book, and calls God its originator (muhdith), its guardian and its Lord. The Ash'ari al-Insaf says that God's speech is not originated.",
+      "ref": {
+        "block": 6,
+        "who": "twelver",
+        "find": "God is its originator"
+      }
+    },
+    {
+      "id": "part-ways",
+      "prompt": "The Twelver al-Mufid and the Mu'tazili commentary both say the Quran is originated. On what do they differ?",
+      "options": [
+        "The commentary calls it \"created\". Al-Mufid refuses that word without qualification.",
+        "Al-Mufid calls it \"created\". The commentary refuses that word without qualification.",
+        "The commentary calls it God's speech. Al-Mufid says it is not God's speech.",
+        "Al-Mufid calls it revelation. The commentary says it is not revelation."
+      ],
+      "answers": [
+        "The commentary calls it \"created\". Al-Mufid refuses that word without qualification."
+      ],
+      "explain": "Both books call the Quran God's speech and revelation, and both call it originated. Al-Mufid says that most of the Baghdadi Mu'tazila share his view.",
+      "ref": {
+        "block": 6,
+        "who": "mutazili",
+        "find": "مخلوق محدث"
+      }
+    }
+  ],
+  "aqeedah.schools.6": [
+    {
+      "id": "zayd",
+      "prompt": "The Zaydiyya are named after Zayd ibn 'Ali. Whose grandson was he?",
+      "options": [
+        "Al-Husayn's",
+        "Al-Hasan's",
+        "Ja'far al-Sadiq's",
+        "Al-Hadi ila al-Haqq's"
+      ],
+      "answers": [
+        "Al-Husayn's"
+      ],
+      "explain": "Al-Shahrastani gives his line as Zayd ibn 'Ali ibn al-Husayn ibn 'Ali ibn Abi Talib. Al-Hadi was a later Zaydi imam.",
+      "ref": {
+        "block": 0,
+        "find": "زيد بن علي بن الحسين"
+      }
+    },
+    {
+      "id": "qualities",
+      "prompt": "According to al-Shahrastani, a Zaydi imam is a descendant of Fatima who rises up claiming the imamate. Which other qualities does he list?",
+      "options": [
+        "Learned",
+        "Brave",
+        "Generous",
+        "Free from all sin",
+        "Named by the imam before him"
+      ],
+      "answers": [
+        "Learned",
+        "Brave",
+        "Generous"
+      ],
+      "explain": "Al-Shahrastani, an outsider, lists learning, bravery and generosity, and then rising up to claim the imamate. Such a person must be obeyed.",
+      "ref": {
+        "block": 0,
+        "find": "عالم شجاع سخي"
+      }
+    },
+    {
+      "id": "either-line",
+      "prompt": "According to al-Shahrastani, from which of Fatima's sons may a Zaydi imam descend?",
+      "options": [
+        "From al-Hasan or from al-Husayn",
+        "Only from al-Husayn",
+        "Only from al-Hasan",
+        "From al-Hasan, if al-Husayn's line has ended"
+      ],
+      "answers": [
+        "From al-Hasan or from al-Husayn"
+      ],
+      "explain": "Al-Shahrastani says the Zaydis restrict the imamate to Fatima's descendants, but within that family either line will do.",
+      "ref": {
+        "block": 0,
+        "find": "whether he descends from al-Hasan or from al-Husayn"
+      }
+    },
+    {
+      "id": "hadi-list",
+      "prompt": "The Zaydi imam al-Hadi lists what entitles an imam to obedience. Which of these are on his list?",
+      "options": [
+        "Descent from the Messenger",
+        "Knowing what is lawful and unlawful",
+        "Little desire for this world",
+        "Great wealth",
+        "Being elected by the scholars"
+      ],
+      "answers": [
+        "Descent from the Messenger",
+        "Knowing what is lawful and unlawful",
+        "Little desire for this world"
+      ],
+      "explain": "Al-Hadi's list also names piety and taking and giving what is due. It ends with rising up openly against God's enemies.",
+      "ref": {
+        "block": 2,
+        "find": "by descent from the Messenger"
+      }
+    },
+    {
+      "id": "like-mutazila",
+      "prompt": "According to al-Shahrastani, whose view did the Zaydis hold in the principles of religion?",
+      "options": [
+        "The Mu'tazila's",
+        "The Ash'aris'",
+        "The Atharis'",
+        "The Maturidis'"
+      ],
+      "answers": [
+        "The Mu'tazila's"
+      ],
+      "explain": "Al-Shahrastani, an Ash'ari outsider, says they follow the Mu'tazila \"feather for feather\". On the Quran, the Zaydi al-Hadi and the Mu'tazili commentary both say it is created.",
+      "ref": {
+        "block": 3,
+        "find": "feather for feather"
+      }
+    },
+    {
+      "id": "two-headings",
+      "prompt": "Al-Hadi sums up what a person must know about God. Which two topics does he say this covers?",
+      "options": [
+        "God's unity and justice",
+        "God's speech and his face",
+        "The promise and the threat",
+        "Prophethood and the imamate"
+      ],
+      "answers": [
+        "God's unity and justice"
+      ],
+      "explain": "Al-Hadi's summary says that nothing resembles God and that God does no wrong. The Mu'tazila put the same two headings first.",
+      "ref": {
+        "block": 3,
+        "find": "the sum of God's unity and justice"
+      }
+    },
+    {
+      "id": "eternal",
+      "prompt": "In al-Hadi's summary of what a person must know about God, what is eternal?",
+      "options": [
+        "God alone",
+        "God and the Quran",
+        "God and the souls of the imams",
+        "God and the heavens"
+      ],
+      "answers": [
+        "God alone"
+      ],
+      "explain": "Al-Hadi says God is eternal and everything else is originated. He also says that God created and originated the Quran.",
+      "ref": {
+        "block": 3,
+        "find": "God is eternal and everything else is originated"
+      }
+    }
+  ],
+  "aqeedah.schools.7": [
+    {
+      "id": "batiniyya",
+      "prompt": "Why, according to al-Shahrastani, did the name al-Batiniyya stick to the Isma'ilis?",
+      "options": [
+        "They hold that everything outward has an inward",
+        "They hold that the outward law no longer binds",
+        "They kept the name of their imam a secret",
+        "They came from a town with a similar name"
+      ],
+      "answers": [
+        "They hold that everything outward has an inward"
+      ],
+      "explain": "Batin means \"inward\". Al-Shahrastani, an outsider, says they give every outward an inward and every revelation an interpretation (ta'wil).",
+      "ref": {
+        "block": 2,
+        "find": "لكل ظاهر باطنا"
+      }
+    },
+    {
+      "id": "walaya-key",
+      "prompt": "What does the report at the start of Da'a'im al-Islam say one reaches through walaya and the imam?",
+      "options": [
+        "Knowledge of the other pillars",
+        "Freedom from the other pillars",
+        "Pardon for missed prayers",
+        "The rank of an imam"
+      ],
+      "answers": [
+        "Knowledge of the other pillars"
+      ],
+      "explain": "The report calls walaya, devotion to the imams, the most excellent pillar. It leads to knowledge of the others and does not replace them.",
+      "ref": {
+        "block": 4,
+        "find": "one reaches knowledge of the others"
+      }
+    },
+    {
+      "id": "pillars",
+      "prompt": "Which of these are among the seven pillars listed in Da'a'im al-Islam?",
+      "options": [
+        "Purity",
+        "Fasting",
+        "Jihad",
+        "The declaration of faith",
+        "God's justice"
+      ],
+      "answers": [
+        "Purity",
+        "Fasting",
+        "Jihad"
+      ],
+      "explain": "The report lists walaya, purity, prayer, alms, fasting, pilgrimage and jihad. The declaration of faith and God's justice are not on this list.",
+      "ref": {
+        "block": 4,
+        "find": "purity; prayer; alms; fasting"
+      }
+    },
+    {
+      "id": "only-a-man",
+      "prompt": "The letter in Da'a'im al-Islam describes people who say the rites are only a man. What do these people conclude?",
+      "options": [
+        "Whoever knows that man need not perform the rites",
+        "Whoever knows that man must perform them twice",
+        "Only that man is able to perform the rites",
+        "Only that man may explain how to perform them"
+      ],
+      "answers": [
+        "Whoever knows that man need not perform the rites"
+      ],
+      "explain": "The letter, which al-Qadi al-Nu'man quotes from Ja'far al-Sadiq, condemns this claim. It says that both the outward and the inward are required.",
+      "ref": {
+        "block": 6,
+        "who": "People condemned in the same letter",
+        "find": "has, by knowing him, no need of these"
+      }
+    },
+    {
+      "id": "beyond",
+      "prompt": "According to al-Shahrastani, what did the early Isma'ili writers say about whether God exists or is knowing?",
+      "options": [
+        "They would neither affirm nor deny it",
+        "They affirmed both through eternal attributes",
+        "They affirmed that he exists, but not that he is knowing",
+        "They said only the imam may answer that"
+      ],
+      "answers": [
+        "They would neither affirm nor deny it"
+      ],
+      "explain": "Al-Shahrastani reports that they refused to give God any attribute, or even its opposite. This is an outsider's summary.",
+      "ref": {
+        "block": 7,
+        "find": "we do not say that he exists"
+      }
+    },
+    {
+      "id": "split",
+      "prompt": "After the death of which Fatimid caliph-imam did the Isma'ilis split into the followers of Nizar and of al-Musta'li?",
+      "options": [
+        "Al-Mustansir",
+        "Isma'il ibn Ja'far",
+        "Muhammad al-Baqir",
+        "Al-Qadi al-Nu'man"
+      ],
+      "answers": [
+        "Al-Mustansir"
+      ],
+      "explain": "The split was over who should succeed him. One group continued the line through his son Nizar, the other followed al-Musta'li."
+    },
+    {
+      "id": "leaders",
+      "prompt": "Who leads the two Isma'ili branches today, according to the lesson?",
+      "options": [
+        "Nizaris: a present imam. Tayyibis: a deputy for a hidden imam.",
+        "Nizaris: a deputy for a hidden imam. Tayyibis: a present imam.",
+        "Both: a present imam",
+        "Both: a deputy for a hidden imam"
+      ],
+      "answers": [
+        "Nizaris: a present imam. Tayyibis: a deputy for a hidden imam."
+      ],
+      "explain": "The Nizaris follow the Aga Khan as their living imam. The Tayyibis (Bohras) hold that their imam is hidden and that a deputy acts for him.",
+      "ref": {
+        "block": 11,
+        "who": "Musta'li-Tayyibi (Bohra)",
+        "find": "authority is fulfilled by a vicegerent"
+      }
+    }
+  ],
+  "tafsir.comparing.1": [
+    {
+      "id": "tabari-reading",
+      "prompt": "What does al-Tabari rule that \"or you have touched women\" (4:43) means?",
+      "options": [
+        "Intercourse only",
+        "Any skin contact",
+        "Both intercourse and skin contact",
+        "Touching with the hand only"
+      ],
+      "answers": [
+        "Intercourse only"
+      ],
+      "explain": "Al-Tabari first lists the reports for both meanings with their chains. Then he rules for intercourse, because of a report he judges sound.",
+      "ref": {
+        "block": 3,
+        "who": "al-Tabari",
+        "find": "none of the other meanings of touching"
+      }
+    },
+    {
+      "id": "qurtubi-view",
+      "prompt": "Which view on the touching in 4:43 does al-Qurtubi call the soundest of five?",
+      "options": [
+        "Malik's: touching short of intercourse requires wudu",
+        "Malik's: only intercourse is meant, so touching does not matter",
+        "Abu Hanifa's: the kiss report settles the question",
+        "Al-Tabari's: only intercourse is meant by the phrase"
+      ],
+      "answers": [
+        "Malik's: touching short of intercourse requires wudu"
+      ],
+      "explain": "Al-Qurtubi was a Maliki, and his commentary often argues for his own school's position. He adds that most jurists hold this view.",
+      "ref": {
+        "block": 3,
+        "who": "al-Qurtubi",
+        "find": "أسدها مذهب مالك"
+      }
+    },
+    {
+      "id": "mursal",
+      "prompt": "Al-Qurtubi calls the report about the kiss mursal. What does that say about the report?",
+      "options": [
+        "Its chain of narrators has a gap",
+        "Its wording contradicts the Quran",
+        "It is found in only one book",
+        "It was reported by a woman"
+      ],
+      "answers": [
+        "Its chain of narrators has a gap"
+      ],
+      "explain": "Al-Qurtubi says this about the hadith of Aisha that Abu Hanifa used as evidence. Al-Tabari judges the report about the kiss sound.",
+      "ref": {
+        "block": 3,
+        "who": "al-Qurtubi",
+        "find": "فحديث مرسل"
+      }
+    },
+    {
+      "id": "bukhari",
+      "prompt": "Ibn Kathir passes on al-Bukhari's criticism of the kiss report. What is wrong with it, according to al-Bukhari?",
+      "options": [
+        "Habib did not hear from 'Urwa",
+        "'Urwa did not hear from Aisha",
+        "Aisha later took the report back",
+        "Ahmad left it out of his Musnad"
+      ],
+      "answers": [
+        "Habib did not hear from 'Urwa"
+      ],
+      "explain": "Al-Bukhari's point is a break between two narrators in the chain. Ibn Kathir also cites a route in Ahmad's Musnad that names 'Urwa ibn al-Zubayr.",
+      "ref": {
+        "block": 3,
+        "who": "Ibn Kathir",
+        "find": "certainly did not hear from 'Urwa"
+      }
+    },
+    {
+      "id": "wudu-from-touch",
+      "prompt": "According to Ibn Kathir, whose view is it that touching makes wudu obligatory?",
+      "options": [
+        "Al-Shafi'i",
+        "Malik",
+        "Ahmad ibn Hanbal",
+        "Abu Hanifa",
+        "Al-Tabari"
+      ],
+      "answers": [
+        "Al-Shafi'i",
+        "Malik",
+        "Ahmad ibn Hanbal"
+      ],
+      "explain": "Ibn Kathir names these three; for Ahmad he calls it the well-known view. Abu Hanifa used the kiss report as evidence, as al-Qurtubi notes, and al-Tabari reads the verse as intercourse only.",
+      "ref": {
+        "block": 3,
+        "who": "Ibn Kathir",
+        "find": "the well-known view reported from Ahmad"
+      }
+    },
+    {
+      "id": "why-kiss",
+      "prompt": "Why does the report about the kiss matter for reading 4:43?",
+      "options": [
+        "If sound, it suggests that touching does not break wudu",
+        "If sound, it suggests that every touch breaks wudu",
+        "It shows which pronunciation of the word is original",
+        "It shows that the verse was sent down about Aisha"
+      ],
+      "answers": [
+        "If sound, it suggests that touching does not break wudu"
+      ],
+      "explain": "In the report Muhammad kisses one of his wives and then prays without renewing wudu. That supports reading the verse as intercourse, which is how al-Tabari uses it.",
+      "ref": {
+        "block": 3,
+        "who": "al-Tabari",
+        "find": "قبل بعض نسائه"
+      }
+    }
+  ]
+}

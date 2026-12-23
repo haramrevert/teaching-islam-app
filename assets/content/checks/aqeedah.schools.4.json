@@ -57,6 +57,145 @@
         "source": 0,
         "find": "الشيعة والمعتزلة"
       }
+    },
+    {
+      "id": "why-five",
+      "prompt": "What reason does Sharh al-Usul al-Khamsa give for naming these five principles?",
+      "options": [
+        "People evidently disagree on each one of them",
+        "The Quran lists them together in one verse",
+        "All Muslims already agree on each of them",
+        "The Mu'tazila had five founding teachers"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The commentary says the five were chosen because people openly disagree about each of them. It also notes that 'Abd al-Jabbar counted the principles differently in other books.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "لظهور الخلاف"
+      }
+    },
+    {
+      "id": "among-five",
+      "prompt": "Which of these are among the five principles listed in Sharh al-Usul al-Khamsa?",
+      "options": [
+        "Justice",
+        "The position between the two positions",
+        "Commanding right and forbidding wrong",
+        "Prophecies and revealed laws",
+        "Messengership and the imamate"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The other two are God's unity, and the promise and the threat. Prophecies and revealed laws appear in the list of four in Mukhtasar al-Husna, not in this list of five.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "المنزلة بين المنزلتين"
+      }
+    },
+    {
+      "id": "mughni-two",
+      "prompt": "In al-Mughni, 'Abd al-Jabbar names only two principles of religion. Which two?",
+      "options": [
+        "God's unity and justice",
+        "God's unity and prophecies",
+        "Justice and revealed laws",
+        "The promise and the threat"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The commentary reports this just before giving the list of five. God's unity and justice also open the lists of four and five.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "God's unity and justice"
+      }
+    },
+    {
+      "id": "purpose",
+      "prompt": "According to the Mu'tazili commentary, as what did God send the Quran down to his prophet?",
+      "options": [
+        "As a sign and proof of his prophethood",
+        "As an uncreated part of God's own self",
+        "As an expression of a meaning in God",
+        "As a copy of the earlier revelations"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The commentary says this in the same sentence in which it calls the Quran God's speech, created and originated in time.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 0,
+        "find": "a sign and a proof of his prophethood"
+      }
+    },
+    {
+      "id": "truly-attributed",
+      "prompt": "The Mu'tazili commentary says the Quran is created. What does it say about the words we recite today?",
+      "options": [
+        "They are truly attributed to God",
+        "They are attributed to God only as a figure of speech",
+        "They belong to the reciter and not to God",
+        "They are an \"expression\" of uncreated speech"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The commentary compares this to a poem of Imru' al-Qays. When we recite it today, it is still truly his poem.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 1,
+        "find": "مضاف إليه على الحقيقة"
+      }
+    },
+    {
+      "id": "same-kind",
+      "prompt": "What does the Mu'tazili commentary object to in al-Ash'ari's use of the word \"expression\"?",
+      "options": [
+        "An expression must be of the same kind as what it expresses",
+        "An expression can only be made by a human speaker",
+        "An expression may never be written down in a book",
+        "An expression is a word that only poets may use"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The commentary makes the same demand of a \"reproduction\". It argues that changing the word does not free al-Ash'ari from the problem.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "العبارة يجب أن تكون من جنس المعبر عنه"
+      }
+    },
+    {
+      "id": "meaning-in-self",
+      "prompt": "According to the Mu'tazili commentary, what did al-Ash'ari say speech is?",
+      "options": [
+        "A meaning that subsists in the self of the speaker",
+        "A set of sounds and letters made by the speaker",
+        "A sign that exists only in the ear of the listener",
+        "A created thing that is separate from the speaker"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The commentary says al-Ash'ari held this both for the human speaker and for God. This is an opponent's description of the Ash'ari view.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "معنى قائم بذات المتكلم"
+      }
     }
   ]
 }

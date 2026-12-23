@@ -29,13 +29,147 @@
       "answers": [
         0
       ],
-      "explain": "Al-Saduq says the call to prayer he gives is the correct one, with nothing added or taken away, and blames the Mufawwida for the additions. Today al-Sistani calls the line recommended in itself, but not part of the call to prayer.",
+      "explain": "Al-Saduq says the call to prayer he gives is the correct one, with nothing added or taken away, and blames the Mufawwida for the additions. Later Twelver jurists discuss its status further.",
       "ref": {
         "block": 8,
         "position": 1,
         "source": 1,
         "find": "لا يزاد فيه"
       }
+    },
+    {
+      "id": "meaning",
+      "prompt": "What is the shahada?",
+      "options": [
+        "The sentence by which a person declares that they are Muslim",
+        "The washing that a person does before each daily prayer",
+        "The yearly payment that a person makes to the poor",
+        "The journey that a person makes to the house of God"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Shahada means testimony. It says that there is no god but God and that Muhammad is the messenger of God."
+    },
+    {
+      "id": "five",
+      "prompt": "In Ibn Umar's report in Sahih al-Bukhari, Islam is built on five. Which of these are among them?",
+      "options": [
+        "Establishing prayer",
+        "Giving zakat",
+        "The pilgrimage",
+        "Fasting in Ramadan",
+        "Obeying the twelve imams",
+        "Learning the Quran by heart"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "The report names the testimony first, then prayer, zakat, the pilgrimage and fasting in Ramadan. Shia hadith collections list the pillars differently."
+    },
+    {
+      "id": "kafi-definition",
+      "prompt": "In the report from al-Kafi, how does Ja'far al-Sadiq define Islam?",
+      "options": [
+        "Testifying to God's oneness and affirming his messenger",
+        "Knowing all the rulings of one school of law",
+        "Holding faith in the heart without speaking of it",
+        "Praying in a mosque together with the community"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In this report Islam is the testimony together with affirming the messenger. The lesson notes that other reports in the same book add prayer, zakat, the pilgrimage and fasting."
+    },
+    {
+      "id": "islam-and-faith",
+      "prompt": "In the same report from al-Kafi, how are Islam and faith (iman) related?",
+      "options": [
+        "Faith shares in Islam, but Islam does not share in faith",
+        "Islam shares in faith, but faith does not share in Islam",
+        "Islam and faith are two words for the same thing",
+        "Islam and faith have nothing in common with each other"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ja'far al-Sadiq is asked whether the two are different. He says faith shares in Islam but not the other way round, and then describes Islam by its outward testimony."
+    },
+    {
+      "id": "kafi-effects",
+      "prompt": "What does the report from al-Kafi say depends on Islam in this outward sense?",
+      "options": [
+        "Protection of life",
+        "Marriage",
+        "Inheritance",
+        "Forgiveness of every sin",
+        "Certain entry to paradise"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The report says that by Islam lives are protected, and that marriages and inheritance proceed on it. It adds that the mass of people hold to its outward form."
+    },
+    {
+      "id": "sistani",
+      "prompt": "How does al-Sistani's handbook rate the added testimony about Ali?",
+      "options": [
+        "Recommended in itself, but not part of the call to prayer",
+        "Required in the call to prayer, but not in the iqama",
+        "Forbidden everywhere, because its content is not true",
+        "Required of every person who wants to become Muslim"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The handbook says the line completes the testimony to Muhammad's mission. The early scholar al-Saduq also kept it out of the call to prayer, while affirming that its content is true.",
+      "ref": {
+        "block": 8,
+        "position": 1,
+        "source": 2,
+        "find": "is recommended in itself"
+      }
+    },
+    {
+      "id": "wali",
+      "prompt": "In the added line \"I testify that Ali is the wali of God\", how does this lesson explain the word wali?",
+      "options": [
+        "Friend, guardian",
+        "Messenger, prophet",
+        "Servant, slave",
+        "Witness, martyr"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson gives friend and guardian. The word for messenger is rasul, which the shahada uses for Muhammad. Al-Saduq says there is no doubt that Ali is the wali of God.",
+      "ref": {
+        "block": 8,
+        "position": 1,
+        "source": 1,
+        "find": "There is no doubt that Ali is the wali of God"
+      }
+    },
+    {
+      "id": "muwaththaq",
+      "prompt": "Al-Majlisi graded the report from al-Kafi muwaththaq. What does this grade mean?",
+      "options": [
+        "Reliable, with a non-Twelver narrator in the chain",
+        "Forged, with an invented narrator in the chain",
+        "Weak, with a missing narrator in the chain",
+        "Reliable, with only imams as narrators in the chain"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Muwaththaq is a grade for a reliable report. A second Twelver scholar, al-Behbudi, graded this same report sahih."
     }
   ]
 }

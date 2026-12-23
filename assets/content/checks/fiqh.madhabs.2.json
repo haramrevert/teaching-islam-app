@@ -38,6 +38,145 @@
         "source": 0,
         "find": "المغرب والأندلس"
       }
+    },
+    {
+      "id": "method",
+      "prompt": "Ibn Khaldun splits early fiqh into two methods. Which one did the Maliki school grow out of?",
+      "options": [
+        "That of the people of hadith, in the Hijaz",
+        "That of the people of analogy, in Iraq",
+        "That of the people of opinion, in Iraq",
+        "A blend of the Hijazi and Iraqi methods"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun calls the people of the Hijaz the people of hadith and names Malik as their imam. Opinion and analogy were the method of the people of Iraq.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "the method of the people of hadith"
+      }
+    },
+    {
+      "id": "about-malik",
+      "prompt": "Which of these does Ibn Khaldun say about Malik?",
+      "options": [
+        "He was the imam of the Hijaz",
+        "He added one more source of rulings",
+        "He was the imam of Iraq",
+        "Few people in al-Andalus followed him"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Ibn Khaldun calls Malik the imam of the people of the Hijaz and says he alone added the practice of Medina as a source. He says al-Andalus followed Malik's school almost exclusively.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "their imam was Malik"
+      }
+    },
+    {
+      "id": "amal-term",
+      "prompt": "What does the Maliki term 'amal ahl al-Madina mean?",
+      "options": [
+        "The practice of the people of Medina",
+        "The hadith collections of Medina",
+        "The founding of the city of Medina",
+        "The judges appointed in Medina"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The term refers to what the people of Medina inherited and practised. Ibn Khaldun says Malik used it as a further source of rulings.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "the practice of the people of Medina"
+      }
+    },
+    {
+      "id": "amal-weight",
+      "prompt": "How does the Maliki school treat the inherited practice of the people of Medina?",
+      "options": [
+        "As evidence in its own right",
+        "As a custom with no legal weight",
+        "As evidence only if Iraq agrees",
+        "As a source for history, not law"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This is the school's best-known feature. Ibn Khaldun says the practice of Medina was a source that Malik added beyond those that others accept.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "He alone added another source"
+      }
+    },
+    {
+      "id": "abode",
+      "prompt": "Ibn Khaldun calls Malik \"the imam of the Abode of the Emigration\". Which city is meant?",
+      "options": [
+        "Medina",
+        "Mecca",
+        "Kufa",
+        "Cordoba"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Abode of the Emigration is Medina, Malik's city. Its people's practice is what Ibn Khaldun says Malik added as a source of rulings.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "the Abode of the Emigration"
+      }
+    },
+    {
+      "id": "time",
+      "prompt": "Ibn Khaldun reports where the Maliki school was followed. Which period does he describe?",
+      "options": [
+        "His own time, the late 1300s",
+        "Malik's own lifetime",
+        "The lifetime of the Prophet",
+        "The present day"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun was a Maliki judge and historian. He describes the schools as they stood in his own day, so his account is not a map of today."
+    },
+    {
+      "id": "khalil",
+      "prompt": "What kind of book is Mukhtasar Khalil?",
+      "options": [
+        "A short manual of later Maliki law",
+        "A long commentary on the Quran",
+        "A history of the law schools",
+        "A collection of Medinan hadith"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Khalil ibn Ishaq's Mukhtasar is the standard short manual of later Maliki law. The Maliki Quran commentary quoted in the app is by al-Qurtubi."
+    },
+    {
+      "id": "qurtubi",
+      "prompt": "What does the Maliki scholar al-Qurtubi comment on in al-Jami' li-Ahkam al-Quran?",
+      "options": [
+        "The Quran, with a focus on its legal rulings",
+        "The manual of Khalil ibn Ishaq",
+        "The rulings of Abu Hanifa",
+        "The history of North Africa"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The book is a Maliki commentary on the Quran with a focus on its legal rulings. The other Maliki book quoted in the app, Mukhtasar Khalil, is a law manual."
     }
   ]
 }

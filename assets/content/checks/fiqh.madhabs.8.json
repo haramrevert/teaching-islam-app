@@ -33,6 +33,160 @@
         "source": 1,
         "find": "إبليس"
       }
+    },
+    {
+      "id": "fatimid-code",
+      "prompt": "What role did the Da'a'im al-Islam have in the Fatimid state, according to Ismail Poonawala?",
+      "options": [
+        "It was the official law code",
+        "It was a private book of prayers",
+        "It was a banned book of law",
+        "It was a history of the caliphs"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Poonawala writes that it \"was officially promulgated as the Fatimid code\". Its author, al-Qadi al-Nu'man, was the Fatimids' chief judge.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "officially promulgated as the Fatimid code"
+      }
+    },
+    {
+      "id": "two-answers",
+      "prompt": "In the Da'a'im, Ja'far al-Sadiq tells Abu Hanifa what his own side will say before God. What is it?",
+      "options": [
+        "\"God said and the Messenger of God said\"",
+        "\"We thought and we used analogy\"",
+        "\"We followed what most people said\"",
+        "\"We ruled as the caliph ruled\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the report, \"we thought and we used analogy\" is what Abu Hanifa and his companions will say. Ja'far tells him to fear God and not use analogy.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "we said, God said and the Messenger of God said"
+      }
+    },
+    {
+      "id": "neither",
+      "prompt": "In the Da'a'im, Ja'far is asked what a judge should do if a matter is in neither the Book nor the Sunna. What does he answer?",
+      "options": [
+        "Nothing of God's religion is missing from them",
+        "The judge should then use analogy",
+        "The judge should then give his own opinion",
+        "The judge should then refuse to rule"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ja'far says that God has perfected the religion. In this report everything a judge needs is already in the Book and the Sunna.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "there is nothing of God's religion"
+      }
+    },
+    {
+      "id": "forbidden-to-judges",
+      "prompt": "By what did the Messenger of God forbid people to rule, according to the Da'a'im?",
+      "options": [
+        "Personal opinion",
+        "Analogy",
+        "The Book",
+        "The Sunna"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The Da'a'im tells judges to rule by the Book and then by the Sunna. It says that whoever rules on God's religion by his own opinion has left his religion.",
+      "ref": {
+        "block": 2,
+        "source": 1,
+        "find": "forbade ruling by personal opinion and analogy"
+      }
+    },
+    {
+      "id": "ray-term",
+      "prompt": "What does the term ra'y mean in law?",
+      "options": [
+        "Personal opinion",
+        "Mass transmission",
+        "Agreement of the community",
+        "The Prophet's practice"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Da'a'im rejects ra'y together with analogy. The lesson says the Ja'fari school does the same.",
+      "ref": {
+        "block": 2,
+        "source": 1,
+        "find": "personal opinion and analogy"
+      }
+    },
+    {
+      "id": "state-affairs",
+      "prompt": "Who had the last word in the day-to-day affairs of the Fatimid state, according to Poonawala?",
+      "options": [
+        "The ruling Imam",
+        "The chief judge",
+        "The army commander",
+        "The scholars of Kufa"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Poonawala notes that the Da'a'im does not cover these affairs, \"where the ultimate authority was the ruling Imam\".",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "the ruling Imam"
+      }
+    },
+    {
+      "id": "bohras",
+      "prompt": "What does Poonawala say about the Da'a'im among the Bohras today?",
+      "options": [
+        "It is still their supreme legal authority",
+        "It was replaced by a new constitution",
+        "It is read only as a work of history",
+        "It was given up after the Fatimids"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Bohras belong to the Musta'li-Tayyibi branch. The lesson describes the Nizaris differently: they follow a present imam, and he issued their constitution.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "a source of supreme authority"
+      }
+    },
+    {
+      "id": "nizaris",
+      "prompt": "Who has full authority over religious matters, according to the Nizari constitution?",
+      "options": [
+        "The present imam",
+        "A council of judges",
+        "The heirs of al-Qadi al-Nu'man",
+        "The oldest scholar of the community"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Nizaris follow a present imam, the Aga Khan. For the Bohras, by contrast, the lesson quotes Poonawala on the lasting legal authority of the Da'a'im.",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "the Imam enjoys full authority"
+      }
     }
   ]
 }

@@ -54,6 +54,134 @@
         0
       ],
       "explain": "Sunni hadith comes through the Companions; Twelver hadith gives a central place to reports from the imams."
+    },
+    {
+      "id": "after-ali",
+      "prompt": "In the Twelver list of al-Saduq, who follows Ali as the second imam?",
+      "options": [
+        "al-Hasan",
+        "Abu Bakr",
+        "Umar",
+        "Ja'far ibn Muhammad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saduq names Ali, then al-Hasan, then al-Husayn, and so on to Muhammad ibn al-Hasan. Abu Bakr and Umar head the Sunni list of caliphs, and Ja'far ibn Muhammad comes later among the imams.",
+      "ref": {
+        "block": 1,
+        "position": 1,
+        "source": 0,
+        "find": "then al-Hasan, then al-Husayn"
+      }
+    },
+    {
+      "id": "those-in-authority",
+      "prompt": "Whom does al-Saduq mean by \"those in authority\" whom God commanded to be obeyed?",
+      "options": [
+        "The twelve imams",
+        "The first four caliphs",
+        "All of the Companions",
+        "The judges of each city"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This is the Twelver belief as al-Saduq states it. He adds that the imams are protected (ma'sum) from error and from slips.",
+      "ref": {
+        "block": 1,
+        "position": 1,
+        "source": 1,
+        "find": "those in authority"
+      }
+    },
+    {
+      "id": "wiped-part",
+      "prompt": "According to the Hanafi manual al-Hidaya, which part of the body is wiped in wudu, not washed?",
+      "options": [
+        "The head",
+        "The face",
+        "The arms",
+        "The feet"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya lists washing three parts (face, arms and feet) and wiping the head. In the Ja'fari manual the feet are wiped as well.",
+      "ref": {
+        "block": 3,
+        "position": 0,
+        "source": 1,
+        "find": "wiping the head"
+      }
+    },
+    {
+      "id": "verse-feet",
+      "prompt": "Both sides read Quran 5:6 on wudu. What do they disagree about in it?",
+      "options": [
+        "Whether \"your feet\" goes with \"wash\" or with \"wipe\"",
+        "Whether the verse speaks about wudu or about fasting",
+        "Whether the head is mentioned in the verse at all",
+        "Whether the verse was meant for the Companions only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The verse mentions washing the face and arms, wiping the head, and then the feet. The Hanafi and Shafi'i manuals wash the feet, and the Ja'fari manual wipes them."
+    },
+    {
+      "id": "mutah-meaning",
+      "prompt": "What kind of agreement does the Hanafi manual al-Hidaya describe as mut'a?",
+      "options": [
+        "A marriage for a set period and a set sum",
+        "A marriage without any payment to the wife",
+        "A marriage agreed by the fathers alone",
+        "A marriage kept secret from the family"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya describes a man saying to a woman that he will enjoy her for such a period for such an amount of money, and calls this marriage void. The Ja'fari manual counts temporary marriage as valid.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 0,
+        "find": "for such-and-such a period"
+      }
+    },
+    {
+      "id": "mutah-jafari",
+      "prompt": "What reason does the Ja'fari manual Shara'i' al-Islam give for permitting temporary marriage?",
+      "options": [
+        "It was once lawful, and nothing shows that this was lifted",
+        "It was first forbidden, and the imams later allowed it",
+        "It was allowed by the consensus of the four Sunni schools",
+        "It is lawful only for travellers who are far from home"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The manual says that its legitimacy is established and nothing shows that it was lifted. The Hanafi manual al-Hidaya says the opposite: it was abrogated.",
+      "ref": {
+        "block": 5,
+        "position": 1,
+        "source": 0,
+        "find": "nothing shows that it was lifted"
+      }
+    },
+    {
+      "id": "ali-line",
+      "prompt": "What do many Twelvers add to the two testimonies, especially in the call to prayer?",
+      "options": [
+        "A line about Ali",
+        "A line about the Companions",
+        "A line about the four caliphs",
+        "A line about the pilgrimage"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Sunnis and Twelvers say the same two testimonies. Many Twelvers add a line about Ali, and their own jurists discuss how to rate it."
     }
   ]
 }

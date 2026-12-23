@@ -69,6 +69,130 @@
         "source": 0,
         "find": "أن يفسر القرآن بالقرآن"
       }
+    },
+    {
+      "id": "tabari-reading",
+      "prompt": "What does al-Tabari rule that \"or you have touched women\" (4:43) means?",
+      "options": [
+        "Intercourse only",
+        "Any skin contact",
+        "Both intercourse and skin contact",
+        "Touching with the hand only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Tabari first lists the reports for both meanings with their chains. Then he rules for intercourse, because of a report he judges sound.",
+      "ref": {
+        "block": 3,
+        "position": 0,
+        "source": 1,
+        "find": "none of the other meanings of touching"
+      }
+    },
+    {
+      "id": "qurtubi-view",
+      "prompt": "Which view on the touching in 4:43 does al-Qurtubi call the soundest of five?",
+      "options": [
+        "Malik's: touching short of intercourse requires wudu",
+        "Malik's: only intercourse is meant, so touching does not matter",
+        "Abu Hanifa's: the kiss report settles the question",
+        "Al-Tabari's: only intercourse is meant by the phrase"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Qurtubi was a Maliki, and his commentary often argues for his own school's position. He adds that most jurists hold this view.",
+      "ref": {
+        "block": 3,
+        "position": 1,
+        "source": 1,
+        "find": "أسدها مذهب مالك"
+      }
+    },
+    {
+      "id": "mursal",
+      "prompt": "Al-Qurtubi calls the report about the kiss mursal. What does that say about the report?",
+      "options": [
+        "Its chain of narrators has a gap",
+        "Its wording contradicts the Quran",
+        "It is found in only one book",
+        "It was reported by a woman"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Qurtubi says this about the hadith of Aisha that Abu Hanifa used as evidence. Al-Tabari judges the report about the kiss sound.",
+      "ref": {
+        "block": 3,
+        "position": 1,
+        "source": 2,
+        "find": "فحديث مرسل"
+      }
+    },
+    {
+      "id": "bukhari",
+      "prompt": "Ibn Kathir passes on al-Bukhari's criticism of the kiss report. What is wrong with it, according to al-Bukhari?",
+      "options": [
+        "Habib did not hear from 'Urwa",
+        "'Urwa did not hear from Aisha",
+        "Aisha later took the report back",
+        "Ahmad left it out of his Musnad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Bukhari's point is a break between two narrators in the chain. Ibn Kathir also cites a route in Ahmad's Musnad that names 'Urwa ibn al-Zubayr.",
+      "ref": {
+        "block": 3,
+        "position": 2,
+        "source": 1,
+        "find": "certainly did not hear from 'Urwa"
+      }
+    },
+    {
+      "id": "wudu-from-touch",
+      "prompt": "According to Ibn Kathir, whose view is it that touching makes wudu obligatory?",
+      "options": [
+        "Al-Shafi'i",
+        "Malik",
+        "Ahmad ibn Hanbal",
+        "Abu Hanifa",
+        "Al-Tabari"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Ibn Kathir names these three; for Ahmad he calls it the well-known view. Abu Hanifa used the kiss report as evidence, as al-Qurtubi notes, and al-Tabari reads the verse as intercourse only.",
+      "ref": {
+        "block": 3,
+        "position": 2,
+        "source": 0,
+        "find": "the well-known view reported from Ahmad"
+      }
+    },
+    {
+      "id": "why-kiss",
+      "prompt": "Why does the report about the kiss matter for reading 4:43?",
+      "options": [
+        "If sound, it suggests that touching does not break wudu",
+        "If sound, it suggests that every touch breaks wudu",
+        "It shows which pronunciation of the word is original",
+        "It shows that the verse was sent down about Aisha"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the report Muhammad kisses one of his wives and then prays without renewing wudu. That supports reading the verse as intercourse, which is how al-Tabari uses it.",
+      "ref": {
+        "block": 3,
+        "position": 0,
+        "source": 1,
+        "find": "قبل بعض نسائه"
+      }
     }
   ]
 }
