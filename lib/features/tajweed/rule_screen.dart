@@ -104,6 +104,10 @@ class _RuleCard extends StatelessWidget {
           if (rule.letters != null) LetterLine(rule.letters!),
           const SizedBox(height: 6),
           _line(context, 'What to do', rule.action),
+          if (rule.note != null) ...[
+            const SizedBox(height: 6),
+            _line(context, 'Good to know', rule.note!),
+          ],
           const Divider(height: 24),
           MarkedVerseText(
             verse: verse,

@@ -215,6 +215,12 @@ enum TajweedRule {
     'full r',
     'Say the r with a full mouth',
     'The r has the vowel a or u, or has no vowel and comes after a or u.',
+    note:
+        'Two cases stay heavy after i: when one of the seven heavy letters follows in the '
+        'same word (qirtas, mirsad), and when the i is only a passing one that joins two '
+        'words (am irtabu). At a stop the last vowel is dropped, so look back to the vowel '
+        'before it, past a silent letter if there is one (al-qadr). In firq (26:63) '
+        'both ways are passed down, so it is not marked.',
   ),
   raLight(
     'r',
@@ -224,8 +230,14 @@ enum TajweedRule {
     'rāʾ muraqqaqa',
     'thin r',
     'Say the r thinly',
-    'The r has the vowel i, or has no vowel and comes after i. When the reader stops on '
-        'an r, it is also light after ī and ay.',
+    'The r has the vowel i, or has no vowel and comes after the word\'s own i, with no '
+        'heavy letter after it in the word. When the reader stops on an r, it is also '
+        'light after ī and ay.',
+    note:
+        'At a stop it is light after i even with a silent letter between (hijr, adh-dhikr). '
+        'In 11:41 Hafs bends an a towards i, so the r there is light. '
+        'Stopping on wa-nudhur (sura 54) and yasr (89:4) is open to both, so those are '
+        'not marked.',
   ),
   lamHeavy(
     'L',
@@ -254,7 +266,7 @@ enum TajweedRule {
     'مَدّ مُتَّصِل',
     'madd muttaṣil',
     'joined lengthening',
-    'Hold the vowel longer: every reciter does so here',
+    'Hold the vowel for 4 or 5 counts: every reader lengthens it here',
     'A hamza follows the long vowel in the same word.',
   ),
   maddMunfasil(
@@ -264,9 +276,14 @@ enum TajweedRule {
     'مَدّ مُنْفَصِل',
     'madd munfaṣil',
     'separate lengthening',
-    'Hold the vowel longer in this reading: other readings keep it short',
+    'Hold the vowel for 4 or 5 counts, though some readers keep it at 2',
     'The word ends in a long vowel and the next word begins with a hamza. The '
-        'calling word yā counts as a word of its own.',
+        'calling word yā counts as a word of its own, and so does the hā of hāʾulāʾ '
+        'and hāʾantum.',
+    note:
+        'Readers differ here, and that is what sets it apart. Warsh and Hamza hold it '
+        'longest, and Ibn Kathir keeps it short. The 4 or 5 counts are for Hafs in the '
+        'line of al-Shatibi. Some other lines from Hafs keep it at 2.',
   ),
   maddLazim(
     'l',
@@ -275,9 +292,12 @@ enum TajweedRule {
     'مَدّ لَازِم',
     'madd lāzim',
     'necessary lengthening',
-    'Hold the vowel at its longest',
+    'Hold the vowel at its longest, 6 counts',
     'The long vowel is followed by a letter that never has a vowel here, often a '
         'doubled letter. It also occurs in the names of the letters that open some suras.',
+    note:
+        'For the letter ʿayn in 19:1 and 42:2 shorter lengths are passed down too. '
+        'Other rules inside the opening letters are not marked.',
   ),
   maddArid(
     'a',
@@ -286,7 +306,7 @@ enum TajweedRule {
     'مَدّ عَارِض لِلسُّكُون',
     'madd ʿāriḍ li-s-sukūn',
     'lengthening for a passing stop',
-    'You may hold the vowel longer, because you stop on the next letter',
+    'You may hold the vowel for 2, 4 or 6 counts, because you stop on the next letter',
     'The reader stops on the letter after the long vowel, so that letter loses its '
         'vowel. Reading on, the vowel has its usual length.',
   ),
@@ -310,6 +330,10 @@ enum TajweedRule {
     'Merge the letter into the next one',
     'A letter without a vowel meets the same letter, or one formed in the same place or '
         'close to it.',
+    note:
+        'In basatta (5:28), ahattu (27:22) and farrattu (39:56) the heavy t merges only '
+        'partly and stays heavy. In 77:20 the q may merge fully or keep some of its '
+        'heaviness. A long vowel never merges.',
   );
 
   const TajweedRule(
@@ -322,6 +346,7 @@ enum TajweedRule {
     this.action,
     this.when, {
     this.letters,
+    this.note,
   });
 
   final String code;
@@ -341,6 +366,9 @@ enum TajweedRule {
 
   /// The Arabic letters [when] speaks of, shown on a line of their own.
   final String? letters;
+
+  /// Exceptions and disagreements, shown on the page of the rule.
+  final String? note;
 
   static final Map<String, TajweedRule> byCode = {
     for (final r in values) r.code: r,

@@ -84,7 +84,7 @@ One line for each verse, `sura|verse|marks`. A mark is the letter of a rule (lis
 it starts in the verse of `mushaf/tanzil-uthmani.txt` and, after a dot, how many characters it covers if not 2.
 `python3 tool/build_tajweed.py` writes the file; `--check` fails when the file and the text disagree.
 
-The marks are worked out from the letters and vowels, for the reading of Hafs from Asim, with each verse read in one
+The marks are worked out from the letters and vowels, for the reading of Hafs from Asim in the line of al-Shatibi, with each verse read in one
 breath and a stop at its end. The small mim and the long-vowel sign of printed copies are not used to find a rule, but
 the script stops if they disagree with what it found.
 
@@ -101,6 +101,7 @@ all verses, apart from these places. Each was looked at:
 | 7 verses, for example 10:15 and 17:7 | Only here: a long vowel before a hamza in one word | Kept; the text has the long-vowel sign there too |
 | 23 places, for example 2:18 and 2:282 | Only here: a doubled n or m that also ends in -un, -an or -in | Kept: Quran.com shows one mark for each letter, this file can hold two |
 | 8 places, for example 18:82 and 21:88 | Only here: n before a letter of ikhfa | Kept |
+| 46 places, for example 2:85 | Quran.com marks the *ha* of *ha'ula'i* as a joined madd | Separate: al-Dani lists the word among the hamzas that begin a new word (*al-Taysir*, p. 30, https://shamela.ws/book/5527/29) |
 | 6:143, 6:144, 10:59, 27:59, 93:7 | Only here: the longest long vowel | Kept; the text has the long-vowel sign there too |
 | 148 places | Only here: merging of two like letters | Kept; Quran.com marks only letters that differ |
 | 6:119, 11:41 | Only here: a light r | Kept |
@@ -122,5 +123,16 @@ Points the books themselves discuss:
   both (*al-Nashr* 1/425-426, https://shamela.ws/book/22642/433). The text has the silence, so nothing is marked there.
 - **26:63, *firq*.** Both a heavy and a light r are passed down (*al-Muqaddima al-Jazariyya*, line 43,
   https://shamela.ws/book/581/66), so it is not marked.
-- **r at a stop in *nudhur* (54) and *yasr* (89:4).** The books differ on an r whose i is dropped by the stop
-  (*al-Nashr* 2/109, https://shamela.ws/book/22642/607). These ten verses are not marked.
+- **r at a stop in *yasr* (89:4) and *wa-nudhur* (six times in sura 54).** Both words lost a final y, so the r had an i.
+  Ibn al-Jazari allows both sounds for *yasr* and prefers the light one (*al-Nashr* 2/110-111,
+  https://shamela.ws/book/22642/609). *Wa-nudhur* was not found by name; it is left out because its case is the same.
+  *Bi-n-nudhur* in the same sura lost no y and is marked heavy, by al-Dani's rule (*al-Taysir*, p. 57).
+- **Letters that merge inside one word.** *Yudrikkum* (4:78), *yuwajjihhu* (16:76) and *yukrihhunna* (24:33) are marked;
+  Ibn al-Jazari names the first two (*al-Nashr* 2/19, https://shamela.ws/book/22642/517).
+- **Partly merged letters.** The heavy t of *basatta* and *ahattu* stays heavy. For the q of 77:20 he accepts a full and
+  a partial merge and prefers the full one (*al-Nashr* 1/221, https://shamela.ws/book/22642/229).
+- **The letter 'ayn in 19:1 and 42:2** has three lengths (*al-Nashr* 1/348-349, https://shamela.ws/book/22642/356).
+- **Rules inside the letters that open suras** are not marked, apart from the longest madd.
+
+A second Claude session then read all marks again, on 23 December 2026. It found the places in the last list that were
+wrong before: *ha'ula'i*, *bi-n-nudhur* and the merges inside one word.

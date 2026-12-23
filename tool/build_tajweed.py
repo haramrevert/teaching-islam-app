@@ -237,6 +237,9 @@ def rules_of(text):
         elif not stop and l.still and l.base not in 'نم' and not l.has(SUKUN) and l.base not in ('ا', WASLA) \
                 and nxt.has(SHADDA) and joined and not rest:
             mark('idgham-letters', l)
+        elif not stop and l.still and not l.has(SUKUN) and not joined and nxt.has(SHADDA) and l.base == nxt.base \
+                and l.base not in ('ا', WASLA, 'ل', 'ي'):
+            mark('idgham-letters', l)  # yudrikkum, yuwajjihhu
         elif not stop and l.still and not l.has(SUKUN) and not joined and l.base in 'طدتذثق' and l.base != nxt.base:
             mark('idgham-letters', l)
 
@@ -338,7 +341,8 @@ def attached(word, l):
     rest = ''.join(x.base for x in word[at + 1:])
     if head in ('يا', 'ويا', 'فيا') and rest and word[at + 1].vowel:
         return True
-    return head in ('ها', 'فها', 'وها') and rest.rstrip('ا').startswith(('ءنت', 'ءولاء', 'ءولا'))
+    # ha-antum, ha-ula'i. Al-Dani lists the second among the hamzas of a new word (al-Taysir p. 30).
+    return head in ('ها', 'فها', 'وها', 'ءها', 'لها', 'بها') and rest.startswith(('ءنت', 'ءلاء'))
 
 
 def weigh_r(said, i, stop):
@@ -362,7 +366,7 @@ def weigh_r(said, i, stop):
             return 'light'
         return 'heavy'
     # Stopping on it: its own vowel is dropped.
-    if word.endswith(('مصر', 'القطر', 'يسر', 'نذر')) and own == KASRA or word.endswith('مصر'):
+    if word.endswith(('مصر', 'القطر')) or word in ('يسر', 'ونذر') and own == KASRA:
         return None  # the books allow both
     if prev.base == 'ي' and (prev.long == KASRA or prev.has(SUKUN)):
         return 'light'

@@ -142,7 +142,7 @@ class TrainerScreen extends StatelessWidget {
         ),
         const SizedBox(height: 8),
         Text(
-          'The marks follow the reading of Hafs from Asim, the one most printed copies use. '
+          'The marks follow the reading of Hafs from Asim, in the line of al-Shatibi. '
           'Other readings differ on some rules.',
           style: TextStyle(fontSize: 13, height: 1.5, color: c.muted),
         ),

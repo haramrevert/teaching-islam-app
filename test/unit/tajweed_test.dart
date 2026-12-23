@@ -97,6 +97,18 @@ void main() {
     }
   });
 
+  test('places an audit found wrong stay right', () {
+    // The ha of ha-ula'i is a word of its own, so its long vowel is separate.
+    expect(marked('2:31'), contains('12:maddMunfasil'));
+    expect(marked('2:31').where((m) => m == '12:maddMuttasil'), hasLength(1));
+    // Two like letters that merge inside one word.
+    expect(marked('4:78'), contains('3:idghamLetters'));
+    expect(marked('16:76'), contains('16:idghamLetters'));
+    // A plain heavy r at a stop, unlike wa-nudhur in the same sura.
+    expect(marked('54:23'), contains('3:raHeavy'));
+    expect(marked('54:16').where((m) => m.startsWith('4:ra')), isEmpty);
+  });
+
   test('the examples of the rule pages hold their rule', () {
     for (final rule in TajweedRule.values) {
       final verse = data.verse(exampleOf[rule]!);
