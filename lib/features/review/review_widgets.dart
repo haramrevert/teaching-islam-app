@@ -122,19 +122,20 @@ class ReviewEntryCard extends StatelessWidget {
                           color: AppColors.of(context).muted,
                         ),
                       ),
+                      // A long review is easier to start in a small piece. Below the
+                      // text, so that it never squeezes it.
+                      if (due > _shortReview)
+                        Padding(
+                          padding: const EdgeInsets.only(top: 8),
+                          child: OutlinedButton(
+                            onPressed: () =>
+                                openReview(context, atMost: _shortReview),
+                            child: const Text('Just $_shortReview'),
+                          ),
+                        ),
                     ],
                   ),
                 ),
-                // A long review is easier to start in a small piece.
-                if (due > _shortReview)
-                  Padding(
-                    padding: const EdgeInsets.only(left: 8, right: 4),
-                    child: OutlinedButton(
-                      onPressed: () =>
-                          openReview(context, atMost: _shortReview),
-                      child: const Text('Just $_shortReview'),
-                    ),
-                  ),
                 if (due > 0)
                   Icon(
                     Icons.arrow_forward,
