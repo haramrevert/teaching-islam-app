@@ -122,6 +122,9 @@ flutter test test/integration
 flutter build web --release --no-web-resources-cdn   # then see tool/e2e/drive.js
 ```
 
+The job ends with `tool/e2e/backup.sh`: progress must come back after a reinstall from an encrypted Android backup,
+and must not be copied without encryption.
+
 To run the emulator job by hand: GitHub > Actions > Build app > Run workflow.
 
 Flutter in Claude's cloud container (tests and web build work; APKs do not, because

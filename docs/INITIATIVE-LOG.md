@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Android's backup only when encrypted
+- Android's own backup was on by default and could copy a learner's answers (Muslim or not, tradition, madhab) to
+  their Google account without screen-lock encryption. It now needs that encryption; Settings says so.
+- Judgment call by the coordinating Claude thread, not the owner, who had asked not to be depended on: phones without
+  a screen lock, and Android 8.1 or older, get no Google backup. Copying straight to a new phone still works by rule.
+  To go back, remove the two backup attributes in `AndroidManifest.xml`.
+- `tool/e2e/backup.sh` checks both sides on the emulator in every `e2e` run.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

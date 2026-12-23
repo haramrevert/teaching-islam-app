@@ -87,6 +87,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Backup: Android's own backup now copies your choices and progress to your Google account only when they are
+  encrypted with your phone's screen lock. Settings > Backup says what is saved, where, and how to turn it off.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.

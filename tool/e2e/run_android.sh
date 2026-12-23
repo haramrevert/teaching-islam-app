@@ -64,4 +64,6 @@ if grep -E "FATAL EXCEPTION|ANR in $APP|E flutter *:" "$OUT/logcat.txt"; then
   echo "::error::The app crashed or logged an error during the end-to-end tests"
   STATUS=1
 fi
+
+bash "$(dirname "$0")/backup.sh" "$APK" || STATUS=1
 exit "$STATUS"

@@ -266,6 +266,26 @@ void main() {
     },
   );
 
+  testWidgets('Settings says what Android backs up and how to stop it', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
+    await tester.pumpWidget(
+      TrackScope(
+        track: Track()..muslim = 'no',
+        child: const MaterialApp(home: SettingsScreen()),
+      ),
+    );
+    final backup = find.textContaining('your own Google account');
+    await tester.scrollUntilVisible(
+      backup,
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(backup, findsOneWidget);
+    expect(find.textContaining('turn backup off'), findsOneWidget);
+  });
+
   testWidgets('a quote with a page link shows "Open page"', (tester) async {
     final content = ContentRepository();
     await tester.runAsync(content.load);
