@@ -1,0 +1,189 @@
+{
+  "lesson": "foundations.authority.2",
+  "questions": [
+    {
+      "id": "genres",
+      "prompt": "Which of these descriptions of book types are correct according to the lesson? Pick all that apply.",
+      "options": [
+        "A sharh explains a base text line by line",
+        "A hashiya is a set of glosses on a commentary",
+        "A mukhtasar packs rulings into few words",
+        "A matn is a long commentary on another book",
+        "A hashiya is a short text made for memorising"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "A matn is the short base text, often written to be memorised. The sharh explains it, and the hashiya adds glosses to the sharh."
+    },
+    {
+      "id": "khalil",
+      "prompt": "What did Khalil ibn Ishaq want his Mukhtasar to show?",
+      "options": [
+        "The Maliki view on which fatwas are given",
+        "The points on which all four schools agree",
+        "The proofs for each Maliki ruling in full",
+        "The errors in the Mudawwana and its commentaries"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Khalil says a group asked him for such an abridgement of the school of Malik. He kept it short with code words that point to the Mudawwana and to earlier scholars.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "showing the view on which fatwas are given"
+      }
+    },
+    {
+      "id": "ibn-khaldun-abridgement",
+      "prompt": "Why does Ibn Khaldun criticise teaching with abridgements?",
+      "options": [
+        "They give beginners the final results before they are ready",
+        "They leave out the names of the scholars who wrote them",
+        "They make students depend on books instead of teachers",
+        "They mix the rulings of different schools of law"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun calls this a corruption of teaching that confuses the beginner. One of his examples is Ibn al-Hajib's abridgement in fiqh.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "it confuses the beginner"
+      }
+    },
+    {
+      "id": "hidaya",
+      "prompt": "Why did al-Marghinani turn from his first, longer commentary to writing al-Hidaya?",
+      "options": [
+        "He feared that its wordiness would make people abandon it",
+        "He had changed his mind about many of its rulings",
+        "His teacher had refused to license the longer one",
+        "He wanted to explain the base text of another scholar"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya and the longer book are both commentaries on al-Marghinani's own base text, Bidayat al-Mubtadi.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "feared that the book would be abandoned"
+      }
+    },
+    {
+      "id": "tadrib",
+      "prompt": "In Tadrib al-Rawi, whose base text is al-Suyuti commenting on?",
+      "options": [
+        "Al-Nawawi's",
+        "Ibn al-Salah's",
+        "Al-Marghinani's",
+        "Ibn Khaldun's"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The base text is marked off inside the commentary, so both layers are on one page. Al-Suyuti mentions Ibn al-Salah here because he, like al-Nawawi, lists seven kinds of licence.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "are al-Nawawi's base text"
+      }
+    },
+    {
+      "id": "ijaza",
+      "prompt": "What is an ijaza in the hadith handbooks?",
+      "options": [
+        "A teacher's licence to transmit a text",
+        "A student's summary of a text",
+        "A commentary on a teacher's text",
+        "A judge's ruling about a text"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The first kind in Tadrib al-Rawi is a licence for a named person to transmit a named work, for example \"I license you to transmit al-Bukhari\".",
+      "ref": {
+        "block": 10,
+        "source": 1,
+        "find": "he licenses a named person for a named work"
+      }
+    },
+    {
+      "id": "ijaza-status",
+      "prompt": "What does al-Nawawi report about transmitting and acting on texts received by ijaza?",
+      "options": [
+        "The majority allow it, while some scholars rejected it",
+        "All scholars allow it, without any exception",
+        "The majority reject it, while some scholars allowed it",
+        "All scholars allow transmitting but not acting on it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Nawawi calls the majority view correct and says practice settled on it. He also reports that groups of scholars rejected it, and that this is one of two reports from al-Shafi'i.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "held by the majority of every group"
+      }
+    },
+    {
+      "id": "hawza-aim",
+      "prompt": "What kind of scholar does the Twelver hawza aim to produce, according to the lesson?",
+      "options": [
+        "A mujtahid, who derives rulings from the sources himself",
+        "A reciter, who knows the Quran and its readings by heart",
+        "A narrator, who passes on hadith with a full chain",
+        "A theologian, who defends the creed against other groups"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Deriving rulings oneself is called ijtihad. Everyone else follows a mujtahid's rulings, which is called taqlid."
+    },
+    {
+      "id": "sistani-differ",
+      "prompt": "According to al-Sistani's manual, what must a lay Twelver do when the mujtahids differ in their fatwas?",
+      "options": [
+        "Turn to the most learned of them",
+        "Follow the view that most of them hold",
+        "Take whichever fatwa is the easiest",
+        "Work out the ruling from the sources"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The jurist a lay Twelver follows is called his marji'. Al-Sistani's manual requires turning to the most learned when the fatwas differ.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "one must turn to the most learned"
+      }
+    },
+    {
+      "id": "three-passes",
+      "prompt": "Ibn Khaldun says useful teaching goes through a subject three times. What does the second pass add?",
+      "options": [
+        "Full explanation and the disagreements",
+        "The main questions of each chapter",
+        "A solution for every remaining difficulty",
+        "Memorising the base text word for word"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The first pass gives the main questions in outline. The third leaves nothing difficult or obscure without making it clear.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "a second time"
+      }
+    }
+  ]
+}

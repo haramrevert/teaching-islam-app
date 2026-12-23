@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/glossary/glossary_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'section_screen.dart';
@@ -18,6 +19,26 @@ class ExploreScreen extends StatelessWidget {
         Text(
           'Every lesson for every group, outside your path.',
           style: TextStyle(fontSize: 14, color: AppColors.of(context).muted),
+        ),
+        const SizedBox(height: 12),
+        Material(
+          color: AppColors.of(context).card,
+          borderRadius: BorderRadius.circular(12),
+          clipBehavior: Clip.antiAlias,
+          child: ListTile(
+            leading: const Icon(Icons.menu_book_outlined),
+            title: const Text(
+              'Glossary',
+              style: TextStyle(fontWeight: FontWeight.w600),
+            ),
+            subtitle: Text(
+              'Every word the lessons explain, A to Z (${content.terms.length})',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const GlossaryScreen()),
+            ),
+          ),
         ),
         for (final family in content.families) ...[
           Padding(

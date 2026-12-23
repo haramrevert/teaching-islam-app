@@ -1,0 +1,203 @@
+{
+  "lesson": "foundations.authority.1",
+  "questions": [
+    {
+      "id": "faqih",
+      "prompt": "Who is not called a faqih (jurist), according to Ibn Qudama? Pick all that apply.",
+      "options": [
+        "A theologian",
+        "A hadith scholar",
+        "A Quran commentator",
+        "One who knows which acts are lawful and forbidden",
+        "One who knows which acts are valid and invalid"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Ibn Qudama defines fiqh as knowledge of the legal rulings on acts, such as lawful and forbidden, valid and invalid. It has its own experts, separate from theology, hadith, commentary and grammar.",
+      "ref": {
+        "block": 5,
+        "source": 1,
+        "find": "So the name \"jurist\" (faqih) is not used"
+      }
+    },
+    {
+      "id": "hilli-memory",
+      "prompt": "How well must a mujtahid know the verses and hadith on rulings, according to the Twelver al-Hilli?",
+      "options": [
+        "He must know where to look them up",
+        "He must know all of them by heart",
+        "He must have heard them from an imam",
+        "He must have written a commentary on them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli says the mujtahid needs to know where the verses are and to have a checked copy of the hadith on rulings. He need not have them by heart.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "not in the sense that he has them by heart"
+      }
+    },
+    {
+      "id": "individual-duty",
+      "prompt": "What knowledge is a duty for every single Muslim, in the division that al-Qarafi reports?",
+      "options": [
+        "The rulings for the situation he is in",
+        "All the verses that concern rulings",
+        "The points on which scholars disagree",
+        "The methods for deriving rulings"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Qarafi's example is a new Muslim when the time of prayer comes: he must learn wudu and the prayer. Other knowledge is a collective duty.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "binding on everyone"
+      }
+    },
+    {
+      "id": "ghazali-trades",
+      "prompt": "Why, according to al-Ghazali, can laypeople not all be required to become mujtahids?",
+      "options": [
+        "Farming and trades would stop and the world would be ruined",
+        "Most of the books needed for ijtihad have been lost",
+        "Too many mujtahids would lead to more disagreement",
+        "Only descendants of the Prophet can reach that rank"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ghazali argues that if everyone sought that rank, nobody would do other work and even knowledge would be lost. So nothing is left but asking the scholars.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "crafts and trades come to a halt"
+      }
+    },
+    {
+      "id": "ibn-hazm",
+      "prompt": "What must a mufti be able to say before a layperson may accept his answer, according to the Zahiri Ibn Hazm?",
+      "options": [
+        "That this is what God and His Messenger said",
+        "That this is the view of a Companion",
+        "That this rests on a sound analogy",
+        "That this is his own considered opinion"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Hazm forbids taqlid of anyone, living or dead. If the scholar names an opinion, an analogy or the view of a Companion, the layperson must ask someone else.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "is that what God and His Messenger said"
+      }
+    },
+    {
+      "id": "hilli-taqlid",
+      "prompt": "Where does the Twelver al-Hilli allow taqlid (following a jurist without deriving the ruling oneself)?",
+      "options": [
+        "In the law, but not in the foundations of belief",
+        "In the foundations of belief, but not in the law",
+        "In both the law and the foundations of belief",
+        "In neither the law nor the foundations of belief"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "His proof is that the scholars have never objected to people asking for fatwas. He notes that the Mu'tazila of Baghdad disagreed.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "taqlid is allowed in them"
+      }
+    },
+    {
+      "id": "two-muftis",
+      "prompt": "Two muftis disagree, and a layperson believes one is more learned. What do al-Ghazali and al-Baqillani say?",
+      "options": [
+        "Al-Ghazali: follow the more learned. Al-Baqillani: choose freely.",
+        "Al-Ghazali: choose freely. Al-Baqillani: follow the more learned.",
+        "Both: follow the more learned.",
+        "Both: choose freely."
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ghazali reports al-Baqillani's reason: the less learned mufti is also qualified. Al-Ghazali himself says the layperson may not pick whatever he finds most agreeable.",
+      "ref": {
+        "block": 13,
+        "source": 1,
+        "find": "The better view, in my opinion"
+      }
+    },
+    {
+      "id": "zanati",
+      "prompt": "Which conditions does al-Zanati set for moving between schools, as al-Qarafi reports? Pick all that apply.",
+      "options": [
+        "Do not combine them in a way that goes against consensus",
+        "Believe that the one you follow is excellent",
+        "Do not hunt for the easy rulings",
+        "Ask permission from your first school",
+        "Reach the rank of mujtahid first"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Zanati sets three conditions. His example of a forbidden mix is a marriage without a dowry, a guardian or witnesses, which no one has allowed.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "on three conditions"
+      }
+    },
+    {
+      "id": "dead-mujtahid",
+      "prompt": "Someone passes on the fatwa of a mujtahid who has died. What does al-Hilli say about acting on it?",
+      "options": [
+        "It may not be taken, because the dead have no view",
+        "It may be taken, because a fatwa does not expire",
+        "It may be taken only if it was written down reliably",
+        "It may be taken only if he was the most learned"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli argues that a consensus can form after a mujtahid's death, but not against him in his lifetime. A living mujtahid's fatwa that is heard directly or found in reliable writing may be acted on.",
+      "ref": {
+        "block": 15,
+        "source": 1,
+        "find": "because the dead have no view"
+      }
+    },
+    {
+      "id": "both-right",
+      "prompt": "Two mujtahids disagree on a question of probability. What do al-Ghazali and Ibn Qudama say?",
+      "options": [
+        "Al-Ghazali: both are right. Ibn Qudama: only one is right.",
+        "Al-Ghazali: only one is right. Ibn Qudama: both are right.",
+        "Both scholars: only one is right, and the other sins.",
+        "Both scholars: each mujtahid is right in his own way."
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ghazali says God has no particular ruling in such questions. Ibn Qudama says one is mistaken, but excused and rewarded where there is no decisive proof.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "every mujtahid in questions of probability is right"
+      }
+    }
+  ]
+}
