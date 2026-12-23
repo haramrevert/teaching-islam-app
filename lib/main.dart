@@ -9,7 +9,7 @@ import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
 import 'features/reading/reading_prefs.dart';
-import 'features/report/report_service.dart';
+import 'features/report/report_screen.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
@@ -165,8 +165,7 @@ class _AppShellState extends State<AppShell> {
     // Looks for a newer version at launch, at most every 4 hours (Settings > Check for updates).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) unawaited(offerUpdateIfAny(context));
-      // Problem reports written without internet.
-      unawaited(reportService.sendWaiting());
+      if (mounted) unawaited(syncReports(context));
     });
   }
 

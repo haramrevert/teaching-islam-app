@@ -13,6 +13,8 @@ Newest first. The owner can reverse any of these.
   copied; no contact field and nothing about the learner's choices; the lesson can be left out; reports wait on
   the phone without internet; the button stays hidden until the receiver exists. The licence (GPL v3) promises
   users the source code, so the About page keeps it as a direct download without naming or opening the project's page.
+- Owner asked for an automatic reply when a complaint is solved, by email through a login. The login has its own plan;
+  until then, and for people without an account, the app itself asks once a day and shows the answer.
 
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { afterEach, beforeEach, test } from 'node:test';
 
-import worker, { cleanText, readReport, toIssue } from '../src/index.js';
+import worker, { cleanText, readReport, readState, toIssue } from '../src/index.js';
 
 const report = {
   id: '0123456789abcdef',
@@ -18,6 +18,8 @@ const env = {
   GITHUB_TOKEN: 'secret-key',
   SENDER_LIMIT: allow,
   TOTAL_LIMIT: allow,
+  SENDER_ASK_LIMIT: allow,
+  TOTAL_ASK_LIMIT: allow,
 };
 const post = (body) =>
   new Request('https://reports.example/', {
@@ -29,12 +31,14 @@ const post = (body) =>
 const realFetch = globalThis.fetch;
 let calls;
 let githubStatus;
+let githubAnswer;
 beforeEach(() => {
   calls = [];
   githubStatus = 201;
+  githubAnswer = { number: 12 };
   globalThis.fetch = async (url, init) => {
     calls.push({ url, init });
-    return new Response('{}', { status: githubStatus });
+    return Response.json(githubAnswer, { status: githubStatus });
   };
 });
 afterEach(() => {
@@ -42,7 +46,9 @@ afterEach(() => {
 });
 
 test('a report becomes one issue in the private repository', async () => {
-  assert.equal((await worker.fetch(post(report), env)).status, 201);
+  const response = await worker.fetch(post(report), env);
+  assert.equal(response.status, 201);
+  assert.deepEqual(await response.json(), { number: 12 });
   assert.equal(calls.length, 1);
   assert.equal(calls[0].url, 'https://api.github.com/repos/someone/reports/issues');
   const issue = JSON.parse(calls[0].init.body);
@@ -94,7 +100,7 @@ test('anything the app would not send is refused', async () => {
     assert.equal((await worker.fetch(post(body), env)).status, 400, JSON.stringify(body));
   }
   assert.equal((await worker.fetch(post('a'.repeat(20000)), env)).status, 413);
-  assert.equal((await worker.fetch(new Request('https://reports.example/'), env)).status, 405);
+  assert.equal((await worker.fetch(new Request('https://reports.example/', { method: 'PUT' }), env)).status, 405);
   assert.equal(calls.length, 0);
 });
 
@@ -112,4 +118,48 @@ test('a refused or failed hand-over is reported, so the phone keeps the report',
     throw new Error('no connection');
   };
   assert.equal((await worker.fetch(post(report), env)).status, 502);
+});
+
+const ask = (id, number) =>
+  worker.fetch(new Request(`https://reports.example/?id=${id}&number=${number}`), env);
+
+test('the phone that sent a report can ask whether it is solved', async () => {
+  githubStatus = 200;
+  const { body } = toIssue(report);
+  const states = [
+    [{ state: 'open' }, 'open'],
+    [{ state: 'closed', state_reason: 'completed' }, 'solved'],
+    [{ state: 'closed', state_reason: 'not_planned' }, 'closed'],
+    [{ state: 'closed', state_reason: 'duplicate' }, 'open'],
+  ];
+  for (const [issue, state] of states) {
+    githubAnswer = { ...issue, body, title: 'private' };
+    const response = await ask(report.id, 12);
+    assert.equal(response.status, 200);
+    assert.deepEqual(await response.json(), { state });
+  }
+  assert.equal(calls[0].url, 'https://api.github.com/repos/someone/reports/issues/12');
+});
+
+test("nobody can ask about someone else's report", async () => {
+  githubStatus = 200;
+  const other = 'fedcba9876543210';
+  const text = `| Report number | \`${other}\` |`;
+  githubAnswer = { state: 'open', body: toIssue({ ...report, text }).body };
+  assert.equal((await ask(other, 12)).status, 404);
+  assert.equal(readState({ state: 'open', body: null }, other), null);
+});
+
+test('questions that make no sense never reach GitHub', async () => {
+  assert.equal((await ask('x', 12)).status, 400);
+  assert.equal((await ask(report.id, '../1')).status, 400);
+  assert.equal((await ask(report.id, '')).status, 400);
+  assert.equal(calls.length, 0);
+});
+
+test('a deleted report is gone, a failure is not', async () => {
+  githubStatus = 410;
+  assert.equal((await ask(report.id, 12)).status, 404);
+  githubStatus = 500;
+  assert.equal((await ask(report.id, 12)).status, 502);
 });

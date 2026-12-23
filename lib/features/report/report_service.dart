@@ -26,20 +26,53 @@ enum SendResult {
   full,
 }
 
-/// Sends one report and returns the HTTP status. Throws without internet.
-typedef ReportSender = Future<int> Function(Uri url, ProblemReport report);
+/// Sends one report. Returns the HTTP status and, on success, the number under which it
+/// was filed. Throws without internet.
+typedef ReportSender = Future<({int status, int? number})> Function(
+  Uri url,
+  ProblemReport report,
+);
+
+/// Asks the receiver at this address about one sent report. Returns the HTTP status and,
+/// on success, 'open', 'solved' or 'closed'. Throws without internet.
+typedef ReportAsker = Future<({int status, String? state})> Function(Uri url);
+
+/// A report that got its answer.
+class ReportAnswer {
+  const ReportAnswer({
+    required this.kind,
+    required this.sentOn,
+    required this.solved,
+  });
+
+  final ProblemKind kind;
+  final DateTime sentOn;
+
+  /// False if it was looked at but nothing was changed.
+  final bool solved;
+}
 
 /// Saves reports on the phone first and then sends them, so none is lost when there
 /// is no internet or the app closes.
 class ReportService {
-  ReportService({this._url = _reportUrl, this._send = _post});
+  ReportService({this._url = _reportUrl, this._send = _post, this._ask = _get});
 
   static const _key = 'reports.waiting';
   static const _maxWaiting = 20;
+
+  /// Sent reports without an answer yet: only their numbers, kind and day, not the text.
+  static const _sentKey = 'reports.sent';
+  static const _lastAskKey = 'reports.lastAsk';
+  static const _askEvery = Duration(days: 1);
+  static const _maxSent = 20;
+
+  /// After this long the app stops asking about a report.
+  static const _giveUpAfter = Duration(days: 180);
   static const _channel = MethodChannel('org.teachingislam/updates');
 
   final String _url;
   final ReportSender _send;
+  final ReportAsker _ask;
 
   /// The current run over the waiting reports; a new run starts after it.
   late Future<void> _last = Future.value();
@@ -93,14 +126,18 @@ class ReportService {
         await _forget(prefs, saved);
         continue;
       }
-      final int status;
+      final ({int status, int? number}) reply;
       try {
-        status = await _send(Uri.parse(_url), report);
+        reply = await _send(Uri.parse(_url), report);
       } on Object {
         break; // No internet: the rest would fail too.
       }
+      final status = reply.status;
       if (status >= 200 && status < 300) {
         results[report.id] = SendResult.sent;
+        if (reply.number case final number?) {
+          await _remember(prefs, report, number);
+        }
       } else if (status == 400 || status == 413) {
         results[report.id] = SendResult.refused;
       } else {
@@ -118,18 +155,126 @@ class ReportService {
         ),
       ]);
 
-  static Future<int> _post(Uri url, ProblemReport report) async {
+  Future<void> _remember(
+    SharedPreferences prefs,
+    ProblemReport report,
+    int number,
+  ) {
+    final sent = [
+      ...(prefs.getStringList(_sentKey) ?? const <String>[]),
+      jsonEncode({
+        'id': report.id,
+        'number': number,
+        'kind': report.kind.name,
+        'sent': DateTime.now().millisecondsSinceEpoch,
+      }),
+    ];
+    final tooMany = sent.length - _maxSent;
+    return prefs.setStringList(
+      _sentKey,
+      tooMany > 0 ? sent.sublist(tooMany) : sent,
+    );
+  }
+
+  /// Asks, at most once a day, whether sent reports are solved. Returns each answer once.
+  Future<List<ReportAnswer>> newAnswers() async {
+    if (!enabled) return const [];
+    return _inTurn(() async {
+      final prefs = await SharedPreferences.getInstance();
+      final sent = prefs.getStringList(_sentKey) ?? const <String>[];
+      final now = DateTime.now();
+      final last = prefs.getInt(_lastAskKey) ?? 0;
+      if (sent.isEmpty ||
+          now.millisecondsSinceEpoch - last < _askEvery.inMilliseconds) {
+        return const <ReportAnswer>[];
+      }
+      final answers = <ReportAnswer>[];
+      final keep = <String>[];
+      for (final (i, saved) in sent.indexed) {
+        try {
+          final report = jsonDecode(saved) as Map<String, dynamic>;
+          final sentOn = DateTime.fromMillisecondsSinceEpoch(
+            report['sent'] as int,
+          );
+          if (now.difference(sentOn) > _giveUpAfter) continue;
+          final kind = ProblemKind.values.byName(report['kind'] as String);
+          final reply = await _ask(
+            Uri.parse(_url).replace(
+              queryParameters: {
+                'id': report['id'] as String,
+                'number': '${report['number']}',
+              },
+            ),
+          );
+          if (reply.status == 404) continue; // Deleted.
+          if (reply.status != 200) throw HttpException('${reply.status}');
+          if (reply.state == 'solved' || reply.state == 'closed') {
+            answers.add(
+              ReportAnswer(
+                kind: kind,
+                sentOn: sentOn,
+                solved: reply.state == 'solved',
+              ),
+            );
+          } else {
+            keep.add(saved);
+          }
+        } on Object {
+          keep.addAll(
+            sent.sublist(i),
+          ); // No internet or too busy: ask next time.
+          break;
+        }
+      }
+      await prefs.setStringList(_sentKey, keep);
+      await prefs.setInt(_lastAskKey, now.millisecondsSinceEpoch);
+      return answers;
+    });
+  }
+
+  static Future<({int status, String? state})> _get(Uri url) async {
+    final (status, body) = await _request('GET', url);
+    return (
+      status: status,
+      state: status == 200
+          ? (jsonDecode(body) as Map)['state'] as String?
+          : null,
+    );
+  }
+
+  static Future<({int status, int? number})> _post(
+    Uri url,
+    ProblemReport report,
+  ) async {
+    final (status, body) = await _request('POST', url, report.toJson());
+    int? number;
+    try {
+      number = (jsonDecode(body) as Map)['number'] as int?;
+    } on Object {
+      number =
+          null; // It arrived all the same; there is just no answer to wait for.
+    }
+    return (status: status, number: number);
+  }
+
+  static Future<(int, String)> _request(
+    String method,
+    Uri url, [
+    Map<String, dynamic>? json,
+  ]) async {
     final client = HttpClient()
       ..connectionTimeout = const Duration(seconds: 10)
       ..userAgent = 'learn-islam-app';
     try {
       return await () async {
-        final request = await client.postUrl(url);
-        request.headers.contentType = ContentType.json;
-        request.write(jsonEncode(report.toJson()));
+        final request = await client.openUrl(method, url);
+        if (json != null) {
+          request.headers.contentType = ContentType.json;
+          request.write(jsonEncode(json));
+        }
         final response = await request.close();
-        await response.drain<void>();
-        return response.statusCode;
+        final body = await response.transform(utf8.decoder).join();
+        return (response.statusCode, body);
       }().timeout(const Duration(seconds: 20));
     } finally {
       client.close(force: true);

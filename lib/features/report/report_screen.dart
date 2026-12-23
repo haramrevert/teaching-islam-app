@@ -17,6 +17,47 @@ Future<void> openReport(
   ),
 );
 
+/// Sends reports that are still waiting, then tells the learner about reports that are
+/// solved. Called when the app opens.
+Future<void> syncReports(BuildContext context) async {
+  final List<ReportAnswer> answers;
+  try {
+    await reportService.sendWaiting();
+    answers = await reportService.newAnswers();
+  } on Object {
+    return;
+  }
+  if (answers.isEmpty || !context.mounted) return;
+  final dates = MaterialLocalizations.of(context);
+  await showDialog<void>(
+    context: context,
+    builder: (c) => AlertDialog(
+      title: Text(
+        answers.length == 1
+            ? 'Answer to your report'
+            : 'Answers to your reports',
+      ),
+      content: SingleChildScrollView(
+        child: Text(
+          [
+            for (final a in answers)
+              'Your report of ${dates.formatMediumDate(a.sentOn)} '
+                  '("${a.kind.label}"): '
+                  '${a.solved ? 'solved. The newest version of the app has the fix.' : 'looked at, but nothing was changed.'}',
+            'Thank you for helping to improve the app.',
+          ].join('\n\n'),
+        ),
+      ),
+      actions: [
+        FilledButton(
+          onPressed: () => Navigator.pop(c),
+          child: const Text('Close'),
+        ),
+      ],
+    ),
+  );
+}
+
 /// "Report a problem": the whole form, and exactly what will be sent.
 class ReportScreen extends StatefulWidget {
   const ReportScreen({super.key, this.lessonId, this.lessonTitle});
@@ -154,8 +195,7 @@ class _ReportScreenState extends State<ReportScreen> {
           const SizedBox(height: 8),
           Text(
             result == SendResult.sent
-                ? 'Your report will be looked at. If something needs fixing, the fix '
-                      'comes with an app update.'
+                ? 'Your report will be looked at. When it is solved, the app tells you.'
                 : 'Your report could not be delivered just now. It goes out by itself '
                       'when you next open the app with internet.',
             textAlign: TextAlign.center,
@@ -244,7 +284,7 @@ class _ReportScreenState extends State<ReportScreen> {
                     'Lesson: $lessonTitle',
                   'App version: $appVersion',
                   if (_system != null) 'Phone system: $_system',
-                  'A random number, new for each report, to spot copies',
+                  'A random number, new for each report',
                 ].map((s) => '•  $s').join('\n'),
                 style: muted,
               ),
@@ -252,7 +292,8 @@ class _ReportScreenState extends State<ReportScreen> {
               Text(
                 'Only the people who work on this app can read it. Your choices '
                 '(such as your madhab) and your progress are not sent. The report does '
-                'not say who you are, so nobody can write back to you.',
+                'not say who you are. When it is solved, the app tells you: it asks '
+                'once a day, using the random number.',
                 style: muted,
               ),
             ],

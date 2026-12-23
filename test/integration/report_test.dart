@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -23,8 +24,9 @@ void main() {
       send: (_, r) async {
         if (!online) throw const SocketException('no internet');
         arrived.add(r);
-        return 201;
+        return (status: 201, number: 12);
       },
+      ask: (_) async => (status: 200, state: 'solved'),
     );
   });
   tearDown(() => reportService = ReportService());
@@ -110,6 +112,27 @@ void main() {
     online = true;
     await reportService.sendWaiting();
     expect(arrived.single.lessonId, 'fiqh.purity.1');
+  });
+
+  testWidgets('a solved report is announced when the app opens', (
+    tester,
+  ) async {
+    await tester.pumpWidget(const MaterialApp(home: Scaffold()));
+    await reportService.submit(
+      const ProblemReport(
+        id: '0123456789abcdef',
+        kind: ProblemKind.broken,
+        text: 'Search finds nothing',
+        appVersion: '0.1.0',
+      ),
+    );
+    unawaited(syncReports(tester.element(find.byType(Scaffold))));
+    await tester.pumpAndSettle();
+    expect(find.text('Answer to your report'), findsOneWidget);
+    expect(find.textContaining('solved. The newest version'), findsOneWidget);
+    await tester.tap(find.text('Close'));
+    await tester.pumpAndSettle();
+    expect(find.text('Answer to your report'), findsNothing);
   });
 
   testWidgets('going back asks before losing the text', (tester) async {

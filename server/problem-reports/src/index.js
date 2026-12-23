@@ -1,5 +1,5 @@
 // Receives a problem report from the app and files it as an issue in a private
-// repository. It exists because the app is public: a key inside the app could be
+// repository, and tells the phone that sent it when the issue is solved. It exists because the app is public: a key inside the app could be
 // copied by anyone. See docs/REPORTS.md.
 
 const MAX_BYTES = 16 * 1024;
@@ -40,6 +40,8 @@ export function cleanText(text) {
     .trim();
 }
 
+const numberCell = (id) => `\`${id}\``;
+
 /** The issue for a checked report. The learner's words appear only inside the fence. */
 export function toIssue(report) {
   const { title, severity } = KINDS[report.kind];
@@ -52,7 +54,7 @@ export function toIssue(report) {
     ['Lesson', report.lesson ? `\`assets/content/lessons/${report.lesson}.json\`` : 'not given'],
     ['App version', `\`${report.app}\``],
     ['System', report.system ? `\`${report.system}\`` : 'not given'],
-    ['Report number', `\`${report.id}\``],
+    ['Report number', numberCell(report.id)],
   ];
   return {
     title: `${title}${report.lesson ? `: ${report.lesson}` : ''} (${report.id.slice(0, 6)})`,
@@ -72,42 +74,83 @@ export function toIssue(report) {
   };
 }
 
-const answer = (status) => new Response(null, { status });
+/**
+ * What the phone may know about an issue: 'open', 'solved' or 'closed' (looked at, but
+ * nothing was changed). Null if this is not the issue of the report with this [id]: the id
+ * is a random number only that phone knows, so nobody can ask about someone else's report.
+ */
+export function readState(issue, id) {
+  // Only the table above the learner's text counts; the text could contain anything.
+  const table = String(issue.body ?? '').split('\n\n')[0];
+  if (!table.includes(`| Report number | ${numberCell(id)} |`)) return null;
+  if (issue.state !== 'closed') return 'open';
+  if (issue.state_reason === 'completed') return 'solved';
+  // A copy of another report is not solved until that one is.
+  return issue.state_reason === 'duplicate' ? 'open' : 'closed';
+}
+
+const answer = (status, data) =>
+  data ? Response.json(data, { status }) : new Response(null, { status });
+
+function github(env, path, init = {}) {
+  return fetch(`https://api.github.com/repos/${env.REPORTS_REPO}/issues${path}`, {
+    ...init,
+    headers: {
+      Accept: 'application/vnd.github+json',
+      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      'User-Agent': 'learn-islam-problem-reports',
+      'X-GitHub-Api-Version': '2022-11-28',
+    },
+  });
+}
+
+/** POST: files a report. Anything but success keeps it on the phone, which tries later. */
+async function receive(request, env, sender) {
+  if (!(await env.SENDER_LIMIT.limit({ key: sender })).success) return answer(429);
+  if (Number(request.headers.get('content-length') ?? 0) > MAX_BYTES) return answer(413);
+  const raw = await request.text();
+  if (raw.length > MAX_BYTES) return answer(413);
+  let report;
+  try {
+    report = readReport(JSON.parse(raw));
+  } catch {
+    report = null;
+  }
+  if (!report) return answer(400);
+  if (!(await env.TOTAL_LIMIT.limit({ key: 'all' })).success) return answer(429);
+
+  const response = await github(env, '', {
+    method: 'POST',
+    body: JSON.stringify(toIssue(report)),
+  });
+  if (response.status !== 201) return answer(502);
+  return answer(201, { number: (await response.json()).number });
+}
+
+/** GET ?id=...&number=...: whether that report is solved. */
+async function tell(request, env, sender) {
+  const query = new URL(request.url).searchParams;
+  const id = query.get('id') ?? '';
+  const number = query.get('number') ?? '';
+  if (!/^[0-9a-f]{16}$/.test(id) || !/^[1-9]\d{0,8}$/.test(number)) return answer(400);
+  if (!(await env.SENDER_ASK_LIMIT.limit({ key: sender })).success) return answer(429);
+  if (!(await env.TOTAL_ASK_LIMIT.limit({ key: 'all' })).success) return answer(429);
+
+  const response = await github(env, `/${number}`);
+  if (response.status === 404 || response.status === 410) return answer(404);
+  if (response.status !== 200) return answer(502);
+  const state = readState(await response.json(), id);
+  return state ? answer(200, { state }) : answer(404);
+}
 
 export default {
   async fetch(request, env) {
-    if (request.method !== 'POST') return answer(405);
-
     // The address is only used to count here; it is not stored or passed on.
     const sender = request.headers.get('cf-connecting-ip') ?? 'unknown';
-    if (!(await env.SENDER_LIMIT.limit({ key: sender })).success) return answer(429);
-
-    if (Number(request.headers.get('content-length') ?? 0) > MAX_BYTES) return answer(413);
-    const raw = await request.text();
-    if (raw.length > MAX_BYTES) return answer(413);
-    let report;
     try {
-      report = readReport(JSON.parse(raw));
-    } catch {
-      report = null;
-    }
-    if (!report) return answer(400);
-
-    if (!(await env.TOTAL_LIMIT.limit({ key: 'all' })).success) return answer(429);
-
-    // Anything but success keeps the report on the phone, which tries again later.
-    try {
-      const response = await fetch(`https://api.github.com/repos/${env.REPORTS_REPO}/issues`, {
-        method: 'POST',
-        headers: {
-          Accept: 'application/vnd.github+json',
-          Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-          'User-Agent': 'learn-islam-problem-reports',
-          'X-GitHub-Api-Version': '2022-11-28',
-        },
-        body: JSON.stringify(toIssue(report)),
-      });
-      return answer(response.status === 201 ? 201 : 502);
+      if (request.method === 'POST') return await receive(request, env, sender);
+      if (request.method === 'GET') return await tell(request, env, sender);
+      return answer(405);
     } catch {
       return answer(502);
     }

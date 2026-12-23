@@ -16,6 +16,22 @@ lib/features/report/   server/problem-reports/     haramrevert/learn-islam-repor
   sensitive.
 - **No internet?** The report waits on the phone and is sent when the app next opens.
 
+## The automatic reply
+
+Nobody writes the reply. The phone keeps the random number of each report it sent (not the
+text) and asks the receiver once a day, when the app opens, whether that report is solved.
+How the issue was closed decides what the learner reads:
+
+| Issue | The learner sees |
+|---|---|
+| open | nothing yet |
+| closed as *completed* | "solved. The newest version of the app has the fix." |
+| closed as *not planned* | "looked at, but nothing was changed." |
+| closed as *duplicate* | nothing, so close copies the way described below |
+
+This works without an account or an email address, and only the phone that sent a report can ask
+about it. The app stops asking after 180 days.
+
 ## What is sent
 
 The kind of problem, the learner's text, the app version, the phone's system and version, the lesson (if
@@ -49,12 +65,14 @@ the source before changing anything.
 2. Set the severity by the levels in `docs/TESTING.md`. The label is only a guess from the kind
    the learner chose: wrong content and lost progress start as severe, "does not work" as
    medium, the rest as low.
-3. Close copies (same report number, or the same problem), naming the one you keep.
+3. Link copies of the same problem to the one you keep, but leave them open and close them
+   together with it, so every reporter gets the answer. A copy with the same report number can go.
 4. Confirm the problem. A claim that a quote or ruling is wrong is checked against the named
    edition, as for any lesson change; a learner disagreeing with a school is not an error.
 5. Fix it in this repository. **This repository is public: never copy a learner's words into a
    pull request, commit, changelog or test.** Describe the problem in your own words.
-6. Remove `new`, note the pull request in the issue, and close it once the fix is merged.
+6. Remove `new`, note the pull request in the issue, and close it as *completed* once
+   the version with the fix is approved for everyone. **Closing sends the reply**, so not earlier.
 
 ## Setting it up (once)
 
