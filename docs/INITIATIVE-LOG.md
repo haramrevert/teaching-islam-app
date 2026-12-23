@@ -13,6 +13,14 @@ Newest first. The owner can reverse any of these.
   with only the five lessons that were already planned on My path; examples are real Quran words, cut by script; the
   l of "the" is always written (al-shams) as elsewhere in the app, with the spoken form in a note; endings are
   written in the Arabic lessons and dropped at stops. No sound yet, because it needs a new package or recordings.
+### Textbook research and an earlier "first look" stage on My path
+- Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
+  and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
+- Judgment calls: converts' and university introductions weighted most for the first stages (owner agreed); books from
+  six countries compared. Applied only the part of the proposal that the prerequisite graph allows: three lessons
+  (`aqeedah.unseen.1`, `aqeedah.eschatology.1`, `fiqh.akhlaq.1`) moved into a new stage after "The story". The school
+  debates on prophethood, destiny and faith stay later. Progress is per lesson, so nothing is lost; reverting the pull
+  request restores the old order.
 
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
