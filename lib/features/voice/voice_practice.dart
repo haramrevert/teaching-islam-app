@@ -269,7 +269,9 @@ class _VoicePracticeState extends State<VoicePractice> {
             _withoutRecording(),
           ],
         },
-        if (widget.onCannotSpeak != null && _step != _Step.recording)
+        if (widget.onCannotSpeak != null &&
+            _step != _Step.recording &&
+            _step != _Step.recorded)
           TextButton(
             onPressed: _busy ? null : widget.onCannotSpeak,
             child: const Text("I can't speak right now"),
