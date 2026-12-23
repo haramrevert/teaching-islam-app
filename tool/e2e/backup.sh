@@ -54,8 +54,10 @@ in_backup() {
     grep -q .; then echo yes; else echo no; fi
 }
 
-# A new install that already holds the progress above.
-adb shell pm clear "$APP" > /dev/null
+# A new install that already holds the progress above. Clearing the app is not enough: the
+# scripts before this one change its icon, which switches .MainActivity off.
+adb uninstall "$APP" > /dev/null
+adb install "$APK" > /dev/null
 adb shell mkdir -p "$DIR"
 adb push "$SAVED" "$DIR/FlutterSharedPreferences.xml" > /dev/null
 OWNER=$(adb shell stat -c %U "/data/data/$APP" | tr -d '\r')
