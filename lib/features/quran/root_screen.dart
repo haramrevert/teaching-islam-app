@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../reading/reading_prefs.dart';
 import 'quran_data.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 
 const _indigoBase = Color(0xFF4338CA);
 const _tintBase = Color(0xFFE8EDFF);
@@ -408,9 +409,9 @@ class _RootScreenState extends State<RootScreen> {
                     ),
                     SizedBox(
                       width: 36,
-                      child: Text(
+                      child: OneLine(
                         '$n',
-                        textAlign: TextAlign.right,
+                        alignment: Alignment.centerRight,
                         style: TextStyle(
                           fontWeight: FontWeight.w700,
                           color: AppColors.of(context).ink,

@@ -6,6 +6,7 @@ import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
 import '../../widgets/blocks.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 
 /// The Common Era years a hijri year falls in. A hijri year is about 354 days, so it
 /// usually spans two CE years: 593 AH is "1196–97".
@@ -271,7 +272,7 @@ class BookScreen extends StatelessWidget {
     final book = content.books[bookId];
     if (book == null) {
       return Scaffold(
-        appBar: AppBar(title: Text(displayName(bookId))),
+        appBar: AppBar(title: OneLine(displayName(bookId))),
         body: const Padding(
           padding: EdgeInsets.all(16),
           child: Text('This book is not in the Library yet.'),
@@ -469,11 +470,14 @@ class CompareBooksScreen extends StatelessWidget {
         ? (ba.died! - bb.died!).abs()
         : null;
 
+    // With large text three columns leave too little room for a name: the label then
+    // goes above each value.
+    final narrow = MediaQuery.textScalerOf(context).scale(10) > 12;
     TableRow row(String label, String x, String y) => TableRow(
       children: [
-        _cell(context, label, header: true),
-        _cell(context, x),
-        _cell(context, y),
+        if (!narrow) _cell(context, label, header: true),
+        _cell(context, x, label: narrow ? label : null),
+        _cell(context, y, label: narrow ? label : null),
       ],
     );
 
@@ -494,18 +498,14 @@ class CompareBooksScreen extends StatelessWidget {
               border: Border.all(color: AppColors.of(context).line),
             ),
             child: Table(
-              columnWidths: const {
-                0: FlexColumnWidth(0.8),
-                1: FlexColumnWidth(1),
-                2: FlexColumnWidth(1),
-              },
+              columnWidths: {if (!narrow) 0: const FlexColumnWidth(0.8)},
               border: TableBorder(
                 horizontalInside: BorderSide(color: AppColors.of(context).line),
               ),
               children: [
                 TableRow(
                   children: [
-                    _cell(context, ''),
+                    if (!narrow) _cell(context, ''),
                     _cell(context, ba.title, title: true),
                     _cell(context, bb.title, title: true),
                   ],
@@ -516,8 +516,8 @@ class CompareBooksScreen extends StatelessWidget {
                 row('Edition cited', ba.edition ?? '–', bb.edition ?? '–'),
                 row(
                   'Quoted in',
-                  '${ua.length} lessons',
-                  '${ub.length} lessons',
+                  '${ua.length} ${ua.length == 1 ? 'lesson' : 'lessons'}',
+                  '${ub.length} ${ub.length == 1 ? 'lesson' : 'lessons'}',
                 ),
               ],
             ),
@@ -573,16 +573,29 @@ class CompareBooksScreen extends StatelessWidget {
     String text, {
     bool header = false,
     bool title = false,
+    String? label,
   }) => Padding(
     padding: const EdgeInsets.all(10),
-    child: Text(
-      text,
-      style: TextStyle(
-        fontSize: header ? 12 : 13.5,
-        color: header ? AppColors.of(context).muted : AppColors.of(context).ink,
-        fontWeight: title ? FontWeight.w700 : FontWeight.normal,
-        height: 1.35,
-      ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (label != null)
+          Text(
+            label,
+            style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
+          ),
+        Text(
+          text,
+          style: TextStyle(
+            fontSize: header ? 12 : 13.5,
+            color: header
+                ? AppColors.of(context).muted
+                : AppColors.of(context).ink,
+            fontWeight: title ? FontWeight.w700 : FontWeight.normal,
+            height: 1.35,
+          ),
+        ),
+      ],
     ),
   );
 }

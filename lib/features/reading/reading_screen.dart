@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../widgets/blocks.dart';
 import 'reading_prefs.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 
 /// Settings for how lessons read, with a live preview of the Arabic, transliteration
 /// and English lines.
@@ -101,17 +102,17 @@ class ReadingScreen extends StatelessWidget {
             segments: const [
               ButtonSegment(
                 value: ThemeMode.system,
-                label: Text('Phone'),
+                label: OneLine('Phone'),
                 icon: Icon(Icons.brightness_auto),
               ),
               ButtonSegment(
                 value: ThemeMode.light,
-                label: Text('Light'),
+                label: OneLine('Light'),
                 icon: Icon(Icons.light_mode),
               ),
               ButtonSegment(
                 value: ThemeMode.dark,
-                label: Text('Dark'),
+                label: OneLine('Dark'),
                 icon: Icon(Icons.dark_mode),
               ),
             ],
@@ -140,9 +141,7 @@ class ReadingScreen extends StatelessWidget {
                         'your screen as one of these.',
             ),
             value: prefs.trueBlack,
-            onChanged: prefs.themeMode == ThemeMode.light
-                ? null
-                : prefs.setTrueBlack,
+            onChanged: prefs.setTrueBlack,
           ),
           const SizedBox(height: 16),
           Align(

@@ -38,10 +38,8 @@ void main() {
     expect(prefs.trueBlack, isTrue);
     expect(_page(tester), _black);
 
-    // In light mode the switch has nothing to change, so it is greyed out.
     await tapAndWait(tester, find.text('Light'));
     expect(_page(tester), isNot(_black));
-    expect(tester.widget<SwitchListTile>(toggle).onChanged, isNull);
 
     // A subject's own pages turn black too, and so does the tab bar.
     await tapAndWait(tester, find.text('Dark'));

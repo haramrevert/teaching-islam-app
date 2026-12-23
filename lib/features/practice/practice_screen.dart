@@ -5,6 +5,7 @@ import '../review/review_store.dart';
 import 'question.dart';
 import 'question_view.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 
 /// Makes the question bank available to every screen.
 class BankScope extends InheritedWidget {
@@ -89,11 +90,11 @@ class _PracticeScreenState extends State<PracticeScreen> {
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
+            OneLine(
               widget.title,
               style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 18),
             ),
-            Text(
+            OneLine(
               done
                   ? widget.subtitle
                   : '${widget.subtitle} · ${_index + 1} of $total',
