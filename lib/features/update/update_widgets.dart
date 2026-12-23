@@ -13,7 +13,7 @@ Future<void> showUpdateDialog(BuildContext context, AvailableUpdate update) =>
       builder: (_) => UpdateDialog(update: update),
     );
 
-/// Checks once a day after launch and, when a newer build exists, offers it in a
+/// Checks at launch (at most every 4 hours) and, when a newer build exists, offers it in a
 /// message at the bottom of the screen.
 Future<void> offerUpdateIfAny(BuildContext context) async {
   final update = await UpdateService.autoCheck();
@@ -94,11 +94,15 @@ class _UpdateDialogState extends State<UpdateDialog> {
     switch (_step) {
       case _Step.offer:
         return AlertDialog(
-          title: const Text('New version available'),
+          title: Text(
+            u.testBuild ? 'New test version' : 'New version available',
+          ),
           content: SingleChildScrollView(
             child: Text(
               'You have build $currentBuild ($appVersion). '
               '${u.title} is ready to download$sizeMb.'
+              '${u.testBuild ? '\n\nThis is a test version: it has not been '
+                        'approved for everyone yet.' : ''}'
               '${u.notes.isEmpty ? '' : '\n\nWhat changed:\n${u.notes}'}\n\n'
               'Your progress and choices are kept.',
             ),
@@ -182,6 +186,7 @@ class UpdateSettings extends StatefulWidget {
 class _UpdateSettingsState extends State<UpdateSettings> {
   bool _checking = false;
   bool? _auto;
+  bool? _test;
 
   @override
   void initState() {
@@ -189,6 +194,11 @@ class _UpdateSettingsState extends State<UpdateSettings> {
     unawaited(
       UpdateService.autoCheckEnabled().then((v) {
         if (mounted) setState(() => _auto = v);
+      }),
+    );
+    unawaited(
+      UpdateService.testBuildsEnabled().then((v) {
+        if (mounted) setState(() => _test = v);
       }),
     );
   }
@@ -248,13 +258,29 @@ class _UpdateSettingsState extends State<UpdateSettings> {
         SwitchListTile(
           secondary: const Icon(Icons.schedule),
           title: const Text('Look for updates by itself'),
-          subtitle: const Text('Once a day, when the app opens'),
+          subtitle: const Text('When the app opens, at most every 4 hours'),
           value: _auto ?? true,
           onChanged: _auto == null
               ? null
               : (v) {
                   setState(() => _auto = v);
                   unawaited(UpdateService.setAutoCheck(v));
+                },
+        ),
+        SwitchListTile(
+          secondary: const Icon(Icons.science_outlined),
+          title: const Text('Get test versions'),
+          subtitle: const Text(
+            'Try new changes before they are approved for everyone. '
+            'Turning this off keeps the version you have until a newer '
+            'approved one comes out.',
+          ),
+          value: _test ?? false,
+          onChanged: _test == null
+              ? null
+              : (v) {
+                  setState(() => _test = v);
+                  unawaited(UpdateService.setTestBuilds(v));
                 },
         ),
       ],

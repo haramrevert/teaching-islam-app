@@ -2,7 +2,8 @@ name: Build app
 
 # Runs on every pull request (to check it) and on every push to main.
 # Every push to main that is signed with the app's key is also published as a
-# "Build N" pre-release, which the app's "Check for updates" finds and installs.
+# "Build N" pre-release: a test version, offered only to phones with "Get test
+# versions" on. The "Approve a build" workflow then releases it to everyone.
 # Pushing a tag such as v0.2.0 (or creating a release on GitHub) also publishes
 # the APK as a download on the Releases page.
 on:
@@ -157,9 +158,10 @@ jobs:
           gh release create "build-$N" "learn-islam-build$N.apk" \
             --target "${{ github.sha }}" --title "Build $N" --notes-file notes.md \
             --prerelease --latest=false
-          # Keep the five newest builds; older ones (and their tags) are deleted.
+          # Keep the five newest test builds and the three newest approved ones (see
+          # approve-build.yml); older ones (and their tags) are deleted.
           gh api "repos/${{ github.repository }}/releases?per_page=100" \
-            --jq '[.[] | select(.tag_name | startswith("build-"))] | sort_by(.tag_name | ltrimstr("build-") | tonumber) | reverse | .[5:] | .[].tag_name' |
+            --jq '[.[] | select(.tag_name | startswith("build-"))] | sort_by(.tag_name | ltrimstr("build-") | tonumber) | reverse | ([.[] | select(.prerelease)][5:] + [.[] | select(.prerelease | not)][3:]) | .[].tag_name' |
             while read -r TAG; do gh release delete "$TAG" --yes --cleanup-tag; done
 
   # The same APK on a real Android system (an emulator), tapped through by the scripts
