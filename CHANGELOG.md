@@ -87,6 +87,7 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Problem reports are deleted for good 90 days after they were solved.
 - Groundwork for giving feedback on experimental options in test versions: answers wait on the phone and are sent in the
   background, separate from problem reports (docs/REPORTS.md).
 - "Report a problem" in Settings, on the About page and at the end of every written lesson: the whole form is in the app, shows
