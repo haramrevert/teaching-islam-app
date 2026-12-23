@@ -75,6 +75,7 @@ class Question {
     this.joiner = '',
     this.pairs = const [],
     this.reveal,
+    this.personId,
   });
 
   /// The files list the right answer first more often than not, so the options are
@@ -161,7 +162,8 @@ class Question {
   static int _seed(String id) =>
       id.codeUnits.fold(7, (h, c) => (h * 31 + c) & 0x3fffffff);
 
-  /// Unique across the app, e.g. `q:fiqh.purity.1:laughter` or `p:fiqh.purity.1:1`.
+  /// Unique across the app, e.g. `q:fiqh.purity.1:laughter`, `p:fiqh.purity.1:1` or
+  /// `w:foundations.schools-intro.1:malik` ("Who is this?").
   final String id;
   final String lessonId;
   final String prompt;
@@ -197,6 +199,9 @@ class Question {
 
   /// The seed for anything about this question that is put in a random but fixed order.
   int get seed => _seed(id);
+
+  /// For "Who is this?": the person asked for.
+  final String? personId;
 
   bool isRight(Set<int> picked) =>
       picked.length == answers.length && picked.every(answers.contains);
@@ -268,8 +273,42 @@ class QuestionBank {
     if (cached != null) return cached;
     final parts = id.split(':');
     if (parts.length < 3) return null;
-    questionsIfAny(parts[1]);
+    parts[0] == 'w' ? peopleOf(parts[1]) : questionsIfAny(parts[1]);
     return _byId[id];
+  }
+
+  /// "Who is this?" for each person [lessonId] introduces. Only for the review on later
+  /// days: right after the lesson the answer would still be on the screen.
+  List<Question> peopleOf(String lessonId) {
+    final people = content.people;
+    final out = <Question>[];
+    for (final person in people.toKnowIn(lessonId)) {
+      final id = 'w:$lessonId:${person.id}';
+      final group = people.circles
+          .where((c) => c.people.contains(person.id))
+          .expand((c) => c.people)
+          .where((other) => other != person.id)
+          .toSet()
+          .toList();
+      final random = Random(Question._seed(id));
+      final options = [person.id, ...(group..shuffle(random)).take(3)]
+        ..shuffle(random);
+      if (options.length < 3) continue;
+      final dates = person.dates;
+      out.add(
+        _byId[id] = Question(
+          id: id,
+          lessonId: lessonId,
+          prompt:
+              'Who is this?\n${person.role}.${dates == null ? '' : ' $dates.'}',
+          options: [for (final o in options) people.byId[o]!.name],
+          answers: {options.indexOf(person.id)},
+          explain: person.why,
+          personId: person.id,
+        ),
+      );
+    }
+    return out;
   }
 
   List<Question> _phraseQuestions(Lesson lesson) {
