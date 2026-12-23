@@ -27,7 +27,7 @@ void main() {
       url: 'https://reports.example/',
       send: (_, r) async {
         if (!online) throw const SocketException('no internet');
-        arrived.add(r);
+        arrived.add(ProblemReport.fromJson(r));
         return (status: 201, number: 12);
       },
       ask: (_) async => (status: 200, state: 'solved'),

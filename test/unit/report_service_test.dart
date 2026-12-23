@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/features/report/feedback_answer.dart';
 import 'package:teaching_islam/features/report/problem_report.dart';
 import 'package:teaching_islam/features/report/report_service.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
@@ -19,13 +20,17 @@ void main() {
 
   late List<String> arrived;
   late List<Uri> asked;
+  late List<(Uri, Map<String, dynamic>)> sent;
   String? state;
   late Object answer; // An HTTP status, or an exception to throw.
   ReportService service() => ReportService(
     url: 'https://reports.example/',
-    send: (_, r) async {
+    send: (url, r) async {
       if (answer is int) {
-        if (answer == 201) arrived.add(r.text);
+        if (answer == 201) {
+          arrived.add(r['text'] as String? ?? '${r['question']}');
+          sent.add((url, r));
+        }
         return (status: answer as int, number: answer == 201 ? 12 : null);
       }
       throw answer;
@@ -41,6 +46,7 @@ void main() {
   setUp(() {
     arrived = [];
     asked = [];
+    sent = [];
     state = 'open';
     answer = 201;
   });
@@ -149,6 +155,87 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     for (final key in prefs.getKeys()) {
       expect('${prefs.get(key)}', isNot(contains('something private')));
+    }
+  });
+
+  FeedbackAnswer sounds(String water, {String comment = ''}) => FeedbackAnswer(
+    question: 'reward-sounds',
+    answers: {'water': water, 'vibration': 'soft-tap'},
+    comment: comment,
+  );
+
+  test('a feedback answer goes to its own address, without a lesson', () async {
+    final result = await service().sendFeedback(sounds('4', comment: ' Nice '));
+    expect(result, SendResult.sent);
+    final (url, json) = sent.single;
+    expect(url.toString(), 'https://reports.example/feedback');
+    expect(json.keys, [
+      'id',
+      'question',
+      'version',
+      'answers',
+      'comment',
+      'app',
+    ]);
+    expect(json['answers'], {'water': '4', 'vibration': 'soft-tap'});
+    expect(json['comment'], 'Nice');
+  });
+
+  test(
+    'a changed answer replaces the earlier one, by the same number',
+    () async {
+      await service().sendFeedback(sounds('4'));
+      await service().sendFeedback(sounds('2'));
+      expect(sent, hasLength(2));
+      expect(sent.first.$2['id'], sent.last.$2['id']);
+      final saved = await service().savedFeedback();
+      expect(saved.keys, ['reward-sounds']);
+      expect(saved.values.single.answers['water'], '2');
+    },
+  );
+
+  test('feedback waits for a receiver, then only the latest is sent', () async {
+    final none = ReportService(send: (_, _) => throw StateError('no address'));
+    expect(await none.sendFeedback(sounds('1')), SendResult.waiting);
+    expect(await none.sendFeedback(sounds('5')), SendResult.waiting);
+    await service().sendWaiting();
+    await service().sendWaiting();
+    expect(sent.single.$2['answers'], containsPair('water', '5'));
+  });
+
+  test(
+    'without internet feedback waits, a refused answer is not repeated',
+    () async {
+      answer = const SocketException('no internet');
+      expect(await service().sendFeedback(sounds('3')), SendResult.waiting);
+      answer = 400;
+      expect(await service().sendFeedback(sounds('3')), SendResult.refused);
+      answer = 201;
+      await service().sendWaiting();
+      expect(sent, isEmpty);
+    },
+  );
+
+  test('damaged saved feedback does not stop anything', () async {
+    SharedPreferences.setMockInitialValues({
+      'feedback.answers': '{"a": 1, "b": {"id": "x", "answer": {}}}',
+    });
+    expect(await service().savedFeedback(), isEmpty);
+    expect(await service().sendFeedback(sounds('3')), SendResult.sent);
+  });
+
+  test('feedback that the receiver would refuse is caught early', () {
+    for (final bad in <FeedbackAnswer Function()>[
+      () => FeedbackAnswer(question: 'Reward sounds', answers: {'a': 'b'}),
+      () => FeedbackAnswer(question: 'q', answers: {'a': 'free text'}),
+      () => FeedbackAnswer(question: 'q', answers: {}),
+      () => FeedbackAnswer(question: 'q', answers: {}, comment: 'a' * 501),
+      () => FeedbackAnswer(
+        question: 'q',
+        answers: {for (var i = 0; i < 31; i++) '$i': '1'},
+      ),
+    ]) {
+      expect(bad, throwsArgumentError);
     }
   });
 

@@ -76,6 +76,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Groundwork for giving feedback on experimental options in test versions: answers wait on the phone and are sent in the
+  background, separate from problem reports (docs/REPORTS.md).
 - "Report a problem" in Settings, on the About page and at the end of every written lesson: the whole form is in the app, shows
   exactly what is sent, and keeps the report on the phone when there is no internet. It appears once the
   receiver for reports is set up (docs/REPORTS.md).

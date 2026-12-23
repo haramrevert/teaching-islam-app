@@ -6,6 +6,13 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Feedback on experiments: how answers travel and are used
+- Owner asked for feedback on experimental options in the test app, sent in the background, readable by Claude and
+  used for development. The answers use the receiver for problem reports but stay a separate kind of entry.
+- Judgment calls: choices are short names, so they can be counted without reading free text; a changed answer
+  replaces the earlier one; fewer than five phones is called a hint, not a result; feedback alone never changes a
+  lesson, the stance, what is sent or a setting that protects the learner.
+
 ### Problem reports from inside the app
 - Owner asked for a "report a problem" button with the form inside the app, turned into something usable for
   development in the background, without users seeing anything about GitHub, and asked whether a branch is the right place.

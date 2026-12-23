@@ -5,6 +5,8 @@ import 'dart:io';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../screens/settings_screen.dart' show appVersion;
+import 'feedback_answer.dart';
 import 'problem_report.dart';
 
 /// Where reports are sent: the receiver in server/problem-reports. Not a secret.
@@ -26,11 +28,11 @@ enum SendResult {
   full,
 }
 
-/// Sends one report. Returns the HTTP status and, on success, the number under which it
+/// Sends one report or feedback answer. Returns the HTTP status and, on success, the number under which it
 /// was filed. Throws without internet.
 typedef ReportSender = Future<({int status, int? number})> Function(
   Uri url,
-  ProblemReport report,
+  Map<String, dynamic> json,
 );
 
 /// Asks the receiver at this address about one sent report. Returns the HTTP status and,
@@ -65,6 +67,9 @@ class ReportService {
   static const _lastAskKey = 'reports.lastAsk';
   static const _askEvery = Duration(days: 1);
   static const _maxSent = 20;
+
+  /// The latest answer to each feedback question: {question: {id, sent, answer}}.
+  static const _feedbackKey = 'feedback.answers';
 
   /// After this long the app stops asking about a report.
   static const _giveUpAfter = Duration(days: 180);
@@ -103,8 +108,92 @@ class ReportService {
   Future<void> sendWaiting() async {
     if (!enabled) return;
     await _inTurn(() async {
-      await _sendWaiting(await SharedPreferences.getInstance());
+      final prefs = await SharedPreferences.getInstance();
+      await _sendWaiting(prefs);
+      await _sendFeedback(prefs);
     });
+  }
+
+  /// Saves [answer] in place of any earlier answer to the same question, then tries to
+  /// send it. Works before there is a receiver too: the answer waits on the phone.
+  Future<SendResult> sendFeedback(FeedbackAnswer answer) => _inTurn(() async {
+    final prefs = await SharedPreferences.getInstance();
+    final all = _feedback(prefs);
+    all[answer.question] = {
+      // The same number again, so the new answer replaces the earlier one.
+      'id': all[answer.question]?['id'] ?? ProblemReport.newId(),
+      'sent': false,
+      'answer': answer.toJson(),
+    };
+    await prefs.setString(_feedbackKey, jsonEncode(all));
+    if (!enabled) return SendResult.waiting;
+    final results = await _sendFeedback(prefs);
+    return results[answer.question] ?? SendResult.waiting;
+  });
+
+  /// The latest answer to each question answered on this phone, by question.
+  Future<Map<String, FeedbackAnswer>> savedFeedback() async {
+    final prefs = await SharedPreferences.getInstance();
+    return {
+      for (final MapEntry(:key, :value) in _feedback(prefs).entries)
+        key: FeedbackAnswer.fromJson(value['answer'] as Map<String, dynamic>),
+    };
+  }
+
+  /// Saved answers; one that can't be read is left out.
+  Map<String, Map<String, dynamic>> _feedback(SharedPreferences prefs) {
+    final result = <String, Map<String, dynamic>>{};
+    try {
+      final all = jsonDecode(prefs.getString(_feedbackKey) ?? '{}') as Map;
+      for (final MapEntry(:key, :value) in all.entries) {
+        try {
+          final saved = value as Map<String, dynamic>;
+          FeedbackAnswer.fromJson(saved['answer'] as Map<String, dynamic>);
+          if (saved['id'] is String) result[key as String] = saved;
+        } on Object {
+          continue;
+        }
+      }
+    } on Object {
+      return result;
+    }
+    return result;
+  }
+
+  Future<Map<String, SendResult>> _sendFeedback(SharedPreferences prefs) async {
+    final results = <String, SendResult>{};
+    final all = _feedback(prefs);
+    final waiting = [
+      for (final MapEntry(:key, :value) in all.entries)
+        if (value['sent'] != true) key,
+    ];
+    if (waiting.isEmpty) return results;
+    final phone = await system();
+    for (final question in waiting) {
+      final saved = all[question]!;
+      final int status;
+      try {
+        final reply = await _send(Uri.parse(_url).replace(path: '/feedback'), {
+          'id': saved['id'],
+          ...saved['answer'] as Map<String, dynamic>,
+          'app': appVersion,
+          'system': ?phone,
+        });
+        status = reply.status;
+      } on Object {
+        break; // No internet: the rest would fail too.
+      }
+      if (status >= 200 && status < 300) {
+        results[question] = SendResult.sent;
+      } else if (status == 400 || status == 413) {
+        results[question] = SendResult.refused; // Sending it again won't help.
+      } else {
+        break; // Too busy or broken for the moment: try again next time.
+      }
+      all[question] = {...saved, 'sent': true};
+      await prefs.setString(_feedbackKey, jsonEncode(all));
+    }
+    return results;
   }
 
   /// Runs [work] after any earlier run has finished, so two never send the same report.
@@ -128,7 +217,7 @@ class ReportService {
       }
       final ({int status, int? number}) reply;
       try {
-        reply = await _send(Uri.parse(_url), report);
+        reply = await _send(Uri.parse(_url), report.toJson());
       } on Object {
         break; // No internet: the rest would fail too.
       }
@@ -244,9 +333,9 @@ class ReportService {
 
   static Future<({int status, int? number})> _post(
     Uri url,
-    ProblemReport report,
+    Map<String, dynamic> json,
   ) async {
-    final (status, body) = await _request('POST', url, report.toJson());
+    final (status, body) = await _request('POST', url, json);
     int? number;
     try {
       number = (jsonDecode(body) as Map)['number'] as int?;
