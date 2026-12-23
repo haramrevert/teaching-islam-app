@@ -49,6 +49,7 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- The signing step now ignores spaces, line breaks and quotes pasted into the ANDROID_KEYSTORE_BASE64 secret. If the value still does not decode, the build stops with an error that says how to fix the secret.
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
   tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
   See docs/TESTING.md.

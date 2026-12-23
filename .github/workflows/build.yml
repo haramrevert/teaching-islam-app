@@ -108,7 +108,11 @@ jobs:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
           if [ -n "$KEYSTORE_BASE64" ]; then
-            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            # A pasted secret can pick up spaces, line breaks or quotes; drop them.
+            if ! printf '%s' "$KEYSTORE_BASE64" | tr -d ' \r\n\t"' | base64 -d > "$RUNNER_TEMP/upload.jks"; then
+              echo "::error::The ANDROID_KEYSTORE_BASE64 secret is not valid base64. Paste the whole of ANDROID_KEYSTORE_BASE64.txt again, from the first character to the last."
+              exit 1
+            fi
             echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/upload.jks" >> "$GITHUB_ENV"
             echo "APP_SIGNED=true" >> "$GITHUB_ENV"
           else
