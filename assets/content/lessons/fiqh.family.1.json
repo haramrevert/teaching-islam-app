@@ -6,14 +6,760 @@
   "order": 1,
   "stage": "specialist",
   "title": "Marriage and divorce",
-  "summary": "Part of “Family” in Fiqh.",
+  "summary": "Whether a woman needs a guardian, whether witnesses are needed, whether a father may marry off his daughter without her consent, whether temporary marriage is allowed, and whether three divorces at once count as three, in each school's own manual.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "A marriage (**nikah**) in the fiqh books is a contract. Every school sets out who may conclude it, what makes it valid, and how it ends. Ending it by the husband's word is **talaq**, divorce. This lesson takes five questions on which the schools give different answers: whether a woman needs a guardian, whether witnesses are needed, whether a father may marry off his daughter without her consent, whether a marriage for a set term is allowed, and what happens when a man pronounces three divorces at once."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نِكَاح",
+        "transliteration": "nikāḥ",
+        "translation": "marriage; the marriage contract"
+      },
+      "terms": [
+        "nikah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وَلِيّ النِّكَاح",
+        "transliteration": "waliyy al-nikāḥ",
+        "translation": "the bride's guardian in marriage, usually her father"
+      },
+      "terms": [
+        "wali-al-nikah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِجْبَار",
+        "transliteration": "ijbār",
+        "translation": "compulsion: a guardian's power to marry someone off without their consent"
+      },
+      "terms": [
+        "ijbar"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُتْعَة",
+        "transliteration": "mutʿa",
+        "translation": "temporary marriage, for a set term"
+      },
+      "terms": [
+        "mutah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "طَلَاق",
+        "transliteration": "ṭalāq",
+        "translation": "divorce pronounced by the husband"
+      },
+      "terms": [
+        "talaq"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does a woman need a guardian to marry?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, for a free, sane, adult woman, according to Abu Hanifa and Abu Yusuf in the manifest transmission; Abu Yusuf is also reported as requiring a guardian, and Muhammad as making the marriage wait on the guardian's approval. The guardian may object if the husband is not her equal (kuf'). Al-Hidaya reports Malik and al-Shafi'i as never allowing a marriage concluded by a woman's own words.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "191",
+              "url": "https://shamela.ws/book/11820/262",
+              "quote": "وينعقد نكاح الحرة العاقلة البالغة برضاها وإن لم يعقد عليها ولى بكرا كانت أو ثيبا عند أبي حنيفة وأبي يوسف رحمهما الله في ظاهر الرواية وعن أبي يوسف رحمه الله أنه لا ينعقد إلا بولي وعند محمد ينعقد موقوفا وقال مالك والشافعي رحمهما الله لا ينعقد النكاح بعبارة النساء أصلا",
+              "quoteTranslation": "The marriage of a free, sane, adult woman is concluded by her own consent, even if no guardian (wali) concludes it for her, whether she is a virgin or previously married, according to Abu Hanifa and Abu Yusuf in the manifest transmission (zahir al-riwaya). Abu Yusuf is also reported as saying it is concluded only through a guardian; and according to Muhammad [al-Shaybani] it is concluded pending [the guardian's approval]. Malik and al-Shafi'i said: a marriage is never concluded by the words of women."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "191",
+              "url": "https://shamela.ws/book/11820/262",
+              "quote": "ثم في ظاهر الرواية لا فرق بين الكفء وغير الكفء ولكن للولي الاعتراض في غير الكفء",
+              "quoteTranslation": "Then, in the manifest transmission, there is no difference between a husband who is her equal (kuf') and one who is not, but the guardian may object [to the marriage] if he is not her equal."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. There is no marriage without a guardian (Ibn Abi Zayd); Khalil lists the guardian among the pillars of the contract.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "89",
+              "url": "https://shamela.ws/book/11373/110",
+              "quote": "ولا نكاح إلا بولي وصداق وشاهدي عدل فإن لم يشهدا في العقد فلا يبني بها حتى يشهدا",
+              "quoteTranslation": "There is no marriage without a guardian, a dower and two upright witnesses. If the two did not witness the contract, he does not consummate the marriage until they have witnessed it."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "96",
+              "url": "https://shamela.ws/book/11355/129",
+              "quote": "وركنه ولي وصداق ومحل وصيغة",
+              "quoteTranslation": "Its pillars are a guardian, a dower, a [lawful] party, and a form of words."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes. A woman may not marry herself off, even with the guardian's permission.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "206",
+              "url": "https://shamela.ws/book/12096/233",
+              "quote": "لا تزوج امرأة نفسها بإذن ولا غيرها بوكالة ولا تقبل نكاحا لأحد",
+              "quoteTranslation": "A woman may not marry herself off, even with [the guardian's] permission, nor marry off another woman as an agent, nor accept a marriage on anyone's behalf."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes. There is no marriage without a guardian.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "90",
+              "url": "https://shamela.ws/book/11315/155",
+              "quote": "لا نكاح إلا بولي وشاهدين من المسلمين",
+              "quoteTranslation": "There is no marriage without a guardian and two Muslim witnesses."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Not for an adult woman of sound judgement. Al-Hilli records several reports on the adult virgin and calls the most evident the one that gives her guardianship over herself; he also records scholars who held otherwise.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "296",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1295",
+              "quote": "لا يشترط في نكاح الرشيدة حضور الولي ، ولا في شيء من الأنكحة حضور شاهدين ، ولو أوقعه الزوجان أو الأولياء سرا جاز ، ولو تآمرا بالكتمان لم يبطل",
+              "quoteTranslation": "The presence of the guardian is not a condition in the marriage of a woman of sound judgement (rashida), nor is the presence of two witnesses a condition in any marriage. If the couple or the guardians conclude it in secret, it is valid; and if the two agree to keep it hidden, it is not void."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "305",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1304",
+              "quote": "وتثبت ولاية الأب ، والجد للأب على الصغيرة ، وإن ذهبت بكارتها بوطء أو غيره ، ولا خيار لها بعد بلوغها على أشهر الروايتين ... وهل يثبت ولايتهما على البكر الرشيدة ؟ ، فيه روايات ، أظهرها سقوط الولاية عنها ، وثبوت الولاية لنفسها في الدائم والمنقطع ولو زوجها أحدهما لم يمض عقده إلا برضاها . ومن الأصحاب من أذن لها في الدائم دون المنقطع ، ومنهم من عكس ، ومنهم من أسقط أمرها معهما فيهما ، وفيه رواية أخرى ، دالة على شركتهما في الولاية حتى لا يجوز لهما أن ينفردا عنها بالعقد",
+              "quoteTranslation": "The father and the paternal grandfather have guardianship over a minor girl, even if her virginity has gone through intercourse or otherwise, and she has no option [to annul] after reaching puberty, on the better known of the two reports. ... Do the two have guardianship over an adult virgin of sound judgement? There are several reports. The most evident is that guardianship over her lapses and she has guardianship over herself, in permanent and in temporary marriage; if one of them married her off, his contract would not stand without her consent. Some of our scholars allowed her [to act alone] in permanent marriage but not in temporary marriage; some held the reverse; some set her say aside in both in favour of the two. There is another report pointing to their sharing the guardianship, so that neither side may conclude the contract without the other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Are witnesses needed?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes: two witnesses, two men or a man and two women, who must be free, sane, adult and Muslim, but need not be upright.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "185",
+              "url": "https://shamela.ws/book/11820/254",
+              "quote": "ولا ينعقد نكاح المسلمين إلا بحضور شاهدين حرين عاقلين بالغين مسلمين رجلين أو رجل وامرأتين عدولا كانوا أو غير عدول أو محدودين في القذف",
+              "quoteTranslation": "[The base text:] \"The marriage of Muslims is concluded only in the presence of two witnesses who are free, sane, adult and Muslim: two men, or one man and two women, whether they are upright or not, or have been punished for false accusation of fornication.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes: two upright witnesses. If they were not present at the contract, they must witness it before the marriage is consummated.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "89",
+              "url": "https://shamela.ws/book/11373/110",
+              "quote": "ولا نكاح إلا بولي وصداق وشاهدي عدل فإن لم يشهدا في العقد فلا يبني بها حتى يشهدا",
+              "quoteTranslation": "There is no marriage without a guardian, a dower and two upright witnesses. If the two did not witness the contract, he does not consummate the marriage until they have witnessed it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes: two free, male, upright witnesses who can hear and see.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "206",
+              "url": "https://shamela.ws/book/12096/233",
+              "quote": "ولا يصح إلا بحضرة شاهدين وشرطهما حرية وذكورة وعدالة وسمع وبصر",
+              "quoteTranslation": "It is valid only in the presence of two witnesses. Their conditions are being free, male, upright, and able to hear and see."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes: two Muslim witnesses.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "90",
+              "url": "https://shamela.ws/book/11315/155",
+              "quote": "لا نكاح إلا بولي وشاهدين من المسلمين",
+              "quoteTranslation": "There is no marriage without a guardian and two Muslim witnesses."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No. Witnesses are not a condition of any marriage, and a marriage concluded in secret is valid.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "296",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1295",
+              "quote": "لا يشترط في نكاح الرشيدة حضور الولي ، ولا في شيء من الأنكحة حضور شاهدين ، ولو أوقعه الزوجان أو الأولياء سرا جاز ، ولو تآمرا بالكتمان لم يبطل",
+              "quoteTranslation": "The presence of the guardian is not a condition in the marriage of a woman of sound judgement (rashida), nor is the presence of two witnesses a condition in any marriage. If the couple or the guardians conclude it in secret, it is valid; and if the two agree to keep it hidden, it is not void."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May a father marry off his daughter without her consent?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "A guardian may marry off a minor girl, and the guardian here is any agnatic relative, not only the father. An adult virgin may not be compelled.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "193",
+              "url": "https://shamela.ws/book/11820/264",
+              "quote": "ويجوز نكاح الصغير والصغيرة إذا زوجهما الولي بكرا كانت الصغيرة أو ثيبا والولي هو العصبة ومالك رحمه الله يخالفنا في غير الأب والشافعي رحمه الله في غير الأب والجد وفي الثيب الصغيرة أيضا",
+              "quoteTranslation": "[The base text:] \"The marriage of a minor boy and a minor girl is valid when the guardian marries them off, whether the girl is a virgin or previously married; and the guardian is the agnatic kin (al-'asaba).\" [Al-Marghinani:] Malik disagrees with us about anyone other than the father, and al-Shafi'i about anyone other than the father and the grandfather, and also about a previously married minor girl."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "191",
+              "url": "https://shamela.ws/book/11820/262",
+              "quote": "ولا يجوز للولي إجبار البكر البالغة على النكاح خلافا للشافعي رحمه الله",
+              "quoteTranslation": "[The base text:] \"The guardian may not compel an adult virgin to marry,\" against al-Shafi'i."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The father may marry off his virgin daughter without her permission even after puberty, and may consult her if he wishes; Khalil words this as a power to compel (jabr) the virgin. No one else may marry off a virgin before puberty, and a previously married woman only with her consent.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "89",
+              "url": "https://shamela.ws/book/11373/110",
+              "quote": "وللأب إنكاح ابنته البكر بغير إذنها وإن بلغت وإن شاء شاورها وأما غير الأب في البكر وصي أو غيره فلا يزوجها حتى تبلغ وتأذن وإذنها صماتها ولا يزوج الثيب أب ولا غيره إلا برضاها وتأذن بالقول",
+              "quoteTranslation": "The father may marry off his virgin daughter without her permission, even if she has reached puberty; if he wishes, he consults her. Anyone other than the father, an executor or someone else, does not marry off a virgin until she has reached puberty and gives permission, and her permission is her silence. Neither a father nor anyone else marries off a previously married woman except with her consent, and she gives permission in words."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "96",
+              "url": "https://shamela.ws/book/11355/129",
+              "quote": "ثم أب وجبر المجنونة والبكر ولو عانسا إلا لكخصي على الأصح والثيب إن صغرت",
+              "quoteTranslation": "Then [comes] the father. He may compel the insane woman and the virgin, even one who has long stayed unmarried, except [to marry] someone like a eunuch, on the soundest view; and the previously married girl if she is a minor."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "The father, and the grandfather when there is no father, may marry off a virgin, minor or adult, without her permission; asking her is recommended. A previously married woman needs to give permission, so a previously married minor waits until puberty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "206",
+              "url": "https://shamela.ws/book/12096/233",
+              "quote": "وللأب تزويج البكر صغيرة وكبيرة بغير إذنها ويستحب استئذانها وليس له تزويج ثيب إلا بإذنها فإن كانت صغيرة لم تزوج حتى تبلغ والجد كالأب وعند عدمه",
+              "quoteTranslation": "The father may marry off a virgin, minor or adult, without her permission, and it is recommended to ask her permission. He may not marry off a previously married woman except with her permission; if she is a minor, she is not married off until she reaches puberty. The grandfather is like the father when there is no father."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The father may marry off his minor children and his virgin daughters without their permission; asking an adult daughter is recommended. Other guardians may not marry off minors, nor an adult woman without her permission.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "90",
+              "url": "https://shamela.ws/book/11315/156",
+              "quote": "وللأب تزويج أولاده الصغار ذكورهم وإناثهم وبناته الأبكار بغير إذنهم ويستحب استئذان البالغة وليس له تزويج البالغ من بنيه وبناته الثيب إلا بإذنهم وليس لسائر الأولياء تزويج صغير ولا صغيرة ولا تزويج كبيرة إلا بإذنها",
+              "quoteTranslation": "The father may marry off his minor children, boys and girls, and his virgin daughters without their permission; it is recommended to ask an adult daughter's permission. He may not marry off his adult sons or his previously married daughters except with their permission. No other guardian may marry off a minor boy or girl, nor an adult woman except with her permission."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The father and paternal grandfather may marry off a minor girl, who has no option to annul it after puberty on the better-known report. Over an adult virgin of sound judgement, the most evident report gives them no guardianship.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "305",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1304",
+              "quote": "وتثبت ولاية الأب ، والجد للأب على الصغيرة ، وإن ذهبت بكارتها بوطء أو غيره ، ولا خيار لها بعد بلوغها على أشهر الروايتين ... وهل يثبت ولايتهما على البكر الرشيدة ؟ ، فيه روايات ، أظهرها سقوط الولاية عنها ، وثبوت الولاية لنفسها في الدائم والمنقطع ولو زوجها أحدهما لم يمض عقده إلا برضاها . ومن الأصحاب من أذن لها في الدائم دون المنقطع ، ومنهم من عكس ، ومنهم من أسقط أمرها معهما فيهما ، وفيه رواية أخرى ، دالة على شركتهما في الولاية حتى لا يجوز لهما أن ينفردا عنها بالعقد",
+              "quoteTranslation": "The father and the paternal grandfather have guardianship over a minor girl, even if her virginity has gone through intercourse or otherwise, and she has no option [to annul] after reaching puberty, on the better known of the two reports. ... Do the two have guardianship over an adult virgin of sound judgement? There are several reports. The most evident is that guardianship over her lapses and she has guardianship over herself, in permanent and in temporary marriage; if one of them married her off, his contract would not stand without her consent. Some of our scholars allowed her [to act alone] in permanent marriage but not in temporary marriage; some held the reverse; some set her say aside in both in favour of the two. There is another report pointing to their sharing the guardianship, so that neither side may conclude the contract without the other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is a marriage for a set term (mut'a) allowed?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, it is void. Al-Marghinani says it was abrogated by the consensus of the Companions, and that Ibn 'Abbas came round to their view.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "190",
+              "url": "https://shamela.ws/book/11820/260",
+              "quote": "ونكاح المتعة باطل وهو أن يقول لامرأة أتمتع بك كذا مدة بكذا من المال وقال مالك هو جائز لأنه كان مباحا فيبقى إلى أن يظهر ناسخه قلنا ثبت النسخ باجماع الصحابة رضي الله عنهم وابن عباس رضي الله عنهما صح رجوعه إلى قولهم فتقرر الإجماع",
+              "quoteTranslation": "[The base text:] \"Temporary marriage (mut'a) is void.\" [Al-Marghinani:] It is that he says to a woman: \"I will enjoy you for such a period for such an amount of money.\" Malik said it is permitted, because it used to be permitted and so remains so until its abrogation is shown. We say: the abrogation is established by the consensus of the Companions, and Ibn 'Abbas is soundly reported to have come round to their view, so the consensus became settled."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. Ibn Abi Zayd lists it among the marriages that are not allowed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "90",
+              "url": "https://shamela.ws/book/11373/111",
+              "quote": "ولا نكاح المتعة وهو النكاح إلى أجل",
+              "quoteTranslation": "[Not permitted is] temporary marriage (mut'a), which is marriage for a set term."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. The contract may not be limited to a set time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "205",
+              "url": "https://shamela.ws/book/12096/232",
+              "quote": "ولا يصح تعليقه ... ولا توقيته",
+              "quoteTranslation": "It [the marriage contract] may not be made conditional ... nor limited to a set time."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. Ibn Qudama reports that Mohammed forbade it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "95",
+              "url": "https://shamela.ws/book/11315/168",
+              "quote": "ونهى رسول الله صلى الله عليه وسلم عن نكاح المتعة ... وهو أن يتزوجها إلى أجل",
+              "quoteTranslation": "The Messenger of God forbade temporary marriage (mut'a), which is that he marries her for a set term."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes. Al-Hilli calls temporary marriage permissible, because it was instituted and nothing shows that it was lifted.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "390",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1389",
+              "quote": "القسم الثاني : في النكاح المنقطع وهو سائغ في دين الإسلام ؛ لتحقق شرعه ، وعدم ما يدل على رفعه",
+              "quoteTranslation": "The second part: on temporary (munqati') marriage. It is permissible in the religion of Islam, because its having been instituted is established and there is nothing showing that it was lifted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "Al-Hidaya reports Malik as holding that temporary marriage is permitted. The Maliki manual quoted above lists it among the marriages that are not allowed, so this report does not match the school's own book.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "190",
+          "url": "https://shamela.ws/book/11820/260",
+          "quote": "ونكاح المتعة باطل وهو أن يقول لامرأة أتمتع بك كذا مدة بكذا من المال وقال مالك هو جائز لأنه كان مباحا فيبقى إلى أن يظهر ناسخه قلنا ثبت النسخ باجماع الصحابة رضي الله عنهم وابن عباس رضي الله عنهما صح رجوعه إلى قولهم فتقرر الإجماع",
+          "quoteTranslation": "[The base text:] \"Temporary marriage (mut'a) is void.\" [Al-Marghinani:] It is that he says to a woman: \"I will enjoy you for such a period for such an amount of money.\" Malik said it is permitted, because it used to be permitted and so remains so until its abrogation is shown. We say: the abrogation is established by the consensus of the Companions, and Ibn 'Abbas is soundly reported to have come round to their view, so the consensus became settled."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "90",
+          "url": "https://shamela.ws/book/11373/111",
+          "quote": "ولا نكاح المتعة وهو النكاح إلى أجل",
+          "quoteTranslation": "[Not permitted is] temporary marriage (mut'a), which is marriage for a set term."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "230",
+      "comment": "The verse behind the count of three: after the third divorce, the wife is not lawful to the husband again until she has married another man. Ibn Abi Zayd's wording follows it."
+    },
+    {
+      "type": "positions",
+      "question": "Do three divorces pronounced at once count as three?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. Pronouncing three in one utterance, or three in one period of purity, is innovated (bid'a) divorce: it takes effect and the husband has sinned. Al-Hidaya reports al-Shafi'i as holding that every form of divorce is permitted.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "221",
+              "url": "https://shamela.ws/book/11820/299",
+              "quote": "وطلاق البدعة أن يطلقها ثلاثا بكلمة واحدة أو ثلاثا في طهر واحد فإذا فعل ذلك وقع الطلاق وكان عاصيا وقال الشافعي رحمه الله كل الطلاق مباح",
+              "quoteTranslation": "[The base text:] \"Innovated (bid'a) divorce is that he divorces her three times in one utterance, or three times within one period of purity. If he does that, the divorce takes effect and he has sinned.\" [Al-Marghinani:] Al-Shafi'i said: every [form of] divorce is permitted."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. A threefold divorce in one utterance is an innovation, but it binds him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "93",
+              "url": "https://shamela.ws/book/11373/114",
+              "quote": "ومن طلق امرأته ثلاثا لم تحل له بملك ولا نكاح حتى تنكح زوجا غيره وطلاق الثلاث في كلمة واحدة بدعة ويلزمه إن وقع",
+              "quoteTranslation": "Whoever divorces his wife three times, she is not lawful to him by ownership or by marriage until she marries another husband. A threefold divorce in one utterance is an innovation (bid'a), and it binds him if it is pronounced."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes. Pronouncing the divorces together is not forbidden.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "236",
+              "url": "https://shamela.ws/book/12096/265",
+              "quote": "ولا يحرم جمع الطلقات",
+              "quoteTranslation": "Combining the divorces [pronouncing them together] is not forbidden."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes. Three pronounced together make the wife unlawful to him even before consummation; after consummation, everything he pronounces takes effect.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "105",
+              "url": "https://shamela.ws/book/11315/188",
+              "quote": "المرأة إذا لم يدخل بها تبينها الطلقة وتحرمها الثلاث من الحر والاثنتان من العبد إذا وقعت مجموعة كقوله أنت طالق ثلاثا ... وإن كانت مدخولا بها وقع بها جميع ما أوقعه",
+              "quoteTranslation": "A wife with whom the marriage has not been consummated is separated by one divorce, and made unlawful [to him] by three from a free man, or two from a slave, if they are pronounced together, as when he says \"You are divorced three times\" ... If the marriage has been consummated, everything he pronounces takes effect."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, on the better-known report: if he specifies two or three, one divorce takes effect and the number is disregarded. A non-Twelver who believes in the three is bound by them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "4",
+              "page": "44",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=4&page=1543",
+              "quote": "ولو فسر الطلقة باثنين أو ثلاث ، قيل : يبطل الطلاق ، وقيل : يقع واحدة ، بقوله : طالق ، ويلغى التفسير ، وهو أشهر الروايتين . ولو كان المطلق مخالفا ، يعتقد الثلاث ، لزمته",
+              "quoteTranslation": "If he specifies the divorce as two or three, some said: the divorce is void; others said: one divorce takes effect through his word \"divorced\", and the specification is disregarded, and this is the better known of the two reports. If the man divorcing is a non-Twelver (mukhalif) who believes in the three, they bind him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "In Islam a woman can never marry without her father's or guardian's permission.",
+      "markdown": "That is the rule of the Maliki, Shafi'i and Hanbali manuals quoted here. The Hanafi manual lets a free, sane, adult woman conclude her own marriage, according to Abu Hanifa and Abu Yusuf in the manifest transmission (the guardian may object if the husband is not her equal), and the Ja'fari manual says that the most evident report gives an adult woman of sound judgement guardianship over herself.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "191",
+          "url": "https://shamela.ws/book/11820/262",
+          "quote": "وينعقد نكاح الحرة العاقلة البالغة برضاها وإن لم يعقد عليها ولى بكرا كانت أو ثيبا عند أبي حنيفة وأبي يوسف رحمهما الله في ظاهر الرواية وعن أبي يوسف رحمه الله أنه لا ينعقد إلا بولي وعند محمد ينعقد موقوفا وقال مالك والشافعي رحمهما الله لا ينعقد النكاح بعبارة النساء أصلا",
+          "quoteTranslation": "The marriage of a free, sane, adult woman is concluded by her own consent, even if no guardian (wali) concludes it for her, whether she is a virgin or previously married, according to Abu Hanifa and Abu Yusuf in the manifest transmission (zahir al-riwaya). Abu Yusuf is also reported as saying it is concluded only through a guardian; and according to Muhammad [al-Shaybani] it is concluded pending [the guardian's approval]. Malik and al-Shafi'i said: a marriage is never concluded by the words of women."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "191",
+          "url": "https://shamela.ws/book/11820/262",
+          "quote": "ثم في ظاهر الرواية لا فرق بين الكفء وغير الكفء ولكن للولي الاعتراض في غير الكفء",
+          "quoteTranslation": "Then, in the manifest transmission, there is no difference between a husband who is her equal (kuf') and one who is not, but the guardian may object [to the marriage] if he is not her equal."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "305",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1304",
+          "quote": "وتثبت ولاية الأب ، والجد للأب على الصغيرة ، وإن ذهبت بكارتها بوطء أو غيره ، ولا خيار لها بعد بلوغها على أشهر الروايتين ... وهل يثبت ولايتهما على البكر الرشيدة ؟ ، فيه روايات ، أظهرها سقوط الولاية عنها ، وثبوت الولاية لنفسها في الدائم والمنقطع ولو زوجها أحدهما لم يمض عقده إلا برضاها . ومن الأصحاب من أذن لها في الدائم دون المنقطع ، ومنهم من عكس ، ومنهم من أسقط أمرها معهما فيهما ، وفيه رواية أخرى ، دالة على شركتهما في الولاية حتى لا يجوز لهما أن ينفردا عنها بالعقد",
+          "quoteTranslation": "The father and the paternal grandfather have guardianship over a minor girl, even if her virginity has gone through intercourse or otherwise, and she has no option [to annul] after reaching puberty, on the better known of the two reports. ... Do the two have guardianship over an adult virgin of sound judgement? There are several reports. The most evident is that guardianship over her lapses and she has guardianship over herself, in permanent and in temporary marriage; if one of them married her off, his contract would not stand without her consent. Some of our scholars allowed her [to act alone] in permanent marriage but not in temporary marriage; some held the reverse; some set her say aside in both in favour of the two. There is another report pointing to their sharing the guardianship, so that neither side may conclude the contract without the other."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "89",
+          "url": "https://shamela.ws/book/11373/110",
+          "quote": "ولا نكاح إلا بولي وصداق وشاهدي عدل فإن لم يشهدا في العقد فلا يبني بها حتى يشهدا",
+          "quoteTranslation": "There is no marriage without a guardian, a dower and two upright witnesses. If the two did not witness the contract, he does not consummate the marriage until they have witnessed it."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "206",
+          "url": "https://shamela.ws/book/12096/233",
+          "quote": "لا تزوج امرأة نفسها بإذن ولا غيرها بوكالة ولا تقبل نكاحا لأحد",
+          "quoteTranslation": "A woman may not marry herself off, even with [the guardian's] permission, nor marry off another woman as an agent, nor accept a marriage on anyone's behalf."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "90",
+          "url": "https://shamela.ws/book/11315/155",
+          "quote": "لا نكاح إلا بولي وشاهدين من المسلمين",
+          "quoteTranslation": "There is no marriage without a guardian and two Muslim witnesses."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Every school requires an adult woman's consent to her own marriage.",
+      "markdown": "The Hanafi manual says an adult virgin may not be compelled, and the Ja'fari manual's most evident report gives her guardianship over herself. But the Maliki, Shafi'i and Hanbali manuals let a father marry off a virgin daughter without her permission even after puberty. Al-Nawawi and Ibn Qudama call asking her recommended; Ibn Abi Zayd says the father may consult her if he wishes.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "191",
+          "url": "https://shamela.ws/book/11820/262",
+          "quote": "ولا يجوز للولي إجبار البكر البالغة على النكاح خلافا للشافعي رحمه الله",
+          "quoteTranslation": "[The base text:] \"The guardian may not compel an adult virgin to marry,\" against al-Shafi'i."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "305",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1304",
+          "quote": "وتثبت ولاية الأب ، والجد للأب على الصغيرة ، وإن ذهبت بكارتها بوطء أو غيره ، ولا خيار لها بعد بلوغها على أشهر الروايتين ... وهل يثبت ولايتهما على البكر الرشيدة ؟ ، فيه روايات ، أظهرها سقوط الولاية عنها ، وثبوت الولاية لنفسها في الدائم والمنقطع ولو زوجها أحدهما لم يمض عقده إلا برضاها . ومن الأصحاب من أذن لها في الدائم دون المنقطع ، ومنهم من عكس ، ومنهم من أسقط أمرها معهما فيهما ، وفيه رواية أخرى ، دالة على شركتهما في الولاية حتى لا يجوز لهما أن ينفردا عنها بالعقد",
+          "quoteTranslation": "The father and the paternal grandfather have guardianship over a minor girl, even if her virginity has gone through intercourse or otherwise, and she has no option [to annul] after reaching puberty, on the better known of the two reports. ... Do the two have guardianship over an adult virgin of sound judgement? There are several reports. The most evident is that guardianship over her lapses and she has guardianship over herself, in permanent and in temporary marriage; if one of them married her off, his contract would not stand without her consent. Some of our scholars allowed her [to act alone] in permanent marriage but not in temporary marriage; some held the reverse; some set her say aside in both in favour of the two. There is another report pointing to their sharing the guardianship, so that neither side may conclude the contract without the other."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "89",
+          "url": "https://shamela.ws/book/11373/110",
+          "quote": "وللأب إنكاح ابنته البكر بغير إذنها وإن بلغت وإن شاء شاورها وأما غير الأب في البكر وصي أو غيره فلا يزوجها حتى تبلغ وتأذن وإذنها صماتها ولا يزوج الثيب أب ولا غيره إلا برضاها وتأذن بالقول",
+          "quoteTranslation": "The father may marry off his virgin daughter without her permission, even if she has reached puberty; if he wishes, he consults her. Anyone other than the father, an executor or someone else, does not marry off a virgin until she has reached puberty and gives permission, and her permission is her silence. Neither a father nor anyone else marries off a previously married woman except with her consent, and she gives permission in words."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "206",
+          "url": "https://shamela.ws/book/12096/233",
+          "quote": "وللأب تزويج البكر صغيرة وكبيرة بغير إذنها ويستحب استئذانها وليس له تزويج ثيب إلا بإذنها فإن كانت صغيرة لم تزوج حتى تبلغ والجد كالأب وعند عدمه",
+          "quoteTranslation": "The father may marry off a virgin, minor or adult, without her permission, and it is recommended to ask her permission. He may not marry off a previously married woman except with her permission; if she is a minor, she is not married off until she reaches puberty. The grandfather is like the father when there is no father."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "90",
+          "url": "https://shamela.ws/book/11315/156",
+          "quote": "وللأب تزويج أولاده الصغار ذكورهم وإناثهم وبناته الأبكار بغير إذنهم ويستحب استئذان البالغة وليس له تزويج البالغ من بنيه وبناته الثيب إلا بإذنهم وليس لسائر الأولياء تزويج صغير ولا صغيرة ولا تزويج كبيرة إلا بإذنها",
+          "quoteTranslation": "The father may marry off his minor children, boys and girls, and his virgin daughters without their permission; it is recommended to ask an adult daughter's permission. He may not marry off his adult sons or his previously married daughters except with their permission. No other guardian may marry off a minor boy or girl, nor an adult woman except with her permission."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** The four Sunni manuals require witnesses; the Ja'fari manual does not. The Maliki, Shafi'i and Hanbali manuals require a guardian; the Hanafi manual (on Abu Hanifa's view) and the Ja'fari manual let an adult woman marry herself off. Every manual quoted here lets a father marry off a minor daughter; the Hanafis extend this to other agnatic relatives, and the Malikis, Shafi'is and Hanbalis also let the father marry off an adult virgin without her permission. Temporary marriage is void for the four Sunni schools and permissible for the Ja'faris. Three divorces pronounced at once count as three for the four Sunni schools (the Hanafis and Malikis call it an innovation), and as one on the better-known Ja'fari report."
     }
   ],
+  "terms": [
+    "nikah",
+    "wali-al-nikah",
+    "ijbar",
+    "mutah",
+    "talaq"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Ibn Hazm (Zahiri) is not quoted yet.",
+      "When a marriage with a minor may be consummated, and the minimum age the manuals set for it, are not covered here.",
+      "The dower (mahr), the waiting period ('idda), polygyny and its conditions, khul' and the wife's routes to divorce are left to later lessons.",
+      "Later Hanafi verdicts (for example on whether the guardian may object to an unequal match) and later Twelver rulings (for example al-Sistani's on the adult virgin) are not checked.",
+      "The hadith reports each school relies on (for example \"no marriage without a guardian\") are not set out."
+    ]
   }
 }
