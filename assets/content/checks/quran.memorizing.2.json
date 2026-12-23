@@ -77,6 +77,121 @@
         "source": 0,
         "find": "قَالَ لا"
       }
+    },
+    {
+      "id": "too-much",
+      "prompt": "Why does al-Nawawi warn students against taking on too much at once?",
+      "options": [
+        "They may neglect their other duties",
+        "They may become proud of their progress",
+        "They may grow tired and lose what they had",
+        "They may learn verses in the wrong order"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Nawawi fears weariness and the loss of what was gained. He also says that a student should not be content with little when he can do more, and that the right amount differs from person to person.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "مخافة من الملل"
+      }
+    },
+    {
+      "id": "criticized",
+      "prompt": "In his book on the manners of Quran carriers, al-Nawawi quotes a hadith that calls forgetting the Quran a very great sin. What does he add?",
+      "options": [
+        "That it has been criticized",
+        "That all scholars accept it",
+        "That it applies only to teachers",
+        "That it was later replaced"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Nawawi says that Abu Dawud and al-Tirmidhi reported the hadith and that it has been criticized. Al-Suyuti still reports him as calling forgetting a major sin, on the basis of this hadith.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 1,
+        "find": "وتكلم فيه"
+      }
+    },
+    {
+      "id": "two-rewards",
+      "prompt": "What does a report in al-Kafi promise someone who memorizes the Quran with hardship and a weak memory?",
+      "options": [
+        "Forgiveness of all sins",
+        "Two rewards",
+        "A stronger memory",
+        "Freedom from revision"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The Twelver collection al-Kafi promises two rewards for memorizing with hardship. Al-Nawawi quotes a hadith from al-Bukhari and Muslim that promises the same for reading with difficulty.",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "بِمَشَقَّةٍ"
+      }
+    },
+    {
+      "id": "testing",
+      "prompt": "In the experiment described in this lesson, who remembered more on the later tests?",
+      "options": [
+        "Students who only read the text again",
+        "Students who listened to the text",
+        "Students who copied out the text",
+        "Students who had been tested on the text"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Rereading worked better after five minutes, but on the delayed tests the students who had been tested remembered much more. The lesson concludes that trying to recall beats reading again.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "prior testing produced"
+      }
+    },
+    {
+      "id": "gaps",
+      "prompt": "According to the research in this lesson, how does the best gap between two practice sessions change?",
+      "options": [
+        "It gets longer if you need to remember for longer",
+        "It gets shorter if you need to remember for longer",
+        "It stays at one day for every kind of material",
+        "It makes no difference to how much you remember"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Researchers found that the best gap grew with the time the material had to be remembered. They also found that spreading practice out nearly always beat doing it all in one go.",
+      "ref": {
+        "block": 7,
+        "source": 2,
+        "find": "ISI producing maximal retention"
+      }
+    },
+    {
+      "id": "special-gift",
+      "prompt": "What did British researchers find about the memory of ten people who know the whole Quran by heart?",
+      "options": [
+        "It was better than others' for new texts",
+        "It was better than others' for pictures only",
+        "It was no better than others' for new material",
+        "It was weaker than others' for new material"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The researchers found no difference between the groups in memorizing new material. What stood out was practice. The lesson adds that ten people is a small group.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "We found no differences"
+      }
     }
   ]
 }

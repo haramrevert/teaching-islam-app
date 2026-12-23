@@ -98,7 +98,7 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
-- About 180 more questions for 26 older lessons that had only two to five. Each now has nine or ten.
+- About 210 more questions for 30 lessons that had none or only a few. Each now has nine or ten.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The

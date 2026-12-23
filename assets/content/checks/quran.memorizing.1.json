@@ -76,6 +76,123 @@
         "source": 0,
         "find": "فحسن"
       }
+    },
+    {
+      "id": "protection",
+      "prompt": "What reason does al-Suyuti quote from al-Juwayni for the duty to memorize the Quran?",
+      "options": [
+        "It keeps the text safe from being changed",
+        "It helps people to understand the law",
+        "It makes prayer in a group possible",
+        "It trains children to read and write"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Juwayni's point is that so many people know the text that no replacement or distortion can find a way into it.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "التَّبْدِيلُ وَالتَّحْرِيفُ"
+      }
+    },
+    {
+      "id": "andalus",
+      "prompt": "What did children in al-Andalus learn beside the Quran, according to Ibn Khaldun? Pick all that apply.",
+      "options": [
+        "Poetry",
+        "Arithmetic",
+        "Letter writing",
+        "Good handwriting"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "Ibn Khaldun says that the Andalusians mixed poetry, letter writing, Arabic grammar and handwriting into teaching the Quran. Arithmetic comes from the proposal of the judge Abu Bakr ibn al-'Arabi, not from this list.",
+      "ref": {
+        "block": 5,
+        "source": 1,
+        "find": "رواية الشّعر"
+      }
+    },
+    {
+      "id": "maghreb-cost",
+      "prompt": "What did the people of the Maghreb and Ifriqiya lose by keeping so much to the Quran, in Ibn Khaldun's view?",
+      "options": [
+        "A firm knowledge of Quran spelling",
+        "A good command of Arabic",
+        "The habit of learning by heart",
+        "The respect of other regions"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn Khaldun says that this left them weak in using the language. He also names the gain: children in the Maghreb were firmer than others in the spelling of the Quran and in knowing it by heart.",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "القصور عن ملكة اللسان"
+      }
+    },
+    {
+      "id": "critic",
+      "prompt": "In which order did the judge Abu Bakr ibn al-'Arabi want children to learn?",
+      "options": [
+        "The Quran first, then Arabic, poetry and arithmetic",
+        "The Quran and hadith together, then Arabic",
+        "Arabic, poetry and arithmetic first, then the Quran",
+        "Quran spelling first, then the Quran by heart"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He complained that children otherwise read what they do not understand. The common custom was the opposite: the Quran came first.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "يقرأ ما لا يفهم"
+      }
+    },
+    {
+      "id": "custom",
+      "prompt": "What did Ibn Khaldun think of Abu Bakr ibn al-'Arabi's plan for teaching children?",
+      "options": [
+        "It was wrong, because it delays the Quran",
+        "It was good, and most parents already used it",
+        "It was wrong, because poetry harms children",
+        "It was good, but custom stood against it"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Ibn Khaldun calls it a good way that the customs do not favour. Parents wanted the blessing of the Quran first, and feared that a child might otherwise never learn it.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "مذهب حسن"
+      }
+    },
+    {
+      "id": "sabqi",
+      "prompt": "In Pakistani-style Quran schools, what is the sabqi?",
+      "options": [
+        "The new portion of the day",
+        "The portions learned in the last days",
+        "All the older portions",
+        "The test at the end of the year"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The day has three parts: sabaq is the new portion, sabqi is what was learned in the last days, and manzil is everything older.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "This is called the Sabqi"
+      }
     }
   ]
 }
