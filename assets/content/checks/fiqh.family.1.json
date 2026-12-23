@@ -1,0 +1,278 @@
+{
+  "lesson": "fiqh.family.1",
+  "questions": [
+    {
+      "id": "hanafi-guardian",
+      "prompt": "According to al-Hidaya, can a free, sane, adult woman conclude her own marriage without a guardian?",
+      "options": [
+        "Yes, according to Abu Hanifa and Abu Yusuf in the manifest transmission",
+        "No, never",
+        "Only if she was married before",
+        "Only with two female witnesses"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya says her marriage is concluded by her own consent, virgin or previously married, according to Abu Hanifa and Abu Yusuf; the guardian may object if the husband is not her equal.",
+      "ref": {
+        "block": 6,
+        "position": 0,
+        "source": 0,
+        "find": "برضاها وإن لم يعقد عليها"
+      }
+    },
+    {
+      "id": "guardian-required",
+      "prompt": "Which of these manuals say there is no marriage without a guardian?",
+      "options": [
+        "Ibn Abi Zayd's Risala (Maliki)",
+        "Ibn Qudama's 'Umda (Hanbali)",
+        "Al-Hidaya (Hanafi)",
+        "Shara'i' al-Islam (Ja'fari)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Ibn Abi Zayd and Ibn Qudama both open with \"no marriage without a guardian\"; al-Nawawi agrees. Al-Hidaya and al-Hilli let an adult woman marry herself off."
+    },
+    {
+      "id": "shafii-herself",
+      "prompt": "What does al-Nawawi's Minhaj say about a woman marrying herself off?",
+      "options": [
+        "She may not, even with the guardian's permission",
+        "She may, if the guardian agrees",
+        "She may, if she is previously married",
+        "She may, before a judge"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"A woman may not marry herself off, even with [the guardian's] permission.\"",
+      "ref": {
+        "block": 6,
+        "position": 2,
+        "source": 0,
+        "find": "لا تزوج امرأة نفسها"
+      }
+    },
+    {
+      "id": "jafari-witnesses",
+      "prompt": "What does al-Hilli's Shara'i' al-Islam say about witnesses to a marriage?",
+      "options": [
+        "They are not a condition of any marriage",
+        "Two men are required",
+        "One man and two women are required",
+        "They are required only for temporary marriage"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli: the presence of two witnesses is not a condition in any marriage, and a marriage concluded in secret is valid.",
+      "ref": {
+        "block": 6,
+        "position": 4,
+        "source": 0,
+        "find": "حضور شاهدين"
+      }
+    },
+    {
+      "id": "hanafi-witnesses",
+      "prompt": "Which witnesses does al-Hidaya accept for a marriage?",
+      "options": [
+        "Two free, sane, adult Muslims: two men, or a man and two women, upright or not",
+        "Only two upright men",
+        "Any two adults, Muslim or not",
+        "No witnesses are needed"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The base text requires two free, sane, adult Muslim witnesses, two men or a man and two women, \"whether they are upright or not\".",
+      "ref": {
+        "block": 7,
+        "position": 0,
+        "source": 0,
+        "find": "عدولا كانوا أو غير عدول"
+      }
+    },
+    {
+      "id": "maliki-late-witness",
+      "prompt": "In Ibn Abi Zayd's Risala, what happens if the witnesses were not present at the contract?",
+      "options": [
+        "The husband does not consummate the marriage until they have witnessed it",
+        "The marriage is void and must be redone",
+        "Nothing: witnesses are optional",
+        "A judge must approve it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"If the two did not witness the contract, he does not consummate the marriage until they have witnessed it.\"",
+      "ref": {
+        "block": 6,
+        "position": 1,
+        "source": 0,
+        "find": "فلا يبني بها حتى يشهدا"
+      }
+    },
+    {
+      "id": "father-adult-virgin",
+      "prompt": "Which manuals let a father marry off his adult virgin daughter without her permission?",
+      "options": [
+        "Ibn Abi Zayd's Risala (Maliki)",
+        "Al-Nawawi's Minhaj (Shafi'i)",
+        "Ibn Qudama's 'Umda (Hanbali)",
+        "Al-Hidaya (Hanafi)"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The Maliki, Shafi'i and Hanbali manuals allow it (asking her is recommended for al-Nawawi and Ibn Qudama). Al-Hidaya says an adult virgin may not be compelled."
+    },
+    {
+      "id": "hanafi-adult-virgin",
+      "prompt": "What does al-Hidaya say about compelling an adult virgin to marry?",
+      "options": [
+        "The guardian may not compel her",
+        "Only the father may compel her",
+        "The grandfather may compel her",
+        "A judge may compel her"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"The guardian may not compel an adult virgin to marry,\" against al-Shafi'i.",
+      "ref": {
+        "block": 8,
+        "position": 0,
+        "source": 1,
+        "find": "إجبار البكر البالغة"
+      }
+    },
+    {
+      "id": "hanafi-minors-guardian",
+      "prompt": "In al-Hidaya, who may marry off a minor girl?",
+      "options": [
+        "The guardian, meaning the agnatic kin, not only the father",
+        "Only the father",
+        "Only the father and the grandfather",
+        "No one until she reaches puberty"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The base text says the guardian is the agnatic kin ('asaba); al-Marghinani notes that Malik limits this to the father, and al-Shafi'i to the father and grandfather.",
+      "ref": {
+        "block": 8,
+        "position": 0,
+        "source": 0,
+        "find": "والولي هو العصبة"
+      }
+    },
+    {
+      "id": "jafari-adult-virgin",
+      "prompt": "What does al-Hilli call the most evident report on guardianship over an adult virgin of sound judgement?",
+      "options": [
+        "Guardianship over her lapses, and she has it over herself",
+        "The father alone decides",
+        "The father and she must both agree",
+        "The grandfather decides"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He records several reports and other views, and calls most evident the one in which guardianship over her lapses.",
+      "ref": {
+        "block": 6,
+        "position": 4,
+        "source": 1,
+        "find": "أظهرها سقوط الولاية عنها"
+      }
+    },
+    {
+      "id": "muta-schools",
+      "prompt": "Which school's manual calls temporary marriage (mut'a) permissible?",
+      "options": [
+        "Ja'fari (al-Hilli, Shara'i' al-Islam)",
+        "Hanafi (al-Hidaya)",
+        "Maliki (Ibn Abi Zayd)",
+        "Hanbali (Ibn Qudama)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli: it is permissible because it was instituted and nothing shows it was lifted. The four Sunni manuals rule it out.",
+      "ref": {
+        "block": 9,
+        "position": 4,
+        "source": 0,
+        "find": "وهو سائغ في دين الإسلام"
+      }
+    },
+    {
+      "id": "hidaya-malik-muta",
+      "prompt": "What does al-Hidaya report Malik as holding on temporary marriage, and does Ibn Abi Zayd's Maliki manual agree?",
+      "options": [
+        "That it is permitted; Ibn Abi Zayd lists it among marriages that are not allowed",
+        "That it is void; Ibn Abi Zayd agrees",
+        "That it is disliked; Ibn Abi Zayd agrees",
+        "Al-Hidaya does not mention Malik"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya reports \"Malik said it is permitted\", but the Risala says \"[not permitted is] temporary marriage\".",
+      "ref": {
+        "block": 9,
+        "position": 0,
+        "source": 0,
+        "find": "وقال مالك هو جائز"
+      }
+    },
+    {
+      "id": "triple-hanafi",
+      "prompt": "In al-Hidaya, what happens when a man pronounces three divorces in one utterance?",
+      "options": [
+        "The divorce takes effect and he has sinned",
+        "Nothing happens",
+        "It counts as one divorce",
+        "It is valid and fully permitted"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is innovated (bid'a) divorce: \"the divorce takes effect and he has sinned\".",
+      "ref": {
+        "block": 12,
+        "position": 0,
+        "source": 0,
+        "find": "وقع الطلاق وكان عاصيا"
+      }
+    },
+    {
+      "id": "triple-jafari",
+      "prompt": "On the better-known Ja'fari report in Shara'i' al-Islam, what does \"you are divorced three times\" count as?",
+      "options": [
+        "One divorce",
+        "Three divorces",
+        "No divorce at all",
+        "Two divorces"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One divorce takes effect and the number is disregarded; a non-Twelver who believes in the three is bound by them.",
+      "ref": {
+        "block": 12,
+        "position": 4,
+        "source": 0,
+        "find": "وهو أشهر الروايتين"
+      }
+    }
+  ]
+}
