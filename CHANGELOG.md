@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Five lessons on how the Quran is studied: occasions of revelation, abrogation (its three kinds and the
+  "verse of the sword"), the readings (qira'at), tafsir by transmission and by opinion, and legal, linguistic,
+  Sufi and Shia tafsir shown on one and the same verse. Twelve quiz questions each.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green

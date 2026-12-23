@@ -6,6 +6,11 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Quranic sciences and tafsir lessons
+- Judgment calls: the lesson on kinds of tafsir uses one verse (2:115) for all five commentators, so the difference
+  in method is what the learner sees. Hard content on abrogation (the sword verse, stoning) stays whole. Al-Majlisi's
+  gradings of two al-Kafi reports could not be checked and are left out.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

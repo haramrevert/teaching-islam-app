@@ -1,0 +1,239 @@
+{
+  "lesson": "quranic-sciences.naskh.1",
+  "questions": [
+    {
+      "id": "definition",
+      "prompt": "How does al-Suyuti define abrogation?",
+      "options": [
+        "The correction of a mistake in the text",
+        "The removal of a verse from every copy of the Quran",
+        "The removal of a ruling, so that one may no longer act on it",
+        "The explanation of a difficult verse by a clearer verse that came down later"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "His definition speaks of the ruling. In the usual kind, the words stay.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "removal of a ruling"
+      }
+    },
+    {
+      "id": "change-of-mind",
+      "prompt": "How does al-Suyuti answer the objection that abrogation would mean God changed His mind?",
+      "options": [
+        "The Companions were the ones who changed their minds, and God allowed them to do so",
+        "The later text makes known how long the ruling was to last",
+        "Earlier rulings were given by Muhammad alone",
+        "The objection holds, but only for a few verses"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He compares it with giving life after death, or health after sickness.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "how long the ruling lasts"
+      }
+    },
+    {
+      "id": "what-can",
+      "prompt": "Which of these can be abrogated, according to al-Suyuti? Choose two.",
+      "options": [
+        "A command",
+        "A promise",
+        "A prohibition",
+        "A threat"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "A statement that does not demand anything cannot be abrogated, and he counts promise and threat among these.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "only in command and prohibition"
+      }
+    },
+    {
+      "id": "widow",
+      "prompt": "Which waiting period for a widow came first, according to Ibn al-Jawzi, and what replaced it?",
+      "options": [
+        "Four months and ten days, replaced by a year",
+        "A year, replaced by four months and ten days",
+        "A year, replaced by no waiting at all",
+        "Seven months, replaced by a year"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The verse with the shorter period stands earlier in the surah, but he holds that it abrogated the other.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "the year's stay"
+      }
+    },
+    {
+      "id": "uthman",
+      "prompt": "Ibn al-Zubayr asked 'Uthman why he kept an abrogated verse in the Quran. What did 'Uthman answer?",
+      "options": [
+        "He had not known that it was abrogated",
+        "The verse was not abrogated",
+        "He would ask the other Companions",
+        "He would not change any of it from its place"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The older verse about the widow's year is still in the Quran, as 2:240.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "I will not change any of it"
+      }
+    },
+    {
+      "id": "mujahid",
+      "prompt": "How does Mujahid read the verse that gives the widow a year?",
+      "options": [
+        "The rest of the year is a right that she may use or leave",
+        "The whole year is her duty",
+        "The year holds only for widows without children",
+        "The year was a custom of the time before Islam that the Quran never mentions"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Read this way, the duty is four months and ten days, and both verses still apply.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "If she wishes, she stays"
+      }
+    },
+    {
+      "id": "umar-stoning",
+      "prompt": "What did 'Umar say about stoning?",
+      "options": [
+        "It was never part of the revelation",
+        "It had been a duty at first, but the verse on flogging abrogated it",
+        "A verse on it was once sent down and recited",
+        "He had added it to the Quran himself"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Scholars use this report as an example of words that were lifted while the ruling stayed.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "Among what God sent down was the verse of stoning"
+      }
+    },
+    {
+      "id": "solitary",
+      "prompt": "Al-Baqillani reports that some people rejected the idea of lifted words with a remaining ruling. Why?",
+      "options": [
+        "Because 'Uthman had forbidden it",
+        "Because it rests on solitary reports, which give no certainty",
+        "Because no report about it exists",
+        "Because the Jews already knew of it from the books that they had before Islam"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "They held that one cannot be certain on this basis that a Quran was sent down and abrogated.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "because the reports on it are solitary"
+      }
+    },
+    {
+      "id": "sword",
+      "prompt": "What do Ibn al-Jawzi and al-Suyuti have in common on the \"verse of the sword\", 9:5?",
+      "options": [
+        "Both say it cancelled 124 verses",
+        "Both say it was itself taken out of the Quran",
+        "Both say it applied only to the Jews of Medina and to nobody else",
+        "Both object to claims about what it abrogated"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Ibn al-Jawzi calls the claim of 124 verses a misunderstanding. Al-Suyuti says the order to fight was only postponed until the Muslims were strong.",
+      "ref": {
+        "block": 24,
+        "position": 2,
+        "source": 0,
+        "find": "This is a misunderstanding"
+      }
+    },
+    {
+      "id": "how-many",
+      "prompt": "How many abrogated verses does al-Suyuti count in the end?",
+      "options": [
+        "None",
+        "Twenty",
+        "One hundred and twenty-four",
+        "About forty"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "From twenty-one he drops two and adds one. He says that abrogation is in reality very rare.",
+      "ref": {
+        "block": 25,
+        "source": 1,
+        "find": "So they come to twenty"
+      }
+    },
+    {
+      "id": "sunna",
+      "prompt": "Who says what on whether the sunna can abrogate the Quran? Choose two.",
+      "options": [
+        "Al-Shafi'i: no, the sunna only follows and explains the Quran",
+        "Al-Sarakhsi: no, not even a mass-transmitted hadith can",
+        "Al-Sarakhsi: yes, if the hadith is mass-transmitted or well known",
+        "Al-Shafi'i: yes, any sound hadith can"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Tusi reports that his own Twelver teachers were divided on it.",
+      "ref": {
+        "block": 27,
+        "position": 0,
+        "source": 0,
+        "find": "the sunna does not abrogate the Book"
+      }
+    },
+    {
+      "id": "abu-muslim",
+      "prompt": "How does Abu Muslim al-Isfahani explain \"Whatever verse We abrogate\" in 2:106?",
+      "options": [
+        "As the two verses about the waiting period of a widow",
+        "As verses that Muhammad had forgotten",
+        "As the laws in earlier books, such as the Sabbath",
+        "As verses that only the scholars know"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He denied that abrogation occurred in the Quran at all. Al-Razi reports his view and argues against it.",
+      "ref": {
+        "block": 28,
+        "source": 0,
+        "find": "the laws in the ancient books"
+      }
+    }
+  ]
+}
