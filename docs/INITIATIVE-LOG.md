@@ -13,6 +13,7 @@ Newest first. The owner can reverse any of these.
   because large coloured areas glow on QLED too. The light mode and the subject colours themselves are unchanged.
   The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full
   brightness, and black against dark grey differs by far less.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
