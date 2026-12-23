@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../features/glossary/glossary_screen.dart';
+import '../features/memorize/memorize_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'section_screen.dart';
@@ -40,6 +41,7 @@ class ExploreScreen extends StatelessWidget {
             ),
           ),
         ),
+        const MemorizeEntryCard(),
         for (final family in content.families) ...[
           Padding(
             padding: const EdgeInsets.only(top: 20, bottom: 8),

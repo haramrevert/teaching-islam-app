@@ -88,7 +88,8 @@ class SettingsScreen extends StatelessWidget {
           ListTile(
             title: const Text('Start over'),
             subtitle: const Text(
-              'Answer the starting questions again. Your progress is cleared.',
+              'Answer the starting questions again. Your progress is cleared, except the '
+              'verses you memorized.',
             ),
             leading: const Icon(Icons.restart_alt),
             onTap: () async {
@@ -97,7 +98,8 @@ class SettingsScreen extends StatelessWidget {
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
                   content: const Text(
-                    'Your choices, the lessons you marked as done, your reviews and your XP will be cleared.',
+                    'Your choices, the lessons you marked as done, your reviews and your XP will be cleared. '
+                    'The verses you memorized are kept.',
                   ),
                   actions: [
                     TextButton(

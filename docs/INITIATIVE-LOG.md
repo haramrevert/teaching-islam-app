@@ -46,6 +46,26 @@ Newest first. The owner can reverse any of these.
   users the source code, so the About page keeps it as a direct download without naming or opening the project's page.
 - Owner asked for an automatic reply when a complaint is solved, by email through a login. The login has its own plan;
   until then, and for people without an account, the app itself asks once a day and shows the answer.
+### Memorizing the Quran
+- The day has the three parts many Quran schools use (in the Indian subcontinent: sabaq, sabqi, manzil): a new
+  portion, recent revision, old revision. New verses are recited daily for 7 days; after that the app's review
+  algorithm (FSRS) picks the day, never more than 30 days ahead. A verse with a slip goes back to daily for 3 days.
+- The app cannot hear the learner, so the learner judges their own recital. The screen says so, and says that Muslims
+  traditionally learn recitation from a teacher.
+- Default: al-Fatiha, then from the last sura backwards, at most 3 verses a day. Nothing is locked, missed days cost
+  nothing, and at most 250 old verses come up in one day.
+- No recitation audio: no recording was found whose licence clearly allows shipping it, and it would make the app
+  large. It needs a reciter's or publisher's written permission.
+
+### The Quran text for memorizing
+- Owner asked for a mode for memorizing the Quran. Tanzil's Uthmani text was chosen: it is widely used, may be
+  copied freely with credit, and is in the spelling of printed copies. Its licence forbids changing it, so it ships as
+  a separate, unchanged data file next to the GPL code. `tool/check_quran.py` stops any change to it.
+- The verse text the app already had (MASAQ, on word pages) was not used: it spells some endings in a way no printed
+  copy does (كُفُوَاً for كُفُوًا). Word pages still use it, because their word numbers depend on it.
+- English: Pickthall (1930), because it is out of copyright. Saheeh International, planned earlier, belongs to its
+  publisher and needs permission before it can be shipped. Pickthall's English is old-fashioned ("begetteth").
+- No page numbers: two editions of the Medina printing start 25 of the 604 pages at different verses.
 
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons

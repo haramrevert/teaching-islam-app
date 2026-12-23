@@ -5,6 +5,11 @@ import 'package:teaching_islam/features/glossary/glossary_screen.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
+import 'package:teaching_islam/features/memorize/learn_screen.dart';
+import 'package:teaching_islam/features/memorize/memorize_screen.dart';
+import 'package:teaching_islam/features/memorize/mushaf.dart';
+import 'package:teaching_islam/features/memorize/revise_screen.dart';
+import 'package:teaching_islam/features/memorize/sura_screen.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/presentation/presentation_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
@@ -230,6 +235,56 @@ void main() {
           lesson: content.lessonNow('fiqh.purity.1'),
         ),
       );
+      // Memorizing: a short and a long verse, through every kind of step.
+      final mushaf = MushafScope.of(navigator.context);
+      await tester.runAsync(mushaf.load);
+      await tester.runAsync(
+        () => app.memorize.alreadyKnown(['112:1', '112:2', '2:14']),
+      );
+      await open('Memorize', const MemorizeScreen());
+      await open('Memorizing settings', const MemorizeSettings());
+      for (final sura in [9, 112]) {
+        await open('Sura $sura', MemorizeSura(sura: sura));
+      }
+      Future<void> press(String label) async {
+        await tester.tap(find.textContaining(RegExp('^$label')));
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 5)),
+        );
+        await tester.pumpAndSettle();
+        check('Memorizing, after "$label"');
+      }
+
+      for (final ref in ['112:3', '2:14']) {
+        final learn = LearnScreen(portion: [mushaf.verse(ref)], mushaf: mushaf);
+        navigator.push(MaterialPageRoute<void>(builder: (_) => learn));
+        await tester.pumpAndSettle();
+        for (var i = 0; i < 3; i++) {
+          await press('I read it aloud');
+        }
+        await press('I said it');
+        await press('I said it');
+        await press('Show only the first word');
+        await press('Show the verse');
+        navigator.pop();
+        await tester.pumpAndSettle();
+      }
+      navigator.push(
+        MaterialPageRoute<void>(
+          builder: (_) => ReviseScreen(
+            title: 'Recent revision',
+            refs: const ['112:1', '112:2'],
+            mushaf: mushaf,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await press('Show only the first word');
+      await press('Show the verses');
+      await press('Slip in verse 2');
+      await press('1 with a slip');
+      navigator.pop();
+      await tester.pumpAndSettle();
       expect(problems, isEmpty, reason: problems.join('\n'));
     });
   }

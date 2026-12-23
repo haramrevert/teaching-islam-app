@@ -115,6 +115,12 @@ an APK on the GitHub Releases page.
 - When a problem you reported is solved, the app tells you the next time it opens, without an account or email address.
 - The About page offers the source code of your version as a direct download, and screens no longer name the site the
   app is built on.
+- New: "Memorize the Quran" in Explore, and on My path once you start. Each day has three parts: recent revision, old
+  revision and a new portion. A new verse is read aloud, said with some words covered, then from memory, and joined to
+  the verses before. You mark your own slips, and those verses come back sooner. Includes tips, all 114 suras to read,
+  "I already know this sura", and settings for the size of a portion, the order, and the lines under the Arabic.
+- The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
+  how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
