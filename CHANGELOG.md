@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Jihad in the fiqh books" (Fiqh, jihad), with 22 quiz questions. It covers the five manuals'
+  chapter on war, quoted plainly: jihad as a communal duty and when it becomes individual; fighting before the
+  enemy attacks (al-Hidaya; al-Sarakhsi's four stages) and the early dissent in al-Qurtubi; who is excused; the
+  call to Islam and the jizya; who may not be killed and why the schools differ; night raids and human shields;
+  fleeing; captives (killing, ransom, release and enslavement, including the Ja'fari ruling on men captured in
+  battle); safe conduct; and truces. Six new glossary words: jihad, siyar, jizya, istirqaq, aman, hudna.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
