@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
+  Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
+  Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
+  vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
+  schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
+  four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
 - "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
   al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
   "deserves lasting punishment".
@@ -96,11 +102,16 @@ an APK on the GitHub Releases page.
 - A profile with a name, a title and an emblem: geometric patterns, frames and colours, some free, others earned by
   levels, weeks kept, topics remembered and chapter tests. It is only for show and stays on the phone.
 - Settings > "XP, levels and knowledge map" hides all of this.
-- Settings > "XP and levels" hides all of this.
+- New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
+  as a single-colour icon for Android's themed home screens.
+- Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are earned by
+  passing chapter tests.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.
 - Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
+- Arabic, transliteration and English are now on separate lines in search previews and in the answers under "Check
+  yourself", and a root's page no longer has both scripts in its title.
 - Quotes from English web pages are no longer set like Arabic, right to left in large letters.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
