@@ -87,6 +87,11 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
+  was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
+- A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
+  number of weeks you kept never goes down.
+- Settings > "XP and levels" hides all of this.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and

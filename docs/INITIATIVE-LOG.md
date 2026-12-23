@@ -6,6 +6,13 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Game layer, part 1: XP, levels and a weekly goal
+- Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
+  for each choice are in docs/gamification-research.md.
+- Judgment calls: most XP comes from questions recalled when they are due, and same-day repeats earn nothing; a weekly
+  goal with spare days replaces a streak, because the owner ruled out streaks that punish; earlier work is credited
+  once; XP does not depend on the chosen school; the layer is on by default and can be hidden, and keeps counting then.
+
 ### App icons
 - Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
 - Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
