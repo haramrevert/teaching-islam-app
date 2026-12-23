@@ -10,6 +10,15 @@ an APK on the GitHub Releases page.
 ### Lessons
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
+- New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
+  how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
+  from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
+  al-Muhalla, with a "You may have heard..." box on combining being only a Shia practice.
+- New lesson "Halal and haram food" (Fiqh, food): meat slaughtered by Jews and Christians, saying God's name at
+  slaughter, sea animals, predators and the horse, from al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama and
+  Shara'i' al-Islam, with two "You may have heard..." boxes.
+- "The shahada" now cites al-Kafi's definition of Islam (Sama'a's report, with al-Majlisi's and al-Behbudi's
+  gradings) and al-Sistani's ruling that the testimony to Ali is recommended but not part of the call to prayer.
 - "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
   2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
@@ -55,6 +64,9 @@ an APK on the GitHub Releases page.
   Arabic script. Reading passages open word by word and can hide their vowels.
 
 ### Build
+- A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
+  published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
+  the key secret are ignored.
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
   tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
   See docs/TESTING.md.
