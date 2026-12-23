@@ -340,11 +340,13 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   children: [
                     _Mark(verdict: v, color: color, small: true),
                     const SizedBox(width: 4),
-                    Text(
-                      grid.label(v),
-                      style: TextStyle(
-                        fontSize: 12,
-                        color: AppColors.of(context).muted,
+                    Flexible(
+                      child: Text(
+                        grid.label(v),
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: AppColors.of(context).muted,
+                        ),
                       ),
                     ),
                   ],
@@ -377,7 +379,7 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                               fontSize: 12,
                               fontWeight: FontWeight.w700,
                               color: s == mine
-                                  ? color
+                                  ? AppColors.of(context).readable(color)
                                   : AppColors.of(context).muted,
                             ),
                           ),
@@ -448,7 +450,9 @@ class _RulingsGridViewState extends State<RulingsGridView> {
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton(
-                style: TextButton.styleFrom(foregroundColor: color),
+                style: TextButton.styleFrom(
+                  foregroundColor: AppColors.of(context).readable(color),
+                ),
                 onPressed: () => setState(() => _showAll = !_showAll),
                 child: Text(
                   _showAll ? 'Show only my school' : 'Show the other schools',
@@ -481,7 +485,7 @@ class _Mark extends StatelessWidget {
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: small ? 13 : 16,
-            color: const Color(0xFF94A3B8),
+            color: AppColors.of(context).muted,
           ),
         ),
       );

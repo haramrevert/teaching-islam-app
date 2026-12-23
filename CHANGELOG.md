@@ -49,6 +49,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
+  dark mode, and fails if something does not fit or is too pale to read.
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
   tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
   See docs/TESTING.md.
@@ -65,6 +67,8 @@ an APK on the GitHub Releases page.
 
 ### App
 - Lessons: the title no longer slides over the labels above it while you scroll.
+- Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
+  grid was too dark to read. The grid's key now fits on small phones with large text.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.

@@ -56,14 +56,20 @@ class SectionScreen extends StatelessWidget {
             ),
             Card(
               elevation: 0,
-              color: Colors.white,
+              color: AppColors.of(context).card,
               child: ListTile(
-                leading: Icon(Icons.timeline, color: section.color),
+                leading: Icon(
+                  Icons.timeline,
+                  color: AppColors.of(context).readable(section.color),
+                ),
                 title: const Text('Scholars through time'),
                 subtitle: const Text(
                   'The authors the lessons quote, by year of death and field.',
                 ),
-                trailing: Icon(Icons.chevron_right, color: section.color),
+                trailing: Icon(
+                  Icons.chevron_right,
+                  color: AppColors.of(context).readable(section.color),
+                ),
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (_) => const TimelineScreen(),
