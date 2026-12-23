@@ -1,0 +1,1317 @@
+{
+ "fiqh.prayer.3": [
+  {
+   "id": "sadl",
+   "prompt": "Khalil's Maliki manual lists \"sadl\" among the recommended acts of prayer. What is sadl?",
+   "options": [
+    "Holding the left hand with the right",
+    "Resting the forehead on bare ground",
+    "Letting the arms hang at the sides",
+    "Raising the hands at the bowing"
+   ],
+   "answers": [
+    "Letting the arms hang at the sides"
+   ],
+   "explain": "Khalil recommends letting the arms hang, and calls holding the hands (qabd) disliked in obligatory prayers. So arms at the sides is not only a Shia practice.",
+   "ref": {
+    "block": 7,
+    "who": "maliki",
+    "find": "letting his arms hang (sadl)"
+   }
+  },
+  {
+   "id": "below-navel",
+   "prompt": "Which of these manuals tell the worshipper to place the hands below the navel while standing? Pick all that apply.",
+   "options": [
+    "Khalil's Mukhtasar (Maliki)",
+    "Al-Hidaya (Hanafi)",
+    "Al-Nawawi's Minhaj (Shafi'i)",
+    "Ibn Qudama's 'Umda (Hanbali)"
+   ],
+   "answers": [
+    "Al-Hidaya (Hanafi)",
+    "Ibn Qudama's 'Umda (Hanbali)"
+   ],
+   "explain": "Al-Hidaya and the 'Umda both say below the navel. The Minhaj says below the chest, and Khalil recommends letting the arms hang.",
+   "ref": {
+    "block": 7,
+    "who": "hanbali",
+    "find": "places them below his navel"
+   }
+  },
+  {
+   "id": "jafari-hands",
+   "prompt": "How does the Ja'fari manual Shara'i' al-Islam treat placing the right hand on the left on purpose?",
+   "options": [
+    "It invalidates the prayer, though with some hesitation",
+    "It is required, though a forgotten one is excused",
+    "It is disliked, but the prayer remains valid",
+    "It is recommended, but only in voluntary prayers"
+   ],
+   "answers": [
+    "It invalidates the prayer, though with some hesitation"
+   ],
+   "explain": "Al-Hilli lists it among the things that invalidate the prayer when done deliberately, and notes hesitation about it. The Hanafi, Shafi'i and Hanbali manuals tell the worshipper to hold the hands.",
+   "ref": {
+    "block": 7,
+    "who": "jafari",
+    "find": "what invalidates it only when done deliberately"
+   }
+  },
+  {
+   "id": "fatiha-hanafi",
+   "prompt": "Al-Hidaya (Hanafi) says the Fatiha must be recited but is not a pillar. What is its reason?",
+   "options": [
+    "The reports about the Fatiha were judged to be forged",
+    "A solitary report cannot add a pillar to the Qur'an",
+    "The Fatiha is only recommended, like the sura after it",
+    "The Qur'an names a different sura to recite in prayer"
+   ],
+   "answers": [
+    "A solitary report cannot add a pillar to the Qur'an"
+   ],
+   "explain": "The Qur'an says \"recite what is easy\". For al-Hidaya a solitary report cannot add a pillar to that, but it does make the act obligatory (wajib).",
+   "ref": {
+    "block": 12,
+    "find": "Adding to it on the strength of a solitary report"
+   }
+  },
+  {
+   "id": "basmala-maliki",
+   "prompt": "What does Ibn Abi Zayd's Maliki Risala say about the basmala when reciting the Fatiha in the dawn prayer?",
+   "options": [
+    "It is said quietly before the Fatiha",
+    "It is not said at the start of the Fatiha",
+    "It is said only before the sura that follows",
+    "It is said aloud before the Fatiha"
+   ],
+   "answers": [
+    "It is not said at the start of the Fatiha"
+   ],
+   "explain": "The Risala leaves it out before both the Fatiha and the sura after it. The Hanafi and Hanbali manuals have it said quietly.",
+   "ref": {
+    "block": 14,
+    "who": "maliki",
+    "find": "You do not begin with"
+   }
+  },
+  {
+   "id": "basmala-shafii",
+   "prompt": "Why must the basmala be recited in every rak'a, according to al-Nawawi's Shafi'i Minhaj?",
+   "options": [
+    "It is part of the Fatiha, which is required",
+    "It is part of the opening takbir, which is required",
+    "It is a supplication, and supplication is required",
+    "It replaces the Fatiha for someone who arrives late"
+   ],
+   "answers": [
+    "It is part of the Fatiha, which is required"
+   ],
+   "explain": "Al-Nawawi says the Fatiha is required in every rak'a, with an exception for the latecomer, and that the basmala is part of it. The Ja'fari manual also calls it a verse of the Fatiha.",
+   "ref": {
+    "block": 14,
+    "who": "shafii",
+    "find": "the basmala is part of it"
+   }
+  },
+  {
+   "id": "amin-loud",
+   "prompt": "When the imam recites aloud, how is amin said according to al-Hidaya (Hanafi) and Ibn Qudama (Hanbali)?",
+   "options": [
+    "Al-Hidaya: aloud. Ibn Qudama: quietly.",
+    "Al-Hidaya: quietly. Ibn Qudama: aloud.",
+    "Both of them: aloud.",
+    "Both of them: quietly."
+   ],
+   "answers": [
+    "Al-Hidaya: quietly. Ibn Qudama: aloud."
+   ],
+   "explain": "Al-Hidaya argues that amin is a supplication, and supplication is by nature quiet. Ibn Qudama cites Wa'il ibn Hujr, who reported that the Prophet raised his voice with it.",
+   "ref": {
+    "block": 16,
+    "who": "hanbali",
+    "find": "aloud in the prayers where the recitation is aloud"
+   }
+  },
+  {
+   "id": "amin-jafari",
+   "prompt": "What is the first view that the Ja'fari manual Shara'i' al-Islam gives on saying amin at the end of the Fatiha?",
+   "options": [
+    "It is sunna, said quietly",
+    "It is sunna, said aloud",
+    "It is said only by the imam",
+    "It is not allowed"
+   ],
+   "answers": [
+    "It is not allowed"
+   ],
+   "explain": "Al-Hilli says it is not allowed, and adds that \"it has been said\" that it is only disliked. The four Sunni manuals all have amin, and differ on who says it and how loudly.",
+   "ref": {
+    "block": 16,
+    "who": "jafari",
+    "find": "saying amin at the end of the Fatiha is not allowed"
+   }
+  },
+  {
+   "id": "raising-hands",
+   "prompt": "Al-Hidaya (Hanafi) says the hands are not raised at the bowing. What does it cite?",
+   "options": [
+    "A verse telling the worshipper to keep still",
+    "A report that raising the hands was only for teaching",
+    "A report that Anas never saw the hands raised",
+    "A report that hands are raised only in seven places"
+   ],
+   "answers": [
+    "A report that hands are raised only in seven places"
+   ],
+   "explain": "The seven places include the opening takbir but not the bowing. The Shafi'i, Hanbali and Ja'fari manuals quoted in the lesson do raise the hands when bowing.",
+   "ref": {
+    "block": 17,
+    "who": "hanafi",
+    "find": "Hands are raised only in seven places"
+   }
+  },
+  {
+   "id": "forehead-jafari",
+   "prompt": "There is no necessity. What may the forehead rest on, according to the Ja'fari manual Shara'i' al-Islam? Pick all that apply.",
+   "options": [
+    "Paper",
+    "Bread",
+    "Wool",
+    "Gold",
+    "Earth"
+   ],
+   "answers": [
+    "Paper",
+    "Earth"
+   ],
+   "explain": "Al-Hilli allows earth, what grows from it and is not usually eaten, and paper. Wool is not earth, gold is a mineral, and bread is food.",
+   "ref": {
+    "block": 18,
+    "who": "jafari",
+    "find": "Prostrating on paper is allowed"
+   }
+  }
+ ],
+ "fiqh.zakat.1": [
+  {
+   "id": "conditions",
+   "prompt": "Which of these conditions does the Hanafi manual al-Hidaya name for owing zakat? Pick all that apply.",
+   "options": [
+    "Being a man",
+    "Owning a nisab in full",
+    "Being a sane adult",
+    "A year passing over the wealth",
+    "Earning a profit from the wealth"
+   ],
+   "answers": [
+    "Owning a nisab in full",
+    "Being a sane adult",
+    "A year passing over the wealth"
+   ],
+   "explain": "Al-Hidaya says zakat is obligatory on a free, sane, adult Muslim who fully owns a nisab over which a year has passed. It does not name being a man or making a profit.",
+   "ref": {
+    "block": 0,
+    "find": "Zakat is obligatory on a free, sane, adult Muslim"
+   }
+  },
+  {
+   "id": "nisab",
+   "prompt": "What does the word \"nisab\" mean?",
+   "options": [
+    "The minimum amount on which zakat is due",
+    "The person who is responsible for paying zakat",
+    "The share of the wealth that is paid as zakat",
+    "The full year of ownership before zakat is due"
+   ],
+   "answers": [
+    "The minimum amount on which zakat is due"
+   ],
+   "explain": "Below the nisab no zakat is due. For silver the manuals set it at 200 dirhams. The full year of ownership is called the hawl."
+  },
+  {
+   "id": "no-year",
+   "prompt": "The Hanbali 'Umda says zakat is due only after a full year. Which of these does it except from this?",
+   "options": [
+    "What comes out of the earth",
+    "Gold",
+    "Silver",
+    "Trade goods"
+   ],
+   "answers": [
+    "What comes out of the earth"
+   ],
+   "explain": "The 'Umda excepts what comes out of the earth, such as crops. It also says that offspring and profit follow the year of what they grew from.",
+   "ref": {
+    "block": 0,
+    "find": "except for what comes out of the earth"
+   }
+  },
+  {
+   "id": "hanafi-child",
+   "prompt": "Why does al-Hidaya (Hanafi) say that a child owes no zakat?",
+   "options": [
+    "Zakat is a family duty, and it falls on the child's father",
+    "Zakat is worship, which needs choice, and a child lacks it",
+    "Zakat is a tax on trade, and a child's wealth is not traded",
+    "Zakat is a charge on land, and a child cannot own land"
+   ],
+   "answers": [
+    "Zakat is worship, which needs choice, and a child lacks it"
+   ],
+   "explain": "Al-Hidaya calls zakat an act of worship that can only be performed by choice, and says a child or an insane person has no choice because they lack reason. It reports that al-Shafi'i sees zakat as a financial charge instead.",
+   "ref": {
+    "block": 6,
+    "who": "hanafi",
+    "find": "it can only be performed by choice"
+   }
+  },
+  {
+   "id": "hanbali-child",
+   "prompt": "Which argument does Ibn Qudama (Hanbali) give for taking zakat from a child's wealth?",
+   "options": [
+    "Zakat is the guardian's own debt, not the child's",
+    "Zakat is worship, and children's worship is required",
+    "Zakat is owed on every kind of wealth without exception",
+    "Zakat is a sharing of wealth, and children can owe that"
+   ],
+   "answers": [
+    "Zakat is a sharing of wealth, and children can owe that"
+   ],
+   "explain": "He points out that children already owe other payments, such as maintenance to a relative. He also cites a hadith about trading with the wealth of orphans, and notes that its chain has been criticised.",
+   "ref": {
+    "block": 6,
+    "who": "hanbali",
+    "find": "zakat is owed as a sharing of wealth"
+   }
+  },
+  {
+   "id": "child-gold",
+   "prompt": "Which schools' manuals say that zakat is due on a child's gold and silver? Pick all that apply.",
+   "options": [
+    "Hanbali",
+    "Ja'fari",
+    "Shafi'i",
+    "Hanafi",
+    "Maliki"
+   ],
+   "answers": [
+    "Hanbali",
+    "Shafi'i",
+    "Maliki"
+   ],
+   "explain": "Khalil (Maliki), al-Nawawi (Shafi'i) and Ibn Qudama (Hanbali) all make it due. Al-Hidaya (Hanafi) says a child owes none, and the Ja'fari manual makes adulthood a condition for gold and silver.",
+   "ref": {
+    "block": 6,
+    "who": "maliki",
+    "find": "even if [the owner is] a child"
+   }
+  },
+  {
+   "id": "rate",
+   "prompt": "Someone owns 200 dirhams of silver for a full year. How much zakat is due, according to all five manuals?",
+   "options": [
+    "10 dirhams, half of a tenth",
+    "20 dirhams, a full tenth",
+    "5 dirhams, a quarter of a tenth",
+    "40 dirhams, a full fifth"
+   ],
+   "answers": [
+    "5 dirhams, a quarter of a tenth"
+   ],
+   "explain": "The rate on gold and silver is a quarter of a tenth, which is one fortieth. One fortieth of 200 is 5.",
+   "ref": {
+    "block": 8,
+    "find": "five dirhams are due on it"
+   }
+  },
+  {
+   "id": "gold",
+   "prompt": "What nisab for gold do all five manuals give as their own position?",
+   "options": [
+    "40 mithqals",
+    "5 mithqals",
+    "20 mithqals",
+    "200 mithqals"
+   ],
+   "answers": [
+    "20 mithqals"
+   ],
+   "explain": "Half a mithqal is due on 20. The Ja'fari manual also records a minority view of forty dinars, but calls the first view better known. The figure 200 belongs to silver, in dirhams.",
+   "ref": {
+    "block": 8,
+    "find": "less than twenty mithqals of gold"
+   }
+  },
+  {
+   "id": "above-nisab",
+   "prompt": "Someone owns a little more than 200 dirhams of silver. What do Abu Hanifa and his two students say about the extra?",
+   "options": [
+    "Abu Hanifa: nothing, however large it is. The students: in proportion.",
+    "Abu Hanifa: nothing until it reaches 40 more. The students: in proportion.",
+    "Abu Hanifa: in proportion. The students: nothing until it reaches 40 more.",
+    "Abu Hanifa: in proportion. The students: nothing, however large it is."
+   ],
+   "answers": [
+    "Abu Hanifa: nothing until it reaches 40 more. The students: in proportion."
+   ],
+   "explain": "Al-Hidaya reports this split inside the Hanafi school. Abu Hanifa counts in steps of forty dirhams, while Abu Yusuf and Muhammad count every extra amount in proportion.",
+   "ref": {
+    "block": 10,
+    "find": "Nothing is due on the excess until it reaches forty dirhams"
+   }
+  },
+  {
+   "id": "trade-goods",
+   "prompt": "How do the Hanbali 'Umda and the Ja'fari Shara'i' al-Islam treat zakat on trade goods?",
+   "options": [
+    "'Umda: obligatory. Shara'i': recommended, on its sounder view.",
+    "'Umda: recommended. Shara'i': obligatory, on its sounder view.",
+    "'Umda and Shara'i': both recommended, with no other view.",
+    "'Umda and Shara'i': both obligatory, with no other view."
+   ],
+   "answers": [
+    "'Umda: obligatory. Shara'i': recommended, on its sounder view."
+   ],
+   "explain": "The 'Umda counts trade goods among the four kinds of wealth on which zakat is due. The Shara'i' records two views and calls recommendation the sounder.",
+   "ref": {
+    "block": 11,
+    "find": "on trade goods there are two views"
+   }
+  }
+ ],
+ "fiqh.hajj.1": [
+  {
+   "id": "missed-duty",
+   "prompt": "What happens if a pilgrim leaves out a duty (wajib) of hajj, according to the Hanbali 'Umda?",
+   "options": [
+    "He owes nothing at all for leaving it out",
+    "He makes up for it with a blood sacrifice",
+    "He must appoint someone to do it for him",
+    "His hajj is void and he must repeat it"
+   ],
+   "answers": [
+    "He makes up for it with a blood sacrifice"
+   ],
+   "explain": "The 'Umda ranks the acts. A missing pillar must be done, a missing duty is made up with a sacrifice, and a missing sunna costs nothing.",
+   "ref": {
+    "block": 0,
+    "find": "makes up for it with a blood sacrifice"
+   }
+  },
+  {
+   "id": "rukn",
+   "prompt": "What is a pillar (rukn) of hajj?",
+   "options": [
+    "An act without which the rite is not complete",
+    "An act that costs the pilgrim nothing if missed",
+    "An act that a sacrifice makes up for if missed",
+    "An act that is finished before entering ihram"
+   ],
+   "answers": [
+    "An act without which the rite is not complete"
+   ],
+   "explain": "The 'Umda says that whoever omits a pillar has not completed his rite until he does it. A sacrifice makes up for a duty, not for a pillar.",
+   "ref": {
+    "block": 0,
+    "find": "Whoever omits a pillar"
+   }
+  },
+  {
+   "id": "missed-arafa",
+   "prompt": "By dawn on the Day of Sacrifice a pilgrim has not stood at 'Arafa. What does the Hanbali 'Umda say?",
+   "options": [
+    "He stands at Muzdalifa instead and his hajj stands",
+    "He sacrifices an animal and his hajj stands",
+    "He appoints someone to stand at 'Arafa for him",
+    "He has missed the hajj and must make it up later"
+   ],
+   "answers": [
+    "He has missed the hajj and must make it up later"
+   ],
+   "explain": "In the 'Umda standing at 'Arafa is a pillar. The pilgrim leaves ihram by a tawaf and a sa'y, and must make the hajj up later.",
+   "ref": {
+    "block": 0,
+    "find": "Whoever has not stood at 'Arafa by dawn"
+   }
+  },
+  {
+   "id": "nawawi-five",
+   "prompt": "Which of these does al-Nawawi (Shafi'i) count among the pillars of hajj? Pick all that apply.",
+   "options": [
+    "The night at Muzdalifa",
+    "Ihram",
+    "The stoning at Mina",
+    "The sa'y",
+    "Standing at 'Arafa"
+   ],
+   "answers": [
+    "Ihram",
+    "The sa'y",
+    "Standing at 'Arafa"
+   ],
+   "explain": "Al-Nawawi counts five pillars: ihram, standing at 'Arafa, tawaf, sa'y, and shaving the head if it counts as a rite. The night at Muzdalifa and the stoning are not in his list.",
+   "ref": {
+    "block": 4,
+    "find": "The pillars of hajj are five"
+   }
+  },
+  {
+   "id": "no-blame",
+   "prompt": "Al-Hidaya (Hanafi) argues that the sa'y is not a pillar. Which verse does it rely on?",
+   "options": [
+    "\"Remember God at al-Mash'ar al-Haram\"",
+    "\"And let them circle the Ancient House\"",
+    "\"There is no blame on him if he goes between them\"",
+    "\"Take your adornment at every place of prayer\""
+   ],
+   "answers": [
+    "\"There is no blame on him if he goes between them\""
+   ],
+   "explain": "Al-Hidaya says such wording is used for what is permitted. It adds that pillar status needs decisive proof, so for it the sa'y is a duty (wajib) and not a pillar.",
+   "ref": {
+    "block": 7,
+    "who": "hanafi",
+    "find": "there is no blame on him if he goes between them"
+   }
+  },
+  {
+   "id": "say-pillar",
+   "prompt": "Which of these manuals call the sa'y a pillar of hajj? Pick all that apply.",
+   "options": [
+    "Al-Nawawi's Minhaj (Shafi'i)",
+    "Al-Hidaya (Hanafi)",
+    "Zad al-Mustaqni' (later Hanbali)",
+    "Shara'i' al-Islam (Ja'fari)",
+    "Ibn Qudama's 'Umda (Hanbali)"
+   ],
+   "answers": [
+    "Al-Nawawi's Minhaj (Shafi'i)",
+    "Zad al-Mustaqni' (later Hanbali)",
+    "Shara'i' al-Islam (Ja'fari)"
+   ],
+   "explain": "Al-Hidaya calls it a duty and not a pillar. The 'Umda lists it among the duties, so the two Hanbali manuals differ.",
+   "ref": {
+    "block": 7,
+    "who": "jafari",
+    "find": "Sa'y is a pillar"
+   }
+  },
+  {
+   "id": "hanbali-layers",
+   "prompt": "How many pillars of hajj do the two Hanbali manuals name?",
+   "options": [
+    "The 'Umda: five. Zad al-Mustaqni': four.",
+    "The 'Umda: four. Zad al-Mustaqni': two.",
+    "The 'Umda: two. Zad al-Mustaqni': four.",
+    "The 'Umda: two. Zad al-Mustaqni': five."
+   ],
+   "answers": [
+    "The 'Umda: two. Zad al-Mustaqni': four."
+   ],
+   "explain": "The 'Umda names standing at 'Arafa and the tawaf of visiting. The later Zad al-Mustaqni' adds ihram and the sa'y. In al-Kafi, Ibn Qudama reports two views from Ahmad on those two.",
+   "ref": {
+    "block": 8,
+    "find": "The pillars of hajj are: ihram"
+   }
+  },
+  {
+   "id": "muzdalifa-hanafi",
+   "prompt": "How does al-Hidaya (Hanafi) argue that the standing at Muzdalifa is not a pillar?",
+   "options": [
+    "The Prophet spent that night at Mina with his family",
+    "The Prophet sent the weak of his family ahead by night",
+    "The Companions agreed that it was only a sunna",
+    "The Quran does not mention any stop after 'Arafa"
+   ],
+   "answers": [
+    "The Prophet sent the weak of his family ahead by night"
+   ],
+   "explain": "Al-Hidaya says the Prophet would not have done that if the standing were a pillar. It counts it as a duty, so missing it without an excuse costs a blood sacrifice.",
+   "ref": {
+    "block": 10,
+    "who": "hanafi",
+    "find": "sent the weak members of his family ahead"
+   }
+  },
+  {
+   "id": "muzdalifa-jafari",
+   "prompt": "A pilgrim deliberately misses the standing at Muzdalifa. What follows, according to the Ja'fari manual Shara'i' al-Islam?",
+   "options": [
+    "He must fast instead",
+    "He owes a blood sacrifice",
+    "His hajj is void",
+    "He owes nothing"
+   ],
+   "answers": [
+    "His hajj is void"
+   ],
+   "explain": "Al-Hilli says missing it on purpose voids the hajj. Missing it by forgetting does not, if the pilgrim stood at 'Arafa. For al-Hidaya and the 'Umda a missed duty costs a sacrifice.",
+   "ref": {
+    "block": 10,
+    "who": "jafari",
+    "find": "Whoever deliberately does not stand at al-Mash'ar"
+   }
+  },
+  {
+   "id": "reported-shafii",
+   "prompt": "Al-Hidaya reports that al-Shafi'i made the standing at Muzdalifa a pillar. What does al-Nawawi's Shafi'i Minhaj do?",
+   "options": [
+    "It says that missing Muzdalifa voids the hajj",
+    "It leaves Muzdalifa out of its five pillars",
+    "It counts Muzdalifa as one of its five pillars",
+    "It lets Muzdalifa replace a missed 'Arafa"
+   ],
+   "answers": [
+    "It leaves Muzdalifa out of its five pillars"
+   ],
+   "explain": "The Minhaj does not list it, and speaks of a sacrifice for someone absent in the second half of the night.",
+   "ref": {
+    "block": 11,
+    "find": "The pillars of hajj are five"
+   }
+  }
+ ],
+ "fiqh.dress.1": [
+  {
+   "id": "awra",
+   "prompt": "What does the word \"awra\" mean?",
+   "options": [
+    "The clothing that is required for prayer",
+    "A person who is not a close relative",
+    "The head-covering that is worn in prayer",
+    "The part of the body that must be covered"
+   ],
+   "answers": [
+    "The part of the body that must be covered"
+   ],
+   "explain": "The 'Umda makes covering the awra a condition of prayer. The head-covering is called khimar.",
+   "ref": {
+    "block": 3,
+    "find": "covering the awra with what does not show the skin"
+   }
+  },
+  {
+   "id": "man",
+   "prompt": "What is a man's awra, according to al-Nawawi (Shafi'i)?",
+   "options": [
+    "What is between the navel and the knee",
+    "What is between the shoulders and the knee",
+    "Everything except the face and the hands",
+    "What is between the chest and the ankle"
+   ],
+   "answers": [
+    "What is between the navel and the knee"
+   ],
+   "explain": "The four Sunni manuals agree on this line, though Ibn Qudama also records a report from Ahmad that it is only the private parts. Everything except the face and the hands is al-Nawawi's rule for a free woman.",
+   "ref": {
+    "block": 3,
+    "find": "and so is a slave woman"
+   }
+  },
+  {
+   "id": "knee",
+   "prompt": "How does al-Hidaya (Hanafi) treat the navel and the knee of a man?",
+   "options": [
+    "The navel is part of the awra, the knee is not",
+    "Neither the navel nor the knee is part of the awra",
+    "Both the navel and the knee are part of the awra",
+    "The knee is part of the awra, the navel is not"
+   ],
+   "answers": [
+    "The knee is part of the awra, the navel is not"
+   ],
+   "explain": "Al-Hidaya cites a report that the awra runs from below the navel until it passes the knee. It says that al-Shafi'i disagrees on both points.",
+   "ref": {
+    "block": 3,
+    "find": "the knee is part of the awra, against him too"
+   }
+  },
+  {
+   "id": "hanbali-hands",
+   "prompt": "Two Hanbali manuals describe a free woman's awra in prayer. What do they say about her hands?",
+   "options": [
+    "The 'Umda: awra. Zad al-Mustaqni': not awra.",
+    "The 'Umda and Zad al-Mustaqni': both not awra.",
+    "The 'Umda and Zad al-Mustaqni': both awra.",
+    "The 'Umda: not awra. Zad al-Mustaqni': awra."
+   ],
+   "answers": [
+    "The 'Umda: not awra. Zad al-Mustaqni': awra."
+   ],
+   "explain": "The 'Umda excepts the face and the hands, while Zad al-Mustaqni' excepts only the face. In al-Kafi, Ibn Qudama records two reports from Ahmad on the hands.",
+   "ref": {
+    "block": 4,
+    "who": "hanbali",
+    "find": "All of a free woman is awra except her face"
+   }
+  },
+  {
+   "id": "khimar",
+   "prompt": "Which two garments must a free woman pray in, according to the Ja'fari manual Shara'i' al-Islam?",
+   "options": [
+    "A cloak and a face veil",
+    "A cloak and a waist wrap",
+    "A shift and a face veil",
+    "A shift and a head-covering"
+   ],
+   "answers": [
+    "A shift and a head-covering"
+   ],
+   "explain": "Al-Hilli names a shift and a khimar, which is a head-covering. They cover her whole body except the face, the hands and the tops of the feet, with hesitation about the feet.",
+   "ref": {
+    "block": 4,
+    "who": "jafari",
+    "find": "a shift and a head-covering"
+   }
+  },
+  {
+   "id": "slave-woman",
+   "prompt": "What awra does the Hanbali 'Umda set for a slave woman?",
+   "options": [
+    "Everything except the face, the hands and the feet",
+    "The same as a man's, from the navel to the knee",
+    "Everything except the head, the neck and the arms",
+    "The same as a free woman's, all but face and hands"
+   ],
+   "answers": [
+    "The same as a man's, from the navel to the knee"
+   ],
+   "explain": "The manuals were written for a society with slavery and set a different rule for a slave woman. Al-Nawawi, on the soundest view, and Khalil also give her a man's awra.",
+   "ref": {
+    "block": 7,
+    "find": "The awra of a man and of a slave woman"
+   }
+  },
+  {
+   "id": "what-appears",
+   "prompt": "The verse Q 24:31 speaks of adornment \"except what appears of it\". How does al-Hidaya (Hanafi) read \"what appears\"?",
+   "options": [
+    "As the face and the hand, where kohl and rings are worn",
+    "As the hair and the neck, where jewellery is worn",
+    "As whatever the wind uncovers without her intending it",
+    "As the outer clothes, which cannot be hidden from view"
+   ],
+   "answers": [
+    "As the face and the hand, where kohl and rings are worn"
+   ],
+   "explain": "Al-Hidaya cites 'Ali and Ibn 'Abbas, who said it is the kohl and the ring. It takes this to mean the places where they are worn, and adds that a woman needs to deal with men.",
+   "ref": {
+    "block": 10,
+    "who": "hanafi",
+    "find": "what appears of it is the kohl and the ring"
+   }
+  },
+  {
+   "id": "two-questions",
+   "prompt": "What does al-Nawawi (Shafi'i) say about a free woman's face?",
+   "options": [
+    "It is not awra in prayer, but an unrelated man may not look without need",
+    "It is not awra in prayer, so an unrelated man may look when he feels no desire",
+    "It is awra in prayer, but an unrelated man may look when he feels no desire",
+    "It is awra in prayer, and an unrelated man may not look at it without need"
+   ],
+   "answers": [
+    "It is not awra in prayer, but an unrelated man may not look without need"
+   ],
+   "explain": "\"Is it awra?\" and \"may a man look at it?\" are two questions. Al-Nawawi excepts the face in prayer, yet on the correct view forbids looking even when the man is safe from temptation.",
+   "ref": {
+    "block": 11,
+    "find": "nor, on the correct view, when he is safe from it"
+   }
+  },
+  {
+   "id": "need",
+   "prompt": "For which purposes does al-Nawawi (Shafi'i) permit a man to look at an unrelated woman, as far as the need goes? Pick all that apply.",
+   "options": [
+    "Business dealings",
+    "Teaching",
+    "Simply being safe from temptation",
+    "Giving testimony"
+   ],
+   "answers": [
+    "Business dealings",
+    "Teaching",
+    "Giving testimony"
+   ],
+   "explain": "Al-Nawawi permits looking for business, testimony, teaching and the like. Being safe from temptation is not enough, on what he calls the correct view.",
+   "ref": {
+    "block": 10,
+    "who": "shafii",
+    "find": "looking is permitted for business dealings"
+   }
+  },
+  {
+   "id": "one-look",
+   "prompt": "Without necessity, may a man look at an unrelated woman's face and hands, according to the Ja'fari manual Shara'i' al-Islam?",
+   "options": [
+    "As often as he likes, if he feels no desire",
+    "Never, not even once, whatever his reason",
+    "Only if he has first asked her permission",
+    "Once, though it is disliked, and not again"
+   ],
+   "answers": [
+    "Once, though it is disliked, and not again"
+   ],
+   "explain": "Al-Hilli allows a single look with dislike. A man who means to marry the woman may look repeatedly.",
+   "ref": {
+    "block": 10,
+    "who": "jafari",
+    "find": "He may look at her face and hands once"
+   }
+  }
+ ],
+ "fiqh.music.1": [
+  {
+   "id": "hidaya",
+   "prompt": "What does al-Hidaya (Hanafi) conclude about instruments of amusement?",
+   "options": [
+    "All of them are forbidden, even singing to the beat of a stick",
+    "All of them are permitted, unless they accompany drinking wine",
+    "Wind instruments are forbidden, but stringed ones are permitted",
+    "All of them are disliked, but listening at a feast is permitted"
+   ],
+   "answers": [
+    "All of them are forbidden, even singing to the beat of a stick"
+   ],
+   "explain": "Al-Hidaya also points to Abu Hanifa's words \"I was tried\", and says that one is tried only by what is forbidden.",
+   "ref": {
+    "block": 4,
+    "who": "hanafi",
+    "find": "even singing to the beat of a stick"
+   }
+  },
+  {
+   "id": "daff",
+   "prompt": "Which instrument does Ibn Abi Zayd (Maliki) except from the ban when it is played at a wedding?",
+   "options": [
+    "The lute",
+    "The pipe",
+    "The cymbals",
+    "The frame drum"
+   ],
+   "answers": [
+    "The frame drum"
+   ],
+   "explain": "His Risala excepts the frame drum (daff) at a wedding and says there is disagreement about the large drum. It names the pipe and the lute among the instruments to stay away from.",
+   "ref": {
+    "block": 4,
+    "who": "maliki",
+    "find": "except the frame drum (daff) at a wedding"
+   }
+  },
+  {
+   "id": "reed-flute",
+   "prompt": "The base text of the Shafi'i Minhaj says the reed flute is not forbidden. What does al-Nawawi add?",
+   "options": [
+    "It is allowed at weddings and circumcisions only",
+    "The soundest view is that it is only disliked",
+    "The soundest view is that it is forbidden",
+    "All scholars agree that it is not forbidden"
+   ],
+   "answers": [
+    "The soundest view is that it is forbidden"
+   ],
+   "explain": "Al-Nawawi corrects the base text in his own voice. Ibn Taymiyya also mentions that some later Shafi'is gave two views on this flute.",
+   "ref": {
+    "block": 4,
+    "who": "shafii",
+    "find": "the soundest view is that it is forbidden"
+   }
+  },
+  {
+   "id": "shafii-singing",
+   "prompt": "How does al-Nawawi's Minhaj (Shafi'i) rule on singing without an instrument?",
+   "options": [
+    "It is permitted without dislike",
+    "It is recommended",
+    "It is disliked",
+    "It is forbidden"
+   ],
+   "answers": [
+    "It is disliked"
+   ],
+   "explain": "The Minhaj calls both the singing and listening to it disliked. Camel-driving chants are permitted. Al-Hidaya and the Risala are stricter about singing.",
+   "ref": {
+    "block": 5,
+    "who": "shafii",
+    "find": "Singing without an instrument, and listening to it, is disliked"
+   }
+  },
+  {
+   "id": "singing-forbidden",
+   "prompt": "Which of these books do not allow singing, or listening to it, even without instruments? Pick all that apply.",
+   "options": [
+    "Shara'i' al-Islam (Ja'fari)",
+    "The Risala of Ibn Abi Zayd (Maliki)",
+    "Al-Hidaya (Hanafi)",
+    "Al-Muhalla of Ibn Hazm (Zahiri)",
+    "The Minhaj of al-Nawawi (Shafi'i)"
+   ],
+   "answers": [
+    "Shara'i' al-Islam (Ja'fari)",
+    "The Risala of Ibn Abi Zayd (Maliki)",
+    "Al-Hidaya (Hanafi)"
+   ],
+   "explain": "The Minhaj calls it disliked, not forbidden. For Ibn Hazm it depends on the intention of the listener.",
+   "ref": {
+    "block": 5,
+    "who": "jafari",
+    "find": "what is forbidden in itself, such as making three-dimensional images, and singing"
+   }
+  },
+  {
+   "id": "hanbali-split",
+   "prompt": "Ahmad ibn Hanbal said he did not like singing. How did his followers rule on it, according to Ibn Qudama?",
+   "options": [
+    "Some recommended it, others permitted it with dislike",
+    "They all forbade it, and none recorded another view",
+    "Some forbade it, others permitted it with dislike",
+    "They all permitted it, and none recorded any dislike"
+   ],
+   "answers": [
+    "Some forbade it, others permitted it with dislike"
+   ],
+   "explain": "Ibn Qudama names Abu Bakr, al-Khallal and al-Qadi Abu Ya'la among those who held it permitted but disliked. Others held it forbidden.",
+   "ref": {
+    "block": 5,
+    "who": "hanbali",
+    "find": "Our colleagues disagreed about it"
+   }
+  },
+  {
+   "id": "intention",
+   "prompt": "What does the ruling on listening to singing depend on, according to Ibn Hazm (Zahiri)?",
+   "options": [
+    "The listener's intention",
+    "The singer's reputation",
+    "The kind of occasion",
+    "The language of the song"
+   ],
+   "answers": [
+    "The listener's intention"
+   ],
+   "explain": "Ibn Hazm calls it sin if meant as a help to disobedience, and good if meant as refreshment for doing good. With neither intention he calls it idle play that is pardoned.",
+   "ref": {
+    "block": 5,
+    "who": "zahiri",
+    "find": "Whoever intends neither obedience nor disobedience"
+   }
+  },
+  {
+   "id": "muallaq",
+   "prompt": "What is a \"mu'allaq\" (suspended) report?",
+   "options": [
+    "One whose chain includes a narrator known to lie",
+    "One whose chain is left out at the compiler's end",
+    "One whose text contradicts another sound report",
+    "One whose chain stops before it reaches the Prophet"
+   ],
+   "answers": [
+    "One whose chain is left out at the compiler's end"
+   ],
+   "explain": "Al-Bukhari writes \"Hisham ibn 'Ammar said\" and not \"Hisham ibn 'Ammar told us\". That is why the main hadith on instruments is called suspended."
+  },
+  {
+   "id": "ibn-hazm-chain",
+   "prompt": "Ibn Hazm rejects the main hadith on instruments. What does he say would make him act on such a report?",
+   "options": [
+    "A second report through the same broken chain",
+    "A verse of the Quran with the same words",
+    "A connected chain of reliable narrators",
+    "A consensus of the four Sunni schools"
+   ],
+   "answers": [
+    "A connected chain of reliable narrators"
+   ],
+   "explain": "Ibn Hazm calls the report disconnected and says nothing on the subject is sound. He swears he would not hesitate if even one report had a connected chain of reliable narrators.",
+   "ref": {
+    "block": 10,
+    "find": "we would not hesitate to act on it"
+   }
+  },
+  {
+   "id": "ibn-al-salah",
+   "prompt": "How does Ibn al-Salah answer Ibn Hazm about the main hadith on instruments?",
+   "options": [
+    "The chain is broken, but a verse gives the same ruling",
+    "The chain is connected, but the hadith is not about music",
+    "The hadith is weak, but the consensus of scholars replaces it",
+    "The hadith is sound, and its chain is known to be connected"
+   ],
+   "answers": [
+    "The hadith is sound, and its chain is known to be connected"
+   ],
+   "explain": "Ibn Hajar quotes him and adds that a connected version in the work of another master removes the difficulty. He then cites such chains.",
+   "ref": {
+    "block": 11,
+    "find": "the hadith is sound (sahih), known to be connected"
+   }
+  }
+ ],
+ "usul-al-fiqh.sources.1": [
+  {
+   "id": "shafii-four",
+   "prompt": "What are the four bases of knowledge that al-Shafi'i lists in al-Risala?",
+   "options": [
+    "The Book, the Sunna, consensus and reason",
+    "The Book, the Sunna, consensus and analogy",
+    "The Book, the Sunna, reason and custom",
+    "The Book, the Sunna, analogy and opinion"
+   ],
+   "answers": [
+    "The Book, the Sunna, consensus and analogy"
+   ],
+   "explain": "Al-Shafi'i says no one may call a thing lawful or forbidden except on the basis of knowledge, and names these four. Reason is on the Twelver al-Hilli's list instead.",
+   "ref": {
+    "block": 5,
+    "find": "the basis of knowledge is the report"
+   }
+  },
+  {
+   "id": "qiyas",
+   "prompt": "What is qiyas (analogy)?",
+   "options": [
+    "Agreement of the scholars of one age on a new case",
+    "Extending a ruling to a new case that shares its reason",
+    "Assuming that an earlier ruling simply continues",
+    "Preferring personal opinion where a text is unclear"
+   ],
+   "answers": [
+    "Extending a ruling to a new case that shares its reason"
+   ],
+   "explain": "Al-Shafi'i ties analogy to the texts. He says it is sought in agreement with a prior report from the Book or the Sunna."
+  },
+  {
+   "id": "ijma",
+   "prompt": "How does al-Shawkani define consensus (ijma')?",
+   "options": [
+    "The Companions agreeing during the Prophet's life",
+    "The mujtahids of the community agreeing in every age",
+    "The mujtahids of the community agreeing in any one age",
+    "All the Muslims of Medina agreeing in any one age"
+   ],
+   "answers": [
+    "The mujtahids of the community agreeing in any one age"
+   ],
+   "explain": "Al-Shawkani speaks of the mujtahids of Muhammad's community, after his death, in any one age, on any matter.",
+   "ref": {
+    "block": 7,
+    "find": "the agreement of the mujtahids of the community"
+   }
+  },
+  {
+   "id": "hilli-list",
+   "prompt": "Besides the Book and the Sunna, what do rulings rest on according to the Twelver al-Muhaqqiq al-Hilli? Pick all that apply.",
+   "options": [
+    "Consensus",
+    "Analogy",
+    "Presumption of continuity",
+    "Personal opinion",
+    "The proof of reason"
+   ],
+   "answers": [
+    "Consensus",
+    "Presumption of continuity",
+    "The proof of reason"
+   ],
+   "explain": "Al-Hilli counts five in all: the Book, the Sunna, consensus, the proof of reason, and presumption of continuity. Analogy is not on his list, and he rejects it as conjecture.",
+   "ref": {
+    "block": 9,
+    "find": "for us these are five"
+   }
+  },
+  {
+   "id": "imam-consensus",
+   "prompt": "Why does consensus count as a proof, according to the Twelver al-Muhaqqiq al-Hilli?",
+   "options": [
+    "Because it was first reached by the Companions",
+    "Because a large number of jurists agree on it",
+    "Because a verse promises it is free of error",
+    "Because the imam's view is included in it"
+   ],
+   "answers": [
+    "Because the imam's view is included in it"
+   ],
+   "explain": "For al-Hilli the imam is protected from error, and his view makes the proof. A hundred jurists without it prove nothing, and two with it do.",
+   "ref": {
+    "block": 10,
+    "find": "the one protected from error"
+   }
+  },
+  {
+   "id": "own-school",
+   "prompt": "What does al-Hilli warn against when people of his own Twelver school claim consensus?",
+   "options": [
+    "Relying on five or ten jurists while the views of the rest are unknown",
+    "Relying on older jurists while the living ones have not yet spoken",
+    "Relying on Sunni jurists while the Twelver jurists hold another view",
+    "Relying on the imam's view while most of the jurists disagree with it"
+   ],
+   "answers": [
+    "Relying on five or ten jurists while the views of the rest are unknown"
+   ],
+   "explain": "He applies his own test to his own school. Such a claim holds only if it is known for certain that the imam is among them.",
+   "ref": {
+    "block": 11,
+    "find": "the agreement of five or ten of our companions"
+   }
+  },
+  {
+   "id": "hilli-qiyas",
+   "prompt": "Why does the Twelver al-Muhaqqiq al-Hilli not rely on analogy?",
+   "options": [
+    "It always gives the same answer as reason does",
+    "It was unknown until long after the Companions",
+    "It may be used only by the imam's own students",
+    "Its result is uncertain, so it is only conjecture"
+   ],
+   "answers": [
+    "Its result is uncertain, so it is only conjecture"
+   ],
+   "explain": "He says that acting on conjecture is forbidden. He adds that a claimed agreement of the Companions on using analogy is not established, and that a number of them rejected it.",
+   "ref": {
+    "block": 12,
+    "find": "its result is not certain"
+   }
+  },
+  {
+   "id": "ibn-hazm",
+   "prompt": "On what ground does the Zahiri Ibn Hazm forbid analogy in religion?",
+   "options": [
+    "The founders of the schools never agreed on its rules",
+    "The Companions agreed to settle disputes by a majority",
+    "God commanded that disputes go back to his Book and Messenger",
+    "The imams taught that disputes go back to them alone"
+   ],
+   "answers": [
+    "God commanded that disputes go back to his Book and Messenger"
+   ],
+   "explain": "Ibn Hazm says that whoever turns to an analogy, a claimed reason or an opinion refers back to something God did not command. So some Sunnis rejected analogy too.",
+   "ref": {
+    "block": 14,
+    "find": "God's command to refer disputes back"
+   }
+  },
+  {
+   "id": "al-hadi",
+   "prompt": "When does the Zaydi imam al-Hadi accept an analogy?",
+   "options": [
+    "When it clearly agrees with the Book and the Sunna",
+    "When the Book and the Sunna are both against it",
+    "When the majority of jurists of the age accept it",
+    "When no Companion is known to have opposed it"
+   ],
+   "answers": [
+    "When it clearly agrees with the Book and the Sunna"
+   ],
+   "explain": "Al-Hadi says that an analogy which agrees with the Book is sound, and one which goes against it is void.",
+   "ref": {
+    "block": 15,
+    "find": "When an analogy agrees with the Book, it is sound"
+   }
+  },
+  {
+   "id": "who-rejects",
+   "prompt": "Which of these scholars reject analogy as a source of law? Pick all that apply.",
+   "options": [
+    "Al-Muhaqqiq al-Hilli (Twelver)",
+    "Ibn Hazm (Zahiri)",
+    "Al-Hadi (Zaydi)",
+    "Al-Shafi'i (founder of the Shafi'i school)"
+   ],
+   "answers": [
+    "Al-Muhaqqiq al-Hilli (Twelver)",
+    "Ibn Hazm (Zahiri)"
+   ],
+   "explain": "Al-Hilli calls its result conjecture, and Ibn Hazm refers disputes to the Quran and the Prophet only. Al-Shafi'i lists analogy fourth, and al-Hadi accepts it when the Book and the Sunna support it.",
+   "ref": {
+    "block": 16,
+    "who": "zahiri",
+    "find": "It is not permitted to use analogy or personal opinion"
+   }
+  }
+ ],
+ "usul-al-fiqh.sources.2": [
+  {
+   "id": "abu-hanifa",
+   "prompt": "Abu Hanifa is reported to describe his method. What did he turn to when he found nothing in the Book or the Sunna?",
+   "options": [
+    "The Companions' views, choosing among them",
+    "The practice of the people of Medina",
+    "The agreement of the scholars of his own day",
+    "Analogy, before looking at any other view"
+   ],
+   "answers": [
+    "The Companions' views, choosing among them"
+   ],
+   "explain": "In al-Khatib al-Baghdadi's report he picks from the Companions' views and does not go outside them. With later scholars such as al-Sha'bi he used his own reasoning as they used theirs.",
+   "ref": {
+    "block": 1,
+    "find": "I take the view of his Companions"
+   }
+  },
+  {
+   "id": "medina",
+   "prompt": "Which extra source of rulings sets Malik apart, according to Ibn Khaldun?",
+   "options": [
+    "The sayings of the Twelver imams",
+    "The practice of the people of Medina",
+    "The views of the judges of Iraq",
+    "The weak reports that others reject"
+   ],
+   "answers": [
+    "The practice of the people of Medina"
+   ],
+   "explain": "Ibn Khaldun, himself a Maliki, says that Malik alone added this source beyond the ones that others accept.",
+   "ref": {
+    "block": 3,
+    "find": "the practice of the people of Medina"
+   }
+  },
+  {
+   "id": "shafii-order",
+   "prompt": "In al-Risala, what does al-Shafi'i tell a jurist to use when he finds no sunna to explain the Book?",
+   "options": [
+    "The practice of Medina, and then analogy",
+    "His own preference, and then consensus",
+    "Analogy first, and then consensus",
+    "Consensus first, and then analogy"
+   ],
+   "answers": [
+    "Consensus first, and then analogy"
+   ],
+   "explain": "Al-Shafi'i gives the order step by step: Book, Sunna, consensus, analogy. Analogy comes last.",
+   "ref": {
+    "block": 5,
+    "find": "by the consensus of the Muslims"
+   }
+  },
+  {
+   "id": "ahmad-texts",
+   "prompt": "What did Ahmad ibn Hanbal do when he found a text on a question, according to Ibn al-Qayyim?",
+   "options": [
+    "He followed it, whoever went against it",
+    "He weighed it against the practice of Medina",
+    "He followed it only if analogy agreed with it",
+    "He followed it only if the Companions had agreed"
+   ],
+   "answers": [
+    "He followed it, whoever went against it"
+   ],
+   "explain": "The texts are the first of the five principles that Ibn al-Qayyim lists for Ahmad's fatwas. Analogy is the fifth.",
+   "ref": {
+    "block": 6,
+    "find": "The first: the texts"
+   }
+  },
+  {
+   "id": "ahmad-companions",
+   "prompt": "The Companions disagreed on a question. What did Ahmad ibn Hanbal do, according to Ibn al-Qayyim?",
+   "options": [
+    "He took the view held by the largest number",
+    "He chose the view closest to the Book and the Sunna",
+    "He left all their views and turned to analogy",
+    "He took the view of the people of Medina"
+   ],
+   "answers": [
+    "He chose the view closest to the Book and the Sunna"
+   ],
+   "explain": "This is Ahmad's third principle in Ibn al-Qayyim's list. He stayed within the Companions' views and did not go outside them.",
+   "ref": {
+    "block": 6,
+    "find": "when the Companions disagreed"
+   }
+  },
+  {
+   "id": "ahmad-analogy",
+   "prompt": "When did Ahmad ibn Hanbal use analogy, according to Ibn al-Qayyim?",
+   "options": [
+    "Out of necessity, when he had no text, Companion view or weak report",
+    "Before the views of the Companions, whenever those views differed",
+    "Regularly, whenever a report on the question was weak or mursal",
+    "Never, since he held that analogy was forbidden in religion"
+   ],
+   "answers": [
+    "Out of necessity, when he had no text, Companion view or weak report"
+   ],
+   "explain": "Analogy is the fifth and last principle. A mursal or weak report came ahead of it, if nothing else on the subject ruled the report out.",
+   "ref": {
+    "block": 6,
+    "find": "he turned to the fifth principle, analogy"
+   }
+  },
+  {
+   "id": "weak",
+   "prompt": "What did Ahmad mean by a \"weak\" hadith that he put ahead of analogy, according to Ibn al-Qayyim?",
+   "options": [
+    "A hadith with a suspect narrator",
+    "A hadith that is known to be false",
+    "A denounced (munkar) hadith",
+    "One of the kinds of good (hasan) hadith"
+   ],
+   "answers": [
+    "One of the kinds of good (hasan) hadith"
+   ],
+   "explain": "Ibn al-Qayyim says Ahmad did not mean the false, the denounced, or a report with a suspect narrator. For Ahmad, he says, it was the counterpart of the sound.",
+   "ref": {
+    "block": 6,
+    "find": "one of the kinds of the good (hasan)"
+   }
+  },
+  {
+   "id": "mursal",
+   "prompt": "What is a mursal hadith?",
+   "options": [
+    "A compiler leaves out the name of the teacher who told him the report",
+    "A Successor reports from the Prophet and does not name the Companion",
+    "A Successor reports the words of a Companion and not of the Prophet",
+    "A Companion reports from the Prophet and does not name the Successor"
+   ],
+   "answers": [
+    "A Successor reports from the Prophet and does not name the Companion"
+   ],
+   "explain": "The schools treat such reports differently. Al-Sarakhsi (Hanafi) accepts the mursal reports of the second and third generations as proof, while al-Shafi'i accepts them only with support."
+  },
+  {
+   "id": "qarafi",
+   "prompt": "What does the Maliki al-Qarafi report about Malik on analogy and a solitary report?",
+   "options": [
+    "Malik put analogy first, but the school records two views",
+    "Malik put analogy first, and the school records no other view",
+    "Malik put the report first, and the school records no other view",
+    "Malik gave no view, and the school left the question open"
+   ],
+   "answers": [
+    "Malik put analogy first, but the school records two views"
+   ],
+   "explain": "Al-Qarafi names Qadi 'Iyad and Ibn Rushd as reporting the two views. The Hanafi al-Sarakhsi says that analogy cannot stand against a solitary report, with an exception for some narrators.",
+   "ref": {
+    "block": 10,
+    "who": "maliki",
+    "find": "takes precedence over a solitary report according to Malik"
+   }
+  },
+  {
+   "id": "kulayni",
+   "prompt": "Which rules from the imams does al-Kulayni (Twelver) pass on for reports that conflict? Pick all that apply.",
+   "options": [
+    "Take what agrees with the Book of God",
+    "Take the report with the shortest chain",
+    "Take what is agreed upon",
+    "Leave what agrees with \"the people\"",
+    "Take what fits your own opinion"
+   ],
+   "answers": [
+    "Take what agrees with the Book of God",
+    "Take what is agreed upon",
+    "Leave what agrees with \"the people\""
+   ],
+   "explain": "Al-Kulayni says no one may sort such reports by his own opinion. He adds that he knows only a little of how the rules apply, and falls back on the latitude the imam allowed.",
+   "ref": {
+    "block": 8,
+    "find": "Measure them against the Book of God"
+   }
+  }
+ ]
+}

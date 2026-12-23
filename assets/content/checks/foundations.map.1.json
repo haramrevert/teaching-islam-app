@@ -1,0 +1,192 @@
+{
+  "lesson": "foundations.map.1",
+  "questions": [
+    {
+      "id": "two-disputes",
+      "prompt": "Over which two questions did the Sunni, Shia and Ibadi traditions divide, according to the lesson?",
+      "options": [
+        "Who should lead the community after Muhammad",
+        "Whether a Muslim who commits a grave sin is still a believer",
+        "Which direction to face in prayer",
+        "Whether Muhammad was the last prophet",
+        "Whether to accept converts from other religions"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The lesson names one dispute about leadership and one about grave sin."
+    },
+    {
+      "id": "sunni-share",
+      "prompt": "According to the Pew survey of 2009, about how many of the world's Muslims are Sunni?",
+      "options": [
+        "About 87-90%",
+        "About 50-53%",
+        "About 65-68%",
+        "About 75-78%"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Pew estimated 87-90% Sunni and 10-13% Shia. The Ibadis are a much smaller group.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "87-90%"
+      }
+    },
+    {
+      "id": "sunni-name",
+      "prompt": "What does al-Tahawi's creed call the people whose beliefs it states?",
+      "options": [
+        "The people of the Sunna and the community",
+        "The partisans of Ali",
+        "The people of the house of Muhammad",
+        "The people of justice and divine unity"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In transliteration this is ahl al-sunna wa-l-jama'a. \"Partisans\" (of Ali) is the meaning of the name al-shi'a.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "the creed of the people of the Sunna"
+      }
+    },
+    {
+      "id": "caliph-order",
+      "prompt": "In what order does al-Tahawi's Sunni creed affirm the caliphs after Muhammad?",
+      "options": [
+        "Abu Bakr, Umar, Uthman, Ali",
+        "Ali, Abu Bakr, Umar, Uthman",
+        "Abu Bakr, Ali, Umar, Uthman",
+        "Umar, Abu Bakr, Uthman, Ali"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The creed affirms them in the order in which they ruled, and it prefers Abu Bakr and places him ahead of the whole community.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "first for Abu Bakr"
+      }
+    },
+    {
+      "id": "shia-designation",
+      "prompt": "According to al-Shahrastani, on what do the Shia hold that the imamate of Ali rests?",
+      "options": [
+        "An explicit designation and appointment",
+        "An election by the Companions",
+        "His victory in war against his rivals",
+        "An agreement among the later scholars"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani, a Sunni who wrote about all the groups, says the Shia hold it was made openly or implicitly. He adds that they believe the imamate does not leave Ali's descendants.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "explicit designation"
+      }
+    },
+    {
+      "id": "shia-branches",
+      "prompt": "Which of these are the surviving branches of the Shia named in the lesson? Pick all that apply.",
+      "options": [
+        "Twelvers",
+        "Zaydis",
+        "Isma'ilis",
+        "Ibadis",
+        "Maturidis"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The Shia divided over which of Ali's descendants were the true imams. The Ibadis are a separate tradition, and Maturidi is a Sunni school of creed."
+    },
+    {
+      "id": "ibadi-marriage",
+      "prompt": "What does al-Shahrastani, writing from outside, report that the Ibadis say about other Muslims?",
+      "options": [
+        "They are kuffar but not polytheists, so marriage with them is allowed",
+        "They are polytheists, so marriage with them is not allowed",
+        "They are full believers, so marriage with them is allowed",
+        "They are kuffar, so inheriting from them is not allowed"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He reports that marrying other Muslims and inheriting from them are both lawful in this view, because they are not polytheists.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "kuffar but not mushrikun"
+      }
+    },
+    {
+      "id": "ingratitude",
+      "prompt": "Al-Shahrastani reports that for the Ibadis a major sin is kufr. Which kind of kufr do they mean?",
+      "options": [
+        "Ingratitude for a blessing",
+        "Leaving the religion",
+        "Worshipping more than one God",
+        "Denying the Prophet"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He reports kufr al-ni'ma, kufr of ingratitude. It is not kufr al-milla, which puts a person outside the religion.",
+      "ref": {
+        "block": 14,
+        "source": 2,
+        "find": "kufr of ingratitude for a blessing"
+      }
+    },
+    {
+      "id": "ali-slip",
+      "prompt": "What does the Ibadi theologian al-Warjalani count as a slip of Ali?",
+      "options": [
+        "Accepting the arbitration after first forbidding it",
+        "Refusing the arbitration until the very end",
+        "Giving up the caliphate before any fighting",
+        "Making peace with the people of Nahrawan"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Warjalani also blames Ali for fighting the people of Nahrawan. Sunni and Shia books tell these events differently.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "then he went back on it"
+      }
+    },
+    {
+      "id": "azraq-slip",
+      "prompt": "Why does the Ibadi author al-Warjalani say that the Khawarij of Nafi' ibn al-Azraq went wrong?",
+      "options": [
+        "They called Muslims polytheists over any sin",
+        "They accepted the arbitration with Mu'awiya",
+        "They held that sins do no harm to faith",
+        "They took their imams from Ali's descendants"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says they declared Muslims to be polytheists even for the smallest sin. Al-Shahrastani lists the Ibadis among the Khawarij, but this Ibadi author treats that group as mistaken.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "even the smallest"
+      }
+    }
+  ]
+}

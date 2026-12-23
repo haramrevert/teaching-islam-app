@@ -1,0 +1,188 @@
+{
+  "lesson": "foundations.core-beliefs.2",
+  "questions": [
+    {
+      "id": "sunni-five",
+      "prompt": "Which of these are among the five that Islam is built on in the Sunni report of Ibn Umar? Pick all that apply.",
+      "options": [
+        "The two testimonies",
+        "Giving zakat",
+        "The pilgrimage",
+        "Walaya",
+        "Jihad"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The report names the testimonies, prayer, zakat, the pilgrimage and fasting in Ramadan. Walaya is in the Twelver and Isma'ili lists, and jihad is in the Isma'ili list."
+    },
+    {
+      "id": "jibril",
+      "prompt": "In the longer report in Muslim's Sahih, who does the stranger in white clothes turn out to be?",
+      "options": [
+        "Jibril (Gabriel)",
+        "'Umar ibn al-Khattab",
+        "Muhammad al-Baqir",
+        "Ibn Umar"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Muhammad tells 'Umar that the questioner was Jibril, who came to teach the people their religion. That is why it is called the hadith of Jibril.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "That was Jibril"
+      }
+    },
+    {
+      "id": "hajj-condition",
+      "prompt": "In the hadith of Jibril, what condition is added for the pilgrimage?",
+      "options": [
+        "That you are able to find a way to it",
+        "That you have fasted Ramadan first",
+        "That you go together with an imam",
+        "That you have paid your zakat first"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In Muslim's report, Muhammad says to make the pilgrimage to the House \"if you are able to find a way to it\". The shorter report of Ibn Umar does not state this condition."
+    },
+    {
+      "id": "kafi-extra",
+      "prompt": "Muhammad al-Baqir's five-item list in al-Kafi differs from the Sunni five. Which item is in his list but not in the Sunni one?",
+      "options": [
+        "Walaya",
+        "Zakat",
+        "Fasting",
+        "Prayer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The five-item reports in al-Kafi name prayer, zakat, fasting, the pilgrimage and walaya. They do not mention the two testimonies, which open the Sunni reports.",
+      "ref": {
+        "block": 14,
+        "position": 1,
+        "source": 1,
+        "find": "four and left this one"
+      }
+    },
+    {
+      "id": "walaya-meaning",
+      "prompt": "What does the term walaya mean in the Shia lists of pillars?",
+      "options": [
+        "Devotion to the imams of the Prophet's family and acceptance of their authority",
+        "Purity of the body and clothes before each of the daily prayers",
+        "Testifying that there is no god but God and that Muhammad is His messenger",
+        "Giving a fixed share of wealth each year to people who are in need"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One report in al-Kafi explains it as walaya to the family of Muhammad.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "walaya to the family of Muhammad"
+      }
+    },
+    {
+      "id": "walaya-key",
+      "prompt": "In Zurara's report in al-Kafi, why does the imam call walaya the most excellent of the five?",
+      "options": [
+        "It is the key to the others",
+        "It is the easiest to carry out",
+        "It was the first to be revealed",
+        "It replaces the other four"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The imam says walaya is their key, and the one who holds it is the guide to them. Prayer comes next in excellence, so the others are not replaced.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "because it is their key"
+      }
+    },
+    {
+      "id": "ismaili-extra",
+      "prompt": "Which two pillars are in the Isma'ili list of seven, but in neither the Sunni five nor the five-item list of al-Kafi?",
+      "options": [
+        "Purity",
+        "Jihad",
+        "Walaya",
+        "Fasting",
+        "The pilgrimage"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Qadi al-Nu'man's Da'a'im al-Islam lists walaya, purity, prayer, zakat, fasting, pilgrimage and jihad. Walaya is also in the list of al-Kafi.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "purity; prayer; zakat"
+      }
+    },
+    {
+      "id": "shared-acts",
+      "prompt": "Which four acts are in all three lists: the Sunni five, the five of al-Kafi and the Isma'ili seven?",
+      "options": [
+        "Prayer, zakat, fasting and the pilgrimage",
+        "Purity, prayer, zakat and fasting",
+        "The testimonies, prayer, zakat and fasting",
+        "Walaya, prayer, zakat and the pilgrimage"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lists share these four acts of worship. They differ on the testimonies, walaya, purity and jihad."
+    },
+    {
+      "id": "baqir",
+      "prompt": "Which imam is named as the source of both the first five-item report in al-Kafi and the seven pillars in Da'a'im al-Islam?",
+      "options": [
+        "Muhammad al-Baqir",
+        "Ja'far al-Sadiq",
+        "Ali ibn Abi Talib",
+        "Husayn ibn Ali"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both books report from Abu Ja'far Muhammad al-Baqir. The Twelver collection has five from him, and the Isma'ili law book has seven.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "he said: Islam is built on seven pillars"
+      }
+    },
+    {
+      "id": "hearthstones",
+      "prompt": "One report in al-Kafi names three \"hearthstones\" of Islam: prayer, zakat and walaya. What does it say about them?",
+      "options": [
+        "None of them is valid without the other two",
+        "Any one of them is enough without the others",
+        "Only walaya is needed once a person believes",
+        "They are lesser acts than fasting and pilgrimage"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This report ties the three together. It also shows that the lists within the same chapter of al-Kafi are not uniform.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "None of them is valid"
+      }
+    }
+  ]
+}
