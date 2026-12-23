@@ -12,6 +12,7 @@ abstract final class Xp {
   static const read = 10;
   static const passed = 20;
   static const rooted = 25;
+  static const branchTest = 40;
 
   /// A question that was due but not remembered: trying to recall it still helps.
   static const tried = 1;
@@ -62,6 +63,10 @@ class GameStore extends ChangeNotifier {
 
   /// Passed topics that were also recalled on a later day.
   Set<String> get rooted => Set.of(_rooted);
+
+  /// Branches whose mixed test was passed, by `TreeDef.branchKey`.
+  bool passedBranch(String key) => _awarded.contains('branch:$key');
+  int get branchTests => _awarded.where((k) => k.startsWith('branch:')).length;
   bool isRecalledLater(String questionId) =>
       _recalledLater.contains(questionId);
 
@@ -219,6 +224,10 @@ class GameStore extends ChangeNotifier {
       studied: studied,
     );
   }
+
+  /// Marks a branch's mixed test as passed and gives its XP the first time.
+  Future<bool> passBranch(String key, {required String section}) =>
+      awardOnce('branch:$key', xp: Xp.branchTest, section: section);
 
   /// Counts one answered question. Only a question that was due for review earns XP, so
   /// answering the same questions again on one day earns nothing.

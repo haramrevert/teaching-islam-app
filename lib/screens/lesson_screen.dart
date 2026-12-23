@@ -228,11 +228,7 @@ class LessonScreen extends StatelessWidget {
                   ),
                 ],
                 const SizedBox(height: 24),
-                CheckYourselfCard(
-                  lessonId: lesson.id,
-                  title: lesson.title,
-                  color: section.color,
-                ),
+                CheckYourselfCard(lessonId: lesson.id, color: section.color),
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
                   _DoneButton(lessonId: lesson.id, color: section.color),

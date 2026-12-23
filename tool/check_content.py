@@ -125,6 +125,15 @@ def main():
         errors["sections.json"].append(f"lists {lid}, which has no file")
     for lid in files.keys() - listed.keys():
         errors["sections.json"].append(f"{lid}.json is not listed")
+    for sid, branches in load("trees.json")["trees"].items():
+        known = {m["id"] for s in sections["sections"] if s["id"] == sid for m in s["modules"]}
+        used = [m for b in branches for m in b["modules"]]
+        if not known:
+            errors["trees.json"].append(f"unknown section {sid}")
+        for m in set(used) - known:
+            errors["trees.json"].append(f"{sid}: no module {m} in sections.json")
+        if len(used) != len(set(used)):
+            errors["trees.json"].append(f"{sid}: a module is in two branches")
     path_ids = []
     for stage in roadmap["stages"]:
         for key in (stage.get("when") or {}):

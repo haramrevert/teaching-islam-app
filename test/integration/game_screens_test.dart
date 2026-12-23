@@ -1,15 +1,49 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/features/game/checks.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/game_widgets.dart';
+import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
+import 'package:teaching_islam/features/practice/question_view.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/state/track.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../support/app_driver.dart';
+
+/// Answers the open questions, all right or all wrong, until the summary shows.
+Future<void> answerAll(WidgetTester tester, {required bool right}) async {
+  while (find.byType(QuestionView).evaluate().isNotEmpty) {
+    final q = tester.widget<QuestionView>(find.byType(QuestionView)).question;
+    final picks = right
+        ? q.answers
+        : {
+            [for (var i = 0; i < q.options.length; i++) i]
+                .firstWhere((i) => !q.answers.contains(i)),
+          };
+    for (final i in picks) {
+      await tapAndWait(tester, find.text(q.options[i]).first);
+    }
+    await tapAndWait(tester, find.text('Check'));
+    final next = find.byWidgetPredicate(
+      (w) => w is Text && (w.data == 'Next question' || w.data == 'Finish'),
+    );
+    await scrollAndTap(tester, next);
+  }
+}
+
+/// For something further down a list than what is built so far.
+Future<void> scrollAndTap(WidgetTester tester, Finder finder) async {
+  await tester.scrollUntilVisible(
+    finder,
+    300,
+    scrollable: find.byType(Scrollable).last,
+  );
+  await tapAndWait(tester, finder);
+}
 
 void main() {
   testWidgets('finishing a lesson shows the XP it earned', (tester) async {
@@ -75,7 +109,7 @@ void main() {
         ..done.add('fiqh.purity.1'),
     );
     await tapAndWait(tester, find.byTooltip('Settings'));
-    await tapAndWait(tester, find.text('XP and levels'));
+    await tapAndWait(tester, find.text('XP, levels and trees'));
     expect(app.game.on, isFalse);
     await tester.pageBack();
     await tester.pumpAndSettle();
@@ -143,5 +177,129 @@ void main() {
       expect(game.rooted, {lesson});
       sync.dispose();
     });
+  });
+
+  testWidgets('passing a check opens the next topic of the tree', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.text('Trees'));
+    await tapAndWait(tester, find.text('Foundations'));
+    expect(find.text('Next: The shahada: the declaration of faith'), findsOne);
+
+    // A locked topic says what opens it, and can still be read.
+    await tapAndWait(tester, find.text('The five pillars'));
+    expect(find.text('Opens after you pass:'), findsOne);
+    await tapAndWait(tester, find.text('Just read it'));
+    expect(find.text('Builds on'), findsOne);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    await tapAndWait(tester, find.text('The five pillars'));
+    await tapAndWait(tester, find.text('I know this: take a test'));
+    expect(find.textContaining('Pass with'), findsOne);
+    await answerAll(tester, right: false);
+    expect(find.textContaining('Not yet: 0 of'), findsOne);
+    expect(find.text('Worth another look'), findsOne);
+    expect(app.game.passed, isEmpty);
+    expect(app.game.xp, 0);
+
+    await scrollAndTap(tester, find.text('Try again'));
+    await answerAll(tester, right: true);
+    expect(find.textContaining('Passed: '), findsOne);
+    expect(find.text('+${Xp.passed} XP'), findsOne);
+    await scrollAndTap(tester, find.text('Done'));
+    expect(app.game.passed, {'foundations.core-beliefs.1'});
+    expect(find.text('Passed'), findsOne);
+    await tapAndWait(tester, find.text('The five pillars'));
+    expect(find.text('Opens after you pass:'), findsNothing);
+  });
+
+  testWidgets('the check after a lesson marks it as read when passed', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.text('Continue with'));
+    await tester.scrollUntilVisible(
+      find.text('Check yourself'),
+      400,
+      scrollable: find.byType(Scrollable).first,
+      maxScrolls: 200,
+    );
+    await tapAndWait(tester, find.text('Check yourself'));
+    await answerAll(tester, right: true);
+    await scrollAndTap(tester, find.text('Done'));
+    expect(app.track.done, {'foundations.core-beliefs.1'});
+    expect(app.game.xp, Xp.read + Xp.passed);
+    expect(find.text('Passed. Take it again any time.'), findsOne);
+  });
+
+  testWidgets('the branch test is optional and gives its own reward', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tester.runAsync(() async {
+      for (var i = 1; i <= 9; i++) {
+        await app.game.passTopic('fiqh.madhabs.$i');
+      }
+    });
+    await tester.pumpAndSettle();
+    final before = app.game.xp;
+    await tapAndWait(tester, find.text('Trees'));
+    await tester.scrollUntilVisible(
+      find.text('Fiqh'),
+      200,
+      scrollable: find
+          .descendant(
+            of: find.byType(TreesScreen),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+    await tapAndWait(tester, find.text('Fiqh'));
+    await tester.scrollUntilVisible(find.text('Branch test').first, 200);
+    await tapAndWait(tester, find.text('Branch test').first);
+    expect(find.textContaining('of $branchTestLength'), findsOne);
+    await answerAll(tester, right: true);
+    await scrollAndTap(tester, find.text('Done'));
+    expect(app.game.branchTests, 1);
+    expect(app.game.passedBranch('fiqh/schools'), isTrue);
+    expect(app.game.xp, before + Xp.branchTest);
+  });
+
+  testWidgets('a long review can be done in a short piece', (tester) async {
+    await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.addAll(['fiqh.purity.1', 'fiqh.prayer.1']),
+    );
+    await tapAndWait(tester, find.text('Just 5'));
+    expect(find.textContaining(RegExp('^5 of \\d+ due today')), findsOne);
+  });
+
+  testWidgets('without the game layer there is no Trees tab', (tester) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    expect(find.text('Trees'), findsOne);
+    await tapAndWait(tester, find.text('Trees'));
+    await tester.runAsync(() => app.game.setOn(false));
+    await tester.pumpAndSettle();
+    expect(find.text('Trees'), findsNothing);
+    expect(find.textContaining('steps done'), findsOne);
+  });
+
+  testWidgets('the trees fit a small phone with large text', (tester) async {
+    tester.view.physicalSize = const Size(320, 640);
+    tester.view.devicePixelRatio = 1;
+    tester.platformDispatcher.textScaleFactorTestValue = 1.5;
+    addTearDown(tester.view.reset);
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.text('Trees'));
+    await tapAndWait(tester, find.text('Foundations'));
+    await tester.drag(find.byType(ListView).last, const Offset(0, -300));
+    await tester.pumpAndSettle();
+    await tapAndWait(tester, find.text('The five pillars'));
+    expect(tester.takeException(), isNull);
   });
 }
