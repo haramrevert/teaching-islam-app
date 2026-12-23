@@ -245,6 +245,16 @@ void main() {
       expect(g.rhythm.goal, 2);
     });
 
+    test('a goal chosen before ever studying still counts later', () async {
+      var now = DateTime(2026, 12, 21, 9);
+      final g = GameStore(clock: () => now);
+      await g.setGoal(5);
+      now = DateTime(2026, 12, 30, 9);
+      await g.awardOnce('a', xp: 1);
+      expect(g.rhythm.goal, 5);
+      expect(g.chosenGoal, 5);
+    });
+
     test('clock changes do not skip or repeat a day', () {
       for (var d = DateTime(2026); d.year == 2026; d = addDays(d, 1)) {
         expect(addDays(d, 7).weekday, d.weekday);
