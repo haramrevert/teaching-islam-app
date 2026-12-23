@@ -5,8 +5,8 @@ import 'presentation_prefs.dart';
 
 /// The line shown once when the starting questions turn the stricter choices on.
 const muslimPresetNotice =
-    'Because you said you are Muslim, the app uses no music and no pictures of '
-    'people or animals. You can change this in Settings > Sounds and pictures.';
+    'Some Muslims avoid music and pictures of living beings, so these are off. '
+    'You can change this in Settings > Sounds and pictures.';
 
 /// Settings for sounds, pictures and celebrations.
 class PresentationScreen extends StatelessWidget {
@@ -24,7 +24,7 @@ class PresentationScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           children: [
             Text(
-              'Many Muslims avoid musical instruments and pictures of living '
+              'Some Muslims avoid musical instruments and pictures of living '
               'beings. These choices change only how the app sounds and looks; '
               'the lessons are the same for everyone.',
               style: TextStyle(fontSize: 14, height: 1.4, color: colors.body),
