@@ -61,4 +61,16 @@ void main() {
     await tapAndWait(tester, find.text('Undo'));
     expect(find.text('Words (1)'), findsOne);
   });
+
+  testWidgets('the Saved bar goes away by itself and never hides the page', (
+    tester,
+  ) async {
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.text('Continue with'));
+    await tapAndWait(tester, find.byTooltip('Save this lesson'));
+    expect(find.byType(SnackBar), findsOne);
+    await tester.pump(const Duration(seconds: 10));
+    await tester.pumpAndSettle();
+    expect(find.byType(SnackBar), findsNothing);
+  });
 }

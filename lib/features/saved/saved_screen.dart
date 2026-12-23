@@ -33,6 +33,9 @@ class SaveButton extends StatelessWidget {
           ..hideCurrentSnackBar()
           ..showSnackBar(
             SnackBar(
+              // An Undo button would otherwise keep the bar up for good.
+              persist: false,
+              showCloseIcon: true,
               content: Text(
                 now
                     ? 'Saved. You find it under Saved, at the top of My path and Explore.'
@@ -256,6 +259,9 @@ class _RemoveButton extends StatelessWidget {
           ..hideCurrentSnackBar()
           ..showSnackBar(
             SnackBar(
+              // An Undo button would otherwise keep the bar up for good.
+              persist: false,
+              showCloseIcon: true,
               content: Text('Removed $name.'),
               action: SnackBarAction(
                 label: 'Undo',
