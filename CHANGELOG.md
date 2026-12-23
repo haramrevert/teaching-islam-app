@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Two new lessons, "How Muslims memorize the Quran" and "Memorizing that lasts" (Quran, new module "Memorizing the
+  Quran"): why it is a duty of the community (al-Suyuti), how regions taught it (Ibn Khaldun), starting from the short
+  suras (al-Nawawi), al-Zarnuji's timetable for repeating, what the books say about forgetting, and memory research.
 - New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
   how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
   from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
