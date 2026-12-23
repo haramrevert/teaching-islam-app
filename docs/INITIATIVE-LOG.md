@@ -690,3 +690,12 @@ Each entry names the audit item it closes.
   - *Fix found while writing:* the music summary said all Sunni manuals allow the frame drum at a
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
+
+## Glossary A to Z (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **What:** a Glossary screen at the top of Explore listing every term in terms.json.
+- **Judgment calls:**
+  - Words are filed by their transliteration, ignoring "al-", accents, ʿayn and hamza, so ʿaql
+    is under A and al-fātiḥa under F. A beginner knows the sound, not the Arabic spelling.
+  - The filter uses the same spelling-tolerant matching as search, over the transliteration,
+    the meaning and the Arabic.
+
