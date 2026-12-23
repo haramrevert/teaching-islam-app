@@ -1,0 +1,17 @@
+# Search with a loose spelling, open the word page, come back, open the lesson.
+appId: org.teachingislam.teaching_islam
+name: Search and word page
+---
+- runFlow: ../common/start-as-newcomer.yaml
+- tapOn: 'Search'
+- inputText: 'wudhu'
+- hideKeyboard
+- tapOn: '(?s).*washing before prayer \(ablution\).*'
+- assertVisible: 'Definitions.*'
+- takeScreenshot: word-page
+- back
+- scrollUntilVisible:
+    element: '(?s).*Wudu: what breaks it.*'
+- tapOn: '(?s).*Wudu: what breaks it.*'
+- assertVisible: 'Builds on.*'
+- takeScreenshot: wudu-lesson

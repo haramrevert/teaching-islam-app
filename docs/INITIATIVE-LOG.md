@@ -4,6 +4,16 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
+## 2026-12-23
+
+### Test versions before everyone gets them
+- Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
+  update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings
+  switch (off by default) lets a phone receive test versions, and the owner approves one with a button on GitHub.
+- Judgment calls: approval promotes the same APK the owner tried, with no rebuild; the switch is visible to every
+  learner (labelled as test versions), not hidden; approving an older build than one already approved is refused,
+  because phones cannot install a lower version code.
+
 ## 2026-12-11
 
 ### In-app updates

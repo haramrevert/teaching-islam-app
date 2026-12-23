@@ -17,6 +17,8 @@ an APK on the GitHub Releases page.
   Shara'i' al-Islam, with two "You may have heard..." boxes.
 - "The shahada" now cites al-Kafi's definition of Islam (Sama'a's report, with al-Majlisi's and al-Behbudi's
   gradings) and al-Sistani's ruling that the testimony to Ali is recommended but not part of the call to prayer.
+- "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
+  2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
   attributed, why each school is quoted from its own books, why terms stay in Arabic, why no school is called
   right, and what a consistency note is.
@@ -56,6 +58,11 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
+  tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
+  See docs/TESTING.md.
+- New builds are test versions until the owner approves them ("Approve a build for everyone" on GitHub); approved
+  builds are kept, so the version everyone has never disappears from the Releases page.
 - The conventions check is now required: a pull request that breaks the written conventions cannot be merged.
 - Every signed build of `main` is published as a "Build N" pre-release on GitHub (the five newest are kept), and
   the build number is the Android version code, so each build installs over the one before.
@@ -66,6 +73,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
+  everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
+  4 hours instead of once a day, so an urgent fix arrives the same day.
 - My path now covers all lessons but one (105 of 106), up from 64: the Arabic lessons come in from the second lesson, the
   source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
   worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and

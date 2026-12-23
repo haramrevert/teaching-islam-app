@@ -1,0 +1,29 @@
+# A newcomer finishes the first lesson; closing and opening the app keeps the progress.
+appId: org.teachingislam.teaching_islam
+name: First lesson and restart
+---
+- runFlow: ../common/start-as-newcomer.yaml
+- takeScreenshot: my-path
+- tapOn: 'Continue with.*'
+- takeScreenshot: lesson-top
+- scrollUntilVisible:
+    element: 'Mark as done'
+    direction: DOWN
+    timeout: 120000
+    speed: 80
+# The button is found as soon as its edge shows, at the very bottom of the screen and
+# while the page still moves. Go to the end and let it come to rest before tapping.
+- scroll
+- waitForAnimationToEnd
+- tapOn: 'Mark as done'
+- assertVisible: '1 of \d+ steps done'
+# Tried again for the reason given in ../common/open-new.yaml.
+- retry:
+    maxRetries: 2
+    commands:
+      - stopApp
+      - launchApp
+      - extendedWaitUntil:
+          visible: '1 of \d+ steps done'
+          timeout: 30000
+- takeScreenshot: my-path-after-restart

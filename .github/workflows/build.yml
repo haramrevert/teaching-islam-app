@@ -2,7 +2,8 @@ name: Build app
 
 # Runs on every pull request (to check it) and on every push to main.
 # Every push to main that is signed with the app's key is also published as a
-# "Build N" pre-release, which the app's "Check for updates" finds and installs.
+# "Build N" pre-release: a test version, offered only to phones with "Get test
+# versions" on. The "Approve a build" workflow then releases it to everyone.
 # Pushing a tag such as v0.2.0 (or creating a release on GitHub) also publishes
 # the APK as a download on the Releases page.
 on:
@@ -11,6 +12,10 @@ on:
     tags: ['v*']
   pull_request:
   workflow_dispatch:
+    inputs:
+      times:
+        description: How often to run each end-to-end script (more than 1 shows whether one fails now and then)
+        default: '1'
 
 permissions:
   contents: write
@@ -22,8 +27,25 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      app_changed: ${{ steps.changes.outputs.app }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A pull request's merge commit and its first parent (main), to list the changes.
+          fetch-depth: 2
+
+      # Lesson, documentation and script changes cannot break taps and screens, so they
+      # skip the emulator run below. The unit and integration tests always run.
+      - name: See whether the app itself changed
+        id: changes
+        run: |
+          APP=true
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            git diff --name-only HEAD^1 HEAD > "$RUNNER_TEMP/changed.txt"
+            grep -vE '^(assets/content|docs|schema|\.claude)/|^tool/[^/]*$|\.md$' "$RUNNER_TEMP/changed.txt" || APP=false
+          fi
+          echo "app=$APP" >> "$GITHUB_OUTPUT"
 
       - name: Read the version from pubspec.yaml
         id: version
@@ -75,8 +97,11 @@ jobs:
           dart format --output=none --set-exit-if-changed lib test || {
             echo "::error::Dart files must be formatted: run 'dart format lib test'."; exit 1; }
 
-      - name: Run tests
-        run: flutter test
+      - name: Run unit tests
+        run: flutter test test/unit
+
+      - name: Run integration tests
+        run: flutter test test/integration
 
       - name: Set up the signing key
         env:
@@ -133,7 +158,62 @@ jobs:
           gh release create "build-$N" "learn-islam-build$N.apk" \
             --target "${{ github.sha }}" --title "Build $N" --notes-file notes.md \
             --prerelease --latest=false
-          # Keep the five newest builds; older ones (and their tags) are deleted.
+          # Keep the five newest test builds and the three newest approved ones (see
+          # approve-build.yml); older ones (and their tags) are deleted.
           gh api "repos/${{ github.repository }}/releases?per_page=100" \
-            --jq '[.[] | select(.tag_name | startswith("build-"))] | sort_by(.tag_name | ltrimstr("build-") | tonumber) | reverse | .[5:] | .[].tag_name' |
+            --jq '[.[] | select(.tag_name | startswith("build-"))] | sort_by(.tag_name | ltrimstr("build-") | tonumber) | reverse | ([.[] | select(.prerelease)][5:] + [.[] | select(.prerelease | not)][3:]) | .[].tag_name' |
             while read -r TAG; do gh release delete "$TAG" --yes --cleanup-tag; done
+
+  # The same APK on a real Android system (an emulator), tapped through by the scripts
+  # in e2e/. Starts only after every step of "build" passed. See docs/TESTING.md.
+  e2e:
+    needs: build
+    if: github.event_name != 'push' && needs.build.outputs.app_changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: learn-islam-apk
+          path: apk
+
+      - name: Install Maestro
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/maestro.zip" \
+            "https://github.com/mobile-dev-inc/maestro/releases/download/cli-2.14.0/maestro.zip"
+          echo "8ec4d45b57d8fe1cabac5063fba93fe8badd1b0768a01918be2c192b28b96500  $RUNNER_TEMP/maestro.zip" | sha256sum -c
+          unzip -q "$RUNNER_TEMP/maestro.zip" -d "$HOME"
+          echo "$HOME/maestro/bin" >> "$GITHUB_PATH"
+
+      - name: Let the emulator use hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Run the end-to-end tests on Android 14
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: bash tool/e2e/run_android.sh apk/*.apk e2e-results ${{ inputs.times || 1 }}
+
+      - name: Keep the screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-screenshots
+          path: e2e-results
+          if-no-files-found: ignore

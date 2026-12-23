@@ -69,7 +69,8 @@ ones marked ✓; run it locally before pushing.
 - **Layout**: screens of a feature live together in `lib/features/<feature>/`;
   shared models in `lib/models/`, loading in `lib/data/`, app state in
   `lib/state/`, reusable widgets in `lib/widgets/`. File names are `snake_case.dart`.
-- **Tests**: new behaviour gets a test in `test/` (`flutter test`). A test that
+- **Tests**: new behaviour gets a test in `test/unit/` or `test/integration/`; see
+  [docs/TESTING.md](docs/TESTING.md) for which one, and for the end-to-end tests. A test that
   matches lesson text checks the words it relies on, so a later lesson edit
   fails loudly instead of silently.
 - **Strings the learner sees** are plain English; Arabic, transliteration and
@@ -79,7 +80,8 @@ ones marked ✓; run it locally before pushing.
 
 | Check | What it runs | Required to merge |
 |---|---|---|
-| **build** | lesson content check, `flutter analyze`, `dart format` of all Dart files, `flutter test`, APK | yes |
+| **build** | lesson content check, `flutter analyze`, `dart format` of all Dart files, unit tests, integration tests, APK | yes |
+| **e2e** | the APK on an Android emulator, tapped through by the scripts in `e2e/flows/`; starts after **build** passed, skipped when only lessons or documents changed | not yet |
 | **conventions** | `tool/check_conventions.py`: branch, title, description, CHANGELOG, forbidden files | yes |
 
 Before pushing, run locally:
@@ -103,9 +105,14 @@ dart format lib test
 - Every merged pull request adds a line under **Unreleased** in `CHANGELOG.md`.
 
 Every push to `main` that is signed with the app's key is published as a
-pre-release **Build N** (tag `build-N`, one APK). The app's *Settings > Check for
-updates* (and a daily check at launch) finds the newest one, downloads it and opens
-Android's installer. Only the five newest builds are kept.
+pre-release **Build N** (tag `build-N`, one APK): a **test version**. Only phones
+with *Settings > Get test versions* on are offered it. When the owner has tried it,
+they run **Actions > Approve a build for everyone > Run workflow** (`approve-build.yml`;
+empty build number = the newest test version). That turns the same APK into an
+approved release, and every phone's *Check for updates* (and the check at launch,
+at most every 4 hours) then offers it. The five newest test builds and the three newest approved
+builds are kept. Phones never get an older build than they have, so someone who
+turns test versions off keeps theirs until a newer one is approved.
 
 To publish a named release:
 

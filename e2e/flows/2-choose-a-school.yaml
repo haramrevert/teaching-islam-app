@@ -1,0 +1,37 @@
+# A Sunni, Maturidi, Hanafi learner answers every starting question, then
+# finds the answers in Settings and changes the madhab.
+appId: org.teachingislam.teaching_islam
+name: Choose a school and change it
+---
+- runFlow: ../common/open-new.yaml
+- tapOn: 'Yes'
+- tapOn: 'Next'
+- tapOn: 'Sunni'
+- tapOn: 'Next'
+# Android's back button goes to the previous question and keeps its answer.
+- back
+- assertVisible: 'Which tradition do you follow\?'
+- tapOn: 'Next'
+- tapOn: 'Maturidi.*'
+- scrollUntilVisible:
+    element: 'Next'
+- tapOn: 'Next'
+- tapOn: 'Hanafi.*'
+- scrollUntilVisible:
+    element: 'Next'
+- tapOn: 'Next'
+- tapOn: '.*The basics.*'
+- tapOn: 'Next'
+- tapOn: 'Only my school.*'
+- tapOn: 'Start my path'
+- assertVisible: '\d+ of \d+ steps done'
+- tapOn: 'Settings'
+- assertVisible: '(?s).*\(madhab\).*Hanafi.*'
+- takeScreenshot: settings
+- tapOn: '(?s).*\(madhab\).*Hanafi.*'
+- tapOn: 'Hanbali.*'
+- scrollUntilVisible:
+    element: 'Save my choice'
+- assertVisible: 'Not historically paired.*'
+- tapOn: 'Save my choice'
+- assertVisible: '(?s).*\(madhab\).*Hanbali.*'
