@@ -89,6 +89,25 @@ void main() {
       }
     });
 
+    test('links to other subjects point at written lessons and never lock', () {
+      var links = 0;
+      for (final t in trees.all) {
+        for (final x in t.written) {
+          links += x.links.length;
+          for (final id in x.links) {
+            expect(
+              t.topic(id),
+              isNull,
+              reason: '${x.id} links inside its subject',
+            );
+            expect(content.lessonNow(id).isPlaceholder, isFalse, reason: id);
+            expect(t.missingFor(x.id, (_) => false), isNot(contains(id)));
+          }
+        }
+      }
+      expect(links, greaterThan(20));
+    });
+
     test('each check has different, answerable questions about its lesson', () {
       final checks = CheckBuilder(content, bank, random: Random(1));
       for (final t in trees.all) {

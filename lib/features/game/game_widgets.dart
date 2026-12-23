@@ -215,11 +215,11 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
     final tree = trees?.byId(_moment?.tree ?? '');
     return switch (_moment?.kind) {
       MomentKind.treeFinished =>
-        'You passed every topic in ${tree?.title ?? 'this tree'}.',
+        'You passed every topic in ${tree?.title ?? 'this subject'}.',
       MomentKind.levelGained => 'You reached level ${game.level}.',
-      MomentKind.branchPassed => 'Branch test passed.',
+      MomentKind.branchPassed => 'Chapter test passed.',
       MomentKind.topicRooted =>
-        '"${tree?.topic(_moment!.topic!)?.title ?? 'A topic'}" took root.',
+        '"${tree?.topic(_moment!.topic!)?.title ?? 'A topic'}" is remembered.',
       MomentKind.goalReached => 'You reached your goal for this week.',
       MomentKind.topicPassed || null => null,
     };

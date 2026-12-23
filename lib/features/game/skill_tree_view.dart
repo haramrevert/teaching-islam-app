@@ -5,14 +5,38 @@ import 'checks.dart';
 import 'game_store.dart';
 import 'game_sync.dart';
 import 'skill_tree.dart';
-import 'tree_painter.dart';
+import 'progress_ring.dart';
 
 class TopicLook {
-  const TopicLook({required this.id, required this.title, required this.state});
+  const TopicLook({
+    required this.id,
+    required this.title,
+    required this.state,
+    this.buildsOn = const [],
+    this.links = const [],
+  });
 
   final String id;
   final String title;
   final TopicState state;
+
+  /// The topics of this subject directly before this one.
+  final List<String> buildsOn;
+
+  /// Topics in other subjects this one builds on. They inform and never lock.
+  final List<TopicLink> links;
+}
+
+class TopicLink {
+  const TopicLink({
+    required this.topicId,
+    required this.treeId,
+    required this.subject,
+  });
+
+  final String topicId;
+  final String treeId;
+  final String subject;
 }
 
 enum BranchTestState { locked, ready, passed }
@@ -66,13 +90,12 @@ class SkillTreeView extends StatelessWidget {
       children: [
         const SizedBox(height: 16),
         Center(
-          child: GrowingTree(
-            id: id,
+          child: ProgressRing(
             color: color,
             passed: count({TopicState.passed, TopicState.rooted}),
-            rooted: count({TopicState.rooted}),
+            remembered: count({TopicState.rooted}),
             total: states.length,
-            height: 170,
+            size: 112,
           ),
         ),
         for (final (i, b) in branches.indexed)
@@ -147,7 +170,10 @@ const _stateLook = {
   TopicState.locked: (Icons.lock_outline, 'Opens later'),
   TopicState.open: (Icons.radio_button_unchecked, 'Open'),
   TopicState.passed: (Icons.check_circle, 'Passed'),
-  TopicState.rooted: (Icons.eco, 'Rooted: you still knew it days later'),
+  TopicState.rooted: (
+    Icons.verified,
+    'Remembered: you still knew it days later',
+  ),
 };
 
 class _TopicRow extends StatelessWidget {
@@ -173,7 +199,14 @@ class _TopicRow extends StatelessWidget {
         topic.title,
         style: TextStyle(fontSize: 15, color: quiet ? c.muted : c.ink),
       ),
-      subtitle: Text(label, style: TextStyle(fontSize: 13, color: c.muted)),
+      subtitle: Text(
+        [
+          label,
+          if (topic.links.isNotEmpty)
+            'Links to ${{for (final l in topic.links) l.subject}.join(', ')}',
+        ].join('\n'),
+        style: TextStyle(fontSize: 13, color: c.muted),
+      ),
       onTap: onTap,
     );
   }
@@ -205,7 +238,7 @@ class _TestRow extends StatelessWidget {
         color: shown,
       ),
       title: Text(
-        'Branch test',
+        'Chapter test',
         style: TextStyle(
           fontSize: 15,
           fontWeight: FontWeight.w700,
@@ -215,7 +248,7 @@ class _TestRow extends StatelessWidget {
       subtitle: Text(switch (state) {
         BranchTestState.passed => 'Passed. Take it again any time.',
         BranchTestState.ready =>
-          'Optional and harder: $branchTestLength questions from this branch '
+          'Optional and harder: $branchTestLength questions from this chapter '
               'and older topics, ${neededToPass(branchTestLength)} right to '
               'pass. +${Xp.branchTest} XP',
         BranchTestState.locked =>

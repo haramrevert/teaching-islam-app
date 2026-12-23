@@ -11,7 +11,7 @@ import 'skill_tree.dart';
 
 const _comesBack =
     'Its questions come back in your daily review over the next days and weeks. '
-    'Remembering them there is what makes the topic take root.';
+    'Once you still know them there, the topic counts as remembered.';
 
 /// Opens the check of one lesson. Passing it also marks the lesson as read.
 Future<void> openTopicCheck(BuildContext context, String lessonId) {
@@ -72,7 +72,7 @@ Future<void> openBranchTest(
   final game = GameScope.maybeOf(context);
   return _open(
     context,
-    title: 'Branch test',
+    title: 'Chapter test',
     subtitle: branch.title,
     color: tree.color,
     questions: () =>

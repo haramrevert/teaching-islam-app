@@ -39,7 +39,7 @@ class ProgressScreen extends StatelessWidget {
     final known = review?.knownCount() ?? 0;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Your map')),
+      appBar: AppBar(title: const Text('Your reading')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [

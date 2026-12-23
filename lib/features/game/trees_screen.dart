@@ -12,7 +12,7 @@ import 'checks.dart';
 import 'game_store.dart';
 import 'skill_tree.dart';
 import 'skill_tree_view.dart';
-import 'tree_painter.dart';
+import 'progress_ring.dart';
 
 /// Where the learner stands in one tree.
 class TreeProgress {
@@ -65,7 +65,7 @@ class TreeProgress {
       : BranchTestState.locked;
 }
 
-/// The Trees tab: one tree per subject.
+/// The Knowledge map tab: every subject and how far the learner is in it.
 class TreesScreen extends StatelessWidget {
   const TreesScreen({super.key});
 
@@ -86,7 +86,7 @@ class TreesScreen extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
       children: [
         Text(
-          'A tree grows when you pass its checks, and takes root when you still remember '
+          'The outer ring fills as you pass checks, the inner ring as you still remember '
           'days later. Start anywhere.',
           style: TextStyle(fontSize: 14, height: 1.4, color: c.muted),
         ),
@@ -125,7 +125,7 @@ class TreesScreen extends StatelessWidget {
         ),
         if (planned.isNotEmpty)
           Text(
-            'Not planted yet, because their lessons are still being written: '
+            'Lessons still being written: '
             '${planned.join(', ')}.',
             style: TextStyle(fontSize: 13, height: 1.4, color: c.muted),
           ),
@@ -158,11 +158,10 @@ class _TreeCard extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
           child: Column(
             children: [
-              GrowingTree(
-                id: tree.id,
+              ProgressRing(
                 color: tree.color,
                 passed: progress.passed,
-                rooted: progress.rootedCount,
+                remembered: progress.rootedCount,
                 total: progress.total,
               ),
               const SizedBox(height: 6),
@@ -183,7 +182,7 @@ class _TreeCard extends StatelessWidget {
               ),
               if (progress.rootedCount > 0)
                 Text(
-                  '${progress.rootedCount} rooted',
+                  '${progress.rootedCount} remembered',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 13, color: c.muted),
                 ),
@@ -208,6 +207,7 @@ class TreeScreen extends StatelessWidget {
     final p = TreeProgress(context, tree);
     final c = AppColors.of(context);
     final next = p.next;
+    final content = ContentScope.of(context);
     return Scaffold(
       appBar: AppBar(
         backgroundColor: tree.color,
@@ -218,7 +218,7 @@ class TreeScreen extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
         children: [
           Text(
-            '${p.passed} of ${p.total} topics passed · ${p.rootedCount} rooted',
+            '${p.passed} of ${p.total} topics passed · ${p.rootedCount} remembered',
             textAlign: TextAlign.center,
             style: TextStyle(fontSize: 14, color: c.muted),
           ),
@@ -243,7 +243,20 @@ class TreeScreen extends StatelessWidget {
                   title: b.title,
                   topics: [
                     for (final t in b.topics)
-                      TopicLook(id: t.id, title: t.title, state: p.stateOf(t)),
+                      TopicLook(
+                        id: t.id,
+                        title: t.title,
+                        state: p.stateOf(t),
+                        buildsOn: tree.before(t.id).toList(),
+                        links: [
+                          for (final id in t.links)
+                            TopicLink(
+                              topicId: id,
+                              treeId: content.sectionOfLesson(id).id,
+                              subject: content.sectionOfLesson(id).title,
+                            ),
+                        ],
+                      ),
                   ],
                   test: p.testOf(b),
                   topicsLeft: p.leftIn(b),

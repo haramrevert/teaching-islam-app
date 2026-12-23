@@ -109,7 +109,7 @@ void main() {
         ..done.add('fiqh.purity.1'),
     );
     await tapAndWait(tester, find.byTooltip('Settings'));
-    await tapAndWait(tester, find.text('XP, levels and trees'));
+    await tapAndWait(tester, find.text('XP, levels and knowledge map'));
     expect(app.game.on, isFalse);
     await tester.pageBack();
     await tester.pumpAndSettle();
@@ -183,7 +183,7 @@ void main() {
     tester,
   ) async {
     final app = await startApp(tester, profile: (t) => t.muslim = 'no');
-    await tapAndWait(tester, find.text('Trees'));
+    await tapAndWait(tester, find.text('Map'));
     await tapAndWait(tester, find.text('Foundations'));
     expect(find.text('Next: The shahada: the declaration of faith'), findsOne);
 
@@ -245,7 +245,7 @@ void main() {
     });
     await tester.pumpAndSettle();
     final before = app.game.xp;
-    await tapAndWait(tester, find.text('Trees'));
+    await tapAndWait(tester, find.text('Map'));
     await tester.scrollUntilVisible(
       find.text('Fiqh'),
       200,
@@ -257,8 +257,8 @@ void main() {
           .first,
     );
     await tapAndWait(tester, find.text('Fiqh'));
-    await tester.scrollUntilVisible(find.text('Branch test').first, 200);
-    await tapAndWait(tester, find.text('Branch test').first);
+    await tester.scrollUntilVisible(find.text('Chapter test').first, 200);
+    await tapAndWait(tester, find.text('Chapter test').first);
     expect(find.textContaining('of $branchTestLength'), findsOne);
     await answerAll(tester, right: true);
     await scrollAndTap(tester, find.text('Done'));
@@ -278,13 +278,15 @@ void main() {
     expect(find.textContaining(RegExp('^5 of \\d+ due today')), findsOne);
   });
 
-  testWidgets('without the game layer there is no Trees tab', (tester) async {
+  testWidgets('without the game layer there is no Knowledge map', (
+    tester,
+  ) async {
     final app = await startApp(tester, profile: (t) => t.muslim = 'no');
-    expect(find.text('Trees'), findsOne);
-    await tapAndWait(tester, find.text('Trees'));
+    expect(find.text('Map'), findsOne);
+    await tapAndWait(tester, find.text('Map'));
     await tester.runAsync(() => app.game.setOn(false));
     await tester.pumpAndSettle();
-    expect(find.text('Trees'), findsNothing);
+    expect(find.text('Map'), findsNothing);
     expect(find.textContaining('steps done'), findsOne);
   });
 
@@ -295,7 +297,7 @@ void main() {
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await startApp(tester, profile: (t) => t.muslim = 'no');
-    await tapAndWait(tester, find.text('Trees'));
+    await tapAndWait(tester, find.text('Map'));
     await tapAndWait(tester, find.text('Foundations'));
     await tester.drag(find.byType(ListView).last, const Offset(0, -300));
     await tester.pumpAndSettle();

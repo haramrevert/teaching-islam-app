@@ -83,7 +83,15 @@ an APK on the GitHub Releases page.
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
   number of weeks you kept never goes down.
-- Settings > "XP and levels" hides all of this.
+- A new "Map" tab, the knowledge map: every subject with its chapters and topics, what you have passed, what you still
+  remember days later, and which other subjects a topic links to. A topic opens on the map when the ones before it are
+  passed; every lesson can still be read at any time.
+- "Check yourself" after a lesson now has a pass mark of 80%. If it does not work out, try again at once with other
+  questions. If you already know a topic, a test lets you skip ahead.
+- Each chapter ends with an optional, harder test that mixes in older topics and earns extra XP.
+- A long daily review can be done in a short piece: "Just 5".
+- "Your map" is now called "Your reading", so it is not mixed up with the knowledge map.
+- Settings > "XP, levels and knowledge map" hides all of this.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the

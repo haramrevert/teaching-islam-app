@@ -6,6 +6,16 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Game layer, part 2: knowledge checks and the knowledge map
+- Owner: advancing must not be too easy, quizzes and checks added, an optional mixed test at the end of each part, links
+  between subjects shown. "Tree" was only a way of describing it, and the look must be grown-up, so learners see a
+  "knowledge map" with subjects, chapters and topics, and no plants. In the code it is still called a skill tree.
+- Judgment calls: 8 questions with 80% right, first tries only (7 of 8); an immediate retry with other questions, because
+  waiting times punish; a topic opens on the map once the topics before it in the same subject are passed, while links to
+  other subjects inform and never lock; a skip test for people who already know something; the chapter test has 12
+  questions, 4 of them from older topics, and stands in nobody's way.
+- Every lesson stays readable at all times, also from a locked topic. "Your map" became "Your reading".
+
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.

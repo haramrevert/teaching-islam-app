@@ -288,8 +288,8 @@ class _XpTable extends StatelessWidget {
       ('Remember a question after 1 to 6 days', '${Xp.recalled(1)}'),
       ('After 7 to 29 days', '${Xp.recalled(7)}'),
       ('After 30 days or more', '${Xp.recalled(30)}'),
-      ('A topic takes root', '${Xp.rooted}'),
-      ('Pass a branch test', '${Xp.branchTest}'),
+      ('Still know a topic days later', '${Xp.rooted}'),
+      ('Pass a chapter test', '${Xp.branchTest}'),
       ('Try a due question and miss it', '${Xp.tried}'),
     ];
     return Column(

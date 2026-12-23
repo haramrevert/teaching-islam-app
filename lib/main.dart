@@ -206,7 +206,7 @@ class _AppShellState extends State<AppShell> {
       appBar: AppBar(
         backgroundColor: AppColors.of(context).canvas,
         title: Text(
-          tab.label,
+          tab.title,
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         actions: [
@@ -250,15 +250,18 @@ class _AppShellState extends State<AppShell> {
 
 enum _Tab {
   path('My path', Icons.route_outlined, Icons.route, RoadmapScreen()),
-  trees('Trees', Icons.park_outlined, Icons.park, TreesScreen()),
+  trees('Map', Icons.hub_outlined, Icons.hub, TreesScreen()),
   explore('Explore', Icons.explore_outlined, Icons.explore, ExploreScreen());
 
   const _Tab(this.label, this.icon, this.selectedIcon, this.screen);
 
+  /// The short name on the tab bar.
   final String label;
   final IconData icon;
   final IconData selectedIcon;
   final Widget screen;
+
+  String get title => this == trees ? 'Knowledge map' : label;
 }
 
 /// The app theme for light or dark mode, with the app's own colours attached.

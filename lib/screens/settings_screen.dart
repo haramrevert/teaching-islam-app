@@ -57,7 +57,7 @@ class SettingsScreen extends StatelessWidget {
           if (GameScope.maybeOf(context) case final game?)
             SwitchListTile(
               secondary: const Icon(Icons.emoji_events_outlined),
-              title: const Text('XP, levels and trees'),
+              title: const Text('XP, levels and knowledge map'),
               subtitle: const Text(
                 'Off hides them everywhere. Your progress is still counted.',
               ),

@@ -11,6 +11,7 @@ class TreeTopic {
     required this.id,
     required this.title,
     this.requires = const [],
+    this.links = const [],
     this.written = true,
     this.open,
   });
@@ -20,6 +21,9 @@ class TreeTopic {
 
   /// Topics of the same tree that must be passed before this one opens.
   final List<String> requires;
+
+  /// Written topics of other trees that this one builds on. They never lock it.
+  final List<String> links;
 
   /// False for a lesson that is not written yet. It is shown, but never stands in the way.
   final bool written;
@@ -151,6 +155,12 @@ class SkillTrees {
                       requires: [
                         for (final p in content.prerequisitesOf(l))
                           if (content.sectionOfLesson(p).id == s.id) p,
+                      ],
+                      links: [
+                        for (final p in content.prerequisitesOf(l))
+                          if (content.sectionOfLesson(p).id != s.id &&
+                              !content.lessonNow(p).isPlaceholder)
+                            p,
                       ],
                     ),
               ],
