@@ -11,6 +11,16 @@ Newest first. The owner can reverse any of these.
   in method is what the learner sees. Hard content on abrogation (the sword verse, stoning) stays whole. Al-Majlisi's
   gradings of two al-Kafi reports could not be checked and are left out.
 
+### App icons
+- Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
+- Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
+  Arabic text, people or anything that looks like a country's or school's emblem; tile colours are not in
+  rainbow order; nine icons are free and three are earned (1, 3 and 6 branch tests, agreed with the game layer),
+  hidden until branch tests exist; an earned icon stays earned after "Start over".
+- How it works: Android has one home screen entry per icon and one is on. The default entry keeps the old name
+  `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
+- Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
