@@ -85,6 +85,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
+  afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
+  faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
