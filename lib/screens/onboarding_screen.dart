@@ -137,7 +137,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final preset =
         t.muslim == 'yes' && (await presentation?.applyMuslimPreset() ?? false);
     widget.onDone();
-    if (preset) {
+    // The line only shows once a feature uses one of the choices.
+    if (preset && PresentationPrefs.anyInUse) {
       messenger?.showSnackBar(
         const SnackBar(
           content: Text(muslimPresetNotice),

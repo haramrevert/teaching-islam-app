@@ -7,6 +7,18 @@ import 'package:teaching_islam/features/presentation/presentation_screen.dart';
 import '../support/app_driver.dart';
 
 void main() {
+  // The switches show only once a feature uses them; these tests stand in for one.
+  setUp(() {
+    PresentationPrefs.musicInUse = true;
+    PresentationPrefs.imagesInUse = true;
+    PresentationPrefs.celebrationsInUse = true;
+  });
+  tearDown(() {
+    PresentationPrefs.musicInUse = false;
+    PresentationPrefs.imagesInUse = false;
+    PresentationPrefs.celebrationsInUse = false;
+  });
+
   Future<void> answer(WidgetTester tester, String text) async {
     await tapAndWait(tester, find.text(text));
     await tester.scrollUntilVisible(find.text('Next'), 200);
@@ -71,5 +83,22 @@ void main() {
     await fresh.load();
     expect(await fresh.applyMuslimPreset(), isTrue);
     expect(await fresh.applyMuslimPreset(), isFalse, reason: 'only once');
+  });
+
+  testWidgets('while no feature uses them, nothing about them shows', (
+    tester,
+  ) async {
+    PresentationPrefs.musicInUse = false;
+    PresentationPrefs.imagesInUse = false;
+    PresentationPrefs.celebrationsInUse = false;
+    await startApp(tester);
+    await answer(tester, 'Yes');
+    await answer(tester, 'Another group, or none in particular');
+    await tapAndWait(tester, find.text('Little or nothing'));
+    await tapAndWait(tester, find.text('Start my path'));
+    expect(find.text(muslimPresetNotice), findsNothing);
+    expect(prefsOf(tester).noMusic, isTrue, reason: 'still kept for later');
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    expect(find.text('Sounds and pictures'), findsNothing);
   });
 }

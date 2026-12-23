@@ -18,6 +18,17 @@ class PresentationPrefs extends ChangeNotifier {
   /// Muslim preset is applied only while this is false, so a choice is never undone.
   bool configured = false;
 
+  /// Whether any feature reads each choice yet. A switch, and the line at first
+  /// launch, only show once a feature uses it: set the flag to true here in the
+  /// same pull request as the feature (sounds read [noMusic], pictures read
+  /// [noLivingImages], celebrations read [quietCelebrations]).
+  static bool musicInUse = false;
+  static bool imagesInUse = false;
+  static bool celebrationsInUse = false;
+
+  /// True when at least one choice changes something in the app.
+  static bool get anyInUse => musicInUse || imagesInUse || celebrationsInUse;
+
   static const _musicKey = 'presentation.noMusic';
   static const _imagesKey = 'presentation.noLivingImages';
   static const _quietKey = 'presentation.quietCelebrations';

@@ -30,44 +30,47 @@ class PresentationScreen extends StatelessWidget {
               style: TextStyle(fontSize: 14, height: 1.4, color: colors.body),
             ),
             const SizedBox(height: 8),
-            SwitchListTile(
-              contentPadding: EdgeInsets.zero,
-              title: const Text(
-                'No music',
-                style: TextStyle(fontWeight: FontWeight.w700),
+            if (PresentationPrefs.musicInUse)
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text(
+                  'No music',
+                  style: TextStyle(fontWeight: FontWeight.w700),
+                ),
+                subtitle: const Text(
+                  'Sounds are natural ones, such as a pen, a page or a tile, and '
+                  'never like a musical instrument.',
+                ),
+                value: prefs.noMusic,
+                onChanged: (v) => prefs.set(noMusic: v),
               ),
-              subtitle: const Text(
-                'Sounds are natural ones, such as a pen, a page or a tile, and '
-                'never like a musical instrument.',
+            if (PresentationPrefs.imagesInUse)
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text(
+                  'No pictures of people or animals',
+                  style: TextStyle(fontWeight: FontWeight.w700),
+                ),
+                subtitle: const Text(
+                  'Pictures and avatars use patterns, plants and objects only.',
+                ),
+                value: prefs.noLivingImages,
+                onChanged: (v) => prefs.set(noLivingImages: v),
               ),
-              value: prefs.noMusic,
-              onChanged: (v) => prefs.set(noMusic: v),
-            ),
-            SwitchListTile(
-              contentPadding: EdgeInsets.zero,
-              title: const Text(
-                'No pictures of people or animals',
-                style: TextStyle(fontWeight: FontWeight.w700),
+            if (PresentationPrefs.celebrationsInUse)
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text(
+                  'Quiet celebrations',
+                  style: TextStyle(fontWeight: FontWeight.w700),
+                ),
+                subtitle: const Text(
+                  'No confetti or bursts when you finish something; a plain line '
+                  'instead.',
+                ),
+                value: prefs.quietCelebrations,
+                onChanged: (v) => prefs.set(quiet: v),
               ),
-              subtitle: const Text(
-                'Pictures and avatars use patterns, plants and objects only.',
-              ),
-              value: prefs.noLivingImages,
-              onChanged: (v) => prefs.set(noLivingImages: v),
-            ),
-            SwitchListTile(
-              contentPadding: EdgeInsets.zero,
-              title: const Text(
-                'Quiet celebrations',
-                style: TextStyle(fontWeight: FontWeight.w700),
-              ),
-              subtitle: const Text(
-                'No confetti or bursts when you finish something; a plain line '
-                'instead.',
-              ),
-              value: prefs.quietCelebrations,
-              onChanged: (v) => prefs.set(quiet: v),
-            ),
           ],
         ),
       ),
