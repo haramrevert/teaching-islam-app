@@ -46,7 +46,7 @@ void main() {
       kind: ProblemKind.content,
       text: 'a',
       appVersion: '0.1.0',
-      androidVersion: '14',
+      system: 'Android 14',
       lessonId: 'fiqh.purity.1',
     );
     expect(full.toJson().keys, [
@@ -54,7 +54,7 @@ void main() {
       'kind',
       'text',
       'app',
-      'android',
+      'system',
       'lesson',
     ]);
     expect(ProblemReport.fromJson(full.toJson()).toJson(), full.toJson());

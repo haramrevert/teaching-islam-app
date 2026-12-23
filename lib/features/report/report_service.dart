@@ -46,10 +46,11 @@ class ReportService {
 
   bool get enabled => _url.isNotEmpty;
 
-  /// Such as "14". Null where Android can't be asked (tests, web).
-  static Future<String?> androidVersion() async {
+  /// Such as "Android 14". Null where the system can't be asked (tests, web).
+  static Future<String?> system() async {
     try {
-      return await _channel.invokeMethod<String>('androidVersion');
+      final version = await _channel.invokeMethod<String>('androidVersion');
+      return version == null ? null : 'Android $version';
     } on Object {
       return null;
     }

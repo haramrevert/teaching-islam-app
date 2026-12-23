@@ -18,7 +18,7 @@ lib/features/report/   server/problem-reports/     haramrevert/learn-islam-repor
 
 ## What is sent
 
-The kind of problem, the learner's text, the app version, the Android version, the lesson (if
+The kind of problem, the learner's text, the app version, the phone's system and version, the lesson (if
 opened from one and not switched off) and a random number that is new for each report. The form
 lists these. Never add the learner's choices (tradition, madhab, whether they are Muslim),
 progress, or anything that identifies a person or phone. If what is sent changes, change the
@@ -26,6 +26,17 @@ form's list in the same pull request.
 
 Cloudflare sees the sender's internet address, as any website does. The receiver uses it only
 to limit how many reports one sender can make per minute; it does not store it or pass it on.
+
+### In an app store
+
+Both stores require a public privacy policy page, and a declaration of what the app collects.
+For this form that is, as of December 2026:
+
+- **[Google Play](https://support.google.com/googleplay/android-developer/answer/10787469):** *Other user-generated content*, optional, encrypted in transit. Play also asks
+  whether data can be deleted on request or is deleted within 90 days. Reports carry no name, so
+  deleting them on a schedule is the option that fits. That is not built yet.
+- **[App Store](https://developer.apple.com/app-store/app-privacy-details/):** *Customer Support*, not linked to the user. The exemption for optional feedback
+  forms does not apply, because it asks for the user's name to be shown in the form.
 
 ## Reading reports (Claude: read this first)
 

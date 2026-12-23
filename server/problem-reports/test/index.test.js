@@ -8,7 +8,7 @@ const report = {
   kind: 'content',
   text: 'The page number is wrong.',
   app: '0.1.0-dev.7faaf4d',
-  android: '14',
+  system: 'Android 14',
   lesson: 'fiqh.purity.1',
 };
 const allow = { limit: async () => ({ success: true }) };
@@ -57,8 +57,8 @@ test("the sender's address and the key are not in the issue", async () => {
   assert.doesNotMatch(calls[0].init.body, /203\.0\.113\.7|secret-key/);
 });
 
-test('lesson and Android version may be left out', () => {
-  const { lesson, android, ...rest } = report;
+test('lesson and system may be left out', () => {
+  const { lesson, system, ...rest } = report;
   const issue = toIssue(readReport(rest));
   assert.equal(issue.title, 'Lesson content is wrong (012345)');
   assert.match(issue.body, /\| Lesson \| not given \|/);
@@ -88,7 +88,7 @@ test('anything the app would not send is refused', async () => {
     { ...report, text: 'a'.repeat(2001) },
     { ...report, app: 'a|b\n' },
     { ...report, lesson: '../secrets' + '`' },
-    { ...report, android: 14 },
+    { ...report, system: 14 },
   ];
   for (const body of bad) {
     assert.equal((await worker.fetch(post(body), env)).status, 400, JSON.stringify(body));

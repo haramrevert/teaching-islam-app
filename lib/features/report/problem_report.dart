@@ -25,7 +25,7 @@ class ProblemReport {
     required this.kind,
     required this.text,
     required this.appVersion,
-    this.androidVersion,
+    this.system,
     this.lessonId,
   });
 
@@ -35,7 +35,7 @@ class ProblemReport {
     kind: ProblemKind.values.byName(json['kind'] as String),
     text: json['text'] as String,
     appVersion: json['app'] as String,
-    androidVersion: json['android'] as String?,
+    system: json['system'] as String?,
     lessonId: json['lesson'] as String?,
   );
 
@@ -45,7 +45,9 @@ class ProblemReport {
   final ProblemKind kind;
   final String text;
   final String appVersion;
-  final String? androidVersion;
+
+  /// The phone's system and its version, such as "Android 14".
+  final String? system;
   final String? lessonId;
 
   static String newId() {
@@ -59,7 +61,7 @@ class ProblemReport {
     'kind': kind.name,
     'text': text,
     'app': appVersion,
-    'android': ?androidVersion,
+    'system': ?system,
     'lesson': ?lessonId,
   };
 }

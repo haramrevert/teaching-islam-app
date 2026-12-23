@@ -35,7 +35,7 @@ class _ReportScreenState extends State<ReportScreen> {
       : ProblemKind.content;
   bool _withLesson = true;
   bool _sending = false;
-  String? _android;
+  String? _system;
 
   /// Set once the report is sent or saved; the form then makes way for a thank-you.
   SendResult? _done;
@@ -44,12 +44,12 @@ class _ReportScreenState extends State<ReportScreen> {
   void initState() {
     super.initState();
     _text.addListener(() => setState(() {}));
-    _loadAndroidVersion();
+    _loadSystem();
   }
 
-  Future<void> _loadAndroidVersion() async {
-    final version = await ReportService.androidVersion();
-    if (mounted) setState(() => _android = version);
+  Future<void> _loadSystem() async {
+    final version = await ReportService.system();
+    if (mounted) setState(() => _system = version);
   }
 
   @override
@@ -72,7 +72,7 @@ class _ReportScreenState extends State<ReportScreen> {
           kind: _kind!,
           text: _text.text.trim(),
           appVersion: appVersion,
-          androidVersion: _android,
+          system: _system,
           lessonId: _withLesson ? widget.lessonId : null,
         ),
       );
@@ -243,7 +243,7 @@ class _ReportScreenState extends State<ReportScreen> {
                   if (widget.lessonId != null && _withLesson)
                     'Lesson: $lessonTitle',
                   'App version: $appVersion',
-                  if (_android != null) 'Android version: $_android',
+                  if (_system != null) 'Phone system: $_system',
                   'A random number, new for each report, to spot copies',
                 ].map((s) => '•  $s').join('\n'),
                 style: muted,

@@ -18,7 +18,7 @@ const KINDS = {
 /** Returns the checked report, or null if it is not one the app could have made. */
 export function readReport(data) {
   if (data === null || typeof data !== 'object' || Array.isArray(data)) return null;
-  const { id, kind, text, app, android, lesson } = data;
+  const { id, kind, text, app, system, lesson } = data;
   const matches = (value, pattern) => typeof value === 'string' && pattern.test(value);
   if (!matches(id, /^[0-9a-f]{16}$/)) return null;
   if (typeof kind !== 'string' || !Object.hasOwn(KINDS, kind)) return null;
@@ -26,9 +26,9 @@ export function readReport(data) {
   const clean = cleanText(text);
   if (clean === '') return null;
   if (!matches(app, /^[\w.+ -]{1,60}$/)) return null;
-  if (android !== undefined && !matches(android, /^[\w.+ -]{1,30}$/)) return null;
+  if (system !== undefined && !matches(system, /^[\w.+ -]{1,30}$/)) return null;
   if (lesson !== undefined && !matches(lesson, /^[a-z0-9.-]{1,100}$/)) return null;
-  return { id, kind, text: clean, app, android, lesson };
+  return { id, kind, text: clean, app, system, lesson };
 }
 
 /** Drops characters nobody can see, which could hide text from a human reader. */
@@ -51,7 +51,7 @@ export function toIssue(report) {
     ['Severity (guess from the kind)', severity],
     ['Lesson', report.lesson ? `\`assets/content/lessons/${report.lesson}.json\`` : 'not given'],
     ['App version', `\`${report.app}\``],
-    ['Android', report.android ? `\`${report.android}\`` : 'not given'],
+    ['System', report.system ? `\`${report.system}\`` : 'not given'],
     ['Report number', `\`${report.id}\``],
   ];
   return {
