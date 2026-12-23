@@ -19,6 +19,16 @@ Newest first. The owner can reverse any of these.
   The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full
   brightness, and black against dark grey differs by far less.
 
+### App icons
+- Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
+- Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
+  Arabic text, people or anything that looks like a country's or school's emblem; tile colours are not in
+  rainbow order; nine icons are free and three are earned (1, 3 and 6 branch tests, agreed with the game layer),
+  hidden until branch tests exist; an earned icon stays earned after "Start over".
+- How it works: Android has one home screen entry per icon and one is on. The default entry keeps the old name
+  `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
+- Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

@@ -1,6 +1,9 @@
 package org.teachingislam.teaching_islam
 
+import android.content.ComponentName
 import android.content.Intent
+import android.content.pm.ActivityInfo
+import android.content.pm.PackageManager
 import android.content.res.Resources
 import android.net.Uri
 import android.os.Build
@@ -11,7 +14,8 @@ import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import java.io.File
 
-class MainActivity : FlutterActivity() {
+/** The app's one screen. Home screens open it through the icon entries in AndroidManifest.xml. */
+class AppActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         // What kind of screen this phone has (lib/features/reading/phone_screen.dart).
@@ -78,6 +82,32 @@ class MainActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+        // The app icon (lib/features/icons/): which one is on, and switching to another.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/icon")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "current" -> result.success(iconEntries().firstOrNull(::isOn)?.shortName())
+                    "set" -> {
+                        val entries = iconEntries()
+                        val chosen = entries.find { it.shortName() == call.argument<String>("entry") }
+                        if (chosen == null) {
+                            result.error("no-icon", "This version has no such icon", null)
+                        } else {
+                            try {
+                                // The new one goes on before the others go off, so the app is
+                                // never without an entry on the home screen.
+                                switch(chosen, true)
+                                entries.filter { it.name != chosen.name && isOn(it) }
+                                    .forEach { switch(it, false) }
+                                result.success(null)
+                            } catch (e: Exception) {
+                                result.error("not-switched", e.message, null)
+                            }
+                        }
+                    }
+                    else -> result.notImplemented()
+                }
+            }
     }
 
     /** Android's built-in setting for an always-on display; false when a phone lacks it. */
@@ -88,4 +118,28 @@ class MainActivity : FlutterActivity() {
     } catch (e: Resources.NotFoundException) {
         false
     }
+
+    /** The icon entries of AndroidManifest.xml, also those switched off. */
+    private fun iconEntries(): List<ActivityInfo> {
+        val flags = PackageManager.GET_ACTIVITIES or PackageManager.MATCH_DISABLED_COMPONENTS
+        return packageManager.getPackageInfo(packageName, flags).activities.orEmpty()
+            .filter { it.targetActivity == AppActivity::class.java.name }
+    }
+
+    private fun ActivityInfo.shortName() = name.substringAfterLast('.')
+
+    private fun isOn(entry: ActivityInfo) =
+        when (packageManager.getComponentEnabledSetting(ComponentName(packageName, entry.name))) {
+            PackageManager.COMPONENT_ENABLED_STATE_DEFAULT -> entry.enabled
+            PackageManager.COMPONENT_ENABLED_STATE_ENABLED -> true
+            else -> false
+        }
+
+    private fun switch(entry: ActivityInfo, on: Boolean) =
+        packageManager.setComponentEnabledSetting(
+            ComponentName(packageName, entry.name),
+            if (on) PackageManager.COMPONENT_ENABLED_STATE_ENABLED
+            else PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+            PackageManager.DONT_KILL_APP
+        )
 }
