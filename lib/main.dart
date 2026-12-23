@@ -8,6 +8,7 @@ import 'features/practice/practice_screen.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
+import 'features/presentation/presentation_prefs.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
@@ -26,11 +27,13 @@ Future<void> main() async {
   final content = ContentRepository();
   final track = Track();
   final reading = ReadingPrefs();
+  final presentation = PresentationPrefs();
   final review = ReviewStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
+    presentation.load(),
     review.load(),
   ]);
   final bank = QuestionBank(content);
@@ -44,6 +47,7 @@ Future<void> main() async {
       content: content,
       track: track,
       reading: reading,
+      presentation: presentation,
       review: review,
       bank: bank,
       grids: grids,
@@ -58,6 +62,7 @@ class TeachingIslamApp extends StatefulWidget {
     required this.content,
     required this.track,
     this.reading,
+    this.presentation,
     this.review,
     this.bank,
     this.grids,
@@ -70,6 +75,7 @@ class TeachingIslamApp extends StatefulWidget {
   /// Reading preferences, review memory and questions. Tests may leave these out and
   /// get empty ones.
   final ReadingPrefs? reading;
+  final PresentationPrefs? presentation;
   final ReviewStore? review;
   final QuestionBank? bank;
   final GridBank? grids;
@@ -81,6 +87,8 @@ class TeachingIslamApp extends StatefulWidget {
 
 class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
+  late final PresentationPrefs _presentation =
+      widget.presentation ?? PresentationPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
@@ -115,15 +123,18 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
         track: widget.track,
         child: ReadingScope(
           prefs: _reading,
-          child: ReviewScope(
-            store: _review,
-            child: BankScope(
-              bank: _bank,
-              child: GridScope(
-                bank: _grids,
-                child: QuranScope(
-                  data: _quran,
-                  child: SearchScope(index: _search, child: app),
+          child: PresentationScope(
+            prefs: _presentation,
+            child: ReviewScope(
+              store: _review,
+              child: BankScope(
+                bank: _bank,
+                child: GridScope(
+                  bank: _grids,
+                  child: QuranScope(
+                    data: _quran,
+                    child: SearchScope(index: _search, child: app),
+                  ),
                 ),
               ),
             ),

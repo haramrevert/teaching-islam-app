@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/presentation/presentation_prefs.dart';
+import '../features/presentation/presentation_screen.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
 import '../theme/app_colors.dart';
@@ -128,7 +130,22 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     }
     t.rulingsView = a('rulingsView');
     await t.save();
+    // Someone who says they are Muslim gets the stricter sounds and pictures, once,
+    // and is told so in one line. Every part can be changed in Settings.
+    final presentation = mounted ? PresentationScope.maybeOf(context) : null;
+    final messenger = mounted ? ScaffoldMessenger.maybeOf(context) : null;
+    final preset =
+        t.muslim == 'yes' && (await presentation?.applyMuslimPreset() ?? false);
     widget.onDone();
+    if (preset) {
+      messenger?.showSnackBar(
+        const SnackBar(
+          content: Text(muslimPresetNotice),
+          duration: Duration(seconds: 10),
+          showCloseIcon: true,
+        ),
+      );
+    }
   }
 
   @override

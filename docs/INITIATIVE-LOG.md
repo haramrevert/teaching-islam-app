@@ -712,3 +712,14 @@ Each entry names the audit item it closes.
   to land animals, Khalil's note that the Mudawwana requires being pressed to combine, and al-Hilli's
   report of the other view on shared prayer times. Its "consider" points were also applied.
 
+## Sounds and pictures preset for Muslims (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for a more restricted app for people who say they are Muslim, and agreed
+  to one app with an openly shown preset that everyone can change and anyone can switch on.
+- **Judgment calls:**
+  - Three switches: no music, no pictures of people or animals, quiet celebrations. The sound,
+    skill-tree and game threads read them through PresentationScope.
+  - The preset is applied once, at the end of the starting questions, and only if the learner
+    has not set these before, so a choice is never undone. One line says what was chosen and
+    where to change it.
+  - Lessons stay the same for everyone; the owner has not said otherwise.
+
