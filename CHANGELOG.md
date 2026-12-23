@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Marriage and divorce" (Law): the guardian, witnesses, a father marrying off a daughter
+  without her consent (including minors), temporary marriage and the triple divorce, in five schools, with
+  two "You may have heard..." boxes and 14 check questions.
+- New lesson "Death, judgement, heaven and hell" (Belief): the grave, the resurrection, the scale and the
+  bridge, grave sinners and the fire, intercession, whether paradise and the fire exist now, and children who
+  die young, from al-Tahawi, al-Ash'ari, a Mu'tazili manual, al-Saduq and al-Mufid, with 14 check questions.
 - "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
   2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
