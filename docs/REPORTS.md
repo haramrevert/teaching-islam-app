@@ -108,32 +108,25 @@ Add `--comments` to read the comments too.
 5. When an experiment is decided, remove its question from the app, note the counts and the
    decision in `docs/INITIATIVE-LOG.md`, and close its issues.
 
-## Setting it up (once)
+## The receiver at Cloudflare
 
-Until this is done `REPORT_URL` is empty, and the app hides the button.
+It runs in the owner's free Cloudflare account as `problem-reports`, at
+`https://problem-reports.learn-islam.workers.dev`. The app gets that address through
+`--dart-define=REPORT_URL=...` in `.github/workflows/build.yml`; without it, the report button is
+hidden.
 
-**Claude, first:** create the private repository `haramrevert/learn-islam-reports`.
+**A merge does not update it.** After a change in `server/problem-reports`, a Claude with the
+Cloudflare connector uploads `src/index.js` with the settings from `wrangler.jsonc` and keeps the
+stored secret. Then send a test report and close it.
 
-**The owner, about ten minutes:**
+**The GitHub key** is stored there as the secret `GITHUB_TOKEN`. To replace it, the owner:
 
-1. **Make the key.** Open [this GitHub page](https://github.com/settings/personal-access-tokens/new?name=learn-islam-reports&expires_in=none&issues=write);
-   the name and permission are filled in. Under *Repository access* choose *Only select
-   repositories* and pick `learn-islam-reports`. Check that *Issues: Read and write* is listed (GitHub adds *Metadata: Read-only* itself).
-   Press *Generate token* and leave the page open: the key is shown only once. Never paste it in a chat.
-2. **Make a Cloudflare account** at [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up) and stay on the free plan.
-3. **Check the public name.** Under *Workers & Pages*, look at *Your subdomain*. It becomes part of an
-   address that anyone who takes the app apart can read, so press *Change* if it contains your
-   name or email address. Something like `learn-islam` is fine.
-4. **Add the receiver.** *Workers & Pages* > *Create application* > *GitHub* > sign in > pick
-   `teaching-islam-app`. The name must be `problem-reports` and the root directory
-   `server/problem-reports`. Press *Save and Deploy*.
-5. **Store the key.** Open `problem-reports` > *Settings* > *Variables and Secrets* > *Add*. Type *Secret*, name
-   `GITHUB_TOKEN`, value the key from step 1. Press *Deploy*.
-6. **Send Claude the address** of the receiver, which ends in `workers.dev`. It is not a secret.
-
-**Claude, last:** add `--dart-define=REPORT_URL=<address>` to the APK build in
-`.github/workflows/build.yml`, send a test report, see the issue arrive, close it, and see the
-reply. New versions of the receiver go online by themselves after each merge to `main`.
+1. Opens [this GitHub page](https://github.com/settings/personal-access-tokens/new?name=learn-islam-reports&expires_in=none&issues=write),
+   chooses *Only select repositories* > `learn-islam-reports`, checks *Issues: Read and write* and presses
+   *Generate token*. The key never goes into a chat.
+2. In Cloudflare opens *Workers & Pages* > `problem-reports` > *Settings* > *Variables and Secrets*, adds a
+   *Secret* named `GITHUB_TOKEN` with the key as its value, and presses *Deploy*.
+3. Deletes the old key on GitHub.
 
 ## If something goes wrong
 
