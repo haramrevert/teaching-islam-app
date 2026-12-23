@@ -9,6 +9,8 @@ import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
 import 'features/reading/reading_prefs.dart';
+import 'features/saved/saved_screen.dart';
+import 'features/saved/saved_store.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
@@ -27,11 +29,13 @@ Future<void> main() async {
   final track = Track();
   final reading = ReadingPrefs();
   final review = ReviewStore();
+  final saved = SavedStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
     review.load(),
+    saved.load(),
   ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
@@ -45,6 +49,7 @@ Future<void> main() async {
       track: track,
       reading: reading,
       review: review,
+      saved: saved,
       bank: bank,
       grids: grids,
       search: search,
@@ -59,6 +64,7 @@ class TeachingIslamApp extends StatefulWidget {
     required this.track,
     this.reading,
     this.review,
+    this.saved,
     this.bank,
     this.grids,
     this.search,
@@ -71,6 +77,7 @@ class TeachingIslamApp extends StatefulWidget {
   /// get empty ones.
   final ReadingPrefs? reading;
   final ReviewStore? review;
+  final SavedStore? saved;
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
@@ -82,6 +89,7 @@ class TeachingIslamApp extends StatefulWidget {
 class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final SavedStore _saved = widget.saved ?? SavedStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
   final QuranData _quran = QuranData();
@@ -123,7 +131,10 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
                 bank: _grids,
                 child: QuranScope(
                   data: _quran,
-                  child: SearchScope(index: _search, child: app),
+                  child: SearchScope(
+                    index: _search,
+                    child: SavedScope(store: _saved, child: app),
+                  ),
                 ),
               ),
             ),
@@ -181,6 +192,13 @@ class _AppShellState extends State<AppShell> {
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         actions: [
+          IconButton(
+            tooltip: 'Saved',
+            icon: const Icon(Icons.bookmarks_outlined),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const SavedScreen()),
+            ),
+          ),
           IconButton(
             tooltip: 'Search',
             icon: const Icon(Icons.search),

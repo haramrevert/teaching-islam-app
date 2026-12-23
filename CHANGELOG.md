@@ -101,6 +101,8 @@ an APK on the GitHub Releases page.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
   afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
   faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
+- Saved: a bookmark at the top of every lesson and word page keeps it in a Saved list (the bookmarks icon at
+  the top of My path and Explore), newest first, with undo. Saved items stay on the phone.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
