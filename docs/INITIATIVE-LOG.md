@@ -690,3 +690,12 @@ Each entry names the audit item it closes.
   - *Fix found while writing:* the music summary said all Sunni manuals allow the frame drum at a
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
+
+## Private notes per lesson (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **What:** a "My note" card at the end of each written lesson, above Check yourself.
+- **Judgment calls:**
+  - Saved with an explicit "Save note" button, not on every keystroke, so a learner always knows
+    what is kept. Emptying the note removes it.
+  - Kept on the phone only (shared preferences), capped at 4,000 characters per lesson.
+  - Not shown on lessons that are not written yet.
+
