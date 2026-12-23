@@ -58,6 +58,140 @@
         "source": 1,
         "find": "is not enough"
       }
+    },
+    {
+      "id": "batiniyya",
+      "prompt": "Why, according to al-Shahrastani, did the name al-Batiniyya stick to the Isma'ilis?",
+      "options": [
+        "They hold that everything outward has an inward",
+        "They hold that the outward law no longer binds",
+        "They kept the name of their imam a secret",
+        "They came from a town with a similar name"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Batin means \"inward\". Al-Shahrastani, an outsider, says they give every outward an inward and every revelation an interpretation (ta'wil).",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "لكل ظاهر باطنا"
+      }
+    },
+    {
+      "id": "walaya-key",
+      "prompt": "What does the report at the start of Da'a'im al-Islam say one reaches through walaya and the imam?",
+      "options": [
+        "Knowledge of the other pillars",
+        "Freedom from the other pillars",
+        "Pardon for missed prayers",
+        "The rank of an imam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The report calls walaya, devotion to the imams, the most excellent pillar. It leads to knowledge of the others and does not replace them.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "one reaches knowledge of the others"
+      }
+    },
+    {
+      "id": "pillars",
+      "prompt": "Which of these are among the seven pillars listed in Da'a'im al-Islam?",
+      "options": [
+        "Purity",
+        "Fasting",
+        "Jihad",
+        "The declaration of faith",
+        "God's justice"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The report lists walaya, purity, prayer, alms, fasting, pilgrimage and jihad. The declaration of faith and God's justice are not on this list.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "purity; prayer; alms; fasting"
+      }
+    },
+    {
+      "id": "only-a-man",
+      "prompt": "The letter in Da'a'im al-Islam describes people who say the rites are only a man. What do these people conclude?",
+      "options": [
+        "Whoever knows that man need not perform the rites",
+        "Whoever knows that man must perform them twice",
+        "Only that man is able to perform the rites",
+        "Only that man may explain how to perform them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The letter, which al-Qadi al-Nu'man quotes from Ja'far al-Sadiq, condemns this claim. It says that both the outward and the inward are required.",
+      "ref": {
+        "block": 6,
+        "position": 1,
+        "source": 1,
+        "find": "has, by knowing him, no need of these"
+      }
+    },
+    {
+      "id": "beyond",
+      "prompt": "According to al-Shahrastani, what did the early Isma'ili writers say about whether God exists or is knowing?",
+      "options": [
+        "They would neither affirm nor deny it",
+        "They affirmed both through eternal attributes",
+        "They affirmed that he exists, but not that he is knowing",
+        "They said only the imam may answer that"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani reports that they refused to give God any attribute, or even its opposite. This is an outsider's summary.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "we do not say that he exists"
+      }
+    },
+    {
+      "id": "split",
+      "prompt": "After the death of which Fatimid caliph-imam did the Isma'ilis split into the followers of Nizar and of al-Musta'li?",
+      "options": [
+        "Al-Mustansir",
+        "Isma'il ibn Ja'far",
+        "Muhammad al-Baqir",
+        "Al-Qadi al-Nu'man"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The split was over who should succeed him. One group continued the line through his son Nizar, the other followed al-Musta'li."
+    },
+    {
+      "id": "leaders",
+      "prompt": "Who leads the two Isma'ili branches today, according to the lesson?",
+      "options": [
+        "Nizaris: a present imam. Tayyibis: a deputy for a hidden imam.",
+        "Nizaris: a deputy for a hidden imam. Tayyibis: a present imam.",
+        "Both: a present imam",
+        "Both: a deputy for a hidden imam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Nizaris follow the Aga Khan as their living imam. The Tayyibis (Bohras) hold that their imam is hidden and that a deputy (da'i) acts for him.",
+      "ref": {
+        "block": 11,
+        "position": 1,
+        "source": 1,
+        "find": "authority is fulfilled by a vicegerent"
+      }
     }
   ]
 }

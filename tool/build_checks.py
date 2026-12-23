@@ -1,6 +1,6 @@
 """Build assets/content/checks/<lesson>.json from a readable spec, resolving each
 question's reference to the block / position / source index that holds the quote."""
-import json, sys, os
+import json, re, sys, os
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 
 def resolve(lesson, ref):
@@ -27,7 +27,7 @@ def questions_of(lessons):
     """A lesson's questions from every spec file: a later batch can add to an earlier one."""
     out = {lid: [] for lid in lessons}
     folder = f'{REPO}/tool/check_specs'
-    for name in sorted(os.listdir(folder)):
+    for name in sorted(os.listdir(folder), key=lambda n: int(re.sub(r'\D', '', n) or 0)):
         if not name.endswith('.json'): continue
         for lid, qs in json.load(open(f'{folder}/{name}')).items():
             if lid in out: out[lid] += qs

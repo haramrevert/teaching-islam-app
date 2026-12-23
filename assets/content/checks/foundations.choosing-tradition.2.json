@@ -54,6 +54,143 @@
         0
       ],
       "explain": "Ordinary Twelver believers today also follow a living senior jurist, a marja' al-taqlid."
+    },
+    {
+      "id": "imama",
+      "prompt": "What does the term imama mean in this lesson?",
+      "options": [
+        "Leadership of the community after Muhammad",
+        "Collecting the sayings of the Companions",
+        "The yearly pilgrimage to the tomb of Ali",
+        "Following one of the four schools of law"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Shia Muslims hold that this leadership belonged to designated imams from Muhammad's family, beginning with Ali. Al-Mufid makes belief in Ali's imamate part of the definition of the name Shia.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "belief in his imamate directly after the Messenger"
+      }
+    },
+    {
+      "id": "mufid-definition",
+      "prompt": "Which points belong to al-Mufid's definition of the Shia?",
+      "options": [
+        "Allegiance to Ali",
+        "Belief in Ali's imamate directly after the Messenger",
+        "Denying the imamate of the caliphs before Ali",
+        "Affirming the first four caliphs in order",
+        "Taking Abu Bakr as the first imam"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Mufid, a Twelver, names all three points. Affirming the four caliphs in order is what the Sunni creed of al-Tahawi does.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "denial of the imamate"
+      }
+    },
+    {
+      "id": "designation",
+      "prompt": "According to al-Shahrastani, on what do the Shia say Ali's imamate rests?",
+      "options": [
+        "Explicit designation and appointment",
+        "Election by the leading Companions",
+        "The agreement of the people of Medina",
+        "His place as the fourth caliph to rule"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani, a Sunni writer on sects, says the Shia held that Ali was designated and appointed, either openly or implicitly.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "explicit designation and appointment"
+      }
+    },
+    {
+      "id": "descendants",
+      "prompt": "According to al-Shahrastani, where do the Shia believe the imamate stays after Ali?",
+      "options": [
+        "Among Ali's descendants",
+        "Among the leading Companions",
+        "Among the scholars of each city",
+        "Among the descendants of Abu Bakr"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani writes that they believed the imamate does not leave Ali's descendants. The Shia branches differ on which line of imams is the right one.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "does not leave his descendants"
+      }
+    },
+    {
+      "id": "branches",
+      "prompt": "Which are the main branches of the Shia named in this lesson?",
+      "options": [
+        "Twelvers",
+        "Zaydis",
+        "Isma'ilis",
+        "Hanbalis",
+        "Ash'aris"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The branches differ on which line of imams is the right one. This lesson quotes the Twelver books only."
+    },
+    {
+      "id": "last-imam",
+      "prompt": "Who is the last of the twelve imams in al-Saduq's list?",
+      "options": [
+        "Muhammad ibn al-Hasan",
+        "Ja'far ibn Muhammad",
+        "Musa ibn Ja'far",
+        "Ali ibn al-Husayn"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saduq calls him the Proof, the one who will rise (al-Qa'im) and the Master of the Age. The other three names come earlier in the same list.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "then Muhammad ibn al-Hasan, the Proof"
+      }
+    },
+    {
+      "id": "ali-two-lists",
+      "prompt": "Where does Ali stand in al-Tahawi's list of caliphs and in al-Saduq's list of imams?",
+      "options": [
+        "Fourth caliph and first imam",
+        "First caliph and first imam",
+        "Fourth caliph and last imam",
+        "Third caliph and second imam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Sunni creed of al-Tahawi names Ali after Abu Bakr, Umar and Uthman. The Twelver al-Saduq names him as the first of twelve imams after Muhammad.",
+      "ref": {
+        "block": 5,
+        "position": 1,
+        "source": 0,
+        "find": "the first of them is the Commander of the Faithful"
+      }
     }
   ]
 }

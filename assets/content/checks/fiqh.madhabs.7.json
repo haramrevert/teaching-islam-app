@@ -38,6 +38,148 @@
         "source": 0,
         "find": "المعتزلة"
       }
+    },
+    {
+      "id": "blame",
+      "prompt": "What does al-Hadi blame for the disagreements in the Muslim community?",
+      "options": [
+        "Its rejection of its imams",
+        "Its loss of the text of the Quran",
+        "Its refusal to follow Abu Hanifa",
+        "Its lack of qualified judges"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hadi says the community abandoned those whom God commanded it to follow. The lesson says the other Shia schools also blame the rejection of the Prophet's family.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "its rejection of its imams and leaders"
+      }
+    },
+    {
+      "id": "hadi-role",
+      "prompt": "What did al-Hadi ila al-Haqq Yahya ibn al-Husayn found?",
+      "options": [
+        "The Zaydi state in Yemen",
+        "The Fatimid state in Egypt",
+        "The Mu'tazili school of belief",
+        "The Hanafi school in Iraq"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Zaydi law goes back above all to al-Hadi. The school takes its name from an earlier imam, Zayd ibn 'Ali."
+    },
+    {
+      "id": "against-book",
+      "prompt": "What does al-Hadi say about an analogy that goes against the Book?",
+      "options": [
+        "It is void and corrupt",
+        "It is weak but still usable",
+        "It is allowed for a judge",
+        "It is valid if the Sunna is silent"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For al-Hadi, an analogy is sound when it agrees with the Book. When it goes against the Book, it is void \"in every respect\".",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "it is void and corrupt in every respect"
+      }
+    },
+    {
+      "id": "who-may",
+      "prompt": "What does al-Hadi require of a person before analogy is allowed to him?",
+      "options": [
+        "Full knowledge of what is obligatory",
+        "A sound mind",
+        "Firm religion",
+        "Agreement with the Mu'tazila"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Hadi asks for knowledge, a sound mind and firm religion together. It is al-Shahrastani, an outsider, who links the Zaydis with the Mu'tazila.",
+      "ref": {
+        "block": 2,
+        "source": 1,
+        "find": "has a sound mind and firm religion"
+      }
+    },
+    {
+      "id": "shia-compared",
+      "prompt": "Which Shia schools reject analogy outright, according to this lesson?",
+      "options": [
+        "The Ja'fari and the Isma'ili",
+        "The Ja'fari and the Zaydi",
+        "The Zaydi and the Isma'ili",
+        "All three of them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Zaydi law differs here. Al-Hadi accepts analogy if the Quran and Sunna support it and the person using it is qualified.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "When an analogy agrees with the Book, it is sound"
+      }
+    },
+    {
+      "id": "revere",
+      "prompt": "How did the Zaydis of his time revere the Mu'tazili imams and the imams of the Prophet's family, according to al-Shahrastani?",
+      "options": [
+        "The Mu'tazili imams more",
+        "The Prophet's family more",
+        "Both groups equally"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani claims they revered the Mu'tazili imams more than those of the Prophet's family. Al-Hadi, from inside the school, stresses the imams whom God commanded people to follow.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "revere the imams of the Mu'tazila more"
+      }
+    },
+    {
+      "id": "shahrastani",
+      "prompt": "Who was al-Shahrastani, who describes the Zaydis of the 500s AH?",
+      "options": [
+        "An Ash'ari Sunni writing from outside",
+        "A Zaydi imam from Yemen",
+        "A Mu'tazili student of al-Hadi",
+        "An Isma'ili judge in Egypt"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson marks his account as an outsider's description. For the school's own voice it quotes al-Hadi."
+    },
+    {
+      "id": "grounds",
+      "prompt": "On what does al-Hadi ground the law, according to the lesson?",
+      "options": [
+        "The Quran",
+        "The Sunna",
+        "The imams of the Prophet's family",
+        "The school of Abu Hanifa"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The lesson sets this against al-Shahrastani, who says the Zaydis of his day followed Abu Hanifa in most questions of law."
     }
   ]
 }

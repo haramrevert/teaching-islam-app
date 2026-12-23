@@ -52,6 +52,140 @@
         "source": 0,
         "find": "ولا نتبرأ"
       }
+    },
+    {
+      "id": "dividing-line",
+      "prompt": "What does this lesson call the clearest dividing line between Sunni and Shia Muslims?",
+      "options": [
+        "Who led the community after Muhammad died",
+        "Which direction to face in prayer",
+        "Whether to belong to a school of law",
+        "Which month is the month of fasting"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Sunni creeds affirm the first four caliphs in the order they ruled. Al-Tahawi's creed begins that list with Abu Bakr.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "We affirm the caliphate"
+      }
+    },
+    {
+      "id": "abu-bakr",
+      "prompt": "What reason does al-Tahawi's creed give for naming Abu Bakr first?",
+      "options": [
+        "He is preferred and placed ahead of the whole community",
+        "He was the closest relative of the Messenger of God",
+        "He was the oldest of the Companions still living",
+        "He passed on more reports than any other Companion"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The creed affirms the caliphate first for Abu Bakr, \"preferring him and placing him ahead of the whole community\".",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "preferring him and placing him ahead"
+      }
+    },
+    {
+      "id": "rightly-guided",
+      "prompt": "What does al-Tahawi's creed call the first four caliphs?",
+      "options": [
+        "The rightly guided caliphs",
+        "The proofs of God",
+        "The seals of the prophets",
+        "The founders of the four schools"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After naming Abu Bakr, Umar, Uthman and Ali, the creed says: \"They are the rightly guided caliphs and the guided imams.\"",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "They are the rightly guided caliphs"
+      }
+    },
+    {
+      "id": "law-schools",
+      "prompt": "Which four schools of law did Sunni law settle into?",
+      "options": [
+        "Hanafi",
+        "Maliki",
+        "Shafi'i",
+        "Hanbali",
+        "Ash'ari",
+        "Maturidi"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "Ibn Khaldun writes that following came to a halt at these four. Ash'ari and Maturidi are schools of belief (aqeedah), not of law.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "came to a halt at these four"
+      }
+    },
+    {
+      "id": "other-schools",
+      "prompt": "According to Ibn Khaldun, what happened to the followers of schools of law outside the four?",
+      "options": [
+        "They died out",
+        "They moved to Medina",
+        "They joined the Shia",
+        "They became the largest group"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun says that following in the cities came to a halt at the four schools, and the followers of anyone else died out.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "the followers of anyone else died out"
+      }
+    },
+    {
+      "id": "athari-imam",
+      "prompt": "Whom does al-Saffarini name as the imam of the Athari school of belief?",
+      "options": [
+        "Ahmad ibn Hanbal",
+        "Abu al-Hasan al-Ash'ari",
+        "Abu Mansur al-Maturidi",
+        "Abu Bakr al-Siddiq"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saffarini names one imam for each of his three groups: Ahmad ibn Hanbal, Abu al-Hasan al-Ash'ari and Abu Mansur al-Maturidi.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "whose imam is Ahmad ibn Hanbal"
+      }
+    },
+    {
+      "id": "mutazila",
+      "prompt": "How does this lesson describe the Mu'tazila?",
+      "options": [
+        "A historical school of belief whose arguments shaped the others",
+        "A fifth Sunni school of law that is still followed today",
+        "A group of Companions who passed on hadith reports",
+        "A branch of the Shia with its own line of imams"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Mu'tazila are not among the three groups that al-Saffarini counts as Sunni. The app covers them because their arguments shaped the other schools of belief."
     }
   ]
 }
