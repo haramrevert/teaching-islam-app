@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/icons/app_icon_screen.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
@@ -55,6 +56,7 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
             ),
           ),
+          const AppIconSetting(),
           const Divider(),
           ListTile(
             title: const Text('Start over'),
