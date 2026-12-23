@@ -69,7 +69,8 @@ ones marked ✓; run it locally before pushing.
 - **Layout**: screens of a feature live together in `lib/features/<feature>/`;
   shared models in `lib/models/`, loading in `lib/data/`, app state in
   `lib/state/`, reusable widgets in `lib/widgets/`. File names are `snake_case.dart`.
-- **Tests**: new behaviour gets a test in `test/` (`flutter test`). A test that
+- **Tests**: new behaviour gets a test in `test/unit/` or `test/integration/`; see
+  [docs/TESTING.md](docs/TESTING.md) for which one, and for the end-to-end tests. A test that
   matches lesson text checks the words it relies on, so a later lesson edit
   fails loudly instead of silently.
 - **Strings the learner sees** are plain English; Arabic, transliteration and
@@ -79,7 +80,8 @@ ones marked ✓; run it locally before pushing.
 
 | Check | What it runs | Required to merge |
 |---|---|---|
-| **build** | lesson content check, `flutter analyze`, `dart format` of all Dart files, `flutter test`, APK | yes |
+| **build** | lesson content check, `flutter analyze`, `dart format` of all Dart files, unit tests, integration tests, APK | yes |
+| **e2e** | the APK on an Android emulator, tapped through by the scripts in `e2e/flows/`; starts after **build** passed, skipped when only lessons or documents changed | not yet |
 | **conventions** | `tool/check_conventions.py`: branch, title, description, CHANGELOG, forbidden files | yes |
 
 Before pushing, run locally:
