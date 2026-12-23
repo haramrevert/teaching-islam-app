@@ -272,6 +272,7 @@ class _DoneButton extends StatelessWidget {
               if (!context.mounted) return;
               if (game != null) {
                 showXpEarned(context, game, game.xp - before.xp, before.level);
+                game.takeMoment();
               }
               await Navigator.of(context).maybePop();
             },

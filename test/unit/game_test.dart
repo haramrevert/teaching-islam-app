@@ -141,6 +141,24 @@ void main() {
     });
   });
 
+  test('of several moments only the biggest is shown, once', () async {
+    final g = GameStore();
+    await g.setGoal(1);
+    await g.passTopic('fiqh.a.1');
+    expect(g.takeMoment()!.kind, MomentKind.topicPassed);
+    expect(g.takeMoment(), isNull);
+    await g.passTopic('fiqh.a.1');
+    expect(g.takeMoment(), isNull, reason: 'passed before');
+    await g.rootTopic('fiqh.a.1');
+    await g.passBranch('fiqh/x', section: 'fiqh');
+    final moment = g.takeMoment()!;
+    expect(moment.kind, MomentKind.levelGained);
+    expect(moment.tree, 'fiqh');
+    final old = GameStore();
+    await old.migrate(recalls: {}, knownTopics: {'a', 'b', 'c', 'd'});
+    expect(old.takeMoment(), isNull, reason: 'credit for old work is quiet');
+  });
+
   test('credit for earlier recalls is given once', () async {
     final g = GameStore();
     const recalls = {'q:fiqh.a.1:x': 1, 'q:fiqh.a.1:y': 3, 'q:fiqh.a.1:z': 0};

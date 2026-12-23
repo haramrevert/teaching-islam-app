@@ -19,6 +19,7 @@ Future<void> openTopicCheck(BuildContext context, String lessonId) {
   final builder = CheckBuilder(content, BankScope.of(context));
   final game = GameScope.maybeOf(context);
   final track = TrackScope.of(context);
+  final tree = TreesScope.maybeOf(context)?.byId(lessonId.split('.').first);
   return _open(
     context,
     title: 'Check yourself',
@@ -28,7 +29,9 @@ Future<void> openTopicCheck(BuildContext context, String lessonId) {
     passedText: _comesBack,
     onPassed: () async {
       if (!track.done.contains(lessonId)) await track.toggleDone(lessonId);
+      final before = tree != null && _finished(tree, game);
       await game?.passTopic(lessonId);
+      _signalFinished(tree, game, before: before);
     },
   );
 }
@@ -50,9 +53,11 @@ Future<void> openSkipTest(
     questions: () => builder.forSkip(missing),
     passedText: '"${target.title}" is open now. $_comesBack',
     onPassed: () async {
+      final before = _finished(tree, game);
       for (final id in missing) {
         await game?.passTopic(id);
       }
+      _signalFinished(tree, game, before: before);
     },
   );
 }
@@ -76,6 +81,18 @@ Future<void> openBranchTest(
     onPassed: () async =>
         game?.passBranch(tree.branchKey(branch), section: tree.id),
   );
+}
+
+/// Whether every written topic of a tree has been passed.
+bool _finished(TreeDef tree, GameStore? game) {
+  final passed = game?.passed ?? const {};
+  return tree.written.every((t) => passed.contains(t.id));
+}
+
+void _signalFinished(TreeDef? tree, GameStore? game, {required bool before}) {
+  if (tree != null && !before && _finished(tree, game)) {
+    game?.signal(GameMoment(MomentKind.treeFinished, tree: tree.id));
+  }
 }
 
 Future<void> _open(

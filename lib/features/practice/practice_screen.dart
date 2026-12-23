@@ -84,14 +84,13 @@ class _PracticeScreenState extends State<PracticeScreen> {
   int _firstTries = 0;
   final List<Question> _missed = [];
 
-  /// XP and level when the questions started, to show what was earned.
-  ({int xp, int level})? _before;
+  /// XP when the questions started, to show what was earned.
+  int? _before;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final game = GameScope.maybeOf(context);
-    _before ??= (xp: game?.xp ?? 0, level: game?.level ?? 0);
+    _before ??= GameScope.maybeOf(context)?.xp ?? 0;
   }
 
   Future<void> _onAnswered(Question q, bool right) async {
@@ -273,7 +272,7 @@ class _Summary extends StatelessWidget {
   final int total;
   final List<Question> missed;
   final Color color;
-  final ({int xp, int level}) before;
+  final int before;
   final CheckGoal? goal;
   final VoidCallback onRetry;
 
@@ -323,10 +322,7 @@ class _Summary extends StatelessWidget {
             color: AppColors.of(context).muted,
           ),
         ),
-        XpEarnedCard(
-          xp: (GameScope.maybeOf(context)?.xp ?? 0) - before.xp,
-          oldLevel: before.level,
-        ),
+        XpEarnedCard(xp: (GameScope.maybeOf(context)?.xp ?? 0) - before),
         if (tomorrow > 0) ...[
           const SizedBox(height: 8),
           Text(
