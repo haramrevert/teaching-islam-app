@@ -222,6 +222,37 @@ class UpdateService {
   static Future<String> download(
     AvailableUpdate update,
     void Function(double? progress) onProgress,
+  ) {
+    // If the learner closes the box and starts again, join the download that is
+    // still running instead of writing the same file twice.
+    final running = _running;
+    if (running != null && _runningBuild == update.build) {
+      _progressListeners.add(onProgress);
+      return running;
+    }
+    _progressListeners = [onProgress];
+    _runningBuild = update.build;
+    final job = _download(update, (p) {
+      for (final listener in List.of(_progressListeners)) {
+        listener(p);
+      }
+    });
+    _running = job;
+    return job.whenComplete(() {
+      if (identical(_running, job)) {
+        _running = null;
+        _runningBuild = null;
+      }
+    });
+  }
+
+  static Future<String>? _running;
+  static int? _runningBuild;
+  static List<void Function(double?)> _progressListeners = [];
+
+  static Future<String> _download(
+    AvailableUpdate update,
+    void Function(double? progress) onProgress,
   ) async {
     final dirPath = await _channel.invokeMethod<String>('updateDir');
     final dir = Directory(dirPath!);

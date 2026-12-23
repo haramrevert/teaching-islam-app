@@ -125,6 +125,19 @@ void main() {
     ]);
   });
 
+  test('starting a second download while one runs shares it', () async {
+    final both = await HttpOverrides.runZoned(
+      () => Future.wait([
+        UpdateService.download(update(), (_) {}),
+        UpdateService.download(update(), (_) {}),
+      ]),
+      createHttpClient: (c) => _RealHttp().createHttpClient(c),
+    );
+    expect(both[0], both[1]);
+    expect(File(both[0]).readAsBytesSync(), apk);
+    expect(ranges, hasLength(1));
+  });
+
   test('reads the build number from an update file name', () {
     expect(UpdateService.buildOfFile('learn-islam-build300.apk'), 300);
     expect(UpdateService.buildOfFile('learn-islam-build12.apk.part'), 12);
