@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
+  al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
+  "deserves lasting punishment".
 - New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
   how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
   from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
@@ -80,6 +83,11 @@ an APK on the GitHub Releases page.
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
   appear once the app has branch tests to earn them with.
+- Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
+  ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
+- My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
+  afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
+  faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.

@@ -16,6 +16,15 @@ Newest first. The owner can reverse any of these.
   `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
 - Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
 
+### Textbook research and an earlier "first look" stage on My path
+- Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
+  and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
+- Judgment calls: converts' and university introductions weighted most for the first stages (owner agreed); books from
+  six countries compared. Applied only the part of the proposal that the prerequisite graph allows: three lessons
+  (`aqeedah.unseen.1`, `aqeedah.eschatology.1`, `fiqh.akhlaq.1`) moved into a new stage after "The story". The school
+  debates on prophethood, destiny and faith stay later. Progress is per lesson, so nothing is lost; reverting the pull
+  request restores the old order.
+
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
   update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings
@@ -701,6 +710,30 @@ Each entry names the audit item it closes.
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
 
+## Quran roots, second batch (2026-12-23, improvements thread)
+- **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms
+  that had no root card. The owner's earlier call (hand-checked roots for lesson words) covers it.
+- **Judgment calls:**
+  - Left without a root card: phrases (ahl al-bayt, usul al-fiqh, arkan al-iman...), names of
+    schools (Ashʿari, Maturidi, Zaydi, Ismaʿili, Ibadi), the coined word basmala, and words whose
+    root is disputed: Iblis (Arabic b-l-s or a loan), ghinaʾ, hashiya. A wrong root card would
+    mislead more than none.
+  - Where one stem spelling covers two roots, a rule narrows it: ḥill "lawful" vs yuḥallawna
+    "adorned"; yastakhiffūna "find light" vs yastakhfūna "hide"; ḥājja "argued" vs ḥāja "need";
+    the verb ʿāda "returned" vs the people ʿĀd; madīna "city" vs Madyan; yaṣifūna "describe" vs
+    ṣaff "row"; murjawna "deferred" vs maraja "released".
+  - irjaʾ is given root r-j-ʾ, with murjawna (9:106) and turjī (33:51), which the dictionaries put
+    there as the form without hamza.
+  - One stem spells both jinn and janna (garden); the card lists them as separate forms by gloss.
+  - Totals match the Quranic Arabic Corpus for ʿ-l-m 854, k-t-b 319, s-l-m 140, n-f-s 298,
+    m-l-k 206, ṣ-l-ḥ 180 and ḥ-k-m 210; ʾ-m-n is 878 against 879.
+  - Eight roots have no word in the Quran (n-d-b, b-w-ḥ, s-d-l, ʿ-z-f, d-f-f, kh-ṣ-r, besides
+    q-y-s and w-ḍ-ʾ); their cards show the meaning only.
+  - Shown forms: verbs keep their own prefix (ya-, tu-), and a dropped hamzat al-wasl is put back
+    after "and"/"so" is removed (istakbarta, not stakbarta).
+  - The content check now warns (not fails) when a glossary term has no root decision: either a
+    root in TERM_ROOTS or a reason in no_root (tool/quran_roots_reviewed.json). The coordinator
+    agreed to it as a warning.
 ## Lessons batch 9 (2026-12-23)
 
 - **What:** fiqh.prayer.2 (travel prayer) and fiqh.food.1 (halal food) written from placeholders;
