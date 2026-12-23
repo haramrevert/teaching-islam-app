@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
+  Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
+  Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
+  vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
+  schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
+  four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
 - New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
   how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
   from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
