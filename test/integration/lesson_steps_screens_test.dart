@@ -1,6 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/features/reading/lesson_steps.dart';
+import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 
 import '../support/app_driver.dart';
@@ -68,4 +70,64 @@ void main() {
     );
     expect(find.text('Next step'), findsNothing);
   });
+
+  testWidgets('a view opened on one step is closed again on the next', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = ReadingPrefs();
+    await tester.runAsync(() => prefs.setLessonSteps(true));
+    await tester.pumpWidget(
+      ReadingScope(
+        prefs: prefs,
+        child: MaterialApp(
+          home: Scaffold(
+            body: CustomScrollView(
+              slivers: [
+                LessonBody(
+                  lessonId: 'x',
+                  color: Colors.blue,
+                  blockData: const [
+                    {'type': 'positions'},
+                    {'type': 'positions'},
+                  ],
+                  head: const [],
+                  blocks: const [
+                    [_Toggle()],
+                    [_Toggle()],
+                  ],
+                  tail: const [],
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Show other views'));
+    await tester.pump();
+    expect(find.text('All views'), findsOne);
+    await tester.tap(find.text('Next step'));
+    await tester.pumpAndSettle();
+    expect(find.text('Step 2 of 2'), findsOne);
+    expect(find.text('Show other views'), findsOne);
+  });
+}
+
+class _Toggle extends StatefulWidget {
+  const _Toggle();
+
+  @override
+  State<_Toggle> createState() => _ToggleState();
+}
+
+class _ToggleState extends State<_Toggle> {
+  bool open = false;
+
+  @override
+  Widget build(BuildContext context) => TextButton(
+    onPressed: () => setState(() => open = true),
+    child: Text(open ? 'All views' : 'Show other views'),
+  );
 }

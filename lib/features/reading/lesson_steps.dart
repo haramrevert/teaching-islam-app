@@ -141,7 +141,10 @@ class _LessonBodyState extends State<LessonBody> {
           ),
         const SizedBox(height: 8),
         if (step == 0) ...widget.head,
-        for (final i in steps[step]) ...widget.blocks[i],
+        // Keyed by block, so a view opened on one step is not carried to the next.
+        for (final i in steps[step])
+          for (final (j, w) in widget.blocks[i].indexed)
+            KeyedSubtree(key: ValueKey('block-$i-$j'), child: w),
         Row(
           children: [
             if (step > 0)
