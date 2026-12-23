@@ -17,6 +17,9 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
+  al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
+  "deserves lasting punishment".
 - New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
   how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
   from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
@@ -85,6 +88,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
+  ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
   afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
   faith and ethics this early (docs/textbooks-report.md). Your progress is kept.

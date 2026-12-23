@@ -206,6 +206,18 @@ def main():
 
     check_people(files)
 
+    # Every glossary term needs a root decision: a root in term_roots.json (built by
+    # tool/build_quran.py), or a reason in no_root of tool/quran_roots_reviewed.json.
+    with open(os.path.join(ROOT, "assets", "quran", "term_roots.json"), encoding="utf-8") as f:
+        with_root = set(json.load(f)["roots"])
+    with open(os.path.join(ROOT, "tool", "quran_roots_reviewed.json"), encoding="utf-8") as f:
+        no_root = set(json.load(f)["no_root"])
+    for term in load("terms.json")["terms"]:
+        if term["id"] not in with_root | no_root:
+            warnings["terms.json"].append(
+                f'{term["id"]}: no root decision (add its root to TERM_ROOTS in tool/build_quran.py '
+                "after checking it, or a reason to no_root in tool/quran_roots_reviewed.json)")
+
     counts = collections.Counter()
     for lid, path in sorted(files.items()):
         try:
