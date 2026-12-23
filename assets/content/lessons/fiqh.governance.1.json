@@ -6,14 +6,758 @@
   "order": 1,
   "stage": "specialist",
   "title": "Caliphate and imamate as law",
-  "summary": "Part of “Caliphate and imamate” in Fiqh.",
+  "summary": "Why the jurists hold a ruler to be necessary, who may rule and how he gets the post, how far obedience goes, how rebels are treated, and how Twelver law differs.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Who may rule the Muslims, how does that person get the post, and what if he turns out to be a tyrant? Jurists treated these as questions of law, with conditions and rulings, much as they did marriage or sale. The best-known Sunni book on them is al-Ahkam al-Sultaniyya (\"the rulings of government\") by al-Mawardi, a Shafi'i judge in Baghdad. This lesson follows him and sets a Hanbali, a Hanafi and a Maliki voice beside him. The last part shows how Twelver Shia law starts from a different place."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خَلِيفَة",
+        "transliteration": "khalīfa",
+        "translation": "caliph: the one who comes after the Prophet as head of the community"
+      },
+      "terms": [
+        "khalifa"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِمَامَة",
+        "transliteration": "imāma",
+        "translation": "leadership of the whole community; al-Mawardi uses imam and caliph for the same office"
+      },
+      "terms": [
+        "imama"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What the office is for.** Al-Mawardi's first sentence gives the caliph two tasks: guarding the religion and governing worldly affairs. The title means \"successor\", and he stands in for the Prophet. May he be called \"God's caliph\"? Most scholars said no, al-Mawardi reports, and he quotes Abu Bakr, the first caliph, turning the title down.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "15",
+          "url": "https://shamela.ws/book/22881/8",
+          "quote": "الإمامة: موضوعة لخلافة النبوة في حراسة الدين وسياسة الدنيا",
+          "quoteTranslation": "The imamate was set up to succeed prophethood in guarding the religion and governing the world."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "39",
+          "url": "https://shamela.ws/book/22881/34",
+          "quote": "ويسمى خليفة لأنه خلف رسول الله -صلى الله عليه وسلم- في أمته ... وامتنع جمهور العلماء من جواز ذلك، ونسبوا قائله إلى الفجور وقالوا: يستخلف من يغيب أو يموت، والله لا يغيب ولا يموت، وقد قيل لأبي بكر الصديق -رضي الله عنه: يا خليفة الله، فقال: لست بخليفة الله، ولكني خليفة رسول الله",
+          "quoteTranslation": "He is called caliph because he follows (khalafa) the Messenger of God in his community ... Most scholars refused to allow that [\"God's caliph\"], and charged whoever says it with immorality. They said: someone is succeeded who is absent or dies, and God is not absent and does not die. Abu Bakr al-Siddiq was called \"God's caliph\", and he said: \"I am not God's caliph, but the caliph of the Messenger of God.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why there must be one.** Al-Mawardi says it is a duty by consensus, apart from one theologian, al-Asamm. He then reports a dispute about where the duty comes from. Some said reason demands it, because people without a ruler wrong one another. Others said only revelation does, and pointed to a verse. Abu Ya'la, a Hanbali judge whose book has the same title, also calls it a duty and quotes Ahmad ibn Hanbal, the founder of his school.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "15",
+          "url": "https://shamela.ws/book/22881/8",
+          "quote": "وعقدها لمن يقوم بها في الأمة واجب بالإجماع وإن شذ عنهم الأصم",
+          "quoteTranslation": "To confer it on someone who carries it out in the community is obligatory by consensus, even if al-Asamm departed from them."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "15",
+          "url": "https://shamela.ws/book/22881/8",
+          "quote": "فقالت طائفة: وجبت بالعقل لما في طباع العقلاء من التسليم لزعيم يمنعهم من التظالم، ويفصل بينهم في التنازع والتخاصم ... بل وجبت بالشرع دون العقل",
+          "quoteTranslation": "One group said it is obligatory by reason, because it is in the nature of people of sense to submit to a leader who keeps them from wronging each other and settles their disputes and quarrels ... [Another group said:] no, it is obligatory by revelation and not by reason."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-abu-yala",
+          "page": "19",
+          "url": "https://shamela.ws/book/22877/2",
+          "quote": "نصبة الإمام واجبة وقد قال أحمد - رضي الله عنه - _ في رواية محمد بن عوف بن سفيان الحمصي -: الفتنة إذا لم تكن يقوم بأمر الناس",
+          "quoteTranslation": "Appointing an imam is obligatory. Ahmad said, as Muhammad ibn 'Awf ibn Sufyan al-Himsi reports from him: \"It is strife (fitna) when there is no [imam] who takes charge of the people's affairs.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "59",
+      "comment": "Al-Mawardi reads \"those in authority among you\" as the rulers over the Muslims, and takes the duty to obey them from here."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَهْل الحَلّ وَالعَقْد",
+        "transliteration": "ahl al-ḥall wa-l-ʿaqd",
+        "translation": "\"those who loosen and bind\": the people whose choice makes someone ruler"
+      },
+      "terms": [
+        "ahl-al-hall-wal-aqd"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who carries the duty.** It is a communal duty: when enough people see to it, the rest are free of blame. As long as there is no ruler, al-Mawardi lays the burden on two groups only. One is those who may choose, who must choose. The other is those fit to rule, one of whom must come forward.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "17",
+          "url": "https://shamela.ws/book/22881/10",
+          "quote": "فإذا ثبت وجوب الإمامة ففرضها على الكفاية كالجهاد وطلب العلم، فإذا قام بها من هو من أهلها سقط فرضها على الكفاية، وإن لم يقم بها أحد خرج من الناس فريقان: أحدهما: أهل الاختيار حتى يختاروا إماما للأمة. والثاني: أهل الإمامة حتى ينتصب أحدهم للإمامة، وليس على من عدا هذين الفريقين من الأمة في تأخير الإمامة حرج ولا مأثم",
+          "quoteTranslation": "Once it is established that the imamate is obligatory, its obligation is a communal one, like jihad and the pursuit of knowledge. When someone who is fit for it carries it out, the communal obligation falls away. If no one carries it out, two groups stand out from the people. The first is the people of choice, until they choose an imam for the community. The second is the people fit for the imamate, until one of them takes up the imamate. On those of the community outside these two groups there is no blame and no sin for the delay of the imamate."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Seven conditions.** Al-Mawardi lists uprightness, enough learning to reach rulings of one's own, sound senses, sound limbs, judgement in public affairs, courage, and descent from Quraysh, the Prophet's tribe.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "19–20",
+          "url": "https://shamela.ws/book/22881/12",
+          "quote": "وأما أهل الإمامة فالشروط المعتبرة فيهم سبعة: أحدها: العدالة على شروطها الجامعة. والثاني: العلم المؤدي إلى الاجتهاد في النوازل والأحكام ... والثالث: سلامة الحواس من السمع والبصر واللسان ... والرابع: سلامة الأعضاء من نقص يمنع عن استيفاء الحركة وسرعة النهوض ... والخامس: الرأي المفضي إلى سياسة الرعية وتدبير المصالح. والسادس: الشجاعة والنجدة المؤدية إلى حماية البيضة وجهاد العدو. والسابع: النسب، وهو أن يكون من قريش",
+          "quoteTranslation": "As for the people fit for the imamate, the conditions required of them are seven. The first: uprightness, with all that it requires. The second: knowledge that leads to ijtihad [working out rulings] on new cases and on the law ... The third: soundness of the senses, hearing, sight and speech ... The fourth: soundness of the limbs, without a defect that prevents full movement and getting up quickly. The fifth: judgement that leads to governing the subjects and managing what is good for them. The sixth: courage and boldness that lead to defending the territory and fighting the enemy. The seventh: descent, which is that he is from Quraysh."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What must the ruler be?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Muslim, free, male, sane, adult, able, and from Quraysh. He need not be from the Prophet's clan of Hashim, a descendant of 'Ali, or infallible. Appointing an immoral man is disliked but valid.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "548",
+              "url": "https://shamela.ws/book/21613/543",
+              "quote": "ويشترط كونه مسلما حرا ذكرا عاقلا بالغا قادرا، قرشيا لا هاشميا علويا، معصوما. ويكره تقليد الفاسق",
+              "quoteTranslation": "It is a condition that he is a Muslim, free, male, sane, adult, able, and from Quraysh, not that he is a Hashimi, a descendant of 'Ali, or infallible. Appointing an immoral man is disliked."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "549",
+              "url": "https://shamela.ws/book/21613/544",
+              "quote": "وعند الحنفية ليست العدالة شرطا للصحة فيصح تقليد الفاسق الإمامة مع الكراهة",
+              "quoteTranslation": "[Ibn 'Abidin quotes Ibn al-Humam:] For the Hanafis uprightness is not a condition for validity, so appointing an immoral man to the imamate is valid, though disliked."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Freedom, uprightness, intelligence, descent from Quraysh, courage and competence.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "298",
+              "url": "https://shamela.ws/book/21604/1930",
+              "quote": "وشروط الإمام الحرية، والعدالة، والفطانة وكونه قريشيا وكونه ذا نجدة وكفاية في المعضلات",
+              "quoteTranslation": "The conditions for the imam are freedom, uprightness, intelligence, that he is from Quraysh, and that he has courage and competence in hard matters."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Muslim, legally responsible, free, male, from Quraysh, able to reach rulings of his own, brave, with judgement, hearing, sight and speech.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "292",
+              "url": "https://shamela.ws/book/12096/324",
+              "quote": "شرط الإمام كونه مسلما مكلفا حرا ذكرا قرشيا مجتهدا شجاعا ذا رأي وسمع وبصر ونطق",
+              "quoteTranslation": "The condition for the imam is that he is a Muslim, legally responsible, free, male, from Quraysh, a mujtahid, brave, and has judgement, hearing, sight and speech."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Four conditions: pure descent from Quraysh, the qualities of a judge, ability in war and government, and being among the best in learning and religion. Abu Ya'la adds that some sayings of Ahmad drop uprightness, learning and merit.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ahkam-sultaniyya-abu-yala",
+              "page": "20",
+              "url": "https://shamela.ws/book/22877/3",
+              "quote": "وأما أهل الإمامة فيعتبر فيهم أربع شروط. أحدها: أن يكون قرشيا من الصميم ... والثاني: أن يكون عل صفة من يصلح أن يكون قاضيا: من الحرية والبلوغ والعقل، والعلم، والعدالة ... والثالث: أن يكون قيما بأمر الحرب والسياسة وإقامة الحدود ... الرابع: أن يكون من أفضلهم في العلم والدين، وقد روي عن الإمام أحمد رحمه الله ألفاظ تقتضي إسقاط اعتبار العدالة والعلم والفضل",
+              "quoteTranslation": "As for the people fit for the imamate, four conditions are required of them. The first: that he is a pure Qurashi ... The second: that he has the qualities of someone fit to be a judge: freedom, adulthood, sanity, knowledge and uprightness. The third: that he can take charge of war, government and carrying out the hudud ... The fourth: that he is among the best of them in knowledge and religion. Sayings are reported from Imam Ahmad that imply dropping the requirement of uprightness, knowledge and merit."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Descent from Quraysh is not enough: there are twelve imams and no others. Besides the shared conditions, the imam must be infallible, designated, and the best person of his time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadhkirat-al-fuqaha",
+              "volume": "9",
+              "page": "395–397",
+              "quote": "لأن الإمامة عندنا محصورة في الاثني عشر ... الثاني عشر: يجب أن يكون الإمام معصوما عند الشيعة ... الثالث عشر: أن يكون منصوصا عليه من الله تعالى، أو من النبي (صلى الله عليه وآله)، أو ممن ثبتت إمامته بالنص فيهما ... الرابع عشر: أن يكون أفضل أهل زمانه",
+              "quoteTranslation": "Because the imamate, for us, is confined to the Twelve ... The twelfth [condition]: the imam must be infallible, according to the Shia ... The thirteenth: that he is designated by God the Exalted, or by the Prophet, or by someone whose own imamate is established by designation from the two ... The fourteenth: that he is the best of the people of his time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why Quraysh?** Al-Mawardi points to a text and to consensus. At the meeting where Abu Bakr was chosen, the Medinans had proposed a leader from each side, and he answered them with a saying of the Prophet: \"The imams are from Quraysh.\" Bukhari has two similar reports. The second adds a limit: as long as they uphold the religion.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "20",
+          "url": "https://shamela.ws/book/22881/13",
+          "quote": "لورود النص فيه وانعقاد الإجماع عليه، ولا اعتبار بضرار حين شذ فجوزها في جميع الناس",
+          "quoteTranslation": "Because there is a text on it and consensus was reached on it. No account is taken of Dirar, who departed [from it] and allowed it for all people."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "7140",
+          "url": "https://shamela.ws/book/1681/10645",
+          "quote": "لا يزال هذا الأمر في قريش ما بقي منهم اثنان",
+          "quoteTranslation": "This matter [rule] will remain with Quraysh as long as two of them are left."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "7139",
+          "url": "https://shamela.ws/book/1681/10644",
+          "quote": "إن هذا الأمر في قريش، لا يعاديهم أحد إلا كبه الله على وجهه، ما أقاموا الدين",
+          "quoteTranslation": "This matter is with Quraysh. No one opposes them without God throwing him down on his face, as long as they uphold the religion."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "claim": "Whether the caliph must come from Quraysh",
+      "markdown": "The historian Ibn Khaldun, himself a Maliki judge, records that al-Baqillani, a leading theologian, gave up the condition of Quraysh when he saw that the tribe had lost its power and that non-Arab kings controlled the caliphs. Most scholars kept the condition, he says, even for a man of Quraysh too weak to govern.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "243",
+          "url": "https://shamela.ws/book/12320/241",
+          "quote": "ومن القائلين بنفي اشتراط القرشية القاضي أبو بكر الباقلاني لما أدرك عليه عصبية قريش من التلاشي والاضمحلال واستبداد ملوك العجم من الخلفاء فأسقط شرط القرشية وإن كان موافقا لرأي الخوارج لما رأى عليه حال الخلفاء لعهده وبقي الجمهور على القول باشتراطها وصحة الإمامة للقرشي ولو كان عاجزا عن القيام بأمور المسلمين",
+          "quoteTranslation": "Among those who say that descent from Quraysh is not a condition is the judge Abu Bakr al-Baqillani, when he saw that the group solidarity of Quraysh had wasted away and vanished and that the kings of the non-Arabs overrode the caliphs. So he dropped the condition of Quraysh, even though this agrees with the opinion of the Kharijites, because of the state in which he saw the caliphs of his time. The majority kept to the view that it is a condition, and that the imamate of the Qurashi is valid even if he is unable to run the affairs of the Muslims."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بَيْعَة",
+        "transliteration": "bayʿa",
+        "translation": "the pledge that makes someone ruler and binds people to obey"
+      },
+      "terms": [
+        "baya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two ways into office.** For al-Mawardi, a caliph is either chosen by those who loosen and bind or named by the caliph before him, as Abu Bakr named 'Umar. How many people must do the choosing? He lists the answers: most of them from every land, five, three, or just one.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "21–22",
+          "url": "https://shamela.ws/book/22881/14",
+          "quote": "والإمامة تنعقد من وجهين: أحدهما: باختيار أهل العقد والحل ... والثاني: بعهد الإمام من قبل",
+          "quoteTranslation": "The imamate is conferred in two ways: the first, by the choice of the people who bind and loosen ... The second, by the appointment of the imam before."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "30",
+          "url": "https://shamela.ws/book/22881/24",
+          "quote": "وأما انعقاد الإمامة بعهد من قبله فهو مما انعقد الإجماع على جوازه، ووقع الاتفاق على صحته ... إن أبا بكر -رضي الله عنه- عهد بها إلى عمر -رضي الله عنه- فأثبت المسلمون إمامته بعهده",
+          "quoteTranslation": "As for conferring the imamate by the appointment of the one before, consensus was reached that it is allowed, and there is agreement that it is valid ... Abu Bakr appointed 'Umar to it, and the Muslims recognised his imamate because of his appointment."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "23–24",
+          "url": "https://shamela.ws/book/22881/16",
+          "quote": "لا تنعقد إلا بجمهور أهل العقد والحل من كل بلد ... أقل من تنعقد به منهم الإمامة خمسة ... تنعقد بثلاثة يتولاها أحدهم برضا الاثنين ... وقالت طائفة أخرى: تنعقد بواحد",
+          "quoteTranslation": "It is conferred only by the majority of the people who bind and loosen from every land ... The fewest of them by whom the imamate is conferred are five ... It is conferred by three, one of whom takes charge of it with the consent of the two ... Another group said: it is conferred by one."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A sudden pledge.** 'Umar, the second caliph, heard a man planning to repeat the way Abu Bakr had been chosen. In a speech in Medina, which Bukhari records, he agreed that it had happened suddenly, and warned against doing it again without consulting the Muslims.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6830",
+          "url": "https://shamela.ws/book/1681/10202",
+          "quote": "إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك، ولكن الله وقى شرها، وليس منكم من تقطع الأعناق إليه مثل أبي بكر، من بايع رجلا عن غير مشورة من المسلمين فلا يبايع هو ولا الذي بايعه، تغرة أن يقتلا",
+          "quoteTranslation": "\"The pledge to Abu Bakr was just a sudden affair (falta), and it succeeded.\" Yes, it was like that, but God protected [us] from its harm. There is none among you for whom necks would be stretched out as for Abu Bakr. Whoever pledges allegiance to a man without consultation among the Muslims, neither he nor the one he pledged to is to be followed, for fear that both be killed."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is a man the ruler if he simply seizes power?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, by necessity.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "549",
+              "url": "https://shamela.ws/book/21613/544",
+              "quote": "وتصح سلطنة متغلب للضرورة",
+              "quoteTranslation": "The rule of someone who seizes power is valid, by necessity."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. He must be obeyed, and the usual conditions are not asked for, because the aim is to avoid the greater harm.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "298",
+              "url": "https://shamela.ws/book/21604/1930",
+              "quote": "اعلم أن الإمامة العظمى تثبت بأحد أمور ثلاثة إما بإيصاء الخليفة الأول لمتأهل لها، وإما بالتغلب على الناس؛ لأن من اشتدت وطأته بالتغلب وجبت طاعته ولا يراعى في هذا شروط الإمامة؛ إذ المدار على درء المفاسد وارتكاب أخف الضررين",
+              "quoteTranslation": "Know that the greatest imamate is established by one of three things: by the first [previous] caliph naming someone fit for it, or by seizing power over the people, because whoever's grip has become strong by seizing power must be obeyed, and the conditions of the imamate are not looked at in this, since what counts is warding off harms and taking the lighter of two evils ..."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, if he meets the conditions, and in the sounder view even if he is immoral or ignorant.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "292",
+              "url": "https://shamela.ws/book/12096/324",
+              "quote": "وباستيلاء جامع الشروط وكذا فاسق وجاهل في الأصح",
+              "quoteTranslation": "And [it is conferred] by the seizure of power by someone who meets the conditions, and likewise an immoral or ignorant man, in the sounder view."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Two reports from Ahmad: one asks for the agreement of those who loosen and bind, the other accepts force.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ahkam-sultaniyya-abu-yala",
+              "page": "23",
+              "url": "https://shamela.ws/book/22877/6",
+              "quote": "فلا تنعقد إلا بجمهور أهل الحل والعقد ... وروي عنه ما دل على أنها تثبت بالقهر والغلبة، ولا تفتقر إلى العقد ... ومن غلب عليهم بالسيف حتى صار خليفة وسمي أمير المؤمنين فلا يحل لأحد يؤمن بالله واليوم الآخر أن يبيت ولا يراه إماما، برا كان أو فاجرا",
+              "quoteTranslation": "It is conferred only by the majority of the people who loosen and bind ... Something is reported from him [Ahmad] that indicates that it is established by force and conquest and does not need to be conferred ... \"Whoever overcomes them by the sword until he becomes caliph and is called Commander of the Faithful, it is not lawful for anyone who believes in God and the Last Day to spend a night without regarding him as imam, whether he is righteous or immoral.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No. Neither force nor a pledge makes an imam, only designation (*nass*).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadhkirat-al-fuqaha",
+              "volume": "9",
+              "page": "398",
+              "quote": "وإنما تنعقد الإمامة بالنص عندنا على ما سبق. ولا تنعقد بالبيعة، خلافا للعامة بأسرهم",
+              "quoteTranslation": "The imamate is conferred only by designation, according to us, as was said before. It is not conferred by a pledge, against the view of all the Sunnis [literally: the common people]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**One ruler, by his own consent.** Someone who is chosen may refuse, because al-Mawardi sees the office as a contract. Two caliphs at the same time are not allowed; if there are two, the first to receive the pledge holds the office. A hadith in Muslim's collection puts it more harshly.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "26",
+          "url": "https://shamela.ws/book/22881/19",
+          "quote": "وإن امتنع من الإمامة ولم يجب إليها لم يجبر عليها؛ لأنها عقد مراضاة واختيار لا يدخله إكراه ولا إجبار",
+          "quoteTranslation": "If he declines the imamate and does not agree to it, he is not forced to take it, because it is a contract of mutual consent and choice, into which no compulsion or force enters."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "29",
+          "url": "https://shamela.ws/book/22881/22",
+          "quote": "وإذا عقدت الإمامة لإمامين في بلدين لم تنعقد إمامتهما؛ لأنه لا يجوز أن يكون للأمة إمامان في وقت واحد، وإن شذ قوم فجوزوه ... والصحيح في ذلك وما عليه الفقهاء المحققون أن الإمامة لأسبقهما بيعة وعقدا",
+          "quoteTranslation": "When the imamate is conferred on two imams in two lands, the imamate of both is not valid, because the community may not have two imams at one time, even if some departed [from this] and allowed it ... What is sound in this, and what the exact jurists hold, is that the imamate belongs to the one of the two who was pledged and contracted first."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1853",
+          "url": "https://shamela.ws/book/1727/4737",
+          "quote": "قال رسول الله صلى الله عليه وسلم (إذا بويع لخليفتين، فاقتلوا الآخر منهما",
+          "quoteTranslation": "The Messenger of God said: When a pledge is given to two caliphs, kill the later of them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ten duties.** Al-Mawardi gives the caliph a list of ten. He guards the religion, settles disputes, keeps the land safe, carries out the fixed punishments, and fortifies the borders. He fights those who resist Islam after being called to it, collects taxes and alms, pays out stipends, appoints trustworthy officials, and oversees affairs in person.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "40",
+          "url": "https://shamela.ws/book/22881/35",
+          "quote": "والذي يلزمه من الأمور العامة عشرة أشياء: أحدها: حفظ الدين على أصوله المستقرة ... الثاني: تنفيذ الأحكام بين المتشاجرين، وقطع الخصام بين المتنازعين ... الثالث: حماية البيضة والذب عن الحريم ... والرابع: إقامة الحدود؛ لتصان محارم الله تعالى عن الانتهاك ... والخامس: تحصين الثغور بالعدة المانعة والقوة الدافعة ... والسادس: جهاد من عاند الإسلام بعد الدعوة حتى يسلم أو يدخل في الذمة ... والسابع: جباية الفيء والصدقات على ما أوجبه الشرع نصا واجتهادا ... والثامن: تقدير العطايا وما يستحق في بيت المال من غير سرف ولا تقتير ... التاسع: استكفاء الأمناء وتقليد النصحاء ... العاشر: أن يباشر بنفسه مشارفة الأمور، وتصفح الأحوال",
+          "quoteTranslation": "What binds him in public affairs is ten things. The first: preserving the religion on its settled foundations ... The second: carrying out judgements between those in dispute, and ending the quarrel between those who contend ... The third: protecting the territory and defending the households ... The fourth: carrying out the hudud, so that what God has forbidden is kept from being violated ... The fifth: fortifying the borders with equipment that holds [the enemy] off and strength that repels ... The sixth: jihad against whoever resists Islam after the call, until he becomes Muslim or enters into protection (dhimma) ... The seventh: collecting fay' and alms as the law requires, by text and by reasoning ... The eighth: fixing the stipends, and what is due from the treasury, without extravagance or meanness ... The ninth: engaging trustworthy people and appointing sincere ones ... The tenth: that he himself takes on the oversight of affairs and the examination of conditions."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Obedience, and its limit.** In return the caliph is owed obedience and support. Hadiths set limits that do not all sound alike. One ends obedience where a sin is commanded. Another forbids challenging the rulers unless there is \"open unbelief\". A third tells the believer to obey even if the ruler beats him and takes his property.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "42",
+          "url": "https://shamela.ws/book/22881/37",
+          "quote": "وإذا قام الإمام بما ذكرناه من حقوق الأمة، فقد أدى حق الله تعالى فيما لهم وعليهم، ووجب له عليهم حقان: الطاعة والنصرة ما لم يتغير حاله",
+          "quoteTranslation": "When the imam has carried out the rights of the community that we have mentioned, he has fulfilled what is due to God the Exalted concerning what they are owed and what they owe, and two rights are due to him from them: obedience and support, as long as his condition does not change."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "7144",
+          "url": "https://shamela.ws/book/1681/10651",
+          "quote": "السمع والطاعة على المرء المسلم فيما أحب وكره، ما لم يؤمر بمعصية، فإذا أمر بمعصية فلا سمع ولا طاعة",
+          "quoteTranslation": "A Muslim must listen and obey, in what he likes and what he dislikes, as long as he is not commanded to sin. If he is commanded to sin, there is no listening and no obeying."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "7056",
+          "url": "https://shamela.ws/book/1681/10541",
+          "quote": "أن بايعنا على السمع والطاعة، في منشطنا ومكرهنا، وعسرنا ويسرنا وأثرة علينا، وأن لا ننازع الأمر أهله، إلا أن تروا كفرا بواحا، عندكم من الله فيه برهان",
+          "quoteTranslation": "[Among the things he took from us was] that we pledged to listen and obey, in what we are eager for and what we dislike, in hardship and in ease, and when others are preferred to us; and that we do not dispute the matter [rule] with those who hold it, \"unless you see open unbelief for which you have proof from God\"."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1847",
+          "url": "https://shamela.ws/book/1727/4723",
+          "quote": "تسمع وتطيع للأمير. وإن ضرب ظهرك. وأخذ مالك. فاسمع وأطع",
+          "quoteTranslation": "You listen to the commander and obey him, even if he beats your back and takes your property. Listen and obey."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does a ruler who becomes immoral or unjust lose his office?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "He deserves to be removed, unless that would bring civil strife. He is not removed automatically, and rising against him is not a duty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "549",
+              "url": "https://shamela.ws/book/21613/544",
+              "quote": "ويعزل به إلا لفتنة",
+              "quoteTranslation": "He is removed for it [immorality], unless there would be strife."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "549",
+              "url": "https://shamela.ws/book/21613/544",
+              "quote": "وإذا قلد عدلا ثم جار وفسق لا ينعزل؛ ولكن يستحب العزل إن لم يستلزم فتنة؛ ويجب أن يدعى له؛ ولا يجب الخروج عليه",
+              "quoteTranslation": "[Ibn 'Abidin quotes Ibn al-Humam:] If an upright man is appointed and then becomes unjust and immoral, he does not lose office, but it is recommended to remove him if that does not bring strife. One must pray for him, and rising against him is not a duty."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. He must be admonished, and rising against him is forbidden. But helping an unjust ruler against rebels is not a duty either: Malik said to leave him to it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "299",
+              "url": "https://shamela.ws/book/21604/1931",
+              "quote": "لحرمة ذلك عليهم، وإن جار؛ إذ لا يعزل السلطان بالظلم، والفسق وتعطيل الحقوق بعد انعقاد إمامته، وإنما يجب وعظه ... وأما غير العدل فلا تجب معاونته قال مالك - رضي الله عنه - دعه وما يراد منه ينتقم الله من الظالم بظالم، ثم ينتقم من كليهما ... وإن كان لا يجوز لهم الخروج عليه",
+              "quoteTranslation": "Because that [removing him] is forbidden to them, even if he is unjust, since the ruler is not removed for injustice, immorality and neglecting rights after his imamate has been conferred; what is due is only to admonish him ... As for one who is not upright, there is no duty to help him. Malik said: \"Leave him to what is wanted of him. God takes revenge on the wrongdoer through a wrongdoer, and then takes revenge on both\" ... although they are not allowed to rise against him."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Al-Mawardi: yes. If he gives in to desire and commits forbidden acts, he is out of the office, and even if he reforms he needs a new contract.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ahkam-sultaniyya-mawardi",
+              "page": "42",
+              "url": "https://shamela.ws/book/22881/37",
+              "quote": "وهو ارتكابه للمحظورات، وإقدامه على المنكرات تحكيما للشهوة وانقيادا للهوى، فهذا فسق يمنع من انعقاد الإمامة ومن استدامتها، فإذا طرأ على من انعقدت إمامته خرج منها، فلو عاد إلى العدالة لم يعد إلى الإمامة إلا بعقد جديد",
+              "quoteTranslation": "It is that he commits forbidden things and goes ahead with evil acts, letting desire decide and giving in to passion. This is an immorality that prevents the imamate from being conferred and from continuing. When it befalls someone whose imamate has been conferred, he goes out of it, and if he returns to uprightness he does not return to the imamate except by a new contract."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Ahmad was asked by jurists of Baghdad about the caliph al-Wathiq, who enforced a doctrine Ahmad rejected. He told them to disapprove in their hearts and not to rebel.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ahkam-sultaniyya-abu-yala",
+              "page": "21",
+              "url": "https://shamela.ws/book/22877/4",
+              "quote": "اجتمع فقهاء بغداد إلى أبي عبد الله وقالوا هذا أمر قد تفاقم وفشا - يعنون إظهار الخلق للقرآن - نشارك في أنا لسنا نرضى بإمرته ولا سلطانه. فقال: وعليكم بالنكرة بقلوبكم، ولا تخلعوا يدا من طاعة، ولا تشقوا عصا المسلمين",
+              "quoteTranslation": "The jurists of Baghdad gathered before Abu 'Abd Allah [Ahmad] and said: \"This matter has become grave and has spread\", meaning the public teaching that the Quran is created. \"[We consult you, for] we do not accept his command or his rule.\" He said: \"You must disapprove in your hearts, but do not withdraw a hand from obedience and do not split the unity of the Muslims.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The question does not arise for a true imam, because he cannot do wrong. If he could, he would need another imam above him, and so on without end.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadhkirat-al-fuqaha",
+              "volume": "9",
+              "page": "396",
+              "quote": "ولا يجوز وقوع الخطأ منه، وإلا لوجب أن يكون له إمام آخر، ويتسلسل، فلهذا وجب أن يكون معصوما",
+              "quoteTranslation": "It is not possible for error to occur from him. Otherwise it would be necessary for him to have another imam, and there would be an endless chain. That is why he must be infallible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بُغَاة",
+        "transliteration": "bughāt",
+        "translation": "rebels: a group of Muslims that breaks with the ruler"
+      },
+      "terms": [
+        "bughat"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 49,
+      "ayah": "9",
+      "comment": "The verse on two groups of believers who fight each other. The jurists build their rules on rebels on it."
+    },
+    {
+      "type": "text",
+      "markdown": "**Rebels are not treated as unbelievers.** People who only hold a different opinion and stay under the ruler's authority are left alone, says al-Mawardi. Those who break away and fight are fought, but under special rules. The aim is to bring them back and not to kill them, whoever flees is not pursued, the wounded and the prisoners are not killed, and no property is taken as booty.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "100",
+          "url": "https://shamela.ws/book/22881/95",
+          "quote": "وإذا بغت طائفة من المسلمين وخالفوا رأي الجماعة وانفردوا بمذهب ابتدعوه ... تركوا ولم يحاربوا",
+          "quoteTranslation": "When a group of Muslims rebels, opposes the view of the community, and sets itself apart with a doctrine it has invented ... [if they still show obedience and have not withdrawn to a place of their own] they are left alone and not fought."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "101–102",
+          "url": "https://shamela.ws/book/22881/96",
+          "quote": "أن يقصد بالقتال ردعهم ولا يعتمد به قتلهم ... أن يقاتلهم مقبلين، ويكف عنهم مدبرين ... أن لا يجهز على جريحهم ... أن لا يقتل أسراهم ... أن لا يغنم أموالهم، ولا يسبي ذراريهم",
+          "quoteTranslation": "That the fighting is meant to deter them and is not aimed at killing them ... That he fights them when they advance and holds back from them when they retreat ... That he does not finish off their wounded ... That he does not kill their prisoners ... That he does not take their property as booty or enslave their children."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver starting point.** Al-'Allama al-Hilli, a leading Twelver scholar, agrees that there must be an imam. The difference is who has to appoint him. The Shia hold that this is a duty upon God, he writes, because an imam is a kindness (*lutf*) that keeps people from wrong. So the community cannot elect one. And since infallibility cannot be seen from outside, only God or someone who speaks for Him can point the imam out.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kashf-al-murad",
+          "page": "388",
+          "quote": "فقالت الإمامية إن نصبه واجب على الله تعالى وقال أبو الحسين والبغداديون إنه واجب على العقلاء واستدل المصنف (ره) على وجوب نصب الإمام على الله تعالى بأن الإمام لطف واللطف واجب",
+          "quoteTranslation": "The Imamis said that appointing him is a duty upon God the Exalted, while Abu al-Husayn and the Baghdadis said that it is a duty on people of reason. The author [al-Tusi] argued that appointing the imam is a duty upon God the Exalted by saying that the imam is a kindness, and kindness is a duty."
+        },
+        {
+          "kind": "book",
+          "book": "tadhkirat-al-fuqaha",
+          "volume": "9",
+          "page": "397",
+          "quote": "لأن العصمة من الأمور الخفية التي لا يمكن الاطلاع عليها، فلو لم يكن منصوصا عليه، لزم تكليف ما لا يطاق",
+          "quoteTranslation": "Because infallibility is one of the hidden things that cannot be discovered. If he were not designated, this would mean being charged with something beyond one's power."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "غَيْبَة",
+        "transliteration": "ghayba",
+        "translation": "the hiddenness of the twelfth imam, who in Twelver belief is alive but out of sight"
+      },
+      "terms": [
+        "ghayba"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who acts while the imam is hidden?** Twelver law books answer task by task. For **judging disputes**, Shara'i' al-Islam gives the post to a qualified jurist, on the strength of a saying of the sixth imam, Ja'far al-Sadiq. For the **fixed punishments**, it first names only the imam or his appointee, and then reports a view that jurists may carry them out. Al-Mufid, about two and a half centuries earlier, wrote that the imams had handed this to the jurists of their followers, where it is possible. **Jihad** needs the presence of the imam or the one he appoints. The report about the judges and the role of the living scholar are treated in **Taqlid and the marja' in Twelver Shia law**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "382",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2381",
+          "quote": "ومع عدم الإمام، ينفذ قضاء الفقيه من فقهاء أهل البيت عليهم السلام، الجامع للصفات المشترطة في الفتوى، لقول أبي عبد الله عليه السلام: ( فاجعلوه قاضيا، فإني جعلته قاضيا، فتحاكموا إليه",
+          "quoteTranslation": "When the imam is absent, the judgement of a jurist from among the jurists of the People of the House is binding, if he combines the qualities required for giving fatwas, because of the words of Abu 'Abd Allah [Ja'far al-Sadiq]: \"Make him a judge, for I have made him a judge, and bring your disputes to him.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "2",
+          "page": "218",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=717",
+          "quote": "ولا يجوز لأحد إقامة الحدود، إلا للإمام مع وجوده، أو من نصبه لإقامتها ... وقيل يجوز للفقهاء العارفين إقامة الحدود، في حال غيبة الإمام، كما لهم الحكم بين الناس، مع الأمن من ضرر سلطان الوقت",
+          "quoteTranslation": "No one may carry out the hudud except the imam, when he is present, or someone he has appointed to carry them out ... It is said that knowledgeable jurists may carry out the hudud while the imam is hidden, just as they may judge between people, as long as they are safe from harm by the ruler of the time."
+        },
+        {
+          "kind": "book",
+          "book": "al-muqnia",
+          "page": "810",
+          "quote": "فأما إقامة الحدود: فهو إلى سلطان الإسلام المنصوب من قبل الله تعالى، وهم أئمة الهدى من آل محمد عليهم السلام، ومن نصبوه لذلك من الأمراء والحكام، وقد فوضوا النظر فيه إلى فقهاء شيعتهم مع الإمكان",
+          "quoteTranslation": "As for carrying out the hudud, it is up to the ruler of Islam appointed by God the Exalted, and they are the imams of guidance from the family of Muhammad, and whichever commanders and judges they have appointed for it. They have handed the care of it to the jurists of their followers (shi'a), where it is possible."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "2",
+          "page": "157",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=656",
+          "quote": "وفرضه على الكفاية بشرط: وجود الإمام، أو من نصبه للجهاد",
+          "quoteTranslation": "Its obligation is a communal one, on condition that the imam is present, or the one he has appointed for jihad."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** In the Sunni books the caliph is a man whom people appoint, by pledge or by the choice of the one before him, and the manuals also accept the one who takes power by force. They ask for descent from Quraysh, and they differ on what happens when he turns unjust. In the Twelver books the imam is infallible and designated by God, no election can replace that, and jurists take over some of his tasks while he is hidden."
     }
   ],
+  "terms": [
+    "khalifa",
+    "imama",
+    "ahl-al-hall-wal-aqd",
+    "baya",
+    "bughat",
+    "ghayba"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Four Twelver quotes (Tadhkirat al-Fuqaha', Kashf al-Murad and al-Muqni'a) were cut from the OpenITI texts of the named editions; the printed pages were not opened, so they have no page link. The books' links lead to the library's front page only.",
+      "The hadith \"The imams are from Quraysh\" is given as al-Mawardi quotes it; its chains are not discussed.",
+      "Left for a later lesson: ministers, governors and judges in al-Mawardi, sultans beside the caliph, women and public office, the removal of a ruler for illness or captivity, Zaydi, Ismaili and Ibadi views of the imamate, and later Twelver theories of the jurist's authority."
+    ]
   }
 }

@@ -1,0 +1,241 @@
+{
+  "lesson": "usul-al-fiqh.maxims.1",
+  "questions": [
+    {
+      "id": "mat-story",
+      "prompt": "In al-Suyuti's story, how did the scholar from Herat learn seven of Abu Tahir's maxims?",
+      "options": [
+        "He hid in the mosque, wrapped in a mat",
+        "He bought a copy of them",
+        "He married into the family",
+        "Abu Tahir taught them in public"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He listened from inside a mat until he coughed. Abu Tahir beat him, threw him out and did not repeat the maxims there again.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "wrapped himself in a mat"
+      }
+    },
+    {
+      "id": "fifth-added",
+      "prompt": "Al-Qadi Husayn reduced the Shafi'i school to four maxims. Which one was added later?",
+      "options": [
+        "Matters go by their aims",
+        "Certainty is not removed by doubt",
+        "Harm is removed",
+        "Custom is given the decision"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The person who added it cited \"Actions are only by intentions\" and the number five in \"Islam is built on five\".",
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "added a fifth maxim"
+      }
+    },
+    {
+      "id": "creditor",
+      "prompt": "A creditor takes the debtor's property. According to al-Suyuti, what decides whether his hand is cut off for theft?",
+      "options": [
+        "Whether he intended to collect his due or to steal",
+        "Whether the debtor was a Muslim",
+        "Whether it happened at night",
+        "Whether the property was gold"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The act looks the same from outside. This is a case of the first maxim: matters go by their aims.",
+      "ref": {
+        "block": 5,
+        "source": 1,
+        "find": "intending to collect what he is owed"
+      }
+    },
+    {
+      "id": "fast-night-day",
+      "prompt": "You ate while doubting the time. Which fast is valid by al-Suyuti's rule?",
+      "options": [
+        "Eating at the end of the night, unsure whether dawn had broken",
+        "Eating at the end of the day, unsure whether the sun had set",
+        "Both",
+        "Neither"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "What was certain continues. At the end of the night, night continues, so the fast is valid. At the end of the day, day continues, so eating without working out the time spoils the fast.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "the starting point is that the night continues"
+      }
+    },
+    {
+      "id": "doubt-wudu",
+      "prompt": "Whose manual says that doubt about whether you broke your wudu does break it?",
+      "options": [
+        "Maliki (Khalil)",
+        "Hanafi (Ibn Nujaym)",
+        "Shafi'i (al-Suyuti)",
+        "Hanbali (Ibn al-Najjar)",
+        "Ja'fari (al-Shahid al-Awwal)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Khalil makes an exception for someone who is constantly beset by doubt. The other four say that the doubt is not heeded.",
+      "ref": {
+        "block": 10,
+        "position": 1,
+        "source": 0,
+        "find": "constantly beset [by doubt]"
+      }
+    },
+    {
+      "id": "qarafi-answer",
+      "prompt": "How does al-Qarafi explain his school's ruling on the doubter?",
+      "options": [
+        "Both schools must go against the maxim somewhere: Malik in the purity, al-Shafi'i in the prayer",
+        "The maxim is false",
+        "The hadith about doubt is weak",
+        "Malik changed his mind"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He calls the maxim agreed on, and says that this one case cannot satisfy it completely. He then argues that his own school's choice is preferable.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "both schools are bound to go against the maxim"
+      }
+    },
+    {
+      "id": "seven-causes",
+      "prompt": "Which of these are among al-Suyuti's seven causes of easing?",
+      "options": [
+        "Travel",
+        "Forgetting",
+        "Deficiency",
+        "Wealth"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The seven are travel, illness, coercion, forgetting, ignorance, general hardship, and deficiency. Under deficiency he puts children, the insane, women and enslaved people.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "the causes of easing, in worship and elsewhere, are seven"
+      }
+    },
+    {
+      "id": "no-effect",
+      "prompt": "Which hardships does al-Suyuti say have no effect, because they belong to the duty itself?",
+      "options": [
+        "Cold water in the washing",
+        "Fasting on a long hot day",
+        "The pain of the fixed punishments",
+        "A serious illness"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Hardship that worship normally carries with it does not drop the duty. Illness is one of the seven causes of easing.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "from which worship is mostly inseparable"
+      }
+    },
+    {
+      "id": "text-limit",
+      "prompt": "Why, according to Ibn Nujaym, did Abu Hanifa forbid grazing in Mecca's sacred area although it was hard on people?",
+      "options": [
+        "Hardship counts only where no text rules against it",
+        "He did not accept the maxim on hardship",
+        "The grass belonged to the caliph",
+        "Animals were impure there"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "His student Abu Yusuf allowed grazing because of the difficulty. Ibn Nujaym says that he was answered with this rule.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "Hardship and difficulty are taken into account only where there is no text"
+      }
+    },
+    {
+      "id": "coerced-kill",
+      "prompt": "\"Kill him or I will kill you.\" What do al-Suyuti, Ibn Nujaym and al-Shahid al-Awwal say?",
+      "options": [
+        "The threat does not make the killing allowed",
+        "Necessity makes it allowed",
+        "It is allowed if blood money is paid",
+        "They disagree with one another"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "All three weigh the two harms. To be killed is the lighter harm, or an equal one, compared with killing another person.",
+      "ref": {
+        "block": 21,
+        "source": 1,
+        "find": "he has no licence to do it"
+      }
+    },
+    {
+      "id": "custom-hadith",
+      "prompt": "What did al-'Ala'i find about \"What the Muslims see as good is good with God\"?",
+      "options": [
+        "It is a saying of the Companion Ibn Mas'ud, not found as a hadith of the Prophet",
+        "It is in all six hadith collections",
+        "It is a verse of the Quran",
+        "Al-Suyuti made it up"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He searched for a long time and did not find it traced to the Prophet, not even with a weak chain. Al-Suyuti and Ibn Nujaym report this and still keep the maxim.",
+      "ref": {
+        "block": 24,
+        "source": 0,
+        "find": "It is only a saying of 'Abd Allah ibn Mas'ud"
+      }
+    },
+    {
+      "id": "maxim-as-proof",
+      "prompt": "What does the Hanbali Ibn al-Najjar say about maxims as evidence?",
+      "options": [
+        "They resemble proofs without being proofs, but their content is established by proof",
+        "They rank above the Quran",
+        "They may never be used in a case",
+        "They are only for beginners"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He adds that they came to be used for judging particular cases, as if they were a proof for them.",
+      "ref": {
+        "block": 28,
+        "source": 0,
+        "find": "resemble proofs and are not proofs"
+      }
+    }
+  ]
+}

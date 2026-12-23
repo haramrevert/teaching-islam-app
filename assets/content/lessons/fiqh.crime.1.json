@@ -6,14 +6,1394 @@
   "order": 1,
   "stage": "specialist",
   "title": "Hudud, qisas and ta'zir",
-  "summary": "Part of “Crime and punishment” in Fiqh.",
+  "summary": "The three kinds of punishment in the law books: which penalties are fixed and how they are proved, why doubt blocks them, retaliation and blood money, and what is left to the ruler.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "What should happen to a thief, a killer, or someone who drinks wine? The law books answer with three kinds of punishment, and much of the rest follows from which kind applies: who may demand it, whether it can be forgiven, and how it must be proved. This lesson reports what the manuals of five schools rule, each from its own text."
+    },
+    {
+      "type": "text",
+      "markdown": "**Three kinds of punishment.** Al-Hidaya, the Hanafi manual by al-Marghinani, defines the first kind, the *hadd* (plural *hudud*), and in the same sentence sets the other two apart from it. The Ja'fari (Twelver Shia) manual Shara'i' al-Islam draws the line between fixed and unfixed in one sentence.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "339",
+          "url": "https://shamela.ws/book/11820/458",
+          "quote": "وفي الشريعة هو العقوبة المقدرة حقا لله تعالى حتى لا يسمى القصاص حدا لأنه حق العبد ولا التعزير لعدم التقدير",
+          "quoteTranslation": "In the law it is the punishment that is fixed in amount as a right of God. So retaliation (qisas) is not called a hadd, because it is a right of the human being, and neither is discretionary punishment (ta'zir), because it has no fixed amount."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "72",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2571",
+          "quote": "كل ما له عقوبة مقدرة، يسمى حدا، وما ليس كذلك، يسمى تعزيرا",
+          "quoteTranslation": "Everything that has a fixed punishment is called a hadd, and what is not like that is called ta'zir."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَدّ",
+        "transliteration": "ḥadd",
+        "translation": "a fixed punishment, seen as God's right, so the victim cannot trade it away"
+      },
+      "terms": [
+        "hadd"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قِصَاص",
+        "transliteration": "qiṣāṣ",
+        "translation": "retaliation for killing or injury, a right of the victim or the victim's family"
+      },
+      "terms": [
+        "qisas"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَعْزِير",
+        "transliteration": "taʿzīr",
+        "translation": "discretionary punishment for everything that has no fixed penalty"
+      },
+      "terms": [
+        "tazir"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which offences are fixed.** Shara'i' al-Islam counts six causes of a hadd. The first is *zina*, sex outside marriage or lawful ownership of a slave woman. It puts rebellion and apostasy in the second group. The schools do not all draw up the same list. Apostasy has a lesson of its own.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "72",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2571",
+          "quote": "وأسباب الأول ستة: الزنا، وما يتبعه، والقذف، وشرب الخمر، والسرقة، وقطع الطريق",
+          "quoteTranslation": "The causes of the first [the hadd] are six: zina, what is attached to it, slander [accusing someone of zina], drinking wine, theft and highway robbery."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 24,
+      "ayah": "2",
+      "comment": "The verse gives one penalty for zina, a hundred lashes, and does not mention stoning. The law books keep the lashes for the unmarried and add stoning for the married, on the basis of hadith."
+    },
+    {
+      "type": "text",
+      "markdown": "**Where stoning comes from.** Bukhari's hadith collection reports a speech by the caliph 'Umar, the second ruler after the Prophet, about exactly this gap. Al-Hidaya rests the ruling on the Prophet's stoning of a man called Ma'iz.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6829",
+          "url": "https://shamela.ws/book/1681/10200",
+          "quote": "لقد خشيت أن يطول بالناس زمان، حتى يقول قائل: لا نجد الرجم في كتاب الله، فيضلوا بترك فريضة أنزلها الله، ألا وإن الرجم حق على من زنى وقد أحصن، إذا قامت البينة، أو كان الحمل أو الاعتراف قال سفيان: كذا حفظت ألا وقد رجم رسول الله صلى الله عليه وسلم ورجمنا بعده",
+          "quoteTranslation": "['Umar said:] I fear that a long time will pass over the people until someone says: \"We do not find stoning in the Book of God\", and they go astray by leaving an obligation that God sent down. Stoning is due on whoever commits zina when he is muhsan, if there is evidence, or pregnancy, or confession. (Sufyan said: this is how I memorised it.) The Messenger of God stoned, and we stoned after him."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "341",
+          "url": "https://shamela.ws/book/11820/460",
+          "quote": "وإذا وجب الحد وكان الزاني محصنا رجمه بالحجارة حتى يموت لأنه عليه الصلاة والسلام رجم ماعزا وقد أحصن",
+          "quoteTranslation": "When the hadd is due and the offender is muhsan, he stones him with stones until he dies, because the Prophet stoned Ma'iz, who was muhsan."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُحْصَن",
+        "transliteration": "muḥṣan",
+        "translation": "a person who has had sex in a valid marriage while free, adult and sane; the schools add further conditions"
+      },
+      "terms": [
+        "muhsan"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What is the penalty for zina?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "The muhsan is stoned to death. The unmarried free person gets a hundred lashes and no banishment, unless the ruler adds it as a policy measure.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "341",
+              "url": "https://shamela.ws/book/11820/460",
+              "quote": "وإذا وجب الحد وكان الزاني محصنا رجمه بالحجارة حتى يموت",
+              "quoteTranslation": "When the hadd is due and the offender is muhsan, he stones him with stones until he dies."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "343",
+              "url": "https://shamela.ws/book/11820/462",
+              "quote": "ولا يجمع في البكر بين الجلد والنفي",
+              "quoteTranslation": "Lashes and banishment are not combined for the unmarried person."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "344",
+              "url": "https://shamela.ws/book/11820/463",
+              "quote": "إلا أن يرى الإمام في ذلك مصلحة فيغربه على قدر ما يرى",
+              "quoteTranslation": "Unless the ruler sees a benefit in it, in which case he banishes him for as long as he sees fit."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The muhsan is stoned to death. Otherwise a hundred lashes, and a free man is also banished and jailed for a year.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "128",
+              "url": "https://shamela.ws/book/11373/152",
+              "quote": "ومن زنى من حر محصن رجم حتى يموت والإحصان أن يتزوج امرأة نكاحا صحيحا ويطأها وطأ صحيحا فإن لم يحصن جلد مائة جلدة وغربه الإمام إلى بلد آخر وحبس فيه عاما ... ولا تغريب عليهما ولا على امرأة",
+              "quoteTranslation": "A free muhsan who commits zina is stoned until he dies. To be muhsan is to have married a woman in a valid marriage and to have had valid sex with her. If he is not muhsan he is given a hundred lashes, and the ruler banishes him to another town and he is jailed there for a year ... There is no banishment for the two of them [the male and female slave], nor for a woman."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "The muhsan is stoned, even if he is a non-Muslim under Muslim rule (a *dhimmi*). A free unmarried person gets a hundred lashes and a year of banishment.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "295",
+              "url": "https://shamela.ws/book/12096/327",
+              "quote": "وحد المحصن الرجم وهو مكلف حر ولو ذمي ... والبكر الحر مائة جلدة وتغريب عام",
+              "quoteTranslation": "The hadd of the muhsan is stoning; he is one who is legally responsible and free, even if he is a dhimmi ... The free unmarried person gets a hundred lashes and a year of banishment."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The muhsan is stoned to death. A free person who is not muhsan gets a hundred lashes and a year of banishment, a woman too.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "218",
+              "url": "https://shamela.ws/book/11230/282",
+              "quote": "إذا زنى المحصن رجم حتى يموت",
+              "quoteTranslation": "When the muhsan commits zina he is stoned until he dies."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "219",
+              "url": "https://shamela.ws/book/11230/283",
+              "quote": "وإذا زنى الحر غير المحصن جلد مائة جلدة وغرب عاما ولو امرأة والرقيق خمسين جلدة ولا يغرب",
+              "quoteTranslation": "When a free person who is not muhsan commits zina, he is given a hundred lashes and banished for a year, even if it is a woman; a slave [gets] fifty lashes and is not banished."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The muhsan is stoned; an old one is flogged first, and on the young one there are two reports. A free man who is not muhsan gets a hundred lashes, has his head shaved and is banished for a year; a woman gets the lashes only. Zina with a close relative, rape, and zina by a dhimmi with a Muslim woman bring death.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "88",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2587",
+              "quote": "أما القتل: فيجب على: من زنى بذات محرم، كالأم والبنت وشبههما؛ والذمي إذا زنى بمسلمة وكذا بامرأة مكرها لها",
+              "quoteTranslation": "As for death, it is due on the one who commits zina with a relative he may not marry, such as a mother, a daughter and the like; on the dhimmi when he commits zina with a Muslim woman; and likewise [on the one who does so] with a woman he forces."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "89",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2588",
+              "quote": "وأما الرجم: فيجب على المحصن إذا زنى ببالغة عاقلة فإن كان شيخا أو شيخة، جلد ثم رجم وإن كان شابا، ففيه روايتان: أحدهما يرجم لا غير، والأخرى يجمع له بين الحدين، وهو أشبه",
+              "quoteTranslation": "As for stoning, it is due on the muhsan when he commits zina with an adult, sane woman. If it is an old man or an old woman, they are flogged and then stoned. If he is young, there are two reports on it: one, that he is stoned and nothing more, and the other, that the two penalties are combined for him, and this is closer [to the principles]."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "91",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2590",
+              "quote": "يجلد مائة، ويجز رأسه، ويغرب عن مصره إلى آخر عاما ... أما المرأة فعليها الجلد مائة، ولا تغريب عليها ولا جز",
+              "quoteTranslation": "He is given a hundred lashes, his head is shaved, and he is banished from his town to another for a year ... As for the woman, she gets a hundred lashes, and there is no banishment or shaving for her."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who counts as muhsan.** The Hanafi manual makes Islam a condition, so it does not stone a non-Muslim; the Shafi'i Minhaj above says the opposite. **Slaves** get half the lashes, which al-Hidaya bases on a verse about slave women. Al-Risala, the Maliki manual, also gives the slave fifty.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "342",
+          "url": "https://shamela.ws/book/11820/461",
+          "quote": "وإحصان الرجم أن يكون حرا عاقلا بالغا مسلما قد تزوج امرأة نكاحا صحيحا ودخل بها وهما على صفة الإحصان",
+          "quoteTranslation": "To be muhsan, for stoning, is to be free, sane, adult and Muslim, to have married a woman in a valid marriage and to have consummated it with her, while both have the quality of ihsan."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "342",
+          "url": "https://shamela.ws/book/11820/461",
+          "quote": "وإن كان عبدا جلده خمسين جلدة لقوله تعالى: {فعليهن نصف ما على المحصنات من العذاب} [النساء: 25] نزلت في الإماء",
+          "quoteTranslation": "If he is a slave he gives him fifty lashes, because of the words of the Exalted: \"They owe half the punishment that is due on free women\" [Q 4:25], which came down about slave women."
+        },
+        {
+          "kind": "quran",
+          "surah": 4,
+          "ayah": "25"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Four witnesses.** Zina needs four witnesses, where theft needs two in the Hanbali manual. The Maliki manual says they must be free, upright adult men who saw the act itself. If one of the four fails the test, the other three are punished for slander. The Shafi'i Minhaj also punishes fewer than four, in the view it calls the clearer one. Shara'i' al-Islam accepts three men and two women as well.",
+      "sources": [
+        {
+          "kind": "quran",
+          "surah": 24,
+          "ayah": "4"
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "128",
+          "url": "https://shamela.ws/book/11373/152",
+          "quote": "أو بشهادة أربعة رجال أحرار بالغين عدول يرونه كالمرود في المكحلة ويشهدون في وقت واحد ... وإن لم يتم أحدهم الصفة حد الثلاثة الذين أتموها",
+          "quoteTranslation": "Or by the testimony of four men, free, adult and upright, who see it like the stick in the kohl jar, and who testify at one time. If one of them does not complete the description, the three who completed it are given the hadd."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "297",
+          "url": "https://shamela.ws/book/12096/329",
+          "quote": "ولو شهد دون أربعة بزنا حدوا في الأظهر",
+          "quoteTranslation": "If fewer than four testify to zina, they are given the hadd, in the clearer view."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "82",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2581",
+          "quote": "فلا يكفي أقل من أربعة رجال، أو ثلاثة وامرأتين",
+          "quoteTranslation": "Fewer than four men, or three [men] and two women, is not enough."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "137",
+          "url": "https://shamela.ws/book/11315/248",
+          "quote": "ولا تثبت السرقة إلا بشهادة عدلين أو اعتراف مرتين",
+          "quoteTranslation": "Theft is established only by the testimony of two upright men or by confessing twice."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Apart from witnesses, what proves zina: confession, or pregnancy too?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Confession, and it must be made four times.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "340",
+              "url": "https://shamela.ws/book/11820/459",
+              "quote": "والإقرار أن يقر البالغ العاقل على نفسه بالزنا أربع مرات في أربعة مجالس من مجالس المقر كلما أقر رده القاضي",
+              "quoteTranslation": "Confession is that an adult, sane person confesses zina against himself four times, in four sittings of the one who confesses; each time he confesses, the judge turns him away."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Confession, witnesses, or a pregnancy that shows. A pregnant woman who says she was forced is not believed without a sign, such as having come crying for help.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "128",
+              "url": "https://shamela.ws/book/11373/152",
+              "quote": "ولا يحد الزاني إلا باعتراف أو بحمل يظهر أو بشهادة أربعة رجال",
+              "quoteTranslation": "The one who commits zina is given the hadd only by confession, or by a pregnancy that shows, or by the testimony of four men."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "129",
+              "url": "https://shamela.ws/book/11373/153",
+              "quote": "وإن قالت امرأة بها حمل استكرهت لم تصدق وحدت إلا أن تعرف بينة أنها احتملت حتى غاب عليها أو جاءت مستغيثة عند النازلة أو جاءت تدمي",
+              "quoteTranslation": "If a pregnant woman says \"I was forced\", she is not believed and is given the hadd, unless evidence is known that she was carried off until he was out of sight with her, or she came calling for help when it happened, or she came bleeding."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Evidence, or a single confession, which can be taken back.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "296",
+              "url": "https://shamela.ws/book/12096/328",
+              "quote": "ويثبت ببينة أو إقرار مرة ولو أقر ثم رجع سقط",
+              "quoteTranslation": "It is established by evidence or by one confession, and if he confesses and then goes back on it, it [the hadd] falls away."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Four confessions, or four witnesses. Pregnancy alone is not proof.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "219",
+              "url": "https://shamela.ws/book/11230/283",
+              "quote": "أن يقر به أربع مرات في مجلس أو مجالس ... وإن حملت امرأة لا زوج لها ولا سيد لم تحد بمجرد ذلك",
+              "quoteTranslation": "That he confesses to it four times, in one sitting or several ... If a woman who has no husband and no owner becomes pregnant, she is not given the hadd for that alone."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Four confessions. Pregnancy alone is not proof.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "77",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2576",
+              "quote": "أما الإقرار: فيشترط فيه: بلوغ المقر، وكماله، والاختيار، والحرية، وتكرار الإقرار أربعا في أربعة مجالس",
+              "quoteTranslation": "As for confession, its conditions are that the one who confesses is an adult and of sound mind, that he acts by choice and is free, and that the confession is repeated four times in four sittings."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "81",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2580",
+              "quote": "ولو حملت ولا بعل، لم تحد، إلا أن تقر بالزنا أربعا",
+              "quoteTranslation": "If she becomes pregnant and has no husband, she is not given the hadd, unless she confesses to zina four times."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Room to take it back.** Several manuals leave a person who confesses a way out. Al-Hidaya even recommends that the ruler suggest one, as the Prophet is reported to have done with Ma'iz. In Shara'i' al-Islam, taking the confession back cancels stoning but not the other penalties.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "340",
+          "url": "https://shamela.ws/book/11820/459",
+          "quote": "ويستحب للإمام أن يلقن المقر الرجوع فيقول له لعلك لمست أو قبلت لقوله عليه الصلاة والسلام لماعز رضي الله عنه لعلك لمستها أو قبلتها",
+          "quoteTranslation": "It is recommended that the ruler suggest to the one who confesses that he take it back, by saying to him \"Perhaps you touched, or kissed\", because the Prophet said to Ma'iz: \"Perhaps you touched her or kissed her.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "81",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2580",
+          "quote": "ولو أقر بما يوجب الرجم ثم أنكر، سقط الرجم، ولو أقر بحد غير الرجم، لم يسقط بالإنكار",
+          "quoteTranslation": "If he confesses to what requires stoning and then denies it, the stoning falls away. If he confesses to a hadd other than stoning, it does not fall away by the denial."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 24,
+      "ayah": "4",
+      "comment": "The penalty for slander (qadhf): accusing a chaste person of zina without bringing four witnesses."
+    },
+    {
+      "type": "text",
+      "markdown": "**Slander** brings eighty lashes for a free person. The Maliki and Shafi'i manuals give a slave forty. In al-Hidaya the accused person has to demand the punishment.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "355",
+          "url": "https://shamela.ws/book/11820/478",
+          "quote": "وإذا قذف الرجل رجلا محصنا أو امرأة محصنة بصريح الزنا وطالب المقدوف بالحد حده الحاكم ثمانين سوطا إن كان حرا",
+          "quoteTranslation": "When a man accuses a chaste man or a chaste woman of zina in plain words, and the accused demands the hadd, the judge gives him eighty lashes if he is free."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "129",
+          "url": "https://shamela.ws/book/11373/153",
+          "quote": "وعلى القاذف الحر الحد ثمانون وعلى العبد أربعون في القذف",
+          "quoteTranslation": "On the free slanderer the hadd is eighty, and on the slave forty for slander."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Wine.** For the number of lashes here al-Hidaya points to the Companions, the people who had known the Prophet, and not to a verse. Muslim's hadith collection reports how the number grew. The schools split over whether the count is eighty or forty.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "361",
+          "url": "https://shamela.ws/book/11820/485",
+          "quote": "وحد الشرب ثبت بقول الصحابة رضي الله عنهم",
+          "quoteTranslation": "The hadd for drinking is established by the word of the Companions."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1706",
+          "url": "https://shamela.ws/book/1727/4393",
+          "quote": "أن نبي الله صلى الله عليه وسلم جلد في الخمر بالجريد والنعال. ثم جلد أبو بكر أربعين. فلما كان عمر، ودنا الناس من الريف والقرى، قال: ما ترون في جلد الخمر؟ فقال عبد الرحمن بن عوف: أرى أن تجعلها كأخف الحدود. قال: فجلد عمر ثمانين",
+          "quoteTranslation": "The Prophet of God had [people] beaten for wine with palm branches and sandals. Then Abu Bakr gave forty lashes. When 'Umar ruled, and the people came close to the farmland and the villages, he said: \"What do you think about the lashes for wine?\" 'Abd al-Rahman ibn 'Awf said: \"I think you should make it like the lightest of the hudud.\" So 'Umar gave eighty lashes."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How many lashes for drinking wine?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Eighty for a free person, forty for a slave.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "355",
+              "url": "https://shamela.ws/book/11820/477",
+              "quote": "وحد الخمر والسكر في الحر ثمانون سوطا لإجماع الصحابة ... وإن كان عبدا فحده أربعون سوطا",
+              "quoteTranslation": "The hadd for wine and for drunkenness is, for the free person, eighty lashes, because of the consensus of the Companions ... If he is a slave, his hadd is forty lashes."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Eighty, drunk or not.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "130",
+              "url": "https://shamela.ws/book/11373/154",
+              "quote": "ومن شرب خمرا أو نبيذا مسكرا حد ثمانين سكر أو لم يسكر ولا سجن عليه",
+              "quoteTranslation": "Whoever drinks wine, or a date drink (nabidh) that intoxicates, is given a hadd of eighty, whether he got drunk or not, and there is no prison for him."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Forty for a free person, twenty for a slave. The ruler may go up to eighty, in the sounder view.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "303",
+              "url": "https://shamela.ws/book/12096/336",
+              "quote": "وحد الحر أربعون ورقيق عشرون بسوط أو أيد أو نعال أو أطراف ثياب وقيل: يتعين سوط ولو رأى الإمام بلوغه ثمانين جاز في الأصح والزيادة تعزيرات وقيل: حد",
+              "quoteTranslation": "The hadd of the free person is forty and of a slave twenty, with a whip, hands, sandals or the ends of garments; it is said that a whip is required. If the ruler sees fit to bring it to eighty, that is allowed in the sounder view, and the extra lashes are ta'zir; it is also said that they are hadd."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Two Hanbali manuals differ: 'Umdat al-Fiqh says forty, the later Zad al-Mustaqni' says eighty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "137",
+              "url": "https://shamela.ws/book/11315/247",
+              "quote": "ومن شرب مسكرا قل أو كثر مختارا عالما أن كثيره يسكر جلد لحد أربعين جلدة",
+              "quoteTranslation": "Whoever drinks an intoxicant, little or much, by choice and knowing that a lot of it intoxicates, is given forty lashes as a hadd."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "220",
+              "url": "https://shamela.ws/book/11230/285",
+              "quote": "فعليه الحد ثمانون جلدة مع الحرية وأربعون مع الرق",
+              "quoteTranslation": "He gets the hadd, eighty lashes when he is free and forty when he is a slave."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Eighty, for free and slave alike. After two punishments, the third time is death.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "155",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2654",
+              "quote": "وهو ثمانون جلدة، رجلا كان الشارب أو امرأة، حرا كان أو عبدا ... وإذا حد مرتين، قتل في الثالثة، وهو المروي، وقال في الخلاف: يقتل في الرابعة",
+              "quoteTranslation": "It is eighty lashes, whether the drinker is a man or a woman, free or a slave ... When he has been given the hadd twice, he is killed the third time, and that is what is reported; and he [al-Tusi] said in al-Khilaf that he is killed the fourth time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 5,
+      "ayah": "38",
+      "comment": "The verse says \"cut off their hands\". It does not say what amount makes a theft, which hand, or where to cut. The manuals fill those in."
+    },
+    {
+      "type": "positions",
+      "question": "How much must a thief take, and what is cut?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Ten dirhams, from a guarded place. The right hand at the wrist, then the left foot. The third time: prison until he repents.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "362",
+              "url": "https://shamela.ws/book/11820/486",
+              "quote": "وإذا سرق العاقل البالغ عشرة دراهم أو ما يبلغ قيمته عشرة دراهم مضروبة من حرز لا شبهة فيه وجب عليه القطع",
+              "quoteTranslation": "When a sane adult steals ten dirhams, or something whose value reaches ten minted dirhams, from a guarded place in which there is no doubt, cutting is due on him."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "369",
+              "url": "https://shamela.ws/book/11820/496",
+              "quote": "ويقطع يمين السارق من الزند ويحسم ... فإن سرق ثانيا قطعت رجله اليسرى فإن سرق ثالثا لم يقطع وخلد في السجن حتى يتوب",
+              "quoteTranslation": "The right hand of the thief is cut at the wrist and cauterised ... If he steals a second time his left foot is cut off. If he steals a third time he is not cut, and is kept in prison until he repents."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "A quarter dinar of gold or three dirhams of silver, or goods worth that. Hand, foot, hand, foot, then lashes and prison.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "130",
+              "url": "https://shamela.ws/book/11373/154",
+              "quote": "ومن سرق ربع دينار ذهبا أو ما قيمته يوم السرقة ثلاثة دراهم من العروض أو وزن ثلاثة دراهم فضة قطع إذا سرق من حرز ولا قطع في الخلسة ... ثم إن سرق قطعت رجله من خلاف ثم إن سرق فيده ثم إن سرق فرجله ثم إن سرق جلد وسجن",
+              "quoteTranslation": "Whoever steals a quarter dinar of gold, or goods whose value on the day of the theft is three dirhams, or the weight of three dirhams of silver, is cut if he steals from a guarded place, and there is no cutting for snatching ... Then if he steals [again] his opposite foot is cut off, then if he steals, his hand, then if he steals, his foot, then if he steals he is flogged and jailed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "A quarter dinar. Hand, foot, hand, foot, then ta'zir.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "298",
+              "url": "https://shamela.ws/book/12096/330",
+              "quote": "كونه ربع دينار خالصا أو قيمته",
+              "quoteTranslation": "[A condition of the stolen thing is] that it is a quarter of a pure dinar or its value."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "301",
+              "url": "https://shamela.ws/book/12096/333",
+              "quote": "وتقطع يمينه فإن سرق ثانيا بعد قطعها فرجله اليسرى وثالثا يده اليسرى ورابعا رجله اليمنى وبعد ذلك يعزر",
+              "quoteTranslation": "His right hand is cut off. If he steals a second time after it has been cut, his left foot, a third time his left hand, and a fourth time his right foot, and after that he is given ta'zir."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "A quarter dinar or three dirhams. Hand, then foot, then prison.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "137",
+              "url": "https://shamela.ws/book/11315/248",
+              "quote": "ومن سرق ربع دينار من العين أو ثلاثة دراهم من الورق أو ما يساوي أحدهما من سائر المال فأخرجه من الحرز قطعت يده اليمنى من مفصل الكف وحسمت فإن عاد قطعت رجله اليسرى من مفصل الكعب وحسمت فإن عاد حبس ولا يقطع غير يد ورجل",
+              "quoteTranslation": "Whoever steals a quarter dinar of gold, or three dirhams of silver, or other goods worth either of them, and takes it out of its guarded place, has his right hand cut off at the joint of the palm, and it is cauterised. If he does it again his left foot is cut off at the ankle joint and cauterised. If he does it again he is imprisoned, and no more than one hand and one foot are cut off."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "A quarter dinar. Four fingers of the right hand, leaving the palm and thumb. Then the left foot, then prison for life, and death if he steals again after that.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "170",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2669",
+              "quote": "لا قطع فيما نقص عن ربع دينار، ويقطع فيما بلغه",
+              "quoteTranslation": "There is no cutting for what is less than a quarter dinar, and there is cutting for what reaches it."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "180",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2679",
+              "quote": "وهو قطع الأصابع الأربع من اليد اليمنى، ويترك له الراحة والإبهام. ولو سرق ثانية، قطعت رجله اليسرى. من مفصل القدم، ويترك له العقب يعتمد عليها. فإن سرق ثالثة، حبس دائما. ولو سرق بعد ذلك، قتل",
+              "quoteTranslation": "It is the cutting of the four fingers of the right hand, and the palm and the thumb are left to him. If he steals a second time his left foot is cut off at the joint of the foot, and the heel is left to him to lean on. If he steals a third time he is imprisoned for good. If he steals after that, he is killed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**No favours.** Once a case of theft reaches the ruler, nobody may plead for the thief, says al-Risala. A hadith shows why the point mattered: a woman of a leading clan of the Prophet's own tribe, Quraysh, had stolen.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6788",
+          "url": "https://shamela.ws/book/1681/10144",
+          "quote": "أتشفع في حد من حدود الله، ثم قام فخطب، قال: يا أيها الناس، إنما ضل من قبلكم، أنهم كانوا إذا سرق الشريف تركوه، وإذا سرق الضعيف فيهم أقاموا عليه الحد، وايم الله، لو أن فاطمة بنت محمد سرقت لقطع محمد يدها",
+          "quoteTranslation": "[The Prophet said:] \"Are you pleading over one of God's hudud?\" Then he stood up and gave a speech. He said: \"People, those before you went astray because when a noble person stole they let him be, and when a weak person among them stole they carried out the hadd on him. By God, if Fatima, the daughter of Muhammad, stole, Muhammad would cut off her hand.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "131",
+          "url": "https://shamela.ws/book/11373/155",
+          "quote": "ولا يشفع لمن بلغ الإمام في السرقة والزنى واختلف في ذلك في القذف",
+          "quoteTranslation": "No one may plead for someone who has reached the ruler for theft or zina, and there is disagreement about that for slander."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 5,
+      "ayah": "33",
+      "comment": "The verse on those who \"fight God and His Messenger\", which the jurists apply to armed robbers. It lists four penalties joined by \"or\". The next verse makes an exception for those who repent before they are caught."
+    },
+    {
+      "type": "text",
+      "markdown": "**Highway robbery.** Does that \"or\" give the ruler a free choice? Al-Risala says he uses his judgement, except that a robber who killed must die. Al-Hidaya reads the verse as a scale, from prison for only frightening people up to crucifixion for killing and robbing. The Hanbali 'Umdat al-Fiqh and the Shafi'i Minhaj also grade it. Al-Hidaya adds that a family cannot forgive this killing, because here the penalty is a right of the law.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "127",
+          "url": "https://shamela.ws/book/11373/151",
+          "quote": "والمحارب لا عفو فيه إذا ظفر به فإن قتل أحدا فلا بد من قتله وإن لم يقتل فيسع الإمام فيه اجتهاده بقدر جرمه وكثرة مقامه في فساده فإما قتله أو صلبه ثم قتله أو يقطعه من خلاف أو ينفيه إلى بلد يسجن بها حتى يتوب",
+          "quoteTranslation": "There is no pardon for the armed robber once he is caught. If he has killed anyone, he must be killed. If he has not killed, the ruler can use his judgement on him, according to the size of his crime and how long he has been spreading harm: he kills him, or crucifies him and then kills him, or cuts [hand and foot] on opposite sides, or banishes him to a town where he is imprisoned until he repents."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "375",
+          "url": "https://shamela.ws/book/11820/504",
+          "quote": "وإذا خرج جماعة ممتنعين أو واحد يقدر على الامتناع فقصدوا قطع الطريق فأخذوا قبل أن يأخذوا مالا ويقتلوا نفسا حبسهم الإمام حتى يحدثوا توبة وإن أخذوا مال مسلم أو ذمي والمأخوذ إذا قسم على جماعتهم أصاب كل واحد منهم عشرة دراهم فصاعدا أو ما تبلغ قيمته ذلك قطع الإمام أيديهم وأرجلهم من خلاف وإن قتلوا ولم يأخذوا مالا قتلهم الإمام حدا ... ويقتلون حدا حتى لو عفا الأولياء عنهم لا يلتفت إلى عفوهم لأنه حق الشرع ... إذا قتلوا وأخذوا المال فالإمام بالخيار إن شاء قطع أيديهم وأرجلهم من خلاف وقتلهم وصلبهم وإن شاء قتلهم وإن شاء صلبهم",
+          "quoteTranslation": "When a group able to resist, or one person who can resist, goes out intending highway robbery, and they are caught before they have taken property or killed anyone, the ruler imprisons them until they show repentance. If they took the property of a Muslim or a dhimmi, and what they took, divided among the group, gives each of them ten dirhams or more, or something of that value, the ruler cuts off their hands and feet on opposite sides. If they killed and did not take property, the ruler kills them as a hadd ... They are killed as a hadd, so that if the relatives pardon them, their pardon is ignored, because it is a right of the law ... When they killed and took property, the ruler has a choice: if he wants he cuts off their hands and feet on opposite sides and kills them and crucifies them, if he wants he kills them, and if he wants he crucifies them."
+        },
+        {
+          "kind": "quran",
+          "surah": 5,
+          "ayah": "34"
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What is the penalty for sex between men?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Abu Hanifa: no hadd, but ta'zir, and in another of the school's early books also prison. His pupils Abu Yusuf and Muhammad: the same hadd as zina.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "346",
+              "url": "https://shamela.ws/book/11820/466",
+              "quote": "أو عمل عمل قوم لوط فلا حد عليه عند أبي حنيفة رحمه الله ويعزر وزاد في الجامع الصغير ويودع في السجن وقالا هو كالزنا فيحد",
+              "quoteTranslation": "Or who does what the people of Lot did, has no hadd on him according to Abu Hanifa, and is given ta'zir; al-Jami' al-Saghir adds: and he is put in prison. The two [pupils] said: it is like zina, so he is given the hadd."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Both are stoned, married or not.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "129",
+              "url": "https://shamela.ws/book/11373/153",
+              "quote": "ومن عمل عمل قوم لوط بذكر بالغ أطاعه رجما أحصنا أو لم يحصنا",
+              "quoteTranslation": "Whoever does what the people of Lot did with an adult male who consented to him, both are stoned, whether they are muhsan or not."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Treated like zina, in the position of the school.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "295",
+              "url": "https://shamela.ws/book/12096/327",
+              "quote": "ودبر ذكر أو أنثى كقبل على المذهب",
+              "quoteTranslation": "The anus of a male or a female is like the vagina, according to the school's position."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The same hadd as zina.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "219",
+              "url": "https://shamela.ws/book/11230/283",
+              "quote": "وحد لوطي كزان",
+              "quoteTranslation": "The hadd of one who does this [luti] is like that of one who commits zina."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "For penetration, death for both, muhsan or not.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "108",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2607",
+              "quote": "وموجب الإيقاب: القتل، على الفاعل والمفعول، إذا كان كل منهما بالغا عاقلا، ويستوي في ذلك: الحر، والعبد، والمسلم، والكافر، والمحصن، وغيره",
+              "quoteTranslation": "Penetration brings death, on the active and the passive partner, when each of them is adult and sane, and in this the free person and the slave, the Muslim and the unbeliever, the muhsan and the one who is not, are the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "شُبْهَة",
+        "transliteration": "shubha",
+        "translation": "doubt: something that makes the act look lawful, or its proof uncertain"
+      },
+      "terms": [
+        "shubha"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Doubt averts a hadd.** The manuals apply this rule again and again. Someone who has sex with a slave he partly owns, or in a marriage whose validity is disputed, gets no hadd in the Hanbali manual, and neither does someone who was forced. Without the hadd, ta'zir can still follow.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "344",
+          "url": "https://shamela.ws/book/11820/464",
+          "quote": "ادرءوا الحدود بالشبهات",
+          "quoteTranslation": "[The Prophet's words, as al-Hidaya quotes them:] Avert the hudud by doubts."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "136",
+          "url": "https://shamela.ws/book/11315/243",
+          "quote": "وتدرأ الحدود بالشبهات فلو زنى بجارية له فيها شرك وإن قل أو لولده أو وطئ في نكاح مختلف فيه أو مكرها",
+          "quoteTranslation": "The hudud are averted by doubts. So if he commits zina with a slave woman he owns a share in, however small, or whom his child owns, or has sex in a marriage whose validity is disputed, or is forced ..."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "claim": "Whether doubt averts a hadd",
+      "markdown": "Ibn Hazm of Cordoba, the best-known writer of the Zahiri school, which holds to the outward wording of the texts, rejected this rule. A hadd that is not proved may not be carried out, he says, and one that is proved may not be averted. He also said that the wording quoted by al-Hidaya has no sound chain back to anyone.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "12",
+          "page": "57–58",
+          "url": "https://shamela.ws/book/767/4968",
+          "quote": "وذهب أصحابنا إلى أن الحدود لا يحل أن تدرأ بشبهة، ولا أن تقام بشبهة ... لم يحل أن يدرأ بشبهة لقول الله تعالى {تلك حدود الله فلا تعتدوها}",
+          "quoteTranslation": "Our companions hold that it is not lawful to avert the hudud by doubt, nor to carry them out on doubt ... [Once the hadd is established] it is not lawful to avert it by doubt, because of the words of God the Exalted: \"Those are God's limits (hudud), so do not overstep them\"."
+        },
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "12",
+          "page": "59",
+          "url": "https://shamela.ws/book/767/4970",
+          "quote": "فحصل مما ذكرنا أن اللفظ الذي تعلقوا به لا نعلمه روي عن أحد أصلا، وهو ادرءوا الحدود بالشبهات لا عن صاحب، ولا عن تابع إلا الرواية الساقطة التي أوردنا من طريق إبراهيم بن الفضل عن عبد الله بن دينار عن ابن عمر، وإبراهيم ساقط",
+          "quoteTranslation": "What results from what we have mentioned is that the wording they rely on, which is \"Avert the hudud by doubts\", is not known to us as reported from anyone at all, neither from a Companion nor from a Successor, except the worthless report we gave, by way of Ibrahim ibn al-Fadl from 'Abd Allah ibn Dinar from Ibn 'Umar, and Ibrahim is worthless [as a narrator]."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "178",
+      "comment": "The verse on retaliation. It also opens the way to forgiveness: the killer's side then pays."
+    },
+    {
+      "type": "text",
+      "markdown": "**Killing belongs to the family.** An intentional killing brings retaliation, but the victim's heirs can forgive or settle. In the Hanbali manual, one heir who forgives is enough to end it for all. In al-Hidaya they may take money in its place only if the killer agrees. The Maliki manual adds a penalty for the killer who is forgiven, and does not allow forgiveness at all for a killing by treachery (*ghila*).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "442",
+          "url": "https://shamela.ws/book/11820/1114",
+          "quote": "والقود لقوله تعالى: {كتب عليكم القصاص في القتلى} ... إلا أن يعفو الأولياء أو يصالحوا؛ لأن الحق لهم ثم هو واجب عينا، وليس للولي أخذ الدية إلا برضا القاتل",
+          "quoteTranslation": "And retaliation, because of the words of the Exalted: \"Retaliation is prescribed for you in the matter of those killed\" ... Unless the relatives forgive or settle, because the right is theirs; and it is due as the one specific penalty, and the relative may take blood money only with the killer's consent."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "128",
+          "url": "https://shamela.ws/book/11315/224",
+          "quote": "فإن عفا بعض الورثة عن حقه أو عن بعضه سقط كله وللباقين حقهم من الدية",
+          "quoteTranslation": "If one of the heirs gives up his right, or part of it, all of it [the retaliation] falls away, and the others have their share of the blood money."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "122–123",
+          "url": "https://shamela.ws/book/11373/146",
+          "quote": "وقتل الغيلة لا عفو فيه",
+          "quoteTranslation": "Killing by treachery has no pardon."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "123",
+          "url": "https://shamela.ws/book/11373/147",
+          "quote": "ومن عفي عنه في العمد ضرب مائة وحبس عاما",
+          "quoteTranslation": "Whoever is forgiven for an intentional [killing] is given a hundred lashes and jailed for a year."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "دِيَة",
+        "transliteration": "diya",
+        "translation": "blood money: compensation for a life or an injury"
+      },
+      "terms": [
+        "diya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Whose life for whose.** Al-Hidaya executes a free man for killing a slave; the Maliki and Hanbali manuals do not. A man is executed for killing a woman. A father is not executed for killing his son in the Hanafi and Hanbali manuals. **Blood money** for a free Muslim man is a hundred camels, or a thousand gold dinars in the Hanafi, Maliki and Hanbali manuals. For a woman it is half of that.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "444",
+          "url": "https://shamela.ws/book/11820/1117",
+          "quote": "ويقتل الحر بالحر والحر بالعبد ... ويقتل الرجل بالمرأة، والكبير بالصغير ... ولا يقتل الرجل بابنه",
+          "quoteTranslation": "The free person is killed for the free person, and the free person for the slave ... The man is killed for the woman, and the adult for the child ... The man is not killed for his son."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "128",
+          "url": "https://shamela.ws/book/11315/222",
+          "quote": "فيقتل الحر المسلم بالحر المسلم ذكرا كان أو أنثى ولا يقتل حر بعبد ولا مسلم بكافر ... أن لا يكون أبا للمقتول فلا يقتل والد بولده",
+          "quoteTranslation": "So the free Muslim is killed for the free Muslim, male or female, and the free person is not killed for a slave, nor a Muslim for an unbeliever ... That he is not the father of the one killed: a father is not killed for his child."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "125",
+          "url": "https://shamela.ws/book/11373/149",
+          "quote": "وتقتل المرأة بالرجل والرجل بها ... ولا يقتل حر بعبد ويقتل به العبد",
+          "quoteTranslation": "The woman is killed for the man and the man for her ... A free person is not killed for a slave, and the slave is killed for him."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "123",
+          "url": "https://shamela.ws/book/11373/147",
+          "quote": "والدية على أهل الإبل مائة من الإبل وعلى أهل الذهب ألف دينار ... ودية المرأة على النصف من دية الرجل",
+          "quoteTranslation": "Blood money for people who keep camels is a hundred camels, and for people of gold a thousand dinars ... The blood money of a woman is half the blood money of a man."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "461",
+          "url": "https://shamela.ws/book/11820/1139",
+          "quote": "ومن العين ألف دينار ومن الورق عشرة آلاف درهم ... ودية المرأة على النصف من دية الرجل",
+          "quoteTranslation": "[It is] a thousand dinars in gold and ten thousand dirhams in silver ... The blood money of a woman is half the blood money of a man."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "131",
+          "url": "https://shamela.ws/book/11315/230",
+          "quote": "دية الحر المسلم ألف مثقال من الذهب أو اثنا عشر ألف درهم أو مائة من الإبل ... ودية الحرة المسلمة نصف دية الرجل",
+          "quoteTranslation": "The blood money of a free Muslim man is a thousand mithqals of gold, or twelve thousand dirhams, or a hundred camels ... The blood money of a free Muslim woman is half the blood money of a man."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "279",
+          "url": "https://shamela.ws/book/12096/310",
+          "quote": "والمرأة والخنثى كنصف رجل نفسا وجرحا",
+          "quoteTranslation": "The woman, and the person of unclear sex, are like half a man, for life and for injury."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is a Muslim executed for killing a non-Muslim, and what is the blood money?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, for a dhimmi. The blood money is the same as for a Muslim.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "444",
+              "url": "https://shamela.ws/book/11820/1117",
+              "quote": "والمسلم بالذمي خلافا للشافعي ... ولأن المساواة في العصمة ثابتة نظرا إلى التكليف والدار والمبيح كفر المحارب دون المسالم",
+              "quoteTranslation": "The Muslim [is killed] for the dhimmi, against al-Shafi'i's view ... Because equality in protection is established, with a view to legal responsibility and to the land [they live in], and what makes killing lawful is the unbelief of the one who fights, not of the one who lives in peace."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "461",
+              "url": "https://shamela.ws/book/11820/1139",
+              "quote": "ودية المسلم والذمي سواء",
+              "quoteTranslation": "The blood money of the Muslim and of the dhimmi is the same."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No, unless he killed by treachery or in a robbery. The blood money of a Jewish or Christian man is half; of a Zoroastrian, eight hundred dirhams.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "125",
+              "url": "https://shamela.ws/book/11373/149",
+              "quote": "ولا يقتل مسلم بكافر ويقتل به الكافر",
+              "quoteTranslation": "A Muslim is not killed for an unbeliever, and the unbeliever is killed for him."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "128",
+              "url": "https://shamela.ws/book/11373/152",
+              "quote": "ويقتل المسلم بقتل الذمي قتل غيلة أو حرابة",
+              "quoteTranslation": "The Muslim is killed for killing the dhimmi when the killing was by treachery or in armed robbery."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "123",
+              "url": "https://shamela.ws/book/11373/147",
+              "quote": "وكذلك دية الكتابيين ونساؤهم على النصف من ذلك والمجوسي ديته ثمانمائة درهم",
+              "quoteTranslation": "So too [half] is the blood money of the People of the Book, and for their women half of that. The Zoroastrian's blood money is eight hundred dirhams."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. A Jew's or Christian's blood money is a third of a Muslim's; a Zoroastrian's is two thirds of a tenth.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "271",
+              "url": "https://shamela.ws/book/12096/301",
+              "quote": "فلا يقتل مسلم بذمي ويقتل ذمي به",
+              "quoteTranslation": "A Muslim is not killed for a dhimmi, and a dhimmi is killed for him."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "279",
+              "url": "https://shamela.ws/book/12096/310",
+              "quote": "ويهودي ونصراني ثلث مسلم ومجوسي ثلثا عشر مسلم",
+              "quoteTranslation": "A Jew and a Christian are a third of a Muslim, and a Zoroastrian two thirds of a tenth of a Muslim."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. The blood money of one of the People of the Book is half; of a Zoroastrian, eight hundred dirhams.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "128",
+              "url": "https://shamela.ws/book/11315/222",
+              "quote": "ولا مسلم بكافر لقول رسول الله صلى الله عليه وسلم: لا يقتل مؤمن بكافر",
+              "quoteTranslation": "Nor a Muslim for an unbeliever, because the Messenger of God said: \"A believer is not killed for an unbeliever.\""
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "131",
+              "url": "https://shamela.ws/book/11315/230",
+              "quote": "ودية الكتابي نصف دية المسلم ... ودية المجوسي ثمانمائة درهم",
+              "quoteTranslation": "The blood money of one of the People of the Book is half that of the Muslim ... The Zoroastrian's blood money is eight hundred dirhams."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, he pays blood money. Some allow it when he makes a habit of killing dhimmis.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "281",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2780",
+              "quote": "التساوي في الدين فلا يقتل مسلم بكافر، ذميا كان أو مستأمنا أو حربيا ... ويغرم دية الذمي. وقيل: إن اعتاد قتل أهل الذمة، جاز الاقتصاص بعد رد فاضل ديته",
+              "quoteTranslation": "Equality in religion: a Muslim is not killed for an unbeliever, whether he is a dhimmi, has a guarantee of safety, or belongs to an enemy land ... and he pays the blood money of the dhimmi. It is said that if he makes a habit of killing the people of protection (dhimma), retaliation is allowed, after the difference in his blood money has been paid back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Everything else is ta'zir.** The Shafi'i Minhaj applies it to every sin that has neither a fixed penalty nor an expiation, and lists the tools. The ruler decides on the kind and the amount. What the schools dispute is how far he may go.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "303",
+          "url": "https://shamela.ws/book/12096/336",
+          "quote": "يعزر في كل معصية لا حد لها ولا كفارة بحبس أو ضرب أو صفع أو توبيخ",
+          "quoteTranslation": "He is given ta'zir for every sin that has no hadd and no expiation, by imprisonment, beating, slapping or rebuke."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How many lashes may ta'zir reach?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Thirty-nine at most. Abu Yusuf: seventy-five.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "360",
+              "url": "https://shamela.ws/book/11820/484",
+              "quote": "أكثره تسعة وثلاثون سوطا وأقله ثلاث جلدات وقال أبو يوسف رحمه الله يبلغ التعزير خمسة وسبعين سوطا",
+              "quoteTranslation": "Its most is thirty-nine lashes and its least three. Abu Yusuf said: ta'zir reaches seventy-five lashes."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The ruler decides, even if it goes past the number of a hadd or costs a life.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "246",
+              "url": "https://shamela.ws/book/11355/315",
+              "quote": "وعزر الإمام لمعصية الله أو لحق آدمي حبسا ولوما وبالإقامة ونزع العمامة وضرب بسوط أو غيره وإن زاد على الحد أو أتى على النفس",
+              "quoteTranslation": "The ruler gives ta'zir for a sin against God or for the right of a human being, by imprisonment, rebuke, making him stand, taking off his turban, and beating with a whip or something else, even if it goes beyond the hadd or takes a life."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Fewer than forty for a free person and fewer than twenty for a slave.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "304",
+              "url": "https://shamela.ws/book/12096/337",
+              "quote": "فإن جلد وجب أن ينقص في عبد عن عشرين جلدة وحر عن أربعين وقيل: عشرين",
+              "quoteTranslation": "If he flogs, it must be less than twenty lashes for a slave and less than forty for a free person; it is also said: [less than] twenty."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Ten at most, because of a hadith.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "137",
+              "url": "https://shamela.ws/book/11315/247",
+              "quote": "ومن أتى من المحرمات ما لا حد فيه لم يزد على عشر جلدات لما روى أبو بردة قال: قال رسول الله صلى الله عليه وسلم: لا يجلد أحد أكثر من عشر جلدات إلا في حد من حدود الله",
+              "quoteTranslation": "Whoever commits a forbidden act that has no hadd is not given more than ten lashes, because Abu Burda reported: the Messenger of God said, \"No one is given more than ten lashes except for one of God's hudud.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Less than the hadd: a free person's stays below the hadd of the free, a slave's below that of the slave.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "151",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2650",
+              "quote": "كل من فعل محرما، أو ترك واجبا فللإمام عليه السلام تعزيره ... وتقديره إلى الإمام، ولا يبلغ به حد الحر في الحر، ولا العبد في العبد",
+              "quoteTranslation": "Whoever does something forbidden, or leaves out something obligatory, may be given ta'zir by the Imam ... Its amount is up to the Imam, and with it he does not reach the hadd of the free person for a free person, nor that of the slave for a slave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Only the ruler.** A fixed punishment is not for private hands: the ruler or his deputy carries it out. The one exception the Hanbali 'Umdat al-Fiqh makes is the owner of a slave, who may flog him. Al-Hidaya does not allow even that without the ruler's permission.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "135",
+          "url": "https://shamela.ws/book/11315/240",
+          "quote": "ولا يقيمه إلا الإمام أو نائبه إلا السيد فإن له إقامته بالجلد خاصة على رقيقه القن",
+          "quoteTranslation": "Only the ruler or his deputy carries it out, except for the owner, who may carry it out, by flogging only, on the slave he fully owns."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "342",
+          "url": "https://shamela.ws/book/11820/461",
+          "quote": "ولا يقيم المولى الحد على عبده إلا بإذن الإمام",
+          "quoteTranslation": "The owner does not carry out the hadd on his slave except with the ruler's permission."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** A *hadd* is fixed and counts as God's right, *qisas* belongs to the family, who may forgive, and *ta'zir* is left to the ruler. The manuals agree on most of the offences and differ on much of the detail: amounts, proof, who counts as equal, and what happens the second time. Al-Hidaya and 'Umdat al-Fiqh say that doubt blocks a hadd, and Ibn Hazm rejected that rule."
     }
   ],
+  "terms": [
+    "hadd",
+    "qisas",
+    "tazir",
+    "diya",
+    "muhsan",
+    "shubha"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The Ja'fari manual Shara'i' al-Islam (page 281 of volume 6 in the online edition) prints yu'dhar (\"is excused\") where yu'azzar (\"is given ta'zir\") seems meant, for the Muslim who kills a dhimmi. The quote leaves that word out; a printed edition should be checked. The same goes for the words \"by what reaches the hadd\" in its sentence on ta'zir, which do not fit the rest of the sentence and are also left out.",
+      "Left for a later lesson: injuries and retaliation for limbs, the collective oath (qasama), unintentional killing and who pays for it, li'an between husband and wife, abortion, sex between women, repentance and the hudud, and the punishments of the Zaydi, Ismaili and Ibadi books.",
+      "The hadith on banishment and on the value of a stolen shield, which the schools argue over, are not quoted from the hadith collections."
+    ]
   }
 }

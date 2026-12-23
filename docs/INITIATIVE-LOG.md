@@ -6,6 +6,13 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Six empty law lessons written
+- Owner asked for more content in the lessons. The placeholders came first, because a learner on My path ran into them.
+- Judgment calls: hard rulings (stoning, amputation, killing apostates, slaves as property, women's status) are quoted
+  whole with their book, and early reports that differ stand beside the usual ruling with the books' replies.
+  "Hudud, qisas and ta'zir" has 36 blocks, more than the usual 30, because its parts depend on each other. Twelver books that are
+  not on a page-by-page site are quoted from digital copies, without a link, and each lesson says so.
+
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.
