@@ -85,14 +85,14 @@ class LessonScreen extends StatelessWidget {
     );
 
     return Scaffold(
-      backgroundColor: section.tintIn(context),
+      backgroundColor: section.pageIn(context),
       body: CustomScrollView(
         slivers: [
           SliverAppBar(
             pinned: true,
             collapsedHeight: closedHeight,
             expandedHeight: openHeight,
-            backgroundColor: section.color,
+            backgroundColor: section.barIn(context),
             foregroundColor: Colors.white,
             actions: [SaveButton(kind: SavedKind.lesson, id: lesson.id)],
             flexibleSpace: FlexibleSpaceBar(

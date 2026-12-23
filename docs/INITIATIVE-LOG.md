@@ -14,6 +14,18 @@ Newest first. The owner can reverse any of these.
   l of "the" is always written (al-shams) as elsewhere in the app, with the spoken form in a note; endings are
   written in the Arabic lessons and dropped at stops. No sound yet, because it needs a new package or recordings.
 
+### Dark mode for OLED, AMOLED and QLED
+- Owner asked for a better dark mode on these screens and liked having both a soft dark and a true black. True black
+  is a switch under Settings > Reading.
+- The owner then asked to detect the screen from the phone model. Android has no direct question for it, so
+  `phone_screen.dart` combines three clues: Pixel phones, a list of Samsung codes, and Android's own always-on display
+  setting for all other makers. Recognised phones start in true black; an unknown phone keeps soft dark. The learner's
+  own choice always wins. The model is read on the phone only and never sent. New OLED phones by Samsung need a line in
+  the list only if they don't report the always-on display.
+- Judgment calls: soft dark also changed, for all screens (page tint 22% to 6%, top bars 60% of the subject colour),
+  because large coloured areas glow on QLED too. The light mode and the subject colours themselves are unchanged.
+  The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full
+  brightness, and black against dark grey differs by far less.
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.

@@ -29,15 +29,19 @@ import '../support/app_driver.dart';
 import '../support/readable.dart';
 
 /// Opens every lesson, section, word and other screen once on a small phone with the
-/// largest text, in light and dark mode. Fails on any layout error (text that does not
+/// largest text, in light and both dark modes. Fails on any layout error (text that does not
 /// fit shows up as one), on text that is too pale to read, on words split over two
 /// lines, on cut-off titles, on Arabic and English on one line, and on other languages
 /// shown as Arabic.
 void main() {
   setUpAll(loadRealFonts);
 
-  for (final mode in [ThemeMode.light, ThemeMode.dark]) {
-    testWidgets('every screen fits and is readable, ${mode.name} mode', (
+  for (final (name, mode, black) in [
+    ('light', ThemeMode.light, false),
+    ('soft dark', ThemeMode.dark, false),
+    ('true black', ThemeMode.dark, true),
+  ]) {
+    testWidgets('every screen fits and is readable, $name mode', (
       tester,
     ) async {
       addTearDown(tester.view.reset);
@@ -55,7 +59,8 @@ void main() {
         reading: (r) => r
           ..textScale = 1.5
           ..arabicScale = 1.6
-          ..themeMode = mode,
+          ..themeMode = mode
+          ..oledScreen = black,
       );
       final ContentRepository content = ContentScope.of(
         tester.element(find.byType(AppShell)),

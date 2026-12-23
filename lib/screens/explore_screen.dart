@@ -151,10 +151,12 @@ class SubjectChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // A white label on the bar would glare in dark mode.
+    final white = onDark && !AppColors.of(context).isDark;
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
       decoration: BoxDecoration(
-        color: onDark ? Colors.white : section.tintIn(context),
+        color: white ? Colors.white : section.tintIn(context),
         borderRadius: BorderRadius.circular(999),
       ),
       child: Text(
@@ -162,7 +164,7 @@ class SubjectChip extends StatelessWidget {
         style: TextStyle(
           fontSize: 12,
           fontWeight: FontWeight.w600,
-          color: onDark ? section.ink : section.inkIn(context),
+          color: white ? section.ink : section.inkIn(context),
         ),
       ),
     );

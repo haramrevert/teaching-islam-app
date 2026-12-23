@@ -136,7 +136,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           calmMotion: _reading.calmMotion,
         ),
         darkTheme: appTheme(
-          AppColors.dark,
+          _reading.darkColors,
           spacing: _reading.spacing,
           calmMotion: _reading.calmMotion,
         ),
@@ -272,8 +272,7 @@ class _AppShellState extends State<AppShell> {
   }
 }
 
-/// The app theme for light or dark mode, with the app's own colours attached.
-/// The app's theme. [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
+/// The app theme for light or dark mode, with the app's own colours attached. [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
 /// [calmMotion] makes screens change without sliding or zooming.
 ThemeData appTheme(AppColors c, {int spacing = 0, bool calmMotion = false}) {
   final base = ThemeData(
@@ -281,6 +280,11 @@ ThemeData appTheme(AppColors c, {int spacing = 0, bool calmMotion = false}) {
       seedColor: const Color(0xFF475569),
       brightness: c.isDark ? Brightness.dark : Brightness.light,
       surface: c.canvas,
+      // The tab bar, menus and dialogs. Null keeps the shades Flutter derives.
+      surfaceContainer: c.isBlack ? c.canvas : null,
+      surfaceContainerLow: c.isBlack ? c.card : null,
+      surfaceContainerHigh: c.isBlack ? c.subtle : null,
+      surfaceContainerHighest: c.isBlack ? c.subtle : null,
     ),
     scaffoldBackgroundColor: c.canvas,
     cardColor: c.card,

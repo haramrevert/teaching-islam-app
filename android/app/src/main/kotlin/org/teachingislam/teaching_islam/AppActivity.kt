@@ -4,6 +4,7 @@ import android.content.ComponentName
 import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
+import android.content.res.Resources
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
@@ -17,6 +18,20 @@ import java.io.File
 class AppActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        // What kind of screen this phone has (lib/features/reading/phone_screen.dart).
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/device")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "screen" -> result.success(
+                        mapOf(
+                            "manufacturer" to Build.MANUFACTURER,
+                            "model" to Build.MODEL,
+                            "alwaysOn" to hasAlwaysOnDisplay()
+                        )
+                    )
+                    else -> result.notImplemented()
+                }
+            }
         // In-app updates (lib/features/update/): where to save the APK, whether this
         // app may install it, and handing it to the Android installer.
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/updates")
@@ -93,6 +108,15 @@ class AppActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+    }
+
+    /** Android's built-in setting for an always-on display; false when a phone lacks it. */
+    private fun hasAlwaysOnDisplay(): Boolean = try {
+        val system = Resources.getSystem()
+        val id = system.getIdentifier("config_dozeAlwaysOnDisplayAvailable", "bool", "android")
+        id != 0 && system.getBoolean(id)
+    } catch (e: Resources.NotFoundException) {
+        false
     }
 
     /** The icon entries of AndroidManifest.xml, also those switched off. */

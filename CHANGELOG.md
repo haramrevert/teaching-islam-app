@@ -104,6 +104,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Dark mode is darker and calmer: a subject's pages are nearly black with a hint of its colour, and the bar at the
+  top is a deeper shade. New switch in Settings > Reading, "True black in dark mode", for OLED and AMOLED screens.
+  It is on from the start when the app recognises such a screen from the phone's model. That check stays on the phone.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
