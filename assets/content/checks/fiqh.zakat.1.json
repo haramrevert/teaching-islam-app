@@ -1,0 +1,201 @@
+{
+  "lesson": "fiqh.zakat.1",
+  "questions": [
+    {
+      "id": "conditions",
+      "prompt": "Which of these conditions does the Hanafi manual al-Hidaya name for owing zakat? Pick all that apply.",
+      "options": [
+        "Being a man",
+        "Owning a nisab in full",
+        "Being a sane adult",
+        "A year passing over the wealth",
+        "Earning a profit from the wealth"
+      ],
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya says zakat is obligatory on a free, sane, adult Muslim who fully owns a nisab over which a year has passed. It does not name being a man or making a profit.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "Zakat is obligatory on a free, sane, adult Muslim"
+      }
+    },
+    {
+      "id": "nisab",
+      "prompt": "What does the word \"nisab\" mean?",
+      "options": [
+        "The minimum amount on which zakat is due",
+        "The person who is responsible for paying zakat",
+        "The share of the wealth that is paid as zakat",
+        "The full year of ownership before zakat is due"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Below the nisab no zakat is due. For silver the manuals set it at 200 dirhams. The full year of ownership is called the hawl."
+    },
+    {
+      "id": "no-year",
+      "prompt": "The Hanbali 'Umda says zakat is due only after a full year. Which of these does it except from this?",
+      "options": [
+        "What comes out of the earth",
+        "Gold",
+        "Silver",
+        "Trade goods"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The 'Umda excepts what comes out of the earth, such as crops. It also says that offspring and profit follow the year of what they grew from.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "except for what comes out of the earth"
+      }
+    },
+    {
+      "id": "hanafi-child",
+      "prompt": "Why does al-Hidaya (Hanafi) say that a child owes no zakat?",
+      "options": [
+        "Zakat is a family duty, and it falls on the child's father",
+        "Zakat is worship, which needs choice, and a child lacks it",
+        "Zakat is a tax on trade, and a child's wealth is not traded",
+        "Zakat is a charge on land, and a child cannot own land"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Hidaya calls zakat an act of worship that can only be performed by choice, and says a child or an insane person has no choice because they lack reason. It reports that al-Shafi'i sees zakat as a financial charge instead.",
+      "ref": {
+        "block": 6,
+        "position": 0,
+        "source": 0,
+        "find": "it can only be performed by choice"
+      }
+    },
+    {
+      "id": "hanbali-child",
+      "prompt": "Which argument does Ibn Qudama (Hanbali) give for taking zakat from a child's wealth?",
+      "options": [
+        "Zakat is the guardian's own debt, not the child's",
+        "Zakat is worship, and children's worship is required",
+        "Zakat is owed on every kind of wealth without exception",
+        "Zakat is a sharing of wealth, and children can owe that"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He points out that children already owe other payments, such as maintenance to a relative. He also cites a hadith about trading with the wealth of orphans, and notes that its chain has been criticised.",
+      "ref": {
+        "block": 6,
+        "position": 3,
+        "source": 0,
+        "find": "zakat is owed as a sharing of wealth"
+      }
+    },
+    {
+      "id": "child-gold",
+      "prompt": "Which schools' manuals say that zakat is due on a child's gold and silver? Pick all that apply.",
+      "options": [
+        "Hanbali",
+        "Ja'fari",
+        "Shafi'i",
+        "Hanafi",
+        "Maliki"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "explain": "Khalil (Maliki), al-Nawawi (Shafi'i) and Ibn Qudama (Hanbali) all make it due. Al-Hidaya (Hanafi) says a child owes none, and the Ja'fari manual makes adulthood a condition for gold and silver.",
+      "ref": {
+        "block": 6,
+        "position": 1,
+        "source": 0,
+        "find": "even if [the owner is] a child"
+      }
+    },
+    {
+      "id": "rate",
+      "prompt": "Someone owns 200 dirhams of silver for a full year. How much zakat is due, according to all five manuals?",
+      "options": [
+        "10 dirhams, half of a tenth",
+        "20 dirhams, a full tenth",
+        "5 dirhams, a quarter of a tenth",
+        "40 dirhams, a full fifth"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The rate on gold and silver is a quarter of a tenth, which is one fortieth. One fortieth of 200 is 5.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "five dirhams are due on it"
+      }
+    },
+    {
+      "id": "gold",
+      "prompt": "What nisab for gold do all five manuals give as their own position?",
+      "options": [
+        "40 mithqals",
+        "5 mithqals",
+        "20 mithqals",
+        "200 mithqals"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Half a mithqal is due on 20. The Ja'fari manual also records a minority view of forty dinars, but calls the first view better known. The figure 200 belongs to silver, in dirhams.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "less than twenty mithqals of gold"
+      }
+    },
+    {
+      "id": "above-nisab",
+      "prompt": "Someone owns a little more than 200 dirhams of silver. What do Abu Hanifa and his two students say about the extra?",
+      "options": [
+        "Abu Hanifa: nothing, however large it is. The students: in proportion.",
+        "Abu Hanifa: nothing until it reaches 40 more. The students: in proportion.",
+        "Abu Hanifa: in proportion. The students: nothing until it reaches 40 more.",
+        "Abu Hanifa: in proportion. The students: nothing, however large it is."
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Hidaya reports this split inside the Hanafi school. Abu Hanifa counts in steps of forty dirhams, while Abu Yusuf and Muhammad count every extra amount in proportion.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "Nothing is due on the excess until it reaches forty dirhams"
+      }
+    },
+    {
+      "id": "trade-goods",
+      "prompt": "How do the Hanbali 'Umda and the Ja'fari Shara'i' al-Islam treat zakat on trade goods?",
+      "options": [
+        "'Umda: obligatory. Shara'i': recommended, on its sounder view.",
+        "'Umda: recommended. Shara'i': obligatory, on its sounder view.",
+        "'Umda and Shara'i': both recommended, with no other view.",
+        "'Umda and Shara'i': both obligatory, with no other view."
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The 'Umda counts trade goods among the four kinds of wealth on which zakat is due. The Shara'i' records two views and calls recommendation the sounder.",
+      "ref": {
+        "block": 11,
+        "source": 1,
+        "find": "on trade goods there are two views"
+      }
+    }
+  ]
+}
