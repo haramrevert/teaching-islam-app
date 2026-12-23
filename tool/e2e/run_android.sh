@@ -16,6 +16,11 @@ mkdir -p "$OUT"
 adb install -r "$APK" || exit 1
 adb logcat -c
 
+# When the emulator's own launcher hangs, Android puts "Pixel Launcher isn't responding"
+# over our app and every script fails. Hide such dialogs. A crash or hang of our own app
+# is still caught, in the log at the end.
+adb shell settings put global hide_error_dialogs 1
+
 STATUS=0
 
 # The texts on the screen, read by Android itself.

@@ -7,6 +7,7 @@ import 'settings_screen.dart' show appVersion;
 /// of app this is before trusting it.
 /// Where corrections and the source code live.
 const repoUrl = 'https://github.com/haramrevert/teaching-islam-app';
+const tanzilUrl = 'https://tanzil.net';
 const masaqUrl = 'https://data.mendeley.com/datasets/9yvrzxktmr/5';
 
 class AboutScreen extends StatelessWidget {
@@ -103,6 +104,15 @@ class AboutScreen extends StatelessWidget {
             'to its word stems by hand for this app, and the data was reshaped.',
           ),
           const OpenPageLink(url: masaqUrl, label: 'MASAQ dataset'),
+          heading('Quran text for memorizing'),
+          para(
+            'The Arabic text is the Uthmani text, version 1.1, of the Tanzil Project '
+            '(CC BY 3.0), unchanged. It was compared word by word with the text the King '
+            'Fahd Complex publishes for its Medina printing. The transliteration was made '
+            'for this app. The English is Marmaduke Pickthall\'s translation of 1930, now '
+            'in the public domain. The font is Amiri Quran (SIL Open Font License).',
+          ),
+          const OpenPageLink(url: tanzilUrl, label: 'Tanzil Project'),
           heading('Version'),
           para(appVersion),
         ],

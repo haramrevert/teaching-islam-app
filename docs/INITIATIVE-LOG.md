@@ -6,6 +6,16 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### The Quran text for memorizing
+- Owner asked for a mode for memorizing the Quran. Tanzil's Uthmani text was chosen: it is widely used, may be
+  copied freely with credit, and is in the spelling of printed copies. Its licence forbids changing it, so it ships as
+  a separate, unchanged data file next to the GPL code. `tool/check_quran.py` stops any change to it.
+- The verse text the app already had (MASAQ, on word pages) was not used: it spells some endings in a way no printed
+  copy does (كُفُوَاً for كُفُوًا). Word pages still use it, because their word numbers depend on it.
+- English: Pickthall (1930), because it is out of copyright. Saheeh International, planned earlier, belongs to its
+  publisher and needs permission before it can be shipped. Pickthall's English is old-fashioned ("begetteth").
+- No page numbers: two editions of the Medina printing start 25 of the 604 pages at different verses.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

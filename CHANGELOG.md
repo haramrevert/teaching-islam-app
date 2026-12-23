@@ -81,6 +81,9 @@ an APK on the GitHub Releases page.
 ### App
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
+- The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
+  how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
+  The mode that uses it follows.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
   afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
   faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
