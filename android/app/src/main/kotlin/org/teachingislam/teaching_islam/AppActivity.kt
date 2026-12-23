@@ -15,6 +15,8 @@ import java.io.File
 
 /** The app's one screen. Home screens open it through the icon entries in AndroidManifest.xml. */
 class AppActivity : FlutterActivity() {
+    private var voice: VoiceRecorder? = null
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         // In-app updates (lib/features/update/): where to save the APK, whether this
@@ -93,6 +95,20 @@ class AppActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+        voice = VoiceRecorder(this, flutterEngine.dartExecutor.binaryMessenger)
+    }
+
+    override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        voice?.close()
+        voice = null
+        super.cleanUpFlutterEngine(flutterEngine)
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int, permissions: Array<String>, grantResults: IntArray
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        voice?.onPermissionAnswer(requestCode)
     }
 
     /** The icon entries of AndroidManifest.xml, also those switched off. */

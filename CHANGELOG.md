@@ -87,6 +87,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
+  recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
+  "Record yourself", and never judges the voice. The exercises that use it follow.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
