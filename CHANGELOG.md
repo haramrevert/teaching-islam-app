@@ -49,6 +49,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- The build ignores spaces and line breaks pasted into the signing key secret, and says plainly when the key or
+  its password is wrong.
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
   tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
   See docs/TESTING.md.
