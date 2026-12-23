@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
@@ -166,7 +167,8 @@ class _IconTile extends StatelessWidget {
         onTap: onTap,
         borderRadius: BorderRadius.circular(16),
         child: Container(
-          width: 104,
+          // Wider with larger text, so no name breaks inside a word.
+          width: math.max(104, MediaQuery.textScalerOf(context).scale(72) + 20),
           padding: const EdgeInsets.all(8),
           decoration: BoxDecoration(
             color: selected ? colors.subtle : null,

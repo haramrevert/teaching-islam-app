@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/icons/app_icon_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
@@ -108,6 +109,7 @@ void main() {
       check('Explore');
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
+      await open('App icon', const AppIconScreen(branchTests: 0));
       await open('About', const AboutScreen());
       await open('Your map', const ProgressScreen());
       await open('Library', const LibraryScreen());
