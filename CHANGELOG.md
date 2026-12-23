@@ -8,6 +8,10 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "How Muslims memorize the Quran" and "Memorizing that lasts": seven quotes that stopped too early now go on, or have
+  the author's next words beside them: al-Suyuti's exception for the Companions, what Ibn Khaldun says about al-Andalus,
+  Ifriqiya and the East and his last word on the early critic, and al-Nawawi's own Rawda, which is more careful about
+  forgetting the Quran than al-Suyuti reports.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
