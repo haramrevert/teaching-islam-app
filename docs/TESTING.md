@@ -99,7 +99,7 @@ Android. `startApp` in `test/support/app_driver.dart` starts the whole app;
 
 `every_screen_test.dart` opens every lesson, word, book, question and screen on a small phone
 with the largest text, in light and dark mode, and lists each text that does not fit, is cut off,
-splits a word in two or is too pale. New lessons are included by themselves; add a new kind of screen to it.
+splits a word in two, is too pale or has Arabic and English on one line. New lessons are included by themselves; add a new kind of screen to it.
 
 ## End-to-end scripts: `e2e/flows/`
 
@@ -113,6 +113,9 @@ button label needs its script changed too. Texts are regular expressions: write 
 question mark and `.*` for "anything". Android joins the lines of one
 card or button into one text, and adds "Tab 2 of 2" to a tab, so end such texts with `.*`.
 When a script fails, the log lists every text that was on the screen and where.
+
+The last script changes the app icon; `run_android.sh` then checks that the home screen offers
+the app exactly once, also after installing over it. Keep that script last.
 
 ## Running the tests
 

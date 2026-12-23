@@ -8,12 +8,12 @@
     <application
         android:label="Learn Islam"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/ic_star_book"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules">
         <activity
-            android:name=".MainActivity"
+            android:name=".AppActivity"
             android:exported="true"
             android:launchMode="singleTop"
             android:taskAffinity=""
@@ -29,11 +29,143 @@
               android:name="io.flutter.embedding.android.NormalTheme"
               android:resource="@style/NormalTheme"
               />
+        </activity>
+        <!-- One entry per app icon (Settings > App icon); exactly one is switched on. The first
+             keeps the name .MainActivity, which home screens know from before there was a choice.
+             Never remove or rename an entry: a phone that uses it would lose the app from its
+             home screen with the update. Pictures: tool/build_icons.py. -->
+        <activity-alias
+            android:name=".MainActivity"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_star_book"
+            android:targetActivity=".AppActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
-        </activity>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.star_book_green"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_star_book_green"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.star_book_light"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_star_book_light"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.woven_star"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_woven_star"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.arch"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_arch"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.reed_pen"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_reed_pen"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.open_book"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_open_book"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.many_subjects"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_many_subjects"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.learning_path"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_learning_path"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.lamp"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_lamp"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.golden_star_book"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_golden_star_book"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".icon.sunburst"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_sunburst"
+            android:targetActivity=".AppActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
         <!-- Shares a downloaded update (in the app's cache) with the installer. -->
         <provider
             android:name="androidx.core.content.FileProvider"

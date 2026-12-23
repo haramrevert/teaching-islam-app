@@ -42,6 +42,8 @@ first_screen() {
 # try <name> <encrypted: true or false> <what the first screen must say after a reinstall>
 try() {
   local result shown owner
+  # Android must not bring back the last backup while this one is being prepared.
+  adb shell bmgr autorestore false > /dev/null
   adb shell bmgr wipe "$LOCAL" "$APP" > /dev/null
   adb uninstall "$APP" > /dev/null
   adb install "$APK" > /dev/null
@@ -59,7 +61,8 @@ try() {
   adb shell input keyevent HOME
   sleep 2
   adb shell settings put secure backup_local_transport_parameters "is_encrypted=$2"
-  result=$(adb shell bmgr backupnow "$APP" | grep -F "$APP" | tr -d '\r')
+  result=$(adb shell bmgr backupnow "$APP" | grep -F "$APP with result" | tr -d '\r')
+  adb shell bmgr autorestore true > /dev/null
   adb uninstall "$APP" > /dev/null
   adb install "$APK" > /dev/null
   shown=$(first_screen)
