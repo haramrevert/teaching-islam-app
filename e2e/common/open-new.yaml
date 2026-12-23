@@ -1,0 +1,13 @@
+# Opens the app as on a new phone. Maestro now and then does not see the texts of an app
+# that has just started, although they are on the screen; then it opens the app again.
+# Whether the app itself opens every time is checked separately in tool/e2e/run_android.sh.
+appId: org.teachingislam.teaching_islam
+---
+- retry:
+    maxRetries: 2
+    commands:
+      - launchApp:
+          clearState: true
+      - extendedWaitUntil:
+          visible: 'Are you Muslim\?'
+          timeout: 30000

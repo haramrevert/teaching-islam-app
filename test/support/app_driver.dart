@@ -1,0 +1,67 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/grid/rulings_grid.dart';
+import 'package:teaching_islam/features/practice/question.dart';
+import 'package:teaching_islam/features/review/review_store.dart';
+import 'package:teaching_islam/features/review/review_widgets.dart';
+import 'package:teaching_islam/features/search/search_index.dart';
+import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/state/track.dart';
+
+/// The whole app with its real lessons, wired together as in `main()`.
+class RunningApp {
+  RunningApp(this.track, this.review);
+
+  final Track track;
+  final ReviewStore review;
+}
+
+/// Starts the whole app for an integration test. [profile] answers the starting
+/// questions; without it the app opens on the first question, as on a new phone.
+/// What the test saves goes to an in-memory store that starts empty.
+Future<RunningApp> startApp(
+  WidgetTester tester, {
+  void Function(Track track)? profile,
+}) async {
+  SharedPreferences.setMockInitialValues({});
+  final content = ContentRepository();
+  final track = Track();
+  final review = ReviewStore();
+  final bank = QuestionBank(content);
+  final grids = GridBank();
+  final search = SearchIndex(content);
+  late final ReviewSync sync;
+  await tester.runAsync(() async {
+    await content.load();
+    await Future.wait([bank.load(), grids.load(), search.load()]);
+    profile?.call(track);
+    await track.save();
+    sync = ReviewSync(track: track, bank: bank, store: review);
+    await sync.sync();
+  });
+  addTearDown(sync.dispose);
+  await tester.pumpWidget(
+    TeachingIslamApp(
+      content: content,
+      track: track,
+      review: review,
+      bank: bank,
+      grids: grids,
+      search: search,
+    ),
+  );
+  await tester.pumpAndSettle();
+  return RunningApp(track, review);
+}
+
+/// Taps [finder] after scrolling it into view, then waits for saving and animations.
+Future<void> tapAndWait(WidgetTester tester, Finder finder) async {
+  await tester.ensureVisible(finder);
+  await tester.pumpAndSettle();
+  await tester.tap(finder);
+  await tester.runAsync(
+    () => Future<void>.delayed(const Duration(milliseconds: 20)),
+  );
+  await tester.pumpAndSettle();
+}

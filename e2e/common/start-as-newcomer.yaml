@@ -1,0 +1,9 @@
+# A fresh install, answered as someone who is not Muslim and knows nothing yet.
+appId: org.teachingislam.teaching_islam
+---
+- runFlow: open-new.yaml
+- tapOn: 'No'
+- tapOn: 'Next'
+- tapOn: '.*Little or nothing.*'
+- tapOn: 'Start my path'
+- assertVisible: '0 of \d+ steps done'

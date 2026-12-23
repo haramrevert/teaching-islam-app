@@ -49,6 +49,9 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
+  tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
+  See docs/TESTING.md.
 - New builds are test versions until the owner approves them ("Approve a build for everyone" on GitHub); approved
   builds are kept, so the version everyone has never disappears from the Releases page.
 - The conventions check is now required: a pull request that breaks the written conventions cannot be merged.
