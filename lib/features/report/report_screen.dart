@@ -247,8 +247,13 @@ class _ReportScreenState extends State<ReportScreen> {
           enabled: !_sending,
           minLines: 4,
           maxLines: 10,
-          maxLength: maxReportLength,
-          maxLengthEnforcement: MaxLengthEnforcement.enforced,
+          inputFormatters: const [_FitsReport()],
+          buildCounter: (
+            _, {
+            required currentLength,
+            required isFocused,
+            maxLength,
+          }) => Text('${_text.text.length}/$maxReportLength'),
           textCapitalization: TextCapitalization.sentences,
           decoration: const InputDecoration(
             border: OutlineInputBorder(),
@@ -321,6 +326,35 @@ class _ReportScreenState extends State<ReportScreen> {
             ),
           ),
       ],
+    );
+  }
+}
+
+/// Stops typing where the receiver would refuse the report. `TextField.maxLength` counts a
+/// letter with its vowel marks as one, but the receiver counts each mark.
+class _FitsReport extends TextInputFormatter {
+  const _FitsReport();
+
+  @override
+  TextEditingValue formatEditUpdate(
+    TextEditingValue oldValue,
+    TextEditingValue newValue,
+  ) {
+    if (newValue.text.length <= maxReportLength) return newValue;
+    if (oldValue.text.length == maxReportLength &&
+        oldValue.selection.isCollapsed) {
+      return oldValue;
+    }
+    // Cut between whole characters, never inside one.
+    var end = 0;
+    for (final character in newValue.text.characters) {
+      if (end + character.length > maxReportLength) break;
+      end += character.length;
+    }
+    final cursor = newValue.selection.end.clamp(0, end);
+    return TextEditingValue(
+      text: newValue.text.substring(0, end),
+      selection: TextSelection.collapsed(offset: cursor),
     );
   }
 }

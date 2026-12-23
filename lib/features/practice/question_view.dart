@@ -160,8 +160,18 @@ class _QuestionViewState extends State<QuestionView> {
                   ],
                   if (q.phrase != null) ...[
                     const SizedBox(height: 6),
+                    // The Arabic is above, in the question.
                     Text(
-                      '${q.phrase!['transliteration']}: ${q.phrase!['translation']}',
+                      q.phrase!['transliteration'] as String,
+                      style: TextStyle(
+                        fontSize: 14,
+                        height: 1.5,
+                        fontStyle: FontStyle.italic,
+                        color: AppColors.of(context).body,
+                      ),
+                    ),
+                    Text(
+                      q.phrase!['translation'] as String,
                       style: TextStyle(
                         fontSize: 14,
                         height: 1.5,

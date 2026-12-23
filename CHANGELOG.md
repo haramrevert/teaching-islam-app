@@ -94,6 +94,11 @@ an APK on the GitHub Releases page.
 - When a problem you reported is solved, the app tells you the next time it opens, without an account or email address.
 - The About page offers the source code of your version as a direct download, and screens no longer name the site the
   app is built on.
+- XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
+  was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
+- A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
+  number of weeks you kept never goes down.
+- Settings > "XP and levels" hides all of this.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
@@ -102,6 +107,8 @@ an APK on the GitHub Releases page.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.
 - Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
+- Arabic, transliteration and English are now on separate lines in search previews and in the answers under "Check
+  yourself", and a root's page no longer has both scripts in its title.
 - Quotes from English web pages are no longer set like Arabic, right to left in large letters.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.

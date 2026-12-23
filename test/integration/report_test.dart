@@ -102,6 +102,20 @@ void main() {
     expect(arrived.single.kind, ProblemKind.content);
   });
 
+  testWidgets('no text is longer than the receiver takes, marks included', (
+    tester,
+  ) async {
+    await open(tester, const ReportScreen());
+    await tester.tap(find.text(ProblemKind.other.label));
+    // Two marks per letter: 1200 visible letters, 3600 characters to the receiver.
+    await tester.enterText(find.byType(TextField), 'بَّ' * 1200);
+    await tester.pumpAndSettle();
+    expect(find.text('1998/$maxReportLength'), findsOneWidget);
+    await tester.tap(find.text('Send'));
+    await tester.pumpAndSettle();
+    expect(arrived.single.text, 'بَّ' * 666, reason: 'cut between letters');
+  });
+
   testWidgets('without internet it says the report is saved', (tester) async {
     online = false;
     await open(
