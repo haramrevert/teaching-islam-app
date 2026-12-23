@@ -125,12 +125,17 @@ To publish a named release:
 
 ## Signing
 
-Release APKs are signed with the app's upload key, stored as GitHub Actions
-secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`,
-`ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`. With the same key on every build,
+Release APKs are signed with the app's upload key, stored as two GitHub Actions
+secrets: `ANDROID_KEYSTORE_BASE64` and `ANDROID_KEYSTORE_PASSWORD`. The key's alias
+(`upload`) and its certificate fingerprint are written in `build.yml`; the key's
+own password is the same as the keystore's, and a key with any other fingerprint
+is never used. (`ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD` secrets, if set, are
+ignored.) With the same key on every build,
 a new APK installs over the old one and keeps the learner's progress.
-Without those secrets the build falls back to a temporary debug key, and the
-old app has to be uninstalled before installing the new one.
+Without those secrets, or when one of them is wrong, the build still finishes
+but uses a temporary debug key: that APK can be tried from the build's artifacts,
+is never published for in-app updates, and the old app has to be uninstalled
+before installing it. The build's warning names the secret to paste again.
 
 If the app goes on Google Play, use Play App Signing: Google then holds the
 final signing key, and a lost upload key can be replaced.
