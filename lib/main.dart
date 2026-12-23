@@ -16,6 +16,7 @@ import 'features/reading/reading_prefs.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
+import 'widgets/one_line.dart';
 import 'features/review/review_store.dart';
 import 'features/review/review_widgets.dart';
 import 'features/update/update_widgets.dart';
@@ -205,7 +206,7 @@ class _AppShellState extends State<AppShell> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppColors.of(context).canvas,
-        title: Text(
+        title: OneLine(
           tab.title,
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),

@@ -6,6 +6,7 @@ import '../../main.dart';
 import '../../screens/lesson_screen.dart';
 import '../../state/track.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import '../practice/practice_screen.dart';
 import 'check_flow.dart';
 import 'checks.dart';
@@ -212,7 +213,7 @@ class TreeScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: tree.color,
         foregroundColor: Colors.white,
-        title: Text(tree.title),
+        title: OneLine(tree.title),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
