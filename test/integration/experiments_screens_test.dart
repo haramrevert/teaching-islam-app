@@ -48,7 +48,13 @@ void main() {
     String? copied;
     final messenger = tester.binding.defaultBinaryMessenger;
     const channel = MethodChannel('org.teachingislam/feedback');
+    // Answered at once, so that sending does not depend on how busy the computer is.
+    const system = MethodChannel('org.teachingislam/updates');
     messenger
+      ..setMockMethodCallHandler(
+        system,
+        (call) async => call.method == 'androidVersion' ? '16' : null,
+      )
       ..setMockMethodCallHandler(channel, (call) async {
         calls.add(call.arguments as Map<Object?, Object?>);
         return 'played';
@@ -62,6 +68,7 @@ void main() {
     addTearDown(() {
       messenger
         ..setMockMethodCallHandler(channel, null)
+        ..setMockMethodCallHandler(system, null)
         ..setMockMethodCallHandler(SystemChannels.platform, null);
     });
     await startApp(tester, profile: (t) => t.muslim = 'no');
@@ -79,6 +86,7 @@ void main() {
     expect(find.text('Sent. Thank you!'), findsOneWidget);
     expect(arrived.single['question'], 'reward-sounds');
     expect(arrived.single['answers'], {'pen': '4'});
+    expect(arrived.single['system'], 'Android 16');
     expect(find.textContaining('Answered.'), findsOneWidget);
 
     await tapAndWait(tester, find.text('Copy my answers'));
