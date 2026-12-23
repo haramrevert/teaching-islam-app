@@ -8,6 +8,13 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Akhlaq and adab" (Fiqh, ethics): what character and manners mean, whether character can be
+  changed, virtue as a middle between two vices, and the rules for greeting, including greeting Jews and
+  Christians, from al-Ghazali, Miskawayh, the four Sunni schools and al-Kafi, with 14 knowledge-check questions.
+- New lesson "Death, the funeral prayer and burial" (Fiqh, worship): prompting the dying, washing and
+  shrouding, four takbirs or five, martyrs, weeping and wailing, who is not prayed over, and what a Muslim
+  does when a non-Muslim relative dies, from the five schools' manuals, with 17 knowledge-check questions.
+  It joins My path after the prayer lessons.
 - New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
   how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
   from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
