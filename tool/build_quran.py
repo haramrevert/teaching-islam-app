@@ -115,7 +115,7 @@ MEANINGS = {
 }
 # Glossary term -> root. Only roots in quran_roots_reviewed.json may appear here.
 TERM_ROOTS = {
- 'nikah':'نكح','ijbar':'جبر','mutah':'متع','talaq':'طلق','qiyama':'قوم','mizan':'وزن','shafaa':'شفع',
+ 'nikah':'نكح','ijbar':'جبر','talaq':'طلق','qiyama':'قوم','mizan':'وزن','shafaa':'شفع',
  'azima':'عزم','dhakat':'ذكو','mayta':'موت',
  'adl':'عدل','ahad':'وحد','amal-ahl-al-madina':'عمل','aqeedah':'عقد','athar':'أثر','athari':'أثر','batin':'بطن',
  'bila-kayf':'كيف','hadath':'حدث','hadith':'حدث','haram':'حرم','ihtiyat':'حوط','ijma':'جمع','ijtihad':'جهد',
