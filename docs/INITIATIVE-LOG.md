@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### One voice recorder for all speaking exercises
+- Owner asked for speaking tests and a tajweed trainer, and said speaking should not hold learners up much. The
+  tajweed trainer, the Arabic path and the memorizing mode share this recorder (`lib/features/voice/`).
+- Judgment calls: the learner compares and rates themselves, because no pronunciation check that works offline has
+  been shown to be reliable; the recording is deleted on leaving the page; reading aloud without recording, and "I
+  can't speak right now", are always offered. Written for Android directly, without adding a package.
+- New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
+
 ### App icons
 - Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
 - Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
