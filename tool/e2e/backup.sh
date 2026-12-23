@@ -9,7 +9,6 @@ APK=$1
 APP=org.teachingislam.teaching_islam
 DIR=/data/data/$APP/shared_prefs
 LOCAL=com.android.localtransport/.LocalTransport
-STATUS=0
 
 adb root > /dev/null
 sleep 3
@@ -39,42 +38,46 @@ first_screen() {
   echo "${found:-nothing known}"
 }
 
-# try <name> <encrypted: true or false> <what the first screen must say after a reinstall>
-try() {
-  local result shown owner
-  # Android must not bring back the last backup while this one is being prepared.
-  adb shell bmgr autorestore false > /dev/null
-  adb shell bmgr wipe "$LOCAL" "$APP" > /dev/null
-  adb uninstall "$APP" > /dev/null
-  adb install "$APK" > /dev/null
-  adb shell mkdir -p "$DIR"
-  adb push "$SAVED" "$DIR/FlutterSharedPreferences.xml" > /dev/null
-  owner=$(adb shell stat -c %U "/data/data/$APP" | tr -d '\r')
-  adb shell "chown -R $owner:$owner $DIR && chmod 771 $DIR && chmod 660 $DIR/*.xml && restorecon -R $DIR"
-  shown=$(first_screen)
-  if [[ "$shown" != "1 of "* ]]; then
-    echo "::error::Backup test, $1: could not prepare the progress (screen: $shown)"
-    STATUS=1
-    return
-  fi
-  # Android does not back up an app that is open or was force-stopped.
-  adb shell input keyevent HOME
-  sleep 2
-  adb shell settings put secure backup_local_transport_parameters "is_encrypted=$2"
-  result=$(adb shell bmgr backupnow "$APP" | grep -F "$APP with result" | tr -d '\r')
-  adb shell bmgr autorestore true > /dev/null
-  adb uninstall "$APP" > /dev/null
-  adb install "$APK" > /dev/null
-  shown=$(first_screen)
-  echo "Backup test, $1: $result; after the reinstall: $shown"
-  if ! [[ "$shown" =~ $3 ]]; then
-    echo "::error::Backup test, $1: expected '$3' after the reinstall, but saw '$shown'"
-    STATUS=1
-  fi
+fail() {
+  echo "::error::Backup test: $1"
+  adb shell ls -lZ "$DIR"
+  rm -f "$SAVED"
+  exit 1
 }
 
-try 'encrypted' true '^1 of '
-try 'not encrypted' false '^Are you Muslim'
+# Backs up the app and says whether the learner's progress is in the backup.
+# $1: whether the phone can encrypt the backup (true or false).
+in_backup() {
+  adb shell settings put secure backup_local_transport_parameters "is_encrypted=$1"
+  adb shell bmgr backupnow "$APP" | grep -F "$APP with result" >&2
+  if adb shell "find /data /cache -path '*/_full/$APP' -exec grep -l flutter.profile.v1 {} + 2> /dev/null" |
+    grep -q .; then echo yes; else echo no; fi
+}
+
+# A new install that already holds the progress above.
+adb shell pm clear "$APP" > /dev/null
+adb shell mkdir -p "$DIR"
+adb push "$SAVED" "$DIR/FlutterSharedPreferences.xml" > /dev/null
+OWNER=$(adb shell stat -c %U "/data/data/$APP" | tr -d '\r')
+adb shell "chown -R $OWNER:$OWNER $DIR && chmod 771 $DIR && chmod 660 $DIR/*.xml && restorecon -R $DIR"
+SHOWN=$(first_screen)
+[[ "$SHOWN" == "1 of "* ]] || fail "could not prepare the progress (screen: $SHOWN)"
+
+# Android does not back up an app that is open or was force-stopped.
+adb shell input keyevent HOME
+sleep 2
+adb shell bmgr wipe "$LOCAL" "$APP" > /dev/null
+
+# Without encryption first: the same phone and progress then prove that the check sees it.
+[ "$(in_backup false)" = no ] || fail 'progress was copied without encryption'
+echo 'Backup test: without encryption, the progress is not copied'
+[ "$(in_backup true)" = yes ] || fail 'progress is missing from an encrypted backup'
+echo 'Backup test: with encryption, the progress is copied'
+
+adb uninstall "$APP" > /dev/null
+adb install "$APK" > /dev/null
+SHOWN=$(first_screen)
+[[ "$SHOWN" == "1 of "* ]] || fail "the progress did not come back after a reinstall (screen: $SHOWN)"
+echo "Backup test: after a reinstall the app shows '$SHOWN'"
 
 rm "$SAVED"
-exit "$STATUS"
