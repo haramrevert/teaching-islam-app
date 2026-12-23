@@ -1,0 +1,46 @@
+name: Approve a build for everyone
+
+# The owner tries a test version ("Get test versions" in the app's Settings), then
+# runs this from Actions > "Approve a build for everyone" > Run workflow. The same
+# APK they tried, unchanged, is then offered to every phone.
+on:
+  workflow_dispatch:
+    inputs:
+      build:
+        description: Build number to approve (leave empty for the newest test version)
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Approve the build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BUILD: ${{ inputs.build }}
+        run: |
+          RELEASES=$(gh api "repos/$REPO/releases?per_page=100")
+          if [ -z "$BUILD" ]; then
+            BUILD=$(echo "$RELEASES" | jq -r '[.[] | select(.prerelease and (.tag_name | test("^build-[0-9]+$"))) | .tag_name | ltrimstr("build-") | tonumber] | max // empty')
+            if [ -z "$BUILD" ]; then
+              echo "::error::There is no test version to approve."; exit 1
+            fi
+          fi
+          if ! [[ "$BUILD" =~ ^[0-9]+$ ]]; then
+            echo "::error::'$BUILD' is not a build number (for example 128)."; exit 1
+          fi
+          ID=$(echo "$RELEASES" | jq -r --arg t "build-$BUILD" '.[] | select(.tag_name == $t) | .id')
+          if [ -z "$ID" ]; then
+            echo "::error::There is no Build $BUILD on the Releases page (only the newest ones are kept)."; exit 1
+          fi
+          NEWEST=$(echo "$RELEASES" | jq -r '[.[] | select((.prerelease | not) and (.tag_name | test("^build-[0-9]+$"))) | .tag_name | ltrimstr("build-") | tonumber] | max // 0')
+          if [ "$BUILD" -le "$NEWEST" ]; then
+            echo "::error::Build $NEWEST is already approved; phones cannot go back to the older Build $BUILD."; exit 1
+          fi
+          gh api -X PATCH "repos/$REPO/releases/$ID" -F prerelease=false -f make_latest=true --silent
+          echo "Build $BUILD is approved: every phone is now offered it." >> "$GITHUB_STEP_SUMMARY"
