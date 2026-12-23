@@ -49,7 +49,8 @@ Not sure between two? Take the more severe one.
 
 - **Severe app failure** (does not open, loses progress, cannot be updated): any fix for it.
 - **Severe lesson error** (a quote or ruling is false or credited to the wrong source):
-  hiding the wrong passage. What replaces it waits for the owner's yes, because a quote
+  hiding the wrong passage. A line "This passage is being checked" takes its place, never a
+  silent gap (an ordinary text block will do). What replaces it waits for the owner's yes, because a quote
   written in a hurry can be wrong too.
 - In both cases the update holds only that fix, every check is green, and the owner is told
   at once. If it is unclear whether a problem is severe, ask.
