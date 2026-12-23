@@ -764,4 +764,11 @@ Each entry names the audit item it closes.
   - A saved lesson or word that a later version removes is hidden, not deleted, so it comes back
     if the item returns.
   - Removing shows Undo, in the list and on the page, so a stray tap loses nothing.
+## Glossary A to Z (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **What:** a Glossary screen at the top of Explore listing every term in terms.json.
+- **Judgment calls:**
+  - Words are filed by their transliteration, ignoring "al-", accents, ʿayn and hamza, so ʿaql
+    is under A and al-fātiḥa under F. A beginner knows the sound, not the Arabic spelling.
+  - The filter uses the same spelling-tolerant matching as search, over the transliteration,
+    the meaning and the Arabic.
 
