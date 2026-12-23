@@ -1,9 +1,11 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import 'answer_store.dart';
 import 'experiment.dart';
 import 'previews.dart';
@@ -79,7 +81,7 @@ class _ExperimentsScreenState extends State<ExperimentsScreen> {
     final c = AppColors.of(context);
     final experiments = _experiments;
     return Scaffold(
-      appBar: AppBar(title: const Text('Feedback on new options')),
+      appBar: AppBar(title: const OneLine('Feedback on new options')),
       body: experiments == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(
@@ -154,6 +156,13 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
   late final _comment = TextEditingController(text: widget.earlier?.comment);
   bool _busy = false;
 
+  bool get _empty => _ratings.isEmpty && _comment.text.trim().isEmpty;
+
+  /// Whether anything differs from what was saved before.
+  bool get _changed =>
+      !mapEquals(_ratings, widget.earlier?.ratings ?? const {}) ||
+      _comment.text.trim() != (widget.earlier?.comment ?? '');
+
   Experiment get e => widget.experiment;
 
   @override
@@ -175,7 +184,32 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
     );
     if (!mounted) return;
     Navigator.of(context).pop();
-    messenger.showSnackBar(const SnackBar(content: Text('Saved. Thank you!')));
+    messenger.showSnackBar(
+      SnackBar(content: Text(_empty ? 'Answer removed.' : 'Saved. Thank you!')),
+    );
+  }
+
+  Future<void> _askBeforeLeaving() async {
+    final save = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: const Text('Save your answer?'),
+        content: const Text('You changed it but have not saved it yet.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(c, false),
+            child: const Text("Don't save"),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(c, true),
+            child: const Text('Save'),
+          ),
+        ],
+      ),
+    );
+    if (save == null || !mounted) return;
+    if (save) return _save();
+    Navigator.of(context).pop();
   }
 
   @override
@@ -190,108 +224,118 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
         else if (preview(context, v) case final Widget w)
           (v, w),
     ];
-    return Scaffold(
-      appBar: AppBar(title: const Text('Your opinion')),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
-        children: [
-          Text(
-            e.title,
-            style: TextStyle(
-              fontSize: 22,
-              fontWeight: FontWeight.w700,
-              color: c.ink,
-            ),
-          ),
-          const SizedBox(height: 6),
-          Text(e.intro, style: note),
-          const SizedBox(height: 6),
-          Text('1 = ${e.low}, 5 = ${e.high}. Skip any you like.', style: note),
-          const SizedBox(height: 12),
-          for (final (v, tryIt) in offered)
-            Container(
-              margin: const EdgeInsets.only(bottom: 10),
-              padding: const EdgeInsets.all(14),
-              decoration: BoxDecoration(
-                color: c.card,
-                borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: c.line),
+    return PopScope(
+      canPop: !_changed,
+      onPopInvokedWithResult: (left, _) {
+        if (!left && !_busy) unawaited(_askBeforeLeaving());
+      },
+      child: Scaffold(
+        appBar: AppBar(title: const OneLine('Your opinion')),
+        body: ListView(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+          children: [
+            Text(
+              e.title,
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.w700,
+                color: c.ink,
               ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    v.title,
-                    style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                      color: c.ink,
+            ),
+            const SizedBox(height: 6),
+            Text(e.intro, style: note),
+            const SizedBox(height: 6),
+            Text(
+              '1 = ${e.low}, 5 = ${e.high}. Skip any you like.',
+              style: note,
+            ),
+            const SizedBox(height: 12),
+            for (final (v, tryIt) in offered)
+              Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(14),
+                decoration: BoxDecoration(
+                  color: c.card,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(color: c.line),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text(
+                      v.title,
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                        color: c.ink,
+                      ),
                     ),
-                  ),
-                  if (v.description != null) Text(v.description!, style: note),
-                  if (v.image != null) ...[
-                    const SizedBox(height: 8),
-                    Image.asset(v.image!, semanticLabel: v.title),
-                  ],
-                  if (tryIt != null) ...[const SizedBox(height: 8), tryIt],
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 6,
-                    runSpacing: 4,
-                    children: [
-                      for (var r = 1; r <= 5; r++)
-                        ChoiceChip(
-                          key: ValueKey('${v.id}-$r'),
-                          showCheckmark: false,
-                          label: Text(
-                            '$r',
-                            semanticsLabel: '$r of 5 for ${v.title}',
-                          ),
-                          selected: _ratings[v.id] == r,
-                          onSelected: (on) => setState(
-                            () =>
-                                on ? _ratings[v.id] = r : _ratings.remove(v.id),
-                          ),
-                        ),
+                    if (v.description != null)
+                      Text(v.description!, style: note),
+                    if (v.image != null) ...[
+                      const SizedBox(height: 8),
+                      Image.asset(v.image!, semanticLabel: v.title),
                     ],
-                  ),
-                ],
+                    if (tryIt != null) ...[const SizedBox(height: 8), tryIt],
+                    const SizedBox(height: 8),
+                    Wrap(
+                      spacing: 6,
+                      runSpacing: 4,
+                      children: [
+                        for (var r = 1; r <= 5; r++)
+                          ChoiceChip(
+                            key: ValueKey('${v.id}-$r'),
+                            showCheckmark: false,
+                            label: Text(
+                              '$r',
+                              semanticsLabel: '$r of 5 for ${v.title}',
+                            ),
+                            selected: _ratings[v.id] == r,
+                            onSelected: (on) => setState(
+                              () => on
+                                  ? _ratings[v.id] = r
+                                  : _ratings.remove(v.id),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            const SizedBox(height: 4),
+            TextField(
+              controller: _comment,
+              maxLength: maxCommentLength,
+              minLines: 2,
+              maxLines: 6,
+              textCapitalization: TextCapitalization.sentences,
+              onChanged: (_) => setState(() {}),
+              decoration: const InputDecoration(
+                border: OutlineInputBorder(),
+                labelText: 'Anything else? (optional)',
+                hintText: 'What did you like or dislike? What is missing?',
               ),
             ),
-          const SizedBox(height: 4),
-          TextField(
-            controller: _comment,
-            maxLength: maxCommentLength,
-            minLines: 2,
-            maxLines: 6,
-            textCapitalization: TextCapitalization.sentences,
-            onChanged: (_) => setState(() {}),
-            decoration: const InputDecoration(
-              border: OutlineInputBorder(),
-              labelText: 'Anything else? (optional)',
-              hintText: 'What did you like or dislike? What is missing?',
+            const SizedBox(height: 8),
+            Text(
+              'Your answers stay on this phone for now. A later version will send '
+              'the makers of the app your ratings, your comment, the app version '
+              "and the phone's Android version. Not who you are, what you believe "
+              'or your progress.',
+              style: note,
             ),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            'Your answers stay on this phone for now. A later version will send '
-            'the makers of the app your ratings, your comment, the app version '
-            "and the phone's Android version. Not who you are, what you believe "
-            'or your progress.',
-            style: note,
-          ),
-          const SizedBox(height: 12),
-          FilledButton(
-            style: FilledButton.styleFrom(
-              minimumSize: const Size.fromHeight(48),
+            const SizedBox(height: 12),
+            FilledButton(
+              style: FilledButton.styleFrom(
+                minimumSize: const Size.fromHeight(48),
+              ),
+              onPressed: _busy || (_empty && widget.earlier == null)
+                  ? null
+                  : _save,
+              child: const Text('Save'),
             ),
-            onPressed:
-                _busy || (_ratings.isEmpty && _comment.text.trim().isEmpty)
-                ? null
-                : _save,
-            child: const Text('Save'),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import 'feedback_store.dart';
 import 'moments.dart';
 
@@ -21,7 +22,8 @@ Future<void> tryMoment(
     PlayResult.played => null,
     PlayResult.phoneSilent =>
       sound != null
-          ? 'Your phone is on silent, so nothing plays. Turn the ringer on to hear it.'
+          ? 'Your phone is on silent, or its ringer and system sounds are turned down, '
+                'so nothing plays.'
           : 'Your phone is on silent, so it does not vibrate.',
     PlayResult.noVibrator => 'This device cannot vibrate.',
     PlayResult.unavailable => 'This works in the Android app only, for now.',
@@ -58,7 +60,7 @@ class _FeedbackScreenState extends State<FeedbackScreen> {
     final c = AppColors.of(context);
     final note = TextStyle(fontSize: 14, height: 1.45, color: c.muted);
     return Scaffold(
-      appBar: AppBar(title: const Text('Sounds and vibrations')),
+      appBar: AppBar(title: const OneLine('Sounds and vibrations')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(0, 8, 0, 32),
         children: [

@@ -59,5 +59,26 @@ void main() {
     await tapAndWait(tester, find.text(question));
     final chip = tester.widget<ChoiceChip>(find.byKey(const ValueKey('pen-4')));
     expect(chip.selected, isTrue);
+
+    // Leaving with a change asks first, and not saving keeps the earlier answer.
+    await tapAndWait(tester, find.byKey(const ValueKey('pen-2')));
+    await tapAndWait(tester, find.byTooltip('Back'));
+    expect(find.text('Save your answer?'), findsOneWidget);
+    await tapAndWait(tester, find.text("Don't save"));
+    expect((await AnswerStore.load())['reward-sounds']!.ratings, {'pen': 4});
+
+    // The last rating can be taken back.
+    await tapAndWait(tester, find.text(question));
+    await tapAndWait(tester, find.byKey(const ValueKey('pen-4')));
+    await tapAndWait(tester, find.byTooltip('Back'));
+    await tapAndWait(
+      tester,
+      find.descendant(
+        of: find.byType(AlertDialog),
+        matching: find.text('Save'),
+      ),
+    );
+    expect(await AnswerStore.load(), isEmpty);
+    expect(find.textContaining('Answered.'), findsNothing);
   });
 }

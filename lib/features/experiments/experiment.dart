@@ -74,6 +74,7 @@ class Variant {
 Future<List<Experiment>> loadExperiments([AssetBundle? bundle]) async {
   final raw = await (bundle ?? rootBundle).loadString(
     'assets/content/experiments.json',
+    cache: false,
   );
   final json = jsonDecode(raw) as Map<String, dynamic>;
   return [

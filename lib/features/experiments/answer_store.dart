@@ -55,10 +55,15 @@ abstract final class AnswerStore {
     }
   }
 
-  /// Saves [answer] in place of an earlier one to the same experiment.
+  /// Saves [answer] in place of an earlier one to the same experiment. An empty answer
+  /// removes it.
   static Future<void> save(ExperimentAnswer answer) async {
     final all = await load();
-    all[answer.experiment] = answer;
+    if (answer.ratings.isEmpty && answer.comment.isEmpty) {
+      all.remove(answer.experiment);
+    } else {
+      all[answer.experiment] = answer;
+    }
     final p = await SharedPreferences.getInstance();
     await p.setString(
       _key,
