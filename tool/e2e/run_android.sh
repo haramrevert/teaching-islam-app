@@ -13,6 +13,12 @@ APP=org.teachingislam.teaching_islam
 export MAESTRO_CLI_NO_ANALYTICS=1 MAESTRO_DRIVER_STARTUP_TIMEOUT=180000
 mkdir -p "$OUT"
 
+# When the emulator's own home screen hangs, Android puts "Pixel Launcher isn't responding"
+# over the app and every script fails. Hide such messages, and close one that is already
+# there. A crash or hang of our own app is still caught, in the log at the end.
+adb shell settings put global hide_error_dialogs 1
+adb shell am force-stop com.google.android.apps.nexuslauncher
+
 adb install -r "$APK" || exit 1
 adb logcat -c
 
