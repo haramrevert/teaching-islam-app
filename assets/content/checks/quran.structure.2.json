@@ -1,0 +1,199 @@
+{
+  "lesson": "quran.structure.2",
+  "questions": [
+    {
+      "id": "by-time",
+      "prompt": "In the best known definition al-Suyuti records, what makes a passage Medinan?",
+      "options": [
+        "It was revealed inside the city of Medina",
+        "It speaks to the people of Medina",
+        "It was revealed after the hijra, wherever that was",
+        "It deals with rulings rather than belief"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The best known definition goes by time: before the hijra is Meccan, after it is Medinan, even if the passage came down in Mecca. Going by place or by audience are the two other definitions.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "ما نزل قبل الهجرة"
+      }
+    },
+    {
+      "id": "by-place",
+      "prompt": "In the definition by place, what are passages that came down on journeys?",
+      "options": [
+        "Neither Meccan nor Medinan",
+        "Always Medinan",
+        "Always Meccan",
+        "Both Meccan and Medinan"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "By place, Meccan is what came down in Mecca and Medinan what came down in Medina. Al-Suyuti says this leaves something in between: what came down on journeys has neither name.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "لا يطلق عليه مكي ولا مدني"
+      }
+    },
+    {
+      "id": "farewell",
+      "prompt": "A verse came down in Mecca during the farewell pilgrimage, after the hijra. How do the definitions label it?",
+      "options": [
+        "Meccan by time, Medinan by place",
+        "Medinan by time, Meccan by place",
+        "Meccan by time and by place",
+        "Medinan by time and by place"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The definition by time looks only at whether the hijra had happened, so the verse is Medinan. The definition by place looks at where it came down, so it is Meccan.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "ولو بعد الهجرة"
+      }
+    },
+    {
+      "id": "how-known",
+      "prompt": "How is it known which surahs are Meccan and which Medinan, according to al-Baqillani?",
+      "options": [
+        "From a list the Prophet dictated to his scribes",
+        "From labels written in the text of the Quran",
+        "From a ruling agreed on by the later jurists",
+        "From what the Companions and their Followers remembered"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Baqillani says no statement on it has come from the Prophet, because he was not commanded to give one. The knowledge rests on what the Companions and their Followers remembered.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "حفظ الصحابة والتابعين"
+      }
+    },
+    {
+      "id": "why-law",
+      "prompt": "Why does it matter to jurists which passage came first, according to the lesson's note on al-Baqillani?",
+      "options": [
+        "A later ruling can cancel an earlier one",
+        "Only Meccan verses can be used in law",
+        "Earlier verses are longer than later ones",
+        "Only Medinan verses are recited in prayer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "When two verses seem to give different rulings, the later one can abrogate (cancel) the earlier one. Al-Baqillani says scholars must know some of the dating for this purpose.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "الناسخ والمنسوخ"
+      }
+    },
+    {
+      "id": "fatiha-most",
+      "prompt": "What does al-Suyuti report about al-Fatiha?",
+      "options": [
+        "All scholars hold that it is Meccan",
+        "Most hold that it is Medinan",
+        "Most hold that it is Meccan",
+        "All scholars hold that it is Medinan"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Suyuti says most hold that it is Meccan. He also records that Mujahid and other early authorities called it Medinan, so there was no full agreement.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "الأكثرون على أنها مكية"
+      }
+    },
+    {
+      "id": "fatiha-combine",
+      "prompt": "Two further views on al-Fatiha try to combine the reports. What do they say? Pick all that apply.",
+      "options": [
+        "It came down on the road between the two cities",
+        "It came down twice, once in each city",
+        "It came down in Mecca and was reworded in Medina",
+        "It came down in two halves, one in each city"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "Al-Suyuti records these two views after the Meccan and the Medinan ones. Some explained the double revelation as a way to honour the surah all the more.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "نزلت مرتين"
+      }
+    },
+    {
+      "id": "insan-tabarsi",
+      "prompt": "Al-Tabarsi concludes that surah al-Insan is Medinan. What does he base this on?",
+      "options": [
+        "The surah opens with the words \"O you who believe\"",
+        "A report that verses 5 to 22 came down about Ali's family",
+        "A statement by the Prophet that the surah is Medinan",
+        "The agreement of all scholars that the surah is Medinan"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He reports that these verses came down about Ali, Fatima, al-Hasan, al-Husayn and their servant Fidda, and says this shows the surah is Medinan. He himself lists scholars who saw it differently.",
+      "ref": {
+        "block": 23,
+        "position": 0,
+        "source": 2,
+        "find": "وفي هذا دلالة"
+      }
+    },
+    {
+      "id": "insan-suyuti",
+      "prompt": "How does al-Suyuti treat surah al-Insan?",
+      "options": [
+        "He says that all of it is Meccan",
+        "He says that all of it is Medinan",
+        "He leaves it out of his list",
+        "He records two views and does not choose"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He records that it has been called Medinan, and that it has been called Meccan except for one verse (76:24). Al-Tabarsi, by contrast, argues that it is Medinan.",
+      "ref": {
+        "block": 23,
+        "position": 1,
+        "source": 0,
+        "find": "مكية إلا آية واحدة"
+      }
+    },
+    {
+      "id": "rule-of-thumb",
+      "prompt": "Ibn Mas'ud links \"O people\" to Mecca and \"O you who believe\" to Medina. How do Ibn 'Atiyya and Ibn al-Faras limit this?",
+      "options": [
+        "\"O people\" can also occur in Medinan passages",
+        "\"O you who believe\" never occurs in Medinan passages",
+        "\"O people\" occurs only in Medinan passages",
+        "Neither phrase occurs in Meccan passages"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They accept the rule for \"O you who believe\" but not for \"O people\". Ibn al-Hassar gives an example: al-Nisa' is agreed to be Medinan, and it opens with \"O people\".",
+      "ref": {
+        "block": 25,
+        "source": 0,
+        "find": "فقد يأتي في المدني"
+      }
+    }
+  ]
+}

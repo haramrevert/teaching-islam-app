@@ -13,6 +13,22 @@ Newest first. The owner can reverse any of these.
   cut-off `.part` file is continued with an HTTP range request, and files of other builds go.
 - Judgment calls: the app looks only in its own update folder, not the phone's Downloads folder, which would need a
   broad storage permission. The checksum is computed on the Android side (`MessageDigest`), so no new package.
+### Game layer, part 1: XP, levels and a weekly goal
+- Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
+  for each choice are in docs/gamification-research.md.
+- Judgment calls: most XP comes from questions recalled when they are due, and same-day repeats earn nothing; a weekly
+  goal with spare days replaces a streak, because the owner ruled out streaks that punish; earlier work is credited
+  once; XP does not depend on the chosen school; the layer is on by default and can be hidden, and keeps counting then.
+
+### App icons
+- Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
+- Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
+  Arabic text, people or anything that looks like a country's or school's emblem; tile colours are not in
+  rainbow order; nine icons are free and three are earned (1, 3 and 6 branch tests, agreed with the game layer),
+  hidden until branch tests exist; an earned icon stays earned after "Start over".
+- How it works: Android has one home screen entry per icon and one is on. The default entry keeps the old name
+  `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
+- Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
 
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
@@ -708,6 +724,31 @@ Each entry names the audit item it closes.
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
 
+## Lessons batch 10: marriage and the afterlife (2026-12-23, evening)
+
+- **What:** fiqh.family.1 and aqeedah.eschatology.1, each with 14 check questions (the owner asked for
+  quizzes; pass mark 80%), and five glossary terms (qiyama, sirat, mizan, adhab-al-qabr, shafaa).
+- **Judgment calls:**
+  - *Hard rulings kept whole.* Following the owner's note that school textbooks sugarcoat, the marriage
+    lesson states plainly that the Maliki, Shafi'i and Hanbali manuals let a father marry off an adult
+    virgin without her permission, and that minors may be married off; the afterlife lesson includes the
+    creed that leaves the fate of dead children to God's will, a topic a Saudi textbook removed in 2019
+    (textbooks report, PR 68). The striking in Quran 4:34 is left to a later lesson on the spouses' duties
+    and listed as an open issue, so that it is quoted in full there, not in passing here.
+  - *The Mu'tazila from their own book.* Al-Ash'ari reports that the Mu'tazila deny the punishment of the
+    grave; their own manual says they affirm it. Both are quoted in a "disputed" note, and the position
+    follows the Mu'tazili book.
+  - *Names kept to three in the prose* (al-Tahawi, al-Ash'ari, al-Saduq), with others in the source
+    labels, per the people-cards thread's rules.
+  - *Stage left alone:* the eschatology lesson keeps its placeholder stage; the curricula thread's PR 68
+    moves it into the new early belief stage.
+- **Checks:** every quote matched in its OpenITI copy (qcheck) and the Shara'i' quotes on ketabonline; all
+  Shamela page ids opened. The Twelver pages on lib.eshia.ir were checked from the owner's PC.
+- **Independent review:** a reviewer agent found 17 points, mostly cuts that stopped before a qualifier
+  (al-Hidaya's report that Abu Hanifa voided a marriage to an unequal husband and the minor's option at
+  puberty; the Maliki executor and the orphan of ten; al-Tahawi's "he may punish them in the fire first";
+  the Mu'tazili manual putting the grave punishment between the two trumpet blasts). Each was checked in
+  the Arabic and fixed.
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms
   that had no root card. The owner's earlier call (hand-checked roots for lesson words) covers it.
