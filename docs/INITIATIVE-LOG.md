@@ -6,6 +6,16 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### The Quran text for memorizing
+- Owner asked for a mode for memorizing the Quran. Tanzil's Uthmani text was chosen: it is what most Quran apps use, may
+  be copied freely with credit, and is in the spelling of printed copies. Its licence forbids changing it, so it ships as
+  a separate, unchanged data file next to the GPL code. `tool/check_quran.py` stops any change to it.
+- The verse text the app already had (MASAQ, on word pages) was not used: it spells some endings in a way no printed
+  copy does (كُفُوَاً for كُفُوًا). Word pages still use it, because their word numbers depend on it.
+- English: Pickthall (1930), because it is out of copyright. Saheeh International, planned earlier, belongs to its
+  publisher and needs permission before it can be shipped. Pickthall's English is old-fashioned ("begetteth").
+- No page numbers: two editions of the Medina printing start 25 of the 604 pages at different verses.
+
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
   update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings

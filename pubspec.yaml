@@ -33,9 +33,14 @@ flutter:
     - assets/content/checks/
     - assets/content/grids/
     - assets/quran/
+    - assets/quran/mushaf/
 
   fonts:
     - family: NotoNaskhArabic
       fonts:
         - asset: assets/fonts/NotoNaskhArabic.ttf
+    # For the Quran in the spelling of printed copies: its small signs need this font.
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/AmiriQuran.ttf
 

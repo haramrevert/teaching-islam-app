@@ -64,6 +64,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
+  how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
+  The mode that uses it follows.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
