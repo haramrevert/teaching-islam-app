@@ -147,6 +147,9 @@ class CitationView extends StatelessWidget {
   final Map<String, dynamic> citation;
   final ContentRepository content;
 
+  /// Quotes from English pages run left to right, unlike Arabic ones.
+  static final _arabicLetter = RegExp(r'[\u0600-\u06FF]');
+
   @override
   Widget build(BuildContext context) {
     final quote = citation['quote'] as String?;
@@ -186,7 +189,17 @@ class CitationView extends StatelessWidget {
             ),
           if (quote != null) ...[
             const SizedBox(height: 8),
-            ArabicText(quote, fontSize: 19, height: 1.9),
+            if (_arabicLetter.hasMatch(quote))
+              ArabicText(quote, fontSize: 19, height: 1.9)
+            else
+              Text(
+                quote,
+                style: TextStyle(
+                  fontSize: 14,
+                  height: 1.5,
+                  color: AppColors.of(context).ink,
+                ),
+              ),
           ],
           if (translit != null) ...[
             const SizedBox(height: 6),
