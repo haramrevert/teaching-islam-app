@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
+  2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
   attributed, why each school is quoted from its own books, why terms stay in Arabic, why no school is called
   right, and what a consistency note is.
