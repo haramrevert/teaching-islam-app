@@ -1,6 +1,6 @@
 # Problem reports from the app
 
-"Report a problem" (Settings, About, and the end of every lesson) lets a learner report a
+"Report a problem" (Settings, About, and the end of every written lesson) lets a learner report a
 problem without leaving the app or seeing where it goes.
 
 ```
@@ -78,18 +78,28 @@ the source before changing anything.
 
 Until this is done `REPORT_URL` is empty, and the app hides the button.
 
-1. Create the private repository `haramrevert/learn-islam-reports`.
-2. Create a [fine-grained GitHub key](https://github.com/settings/personal-access-tokens/new?name=learn-islam-reports&expires_in=none&issues=write):
-   *Only select repositories* > `learn-islam-reports`, with the permission *Issues: Read and write*
-   and no other.
-3. At Cloudflare (the free plan is enough): *Workers & Pages* > create > import this
-   repository, with the root directory `server/problem-reports`. New versions then go online
-   after each merge to `main`.
-4. In the Worker's *Settings* > *Variables and Secrets*, add the secret `GITHUB_TOKEN`.
-5. The Worker's address ends in `workers.dev` and is readable inside the app. Choose an account
-   subdomain that does not contain a private name.
-6. Add `--dart-define=REPORT_URL=<address>` to the APK build in `.github/workflows/build.yml`,
-   and send a test report from the app.
+**Claude, first:** create the private repository `haramrevert/learn-islam-reports`.
+
+**The owner, about ten minutes:**
+
+1. **Make the key.** Open [this GitHub page](https://github.com/settings/personal-access-tokens/new?name=learn-islam-reports&expires_in=none&issues=write);
+   the name and permission are filled in. Under *Repository access* choose *Only select
+   repositories* and pick `learn-islam-reports`. Check that *Issues: Read and write* is listed (GitHub adds *Metadata: Read-only* itself).
+   Press *Generate token* and leave the page open: the key is shown only once. Never paste it in a chat.
+2. **Make a Cloudflare account** at [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up) and stay on the free plan.
+3. **Check the public name.** Under *Workers & Pages*, look at *Your subdomain*. It becomes part of an
+   address that anyone who takes the app apart can read, so press *Change* if it contains your
+   name or email address. Something like `learn-islam` is fine.
+4. **Add the receiver.** *Workers & Pages* > *Create application* > *GitHub* > sign in > pick
+   `teaching-islam-app`. The name must be `problem-reports` and the root directory
+   `server/problem-reports`. Press *Save and Deploy*.
+5. **Store the key.** Open `problem-reports` > *Settings* > *Variables and Secrets* > *Add*. Type *Secret*, name
+   `GITHUB_TOKEN`, value the key from step 1. Press *Deploy*.
+6. **Send Claude the address** of the receiver, which ends in `workers.dev`. It is not a secret.
+
+**Claude, last:** add `--dart-define=REPORT_URL=<address>` to the APK build in
+`.github/workflows/build.yml`, send a test report, see the issue arrive, close it, and see the
+reply. New versions of the receiver go online by themselves after each merge to `main`.
 
 ## If something goes wrong
 

@@ -4,10 +4,13 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/report/problem_report.dart';
 import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/report/report_service.dart';
+import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/state/track.dart';
 
@@ -133,6 +136,41 @@ void main() {
     await tester.tap(find.text('Close'));
     await tester.pumpAndSettle();
     expect(find.text('Answer to your report'), findsNothing);
+  });
+
+  testWidgets('a written lesson has the button, an unwritten one does not', (
+    tester,
+  ) async {
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    for (final (id, count) in [('fiqh.purity.1', 1), ('arabic.reading.1', 0)]) {
+      final lesson = content.lessonNow(id);
+      expect(lesson.isPlaceholder, count == 0);
+      await open(
+        tester,
+        ContentScope(
+          content: content,
+          child: LessonScreen(
+            section: content.sectionOfLesson(id),
+            lesson: lesson,
+          ),
+        ),
+      );
+      final button = find.text('Report a problem with this lesson');
+      if (count == 1) {
+        await tester.scrollUntilVisible(
+          button,
+          800,
+          scrollable: find.byType(Scrollable).first,
+        );
+        await tester.tap(button);
+        await tester.pumpAndSettle();
+        expect(find.textContaining('Lesson: ${lesson.title}'), findsOneWidget);
+      } else {
+        expect(button, findsNothing);
+      }
+      await tester.pumpWidget(const SizedBox());
+    }
   });
 
   testWidgets('going back asks before losing the text', (tester) async {

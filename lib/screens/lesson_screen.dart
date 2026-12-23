@@ -236,7 +236,7 @@ class LessonScreen extends StatelessWidget {
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
                   _DoneButton(lessonId: lesson.id, color: section.color),
-                if (reportService.enabled) ...[
+                if (reportService.enabled && !lesson.isPlaceholder) ...[
                   const SizedBox(height: 8),
                   TextButton.icon(
                     style: TextButton.styleFrom(

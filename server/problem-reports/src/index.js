@@ -81,7 +81,7 @@ export function toIssue(report) {
  */
 export function readState(issue, id) {
   // Only the table above the learner's text counts; the text could contain anything.
-  const table = String(issue.body ?? '').split('\n\n')[0];
+  const table = String(issue.body ?? '').split(/\r?\n\r?\n/)[0];
   if (!table.includes(`| Report number | ${numberCell(id)} |`)) return null;
   if (issue.state !== 'closed') return 'open';
   if (issue.state_reason === 'completed') return 'solved';

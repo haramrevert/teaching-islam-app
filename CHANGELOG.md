@@ -64,7 +64,7 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
-- "Report a problem" in Settings, on the About page and at the end of every lesson: the whole form is in the app, shows
+- "Report a problem" in Settings, on the About page and at the end of every written lesson: the whole form is in the app, shows
   exactly what is sent, and keeps the report on the phone when there is no internet. It appears once the
   receiver for reports is set up (docs/REPORTS.md).
 - When a problem you reported is solved, the app tells you the next time it opens, without an account or email address.

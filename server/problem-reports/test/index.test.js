@@ -148,6 +148,10 @@ test("nobody can ask about someone else's report", async () => {
   githubAnswer = { state: 'open', body: toIssue({ ...report, text }).body };
   assert.equal((await ask(other, 12)).status, 404);
   assert.equal(readState({ state: 'open', body: null }, other), null);
+  // Editing an issue on the website changes its line ends.
+  const edited = { state: 'open', body: githubAnswer.body.replaceAll('\n', '\r\n') };
+  assert.equal(readState(edited, other), null);
+  assert.equal(readState(edited, report.id), 'open');
 });
 
 test('questions that make no sense never reach GitHub', async () => {
