@@ -87,6 +87,12 @@ void main() {
       spacingOf(tester, find.text(summary).first),
       ReadingPrefs.spacingFor(2).letter,
     );
+    await tester.scrollUntilVisible(
+      find.byType(ArabicText),
+      400,
+      scrollable: find.byType(Scrollable).first,
+      maxScrolls: 200,
+    );
     expect(spacingOf(tester, find.byType(ArabicText).first), 0);
   });
 }
