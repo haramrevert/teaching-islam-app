@@ -72,6 +72,50 @@
       ]
     },
     {
+      "type": "text",
+      "markdown": "Twelver hadith collections also define outward Islam by the testimony. In one report in al-Kulayni's *al-Kafi*, Ja'far al-Sadiq is asked whether Islam and faith (iman) are different; he answers that faith shares in Islam but Islam does not share in faith, and defines Islam as the testimony of God's oneness together with affirming the messenger (other reports in the same book add prayer, zakat, the pilgrimage and fasting):"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "al-kafi",
+        "number": "vol. 2, p. 25, Bab anna al-iman yushrik al-islam, no. 1",
+        "url": "https://thaqalayn.com/hadith/2/1/15/1"
+      },
+      "narrator": "Sama'a, from Abu 'Abd Allah (Ja'far al-Sadiq)",
+      "text": {
+        "arabic": "الاسلام شهادة أن لا إله إلا الله والتصديق برسول الله (صلى الله عليه وآله)، به حقنت الدماء وعليه جرت المناكح والمواريث وعلى ظاهره جماعة الناس",
+        "transliteration": "Al-islāmu shahādatu an lā ilāha illā-llāh wa-l-taṣdīqu bi-rasūli-llāh, bihi ḥuqinat al-dimāʾ wa ʿalayhi jarat al-manākiḥu wa-l-mawārīth wa ʿalā ẓāhirihi jamāʿatu al-nās",
+        "translation": "Islam is testifying that there is no god but God and affirming the truth of the messenger of God (God bless him and his family). By it lives are protected, on it marriages and inheritance proceed, and the mass of people hold to its outward form."
+      },
+      "gradings": [
+        {
+          "grade": "muwaththaq (reliable, with a non-Twelver narrator in the chain)",
+          "by": "al-majlisi",
+          "source": {
+            "kind": "hadith",
+            "collection": "al-kafi",
+            "number": "vol. 2, p. 25, Bab anna al-iman yushrik al-islam, no. 1",
+            "url": "https://thaqalayn.com/hadith/2/1/15/1"
+          }
+        },
+        {
+          "grade": "sahih (included in his Sahih al-Kafi)",
+          "by": "al-behbudi",
+          "source": {
+            "kind": "hadith",
+            "collection": "al-kafi",
+            "number": "vol. 2, p. 25, Bab anna al-iman yushrik al-islam, no. 1",
+            "url": "https://thaqalayn.com/hadith/2/1/15/1"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "twelver"
+      ]
+    },
+    {
       "type": "positions",
       "question": "Is anything added to the shahada?",
       "positions": [
@@ -97,8 +141,14 @@
               "tradition": "twelver"
             }
           ],
-          "position": "The two testimonies are what make someone Muslim. Many Twelver Shia add a third line, \"I testify that Ali is the wali (friend, guardian) of God\", especially in the call to prayer. The early Twelver scholar al-Saduq rejected it as an addition to the call to prayer, while affirming that its content is true. Later Twelver jurists discuss its status further; a later lesson covers their rulings.",
+          "position": "The two testimonies are what make someone Muslim. Many Twelver Shia add a third line, \"I testify that Ali is the wali (friend, guardian) of God\", especially in the call to prayer. The early Twelver scholar al-Saduq rejected it as an addition to the call to prayer, while affirming that its content is true. Today al-Sistani's handbook of rulings calls it a completion of the testimony to Muhammad's prophethood and recommended in itself, while saying it is not part of the call to prayer or the iqama.",
           "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "al-kafi",
+              "number": "vol. 2, p. 25, Bab anna al-iman yushrik al-islam, no. 1",
+              "url": "https://thaqalayn.com/hadith/2/1/15/1"
+            },
             {
               "kind": "book",
               "book": "man-la-yahduruhu-al-faqih",
@@ -107,6 +157,15 @@
               "url": "https://thaqalayn.com/commentary/34/1/45/2",
               "quote": "هذا هو الاذان الصحيح لا يزاد فيه ولا ينقص منه، والمفوضة لعنهم الله قد وضعوا أخبارا وزادوا في الاذان \" محمد وآل محمد خير البرية \" مرتين، وفي بعض رواياتهم بعد أشهد أن محمدا رسول الله \" أشهد أن عليا ولي الله \" مرتين ... ولا شك في أن عليا ولي الله وأنه أمير المؤمنين حقا وأن محمدا وآله صلوات الله عليهم خير البرية، ولكن ليس ذلك في أصل الاذان",
               "quoteTranslation": "This is the correct call to prayer; nothing is added to it and nothing taken from it. The Mufawwida, God curse them, have forged reports and added to the call to prayer \"Muhammad and the family of Muhammad are the best of creation\" twice, and in some of their reports, after \"I testify that Muhammad is the messenger of God\", \"I testify that Ali is the wali of God\" twice ... There is no doubt that Ali is the wali of God, that he is truly the Commander of the Faithful, and that Muhammad and his family are the best of creation; but that is not part of the original call to prayer."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-salihin-sistani",
+              "volume": "1",
+              "page": "Kitab al-salat, fusul al-adhan wa-l-iqama",
+              "url": "https://www.sistani.org/arabic/book/23720/4636/",
+              "quote": "والشهادة لعليٍّ (عليه السلام) بالولاية وإمرة المؤمنين مكمّلة للشهادة بالرسالة ومستحبّة في نفسها وإن لم تكن جزءاً من الأذان ولا الإقامة",
+              "quoteTranslation": "Testifying to Ali's (peace be upon him) walaya and his being Commander of the Faithful completes the testimony to the [prophetic] mission, and is recommended in itself, even though it is not part of the call to prayer or the iqama."
             }
           ],
           "scholars": [
@@ -144,11 +203,10 @@
     "wali"
   ],
   "review": {
-    "status": "draft",
-    "updated": "2026-12-10",
+    "status": "sourced",
+    "updated": "2026-12-23",
     "openIssues": [
-      "Add a source for later Twelver jurists' rulings on the third testimony (a current marja's ruling collection).",
-      "Add Twelver hadith evidence for the two testimonies (e.g. from al-Kafi) so both traditions are cited equally."
+      "What each school requires for a person to become Muslim (for example that no change of name and no Arabic beyond the two testimonies is needed) is not yet covered; the forum-questions report lists it."
     ]
   }
 }
