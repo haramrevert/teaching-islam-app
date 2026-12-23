@@ -363,6 +363,44 @@ void main() {
       // Doubled letters fold together, so this must not fold into part of a real word.
       expect(index.search('vvvxxx'), isEmpty);
     });
+
+    test('previews keep Arabic, transliteration and English apart', () async {
+      final content = ContentRepository();
+      await content.load();
+      final index = SearchIndex(content);
+      await index.load();
+      final arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
+      final latin = RegExp(r'\p{Script=Latin}', unicode: true);
+      var phrases = 0;
+      final queries = [
+        for (final t in content.terms.values) ...[
+          t.arabic,
+          t.transliteration,
+          ...t.translation.split(' '),
+        ],
+      ];
+      for (final query in queries) {
+        for (final hit in index.search(query)) {
+          if (hit.snippet.length > 1) phrases++;
+          for (final line in hit.snippet) {
+            expect(
+              arabic.hasMatch(line) && latin.hasMatch(line),
+              isFalse,
+              reason: '$query in ${hit.id}: $line',
+            );
+          }
+        }
+      }
+      expect(phrases, greaterThan(20));
+
+      // The case that was reported: the match is in the English of a phrase.
+      final hajj = index
+          .search('pilgrim')
+          .firstWhere((h) => h.id.startsWith('fiqh.hajj'));
+      expect(hajj.snippet, hasLength(3));
+      expect(arabic.hasMatch(hajj.snippet[0]), isTrue);
+      expect(hajj.snippet[2].toLowerCase(), contains('pilgrim'));
+    });
   });
 
   group('progress map', () {

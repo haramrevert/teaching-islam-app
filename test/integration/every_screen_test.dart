@@ -1,12 +1,15 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/icons/app_icon_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
+import 'package:teaching_islam/features/search/search_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
 import 'package:teaching_islam/screens/choice_screen.dart';
@@ -23,7 +26,8 @@ import '../support/readable.dart';
 /// Opens every lesson, section, word and other screen once on a small phone with the
 /// largest text, in light and dark mode. Fails on any layout error (text that does not
 /// fit shows up as one), on text that is too pale to read, on words split over two
-/// lines, on cut-off titles, and on other languages shown as Arabic.
+/// lines, on cut-off titles, on Arabic and English on one line, and on other languages
+/// shown as Arabic.
 void main() {
   setUpAll(loadRealFonts);
 
@@ -94,10 +98,19 @@ void main() {
         }
       }
 
-      Future<void> open(String name, Widget screen) async {
+      Future<void> open(
+        String name,
+        Widget screen, {
+        Future<void> Function()? then,
+      }) async {
         navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
         await tester.pumpAndSettle();
         check(name);
+        if (then != null) {
+          await then();
+          await tester.pumpAndSettle();
+          check('$name, used');
+        }
         navigator.pop();
         await tester.pumpAndSettle();
       }
@@ -108,6 +121,7 @@ void main() {
       check('Explore');
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
+      await open('App icon', const AppIconScreen(branchTests: 0));
       await open('About', const AboutScreen());
       await open('Your map', const ProgressScreen());
       await open('Library', const LibraryScreen());
@@ -130,6 +144,13 @@ void main() {
       for (final root in roots) {
         await open('Root $root', RootScreen(root: root));
       }
+      for (final query in ['pilgrim', 'wudu', 'prayer', 'رسول', 'imam']) {
+        await open(
+          'Search $query',
+          const SearchScreen(),
+          then: () => tester.enterText(find.byType(TextField), query),
+        );
+      }
       final books = content.books.keys.toList();
       for (final id in books) {
         await open('Book $id', BookScreen(bookId: id));
@@ -144,6 +165,27 @@ void main() {
             color: content.sectionOfLesson(question.lessonId).color,
             questions: [question],
           ),
+          then: () async {
+            Future<void> tap(Finder what) async {
+              await tester.ensureVisible(what);
+              await tester.pump();
+              await tester.tap(what);
+              await tester.pump();
+            }
+
+            switch (question.kind) {
+              case QuestionKind.build:
+                await tap(find.byKey(const ValueKey('tile-0')));
+              case QuestionKind.match:
+                for (var i = 0; i < question.pairs.length; i++) {
+                  await tap(find.byKey(ValueKey('arabic-$i')));
+                  await tap(find.byKey(ValueKey('other-$i')));
+                }
+              default:
+                await tap(find.text(question.options.first).last);
+            }
+            await tap(find.text('Check'));
+          },
         );
       }
 

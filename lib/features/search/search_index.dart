@@ -76,7 +76,7 @@ class SearchHit {
     required this.kind,
     required this.id,
     required this.score,
-    this.snippet,
+    this.snippet = const [],
   });
 
   final HitKind kind;
@@ -85,19 +85,24 @@ class SearchHit {
   final String id;
   final int score;
 
-  /// For lessons: a few words around the match in the lesson text.
-  final String? snippet;
+  /// For lessons: a few words around the match in the lesson text. One line for ordinary
+  /// text; for a phrase its Arabic, transliteration and English, each on its own line.
+  final List<String> snippet;
 }
 
 class _Doc {
-  _Doc(this.kind, this.id, this.title, this.extra, this.body, this.rawBody);
+  _Doc(this.kind, this.id, this.title, this.extra, this.passages)
+    : body = fold(passages.expand((p) => p).join(' '));
 
   final HitKind kind;
   final String id;
   final String title;
   final String extra;
+
+  /// The text of a lesson, passage by passage. A phrase is one passage of up to three
+  /// lines: Arabic, transliteration and English.
+  final List<List<String>> passages;
   final String body;
-  final String rawBody;
 }
 
 /// A small search index over lessons and glossary terms, built on the phone at start-up.
@@ -116,15 +121,16 @@ class SearchIndex {
         for (final id in m.lessonIds) {
           final lesson = content.lessonNow(id);
           termIds.addAll(lesson.terms);
-          final raw = lesson.isPlaceholder ? '' : _text(lesson);
+          final passages = lesson.isPlaceholder
+              ? const <List<String>>[]
+              : _passages(lesson);
           _docs.add(
             _Doc(
               HitKind.lesson,
               id,
               fold(lesson.title),
               fold('${lesson.summary} ${s.title} ${m.title}'),
-              fold(raw),
-              raw,
+              passages,
             ),
           );
         }
@@ -141,8 +147,7 @@ class SearchIndex {
           id,
           fold('${t.transliteration} ${id.replaceAll('-', ' ')}'),
           fold('${t.arabic} ${t.translation}'),
-          '',
-          '',
+          const [],
         ),
       );
     }
@@ -151,23 +156,25 @@ class SearchIndex {
   /// Every term id used by a lesson.
   final Set<String> termIds = {};
 
-  static String _text(Lesson lesson) {
-    final parts = <String>[];
+  static List<List<String>> _passages(Lesson lesson) {
+    final passages = <List<String>>[];
+    void add(Iterable<Object?> lines) {
+      final texts = [
+        for (final line in lines.whereType<String>())
+          line.replaceAll('*', '').replaceAll('## ', ''),
+      ];
+      if (texts.isNotEmpty) passages.add(texts);
+    }
+
     void phrase(Object? p) {
       if (p is Map) {
-        parts.addAll(
-          [
-            p['arabic'],
-            p['transliteration'],
-            p['translation'],
-          ].whereType<String>(),
-        );
+        add([p['arabic'], p['transliteration'], p['translation']]);
       }
     }
 
     for (final b in lesson.blocks) {
       for (final k in ['markdown', 'question', 'comment', 'claim']) {
-        if (b[k] is String) parts.add(b[k] as String);
+        add([b[k]]);
       }
       phrase(b['phrase']);
       phrase(b['text']);
@@ -176,14 +183,11 @@ class SearchIndex {
       }
       for (final p in (b['positions'] as List?) ?? const []) {
         final m = p as Map<String, dynamic>;
-        parts.addAll([m['position'], m['reasoning']].whereType<String>());
+        add([m['position']]);
+        add([m['reasoning']]);
       }
     }
-    return parts
-        .join(' ')
-        .replaceAll('**', '')
-        .replaceAll('*', '')
-        .replaceAll('## ', '');
+    return passages;
   }
 
   List<SearchHit> search(String query, {int limit = 40}) {
@@ -216,7 +220,7 @@ class SearchIndex {
           kind: d.kind,
           id: d.id,
           score: score,
-          snippet: d.kind == HitKind.lesson ? _snippet(d.rawBody, query) : null,
+          snippet: _snippet(d.passages, query),
         ),
       );
     }
@@ -230,18 +234,28 @@ class SearchIndex {
   static bool _hasWord(String text, String w) =>
       text.startsWith(w) || text.contains(' $w');
 
-  /// About a dozen words of the lesson around the first word of the query.
-  static String? _snippet(String raw, String query) {
-    if (raw.isEmpty) return null;
+  /// The first passage with the first word of the query: about a dozen words around it,
+  /// and as many from the start of the other lines of a phrase.
+  static List<String> _snippet(List<List<String>> passages, String query) {
     final first = fold(query).split(' ').first;
-    final words = raw.split(RegExp(r'\s+'));
-    for (var i = 0; i < words.length; i++) {
-      if (fold(words[i]).contains(first)) {
-        final from = (i - 5).clamp(0, words.length);
-        final to = (i + 8).clamp(0, words.length);
-        return '${from > 0 ? '… ' : ''}${words.sublist(from, to).join(' ')}${to < words.length ? ' …' : ''}';
-      }
+    for (final passage in passages) {
+      final lines = [for (final line in passage) line.split(RegExp(r'\s+'))];
+      final places = [
+        for (final words in lines)
+          words.indexWhere((w) => fold(w).contains(first)),
+      ];
+      if (places.every((place) => place < 0)) continue;
+      return [
+        for (final (i, words) in lines.indexed) _around(words, places[i]),
+      ];
     }
-    return null;
+    return const [];
+  }
+
+  static String _around(List<String> words, int place) {
+    final from = (place - 5).clamp(0, words.length);
+    final to = (from + 13).clamp(0, words.length);
+    return '${from > 0 ? '… ' : ''}${words.sublist(from, to).join(' ')}'
+        '${to < words.length ? ' …' : ''}';
   }
 }

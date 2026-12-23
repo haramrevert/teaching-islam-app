@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/game/game_widgets.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/review/review_widgets.dart';
 import '../main.dart';
@@ -49,6 +50,7 @@ class RoadmapScreen extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
       children: [
+        const GameRow(),
         Row(
           children: [
             Expanded(
