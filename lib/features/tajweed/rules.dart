@@ -218,7 +218,7 @@ enum TajweedRule {
     note:
         'Two cases stay heavy after i: when one of the seven heavy letters follows in the '
         'same word (qirtas, mirsad), and when the i is only a passing one that joins two '
-        'words (am irtabu). At a stop the last vowel is dropped, so look back to the vowel '
+        'words (am irtabu) or begins a word after a joining hamza (irjiʿu). At a stop the last vowel is dropped, so look back to the vowel '
         'before it, past a silent letter if there is one (al-qadr). In firq (26:63) '
         'both ways are passed down, so it is not marked.',
   ),

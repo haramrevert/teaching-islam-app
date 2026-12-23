@@ -89,7 +89,9 @@ an APK on the GitHub Releases page.
 ### App
 - Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
   recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
-  "Record yourself", and never judges the voice. The exercises that use it follow.
+  "Record yourself", and never judges the voice.
+- Tajweed trainer: "Read aloud" on every group of rules. Read five passages with the rule marked, record yourself if
+  you like, listen, and rate yourself. Passages rated "Not yet" come back once at the end.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and

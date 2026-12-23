@@ -4,6 +4,7 @@ import '../../main.dart';
 import '../../screens/lesson_screen.dart';
 import '../../theme/app_colors.dart';
 import 'drill_screen.dart';
+import 'read_aloud_screen.dart';
 import 'rules.dart';
 import 'tajweed_data.dart';
 import 'tajweed_store.dart';
@@ -29,6 +30,12 @@ class RuleScreen extends StatelessWidget {
           TrainerButton(
             'Practise',
             onPressed: () => startDrill(context, group.title, group.rules),
+          ),
+          const SizedBox(height: 10),
+          TrainerButton(
+            'Read aloud',
+            quiet: true,
+            onPressed: () => startReadAloud(context, group.title, group.rules),
           ),
           ..._lessonLink(context),
         ],

@@ -54,11 +54,13 @@ class DrillMaker {
   /// Longer verses are cut to about this many words around the marked place.
   static const window = 9;
 
-  /// Exercises on [rules], more of those with a higher [need]. No verse comes twice.
+  /// Exercises on [rules], more of those with a higher [need], of the kinds [among]. No verse
+  /// comes twice.
   List<Drill> make(
     List<TajweedRule> rules,
     int count, {
     int Function(TajweedRule rule)? need,
+    List<DrillKind> among = DrillKind.values,
   }) {
     final out = <Drill>[];
     final used = <String>{};
@@ -66,7 +68,7 @@ class DrillMaker {
     while (out.length < count) {
       if (queue.isEmpty) queue.addAll(_round(rules, need));
       final rule = queue.removeLast();
-      final kinds = DrillKind.values.toList()..shuffle(_random);
+      final kinds = among.toList()..shuffle(_random);
       for (final kind in kinds) {
         final drill = _drill(rule, kind, used);
         if (drill != null) {

@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/tajweed/drill_screen.dart';
+import 'package:teaching_islam/features/tajweed/read_aloud_screen.dart';
 import 'package:teaching_islam/features/tajweed/rules.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_data.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
@@ -66,6 +67,41 @@ void main() {
         .map(TajweedStore.shared.asked)
         .fold(0, (a, b) => a + b);
     expect(asked, 10);
+  });
+
+  testWidgets('a learner reads aloud without a recording and rates it', (
+    tester,
+  ) async {
+    await openTrainer(tester);
+    await tapAndWait(tester, find.text('The letter n without a vowel'));
+    await scrollTo(tester, find.text('Read aloud'));
+    await tapAndWait(tester, find.text('Read aloud'));
+
+    Future<void> rate(String rating) async {
+      final record = find.text('Read aloud without recording');
+      await scrollTo(tester, record);
+      await tapAndWait(tester, record);
+      await scrollTo(tester, find.text(rating));
+      await tapAndWait(tester, find.text(rating));
+    }
+
+    for (var i = 1; i <= ReadAloudRound.length; i++) {
+      expect(
+        find.text('Passage $i of ${ReadAloudRound.length}'),
+        findsOneWidget,
+      );
+      await rate(i == 1 ? 'Not yet' : 'Good');
+    }
+    // The one that did not go well comes back once.
+    expect(find.text('Once more'), findsOneWidget);
+    await rate('Not yet');
+    expect(find.text('You read 5 passages aloud'), findsOneWidget);
+    expect(find.textContaining('worth another look'), findsOneWidget);
+
+    await tapAndWait(tester, find.text('Five more'));
+    await scrollTo(tester, find.text("I can't speak right now"));
+    await tapAndWait(tester, find.text("I can't speak right now"));
+    expect(find.text('Question 1 of ${DrillRound.length}'), findsOneWidget);
   });
 
   testWidgets('a marked sura explains the word that is tapped', (tester) async {

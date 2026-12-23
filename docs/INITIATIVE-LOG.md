@@ -24,6 +24,12 @@ Newest first. The owner can reverse any of these.
   `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
 - Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
 
+### Reading aloud in the tajweed trainer
+- Self-ratings do not count towards "known" rules, because the app cannot check them. A passage rated "Not yet"
+  comes back once in the same round. "I can't speak right now" opens the exercises by eye instead, at no cost.
+- No reciter to compare with yet: no recording was found whose licence can be relied on. The page says that a
+  teacher can hear what the app cannot.
+
 ### Tajweed trainer
 - Owner asked for a tajweed trainer. It marks the reading of Hafs from Asim, because the bundled text is in that
   reading. Where other readings differ is told in the lessons, not marked in the verses.
