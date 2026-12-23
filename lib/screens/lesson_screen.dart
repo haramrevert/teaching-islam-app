@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../features/game/game_store.dart';
+import '../features/game/game_widgets.dart';
 import '../features/grid/rulings_grid.dart';
 import '../features/review/review_widgets.dart';
 import '../main.dart';
@@ -289,8 +291,14 @@ class _DoneButton extends StatelessWidget {
               foregroundColor: Colors.white,
             ),
             onPressed: () async {
+              final game = GameScope.maybeOf(context);
+              final before = (xp: game?.xp ?? 0, level: game?.level ?? 0);
               await track.toggleDone(lessonId);
-              if (context.mounted) Navigator.of(context).maybePop();
+              if (!context.mounted) return;
+              if (game != null) {
+                showXpEarned(context, game, game.xp - before.xp, before.level);
+              }
+              await Navigator.of(context).maybePop();
             },
             icon: const Icon(Icons.check),
             label: const Text('Mark as done'),

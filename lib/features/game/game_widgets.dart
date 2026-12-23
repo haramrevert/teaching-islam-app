@@ -1,0 +1,229 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../theme/app_colors.dart';
+import 'game_screen.dart';
+import 'game_store.dart';
+import 'rhythm.dart';
+
+const gameAccent = Color(0xFF0F766E);
+const gameTint = Color(0xFFD5F5EF);
+
+const _dayNames = [
+  'Monday',
+  'Tuesday',
+  'Wednesday',
+  'Thursday',
+  'Friday',
+  'Saturday',
+  'Sunday',
+];
+
+/// A bar that fills as the current level's XP comes in.
+class LevelBar extends StatelessWidget {
+  const LevelBar({super.key, required this.game, this.height = 8});
+
+  final GameStore game;
+  final double height;
+
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+    borderRadius: BorderRadius.circular(999),
+    child: LinearProgressIndicator(
+      value: game.xpInLevel / game.xpOfLevel,
+      minHeight: height,
+      color: AppColors.of(context).readable(gameAccent, gameTint),
+      backgroundColor: AppColors.of(context).tint(gameAccent, gameTint),
+      semanticsLabel: 'Level ${game.level}',
+    ),
+  );
+}
+
+/// The seven days of this week. A studied day has a check mark, so colour is not the only cue.
+class WeekDots extends StatelessWidget {
+  const WeekDots({super.key, required this.rhythm, this.size = 16});
+
+  final Rhythm rhythm;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppColors.of(context);
+    final color = c.readable(gameAccent, gameTint);
+    final studied = [
+      for (final (i, d) in rhythm.weekDays.indexed)
+        if (d) _dayNames[i],
+    ];
+    return Semantics(
+      label: studied.isEmpty
+          ? 'No study days yet this week'
+          : 'Studied this week: ${studied.join(', ')}',
+      child: ExcludeSemantics(
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (final d in rhythm.weekDays)
+              Container(
+                width: size,
+                height: size,
+                margin: const EdgeInsets.only(right: 4),
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: d ? color : Colors.transparent,
+                  border: Border.all(color: d ? color : c.muted, width: 1.2),
+                ),
+                child: d
+                    ? Icon(Icons.check, size: size * 0.7, color: c.card)
+                    : null,
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// One row at the top of My path: level, progress to the next one, and this week.
+/// Nothing is shown when the learner has switched the game layer off.
+class GameRow extends StatelessWidget {
+  const GameRow({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final game = GameScope.shownOf(context);
+    if (game == null) return const SizedBox.shrink();
+    final c = AppColors.of(context);
+    final week = game.rhythm;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Material(
+        color: c.card,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: BorderSide(color: c.line),
+        ),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(16),
+          onTap: () => Navigator.of(
+            context,
+          ).push(MaterialPageRoute<void>(builder: (_) => const GameScreen())),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Wrap(
+                        spacing: 8,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          Text(
+                            'Level ${game.level}',
+                            style: TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w700,
+                              color: c.ink,
+                            ),
+                          ),
+                          Text(
+                            '${game.xp} XP',
+                            style: TextStyle(fontSize: 13, color: c.muted),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 6),
+                      LevelBar(game: game, height: 6),
+                      const SizedBox(height: 8),
+                      Wrap(
+                        spacing: 6,
+                        runSpacing: 4,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          WeekDots(rhythm: week),
+                          Text(
+                            weekText(game),
+                            style: TextStyle(fontSize: 12.5, color: c.muted),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Icon(Icons.chevron_right, color: c.muted),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// This week in a few words. States what is done, never what was missed.
+String weekText(GameStore game) {
+  if (!game.goalChosen) return 'Choose your week';
+  final week = game.rhythm;
+  return week.keptThisWeek
+      ? 'Week kept'
+      : '${week.daysThisWeek} of ${week.goal} days this week';
+}
+
+/// Shows XP that was just earned, and the new level if there is one.
+void showXpEarned(BuildContext context, GameStore game, int xp, int oldLevel) {
+  if (!game.on || xp <= 0) return;
+  final levelUp = game.level > oldLevel ? ' · Level ${game.level} reached' : '';
+  ScaffoldMessenger.of(context)
+    ..hideCurrentSnackBar()
+    ..showSnackBar(
+      SnackBar(
+        content: Text('+$xp XP$levelUp'),
+        duration: const Duration(seconds: 2),
+        behavior: SnackBarBehavior.floating,
+      ),
+    );
+}
+
+/// The XP line at the end of a set of questions.
+class XpEarnedCard extends StatelessWidget {
+  const XpEarnedCard({super.key, required this.xp, required this.oldLevel});
+
+  final int xp;
+  final int oldLevel;
+
+  @override
+  Widget build(BuildContext context) {
+    final game = GameScope.shownOf(context);
+    if (game == null || xp <= 0) return const SizedBox.shrink();
+    final c = AppColors.of(context);
+    return Container(
+      margin: const EdgeInsets.only(top: 20),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: c.tint(gameAccent, gameTint),
+        borderRadius: BorderRadius.circular(14),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            '+$xp XP',
+            style: TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.w800,
+              color: c.readable(gameAccent, gameTint),
+            ),
+          ),
+          const SizedBox(height: 2),
+          Text(
+            game.level > oldLevel
+                ? 'You reached level ${game.level}.'
+                : '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
+            style: TextStyle(fontSize: 14, color: c.ink),
+          ),
+        ],
+      ),
+    );
+  }
+}
