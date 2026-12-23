@@ -78,6 +78,9 @@ an APK on the GitHub Releases page.
 ### App
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
+- My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
+  afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
+  faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
