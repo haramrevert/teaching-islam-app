@@ -12,6 +12,24 @@ class ReadingPrefs extends ChangeNotifier {
   /// Light, dark, or following the phone.
   ThemeMode themeMode = ThemeMode.system;
 
+  /// Extra space between letters and words of Latin text: 0 normal, 1 wider, 2 widest.
+  /// Arabic is never spaced, because its letters join.
+  int spacing = 0;
+
+  /// Screens change without sliding or zooming.
+  bool calmMotion = false;
+
+  static const spacingLevels = 3;
+
+  /// Extra letter and word spacing, in logical pixels, for a spacing level. The widest
+  /// is about the WCAG 1.4.12 amounts (0.12 em letters, 0.16 em words) at body size.
+  static ({double letter, double word}) spacingFor(int level) =>
+      switch (level) {
+        1 => (letter: 0.9, word: 2.4),
+        2 => (letter: 1.8, word: 4.8),
+        _ => (letter: 0.0, word: 0.0),
+      };
+
   static const minArabic = 0.8;
   static const maxArabic = 1.6;
   static const minText = 0.85;
@@ -20,6 +38,8 @@ class ReadingPrefs extends ChangeNotifier {
   static const _arabicKey = 'reading.arabicScale';
   static const _textKey = 'reading.textScale';
   static const _modeKey = 'reading.themeMode';
+  static const _spacingKey = 'reading.spacing';
+  static const _calmKey = 'reading.calmMotion';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -30,6 +50,8 @@ class ReadingPrefs extends ChangeNotifier {
       (m) => m.name == p.getString(_modeKey),
       orElse: () => ThemeMode.system,
     );
+    spacing = (p.getInt(_spacingKey) ?? 0).clamp(0, spacingLevels - 1);
+    calmMotion = p.getBool(_calmKey) ?? false;
     notifyListeners();
   }
 
@@ -38,6 +60,20 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setString(_modeKey, mode.name);
+  }
+
+  Future<void> setSpacing(int level) async {
+    spacing = level.clamp(0, spacingLevels - 1);
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setInt(_spacingKey, spacing);
+  }
+
+  Future<void> setCalmMotion(bool value) async {
+    calmMotion = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_calmKey, value);
   }
 
   Future<void> setArabicScale(double value) async {
@@ -61,10 +97,12 @@ class ReadingPrefs extends ChangeNotifier {
   Future<void> reset() async {
     arabicScale = 1.0;
     textScale = null;
+    spacing = 0;
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.remove(_arabicKey);
     await p.remove(_textKey);
+    await p.remove(_spacingKey);
   }
 }
 

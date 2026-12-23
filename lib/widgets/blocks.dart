@@ -505,6 +505,9 @@ class ArabicText extends StatelessWidget {
     textAlign: textAlign,
     style: TextStyle(
       fontFamily: 'NotoNaskhArabic',
+      // Arabic letters join, so the spacing setting never applies.
+      letterSpacing: 0,
+      wordSpacing: 0,
       fontSize: arabicSize(context, fontSize),
       height: height,
       color: AppColors.of(context).ink,

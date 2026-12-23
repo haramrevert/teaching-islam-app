@@ -93,6 +93,41 @@ class ReadingScreen extends StatelessWidget {
           ],
           const SizedBox(height: 24),
           const Text(
+            'Space between letters and words',
+            style: TextStyle(fontWeight: FontWeight.w700),
+          ),
+          const SizedBox(height: 8),
+          SegmentedButton<int>(
+            segments: const [
+              ButtonSegment(value: 0, label: Text('Normal')),
+              ButtonSegment(value: 1, label: Text('Wider')),
+              ButtonSegment(value: 2, label: Text('Widest')),
+            ],
+            selected: {prefs.spacing},
+            onSelectionChanged: (s) => prefs.setSpacing(s.single),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            'More space between letters makes English and transliteration easier to '
+            'read for many people, including many with dyslexia. Arabic stays as it '
+            'is, because its letters join.',
+            style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
+          ),
+          const SizedBox(height: 16),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text(
+              'Calmer motion',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
+            subtitle: const Text(
+              'Screens change at once, without sliding or zooming.',
+            ),
+            value: prefs.calmMotion,
+            onChanged: prefs.setCalmMotion,
+          ),
+          const SizedBox(height: 24),
+          const Text(
             'Appearance',
             style: TextStyle(fontWeight: FontWeight.w700),
           ),
@@ -129,7 +164,7 @@ class ReadingScreen extends StatelessWidget {
             child: TextButton.icon(
               onPressed: prefs.reset,
               icon: const Icon(Icons.restart_alt),
-              label: const Text('Back to the default sizes'),
+              label: const Text('Back to the default sizes and spacing'),
             ),
           ),
         ],

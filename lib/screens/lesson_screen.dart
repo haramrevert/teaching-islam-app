@@ -326,6 +326,9 @@ class _TermLabel extends StatelessWidget {
           locale: ArabicText.locale,
           style: const TextStyle(
             fontFamily: 'NotoNaskhArabic',
+            // Arabic letters join, so the spacing setting never applies.
+            letterSpacing: 0,
+            wordSpacing: 0,
             fontSize: 17,
             height: 1.5,
           ),

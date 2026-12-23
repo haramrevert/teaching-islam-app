@@ -690,3 +690,16 @@ Each entry names the audit item it closes.
   - *Fix found while writing:* the music summary said all Sunni manuals allow the frame drum at a
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
+
+## Easier reading: spacing and calmer motion (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **Why:** the owner asked what neurodivergent learners need. The research is in
+  docs/gamification-research.md (gamification thread): wider letter spacing helped readers with
+  dyslexia most clearly; autistic students asked for movement only where it helps.
+- **Judgment calls:**
+  - Ordinary settings under Reading, for anyone; no diagnosis is asked or stored.
+  - Three steps (Normal, Wider, Widest); the widest is about the WCAG 1.4.12 amounts at body size.
+  - Arabic is never spaced, because its letters join; every Arabic style sets spacing to 0.
+  - No special dyslexia font: the studies for one were not checked.
+  - Calmer motion also tells widgets that animations are off. "Back to the default sizes"
+    resets spacing too, but not motion or appearance.
+
