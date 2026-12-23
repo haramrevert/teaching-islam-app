@@ -65,10 +65,14 @@ zero: Quran, hadith, law, belief, sects, Sufism, history, and the scholars and b
 - **Merging:** fixes and documentation may be merged once all checks are green. Lessons and new
   features need the owner's yes, for that pull request or for a stated period. If a pull
   request is a mix, or you are unsure which it is, ask.
-- **Severe problems:** a fix may reach users without waiting for the owner's approval when the
-  app won't start, progress is lost, updates can't be installed, or a quote or ruling is false
-  or credited to the wrong person. It contains only the fix, all checks are green, and the
-  owner is told at once what went out and why. If you are unsure whether it is severe, ask.
+- **Severity:** sort problems by severity and follow *How urgent is it?* in `docs/TESTING.md`:
+  severe ones first, small ones collected.
+- **Severe app failures** (the app won't start, progress is lost, updates can't be installed):
+  the fix may reach users without waiting for the owner's approval.
+- **Severe lesson errors** (a quote or ruling is false or credited to the wrong person): the
+  wrong passage may be hidden without waiting. Its replacement needs the owner's yes.
+- **For both:** the update contains only that fix, all checks are green, and the owner is told
+  at once what went out and why. If you are unsure whether it is severe, ask.
 - **When the owner dislikes a merged change,** undo it with a new pull request that reverts it
   (`git revert`), never by rewriting `main`. Say what the learner will see change back.
 - **Don't hand the owner work a test can do.** Ask them to try the app only for matters of
