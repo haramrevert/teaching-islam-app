@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Game layer, part 3: profile and rewards
+- Owner asked for avatars, special names and statuses, unlocks, and special rewards for the optional chapter tests; the
+  style must be grown-up.
+- Judgment calls: the avatar is a geometric emblem, never a person or an animal; no six-pointed star, which people read
+  as the Star of David; titles say how someone studies ("Regular reader", "Tested in Fiqh") and never claim religious
+  learning; rewards hang on counts that only go up, so nothing earned is taken back; a locked item says what earns it;
+  no lesson is behind a reward.
+
 ### Game layer, part 2: knowledge checks and the knowledge map
 - Owner: advancing must not be too easy, quizzes and checks added, an optional mixed test at the end of each part, links
   between subjects shown. "Tree" was only a way of describing it, and the look must be grown-up, so learners see a

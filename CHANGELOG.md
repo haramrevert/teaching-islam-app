@@ -93,6 +93,8 @@ an APK on the GitHub Releases page.
 - Each chapter ends with an optional, harder test that mixes in older topics and earns extra XP.
 - A long daily review can be done in a short piece: "Just 5".
 - "Your map" is now called "Your reading", so it is not mixed up with the knowledge map.
+- A profile with a name, a title and an emblem: geometric patterns, frames and colours, some free, others earned by
+  levels, weeks kept, topics remembered and chapter tests. It is only for show and stays on the phone.
 - Settings > "XP, levels and knowledge map" hides all of this.
 - Settings > "XP and levels" hides all of this.
 - Lessons: the title no longer slides over the labels above it while you scroll.
