@@ -8,6 +8,7 @@ import 'features/practice/practice_screen.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
+import 'features/presentation/presentation_prefs.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/saved/saved_screen.dart';
 import 'features/saved/saved_store.dart';
@@ -28,12 +29,14 @@ Future<void> main() async {
   final content = ContentRepository();
   final track = Track();
   final reading = ReadingPrefs();
+  final presentation = PresentationPrefs();
   final review = ReviewStore();
   final saved = SavedStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
+    presentation.load(),
     review.load(),
     saved.load(),
   ]);
@@ -48,6 +51,7 @@ Future<void> main() async {
       content: content,
       track: track,
       reading: reading,
+      presentation: presentation,
       review: review,
       saved: saved,
       bank: bank,
@@ -63,6 +67,7 @@ class TeachingIslamApp extends StatefulWidget {
     required this.content,
     required this.track,
     this.reading,
+    this.presentation,
     this.review,
     this.saved,
     this.bank,
@@ -76,6 +81,7 @@ class TeachingIslamApp extends StatefulWidget {
   /// Reading preferences, review memory and questions. Tests may leave these out and
   /// get empty ones.
   final ReadingPrefs? reading;
+  final PresentationPrefs? presentation;
   final ReviewStore? review;
   final SavedStore? saved;
   final QuestionBank? bank;
@@ -88,6 +94,8 @@ class TeachingIslamApp extends StatefulWidget {
 
 class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
+  late final PresentationPrefs _presentation =
+      widget.presentation ?? PresentationPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final SavedStore _saved = widget.saved ?? SavedStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
@@ -133,17 +141,20 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
         track: widget.track,
         child: ReadingScope(
           prefs: _reading,
-          child: ReviewScope(
-            store: _review,
-            child: BankScope(
-              bank: _bank,
-              child: GridScope(
-                bank: _grids,
-                child: QuranScope(
-                  data: _quran,
-                  child: SearchScope(
-                    index: _search,
-                    child: SavedScope(store: _saved, child: app),
+          child: PresentationScope(
+            prefs: _presentation,
+            child: ReviewScope(
+              store: _review,
+              child: BankScope(
+                bank: _bank,
+                child: GridScope(
+                  bank: _grids,
+                  child: QuranScope(
+                    data: _quran,
+                    child: SearchScope(
+                      index: _search,
+                      child: SavedScope(store: _saved, child: app),
+                    ),
                   ),
                 ),
               ),

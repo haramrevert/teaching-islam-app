@@ -805,4 +805,14 @@ Each entry names the audit item it closes.
   - Off by default, as the coordinator decided (reversible): a beginner ("Little or nothing") is
     offered it once at the top of a long lesson, with "Try steps" and "Keep the whole page". Once the
     feedback page (PR 90) is on main, it asks "whole lesson or in steps" so testers settle the default.
+## Sounds and pictures preset for Muslims (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for a more restricted app for people who say they are Muslim, and agreed
+  to one app with an openly shown preset that everyone can change and anyone can switch on.
+- **Judgment calls:**
+  - Three switches: no music, no pictures of people or animals, quiet celebrations. The sound,
+    skill-tree and game threads read them through PresentationScope.
+  - The preset is applied once, at the end of the starting questions, and only if the learner
+    has not set these before, so a choice is never undone. One line says what was chosen and
+    where to change it.
+  - Lessons stay the same for everyone; the owner has not said otherwise.
 

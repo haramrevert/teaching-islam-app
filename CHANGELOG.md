@@ -110,6 +110,8 @@ an APK on the GitHub Releases page.
   progress bar, and opens again on the step where the learner left it.
 - Reading settings: wider space between letters and words for English and transliteration (Arabic
   stays joined), and Calmer motion, which changes screens without sliding or zooming.
+- Sounds and pictures (Settings): no music, no pictures of people or animals, and quiet celebrations.
+  Saying "Yes" to "Are you Muslim?" turns all three on once and says so; anyone can change them.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
