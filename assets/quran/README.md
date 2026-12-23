@@ -105,6 +105,22 @@ all verses, apart from these places. Each was looked at:
 | 148 places | Only here: merging of two like letters | Kept; Quran.com marks only letters that differ |
 | 6:119, 11:41 | Only here: a light r | Kept |
 
-Quran.com has no marks for a clear n or m, the l in "Allah", or a softened r at a stop, so those rest on the script and
-on the tests in `test/unit/tajweed_test.dart` alone. The r of 26:63 (*firq*), and of a few words when one stops on them,
-may be read both ways and is left out.
+Quran.com has no marks for a clear n or m, the l in "Allah", or a softened r at a stop. Those were checked in other
+ways:
+
+- **Clear n and m.** The copied text writes the sign for "no vowel" on an n or m only where it is said clearly. All
+  7,869 such letters agree, except 75:27, where a short silence stands in place of a rule. The script now stops on any
+  disagreement.
+- **The l in "Allah".** A second, separate search for the name found 33 places the script had missed: every *wa-lillah*
+  and *fa-lillah*. They are now marked light. The two agree on all 2,704 places.
+- **r at a stop.** All 450 verses that end in r were read through as a list, against al-Dani, *al-Taysir*, p. 57
+  (https://shamela.ws/book/5527/56).
+
+Points the books themselves discuss:
+
+- **75:27 and 83:14, a short silence.** Ibn al-Jazari reports both the silence and plain joining from Hafs and accepts
+  both (*al-Nashr* 1/425-426, https://shamela.ws/book/22642/433). The text has the silence, so nothing is marked there.
+- **26:63, *firq*.** Both a heavy and a light r are passed down (*al-Muqaddima al-Jazariyya*, line 43,
+  https://shamela.ws/book/581/66), so it is not marked.
+- **r at a stop in *nudhur* (54) and *yasr* (89:4).** The books differ on an r whose i is dropped by the stop
+  (*al-Nashr* 2/109, https://shamela.ws/book/22642/607). These ten verses are not marked.

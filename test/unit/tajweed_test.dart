@@ -83,6 +83,20 @@ void main() {
     },
   );
 
+  test('the name Allah is light after i, with or without a word before it', () {
+    // al-hamdu lillah, wa-lillah, fa-lillah, Allahumma after "quli".
+    for (final (ref, mark) in [
+      ('1:2', '2:lamLight'),
+      ('2:115', '1:lamLight'),
+      ('45:36', '1:lamLight'),
+      ('3:26', '2:lamLight'),
+      ('112:1', '3:lamHeavy'),
+      ('112:2', '1:lamHeavy'),
+    ]) {
+      expect(marked(ref), contains(mark), reason: ref);
+    }
+  });
+
   test('the examples of the rule pages hold their rule', () {
     for (final rule in TajweedRule.values) {
       final verse = data.verse(exampleOf[rule]!);

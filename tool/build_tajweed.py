@@ -6,8 +6,9 @@
 
 The reading is Hafs from Asim. Each verse is read in one breath, with a stop at its end.
 A rule is worked out from the letters and vowels. The hints that printed copies add (the
-small mim, the long-vowel sign) are then used as a second opinion: the script stops if they
-disagree. A letter on which the reciters themselves allow two readings is left out.
+small mim, the long-vowel sign, the sign on a clear n or m) are then used as a second
+opinion: the script stops if they disagree. A letter on which the reciters themselves allow
+two readings is left out.
 
 One line for each verse: sura|verse|marks. A mark is the rule's letter (RULES below), where
 it starts in the verse's text and, after a dot, how many characters it covers if not 2.
@@ -287,7 +288,8 @@ def rules_of(text):
         before = ls[at - 1] if at else None
         if not second.has(SHADDA) or (core == 'للهم' and not ls[-1].has(SHADDA)):
             continue
-        if before is not None and before.base not in (WASLA, 'ا'):
+        if before is not None and before.base not in (WASLA, 'ا') and not (
+                before.base in 'وف' and ls[at].vowel == KASRA):  # wa-lillah, fa-lillah
             continue
         if ls[at].vowel == KASRA:
             weight = 'light'
@@ -317,6 +319,15 @@ def rules_of(text):
     ours = {i for r, a, b in found if r == 'iqlab' for i in range(a, b) if i in signs}
     if signs != ours or len(signs) != sum(r == 'iqlab' for r, _, _ in found):
         raise ValueError(f'the small mim disagrees: {text}')
+
+    # The copy writes the sign for "no vowel" on an n or m only where it is said clearly.
+    # (75:27 has a short silence there instead of a rule.)
+    clear = {l.start for l in every if l.base in 'نم' and l.has(SUKUN) and l is not final
+             and l.word not in sakt}
+    ours = {a for r, a, b in found if r in ('izhar', 'mim-izhar') and SUKUN in text[a:b]}
+    plainly = sum(r in ('izhar', 'mim-izhar') and not set(text[a:b]) & set(TANWIN) for r, a, b in found)
+    if clear != ours or len(clear) != plainly:
+        raise ValueError(f'the sign for a clear n or m disagrees: {text}')
     return sorted(found, key=lambda m: (m[1], m[0]))
 
 
