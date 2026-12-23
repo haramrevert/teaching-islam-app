@@ -77,6 +77,13 @@ Newest first. The owner can reverse any of these.
   file and show only with "Get test versions" on. Ratings from 1 to 5 instead of one favourite, because several can be
   liked. Until the receiver runs, answers stay on the phone and can be copied.
 - In silent mode nothing plays or vibrates; in the phone's vibrate mode only the vibration does.
+### One voice recorder for all speaking exercises
+- Owner asked for speaking tests and a tajweed trainer, and said speaking should not hold learners up much. The
+  tajweed trainer, the Arabic path and the memorizing mode share this recorder (`lib/features/voice/`).
+- Judgment calls: the learner compares and rates themselves, because no pronunciation check that works offline has
+  been shown to be reliable; the recording is deleted on leaving the page; reading aloud without recording, and "I
+  can't speak right now", are always offered. Written for Android directly, without adding a package.
+- New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
 
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons

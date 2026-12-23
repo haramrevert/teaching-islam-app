@@ -136,6 +136,9 @@ an APK on the GitHub Releases page.
 - Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you
   achieve something. Both are off until you switch them on, and both follow your phone's silent mode.
 
+- Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
+  recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
+  "Record yourself", and never judges the voice. The exercises that use it follow.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
