@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/review/review_store.dart';
@@ -54,6 +55,16 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
             ),
           ),
+          if (GameScope.maybeOf(context) case final game?)
+            SwitchListTile(
+              secondary: const Icon(Icons.emoji_events_outlined),
+              title: const Text('XP and levels'),
+              subtitle: const Text(
+                'Off hides them everywhere. Your progress is still counted.',
+              ),
+              value: game.on,
+              onChanged: game.setOn,
+            ),
           const AppIconSetting(),
           const Divider(),
           ListTile(
@@ -68,7 +79,7 @@ class SettingsScreen extends StatelessWidget {
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
                   content: const Text(
-                    'Your choices and the lessons you marked as done will be cleared.',
+                    'Your choices, the lessons you marked as done, your reviews and your XP will be cleared.',
                   ),
                   actions: [
                     TextButton(
@@ -86,6 +97,9 @@ class SettingsScreen extends StatelessWidget {
                 await t.reset();
                 if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
+                  await GameScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
                   Navigator.of(context).popUntil((r) => r.isFirst);
