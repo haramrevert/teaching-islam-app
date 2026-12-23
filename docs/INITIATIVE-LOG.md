@@ -6,6 +6,13 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Game layer, part 1: XP, levels and a weekly goal
+- Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
+  for each choice are in docs/gamification-research.md.
+- Judgment calls: most XP comes from questions recalled when they are due, and same-day repeats earn nothing; a weekly
+  goal with spare days replaces a streak, because the owner ruled out streaks that punish; earlier work is credited
+  once; XP does not depend on the chosen school; the layer is on by default and can be hidden, and keeps counting then.
+
 ### App icons
 - Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
 - Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
@@ -710,6 +717,32 @@ Each entry names the audit item it closes.
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
 
+## Lessons batch 10: marriage and the afterlife (2026-12-23, evening)
+
+- **What:** fiqh.family.1 and aqeedah.eschatology.1, each with 14 check questions (the owner asked for
+  quizzes; pass mark 80%), and five glossary terms (qiyama, sirat, mizan, adhab-al-qabr, shafaa).
+- **Judgment calls:**
+  - *Hard rulings kept whole.* Following the owner's note that school textbooks sugarcoat, the marriage
+    lesson states plainly that the Maliki, Shafi'i and Hanbali manuals let a father marry off an adult
+    virgin without her permission, and that minors may be married off; the afterlife lesson includes the
+    creed that leaves the fate of dead children to God's will, a topic a Saudi textbook removed in 2019
+    (textbooks report, PR 68). The striking in Quran 4:34 is left to a later lesson on the spouses' duties
+    and listed as an open issue, so that it is quoted in full there, not in passing here.
+  - *The Mu'tazila from their own book.* Al-Ash'ari reports that the Mu'tazila deny the punishment of the
+    grave; their own manual says they affirm it. Both are quoted in a "disputed" note, and the position
+    follows the Mu'tazili book.
+  - *Names kept to three in the prose* (al-Tahawi, al-Ash'ari, al-Saduq), with others in the source
+    labels, per the people-cards thread's rules.
+  - *Stage left alone:* the eschatology lesson keeps its placeholder stage; the curricula thread's PR 68
+    moves it into the new early belief stage.
+- **Checks:** every quote matched in its OpenITI copy (qcheck) and the Shara'i' quotes on ketabonline; all
+  Shamela page ids opened. The Twelver pages on lib.eshia.ir were checked from the owner's PC.
+- **Independent review:** a reviewer agent found 17 points, mostly cuts that stopped before a qualifier
+  (al-Hidaya's report that Abu Hanifa voided a marriage to an unequal husband and the minor's option at
+  puberty; the Maliki executor and the orphan of ten; al-Tahawi's "he may punish them in the fire first";
+  the Mu'tazili manual putting the grave punishment between the two trumpet blasts). Each was checked in
+  the Arabic and fixed.
+
 ## Names and people (2026-12-23)
 
 - **Why:** the owner gets lost in the number of Arabic and scholars' names, and asked that learners see how people are
@@ -730,7 +763,8 @@ Each entry names the audit item it closes.
     al-Qadi al-Nu'man is not used.
   - *Separate files,* so that lesson writers and this feature do not edit the same files.
 - **Same name, other person:** a card can list phrases where its name means someone else (`notWhen`), because two
-  lessons mention a later Abu Bakr. All underlined names in all lessons were read once against their sentence.
+  lessons mention a later Abu Bakr. The "al-Juwayni" whom al-Suyuti quotes on memorizing may be the father of
+  Imam al-Haramayn, so that name is left without a card there. All underlined names in all lessons were read once against their sentence.
 
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms

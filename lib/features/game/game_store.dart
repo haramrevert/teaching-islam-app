@@ -1,0 +1,334 @@
+import 'dart:convert';
+
+import 'package:flutter/widgets.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../review/review_store.dart';
+import 'rhythm.dart';
+
+/// How much XP each kind of work is worth. Recalling something days later is worth the most
+/// over time, because that is what makes it stay; see docs/gamification-research.md.
+abstract final class Xp {
+  static const read = 10;
+  static const passed = 20;
+  static const rooted = 25;
+
+  /// A question that was due but not remembered: trying to recall it still helps.
+  static const tried = 1;
+
+  /// A due question remembered after [days] days.
+  static int recalled(int days) => days >= 30
+      ? 12
+      : days >= 7
+      ? 8
+      : 4;
+}
+
+/// XP, levels, passed topics and study days. Everything stays on the device.
+///
+/// XP is only ever added. It never depends on which tradition or school a learner chose.
+class GameStore extends ChangeNotifier {
+  GameStore({DateTime Function()? clock}) : _clock = clock ?? DateTime.now;
+
+  final DateTime Function() _clock;
+
+  static const _key = 'game.v1';
+
+  bool _on = true;
+  int _xp = 0;
+  bool _migrated = false;
+  bool _goalChosen = false;
+  String? _plan;
+  final Map<String, int> _bySection = {};
+  final Set<String> _awarded = {};
+  final Set<String> _passed = {};
+  final Set<String> _rooted = {};
+  final Set<String> _recalledLater = {};
+  final Set<String> _days = {};
+  final Map<String, int> _goals = {};
+
+  /// Whether the learner wants to see the game layer. Progress is kept either way.
+  bool get on => _on;
+  int get xp => _xp;
+  int get level => levelFor(_xp);
+
+  /// XP earned in the current level, and how much the level needs.
+  int get xpInLevel => _xp - xpForLevel(level);
+  int get xpOfLevel => xpForLevel(level + 1) - xpForLevel(level);
+  int xpIn(String section) => _bySection[section] ?? 0;
+
+  /// Topics whose knowledge check was passed.
+  Set<String> get passed => Set.of(_passed);
+
+  /// Passed topics that were also recalled on a later day.
+  Set<String> get rooted => Set.of(_rooted);
+  bool isRecalledLater(String questionId) =>
+      _recalledLater.contains(questionId);
+
+  bool wasAwarded(String key) => _awarded.contains(key);
+
+  /// Whether credit for work done before the game layer existed was given.
+  bool get migrated => _migrated;
+
+  bool get goalChosen => _goalChosen;
+
+  /// When the learner plans to study, in their own words.
+  String? get plan => _plan;
+
+  Rhythm get rhythm =>
+      Rhythm.from(studied: _days, goals: _goals, today: _clock());
+
+  /// Total XP at which [level] starts: 0, 50, 150, 300, 500...
+  static int xpForLevel(int level) => 25 * level * (level - 1);
+
+  static int levelFor(int xp) {
+    var level = 1;
+    while (xpForLevel(level + 1) <= xp) {
+      level++;
+    }
+    return level;
+  }
+
+  Future<void> load() async {
+    final p = await SharedPreferences.getInstance();
+    final raw = p.getString(_key);
+    _clear();
+    if (raw != null) {
+      try {
+        final j = jsonDecode(raw) as Map<String, dynamic>;
+        Set<String> strings(String k) =>
+            ((j[k] as List?) ?? const []).cast<String>().toSet();
+        Map<String, int> numbers(String k) =>
+            ((j[k] as Map<String, dynamic>?) ?? const {}).cast<String, int>();
+        // Everything is read before anything is kept, so a damaged file is all or nothing.
+        final sections = Map.of(numbers('bySection'));
+        final goals = Map.of(numbers('goals'));
+        final days = strings('days')..forEach(parseDay);
+        final xp = j['xp'] as int;
+        final on = j['on'] as bool? ?? true;
+        final migrated = j['migrated'] as bool? ?? false;
+        final goalChosen = j['goalChosen'] as bool? ?? false;
+        final plan = j['plan'] as String?;
+        _awarded.addAll(strings('awarded'));
+        _passed.addAll(strings('passed'));
+        _rooted.addAll(strings('rooted'));
+        _recalledLater.addAll(strings('later'));
+        _bySection.addAll(sections);
+        _goals.addAll(goals);
+        _days.addAll(days);
+        _xp = xp;
+        _on = on;
+        _migrated = migrated;
+        _goalChosen = goalChosen;
+        _plan = plan;
+      } catch (_) {
+        // A damaged store must not stop the app; credit is given again from the lessons
+        // and reviews, which are saved separately.
+        _clear();
+      }
+    }
+    notifyListeners();
+  }
+
+  void _clear() {
+    _on = true;
+    _xp = 0;
+    _migrated = false;
+    _goalChosen = false;
+    _plan = null;
+    for (final c in [_awarded, _passed, _rooted, _recalledLater, _days]) {
+      c.clear();
+    }
+    _bySection.clear();
+    _goals.clear();
+  }
+
+  Future<void> _save() async {
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setString(
+      _key,
+      jsonEncode({
+        'on': _on,
+        'xp': _xp,
+        'migrated': _migrated,
+        'goalChosen': _goalChosen,
+        'plan': _plan,
+        'bySection': _bySection,
+        'awarded': _awarded.toList(),
+        'passed': _passed.toList(),
+        'rooted': _rooted.toList(),
+        'later': _recalledLater.toList(),
+        'days': _days.toList(),
+        'goals': _goals,
+      }),
+    );
+  }
+
+  void _add(int xp, String? section) {
+    _xp += xp;
+    if (section != null) {
+      _bySection[section] = (_bySection[section] ?? 0) + xp;
+    }
+  }
+
+  bool _touchDay() => _days.add(dayKey(_clock()));
+
+  /// Gives [xp] for [key], once: a second call with the same key gives nothing. Returns
+  /// whether it was given. For work that can be repeated on later days, put the date in the
+  /// key. [studied] is false for credit that is not today's work.
+  Future<bool> awardOnce(
+    String key, {
+    required int xp,
+    String? section,
+    bool studied = true,
+  }) async {
+    final isNew = _awarded.add(key);
+    if (isNew) _add(xp, section);
+    final newDay = studied && _touchDay();
+    if (isNew || newDay) await _save();
+    return isNew;
+  }
+
+  /// Marks a topic's check as passed and gives its XP the first time.
+  Future<bool> passTopic(
+    String topicId, {
+    String? section,
+    bool studied = true,
+  }) {
+    _passed.add(topicId);
+    return awardOnce(
+      'pass:$topicId',
+      xp: Xp.passed,
+      section: section ?? _sectionOf(topicId),
+      studied: studied,
+    );
+  }
+
+  /// Marks a passed topic as remembered over time and gives its XP the first time.
+  Future<bool> rootTopic(
+    String topicId, {
+    String? section,
+    bool studied = true,
+  }) {
+    _rooted.add(topicId);
+    return awardOnce(
+      'root:$topicId',
+      xp: Xp.rooted,
+      section: section ?? _sectionOf(topicId),
+      studied: studied,
+    );
+  }
+
+  /// Counts one answered question. Only a question that was due for review earns XP, so
+  /// answering the same questions again on one day earns nothing.
+  Future<void> answered(ReviewAnswer a) async {
+    _touchDay();
+    final days = a.daysSinceLast;
+    if (days != null && days >= 1 && a.remembered) _recalledLater.add(a.id);
+    if (days != null && a.wasDue) {
+      _add(
+        a.remembered ? Xp.recalled(days) : Xp.tried,
+        _sectionOf(lessonOfQuestionId(a.id) ?? ''),
+      );
+    }
+    await _save();
+  }
+
+  /// Gives credit for what was learned before the game layer existed. Runs once.
+  Future<void> migrate({
+    required Map<String, int> recalls,
+    required Set<String> knownTopics,
+  }) async {
+    if (_migrated) return;
+    _migrated = true;
+    for (final e in recalls.entries) {
+      if (e.value < 1) continue;
+      // The first right answer was the lesson's own check; later ones were recall.
+      _add(
+        Xp.recalled(1) * (e.value - 1).clamp(0, 3),
+        _sectionOf(lessonOfQuestionId(e.key) ?? ''),
+      );
+      if (e.value >= 2) _recalledLater.add(e.key);
+    }
+    // Saved first: if the app is closed halfway, recalls must not be credited twice.
+    await _save();
+    for (final id in knownTopics) {
+      await passTopic(id, studied: false);
+    }
+  }
+
+  Future<void> setOn(bool value) {
+    _on = value;
+    return _save();
+  }
+
+  /// The goal the learner chose last. It can start next week; see [setGoal].
+  int get chosenGoal => _goals.isEmpty
+      ? Rhythm.defaultGoal
+      : _goals[_goals.keys.reduce((a, b) => a.compareTo(b) > 0 ? a : b)]!;
+
+  /// Whether the chosen goal starts next week.
+  bool get goalStartsNextWeek => _goals.containsKey(_nextMonday);
+
+  String get _nextMonday => dayKey(addDays(mondayOf(_clock()), 7));
+
+  /// Sets the goal from this week on; earlier weeks keep the goal they had. When this
+  /// week's goal was already reached, a higher one starts next week, so that raising it
+  /// never takes a kept week away.
+  Future<void> setGoal(int daysPerWeek) {
+    final goal = daysPerWeek.clamp(1, 7);
+    final week = rhythm;
+    _goals.remove(_nextMonday);
+    if (week.keptThisWeek && goal > week.goal) {
+      _goals[_nextMonday] = goal;
+    } else {
+      _goals[dayKey(mondayOf(_clock()))] = goal;
+    }
+    _goalChosen = true;
+    return _save();
+  }
+
+  Future<void> setPlan(String? text) {
+    final t = text?.trim() ?? '';
+    _plan = t.isEmpty ? null : t;
+    return _save();
+  }
+
+  /// Clears all progress. The choice to see the game layer or not is kept.
+  Future<void> reset() {
+    final keepOn = _on;
+    _clear();
+    _on = keepOn;
+    _migrated = true;
+    return _save();
+  }
+
+  static String? _sectionOf(String topicId) {
+    final s = topicId.split(RegExp('[.:]')).first;
+    return s.isEmpty ? null : s;
+  }
+}
+
+/// The lesson inside a question id (`q:<lesson>:<n>` or `p:<lesson>:<n>`).
+String? lessonOfQuestionId(String id) {
+  final parts = id.split(':');
+  return parts.length >= 3 ? parts[1] : null;
+}
+
+/// Makes the game layer available to every screen.
+class GameScope extends InheritedNotifier<GameStore> {
+  const GameScope({super.key, required GameStore store, required super.child})
+    : super(notifier: store);
+
+  /// The store, or null outside the app (for example when a test builds one screen alone).
+  static GameStore? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<GameScope>()?.notifier;
+
+  /// The store when the learner has the game layer switched on, else null. Use this for
+  /// anything that is only shown as part of the game.
+  static GameStore? shownOf(BuildContext context) {
+    final game = maybeOf(context);
+    return game != null && game.on ? game : null;
+  }
+}
