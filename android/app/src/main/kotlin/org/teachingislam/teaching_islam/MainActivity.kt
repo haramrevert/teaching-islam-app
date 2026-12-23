@@ -9,6 +9,7 @@ import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 import java.io.File
+import java.security.MessageDigest
 
 class MainActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
@@ -22,6 +23,31 @@ class MainActivity : FlutterActivity() {
                         val dir = File(cacheDir, "updates")
                         dir.mkdirs()
                         result.success(dir.absolutePath)
+                    }
+                    "sha256" -> {
+                        val path = call.argument<String>("path")
+                        if (path == null) {
+                            result.error("no-path", "No file given", null)
+                        } else {
+                            // Reading a 50 MB file takes a moment: not on the UI thread.
+                            Thread {
+                                try {
+                                    val digest = MessageDigest.getInstance("SHA-256")
+                                    File(path).inputStream().use { input ->
+                                        val buffer = ByteArray(1 shl 16)
+                                        while (true) {
+                                            val n = input.read(buffer)
+                                            if (n < 0) break
+                                            digest.update(buffer, 0, n)
+                                        }
+                                    }
+                                    val hex = digest.digest().joinToString("") { "%02x".format(it) }
+                                    runOnUiThread { result.success(hex) }
+                                } catch (e: Exception) {
+                                    runOnUiThread { result.error("hash-failed", e.message, null) }
+                                }
+                            }.start()
+                        }
                     }
                     "canInstall" -> result.success(
                         Build.VERSION.SDK_INT < Build.VERSION_CODES.O ||

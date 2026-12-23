@@ -81,6 +81,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Updates are never downloaded twice: a finished download of the same version is installed as it is (after
+  checking its size and checksum), a cut-off one carries on where it stopped, and each version's file has its own
+  name with the build number. Downloads of older versions are deleted once a newer one is installed.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.

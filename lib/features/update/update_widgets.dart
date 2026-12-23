@@ -16,6 +16,7 @@ Future<void> showUpdateDialog(BuildContext context, AvailableUpdate update) =>
 /// Checks at launch (at most every 4 hours) and, when a newer build exists, offers it in a
 /// message at the bottom of the screen.
 Future<void> offerUpdateIfAny(BuildContext context) async {
+  await UpdateService.removeInstalledUpdates();
   final update = await UpdateService.autoCheck();
   if (update == null || !context.mounted) return;
   ScaffoldMessenger.of(context).showSnackBar(

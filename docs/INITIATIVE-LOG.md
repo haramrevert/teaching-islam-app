@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Update downloads reused, not repeated
+- Owner asked to check the download location before downloading, to avoid double downloads, and to give every
+  version a unique name. Updates were already named `learn-islam-buildN.apk` on GitHub and on the phone; now a
+  complete download of the same build (size and GitHub's SHA-256) is installed without downloading again, a
+  cut-off `.part` file is continued with an HTTP range request, and files of other builds go.
+- Judgment calls: the app looks only in its own update folder, not the phone's Downloads folder, which would need a
+  broad storage permission. The checksum is computed on the Android side (`MessageDigest`), so no new package.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
