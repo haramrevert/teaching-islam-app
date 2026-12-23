@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
+  Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
