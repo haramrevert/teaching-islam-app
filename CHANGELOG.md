@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
+  Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
+  Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
+  vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
+  schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
+  four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
 - "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
   al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
   "deserves lasting punishment".
@@ -61,6 +67,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
+  dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
 - A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
   published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
   the key secret are ignored.
@@ -79,6 +87,15 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
+  as a single-colour icon for Android's themed home screens.
+- Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
+  appear once the app has chapter tests to earn them with.
+- Lessons: the title no longer slides over the labels above it while you scroll.
+- Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
+  grid was too dark to read. The grid's key now fits on small phones with large text.
+- Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
+- Quotes from English web pages are no longer set like Arabic, right to left in large letters.
 - Tajweed trainer (Explore): 20 rules for reciting the Quran in 7 groups, each explained in plain words and marked in
   real verses. Practise by naming the rule at a marked letter, saying what the reciter does there, or finding it in a
   verse. The rules you miss come back more often. Any sura can be read with the rules marked; tap a word to see why.
