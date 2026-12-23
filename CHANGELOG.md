@@ -87,6 +87,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Test versions only: leagues, under "Your progress". Your league follows your best week of the last four, and points
+  come only from remembering things on a later day. You can always compare yourself with your own earlier weeks, also offline.
+- Leagues are also prepared for comparing with others, only if you want to: under a made-up name, in a weekly list or in a
+  private group with a code. You can leave and delete your data at any time.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The

@@ -6,6 +6,8 @@ import 'package:teaching_islam/features/game/profile_screen.dart';
 import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
+import 'package:teaching_islam/features/leagues/league_screen.dart';
+import 'package:teaching_islam/features/leagues/league_store.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
@@ -24,6 +26,7 @@ import 'package:teaching_islam/state/choices.dart';
 import 'package:teaching_islam/widgets/blocks.dart' show ArabicText;
 
 import '../support/app_driver.dart';
+import '../support/fake_league_server.dart';
 import '../support/readable.dart';
 
 /// Opens every lesson, section, word and other screen once on a small phone with the
@@ -130,6 +133,26 @@ void main() {
       }
       await open('Your progress', const GameScreen());
       await open('Your profile', const ProfileScreen());
+      final leagues = leagueStore;
+      final server = FakeLeagueServer()
+        ..wide = true
+        ..others = [
+          ([12, 8, 88], 500, 4),
+          ([13, 36, 99], 0, 3),
+        ];
+      leagueStore = LeagueStore(
+        url: 'https://leagues.example',
+        call: server.call,
+      );
+      await open(
+        'Leagues',
+        const LeagueScreen(),
+        then: () async {
+          await leagueStore.joinLeague(app.game);
+          await leagueStore.createGroup(app.game);
+        },
+      );
+      leagueStore = leagues;
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
       await open('App icon', const AppIconScreen(branchTests: 0));

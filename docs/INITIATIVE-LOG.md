@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Leaderboard and leagues
+- Owner asked for "a leaderboard function and different leagues". This replaces Claude's earlier choice to have no
+  leaderboards. Rules, research, privacy and the server: docs/LEAGUES.md.
+- Judgment calls: only remembering on a later day gives points; the league follows the best of the last four weeks, so
+  there is no relegation; nothing to win; joining is optional, under a made-up name from word lists; lists open on the
+  learner's neighbours; with few people the list says so and is never filled up; familiar metal names for the leagues,
+  because everyone knows their order. In test versions only, until the owner decides.
+
 ### Game layer, part 3: profile and rewards
 - Owner asked for avatars, special names and statuses, unlocks, and special rewards for the optional chapter tests; the
   style must be grown-up.

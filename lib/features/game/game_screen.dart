@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../main.dart';
 import '../../models/content.dart';
 import '../../theme/app_colors.dart';
+import '../leagues/league_panel.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
@@ -52,6 +53,7 @@ class GameScreen extends StatelessWidget {
             ],
           ),
           const _WeekPanel(),
+          const LeaguePanel(),
           if (subjects.isNotEmpty)
             _Panel(
               title: 'XP by subject',

@@ -8,6 +8,7 @@ import 'features/game/game_sync.dart';
 import 'features/game/skill_tree.dart';
 import 'features/game/trees_screen.dart';
 import 'features/grid/rulings_grid.dart';
+import 'features/leagues/league_store.dart';
 import 'features/practice/practice_screen.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
@@ -188,6 +189,9 @@ class _AppShellState extends State<AppShell> {
     // Looks for a newer version at launch, at most every 4 hours (Settings > Check for updates).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) unawaited(offerUpdateIfAny(context));
+      // This week's points, if the learner joined a league and shows the game layer.
+      final game = mounted ? GameScope.shownOf(context) : null;
+      if (game != null) unawaited(leagueStore.sync(game));
     });
   }
 

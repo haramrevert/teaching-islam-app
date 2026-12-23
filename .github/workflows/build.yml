@@ -149,7 +149,8 @@ jobs:
           flutter build apk --release \
             --build-number=${{ github.run_number }} \
             --dart-define=APP_VERSION=${{ steps.version.outputs.label }} \
-            --dart-define=APP_BUILD=${{ github.run_number }}
+            --dart-define=APP_BUILD=${{ github.run_number }} \
+            --dart-define=LEAGUE_URL=https://leagues.learn-islam.workers.dev/
           mv build/app/outputs/flutter-apk/app-release.apk "learn-islam-${{ steps.version.outputs.label }}.apk"
 
       - name: Upload APK
