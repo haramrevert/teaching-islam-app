@@ -70,7 +70,8 @@ zero: Quran, hadith, law, belief, sects, Sufism, history, and the scholars and b
 - **Severe app failures** (the app won't start, progress is lost, updates can't be installed):
   the fix may reach users without waiting for the owner's approval.
 - **Severe lesson errors** (a quote or ruling is false or credited to the wrong person): the
-  wrong passage may be hidden without waiting. Its replacement needs the owner's yes.
+  wrong passage may be hidden without waiting, with "This passage is being checked" shown in
+  its place, never a silent gap. Its replacement needs the owner's yes.
 - **For both:** the update contains only that fix, all checks are green, and the owner is told
   at once what went out and why. If you are unsure whether it is severe, ask.
 - **When the owner dislikes a merged change,** undo it with a new pull request that reverts it
