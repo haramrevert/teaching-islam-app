@@ -14,6 +14,14 @@ Newest first. The owner can reverse any of these.
   the phone without internet; the button stays hidden until the receiver exists. The licence (GPL v3) promises
   users the source code, so the About page keeps it as a direct download without naming or opening the project's page.
 
+### Test versions before everyone gets them
+- Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
+  update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings
+  switch (off by default) lets a phone receive test versions, and the owner approves one with a button on GitHub.
+- Judgment calls: approval promotes the same APK the owner tried, with no rebuild; the switch is visible to every
+  learner (labelled as test versions), not hidden; approving an older build than one already approved is refused,
+  because phones cannot install a lower version code.
+
 ## 2026-12-11
 
 ### In-app updates

@@ -7,8 +7,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// Where new versions are published: every signed build of `main` becomes a
 /// GitHub pre-release tagged `build-N` with one APK (see .github/workflows/build.yml).
+/// A pre-release is a test version. Once the owner approves it (the "Approve a
+/// build" workflow), it stops being a pre-release and everyone is offered it.
 const _releasesUrl =
-    'https://api.github.com/repos/haramrevert/teaching-islam-app/releases?per_page=20';
+    'https://api.github.com/repos/haramrevert/teaching-islam-app/releases?per_page=30';
 
 /// The build number of this APK, set by the build (`--dart-define=APP_BUILD`).
 /// 0 for local and test builds, which never offer updates.
@@ -22,6 +24,7 @@ class AvailableUpdate {
     required this.notes,
     required this.apkUrl,
     required this.size,
+    this.testBuild = false,
   });
 
   final int build;
@@ -31,16 +34,28 @@ class AvailableUpdate {
 
   /// In bytes; 0 if GitHub did not say.
   final int size;
+
+  /// A test version: built from `main` but not yet approved for everyone.
+  final bool testBuild;
 }
 
 /// Picks the newest `build-N` release with an APK that is newer than [current].
-/// [releases] is GitHub's JSON list of releases.
-AvailableUpdate? pickNewestBuild(Object? releases, int current) {
+/// [releases] is GitHub's JSON list of releases. Only approved builds count,
+/// unless [testBuilds] is on. Never offers an older build than [current]: Android
+/// refuses to install one, so someone who leaves test versions waits for the next
+/// approved build that is newer than what they have.
+AvailableUpdate? pickNewestBuild(
+  Object? releases,
+  int current, {
+  bool testBuilds = false,
+}) {
   if (releases is! List) return null;
   AvailableUpdate? best;
   for (final r in releases) {
     if (r is! Map) continue;
     if (r['draft'] == true) continue;
+    final isTest = r['prerelease'] == true;
+    if (isTest && !testBuilds) continue;
     final tag = r['tag_name'];
     if (tag is! String) continue;
     final match = RegExp(r'^build-(\d+)$').firstMatch(tag);
@@ -61,6 +76,7 @@ AvailableUpdate? pickNewestBuild(Object? releases, int current) {
           notes: r['body'] is String ? (r['body'] as String).trim() : '',
           apkUrl: url,
           size: size is int ? size : 0,
+          testBuild: isTest,
         );
         break;
       }
@@ -74,25 +90,41 @@ class UpdateService {
   static const _channel = MethodChannel('org.teachingislam/updates');
   static const _lastCheckKey = 'updates.lastCheck';
   static const _autoKey = 'updates.auto';
+  static const _testKey = 'updates.testBuilds';
+
+  /// How long to wait between automatic checks: short enough that an urgent fix
+  /// reaches phones the same day, and one small request to GitHub per check.
+  static const _checkEvery = Duration(hours: 4);
 
   /// True on Android builds made by the build workflow.
   static bool get supported => currentBuild > 0 && Platform.isAndroid;
 
-  /// Whether the app looks for updates by itself (at most once a day). On by default.
+  /// Whether the app looks for updates by itself (at most every 4 hours). On by default.
   static Future<bool> autoCheckEnabled() async =>
       (await SharedPreferences.getInstance()).getBool(_autoKey) ?? true;
 
   static Future<void> setAutoCheck(bool on) async =>
       (await SharedPreferences.getInstance()).setBool(_autoKey, on);
 
-  /// Looks for an update if automatic checks are on and the last look was over a
-  /// day ago. Returns null when there is none, or on any error (no internet).
+  /// Whether this phone also gets test versions (not yet approved). Off by default.
+  static Future<bool> testBuildsEnabled() async =>
+      (await SharedPreferences.getInstance()).getBool(_testKey) ?? false;
+
+  static Future<void> setTestBuilds(bool on) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_testKey, on);
+    // Look again at the next launch instead of waiting a day.
+    await prefs.remove(_lastCheckKey);
+  }
+
+  /// Looks for an update if automatic checks are on and the last look was over 4
+  /// hours ago. Returns null when there is none, or on any error (no internet).
   static Future<AvailableUpdate?> autoCheck() async {
     if (!supported || !await autoCheckEnabled()) return null;
     final prefs = await SharedPreferences.getInstance();
     final now = DateTime.now().millisecondsSinceEpoch;
     final last = prefs.getInt(_lastCheckKey) ?? 0;
-    if (now - last < const Duration(days: 1).inMilliseconds) return null;
+    if (now - last < _checkEvery.inMilliseconds) return null;
     try {
       final update = await check();
       await prefs.setInt(_lastCheckKey, now);
@@ -118,7 +150,11 @@ class UpdateService {
         throw HttpException('GitHub answered ${response.statusCode}');
       }
       final body = await response.transform(utf8.decoder).join();
-      return pickNewestBuild(jsonDecode(body), currentBuild);
+      return pickNewestBuild(
+        jsonDecode(body),
+        currentBuild,
+        testBuilds: await testBuildsEnabled(),
+      );
     } finally {
       client.close();
     }
