@@ -1,0 +1,197 @@
+{
+  "lesson": "usul-al-fiqh.sources.1",
+  "questions": [
+    {
+      "id": "shafii-four",
+      "prompt": "What are the four bases of knowledge that al-Shafi'i lists in al-Risala?",
+      "options": [
+        "The Book, the Sunna, consensus and reason",
+        "The Book, the Sunna, consensus and analogy",
+        "The Book, the Sunna, reason and custom",
+        "The Book, the Sunna, analogy and opinion"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Shafi'i says no one may call a thing lawful or forbidden except on the basis of knowledge, and names these four. Reason is on the Twelver al-Hilli's list instead.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "the basis of knowledge is the report"
+      }
+    },
+    {
+      "id": "qiyas",
+      "prompt": "What is qiyas (analogy)?",
+      "options": [
+        "Agreement of the scholars of one age on a new case",
+        "Extending a ruling to a new case that shares its reason",
+        "Assuming that an earlier ruling simply continues",
+        "Preferring personal opinion where a text is unclear"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Shafi'i ties analogy to the texts. He says it is sought in agreement with a prior report from the Book or the Sunna."
+    },
+    {
+      "id": "ijma",
+      "prompt": "How does al-Shawkani define consensus (ijma')?",
+      "options": [
+        "The Companions agreeing during the Prophet's life",
+        "The mujtahids of the community agreeing in every age",
+        "The mujtahids of the community agreeing in any one age",
+        "All the Muslims of Medina agreeing in any one age"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Shawkani speaks of the mujtahids of Muhammad's community, after his death, in any one age, on any matter.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "the agreement of the mujtahids of the community"
+      }
+    },
+    {
+      "id": "hilli-list",
+      "prompt": "Besides the Book and the Sunna, what do rulings rest on according to the Twelver al-Muhaqqiq al-Hilli? Pick all that apply.",
+      "options": [
+        "Consensus",
+        "Analogy",
+        "Presumption of continuity",
+        "Personal opinion",
+        "The proof of reason"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "explain": "Al-Hilli counts five in all: the Book, the Sunna, consensus, the proof of reason, and presumption of continuity. Analogy is not on his list, and he rejects it as conjecture.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "for us these are five"
+      }
+    },
+    {
+      "id": "imam-consensus",
+      "prompt": "Why does consensus count as a proof, according to the Twelver al-Muhaqqiq al-Hilli?",
+      "options": [
+        "Because it was first reached by the Companions",
+        "Because a large number of jurists agree on it",
+        "Because a verse promises it is free of error",
+        "Because the imam's view is included in it"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "For al-Hilli the imam is protected from error, and his view makes the proof. A hundred jurists without it prove nothing, and two with it do.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "the one protected from error"
+      }
+    },
+    {
+      "id": "own-school",
+      "prompt": "What does al-Hilli warn against when people of his own Twelver school claim consensus?",
+      "options": [
+        "Relying on five or ten jurists while the views of the rest are unknown",
+        "Relying on older jurists while the living ones have not yet spoken",
+        "Relying on Sunni jurists while the Twelver jurists hold another view",
+        "Relying on the imam's view while most of the jurists disagree with it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He applies his own test to his own school. Such a claim holds only if it is known for certain that the imam is among them.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "the agreement of five or ten of our companions"
+      }
+    },
+    {
+      "id": "hilli-qiyas",
+      "prompt": "Why does the Twelver al-Muhaqqiq al-Hilli not rely on analogy?",
+      "options": [
+        "It always gives the same answer as reason does",
+        "It was unknown until long after the Companions",
+        "It may be used only by the imam's own students",
+        "Its result is uncertain, so it is only conjecture"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says that acting on conjecture is forbidden. He adds that a claimed agreement of the Companions on using analogy is not established, and that a number of them rejected it.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "its result is not certain"
+      }
+    },
+    {
+      "id": "ibn-hazm",
+      "prompt": "On what ground does the Zahiri Ibn Hazm forbid analogy in religion?",
+      "options": [
+        "The founders of the schools never agreed on its rules",
+        "The Companions agreed to settle disputes by a majority",
+        "God commanded that disputes go back to his Book and Messenger",
+        "The imams taught that disputes go back to them alone"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Hazm says that whoever turns to an analogy, a claimed reason or an opinion refers back to something God did not command. So some Sunnis rejected analogy too.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "God's command to refer disputes back"
+      }
+    },
+    {
+      "id": "al-hadi",
+      "prompt": "When does the Zaydi imam al-Hadi accept an analogy?",
+      "options": [
+        "When it clearly agrees with the Book and the Sunna",
+        "When the Book and the Sunna are both against it",
+        "When the majority of jurists of the age accept it",
+        "When no Companion is known to have opposed it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hadi says that an analogy which agrees with the Book is sound, and one which goes against it is void.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "When an analogy agrees with the Book, it is sound"
+      }
+    },
+    {
+      "id": "who-rejects",
+      "prompt": "Which of these scholars reject analogy as a source of law? Pick all that apply.",
+      "options": [
+        "Al-Muhaqqiq al-Hilli (Twelver)",
+        "Ibn Hazm (Zahiri)",
+        "Al-Hadi (Zaydi)",
+        "Al-Shafi'i (founder of the Shafi'i school)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Hilli calls its result conjecture, and Ibn Hazm refers disputes to the Quran and the Prophet only. Al-Shafi'i lists analogy fourth, and al-Hadi accepts it when the Book and the Sunna support it.",
+      "ref": {
+        "block": 16,
+        "position": 3,
+        "source": 0,
+        "find": "It is not permitted to use analogy or personal opinion"
+      }
+    }
+  ]
+}

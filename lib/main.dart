@@ -10,7 +10,10 @@ import 'features/practice/practice_screen.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
+import 'features/presentation/presentation_prefs.dart';
 import 'features/reading/reading_prefs.dart';
+import 'features/saved/saved_screen.dart';
+import 'features/saved/saved_store.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
@@ -28,13 +31,17 @@ Future<void> main() async {
   final content = ContentRepository();
   final track = Track();
   final reading = ReadingPrefs();
+  final presentation = PresentationPrefs();
   final review = ReviewStore();
+  final saved = SavedStore();
   final game = GameStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
+    presentation.load(),
     review.load(),
+    saved.load(),
     game.load(),
   ]);
   final bank = QuestionBank(content);
@@ -49,7 +56,9 @@ Future<void> main() async {
       content: content,
       track: track,
       reading: reading,
+      presentation: presentation,
       review: review,
+      saved: saved,
       game: game,
       bank: bank,
       grids: grids,
@@ -64,7 +73,9 @@ class TeachingIslamApp extends StatefulWidget {
     required this.content,
     required this.track,
     this.reading,
+    this.presentation,
     this.review,
+    this.saved,
     this.game,
     this.bank,
     this.grids,
@@ -77,7 +88,9 @@ class TeachingIslamApp extends StatefulWidget {
   /// Reading preferences, review memory and questions. Tests may leave these out and
   /// get empty ones.
   final ReadingPrefs? reading;
+  final PresentationPrefs? presentation;
   final ReviewStore? review;
+  final SavedStore? saved;
   final GameStore? game;
   final QuestionBank? bank;
   final GridBank? grids;
@@ -89,7 +102,10 @@ class TeachingIslamApp extends StatefulWidget {
 
 class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
+  late final PresentationPrefs _presentation =
+      widget.presentation ?? PresentationPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final SavedStore _saved = widget.saved ?? SavedStore();
   late final GameStore _game = widget.game ?? GameStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
@@ -102,18 +118,28 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       listenable: _reading,
       builder: (context, _) => MaterialApp(
         builder: (context, child) {
-          final scale = ReadingScope.of(context).textScale;
-          if (scale == null) return child!;
-          return MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(textScaler: TextScaler.linear(scale)),
-            child: child!,
-          );
+          final prefs = ReadingScope.of(context);
+          final scale = prefs.textScale;
+          if (scale == null && !prefs.calmMotion) return child!;
+          var data = MediaQuery.of(context);
+          if (scale != null) {
+            data = data.copyWith(textScaler: TextScaler.linear(scale));
+          }
+          if (prefs.calmMotion) data = data.copyWith(disableAnimations: true);
+          return MediaQuery(data: data, child: child!);
         },
         title: 'Learn Islam',
         debugShowCheckedModeBanner: false,
-        theme: appTheme(AppColors.light),
-        darkTheme: appTheme(AppColors.dark),
+        theme: appTheme(
+          AppColors.light,
+          spacing: _reading.spacing,
+          calmMotion: _reading.calmMotion,
+        ),
+        darkTheme: appTheme(
+          AppColors.dark,
+          spacing: _reading.spacing,
+          calmMotion: _reading.calmMotion,
+        ),
         themeMode: _reading.themeMode,
         home: const AppShell(),
       ),
@@ -124,17 +150,23 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
         track: widget.track,
         child: ReadingScope(
           prefs: _reading,
-          child: ReviewScope(
-            store: _review,
-            child: GameScope(
-              store: _game,
-              child: BankScope(
-                bank: _bank,
-                child: GridScope(
-                  bank: _grids,
-                  child: QuranScope(
-                    data: _quran,
-                    child: SearchScope(index: _search, child: app),
+          child: PresentationScope(
+            prefs: _presentation,
+            child: ReviewScope(
+              store: _review,
+              child: GameScope(
+                store: _game,
+                child: BankScope(
+                  bank: _bank,
+                  child: GridScope(
+                    bank: _grids,
+                    child: QuranScope(
+                      data: _quran,
+                      child: SearchScope(
+                        index: _search,
+                        child: SavedScope(store: _saved, child: app),
+                      ),
+                    ),
                   ),
                 ),
               ),
@@ -194,6 +226,13 @@ class _AppShellState extends State<AppShell> {
         ),
         actions: [
           IconButton(
+            tooltip: 'Saved',
+            icon: const Icon(Icons.bookmarks_outlined),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const SavedScreen()),
+            ),
+          ),
+          IconButton(
             tooltip: 'Search',
             icon: const Icon(Icons.search),
             onPressed: () => Navigator.of(context).push(
@@ -234,14 +273,64 @@ class _AppShellState extends State<AppShell> {
 }
 
 /// The app theme for light or dark mode, with the app's own colours attached.
-ThemeData appTheme(AppColors c) => ThemeData(
-  colorScheme: ColorScheme.fromSeed(
-    seedColor: const Color(0xFF475569),
-    brightness: c.isDark ? Brightness.dark : Brightness.light,
-    surface: c.canvas,
-  ),
-  scaffoldBackgroundColor: c.canvas,
-  cardColor: c.card,
-  dividerColor: c.line,
-  extensions: [c],
-);
+/// The app's theme. [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
+/// [calmMotion] makes screens change without sliding or zooming.
+ThemeData appTheme(AppColors c, {int spacing = 0, bool calmMotion = false}) {
+  final base = ThemeData(
+    colorScheme: ColorScheme.fromSeed(
+      seedColor: const Color(0xFF475569),
+      brightness: c.isDark ? Brightness.dark : Brightness.light,
+      surface: c.canvas,
+    ),
+    scaffoldBackgroundColor: c.canvas,
+    cardColor: c.card,
+    dividerColor: c.line,
+    extensions: [c],
+    pageTransitionsTheme: calmMotion
+        ? PageTransitionsTheme(
+            builders: {
+              for (final p in TargetPlatform.values)
+                p: const _NoTransitionBuilder(),
+            },
+          )
+        : null,
+  );
+  final gap = ReadingPrefs.spacingFor(spacing);
+  if (gap.letter == 0 && gap.word == 0) return base;
+  TextStyle? wide(TextStyle? s) =>
+      s?.copyWith(letterSpacing: gap.letter, wordSpacing: gap.word);
+  final t = base.textTheme;
+  return base.copyWith(
+    textTheme: t.copyWith(
+      displayLarge: wide(t.displayLarge),
+      displayMedium: wide(t.displayMedium),
+      displaySmall: wide(t.displaySmall),
+      headlineLarge: wide(t.headlineLarge),
+      headlineMedium: wide(t.headlineMedium),
+      headlineSmall: wide(t.headlineSmall),
+      titleLarge: wide(t.titleLarge),
+      titleMedium: wide(t.titleMedium),
+      titleSmall: wide(t.titleSmall),
+      bodyLarge: wide(t.bodyLarge),
+      bodyMedium: wide(t.bodyMedium),
+      bodySmall: wide(t.bodySmall),
+      labelLarge: wide(t.labelLarge),
+      labelMedium: wide(t.labelMedium),
+      labelSmall: wide(t.labelSmall),
+    ),
+  );
+}
+
+/// Shows the next screen at once, for the calmer-motion setting.
+class _NoTransitionBuilder extends PageTransitionsBuilder {
+  const _NoTransitionBuilder();
+
+  @override
+  Widget buildTransitions<T>(
+    PageRoute<T> route,
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+    Widget child,
+  ) => child;
+}
