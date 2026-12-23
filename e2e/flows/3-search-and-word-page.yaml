@@ -13,5 +13,5 @@ name: Search and word page
 - scrollUntilVisible:
     element: '(?s).*Wudu: what breaks it.*'
 - tapOn: '(?s).*Wudu: what breaks it.*'
-- assertVisible: 'Builds on'
+- assertVisible: 'Builds on.*'
 - takeScreenshot: wudu-lesson

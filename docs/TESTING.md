@@ -64,7 +64,9 @@ scripts passed. Screenshots are under the run's **Summary > Artifacts > e2e-scre
 
 Scripts find things by the text on the screen and must match all of it, so a changed
 button label needs its script changed too. Texts are regular expressions: write `\?` for a
-question mark and `.*` for "anything".
+question mark and `.*` for "anything". Android joins the lines of one
+card or button into one text, and adds "Tab 2 of 2" to a tab, so end such texts with `.*`.
+When a run fails, its log lists every text that was on the last screen.
 
 ## Running the tests
 

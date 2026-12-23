@@ -6,7 +6,7 @@ onFlowComplete:
 ---
 - setAirplaneMode: enabled
 - runFlow: ../common/start-as-newcomer.yaml
-- tapOn: 'Explore'
+- tapOn: 'Explore.*'
 - tapOn: '(?s)Foundations.*'
 - assertVisible: '(?s)The shahada: the declaration of faith.*'
 - back
