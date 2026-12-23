@@ -6,6 +6,16 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### The story stage: nine lessons
+- Owner asked for as much as possible at high quality, and not to repeat what textbooks smooth over. So the four
+  lessons planned for "The story" became nine, in smaller steps, and episodes that school books shorten (the Banu
+  Qurayza, the end of the Jewish tribes, 'A'isha's age, those left out of the pardon at Mecca, the threat at
+  Fatima's door) are told with the quote and its book.
+- Judgment calls: conflicting early reports stand side by side and the lesson says whose account it follows;
+  Sunni and Twelver views each come from their own books; translations may leave out the blessing formulas that
+  the Arabic shows. The brown of the Sira section is a shade darker, because the section label in its quizzes
+  was just under the readable contrast. Twelver, Zaydi and Ibadi books without page links are named in each lesson's open issues.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

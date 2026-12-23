@@ -4,16 +4,563 @@
   "section": "sira",
   "module": "medina",
   "order": 1,
-  "stage": "specialist",
+  "stage": "foundations",
   "title": "The hijra and the community in Medina",
-  "summary": "Part of “Medina” in Sira.",
+  "summary": "The move from Mecca, the cave, the mosque, the document of Medina and the change of prayer direction, then the raids and the battles of Badr, Uhud and the Trench, told from the early sira books and hadith.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "In Mecca the Muslims were a small group without power. In Medina they became a community with a mosque, a treaty, a calendar and soon an army. Many rules of Islamic law and many verses of the Quran are tied to events of these years, so later lessons keep coming back to them.\n\nThis lesson covers the first five years, up to the siege called the Trench. The next one tells what happened to the Jewish tribes of the town. The main source is again the *Sira* of Ibn Hisham (d. 218 AH), which edits Ibn Ishaq (d. 151 AH), beside al-Waqidi's *Book of the Campaigns* (d. 207 AH) and the hadith collections of al-Bukhari and Muslim."
+    },
+    {
+      "type": "text",
+      "markdown": "**Leaving Mecca.** After the pledges at al-'Aqaba most of Muhammad's followers had moved north to Yathrib, the town later called Medina. Ibn Ishaq says the chiefs of Mecca now feared an attack from there and agreed to kill him together, one young man from each clan. On the night they surrounded his house, his cousin 'Ali ibn Abi Talib lay down in his place:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "482–483",
+          "url": "https://shamela.ws/book/23833/505",
+          "quote": "فلما رأى رسول الله صلى الله عليه وسلم مكانهم، قال لعلي بن أبي طالب: نم على فراشي وتسج ببردي هذا الحضرمي الأخضر، فنم فيه، فإنه لن يخلص إليك شيء تكرهه منهم",
+          "quoteTranslation": "When the Messenger of God saw where they were, he said to 'Ali ibn Abi Talib: \"Sleep on my bed and wrap yourself in this green Hadrami cloak of mine, and sleep in it, for nothing you dislike will reach you from them.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "هِجْرَة",
+        "transliteration": "hijra",
+        "translation": "the move from Mecca to Medina in the year 622 CE"
+      },
+      "terms": [
+        "hijra"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The cave.** He left with Abu Bakr, his close companion and the father of his later wife 'A'isha. They hid in a cave on the mountain of Thawr, south of Mecca:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "486",
+          "url": "https://shamela.ws/book/23833/509",
+          "quote": "فأقام رسول الله صلى الله عليه وسلم في الغار ثلاثا ومعه أبو بكر وجعلت قريش فيه حين فقدوه مائة ناقة، لمن يرده عليهم",
+          "quoteTranslation": "The Messenger of God stayed in the cave for three [days], and Abu Bakr was with him. When Quraysh missed him, they offered a hundred she-camels to whoever would bring him back to them."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3653",
+          "url": "https://shamela.ws/book/1681/5576",
+          "quote": "قلت للنبي صلى الله عليه وسلم وأنا في الغار: لو أن أحدهم نظر تحت قدميه لأبصرنا، فقال: ما ظنك يا أبا بكر باثنين الله ثالثهما",
+          "quoteTranslation": "[Abu Bakr said:] I said to the Prophet while I was in the cave: \"If one of them looked under his feet, he would see us.\" He said: \"What do you think, Abu Bakr, of two whose third is God?\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 9,
+      "ayah": "40",
+      "comment": "The Quran recalls the scene without naming the companion."
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "**The spider and the doves.** The story is often told with a spider's web and two doves guarding the cave. Neither is in Ibn Ishaq's account or in the report of al-Bukhari quoted above. Ibn Sa'd (d. 230 AH) hands down a report with both. The hadith critic al-Dhahabi (d. 748 AH) names two weak points in the doves' chain of narrators. One narrator, 'Awn ibn 'Amr, was rejected by al-Bukhari, and the man he had it from, Abu Mus'ab, is unknown. The web is also told through another chain, which Ibn Hajar (d. 852 AH) calls *hasan*, good enough to accept.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "1",
+          "page": "177",
+          "url": "https://shamela.ws/book/1686/175",
+          "quote": "وأمر الله العنكبوت فنسجت على وجهه فسترته. وأمر الله حمامتين وحشيتين فوقعتا بفم الغار",
+          "quoteTranslation": "God commanded the spider, and it wove over his face and covered him. And God commanded two wild doves, and they settled at the mouth of the cave."
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "306",
+          "url": "https://shamela.ws/book/1692/1657",
+          "quote": "وقال البخاري: عون بن عمرو القيسي جليس لمعتمر. منكر الحديث",
+          "quoteTranslation": "Al-Bukhari said: 'Awn ibn 'Amr al-Qaysi, who used to sit with Mu'tamir; his hadith are rejected."
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "307",
+          "url": "https://shamela.ws/book/1692/1658",
+          "quote": "أبو مصعب لا يعرف",
+          "quoteTranslation": "Abu Mus'ab is not known."
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "7",
+          "page": "236",
+          "url": "https://shamela.ws/book/1673/4064",
+          "quote": "وذكر أحمد من حديث ابن عباس بإسناد حسن ... فمروا بالغار فرأوا على بابه نسج العنكبوت فقالوا: لو دخل هاهنا لم يكن نسج العنكبوت على بابه",
+          "quoteTranslation": "Ahmad mentions, as a hadith of Ibn 'Abbas with a good chain ... \"They passed by the cave and saw the spider's web over its entrance, and said: 'If he had gone in here, the spider's web would not be over its entrance.'\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does verse 9:40 praise Abu Bakr?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Yes. The verse contains the merits of Abu Bakr, called al-Siddiq.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "8",
+              "page": "146",
+              "url": "https://shamela.ws/book/20855/3088",
+              "quote": "هذه الآية تضمنت فضائل الصديق رضي الله عنه",
+              "quoteTranslation": "This verse contains the merits of al-Siddiq, may God be pleased with him."
+            }
+          ],
+          "reasoning": "Al-Qurtubi (d. 671 AH) goes on to say that God Himself describes him in His book as the companion."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "No. The verse only reports that he was there.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "5",
+              "page": "222",
+              "quote": "وليس في الآية ما يدل على تفضيل أبي بكر، لان قوله ثاني اثنين مجرد الاخبار أن النبي صلى الله عليه وآله خرج ومعه غيره، وكذلك قوله إذ هما في الغار خبر عن كونهما فيه، وقوله إذ يقول لصاحبه لا مدح فيه أيضا، لان تسمية الصاحب لا تفيد فضيلة",
+              "quoteTranslation": "There is nothing in the verse that shows Abu Bakr to be superior, for His words \"the second of two\" merely report that the Prophet, may God bless him and his family, went out with someone else with him. Likewise His words \"when the two were in the cave\" report that they were in it, and in His words \"when he said to his companion\" there is no praise either, for being called a companion does not confer a merit."
+            }
+          ],
+          "reasoning": "Al-Tusi (d. 460 AH) adds that the Quran can use the word \"companion\" for a believer and an unbeliever together (18:37)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The start of the calendar.** Ibn Ishaq dates the arrival in Medina to a Monday, the twelfth of the month Rabi' al-Awwal, thirteen years after the first revelation. Muhammad was 53. Muslims came to count their years from that move, not from his birth or his first revelation. This is why Islamic dates carry the letters AH, \"in the year of the hijra\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "590",
+          "url": "https://shamela.ws/book/23833/613",
+          "quote": "ورسول الله صلى الله عليه وسلم يومئذ ابن ثلاث وخمسين سنة، وذلك بعد أن بعثه الله عز وجل بثلاث عشرة سنة",
+          "quoteTranslation": "The Messenger of God was fifty-three years old that day, and it was thirteen years after God, mighty and exalted, had sent him."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3934",
+          "url": "https://shamela.ws/book/1681/5929",
+          "quote": "ما عدوا من مبعث النبي صلى الله عليه وسلم، ولا من وفاته، ما عدوا إلا من مقدمه المدينة",
+          "quoteTranslation": "[Sahl ibn Sa'd said:] They did not count from the sending of the Prophet, nor from his death. They counted only from his arrival in Medina."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The mosque.** Every clan wanted him as its guest. Ibn Ishaq tells that he let his camel choose, saying \"Let her go her way, for she is under command.\" She knelt at a yard for drying dates that belonged to two orphans. It became the site of his mosque and of the rooms for his family, and he worked on the building himself:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "496",
+          "url": "https://shamela.ws/book/23833/519",
+          "quote": "فأمر به رسول الله صلى الله عليه وسلم أن يبنى مسجدا ... فعمل فيه رسول الله صلى الله عليه وسلم ليرغب المسلمين في العمل فيه، فعمل فيه المهاجرون والأنصار، ودأبوا فيه",
+          "quoteTranslation": "The Messenger of God ordered that a mosque be built there ... The Messenger of God worked on it to make the Muslims eager to work on it; the Emigrants and the Helpers worked on it and laboured hard at it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Emigrants and Helpers.** The books give the two groups of Muslims names that stayed with them. Those who had come from Mecca were the Emigrants. Those of Medina, from the tribes of the Aws and the Khazraj, were the Helpers. The Emigrants had left house and trade behind. Muhammad paired each of them with a Helper as a brother. Al-Bukhari tells of one such pair, the Emigrant 'Abd al-Rahman and the Helper Sa'd ibn al-Rabi':",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3780",
+          "url": "https://shamela.ws/book/1681/5733",
+          "quote": "قال لعبد الرحمن: إني أكثر الأنصار مالا، فأقسم مالي نصفين، ولي امرأتان، فانظر أعجبهما إليك فسمها لي أطلقها، فإذا انقضت عدتها فتزوجها. قال: بارك الله لك في أهلك ومالك، أين سوقكم؟ فدلوه على سوق بني قينقاع",
+          "quoteTranslation": "He [Sa'd] said to 'Abd al-Rahman: \"I am the wealthiest of the Helpers, so I will divide my wealth into two halves. And I have two wives, so see which of them you like better and name her to me, and I will divorce her; when her waiting period is over, marry her.\" He said: \"May God bless you in your family and your wealth. Where is your market?\" So they showed him the way to the market of the Banu Qaynuqa'."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْمُهَاجِرُونَ وَٱلْأَنْصَار",
+        "transliteration": "al-Muhājirūna wa-l-Anṣār",
+        "translation": "the Emigrants and the Helpers"
+      },
+      "terms": [
+        "muhajirun",
+        "ansar"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The document of Medina.** Medina was home to Muslims, to Arabs who still worshipped idols, and to Jewish tribes. Ibn Ishaq hands down a written agreement for them. He gives no chain of narrators for it. He introduces it like this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "501",
+          "url": "https://shamela.ws/book/23833/524",
+          "quote": "وكتب رسول الله صلى الله عليه وسلم كتابا بين المهاجرين والأنصار، وادع فيه يهود وعاهدهم، وأقرهم على دينهم وأموالهم، وشرط لهم، واشترط عليهم",
+          "quoteTranslation": "The Messenger of God wrote a document between the Emigrants and the Helpers, in which he made peace with the Jews and a treaty with them, confirmed them in their religion and their property, and set down conditions in their favour and conditions upon them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The first part binds the believers to one another. Their tie now comes before the old tie of the tribe:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "501",
+          "url": "https://shamela.ws/book/23833/524",
+          "quote": "إنهم أمة واحدة من دون الناس",
+          "quoteTranslation": "They are one community (umma), apart from other people."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "502",
+          "url": "https://shamela.ws/book/23833/525",
+          "quote": "ولا يقتل مؤمن مؤمنا في كافر، ولا ينصر كافرا على مؤمن",
+          "quoteTranslation": "No believer shall kill a believer on account of an unbeliever, nor help an unbeliever against a believer."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The second part is about the Jews. They keep their religion, share the cost and the duty of defence, and accept that disputes go to Muhammad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "503",
+          "url": "https://shamela.ws/book/23833/526",
+          "quote": "وإن يهود بني عوف أمة مع المؤمنين، لليهود دينهم، وللمسلمين دينهم، مواليهم وأنفسهم، إلا من ظلم وأثم، فإنه لا يوتغ إلا نفسه، وأهل بيته",
+          "quoteTranslation": "The Jews of the Banu 'Awf are a community with the believers. The Jews have their religion and the Muslims have their religion, their clients and themselves, except for whoever does wrong and sins, for he destroys only himself and his household."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "503–504",
+          "url": "https://shamela.ws/book/23833/526",
+          "quote": "وإنه لا يخرج منهم أحد إلا بإذن محمد ... وإن على اليهود نفقتهم وعلى المسلمين نفقتهم، وإن بينهم النصر على من حارب أهل هذه الصحيفة",
+          "quoteTranslation": "None of them shall go out except with the permission of Muhammad ... The Jews bear their expenses and the Muslims bear their expenses, and between them there is help against whoever makes war on the people of this document."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "504",
+          "url": "https://shamela.ws/book/23833/527",
+          "quote": "وإنه ما كان بين أهل هذه الصحيفة من حدث أو اشتجار يخاف فساده، فإن مرده إلى الله عز وجل، وإلى محمد رسول الله ... وإنه لا تجار قريش ولا من نصرها",
+          "quoteTranslation": "Whatever incident or quarrel happens among the people of this document from which harm is feared, it is to be brought to God, mighty and exalted, and to Muhammad the Messenger of God ... Quraysh shall not be given protection, nor anyone who helps them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A new direction for prayer.** At first the Muslims in Medina prayed towards Jerusalem, as the Jews did. Then a verse turned them towards the Ka'ba in Mecca. The Companion al-Bara' remembered how it was received:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "40",
+          "url": "https://shamela.ws/book/1681/80",
+          "quote": "وأنه صلى قبل بيت المقدس ستة عشر شهرا، أو سبعة عشر شهرا، وكان يعجبه أن تكون قبلته قبل البيت ... وكانت اليهود قد أعجبهم إذ كان يصلي قبل بيت المقدس، وأهل الكتاب، فلما ولى وجهه قبل البيت، أنكروا ذلك",
+          "quoteTranslation": "He prayed towards Jerusalem for sixteen or seventeen months, and he liked the thought that his direction of prayer would be towards the House [the Ka'ba] ... The Jews had been pleased when he prayed towards Jerusalem, and so had the People of the Book. When he turned his face towards the House, they disapproved of it."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "144"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قِبْلَة",
+        "transliteration": "qibla",
+        "translation": "the direction faced in prayer"
+      },
+      "terms": [
+        "qibla"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Permission to fight.** In Mecca the Muslims had been told to be patient. Ibn Ishaq says that this changed around the time of the second pledge at al-'Aqaba, and he names the verse:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "467",
+          "url": "https://shamela.ws/book/23833/490",
+          "quote": "أذن الله عز وجل لرسوله صلى الله عليه وسلم في القتال والانتصار ممن ظلمهم وبغى عليهم ... فكانت أول آية أنزلت في إذنه له في الحرب، وإحلاله له الدماء والقتال، لمن بغى عليهم",
+          "quoteTranslation": "God, mighty and exalted, gave His Messenger permission to fight and to defend himself against those who had wronged and oppressed them ... It was the first verse sent down about His permission to him for war and His making blood and fighting lawful to him, against those who oppressed them."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 22,
+      "ayah": "39-40"
+    },
+    {
+      "type": "text",
+      "markdown": "**Raids on the caravans.** The road of Mecca's trade with Syria ran past Medina. Al-Waqidi opens his book with a list of expeditions, and the first of them already has the caravans as its goal. Hamza was Muhammad's uncle:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maghazi-al-waqidi",
+          "volume": "1",
+          "page": "2",
+          "url": "https://shamela.ws/book/23680/43",
+          "quote": "فكان أول لواء عقده رسول الله صلى الله عليه وسلم لحمزة بن عبد المطلب رضي الله عنه في شهر رمضان، على رأس سبعة أشهر من مهاجرة النبي صلى الله عليه وسلم، يعترض لعير قريش",
+          "quoteTranslation": "The first banner that the Messenger of God tied was for Hamza ibn 'Abd al-Muttalib, may God be pleased with him, in the month of Ramadan, seven months after the emigration of the Prophet, to intercept a caravan of Quraysh."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Blood in the sacred month.** The first deaths came at a place called Nakhla. Muhammad had sent out a small group under 'Abd Allah ibn Jahsh to gather news. They met a caravan on the last day of Rajab, one of the months in which Arabs did not fight. They talked it over, killed one man, took two prisoners and brought the goods home. Muhammad's first answer, and the reaction of Mecca:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "603–604",
+          "url": "https://shamela.ws/book/23833/626",
+          "quote": "ما أمرتكم بقتال في الشهر الحرام. فوقف العير والأسيرين. وأبى أن يأخذ من ذلك شيئا ... وقالت قريش قد استحل محمد وأصحابه الشهر الحرام، وسفكوا فيه الدم، وأخذوا فيه الأموال، وأسروا فيه الرجال",
+          "quoteTranslation": "\"I did not order you to fight in the sacred month.\" He left the caravan and the two prisoners untouched and refused to take anything of it ... Quraysh said: \"Muhammad and his companions have made the sacred month lawful: they have shed blood in it, taken property in it and captured men in it.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "217",
+      "comment": "The verse calls fighting in the sacred month grave, and says that what Mecca had done to the Muslims was graver."
+    },
+    {
+      "type": "text",
+      "markdown": "After the verse, Ibn Ishaq continues, he accepted the goods and the prisoners. Ibn Hisham counts it as the first booty the Muslims took:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "604",
+          "url": "https://shamela.ws/book/23833/627",
+          "quote": "فلما نزل القرآن بهذا من الأمر، وفرج الله تعالى عن المسلمين ما كانوا فيه من الشفق قبض رسول الله صلى الله عليه وسلم العير والأسيرين",
+          "quoteTranslation": "When the Quran came down with this, and God Most High relieved the Muslims of the fear they had been in, the Messenger of God took the caravan and the two prisoners."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Badr, year 2.** A large caravan led by Abu Sufyan, one of the chiefs of Mecca, was on its way back from Syria. Muhammad called his followers out for it. Abu Sufyan escaped along another road, but an army from Mecca came to protect the goods, and the two sides met at the wells of Badr:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "607",
+          "url": "https://shamela.ws/book/23833/630",
+          "quote": "هذه عير قريش فيها أموالهم فاخرجوا إليها لعل الله ينفلكموها",
+          "quoteTranslation": "\"This is the caravan of Quraysh, with their wealth in it. Go out to it; perhaps God will give it to you as booty.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1763",
+          "url": "https://shamela.ws/book/1727/4528",
+          "quote": "نظر رسول الله صلى الله عليه وسلم إلى المشركين وهم ألف، وأصحابه ثلاثمائة وتسعة عشر رجلا ... فقتلوا يومئذ سبعين. وأسروا سبعين",
+          "quoteTranslation": "['Umar said:] The Messenger of God looked at the idolaters, who were a thousand, while his companions were three hundred and nineteen men ... [Ibn 'Abbas said:] On that day they killed seventy and captured seventy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What happened to the captives.** Most were ransomed for money. Before that, Muhammad asked two of his closest companions, Abu Bakr and 'Umar. Abu Bakr advised ransom. 'Umar, who tells the story, advised killing:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1763",
+          "url": "https://shamela.ws/book/1727/4528",
+          "quote": "ولكني أرى أن تمكنا فنضرب أعناقهم ... فإن هؤلاء أئمة الكفر وصناديدها. فهوي رسول الله صلى الله عليه وسلم ما قال أبو بكر. ولم يهو ما قلت",
+          "quoteTranslation": "\"But I think you should let us strike their necks ... for these are the leaders and chiefs of unbelief.\" The Messenger of God inclined to what Abu Bakr had said and did not incline to what I had said."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "660",
+          "url": "https://shamela.ws/book/23833/683",
+          "quote": "كان فداء المشركين يومئذ أربعة آلاف درهم للرجل، إلى ألف درهم، إلا من لا شيء له، فمن رسول الله صلى الله عليه وسلم عليه",
+          "quoteTranslation": "The ransom of the idolaters that day was four thousand dirhams for a man, down to a thousand dirhams, except for those who had nothing; the Messenger of God let those go free."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 8,
+      "ayah": "67-68",
+      "comment": "The next day, 'Umar says in the same report, he found Muhammad and Abu Bakr weeping over the ransom that had been taken. The report says that these verses came down about it."
+    },
+    {
+      "type": "text",
+      "markdown": "Two captives were killed on the way home. Both had opposed Muhammad openly in Mecca. Ibn Ishaq tells the end of one, 'Uqba. He also reports, from a man who was a prisoner, how the others were fed:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "644",
+          "url": "https://shamela.ws/book/23833/667",
+          "quote": "فقال عقبة حين أمر رسول الله صلى الله عليه وسلم بقتله: فمن للصبية يا محمد؟ قال: النار",
+          "quoteTranslation": "When the Messenger of God ordered him killed, 'Uqba said: \"Who will look after the children, Muhammad?\" He said: \"The Fire.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "645",
+          "url": "https://shamela.ws/book/23833/668",
+          "quote": "فكانوا إذا قدموا غداءهم وعشاءهم خصوني بالخبز، وأكلوا التمر، لوصية رسول الله صلى الله عليه وسلم إياهم بنا",
+          "quoteTranslation": "When they brought out their midday and evening meals, they gave me the bread and ate the dates themselves, because of the instructions the Messenger of God had given them about us."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Uhud, year 3.** Mecca came back for revenge. At the hill of Uhud, just outside Medina, Muhammad placed archers to guard the rear and told them not to leave their post. The Muslims were winning. Then most of the archers ran for the booty, and the battle turned:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4043",
+          "url": "https://shamela.ws/book/1681/6053",
+          "quote": "لا تبرحوا، إن رأيتمونا ظهرنا عليهم فلا تبرحوا، وإن رأيتموهم ظهروا علينا فلا تعينونا ... فأخذوا يقولون: الغنيمة الغنيمة، فقال عبد الله: عهد إلي النبي صلى الله عليه وسلم أن لا تبرحوا، فأبوا، فلما أبوا صرف وجوههم، فأصيب سبعون قتيلا",
+          "quoteTranslation": "[The Prophet said:] \"Do not leave your place. If you see us defeating them, do not leave, and if you see them defeating us, do not help us\" ... They began to say: \"The booty! The booty!\" 'Abd Allah [their commander] said: \"The Prophet made me promise that you would not leave.\" But they refused, and when they refused their faces were turned away [they were thrown into confusion], and seventy were killed."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 3,
+      "ayah": "152",
+      "comment": "The Quran speaks of the defeat and its cause."
+    },
+    {
+      "type": "text",
+      "markdown": "Muhammad himself was wounded, and his uncle Hamza was killed and his body cut open. Ibn Ishaq hands down his first words of anger and then what he did after verses 16:126-127 came down:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "95–96",
+          "url": "https://shamela.ws/book/23833/832",
+          "quote": "ولئن أظهرني الله على قريش في موطن من المواطن لأمثلن بثلاثين رجلا منهم",
+          "quoteTranslation": "\"If God gives me victory over Quraysh in any battle, I will mutilate thirty of their men.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "96",
+          "url": "https://shamela.ws/book/23833/833",
+          "quote": "فعفا رسول الله صلى الله عليه وسلم، وصبر ونهى عن المثلة",
+          "quoteTranslation": "The Messenger of God forgave and was patient, and he forbade mutilation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Trench, year 5.** After Uhud the Jewish tribe of the Banu al-Nadir was driven out of Medina, a story told in the next lesson. Ibn Ishaq says that some of its leaders then went to Mecca and to other tribes and called them to a joint attack. The Muslims dug a trench across the open side of the town. Ibn Ishaq gives the attackers from Mecca and its allies as ten thousand and the Muslims as three thousand:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "214",
+          "url": "https://shamela.ws/book/23833/951",
+          "quote": "أن نفرا من اليهود، منهم ... خرجوا حتى قدموا على قريش مكة، فدعوهم إلى حرب رسول الله صلى الله عليه وسلم، وقالوا: إنا سنكون معكم عليه، حتى نستأصله",
+          "quoteTranslation": "A group of Jews, among them ... went out until they came to Quraysh in Mecca. They called them to war against the Messenger of God and said: \"We will be with you against him until we root him out.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "222–223",
+          "url": "https://shamela.ws/book/23833/959",
+          "quote": "فأقام رسول الله صلى الله عليه وسلم وأقام عليه المشركون بضعا وعشرين ليلة، قريبا من شهر، لم تكن بينهم حرب إلا الرميا بالنبل والحصار",
+          "quoteTranslation": "The Messenger of God stayed there and the idolaters stayed against him for some twenty nights, close to a month. There was no fighting between them except shooting with arrows and the siege."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 33,
+      "ayah": "9-10",
+      "comment": "The attackers quarrelled, a cold wind blew down their tents, and they went home."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The move to Medina gave Muslims their calendar, their first community and their direction of prayer. The document of Medina tied Emigrants, Helpers and Jews together under Muhammad's judgement. The same years brought raids, three great battles with Mecca, and verses that answer each of them. The next lesson goes back over this time to follow the Jewish tribes of the town."
     }
   ],
+  "terms": [
+    "hijra",
+    "muhajirun",
+    "ansar",
+    "umma",
+    "qibla"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The opening overview, the CE year of the hijra, the size and origin of the group at Nakhla, Abu Sufyan's escape, the opposition of the two executed captives, the wind and the quarrel at the Trench, the wound of Muhammad at Uhud and the numbers at the Trench (ten thousand and three thousand, Ibn Hisham 2:219-220) are told from Ibn Hisham and al-Bukhari without their own quote.",
+      "Ibn Hisham counts 314 Muslims at Badr and Muslim's report has 319; only the second is quoted.",
+      "The page of al-Tusi's al-Tibyan was checked in the OpenITI copy, not in the printed book."
+    ]
   }
 }

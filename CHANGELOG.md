@@ -8,6 +8,11 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "The story" on My path is written: nine lessons instead of four empty ones. New: "Arabia before Islam", a second
+  Mecca lesson (opposition, exile, the night journey), two more on Medina (the Jewish tribes; from Hudaybiyya to
+  the Prophet's death) and "Karbala". Filled in: early life and first revelation, the hijra and Medina, the four first
+  caliphs, the first civil war. From Ibn Hisham, al-Tabari, Ibn Sa'd, al-Waqidi, al-Bukhari and Muslim, and from
+  al-Mufid and al-Kafi for the Twelver side; hard episodes are told whole. Twelve or more quiz questions each.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green

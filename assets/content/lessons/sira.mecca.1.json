@@ -4,16 +4,659 @@
   "section": "sira",
   "module": "mecca",
   "order": 1,
-  "stage": "sources",
+  "stage": "foundations",
   "title": "Early life and first revelation",
-  "summary": "Part of “Mecca” in Sira.",
+  "summary": "Muhammad's childhood as an orphan, his marriage to Khadija, the first revelation in the cave of Hira' and the fear that followed, and the first believers, with the points on which the early books disagree.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The last lesson described Mecca before Islam. This one follows Muhammad from his birth to the first verses of the Quran and the first few people who believed him.\n\nA biography tells you what people reported, so this lesson keeps naming who reports each story. Its main sources are the *Sira* (life of the Prophet) of Ibn Ishaq (d. 151 AH) in Ibn Hisham's edition, and the hadith collection of al-Bukhari. Where early books contradict each other, or report something uncomfortable, both sides are shown."
+    },
+    {
+      "type": "text",
+      "markdown": "**Birth.** Ibn Ishaq gives a day, a date and a year. The year is the one in which Abraha marched on Mecca with an elephant. The father, 'Abd Allah, had already died:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "158",
+          "url": "https://shamela.ws/book/23833/181",
+          "quote": "ولد رسول الله صلى الله عليه وسلم يوم الاثنين، لاثنتي عشرة ليلة خلت من شهر ربيع الأول، عام الفيل",
+          "quoteTranslation": "The Messenger of God, may God bless him and give him peace, was born on Monday, when twelve nights of the month of Rabi' al-Awwal had passed, in the Year of the Elephant."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "158",
+          "url": "https://shamela.ws/book/23833/181",
+          "quote": "ثم لم يلبث عبد الله بن عبد المطلب، أبو رسول الله صلى الله عليه وسلم، أن هلك، وأم رسول الله صلى الله عليه وسلم حامل به",
+          "quoteTranslation": "Then, before long, 'Abd Allah ibn 'Abd al-Muttalib, the father of the Messenger of God, may God bless him and give him peace, died while the mother of the Messenger of God, may God bless him and give him peace, was pregnant with him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The nurse from the desert.** His mother was called Amina. Like other Meccan babies he was given to a nurse from a desert tribe, a woman named Halima. In the account Ibn Ishaq passes on in her name, nobody wanted him at first, because a child without a father meant poor pay:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "162–163",
+          "url": "https://shamela.ws/book/23833/185",
+          "quote": "فما منا امرأة إلا وقد عرض عليها رسول الله صلى الله عليه وسلم فتأباه، إذا قيل لها إنه يتيم، وذلك أنا إنما كنا نرجو المعروف من أبي الصبي، فكنا نقول: يتيم! وما عسى أن تصنع أمه وجده! فكنا نكرهه لذلك ... وما حملني على أخذه إلا أني لم أجد غيره",
+          "quoteTranslation": "There was no woman among us who was not offered the Messenger of God, may God bless him and give him peace, and she would refuse him when told that he was an orphan. That was because we hoped for a good payment from the child's father. We used to say: \"An orphan! What are his mother and grandfather likely to do?\" So we disliked him for that ... Nothing made me take him except that I found no other."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "She goes on to say that from then on her family had milk and good fortune.\n\n**The opened chest.** Ibn Ishaq also reports a miracle story from this time, told in Muhammad's own words. He was out with the animals when two men in white came. The hadith collection of Muslim (d. 261 AH) has a version from Anas, a Companion, that is, one of the followers who knew Muhammad in person. There the visitor is the angel Gabriel. Not all scholars accepted such stories. Al-Tabarsi, a Twelver Quran commentator (d. 548 AH), met a similar report in the accounts of the night journey, the subject of the next lesson, and put it among the things that should not be accepted.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "166",
+          "url": "https://shamela.ws/book/23833/189",
+          "quote": "إذ أتاني رجلان عليهما ثياب بيض بطست من ذهب مملوءة ثلجا، ثم أخذاني فشقا بطني، واستخرجا قلبي فشقاه، فاستخرجنا منه علقة سوداء فطرحاها، ثم غسلا قلبي وبطني بذلك الثلج حتى أنقياه",
+          "quoteTranslation": "Then two men in white clothes came to me with a golden basin full of snow. They took me and opened my belly, took out my heart and opened it, and took out of it a black clot, which they threw away. Then they washed my heart and my belly with that snow until they had made it clean."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "162",
+          "url": "https://shamela.ws/book/1727/361",
+          "quote": "أتاه جبريل صلى الله عليه وسلم وهو يلعب مع الغلمان. فأخذه فصرعه فشق عن قلبه. فاستخرج القلب. فاستخرج منه علقة. فقال: هذا حظ الشيطان منك",
+          "quoteTranslation": "Gabriel, may God bless him and give him peace, came to him while he was playing with the boys. He took him, laid him on the ground and opened his chest over the heart. He took out the heart, took a clot out of it and said: \"This is Satan's share of you.\""
+        },
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "6",
+          "page": "215–216",
+          "quote": "وكذلك ما روي أنه شق بطنه وغسله، لأنه صلى الله عليه وآله وسلم، كان طاهرا مطهرا من كل سوء وعيب، وكيف يطهر القلب وما فيه من الاعتقاد بالماء",
+          "quoteTranslation": "The same goes for what is reported, that his belly was opened and washed; for he, may God bless him and his family and give them peace, was pure and purified from every evil and fault. How can the heart, and the belief that is in it, be cleaned with water?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Orphan.** His mother died when he was six, and his grandfather 'Abd al-Muttalib two years later. From then on his uncle **Abu Talib** raised him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "168",
+          "url": "https://shamela.ws/book/23833/191",
+          "quote": "فلما بلغ رسول الله صلى الله عليه وسلم ست سنين، توفيت أمه آمنة بنت وهب",
+          "quoteTranslation": "When the Messenger of God, may God bless him and give him peace, reached the age of six, his mother Amina bint Wahb died."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "169",
+          "url": "https://shamela.ws/book/23833/192",
+          "quote": "فلما بلغ رسول الله صلى الله عليه وسلم ثماني سنين هلك عبد المطلب بن هاشم",
+          "quoteTranslation": "When the Messenger of God, may God bless him and give him peace, reached the age of eight, 'Abd al-Muttalib ibn Hashim died."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "179",
+          "url": "https://shamela.ws/book/23833/202",
+          "quote": "وكان أبو طالب هو الذي يلي أمر رسول الله صلى الله عليه وسلم بعد جده، فكان إليه ومعه",
+          "quoteTranslation": "Abu Talib was the one who took charge of the Messenger of God, may God bless him and give him peace, after his grandfather. He was in his care and with him."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 93,
+      "ayah": "6-8",
+      "comment": "The Quran itself speaks of these years: an orphan who was sheltered, a poor man who was made rich."
+    },
+    {
+      "type": "text",
+      "markdown": "**Khadija** was a merchant who hired men to trade with her money. She sent Muhammad to Syria with her goods, and when he came back, it was she who proposed. Ibn Ishaq adds \"so they say\" to her words:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "187–188",
+          "url": "https://shamela.ws/book/23833/210",
+          "quote": "وكانت خديجة بنت خويلد امرأة تاجرة ذات شرف ومال. تستأجر الرجال في مالها وتضاربهم إياه، بشيء تجعله لهم",
+          "quoteTranslation": "Khadija bint Khuwaylid was a woman who traded, with standing and wealth. She would hire men to work with her money and give them a share of the profit."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "189",
+          "url": "https://shamela.ws/book/23833/212",
+          "quote": "إني قد رغبت فيك لقرابتك، وسطتك في قومك وأمانتك وحسن خلقك، وصدق حديثك، ثم عرضت عليه نفسها",
+          "quoteTranslation": "\"I have come to want you because of your kinship, your rank among your people, your trustworthiness, your good character and your truthful speech.\" Then she offered herself to him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How old was she?** Many books say simply: he was 25 and she was 40. Ibn Sa'd (d. 230 AH), an early collector of biographies, gives two figures for her on the same page. The report naming 28 is traced to Ibn 'Abbas, Muhammad's cousin, and comes through Ibn al-Kalbi, a writer who returns below; al-Waqidi, Ibn Sa'd's teacher, held to 40.\n\nAs long as she lived he took no other wife. She was the mother of all his children but one, a son named Ibrahim. Their sons died before Islam. Four daughters lived to become Muslims: Zaynab, Ruqayya, Umm Kulthum and Fatima.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "8",
+          "page": "13",
+          "url": "https://shamela.ws/book/1686/2680",
+          "quote": "كانت خديجة يوم تزوجها رسول الله -صلى الله عليه وسلم- ابنة ثمان وعشرين سنة",
+          "quoteTranslation": "[Ibn 'Abbas:] On the day the Messenger of God, may God bless him and give him peace, married her, Khadija was twenty-eight years old."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "8",
+          "page": "13",
+          "url": "https://shamela.ws/book/1686/2680",
+          "quote": "ونحن نقول ومن عندنا من أهل العلم أن خديجة ولدت قبل الفيل بخمس عشرة سنة. وإنها كانت يوم تزوجها رسول الله -صلى الله عليه وسلم- بنت أربعين سنة",
+          "quoteTranslation": "[Al-Waqidi:] We, and the people of knowledge among us, say that Khadija was born fifteen years before the Elephant, and that on the day the Messenger of God, may God bless him and give him peace, married her she was forty years old."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "190",
+          "url": "https://shamela.ws/book/23833/213",
+          "quote": "وكانت أول امرأة تزوجها رسول الله صلى الله عليه وسلم، ولم يتزوج عليها غيرها حتى ماتت",
+          "quoteTranslation": "She was the first woman the Messenger of God, may God bless him and give him peace, married, and he married no other beside her until she died."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "190",
+          "url": "https://shamela.ws/book/23833/213",
+          "quote": "فولدت لرسول الله صلى الله عليه وسلم ولده كلهم إلا إبراهيم القاسم، وبه كان يكنى صلى الله عليه وسلم، والطاهر، والطيب، وزينب، ورقية، وأم كلثوم، وفاطمة",
+          "quoteTranslation": "She bore the Messenger of God, may God bless him and give him peace, all his children except Ibrahim: al-Qasim (from whom he took his by-name), al-Tahir, al-Tayyib, Zaynab, Ruqayya, Umm Kulthum and Fatima."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "190–191",
+          "url": "https://shamela.ws/book/23833/213",
+          "quote": "فأما القاسم، والطيب، والطاهر فهلكوا في الجاهلية، وأما بناته فكلهن أدركن الإسلام، فأسلمن وهاجرن معه",
+          "quoteTranslation": "As for al-Qasim, al-Tayyib and al-Tahir, they died in the jahiliyya. As for his daughters, they all lived to see Islam, became Muslims and emigrated with him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Black Stone.** When he was thirty-five, Quraysh rebuilt the Ka'ba. The clans nearly fought over who would lift the Black Stone into its corner. They agreed to let the next man who came in decide, and it was Muhammad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "197",
+          "url": "https://shamela.ws/book/23833/220",
+          "quote": "فلما رأوه قالوا: هذا الأمين، رضينا، هذا محمد، فلما انتهى إليهم وأخبروه الخبر، قال صلى الله عليه وسلم: هلم إلي ثوبا، فأتي به، فأخذ الركن فوضعه فيه بيده، ثم قال: لتأخذ كل قبيلة بناحية من الثوب، ثم ارفعوه جميعا، ففعلوا: حتى إذا بلغوا به موضعه، وضعه هو بيده، ثم بنى عليه",
+          "quoteTranslation": "When they saw him they said: \"This is the Trustworthy One (al-Amin). We are content. This is Muhammad.\" When he reached them and they told him the matter, he said, may God bless him and give him peace: \"Bring me a cloth.\" It was brought. He took the corner stone and placed it in it with his own hand. Then he said: \"Let each clan take one side of the cloth, and then lift it all together.\" They did so, and when they had brought it to its place, he set it there with his own hand. Then building went on above it."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْأَمِين",
+        "transliteration": "al-Amīn",
+        "translation": "the Trustworthy; what Quraysh called Muhammad before the revelation"
+      },
+      "terms": [
+        "al-amin"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Did he take part in the old religion?** Two early reports suggest that he once did. Ibn al-Kalbi, the author of the *Book of Idols*, tells one about al-'Uzza, a goddess of Quraysh. Al-Bukhari has the other: Muhammad met Zayd ibn 'Amr, the man from the last lesson who had given up idols, and offered him food:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kitab-al-asnam",
+          "page": "19",
+          "url": "https://shamela.ws/book/6513/15",
+          "quote": "وقد بلغنا أن رسول الله صلى الله عليه وسلم ذكرها يوما فقال لقد أهديت للعزى شاة عفراء وأنا على دين قومي",
+          "quoteTranslation": "It has reached us that the Messenger of God, may God bless him and give him peace, mentioned her one day and said: \"I once offered al-'Uzza a dust-coloured sheep, while I followed the religion of my people.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5499",
+          "url": "https://shamela.ws/book/1681/8228",
+          "quote": "فقدم إليه رسول الله صلى الله عليه وسلم سفرة فيها لحم فأبى أن يأكل منها، ثم قال: إني لا آكل مما تذبحون على أنصابكم، ولا آكل إلا مما ذكر اسم الله عليه",
+          "quoteTranslation": "The Messenger of God, may God bless him and give him peace, offered him a meal with meat in it, and he refused to eat of it. Then he [Zayd] said: \"I do not eat of what you slaughter on your stone altars, and I eat only of that over which God's name has been mentioned.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In another version in the same collection (3826), the meal is set before Muhammad instead, and the wording leaves open who refuses it.\n\n**The reports on the other side.** Others say that he kept away from the idols from his boyhood on. In a story about his boyhood he tells a monk what he thinks of the two goddesses. And Umm Ayman, who belonged to his household, recalls a yearly festival at an idol, which he refused to attend although his uncle and aunts were angry with him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "182",
+          "url": "https://shamela.ws/book/23833/205",
+          "quote": "لا تسألني باللات والعزى، فو الله ما أبغضت شيئا قط بغضهما",
+          "quoteTranslation": "\"Do not ask me by al-Lat and al-'Uzza, for by God I have never hated anything as I hate them.\""
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "1",
+          "page": "125",
+          "url": "https://shamela.ws/book/1686/123",
+          "quote": "وكان أبو طالب يحضره مع قومه. وكان يكلم رسول الله -صلى الله عليه وسلم- أن يحضر ذلك العيد مع قومه فيأبى رسول الله -صلى الله عليه وسلم- ذلك",
+          "quoteTranslation": "Abu Talib used to attend it with his people. He would speak to the Messenger of God, may God bless him and give him peace, asking him to attend that festival with his people, and the Messenger of God, may God bless him and give him peace, would refuse."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How firm are these reports?** Ibn al-Kalbi names nobody he heard his story from; he only says \"it has reached us\". Ibn Hisham's story of the monk is told with \"so they claim\". Umm Ayman's report comes through al-Waqidi. The report about the meal has a full chain and stands in al-Bukhari's collection. Al-Dhahabi (d. 748 AH), a Sunni critic of hadith narrators, records these verdicts on two of the writers just named, Ibn al-Kalbi and al-Waqidi:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "4",
+          "page": "304–305",
+          "url": "https://shamela.ws/book/1692/2334",
+          "quote": "إنما كان صاحب سمر ونسب، ما ظننت أن أحدا يحدث عنه ... وهشام لا يوثق به",
+          "quoteTranslation": "[Ahmad ibn Hanbal on Ibn al-Kalbi:] \"He was only a man of evening tales and genealogy. I did not think anyone would narrate from him.\" ... [Al-Dhahabi:] Hisham [ibn al-Kalbi] is not to be relied on."
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "666",
+          "url": "https://shamela.ws/book/1692/2017",
+          "quote": "واستقر الاجماع على وهن الواقدي",
+          "quoteTranslation": "The consensus has settled on the weakness of al-Waqidi."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What do the books say about his parents, who died before Islam?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Sahih Muslim and al-Nawawi's commentary"
+            }
+          ],
+          "position": "His father is in the Fire, and he was not allowed to ask forgiveness for his mother. Al-Nawawi explains why people who worshipped idols before Islam can be punished: the call of Abraham had already reached them.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sahih-muslim",
+              "number": "203",
+              "url": "https://shamela.ws/book/1727/447",
+              "quote": "أن رجلا قال: يا رسول الله! أين أبي؟ قال في النار فلما قفى دعاه فقال إن أبي وأباك في النار",
+              "quoteTranslation": "A man said: \"Messenger of God, where is my father?\" He said: \"In the Fire.\" When the man turned away, he called him back and said: \"My father and your father are in the Fire.\""
+            },
+            {
+              "kind": "hadith",
+              "collection": "sahih-muslim",
+              "number": "976",
+              "url": "https://shamela.ws/book/1727/2190",
+              "quote": "استأذنت ربي أن أستغفر لأمي فلم يأذن لي. واستأذنته أن أزور قبرها فأذن لي",
+              "quoteTranslation": "\"I asked my Lord for permission to ask forgiveness for my mother, and He did not give me permission. I asked Him for permission to visit her grave, and He gave me permission.\""
+            },
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim",
+              "volume": "3",
+              "page": "79",
+              "url": "https://shamela.ws/book/1711/559",
+              "quote": "وفيه أن من مات في الفترة على ما كانت عليه العرب من عبادة الأوثان فهو من أهل النار وليس هذا مؤاخذة قبل بلوغ الدعوة فإن هؤلاء كانت قد بلغتهم دعوة إبراهيم وغيره من الأنبياء",
+              "quoteTranslation": "It also shows that whoever died in the interval [between prophets], following the Arabs' practice of worshipping idols, is one of the people of the Fire. This is not blame before the call has arrived, for the call of Abraham and other prophets had reached these people."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Suyuti and the scholars he follows"
+            }
+          ],
+          "position": "Both parents are saved. They died before any messenger came to them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hawi-lil-fatawi",
+              "volume": "2",
+              "page": "244",
+              "url": "https://shamela.ws/book/21723/715",
+              "quote": "الحكم في أبوي النبي صلى الله عليه وسلم أنهما ناجيان وليسا في النار، صرح بذلك جمع من العلماء، ولهم في تقرير ذلك مسالك: المسلك الأول: أنهما ماتا قبل البعثة، ولا تعذيب قبلها؛ لقوله تعالى: {وما كنا معذبين حتى نبعث رسولا} [الإسراء: 15] وقد أطبقت أئمتنا الأشاعرة من أهل الكلام والأصول والشافعية من الفقهاء على أن من مات ولم تبلغه الدعوة يموت ناجيا",
+              "quoteTranslation": "The ruling on the Prophet's parents, may God bless him and give him peace, is that they are saved and not in the Fire. A group of scholars has stated this clearly, and they have several ways of establishing it. The first way: they died before he was sent, and there is no punishment before that, because of the Most High's words: \"We never punish until We have sent a messenger\" (17:15). Our Ash'ari imams among the people of theology and legal theory, and the Shafi'is among the jurists, have agreed that whoever dies without the call having reached him dies saved."
+            }
+          ],
+          "reasoning": "On the hadith in Muslim, al-Suyuti argues that the narrator put it in his own words, and that another version does not name the Prophet's father."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shaykh al-Mufid"
+            }
+          ],
+          "position": "His forefathers, all the way back to Adam, believed in one God, and so did his mother.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "45–46",
+              "quote": "واتفقت الإمامية على أن آباء رسول الله (ص) من لدن آدم إلى عبد الله بن عبد المطلب مؤمنون بالله - عز وجل - موحدون له ... وأن آمنة بنت وهب كانت على التوحيد، وأنها تحشر في جملة المؤمنين",
+              "quoteTranslation": "The Imamis [Twelvers] agree that the forefathers of the Messenger of God, from Adam to 'Abd Allah ibn 'Abd al-Muttalib, believed in God, the Mighty and Majestic, and held Him to be one ... and that Amina bint Wahb held to the oneness of God and will be gathered among the believers."
+            }
+          ],
+          "reasoning": "He cites 26:219 (\"your movements among those who bow down\") and a saying that Muhammad was carried from pure men to pure women until he was born."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The cave.** When he was about forty he took to spending nights alone in a cave on Mount Hira', near Mecca. There, says his later wife 'A'isha in al-Bukhari's collection, revelation came to him:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3",
+          "url": "https://shamela.ws/book/1681/12",
+          "quote": "وكان يخلو بغار حراء، فيتحنث فيه وهو التعبد الليالي ذوات العدد ... فجاءه الملك فقال: اقرأ، قال: ما أنا بقارئ. قال: فأخذني فغطني حتى بلغ مني الجهد، ثم أرسلني",
+          "quoteTranslation": "He used to be alone in the cave of Hira' and practise tahannuth there, which is worship, for a number of nights ... The angel came to him and said: \"Read!\" He said: \"I do not read.\" He said: \"He took me and pressed me until I could bear no more, then let me go.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وَحْي",
+        "transliteration": "waḥy",
+        "translation": "revelation, what God sends down to a prophet"
+      },
+      "terms": [
+        "wahy"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "This happened three times. *Iqra'* means both \"read\" and \"recite\". After the third time the angel spoke the words that open surah 96:"
+    },
+    {
+      "type": "quran",
+      "surah": 96,
+      "ayah": "1-5",
+      "comment": "In al-Bukhari's report 3 the angel's words stop at verse 3; in his report 6982 they run to verse 5."
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "In the account in Ibn Ishaq's book the angel comes while Muhammad is asleep, and he reads because he is afraid.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "236",
+          "url": "https://shamela.ws/book/23833/259",
+          "quote": "فجاءني جبريل، وأنا نائم، بنمط من ديباج فيه كتاب",
+          "quoteTranslation": "Gabriel came to me, while I was asleep, with a cloth of brocade that had writing on it."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "237",
+          "url": "https://shamela.ws/book/23833/260",
+          "quote": "ما أقول ذلك إلا افتداء منه أن يعود لي بمثل ما صنع بي",
+          "quoteTranslation": "I said that only to free myself from him, so that he would not do to me again what he had done."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Fear, and Khadija's answer.** The first person to hear of it was Khadija. He came home shaking:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3",
+          "url": "https://shamela.ws/book/1681/12",
+          "quote": "فقال: زملوني زملوني فزملوه حتى ذهب عنه الروع، فقال لخديجة وأخبرها الخبر: لقد خشيت على نفسي ... كلا والله ما يخزيك الله أبدا، إنك لتصل الرحم، وتحمل الكل، وتكسب المعدوم، وتقري الضيف، وتعين على نوائب الحق",
+          "quoteTranslation": "He said: \"Wrap me up, wrap me up!\" They wrapped him until the fright left him. He told Khadija what had happened and said: \"I was afraid for myself.\" ... [Khadija said:] \"Never, by God! God will never disgrace you. You keep the ties of kinship, you carry the weak, you give to the poor, you are generous to the guest and you help when misfortune strikes.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "She took him to her cousin Waraqa, the old Christian of the last lesson. He recognised the angel and warned Muhammad what lay ahead:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3",
+          "url": "https://shamela.ws/book/1681/12",
+          "quote": "هذا الناموس الذي نزل الله على موسى ... أومخرجي هم؟! قال: نعم. لم يأت رجل قط بمثل ما جئت به إلا عودي",
+          "quoteTranslation": "[Waraqa said:] \"This is the Namus [the angel who brings revelation] whom God sent down to Moses.\" ... [Muhammad said:] \"Will they drive me out?\" He said: \"Yes. No man has ever brought the like of what you have brought without being met with enmity.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The pause.** Waraqa died soon afterwards, and the revelation stopped. How long it stopped is not agreed. Al-Bukhari's collection includes a report of how hard this was for him:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6982",
+          "url": "https://shamela.ws/book/1681/10424",
+          "quote": "وفتر الوحي فترة حتى حزن النبي صلى الله عليه وسلم، فيما بلغنا، حزنا غدا منه مرارا كي يتردى من رؤوس شواهق الجبال، فكلما أوفى بذروة جبل لكي يلقي منه نفسه تبدى له جبريل، فقال: يا محمد، إنك رسول الله حقا",
+          "quoteTranslation": "The revelation paused for a time, until the Prophet, may God bless him and give him peace, grieved, as has reached us, with such grief that several times he went out in the morning to throw himself from the tops of high mountains. Whenever he reached the top of a mountain to throw himself from it, Gabriel appeared to him and said: \"Muhammad, you are truly the Messenger of God.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Is that part reliable?** Hadith scholars ask who told whom: a report's *chain* is its list of narrators. The rest of the report runs from 'A'isha to al-Zuhri (d. 124 AH). Ibn Hajar (d. 852 AH), who wrote a long commentary on al-Bukhari, says that this part does not. The words \"as has reached us\" are al-Zuhri's own, and he does not say who told him. Ibn Hajar also knows a similar report from Ibn 'Abbas in Ibn Sa'd's book:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "12",
+          "page": "359",
+          "url": "https://shamela.ws/book/1673/7346",
+          "quote": "ثم إن القائل فيما بلغنا هو الزهري، ومعنى الكلام أن في جملة ما وصل إلينا من خبر رسول الله صلى الله عليه وسلم في هذه القصة هو من بلاغات الزهري وليس موصولا",
+          "quoteTranslation": "Then, the one who says \"as has reached us\" is al-Zuhri. The meaning is that this is part of what has come down to us about the Messenger of God, may God bless him and give him peace, in this story. It is one of the things al-Zuhri says \"reached\" him, and its chain is not connected."
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "12",
+          "page": "360",
+          "url": "https://shamela.ws/book/1673/7347",
+          "quote": "حتى كاد يغدو إلى ثبير مرة وإلى حراء أخرى يريد أن يلقي نفسه",
+          "quoteTranslation": "[From Ibn 'Abbas, by way of Ibn Sa'd:] ... until he was close to going out to Thabir one time and to Hira' another, meaning to throw himself down."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tabari (d. 310 AH), who quotes Ibn Ishaq through another student, has something similar, but at the moment of the first revelation. Muhammad fears that he has become a poet or a madman, people whom he hated. This passage is missing from Ibn Hisham's edition of the same story:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "2",
+          "page": "301",
+          "url": "https://shamela.ws/book/9783/926",
+          "quote": "إن الأبعد- يعني نفسه- لشاعر أو مجنون، لا تحدث بها عني قريش أبدا! لأعمدن إلى حالق من الجبل فلأطرحن نفسي منه فلأقتلنها فلأستريحن",
+          "quoteTranslation": "\"This wretch (he meant himself) is a poet or a madman! Quraysh shall never say this of me. I will go to a high cliff on the mountain and throw myself from it and kill myself, and so find rest.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The pause ended. Jabir, another Companion, reports in al-Bukhari's collection (4) that the angel appeared again between heaven and earth, and these verses came:"
+    },
+    {
+      "type": "quran",
+      "surah": 74,
+      "ayah": "1-5"
+    },
+    {
+      "type": "text",
+      "markdown": "**The first believers.** Ibn Ishaq names Khadija as the first to believe, and al-Waqidi reports agreement on it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "240",
+          "url": "https://shamela.ws/book/23833/263",
+          "quote": "وكانت أول من آمن بالله وبرسوله، وصدق بما جاء منه",
+          "quoteTranslation": "She was the first to believe in God and in His messenger, and to accept as true what came from Him."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "2",
+          "page": "317",
+          "url": "https://shamela.ws/book/9783/942",
+          "quote": "اجتمع أصحابنا على أن أول اهل القبله استجاب لرسول الله ص خديجة بنت خويلد، ثم اختلف عندنا في ثلاثة نفر: في أبي بكر وعلي، وزيد بن حارثة، أيهم أسلم أول",
+          "quoteTranslation": "[Al-Waqidi:] Our colleagues agree that the first of the people of the qibla [the Muslims] to answer the Messenger of God was Khadija bint Khuwaylid. Then we have a disagreement about three people, Abu Bakr, 'Ali and Zayd ibn Haritha: which of them became a Muslim first."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Who was the first after Khadija?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shaykh al-Mufid"
+            },
+            {
+              "tradition": "sunni",
+              "label": "Ibn Ishaq"
+            }
+          ],
+          "position": "'Ali, Abu Talib's son, a boy whom Muhammad was raising in his own house. Ibn Ishaq says he was ten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "6",
+              "quote": "وكان أول من آمن بالله عز وجل وبرسوله صلى الله عليه وآله من أهل البيت والأصحاب، وأول ذكر دعاه رسول الله صلى الله عليه وآله إلى الاسلام فأجاب",
+              "quoteTranslation": "He was the first of the family and the Companions to believe in God, the Mighty and Majestic, and in His messenger, may God bless him and his family, and the first male whom the Messenger of God, may God bless him and his family, called to Islam and who answered."
+            },
+            {
+              "kind": "book",
+              "book": "sirat-ibn-hisham",
+              "volume": "1",
+              "page": "245",
+              "url": "https://shamela.ws/book/23833/268",
+              "quote": "ثم كان أول ذكر من الناس آمن برسول الله صلى الله عليه وسلم، وصلى معه وصدق بما جاءه من الله تعالى: علي بن أبي طالب بن عبد المطلب ابن هاشم، رضوان الله وسلامه عليه، وهو يومئذ ابن عشر سنين",
+              "quoteTranslation": "Then the first male to believe in the Messenger of God, may God bless him and give him peace, to pray with him and to accept as true what came to him from God Most High was 'Ali ibn Abi Talib ibn 'Abd al-Muttalib ibn Hashim, may God's favour and peace be upon him. On that day he was ten years old."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibrahim al-Nakha'i, an early scholar of Kufa"
+            }
+          ],
+          "position": "Abu Bakr, a merchant whose company his people enjoyed. When al-Nakha'i was told that it was 'Ali, he rejected it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tarikh-al-tabari",
+              "volume": "2",
+              "page": "310",
+              "url": "https://shamela.ws/book/9783/935",
+              "quote": "أول من أسلم مع رسول الله ص علي بن أبي طالب قال: فذكرته للنخعي، فأنكره، وقال: أبو بكر أول من أسلم",
+              "quoteTranslation": "[Zayd ibn Arqam, a Companion:] \"The first to become a Muslim with the Messenger of God was 'Ali ibn Abi Talib.\" [The narrator:] I mentioned this to al-Nakha'i. He rejected it and said: \"Abu Bakr was the first to become a Muslim.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Zuhri, as al-Waqidi reports"
+            }
+          ],
+          "position": "Zayd ibn Haritha, a former slave whom Muhammad had freed and adopted as a son.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tarikh-al-tabari",
+              "volume": "2",
+              "page": "316",
+              "url": "https://shamela.ws/book/9783/941",
+              "quote": "سألت الزهري: من أول من أسلم؟ قال: من النساء خديجة، ومن الرجال زيد بن حارثة",
+              "quoteTranslation": "I asked al-Zuhri: \"Who was the first to become a Muslim?\" He said: \"Of the women Khadija, and of the men Zayd ibn Haritha.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**From house to house.** Abu Bakr spoke to people he trusted, and Ibn Ishaq names five of the well-known early Muslims who came through him. For about three years Muhammad did not preach in public:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "262",
+          "url": "https://shamela.ws/book/23833/285",
+          "quote": "وكان بين ما أخفى رسول الله صلى الله عليه وسلم أمره واستتر به إلى أن أمره الله تعالى بإظهار دينه ثلاث سنين- فيما بلغني- من مبعثه",
+          "quoteTranslation": "Between the time when the Messenger of God, may God bless him and give him peace, hid his affair and kept it concealed and the time when God Most High commanded him to make his religion public, there were three years, as has reached me, from when he was sent."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Muhammad grew up as an orphan under his uncle Abu Talib's care, married Khadija, and was known as the Trustworthy. The reports of the first revelation describe fear and doubt as well as the message, and Khadija was the first to believe him. On several points, such as his life before the revelation or who came second, the early books differ. The next lesson begins when he starts to speak in public."
     }
   ],
+  "terms": [
+    "al-amin",
+    "wahy"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Given without a quote of their own: that Meccan babies were sent to desert nurses, Halima's good fortune, Muhammad's journey to Syria for Khadija, his age at the rebuilding of the Ka'ba and at the first revelation, that he freed and adopted Zayd, the length of the pause being disputed, the double meaning of iqra', and the way Abu Bakr spread the message, and al-Zuhri's death date.",
+      "The quotes from Majma' al-Bayan, Awa'il al-Maqalat and al-Irshad were checked in the OpenITI digital copies only, so they have no page links.",
+      "That the passage about the poet and the madman is missing from Ibn Hisham was checked in the Shamela text of Ibn Hisham, pages 236 to 238 of volume 1."
+    ]
   }
 }
