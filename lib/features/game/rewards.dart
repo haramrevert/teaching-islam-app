@@ -60,7 +60,7 @@ Reward _remembered(String id, String name, int n) => Reward(
 /// The geometric patterns of the emblem; drawn in emblem.dart.
 final patterns = [
   const Reward('star8', 'Eight-pointed star'),
-  const Reward('star6', 'Six-pointed star'),
+  const Reward('hexagon', 'Hexagon'),
   const Reward('octagon', 'Octagon'),
   _level('star10', 'Ten-pointed star', 3),
   _level('star12', 'Twelve-pointed star', 6),

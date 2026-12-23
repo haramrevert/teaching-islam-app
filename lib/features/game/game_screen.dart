@@ -80,37 +80,45 @@ class _ProfileRow extends StatelessWidget {
     final game = GameScope.maybeOf(context)!;
     final look = Look(game, ContentScope.of(context));
     final c = AppColors.of(context);
-    return InkWell(
-      borderRadius: BorderRadius.circular(12),
-      onTap: () => Navigator.of(context)
-          .push(MaterialPageRoute<void>(builder: (_) => const ProfileScreen())),
-      child: Row(
-        children: [
-          Emblem.own(context, game, size: 64),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  look.name ?? look.title.name,
-                  style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.w700,
-                    color: c.ink,
-                  ),
-                ),
-                Text(
-                  look.name == null
-                      ? 'Choose a name, title and emblem'
-                      : look.title.name,
-                  style: TextStyle(fontSize: 14, color: c.muted),
-                ),
-              ],
-            ),
+    return Semantics(
+      button: true,
+      container: true,
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const ProfileScreen()),
           ),
-          Icon(Icons.chevron_right, color: c.muted),
-        ],
+          child: Row(
+            children: [
+              Emblem.own(context, game, size: 64),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      look.name ?? look.title.name,
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.w700,
+                        color: c.ink,
+                      ),
+                    ),
+                    Text(
+                      look.name == null
+                          ? 'Choose a name, title and emblem'
+                          : look.title.name,
+                      style: TextStyle(fontSize: 14, color: c.muted),
+                    ),
+                  ],
+                ),
+              ),
+              Icon(Icons.chevron_right, color: c.muted),
+            ],
+          ),
+        ),
       ),
     );
   }

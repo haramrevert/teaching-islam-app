@@ -153,11 +153,13 @@ class _EmblemPainter extends CustomPainter {
       canvas.drawPath(star(n, skip, r * 0.62), cut);
     }
 
+    // Overlapping circles, the way such rosettes are drawn with a compass.
     void rosette(int n) {
-      canvas.drawPath(star(n, n ~/ 2 - 1, r), line);
-      final hub = r * inner(n, n ~/ 2 - 1);
-      canvas.drawPath(outline(n, hub * 1.9, hub), fill);
-      canvas.drawCircle(center, hub * 0.5, Paint()..color = ground);
+      for (var i = 0; i < n; i++) {
+        canvas.drawCircle(at(r * 0.5, i / n), r * 0.5, line);
+      }
+      final hub = outline(n, r * 0.42, r * 0.42 * inner(n, n ~/ 2 - 1) * 1.4);
+      canvas.drawPath(hub, fill);
     }
 
     switch (pattern) {
@@ -170,8 +172,19 @@ class _EmblemPainter extends CustomPainter {
             ..strokeWidth = line.strokeWidth
             ..color = ground,
         );
-      case 'star6':
-        solid(6, 2);
+      case 'hexagon':
+        canvas.drawPath(star(6, 1, r), fill);
+        final cut = Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = line.strokeWidth
+          ..color = ground;
+        for (final (radius, turn) in [
+          (0.866, 1 / 12),
+          (0.75, 0.0),
+          (0.5, 0.0),
+        ]) {
+          canvas.drawPath(star(6, 1, r * radius, turn: turn), cut);
+        }
       case 'star10':
         solid(10, 3);
       case 'star12':
