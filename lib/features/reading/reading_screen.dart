@@ -97,14 +97,22 @@ class ReadingScreen extends StatelessWidget {
             style: TextStyle(fontWeight: FontWeight.w700),
           ),
           const SizedBox(height: 8),
-          SegmentedButton<int>(
-            segments: const [
-              ButtonSegment(value: 0, label: Text('Normal')),
-              ButtonSegment(value: 1, label: Text('Wider')),
-              ButtonSegment(value: 2, label: Text('Widest')),
+          // Chips wrap to a new line instead of breaking a word on a small phone.
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final (level, label) in const [
+                (0, 'Normal'),
+                (1, 'Wider'),
+                (2, 'Widest'),
+              ])
+                ChoiceChip(
+                  label: Text(label),
+                  selected: prefs.spacing == level,
+                  onSelected: (_) => prefs.setSpacing(level),
+                ),
             ],
-            selected: {prefs.spacing},
-            onSelectionChanged: (s) => prefs.setSpacing(s.single),
           ),
           const SizedBox(height: 4),
           Text(
