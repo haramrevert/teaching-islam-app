@@ -6,14 +6,811 @@
   "order": 2,
   "stage": "specialist",
   "title": "Shortening and combining prayers on a journey",
-  "summary": "Part of “Prayer” in Fiqh.",
+  "summary": "Whether a traveller must shorten the prayer, how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining two prayers, in each school's own manual.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "A traveller's prayer differs from a resident's in two ways that the fiqh books discuss in a chapter of their own. The first is **qasr**, shortening: the noon, afternoon and night prayers, which have four rak'as, are prayed as two. The second is **jam'**, combining: two prayers are prayed one after the other in the time of one of them. The Sunni manuals quoted below limit shortening to these four-rak'a prayers; Ibn Abi Zayd names the sunset prayer as one that is not shortened. They differ on whether shortening is required or only allowed, how long a journey must be, whether a journey made for a sinful purpose counts, how long a stay ends the journey, and whether combining is allowed at all."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قَصْر",
+        "transliteration": "qaṣr",
+        "translation": "shortening (the four-rak'a prayers to two)"
+      },
+      "terms": [
+        "qasr",
+        "rakah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "جَمْع",
+        "transliteration": "jamʿ",
+        "translation": "combining (two prayers in the time of one)"
+      },
+      "terms": [
+        "jam"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "101",
+      "comment": "The verse that mentions shortening speaks of \"if you fear\". None of the manuals quoted below makes fear a condition: they set the conditions by distance, purpose and length of stay."
+    },
+    {
+      "type": "text",
+      "markdown": "Two terms from legal theory decide the first question. A **rukhsa** is a concession: a lighter ruling that one may take or leave. An **'azima** is the binding original ruling. The schools differ on which of the two shortening is."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رُخْصَة",
+        "transliteration": "rukhṣa",
+        "translation": "concession (a lighter ruling one may take)"
+      },
+      "terms": [
+        "rukhsa"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَزِيمَة",
+        "transliteration": "ʿazīma",
+        "translation": "binding ruling (not a matter of choice)"
+      },
+      "terms": [
+        "azima"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Must a traveller shorten, or is it a choice?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Required. A traveller's obligation is two rak'as. Al-Shafi'i calls shortening a concession; al-Hidaya answers that the second pair of rak'as is never made up and leaving it is no sin, which marks it as voluntary. A traveller who prays four but sits after the second rak'a still has a valid prayer, though he has done wrong.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "80",
+              "url": "https://shamela.ws/book/11820/106",
+              "quote": "وفرض المسافر في الرباعية ركعتان لا يزيد عليهما وقال الشافعي رحمه الله فرضه الأربع والقصر رخصة اعتبارا بالصوم ولنا أن الشفع الثاني لا يقضى ولا يأثم على تركه وهذا آية النافلة بخلاف الصوم لأنه يقضى وإن صلى أربعا وقعد في الثانية قدر التشهد أجزأته الأوليان عن الفرض والأخريان له نافلة ... ويصير مسيئا لتأخير السلام",
+              "quoteTranslation": "The obligation of a traveller in a four-rak'a prayer is two rak'as, and he does not add to them. Al-Shafi'i said: his obligation is four, and shortening is a concession (rukhsa), by analogy with fasting. Our argument is that the second pair is not made up later and one does not sin by leaving it, and that is the sign of a voluntary prayer, unlike fasting, which is made up. If he prays four and sits after the second for as long as the testimony takes, the first two count for the obligation and the last two are voluntary for him ... and he has done wrong by delaying the closing salutation."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Ibn Abi Zayd's wording is that \"it is on him\" (fa-'alayhi) to shorten; Khalil calls shortening sunna. The two Maliki manuals word it differently.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "45",
+              "url": "https://shamela.ws/book/11373/53",
+              "quote": "ومن سافر مسافة أربعة برد وهي ثمانية وأربعون ميلا فعليه أن يقصر الصلاة فيصليها ركعتين إلا المغرب فلا يقصرها ولا يقصر حتى يجاوز بيوت المصر",
+              "quoteTranslation": "Whoever travels a distance of four barids, which is forty-eight miles, must shorten the prayer and pray it as two rak'as, except the sunset prayer, which he does not shorten. He does not shorten until he has passed the houses of the town."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "43",
+              "url": "https://shamela.ws/book/11355/56",
+              "quote": "سن لمسافر غير عاص به ولاه أربعة برد ولو ببحر",
+              "quoteTranslation": "It is sunna for a traveller who is not sinning by the journey, nor travelling for amusement (lahin), [to shorten, if the journey is] four barids, even by sea."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "A choice. Only four-rak'a prayers are shortened, and only on a long, permissible journey. On the well-known view shortening is better than praying in full once the journey reaches three stages.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "44",
+              "url": "https://shamela.ws/book/12096/47",
+              "quote": "إنما تقصر رباعية مؤداة في السفر الطويل المباح لا فائتة الحضر",
+              "quoteTranslation": "Only a four-rak'a prayer performed in its time is shortened, on a long journey that is permissible; not a prayer missed at home."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "45",
+              "url": "https://shamela.ws/book/12096/48",
+              "quote": "وأقصر أفضل من الإتمام على المشهور إذا بلغ ثلاث مراحل",
+              "quoteTranslation": "Shortening [the edition prints wa-aqsar, a slip for wa-l-qasr] is better than praying in full, on the well-known view, when the journey reaches three stages."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "A choice. The traveller may pray in full, but shortening is better ('Umda); Zad al-Mustaqni' calls it sunna.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "30",
+              "url": "https://shamela.ws/book/11315/34",
+              "quote": "وللمسافر أن يتم والقصر أفضل ومن نوى الإقامة أكثر من إحدى وعشرين صلاة أتم",
+              "quoteTranslation": "The traveller may pray in full, but shortening is better. Whoever intends to stay for more than twenty-one prayers prays in full."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "58",
+              "url": "https://shamela.ws/book/11230/49",
+              "quote": "من سافر سفرا مباحا أربعة برد سن له قصر رباعية ركعتين إذا فارق عامر قريته أو خيام قومه",
+              "quoteTranslation": "Whoever makes a permissible journey of four barids, it is sunna for him to shorten a four-rak'a prayer to two rak'as once he has left the inhabited part of his village or his people's tents."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Binding ('azima). A traveller who deliberately prays in full repeats the prayer. The exceptions are a disputed case of a short journey and four places, Mecca, Medina, the mosque of Kufa and the shrine of al-Husayn, where he may choose and praying in full is better.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "268",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=267",
+              "quote": "وأما القصر : فإنه عزيمة ، إلا أن تكون المسافة أربعا ، ولم يرد الرجوع ليومه على قول ، أو في أحد المواطن الأربعة : مكة ، والمدينة ، والمسجد الجامع بالكوفة ، والحائر ، فإنه مخير ، والإتمام أفضل . وإذا تعين القصر ، فأتم عامدا ، أعاد على كل حال",
+              "quoteTranslation": "As for shortening, it is binding ('azima), except, on one view, when the distance is four [farsakhs] and he does not mean to return the same day, or in one of the four places, Mecca, Medina, the congregational mosque of Kufa and the shrine (ha'ir) [of al-Husayn at Karbala], where he may choose, and praying in full is better. When shortening is required and he prays in full deliberately, he repeats the prayer in every case."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri"
+            }
+          ],
+          "position": "Required. Two rak'as on a journey are an obligation, and whoever knowingly prays four has an invalid prayer.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "3",
+              "page": "185",
+              "url": "https://shamela.ws/book/767/989",
+              "quote": "وكون الصلوات المذكورة في السفر ركعتين فرض سواء كان سفر طاعة أو معصية، أو لا طاعة ولا معصية، أمنا كان أو خوفا فمن أتمها أربعا عامدا، فإن كان عالما بأن ذلك لا يجوز بطلت صلاته",
+              "quoteTranslation": "That these prayers are two rak'as on a journey is an obligation, whether the journey is one of obedience or of sin, or neither, in safety or in fear. Whoever deliberately prays them as four, knowing that it is not allowed, has an invalid prayer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How long must the journey be?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Three days and nights at the pace of camels or walking. Al-Hidaya measures by days, not by distance.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "80",
+              "url": "https://shamela.ws/book/11820/106",
+              "quote": "السفر الذي يتغير به الأحكام أن يقصد الإنسان مسيرة ثلاثة أيام ولياليها بسير الإبل ومشي الأقدام ... والسير المذكور هو الوسط وعن أبي حنيفة رحمه الله التقدير بالمراحل وهو قريب من الأول ولا معتبر بالفراسخ هو الصحيح",
+              "quoteTranslation": "The journey by which the rulings change is that a person sets out on a journey of three days and their nights, at the pace of camels and of walking. ... The pace meant is the middle one. Abu Hanifa is reported to have measured it in stages, which comes close to the first; measuring in farsakhs does not count, and that is the correct view."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Four barids, which Ibn Abi Zayd gives as forty-eight miles. Shortening begins once the traveller has passed the town's houses.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "45",
+              "url": "https://shamela.ws/book/11373/53",
+              "quote": "ومن سافر مسافة أربعة برد وهي ثمانية وأربعون ميلا فعليه أن يقصر الصلاة فيصليها ركعتين إلا المغرب فلا يقصرها ولا يقصر حتى يجاوز بيوت المصر",
+              "quoteTranslation": "Whoever travels a distance of four barids, which is forty-eight miles, must shorten the prayer and pray it as two rak'as, except the sunset prayer, which he does not shorten. He does not shorten until he has passed the houses of the town."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Forty-eight Hashimi miles, which al-Nawawi equates with two stages at the pace of laden animals.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "44",
+              "url": "https://shamela.ws/book/12096/47",
+              "quote": "طويل السفر ثمانية وأربعون ميلاها شمية. قلت: وهي مرحلتان بسير الأثقال",
+              "quoteTranslation": "A long journey is forty-eight miles; the miles are Hashimi miles [the edition runs the words together]. I [al-Nawawi] say: that is two stages at the pace of laden animals."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Sixteen farsakhs, two days at a steady pace ('Umda); four barids (Zad al-Mustaqni'). Both are the same distance as the Maliki and Shafi'i forty-eight miles.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "30",
+              "url": "https://shamela.ws/book/11315/34",
+              "quote": "وإذا كانت مسافة سفره ستة عشر فرسخا وهي مسيرة يومين قاصدين وكان مباحا فله قصر الرباعية خاصة",
+              "quoteTranslation": "If the distance of his journey is sixteen farsakhs, which is two days' travel at a steady pace, and the journey is permissible, he may shorten the four-rak'a prayers only."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "58",
+              "url": "https://shamela.ws/book/11230/49",
+              "quote": "من سافر سفرا مباحا أربعة برد سن له قصر رباعية ركعتين إذا فارق عامر قريته أو خيام قومه",
+              "quoteTranslation": "Whoever makes a permissible journey of four barids, it is sunna for him to shorten a four-rak'a prayer to two rak'as once he has left the inhabited part of his village or his people's tents."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "One day's journey: two barids, twenty-four miles, which is half the forty-eight miles of the Maliki and Shafi'i manuals.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "262",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=261",
+              "quote": "الأول : اعتبار المسافة وهي مسير يوم ، بريدان ، أربعة وعشرون ميلا",
+              "quoteTranslation": "The first [condition]: the distance, which is one day's journey: two barids, twenty-four miles."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri"
+            }
+          ],
+          "position": "One mile. Ibn Hazm makes shortening obligatory once a person has gone a mile from the houses of his town.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "3",
+              "page": "192",
+              "url": "https://shamela.ws/book/767/996",
+              "quote": "ومن خرج عن بيوت مدينته، أو قريته، أو موضع سكناه فمشى ميلا فصاعدا: صلى ركعتين ولا بد إذا بلغ الميل، فإن مشى أقل من ميل: صلى أربعا",
+              "quoteTranslation": "Whoever leaves the houses of his town, his village or the place where he lives and goes a mile or more prays two rak'as, without fail, once he reaches the mile. If he goes less than a mile, he prays four."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does a journey made for a sinful purpose count?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. The sinner and the obedient are equal in the concession; al-Hidaya names al-Shafi'i as holding the opposite.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "81",
+              "url": "https://shamela.ws/book/11820/107",
+              "quote": "والعاصي والمطيع في سفرهما في الرخصة سواء وقال الشافعي رحمه الله سفر المعصية لا يفيد الرخصة",
+              "quoteTranslation": "The sinner and the obedient are equal in the concession on their journeys. Al-Shafi'i said: a journey of sin does not give the concession."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. Khalil's rule is for a traveller \"who is not sinning by the journey\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "43",
+              "url": "https://shamela.ws/book/11355/56",
+              "quote": "سن لمسافر غير عاص به ولاه أربعة برد ولو ببحر",
+              "quoteTranslation": "It is sunna for a traveller who is not sinning by the journey, nor travelling for amusement (lahin), [to shorten, if the journey is] four barids, even by sea."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. Someone who sins by the journey, such as a runaway slave, does not take the concessions.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "45",
+              "url": "https://shamela.ws/book/12096/48",
+              "quote": "ولا يترخص العاصي بسفره كآبق وناشزة",
+              "quoteTranslation": "Someone who sins by his journey, such as a runaway slave or a wife who has rebelled against her husband (nashiza), does not take the concessions."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. Both manuals require the journey to be permissible.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "30",
+              "url": "https://shamela.ws/book/11315/34",
+              "quote": "وإذا كانت مسافة سفره ستة عشر فرسخا وهي مسيرة يومين قاصدين وكان مباحا فله قصر الرباعية خاصة",
+              "quoteTranslation": "If the distance of his journey is sixteen farsakhs, which is two days' travel at a steady pace, and the journey is permissible, he may shorten the four-rak'a prayers only."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "58",
+              "url": "https://shamela.ws/book/11230/49",
+              "quote": "من سافر سفرا مباحا أربعة برد سن له قصر رباعية ركعتين إذا فارق عامر قريته أو خيام قومه",
+              "quoteTranslation": "Whoever makes a permissible journey of four barids, it is sunna for him to shorten a four-rak'a prayer to two rak'as once he has left the inhabited part of his village or his people's tents."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No. A journey that is a sin, such as following an unjust ruler or hunting for amusement, does not allow shortening.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "265",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=264",
+              "quote": "أو مباحا كالأسفار للمتاجر . ولو كان معصية لم يقصر ، كاتباع الجائر ، وصيد اللهو",
+              "quoteTranslation": "[The journey must be lawful: obligatory, recommended,] or permitted, such as journeys for trade. If it is a sin, he does not shorten, such as following an unjust ruler, or hunting for amusement."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri"
+            }
+          ],
+          "position": "Yes. The obligation holds whether the journey is one of obedience or of sin.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "3",
+              "page": "185",
+              "url": "https://shamela.ws/book/767/989",
+              "quote": "وكون الصلوات المذكورة في السفر ركعتين فرض سواء كان سفر طاعة أو معصية، أو لا طاعة ولا معصية، أمنا كان أو خوفا فمن أتمها أربعا عامدا، فإن كان عالما بأن ذلك لا يجوز بطلت صلاته",
+              "quoteTranslation": "That these prayers are two rak'as on a journey is an obligation, whether the journey is one of obedience or of sin, or neither, in safety or in fear. Whoever deliberately prays them as four, knowing that it is not allowed, has an invalid prayer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How long a stay ends the journey?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "An intention to stay fifteen days or more in a town or village.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "80",
+              "url": "https://shamela.ws/book/11820/106",
+              "quote": "ولا يزال على حكم السفر حتى ينوي الإقامة في بلدة أو قرية خمسة عشر يوما أو أكثر وإن نوى أقل من ذلك قصر",
+              "quoteTranslation": "He remains under the ruling of travel until he intends to stay in a town or a village fifteen days or more; if he intends less than that, he shortens."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "An intention to stay four days, or long enough to pray twenty prayers.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "45",
+              "url": "https://shamela.ws/book/11373/53",
+              "quote": "وإن نوى المسافر إقامة أربعة أيام بموضع أو ما يصلي فيه عشرين صلاة أتم الصلاة حتى يظعن من مكانه ذلك",
+              "quoteTranslation": "If the traveller intends to stay four days in a place, or as long as it takes to pray twenty prayers there, he prays in full until he leaves that place."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "An intention to stay four days, not counting the days of arrival and departure.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "44",
+              "url": "https://shamela.ws/book/12096/47",
+              "quote": "ولو نوى إقامة أربعة أيام بموضع انقطع سفره بوصوله ولا يحسب منها يوما دخوله وخروجه على الصحيح",
+              "quoteTranslation": "If he intends to stay four days in a place, his journey ends when he arrives; on the correct view, the days of his arrival and departure are not counted among them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "An intention to stay for more than twenty-one prayers ('Umda), or more than four days (Zad al-Mustaqni').",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "30",
+              "url": "https://shamela.ws/book/11315/34",
+              "quote": "وللمسافر أن يتم والقصر أفضل ومن نوى الإقامة أكثر من إحدى وعشرين صلاة أتم",
+              "quoteTranslation": "The traveller may pray in full, but shortening is better. Whoever intends to stay for more than twenty-one prayers prays in full."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "58",
+              "url": "https://shamela.ws/book/11230/49",
+              "quote": "أو نوى إقامة أكثر من أربعة أيام",
+              "quoteTranslation": "[Among those who must pray in full is one who] intends to stay more than four days."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "An intention to stay ten days.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "267",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=266",
+              "quote": "وإذا نوى الإقامة في غير بلده عشرة أيام أتم ، ودونها يقصر",
+              "quoteTranslation": "If he intends to stay ten days somewhere other than his home town, he prays in full; for less, he shortens."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri"
+            }
+          ],
+          "position": "A stay of more than twenty days with their nights.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "3",
+              "page": "216",
+              "url": "https://shamela.ws/book/767/1020",
+              "quote": "فأقام في مكان واحد عشرين يوما بلياليها: قصر، وإن أقام أكثر: أتم",
+              "quoteTranslation": "[If someone travels and] stays in one place twenty days with their nights, he shortens; if he stays longer, he prays in full."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May a traveller combine two prayers?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, except the pilgrim at 'Arafa and Muzdalifa. Al-Sarakhsi reads the reports of combining as combining \"in act\": praying the first prayer at the end of its time and the second at the start of its own.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mabsut",
+              "volume": "1",
+              "page": "149",
+              "url": "https://shamela.ws/book/5423/148",
+              "quote": "ولا يجمع بين صلاتين في وقت إحداهما في حضر ولا في سفر ما خلا عرفة ومزدلفة فإن الحاج يجمع بين الظهر والعصر بعرفات فيؤديهما في وقت الظهر وبين المغرب والعشاء بمزدلفة فيؤديها في وقت العشاء",
+              "quoteTranslation": "[The base text:] \"Two prayers are not combined in the time of one of them, at home or on a journey.\" [Al-Sarakhsi:] Except at 'Arafa and Muzdalifa: the pilgrim combines the noon and afternoon prayers at 'Arafat, praying both in the time of the noon prayer, and the sunset and night prayers at Muzdalifa, praying them in the time of the night prayer."
+            },
+            {
+              "kind": "book",
+              "book": "al-mabsut",
+              "volume": "1",
+              "page": "149",
+              "url": "https://shamela.ws/book/5423/148",
+              "quote": "وتأويل الأخبار أن الجمع بينهما كان فعلا لا وقتا وبه نقول، وبيان الجمع فعلا أن المسافر يؤخر الظهر إلى آخر الوقت ثم ينزل فيصلي الظهر ثم يمكث ساعة حتى يدخل وقت العصر فيصليها في أول الوقت",
+              "quoteTranslation": "The reports [that Mohammed combined] are to be read as combining in act, not in time, and that is what we hold. Combining in act means that the traveller delays the noon prayer to the end of its time, dismounts and prays it, then waits a while until the time of the afternoon prayer begins and prays it at the start of its time."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, when the traveller is pressed on his journey (Ibn Abi Zayd). Khalil allows combining the noon and afternoon prayers on a land journey even when it is short and he is not pressed, and notes that the Mudawwana makes being pressed a condition.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "40-41",
+              "url": "https://shamela.ws/book/11373/46",
+              "quote": "وإذا جد السير بالمسافر فله أن يجمع بين الصلاتين في آخر وقت الظهر وأول وقت العصر وكذلك المغرب والعشاء وإذا ارتحل في أول وقت الصلاة الأولى جمع حينئذ",
+              "quoteTranslation": "When the traveller is pressed on his journey, he may combine the two prayers at the end of the noon prayer's time and the start of the afternoon prayer's time, and likewise the sunset and night prayers. If he sets off at the start of the first prayer's time, he combines then."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "44",
+              "url": "https://shamela.ws/book/11355/57",
+              "quote": "ورخص له جمع الظهرين ببر وإن قصر ولم يجد بلا كره وفيها شرط الجد لإدراك أمر",
+              "quoteTranslation": "He is granted the concession of combining the noon and afternoon prayers when travelling by land, even if [the journey] is short and he is not pressed, without dislike. In it [al-Mudawwana], being pressed to reach some matter is made a condition."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, the noon with the afternoon prayer and the sunset with the night prayer, by bringing the second forward or putting the first back, on a long journey (on one view, a short one too).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "45",
+              "url": "https://shamela.ws/book/12096/48",
+              "quote": "يجوز الجمع بين الظهر والعصر تقديما وتأخيرا والمغرب والعشاء كذلك في السفر الطويل وكذا القصير في قول",
+              "quoteTranslation": "It is permitted to combine the noon and afternoon prayers, bringing the second forward or putting the first back, and the sunset and night prayers likewise, on a long journey; and, on one view, on a short one too."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, for a traveller who may shorten, and also for a sick person and, between the sunset and night prayers, in rain.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "29",
+              "url": "https://shamela.ws/book/11315/33",
+              "quote": "ويجوز الجمع للمسافر الذي له القصر ويجوز في المطر بين العشائين",
+              "quoteTranslation": "Combining is permitted for a traveller who may shorten, and in rain between the sunset and night prayers."
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "29",
+              "url": "https://shamela.ws/book/11315/33",
+              "quote": "وإن شق عليه فعل كل صلاة في وقتها فله الجمع بين الظهر والعصر وبين العشائين في وقت إحداهما",
+              "quoteTranslation": "[On the sick person:] If praying each prayer in its own time is a hardship for him, he may combine the noon and afternoon prayers, and the sunset and night prayers, in the time of one of them."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "59",
+              "url": "https://shamela.ws/book/11230/50",
+              "quote": "الجمع بين الظهرين وبين العشاءين في وقت إحداهما في سفر قصر ولمريض يلحقه بتركه مشقة",
+              "quoteTranslation": "[It is permitted (the edition misprints the verb as bjwz)] to combine the noon and afternoon prayers, and the sunset and night prayers, in the time of one of them, on a journey on which one may shorten, and for a sick person for whom not combining would be a hardship."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Al-Hilli does not discuss combining here as a travel concession. In his chapter on prayer times, the whole span from noon to sunset is a time for both the noon and afternoon prayers, and from sunset to midnight for both the sunset and night prayers, apart from a short portion at each end that belongs to one prayer alone. He also reports others who give the later part of that span only to those with an excuse.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "91",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=90",
+              "quote": "فما بين زوال الشمس إلى غروبها وقت للظهر والعصر . ويختص الظهر من أوله بمقدار أدائها ، وكذلك العصر من آخره ، وما بينهما من الوقت مشترك . وكذا إذا غربت الشمس دخل وقت المغرب ، ويختص من أوله بمقدار ثلاث ركعات ، ثم يشاركها العشاء حتى ينتصف الليل",
+              "quoteTranslation": "The time from the sun's passing the meridian to its setting is a time for the noon and afternoon prayers. The noon prayer has the beginning of it to itself, as long as it takes to perform it, and the afternoon prayer likewise the end; the time between is shared. Likewise, when the sun sets the time of the sunset prayer begins; it has the length of three rak'as at the start to itself, and then the night prayer shares the time with it until the middle of the night."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "91",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=90",
+              "quote": "وقال آخرون : ما بين الزوال حتى يصير ظل كل شيء مثله ، وقت للظهر ، وللعصر من حين يمكن الفراغ من الظهر حتى يصير الظل مثليه ... هذا للمختار ، وما زاد على ذلك حتى تغرب الشمس وقت لذوي الأعذار",
+              "quoteTranslation": "Others said: from the sun's passing the meridian until the shadow of each thing equals it is the time of the noon prayer, and the afternoon prayer's time runs from when one could have finished the noon prayer until the shadow is twice [the thing's length]. ... This is for someone who has a free choice; what goes beyond that, until sunset, is a time for those with an excuse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Combining two prayers is a Shia practice; Sunnis never combine prayers.",
+      "markdown": "Three of the four Sunni schools allow a traveller to combine: Ibn Abi Zayd (Maliki) when the traveller is pressed, al-Nawawi (Shafi'i) on a long journey, and Ibn Qudama (Hanbali) for a traveller who may shorten, and also for the sick. The Hanafi school is the one that refuses it outside 'Arafa and Muzdalifa. Al-Hilli (Ja'fari) treats the noon and afternoon prayers as sharing one span of time, so in his manual the question is framed as one of shared prayer times, not of a travel concession; he also reports others who limit the shared time to those with an excuse.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "40-41",
+          "url": "https://shamela.ws/book/11373/46",
+          "quote": "وإذا جد السير بالمسافر فله أن يجمع بين الصلاتين في آخر وقت الظهر وأول وقت العصر وكذلك المغرب والعشاء وإذا ارتحل في أول وقت الصلاة الأولى جمع حينئذ",
+          "quoteTranslation": "When the traveller is pressed on his journey, he may combine the two prayers at the end of the noon prayer's time and the start of the afternoon prayer's time, and likewise the sunset and night prayers. If he sets off at the start of the first prayer's time, he combines then."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "45",
+          "url": "https://shamela.ws/book/12096/48",
+          "quote": "يجوز الجمع بين الظهر والعصر تقديما وتأخيرا والمغرب والعشاء كذلك في السفر الطويل وكذا القصير في قول",
+          "quoteTranslation": "It is permitted to combine the noon and afternoon prayers, bringing the second forward or putting the first back, and the sunset and night prayers likewise, on a long journey; and, on one view, on a short one too."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "29",
+          "url": "https://shamela.ws/book/11315/33",
+          "quote": "ويجوز الجمع للمسافر الذي له القصر ويجوز في المطر بين العشائين",
+          "quoteTranslation": "Combining is permitted for a traveller who may shorten, and in rain between the sunset and night prayers."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "29",
+          "url": "https://shamela.ws/book/11315/33",
+          "quote": "وإن شق عليه فعل كل صلاة في وقتها فله الجمع بين الظهر والعصر وبين العشائين في وقت إحداهما",
+          "quoteTranslation": "[On the sick person:] If praying each prayer in its own time is a hardship for him, he may combine the noon and afternoon prayers, and the sunset and night prayers, in the time of one of them."
+        },
+        {
+          "kind": "book",
+          "book": "al-mabsut",
+          "volume": "1",
+          "page": "149",
+          "url": "https://shamela.ws/book/5423/148",
+          "quote": "ولا يجمع بين صلاتين في وقت إحداهما في حضر ولا في سفر ما خلا عرفة ومزدلفة فإن الحاج يجمع بين الظهر والعصر بعرفات فيؤديهما في وقت الظهر وبين المغرب والعشاء بمزدلفة فيؤديها في وقت العشاء",
+          "quoteTranslation": "[The base text:] \"Two prayers are not combined in the time of one of them, at home or on a journey.\" [Al-Sarakhsi:] Except at 'Arafa and Muzdalifa: the pilgrim combines the noon and afternoon prayers at 'Arafat, praying both in the time of the noon prayer, and the sunset and night prayers at Muzdalifa, praying them in the time of the night prayer."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "91",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=90",
+          "quote": "فما بين زوال الشمس إلى غروبها وقت للظهر والعصر . ويختص الظهر من أوله بمقدار أدائها ، وكذلك العصر من آخره ، وما بينهما من الوقت مشترك . وكذا إذا غربت الشمس دخل وقت المغرب ، ويختص من أوله بمقدار ثلاث ركعات ، ثم يشاركها العشاء حتى ينتصف الليل",
+          "quoteTranslation": "The time from the sun's passing the meridian to its setting is a time for the noon and afternoon prayers. The noon prayer has the beginning of it to itself, as long as it takes to perform it, and the afternoon prayer likewise the end; the time between is shared. Likewise, when the sun sets the time of the sunset prayer begins; it has the length of three rak'as at the start to itself, and then the night prayer shares the time with it until the middle of the night."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "91",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=90",
+          "quote": "وقال آخرون : ما بين الزوال حتى يصير ظل كل شيء مثله ، وقت للظهر ، وللعصر من حين يمكن الفراغ من الظهر حتى يصير الظل مثليه ... هذا للمختار ، وما زاد على ذلك حتى تغرب الشمس وقت لذوي الأعذار",
+          "quoteTranslation": "Others said: from the sun's passing the meridian until the shadow of each thing equals it is the time of the noon prayer, and the afternoon prayer's time runs from when one could have finished the noon prayer until the shadow is twice [the thing's length]. ... This is for someone who has a free choice; what goes beyond that, until sunset, is a time for those with an excuse."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** The Hanafis, the Ja'faris and Ibn Hazm make shortening required; the Shafi'is and Hanbalis make it a choice in which shortening is better (for al-Nawawi, on the well-known view and from three stages), and the two Maliki manuals word it as \"on him\" and as sunna. The Maliki, Shafi'i and Hanbali manuals give forty-eight miles, four barids or sixteen farsakhs (Ibn Abi Zayd equates the first two), al-Hilli's twenty-four miles is half of forty-eight, the Hanafis count days, and Ibn Hazm counts one mile. The Hanafis and Ibn Hazm let a sinful journey count; the others do not. Combining is allowed by the Maliki, Shafi'i and Hanbali manuals, refused by the Hanafis outside the pilgrimage, and framed by al-Hilli as a question of shared prayer times."
     }
   ],
+  "terms": [
+    "qasr",
+    "jam",
+    "rakah",
+    "rukhsa",
+    "azima",
+    "sunna"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Ibn Hazm's view on combining is not quoted yet.",
+      "The Ja'fari ruling on combining is described from al-Hilli's chapter on prayer times; a passage that discusses combining directly (for example in al-Mu'tabar) would make it explicit.",
+      "Modern equivalents of the distances in kilometres are not given; the manuals' own units are used.",
+      "The hadith reports each school relies on for the distance and for combining (for example Ibn 'Abbas's report of combining in Medina) are not set out."
+    ]
   }
 }
