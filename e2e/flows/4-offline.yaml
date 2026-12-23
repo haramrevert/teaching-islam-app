@@ -1,0 +1,17 @@
+# Without internet the whole app still opens, and Explore reaches every section.
+appId: org.teachingislam.teaching_islam
+name: Offline
+onFlowComplete:
+  - setAirplaneMode: disabled
+---
+- setAirplaneMode: enabled
+- runFlow: ../common/start-as-newcomer.yaml
+- tapOn: 'Explore'
+- tapOn: '(?s)Foundations.*'
+- assertVisible: '(?s)The shahada: the declaration of faith.*'
+- back
+- scrollUntilVisible:
+    element: '(?s)Library.*'
+- tapOn: '(?s)Library.*'
+- tapOn: '(?s)All books.*'
+- takeScreenshot: library
