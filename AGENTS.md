@@ -62,7 +62,9 @@ zero: Quran, hadith, law, belief, sects, Sufism, history, and the scholars and b
 - **Ask first** before: changing the app's stance or scope, deleting lessons or learner
   progress, publishing a named release, adding anything that costs money, collects data or
   uses the network, or adding a new package to the app.
-- **Merge only when the owner has said so,** for that pull request or for a stated period.
+- **Merging:** fixes and documentation may be merged once all checks are green. Lessons and new
+  features need the owner's yes, for that pull request or for a stated period. If a pull
+  request is a mix, or you are unsure which it is, ask.
 - **When the owner dislikes a merged change,** undo it with a new pull request that reverts it
   (`git revert`), never by rewriting `main`. Say what the learner will see change back.
 - **Don't hand the owner work a test can do.** Ask them to try the app only for matters of
