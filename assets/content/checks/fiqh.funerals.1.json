@@ -1,0 +1,316 @@
+{
+  "lesson": "fiqh.funerals.1",
+  "questions": [
+    {
+      "id": "kifaya",
+      "prompt": "What is a communal obligation (fard kifaya), such as washing and burying the dead?",
+      "options": [
+        "A duty on the community that is met once enough people do it",
+        "A duty every adult must do in person",
+        "A recommended act with no duty",
+        "A duty only for the dead person's family"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Shafi'i and Ja'fari manuals call washing, shrouding, the prayer and burial communal obligations: once some people do them, the rest are free of the duty.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "فروض كفاية"
+      }
+    },
+    {
+      "id": "talqin",
+      "prompt": "What is talqin at the moment of death?",
+      "options": [
+        "Prompting the dying person to say the testimony of faith",
+        "Washing the body",
+        "Reciting the call to prayer",
+        "Closing the grave"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The report in Sahih Muslim says: \"Prompt your dying to say: there is no god but God.\""
+    },
+    {
+      "id": "qibla",
+      "prompt": "Which way is the dying person turned in all the manuals quoted?",
+      "options": [
+        "Towards the qibla",
+        "Towards the person's home town",
+        "Towards the east",
+        "No direction is set"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya, the Risala, the Minhaj and Shara'i' al-Islam all turn the dying person towards the qibla.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "إلى القبلة على شقه الأيمن"
+      }
+    },
+    {
+      "id": "yasin",
+      "prompt": "What does the Maliki Risala say about reciting Ya-Sin at the head of the dying?",
+      "options": [
+        "Some scholars allowed it, but for Malik it was not an established practice",
+        "It is obligatory",
+        "Malik forbade it as an innovation",
+        "It is not mentioned"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Some scholars allowed reciting Surat Ya-Sin at his head; for Malik this was not an established practice.\" The Shafi'i Minhaj says Ya-Sin is recited.",
+      "ref": {
+        "block": 6,
+        "position": 1,
+        "source": 1,
+        "find": "ولم يكن ذلك عند مالك"
+      }
+    },
+    {
+      "id": "takbirs",
+      "prompt": "How many takbirs does the funeral prayer have in the Ja'fari manual Shara'i' al-Islam?",
+      "options": [
+        "Five",
+        "Four",
+        "Three",
+        "Seven"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"It is five takbirs.\" The four Sunni manuals say four.",
+      "ref": {
+        "block": 10,
+        "position": 4,
+        "source": 0,
+        "find": "خمس تكبيرات"
+      }
+    },
+    {
+      "id": "munafiq",
+      "prompt": "In the Ja'fari manual, how many takbirs are said over someone who was a hypocrite (munafiq)?",
+      "options": [
+        "Four",
+        "Five",
+        "None: he is not prayed over",
+        "Seven"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"If [the dead person] was a hypocrite, the one praying stops at four and leaves after the fourth.\"",
+      "ref": {
+        "block": 10,
+        "position": 4,
+        "source": 0,
+        "find": "وإن كان منافقا"
+      }
+    },
+    {
+      "id": "five-hanafi",
+      "prompt": "According to al-Hidaya, what do the people praying behind an imam do if he says a fifth takbir?",
+      "options": [
+        "They do not follow him, because five was abrogated",
+        "They follow him",
+        "They start the prayer again",
+        "They leave the prayer at once"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"If the imam says five, the one following him does not follow him,\" because four in the last funeral prayer abrogated what came before.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "لم يتابعه المؤتم"
+      }
+    },
+    {
+      "id": "five-hanbali",
+      "prompt": "What does the Hanbali manual say if the imam says five takbirs?",
+      "options": [
+        "It is allowed and the people behind him follow, though another report from Ahmad says they do not",
+        "It invalidates the prayer",
+        "Five is the sunna",
+        "It is forbidden"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Four is the sunna; five is allowed and followed. Another report from Ahmad says the follower does not follow him.",
+      "ref": {
+        "block": 10,
+        "position": 3,
+        "source": 0,
+        "find": "فإن كبر خمسا جاز"
+      }
+    },
+    {
+      "id": "martyr-wash",
+      "prompt": "Is a martyr who dies on the battlefield washed?",
+      "options": [
+        "No, in all five manuals",
+        "Yes, in all five manuals",
+        "Only in the Hanafi manual",
+        "Only in the Ja'fari manual"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "All five manuals quoted leave the martyr who dies on the battlefield unwashed."
+    },
+    {
+      "id": "martyr-pray",
+      "prompt": "Which manuals say the martyr IS prayed over? Pick all that apply.",
+      "options": [
+        "Hanafi (al-Hidaya)",
+        "Ja'fari (Shara'i' al-Islam)",
+        "Maliki (Risala)",
+        "Shafi'i (Minhaj)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya: shrouded and prayed over, not washed. Shara'i': not washed or shrouded, but prayed over. The Risala and the Minhaj: neither washed nor prayed over. The Hanbali manual has two reports and calls \"not prayed over\" the sounder."
+    },
+    {
+      "id": "weeping",
+      "prompt": "What do the Maliki and Shafi'i manuals say about mourning?",
+      "options": [
+        "Weeping is allowed; screaming, wailing and beating the chest are not",
+        "All weeping is forbidden",
+        "Wailing is recommended",
+        "They say nothing about it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Risala: \"There is no harm in weeping with tears... Screaming and wailing are prohibited.\" The Minhaj forbids listing the dead person's qualities, wailing and beating the chest.",
+      "ref": {
+        "block": 16,
+        "source": 1,
+        "find": "ويحرم الندب"
+      }
+    },
+    {
+      "id": "aisha",
+      "prompt": "How did 'A'isha answer the report that the dead are punished by their family's weeping?",
+      "options": [
+        "She said Muhammad spoke of God increasing the unbeliever's punishment, and quoted \"No bearer of burdens bears the burden of another\"",
+        "She agreed with it",
+        "She said weeping is forbidden for everyone",
+        "She said the report was about martyrs"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both reports are in Sahih al-Bukhari: 'Umar's wording, and 'A'isha's reply that it was said of the unbeliever."
+    },
+    {
+      "id": "kafir-hanafi",
+      "prompt": "According to al-Hidaya, how does a Muslim deal with the body of a relative who died an unbeliever?",
+      "options": [
+        "He washes it like an impure garment, wraps it in a cloth and throws it into a dug hole",
+        "He gives it the full Muslim washing and burial",
+        "He may not touch it at all",
+        "He hands it to the ruler"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"He is washed the way an impure garment is washed, wrapped in a cloth, and a hole is dug... He is not laid in it; he is thrown in.\"",
+      "ref": {
+        "block": 26,
+        "position": 0,
+        "source": 0,
+        "find": "غسل الثوب النجس"
+      }
+    },
+    {
+      "id": "kafir-maliki",
+      "prompt": "When does the Maliki Risala let a Muslim cover his unbelieving father's body with earth?",
+      "options": [
+        "Only if he fears the body will be left uncared for",
+        "Always",
+        "Never",
+        "Only if the father was a dhimmi"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"A Muslim does not wash his unbelieving father or put him into his grave, unless he fears that the body will be left uncared for.\"",
+      "ref": {
+        "block": 26,
+        "position": 1,
+        "source": 0,
+        "find": "إلا أن يخاف أن يضيع"
+      }
+    },
+    {
+      "id": "ahmad",
+      "prompt": "Whose funerals did Ahmad ibn Hanbal say he would not attend?",
+      "options": [
+        "A Jahmi's or a Rafidi's",
+        "Any non-Arab's",
+        "A woman's",
+        "A child's"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"I do not attend [the funeral of] a Jahmi or a Rafidi; whoever wishes may attend them.\"",
+      "ref": {
+        "block": 25,
+        "source": 1,
+        "find": "لا أشهد الجهمي"
+      }
+    },
+    {
+      "id": "condolence",
+      "prompt": "In the Shafi'i Minhaj, what is a Muslim wished when the person who died was an unbeliever?",
+      "options": [
+        "That God make his reward great and give him patience",
+        "That God forgive the dead person",
+        "Nothing: no condolence is given",
+        "That God reward the dead person"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"For an unbeliever: 'May God make your reward great and give you patience.'\" No forgiveness is asked for the dead.",
+      "ref": {
+        "block": 29,
+        "source": 0,
+        "find": "أعظم الله أجرك وصبرك"
+      }
+    },
+    {
+      "id": "women",
+      "prompt": "What does the Hanbali manual say about women following funerals?",
+      "options": [
+        "It is disliked (makruh), not forbidden",
+        "It is forbidden",
+        "It is obligatory",
+        "It is recommended"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"It is disliked for women to follow funerals.\" Umm 'Atiyya's report in al-Bukhari adds: \"but it was not made binding on us\".",
+      "ref": {
+        "block": 31,
+        "source": 0,
+        "find": "ويكره اتباع النساء"
+      }
+    }
+  ]
+}
