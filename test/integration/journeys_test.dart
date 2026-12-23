@@ -1,6 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/state/track.dart';
 
@@ -178,5 +180,103 @@ void main() {
     expect(app.review.total, 0);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getStringList('profile.v1'), contains('done='));
+  });
+
+  testWidgets('changing "Yes" to "No" drops the questions that hung on it', (
+    tester,
+  ) async {
+    final app = await startApp(tester);
+    Future<void> answer(String text) async {
+      await tapAndWait(tester, find.text(text));
+      await tester.scrollUntilVisible(find.text('Next'), 200);
+      await tapAndWait(tester, find.text('Next'));
+    }
+
+    await answer('Yes');
+    await answer('Sunni');
+    await answer('Maturidi');
+    await answer('Hanafi');
+    for (var i = 0; i < 4; i++) {
+      await tester.scrollUntilVisible(find.text('Back'), 200);
+      await tapAndWait(tester, find.text('Back'));
+    }
+    await answer('No');
+    expect(find.text('Question 2 of 2'), findsOne);
+    await tapAndWait(tester, find.text('Little or nothing'));
+    await tapAndWait(tester, find.text('Start my path'));
+    expect(app.track.rulingsView, isNull);
+    expect(app.track.madhab, isNull);
+  });
+
+  testWidgets('a lesson title is never cut off, whatever the text size', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    tester.view.devicePixelRatio = 1;
+    final content = ContentRepository();
+    await tester.runAsync(content.load);
+    final lessons = [
+      for (final s in content.sections)
+        for (final m in s.modules)
+          for (final id in m.lessonIds) content.lessonNow(id),
+    ]..sort((a, b) => b.title.length.compareTo(a.title.length));
+
+    for (final size in const [Size(320, 640), Size(412, 915)]) {
+      tester.view.physicalSize = size;
+      for (final scale in const [1.0, 1.5]) {
+        for (final lesson in [...lessons.take(3), lessons.last]) {
+          final reason = '"${lesson.title}" at $size, text x$scale';
+          await tester.pumpWidget(
+            ContentScope(
+              content: content,
+              child: TrackScope(
+                track: Track()..muslim = 'no',
+                child: MaterialApp(
+                  key: UniqueKey(),
+                  builder: (context, child) => MediaQuery(
+                    data: MediaQuery.of(context)
+                        .copyWith(textScaler: TextScaler.linear(scale)),
+                    child: child!,
+                  ),
+                  home: LessonScreen(
+                    section: content.section(lesson.section),
+                    lesson: lesson,
+                  ),
+                ),
+              ),
+            ),
+          );
+          final bar = find.byType(FlexibleSpaceBar);
+          final title = find.descendant(
+            of: bar,
+            matching: find.text(lesson.title),
+          );
+          final label = find.descendant(
+            of: bar,
+            matching: find.textContaining('· Lesson ${lesson.order}'),
+          );
+          expect(
+            tester.getRect(label).bottom,
+            lessThan(tester.getRect(title).top),
+            reason: '$reason: the label runs into the title',
+          );
+          await tester.drag(
+            find.byType(CustomScrollView),
+            const Offset(0, -500),
+          );
+          await tester.pump();
+          expect(
+            tester.getRect(title).top,
+            greaterThanOrEqualTo(0),
+            reason: '$reason: the title is cut off after scrolling',
+          );
+          expect(
+            tester.getRect(title).bottom,
+            lessThanOrEqualTo(tester.getRect(bar).bottom),
+            reason: reason,
+          );
+        }
+      }
+    }
   });
 }

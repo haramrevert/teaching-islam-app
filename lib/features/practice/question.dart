@@ -56,19 +56,31 @@ class Question {
     this.phrase,
   });
 
-  factory Question.fromJson(String lessonId, Map<String, dynamic> json) =>
-      Question(
-        id: 'q:$lessonId:${json['id']}',
-        lessonId: lessonId,
-        prompt: json['prompt'] as String,
-        options: (json['options'] as List).cast<String>(),
-        answers: (json['answers'] as List).cast<int>().toSet(),
-        multiple: json['multiple'] as bool? ?? false,
-        explain: json['explain'] as String?,
-        ref: json['ref'] == null
-            ? null
-            : QuestionRef.fromJson(json['ref'] as Map<String, dynamic>),
-      );
+  /// The files list the right answer first more often than not, so the options are
+  /// put in another order here: always the same one for the same question.
+  factory Question.fromJson(String lessonId, Map<String, dynamic> json) {
+    final id = 'q:$lessonId:${json['id']}';
+    final options = (json['options'] as List).cast<String>();
+    final answers = (json['answers'] as List).cast<int>();
+    final order = [for (var i = 0; i < options.length; i++) i]
+      ..shuffle(Random(_seed(id)));
+    return Question(
+      id: id,
+      lessonId: lessonId,
+      prompt: json['prompt'] as String,
+      options: [for (final i in order) options[i]],
+      answers: {for (final a in answers) order.indexOf(a)},
+      multiple: json['multiple'] as bool? ?? false,
+      explain: json['explain'] as String?,
+      ref: json['ref'] == null
+          ? null
+          : QuestionRef.fromJson(json['ref'] as Map<String, dynamic>),
+    );
+  }
+
+  /// A number made from the id. Unlike `hashCode` it is the same on every platform.
+  static int _seed(String id) =>
+      id.codeUnits.fold(7, (h, c) => (h * 31 + c) & 0x3fffffff);
 
   /// Unique across the app, e.g. `q:fiqh.purity.1:laughter` or `p:fiqh.purity.1:1`.
   final String id;

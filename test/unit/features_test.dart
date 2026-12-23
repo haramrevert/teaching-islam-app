@@ -76,6 +76,31 @@ void main() {
       }
     });
 
+    test('the right answer is not usually in the same place', () async {
+      final content = ContentRepository();
+      await content.load();
+      final bank = QuestionBank(content);
+      await bank.load();
+      final places = <int, int>{};
+      for (final s in content.sections) {
+        for (final id in s.modules.expand((m) => m.lessonIds)) {
+          for (final q in bank.forLesson(id)) {
+            if (!q.id.startsWith('q:') || q.multiple) continue;
+            places.update(q.answers.single, (n) => n + 1, ifAbsent: () => 1);
+          }
+        }
+      }
+      final total = places.values.fold(0, (a, b) => a + b);
+      expect(total, greaterThan(50));
+      for (final MapEntry(key: place, value: count) in places.entries) {
+        expect(
+          count / total,
+          lessThan(0.4),
+          reason: 'place ${place + 1} is right $count of $total times',
+        );
+      }
+    });
+
     test('phrase questions offer the right meaning among others', () async {
       final repo = ContentRepository();
       await repo.load();
@@ -89,7 +114,8 @@ void main() {
         expect(q.options[q.answers.single], q.phrase!['translation']);
       }
       expect(bank.byId(phrase.first.id), same(phrase.first));
-      expect(bank.byId('q:fiqh.purity.1:laughter')?.options[0], 'Hanafi');
+      final laughter = bank.byId('q:fiqh.purity.1:laughter')!;
+      expect(laughter.options[laughter.answers.single], 'Hanafi');
       expect(bank.byId('q:no.such.lesson:x'), isNull);
     });
   });
