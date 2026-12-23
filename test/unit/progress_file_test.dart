@@ -11,6 +11,8 @@ void main() {
     'reading.arabicScale': 1.3,
     'reading.lessonSteps': true,
     'game.xp': 120,
+    'icons.branchTests': ['quran'],
+    'memorize.v1': '{}',
     'updates.lastCheck': 'yesterday',
   };
 
@@ -57,6 +59,8 @@ void main() {
     expect(lines, contains('Saved lessons and words: 1'));
     expect(lines, contains('Your notes: 1'));
     expect(lines.any((l) => l.contains('whether you are Muslim')), isTrue);
+    expect(lines, contains('Points, levels and the topics you passed'));
+    expect(lines, contains('App icons you earned'));
     expect(
       lines.any((l) => l.contains('Other progress') && l.contains('1')),
       isTrue,

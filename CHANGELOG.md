@@ -8,15 +8,26 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
+  that proves the answer. They also come back in the daily review.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
   vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
   schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
   four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
+- New lesson "Marriage and divorce" (Law): the guardian, witnesses, a father marrying off a daughter
+  without her consent (including minors), temporary marriage and the triple divorce, in five schools, with
+  two "You may have heard..." boxes and 14 check questions.
+- New lesson "Death, judgement, heaven and hell" (Belief): the grave, the resurrection, the scale and the
+  bridge, grave sinners and the fire, intercession, whether paradise and the fire exist now, and children who
+  die young, from al-Tahawi, al-Ash'ari, a Mu'tazili manual, al-Saduq and al-Mufid, with 14 check questions.
 - "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
   al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
   "deserves lasting punishment".
+- Two new lessons, "How Muslims memorize the Quran" and "Memorizing that lasts" (Quran, new module "Memorizing the
+  Quran"): why it is a duty of the community (al-Suyuti), how regions taught it (Ibn Khaldun), starting from the short
+  suras (al-Nawawi), al-Zarnuji's timetable for repeating, what the books say about forgetting, and memory research.
 - New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
   how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
   from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
@@ -105,11 +116,24 @@ an APK on the GitHub Releases page.
 - Arabic, transliteration and English are now on separate lines in search previews and in the answers under "Check
   yourself", and a root's page no longer has both scripts in its title.
 - Quotes from English web pages are no longer set like Arabic, right to left in large letters.
+- Quran root cards for ʿazīma (ʿ-z-m), dhakāt (dh-k-w) and mayta (m-w-t), checked by hand; ahl al-kitāb,
+  rukhṣa and tasmiya have none, with the reason recorded.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
   afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
   faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
+- Saved: a bookmark at the top of every lesson and word page keeps it in a Saved list (the bookmarks icon at
+  the top of My path and Explore), newest first, with undo. Saved items stay on the phone.
+- Glossary: every word the lessons explain, A to Z, with a filter, from the top of Explore. Each word
+  opens its word page.
+- My note: a card at the end of every written lesson for the learner's own note, kept on the phone.
+- Lessons in steps (Settings > Reading): a long lesson comes in short parts with Next and Back and a
+  progress bar, and opens again on the step where the learner left it.
+- Reading settings: wider space between letters and words for English and transliteration (Arabic
+  stays joined), and Calmer motion, which changes screens without sliding or zooming.
+- Sounds and pictures (Settings): no music, no pictures of people or animals, and quiet celebrations.
+  Saying "Yes" to "Are you Muslim?" turns all three on once and says so; anyone can change them.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
@@ -262,6 +286,11 @@ an APK on the GitHub Releases page.
   ketabonline.com and link to its pages.
 - Quotes from Shia hadith books on thaqalayn.com now link to the hadith there (first: al-Saduq's
   comment on the adhan in Man la yahduruhu al-faqih).
+
+### Docs
+- FIXES.md records the audit round of 23-24 Dec and a new item, F26: the word pages' Quran text is missing a
+  word in 40:38 and 37:102, and a few verses highlight the wrong word.
+- FIXES.md records the audits of PRs 81, 82, 84, 86 and 88 and of Arabic stages 2 to 4.
 
 ## [0.1.0] - 2026-12-10
 

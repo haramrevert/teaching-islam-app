@@ -1,14 +1,19 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/glossary/glossary_screen.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
 import 'package:teaching_islam/features/backup/backup_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/presentation/presentation_screen.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
+import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
+import 'package:teaching_islam/features/saved/saved_screen.dart';
+import 'package:teaching_islam/features/saved/saved_store.dart';
 import 'package:teaching_islam/features/search/search_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
@@ -127,6 +132,15 @@ void main() {
       await open('Your map', const ProgressScreen());
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
+      await open('Sounds and pictures', const PresentationScreen());
+      await open('Glossary', const GlossaryScreen());
+      await open('Nothing saved', const SavedScreen());
+      final saved = SavedScope.maybeOf(navigator.context)!;
+      await tester.runAsync(() async {
+        await saved.toggle(SavedKind.lesson, 'fiqh.purity.1');
+        await saved.toggle(SavedKind.word, content.terms.keys.first);
+      });
+      await open('Saved', const SavedScreen());
       for (final key in choices.keys) {
         await open('Choice $key', ChoiceScreen(choiceKey: key));
       }
@@ -178,6 +192,17 @@ void main() {
       app.track.rulingsView = 'mine';
       await open(
         'Only my school',
+        LessonScreen(
+          section: content.section('fiqh'),
+          lesson: content.lessonNow('fiqh.purity.1'),
+        ),
+      );
+
+      // The first part of a lesson in steps.
+      final reading = ReadingScope.of(navigator.context);
+      await tester.runAsync(() => reading.setLessonSteps(true));
+      await open(
+        'Lesson in steps',
         LessonScreen(
           section: content.section('fiqh'),
           lesson: content.lessonNow('fiqh.purity.1'),

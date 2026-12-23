@@ -185,6 +185,10 @@ class ProgressFile {
     if (count('lesson.step.') > 0) {
       lines.add('Where you stopped in lessons read in steps');
     }
+    if (count('game.') > 0) {
+      lines.add('Points, levels and the topics you passed');
+    }
+    if (count('icons.') > 0) lines.add('App icons you earned');
     if (count('reading.') + count('presentation.') + count('updates.') > 0) {
       lines.add('Your settings: reading, appearance, sounds and updates');
     }
@@ -194,15 +198,15 @@ class ProgressFile {
       'saved.items',
       'notes.',
       'lesson.step.',
+      'game.',
+      'icons.',
       'reading.',
       'presentation.',
       'updates.',
     ];
     final other = values.keys.where((k) => !known.any(k.startsWith)).length;
     if (other > 0) {
-      lines.add(
-        'Other progress, such as levels, trees and memorising: $other items',
-      );
+      lines.add('Other progress, such as memorising: $other items');
     }
     return lines;
   }
