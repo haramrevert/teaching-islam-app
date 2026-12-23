@@ -98,6 +98,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Memorizing earns XP: 5 for each new verse, and 4 to 12 for each passage recited on a later day, the longer ago the
+  more. Marking a slip costs nothing. The tips for memorizing now lead to the two lessons about it.
 - New: "Memorize the Quran" in Explore, and on My path once you start. Each day has three parts: recent revision, old
   revision and a new portion. A new verse is read aloud, said with some words covered, then from memory, and joined to
   the verses before. You mark your own slips, and those verses come back sooner. Includes tips, all 114 suras to read,

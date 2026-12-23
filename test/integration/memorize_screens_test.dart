@@ -4,6 +4,7 @@ import 'package:teaching_islam/features/memorize/memorize_screen.dart';
 import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/memorize/mushaf.dart';
 import 'package:teaching_islam/features/memorize/verse_view.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
@@ -66,6 +67,8 @@ void main() {
     );
     await learnAll(tester);
     expect(app.memorize.total, 3);
+    expect(app.game.xpIn('quran'), 15);
+    expect(find.text('+15 XP'), findsOne);
     await tapAndWait(tester, find.text('Done'));
     await tester.scrollUntilVisible(
       find.text('3 verses memorized'),
@@ -130,6 +133,33 @@ void main() {
     expect(find.text('2 of 3 without a slip'), findsOne);
     expect(find.textContaining('112:2'), findsOne);
     expect(store.recentDue(), isEmpty);
+    expect(
+      app.game.xpIn('quran'),
+      4,
+      reason:
+          'a passage recalled a day later, whether or not a slip was marked',
+    );
+    expect(find.text('+4 XP'), findsOne);
+  });
+
+  testWidgets('learning the same verse again gives no more XP', (tester) async {
+    final app = await openFromExplore(tester);
+    await press(tester, 'New portion');
+    await learnAll(tester);
+    await tapAndWait(tester, find.text('Done'));
+    await tester.runAsync(() => app.memorize.forget(['1:1', '1:2', '1:3']));
+    await tester.pumpAndSettle();
+    await press(tester, 'New portion');
+    await learnAll(tester);
+    expect(app.game.xpIn('quran'), 15);
+    expect(find.textContaining('+'), findsNothing);
+  });
+
+  testWidgets('the tips lead to the lessons on memorizing', (tester) async {
+    await openFromExplore(tester);
+    await press(tester, 'Tips for memorizing');
+    await press(tester, 'How Muslims memorize the Quran');
+    expect(find.byType(LessonScreen), findsOne);
   });
 
   testWidgets('a sura already known goes to old revision', (tester) async {

@@ -1,6 +1,9 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../game/game_store.dart';
 import '../quran/quran_data.dart' show suraNames;
 import 'learn_screen.dart';
 import 'memorize_plan.dart';
@@ -38,13 +41,34 @@ class _ReviseScreenState extends State<ReviseScreen> {
   final Set<String> _slips = {};
   int _right = 0;
   final List<String> _missed = [];
+  int _xp = 0;
+  late final int _oldLevel;
+
+  @override
+  void initState() {
+    super.initState();
+    _oldLevel =
+        context.getInheritedWidgetOfExactType<GameScope>()?.notifier?.level ??
+        0;
+  }
 
   Future<void> _record() async {
     if (_saving) return;
     _saving = true;
     final stretch = _stretches[_at];
-    await MemorizeScope.of(context)
-        .recited({for (final v in stretch) v.ref: !_slips.contains(v.ref)});
+    final store = MemorizeScope.of(context);
+    final game = GameScope.maybeOf(context);
+    final days = [for (final v in stretch) store.daysSince(v.ref)].reduce(min);
+    await store.recited({
+      for (final v in stretch) v.ref: !_slips.contains(v.ref),
+    });
+    // A slip costs no XP: the app cannot hear the recital, so marking slips honestly
+    // must never be the worse choice.
+    if (game != null && days > 0) {
+      final xp = Xp.recalled(days);
+      await game.earn(xp, section: 'quran');
+      _xp += xp;
+    }
     _saving = false;
     if (!mounted) return;
     setState(() {
@@ -79,6 +103,8 @@ class _ReviseScreenState extends State<ReviseScreen> {
                   : 'With a slip: ${_missed.join(', ')}. '
                         '${_missed.length == 1 ? 'It comes' : 'They come'} back every day '
                         'for the next days, among your recent verses.',
+              xp: _xp,
+              oldLevel: _oldLevel,
             )
           : ListView(
               key: ValueKey(_at),

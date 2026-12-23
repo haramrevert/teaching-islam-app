@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../game/game_store.dart';
 import '../quran/quran_data.dart' show suraNames;
 import 'memorize_plan.dart';
 import 'memorize_store.dart';
@@ -33,6 +34,8 @@ class _LearnScreenState extends State<LearnScreen> {
   int _read = 0;
   bool _revealed = false;
   bool _firstWord = false;
+  int _xp = 0;
+  int _oldLevel = 0;
 
   bool get _done => _at >= _steps.length;
 
@@ -48,9 +51,22 @@ class _LearnScreenState extends State<LearnScreen> {
     if (_saving) return;
     _saving = true;
     final store = MemorizeScope.of(context);
+    final game = GameScope.maybeOf(context);
     final last = _at + 1 >= _steps.length;
     if (last) {
       await store.learned(_refs);
+      if (game != null) {
+        _oldLevel = game.level;
+        // Once for each verse, also when it is forgotten and learned again.
+        for (final ref in _refs) {
+          final isNew = await game.awardOnce(
+            'hafiz:$ref',
+            xp: Xp.verse,
+            section: 'quran',
+          );
+          if (isNew) _xp += Xp.verse;
+        }
+      }
     } else {
       if (identical(_steps[_at], _plan[_planned])) _planned++;
       await store.keepPlace(_refs, _planned);
@@ -97,6 +113,8 @@ class _LearnScreenState extends State<LearnScreen> {
                   'From tomorrow, ${suraNames[sura]}, $range, is part of your recent '
                   'revision: once a day for ${MemorizeStore.recentDays} days. After that it '
                   'comes back in old revision.',
+              xp: _xp,
+              oldLevel: _oldLevel,
             )
           : ListView(
               key: ValueKey(_at),

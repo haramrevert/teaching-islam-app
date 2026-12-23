@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../main.dart';
+import '../../screens/lesson_screen.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
 import '../quran/quran_data.dart' show suraNames;
@@ -302,6 +304,8 @@ class _TeacherNote extends StatelessWidget {
 class _Tips extends StatelessWidget {
   const _Tips();
 
+  static const _lessons = ['quran.memorizing.1', 'quran.memorizing.2'];
+
   static const _tips = [
     (
       'Revise first, then learn',
@@ -337,6 +341,7 @@ class _Tips extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
+    final content = ContentScope.of(context);
     return Theme(
       data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
       child: ExpansionTile(
@@ -367,6 +372,28 @@ class _Tips extends StatelessWidget {
                     style: TextStyle(fontSize: 14, height: 1.45, color: c.body),
                   ),
                 ],
+              ),
+            ),
+          Text(
+            'More about it, with sources:',
+            style: TextStyle(fontSize: 13, color: c.muted),
+          ),
+          for (final id in _lessons)
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: Icon(
+                Icons.menu_book_outlined,
+                color: c.readable(memorizeColor),
+              ),
+              title: Text(content.lessonNow(id).title),
+              trailing: Icon(Icons.chevron_right, color: c.muted),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => LessonScreen(
+                    section: content.sectionOfLesson(id),
+                    lesson: content.lessonNow(id),
+                  ),
+                ),
               ),
             ),
         ],

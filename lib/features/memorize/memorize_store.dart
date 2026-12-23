@@ -175,6 +175,9 @@ class MemorizeStore extends ChangeNotifier {
 
   bool knows(String ref) => _verses.containsKey(ref);
 
+  /// Days since this verse was last recited or learned.
+  int daysSince(String ref) => today - (_verses[ref]?.lastDay ?? today);
+
   int get total => _verses.length;
 
   bool get started => sura != null || _verses.isNotEmpty;

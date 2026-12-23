@@ -6,6 +6,12 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### XP for memorizing
+- A recital earns the same XP with or without a slip. The app cannot hear the learner, so paying less for a slip would
+  reward hiding it, and a hidden slip comes back too late.
+- XP is counted for each passage, not each verse, so that long revision does not dwarf everything else. A verse's 5 XP
+  are given once, also when it is removed and learned again. Suras marked "I already know this" earn nothing at first.
+
 ### Memorizing the Quran
 - The day has the three parts many Quran schools use (in the Indian subcontinent: sabaq, sabqi, manzil): a new
   portion, recent revision, old revision. New verses are recited daily for 7 days; after that the app's review

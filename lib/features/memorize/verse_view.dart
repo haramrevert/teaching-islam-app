@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../game/game_widgets.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
 import '../reading/reading_prefs.dart';
@@ -269,10 +270,20 @@ class BigButton extends StatelessWidget {
 
 /// The end of a session.
 class SessionEnd extends StatelessWidget {
-  const SessionEnd({super.key, required this.title, required this.text});
+  const SessionEnd({
+    super.key,
+    required this.title,
+    required this.text,
+    this.xp = 0,
+    this.oldLevel = 0,
+  });
 
   final String title;
   final String text;
+
+  /// XP earned in the session, and the level it started at.
+  final int xp;
+  final int oldLevel;
 
   @override
   Widget build(BuildContext context) => ListView(
@@ -303,6 +314,7 @@ class SessionEnd extends StatelessWidget {
           color: AppColors.of(context).muted,
         ),
       ),
+      XpEarnedCard(xp: xp, oldLevel: oldLevel),
       const SizedBox(height: 24),
       BigButton('Done', onPressed: () => Navigator.of(context).pop()),
     ],

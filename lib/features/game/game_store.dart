@@ -13,6 +13,9 @@ abstract final class Xp {
   static const passed = 20;
   static const rooted = 25;
 
+  /// A Quran verse learned by heart.
+  static const verse = 5;
+
   /// A question that was due but not remembered: trying to recall it still helps.
   static const tried = 1;
 
@@ -188,6 +191,14 @@ class GameStore extends ChangeNotifier {
     final newDay = studied && _touchDay();
     if (isNew || newDay) await _save();
     return isNew;
+  }
+
+  /// Gives [xp] for today's work without a key, for work whose own schedule already stops
+  /// it from being repeated on the same day.
+  Future<void> earn(int xp, {String? section}) async {
+    _add(xp, section);
+    _touchDay();
+    await _save();
   }
 
   /// Marks a topic's check as passed and gives its XP the first time.
