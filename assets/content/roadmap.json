@@ -31,6 +31,17 @@
       ]
     },
     {
+      "id": "first-beliefs",
+      "title": "Beliefs and ethics, a first look",
+      "summary": "Angels and jinn, death and the afterlife, and the ethics literature, before the schools of theology.",
+      "optionalFor": ["basics", "advanced"],
+      "steps": [
+        { "lesson": "aqeedah.unseen.1" },
+        { "lesson": "aqeedah.eschatology.1" },
+        { "lesson": "fiqh.akhlaq.1" }
+      ]
+    },
+    {
       "id": "sunni-shia",
       "title": "Sunni and Shia",
       "summary": "What defines each tradition, where they agree and where they split. At the end you choose which one to follow on this path.",
@@ -150,8 +161,6 @@
         { "lesson": "sects.early.1" },
         { "lesson": "aqeedah.iman.1" },
         { "lesson": "aqeedah.prophethood.1" },
-        { "lesson": "aqeedah.unseen.1" },
-        { "lesson": "aqeedah.eschatology.1" },
         { "lesson": "aqeedah.imamate.1", "when": { "family": "shia" } },
         { "lesson": "aqeedah.religions.1" },
         { "lesson": "sects.heresiography.1" }
@@ -205,7 +214,6 @@
       "title": "Ethics and the inner life",
       "summary": "The akhlaq literature, the Sufi orders and the debate over Sufism.",
       "steps": [
-        { "lesson": "fiqh.akhlaq.1" },
         { "lesson": "tasawwuf.orders.1" },
         { "lesson": "tasawwuf.debate.1" }
       ]
