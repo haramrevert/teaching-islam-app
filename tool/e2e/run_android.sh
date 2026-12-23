@@ -51,6 +51,36 @@ for ((n = 1; n <= TIMES; n++)); do
   done
 done
 
+# The last script chose the icon "Woven star". The home screen must offer the app exactly
+# once, under that icon, also after an update, and the app must open from it.
+launchers() {
+  adb shell cmd package query-activities --components \
+    -a android.intent.action.MAIN -c android.intent.category.LAUNCHER |
+    tr -d '\r ' | grep "^$APP/"
+}
+check_icon() {
+  local found
+  found=$(launchers)
+  echo "Home screen entry $1: $found"
+  [ "$found" = "$APP/.icon.woven_star" ] || [ "$found" = "$APP/$APP.icon.woven_star" ] && return
+  echo "::error::Wrong home screen entry $1"
+  STATUS=1
+}
+check_icon "after changing the icon"
+adb install -r "$APK" || STATUS=1
+check_icon "after an update"
+adb shell am force-stop "$APP"
+adb shell am start -W -n "$APP/.icon.woven_star" | grep TotalTime
+for ((t = 0; t < 10; t++)); do
+  screen | grep -q 'My path' && break
+  sleep 2
+done
+if ((t == 10)); then
+  echo "::error::The app did not open from the chosen icon after an update"
+  adb exec-out screencap -p > "$OUT/icon-start-failed.png"
+  STATUS=1
+fi
+
 adb logcat -d > "$OUT/logcat.txt"
 
 # A crash or an uncaught error fails the run even if every script reached its end.

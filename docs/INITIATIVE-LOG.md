@@ -6,6 +6,16 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### App icons
+- Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
+- Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
+  Arabic text, people or anything that looks like a country's or school's emblem; tile colours are not in
+  rainbow order; nine icons are free and three are earned (1, 3 and 6 branch tests, agreed with the game layer),
+  hidden until branch tests exist; an earned icon stays earned after "Start over".
+- How it works: Android has one home screen entry per icon and one is on. The default entry keeps the old name
+  `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
+- Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
+
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
   update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings
