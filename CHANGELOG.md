@@ -101,6 +101,8 @@ an APK on the GitHub Releases page.
 - "Your map" is now called "Your reading", so it is not mixed up with the knowledge map.
 - A profile with a name, a title and an emblem: geometric patterns, frames and colours, some free, others earned by
   levels, weeks kept, topics remembered and chapter tests. It is only for show and stays on the phone.
+- At a new level, a reached weekly goal or a passed chapter, your emblem turns into place once while a ring closes around
+  it. With animations switched off on the phone it stands still.
 - Settings > "XP, levels and knowledge map" hides all of this.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.

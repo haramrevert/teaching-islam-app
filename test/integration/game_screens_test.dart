@@ -1,5 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/theme/app_colors.dart';
+import 'package:teaching_islam/features/game/celebration.dart';
 import 'package:teaching_islam/features/game/checks.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
@@ -262,6 +265,7 @@ void main() {
     expect(find.textContaining('of $branchTestLength'), findsOne);
     await answerAll(tester, right: true);
     expect(find.textContaining('Tested in Fiqh'), findsOne);
+    expect(find.byType(CelebratedEmblem), findsOne);
     await scrollAndTap(tester, find.text('Done'));
     expect(app.game.branchTests, 1);
     expect(app.game.passedBranch('fiqh/schools'), isTrue);
@@ -297,6 +301,38 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Noor'), findsOne);
     expect(find.text('Newcomer'), findsOne);
+  });
+
+  testWidgets('a celebration ends by itself, and stands still when asked to', (
+    tester,
+  ) async {
+    Future<void> show({required bool still}) => tester.pumpWidget(
+      MaterialApp(
+        theme: appTheme(AppColors.light),
+        home: MediaQuery(
+          data: MediaQueryData(disableAnimations: still),
+          child: CelebratedEmblem(
+            key: ValueKey(still),
+            child: const Text('emblem'),
+          ),
+        ),
+      ),
+    );
+    double opacity() => tester
+        .widget<Opacity>(
+          find.descendant(
+            of: find.byType(CelebratedEmblem),
+            matching: find.byType(Opacity),
+          ),
+        )
+        .opacity;
+    await show(still: false);
+    expect(opacity(), 0);
+    await tester.pumpAndSettle();
+    expect(opacity(), 1);
+    await show(still: true);
+    expect(opacity(), 1);
+    expect(tester.hasRunningAnimations, isFalse);
   });
 
   testWidgets('without the game layer there is no Knowledge map', (

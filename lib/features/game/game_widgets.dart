@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import 'celebration.dart';
 import 'emblem.dart';
 import 'game_screen.dart';
 import 'game_store.dart';
@@ -252,23 +253,43 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            '+${widget.xp} XP',
-            style: TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w800,
-              color: c.readable(gameAccent, gameTint),
-            ),
-          ),
-          const SizedBox(height: 2),
-          Text(
-            moment ??
-                '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
-            style: TextStyle(
-              fontSize: moment == null ? 14 : 16,
-              fontWeight: moment == null ? FontWeight.w400 : FontWeight.w600,
-              color: c.ink,
-            ),
+          Row(
+            children: [
+              if (moment != null) ...[
+                CelebratedEmblem(
+                  key: const ValueKey('celebration'),
+                  child: Emblem.own(context, game, size: 56),
+                ),
+                const SizedBox(width: 14),
+              ],
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      '+${widget.xp} XP',
+                      style: TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w800,
+                        color: c.readable(gameAccent, gameTint),
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      moment ??
+                          '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
+                      style: TextStyle(
+                        fontSize: moment == null ? 14 : 16,
+                        fontWeight: moment == null
+                            ? FontWeight.w400
+                            : FontWeight.w600,
+                        color: c.ink,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
           if (_rewards.isNotEmpty) ...[
             const SizedBox(height: 10),

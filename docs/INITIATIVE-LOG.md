@@ -12,7 +12,7 @@ Newest first. The owner can reverse any of these.
 - Judgment calls: the avatar is a geometric emblem, never a person or an animal; no six-pointed star, which people read
   as the Star of David; titles say how someone studies ("Regular reader", "Tested in Fiqh") and never claim religious
   learning; rewards hang on counts that only go up, so nothing earned is taken back; a locked item says what earns it;
-  no lesson is behind a reward.
+  no lesson is behind a reward. Movement is kept to one short turn of the emblem at big moments, as the owner asked.
 
 ### Game layer, part 2: knowledge checks and the knowledge map
 - Owner: advancing must not be too easy, quizzes and checks added, an optional mixed test at the end of each part, links
