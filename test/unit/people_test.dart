@@ -20,8 +20,7 @@ void main() {
   );
 
   List<String> marked(String text) => [
-    for (final r in index.split(text, {}))
-      if (r.personId case final id?) id,
+    for (final r in index.split(text, {})) ?r.personId,
   ];
 
   test('names are found in lesson text, in any spelling a card lists', () {
