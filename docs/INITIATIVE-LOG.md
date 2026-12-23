@@ -6,6 +6,15 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Textbook research and an earlier "first look" stage on My path
+- Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
+  and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
+- Judgment calls: converts' and university introductions weighted most for the first stages (owner agreed); books from
+  six countries compared. Applied only the part of the proposal that the prerequisite graph allows: three lessons
+  (`aqeedah.unseen.1`, `aqeedah.eschatology.1`, `fiqh.akhlaq.1`) moved into a new stage after "The story". The school
+  debates on prophethood, destiny and faith stay later. Progress is per lesson, so nothing is lost; reverting the pull
+  request restores the old order.
+
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
   update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings
