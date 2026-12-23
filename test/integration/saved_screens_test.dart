@@ -46,10 +46,7 @@ void main() {
     await tapAndWait(tester, find.byTooltip('Search'));
     await tester.enterText(find.byType(TextField), 'sunna');
     await tester.pumpAndSettle();
-    await tapAndWait(
-      tester,
-      find.text('the Prophet\'s practice (literally: a trodden path)'),
-    );
+    await tapAndWait(tester, find.textContaining('a trodden path').first);
     expect(find.byType(WordScreen), findsOne);
     await tapAndWait(tester, find.byTooltip('Save this word'));
 
