@@ -87,6 +87,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
+  as a single-colour icon for Android's themed home screens.
+- Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
+  appear once the app has chapter tests to earn them with.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.
