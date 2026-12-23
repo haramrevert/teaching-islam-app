@@ -4,16 +4,420 @@
   "section": "hadith-collections",
   "module": "shia",
   "order": 1,
-  "stage": "specialist",
+  "stage": "sources",
   "title": "The Four Books and why they are central",
-  "summary": "Part of “The Shia Four Books” in Hadith collections.",
+  "summary": "What the authors of al-Kafi, Man La Yahduruhu al-Faqih, Tahdhib al-Ahkam and al-Istibsar set out to do, in their own words, and why Akhbaris and Usulis disagree over whether everything in them is authentic.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Twelver Shia scholars work from their own hadith collections. In these most reports end with one of the twelve imams, as you saw in the lesson on isnad. Four collections stand out, and later scholars simply call them the **Four Books**. This lesson looks at what their three authors say they were doing, and at a long argument among Twelvers: is everything in these books authentic?",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "wasail-al-shia",
+          "volume": "30",
+          "page": "200",
+          "quote": "جميع أحاديثنا - إلا ما ندر - ينتهي إلى أئمتنا الاثني عشر عليهم السلام، وهم ينتهون فيها إلى النبي صلى الله عليه وآله",
+          "quoteTranslation": "[Al-Hurr al-'Amili, quoting al-Shaykh al-Baha'i:] All our hadith, except for rare ones, go back to our twelve imams (peace be upon them), and they in turn go back in them to the Prophet (God bless him and his family)."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْكُتُب ٱلْأَرْبَعَة",
+        "transliteration": "al-kutub al-arbaʿa",
+        "translation": "the Four Books"
+      },
+      "terms": [
+        "kutub-arbaa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The four, with their authors:\n\n1. **al-Kafi** (\"the sufficient\") by al-Kulayni (d. 329 AH)\n2. **Man La Yahduruhu al-Faqih** (\"for the one who has no jurist at hand\") by al-Shaykh al-Saduq (d. 381)\n3. **Tahdhib al-Ahkam** (\"the refining of the rulings\") by al-Shaykh al-Tusi (d. 460)\n4. **al-Istibsar** (\"seeking insight\"), also by al-Tusi\n\nThe death dates come from Twelver books about scholars and narrators:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "377",
+          "quote": "ومات أبو جعفر الكليني رحمه الله ببغداد، سنة تسع وعشرين وثلاثمائة",
+          "quoteTranslation": "Abu Ja'far al-Kulayni (God have mercy on him) died in Baghdad in the year 329."
+        },
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "392",
+          "quote": "ومات رضي الله عنه بالري سنة إحدى وثمانين وثلاثمائة",
+          "quoteTranslation": "[Al-Saduq] (God be pleased with him) died in al-Rayy in the year 381."
+        },
+        {
+          "kind": "book",
+          "book": "khulasat-al-aqwal",
+          "page": "249",
+          "quote": "وتوفي رضي الله عنه ليلة الاثنين الثاني والعشرين من المحرم سنة ستين وأربعمائة",
+          "quoteTranslation": "[Al-Tusi] (God be pleased with him) died on the night of Monday, the 22nd of al-Muharram, in the year 460."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Kafi: a book that would be enough.** Al-Kulayni explains in his preface that someone had complained to him. Reports disagreed, and there was nobody at hand to ask. He repeats the request:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "8",
+          "quote": "وقلت: إنك تحب أن يكون عندك كتاب كاف يجمع [فيه] من جميع فنون علم الدين، ما يكتفي به المتعلم، ويرجع إليه المسترشد، ويأخذ منه من يريد علم الدين والعمل به بالآثار الصحيحة عن الصادقين عليهم السلام والسنن القائمة التي عليها العمل",
+          "quoteTranslation": "You said that you would like to have a sufficient (kafi) book, which brings together from all the branches of the knowledge of religion what is enough for the learner, what the seeker of guidance can turn to, and from which anyone who wants knowledge of religion, and to act on it, can take the sound reports from the truthful ones [the imams] (peace be upon them) and the standing practices that are acted upon."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then says that he has done it, and hopes that it is what was wanted:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "9",
+          "quote": "وقد يسر الله - وله الحمد - تأليف ما سألت، وأرجو أن يكون بحيث توخيت",
+          "quoteTranslation": "God has made it easy, praise be to Him, to compile what you asked for, and I hope that it is as you intended."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to do when reports disagree.** The same preface gives rules, each of them a saying of an imam:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "8–9",
+          "quote": "اعرضوها على كتاب الله فما وافى كتاب الله عز وجل فخذوه، وما خالف كتاب الله فردوه و قوله عليه السلام: دعوا ما وافق القوم فإن الرشد في خلافهم وقوله عليه السلام خذوا بالمجمع عليه، فإن المجمع عليه لا ريب فيه",
+          "quoteTranslation": "\"Hold them up against the Book of God: what agrees with the Book of God, mighty and majestic, take it; and what goes against the Book of God, reject it.\" And his saying: \"Leave what agrees with the people [the non-Shia majority], for right guidance lies in differing from them.\" And his saying: \"Take what is agreed upon, for there is no doubt about what is agreed upon.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Kulayni adds that these rules settle only a few cases for him. For the rest he sees nothing safer than leaving the knowledge to the imam and accepting the freedom the imam gave:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "9",
+          "quote": "ونحن لا نعرف من جميع ذلك إلا أقله ولا نجد شيئا أحوط ولا أوسع من رد علم ذلك كله إلى العالم عليه السلام وقبول ما وسع من الأمر فيه بقوله عليه السلام: بأيما أخذتم من باب التسليم وسعكم",
+          "quoteTranslation": "We know only the least part of all that, and we find nothing more cautious or more generous than referring the knowledge of all of it to the scholar [the imam] (peace be upon him), and accepting the freedom he gave in the matter when he said: \"Whichever of them you take, in the spirit of submission, is open to you.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The critic al-Najashi (d. 450 AH) says how long the book took and what he thought of its author:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "377",
+          "quote": "وكان أوثق الناس في الحديث، وأثبتهم. صنف الكتاب الكبير المعروف بالكليني يسمى الكافي، في عشرين سنة",
+          "quoteTranslation": "He was the most reliable of people in hadith and the most exact of them. He compiled the great book known as al-Kulayni's, called al-Kafi, in twenty years."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Man La Yahduruhu al-Faqih: a handbook to act on.** Al-Saduq was travelling near Balkh, in Central Asia, when a friend told him about a medical handbook called *For the One Who Has No Doctor at Hand*. The friend asked for the same thing in law. Al-Saduq says that this book is different from a normal collection:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "man-la-yahduruhu-al-faqih",
+          "volume": "1",
+          "page": "2–3",
+          "quote": "ولم أقصد فيه قصد المصنفين في إيراد جميع ما رووه، بل قصدت إلى إيراد ما أفتي به وأحكم بصحته وأعتقد فيه أنه حجة فيما بيني وبين ربي",
+          "quoteTranslation": "In it I did not aim at what compilers aim at, to set down everything they have narrated. I aimed instead to set down that by which I give rulings and which I judge to be sound, and which I believe to be a proof between me and my Lord."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He also left out the chains, so that the book would not fill up with them, and named the older books he drew on. This matters for what follows, because later scholars had to decide what his statement is worth:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "man-la-yahduruhu-al-faqih",
+          "volume": "1",
+          "page": "2–3",
+          "quote": "وصنفت له هذا الكتاب بحذف الأسانيد لئلا تكثر طرقه وإن كثرت فوائده ... وجميع ما فيه مستخرج من كتب مشهورة، عليها المعول وإليها المرجع",
+          "quoteTranslation": "I compiled this book for him with the chains left out, so that its routes would not become too many, although its benefits are many ... Everything in it is drawn from well-known books which are relied on and turned to."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Tahdhib al-Ahkam: facing the contradictions.** Al-Tusi begins with a problem that troubled the community. A friend had pointed out how much the Shia reports contradict one another, and that opponents were using it against them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahdhib-al-ahkam",
+          "volume": "1",
+          "page": "2",
+          "quote": "ذاكرني بعض الأصدقاء أيده الله ممن أوجب حقه (علينا) بأحاديث أصحابنا أيدهم الله ورحم السلف منهم، وما وقع فيها من الاختلاف والتباين والمنافاة والتضاد، حتى لا يكاد يتفق خبر إلا وبإزائه ما يضاده ولا يسلم حديث إلا وفي مقابلته ما ينافيه، حتى جعل مخالفونا ذلك من أعظم الطعون على مذهبنا",
+          "quoteTranslation": "One of my friends, God support him, one of those whose claim on us is binding, spoke with me about the hadith of our fellow Shia, God support them and have mercy on those of them who have gone before, and about the difference, divergence, contradiction and opposition found in them. Hardly any report agrees without there being, facing it, one that opposes it, and no hadith is safe without there being, over against it, one that contradicts it. So our opponents have made this one of the greatest attacks on our school."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tusi reports that some people had even left Shia belief over this. His book therefore goes through the law question by question. It gives the evidence, then the reports that point the other way, and deals with each in one of two ways:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahdhib-al-ahkam",
+          "volume": "1",
+          "page": "3",
+          "quote": "ثم أذكر بعد ذلك ما ورد من أحاديث أصحابنا المشهورة في ذلك وانظر فيما ورد بعد ذلك مما ينافيها ويضادها وأبين الوجه فيها إما بتأويل أجمع بينها وبينها، أو أذكر وجه الفساد فيها إما من ضعف اسنادها أو عمل العصابة بخلاف متضمنها",
+          "quoteTranslation": "After that I mention the well-known hadith of our fellow Shia that have come down on the matter. Then I look at what has come down that contradicts and opposes them, and I explain how to take it: either by an interpretation that brings the two together, or by saying what is wrong with it, whether the weakness of its chain or the fact that the community acts against what it contains."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Istibsar: only the disputed reports.** The *Tahdhib* grew very large. Readers asked al-Tusi for a shorter book on the conflicting reports alone:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-istibsar",
+          "volume": "1",
+          "page": "3",
+          "quote": "وسألوني تجريد ذلك وصرف العناية إلى جمعه وتلخيصه وان ابتدئ كل باب بايراد ما اعتمده من الفتوى والأحاديث فيه ثم أعقب بما يخالفها من الاخبار وأبين وجه الجمع بينها على وجه لا أسقط شيئا منها ما أمكن ذلك فيه",
+          "quoteTranslation": "They asked me to separate that out, to give my care to gathering and summarising it, to begin each chapter with the ruling and the hadith on it that I rely on, then to follow it with the reports that go against it, and to explain how to bring them together in such a way that I drop none of them, as far as that is possible."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An example of his method.** Two reports in the book say that when a woman and a slave, or a woman and a boy, kill someone by mistake, it counts as deliberate killing, which would allow retaliation. Al-Tusi records both reports, and then says that they cannot be followed as they stand:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-istibsar",
+          "volume": "4",
+          "page": "287",
+          "quote": "فهو مخالف لقول الله تعالى لان الله عز وجل حكم في قتل الخطأ بالدية دون القود ... وإذا كان الخبران على ما قلناه من المنافاة للكتاب والأخبار المتواترة لم ينبغ أن يكون العمل عليهما فيما يتضمنان من جعل الخطأ عمدا",
+          "quoteTranslation": "This goes against the word of God Most High, because God, mighty and majestic, ruled that for killing by mistake there is blood money and not retaliation ... Since the two reports, as we have said, are incompatible with the Book and with the mass-transmitted reports, they should not be acted on in what they contain about treating a mistake as intent."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "So al-Tusi kept a report in his book and refused to act on its plain sense. For him, being in the collection did not settle the question."
+    },
+    {
+      "type": "text",
+      "markdown": "**Is everything in the Four Books authentic?** The early authors used the word *sahih* (sound) more broadly than later scholars did. Al-Shaykh al-Baha'i (d. 1031 AH) describes the change:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mashriq-al-shamsayn",
+          "page": "269",
+          "quote": "وهذا الاصطلاح لم يكن معروفا بين قدمائنا قدس الله أرواحهم كما هو ظاهر لمن مارس كلامهم بل كان المتعارف بينهم إطلاق الصحيح على كل حديث اعتضد بما يقتضي اعتمادهم عليه أو اقترن بما يوجب الوثوق به والركون إليه",
+          "quoteTranslation": "This terminology [grading each report by its narrators] was not known among our early scholars, God sanctify their spirits, as is evident to anyone familiar with their words. What was customary among them was to call sound every hadith that was supported by something that required them to rely on it, or that was accompanied by something that made it necessary to trust it and lean on it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Such support could be that a report stood in several of the early notebooks of the imams' students, or in a book that an imam had been shown and had praised. Later scholars had lost many of those notebooks, al-Baha'i says, so they graded each report by the people in its chain. By that measure, many hadith in al-Saduq's book are no longer *sahih*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mashriq-al-shamsayn",
+          "page": "270",
+          "quote": "فحكم بصحة جميع ما أورده من الأحاديث في كتاب من لا يحضره الفقيه وذكر أنه استخرجها من كتب مشهورة عليها المعول وإليها المرجع وكثير من تلك الأحاديث بمعزل عن الاندراج في الصحيح على مصطلح المتأخرين ... بل الضعاف",
+          "quoteTranslation": "[Al-Saduq] judged sound all the hadith he set down in *Man La Yahduruhu al-Faqih*, and said that he had drawn them from well-known books which are relied on and turned to; yet many of those hadith are far from falling under the sound in the terminology of the later scholars ... or even [are among] the weak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two schools of thought.** This difference became a long argument in Twelver scholarship. The **Akhbaris** hold to the reports as the well-known books pass them down and reject the newer grading. The **Usulis** test each report by its narrators and derive law with the tools of legal theory. The labels follow the words *akhbar* (reports) and *usul* (principles).\n\nBelow, al-Hurr al-'Amili (d. 1104 AH), who compiled a large hadith collection, speaks for the Akhbaris. Al-Khoei (d. 1413 AH), who wrote a dictionary of narrators, speaks for the Usulis."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَخْبَارِيّ",
+        "transliteration": "akhbārī",
+        "translation": "one who relies on the reports (akhbār) of the imams"
+      },
+      "terms": [
+        "akhbari"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أُصُولِيّ",
+        "transliteration": "uṣūlī",
+        "translation": "one who works with the principles (uṣūl) of legal theory"
+      },
+      "terms": [
+        "usuli"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is every report in the Four Books reliably from the imams?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Hurr al-'Amili (Akhbari)"
+            }
+          ],
+          "position": "Yes. For three centuries the imams' followers wrote down, checked and corrected the reports, and the authors of the Four Books copied from those known books and vouched for them. The newer fourfold grading is weak.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "wasail-al-shia",
+              "volume": "30",
+              "page": "251",
+              "quote": "ويظهر من ذلك ضعف الاصطلاح الجديد على تقسيم الحديث إلى صحيح، وحسن، وموثق، وضعيف، الذي تجدد في زمن العلامة، وشيخه أحمد ابن طاووس",
+              "quoteTranslation": "From this appears the weakness of the new terminology that divides hadith into sound, fair, trustworthy and weak, which arose in the time of al-'Allama [al-Hilli] and his teacher Ahmad ibn Tawus."
+            },
+            {
+              "kind": "book",
+              "book": "wasail-al-shia",
+              "volume": "30",
+              "page": "252–253",
+              "quote": "أنه قد كان دأب قدمائنا وأئمتنا عليه السلام، في مدة تزيد علي ثلاثمائة سنة، ضبط الأحاديث وتدوينها في مجالس الأئمة وغيرها ... واستمر ذلك إلى زمان الأئمة الثلاثة أصحاب الكتب الأربعة، وبقيت تلك المؤلفات بعدهم - أيضا - مدة. وأنهم نقلوا كتبهم من تلك الكتب المعلومة، المجمع على ثبوتها ... وقد علمنا: أنهم لم يقصروا في ذلك، ولو قصروا لم يشهدوا بصحة تلك الأحاديث",
+              "quoteTranslation": "It was the custom of our early scholars, and of our imams (peace be upon them), for a period of more than three hundred years, to fix the hadith accurately and write them down in the gatherings of the imams and elsewhere ... This continued until the time of the three leading scholars who wrote the Four Books; those works also remained for a while after them; and they copied their books from those known books, whose authenticity is agreed upon ... We know that they were not careless in this; had they been careless, they would not have testified that those hadith are sound."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Muhammad Husayn al-Na'ini, as his student al-Khoei heard him"
+            }
+          ],
+          "position": "There is no point in disputing the chains of al-Kafi.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mujam-rijal-al-hadith",
+              "volume": "1",
+              "page": "81",
+              "quote": "وسمعت شيخنا الأستاذ الشيخ محمد حسين النائيني - قدس سره - في مجلس بحثه يقول: (إن المناقشة في إسناد روايات الكافي حرفة العاجز",
+              "quoteTranslation": "I heard our teacher, Shaykh Muhammad Husayn al-Na'ini, say in his study circle: \"Disputing the chains of the reports of al-Kafi is the trade of the incapable.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Khoei (Usuli)"
+            }
+          ],
+          "position": "No. Known liars appear among the narrators, some reports have broken chains or unknown people in them, and nobody had asked al-Kulayni to leave out everything except sound reports.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mujam-rijal-al-hadith",
+              "volume": "1",
+              "page": "22",
+              "quote": "وهذا القول باطل من أصله؟ إذ كيف يمكن دعوى القطع بصدور رواية رواها واحد عن واحد. ولا سيما أن في رواة الكتب الأربعة من هو معروف بالكذب والوضع",
+              "quoteTranslation": "This view is false from its root. How can one claim certainty that a report came [from an imam] when one person narrated it from one person, especially since among the narrators of the Four Books there are some who are known for lying and forging?"
+            },
+            {
+              "kind": "book",
+              "book": "mujam-rijal-al-hadith",
+              "volume": "1",
+              "page": "82–83",
+              "quote": "إن السائل إنما سأل محمد بن يعقوب تأليف كتاب مشتمل على الآثار الصحيحة عن الصادقين سلام الله عليهم، ولم يشترط عليه أن لا يذكر فيه غير الرواية الصحيحة",
+              "quoteTranslation": "The one who asked only asked Muhammad ibn Ya'qub [al-Kulayni] to compile a book containing the sound reports from the truthful ones, God's peace be upon them. He did not make it a condition that he should mention nothing in it but sound narrations."
+            },
+            {
+              "kind": "book",
+              "book": "mujam-rijal-al-hadith",
+              "volume": "1",
+              "page": "86",
+              "quote": "والمتحصل أنه لم تثبت صحة جميع روايات الكافي، بل لا شك في أن بعضها ضعيفة، بل إن بعضها يطمأن بعدم صدورها من المعصوم عليه السلام",
+              "quoteTranslation": "The upshot is that the soundness of all the reports of al-Kafi has not been established. Rather, there is no doubt that some of them are weak, and of some one can be confident that they did not come from the one protected from error (peace be upon him)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Khoei takes al-Saduq's preface at its word: al-Saduq did consider everything in his book sound. That judgement, he says, does not bind a scholar who asks for reliable narrators:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mujam-rijal-al-hadith",
+          "volume": "1",
+          "page": "87",
+          "quote": "أن دلالة هذا الكلام على أن جميع ما رواه الشيخ الصدوق في كتابه - من لا يحضره الفقيه - صحيح عنده، وهو يراه حجة - فيما بينه وبين الله تعالى - واضحة، إلا أنا قد ذكرنا: أن تصحيح أحد الاعلام المتقدمين رواية لا ينفع من يرى اشتراط حجية الرواية بوثاقة راويها أو حسنه",
+          "quoteTranslation": "That these words show that everything al-Shaykh al-Saduq narrated in his book *Man La Yahduruhu al-Faqih* is sound in his view, and that he considers it a proof between himself and God Most High, is clear. But we have mentioned that when one of the early authorities declares a report sound, this is of no use to someone who holds that a report counts as proof only if its narrator is trustworthy or fair."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A voice from the middle.** Yusuf al-Bahrani (d. 1186 AH) says that he began as a supporter of the Akhbaris, but came to think the quarrel was better left alone, because it harmed the scholars on both sides:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hadaiq-al-nadira",
+          "volume": "1",
+          "page": "167",
+          "quote": "وقد كنت في أول الأمر ممن ينتصر لمذهب الأخباريين ... إلا أن الذي ظهر لي بعد اعطاء التأمل حقه في المقام وامعان النظر في كلام علمائنا الأعلام هو اغماض النظر عن هذا الباب وارخاء الستر دونه والحجاب ... فلاستلزامه القدح في علماء الطرفين والازراء بفضلاء الجانبين",
+          "quoteTranslation": "At first I was one of those who supported the school of the Akhbaris ... But what became clear to me, after giving the matter its due of thought and looking closely at the words of our eminent scholars, was to close one's eyes to this subject and to let down the curtain and the veil over it ... because it entails discrediting the scholars of both parties and belittling the learned of both sides."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Twelver Shia all believe that every report in al-Kafi is authentic.",
+      "markdown": "Twelver scholars themselves disagree on this, as the texts above show. Al-Hurr al-'Amili defends the reports of the well-known books as a whole. Al-Khoei says there is no doubt that some reports in al-Kafi are weak.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mujam-rijal-al-hadith",
+          "volume": "1",
+          "page": "86",
+          "quote": "بل لا شك في أن بعضها ضعيفة",
+          "quoteTranslation": "Rather, there is no doubt that some of them are weak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The Four Books were written by three men with different aims. Al-Kulayni wanted one book that would be enough, al-Saduq a handbook he would stand behind before God, and al-Tusi a way through reports that contradict one another. Akhbaris rely on the books as a whole. Usulis weigh each report in them."
     }
   ],
+  "terms": [
+    "kutub-arbaa",
+    "akhbari",
+    "usuli"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "All quotes were cut from the OpenITI digital copies of the named books. The page numbers are the ones marked there and have not been compared with the printed volumes.",
+      "The short descriptions of the Akhbari and Usuli schools before the comparison, and the translations of the book titles, are given without their own quote.",
+      "Which hadith books Zaydis and Isma'ilis rely on is not covered in this lesson."
+    ]
   }
 }

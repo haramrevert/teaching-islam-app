@@ -1,0 +1,243 @@
+{
+  "lesson": "hadith-collections.shia.1",
+  "questions": [
+    {
+      "id": "same-author",
+      "prompt": "Which two of the Four Books did al-Shaykh al-Tusi write?",
+      "options": [
+        "Tahdhib al-Ahkam",
+        "Man La Yahduruhu al-Faqih",
+        "al-Istibsar",
+        "al-Kafi"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Tusi (d. 460 AH) wrote the Tahdhib and al-Istibsar. Al-Kafi is by al-Kulayni and the Faqih by al-Saduq.",
+      "ref": {
+        "block": 2,
+        "source": 2,
+        "find": "سنة ستين وأربعمائة"
+      }
+    },
+    {
+      "id": "kulayni-aim",
+      "prompt": "What kind of book had al-Kulayni been asked for?",
+      "options": [
+        "A short prayer book",
+        "A commentary on every verse of the Quran",
+        "One sufficient book for learners and seekers of guidance",
+        "A list of weak narrators and their faults"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He repeats the request for a sufficient (kafi) book that gathers from all branches of the knowledge of religion what is enough for the learner.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "كتاب كاف"
+      }
+    },
+    {
+      "id": "conflict-rules",
+      "prompt": "Reports sometimes disagree. Which of these rules does al-Kulayni quote from the imams?",
+      "options": [
+        "Take what is agreed upon",
+        "Take whatever the non-Shia majority follows",
+        "Take what agrees with the Book of God",
+        "Take the report with the shortest chain"
+      ],
+      "answers": [
+        2,
+        0
+      ],
+      "multiple": true,
+      "explain": "Both are in his preface. A third rule there says the opposite of the last option: leave what agrees with the non-Shia majority.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "اعرضوها على كتاب الله"
+      }
+    },
+    {
+      "id": "rules-limit",
+      "prompt": "How far do these rules reach, according to al-Kulayni himself?",
+      "options": [
+        "They let him know only the least part of the matter",
+        "They settle every disagreement",
+        "They were meant for the imams' own time only",
+        "They apply only to reports about prayer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that he knows only the least part of it by these rules. For the rest he refers the knowledge to the imam and accepts the freedom the imam gave.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "إلا أقله"
+      }
+    },
+    {
+      "id": "saduq-different",
+      "prompt": "How does al-Saduq say his book differs from what other compilers do?",
+      "options": [
+        "He includes everything he has heard",
+        "He includes only hadith that opponents accept too",
+        "He gives every report with its full chain",
+        "He includes only what he gives rulings by and judges sound"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says he did not aim to set down everything narrated, but what he gives rulings by and judges sound. He also left the chains out.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "ما أفتي به"
+      }
+    },
+    {
+      "id": "saduq-chains",
+      "prompt": "What did al-Saduq leave out of Man La Yahduruhu al-Faqih?",
+      "options": [
+        "Every hadith on prayer",
+        "The chains",
+        "The names of all the books he used",
+        "The rulings he gave himself"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that he compiled the book with the chains left out, so that its routes would not become too many. He adds that everything in it is drawn from well-known books.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "بحذف الأسانيد"
+      }
+    },
+    {
+      "id": "tusi-problem",
+      "prompt": "What problem does al-Tusi describe at the opening of the Tahdhib?",
+      "options": [
+        "The community had stopped writing books",
+        "There are too few reports to answer most questions of law",
+        "The Shia reports contradict one another, and opponents use this",
+        "The chains of the reports have all been lost"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He says that hardly any report stands without one that opposes it, and that opponents had made this one of their greatest attacks.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "من أعظم الطعون"
+      }
+    },
+    {
+      "id": "tusi-two-ways",
+      "prompt": "In the Tahdhib, how does al-Tusi deal with a report that contradicts the evidence he has given?",
+      "options": [
+        "He leaves the choice to opponents of the Shia",
+        "He says what is wrong with it, such as a weak chain",
+        "He interprets it so that the two fit together",
+        "He drops it without telling the reader"
+      ],
+      "answers": [
+        2,
+        1
+      ],
+      "multiple": true,
+      "explain": "He names both ways in his preface. The fault can be the weakness of the chain, or that the community acts against what the report contains.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "إما بتأويل"
+      }
+    },
+    {
+      "id": "mistake-killing",
+      "prompt": "Two reports in al-Istibsar treat a killing by mistake as deliberate. Why does al-Tusi say they should not be acted on in this?",
+      "options": [
+        "They go against the Quran and mass-transmitted reports",
+        "They have no chain at all",
+        "They speak about a case that can never happen",
+        "He found them only in Sunni books"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He keeps the reports in his book, but says that God ruled blood money for killing by mistake, and not retaliation.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "فهو مخالف لقول الله"
+      }
+    },
+    {
+      "id": "early-sahih",
+      "prompt": "What did the early Twelver scholars call sahih, according to al-Shaykh al-Baha'i?",
+      "options": [
+        "Only a hadith whose narrators were all graded one by one",
+        "Only a hadith that Sunni books contain as well",
+        "Only a hadith written down by al-Kulayni",
+        "Any hadith supported by something that made it trustworthy"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says that grading by narrators was not known among the early scholars. They called a hadith sound when something supported it and made it necessary to rely on it.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "إطلاق الصحيح"
+      }
+    },
+    {
+      "id": "akhbari",
+      "prompt": "What does al-Hurr al-'Amili, an Akhbari, say about the newer division into sound, fair, trustworthy and weak?",
+      "options": [
+        "It goes back to the first imam, who taught it to his students",
+        "It is weak and arose in the time of al-'Allama al-Hilli and his teacher",
+        "It was taught by al-Kulayni in his preface",
+        "It is the only valid method"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He dates the terminology to al-'Allama al-Hilli and his teacher Ahmad ibn Tawus, and relies on the older scholars' care in copying the reports.",
+      "ref": {
+        "block": 20,
+        "position": 0,
+        "source": 0,
+        "find": "ضعف الاصطلاح الجديد"
+      }
+    },
+    {
+      "id": "khoei-reasons",
+      "prompt": "Why does al-Khoei not accept every report in the Four Books as reliably from the imams?",
+      "options": [
+        "All reports in al-Kafi have been shown to be false",
+        "Al-Kulayni was not told to include only sound reports",
+        "Some of the narrators are known for lying",
+        "The authors of the books were not Twelvers"
+      ],
+      "answers": [
+        2,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Khoei gives both reasons. He says that some reports in al-Kafi are weak, not that all are false.",
+      "ref": {
+        "block": 20,
+        "position": 2,
+        "source": 0,
+        "find": "معروف بالكذب"
+      }
+    }
+  ]
+}

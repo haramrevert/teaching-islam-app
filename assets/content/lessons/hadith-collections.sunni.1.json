@@ -4,16 +4,507 @@
   "section": "hadith-collections",
   "module": "sunni",
   "order": 1,
-  "stage": "specialist",
+  "stage": "sources",
   "title": "The Six Books and why they are central",
-  "summary": "Part of “The Sunni Six Books” in Hadith collections.",
+  "summary": "Which six hadith collections Sunni scholars rely on most, how each author chose his material, why al-Bukhari and Muslim rank first, how the sixth place was argued over, and what Sunni critics held against the books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Open almost any Sunni book on law or belief and you will meet notes such as \"reported by al-Bukhari\" or \"in Abu Dawud and al-Tirmidhi\". They point to a small group of hadith collections called the **Six Books**. This lesson asks which six they are, how each author chose what went in, why two of them are placed above the rest, and which doubts Sunni scholars themselves have recorded about them."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْكُتُب ٱلسِّتَّة",
+        "transliteration": "al-kutub al-sitta",
+        "translation": "the Six Books"
+      },
+      "terms": [
+        "kutub-sitta"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**First there were five.** Ibn al-Salah (d. 643 AH), whose handbook of hadith study later scholars built on, speaks of five relied-on books. In a chapter on death dates he lists their authors:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "385–386",
+          "url": "https://shamela.ws/book/22870/382",
+          "quote": "الرابع: أصحاب كتب الحديث الخمسة المعتمدة ... فالبخاري أبو عبد الله ... ومات بخرتنك قريبا من سمرقند ليلة عيد الفطر سنة ست وخمسين ومائتين ... ومسلم بن الحجاج النيسابوري: مات بها لخمس بقين من رجب سنة إحدى وستين ومائتين ... وأبو داود السجستاني: سليمان بن الأشعث، مات بالبصرة في شوال سنة خمس وسبعين ومائتين ... وأبو عيسى محمد بن عيسى السلمي الترمذي: مات بها لثلاث عشرة مضت من رجب، سنة تسع وسبعين ومائتين ... وأبو عبد الرحمن أحمد بن شعيب النسوي: مات سنة ثلاث وثلاثمائة",
+          "quoteTranslation": "Fourth: the authors of the five relied-on books of hadith ... al-Bukhari Abu 'Abd Allah ... died in Khartank, near Samarqand, on the night of the Feast of Breaking the Fast in the year 256 ... Muslim ibn al-Hajjaj al-Naysaburi died there [in Nishapur] when five nights were left of Rajab in the year 261 ... Abu Dawud al-Sijistani, Sulayman ibn al-Ash'ath, died in Basra in Shawwal of the year 275 ... Abu 'Isa Muhammad ibn 'Isa al-Sulami al-Tirmidhi died there [in Tirmidh] when thirteen nights had passed of Rajab, in the year 279 ... Abu 'Abd al-Rahman Ahmad ibn Shu'ayb al-Nasawi [al-Nasa'i] died in the year 303."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The sixth name on today's usual list is **Ibn Maja**. A guide to hadith books by al-Kattani (d. 1345 AH) records his death and what his book did to the list:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-mustatrafa",
+          "page": "12",
+          "url": "https://shamela.ws/book/7636/12",
+          "quote": "وسنن أبي عبد الله محمد بن يزيد المعروف بابن ماجة ... المتوفى بقزوين سنة ثلاث أو خمس وسبعين ومائتين وهي التي كملت بها الكتب الستة والسنن الأربعة بعد الصحيحين",
+          "quoteTranslation": "And the *Sunan* of Abu 'Abd Allah Muhammad ibn Yazid, known as Ibn Maja ... who died in Qazwin in the year 273 or 275. It is the book by which the Six Books were completed, and the four *Sunan* that come after the two *Sahihs*."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So the usual list is: the *Sahih* of **al-Bukhari** (d. 256 AH), the *Sahih* of **Muslim** (d. 261), and the *Sunan* of **Abu Dawud** (d. 275), **al-Tirmidhi** (d. 279), **al-Nasa'i** (d. 303) and **Ibn Maja** (d. 273 or 275). Al-Tirmidhi's book is also called his *Jami'*. The two kinds of title tell you something. A *sahih* is meant to hold only sound hadith. A *sunan* is arranged by legal topic, and its author did not promise that everything in it is sound."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "صَحِيح",
+        "transliteration": "ṣaḥīḥ",
+        "translation": "sound; a hadith of the highest grade, and the name of a book meant to hold only these"
+      },
+      "terms": [
+        "sahih"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سُنَن",
+        "transliteration": "sunan",
+        "translation": "practices (plural of sunna); a hadith collection arranged by legal topic"
+      },
+      "terms": [
+        "sunan"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Bukhari's choice.** Al-Bukhari left no introduction that explains his method. What is known of it comes from reports by people who heard him. Ibn al-Salah passes on the best known:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "19",
+          "url": "https://shamela.ws/book/22870/16",
+          "quote": "فقد روينا عن البخاري أنه قال: ما أدخلت في كتابي (الجامع) إلا ما صح، وتركت من الصحاح لحال الطول",
+          "quoteTranslation": "It has been transmitted to us that al-Bukhari said: \"I put into my book, the *Jami'*, only what is sound, and I left out some sound ones because of the length.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn al-Salah also gives the size of the book and a second saying of al-Bukhari's:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "20",
+          "url": "https://shamela.ws/book/22870/17",
+          "quote": "وقد قال البخاري: أحفظ مائة ألف حديث صحيح، ومائتي ألف حديث غير صحيح، وجملة ما في كتابه الصحيح سبعة آلاف ومائتان وخمسة وسبعون حديثا بالأحاديث المتكررة. وقد قيل: إنها بإسقاط المكررة أربعة آلاف حديث",
+          "quoteTranslation": "Al-Bukhari said: \"I know by heart a hundred thousand sound hadith and two hundred thousand that are not sound.\" The total in his *Sahih* is 7,275 hadith, counting repeated ones. It has been said that without the repeated ones there are 4,000."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "A large number here is not the same as that many different sayings. Ibn al-Salah adds that such figures can include reports from Companions and Successors, and that one hadith with two chains was sometimes counted as two.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "20–21",
+          "url": "https://shamela.ws/book/22870/17",
+          "quote": "إلا أن هذه العبارة قد يندرج تحتها عندهم آثار الصحابة والتابعين، وربما عد الحديث الواحد المروي بإسنادين حديثين",
+          "quoteTranslation": "But this expression can cover, in their usage, the reports of the Companions and Successors as well, and sometimes a single hadith narrated with two chains was counted as two hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Muslim's choice.** Muslim did write an introduction. He sorts the people who pass on reports into groups. The most accurate narrators come first:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-muslim",
+          "volume": "1",
+          "page": "5",
+          "url": "https://shamela.ws/book/1727/5",
+          "quote": "فأما القسم الأول، فإنا نتوخى أن نقدم الأخبار التي هي أسلم من العيوب من غيرها وأنقى من أن يكون ناقلوها أهل استقامة في الحديث، وإتقان لما نقلوا",
+          "quoteTranslation": "As for the first group, we aim to put first the reports that are freer from faults than others and purer, in that those who passed them on were people of soundness in hadith and of accuracy in what they transmitted."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "After these, he says, he will add reports from narrators who are honest but less accurate. A third group he leaves out:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-muslim",
+          "volume": "1",
+          "page": "7",
+          "url": "https://shamela.ws/book/1727/7",
+          "quote": "فأما ما كان منها عن قوم هم عند أهل الحديث متهمون. أو عند الأكثر منهم. فلسنا نتشاغل بتخريج حديثهم ... وكذلك من الغالب على حديثه المنكر أو الغلط، أمسكنا أيضا عن حديثهم",
+          "quoteTranslation": "As for those that come from people who are under suspicion in the eyes of the hadith scholars, or of most of them, we do not occupy ourselves with recording their hadith ... And likewise with anyone whose hadith are mostly rejected or mistaken: we have also held back from their hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Abu Dawud's choice.** The people of Mecca asked Abu Dawud whether the hadith in his *Sunan* were the soundest he knew on each topic. His written answer survives. He explains why the chapters are short, that he included weak reports, and that he marked the very weak ones:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "23",
+          "url": "https://shamela.ws/book/6013/3",
+          "quote": "ولم أكتب في الباب إلا حديثا أو حديثين وإن كان في الباب أحاديث صحاح فإنه يكثر وإنما أردت قرب منفعته",
+          "quoteTranslation": "I wrote only one or two hadith in each chapter, even where there are sound hadith on the topic, because that would be a great many. I only wanted its benefit to be within easy reach."
+        },
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "27",
+          "url": "https://shamela.ws/book/6013/7",
+          "quote": "وما كان في كتابي من حديث فيه وهن شديد فقد بينته ومنه مالا يصح سنده ... ما لم أذكر فيه شيئا فهو صالح وبعضها أصح من بعض",
+          "quoteTranslation": "Where a hadith in my book has a severe weakness, I have pointed it out; among them are some whose chain is not sound ... What I have said nothing about is usable (salih), and some of them are sounder than others."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He also says what the book is for. It collects the hadith that the jurists' rulings rest on:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "28",
+          "url": "https://shamela.ws/book/6013/8",
+          "quote": "وأما هذه المسائل مسائل الثوري ومالك والشافعي فهذه الأحاديث أصولها",
+          "quoteTranslation": "As for these legal questions, the questions of al-Thawri, Malik and al-Shafi'i, these hadith are their foundations."
+        },
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "34",
+          "url": "https://shamela.ws/book/6013/14",
+          "quote": "وإنما لم أصنف في كتاب السنن إلا الأحكام ولم أصنف كتب الزهد وفضائل الأعمال وغيرها",
+          "quoteTranslation": "In the *Sunan* I compiled only rulings. I did not compile the books on renunciation, the merits of good deeds, and other such topics."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Tirmidhi's choice.** Al-Tirmidhi's rule looks at use. In the afterword to his collection he says that every hadith in it, except two, has been acted on by at least some scholars:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilal-al-saghir",
+          "page": "736",
+          "url": "https://shamela.ws/book/5897/1",
+          "quote": "جميع ما في هذا الكتاب من الحديث فهو معمول به وقد أخد به بعض أهل العلم ما خلا حديثين ... وقد بينا علة الحديثين جميعا في الكتاب",
+          "quoteTranslation": "All the hadith in this book are acted upon, and some of the scholars have adopted them, except for two hadith ... and we have explained the defect of both hadith in the book."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Nasa'i's choice.** Here again there are only reports. Ibn al-Salah passes on what the hadith scholar Ibn Manda heard in Egypt about the rule al-Nasa'i followed. Ibn Manda adds that Abu Dawud did much the same:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "36–37",
+          "url": "https://shamela.ws/book/22870/33",
+          "quote": "سمع محمد بن سعد الباوردي بمصر يقول: كان من مذهب أبي عبد الرحمن النسائي أن يخرج عن كل من لم يجمع على تركه. وقال ابن منده: وكذلك أبو داود السجستاني يأخذ مأخذه، ويخرج الإسناد الضعيف إذا لم يجد في الباب غيره؛ لأنه أقوى عنده من رأي الرجال",
+          "quoteTranslation": "[Ibn Manda] heard Muhammad ibn Sa'd al-Bawardi say in Egypt: \"It was the way of Abu 'Abd al-Rahman al-Nasa'i to record hadith from everyone whom [the critics] had not agreed to abandon.\" Ibn Manda said: \"Abu Dawud al-Sijistani likewise follows his approach. He records a weak chain when he finds nothing else on the topic, because he considers it stronger than men's opinions.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why the two *Sahihs* come first.** Ibn al-Salah gives the ranking that became standard:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "17–18",
+          "url": "https://shamela.ws/book/22870/14",
+          "quote": "أول من صنف الصحيح البخاري أبو عبد الله محمد بن إسماعيل الجعفي مولاهم ... وتلاه أبو الحسين مسلم بن الحجاج النيسابوري ... وكتاباهما أصح الكتب بعد كتاب الله العزيز",
+          "quoteTranslation": "The first to compile sound hadith was al-Bukhari, Abu 'Abd Allah Muhammad ibn Isma'il al-Ju'fi, a client of that tribe ... After him came Abu l-Husayn Muslim ibn al-Hajjaj al-Naysaburi ... Their two books are the soundest books after the mighty Book of God."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "His reason is agreement. The Muslim community, he argues, received the two books with acceptance, and the community as a whole is protected from error when it agrees. So for him what they contain is known for certain to be sound, apart from \"a few words\" that critics discussed. Al-Nawawi (d. 676 AH), who abridged Ibn al-Salah's book, reports that most scholars did not go that far."
+    },
+    {
+      "type": "positions",
+      "question": "Is a hadith in al-Bukhari or Muslim known for certain to be the Prophet's words?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn al-Salah"
+            }
+          ],
+          "position": "Yes. The community accepted the two books, and what it agrees on cannot be mistaken. A few passages criticised by experts are the exception.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "28",
+              "url": "https://shamela.ws/book/22870/25",
+              "quote": "وهذا القسم جميعه مقطوع بصحته والعلم اليقيني النظري واقع به ... لأن ظن من هو معصوم من الخطأ لا يخطئ. والأمة في إجماعها معصومة من الخطأ",
+              "quoteTranslation": "This whole class is known with certainty to be sound, and it yields certain knowledge reached by reflection ... because the opinion of one who is protected from error does not err, and the community, when it agrees, is protected from error."
+            },
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "29",
+              "url": "https://shamela.ws/book/22870/26",
+              "quote": "سوى أحرف يسيرة تكلم عليها بعض أهل النقد من الحفاظ، كالدارقطني وغيره",
+              "quoteTranslation": "... apart from a few words that some of the expert critics discussed, such as al-Daraqutni and others."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Nawawi, reporting the majority"
+            }
+          ],
+          "position": "No. Such a hadith must be acted on, but unless it is mass-transmitted (passed on by so many people that they could not have agreed on a lie) it gives probability (*zann*), not certainty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "141",
+              "url": "https://shamela.ws/book/9329/119",
+              "quote": "وذكر الشيخ أن ما روياه أو أحدهما فهو مقطوع بصحته والعلم القطعي حاصل فيه. وخالفه المحققون والأكثرون. فقالوا: يفيد الظن ما لم يتواتر",
+              "quoteTranslation": "The Shaykh [Ibn al-Salah] said that what both of them, or one of them, narrated is known with certainty to be sound, and that it yields certain knowledge. The exacting scholars and the majority disagreed with him and said: it yields probability as long as it is not mass-transmitted."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "142",
+              "url": "https://shamela.ws/book/9329/120",
+              "quote": "وتلقي الأمة بالقبول، إنما أفاد وجوب العمل بما فيهما ... ولا يلزم من إجماع الأمة على العمل بما فيهما إجماعهم على القطع بأنه كلام النبي صلى الله عليه وسلم",
+              "quoteTranslation": "[Al-Nawawi in his commentary on Muslim:] The community's acceptance only shows that one must act on what is in them ... That the community agrees on acting on what is in them does not entail that it agrees that it is certainly the speech of the Prophet (God bless him and grant him peace)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Which of the two *Sahihs* ranks higher?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn al-Salah"
+            }
+          ],
+          "position": "Al-Bukhari's: its sound hadith are sounder, and it teaches more.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "18",
+              "url": "https://shamela.ws/book/22870/15",
+              "quote": "ثم إن كتاب البخاري أصح الكتابين صحيحا، وأكثرهما فوائد",
+              "quoteTranslation": "Then, al-Bukhari's book is the sounder of the two in its sound hadith, and the richer in useful points."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Abu 'Ali al-Naysaburi and some teachers of the Muslim West, as Ibn al-Salah reports them"
+            }
+          ],
+          "position": "Muslim's. Ibn al-Salah accepts this only in the sense that Muslim's book, after its introduction, holds nothing but sound hadith, while al-Bukhari's chapter headings hold other material too.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "18–19",
+              "url": "https://shamela.ws/book/22870/15",
+              "quote": "وأما ما رويناه عن أبي علي الحافظ النيسابوري أستاذ الحاكم أبي عبد الله الحافظ من أنه قال: ما تحت أديم السماء كتاب أصح من كتاب مسلم بن الحجاج، فهذا وقول من فضل من شيوخ المغرب كتاب مسلم على كتاب البخاري، إن كان المراد به أن كتاب مسلم يترجح بأنه لم يمازجه غير الصحيح، فإنه ليس فيه بعد خطبته إلا الحديث الصحيح مسرودا، غير ممزوج بمثل ما في كتاب البخاري في تراجم أبوابه من الأشياء التي لم يسندها على الوصف المشروط في الصحيح، فهذا لا بأس به",
+              "quoteTranslation": "As for what has been transmitted to us from the hadith master Abu 'Ali al-Naysaburi, the teacher of the hadith master al-Hakim Abu 'Abd Allah, who said: \"There is no book under the sky sounder than the book of Muslim ibn al-Hajjaj\", if this, and the view of those teachers of the West who preferred Muslim's book to al-Bukhari's, means that Muslim's book is preferable because nothing but sound hadith is mixed into it (for after its introduction it holds only the sound hadith one after another, not mixed with things like those in al-Bukhari's chapter headings, which he did not give with a chain of the kind required for the sound), then there is no harm in it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The argument about the sixth book.** For a long time the list was not settled. The first five stayed the same, but scholars filled the sixth place differently."
+    },
+    {
+      "type": "positions",
+      "question": "Which book is the sixth?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Tahir al-Maqdisi and those who followed him"
+            }
+          ],
+          "position": "The *Sunan* of Ibn Maja, because it is useful for law and adds many hadith to those in the *Muwatta'*, an older collection by Malik.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala-al-mustatrafa",
+              "page": "12",
+              "url": "https://shamela.ws/book/7636/12",
+              "quote": "ولما رأى بعضهم كتابه كتابا مفيدا قوي النفع في الفقه ورأى من كثرة زوائده على الموطأ أدرجه على ما فيه في الأصول وجعلها ستة ... وأول من أضافه إلى الخمسة مكملا به الستة أبو الفضل محمد بن طاهر بن علي المقدسي",
+              "quoteTranslation": "When some of them saw that his book was a useful book of great benefit in law, and saw how much it adds to the *Muwatta'*, they included it, with what is in it, among the basic books and made them six ... The first to add it to the five, completing the six with it, was Abu l-Fadl Muhammad ibn Tahir ibn 'Ali al-Maqdisi."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Razin and Ibn al-Athir"
+            }
+          ],
+          "position": "The *Muwatta'* of Malik (d. 179 AH). Razin, a compiler from Saragossa in Spain, counted it among the six, and Ibn al-Athir (d. 606 AH) calls these \"the mother of the books of hadith\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "jami-al-usul",
+              "volume": "1",
+              "page": "48–49",
+              "url": "https://shamela.ws/book/25800/47",
+              "quote": "رزين بن معاوية العبدري السرقسطي، فجمع بين كتب البخاري ومسلم و «الموطأ» لمالك، و «جامع أبي عيسى الترمذي»، و «سنن أبي داود السجستاني»، و «سنن أبي عبد الرحمن النسائي ... هذه الكتب الستة التي هي أم كتب الحديث، وأشهرها في أيدي الناس، وبأحاديثها أخذ العلماء، واستدل الفقهاء، وأثبتوا الأحكام",
+              "quoteTranslation": "Razin ibn Mu'awiya al-'Abdari al-Saraqusti brought together the books of al-Bukhari and Muslim, the *Muwatta'* of Malik, the *Jami'* of Abu 'Isa al-Tirmidhi, the *Sunan* of Abu Dawud al-Sijistani and the *Sunan* of Abu 'Abd al-Rahman al-Nasa'i ... these six books, which are the mother of the books of hadith and the best known in people's hands; scholars took up their hadith, and jurists drew their evidence from them and established the rulings."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Hajar"
+            }
+          ],
+          "position": "Ibn Hajar (d. 852 AH), who wrote a large commentary on al-Bukhari, said that the *Musnad* of al-Darimi, another early collection, would have been a better sixth than Ibn Maja's book.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "190",
+              "url": "https://shamela.ws/book/9329/168",
+              "quote": "وقال شيخ الإسلام: ليس دون السنن في الرتبة، بل لو ضم إلى الخمسة لكان أمثل من ابن ماجه، فإنه أمثل منه بكثير",
+              "quoteTranslation": "Shaykh al-Islam [Ibn Hajar] said: it is not below the *Sunan* books in rank. If it were added to the five, it would be a better choice than Ibn Maja, for it is much better than his."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What Sunni scholars themselves held against the books.** Ibn Maja's book drew the most doubt. A later handbook by al-Suyuti (d. 911 AH) records what the critic al-Mizzi said about the hadith that only Ibn Maja has, and how Ibn Hajar corrected him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "108",
+          "url": "https://shamela.ws/book/9329/86",
+          "quote": "وقال المزي: كل ما انفرد به عن الخمسة فهو ضعيف، قال الحسيني: يعني من الأحاديث، وتعقبه شيخ الإسلام: بأنه انفرد بأحاديث كثيرة وهي صحيحة، قال: فالأولى حمله على الرجال",
+          "quoteTranslation": "Al-Mizzi said: \"Everything that he alone has, and the five do not, is weak.\" Al-Husayni said: he means of the hadith. Shaykh al-Islam [Ibn Hajar] objected that he alone has many hadith that are sound, and said: it is better to take it as meaning the narrators."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Every hadith in the Six Books is sahih.",
+      "markdown": "Ibn al-Salah discusses this claim for the first five books. Even without Ibn Maja, it does not hold. When the scholar al-Silafi wrote that the scholars of East and West agree that the five books are sound, Ibn al-Salah answered that this was too loose. He names two of the authors who said themselves that not everything in their books has the grade *sahih*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "40",
+          "url": "https://shamela.ws/book/22870/37",
+          "quote": "وذكر الحافظ أبو الطاهر السلفي الكتب الخمسة، وقال: اتفق على صحتها علماء الشرق والغرب. وهذا تساهل؛ لأن فيها ما صرحوا بكونه ضعيفا أو منكرا أو نحو ذلك من أوصاف الضعيف. وصرح أبو داود فيما قدمنا روايته عنه بانقسام ما في كتابه إلى صحيح وغيره، والترمذي مصرح فيما في كتابه بالتمييز بين الصحيح والحسن",
+          "quoteTranslation": "The hadith master Abu l-Tahir al-Silafi mentioned the five books and said: \"The scholars of East and West agree that they are sound.\" This is too loose, because they contain hadith that [the authors] declared outright to be weak, rejected or the like. Abu Dawud, in what we have transmitted from him above, stated plainly that what is in his book divides into sound and other than sound, and al-Tirmidhi states plainly, for what is in his book, the distinction between sound and fair (hasan)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Even the two *Sahihs* were examined. Al-Daraqutni (d. 385 AH), one of the leading critics, wrote a book on hadith in them that he considered to have a hidden defect. It opens:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilzamat-wa-al-tatabbu",
+          "page": "120",
+          "url": "https://shamela.ws/book/21474/57",
+          "quote": "ابتداء ذكر أحاديث معلولة اشتمل عليها كتاب البخاري ومسلم أو أحدهما بينت عللها والصواب منها",
+          "quoteTranslation": "Beginning of the mention of defective hadith contained in the book of al-Bukhari and Muslim, or one of them. I have made clear their defects and what is correct in them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Hajar counted the criticised hadith and defended the book one hadith at a time. He says that most of the criticisms do not touch what the book is mainly about. He also grants that these places fall outside the general acceptance, and that not every answer given to the critics holds:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "page": "346",
+          "url": "https://shamela.ws/book/1673/341",
+          "quote": "أن هذه الأحاديث وإن كان أكثرها لا يقدح في أصل موضوع الكتاب ... فإن هذه المواضع متنازع في صحتها فلم يحصل لها من التلقي ما حصل لمعظم الكتاب ... وقد أجيب عن ذلك أو أكثره هو الصواب فإن منها ما الجواب عنه غير منتهض ... وعدة ما اجتمع لنا من ذلك مما في كتاب البخاري وإن شاركه مسلم في بعضه مائة وعشرة أحاديث",
+          "quoteTranslation": "... that these hadith, although most of them do not damage the basic subject of the book ... For the soundness of these places is disputed, so they did not receive the acceptance that most of the book received ... [Al-Nawawi's words] \"this has been answered, or most of it\" are the correct ones, for there are some whose answer does not hold up ... The number of these we have gathered from the book of al-Bukhari, even where Muslim shares some of them, is one hundred and ten hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**And they never claimed to have everything.** Al-Bukhari said above that he left sound hadith out. Muslim was once asked why a hadith he considered sound was missing from his book, and answered:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "20",
+          "url": "https://shamela.ws/book/22870/17",
+          "quote": "ليس كل شيء عندي صحيح وضعته هاهنا - يعني في كتابه الصحيح - إنما وضعت هاهنا ما أجمعوا عليه",
+          "quoteTranslation": "\"Not everything that I consider sound have I put here\" (he means in his *Sahih*). \"I have put here only what they agreed upon.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The Six Books are al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, al-Nasa'i and Ibn Maja, though the sixth place was argued over. The two *Sahihs* were meant to hold only sound hadith. The four *Sunan* are arranged by legal topic, and mix sound hadith with weaker ones. So \"it is in al-Bukhari\" and \"it is in Ibn Maja\" do not tell a Sunni scholar the same thing."
     }
   ],
+  "terms": [
+    "kutub-sitta",
+    "sahih",
+    "sunan"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "That al-Bukhari left no introduction explaining his method, and that notes naming these books appear in almost any Sunni book on law or belief, are general statements without their own quote.",
+      "How Ibn Maja chose his hadith is not covered: no statement of his own was found.",
+      "Ibn al-Jawzi's charge that some hadith in the four Sunan are fabricated, and al-Suyuti's replies, are not covered here."
+    ]
   }
 }

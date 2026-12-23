@@ -1,0 +1,237 @@
+{
+  "lesson": "hadith-sciences.criteria.1",
+  "questions": [
+    {
+      "id": "aban",
+      "prompt": "How does the Sunni critic al-Dhahabi judge Aban ibn Taghlib?",
+      "options": [
+        "A Shi'i, and therefore a liar",
+        "Truthful, but with a poor memory",
+        "A staunch Shi'i, but truthful",
+        "Not a Shi'i at all"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He writes: \"So we have his truthfulness, and his innovation is his own burden.\"",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "لكنه صدوق"
+      }
+    },
+    {
+      "id": "masum",
+      "prompt": "In al-Shahid al-Thani's Twelver definition, whom does \"the ma'sum\" at the end of the chain include?",
+      "options": [
+        "The Prophet and the imam",
+        "The Prophet and all his Companions",
+        "The Prophet alone",
+        "Any reliable scholar"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He writes that the words \"to the ma'sum\" include the Prophet and the imam. In Ibn Hajar's definition of a hadith from the Prophet the chain ends with Muhammad.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "وشمل قوله"
+      }
+    },
+    {
+      "id": "kafi-fathers",
+      "prompt": "In the report in al-Kafi, how does Ja'far al-Sadiq say that his teaching reaches him?",
+      "options": [
+        "Through his own reasoning about the Quran",
+        "Through a book he found in Kufa",
+        "Through the Companions as a group",
+        "Through his fathers, back to the Prophet"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The report runs from father to grandfather, to al-Husayn, al-Hasan, 'Ali and the Messenger of God, whose hadith is the word of God. The later Twelver scholar al-Majlisi counted the chain of this report as weak.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "حديثي حديث أبي"
+      }
+    },
+    {
+      "id": "wider-upright",
+      "prompt": "Why, according to al-Shahid al-Thani, did the Sunnis have many sound hadith and the Twelvers few?",
+      "options": [
+        "The Sunnis graded each hadith by its topic",
+        "The Sunni word \"upright\" can cover Muslims of any group",
+        "The Twelvers accepted only what the Quran also says",
+        "The Sunnis accepted chains with gaps"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says the Sunnis accepted the narration of an upright opponent, as long as his disagreement did not reach unbelief.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "جميع فرق المسلمين"
+      }
+    },
+    {
+      "id": "muwaththaq",
+      "prompt": "What makes a Twelver scholar grade a report muwaththaq rather than sahih?",
+      "options": [
+        "The chain has a gap",
+        "The report is also found in a Sunni collection",
+        "A trusted narrator in the chain is not a Twelver",
+        "The report is about law"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "It is called muwaththaq because its narrator is reliable even though he is an opponent, and Twelver critics themselves must have declared him reliable.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "سمي بذلك"
+      }
+    },
+    {
+      "id": "whose-trust",
+      "prompt": "A narrator is not a Twelver. Whose word makes him reliable for the grade muwaththaq?",
+      "options": [
+        "That of Twelver critics",
+        "That of the narrator's own pupils",
+        "That of any upright Muslim",
+        "That of Sunni critics"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahid al-Thani says that what counts is that \"our own scholars\" declare the opponent reliable, not that others do.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "لان العبرة بتوثيق"
+      }
+    },
+    {
+      "id": "origin-grades",
+      "prompt": "What does al-Shaykh al-Baha'i, quoted by al-Hurr al-'Amili, say about the fourfold grading?",
+      "options": [
+        "It is older than the Sunni grades",
+        "The imams taught it",
+        "It comes from the author of al-Kafi",
+        "The early Twelver scholars did not know it"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He writes that this terminology was not known among the early scholars, who called a report sahih when something else made it trustworthy.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "وهذا الاصطلاح لم يكن معروفا"
+      }
+    },
+    {
+      "id": "bida-rule",
+      "prompt": "Which rule on narrators with an \"innovation\" does Ibn al-Salah ascribe to many or most Sunni scholars?",
+      "options": [
+        "Accept all of them without condition",
+        "Accept them unless they call others to it",
+        "Accept them only if a Companion taught them",
+        "Reject all of them"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The third view he lists accepts the narrator if he does not call others to his innovation. He adds that the two Sahihs contain many hadiths from such narrators.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "تقبل روايته إذا لم يكن داعية"
+      }
+    },
+    {
+      "id": "great-innovation",
+      "prompt": "Which of these does al-Dhahabi count as the great kind of innovation?",
+      "options": [
+        "Narrating hadith from someone with an innovation",
+        "Shi'ism without extremism",
+        "Running down Abu Bakr and 'Umar and calling others to it",
+        "Complete rejection (rafd)"
+      ],
+      "answers": [
+        3,
+        2
+      ],
+      "multiple": true,
+      "explain": "He counts Shi'ism, and even extreme Shi'ism, as the small kind, which he says was common among truthful people of the early generations. Narrators of the great kind he does not use as proof.",
+      "ref": {
+        "block": 16,
+        "source": 1,
+        "find": "ثم بدعة كبرى"
+      }
+    },
+    {
+      "id": "companions-judged",
+      "prompt": "Which text says that the Companions are judged for uprightness like anyone else?",
+      "options": [
+        "The Zaydi text of al-Wazir",
+        "The Sunni critic al-Dhahabi, in his entry on Aban",
+        "The Twelver handbook of al-Shahid al-Thani",
+        "The Sunni handbook of Ibn al-Salah"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Shahid al-Thani writes that their status as to uprightness is the same as that of others. Ibn al-Salah says the uprightness of none of them is asked about.",
+      "ref": {
+        "block": 19,
+        "position": 1,
+        "source": 0,
+        "find": "وحكمهم عندنا في العدالة"
+      }
+    },
+    {
+      "id": "zaydi-exception",
+      "prompt": "Which Companions does the Zaydi text except from being upright?",
+      "options": [
+        "Those whose open sin became plain, such as those who fought 'Ali and did not repent",
+        "None of them",
+        "Everyone who did not belong to the Prophet's family",
+        "All who narrated hadith to Sunnis"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The text calls the Companions upright and then names this exception.",
+      "ref": {
+        "block": 19,
+        "position": 2,
+        "source": 0,
+        "find": "إلا من ظهر فسقه"
+      }
+    },
+    {
+      "id": "kashshi-book",
+      "prompt": "What does al-Najashi say about al-Kashshi's book on narrators?",
+      "options": [
+        "It was written by an opponent of the Shia",
+        "It should not be read",
+        "It is free of mistakes",
+        "It is full of knowledge and has many mistakes"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Najashi calls the man himself reliable, and still says this about his book.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "أغلاط كثيرة"
+      }
+    }
+  ]
+}

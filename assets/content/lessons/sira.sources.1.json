@@ -6,14 +6,518 @@
   "order": 1,
   "stage": "specialist",
   "title": "Ibn Ishaq, al-Waqidi and Ibn Sa'd",
-  "summary": "Part of “Sira sources” in Sira.",
+  "summary": "The three best-known early writers on the life of Muhammad: what each book offers, what Ibn Hisham left out, how hadith critics judged them, and how Shia authors used them.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Most of what is told about Muhammad's life, from the year of his birth to the course of his battles, comes to us through a small number of early books. Three names come up again and again: Ibn Ishaq, al-Waqidi and Ibn Sa'd.\n\nThis lesson asks who they were, what their books contain, and what Muslim scholars themselves thought of them. The answer is less simple than one might expect. The same writers were called the best source on the subject and called liars, sometimes in the same book."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سِيرَة",
+        "transliteration": "sīra",
+        "translation": "way of life; the life of Muhammad and the books about it"
+      },
+      "terms": [
+        "sira"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَغَازِي",
+        "transliteration": "maghāzī",
+        "translation": "military expeditions; the books about the campaigns of Muhammad's time"
+      },
+      "terms": [
+        "maghazi"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn Ishaq (d. 151 AH).** Muhammad ibn Ishaq came from Medina and settled in Baghdad. His grandfather Yasar had been taken captive at 'Ayn al-Tamr in Iraq. Al-Khatib al-Baghdadi (d. 463 AH), who wrote a large biographical history of Baghdad, describes his field:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "1",
+          "page": "231",
+          "url": "https://shamela.ws/book/23764/225",
+          "quote": "وكان عالما بالسير والمغازي وأيام الناس، وأخبار المبتدأ، وقصص الأنبياء",
+          "quoteTranslation": "He was learned in the biographies and the campaigns, the battle-days of the people of old, the reports of the beginning of creation and the stories of the prophets."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What we have is Ibn Hisham's version.** Ibn Ishaq's work reached later readers mainly through 'Abd al-Malik ibn Hisham (d. 218 AH), who had it from Ibn Ishaq's student al-Bakka'i. Ibn Hisham did not copy everything. At the start he says what he left out, and why:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "4",
+          "url": "https://shamela.ws/book/23833/27",
+          "quote": "وتارك بعض ما ذكره ابن إسحاق في هذا الكتاب، مما ليس لرسول الله صلى الله عليه وآله وسلم فيه ذكر، ولا نزل فيه من القرآن شيء، وليس سببا لشيء من هذا الكتاب، ولا تفسيرا له، ولا شاهدا عليه، لما ذكرت من الاختصار، وأشعارا ذكرها لم أر أحدا من أهل العلم بالشعر يعرفها، وأشياء بعضها يشنع الحديث به، وبعض يسوء بعض الناس ذكره، وبعض لم يقر لنا البكائي بروايته، ومستقص إن شاء الله تعالى ما سوى ذلك منه بمبلغ الرواية له، والعلم به",
+          "quoteTranslation": "I leave out some of what Ibn Ishaq mentioned in this book: things in which the Messenger of God, may God bless him and his family and give him peace, is not mentioned, about which nothing of the Quran was revealed, and which are neither a cause of anything in this book, nor an explanation of it, nor evidence for it, because of the need for brevity, which I have mentioned; poems he cited that I have found no one learned in poetry to know; things that are disgraceful to speak of; some that would offend certain people if mentioned; and some whose transmission al-Bakka'i did not confirm to us. God willing, I give everything else in full, as far as it has been transmitted and is known."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He also marks his own comments inside the text. After a poem that Ibn Ishaq gives to Abu Bakr, for example, he adds:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "592",
+          "url": "https://shamela.ws/book/23833/615",
+          "quote": "وأكثر أهل العلم بالشعر ينكر هذه القصيدة لأبي بكر",
+          "quoteTranslation": "Most of those learned in poetry deny that this poem is Abu Bakr's."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "When you see \"Ibn Ishaq said\" and \"Ibn Hisham said\" in this book, these are two different voices. The second is the editor, writing decades after the first."
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Waqidi (d. 207 AH).** Muhammad ibn 'Umar al-Waqidi, also from Medina, became a judge in Baghdad. Al-Khatib says that riders carried his books on the campaigns, the biographies and the generations far and wide. He reports how al-Waqidi described his own way of working:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "3",
+          "page": "215",
+          "url": "https://shamela.ws/book/23764/1101",
+          "quote": "ما أدركت رجلا من أبناء الصحابة، وأبناء الشهداء، ولا مولى لهم إلا وسألته، هل سمعت أحدا من أهلك يخبرك عن مشهده وأين قتل؟ فإذا أعلمني مضيت إلى الموضع فأعاينه، ولقد مضيت إلى المريسيع فنظرت إليها، وما علمت غزاة إلا مضيت إلى الموضع حتى أعاينه",
+          "quoteTranslation": "[Al-Waqidi:] Whenever I met a man from the sons of the Companions or the sons of the martyrs, or a client of theirs, I would ask him: \"Did you hear any of your family tell you about the battle he was present at and where he was killed?\" If he told me, I would go to the place and look at it. I went to al-Muraysi' and looked at it, and I have not learned of any campaign without going to the place to see it for myself."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn Sa'd (d. 230 AH).** Muhammad ibn Sa'd was al-Waqidi's secretary. His *Kitab al-Tabaqat al-Kabir* begins with the life of Muhammad and goes on to the Companions and later generations:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "2",
+          "page": "369",
+          "url": "https://shamela.ws/book/23764/796",
+          "quote": "وصنف كتابا كبيرا في طبقات الصحابة والتابعين، والخالفين إلى وقته، فأجاد فيه وأحسن",
+          "quoteTranslation": "He wrote a large book on the generations of the Companions, the Successors [the generation after them] and those who followed up to his own time, and did it well and excellently."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "طَبَقَات",
+        "transliteration": "ṭabaqāt",
+        "translation": "layers, generations; biographies arranged by generation"
+      },
+      "terms": [
+        "tabaqat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Combined reports.** Hadith scholars give each report its own chain. The sira writers often did something else: they named several sources at the start, then told one continuous story. Ibn Sa'd says so openly. After a list of his authorities for the campaigns he writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "2",
+          "page": "3",
+          "url": "https://shamela.ws/book/1686/392",
+          "quote": "دخل حديث بعضهم في حديث بعض قالوا: كان عدد مغازي رسول الله -صلى الله عليه وسلم- التي غزا بنفسه سبعا وعشرين غزوة",
+          "quoteTranslation": "The account of some of them has been merged into the account of others. They said: The campaigns in which the Messenger of God, may God bless him and give him peace, himself took part were twenty-seven."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The reader gets a smooth story, but can no longer see which detail came from whom. This was one of the things the hadith critics held against such books."
+    },
+    {
+      "type": "text",
+      "markdown": "**What hadith critics said about Ibn Ishaq.** Al-Dhahabi (d. 748 AH) collects the verdicts in his book on criticised narrators. Al-Khatib has many of the same ones:"
+    },
+    {
+      "type": "positions",
+      "question": "Can Ibn Ishaq be relied on?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Shu'ba, 'Ali ibn al-Madini and al-Shafi'i"
+            }
+          ],
+          "position": "Yes. They call him a leading authority in hadith, or the one everybody depends on for the campaigns.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "3",
+              "page": "469",
+              "url": "https://shamela.ws/book/1692/1820",
+              "quote": "سمعنا شعبة يقول: ابن إسحاق أمير المؤمنين في الحديث",
+              "quoteTranslation": "We heard Shu'ba say: \"Ibn Ishaq is the commander of the faithful in hadith.\""
+            },
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "3",
+              "page": "469",
+              "url": "https://shamela.ws/book/1692/1820",
+              "quote": "وقال علي بن المديني: حديثه عندي صحيح",
+              "quoteTranslation": "'Ali ibn al-Madini said: \"His hadith is sound in my view.\""
+            },
+            {
+              "kind": "book",
+              "book": "tarikh-baghdad",
+              "volume": "1",
+              "page": "235",
+              "url": "https://shamela.ws/book/23764/229",
+              "quote": "من أراد أن يتبحر في المغازي فهو عيال على محمد بن إسحاق",
+              "quoteTranslation": "[Al-Shafi'i:] Whoever wants to go deep into the campaigns depends on Muhammad ibn Ishaq."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Malik, Hisham ibn 'Urwa and Sulayman al-Taymi"
+            }
+          ],
+          "position": "No. They call him a liar or an impostor.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "3",
+              "page": "469",
+              "url": "https://shamela.ws/book/1692/1820",
+              "quote": "وقال سليمان التيمي: كذاب. وقال وهيب: سمعت هشام بن عروة يقول: كذاب",
+              "quoteTranslation": "Sulayman al-Taymi said: \"A liar.\" Wuhayb said: \"I heard Hisham ibn 'Urwa say: 'A liar.'\""
+            },
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "3",
+              "page": "469",
+              "url": "https://shamela.ws/book/1692/1820",
+              "quote": "فقال مالك: انظروا إلى دجال من الدجاجلة",
+              "quoteTranslation": "[When told that Ibn Ishaq had said \"Show me Malik's knowledge, for I am its horse-doctor\":] Malik said: \"Look at this impostor, one of the impostors!\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Ma'in, Ahmad ibn Hanbal and al-Daraqutni"
+            }
+          ],
+          "position": "In between. Ahmad calls his hadith good. Ibn Ma'in calls him reliable but not a proof, and al-Daraqutni says that he is not used as proof.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "3",
+              "page": "469",
+              "url": "https://shamela.ws/book/1692/1820",
+              "quote": "وقال أحمد بن حنبل: هو حسن الحديث. وقال ابن معين: ثقة، وليس بحجة",
+              "quoteTranslation": "Ahmad ibn Hanbal said: \"His hadith is good.\" Ibn Ma'in said: \"Reliable, but not a proof.\""
+            },
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "3",
+              "page": "469",
+              "url": "https://shamela.ws/book/1692/1820",
+              "quote": "وقال الدارقطني: لا يحتج به",
+              "quoteTranslation": "Al-Daraqutni said: \"He is not used as proof.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Hisham ibn 'Urwa's reason concerned his own family. Ibn Ishaq passed on reports from Hisham's wife, Fatima bint al-Mundhir, and Hisham said that no man had ever seen her. Al-Dhahabi does not find this convincing. Weighing everything, he ends with a middle verdict:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "470",
+          "url": "https://shamela.ws/book/1692/1821",
+          "quote": "وما يدرى هشام بن عروة؟ فلعله سمع منها في المسجد، أو سمع منها وهو صبى، أو دخل عليها فحدثته من وراء حجاب",
+          "quoteTranslation": "How would Hisham ibn 'Urwa know? Perhaps he heard from her in the mosque, or heard from her when he was a boy, or came in to her and she told him from behind a curtain."
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "475",
+          "url": "https://shamela.ws/book/1692/1826",
+          "quote": "فالذي يظهر لي أن ابن إسحاق حسن الحديث، صالح الحال صدوق، وما انفرد به ففيه نكارة، فإن في حفظه شيئا",
+          "quoteTranslation": "What appears to me is that Ibn Ishaq's hadith is good, his state sound, and he is truthful. What he alone reports contains something objectionable, for there is some weakness in his memory."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they said about al-Waqidi.** Here too the verdicts clash, but the weight of the critics is against him:"
+    },
+    {
+      "type": "positions",
+      "question": "Can al-Waqidi be relied on?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Darawardi and Ibrahim al-Harbi"
+            }
+          ],
+          "position": "Yes. They call him trustworthy, even a commander of the faithful in hadith.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tarikh-baghdad",
+              "volume": "3",
+              "page": "218",
+              "url": "https://shamela.ws/book/23764/1104",
+              "quote": "ذاك أمير المؤمنين في الحديث",
+              "quoteTranslation": "[Al-Darawardi, asked about al-Waqidi:] That is the commander of the faithful in hadith."
+            },
+            {
+              "kind": "book",
+              "book": "tarikh-baghdad",
+              "volume": "3",
+              "page": "215",
+              "url": "https://shamela.ws/book/23764/1101",
+              "quote": "الواقدي أمين الناس على أهل الإسلام",
+              "quoteTranslation": "[Ibrahim al-Harbi:] Al-Waqidi is the trustee of the people over the people of Islam."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Shafi'i, Ahmad ibn Hanbal and al-Bukhari"
+            }
+          ],
+          "position": "No. They call his books lies, him a liar, or his hadith abandoned.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tarikh-baghdad",
+              "volume": "3",
+              "page": "223",
+              "url": "https://shamela.ws/book/23764/1109",
+              "quote": "كتب الواقدي كذب",
+              "quoteTranslation": "[Al-Shafi'i:] Al-Waqidi's books are lies."
+            },
+            {
+              "kind": "book",
+              "book": "tarikh-baghdad",
+              "volume": "3",
+              "page": "223",
+              "url": "https://shamela.ws/book/23764/1109",
+              "quote": "هو كذاب",
+              "quoteTranslation": "[Ahmad ibn Hanbal:] He is a liar."
+            },
+            {
+              "kind": "book",
+              "book": "tarikh-baghdad",
+              "volume": "3",
+              "page": "224",
+              "url": "https://shamela.ws/book/23764/1110",
+              "quote": "محمد ابن عمر الواقدي قاضي بغداد، متروك الحديث",
+              "quoteTranslation": "[Al-Bukhari:] Muhammad ibn 'Umar al-Waqidi, judge of Baghdad: his hadith is abandoned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Dhahabi says in one book that agreement had settled on al-Waqidi's weakness. In another he explains why scholars kept reading him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "666",
+          "url": "https://shamela.ws/book/1692/2017",
+          "quote": "واستقر الاجماع على وهن الواقدي",
+          "quoteTranslation": "The consensus has settled on the weakness of al-Waqidi."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "9",
+          "page": "454–455",
+          "url": "https://shamela.ws/book/10906/6120",
+          "quote": "وجمع فأوعى، وخلط الغث بالسمين، والخرز بالدر الثمين، فاطرحوه لذلك، ومع هذا، فلا يستغنى عنه في المغازي، وأيام الصحابة، وأخبارهم",
+          "quoteTranslation": "He collected and took in everything, and mixed the lean with the fat, and beads with precious pearls, so they cast him aside for that. Even so, one cannot do without him on the campaigns and on the days and reports of the Companions."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**And Ibn Sa'd?** He fared better than his teacher. Ibn al-Salah (d. 643 AH) praises the book and the man, but warns about his sources:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "398",
+          "url": "https://shamela.ws/book/22870/395",
+          "quote": "وكتاب الطبقات الكبير لمحمد بن سعد كاتب الواقدي كتاب حفيل كثير الفوائد، وهو ثقة، غير أنه كثير الرواية فيه عن الضعفاء، ومنهم الواقدي",
+          "quoteTranslation": "The *Kitab al-Tabaqat al-Kabir* of Muhammad ibn Sa'd, al-Waqidi's secretary, is a rich book of many benefits. He is reliable, but in it he narrates much from weak people, al-Waqidi among them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two standards.** Why use writers whom critics called weak? Because many scholars did not ask the same strictness of every report. Ahmad ibn Hanbal is quoted as saying:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kifaya-khatib",
+          "page": "134",
+          "url": "https://shamela.ws/book/13055/438",
+          "quote": "إذا روينا عن رسول الله صلى الله عليه وسلم في الحلال والحرام والسنن والأحكام تشددنا في الأسانيد , وإذا روينا عن النبي صلى الله عليه وسلم في فضائل الأعمال وما لا يضع حكما ولا يرفعه تساهلنا في الأسانيد",
+          "quoteTranslation": "When we narrate from the Messenger of God, may God bless him and give him peace, about the lawful and the unlawful, the sunnas and the rulings, we are strict about the chains. When we narrate from the Prophet, may God bless him and give him peace, about the merits of deeds and what neither lays down a ruling nor removes one, we are lenient about the chains."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Asked about Ibn Ishaq in particular, he applied the same rule, with a gesture:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-main-duri",
+          "volume": "3",
+          "page": "60",
+          "url": "https://shamela.ws/book/3508/58",
+          "quote": "أما محمد بن إسحاق فهو رجل تكتب عنه هذه الأحاديث كأنه يعنى المغازي ونحوها ... فأما إذا جاء الحلال والحرام أردنا قوما هكذا",
+          "quoteTranslation": "As for Muhammad ibn Ishaq, he is a man from whom these reports are written down (as if he meant the campaigns and the like) ... But when it comes to the lawful and the unlawful, we want people like this. [The student who reports it closed his fingers to show how firm.]"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Lenient did not mean certain.** The same Ahmad put the campaigns on a list of three subjects with weak foundations. Al-Khatib, who passes this on, understood it to be about particular books whose authors and chains were poor, not about everything ever written on the subject:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jami-li-akhlaq-al-rawi",
+          "volume": "2",
+          "page": "162",
+          "url": "https://shamela.ws/book/13012/1723",
+          "quote": "ثلاثة كتب ليس لها أصول: المغازي والملاحم والتفسير",
+          "quoteTranslation": "Three books have no foundations: the campaigns, the great battles of the end times, and Quran commentary."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "If a story is in the Sira, Muslim scholars take it as certain.",
+      "markdown": "Many Sunni scholars valued these books and still warned about what is in them. Al-Dhahabi, who thought well of Ibn Ishaq, names what he holds against him.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "469",
+          "url": "https://shamela.ws/book/1692/1820",
+          "quote": "ماله عندي ذنب إلا ما قد حشا في السيرة من الأشياء المنكرة المنقطعة والاشعار المكذوبة",
+          "quoteTranslation": "In my view he has no fault except the objectionable reports with broken chains and the forged poems he stuffed into the Sira."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Shia writers.** Shia authors wrote about the life of Muhammad too, and they used some of the same sources. Al-Ya'qubi, a historian of the third Islamic century, names his authorities at the start of his volume on Islam. Reports from Ja'far al-Sadiq, the sixth imam of the Twelvers, stand beside al-Waqidi and Ibn Hisham's version of Ibn Ishaq:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-yaqubi",
+          "volume": "2",
+          "page": "6",
+          "quote": "وأبان بن عثمان عن جعفر بن محمد، ومحمد بن عمر الواقدي ... وعبد الملك بن هشام عن زياد بن عبد الله البكائي عن محمد بن إسحاق المطلبي",
+          "quoteTranslation": "... and Aban ibn 'Uthman from Ja'far ibn Muhammad, and Muhammad ibn 'Umar al-Waqidi ... and 'Abd al-Malik ibn Hisham from Ziyad ibn 'Abd Allah al-Bakka'i, from Muhammad ibn Ishaq al-Muttalibi."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Where reports differ he often gives more than one and says whose each is. On the day of Muhammad's birth in the Year of the Elephant he adds:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-yaqubi",
+          "volume": "2",
+          "page": "7",
+          "quote": "وقال من رواه عن جعفر بن محمد يوم الجمعة حين طلع الفجر لاثنتي عشرة ليلة خلت من شهر رمضان",
+          "quoteTranslation": "Those who narrated it from Ja'far ibn Muhammad said: on Friday, when dawn broke, when twelve nights of the month of Ramadan had passed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Shaykh al-Mufid (d. 413 AH) wrote *al-Irshad*, on the lives of the twelve imams. The life of Muhammad appears in it mainly through what 'Ali did beside him. On the battle of Uhud he turns to the common sira tradition for support:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "1",
+          "page": "90",
+          "quote": "وقد ذكر أهل السير قتلى أحد من المشركين، فكان جمهورهم قتلى أمير المؤمنين",
+          "quoteTranslation": "The writers of sira have listed the idolaters killed at Uhud, and most of them were killed by the Commander of the Faithful ['Ali]."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "1",
+          "page": "90–91",
+          "quote": "فروى عبد الملك بن هشام قال: حدثنا زياد بن عبد الله، عن محمد بن إسحاق قال: كان صاحب لواء قريش يوم أحد طلحة بن أبي طلحة بن عبد العزى بن عثمان بن عبد الدار، قتله علي بن أبي طالب",
+          "quoteTranslation": "'Abd al-Malik ibn Hisham narrated: Ziyad ibn 'Abd Allah told us, from Muhammad ibn Ishaq, who said: The standard-bearer of Quraysh on the day of Uhud was Talha ibn Abi Talha ibn 'Abd al-'Uzza ibn 'Uthman ibn 'Abd al-Dar. 'Ali ibn Abi Talib killed him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Ibn Ishaq's life of Muhammad comes to us mainly through Ibn Hisham, who says that he shortened it. Al-Waqidi was widely used and widely rejected, and his secretary Ibn Sa'd was trusted more than he was. Many hadith scholars accepted such writers for stories and campaigns, but not for law. So when you meet a story from the Sira, it is worth asking who tells it and what the critics said about him."
     }
   ],
+  "terms": [
+    "sira",
+    "maghazi",
+    "tabaqat"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Given without their own quote: that Ibn Ishaq's work reached readers mainly through Ibn Hisham, Ibn Hisham's and Ibn Sa'd's death dates, that Ibn Ishaq and al-Waqidi came from Medina, that al-Irshad treats Muhammad's life mainly through 'Ali's part in it, and that merged reports were one of the things critics objected to.",
+      "Al-Ya'qubi is counted here among Shia writers, as is usual; no text of his own saying so is quoted. His death date is given differently in different places, so the lesson only gives the century.",
+      "The quotes from al-Ya'qubi and al-Irshad were checked in the OpenITI digital copies only, so they have no page links. The printed edition behind the al-Ya'qubi copy is not identified.",
+      "Al-Khatib's own explanation of Ahmad's saying about the three books is summarised, not quoted."
+    ]
   }
 }

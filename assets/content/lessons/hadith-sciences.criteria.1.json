@@ -6,14 +6,494 @@
   "order": 1,
   "stage": "specialist",
   "title": "How Sunni and Shia hadith criticism differ",
-  "summary": "Part of “Sunni and Shia criteria” in Hadith sciences.",
+  "summary": "Two systems with a shared vocabulary: where a chain may end, the Sunni conditions and the four Twelver grades, narrators from the other side, and the status of the Companions.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Sunni and Shia Muslims rely on different hadith collections. A Sunni scholar will usually not take a ruling from al-Kafi, and a Twelver scholar will usually not take one from al-Bukhari. Behind this lie two systems for judging reports. They share most of their vocabulary, but they answer three questions differently: where may a chain end, whose beliefs disqualify a narrator, and are the Companions a special case?"
+    },
+    {
+      "type": "text",
+      "markdown": "**One man in two books.** Aban ibn Taghlib lived in Kufa in the second Islamic century. The Sunni critic al-Dhahabi (d. 748 AH) calls him a staunch Shi'i, and accepts him all the same:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "1",
+          "page": "5",
+          "url": "https://shamela.ws/book/1692/5",
+          "quote": "شيعي جلد، لكنه صدوق، فلنا صدقه وعليه بدعته. وقد وثقه أحمد بن حنبل، وابن معين، وأبو حاتم",
+          "quoteTranslation": "A staunch Shi'i, but he is truthful. So we have his truthfulness, and his innovation is his own burden. Ahmad ibn Hanbal, Ibn Ma'in and Abu Hatim declared him reliable."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Twelver scholar al-Najashi (d. 450 AH) gives the same man high praise for another reason. He was close to the imams 'Ali ibn al-Husayn, Muhammad al-Baqir and Ja'far al-Sadiq:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "10",
+          "quote": "عظيم المنزلة في أصحابنا، لقي علي بن الحسين وأبا جعفر وأبا عبد الله عليهم السلام، روى عنهم، وكانت له عندهم منزلة وقدم ... وقال له أبو جعفر عليه السلام: إجلس في مسجد المدينة وافت الناس، فإني أحب أن يرى في شيعتي مثلك",
+          "quoteTranslation": "He is of great standing among our people. He met 'Ali ibn al-Husayn, Abu Ja'far and Abu 'Abd Allah, peace be upon them, narrated from them, and had standing and precedence with them ... Abu Ja'far [al-Baqir], peace be upon him, said to him: \"Sit in the mosque of Medina and give people legal answers, for I love to see someone like you among my Shia.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where does a chain end?** In the Sunni handbooks the chain of a hadith in the strict sense leads to Muhammad. Ibn Hajar al-'Asqalani (d. 852 AH) writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "106",
+          "url": "https://shamela.ws/book/1565/102",
+          "quote": "وهو إما أن ينتهي إلى النبى -صلى الله عليه وسلم- ويقتضى لفظه -إما تصريحا أو حكما- أن المنقول بذلك الإسناد من قوله -صلى الله عليه وسلم- أو من فعله أو من تقريره",
+          "quoteTranslation": "It either ends with the Prophet, may God bless him and give him peace, and its wording requires, explicitly or in effect, that what is passed on by that chain is something he said, did or approved."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In the Twelver handbooks the chain may also end with one of the twelve imams, because they too are **ma'sum**, protected from error and sin. Al-Shahid al-Thani (d. 965 AH) spells out what the word covers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "77",
+          "quote": "وشمل قوله (إلى المعصوم): النبي، والامام",
+          "quoteTranslation": "His words \"to the ma'sum\" include the Prophet and the imam."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَعْصُوم",
+        "transliteration": "maʿṣūm",
+        "translation": "protected from error and sin"
+      },
+      "terms": [
+        "masum"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A report in al-Kafi, the main Twelver collection, explains why the imam's word is enough. Ja'far al-Sadiq, the sixth imam, says that what he teaches goes back through his fathers. The page linked here also gives the grading of al-Majlisi, a later Twelver scholar, who counted the chain of this report as weak:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "53",
+          "url": "https://thaqalayn.com/hadith/1/2/17/14",
+          "quote": "حديثي حديث أبي، وحديث أبي حديث جدي، وحديث جدي حديث الحسين، وحديث الحسين حديث الحسن، وحديث الحسن حديث أمير المؤمنين عليه السلام وحديث أمير المؤمنين حديث رسول الله صلى الله عليه وآله وحديث رسول الله قول الله عز وجل",
+          "quoteTranslation": "My hadith is the hadith of my father, the hadith of my father is the hadith of my grandfather, the hadith of my grandfather is the hadith of al-Husayn, the hadith of al-Husayn is the hadith of al-Hasan, the hadith of al-Hasan is the hadith of the Commander of the Faithful ['Ali], peace be upon him, the hadith of the Commander of the Faithful is the hadith of the Messenger of God, may God bless him and his family, and the hadith of the Messenger of God is the word of God, the Mighty and Majestic."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What does a hadith need to be sahih (sound)?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "An unbroken chain of upright and fully accurate narrators, with no hidden flaw and no conflict with someone more reliable.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "nuzhat-al-nazar",
+              "page": "58",
+              "url": "https://shamela.ws/book/1565/54",
+              "quote": "وخبر الآحاد بنقل عدل تام الضبط، متصل السند، غير معلل ولا شاذ هو الصحيح لذاته",
+              "quoteTranslation": "A solitary report passed on by an upright narrator of complete accuracy, with a connected chain, without a hidden flaw and not anomalous: that is what is sound in itself."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "An unbroken chain to a ma'sum, in which every narrator is upright and an Imami, that is, a Twelver.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "page": "77",
+              "quote": "ما اتصل سنده إلى المعصوم، بنقل العدل الامامي عن مثله، في جميع الطبقات",
+              "quoteTranslation": "That whose chain is connected to the ma'sum, passed on by an upright Imami from another like him, at every stage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Twelver scholar compares the two.** Al-Shahid al-Thani knew the Sunni handbooks well and set the definitions side by side. The Sunni word \"upright\" is wider, he says, because it can include any Muslim:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "78",
+          "quote": "وشمل تعريفهم باطلاق العدل: جميع فرق المسلمين.، فقبلوا رواية المخالف العدل، ما لم يبلغ خلافه حد الكفر ... وبهذا الاعتبار: كثرت أحاديثهم الصحيحة، وقلت أحاديثنا",
+          "quoteTranslation": "By using \"upright\" without restriction, their definition includes all the groups of Muslims. So they accepted the narration of an upright opponent, as long as his disagreement did not reach the point of unbelief ... On this view their sound hadiths became many, and ours became few."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The four Twelver grades.** Sunni scholars traditionally sort hadiths into sahih (sound), hasan (fair) and da'if (weak). The Twelver system adds a fourth. The rank of a report depends on who is in its chain:\n\n- **Sahih:** every narrator is an upright Twelver.\n- **Hasan:** the narrators are Twelvers, but at least one of them is only praised, not expressly called upright.\n- **Muwaththaq:** a narrator is declared reliable but is not a Twelver.\n- **Da'if:** the report meets the conditions of none of these three.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "81",
+          "quote": "ما اتصل سنده كذلك - أي: إلى المعصوم - بإمامي ممدوح، من غير نص على عدالته",
+          "quoteTranslation": "[Hasan:] That whose chain is connected in the same way, that is, to the ma'sum, by a praised Imami, without an express statement of his uprightness."
+        },
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "86",
+          "quote": "ما لا يجتمع فيه شروط أحد الثلاثة المتقدمة.، بأن يشتمل طريقه على: مجروح بالفسق ونحوه، أو مجهول الحال",
+          "quoteTranslation": "[Da'if:] That in which the conditions of none of the three previous kinds are met, because its route includes someone criticised for open sin or the like, or someone whose state is unknown."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُوَثَّق",
+        "transliteration": "muwaththaq",
+        "translation": "declared reliable: a hadith from a trusted narrator who is not a Twelver"
+      },
+      "terms": [
+        "muwaththaq"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The third grade is the one without a Sunni counterpart. Its narrator may belong to another Shia group or be a Sunni. But only the praise of Twelver critics counts. That a narrator is trusted in the Sunni collections is not enough:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "84",
+          "quote": "سمي بذلك: لان راويه ثقة، وإن كان مخالفا ... لان العبرة بتوثيق أصحابنا للمخالف، لا بتوثيق غيرنا",
+          "quoteTranslation": "It is called this because its narrator is reliable, even though he is an opponent ... For what counts is that our own scholars declare the opponent reliable, not that others do."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "A chain is ranked by its weakest link. If one narrator in it is weak, the whole chain is weak, however good the others are.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "84",
+          "quote": "وإلا، لكان الطريق ضعيفا، فإنه يتبع الأخس كما سبق",
+          "quoteTranslation": "Otherwise the route would be weak, for it follows the lowest [of its narrators], as was said before."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The fourfold scheme came later.** Twelver scholars themselves say that their earliest hadith scholars did not use it. Al-Hurr al-'Amili (d. 1104 AH) quotes al-Shaykh al-Baha'i (d. 1031 AH). Al-Hurr himself opposed the new grades, and one of his reasons was where he thought they came from:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "wasail-al-shia",
+          "volume": "30",
+          "page": "198",
+          "quote": "وهذا الاصطلاح لم يكن معروفا بين قدمائنا كما هو ظاهر لمن مارس كلامهم بل المتعارف بينهم إطلاق (الصحيح) على ما اعتضد بما يقتضي اعتمادهم عليه أو اقترن بما يوجب الوثوق به والركون إليه",
+          "quoteTranslation": "This terminology was not known among our early scholars, as is plain to anyone who has worked with their writings. What was usual among them was to call \"sahih\" whatever was supported by something that required them to rely on it, or was accompanied by something that made it trustworthy and dependable."
+        },
+        {
+          "kind": "book",
+          "book": "wasail-al-shia",
+          "volume": "30",
+          "page": "199",
+          "quote": "أن أول من قرر الاصطلاح الجديد العلامة",
+          "quoteTranslation": "[Al-Hurr, summing up the same author:] ... that the first to establish the new terminology was al-'Allama [al-Hilli, d. 726 AH]."
+        },
+        {
+          "kind": "book",
+          "book": "wasail-al-shia",
+          "volume": "30",
+          "page": "259",
+          "quote": "الاصطلاح الجديد موافق لاعتقاد العامة واصطلاحهم، بل هو مأخوذ من كتبهم",
+          "quoteTranslation": "The new terminology agrees with the belief of the 'amma [the Sunnis] and their terminology. Indeed, it was taken from their books."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Narrators from the other side: the Sunni rules.** Sunni books discuss Shia narrators under the heading of **bid'a**, innovation. It is the word a group uses for beliefs it regards as added to the religion, so each side applies it to the other. Ibn al-Salah (d. 643 AH) lists three views on narrators whose innovation does not make them unbelievers. Some reject them all. Some accept them unless they permit lying for their cause. The third view, he says, is that of many or most scholars:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "114",
+          "url": "https://shamela.ws/book/22870/111",
+          "quote": "تقبل روايته إذا لم يكن داعية، ولا تقبل إذا كان داعية، وهذا مذهب الكثير أو الأكثر من العلماء",
+          "quoteTranslation": "\"His narration is accepted if he does not call others to it, and not accepted if he does.\" This is the position of many or most of the scholars."
+        },
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "115",
+          "url": "https://shamela.ws/book/22870/112",
+          "quote": "وفي الصحيحين كثير من أحاديثهم في الشواهد والأصول",
+          "quoteTranslation": "In the two Sahihs there are many of their hadiths, among the supporting reports and the main ones."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بِدْعَة",
+        "transliteration": "bidʿa",
+        "translation": "innovation: something regarded as added to the religion"
+      },
+      "terms": [
+        "bida"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In the entry on Aban, al-Dhahabi asks how someone with an innovation can be upright at all. He answers by dividing innovation into a small and a great kind. The language of the second part is harsh, and it is a Sunni critic's judgement on his opponents:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "1",
+          "page": "5",
+          "url": "https://shamela.ws/book/1692/5",
+          "quote": "البدعة على ضربين: فبدعة صغرى كغلو التشيع، أو كالتشيع بلا غلو ولا تحرف، فهذا كثير في التابعين وتابعيهم مع الدين والورع والصدق. فلو رد حديث هؤلاء لذهب جملة من الآثار النبوية، وهذه مفسدة بينة",
+          "quoteTranslation": "Innovation is of two kinds. There is a small innovation, such as extreme Shi'ism, or Shi'ism without extremism or distortion. This was common among the Successors [the generation after the Companions] and those who followed them, along with religion, scruple and truthfulness. If the hadith of these people were rejected, a whole part of the prophetic reports would be lost, and that is a plain harm."
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "1",
+          "page": "6",
+          "url": "https://shamela.ws/book/1692/6",
+          "quote": "ثم بدعة كبرى، كالرفض الكامل والغلو فيه، والحط على أبي بكر وعمر رضي الله عنهما، والدعاء إلى ذلك، فهذا النوع لا يحتج بهم ولا كرامة. وأيضا فما أستحضر الآن في هذا الضرب رجلا صادقا ولا مأمونا، بل الكذب شعارهم، والتقية والنفاق دثارهم",
+          "quoteTranslation": "Then there is a great innovation, such as complete rejection (rafd) and going to extremes in it, running down Abu Bakr and 'Umar, may God be pleased with them, and calling others to that. This kind are not used as proof, and there is no honour for them. Besides, I cannot now call to mind among this sort a single man who is truthful or trustworthy. Lying is their badge, and concealment (taqiyya) and hypocrisy are their cloak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver rules.** Twelver scholars faced the same question from the other direction, and did not all answer it alike:"
+    },
+    {
+      "type": "positions",
+      "question": "May a Twelver scholar act on a report from someone who is not a Twelver?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Shaykh al-Tusi (d. 460 AH)"
+            }
+          ],
+          "position": "Yes, if no reliable Twelver report contradicts it. He names Sunni narrators whose reports from the imams the Twelver community used.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-udda",
+              "volume": "1",
+              "page": "149–150",
+              "quote": "عملت الطائفة بما رواه حفص بن غياث، وغياث ابن كلوب، ونوح بن دراج، والسكوني، وغيرهم من العامة عن أئمتنا عليهم السلام فيما لم ينكروه ولم يكن عندهم خلافه",
+              "quoteTranslation": "The community acted on what was narrated by Hafs ibn Ghiyath, Ghiyath ibn Kallub, Nuh ibn Darraj, al-Sakuni and others of the 'amma [the Sunnis] from our imams, peace be upon them, where they did not reject it and had nothing contrary to it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "The well-known rule, as al-Shahid al-Thani reports it"
+            }
+          ],
+          "position": "No. The narrator must be an Imami. But he adds that the same scholars did act on such reports in many chapters of law, for example when a report was widely known.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "page": "189",
+              "quote": "وهو المشهور بين أصحابنا -: اشتراط إيمانه، مع ذلك المذكور من الشروط.، بمعنى: كونه اماميا ... مع عملهم بأخبار ضعيفة، بسبب فساد عقيدة الراوي.، أو موثقة، مع فساد عقيدته أيضا، في كثير من أبواب الفقه",
+              "quoteTranslation": "This is the well-known view among our scholars: that he must have faith (iman), along with the conditions mentioned, in the sense of being an Imami ... although they acted on reports that were weak because of the narrator's corrupt belief, or muwaththaq despite his corrupt belief, in many chapters of law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Are all the Companions of Muhammad upright narrators?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Yes, all of them, including those who fought in the civil wars. Their uprightness is not examined.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "294",
+              "url": "https://shamela.ws/book/22870/291",
+              "quote": "للصحابة بأسرهم خصيصة، وهي أنه لا يسأل عن عدالة أحد منهم، بل ذلك أمر مفروغ منه",
+              "quoteTranslation": "The Companions, all of them, have a special quality: the uprightness of none of them is asked about. That is a settled matter."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "They are judged like anyone else.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "page": "343–344",
+              "quote": "وحكمهم عندنا في العدالة: حكم غيرهم. وأفضلهم: أمير المؤمنين علي",
+              "quoteTranslation": "Their status with us, as to uprightness, is the same as that of others. The best of them is the Commander of the Faithful, 'Ali."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "zaydi"
+            }
+          ],
+          "position": "They are upright except those whose open sin became plain, such as those who fought 'Ali and did not repent. Sarim al-Din al-Wazir (d. 914 AH), a Zaydi scholar, ascribes this to \"our imams\" and the Mu'tazila.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-fusul-al-luluiyya",
+              "volume": "1",
+              "page": "227",
+              "quote": "وهم عدول إلا من ظهر فسقه، كمن قاتل الوصي عليه السلام ولم يتب",
+              "quoteTranslation": "They are upright, except those whose open sin became manifest, such as those who fought the Trustee ['Ali], peace be upon him, and did not repent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Books about narrators on the Twelver side.** Al-Tusi says that the Twelver community had long sorted its narrators:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-udda",
+          "volume": "1",
+          "page": "141",
+          "quote": "انا وجدنا الطائفة ميزت الرجال الناقلة لهذه الأخبار، ووثقت الثقات منهم، وضعفت الضعفاء",
+          "quoteTranslation": "We found that the community distinguished between the men who passed on these reports, declared the reliable among them reliable and the weak among them weak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Three early books are the ones to know:\n\n- **Al-Kashshi** collected reports about narrators, many of them words of the imams. His book survives in al-Tusi's abridgement.\n- **Al-Najashi** listed Shia authors and their books. He says he wrote because opponents had taunted the Shia with having no predecessors and no books.\n- **Al-Tusi** wrote a similar list, *al-Fihrist*, and promised to say of each author whether he could be relied on.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "3",
+          "quote": "من تعيير قوم من مخالفينا أنه لا سلف لكم ولا مصنف. وهذا قول من لا علم له بالناس",
+          "quoteTranslation": "[Al-Najashi:] ... of the taunt of some of our opponents: \"You have no predecessors and no compiled book.\" This is the word of someone who has no knowledge of people."
+        },
+        {
+          "kind": "book",
+          "book": "fihrist-al-tusi",
+          "page": "32",
+          "quote": "فلابد من أن أشير إلى ما قيل فيه من التعديل والتجريح، وهل يعول على روايته أو لا",
+          "quoteTranslation": "[Al-Tusi:] I must point out what has been said about him in praise and criticism, and whether his narration is to be relied on or not."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Critics of their own critics.** Twelver scholars judged these books too. Al-Najashi calls al-Kashshi reliable, then says of his work:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "372",
+          "quote": "له كتاب الرجال كثير العلم، وفيه أغلاط كثيرة",
+          "quoteTranslation": "He has the book on narrators, which is full of knowledge and contains many mistakes."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Jabir al-Ju'fi again.** The lesson on judging narrators showed Sunni critics divided over this Shia narrator. The Twelver books are divided as well. Two reports from Ja'far al-Sadiq stand one after the other in al-Kashshi's book, and al-Najashi has his own doubts:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ikhtiyar-marifat-al-rijal",
+          "volume": "2",
+          "page": "436",
+          "quote": "ما رأيته عند أبي قط إلا مرة واحدة وما دخل علي قط",
+          "quoteTranslation": "[Asked about Jabir's hadiths:] \"I never saw him with my father except once, and he never came in to see me.\""
+        },
+        {
+          "kind": "book",
+          "book": "ikhtiyar-marifat-al-rijal",
+          "volume": "2",
+          "page": "436",
+          "quote": "رحم الله جابر الجعفي كان يصدق علينا، لعن الله المغيرة بن سعيد كان يكذب علينا",
+          "quoteTranslation": "\"May God have mercy on Jabir al-Ju'fi, he used to tell the truth about us. May God curse al-Mughira ibn Sa'id, he used to lie about us.\""
+        },
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "128",
+          "quote": "روى عنه جماعة غمز فيهم وضعفوا، منهم: عمرو بن شمر، ومفضل بن صالح، ومنخل بن جميل، ويوسف بن يعقوب. وكان في نفسه مختلطا",
+          "quoteTranslation": "A group narrated from him who were faulted and declared weak, among them 'Amr ibn Shimr, Mufaddal ibn Salih, Munakhkhal ibn Jamil and Yusuf ibn Ya'qub. And he himself was confused."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Both systems ask for a connected chain of trustworthy people. In the Twelver system the chain may end with an imam, and a fully sound chain needs Twelver narrators throughout, while reliable outsiders have a grade of their own, muwaththaq. The Sunni system accepts any upright Muslim, debates how far innovation damages it, and exempts the Companions from examination. Critics on both sides sometimes trusted people from the other side, and argued about when that was allowed."
     }
   ],
+  "terms": [
+    "masum",
+    "muwaththaq",
+    "bida"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The Twelver and Zaydi quotes, except the al-Kafi report, were checked in the OpenITI digital copies only, so they have no page links. The printed edition behind the Zaydi text (al-Fusul al-Lu'lu'iyya) is not identified.",
+      "The opening remark on which collections each side uses, the threefold Sunni division, the dates of Aban and al-'Allama al-Hilli, and the statement that al-Kashshi's book survives in al-Tusi's abridgement are given without a quote.",
+      "No Ibadi position is given: the passage checked in al-Warjalani's al-'Adl wa-l-Insaf was too damaged in the digital copy to quote safely.",
+      "In the quote from al-Kashshi's book the digital copy runs two words together (الامرة); it is printed here as إلا مرة, 'except once'.",
+      "The Zaydi position is one author's summary. The lesson does not cover Zaydi hadith grading.",
+      "For the al-Kafi report, the thaqalayn.com page was opened and carries the report and al-Majlisi's grading. The Arabic was cut from the OpenITI copy."
+    ]
   }
 }

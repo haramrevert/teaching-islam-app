@@ -1,0 +1,245 @@
+{
+  "lesson": "sira.sources.1",
+  "questions": [
+    {
+      "id": "left-out",
+      "prompt": "Which of these does Ibn Hisham say he left out of Ibn Ishaq's book?",
+      "options": [
+        "Poems that no expert in poetry knew",
+        "Every report about the Quran",
+        "All the battles",
+        "Things disgraceful to speak of"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "multiple": true,
+      "explain": "He lists what he omits, including unknown poems, things disgraceful to speak of, things that would offend some people, and what al-Bakka'i did not confirm.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "وتارك بعض ما ذكره ابن إسحاق"
+      }
+    },
+    {
+      "id": "poem",
+      "prompt": "Ibn Ishaq gives a poem to Abu Bakr. What does Ibn Hisham add?",
+      "options": [
+        "It is the oldest poem in the book",
+        "He heard it from Abu Bakr's family",
+        "Most experts in poetry deny that it is his",
+        "It was really a verse of the Quran"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "This is one of the places where Ibn Hisham, the editor, speaks in his own voice.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "ينكر هذه القصيدة"
+      }
+    },
+    {
+      "id": "waqidi-method",
+      "prompt": "How did al-Waqidi say he checked the reports about battles?",
+      "options": [
+        "He went to see the place himself",
+        "He compared them with old poems",
+        "He asked the caliph",
+        "He accepted only what was in the Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says he asked the families of the Companions and martyrs, and then went to each place to see it.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "حتى أعاينه"
+      }
+    },
+    {
+      "id": "merged",
+      "prompt": "What does Ibn Sa'd say about the accounts of the campaigns that he collected?",
+      "options": [
+        "He left out those that disagreed with the Quran",
+        "Each one is given apart, with its own chain",
+        "He took them all from one man",
+        "They have been merged into one another"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "After a list of his authorities he says that the account of some has been merged into that of others. The reader can no longer see who told which detail.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "دخل حديث بعضهم"
+      }
+    },
+    {
+      "id": "ishaq-verdicts",
+      "prompt": "Which of these things did Sunni critics say about Ibn Ishaq?",
+      "options": [
+        "He is the commander of the faithful in hadith",
+        "He never wrote about the campaigns",
+        "He is reliable, but not a proof",
+        "He is a liar"
+      ],
+      "answers": [
+        0,
+        3,
+        2
+      ],
+      "multiple": true,
+      "explain": "All three verdicts are quoted in the lesson, from Shu'ba, Hisham ibn 'Urwa and Ibn Ma'in. For the campaigns al-Shafi'i said that people depend on him.",
+      "ref": {
+        "block": 13,
+        "position": 0,
+        "source": 0,
+        "find": "أمير المؤمنين في الحديث"
+      }
+    },
+    {
+      "id": "dhahabi-verdict",
+      "prompt": "What is al-Dhahabi's final verdict on Ibn Ishaq?",
+      "options": [
+        "A liar whose books should not be read",
+        "Truthful and good in hadith, but what he alone reports is open to objection",
+        "Without any weakness",
+        "The commander of the faithful in hadith, to be followed in law"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Dhahabi calls his hadith good and him truthful, but adds that there is something objectionable in what he alone reports and some weakness in his memory.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "فالذي يظهر لي أن ابن إسحاق"
+      }
+    },
+    {
+      "id": "waqidi-dhahabi",
+      "prompt": "What does al-Dhahabi say about al-Waqidi?",
+      "options": [
+        "The consensus has settled on his weakness",
+        "He is more reliable than Ibn Ishaq",
+        "One cannot do without him on the campaigns",
+        "Everything he wrote is a lie"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Dhahabi says both. He explains that al-Waqidi mixed the lean with the fat, so scholars cast him aside, and still needed him for the campaigns.",
+      "ref": {
+        "block": 17,
+        "source": 1,
+        "find": "فلا يستغنى عنه"
+      }
+    },
+    {
+      "id": "ibn-sad",
+      "prompt": "What warning does Ibn al-Salah give about Ibn Sa'd's book?",
+      "options": [
+        "Ibn Sa'd himself was a liar who invented his chains",
+        "It was written by al-Waqidi himself",
+        "It narrates much from weak people, al-Waqidi among them",
+        "It leaves out the Companions"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn al-Salah calls Ibn Sa'd reliable and his book rich, but notes how much of it comes from weak narrators.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "وكتاب الطبقات الكبير"
+      }
+    },
+    {
+      "id": "ahmad-strict",
+      "prompt": "For which reports did Ahmad ibn Hanbal say he was strict about the chains?",
+      "options": [
+        "Reports about what is lawful and unlawful",
+        "Reports about the campaigns",
+        "Reports about the merits of deeds",
+        "All reports without exception"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He was strict about the lawful and unlawful, sunnas and rulings, and lenient about the merits of deeds and what does not lay down a ruling.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "تشددنا في الأسانيد"
+      }
+    },
+    {
+      "id": "three-books",
+      "prompt": "Ahmad ibn Hanbal named three kinds of books that have no foundations. Which are among them?",
+      "options": [
+        "Quran commentary",
+        "The campaigns",
+        "What is lawful and unlawful",
+        "Prayer"
+      ],
+      "answers": [
+        1,
+        0
+      ],
+      "multiple": true,
+      "explain": "The third is the great battles of the end times. Al-Khatib understood the saying to be about particular books.",
+      "ref": {
+        "block": 21,
+        "source": 0,
+        "find": "ثلاثة كتب ليس لها أصول"
+      }
+    },
+    {
+      "id": "dhahabi-objects",
+      "prompt": "What does al-Dhahabi hold against Ibn Ishaq's Sira?",
+      "options": [
+        "Forged poems",
+        "Insults against the Prophet's family",
+        "Objectionable reports with broken chains",
+        "Copying from al-Waqidi"
+      ],
+      "answers": [
+        2,
+        0
+      ],
+      "multiple": true,
+      "explain": "He says that he sees no other fault in Ibn Ishaq than these things, which he put into the Sira.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "والاشعار المكذوبة"
+      }
+    },
+    {
+      "id": "yaqubi-sources",
+      "prompt": "Which Sunni sira source does al-Ya'qubi name among his authorities, next to reports from Ja'far al-Sadiq?",
+      "options": [
+        "The Muqaddima of Ibn al-Salah",
+        "The Mizan of al-Dhahabi",
+        "Sahih al-Bukhari",
+        "Ibn Hisham's transmission of Ibn Ishaq"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Ya'qubi names Ibn Hisham from al-Bakka'i from Ibn Ishaq, and al-Waqidi, beside those who narrate from Ja'far ibn Muhammad.",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "وعبد الملك بن هشام عن زياد"
+      }
+    }
+  ]
+}

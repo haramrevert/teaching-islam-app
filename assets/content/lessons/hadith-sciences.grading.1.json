@@ -6,14 +6,510 @@
   "order": 1,
   "stage": "specialist",
   "title": "Sahih, hasan, da'if and mawdu'",
-  "summary": "Part of “Grading” in Hadith sciences.",
+  "summary": "What the four common grades mean, the five conditions of a sound hadith, a graded example of each, how forgeries were found, and what a weak hadith may be used for.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "\"This is a weak hadith.\" \"It is graded sahih.\" You will meet such remarks in almost every discussion about Islam. A grade is a scholar's judgement about how well a report has been passed on. This lesson explains the four grades you will meet most often, shows one graded example of each, and asks what a weak hadith may still be used for."
+    },
+    {
+      "type": "text",
+      "markdown": "**Three grades and a fourth.** Ibn al-Salah (d. 643 AH) begins his handbook with the basic division:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "11",
+          "url": "https://shamela.ws/book/22870/8",
+          "quote": "أن الحديث عند أهله ينقسم إلى: صحيح، وحسن، وضعيف",
+          "quoteTranslation": "Hadith, for its specialists, is divided into sound (*sahih*), fair (*hasan*) and weak (*da'if*)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The fabricated report (*mawdu'*) is, in his scheme, the worst kind of weak hadith. It is usually listed on its own, because the rules for it are much stricter."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "صَحِيح",
+        "transliteration": "ṣaḥīḥ",
+        "translation": "sound"
+      },
+      "terms": [
+        "sahih"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَسَن",
+        "transliteration": "ḥasan",
+        "translation": "fair, good"
+      },
+      "terms": [
+        "hasan"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ضَعِيف",
+        "transliteration": "ḍaʿīf",
+        "translation": "weak"
+      },
+      "terms": [
+        "daif"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَوْضُوع",
+        "transliteration": "mawḍūʿ",
+        "translation": "fabricated, invented"
+      },
+      "terms": [
+        "mawdu"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Sahih: five conditions.** Ibn Hajar (d. 852 AH) puts the definition into one sentence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "58",
+          "url": "https://shamela.ws/book/1565/54",
+          "quote": "وخبر الآحاد بنقل عدل تام الضبط، متصل السند، غير معلل ولا شاذ هو الصحيح لذاته",
+          "quoteTranslation": "A solitary report passed on by an upright narrator of complete accuracy, with a connected chain, without a hidden flaw and not anomalous: that is what is sound in itself."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A *solitary* report is any report that is not mass-transmitted. The conditions, taken one at a time, with Ibn Hajar's own explanations in short form:\n\n1. **Upright narrators:** each one is a person of piety and decency\n2. **Accurate narrators:** each one can repeat what he heard, from memory or from a well-kept notebook\n3. **A connected chain:** each one heard the report from the one before him\n4. **No hidden flaw** (*'illa*): nothing damaging that only an expert would notice\n5. **Not anomalous** (*shadhdh*): the narrator does not go against someone more reliable"
+    },
+    {
+      "type": "text",
+      "markdown": "The last two are the hardest to see, so here are Ibn Hajar's words:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "59",
+          "url": "https://shamela.ws/book/1565/55",
+          "quote": "ما فيه علة خفية قادحة ... ما يخالف فيه الراوي من هو أرجح منه",
+          "quoteTranslation": "[The flawed report is] one that has a hidden, damaging flaw ... [The anomalous report is] one in which the narrator goes against someone who outweighs him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A sahih example.** Al-Tirmidhi (d. 279 AH) often writes his grade under the hadith. This one is about fasting:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-tirmidhi",
+          "volume": "2",
+          "page": "79",
+          "url": "https://shamela.ws/book/7895/1202",
+          "quote": "من لم يدع قول الزور» والعمل به فليس لله حاجة بأن يدع طعامه وشرابه ... هذا حديث صحيح",
+          "quoteTranslation": "\"Whoever does not give up false speech and acting on it, God has no need of his giving up his food and his drink.\" ... This is a sound hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Hasan: a little less exact.** Ibn Hajar keeps every condition and loosens only one of them, the narrator's accuracy:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "65",
+          "url": "https://shamela.ws/book/1565/61",
+          "quote": "فإن خف الضبط ... والمراد مع بقية الشروط المتقدمة في حد الصحيح فهو الحسن لذاته",
+          "quoteTranslation": "If the accuracy is lighter ... while the other conditions mentioned in the definition of the sound are met, it is what is fair in itself."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A fair hadith still counts as proof:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "66",
+          "url": "https://shamela.ws/book/1565/62",
+          "quote": "وهذا القسم من الحسن مشارك للصحيح في الاحتجاج به وإن كان دونه",
+          "quoteTranslation": "This kind of fair hadith shares with the sound in being used as proof, although it is below it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A hasan example.** Ibn al-Salah looks at one chain of a hadith about cleaning the teeth with a tooth-stick (*siwak*). The chain runs through a man called Muhammad ibn 'Amr:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "35",
+          "url": "https://shamela.ws/book/22870/32",
+          "quote": "لولا أن أشق على أمتي لأمرتهم بالسواك عند كل صلاة ... فمحمد بن عمرو بن علقمة من المشهورين بالصدق والصيانة، لكنه لم يكن من أهل الإتقان، حتى ضعفه بعضهم من جهة سوء حفظه، ووثقه بعضهم لصدقه وجلالته، فحديثه من هذه الجهة حسن ... فلما انضم إلى ذلك كونه روي من أوجه أخر، زال بذلك ما كنا نخشاه عليه من جهة سوء حفظه، وانجبر به ذلك النقص اليسير، فصح هذا الإسناد والتحق بدرجة الصحيح",
+          "quoteTranslation": "\"If it were not that I would burden my community, I would have ordered them to use the tooth-stick at every prayer.\" ... Muhammad ibn 'Amr ibn 'Alqama is among those well known for truthfulness and integrity, but he was not one of the exact ones, so that some judged him weak because of his poor memory, while others judged him reliable because of his truthfulness and standing. His hadith is therefore fair from this side ... When this is joined by the fact that it is narrated by other routes, what we feared from his poor memory is removed and that small shortfall is made good, so this chain becomes sound and is raised to the grade of the sound."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "So a grade can change when other routes are found. Scholars also differ over single reports, and Ibn al-Salah says why:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "13",
+          "url": "https://shamela.ws/book/22870/10",
+          "quote": "وقد يختلفون في صحة بعض الأحاديث لاختلافهم في وجود هذه الأوصاف فيه، أو لاختلافهم في اشتراط بعض هذه الأوصاف",
+          "quoteTranslation": "They may differ over the soundness of some hadith, because they differ over whether these qualities are present in it, or because they differ over whether some of these qualities are required."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Da'if: something is missing.** Ibn al-Salah defines the weak hadith by what it lacks:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "41",
+          "url": "https://shamela.ws/book/22870/38",
+          "quote": "كل حديث لم يجتمع فيه صفات الحديث الصحيح، ولا صفات الحديث الحسن المذكورات فيما تقدم، فهو حديث ضعيف",
+          "quoteTranslation": "Every hadith in which neither the qualities of the sound hadith nor the qualities of the fair hadith mentioned above are found together is a weak hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A da'if example.** Many writers collected forty hadith because of a promise: whoever preserves forty hadith for the community will be raised among the scholars. Al-Nawawi (d. 676 AH), who wrote the best-known collection of forty, quotes this promise in his own introduction and then grades it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-arbaun-al-nawawiyya",
+          "page": "37–38",
+          "url": "https://shamela.ws/book/12836/3",
+          "quote": "من حفظ على أمتي أربعين حديثا من أمر دينها ... بعثه الله يوم القيامة في زمرة الفقهاء والعلماء ... واتفق الحفاظ على أنه حديث ضعيف وإن كثرت طرقه",
+          "quoteTranslation": "\"Whoever preserves for my community forty hadith on matters of their religion ... God will raise him on the Day of Resurrection in the company of the jurists and the scholars\" ... The hadith masters agree that it is a weak hadith, although its routes are many."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "If scholars call a hadith weak, they are saying that it is a lie.",
+      "markdown": "Ibn al-Salah separates the two. \"Not sound\" is a statement about the chain. It leaves open that the words may be true:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "14",
+          "url": "https://shamela.ws/book/22870/11",
+          "quote": "وكذلك إذا قالوا في حديث: إنه غير صحيح فليس ذلك قطعا بأنه كذب في نفس الأمر، إذ قد يكون صدقا في نفس الأمر، وإنما المراد به أنه لم يصح إسناده على الشرط المذكور",
+          "quoteTranslation": "Likewise, when they say of a hadith that it is not sound, that is not a certain ruling that it is a lie in reality, since it may be true in reality. What is meant is only that its chain is not sound by the condition mentioned."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Mawdu': made up.** With fabricated reports the rule is strict. They may be passed on only together with the warning:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "98",
+          "url": "https://shamela.ws/book/22870/95",
+          "quote": "أن الحديث الموضوع شر الأحاديث الضعيفة، ولا تحل روايته لأحد علم حاله في أي معنى كان إلا مقرونا ببيان وضعه",
+          "quoteTranslation": "The fabricated hadith is the worst of the weak hadith. It is not lawful for anyone who knows its state to narrate it, in any sense whatever, except joined with a statement that it is fabricated."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A mawdu' example.** Ibn al-Jawzi (d. 597 AH) filled a book with reports that he judged invented. Two of them praise lentils:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "295",
+          "url": "https://shamela.ws/book/882/716",
+          "quote": "قدس العدس على لسان سبعين نبيا، منهم عيسى بن مريم، يرق القلب ويسرع الدمعة ... هذان حديثان موضوعان",
+          "quoteTranslation": "\"Lentils were declared holy by the tongues of seventy prophets, among them Jesus son of Mary; they soften the heart and bring tears quickly.\" ... These two hadith are fabricated."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He adds an old story about it. Ibn al-Mubarak, an early hadith scholar, was asked about this report:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "295",
+          "url": "https://shamela.ws/book/882/716",
+          "quote": "فقال: ولا على لسان نبي واحد، إنه لمؤذ ينفخ من يحدثكم، قالوا سلم بن سالم، قال: عن من قالوا: عنك، قال: وعني أيضا",
+          "quoteTranslation": "He said: \"Not even by the tongue of one prophet! They are harmful and cause bloating. Who tells you this?\" They said: \"Salm ibn Salim.\" He said: \"From whom?\" They said: \"From you!\" He said: \"From me as well?\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How did they find out?** The handbooks name several signs. Sometimes the forger confessed. Abu 'Isma Nuh ibn Abi Maryam was asked where he had his reports on the merits of each sura of the Quran:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "100",
+          "url": "https://shamela.ws/book/22870/97",
+          "quote": "فقال: إني رأيت الناس قد أعرضوا عن القرآن، واشتغلوا بفقه أبي حنيفة ومغازي محمد بن إسحاق، فوضعت هذه الأحاديث حسبة",
+          "quoteTranslation": "He said: \"I saw that people had turned away from the Quran and were busy with the law of Abu Hanifa and the campaigns of Muhammad ibn Ishaq, so I made up these hadith, hoping for God's reward.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Sometimes the situation gave it away. Ghiyath ibn Ibrahim came to the caliph al-Mahdi, found him playing with pigeons, and at once produced a chain for this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "90",
+          "url": "https://shamela.ws/book/1565/86",
+          "quote": "لا سبق إلا في نصل أو خف أو حافر أو جناح فزاد في الحديث أو جناح فعرف المهدي أنه كذب لأجله فأمر بذبح الحمام",
+          "quoteTranslation": "\"No prize contest except with arrows, camels, horses or wings.\" He had added to the hadith the words \"or wings\", and al-Mahdi understood that he had lied for his sake, and ordered the pigeons to be slaughtered."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "And sometimes the text itself was the sign:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "90",
+          "url": "https://shamela.ws/book/1565/86",
+          "quote": "ومنها ما يؤخذ من حال المروي كأن يكون مناقضا لنص القرآن أو السنة المتواترة، أو الإجماع القطعي، أو صريح العقل، حيث لا يقبل شيء من ذلك التأويل",
+          "quoteTranslation": "Among [the signs] is what is taken from the state of the text, as when it contradicts the wording of the Quran, or the mass-transmitted sunna, or definite consensus, or plain reason, where none of that allows of another interpretation."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "A grade is one scholar's verdict, also for fabrication. Al-Suyuti (d. 911 AH), the author of a large handbook on hadith study, notes that Ibn al-Jawzi's own book goes too far: it lists as fabricated many reports that are only weak, some that are fair and even some that are sound.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "329",
+          "url": "https://shamela.ws/book/9329/307",
+          "quote": "فذكر كثيرا مما لا دليل على وضعه، بل هو ضعيف ... بل وفيه الحسن، بل والصحيح",
+          "quoteTranslation": "He mentioned many for which there is no evidence that they are fabricated; rather they are weak ... and in it there is even the fair and even the sound."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What may a weak hadith be used for?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "Al-Nawawi"
+            }
+          ],
+          "position": "For virtues, encouragement and warning, as long as it is not fabricated. Not for rulings on what is lawful and unlawful, unless acting on it is a matter of caution.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-adhkar",
+              "page": "8",
+              "url": "https://shamela.ws/book/1956/6",
+              "quote": "يجوز ويستحب العمل في الفضائل والترغيب والترهيب بالحديث الضعيف ما لم يكن موضوعا. وأما الأحكام كالحلال والحرام والبيع والنكاح والطلاق وغير ذلك فلا يعمل فيها إلا بالحديث الصحيح أو الحسن إلا أن يكون في احتياط في شئ من ذلك",
+              "quoteTranslation": "[The scholars of hadith, law and others said:] It is permitted and recommended to act on a weak hadith in virtues, encouragement and warning, as long as it is not fabricated. As for rulings, such as the lawful and the unlawful, sale, marriage, divorce and the like, only the sound or the fair hadith is acted on in them, unless it is a matter of caution in one of these."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "Ibn Hajar, as al-Suyuti reports him"
+            }
+          ],
+          "position": "The same, with three conditions: it is not very weak, it falls under a principle that is already acted on, and one does not believe it to be established.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "351",
+              "url": "https://shamela.ws/book/9329/329",
+              "quote": "أن يكون الضعف غير شديد، فيخرج من انفرد من الكذابين والمتهمين بالكذب، ومن فحش غلطه، نقل العلائي الاتفاق عليه. الثاني: أن يندرج تحت أصل معمول به. الثالث: أن لا يعتقد عند العمل به ثبوته، بل يعتقد الاحتياط",
+              "quoteTranslation": "[First,] that the weakness is not severe; this excludes a report known only from liars, those accused of lying and those who make gross mistakes. Al-'Ala'i reported agreement on this. Second, that it falls under a principle that is acted on. Third, that when acting on it one does not believe that it is established, but intends caution."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "maliki",
+              "label": "Abu Bakr ibn al-'Arabi, as al-Suyuti reports him"
+            }
+          ],
+          "position": "For nothing at all.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "351",
+              "url": "https://shamela.ws/book/9329/329",
+              "quote": "وقيل: لا يجوز العمل به مطلقا، قاله أبو بكر بن العربي",
+              "quoteTranslation": "It has been said: It is not permitted to act on it at all. Abu Bakr ibn al-'Arabi said this."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ahmad and Abu Dawud, as al-Suyuti reports them"
+            }
+          ],
+          "position": "Without restriction, so in rulings too. They held it to be stronger than a scholar's own opinion.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "351",
+              "url": "https://shamela.ws/book/9329/329",
+              "quote": "وقيل: يعمل به مطلقا، وتقدم عزو ذلك إلى أبي داود وأحمد، وأنهما يريان ذلك أقوى من رأي الرجال",
+              "quoteTranslation": "It has been said: It is acted on without restriction. This was credited above to Abu Dawud and Ahmad, and that they held it to be stronger than the opinion of men."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanbali",
+              "label": "Ibn Taymiyya"
+            }
+          ],
+          "position": "It may be narrated to encourage an act that is already established by other evidence. It cannot make anything obligatory or recommended.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "1",
+              "page": "250–251",
+              "url": "https://shamela.ws/book/7289/252",
+              "quote": "ولا يجوز أن يعتمد في الشريعة على الأحاديث الضعيفة التي ليست صحيحة ولا حسنة لكن أحمد بن حنبل وغيره من العلماء جوزوا أن يروى في فضائل الأعمال ما لم يعلم أنه ثابت إذا لم يعلم أنه كذب ... ولم يقل أحد من الأئمة إنه يجوز أن يجعل الشيء واجبا أو مستحبا بحديث ضعيف",
+              "quoteTranslation": "It is not permitted in the revealed law to rely on weak hadith which are neither sound nor fair. But Ahmad ibn Hanbal and other scholars permitted narrating, on the virtues of deeds, what is not known to be established, as long as it is not known to be a lie ... None of the imams said that something may be made obligatory or recommended by a weak hadith."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Shahid al-Thani (Twelver)"
+            }
+          ],
+          "position": "Al-Shahid al-Thani (d. 965 AH) reports that most Twelver scholars allow it in stories, sermons and the virtues of deeds, and not on God's attributes or on the lawful and unlawful. He agrees, as long as the weakness does not reach fabrication.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-riaya-fi-ilm-al-diraya",
+              "page": "94",
+              "quote": "وجوز الأكثر: العمل به - أي بالخبر الضعيف -.، في نحو: القصص، والمواعظ، وفضائل الأعمال.، لا في نحو: صفات الله المتعال، وأحكام الحلال والحرام. وهو حسن: حيث لا يبلغ الضعف، حد الوضع والاختلاق",
+              "quoteTranslation": "Most permitted acting on it, that is, on the weak report, in such things as stories, sermons and the virtues of deeds, and not in such things as the attributes of God Most High and the rulings of the lawful and unlawful. This is good, where the weakness does not reach the level of fabrication and invention."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver grades.** Later Twelver scholars use the same words with some differences. The chain may end at the Prophet or at an imam (both are \"the infallible one\"), the narrators must be Twelvers, and an anomalous report can still count as sahih:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "77",
+          "quote": "ما اتصل سنده إلى المعصوم، بنقل العدل الامامي عن مثله، في جميع الطبقات، حيث تكون متعددة ... وإن اعتراه شذوذ",
+          "quoteTranslation": "[The sound is] that whose chain is connected to the infallible one, passed on by an upright Imami from one like him, in all the generations where there are several ... even if it is anomalous."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "They add a fourth grade, *muwaththaq*, for a report with a narrator who is trusted but not a Twelver:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "84",
+          "quote": "سمي بذلك: لان راويه ثقة، وإن كان مخالفا",
+          "quoteTranslation": "It is so called because its narrator is trustworthy, even if he is an opponent [in belief]."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُوَثَّق",
+        "transliteration": "muwaththaq",
+        "translation": "trusted; a report with a reliable narrator who is not a Twelver"
+      },
+      "terms": [
+        "muwaththaq"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Sahih and hasan hadith can serve as proof, a weak one lacks a condition, and a fabricated one may not be passed on without a warning. When you read a grade, ask who gave it and to which chain it applies. \"Weak\" does not mean \"proven false\", and scholars disagree about what a weak hadith may still be used for."
     }
   ],
+  "terms": [
+    "sahih",
+    "hasan",
+    "daif",
+    "mawdu",
+    "illa",
+    "shadhdh",
+    "muwaththaq"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Ibn al-'Arabi, Abu Dawud and Ahmad on weak hadith, and Ibn Hajar's three conditions, are quoted as al-Suyuti reports them, not from their own books.",
+      "The numbered list of the five conditions summarises Ibn Hajar's explanations in Nuzhat al-Nazar, pp. 58-59.",
+      "The Twelver passages from al-Ri'aya were checked in the OpenITI copy only, because the online edition could not be reached.",
+      "Zaydi, Ismaili and Ibadi grading is not treated yet."
+    ]
   }
 }

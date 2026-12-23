@@ -5,15 +5,499 @@
   "module": "rijal",
   "order": 1,
   "stage": "specialist",
-  "title": "Jarh wa ta'dil",
-  "summary": "Part of “Narrator criticism” in Hadith sciences.",
+  "title": "Jarh wa ta'dil: judging the narrators",
+  "summary": "How Sunni critics judged the people in a chain: uprightness and accuracy, the scale of praise and criticism, why it was not called backbiting, a narrator they disagreed about, and the special place of the Companions.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "A hadith reaches its reader through a chain of people. If one of them lied, or had a poor memory, the words at the end of the chain may be wrong. So hadith scholars collected what was known about the narrators, men and women, and judged them one by one. This study is called **'ilm al-rijal**, \"knowledge of the men\".\n\nThis lesson shows how Sunni critics did that: what they looked for, the words they used, why they did not count it as backbiting, and what happened when they disagreed. Another lesson compares their method with that of the Twelver Shia."
+    },
+    {
+      "type": "text",
+      "markdown": "**Why judge people at all?** Muslim ibn al-Hajjaj (d. 261 AH), who compiled *Sahih Muslim*, opens his collection with a long introduction on this question. One of his proofs is this verse:"
+    },
+    {
+      "type": "quran",
+      "surah": 49,
+      "ayah": "6",
+      "comment": "The word translated here as wicked, troublesome or sinful, depending on the translation, is fasiq: someone who openly disobeys God."
+    },
+    {
+      "type": "text",
+      "markdown": "From this and two verses about witnesses, Muslim concludes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-muslim",
+          "volume": "1",
+          "page": "9",
+          "url": "https://shamela.ws/book/1727/10",
+          "quote": "خبر الفاسق ساقط غير مقبول، وأن شهادة غير العدل مردودة",
+          "quoteTranslation": "... that the report of a fasiq falls away and is not accepted, and that the testimony of someone who is not upright is rejected."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two questions about every narrator.** Ibn al-Salah (d. 643 AH) wrote the best-known Sunni handbook of hadith sciences. He says that the great majority of scholars ask for two things, a good character and an accurate memory or notebook:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "104–105",
+          "url": "https://shamela.ws/book/22870/101",
+          "quote": "أجمع جماهير أئمة الحديث والفقه على: أنه يشترط فيمن يحتج بروايته أن يكون عدلا، ضابطا لما يرويه، وتفصيله أن يكون مسلما، بالغا، عاقلا، سالما من أسباب الفسق وخوارم المروءة، متيقظا غير مغفل، حافظا إن حدث من حفظه، ضابطا لكتابه إن حدث من كتابه",
+          "quoteTranslation": "The great majority of the leading scholars of hadith and law agree that a narrator whose reports are used as proof must be upright and must accurately retain what he narrates. In detail: he must be Muslim, adult and of sound mind, free of the causes of open sin and of what damages a person's dignity, alert and not careless, one who knows his hadith by heart if he narrates from memory, and one who keeps his book accurate if he narrates from his book."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَدَالَة",
+        "transliteration": "ʿadāla",
+        "translation": "uprightness of character"
+      },
+      "terms": [
+        "adala"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ضَبْط",
+        "transliteration": "ḍabṭ",
+        "translation": "accuracy in keeping and passing on a report"
+      },
+      "terms": [
+        "dabt"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Hajar al-'Asqalani (d. 852 AH) explains both words. Uprightness is a settled habit, and accuracy has two kinds, one in the memory (he calls it the chest) and one in writing:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "58",
+          "url": "https://shamela.ws/book/1565/54",
+          "quote": "والمراد بالعدل: من له ملكة تحمله على ملازمة التقوى والمروءة. والمراد بالتقوى: اجتناب الأعمال السيئة من شرك أو فسق أو بدعة",
+          "quoteTranslation": "By \"upright\" is meant someone with a settled disposition that leads him to keep to piety and dignity. By piety is meant avoiding evil deeds: associating others with God, open sin, or innovation in religion."
+        },
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "58",
+          "url": "https://shamela.ws/book/1565/54",
+          "quote": "ضبط صدر: وهو أن يثبت ما سمعه بحيث يتمكن من استحضاره متى شاء",
+          "quoteTranslation": "Accuracy of the chest: that he holds firmly what he heard, so that he can recall it whenever he wishes."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How can anyone test accuracy?** By comparison. A narrator's version is laid beside the versions of people already known to be accurate:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "106",
+          "url": "https://shamela.ws/book/22870/103",
+          "quote": "يعرف كون الراوي ضابطا بأن نعتبر رواياته بروايات الثقاة المعروفين بالضبط والإتقان، فإن وجدنا رواياته موافقة - ولو من حيث المعنى - لرواياتهم، أو موافقة لها في الأغلب والمخالفة نادرة، عرفنا حينئذ كونه ضابطا ثبتا، وإن وجدناه كثير المخالفة لهم، عرفنا اختلال ضبطه، ولم نحتج بحديثه",
+          "quoteTranslation": "A narrator is known to be accurate when we compare his reports with the reports of reliable people known for accuracy and precision. If we find his reports agreeing with theirs, even if only in meaning, or agreeing for the most part and rarely differing, we know that he is accurate and firm. If we find him often differing from them, we know that his accuracy is defective, and we do not use his hadith as proof."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Praise and criticism.** Declaring a narrator reliable is called **ta'dil**. Pointing out a fault that weakens his reports is called **jarh**, a word that also means wounding. Together they name the whole field: *al-jarh wa-l-ta'dil*."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "جَرْح",
+        "transliteration": "jarḥ",
+        "translation": "criticising a narrator (literally: wounding)"
+      },
+      "terms": [
+        "jarh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَعْدِيل",
+        "transliteration": "taʿdīl",
+        "translation": "declaring a narrator upright and reliable"
+      },
+      "terms": [
+        "tadil"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Is this not backbiting?** The Quran forbids speaking ill of people behind their backs:"
+    },
+    {
+      "type": "quran",
+      "surah": 49,
+      "ayah": "12"
+    },
+    {
+      "type": "text",
+      "markdown": "The critics were asked about this in their own time. Muslim's introduction has this scene. Someone mentioned a narrator, and 'Affan ibn Muslim said that the man was not firm in hadith. Another man objected, and the scholar Isma'il ibn 'Ulayya answered him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-muslim",
+          "volume": "1",
+          "page": "26",
+          "url": "https://shamela.ws/book/1727/47",
+          "quote": "فقلت إن هذا ليس بثبت. قال فقال الرجل: اغتبته. قال إسماعيل: ما اغتابه ولكنه حكم: أنه ليس بثبت",
+          "quoteTranslation": "I said: \"This one is not firm.\" The man said: \"You have backbitten him!\" Isma'il said: \"He has not backbitten him. He has given a judgement: that he is not firm.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Khatib al-Baghdadi (d. 463 AH) reports a similar exchange with Ahmad ibn Hanbal, and the reason Ahmad gave to a man who found it hard to call people weak or liars:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kifaya-khatib",
+          "page": "45",
+          "url": "https://shamela.ws/book/13055/117",
+          "quote": "فقال أبو تراب: يا شيخ لا تغتب العلماء، فالتفت أبي إليه فقال له: «ويحك هذا نصيحة , ليس هذا غيبة",
+          "quoteTranslation": "Abu Turab said: \"Shaykh, do not backbite the scholars!\" My father [Ahmad ibn Hanbal] turned to him and said: \"Woe to you! This is sincere advice; this is not backbiting.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kifaya-khatib",
+          "page": "46",
+          "url": "https://shamela.ws/book/13055/118",
+          "quote": "إذا سكت أنت وسكت أنا , فمتى يعرف الجاهل الصحيح من السقيم",
+          "quoteTranslation": "[Ahmad:] \"If you keep silent and I keep silent, when will the one who does not know tell the sound from the unsound?\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Muslim goes further. For him, someone who knows a narrator's fault and passes on his reports without saying so does wrong:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-muslim",
+          "volume": "1",
+          "page": "27",
+          "url": "https://shamela.ws/book/1727/48",
+          "quote": "وإنما ألزموا أنفسهم الكشف عن معايب رواة الحديث. وناقلي الأخبار. وأفتوا بذلك حين سئلوا، لما فيه من عظيم الخطر. إذ الأخبار في أمر الدين إنما تأتي بتحليل، أو تحريم، أو أمر، أو نهي، أو ترغيب، أو ترهيب. فإذا كان الراوي لها ليس بمعدن للصدق والأمانة. ثم أقدم على الرواية عنه من قد عرفه ولم يبين ما فيه لغيره، ممن جهل معرفته، كان آثما بفعله ذلك. غاشا لعوام المسلمين",
+          "quoteTranslation": "They took it upon themselves to uncover the faults of the narrators of hadith and the transmitters of reports, and gave their verdicts on this when asked, because of the great danger in it. For reports about religion come only to make something lawful or unlawful, to command or forbid, to encourage or to warn. So if their narrator is not a source of truthfulness and trust, and someone who knows him goes ahead and narrates from him without explaining what is in him to others who do not know him, he sins by doing so and deceives the common Muslims."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The scale of words.** Critics wrote short verdicts, and the same words came to mean the same thing. Ibn Abi Hatim al-Razi (d. 327 AH), who gathered the verdicts of his father and other critics in *al-Jarh wa-l-Ta'dil*, set them out in steps. First the words of praise, from the best down:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jarh-wa-al-tadil",
+          "volume": "2",
+          "page": "37",
+          "url": "https://shamela.ws/book/2170/442",
+          "quote": "وإذا قيل للواحد إنه ثقة أو متقن ثبت فهو ممن يحتج بحديثه، وإذا قيل له [إنه - 2] صدوق أو محله الصدق أولا بأس به فهو ممن يكتب حديثه وينظر فيه وهي المنزلة الثانية، وإذا قيل شيخ فهو بالمنزلة الثالثة يكتب حديثه وينظر فيه إلا أنه دون الثانية، وإذا قيل صالح الحديث فإنه يكتب حديثه للاعتبار",
+          "quoteTranslation": "If it is said of someone that he is reliable (thiqa), or precise and firm, he is one whose hadith is used as proof. If it is said of him that he is truthful (saduq), or his place is truthfulness, or there is no harm in him, he is one whose hadith is written down and looked into; this is the second rank. If it is said \"a shaykh\", he is of the third rank: his hadith is written down and looked into, but he is below the second. If it is said \"passable in hadith\" (salih al-hadith), his hadith is written down for comparison."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Then the words of criticism, from the mildest to the worst. \"For comparison\" means that the report is kept so that it can be checked against the same report from other people:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jarh-wa-al-tadil",
+          "volume": "2",
+          "page": "37",
+          "url": "https://shamela.ws/book/2170/442",
+          "quote": "واذا أجابوا في الرجل بلين الحديث فهو ممن يكتب حديثه وينظر فيه اعتبارا، وإذا قالوا ليس بقوي فهو بمنزلة الأولى في كتبة حديثه إلا إنه دونه، وإذا قالوا ضعيف الحديث فهو دون الثاني لا يطرح حديثه بل يعتبر به، وإذا قالوا متروك الحديث أو ذاهب الحديث أو كذاب فهو ساقط الحديث لا يكتب حديثه وهي المنزلة الرابعه",
+          "quoteTranslation": "If they answer about a man that he is soft in hadith (layyin), he is one whose hadith is written down and looked into for comparison. If they say he is not strong, he is like the first as to writing down his hadith, but below him. If they say he is weak in hadith (da'if), he is below the second: his hadith is not thrown away but used for comparison. If they say his hadith is abandoned (matruk), or his hadith is gone, or he is a liar, his hadith falls away and is not written down; this is the fourth rank."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "A \"weak\" narrator is a liar, and scholars threw his reports away.",
+      "markdown": "In Ibn Abi Hatim's scale \"weak\" and \"liar\" are different steps. The reports of a weak narrator are kept and compared with others. Only those of a narrator who is \"abandoned\" or called a liar are left unwritten.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jarh-wa-al-tadil",
+          "volume": "2",
+          "page": "37",
+          "url": "https://shamela.ws/book/2170/442",
+          "quote": "وإذا قالوا ضعيف الحديث فهو دون الثاني لا يطرح حديثه بل يعتبر به",
+          "quoteTranslation": "If they say he is weak in hadith, he is below the second: his hadith is not thrown away but used for comparison."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The words depend on the critic.** The critic Yahya ibn Ma'in (d. 233 AH) was asked what he meant by his own expressions. His \"no harm in him\" was higher praise than Ibn Abi Hatim's, and Ibn al-Salah notes that Ibn Ma'in was speaking for himself only:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "124",
+          "url": "https://shamela.ws/book/22870/121",
+          "quote": "إذا قلت لك: ليس به بأس فهو ثقة، وإذا قلت لك: هو ضعيف فليس هو بثقة، لا تكتب حديثه. قلت: ليس في هذا حكاية ذلك عن غيره من أهل الحديث، فإنه نسبه إلى نفسه خاصة",
+          "quoteTranslation": "\"If I tell you 'there is no harm in him', he is reliable. If I tell you 'he is weak', he is not reliable; do not write down his hadith.\" I say [Ibn al-Salah]: this does not report it from any other hadith scholar, for he ascribed it to himself alone."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn Hajar's twelve ranks.** Five centuries after Ibn Abi Hatim, Ibn Hajar condensed the judgements on the narrators of the main Sunni collections into a one-volume reference work, *Taqrib al-Tahdhib*, with about one line for each person. In his introduction he sorts all of them into twelve ranks. The top and the bottom of the list read:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "74–75",
+          "quote": "فأولها: الصحابة: فأصرح بذلك لشرفهم. الثانية: من أكد مدحه: إما: بأفعل: كأوثق الناس، أو بتكرير الصفة لفظا: كثقة ثقة، أو معنى: كثقة حافظ. الثالثة: من أفرد بصفة، كثقة، أو متقن، أو ثبت، أو عدل ... العاشرة: من لم يوثق البتة، وضعف مع ذلك بقادح، وإليه الإشارة: بمتروك، أو متروك الحديث، أو واهي الحديث، أو ساقط. الحادية عشرة: من اتهم بالكذب. الثانية عشرة: من أطلق عليه اسم الكذب، والوضع",
+          "quoteTranslation": "The first: the Companions; I state this openly because of their honour. The second: those whose praise is stressed, either by a superlative, such as \"the most reliable of people\", or by repeating the description in words, such as \"reliable, reliable\", or in meaning, such as \"reliable, a great memoriser\". The third: those given a single description, such as \"reliable\", \"precise\", \"firm\" or \"upright\" ... The tenth: those whom no one at all declared reliable, and who were in addition weakened by a damaging fault; they are marked \"abandoned\", \"abandoned in hadith\", \"feeble in hadith\" or \"fallen\". The eleventh: those suspected of lying. The twelfth: those to whom the name of liar or forger was given."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When critics disagree.** Jabir ibn Yazid al-Ju'fi (d. around 128 AH) was a narrator from Kufa in Iraq. Al-Dhahabi (d. 748 AH), a Sunni critic, introduces him as \"one of the scholars of the Shia\" and then lists what earlier critics had said. They could hardly be further apart:"
+    },
+    {
+      "type": "positions",
+      "question": "Can the reports of Jabir al-Ju'fi be trusted?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Sufyan al-Thawri, Shu'ba and Waki'"
+            }
+          ],
+          "position": "Yes. They describe him as careful in hadith, truthful and reliable.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "1",
+              "page": "379",
+              "url": "https://shamela.ws/book/1692/379",
+              "quote": "كان جابر الجعفي ورعا في الحديث، ما رأيت أورع منه في الحديث",
+              "quoteTranslation": "[Sufyan:] Jabir al-Ju'fi was scrupulous in hadith; I have not seen anyone more scrupulous in hadith than him."
+            },
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "1",
+              "page": "379",
+              "url": "https://shamela.ws/book/1692/379",
+              "quote": "وقال شعبة: صدوق. وقال يحيى بن أبي بكير، عن شعبة: كان جابر إذا قال: أخبرنا، وحدثنا، وسمعت - فهو من أوثق الناس",
+              "quoteTranslation": "Shu'ba said: \"Truthful.\" And Yahya ibn Abi Bukayr said, from Shu'ba: \"When Jabir said 'he informed us', 'he told us' or 'I heard', he was among the most reliable of people.\""
+            },
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "1",
+              "page": "379",
+              "url": "https://shamela.ws/book/1692/379",
+              "quote": "وقال وكيع: ما شككتم في شئ فلا تشكوا أن جابرا الجعفي ثقة",
+              "quoteTranslation": "Waki' said: \"Whatever you doubt, do not doubt that Jabir al-Ju'fi is reliable.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Abu Hanifa, Ayyub and al-Nasa'i"
+            }
+          ],
+          "position": "No. They call him a liar or \"abandoned\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "1",
+              "page": "380",
+              "url": "https://shamela.ws/book/1692/380",
+              "quote": "سمعت أبا حنيفة يقول: ما رأيت فيمن رأيت أفضل من عطاء، ولا أكذب من جابر الجعفي، ما أتيته بشئ إلا جاءني فيه بحديث",
+              "quoteTranslation": "I heard Abu Hanifa say: \"Among those I have seen, I have seen no one better than 'Ata', and no one more of a liar than Jabir al-Ju'fi. I never came to him with anything without his bringing me a hadith on it.\""
+            },
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "1",
+              "page": "380",
+              "url": "https://shamela.ws/book/1692/380",
+              "quote": "قال لي جابر الجعفي: عندي خمسون ألف باب من العلم ما حدثت به أحدا، فأتيت أيوب فذكرت هذا له، فقال: أما الآن فهو كذاب",
+              "quoteTranslation": "Jabir al-Ju'fi said to me: \"I have fifty thousand chapters of knowledge that I have told no one.\" I went to Ayyub and mentioned this to him, and he said: \"Now he is certainly a liar.\""
+            },
+            {
+              "kind": "book",
+              "book": "mizan-al-itidal",
+              "volume": "1",
+              "page": "380",
+              "url": "https://shamela.ws/book/1692/380",
+              "quote": "وقال النسائي وغيره: متروك",
+              "quoteTranslation": "Al-Nasa'i and others said: \"Abandoned.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Jarir ibn 'Abd al-Hamid"
+            }
+          ],
+          "position": "No, because of what he believed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sahih-muslim",
+              "volume": "1",
+              "page": "19",
+              "url": "https://shamela.ws/book/1727/34",
+              "quote": "لقيت جابر بن يزيد الجعفي. فلم أكتب عنه. كان يؤمن بالرجعة",
+              "quoteTranslation": "[Jarir:] I met Jabir ibn Yazid al-Ju'fi, but I did not write from him. He believed in the raj'a."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Raj'a** means return: some of the dead will come back to this world before the Day of Resurrection. It is a Twelver belief. Al-Shaykh al-Mufid (d. 413 AH) counts it among the points on which the Imamis, the Twelvers, agree.\n\nSo critics disagreed for different kinds of reasons: some looked at how he narrated, some at how much he claimed to know, and some at his beliefs. Ibn Hajar's one-line verdict in the *Taqrib* is below. **Rafidi** (rejecter) is the word Sunni writers used for Shia who reject the first caliphs. It is their opponents' word, not a neutral one:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "awail-al-maqalat",
+          "page": "46",
+          "quote": "واتفقت الإمامية على وجوب رجعة كثير من الأموات إلى الدنيا قبل يوم القيمة وإن كان بينهم في معنى الرجعة اختلاف",
+          "quoteTranslation": "The Imamis agree that many of the dead must return to this world before the Day of Resurrection, even if there is disagreement among them about the meaning of the return."
+        },
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "137",
+          "url": "https://shamela.ws/book/8609/63",
+          "quote": "جابر ابن يزيد ابن الحارث الجعفي أبو عبد الله الكوفي ضعيف رافضي من الخامسة مات سنة سبع وعشرين ومائة وقيل سنة اثنتين وثلاثين",
+          "quoteTranslation": "Jabir ibn Yazid ibn al-Harith al-Ju'fi, Abu 'Abd Allah, of Kufa: weak, a Rafidi, of the fifth layer; he died in the year 127, and it is also said in 132."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Rules for conflicting verdicts.** Must a critic say why he criticises someone? Ibn al-Salah says yes, because people differ about what counts as a fault. One of his examples of a reason that does not count is told of the critic Shu'ba. When one critic praises a narrator and another criticises him, Ibn Hajar puts criticism first, on two conditions: its reason must be stated, and the critic must know what counts as a reason:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "106",
+          "url": "https://shamela.ws/book/22870/103",
+          "quote": "وأما الجرح فإنه لا يقبل إلا مفسرا مبين السبب؛ لأن الناس يختلفون فيما يجرح وما لا يجرح",
+          "quoteTranslation": "As for criticism, it is accepted only when it is explained and its reason made clear, because people differ about what is a fault and what is not."
+        },
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "107",
+          "url": "https://shamela.ws/book/22870/104",
+          "quote": "قيل له: لم تركت حديث فلان؟ فقال: رأيته يركض على برذون، فتركت حديثه",
+          "quoteTranslation": "He was asked: \"Why did you abandon the hadith of so-and-so?\" He said: \"I saw him galloping on a workhorse, so I abandoned his hadith.\""
+        },
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "139",
+          "url": "https://shamela.ws/book/1565/135",
+          "quote": "والجرح مقدم على التعديل، وأطلق ذلك جماعة، ولكن محله إن صدر مبينا من عارف بأسبابه، لأنه إن كان غير مفسر لم يقدح فيمن ثبتت عدالته، وإن صدر من غير عارف بالأسباب لم يعتبر به أيضا",
+          "quoteTranslation": "Criticism comes before praise. A number of scholars said this without qualification, but it applies only if the criticism comes explained and from someone who knows its causes. If it is not explained, it does not harm a person whose uprightness is established; and if it comes from someone who does not know the causes, it is not taken into account either."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Companions are not examined.** There is one group about whom Sunni scholars do not ask the first question at all: the Companions (*sahaba*), the Muslims who met Muhammad. Ibn al-Salah gives the principle, and then cites Quran 3:110, 2:143 and 48:29 and a hadith against insulting the Companions:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "294",
+          "url": "https://shamela.ws/book/22870/291",
+          "quote": "للصحابة بأسرهم خصيصة، وهي أنه لا يسأل عن عدالة أحد منهم، بل ذلك أمر مفروغ منه، لكونهم على الإطلاق معدلين بنصوص الكتاب والسنة وإجماع من يعتد به في الإجماع من الأمة",
+          "quoteTranslation": "The Companions, all of them, have a special quality: the uprightness of none of them is asked about. That is a settled matter, because without exception they are declared upright by the texts of the Book and the Sunna and by the consensus of those in the community whose consensus counts."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Companions later fought one another in civil wars. Ibn al-Salah includes those who took part, and gives the reason:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "295",
+          "url": "https://shamela.ws/book/22870/292",
+          "quote": "ثم إن الأمة مجمعة على تعديل جميع الصحابة، ومن لابس الفتن منهم فكذلك بإجماع العلماء الذين يعتد بهم في الإجماع، إحسانا للظن بهم، ونظرا إلى ما تمهد لهم من المآثر، وكأن الله - سبحانه وتعالى - أتاح الإجماع على ذلك لكونهم نقلة الشريعة",
+          "quoteTranslation": "Moreover, the community agrees on declaring all the Companions upright. That includes those of them who were caught up in the civil wars, by the consensus of the scholars whose consensus counts, thinking well of them and looking at the merits they had already earned. It is as if God, glorified and exalted, brought about the consensus on this because they are the ones who passed on the Sharia."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Khatib al-Baghdadi says that this is what all scholars hold, and mentions a group \"of the people of innovation\" who thought otherwise. He also passes on a harsh saying of the critic Abu Zur'a al-Razi (d. 264 AH), which shows how much Sunni critics saw at stake:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kifaya-khatib",
+          "page": "48",
+          "url": "https://shamela.ws/book/13055/128",
+          "quote": "وذهبت طائفة من أهل البدع إلى أن حال الصحابة كانت مرضية إلى وقت الحروب التي ظهرت بينهم , وسفك بعضهم دماء بعض , فصار أهل تلك الحروب ساقطي العدالة",
+          "quoteTranslation": "A group of the people of innovation took the view that the state of the Companions was acceptable until the time of the wars that broke out among them, when some of them shed the blood of others, so that the people of those wars lost their uprightness."
+        },
+        {
+          "kind": "book",
+          "book": "al-kifaya-khatib",
+          "page": "49",
+          "url": "https://shamela.ws/book/13055/129",
+          "quote": "إذا رأيت الرجل ينتقص أحدا من أصحاب رسول الله صلى الله عليه وسلم فاعلم أنه زنديق , وذلك أن الرسول صلى الله عليه وسلم عندنا حق , والقرآن حق , وإنما أدى إلينا هذا القرآن والسنن أصحاب رسول الله صلى الله عليه وسلم , وإنما يريدون أن يجرحوا شهودنا ليبطلوا الكتاب والسنة , والجرح بهم أولى وهم زنادقة",
+          "quoteTranslation": "\"If you see a man belittling any of the Companions of the Messenger of God (God bless him and grant him peace), know that he is a zindiq [a heretic who hides unbelief]. That is because the Messenger (God bless him and grant him peace) is true for us, and the Quran is true, and the only ones who brought us this Quran and the sunnas were the Companions of the Messenger of God (God bless him and grant him peace). They only want to criticise our witnesses in order to cancel the Book and the Sunna. They deserve criticism more, and they are heretics.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Sunni critics asked two things about a narrator: is he upright, and is he accurate? They answered in a fixed scale of short words, and defended the practice as a duty rather than backbiting. They often disagreed about the same person, and made rules for weighing explained criticism against praise. The Companions stand outside this examination in the Sunni system. The Twelver and Zaydi Shia see that last point differently, as the lesson on Sunni and Shia criticism shows."
     }
   ],
+  "terms": [
+    "ilm-al-rijal",
+    "adala",
+    "dabt",
+    "jarh",
+    "tadil",
+    "raja"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The opening overview and the remark that verdict words came to have fixed meanings are given without their own quote.",
+      "Ibn Hajar's twelve ranks come from page 74 of the printed introduction, which the Shamela copy leaves out; they were cut from the OpenITI copy of the same edition (JK000121), so there is no page link.",
+      "The explanation of the word Rafidi, the short definition of the Companions, and the remark that 'for comparison' means checking against other people's reports are not quoted here.",
+      "Death dates of critics are given from the book records and biographical headings, not quoted, except Jabir's."
+    ]
   }
 }
