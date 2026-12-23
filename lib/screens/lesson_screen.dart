@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../features/grid/rulings_grid.dart';
+import '../features/report/report_screen.dart';
+import '../features/report/report_service.dart';
 import '../features/review/review_widgets.dart';
 import '../main.dart';
 import '../models/content.dart';
@@ -191,6 +193,21 @@ class LessonScreen extends StatelessWidget {
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
                   _DoneButton(lessonId: lesson.id, color: section.color),
+                if (reportService.enabled) ...[
+                  const SizedBox(height: 8),
+                  TextButton.icon(
+                    style: TextButton.styleFrom(
+                      foregroundColor: AppColors.of(context).muted,
+                    ),
+                    onPressed: () => openReport(
+                      context,
+                      lessonId: lesson.id,
+                      lessonTitle: lesson.title,
+                    ),
+                    icon: const Icon(Icons.flag_outlined, size: 18),
+                    label: const Text('Report a problem with this lesson'),
+                  ),
+                ],
               ],
             ),
           ),

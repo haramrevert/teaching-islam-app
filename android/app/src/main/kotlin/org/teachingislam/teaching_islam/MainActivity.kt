@@ -60,6 +60,8 @@ class MainActivity : FlutterActivity() {
                             }
                         }
                     }
+                    // For problem reports (lib/features/report/).
+                    "androidVersion" -> result.success(Build.VERSION.RELEASE)
                     else -> result.notImplemented()
                 }
             }

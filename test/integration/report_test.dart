@@ -1,0 +1,154 @@
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/features/report/problem_report.dart';
+import 'package:teaching_islam/features/report/report_screen.dart';
+import 'package:teaching_islam/features/report/report_service.dart';
+import 'package:teaching_islam/screens/about_screen.dart';
+import 'package:teaching_islam/screens/settings_screen.dart';
+import 'package:teaching_islam/state/track.dart';
+
+void main() {
+  late List<ProblemReport> arrived;
+  late bool online;
+
+  setUp(() {
+    SharedPreferences.setMockInitialValues({});
+    arrived = [];
+    online = true;
+    reportService = ReportService(
+      url: 'https://reports.example/',
+      send: (_, r) async {
+        if (!online) throw const SocketException('no internet');
+        arrived.add(r);
+        return 201;
+      },
+    );
+  });
+  tearDown(() => reportService = ReportService());
+
+  Future<void> open(WidgetTester tester, Widget screen) async {
+    // Tall enough to show the whole form.
+    tester.view.physicalSize = const Size(1200, 4200);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      TrackScope(
+        track: Track()
+          ..muslim = 'no'
+          ..madhab = 'hanafi',
+        child: MaterialApp(
+          home: Builder(
+            builder: (context) => TextButton(
+              onPressed: () =>
+                  Navigator.of(context)
+                      .push(MaterialPageRoute<void>(builder: (_) => screen)),
+              child: const Text('open'),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('open'));
+    await tester.pumpAndSettle();
+  }
+
+  testWidgets('from Settings: choose, write, send, thank-you', (tester) async {
+    await open(tester, const SettingsScreen());
+    await tester.tap(find.text('Report a problem'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Send'));
+    await tester.pumpAndSettle();
+    expect(arrived, isEmpty, reason: 'nothing chosen or written yet');
+
+    await tester.tap(find.text(ProblemKind.broken.label));
+    await tester.enterText(find.byType(TextField), ' Search finds nothing. ');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Send'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Sent. Thank you!'), findsOneWidget);
+    expect(arrived.single.text, 'Search finds nothing.');
+    expect(arrived.single.kind, ProblemKind.broken);
+    expect(arrived.single.lessonId, isNull);
+    await tester.tap(find.text('Done'));
+    await tester.pumpAndSettle();
+    expect(find.text('App version'), findsOneWidget);
+  });
+
+  testWidgets('from a lesson: names it, unless switched off', (tester) async {
+    const screen = ReportScreen(
+      lessonId: 'fiqh.purity.1',
+      lessonTitle: 'Wudu across the schools',
+    );
+    await open(tester, screen);
+    expect(find.textContaining('Lesson: Wudu across'), findsOneWidget);
+    await tester.tap(find.byType(Switch));
+    await tester.enterText(find.byType(TextField), 'A word is misspelled.');
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Lesson: Wudu across'), findsNothing);
+    await tester.tap(find.text('Send'));
+    await tester.pumpAndSettle();
+    expect(arrived.single.lessonId, isNull);
+    expect(arrived.single.kind, ProblemKind.content);
+  });
+
+  testWidgets('without internet it says the report is saved', (tester) async {
+    online = false;
+    await open(
+      tester,
+      const ReportScreen(lessonId: 'fiqh.purity.1', lessonTitle: 'Wudu'),
+    );
+    await tester.enterText(find.byType(TextField), 'A word is misspelled.');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Send'));
+    await tester.pumpAndSettle();
+    expect(find.text('Saved, but not sent yet'), findsOneWidget);
+    online = true;
+    await reportService.sendWaiting();
+    expect(arrived.single.lessonId, 'fiqh.purity.1');
+  });
+
+  testWidgets('going back asks before losing the text', (tester) async {
+    await open(tester, const ReportScreen());
+    await tester.enterText(find.byType(TextField), 'Half a sentence');
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Keep writing'));
+    await tester.pumpAndSettle();
+    expect(find.text('Half a sentence'), findsOneWidget);
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Leave'));
+    await tester.pumpAndSettle();
+    expect(find.byType(ReportScreen), findsNothing);
+  });
+
+  testWidgets('the button is hidden until reports have somewhere to go', (
+    tester,
+  ) async {
+    reportService = ReportService();
+    await open(tester, const SettingsScreen());
+    expect(find.text('Report a problem'), findsNothing);
+  });
+
+  testWidgets('no screen here mentions GitHub', (tester) async {
+    for (final screen in const [
+      SettingsScreen(),
+      AboutScreen(),
+      ReportScreen(),
+    ]) {
+      await open(tester, screen);
+      expect(
+        find.textContaining(RegExp('github', caseSensitive: false)),
+        findsNothing,
+        reason: '$screen',
+      );
+      await tester.pumpWidget(const SizedBox());
+    }
+  });
+}

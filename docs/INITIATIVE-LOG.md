@@ -4,6 +4,16 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
+## 2026-12-23
+
+### Problem reports from inside the app
+- Owner asked for a "report a problem" button with the form inside the app, turned into something usable for
+  development in the background, without users seeing anything about GitHub, and asked whether a branch is the right place.
+- Judgment calls: private issues instead of a branch; a small receiver, because a key inside a public app can be
+  copied; no contact field and nothing about the learner's choices; the lesson can be left out; reports wait on
+  the phone without internet; the button stays hidden until the receiver exists. The licence (GPL v3) promises
+  users the source code, so the About page keeps it as a direct download without naming or opening the project's page.
+
 ## 2026-12-11
 
 ### In-app updates

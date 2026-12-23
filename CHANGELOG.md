@@ -59,6 +59,11 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- "Report a problem" in Settings, on the About page and at the end of every lesson: the whole form is in the app, shows
+  exactly what is sent, and keeps the report on the phone when there is no internet. It appears once the
+  receiver for reports is set up (docs/REPORTS.md).
+- The About page offers the source code of your version as a direct download, and screens no longer name the site the
+  app is built on.
 - My path now covers all lessons but one (105 of 106), up from 64: the Arabic lessons come in from the second lesson, the
   source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
   worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and
