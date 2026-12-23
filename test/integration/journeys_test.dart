@@ -26,12 +26,7 @@ void main() {
         .widget<LessonScreen>(find.byType(LessonScreen))
         .lesson;
 
-    await tester.scrollUntilVisible(
-      find.text('Mark as done'),
-      400,
-      scrollable: find.byType(Scrollable).first,
-      maxScrolls: 200,
-    );
+    await scrollToEnd(tester);
     await tapAndWait(tester, find.text('Mark as done'));
 
     expect(find.byType(LessonScreen), findsNothing);
@@ -289,10 +284,19 @@ void main() {
               reason: '$reason: the title covers the label at $y',
             );
           }
-          await tester.drag(
-            find.byType(CustomScrollView),
-            const Offset(0, -500),
-          );
+          // To the end, not past it: a drag beyond the end of a short lesson stretches
+          // the whole screen for a moment (Android's own effect) and moves the title.
+          final end = position.maxScrollExtent;
+          for (var y = 0.0; y < end && y <= 300; y += 2) {
+            position.jumpTo(y);
+            await tester.pump();
+            expect(
+              tester.getRect(title).top,
+              greaterThanOrEqualTo(0),
+              reason: '$reason: the title is cut off at $y',
+            );
+          }
+          position.jumpTo(end);
           await tester.pump();
           expect(
             tester.getRect(title).top,

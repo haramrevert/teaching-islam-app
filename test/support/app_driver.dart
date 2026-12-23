@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
@@ -82,6 +83,21 @@ Future<void> tapAndWait(WidgetTester tester, Finder finder) async {
     () => Future<void>.delayed(const Duration(milliseconds: 20)),
   );
   await tester.pumpAndSettle();
+}
+
+/// Scrolls the first scroll view to its very end. Parts near the end (the lesson's note,
+/// for one) load when they come into view and make the page longer, so it looks again
+/// until the end stays where it is.
+Future<void> scrollToEnd(WidgetTester tester) async {
+  final position = tester
+      .state<ScrollableState>(find.byType(Scrollable).first)
+      .position;
+  for (var i = 0; i < 50; i++) {
+    position.jumpTo(position.maxScrollExtent);
+    await tester.pumpAndSettle();
+    if (position.pixels >= position.maxScrollExtent) return;
+  }
+  fail('The page keeps getting longer.');
 }
 
 /// Loads the fonts a phone uses. Without them every letter in a test is a wide square,

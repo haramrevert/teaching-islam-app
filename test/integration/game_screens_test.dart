@@ -17,12 +17,7 @@ void main() {
     expect(find.text('Level 1'), findsOne);
     expect(find.text('0 XP'), findsOne);
     await tapAndWait(tester, find.text('Continue with'));
-    await tester.scrollUntilVisible(
-      find.text('Mark as done'),
-      400,
-      scrollable: find.byType(Scrollable).first,
-      maxScrolls: 200,
-    );
+    await scrollToEnd(tester);
     await tapAndWait(tester, find.text('Mark as done'));
     expect(app.game.xp, Xp.read);
     expect(find.text('+10 XP'), findsOne);

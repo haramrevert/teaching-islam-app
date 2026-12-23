@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/glossary/glossary_screen.dart';
 import '../features/people/people_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
@@ -20,8 +21,28 @@ class ExploreScreen extends StatelessWidget {
           'Every lesson for every group, outside your path.',
           style: TextStyle(fontSize: 14, color: AppColors.of(context).muted),
         ),
+        const SizedBox(height: 12),
+        Material(
+          color: AppColors.of(context).card,
+          borderRadius: BorderRadius.circular(12),
+          clipBehavior: Clip.antiAlias,
+          child: ListTile(
+            leading: const Icon(Icons.menu_book_outlined),
+            title: const Text(
+              'Glossary',
+              style: TextStyle(fontWeight: FontWeight.w600),
+            ),
+            subtitle: Text(
+              'Every word the lessons explain, A to Z (${content.terms.length})',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const GlossaryScreen()),
+            ),
+          ),
+        ),
         if (content.people.circles.isNotEmpty) ...[
-          const SizedBox(height: 16),
+          const SizedBox(height: 10),
           const _PeopleTile(),
         ],
         for (final family in content.families) ...[
@@ -54,22 +75,18 @@ class _PeopleTile extends StatelessWidget {
     final colors = AppColors.of(context);
     return Material(
       color: colors.card,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
-        side: BorderSide(color: colors.line),
-      ),
+      borderRadius: BorderRadius.circular(12),
       clipBehavior: Clip.antiAlias,
       child: ListTile(
-        leading: Icon(Icons.people_outline, color: colors.muted),
+        leading: const Icon(Icons.people_outline),
         title: const Text(
           "Who's who",
-          style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+          style: TextStyle(fontWeight: FontWeight.w600),
         ),
-        subtitle: Text(
+        subtitle: const Text(
           'Lost in the names? Meet the people behind the lessons, a few at a time.',
-          style: TextStyle(fontSize: 13, color: colors.muted),
         ),
-        trailing: Icon(Icons.chevron_right, color: colors.muted),
+        trailing: const Icon(Icons.chevron_right),
         onTap: () => Navigator.of(
           context,
         ).push(MaterialPageRoute<void>(builder: (_) => const PeopleScreen())),
