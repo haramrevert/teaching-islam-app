@@ -107,8 +107,9 @@ jobs:
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          # The app's key (CONTRIBUTING.md, Signing). Its certificate fingerprint is public:
+          # every signed APK carries it. Only this key is ever used to publish.
+          APP_KEY_SHA256: ED:1F:67:AB:45:E2:48:B6:68:9E:11:92:C3:0C:30:C8:FB:DD:65:34:2E:6E:03:DB:82:54:B6:BB:66:7F:DA:23
         run: |
           # Without a usable key the build still finishes, with a throwaway (debug) key:
           # that APK can be tried but is never published for in-app updates.
@@ -123,10 +124,9 @@ jobs:
             PROBLEM="ANDROID_KEYSTORE_BASE64 is not the key: paste the whole contents of ANDROID_KEYSTORE_BASE64.txt (one line starting with MII)."
           elif ! keytool -list -keystore "$KS" -storepass "$ANDROID_KEYSTORE_PASSWORD" > /dev/null 2>&1; then
             PROBLEM="ANDROID_KEYSTORE_PASSWORD does not open the key: paste the contents of ANDROID_KEYSTORE_PASSWORD.txt."
-          elif ! keytool -list -keystore "$KS" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" > /dev/null 2>&1; then
-            PROBLEM="ANDROID_KEY_ALIAS is not the key's name: it should be the word upload."
-          elif ! openssl pkcs12 -in "$KS" -nocerts -nodes -passin env:ANDROID_KEY_PASSWORD > /dev/null 2>&1; then
-            PROBLEM="ANDROID_KEY_PASSWORD does not open the key: paste the contents of ANDROID_KEY_PASSWORD.txt."
+          elif ! keytool -list -keystore "$KS" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias upload -v 2>/dev/null \
+              | grep -q "SHA256: $APP_KEY_SHA256"; then
+            PROBLEM="The key in ANDROID_KEYSTORE_BASE64 is not the app's key (its fingerprint differs)."
           fi
           if [ -z "$PROBLEM" ]; then
             echo "ANDROID_KEYSTORE_PATH=$KS" >> "$GITHUB_ENV"
@@ -139,8 +139,10 @@ jobs:
       - name: Build Android app (APK)
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          # The key is a PKCS#12 file with one password and the alias "upload", so the
+          # ANDROID_KEY_ALIAS and ANDROID_KEY_PASSWORD secrets are not needed.
+          ANDROID_KEY_ALIAS: upload
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         # The workflow's run number is the Android version code: it only goes up, so
         # every build installs over the one before it.
         run: |
