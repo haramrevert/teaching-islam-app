@@ -6,14 +6,743 @@
   "order": 1,
   "stage": "specialist",
   "title": "Death, judgement, heaven and hell",
-  "summary": "Part of “The last day” in Aqeedah and kalam.",
+  "summary": "What the creeds say happens after death: the questioning in the grave, the resurrection, the scale, the bridge, intercession, whether grave sinners stay in the fire forever, and what happens to children who die young, from al-Tahawi, al-Ash'ari, a Mu'tazili manual, al-Saduq and al-Mufid.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Belief in **the Last Day** is one of the articles of faith in every Muslim creed. The creeds describe a sequence: death; a time in the grave before the world ends, in which the dead are questioned and either comforted or punished; the resurrection of the body; a judgement, in which deeds are weighed and each person's record is read; a bridge over hell; and finally paradise or the fire. Al-Tahawi, an Egyptian Hanafi scholar who died in 321 AH, wrote a short creed that Sunni schools still teach; it lists what follows the resurrection in one sentence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "72, §82",
+          "url": "https://shamela.ws/book/9568/96",
+          "quote": "ونؤمن بالبعث وجزاء الأعمال يوم القيامة والعرض والحساب وقراءة الكتاب والثواب والعقاب والصراط والميزان",
+          "quoteTranslation": "We believe in the resurrection and the recompense for deeds on the Day of Resurrection, in the presentation [before God], the reckoning, the reading of the record, the reward and the punishment, the bridge and the scale."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 3,
+      "ayah": "185"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "يوم القيامة",
+        "transliteration": "yawm al-qiyama",
+        "translation": "the Day of Resurrection"
+      },
+      "terms": [
+        "qiyama"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الصراط",
+        "transliteration": "al-sirat",
+        "translation": "the bridge (over hell)"
+      },
+      "terms": [
+        "sirat"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الميزان",
+        "transliteration": "al-mizan",
+        "translation": "the scale (on which deeds are weighed)"
+      },
+      "terms": [
+        "mizan"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 21,
+      "ayah": "47"
+    },
+    {
+      "type": "text",
+      "markdown": "**The grave.** Between death and the resurrection the creeds place a stage often called the *barzakh* (\"barrier\", from Quran 23:100). Al-Tahawi's creed says that Munkar and Nakir question the dead person in the grave, and that the grave is either \"one of the gardens of paradise or one of the pits of the fire\".",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "72, §80",
+          "url": "https://shamela.ws/book/9568/93",
+          "quote": "وبعذاب القبر لمن كان له أهلا وسؤال منكر ونكير في قبره عن ربه ودينه ونبيه على ما جاءت به الأخبار",
+          "quoteTranslation": "[We believe] in the punishment of the grave for whoever deserves it, and in the questioning by Munkar and Nakir in his grave about his Lord, his religion and his prophet, as the reports have come."
+        },
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "72, §81",
+          "url": "https://shamela.ws/book/9568/95",
+          "quote": "والقبر روضة من رياض الجنة أو حفرة من حفر النيران",
+          "quoteTranslation": "The grave is one of the gardens of paradise or one of the pits of the fire."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عذاب القبر",
+        "transliteration": "'adhab al-qabr",
+        "translation": "the punishment of the grave"
+      },
+      "terms": [
+        "adhab-al-qabr"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Quran does not name the questioning in the grave. Those who affirm it rely on the hadith reports, and on verses such as 40:46, about Pharaoh's people, who \"are exposed to the fire morning and evening\"; the verse then speaks of the day the Hour comes as a further, later stage. In this lesson the Sunni side is quoted from al-Tahawi and from al-Ash'ari, the founder of the Ash'ari school of theology; the Mu'tazila, the rationalist theologians, from one of their own manuals; and the Twelver Shia from their early authorities. The Mu'tazili manual accepts that this verse shows a punishment before the resurrection, and notes its limit:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "493",
+          "quote": "ووجه دلالته على عذاب القبر ظاهر غير أنه يختص بآل فرعون ولا يعم جميع المكلفين",
+          "quoteTranslation": "How it shows the punishment of the grave is plain, except that it concerns Pharaoh's people only and does not cover everyone who is under the law."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 40,
+      "ayah": "46"
+    },
+    {
+      "type": "positions",
+      "question": "Are the dead questioned, and punished or comforted, in the grave?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Tahawi's creed"
+            }
+          ],
+          "position": "Yes. Munkar and Nakir question the dead about their Lord, religion and prophet; the grave is a garden or a pit of fire.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "72, §80",
+              "url": "https://shamela.ws/book/9568/93",
+              "quote": "وبعذاب القبر لمن كان له أهلا وسؤال منكر ونكير في قبره عن ربه ودينه ونبيه على ما جاءت به الأخبار",
+              "quoteTranslation": "[We believe] in the punishment of the grave for whoever deserves it, and in the questioning by Munkar and Nakir in his grave about his Lord, his religion and his prophet, as the reports have come."
+            },
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "72, §81",
+              "url": "https://shamela.ws/book/9568/95",
+              "quote": "والقبر روضة من رياض الجنة أو حفرة من حفر النيران",
+              "quoteTranslation": "The grave is one of the gardens of paradise or one of the pits of the fire."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "aqeedah": "ashari",
+              "label": "al-Ash'ari, Maqalat al-Islamiyyin"
+            }
+          ],
+          "position": "Yes. He lists the punishment of the grave in the creed of the people of hadith, and says he holds all of it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "227",
+              "url": "https://shamela.ws/book/4137/386",
+              "quote": "ويقرون بشفاعة رسول الله صلى الله عليه وسلم وأنها لأهل الكبائر من أمته وبعذاب القبر",
+              "quoteTranslation": "They affirm the intercession of the Messenger of God, and that it is for those of his community who commit grave sins, and [they affirm] the punishment of the grave."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/4137/388",
+              "quote": "وبكل ما ذكرنا من قولهم نقول وإليه نذهب",
+              "quoteTranslation": "Everything we have mentioned of their doctrine, we hold and adopt."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa (Mu'tazili)"
+            }
+          ],
+          "position": "Yes. The manual says the community does not disagree about it, apart from one early theologian. That the angels Munkar and Nakir question the dead is known only from the reports, not by reason. When the punishment happens cannot be known; the manual says it may be between the two blasts of the trumpet, and calls that the strongest view.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "493",
+              "quote": "وجملة ذلك أنه لا خلاف فيه بين الأمة ، إلا شيء يحكى عن ضرار بن عمرو وكان من أصحاب المعتزلة ثم التحق بالمجبرة ، ولهذا ترى ابن الراوندي يشنع علينا ، ويقول : إن المعتزلة ينكرون عذاب القبر ولا يقرون به",
+              "quoteTranslation": "In sum, there is no disagreement about it [the punishment of the grave] in the community, except something reported from Dirar ibn 'Amr, who was one of the Mu'tazila and then joined the determinists. That is why you see Ibn al-Rawandi slandering us, saying that the Mu'tazila deny the punishment of the grave and do not affirm it."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "494–495",
+              "quote": "فأما الكلام في أن ذلك كيف يكون ، وأنه تعالى يبعث إليه ملكين يقال لأحدهما منكر وللآخر نكير فيسألانه ثم يعذبانه أو يبشرانه حسب ما وردت به الأخبار ، فإن ذلك مما لا يهتدى إليه من جهة العقل ، وإنما الطريق إليه السمع. وأما الوقت الذي يثبت فيه التعذيب ، وتعيين ذلك ، فما لا طريق إليه. ومن الجائز أن يكون بين النفختين",
+              "quoteTranslation": "As for how it happens, and that God sends him two angels, one called Munkar and the other Nakir, who question him and then punish him or give him good news, as the reports have it: reason cannot find its way to this; the only way to it is what has been transmitted. As for the time at which the punishment takes place, and fixing it, there is no way to know it. It may be between the two blasts [of the trumpet]."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "495",
+              "quote": "وعلى أنا قد ذكرنا أن القوى في هذا الباب أنه تعالى يؤخر ذلك إلى ما بين النفختين",
+              "quoteTranslation": "Besides, we have said that the strongest [view] on this matter is that God delays it until [the time] between the two blasts."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Saduq, al-I'tiqadat (Twelver)"
+            }
+          ],
+          "position": "Yes. The questioning is true and cannot be escaped; a right answer brings comfort in the grave, a wrong one punishment.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "58",
+              "url": "https://lib.eshia.ir/71470/1/58",
+              "quote": "اعتقادنا في المسألة في القبر أنها حق لا بد منها، فمن أجاب بالصواب فاز بروح وريحان في قبره، وبجنة نعيم في الآخرة، ومن لم يأت بالصواب فله نزل من حميم في قبره وتصلية جحيم في الآخرة",
+              "quoteTranslation": "Our belief about the questioning in the grave is that it is true and cannot be escaped. Whoever answers correctly gains rest and fragrance in his grave and a garden of bliss in the hereafter; whoever does not answer correctly has a lodging of boiling water in his grave and burning in hell in the hereafter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "The two sides do not report the Mu'tazila the same way. Al-Ash'ari's survey of the sects says the Mu'tazila and the Kharijites denied the punishment of the grave. The Mu'tazili manual says the opposite: only one early theologian denied it, and calling it a Mu'tazili denial is a slander by an opponent. This lesson gives the Mu'tazili position from the Mu'tazili book.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "2",
+          "page": "318",
+          "url": "https://shamela.ws/book/4137/562",
+          "quote": "واختلفوا في عذاب القبر 1 فمنهم من نفاه وهم المعتزلة والخوارج. 2 ومنهم من أثبته وهم أكثر أهل الإسلام. 3 ومنهم من زعم أن الله ينعم الأرواح ويؤلمها فأما الأجساد التي في قبورهم فلا يصل ذلك إليها",
+          "quoteTranslation": "They disagreed about the punishment of the grave. (1) Some denied it: they are the Mu'tazila and the Kharijites. (2) Some affirmed it: they are most of the people of Islam. (3) Some claimed that God gives pleasure and pain to the spirits, but that this does not reach the bodies that are in their graves."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "493",
+          "quote": "وجملة ذلك أنه لا خلاف فيه بين الأمة ، إلا شيء يحكى عن ضرار بن عمرو وكان من أصحاب المعتزلة ثم التحق بالمجبرة ، ولهذا ترى ابن الراوندي يشنع علينا ، ويقول : إن المعتزلة ينكرون عذاب القبر ولا يقرون به",
+          "quoteTranslation": "In sum, there is no disagreement about it [the punishment of the grave] in the community, except something reported from Dirar ibn 'Amr, who was one of the Mu'tazila and then joined the determinists. That is why you see Ibn al-Rawandi slandering us, saying that the Mu'tazila deny the punishment of the grave and do not affirm it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The books also say who is punished in the grave, and for what. Al-Saduq, a Twelver hadith scholar who died in 381 AH, names three sins that cause most of it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "58",
+          "url": "https://lib.eshia.ir/71470/1/58",
+          "quote": "وأكثر ما يكون عذاب القبر من النميمة، وسوء الخلق، والاستخفاف بالبول",
+          "quoteTranslation": "Most of the punishment of the grave comes from tale-bearing, bad character, and carelessness about urine."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Grave sins and the fire.** Al-Ash'ari records that all Muslims but one early theologian agree that unbelievers stay in the fire forever. They differ on a Muslim who commits a **grave sin** (*kabira*) and dies without repenting. The Mu'tazila call such a person a *fasiq*, neither a believer nor an unbeliever, and hold that God's threats of punishment (*al-wa'id*) apply to him as they are worded.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "2",
+          "page": "355",
+          "url": "https://shamela.ws/book/4137/669",
+          "quote": "أجمع أهل الإسلام جميعا إلا الجهم أن نعيم أهل الجنة دائم لا انقطاع له وكذلك عذاب الكفار في النار",
+          "quoteTranslation": "All the people of Islam, except Jahm, agree that the bliss of the people of paradise lasts for ever without interruption, and likewise the punishment of the unbelievers in the fire."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "86",
+          "quote": "وأما في اصطلاح المتكلمين ، فهو العلم بأن لصاحب الكبيرة اسم بين الاسمين ، وحكم بين الحكمين",
+          "quoteTranslation": "In the terms of the theologians, [the position between the two positions] is the knowledge that the grave sinner has a name between the two names [believer and unbeliever] and a ruling between the two rulings."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Will a Muslim who dies unrepentant of a grave sin stay in the fire forever?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Tahawi's creed"
+            }
+          ],
+          "position": "No. Those who die believing in the one God do not stay in the fire forever, even if they did not repent. They are subject to God's will: he may forgive them, or punish them in the fire by his justice and then bring them out by his mercy and the intercession of the intercessors, and send them to paradise.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "65–66, §68",
+              "url": "https://shamela.ws/book/9568/77",
+              "quote": "وأهل الكبائر [من أمة محمد صلى الله عليه وسلم ] في النار لا يخلدون إذا ماتوا وهم موحدون وإن لم يكونوا تائبين بعد أن لقوا الله عارفين [مؤمنين] وهم في مشيئته وحكمه إن شاء غفر لهم وعفا عنهم بفضله كما ذكر عز وجل في كتابه: (ويغفر ما دون ذلك لمن يشاء) [النساء: 48 و 116] وإن شاء عذبهم في النار بعدله ثم يخرجهم منها برحمته وشفاعة الشافعين من أهل طاعته ثم يبعثهم إلى جنته",
+              "quoteTranslation": "Those who commit grave sins [from the community of Muhammad] will not stay in the fire forever, if they die believing in the one God, even if they have not repented, once they have met God knowing [him, as believers]. They are subject to his will and judgement: if he wills, he forgives them and pardons them by his grace, as he, mighty and majestic, has mentioned in his book: \"and he forgives what is less than that to whom he wills\" [Quran 4:48 and 4:116]; and if he wills, he punishes them in the fire by his justice, then brings them out of it by his mercy and the intercession of the intercessors among those who obeyed him, then sends them to his paradise."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "aqeedah": "ashari",
+              "label": "al-Ash'ari, Maqalat al-Islamiyyin"
+            }
+          ],
+          "position": "Their fate is left to God: no grave sinner is declared to be in the fire, God may punish or forgive, and he brings a group (qawm) of believers in the one God out of the fire.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "228",
+              "url": "https://shamela.ws/book/4137/387",
+              "quote": "ولا يشهدون على أحد من أهل الكبائر بالنار ولا يحكمون بالجنة لأحد من الموحدين حتى يكون الله سبحانه ينزلهم حيث شاء ويقولون: أمرهم إلى الله إن شاء عذبهم وإن شاء غفر لهم ويؤمنون بأن الله سبحانه يخرج قوما من الموحدين من النار على ما جاءت به الروايات عن رسول الله صلى الله عليه وسلم",
+              "quoteTranslation": "They do not declare of anyone who commits grave sins that he is in the fire, nor do they pronounce paradise for anyone who believes in the one God, until God places them where he wills. They say: their affair is with God; if he wills he punishes them, and if he wills he forgives them. They believe that God brings a group of those who believe in the one God out of the fire, as the reports from the Messenger of God have come."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/4137/388",
+              "quote": "وبكل ما ذكرنا من قولهم نقول وإليه نذهب",
+              "quoteTranslation": "Everything we have mentioned of their doctrine, we hold and adopt."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa (Mu'tazili)"
+            }
+          ],
+          "position": "Yes. The grave sinner who dies unrepentant stays in the fire and is punished there for ever, as the general verses of threat say.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "450",
+              "quote": "والذي يدل على أن الفاسق يخلد في النار ويعذب فيها أبدا ما ذكرناه من عمومات الوعيد",
+              "quoteTranslation": "What shows that the grave sinner (al-fasiq) stays in the fire forever and is punished there without end is what we have mentioned of the general [verses] of the threat."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid, Awa'il al-Maqalat (Twelver)"
+            }
+          ],
+          "position": "No. The threat of staying in the fire forever is for unbelievers only; a believer who is punished for his sin is later brought out into paradise.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "46–47",
+              "url": "https://lib.eshia.ir/15133/1/46",
+              "quote": "واتفقت الإمامية على أن الوعيد بالخلود في النار متوجه إلى الكفار خاصة دون مرتكبي الذنوب من أهل المعرفة بالله تعالى والاقرار بفرائضه من أهل الصلاة، ووافقهم على هذا القول كافة المرجئة سوى محمد بن شبيب و أصحاب الحديث قاطبة. وأجمعت المعتزلة على خلاف ذلك وزعموا أن الوعيد بالخلود في النار عام في الكفار وجميع فساق أهل الصلاة",
+              "quoteTranslation": "The Imamis agree that the threat of staying in the fire forever is aimed at the unbelievers only, not at those among the people of prayer who commit sins while knowing God and acknowledging his obligations. All the Murji'a except Muhammad ibn Shabib, and the people of hadith without exception, agree with them on this. The Mu'tazila are unanimous against it and claim that the threat of staying in the fire forever covers the unbelievers and all the grave sinners among the people of prayer."
+            },
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "47",
+              "url": "https://lib.eshia.ir/15133/1/47",
+              "quote": "واتفقت الإمامية على أن من عذب بذنبه من أهل الاقرار والمعرفة والصلاة لم يخلد في العذاب وأخرج من النار إلى الجنة فينعم فيها على الدوام",
+              "quoteTranslation": "The Imamis agree that whoever among the people of acknowledgement, knowledge and prayer is punished for his sin does not stay in the punishment forever, but is brought out of the fire into paradise, where he enjoys bliss for ever."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الشفاعة",
+        "transliteration": "al-shafa'a",
+        "translation": "intercession"
+      },
+      "terms": [
+        "shafaa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Intercession.** Al-Tahawi's creed, al-Ash'ari, the Mu'tazili manual and al-Saduq all affirm that the Prophet will intercede on the Day of Resurrection; al-Tahawi's creed calls it \"the intercession that he has stored up\" for his community. The question is for whom.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "47, §41",
+          "url": "https://shamela.ws/book/9568/46",
+          "quote": "والشفاعة التي ادخرها لهم حق كما روي في الأخبار",
+          "quoteTranslation": "The intercession that he has stored up for them is true, as has been narrated in the reports."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Whom does the intercession on the Day of Resurrection help?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "aqeedah": "ashari",
+              "label": "al-Ash'ari, Maqalat al-Islamiyyin"
+            }
+          ],
+          "position": "Those of the Prophet's community who committed grave sins.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "227",
+              "url": "https://shamela.ws/book/4137/386",
+              "quote": "ويقرون بشفاعة رسول الله صلى الله عليه وسلم وأنها لأهل الكبائر من أمته وبعذاب القبر",
+              "quoteTranslation": "They affirm the intercession of the Messenger of God, and that it is for those of his community who commit grave sins, and [they affirm] the punishment of the grave."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/4137/388",
+              "quote": "وبكل ما ذكرنا من قولهم نقول وإليه نذهب",
+              "quoteTranslation": "Everything we have mentioned of their doctrine, we hold and adopt."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa (Mu'tazili)"
+            }
+          ],
+          "position": "Believers who have repented. Intercession for unrepentant grave sinners is the view of the Murji'a, which the Mu'tazila reject.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "463",
+              "quote": "وجملة القول في ذلك ، هو أنه لا خلاف بين الأمة في أن شفاعة النبي صلى الله عليه وسلم ثابتة للأمة ، وإنما الخلاف في أنها ثبتت لمن؟ فعندنا أن الشفاعة للتائبين من المؤمنين ، وعند المرجئة أنها للفساق من أهل الصلاة",
+              "quoteTranslation": "In sum, there is no disagreement in the community that the Prophet's intercession is established for the community; the disagreement is only about whom it is established for. For us, intercession is for the believers who have repented; for the Murji'a, it is for the grave sinners among the people of prayer."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Saduq, al-I'tiqadat (Twelver)"
+            }
+          ],
+          "position": "Believers in the one God who committed grave or small sins and whose religion God approved; the repentant do not need it, and unbelievers and those in doubt get none.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "66",
+              "url": "https://lib.eshia.ir/71470/1/66",
+              "quote": "اعتقادنا في الشفاعة أنها لمن ارتضى الله دينه من أهل الكبائر والصغائر، فأما التائبون من الذنوب فغير محتاجين إلى الشفاعة",
+              "quoteTranslation": "Our belief about intercession is that it is for those whose religion God has approved, among those who committed grave and small sins. Those who have repented of their sins have no need of intercession."
+            },
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "66",
+              "url": "https://lib.eshia.ir/71470/1/66",
+              "quote": "والشفاعة لا تكون لأهل الشك والشرك، ولا هل الكفر والجحود، بل تكون للمذنبين من أهل التوحيد",
+              "quoteTranslation": "Intercession is not for the people of doubt and of associating partners with God, nor for the people of unbelief and denial; it is for the sinners among those who believe in the one God."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Have paradise and the fire already been created?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Tahawi's creed"
+            }
+          ],
+          "position": "Yes, they are created, and they will never come to an end.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "73, §83",
+              "url": "https://shamela.ws/book/9568/97",
+              "quote": "والجنة والنار مخلوقتان لا تفنيان أبدا ولا تبيدان",
+              "quoteTranslation": "Paradise and the fire are created; they never come to an end and never perish."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "aqeedah": "ashari",
+              "label": "al-Ash'ari, Maqalat al-Islamiyyin"
+            }
+          ],
+          "position": "Yes, according to \"the people of the Sunna\"; al-Ash'ari reports that many of those he calls people of innovation said they have not yet been created.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/4137/388",
+              "quote": "ويقرون أن الجنة والنار مخلوقتان. وأن من مات مات بأجله",
+              "quoteTranslation": "They affirm that paradise and the fire are [already] created, and that whoever dies, dies at his appointed time."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/4137/388",
+              "quote": "وبكل ما ذكرنا من قولهم نقول وإليه نذهب",
+              "quoteTranslation": "Everything we have mentioned of their doctrine, we hold and adopt."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "2",
+              "page": "355",
+              "url": "https://shamela.ws/book/4137/670",
+              "quote": "واختلفوا في الجنة والنار: أخلقتا أم لا؟ 1 فقال أهل السنة والاستقامة: هما مخلوقتان. 2 وقال كثير من أهل البدع: لم تخلقا",
+              "quoteTranslation": "They disagreed about paradise and the fire: have they been created or not? (1) The people of the Sunna and of uprightness said: they are created. (2) Many of the people of innovation said: they have not been created."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Saduq, al-I'tiqadat (Twelver)"
+            }
+          ],
+          "position": "Yes; the Prophet entered paradise and saw the fire during his ascension.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "79",
+              "url": "https://lib.eshia.ir/71470/1/79",
+              "quote": "واعتقادنا في الجنة والنار أنهما مخلوقتان، وأن النبي صلى الله عليه وآله وسلم قد دخل الجنة، ورأى النار حين عرج به",
+              "quoteTranslation": "Our belief about paradise and the fire is that they are [already] created, and that the Prophet entered paradise and saw the fire when he was taken up [to heaven]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid, Awa'il al-Maqalat (Twelver)"
+            }
+          ],
+          "position": "Yes, they exist now. He names the Mu'tazila, the Kharijites and some Zaydis as opposing this: most of them, he says, held that it is possible rather than necessary and suspended judgement on the reports, while the rest held it impossible.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "124",
+              "url": "https://lib.eshia.ir/15133/1/124",
+              "quote": "وأقول: إن الجنة والنار في هذا الوقت مخلوقتان، وبذلك جاءت الأخبار وعليه إجماع أهل الشرع والآثار، وقد خالف في هذا القول المعتزلة والخوارج و طائفة من الزيدية، فزعم أكثر من سميناه أن ما ذكرناه من خلقهما من قسم الجايز دون الواجب، ووقفوا في الوارد به من الآثار وقال من بقي منهم بإحالة خلقهما",
+              "quoteTranslation": "I say: paradise and the fire are created at this time. The reports have come with this, and the people of the law and of the transmitted reports agree on it. The Mu'tazila, the Kharijites and a group of the Zaydis have opposed this view. Most of those we have named claimed that their having been created, which we have mentioned, belongs to the class of the possible, not the necessary, and they suspended judgement on the reports that came about it; the rest of them held that their creation [now] is impossible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Children who die young.** The creeds also ask what happens to children who die before they are old enough to be held responsible, above all the children of unbelievers. Al-Bukhari's collection has a chapter on \"the children of the polytheists\" that opens with this report:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "1383",
+        "url": "https://sunnah.com/bukhari:1383"
+      },
+      "narrator": "Ibn 'Abbas",
+      "text": {
+        "arabic": "سئل رسول الله صلى الله عليه وسلم عن أولاد المشركين، فقال: الله إذ خلقهم أعلم بما كانوا عاملين",
+        "transliteration": "Suʾila rasūlu llāhi ṣallā llāhu ʿalayhi wa-sallam ʿan awlādi l-mushrikīn, fa-qāla: Allāhu idh khalaqahum aʿlamu bimā kānū ʿāmilīn",
+        "translation": "The Messenger of God was asked about the children of the polytheists. He said: \"God, when he created them, knew best what they would have done.\""
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "1383",
+            "url": "https://sunnah.com/bukhari:1383"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Can God punish the children of unbelievers who die young?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "aqeedah": "ashari",
+              "label": "al-Ash'ari, Maqalat al-Islamiyyin"
+            }
+          ],
+          "position": "Yes, if he wills. The creed he adopts speaks of children in general, without singling out the children of unbelievers: their affair is with God, who may punish them or do with them what he wishes.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/4137/388",
+              "quote": "وأن الأطفال أمرهم إلى الله إن شاء عذبهم وإن شاء فعل بهم ما أراد",
+              "quoteTranslation": "And [they affirm] that the affair of the children is with God: if he wills he punishes them, and if he wills he does with them what he wishes."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/4137/388",
+              "quote": "وبكل ما ذكرنا من قولهم نقول وإليه نذهب",
+              "quoteTranslation": "Everything we have mentioned of their doctrine, we hold and adopt."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa (Mu'tazili)"
+            }
+          ],
+          "position": "No. God may not punish the children of polytheists for their fathers' sins; the manual says some of those it calls determinists disagree.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "321",
+              "quote": "فصل في أنه تعالى لا يجوز أن يعذب أطفال المشركين بذنوب آبائهم وقد دخل جملة هذا الكلام فيما تقدم ، غير أنه رحمه الله أفرده بالذكر لأن بعض المجبرة قد خالفت في ذلك",
+              "quoteTranslation": "Section: God may not punish the children of the polytheists for their fathers' sins. This was already covered in general above, but he ['Abd al-Jabbar] gave it a section of its own because some of the determinists (al-mujbira) have disagreed about it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "All Muslims agree that a believer who commits a grave sin will in the end leave the fire.",
+      "markdown": "Most schools hold this, but not all. The Mu'tazili manual says the grave sinner who dies unrepentant stays in the fire forever, and a Twelver survey of doctrines, Awa'il al-Maqalat, records the same split, naming the Mu'tazila as the ones who disagree (along with one Murji'i, Muhammad ibn Shabib).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "450",
+          "quote": "والذي يدل على أن الفاسق يخلد في النار ويعذب فيها أبدا ما ذكرناه من عمومات الوعيد",
+          "quoteTranslation": "What shows that the grave sinner (al-fasiq) stays in the fire forever and is punished there without end is what we have mentioned of the general [verses] of the threat."
+        },
+        {
+          "kind": "book",
+          "book": "awail-al-maqalat",
+          "page": "46–47",
+          "url": "https://lib.eshia.ir/15133/1/46",
+          "quote": "واتفقت الإمامية على أن الوعيد بالخلود في النار متوجه إلى الكفار خاصة دون مرتكبي الذنوب من أهل المعرفة بالله تعالى والاقرار بفرائضه من أهل الصلاة، ووافقهم على هذا القول كافة المرجئة سوى محمد بن شبيب و أصحاب الحديث قاطبة. وأجمعت المعتزلة على خلاف ذلك وزعموا أن الوعيد بالخلود في النار عام في الكفار وجميع فساق أهل الصلاة",
+          "quoteTranslation": "The Imamis agree that the threat of staying in the fire forever is aimed at the unbelievers only, not at those among the people of prayer who commit sins while knowing God and acknowledging his obligations. All the Murji'a except Muhammad ibn Shabib, and the people of hadith without exception, agree with them on this. The Mu'tazila are unanimous against it and claim that the threat of staying in the fire forever covers the unbelievers and all the grave sinners among the people of prayer."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** Al-Tahawi's creed, al-Ash'ari, al-Saduq and the Mu'tazili manual all accept a punishment in the grave before the resurrection. They divide on two linked questions: whether a believer who dies with an unrepented grave sin can stay in the fire forever, and so whether intercession can reach him. The Mu'tazila answer the first yes and so restrict intercession to the repentant; al-Tahawi's creed and al-Mufid answer no, al-Ash'ari's creed leaves the grave sinner's fate to God while saying that God brings a group of believers out of the fire, and al-Tahawi's creed, al-Ash'ari and al-Saduq extend intercession to grave sinners. The same divide returns with children: for the Mu'tazila, God's justice rules out punishing a child for its parents' unbelief; the creed al-Ash'ari adopts leaves it to God's will."
     }
   ],
+  "terms": [
+    "al-yawm-al-akhir",
+    "qiyama",
+    "sirat",
+    "mizan",
+    "adhab-al-qabr",
+    "kabira",
+    "fasiq",
+    "shafaa"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Sharh al-Usul al-Khamsa is quoted from a digital copy of the 1422 AH printing; there is no page link.",
+      "No Mu'tazili text on whether paradise and the fire already exist is quoted; only al-Ash'ari's and al-Mufid's reports of the Mu'tazili view.",
+      "No Twelver text on the children of unbelievers is quoted; al-Mufid (Awa'il al-Maqalat, p. 111) counts children among those who enjoy paradise as pure grace, without singling out the children of unbelievers.",
+      "Other Sunni views on the children of unbelievers (that they are in paradise, that they are tested on the Day of Resurrection, or that one should not decide) are not quoted, nor the other reports in al-Bukhari's chapter.",
+      "Maturidi, Athari (Hanbali), Zaydi and Ibadi creeds are not quoted separately; al-Tahawi's creed stands for Sunni teaching in general.",
+      "The hadith reports behind the questioning in the grave, the bridge and the scale are not set out; nor are the signs of the Hour, the basin (hawd) or whether the fire will one day end."
+    ]
   }
 }

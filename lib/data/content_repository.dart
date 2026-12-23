@@ -85,6 +85,11 @@ class ContentRepository {
       if (e.value.contains(id) && _lessons.containsKey(e.key)) e.key,
   ];
 
+  /// Whether [id] is a lesson listed in this version of the app.
+  bool hasLesson(String id) =>
+      _lessons.containsKey(id) &&
+      sections.any((s) => s.modules.any((m) => m.lessonIds.contains(id)));
+
   /// A lesson already loaded at start-up.
   Lesson lessonNow(String id) => _lessons[id]!;
 
