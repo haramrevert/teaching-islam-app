@@ -139,7 +139,8 @@ class _SectionTile extends StatelessWidget {
                         ),
                         const SizedBox(height: 4),
                         Text(
-                          '${section.modules.length} modules · $lessons lessons',
+                          '${section.modules.length} ${section.modules.length == 1 ? 'module' : 'modules'} · '
+                          '$lessons ${lessons == 1 ? 'lesson' : 'lessons'}',
                           style: TextStyle(
                             fontSize: 12,
                             color: AppColors.of(context).muted,
