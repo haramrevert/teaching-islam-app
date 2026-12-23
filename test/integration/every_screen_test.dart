@@ -3,6 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
+import 'package:teaching_islam/features/people/people_quiz.dart';
+import 'package:teaching_islam/features/people/people_screen.dart';
+import 'package:teaching_islam/features/people/person_sheet.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
@@ -112,6 +115,14 @@ void main() {
       await open('Your map', const ProgressScreen());
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
+      await open("Who's who", const PeopleScreen());
+      for (final circle in content.people.circles) {
+        await open('Group ${circle.id}', CircleScreen(circle: circle));
+        await open('Check ${circle.id}', PeopleQuizScreen(circle: circle));
+      }
+      for (final id in content.people.byId.keys) {
+        await open('Person $id', Scaffold(body: PersonCard(id: id)));
+      }
       for (final key in choices.keys) {
         await open('Choice $key', ChoiceScreen(choiceKey: key));
       }

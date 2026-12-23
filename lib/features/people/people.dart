@@ -13,6 +13,7 @@ class Person {
     this.died,
     this.diedNote,
     this.also = const [],
+    this.notWhen = const [],
     this.nameMeaning,
     this.notToConfuse,
   });
@@ -28,6 +29,7 @@ class Person {
     died: json['died'] as int?,
     diedNote: json['diedNote'] as String?,
     also: ((json['also'] as List?) ?? const []).cast<String>(),
+    notWhen: ((json['notWhen'] as List?) ?? const []).cast<String>(),
     nameMeaning: json['nameMeaning'] as String?,
     notToConfuse: json['notToConfuse'] as String?,
   );
@@ -52,6 +54,9 @@ class Person {
 
   /// Other spellings and longer forms that lessons use.
   final List<String> also;
+
+  /// Phrases in which the name belongs to someone else, e.g. "al-Qadi Abu Bakr".
+  final List<String> notWhen;
   final String? nameMeaning;
 
   /// Someone with a similar name.
@@ -215,6 +220,14 @@ class PeopleIndex {
     ];
   }
 
+  /// Whether the name found at [m] stands inside a phrase that names another person.
+  static bool _isSomeoneElse(Person p, String text, RegExpMatch m) =>
+      p.notWhen.any(
+        (phrase) => phrase
+            .allMatches(text)
+            .any((o) => o.start <= m.start && o.end >= m.end),
+      );
+
   /// Cuts [text] at the names it knows. Each person is marked once: ids already in
   /// [seen] stay plain text, and the ones marked here are added to it.
   List<NamedRun> split(String text, Set<String> seen) {
@@ -222,7 +235,8 @@ class PeopleIndex {
     var at = 0;
     for (final m in _names?.allMatches(text) ?? const <RegExpMatch>[]) {
       final id = _idOfName[_key(m[0]!)];
-      if (id == null || !seen.add(id)) continue;
+      if (id == null || _isSomeoneElse(byId[id]!, text, m)) continue;
+      if (!seen.add(id)) continue;
       if (m.start > at) {
         out.add((text: text.substring(at, m.start), personId: null));
       }

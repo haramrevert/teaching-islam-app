@@ -165,6 +165,9 @@ Too many names lose the learner, so:
   al-Qarafi"), not only the name and a date.
 - One short name per person, spelled as in `people.json` and `books.json`.
 - If a name does no work in the sentence, leave it to the source line.
+- When a short name means another person than its card (an "Abu Bakr" who is
+  not the caliph), write the fuller name, or add the phrase to `notWhen` in
+  `people.json`. The app underlines every name it knows.
 - Someone who comes back in several lessons gets a card in `people.json`
   (format: `schema/README.md`, *People*).
 

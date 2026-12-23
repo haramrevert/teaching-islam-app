@@ -44,6 +44,7 @@ A **book** profile holds the author, field, genre, method and focus; a **usage**
 - **links:** how two people are connected, stored once with a wording for each card (`fromText`, `toText`) and at least one source.
 - **circles:** groups of at most five people with a two- or three-sentence story. Every person is in exactly one.
 - Every card and every link has a source with a quote. A connection nobody's book states is left out.
+- `notWhen` lists phrases in which the name is someone else, so it is not underlined there: "al-Qadi Abu Bakr" is al-Baqillani, not the caliph.
 - Leave a name out of `also` when several people share it (plain "Muslim", "Ahmad" or "al-Hilli").
 
 ## The example

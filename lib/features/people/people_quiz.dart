@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import 'people.dart';
 import 'people_store.dart';
 
@@ -60,7 +61,7 @@ class _PeopleQuizScreenState extends State<PeopleQuizScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: colors.canvas,
-        title: const Text('Who is this?'),
+        title: const OneLine('Who is this?'),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),

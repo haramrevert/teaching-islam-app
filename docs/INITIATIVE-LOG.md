@@ -719,6 +719,8 @@ Each entry names the audit item it closes.
     (al-Najashi, al-Tusi's Fihrist, al-Hurr al-'Amili, Muhsin al-Amin, al-Kafi). Al-Dhahabi's hostile entry on
     al-Qadi al-Nu'man is not used.
   - *Separate files,* so that lesson writers and this feature do not edit the same files.
+- **Same name, other person:** a card can list phrases where its name means someone else (`notWhen`), because two
+  lessons mention a later Abu Bakr. All underlined names in all lessons were read once against their sentence.
 
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms

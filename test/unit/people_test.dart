@@ -51,6 +51,22 @@ void main() {
     }
   });
 
+  test('the Umar and Ali of the lessons are found with an apostrophe too', () {
+    expect(marked("Then 'Umar urged Abu Bakr; 'Ali agreed."), [
+      'umar',
+      'abu-bakr',
+      'ali',
+    ]);
+  });
+
+  test('a later Abu Bakr in a lesson is not taken for the first caliph', () {
+    expect(marked('Al-Suyuti quotes al-Qadi Abu Bakr (al-Baqillani).'), [
+      'al-suyuti',
+      'al-baqillani',
+    ]);
+    expect(marked("while Abu Bakr, al-Khallal and al-Qadi Abu Ya'la"), isEmpty);
+  });
+
   test('splitting never changes the words, and marks each person once', () {
     const text = 'Malik taught al-Shafi\'i. Malik lived in Medina.';
     final runs = index.split(text, {});
@@ -89,5 +105,9 @@ void main() {
     final again = PeopleStore();
     await again.load();
     expect(again.known, {'malik'});
+    await again.reset();
+    final cleared = PeopleStore();
+    await cleared.load();
+    expect(cleared.known, isEmpty);
   });
 }

@@ -215,8 +215,9 @@ class CitationView extends StatelessWidget {
           ],
           if (translation != null) ...[
             const SizedBox(height: 6),
-            Text(
-              translation,
+            // A translation may set a book title in *italics*, like lesson text.
+            Text.rich(
+              TextSpan(children: RichMarkdown.spans(translation)),
               style: TextStyle(
                 fontSize: 14,
                 height: 1.5,

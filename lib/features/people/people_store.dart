@@ -15,6 +15,14 @@ class PeopleStore extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Forgets every tick, for "Start over" in Settings.
+  Future<void> reset() async {
+    known.clear();
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.remove(_key);
+  }
+
   Future<void> setKnown(String id, bool value) async {
     final changed = value ? known.add(id) : known.remove(id);
     if (!changed) return;

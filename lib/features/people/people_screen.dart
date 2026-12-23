@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import 'people.dart';
 import 'people_quiz.dart';
 import 'people_store.dart';
@@ -19,7 +20,7 @@ class PeopleScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: colors.canvas,
-        title: const Text("Who's who"),
+        title: const OneLine("Who's who"),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
@@ -123,7 +124,7 @@ class CircleScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: colors.canvas,
-        title: const Text("Who's who"),
+        title: const OneLine("Who's who"),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),

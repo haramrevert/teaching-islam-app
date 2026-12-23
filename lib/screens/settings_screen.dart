@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/people/people_store.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/review/review_store.dart';
 import '../features/update/update_widgets.dart';
@@ -84,6 +85,9 @@ class SettingsScreen extends StatelessWidget {
                 await t.reset();
                 if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
+                  await PeopleScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
                   Navigator.of(context).popUntil((r) => r.isFirst);

@@ -11,6 +11,7 @@ an APK on the GitHub Releases page.
 - Names in lesson text can be tapped: a short card says who the person is, why they matter and whom they are
   connected to. The name's parts, the books and the quoted sources stay behind one more tap. 60 people have a card.
 - Each written lesson opens with the one to three people worth knowing, and says that no other name needs remembering.
+- "Start over" in Settings also clears the names you ticked. Book titles in translated quotes show in italics, without stray asterisks.
 - New "Who's who" on Explore: the same people in 13 groups of at most five, each with a short story, the ties between
   them, and a "Who is this?" check that asks again for the names you missed.
 - New lesson "How Arabic names work" (Foundations): ibn, bint, Abu, Umm, place names and titles, and what to do with
