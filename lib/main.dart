@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/game/game_store.dart';
+import 'features/game/game_sync.dart';
 import 'features/grid/rulings_grid.dart';
 import 'features/practice/practice_screen.dart';
 import 'features/memorize/memorize_store.dart';
@@ -30,12 +32,14 @@ Future<void> main() async {
   final reading = ReadingPrefs();
   final review = ReviewStore();
   final memorize = MemorizeStore();
+  final game = GameStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
     review.load(),
     memorize.load(),
+    game.load(),
   ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
@@ -43,6 +47,7 @@ Future<void> main() async {
   await Future.wait([bank.load(), grids.load(), search.load()]);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
+  await GameSync(track: track, bank: bank, review: review, game: game).sync();
   runApp(
     TeachingIslamApp(
       content: content,
@@ -50,6 +55,7 @@ Future<void> main() async {
       reading: reading,
       review: review,
       memorize: memorize,
+      game: game,
       bank: bank,
       grids: grids,
       search: search,
@@ -65,6 +71,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.reading,
     this.review,
     this.memorize,
+    this.game,
     this.bank,
     this.grids,
     this.search,
@@ -78,6 +85,7 @@ class TeachingIslamApp extends StatefulWidget {
   final ReadingPrefs? reading;
   final ReviewStore? review;
   final MemorizeStore? memorize;
+  final GameStore? game;
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
@@ -89,6 +97,7 @@ class TeachingIslamApp extends StatefulWidget {
 class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final GameStore _game = widget.game ?? GameStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
   late final MemorizeStore _memorize = widget.memorize ?? MemorizeStore();
@@ -126,17 +135,20 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           prefs: _reading,
           child: ReviewScope(
             store: _review,
-            child: BankScope(
-              bank: _bank,
-              child: GridScope(
-                bank: _grids,
-                child: QuranScope(
-                  data: _quran,
-                  child: MushafScope(
-                    mushaf: _mushaf,
-                    child: MemorizeScope(
-                      store: _memorize,
-                      child: SearchScope(index: _search, child: app),
+            child: GameScope(
+              store: _game,
+              child: BankScope(
+                bank: _bank,
+                child: GridScope(
+                  bank: _grids,
+                  child: QuranScope(
+                    data: _quran,
+                    child: MushafScope(
+                      mushaf: _mushaf,
+                      child: MemorizeScope(
+                        store: _memorize,
+                        child: SearchScope(index: _search, child: app),
+                      ),
                     ),
                   ),
                 ),

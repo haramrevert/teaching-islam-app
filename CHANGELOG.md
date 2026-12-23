@@ -93,6 +93,11 @@ an APK on the GitHub Releases page.
   "I already know this sura", and settings for the size of a portion, the order, and the lines under the Arabic.
 - The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
   how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
+- XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
+  was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
+- A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
+  number of weeks you kept never goes down.
+- Settings > "XP and levels" hides all of this.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
