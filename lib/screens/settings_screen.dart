@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/backup/backup_screen.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
 import '../features/game/game_store.dart';
@@ -66,6 +67,17 @@ class SettingsScreen extends StatelessWidget {
               onChanged: game.setOn,
             ),
           const AppIconSetting(),
+          ListTile(
+            leading: const Icon(Icons.import_export),
+            title: const Text('Progress file'),
+            subtitle: const Text(
+              'Save your progress, or load it on a new phone',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const BackupScreen()),
+            ),
+          ),
           const Divider(),
           ListTile(
             title: const Text('Start over'),
