@@ -100,3 +100,6 @@ too, and it builds the APK.
 Every conversation loads this file, so keep it under 150 lines. Add a rule only when a mistake
 has happened twice or the owner asks for it. Put detail in the linked files, and leave out
 anything that goes stale quickly, such as lesson counts or open pull request numbers.
+
+A written rule can be overlooked. If one keeps getting broken, turn it into an automatic check
+(`tool/check_conventions.py`, `tool/check_content.py` or a test).
