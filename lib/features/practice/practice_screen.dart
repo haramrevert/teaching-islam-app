@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
+import '../game/game_store.dart';
+import '../game/game_widgets.dart';
 import '../review/review_store.dart';
 import 'question.dart';
 import 'question_view.dart';
@@ -56,6 +58,16 @@ class _PracticeScreenState extends State<PracticeScreen> {
   int _right = 0;
   int _firstTries = 0;
   final List<Question> _missed = [];
+
+  /// XP and level when the questions started, to show what was earned.
+  ({int xp, int level})? _before;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final game = GameScope.maybeOf(context);
+    _before ??= (xp: game?.xp ?? 0, level: game?.level ?? 0);
+  }
 
   Future<void> _onAnswered(Question q, bool right) async {
     setState(() => _answered = true);
@@ -117,6 +129,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
               total: _firstTries,
               missed: _missed,
               color: widget.color,
+              before: _before!,
             )
           : ListView(
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
@@ -196,12 +209,14 @@ class _Summary extends StatelessWidget {
     required this.total,
     required this.missed,
     required this.color,
+    required this.before,
   });
 
   final int right;
   final int total;
   final List<Question> missed;
   final Color color;
+  final ({int xp, int level}) before;
 
   @override
   Widget build(BuildContext context) {
@@ -238,6 +253,10 @@ class _Summary extends StatelessWidget {
             height: 1.5,
             color: AppColors.of(context).muted,
           ),
+        ),
+        XpEarnedCard(
+          xp: (GameScope.maybeOf(context)?.xp ?? 0) - before.xp,
+          oldLevel: before.level,
         ),
         if (tomorrow > 0) ...[
           const SizedBox(height: 8),

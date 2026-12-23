@@ -4,6 +4,25 @@ import 'package:flutter/widgets.dart';
 import 'package:fsrs/fsrs.dart' as fsrs;
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// One answered question, as it stood before the answer was recorded.
+class ReviewAnswer {
+  const ReviewAnswer({
+    required this.id,
+    required this.remembered,
+    required this.wasDue,
+    this.daysSinceLast,
+  });
+
+  final String id;
+  final bool remembered;
+
+  /// Whether the question was due for review.
+  final bool wasDue;
+
+  /// Whole days since it was last answered, or null the first time.
+  final int? daysSinceLast;
+}
+
 /// Spaced-repetition memory for every question the learner has met. Each card is
 /// scheduled with FSRS (the algorithm Anki uses), and the whole history stays on the
 /// device.
@@ -36,6 +55,12 @@ class ReviewStore extends ChangeNotifier {
   static const maxNewPerDay = 20;
 
   int _nextCardId = 1;
+
+  /// Told about every recorded answer. The game layer uses it to give XP.
+  Future<void> Function(ReviewAnswer answer)? onAnswer;
+
+  /// How many times each question has been answered right.
+  Map<String, int> get recalls => Map.unmodifiable(_recalls);
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -123,15 +148,24 @@ class ReviewStore extends ChangeNotifier {
   /// Records one answer. A card not yet in the store is added first.
   Future<void> record(String id, {required bool remembered}) async {
     final card = _cards[id] ?? fsrs.Card(cardId: _nextCardId++, due: _clock());
+    final now = _clock();
+    final last = card.lastReview;
+    final answer = ReviewAnswer(
+      id: id,
+      remembered: remembered,
+      wasDue: !card.due.isAfter(now),
+      daysSinceLast: last == null ? null : now.difference(last).inDays,
+    );
     final result = _scheduler.reviewCard(
       card,
       remembered ? fsrs.Rating.good : fsrs.Rating.again,
-      reviewDateTime: _clock(),
+      reviewDateTime: now,
     );
     _cards[id] = result.card;
     if (remembered) _recalls[id] = (_recalls[id] ?? 0) + 1;
     notifyListeners();
     await _save();
+    await onAnswer?.call(answer);
   }
 
   /// Days until a card answered now would come back, for the buttons' hints.
