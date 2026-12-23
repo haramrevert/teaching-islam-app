@@ -3,7 +3,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../theme/app_colors.dart';
 import '../../theme/app_look.dart';
-import '../update/update_service.dart';
 import 'phone_screen.dart';
 
 /// How the learner likes to read: Arabic size and overall text size. Saved on the device.
@@ -51,7 +50,7 @@ class ReadingPrefs extends ChangeNotifier {
   /// OLED screen; the learner's own choice always wins.
   bool get trueBlack => _blackChoice ?? oledScreen;
 
-  /// The look of the whole app. Testers can try another one while the choice is open.
+  /// The look of the whole app.
   AppLook look = AppLook.standard;
 
   /// The colours that dark mode uses.
@@ -86,9 +85,7 @@ class ReadingPrefs extends ChangeNotifier {
     lessonSteps = p.getBool(_stepsKey) ?? false;
     stepsOffered = p.getBool(_offeredKey) ?? false;
     _blackChoice = p.getBool(_blackKey);
-    // Only testers have the page to switch back on, so nobody else can be left in a trial look.
-    final trying = currentBuild == 0 || await UpdateService.testBuildsEnabled();
-    look = trying ? AppLook.byId(p.getString(_lookKey)) : AppLook.standard;
+    look = AppLook.byId(p.getString(_lookKey));
     oledScreen = (await PhoneScreen.detect()).isOled;
     notifyListeners();
   }

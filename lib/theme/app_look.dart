@@ -5,12 +5,13 @@ import 'app_colors.dart';
 /// A look for the whole app: its colours, typefaces and corners. Everything that differs from
 /// one look to the next is in this file. Read the current one with `AppLook.of(context)`.
 ///
-/// The looks other than [standard] are candidates that testers rate under Settings >
-/// Feedback on new options (question "app-looks").
+/// Learners choose one under Settings > Reading. New learners start with [standard] until
+/// the owner has decided which one it should be (testers' question "app-looks").
 @immutable
 class AppLook extends ThemeExtension<AppLook> {
   const AppLook._({
     required this.id,
+    required this.name,
     required this.light,
     required this.dark,
     required this.black,
@@ -20,9 +21,10 @@ class AppLook extends ThemeExtension<AppLook> {
     this.corner,
   });
 
-  /// The look everyone has.
+  /// The look the app starts with.
   static const standard = AppLook._(
     id: 'standard',
+    name: 'Classic',
     light: AppColors.light,
     dark: AppColors.dark,
     black: AppColors.black,
@@ -30,6 +32,7 @@ class AppLook extends ThemeExtension<AppLook> {
 
   static final graph = AppLook._(
     id: 'graph',
+    name: 'Graph',
     bodyFont: 'Commissioner',
     corner: 6,
     light: _light(
@@ -53,6 +56,7 @@ class AppLook extends ThemeExtension<AppLook> {
 
   static final ledger = AppLook._(
     id: 'ledger',
+    name: 'Ledger',
     bodyFont: 'LibreFranklin',
     corner: 0,
     light: _light(
@@ -76,6 +80,7 @@ class AppLook extends ThemeExtension<AppLook> {
 
   static final geometric = AppLook._(
     id: 'geometric',
+    name: 'Geometric',
     bodyFont: 'Lexend',
     headWeight: FontWeight.w400,
     corner: 24,
@@ -100,6 +105,7 @@ class AppLook extends ThemeExtension<AppLook> {
 
   static final manuscript = AppLook._(
     id: 'manuscript',
+    name: 'Manuscript',
     bodyFont: 'SourceSerif4',
     headFont: 'EBGaramond',
     headWeight: FontWeight.w500,
@@ -125,6 +131,7 @@ class AppLook extends ThemeExtension<AppLook> {
 
   static final desert = AppLook._(
     id: 'desert',
+    name: 'Desert',
     bodyFont: 'WorkSans',
     headWeight: FontWeight.w400,
     corner: 8,
@@ -154,6 +161,9 @@ class AppLook extends ThemeExtension<AppLook> {
       all.firstWhere((l) => l.id == id, orElse: () => standard);
 
   final String id;
+
+  /// What learners see in Settings > Reading.
+  final String name;
   final AppColors light;
   final AppColors dark;
   final AppColors black;

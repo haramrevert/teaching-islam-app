@@ -45,9 +45,9 @@ class _TryLook extends StatelessWidget {
           : () => prefs.setLook(inUse ? AppLook.standard : look),
       icon: Icon(inUse ? Icons.undo : Icons.palette_outlined),
       label: Text(
-        inUse ? 'Back to the usual look' : 'Use in the app',
+        inUse ? 'Back to Classic' : 'Use in the app',
         semanticsLabel: inUse
-            ? '$name is in use. Back to the usual look'
+            ? '$name is in use. Back to Classic'
             : 'Use $name in the app',
       ),
     );

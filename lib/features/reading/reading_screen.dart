@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../widgets/blocks.dart';
 import 'reading_prefs.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_look.dart';
 import '../../widgets/one_line.dart';
 
 /// Settings for how lessons read, with a live preview of the Arabic, transliteration
@@ -149,6 +150,20 @@ class ReadingScreen extends StatelessWidget {
             onChanged: prefs.setLessonSteps,
           ),
           const SizedBox(height: 24),
+          const Text('Look', style: TextStyle(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 4),
+          Text(
+            'The colours, letters and shapes of the whole app. Arabic always '
+            'keeps the same letters.',
+            style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
+          ),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [for (final look in AppLook.all) _LookCard(look)],
+          ),
+          const SizedBox(height: 24),
           const Text(
             'Appearance',
             style: TextStyle(fontWeight: FontWeight.w700),
@@ -209,6 +224,73 @@ class ReadingScreen extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// A look drawn in its own colours and letters. Tapping it puts it on the app.
+class _LookCard extends StatelessWidget {
+  const _LookCard(this.look);
+
+  final AppLook look;
+
+  @override
+  Widget build(BuildContext context) {
+    final prefs = ReadingScope.of(context);
+    final now = AppColors.of(context);
+    final c = !now.isDark
+        ? look.light
+        : now.isBlack
+        ? look.black
+        : look.dark;
+    final chosen = prefs.look == look;
+    final shape = RoundedRectangleBorder(
+      borderRadius: look.round(12),
+      side: BorderSide(
+        color: chosen ? now.ink : now.muted,
+        width: chosen ? 3 : 1,
+      ),
+    );
+    return Semantics(
+      button: true,
+      selected: chosen,
+      label: look.name,
+      excludeSemantics: true,
+      onTap: () => prefs.setLook(look),
+      child: Material(
+        color: c.canvas,
+        shape: shape,
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: () => prefs.setLook(look),
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(
+                  chosen ? Icons.check_circle : Icons.circle,
+                  size: 20,
+                  color: c.accentInk,
+                ),
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Text(
+                    look.name,
+                    style: look.title(
+                      TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                        color: c.ink,
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }

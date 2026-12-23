@@ -137,6 +137,9 @@ an APK on the GitHub Releases page.
   how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
 - Testers can try five looks for the whole app (Graph, Ledger, Geometric, Manuscript, Desert) under Settings >
   Feedback on new options, put one on the app with a tap, rate them, and go back. Everyone else keeps the usual look.
+- Six looks for the whole app under Settings > Reading: Classic (as before), Graph, Ledger, Geometric, Manuscript and
+  Desert, each in light, dark and true black. Testers rate under "Feedback on new options" which one the app should
+  start with; until then it is Classic.
 - Test versions only: "Feedback on new options" in Settings, where you try things that are not decided yet and rate
   them. The first two questions are about reward sounds and vibrations.
 - Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you

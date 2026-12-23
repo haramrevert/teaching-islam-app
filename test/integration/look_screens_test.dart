@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
+import 'package:teaching_islam/features/reading/reading_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/screens/section_screen.dart';
@@ -33,7 +34,10 @@ void main() {
     final entry = find.text('Feedback on new options');
     await tester.scrollUntilVisible(entry, 200);
     await tapAndWait(tester, entry);
-    await tapAndWait(tester, find.text('Which look suits the app?'));
+    await tapAndWait(
+      tester,
+      find.text('Which look should the app start with?'),
+    );
 
     Color page() =>
         Theme.of(tester.element(find.text('Your opinion')))
@@ -41,11 +45,37 @@ void main() {
     final usual = page();
     await tapAndWait(tester, find.text('Use in the app').first);
     expect(page(), AppLook.graph.light.canvas);
-    expect(find.text('Back to the usual look'), findsOneWidget);
+    expect(find.text('Back to Classic'), findsOneWidget);
 
-    await tapAndWait(tester, find.text('Back to the usual look'));
+    await tapAndWait(tester, find.text('Back to Classic'));
     expect(page(), usual);
-    expect(find.text('Back to the usual look'), findsNothing);
+    expect(find.text('Back to Classic'), findsNothing);
+  });
+
+  testWidgets('a learner chooses a look in Settings', (tester) async {
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    await tapAndWait(tester, find.text('Reading'));
+    final desert = find.text('Desert');
+    await tester.scrollUntilVisible(
+      desert,
+      200,
+      scrollable: find
+          .descendant(
+            of: find.byType(ListView),
+            matching: find.byType(Scrollable),
+          )
+          .last,
+    );
+    await tapAndWait(tester, desert);
+    expect(
+      Theme.of(tester.element(desert)).scaffoldBackgroundColor,
+      AppLook.desert.light.canvas,
+    );
+    expect(
+      tester.getSemantics(find.bySemanticsLabel('Desert')),
+      isSemantics(isButton: true, isSelected: true),
+    );
   });
 
   for (final look in AppLook.all.skip(1)) {
@@ -102,6 +132,7 @@ void main() {
           await tester.pumpAndSettle();
           expect(tester.takeException(), isNull);
           await visit(SectionScreen(section: section));
+          await visit(const ReadingScreen());
           await visit(LessonScreen(section: section, lesson: lesson));
         }
       }
