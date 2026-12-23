@@ -41,9 +41,18 @@ Sort a problem by what it does to a learner, not by how hard it is to fix.
 | **Pull request** | Its own, with nothing but the fix | Its own, or with related fixes | Several in one |
 | **Unit, integration, end-to-end scripts** | all | all | all |
 | **Agent** | The broken part only, right away | The changed screens | Once for the whole batch |
-| **Owner tries it before users get it** | Opens it once; not needed for undoing a recent change | About a day | With the feature, about three days |
+| **Owner tries it before users get it** | Not needed (see below) | About a day | With the feature, about three days |
 
 Not sure between two? Take the more severe one.
+
+**What may reach users without the owner's approval** (the owner's decision, 23 December 2026)
+
+- **Severe app failure** (does not open, loses progress, cannot be updated): any fix for it.
+- **Severe lesson error** (a quote or ruling is false or credited to the wrong source):
+  hiding the wrong passage. What replaces it waits for the owner's yes, because a quote
+  written in a hurry can be wrong too.
+- In both cases the update holds only that fix, every check is green, and the owner is told
+  at once. If it is unclear whether a problem is severe, ask.
 
 **Severe, step by step**
 
@@ -56,13 +65,11 @@ Not sure between two? Take the more severe one.
    about 4 for a lesson. None is skipped: a rushed fix is the likeliest to break something else.
 5. **Start the agent as soon as the checks are green**, and tell it this is a severe fix.
 6. **Release it.** A phone cannot go back to an older version, so an undo also ships as a
-   new build. Undoing a recent change may reach users without the owner's approval, once
-   every check is green; tell the owner at once. For any other severe fix, ask the owner to
-   approve the build and say that it is severe.
+   new build. The rules above say whether it needs the owner's approval first.
 7. **Afterwards**, write in the pull request why the tests missed it.
 
-What the time goes to is mostly noticing the problem, the owner's approval, and phones that
-look for updates once a day, not the tests.
+Most of the time goes to noticing the problem and to phones that look for updates only now
+and then, not to the tests.
 
 ## What a change needs
 
