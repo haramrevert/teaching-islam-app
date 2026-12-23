@@ -92,10 +92,14 @@ class UpdateService {
   static const _autoKey = 'updates.auto';
   static const _testKey = 'updates.testBuilds';
 
+  /// How long to wait between automatic checks: short enough that an urgent fix
+  /// reaches phones the same day, and one small request to GitHub per check.
+  static const _checkEvery = Duration(hours: 4);
+
   /// True on Android builds made by the build workflow.
   static bool get supported => currentBuild > 0 && Platform.isAndroid;
 
-  /// Whether the app looks for updates by itself (at most once a day). On by default.
+  /// Whether the app looks for updates by itself (at most every 4 hours). On by default.
   static Future<bool> autoCheckEnabled() async =>
       (await SharedPreferences.getInstance()).getBool(_autoKey) ?? true;
 
@@ -113,14 +117,14 @@ class UpdateService {
     await prefs.remove(_lastCheckKey);
   }
 
-  /// Looks for an update if automatic checks are on and the last look was over a
-  /// day ago. Returns null when there is none, or on any error (no internet).
+  /// Looks for an update if automatic checks are on and the last look was over 4
+  /// hours ago. Returns null when there is none, or on any error (no internet).
   static Future<AvailableUpdate?> autoCheck() async {
     if (!supported || !await autoCheckEnabled()) return null;
     final prefs = await SharedPreferences.getInstance();
     final now = DateTime.now().millisecondsSinceEpoch;
     final last = prefs.getInt(_lastCheckKey) ?? 0;
-    if (now - last < const Duration(days: 1).inMilliseconds) return null;
+    if (now - last < _checkEvery.inMilliseconds) return null;
     try {
       final update = await check();
       await prefs.setInt(_lastCheckKey, now);

@@ -13,7 +13,7 @@ Future<void> showUpdateDialog(BuildContext context, AvailableUpdate update) =>
       builder: (_) => UpdateDialog(update: update),
     );
 
-/// Checks once a day after launch and, when a newer build exists, offers it in a
+/// Checks at launch (at most every 4 hours) and, when a newer build exists, offers it in a
 /// message at the bottom of the screen.
 Future<void> offerUpdateIfAny(BuildContext context) async {
   final update = await UpdateService.autoCheck();
@@ -258,7 +258,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
         SwitchListTile(
           secondary: const Icon(Icons.schedule),
           title: const Text('Look for updates by itself'),
-          subtitle: const Text('Once a day, when the app opens'),
+          subtitle: const Text('When the app opens, at most every 4 hours'),
           value: _auto ?? true,
           onChanged: _auto == null
               ? null

@@ -60,7 +60,8 @@ an APK on the GitHub Releases page.
 
 ### App
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
-  everyone. Everyone else is only offered approved versions.
+  everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
+  4 hours instead of once a day, so an urgent fix arrives the same day.
 - My path now covers all lessons but one (105 of 106), up from 64: the Arabic lessons come in from the second lesson, the
   source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
   worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and

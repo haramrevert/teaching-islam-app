@@ -107,8 +107,8 @@ pre-release **Build N** (tag `build-N`, one APK): a **test version**. Only phone
 with *Settings > Get test versions* on are offered it. When the owner has tried it,
 they run **Actions > Approve a build for everyone > Run workflow** (`approve-build.yml`;
 empty build number = the newest test version). That turns the same APK into an
-approved release, and every phone's *Check for updates* (and the daily check at
-launch) then offers it. The five newest test builds and the three newest approved
+approved release, and every phone's *Check for updates* (and the check at launch,
+at most every 4 hours) then offers it. The five newest test builds and the three newest approved
 builds are kept. Phones never get an older build than they have, so someone who
 turns test versions off keeps theirs until a newer one is approved.
 
