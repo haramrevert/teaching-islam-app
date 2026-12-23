@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
 import '../theme/app_colors.dart';
+import '../widgets/one_line.dart';
 
 /// Asks one roadmap question and saves the answer.
 class ChoiceScreen extends StatefulWidget {
@@ -33,7 +34,7 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
     final track = TrackScope.of(context);
     final note = _picked == null ? null : _def.note?.call(track, _picked!);
     return Scaffold(
-      appBar: AppBar(title: Text(_def.title)),
+      appBar: AppBar(title: OneLine(_def.title)),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
