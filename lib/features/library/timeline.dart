@@ -105,9 +105,9 @@ class _TimelineScreenState extends State<TimelineScreen> {
     }
 
     return Scaffold(
-      backgroundColor: library.tintIn(context),
+      backgroundColor: library.pageIn(context),
       appBar: AppBar(
-        backgroundColor: library.color,
+        backgroundColor: library.barIn(context),
         foregroundColor: Colors.white,
         title: const Text('Scholars through time'),
       ),

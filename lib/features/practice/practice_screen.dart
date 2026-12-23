@@ -84,7 +84,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
     final total = _queue.length;
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: widget.color,
+        backgroundColor: AppColors.of(context).bar(widget.color),
         foregroundColor: Colors.white,
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

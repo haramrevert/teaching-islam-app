@@ -16,8 +16,8 @@ double contrast(Color a, Color b) {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('neutral text is readable in both modes', () {
-    for (final c in [AppColors.light, AppColors.dark]) {
+  test('neutral text is readable in every mode', () {
+    for (final c in [AppColors.light, AppColors.dark, AppColors.black]) {
       for (final bg in [c.canvas, c.card, c.subtle]) {
         expect(
           contrast(c.ink, bg),
@@ -38,18 +38,66 @@ void main() {
     () async {
       final content = ContentRepository();
       await content.load();
-      const c = AppColors.dark;
-      for (final s in content.sections) {
-        final text = c.readable(s.color, s.tint);
-        expect(contrast(text, c.card), greaterThanOrEqualTo(4.5), reason: s.id);
-        expect(
-          contrast(text, c.tint(s.color, s.tint)),
-          greaterThanOrEqualTo(4.5),
-          reason: s.id,
-        );
+      for (final c in [AppColors.dark, AppColors.black]) {
+        for (final s in content.sections) {
+          final reason = '${s.id}, black=${c.isBlack}';
+          final text = c.readable(s.color, s.tint);
+          final tint = c.tint(s.color, s.tint);
+          final page = c.page(s.color, s.tint);
+          for (final bg in [c.card, tint, page]) {
+            expect(
+              contrast(text, bg),
+              greaterThanOrEqualTo(4.5),
+              reason: reason,
+            );
+          }
+          for (final bg in [tint, page]) {
+            for (final neutral in [c.ink, c.body, c.muted]) {
+              expect(
+                contrast(neutral, bg),
+                greaterThanOrEqualTo(4.5),
+                reason: reason,
+              );
+            }
+          }
+        }
       }
     },
   );
+
+  test('white text is readable on every subject bar', () async {
+    final content = ContentRepository();
+    await content.load();
+    for (final c in [AppColors.light, AppColors.dark, AppColors.black]) {
+      for (final s in content.sections) {
+        expect(
+          contrast(Colors.white, c.bar(s.color)),
+          greaterThanOrEqualTo(4.5),
+          reason: '${s.id}, dark=${c.isDark}, black=${c.isBlack}',
+        );
+      }
+    }
+  });
+
+  test('true black switches the page off, soft dark does not', () {
+    const accent = Color(0xFF7E22CE), tint = Color(0xFFF3E8FD);
+    expect(AppColors.black.canvas, const Color(0xFF000000));
+    expect(AppColors.black.page(accent, tint), const Color(0xFF000000));
+    expect(AppColors.dark.page(accent, tint), isNot(const Color(0xFF000000)));
+    expect(AppColors.light.page(accent, tint), tint);
+  });
+
+  test('true black is off at first, and the choice is saved', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = ReadingPrefs();
+    await prefs.load();
+    expect(prefs.trueBlack, isFalse);
+    expect(prefs.darkColors, AppColors.dark);
+    await prefs.setTrueBlack(true);
+    final again = ReadingPrefs();
+    await again.load();
+    expect(again.darkColors, AppColors.black);
+  });
 
   test('the appearance choice is saved', () async {
     SharedPreferences.setMockInitialValues({});

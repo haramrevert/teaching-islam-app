@@ -76,6 +76,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Dark mode is darker and calmer: a subject's pages are nearly black with a hint of its colour, and the bar at the
+  top is a deeper shade. New switch in Settings > Reading, "True black in dark mode", for OLED and AMOLED screens.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.

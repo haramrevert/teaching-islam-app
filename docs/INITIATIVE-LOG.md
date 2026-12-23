@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Dark mode for OLED, AMOLED and QLED
+- Owner asked for a better dark mode on these screens and liked having both a soft dark and a true black. True black
+  is a switch under Settings > Reading, off at first, because an app cannot ask the phone which kind of screen it has.
+- Judgment calls: soft dark also changed, for all screens (page tint 22% to 6%, top bars 60% of the subject colour),
+  because large coloured areas glow on QLED too. The light mode and the subject colours themselves are unchanged.
+  The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full
+  brightness, and black against dark grey differs by far less.
+
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
   update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings

@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../theme/app_colors.dart';
+
 /// How the learner likes to read: Arabic size and overall text size. Saved on the device.
 class ReadingPrefs extends ChangeNotifier {
   /// Multiplies every Arabic font size. 1.0 is the app's default.
@@ -12,6 +14,12 @@ class ReadingPrefs extends ChangeNotifier {
   /// Light, dark, or following the phone.
   ThemeMode themeMode = ThemeMode.system;
 
+  /// In dark mode, a true black background instead of the soft dark one.
+  bool trueBlack = false;
+
+  /// The colours that dark mode uses.
+  AppColors get darkColors => trueBlack ? AppColors.black : AppColors.dark;
+
   static const minArabic = 0.8;
   static const maxArabic = 1.6;
   static const minText = 0.85;
@@ -20,6 +28,7 @@ class ReadingPrefs extends ChangeNotifier {
   static const _arabicKey = 'reading.arabicScale';
   static const _textKey = 'reading.textScale';
   static const _modeKey = 'reading.themeMode';
+  static const _blackKey = 'reading.trueBlack';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -30,6 +39,7 @@ class ReadingPrefs extends ChangeNotifier {
       (m) => m.name == p.getString(_modeKey),
       orElse: () => ThemeMode.system,
     );
+    trueBlack = p.getBool(_blackKey) ?? false;
     notifyListeners();
   }
 
@@ -38,6 +48,13 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setString(_modeKey, mode.name);
+  }
+
+  Future<void> setTrueBlack(bool value) async {
+    trueBlack = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_blackKey, value);
   }
 
   Future<void> setArabicScale(double value) async {

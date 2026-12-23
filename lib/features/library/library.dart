@@ -113,7 +113,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: color,
+        backgroundColor: AppColors.of(context).bar(color),
         foregroundColor: Colors.white,
         title: Text(_comparing ? 'Pick two books' : 'Books'),
         actions: [
@@ -281,9 +281,9 @@ class BookScreen extends StatelessWidget {
     final uses = bookUses(content)[bookId] ?? const <BookUse>[];
     final quotes = uses.fold<int>(0, (n, u) => n + u.quotes);
     return Scaffold(
-      backgroundColor: content.section('library').tintIn(context),
+      backgroundColor: content.section('library').pageIn(context),
       appBar: AppBar(
-        backgroundColor: color,
+        backgroundColor: AppColors.of(context).bar(color),
         foregroundColor: Colors.white,
         title: const Text('Book'),
       ),
@@ -478,9 +478,9 @@ class CompareBooksScreen extends StatelessWidget {
     );
 
     return Scaffold(
-      backgroundColor: content.section('library').tintIn(context),
+      backgroundColor: content.section('library').pageIn(context),
       appBar: AppBar(
-        backgroundColor: color,
+        backgroundColor: AppColors.of(context).bar(color),
         foregroundColor: Colors.white,
         title: const Text('Compare books'),
       ),

@@ -123,6 +123,23 @@ class ReadingScreen extends StatelessWidget {
             '"Phone" follows the light or dark setting of your phone.',
             style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
           ),
+          const SizedBox(height: 8),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text(
+              'True black in dark mode',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
+            subtitle: const Text(
+              'For OLED and AMOLED screens: black parts of the screen switch off, '
+              'which can save some battery. Leave it off on QLED and other LCD '
+              'screens, or if text smears while you scroll.',
+            ),
+            value: prefs.trueBlack,
+            onChanged: prefs.themeMode == ThemeMode.light
+                ? null
+                : prefs.setTrueBlack,
+          ),
           const SizedBox(height: 16),
           Align(
             alignment: Alignment.centerLeft,

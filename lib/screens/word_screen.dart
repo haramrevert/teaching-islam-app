@@ -29,9 +29,9 @@ class WordScreen extends StatelessWidget {
     final term = ContentScope.of(context).terms[termId];
     return Scaffold(
       backgroundColor: AppColors.of(context)
-          .tint(indigo, const Color(0xFFE8EDFF)),
+          .page(indigo, const Color(0xFFE8EDFF)),
       appBar: AppBar(
-        backgroundColor: indigo,
+        backgroundColor: AppColors.of(context).bar(indigo),
         foregroundColor: Colors.white,
         title: Text(term?.transliteration ?? displayName(termId)),
       ),
