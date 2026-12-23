@@ -43,6 +43,13 @@ form's list in the same pull request.
 Cloudflare sees the sender's internet address, as any website does. The receiver uses it only
 to limit how many reports one sender can make per minute; it does not store it or pass it on.
 
+### How long reports are kept
+
+Owner's decision (24 December 2026): solved reports are deleted 90 days after they were closed. The
+receiver does that itself, once a day, for issues closed as *completed*; it cannot be undone. Open
+reports, reports closed for another reason and open feedback stay. Someone who first opens the app
+more than 90 days after the fix gets no "solved" message any more.
+
 ### In an app store
 
 Both stores require a public privacy policy page, and a declaration of what the app collects.
@@ -50,7 +57,8 @@ For this form that is, as of December 2026:
 
 - **[Google Play](https://support.google.com/googleplay/android-developer/answer/10787469):** *Other user-generated content*, optional, encrypted in transit. Play also asks
   whether data can be deleted on request or is deleted within 90 days. Reports carry no name, so
-  deleting them on a schedule is the option that fits. That is not built yet.
+  deleting them on a schedule is the option that fits: see *How long reports are kept*. Declare that
+  only once unsolved reports and feedback are deleted on time as well.
 - **[App Store](https://developer.apple.com/app-store/app-privacy-details/):** *Customer Support*, not linked to the user. The exemption for optional feedback
   forms does not apply, because it asks for the user's name to be shown in the form.
 
@@ -116,8 +124,8 @@ It runs in the owner's free Cloudflare account as `problem-reports`, at
 hidden.
 
 **A merge does not update it.** After a change in `server/problem-reports`, a Claude with the
-Cloudflare connector uploads `src/index.js` with the settings from `wrangler.jsonc` and keeps the
-stored secret. Then send a test report and close it.
+Cloudflare connector uploads `src/index.js` with the settings from `wrangler.jsonc` (the daily schedule is a separate
+setting there) and keeps the stored secret. Then send a test report and close it.
 
 **The GitHub key** is stored there as the secret `GITHUB_TOKEN`. To replace it, the owner:
 

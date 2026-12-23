@@ -6,6 +6,9 @@ const MAX_BYTES = 16 * 1024;
 const MAX_TEXT = 2000;
 const MAX_COMMENT = 500;
 const MAX_ANSWERS = 30;
+// Solved reports are deleted this long after they were closed.
+const KEEP_SOLVED_DAYS = 90;
+const MAX_DELETIONS = 20;
 
 // What the learner chose in the form (ProblemKind in lib/features/report/), and the
 // severity to assume until someone has looked. The levels are those of docs/TESTING.md.
@@ -133,8 +136,10 @@ export function readState(issue, id) {
 const answer = (status, data) =>
   data ? Response.json(data, { status }) : new Response(null, { status });
 
-function github(env, path, init = {}) {
-  return fetch(`https://api.github.com/repos/${env.REPORTS_REPO}/issues${path}`, {
+const github = (env, path, init) => githubApi(env, `/repos/${env.REPORTS_REPO}/issues${path}`, init);
+
+function githubApi(env, path, init = {}) {
+  return fetch(`https://api.github.com${path}`, {
     ...init,
     headers: {
       Accept: 'application/vnd.github+json',
@@ -190,7 +195,48 @@ async function tell(request, env, sender) {
   return state ? answer(200, { state }) : answer(404);
 }
 
+/** Whether this issue was solved so long ago that it should be deleted. */
+export function isExpired(issue, now) {
+  const closed = Date.parse(issue.closed_at ?? '');
+  return (
+    issue.state === 'closed' &&
+    issue.state_reason === 'completed' &&
+    now - closed > KEEP_SOLVED_DAYS * 24 * 60 * 60 * 1000
+  );
+}
+
+/** Deletes old solved reports for good. What is left over is deleted on a later day. */
+export async function deleteExpired(env, now) {
+  const expired = [];
+  for (let page = 1; page <= 5 && expired.length < MAX_DELETIONS; page++) {
+    const query = `?state=closed&sort=created&direction=asc&per_page=100&page=${page}`;
+    const response = await github(env, query);
+    if (response.status !== 200) throw new Error(`The list of reports gave ${response.status}`);
+    const issues = await response.json();
+    expired.push(...issues.filter((issue) => isExpired(issue, now)));
+    if (issues.length < 100) break;
+  }
+  for (const { node_id: id } of expired.slice(0, MAX_DELETIONS)) {
+    // GitHub offers deleting an issue only in its GraphQL interface, which reports
+    // refusals with status 200.
+    const response = await githubApi(env, '/graphql', {
+      method: 'POST',
+      body: JSON.stringify({
+        query: 'mutation($id: ID!) { deleteIssue(input: {issueId: $id}) { clientMutationId } }',
+        variables: { id },
+      }),
+    });
+    const refused = response.status !== 200 || (await response.json()).errors;
+    if (refused) throw new Error('GitHub refused to delete a report');
+  }
+}
+
 export default {
+  /** Runs once a day (wrangler.jsonc). An error shows up as a failed run at Cloudflare. */
+  async scheduled(event, env) {
+    await deleteExpired(env, event.scheduledTime);
+  },
+
   async fetch(request, env) {
     // The address is only used to count here; it is not stored or passed on.
     const sender = request.headers.get('cf-connecting-ip') ?? 'unknown';

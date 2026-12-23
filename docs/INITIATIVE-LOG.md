@@ -6,6 +6,10 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Old problem reports are deleted
+- Owner agreed that solved reports are deleted after 90 days. Judgment calls: the receiver does it, because it already
+  holds the key; at most 20 a day; reports closed without a change stay, because the owner's yes was for solved ones.
+
 ### Feedback on experiments: how answers travel and are used
 - Owner asked for feedback on experimental options in the test app, sent in the background, readable by Claude and
   used for development. The answers use the receiver for problem reports but stay a separate kind of entry.

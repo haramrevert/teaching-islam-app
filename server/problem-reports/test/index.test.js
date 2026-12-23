@@ -4,6 +4,7 @@ import { afterEach, beforeEach, test } from 'node:test';
 
 import worker, {
   cleanText,
+  isExpired,
   readFeedback,
   readReport,
   readState,
@@ -250,4 +251,46 @@ test('tool/feedback_summary.py counts what the receiver files', () => {
   );
   const last = run('--comments').trimEnd().split('\n').at(-1);
   assert.match(last, /^ {4}untrusted: "x\\n```\\nreward-sounds, version 9/);
+});
+
+const day = 24 * 60 * 60 * 1000;
+const now = Date.parse('2027-06-01T03:17:00Z');
+const closedIssue = (days, reason = 'completed') => ({
+  node_id: `issue-${days}-${reason}`,
+  state: 'closed',
+  state_reason: reason,
+  closed_at: new Date(now - days * day).toISOString(),
+});
+
+test('only reports solved more than 90 days ago are old enough to delete', () => {
+  assert.equal(isExpired(closedIssue(91), now), true);
+  assert.equal(isExpired(closedIssue(89), now), false);
+  assert.equal(isExpired(closedIssue(400, 'not_planned'), now), false);
+  assert.equal(isExpired(closedIssue(400, 'duplicate'), now), false);
+  assert.equal(isExpired({ state: 'open', state_reason: 'reopened', closed_at: null }, now), false);
+  assert.equal(isExpired({ ...closedIssue(400), closed_at: null }, now), false);
+});
+
+test('the daily run deletes exactly the old solved reports', async () => {
+  const deleted = [];
+  globalThis.fetch = async (url, init = {}) => {
+    if (!String(url).endsWith('/graphql')) {
+      assert.match(String(url), /\/repos\/someone\/reports\/issues\?state=closed/);
+      return Response.json([closedIssue(200), closedIssue(300, 'not_planned'), closedIssue(5), closedIssue(91)]);
+    }
+    const { query, variables } = JSON.parse(init.body);
+    assert.match(query, /deleteIssue/);
+    deleted.push(variables.id);
+    return Response.json({ data: {} });
+  };
+  await worker.scheduled({ scheduledTime: now }, env);
+  assert.deepEqual(deleted, ['issue-200-completed', 'issue-91-completed']);
+});
+
+test('a refused deletion makes the daily run fail visibly', async () => {
+  globalThis.fetch = async (url) =>
+    String(url).endsWith('/graphql')
+      ? Response.json({ data: null, errors: [{ message: 'no' }] })
+      : Response.json([closedIssue(200)]);
+  await assert.rejects(worker.scheduled({ scheduledTime: now }, env), /refused/);
 });
