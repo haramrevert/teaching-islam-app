@@ -58,6 +58,9 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
+  published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
+  the key secret are ignored.
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
   tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
   See docs/TESTING.md.
@@ -76,6 +79,9 @@ an APK on the GitHub Releases page.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
+- "Check yourself": the right answer is no longer nearly always the first one (it was in 66 of 71 questions).
+- Long lesson titles are no longer cut off with large text or on small phones.
+- Starting questions: going back and changing "Yes" to "No" no longer leaves a question about "my school".
 - My path now covers all lessons but one (105 of 106), up from 64: the Arabic lessons come in from the second lesson, the
   source-criticism stage adds the Quranic sciences and tafsir types, and three new stages close the path: "Law beyond
   worship", "Ethics and the inner life" and "From empires to today". Based on how madrasa, hawza, university and
