@@ -6,6 +6,31 @@ import '../../theme/app_colors.dart';
 import 'feedback_store.dart';
 import 'moments.dart';
 
+/// Plays a moment for the learner to judge, and says why if nothing can be heard or felt.
+Future<void> tryMoment(
+  BuildContext context,
+  Moment moment, {
+  SoundSet? sound,
+  VibrationStyle? vibration,
+}) async {
+  final messenger = ScaffoldMessenger.of(context);
+  final store = FeedbackScope.read(context);
+  if (store == null) return;
+  final result = await store.tryOut(moment, sound: sound, vibration: vibration);
+  final text = switch (result) {
+    PlayResult.played => null,
+    PlayResult.phoneSilent =>
+      sound != null
+          ? 'Your phone is on silent, so nothing plays. Turn the ringer on to hear it.'
+          : 'Your phone is on silent, so it does not vibrate.',
+    PlayResult.noVibrator => 'This device cannot vibrate.',
+    PlayResult.unavailable => 'This works in the Android app only, for now.',
+  };
+  if (!messenger.mounted) return;
+  messenger.hideCurrentSnackBar();
+  if (text != null) messenger.showSnackBar(SnackBar(content: Text(text)));
+}
+
 /// Settings > Sounds and vibrations: switch each on, pick one, and try it.
 class FeedbackScreen extends StatefulWidget {
   const FeedbackScreen({super.key});
@@ -17,22 +42,14 @@ class FeedbackScreen extends StatefulWidget {
 class _FeedbackScreenState extends State<FeedbackScreen> {
   Moment _moment = Moment.topicPassed;
 
-  Future<void> _try({bool sound = false, bool vibration = false}) async {
-    final messenger = ScaffoldMessenger.of(context);
-    final result = await FeedbackScope.read(context)!
-        .tryOut(_moment, sound: sound, vibration: vibration);
-    final text = switch (result) {
-      PlayResult.played => null,
-      PlayResult.phoneSilent =>
-        sound
-            ? 'Your phone is on silent, so nothing plays. Turn the ringer on to hear it.'
-            : 'Your phone is on silent, so it does not vibrate.',
-      PlayResult.noVibrator => 'This device cannot vibrate.',
-      PlayResult.unavailable => 'This works in the Android app only, for now.',
-    };
-    if (!mounted) return;
-    messenger.hideCurrentSnackBar();
-    if (text != null) messenger.showSnackBar(SnackBar(content: Text(text)));
+  Future<void> _try({bool sound = false, bool vibration = false}) {
+    final f = FeedbackScope.read(context)!;
+    return tryMoment(
+      context,
+      _moment,
+      sound: sound ? f.sound : null,
+      vibration: vibration ? f.vibration : null,
+    );
   }
 
   @override

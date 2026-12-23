@@ -79,6 +79,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Test versions only: "Feedback on new options" in Settings, where you try things that are not decided yet and rate
+  them. The first two questions are about reward sounds and vibrations.
 - Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you
   achieve something. Both are off until you switch them on, and both follow your phone's silent mode.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,

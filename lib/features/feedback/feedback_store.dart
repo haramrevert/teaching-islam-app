@@ -98,33 +98,38 @@ class FeedbackStore extends ChangeNotifier {
   void play(Moment moment, {Duration? hitAt}) {
     if (!_soundOn && !_vibrationOn) return;
     unawaited(
-      _send(moment, sound: _soundOn, vibration: _vibrationOn, hitAt: hitAt),
+      _send(
+        moment,
+        sound: _soundOn ? sound : null,
+        vibration: _vibrationOn ? vibration : null,
+        hitAt: hitAt,
+      ),
     );
   }
 
-  /// Plays the chosen sound or vibration so the learner can judge it.
+  /// Plays [sound] or [vibration] now, switched on or not, so the learner can judge it.
   Future<PlayResult> tryOut(
     Moment moment, {
-    bool sound = false,
-    bool vibration = false,
+    SoundSet? sound,
+    VibrationStyle? vibration,
   }) => _send(moment, sound: sound, vibration: vibration);
 
   Future<PlayResult> _send(
     Moment moment, {
-    required bool sound,
-    required bool vibration,
+    required SoundSet? sound,
+    required VibrationStyle? vibration,
     Duration? hitAt,
   }) async {
     final turn = _turn[moment] ?? 0;
-    if (sound) _turn[moment] = (turn + 1) % SoundSet.variations;
+    if (sound != null) _turn[moment] = (turn + 1) % SoundSet.variations;
     final delay = (hitAt?.inMilliseconds ?? moment.hitMs) - moment.hitMs;
     try {
       final result = await _channel.invokeMethod<String>('play', {
         'delay': delay < 0 ? 0 : delay,
-        if (sound) 'sound': this.sound.asset(moment, turn + 1),
-        if (vibration)
+        if (sound != null) 'sound': sound.asset(moment, turn + 1),
+        if (vibration != null)
           'beats': [
-            for (final b in _vibration.beats(moment))
+            for (final b in vibration.beats(moment))
               {'at': b.atMs, 'touch': b.touch.name, 'strength': b.strength},
           ],
       });

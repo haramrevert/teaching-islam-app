@@ -121,7 +121,7 @@ void main() {
   test('a phone without this feature is not a crash', () async {
     messenger.setMockMethodCallHandler(channel, null);
     expect(
-      await FeedbackStore().tryOut(Moment.topicPassed, sound: true),
+      await FeedbackStore().tryOut(Moment.topicPassed, sound: SoundSet.pen),
       PlayResult.unavailable,
     );
   });

@@ -36,6 +36,7 @@ zero: Quran, hadith, law, belief, sects, Sufism, history, and the scholars and b
 | Choosing the next lesson | `docs/curricula-report.md`, `docs/forum-questions-report.md`, `python3 tool/curriculum_order.py` |
 | Fixing known problems | `FIXES.md` |
 | Tests | `docs/TESTING.md` |
+| Anything experimental, or a matter of taste | `docs/EXPERIMENTS.md`: let testers rate it in the app |
 
 ## Where things are
 
