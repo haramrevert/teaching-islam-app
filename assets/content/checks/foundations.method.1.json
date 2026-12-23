@@ -1,0 +1,169 @@
+{
+  "lesson": "foundations.method.1",
+  "questions": [
+    {
+      "id": "attribution",
+      "prompt": "Which of these sentences is written the way this app describes a view?",
+      "options": [
+        "\"The Shafi'i manual al-Minhaj counts...\"",
+        "\"Islam says that...\"",
+        "\"Muslims believe that...\"",
+        "\"The correct view is that...\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Every view is attributed to the person or book that holds it. The reason given is that the schools disagree, often on everyday questions."
+    },
+    {
+      "id": "minhaj-touch",
+      "prompt": "Which of these breaks wudu according to al-Nawawi's Shafi'i manual?",
+      "options": [
+        "Skin contact between a man and a woman who is not a close relative",
+        "Touching the hair of a woman who is not a close relative",
+        "Skin contact between a man and a young girl",
+        "Sleep while firmly seated"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The manual counts the meeting of the skin of a man and a woman, except a close relative (mahram). It leaves out hair, teeth, nails and a young girl, and also the sleep of someone firmly seated.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "the meeting of the skin"
+      }
+    },
+    {
+      "id": "mabsut-touch",
+      "prompt": "What does the base text of al-Sarakhsi's Hanafi Mabsut say about kissing or touching a woman?",
+      "options": [
+        "Neither one requires wudu",
+        "Both require wudu",
+        "Only a kiss requires wudu",
+        "Only touching with desire requires wudu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Hanafi text says wudu is not required, \"with desire or without desire\". Al-Sarakhsi makes an exception for intimate contact. Al-Nawawi's Shafi'i manual does count skin contact.",
+      "ref": {
+        "block": 1,
+        "source": 1,
+        "find": "Wudu is not required because of a kiss"
+      }
+    },
+    {
+      "id": "own-books",
+      "prompt": "From which books does the app first describe what a school teaches?",
+      "options": [
+        "Books that the school itself relies on",
+        "Books by historians outside the schools",
+        "Books by scholars of an opposing school",
+        "Books that compare all the schools at once"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Each school speaks from its own books. An opponent's account may come after, and it is then labelled as a report."
+    },
+    {
+      "id": "arabic-terms",
+      "prompt": "Why does the app keep technical terms such as fiqh in Arabic?",
+      "options": [
+        "English words bring in meanings from other religions and legal systems",
+        "English words may not be used for religious subjects in the schools",
+        "English words are longer and harder for beginners to remember",
+        "English words would show which school the writer belongs to"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Words such as \"law\", \"prayer\" or \"charity\" carry meanings from elsewhere. So a term is explained once and then used itself."
+    },
+    {
+      "id": "habits",
+      "prompt": "Which of these does the app say it does? Pick all that apply.",
+      "options": [
+        "Show one school's word for another school as that school's word",
+        "Leave the judgement between the schools to the reader",
+        "List what has not been checked yet at the end of a lesson",
+        "Name the school with the strongest reasons",
+        "Leave out a view that most scholars reject"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The app gives each school's view and its own reasons side by side and calls no school right. Anything not yet checked is listed under \"Still being checked\"."
+    },
+    {
+      "id": "madhhab-literal",
+      "prompt": "The word madhhab is used for a school of law. What does it literally mean?",
+      "options": [
+        "A way of going",
+        "An understanding",
+        "A proof",
+        "A report"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Madhhab literally means a way of going. The word that means understanding is fiqh."
+    },
+    {
+      "id": "ghazali-right",
+      "prompt": "What does al-Ghazali hold about qualified jurists who disagree on questions of probability?",
+      "options": [
+        "Every one of them is right",
+        "Only one of them is right",
+        "None of them can be right",
+        "The majority of them is right"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ghazali says God has no particular ruling in such questions. Ibn Qudama and al-Hilli disagree with him and hold that only one jurist is right.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "every mujtahid in questions of probability is right"
+      }
+    },
+    {
+      "id": "error-excused",
+      "prompt": "A jurist errs on a point of law that has no decisive proof. What does Ibn Qudama say about him?",
+      "options": [
+        "He is excused and has a reward",
+        "He is sinful and must repent",
+        "He is right in his own way",
+        "He is excused but has no reward"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Qudama holds that the truth lies with one jurist only, but the one who errs here is not sinful and is rewarded for his ijtihad. Al-Hilli also says that he is not sinful.",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "he is excused, not sinful"
+      }
+    },
+    {
+      "id": "consistency-note",
+      "prompt": "When does the app add a consistency note about a scholar?",
+      "options": [
+        "When he applies a standard to others and drops it for his own position",
+        "When he disagrees with the view that most of his own school holds",
+        "When he reports a view from an opposing school without its reasons",
+        "When he holds a position that the app considers to be untrue"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The note is only about internal consistency, not about whether the position is true. If the scholar gives a reason for the difference himself, the lesson reports that reason instead."
+    }
+  ]
+}

@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
+  that proves the answer. They also come back in the daily review.
 - "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
   2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is

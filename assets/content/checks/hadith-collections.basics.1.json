@@ -1,0 +1,202 @@
+{
+  "lesson": "hadith-collections.basics.1",
+  "questions": [
+    {
+      "id": "narrow-sunni",
+      "prompt": "What does \"hadith\" mean in the usage of the Law, according to Ibn Hajar?",
+      "options": [
+        "What is attributed to the Prophet or a Companion",
+        "What is attributed to the Prophet",
+        "What is attributed to any early scholar",
+        "What is attributed to the Prophet or an imam"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "This is Ibn Hajar's narrow definition. Al-Tibi gives a broader one that also covers Companions and Successors, and the Twelver narrow sense covers the Prophet and the imams.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "ما يضاف إلى النبي"
+      }
+    },
+    {
+      "id": "tibi",
+      "prompt": "Whose words, deeds and approvals does al-Tibi include under \"hadith\"? Pick all that apply.",
+      "options": [
+        "Those of the Prophet",
+        "Those of a Companion",
+        "Those of a Successor",
+        "Those of any later jurist"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Tibi says hadith is broader than the Prophet's words alone, and he names Companions and Successors too. He does not name later jurists.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "والصحابي والتابعي"
+      }
+    },
+    {
+      "id": "mawquf",
+      "prompt": "What does al-Nawawi call a report of a Companion's own saying or deed?",
+      "options": [
+        "Marfu'",
+        "Maqtu'",
+        "Muhaddith",
+        "Mawquf"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Mawquf (stopped) is used for what is reported from the Companions. Marfu' (raised) is for the Prophet, and maqtu' (cut off) is for a Successor.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "وهو المروي عن الصحابة"
+      }
+    },
+    {
+      "id": "marfu-broken",
+      "prompt": "A report is attributed to the Prophet, but its chain is broken. Is it still marfu' according to al-Nawawi?",
+      "options": [
+        "Yes, the term is about whose words it reports",
+        "No, a broken chain always makes it mawquf",
+        "No, a broken chain always makes it maqtu'",
+        "Yes, but only if a Companion wrote it down"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Nawawi uses marfu' for what is attributed to the Prophet, \"whether the chain is connected or broken\". The word maqtu' sounds as if it is about a broken chain, but it means a report that stops at a Successor.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "لا يقع مطلقه على غيره"
+      }
+    },
+    {
+      "id": "athar-khurasan",
+      "prompt": "How did the jurists of Khurasan use the word \"athar\", according to al-Nawawi?",
+      "options": [
+        "For a report from the Prophet",
+        "For every kind of report",
+        "For a report from a Companion",
+        "For a report about history"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "They called the mawquf, a report from a Companion, an athar, and the marfu' a khabar. The hadith scholars used athar for all of these.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "فقهاء خراسان"
+      }
+    },
+    {
+      "id": "broad-imam",
+      "prompt": "Al-Shahid al-Thani's broad Twelver definition of hadith names a figure that the Sunni definitions in the lesson do not. Who is it?",
+      "options": [
+        "The Companion",
+        "The imam",
+        "The Successor",
+        "The Prophet"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "His broad definition covers the words of the Messenger, the imam, a Companion, a Successor and others such as scholars and pious people. Al-Tibi's broad Sunni definition names the Prophet, Companions and Successors.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "والإمام (ع)"
+      }
+    },
+    {
+      "id": "masum",
+      "prompt": "In the Twelver narrow sense, hadith is what comes from \"al-ma'sum\", the one protected from error. Whom does al-Shahid al-Thani mean?",
+      "options": [
+        "The Prophet alone",
+        "The Prophet and his Companions",
+        "The imams alone",
+        "The Prophet and the imam"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "In this narrow use, hadith is a report from the Prophet or an imam, and khabar is what comes from others. In the Sunni handbooks the narrow sense covers the Prophet alone.",
+      "ref": {
+        "block": 17,
+        "position": 1,
+        "source": 0,
+        "find": "بما جاء عن المعصوم"
+      }
+    },
+    {
+      "id": "weighting",
+      "prompt": "Which sense of the word does al-Shahid al-Thani call the most common usage?",
+      "options": [
+        "The broad one, which includes Companions, Successors and others",
+        "The narrow one, which covers only the Prophet and the imams",
+        "The narrow one, which covers only the Prophet",
+        "The one that covers only reports about history"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says the broad sense is the most common and best fits the general meaning of the word. He mentions the narrow sense as something people use \"sometimes\". Ibn Hajar, by contrast, gives the narrow sense as the usage of the Law.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "هو الأشهر في الاستعمال"
+      }
+    },
+    {
+      "id": "sunna-jurists",
+      "prompt": "Al-Shawkani describes how different scholars use the word \"sunna\". How do the jurists (scholars of fiqh) use it?",
+      "options": [
+        "For everything the Prophet said, whether obligatory or not",
+        "For the practice of the Companions",
+        "For what is not obligatory",
+        "For what is obligatory"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Shawkani says jurists use sunna only for what is not obligatory. Linguists and hadith scholars use it in a general sense, for what is obligatory and what is not.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "ما ليس بواجب"
+      }
+    },
+    {
+      "id": "mufid-roots",
+      "prompt": "What are the roots of the Law's rulings, according to the Twelver scholar al-Mufid? Pick all that apply.",
+      "options": [
+        "The Book of God",
+        "The Sunna of His Prophet",
+        "The analogies of the jurists",
+        "The sayings of the imams"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "Al-Mufid names three roots: the Quran, the Prophet's Sunna and the sayings of the pure imams after him. Analogy is not among them.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "أصول الأحكام الشرعية ثلاثة"
+      }
+    }
+  ]
+}
