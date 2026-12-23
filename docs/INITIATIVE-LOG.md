@@ -6,6 +6,16 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Tajweed trainer
+- Owner asked for a tajweed trainer. It marks the reading of Hafs from Asim, because the bundled text is in that
+  reading. Where other readings differ is told in the lessons, not marked in the verses.
+- The marks come from the app's own script (`tool/build_tajweed.py`), not from a ready-made list, so every mark can be
+  traced to a rule. The whole Quran was compared with Quran.com's marks; `assets/quran/README.md` lists what differed.
+- Every verse is marked as read in one breath with a stop at its end. A letter that may be read in two ways is left
+  unmarked and never asked about.
+- Each group has its own kind of line as well as a colour, for people who don't see colours well.
+- No sound yet: no recording was found whose licence can be relied on. The app does not judge anyone's pronunciation.
+
 ### The Quran text for memorizing
 - Owner asked for a mode for memorizing the Quran. Tanzil's Uthmani text was chosen: it is widely used, may be
   copied freely with credit, and is in the spelling of printed copies. Its licence forbids changing it, so it ships as

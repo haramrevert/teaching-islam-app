@@ -79,6 +79,9 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Tajweed trainer (Explore): 20 rules for reciting the Quran in 7 groups, each explained in plain words and marked in
+  real verses. Practise by naming the rule at a marked letter, saying what the reciter does there, or finding it in a
+  verse. The rules you miss come back more often. Any sura can be read with the rules marked; tap a word to see why.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),

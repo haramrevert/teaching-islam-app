@@ -89,6 +89,9 @@ jobs:
       - name: Check the Quran text against its sources
         run: python tool/check_quran.py
 
+      - name: Check the tajweed marks against the Quran text
+        run: python tool/build_tajweed.py --check
+
       - name: Install packages
         run: flutter pub get
 

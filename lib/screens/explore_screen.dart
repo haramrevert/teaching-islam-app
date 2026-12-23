@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/tajweed/trainer_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'section_screen.dart';
@@ -19,6 +20,7 @@ class ExploreScreen extends StatelessWidget {
           'Every lesson for every group, outside your path.',
           style: TextStyle(fontSize: 14, color: AppColors.of(context).muted),
         ),
+        const TajweedEntryCard(),
         for (final family in content.families) ...[
           Padding(
             padding: const EdgeInsets.only(top: 20, bottom: 8),

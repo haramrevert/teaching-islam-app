@@ -77,3 +77,34 @@ Pickthall's text was compared with a scan of the 1930 London printing
 corrected: 2:102, 3:1, 12:1, 22:76, 47:36, 74:6.
 
 The font `assets/fonts/AmiriQuran.ttf` is Amiri Quran (SIL Open Font License 1.1).
+
+# The rules of recitation: `tajweed.txt`
+
+One line for each verse, `sura|verse|marks`. A mark is the letter of a rule (listed in `tool/build_tajweed.py`), where
+it starts in the verse of `mushaf/tanzil-uthmani.txt` and, after a dot, how many characters it covers if not 2.
+`python3 tool/build_tajweed.py` writes the file; `--check` fails when the file and the text disagree.
+
+The marks are worked out from the letters and vowels, for the reading of Hafs from Asim, with each verse read in one
+breath and a stop at its end. The small mim and the long-vowel sign of printed copies are not used to find a rule, but
+the script stops if they disagree with what it found.
+
+## How the marks were checked (23 December 2026)
+
+They were compared, letter by letter, with the tajweed marks of Quran.com (`text_uthmani_tajweed`, as copied in the npm
+package `react-native-quran-tajweed` 0.1.3, whose authors added heavy and light r). Every rule that both mark agrees in
+all verses, apart from these places. Each was looked at:
+
+| Place | Difference | Kept here |
+|---|---|---|
+| 75:27 | Quran.com merges the n into the r | Not merged: the text itself has the sign of a short silence between them |
+| 5:27, 34:16, 47:31 | Quran.com marks a long vowel before a hamza | None: the letter there is not a long vowel (ay, or a w with its own vowel) |
+| 7 verses, for example 10:15 and 17:7 | Only here: a long vowel before a hamza in one word | Kept; the text has the long-vowel sign there too |
+| 23 places, for example 2:18 and 2:282 | Only here: a doubled n or m that also ends in -un, -an or -in | Kept: Quran.com shows one mark for each letter, this file can hold two |
+| 8 places, for example 18:82 and 21:88 | Only here: n before a letter of ikhfa | Kept |
+| 6:143, 6:144, 10:59, 27:59, 93:7 | Only here: the longest long vowel | Kept; the text has the long-vowel sign there too |
+| 148 places | Only here: merging of two like letters | Kept; Quran.com marks only letters that differ |
+| 6:119, 11:41 | Only here: a light r | Kept |
+
+Quran.com has no marks for a clear n or m, the l in "Allah", or a softened r at a stop, so those rest on the script and
+on the tests in `test/unit/tajweed_test.dart` alone. The r of 26:63 (*firq*), and of a few words when one stops on them,
+may be read both ways and is left out.

@@ -108,7 +108,9 @@ def letters_of(text):
             if c == DAGGER and last.base in 'وىي' and not last.vowel and not last.has(SHADDA):
                 last.base = 'ا'  # written as waw or ya, said as a long a
             elif c == DAGGER and last.base != 'ا':
-                out.append(Letter('ا', i, word))
+                # A small alif right above a letter: the mark covers that letter too.
+                out.append(Letter('ا', last.start, word))
+                out[-1].end = i + 1
                 i += 1
                 continue
             elif c == HAMZA_ABOVE:
