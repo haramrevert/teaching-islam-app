@@ -98,6 +98,7 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Quran root cards for nikāḥ, ijbār, mutʿa, ṭalāq, qiyāma, mīzān and shafāʿa, checked by hand.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
