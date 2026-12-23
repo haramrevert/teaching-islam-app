@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
+import '../../widgets/whole_words.dart';
 import 'question.dart';
 
 const _right = Color(0xFF047857);
@@ -75,7 +76,9 @@ class _BuildExerciseState extends State<BuildExercise> {
               Expanded(
                 child: Semantics(
                   label: _placed.isEmpty ? 'Your answer, still empty' : null,
-                  child: ArabicText(_text, fontSize: 32, height: 1.7),
+                  child: _placed.isEmpty
+                      ? const SizedBox(height: 54)
+                      : ArabicText(_text, fontSize: 32, height: 1.7),
                 ),
               ),
             ],
@@ -224,7 +227,7 @@ class _MatchExerciseState extends State<MatchExercise> {
                           picked: _otherPick == o,
                           right: _checked && a != null ? _fits(a, o) : null,
                           onTap: () => _tap(other: o),
-                          child: Text(
+                          child: WholeWords(
                             pairs[o].$2,
                             textAlign: TextAlign.center,
                             style: TextStyle(fontSize: 15, color: c.ink),
@@ -248,7 +251,7 @@ class _MatchExerciseState extends State<MatchExercise> {
                       picked: _arabicPick == a,
                       right: _checked ? _fits(a, _links[a]!) : null,
                       onTap: () => _tap(arabic: a),
-                      child: ArabicText(
+                      child: WholeWords.arabic(
                         pairs[a].$1,
                         fontSize: 24,
                         height: 1.5,
@@ -262,6 +265,19 @@ class _MatchExerciseState extends State<MatchExercise> {
         ),
         if (!_checked)
           _CheckButton(widget.color, _links.length < pairs.length, _check),
+        if (_checked && _links.entries.any((e) => !_fits(e.key, e.value)))
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: Text(
+              'What belongs together',
+              textAlign: TextAlign.right,
+              style: TextStyle(
+                fontSize: 15,
+                fontWeight: FontWeight.w700,
+                color: c.ink,
+              ),
+            ),
+          ),
         // The pairs that were wrong, put right.
         if (_checked)
           for (final e in _links.entries)

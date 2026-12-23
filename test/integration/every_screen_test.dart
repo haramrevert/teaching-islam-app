@@ -1,0 +1,162 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/library/library.dart';
+import 'package:teaching_islam/features/library/timeline.dart';
+import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/progress/progress_screen.dart';
+import 'package:teaching_islam/features/quran/root_screen.dart';
+import 'package:teaching_islam/features/reading/reading_screen.dart';
+import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/screens/about_screen.dart';
+import 'package:teaching_islam/screens/choice_screen.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
+import 'package:teaching_islam/screens/section_screen.dart';
+import 'package:teaching_islam/screens/settings_screen.dart';
+import 'package:teaching_islam/screens/word_screen.dart';
+import 'package:teaching_islam/state/choices.dart';
+import 'package:teaching_islam/widgets/blocks.dart' show ArabicText;
+
+import '../support/app_driver.dart';
+import '../support/readable.dart';
+
+/// Opens every lesson, section, word and other screen once on a small phone with the
+/// largest text, in light and dark mode. Fails on any layout error (text that does not
+/// fit shows up as one), on text that is too pale to read, on words split over two
+/// lines, on cut-off titles, and on other languages shown as Arabic.
+void main() {
+  setUpAll(loadRealFonts);
+
+  for (final mode in [ThemeMode.light, ThemeMode.dark]) {
+    testWidgets('every screen fits and is readable, ${mode.name} mode', (
+      tester,
+    ) async {
+      addTearDown(tester.view.reset);
+      tester.view.devicePixelRatio = 1;
+      // As narrow as a small phone, and long enough to lay out a whole lesson at once.
+      tester.view.physicalSize = const Size(320, 6000);
+      final app = await startApp(
+        tester,
+        profile: (t) => t
+          ..muslim = 'yes'
+          ..setFamily('sunni')
+          ..aqeedah = 'maturidi'
+          ..madhab = 'hanafi'
+          ..done.add('fiqh.purity.1'),
+        reading: (r) => r
+          ..textScale = 1.5
+          ..arabicScale = 1.6
+          ..themeMode = mode,
+      );
+      final ContentRepository content = ContentScope.of(
+        tester.element(find.byType(AppShell)),
+      );
+      final navigator = tester.state<NavigatorState>(
+        find.byType(Navigator).first,
+      );
+      // Load the Quran data first: a word page does not wait for it.
+      final quran = QuranScope.maybeOf(navigator.context)!;
+      final roots = <String>{};
+      await tester.runAsync(() async {
+        for (final id in content.terms.keys) {
+          final root = await quran.rootOfTerm(id);
+          if (root != null) roots.add(root);
+        }
+        await quran.verse('1:1');
+      });
+      final bank = BankScope.of(navigator.context);
+      final questions = [
+        for (final s in content.sections)
+          for (final id in s.modules.expand((m) => m.lessonIds))
+            ...bank.forLesson(id).where((q) => q.id.startsWith('q:')),
+      ];
+      expect(roots.length, greaterThan(10));
+      expect(questions.length, greaterThan(50));
+      final problems = <String>[];
+
+      void check(String name) {
+        final error = tester.takeException();
+        if (error != null) {
+          problems.add('$name: ${error.toString().split('\n').first}');
+        }
+        for (final text in [...paleTexts(tester), ...brokenTexts(tester)]) {
+          problems.add('$name: $text');
+        }
+        for (final arabic in tester.widgetList<ArabicText>(
+          find.byType(ArabicText),
+        )) {
+          if (!RegExp(
+            r'\p{Script=Arabic}',
+            unicode: true,
+          ).hasMatch(arabic.text)) {
+            problems.add('$name: "${arabic.text}" is shown as Arabic');
+          }
+        }
+      }
+
+      Future<void> open(String name, Widget screen) async {
+        navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
+        await tester.pumpAndSettle();
+        check(name);
+        navigator.pop();
+        await tester.pumpAndSettle();
+      }
+
+      check('My path');
+      await tester.tap(find.text('Explore'));
+      await tester.pumpAndSettle();
+      check('Explore');
+      await open('Settings', const SettingsScreen());
+      await open('Reading', const ReadingScreen());
+      await open('About', const AboutScreen());
+      await open('Your map', const ProgressScreen());
+      await open('Library', const LibraryScreen());
+      await open('Timeline', const TimelineScreen());
+      for (final key in choices.keys) {
+        await open('Choice $key', ChoiceScreen(choiceKey: key));
+      }
+      for (final section in content.sections) {
+        await open('Section ${section.id}', SectionScreen(section: section));
+        for (final id in section.modules.expand((m) => m.lessonIds)) {
+          await open(
+            'Lesson $id',
+            LessonScreen(section: section, lesson: content.lessonNow(id)),
+          );
+        }
+      }
+      for (final id in content.terms.keys) {
+        await open('Word $id', WordScreen(termId: id));
+      }
+      for (final root in roots) {
+        await open('Root $root', RootScreen(root: root));
+      }
+      final books = content.books.keys.toList();
+      for (final id in books) {
+        await open('Book $id', BookScreen(bookId: id));
+      }
+      await open('Two books', CompareBooksScreen(a: books[0], b: books[1]));
+      for (final question in questions) {
+        await open(
+          'Question ${question.id}',
+          PracticeScreen(
+            title: 'Check yourself',
+            subtitle: content.lessonNow(question.lessonId).title,
+            color: content.sectionOfLesson(question.lessonId).color,
+            questions: [question],
+          ),
+        );
+      }
+
+      // The rulings grid with only the learner's own school.
+      app.track.rulingsView = 'mine';
+      await open(
+        'Only my school',
+        LessonScreen(
+          section: content.section('fiqh'),
+          lesson: content.lessonNow('fiqh.purity.1'),
+        ),
+      );
+      expect(problems, isEmpty, reason: problems.join('\n'));
+    });
+  }
+}

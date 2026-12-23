@@ -113,6 +113,7 @@ void main() {
       await tester.tap(check);
       await tester.pump();
       expect(answers, [true]);
+      expect(find.text('What belongs together'), findsNothing);
     });
 
     testWidgets('a pair can be taken apart, and wrong pairs are corrected', (
@@ -130,6 +131,7 @@ void main() {
       expect(answers, [false]);
       expect(find.byIcon(Icons.close), findsNWidgets(4));
       expect(find.text('b'), findsNWidgets(2));
+      expect(find.text('What belongs together'), findsOneWidget);
     });
   });
 
@@ -192,6 +194,42 @@ void main() {
     await tester.pump();
     expect(find.text('Say: He'), findsOneWidget);
     expect(arabic('هو'), findsOneWidget);
+  });
+
+  testWidgets('a tapped letter opens its card where it can be seen', (
+    tester,
+  ) async {
+    tester.view
+      ..physicalSize = const Size(320, 640)
+      ..devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final grid = content
+        .lessonNow('arabic.alphabet.1')
+        .blocks
+        .firstWhere((b) => b['type'] == 'letters' && b['grid'] == true);
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: ListView(
+            padding: const EdgeInsets.all(16),
+            children: [LettersBlock(block: grid)],
+          ),
+        ),
+      ),
+    );
+    for (final l in (grid['letters'] as List).cast<Map<String, dynamic>>()) {
+      final tile = find.descendant(
+        of: find.byType(InkWell),
+        matching: arabic(l['letter'] as String),
+      );
+      await tester.ensureVisible(tile);
+      await tester.pumpAndSettle();
+      await tester.tap(tile);
+      await tester.pumpAndSettle();
+      final sound = tester.getRect(find.text(l['sound'] as String));
+      expect(sound.top, greaterThanOrEqualTo(0), reason: '${l['name']}');
+      expect(sound.bottom, lessThanOrEqualTo(640), reason: '${l['name']}');
+    }
   });
 
   testWidgets('every Arabic lesson block fits a narrow phone', (tester) async {

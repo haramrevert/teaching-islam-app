@@ -1,8 +1,11 @@
+import 'dart:math';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/content_repository.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
+import '../../widgets/whole_words.dart';
 
 /// The blocks that only the Arabic lessons use: `letters`, `words`, `table` and `reading`.
 /// In all of them Arabic, transliteration and English sit on separate lines.
@@ -90,7 +93,33 @@ class LettersBlock extends StatefulWidget {
 }
 
 class _LettersBlockState extends State<LettersBlock> {
+  static const _tileWidth = 72.0;
+  static const _gap = 6.0;
+
+  final _card = GlobalKey();
   int? _open;
+
+  void _tap(int i) {
+    setState(() => _open = _open == i ? null : i);
+    if (_open == null) return;
+    // The new card can be below the screen, or above it once the card before it closes.
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      await _bringIn(ScrollPositionAlignmentPolicy.keepVisibleAtEnd);
+      await _bringIn(ScrollPositionAlignmentPolicy.keepVisibleAtStart);
+    });
+  }
+
+  Future<void> _bringIn(ScrollPositionAlignmentPolicy policy) async {
+    final card = _card.currentContext;
+    if (card == null || !card.mounted) return;
+    await Scrollable.ensureVisible(
+      card,
+      duration: MediaQuery.disableAnimationsOf(card)
+          ? Duration.zero
+          : const Duration(milliseconds: 200),
+      alignmentPolicy: policy,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -107,31 +136,44 @@ class _LettersBlockState extends State<LettersBlock> {
         ],
       );
     }
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Wrap(
-          textDirection: TextDirection.rtl,
-          alignment: WrapAlignment.center,
-          spacing: 6,
-          runSpacing: 6,
+    return LayoutBuilder(
+      builder: (context, box) {
+        final tile = MediaQuery.textScalerOf(context).scale(_tileWidth);
+        final columns = max(1, (box.maxWidth + _gap) ~/ (tile + _gap));
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            for (final (i, l) in letters.indexed)
-              _LetterTile(
-                letter: l,
-                open: _open == i,
-                onTap: () => setState(() => _open = _open == i ? null : i),
+            for (var start = 0; start < letters.length; start += columns) ...[
+              if (start > 0) const SizedBox(height: _gap),
+              Row(
+                textDirection: TextDirection.rtl,
+                spacing: _gap,
+                children: [
+                  for (var i = start; i < start + columns; i++)
+                    Expanded(
+                      child: i < letters.length
+                          ? _LetterTile(
+                              letter: letters[i],
+                              open: _open == i,
+                              onTap: () => _tap(i),
+                            )
+                          : const SizedBox.shrink(),
+                    ),
+                ],
               ),
+              // The card opens right under the row of its letter.
+              if (_open != null && _open! ~/ columns == start ~/ columns) ...[
+                const SizedBox(height: _gap),
+                Semantics(
+                  key: _card,
+                  liveRegion: true,
+                  child: _LetterCard(letter: letters[_open!]),
+                ),
+              ],
+            ],
           ],
-        ),
-        if (_open != null) ...[
-          const SizedBox(height: 8),
-          Semantics(
-            liveRegion: true,
-            child: _LetterCard(letter: letters[_open!]),
-          ),
-        ],
-      ],
+        );
+      },
     );
   }
 }
@@ -316,7 +358,7 @@ class WordsBlock extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           if (w['label'] != null)
-                            Text(
+                            WholeWords(
                               w['label'] as String,
                               style: _meaningStyle(
                                 context,
@@ -355,7 +397,7 @@ class _Word extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ArabicText(
+        WholeWords.arabic(
           word['arabic'] as String,
           fontSize: center ? 22 : 26,
           height: 1.7,
