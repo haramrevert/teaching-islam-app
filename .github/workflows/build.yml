@@ -109,8 +109,8 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           if [ -n "$KEYSTORE_BASE64" ]; then
-            # Spaces and line breaks from copying and pasting are ignored.
-            if ! printf '%s' "$KEYSTORE_BASE64" | tr -d ' \t\r\n' | base64 -d > "$RUNNER_TEMP/upload.jks" 2>/dev/null \
+            # Spaces, line breaks and quotes from copying and pasting are ignored.
+            if ! printf '%s' "$KEYSTORE_BASE64" | tr -d ' \t\r\n"' | base64 -d > "$RUNNER_TEMP/upload.jks" 2>/dev/null \
                 || ! keytool -list -keystore "$RUNNER_TEMP/upload.jks" -storepass "$ANDROID_KEYSTORE_PASSWORD" > /dev/null 2>&1; then
               echo "::error::The ANDROID_KEYSTORE_BASE64 secret is not the app's key, or ANDROID_KEYSTORE_PASSWORD does not match it. Paste the whole of ANDROID_KEYSTORE_BASE64.txt (one line starting with MII) and the password file again. See CONTRIBUTING.md, Signing."
               exit 1
