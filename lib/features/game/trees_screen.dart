@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/content_repository.dart';
 import '../../main.dart';
 import '../../screens/lesson_screen.dart';
 import '../../state/track.dart';
@@ -14,17 +15,23 @@ import 'game_store.dart';
 import 'skill_tree.dart';
 import 'skill_tree_view.dart';
 import 'progress_ring.dart';
+import '../map/main_map.dart';
+import '../map/map_or_list.dart';
+import '../map/map_plan.dart';
+import '../map/subject_map.dart';
 
 /// Where the learner stands in one tree.
 class TreeProgress {
   TreeProgress(BuildContext context, this.tree)
     : _game = GameScope.maybeOf(context)!,
       _track = TrackScope.of(context),
+      _content = ContentScope.of(context),
       _checks = CheckBuilder(ContentScope.of(context), BankScope.of(context));
 
   final TreeDef tree;
   final GameStore _game;
   final Track _track;
+  final ContentRepository _content;
   final CheckBuilder _checks;
 
   /// A lesson without any question is met by reading it.
@@ -48,6 +55,33 @@ class TreeProgress {
   late final int passed = tree.written.where((t) => met(t.id)).length;
   late final int rootedCount = tree.written.where((t) => rooted(t.id)).length;
 
+  /// The chapters as the list and the map show them.
+  late final List<BranchLook> branches = [
+    for (final b in tree.branches)
+      BranchLook(
+        title: b.title,
+        topics: [
+          for (final t in b.topics)
+            TopicLook(
+              id: t.id,
+              title: t.title,
+              state: stateOf(t),
+              buildsOn: tree.before(t.id).toList(),
+              links: [
+                for (final id in t.links)
+                  TopicLink(
+                    topicId: id,
+                    treeId: _content.sectionOfLesson(id).id,
+                    subject: _content.sectionOfLesson(id).title,
+                  ),
+              ],
+            ),
+        ],
+        test: testOf(b),
+        topicsLeft: leftIn(b),
+      ),
+  ];
+
   /// The first topic that can be worked on now.
   TreeTopic? get next =>
       tree.written.where((t) => stateOf(t) == TopicState.open).firstOrNull;
@@ -66,9 +100,146 @@ class TreeProgress {
       : BranchTestState.locked;
 }
 
-/// The Knowledge map tab: every subject and how far the learner is in it.
+/// The Knowledge map tab: every subject and how far the learner is in it, drawn as a map or
+/// as a list.
 class TreesScreen extends StatelessWidget {
   const TreesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => MapOrList(
+    builder: (context, asList, choose) => Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        MapBar(asList: asList, onChoose: choose),
+        Expanded(child: asList ? const _SubjectList() : const _SubjectsMap()),
+      ],
+    ),
+  );
+}
+
+void _openTree(BuildContext context, String id) => unawaited(
+  Navigator.of(context)
+      .push(MaterialPageRoute<void>(builder: (_) => TreeScreen(treeId: id))),
+);
+
+/// The row above a map: jump straight to a subject, and change between map and list.
+class MapBar extends StatelessWidget {
+  const MapBar({
+    super.key,
+    required this.asList,
+    required this.onChoose,
+    this.current,
+  });
+
+  final bool asList;
+  final void Function(bool asList) onChoose;
+
+  /// The subject on show. Null on the main map.
+  final String? current;
+
+  @override
+  Widget build(BuildContext context) {
+    final trees = TreesScope.maybeOf(context)?.all ?? const [];
+    final c = AppColors.of(context);
+    return SizedBox(
+      height: 40 + MediaQuery.textScalerOf(context).scale(14),
+      child: ListView(
+        scrollDirection: Axis.horizontal,
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 3),
+        children: [
+          Center(
+            child: IconButton.outlined(
+              tooltip: asList ? 'Show as a map' : 'Show as a list',
+              onPressed: () => onChoose(!asList),
+              icon: Icon(asList ? Icons.hub_outlined : Icons.list),
+            ),
+          ),
+          if (!asList) ...[
+            if (current != null)
+              Padding(
+                padding: const EdgeInsets.only(left: 8),
+                child: Center(
+                  child: ActionChip(
+                    label: const Text('Whole map'),
+                    onPressed: () => Navigator.of(context).pop(),
+                  ),
+                ),
+              ),
+            for (final t in trees)
+              if (t.id != current)
+                Padding(
+                  padding: const EdgeInsets.only(left: 8),
+                  child: Center(
+                    child: ActionChip(
+                      avatar: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: c.readable(t.color),
+                          shape: BoxShape.circle,
+                        ),
+                        child: const SizedBox.square(dimension: 10),
+                      ),
+                      label: Text(shortName(context, t)),
+                      onPressed: () => current == null
+                          ? _openTree(context, t.id)
+                          : unawaited(
+                              Navigator.of(context).pushReplacement(
+                                MaterialPageRoute<void>(
+                                  builder: (_) => TreeScreen(treeId: t.id),
+                                ),
+                              ),
+                            ),
+                    ),
+                  ),
+                ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// A subject's short name. Trees that are not a section have only their title.
+String shortName(BuildContext context, TreeDef tree) =>
+    ContentScope.of(context).sections
+        .where((s) => s.id == tree.id)
+        .firstOrNull
+        ?.short ??
+    tree.title;
+
+class _SubjectsMap extends StatelessWidget {
+  const _SubjectsMap();
+
+  @override
+  Widget build(BuildContext context) {
+    final trees = TreesScope.maybeOf(context)?.all ?? const [];
+    final all = [for (final t in trees) TreeProgress(context, t)];
+    // Go on where something has been started; else with what the rest builds on.
+    final open = all.where((p) => p.next != null);
+    final next =
+        open.where((p) => p.passed > 0).firstOrNull ??
+        open.where((p) => p.tree.id == MainPlan.coreId).firstOrNull ??
+        open.firstOrNull;
+    return MainMap(
+      subjects: [
+        for (final p in all)
+          MapSubject(
+            id: p.tree.id,
+            title: p.tree.title,
+            short: shortName(context, p.tree),
+            color: p.tree.color,
+            branches: p.branches,
+            progress: p.total == 0 ? 0 : p.passed / p.total,
+          ),
+      ],
+      next: next?.next?.id,
+      onNext: next == null ? null : () => _openTree(context, next.tree.id),
+      onOpen: (id) => _openTree(context, id),
+    );
+  }
+}
+
+class _SubjectList extends StatelessWidget {
+  const _SubjectList();
 
   @override
   Widget build(BuildContext context) {
@@ -208,74 +379,99 @@ class TreeScreen extends StatelessWidget {
     final p = TreeProgress(context, tree);
     final c = AppColors.of(context);
     final next = p.next;
-    final content = ContentScope.of(context);
+    void onTopic(String id) {
+      final topic = tree.topic(id)!;
+      if (p.stateOf(topic) == TopicState.locked) {
+        unawaited(_showLocked(context, p, topic));
+      } else {
+        _openTopic(context, topic);
+      }
+    }
+
+    void onTest(int i) {
+      final branch = tree.branches[i];
+      if (p.testOf(branch) == BranchTestState.locked) {
+        final left = p.leftIn(branch);
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(
+            SnackBar(
+              content: Text(
+                'This optional test opens when every topic of the chapter is '
+                'passed: $left to go.',
+              ),
+            ),
+          );
+        return;
+      }
+      unawaited(openBranchTest(context, tree: tree, branch: branch));
+    }
+
     return Scaffold(
       appBar: AppBar(
         backgroundColor: tree.color,
         foregroundColor: Colors.white,
         title: OneLine(tree.title),
       ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-        children: [
-          Text(
-            '${p.passed} of ${p.total} topics passed · ${p.rootedCount} remembered',
-            textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 14, color: c.muted),
-          ),
-          if (next != null) ...[
-            const SizedBox(height: 14),
-            FilledButton(
-              style: FilledButton.styleFrom(
-                backgroundColor: tree.color,
-                foregroundColor: Colors.white,
-                minimumSize: const Size.fromHeight(48),
-              ),
-              onPressed: () => _openTopic(context, next),
-              child: Text('Next: ${next.title}', textAlign: TextAlign.center),
+      body: MapOrList(
+        builder: (context, asList, choose) => Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            MapBar(asList: asList, onChoose: choose, current: tree.id),
+            Expanded(
+              child: asList
+                  ? ListView(
+                      padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+                      children: [
+                        Text(
+                          '${p.passed} of ${p.total} topics passed · ${p.rootedCount} remembered',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(fontSize: 14, color: c.muted),
+                        ),
+                        if (next != null) ...[
+                          const SizedBox(height: 14),
+                          FilledButton(
+                            style: FilledButton.styleFrom(
+                              backgroundColor: tree.color,
+                              foregroundColor: Colors.white,
+                              minimumSize: const Size.fromHeight(48),
+                            ),
+                            onPressed: () => _openTopic(context, next),
+                            child: Text(
+                              'Next: ${next.title}',
+                              textAlign: TextAlign.center,
+                            ),
+                          ),
+                        ],
+                        SkillTreeView(
+                          id: tree.id,
+                          color: tree.color,
+                          branches: p.branches,
+                          onTopic: onTopic,
+                          onBranchTest: onTest,
+                        ),
+                      ],
+                    )
+                  : SubjectMap(
+                      color: tree.color,
+                      branches: p.branches,
+                      nextId: next?.id,
+                      onTopic: onTopic,
+                      onBranchTest: onTest,
+                      bottomLeft: next == null
+                          ? null
+                          : FilledButton(
+                              style: FilledButton.styleFrom(
+                                backgroundColor: tree.color,
+                                foregroundColor: Colors.white,
+                              ),
+                              onPressed: () => _openTopic(context, next),
+                              child: Text('Next: ${next.title}'),
+                            ),
+                    ),
             ),
           ],
-          SkillTreeView(
-            id: tree.id,
-            color: tree.color,
-            branches: [
-              for (final b in tree.branches)
-                BranchLook(
-                  title: b.title,
-                  topics: [
-                    for (final t in b.topics)
-                      TopicLook(
-                        id: t.id,
-                        title: t.title,
-                        state: p.stateOf(t),
-                        buildsOn: tree.before(t.id).toList(),
-                        links: [
-                          for (final id in t.links)
-                            TopicLink(
-                              topicId: id,
-                              treeId: content.sectionOfLesson(id).id,
-                              subject: content.sectionOfLesson(id).title,
-                            ),
-                        ],
-                      ),
-                  ],
-                  test: p.testOf(b),
-                  topicsLeft: p.leftIn(b),
-                ),
-            ],
-            onTopic: (id) {
-              final topic = tree.topic(id)!;
-              if (p.stateOf(topic) == TopicState.locked) {
-                unawaited(_showLocked(context, p, topic));
-              } else {
-                _openTopic(context, topic);
-              }
-            },
-            onBranchTest: (i) => unawaited(
-              openBranchTest(context, tree: tree, branch: tree.branches[i]),
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }

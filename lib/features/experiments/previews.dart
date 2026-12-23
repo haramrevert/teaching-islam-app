@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../feedback/feedback_screen.dart';
 import '../feedback/feedback_store.dart';
 import '../feedback/moments.dart';
+import '../map/map_moment.dart';
+import '../map/try_map_moment.dart';
 import '../reading/reading_prefs.dart';
 import '../../theme/app_look.dart';
 import 'experiment.dart';
@@ -25,6 +27,8 @@ final Map<String, VariantPreview> previews = {
   },
   'vibration': (context, v) =>
       _TryMoments(name: v.title, vibration: VibrationStyle.values.byName(v.id)),
+  'map-moment': (context, v) =>
+      TryMapMoment(name: v.title, kind: MomentKind.values.byName(v.id)),
   'look': (context, v) => _TryLook(name: v.title, look: AppLook.byId(v.id)),
 };
 

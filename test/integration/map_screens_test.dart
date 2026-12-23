@@ -1,0 +1,182 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/features/game/trees_screen.dart';
+import 'package:teaching_islam/features/map/main_map.dart';
+import 'package:teaching_islam/features/map/map_view.dart';
+import 'package:teaching_islam/features/map/subject_map.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
+
+import '../support/app_driver.dart';
+
+Future<RunningApp> _openMap(WidgetTester tester) async {
+  tester.view.physicalSize = const Size(390, 800);
+  tester.view.devicePixelRatio = 1;
+  addTearDown(tester.view.reset);
+  final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+  await tester.tap(find.text('Map'));
+  await tester.pumpAndSettle();
+  return app;
+}
+
+double _zoom(WidgetTester tester) =>
+    tester.state<MapViewState>(find.byType(MapView).last).camera.zoom;
+
+void main() {
+  testWidgets('a subject on the main map says what it builds on and opens', (
+    tester,
+  ) async {
+    final semantics = tester.ensureSemantics();
+    await _openMap(tester);
+    expect(find.byType(MainMap), findsOne);
+    // As a screen reader does it: by the subject's name, not by its place.
+    tester.semantics.tap(find.semantics.byLabel('Hadith sciences'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Leads to: '), findsOne);
+    await tester.tap(find.text('Open its map'));
+    await tester.pumpAndSettle();
+    expect(find.byType(SubjectMap), findsOne);
+    expect(find.text('Chains and numbers'), findsOne);
+
+    await tester.tap(find.text('Whole map'));
+    await tester.pumpAndSettle();
+    expect(find.byType(SubjectMap), findsNothing);
+    await tester.tap(find.byTooltip('Close'));
+    await tester.pumpAndSettle();
+    expect(find.text('Open its map'), findsNothing);
+    semantics.dispose();
+  });
+
+  testWidgets('quick jumps go from subject to subject and back once', (
+    tester,
+  ) async {
+    await _openMap(tester);
+    await tester.tap(find.widgetWithText(ActionChip, 'Arabic'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(ActionChip, 'Basics'));
+    await tester.pumpAndSettle();
+    expect(find.text('Next: The shahada: the declaration of faith'), findsOne);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.byType(TreeScreen), findsNothing);
+    expect(find.byType(MainMap), findsOne);
+  });
+
+  testWidgets('the map zooms with buttons and fingers, and never gets lost', (
+    tester,
+  ) async {
+    await _openMap(tester);
+    final start = _zoom(tester);
+    await tester.tap(find.byTooltip('Zoom in'));
+    await tester.pumpAndSettle();
+    expect(_zoom(tester), greaterThan(start));
+    await tester.tap(find.byTooltip('Show all of it'));
+    await tester.pumpAndSettle();
+    expect(_zoom(tester), start);
+
+    final middle = tester.getCenter(find.byType(MainMap));
+    final a = await tester.startGesture(middle - const Offset(20, 0));
+    final b = await tester.startGesture(middle + const Offset(20, 0));
+    for (var i = 0; i < 10; i++) {
+      await a.moveBy(const Offset(-8, 0));
+      await b.moveBy(const Offset(8, 0));
+      await tester.pump();
+    }
+    await a.up();
+    await b.up();
+    await tester.pumpAndSettle();
+    expect(_zoom(tester), greaterThan(start * 1.5));
+
+    await tester.fling(find.byType(MainMap), const Offset(-3000, -3000), 4000);
+    await tester.pumpAndSettle();
+    final camera = tester.state<MapViewState>(find.byType(MapView)).camera;
+    expect(camera.center.distance, lessThan(1100));
+  });
+
+  testWidgets('a topic on the map opens its lesson, a locked one says why', (
+    tester,
+  ) async {
+    await _openMap(tester);
+    await tester.tap(find.text('What’s next'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('The five pillars'));
+    await tester.pumpAndSettle();
+    expect(find.text('Opens after you pass:'), findsOne);
+    await tester.tapAt(const Offset(200, 80));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('The shahada: the declaration of faith'));
+    await tester.pumpAndSettle();
+    expect(find.byType(LessonScreen), findsOne);
+  });
+
+  testWidgets('light runs on the map once, after the learner comes back', (
+    tester,
+  ) async {
+    final app = await _openMap(tester);
+    await tester.tap(find.text('What’s next'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('The shahada: the declaration of faith'));
+    await tester.pumpAndSettle();
+    await tester.runAsync(
+      () => app.game.passTopic('foundations.core-beliefs.1'),
+    );
+    await tester.pumpAndSettle();
+    await tester.pageBack();
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    expect(tester.hasRunningAnimations, isTrue);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Next: The shahada'), findsNothing);
+    expect(tester.hasRunningAnimations, isFalse);
+    await tester.tap(find.text('The five pillars'));
+    await tester.pumpAndSettle();
+    expect(find.byType(LessonScreen), findsOne);
+  });
+
+  testWidgets('nothing moves by itself when the phone asks for less movement', (
+    tester,
+  ) async {
+    tester.platformDispatcher.accessibilityFeaturesTestValue =
+        const FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    final app = await _openMap(tester);
+    await tester.tap(find.text('What’s next'));
+    await tester.pumpAndSettle();
+    await tester.runAsync(
+      () => app.game.passTopic('foundations.core-beliefs.1'),
+    );
+    await tester.pump();
+    await tester.pump();
+    expect(tester.hasRunningAnimations, isFalse);
+  });
+
+  testWidgets('the choice of map or list is kept', (tester) async {
+    await _openMap(tester);
+    await tester.tap(find.byTooltip('Show as a list'));
+    await tester.pumpAndSettle();
+    expect(find.byType(MainMap), findsNothing);
+    await tapAndWait(tester, find.text('Foundations'));
+    expect(find.byType(SubjectMap), findsNothing);
+    await tester.tap(find.byTooltip('Show as a map'));
+    await tester.pumpAndSettle();
+    expect(find.byType(SubjectMap), findsOne);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.byType(MainMap), findsOne);
+  });
+
+  testWidgets('a locked chapter test on the map says when it opens', (
+    tester,
+  ) async {
+    await _openMap(tester);
+    await tester.tap(find.text('What’s next'));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Whole map'));
+    tester
+        .state<MapViewState>(find.byType(MapView).last)
+        .goTo(const Offset(0, 700), 1, animate: false);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Chapter test').hitTestable().first);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('This optional test opens when'), findsOne);
+  });
+}

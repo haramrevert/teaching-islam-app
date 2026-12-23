@@ -184,6 +184,7 @@ void main() {
   ) async {
     final app = await startApp(tester, profile: (t) => t.muslim = 'no');
     await tapAndWait(tester, find.text('Map'));
+    await tapAndWait(tester, find.byTooltip('Show as a list'));
     await tapAndWait(tester, find.text('Foundations'));
     expect(find.text('Next: The shahada: the declaration of faith'), findsOne);
 
@@ -250,6 +251,7 @@ void main() {
     await tester.pumpAndSettle();
     final before = app.game.xp;
     await tapAndWait(tester, find.text('Map'));
+    await tapAndWait(tester, find.byTooltip('Show as a list'));
     await tester.scrollUntilVisible(
       find.text('Fiqh'),
       200,
@@ -258,11 +260,10 @@ void main() {
             of: find.byType(TreesScreen),
             matching: find.byType(Scrollable),
           )
-          .first,
+          .last,
     );
     await tapAndWait(tester, find.text('Fiqh'));
-    await tester.scrollUntilVisible(find.text('Chapter test').first, 200);
-    await tapAndWait(tester, find.text('Chapter test').first);
+    await scrollAndTap(tester, find.text('Chapter test').first);
     expect(find.textContaining('of $branchTestLength'), findsOne);
     await answerAll(tester, right: true);
     await scrollAndTap(tester, find.text('Done'));

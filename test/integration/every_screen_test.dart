@@ -163,6 +163,13 @@ void main() {
       await tester.pumpAndSettle();
       check('Knowledge map');
       for (final tree in TreesScope.maybeOf(navigator.context)!.all) {
+        await open('List of ${tree.id}', TreeScreen(treeId: tree.id));
+      }
+      // Large text starts with the list; the drawn map has to hold it too.
+      await tester.tap(find.byTooltip('Show as a map'));
+      await tester.pumpAndSettle();
+      check('Drawn knowledge map');
+      for (final tree in TreesScope.maybeOf(navigator.context)!.all) {
         await open('Map of ${tree.id}', TreeScreen(treeId: tree.id));
       }
       await open('Your progress', const GameScreen());
