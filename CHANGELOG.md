@@ -49,8 +49,9 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
-- The build ignores spaces, line breaks and quotes pasted into the signing key secret, and says plainly when the key or
-  its password is wrong.
+- A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
+  published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
+  the key secret are ignored.
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
   tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
   See docs/TESTING.md.

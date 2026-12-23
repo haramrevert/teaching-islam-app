@@ -107,18 +107,33 @@ jobs:
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
-          if [ -n "$KEYSTORE_BASE64" ]; then
-            # Spaces, line breaks and quotes from copying and pasting are ignored.
-            if ! printf '%s' "$KEYSTORE_BASE64" | tr -d ' \t\r\n"' | base64 -d > "$RUNNER_TEMP/upload.jks" 2>/dev/null \
-                || ! keytool -list -keystore "$RUNNER_TEMP/upload.jks" -storepass "$ANDROID_KEYSTORE_PASSWORD" > /dev/null 2>&1; then
-              echo "::error::The ANDROID_KEYSTORE_BASE64 secret is not the app's key, or ANDROID_KEYSTORE_PASSWORD does not match it. Paste the whole of ANDROID_KEYSTORE_BASE64.txt (one line starting with MII) and the password file again. See CONTRIBUTING.md, Signing."
-              exit 1
-            fi
-            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/upload.jks" >> "$GITHUB_ENV"
+          # Without a usable key the build still finishes, with a throwaway (debug) key:
+          # that APK can be tried but is never published for in-app updates.
+          KS="$RUNNER_TEMP/upload.jks"
+          PROBLEM=""
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            PROBLEM="There is no ANDROID_KEYSTORE_BASE64 secret."
+          # Spaces, line breaks and quotes from copying and pasting are ignored.
+          # The key is a PKCS#12 file, which always starts with the bytes 30 82.
+          elif ! printf '%s' "$KEYSTORE_BASE64" | tr -d ' \t\r\n"' | base64 -d > "$KS" 2>/dev/null \
+              || [ "$(head -c 2 "$KS" | od -An -tx1 | tr -d ' \n')" != "3082" ]; then
+            PROBLEM="ANDROID_KEYSTORE_BASE64 is not the key: paste the whole contents of ANDROID_KEYSTORE_BASE64.txt (one line starting with MII)."
+          elif ! keytool -list -keystore "$KS" -storepass "$ANDROID_KEYSTORE_PASSWORD" > /dev/null 2>&1; then
+            PROBLEM="ANDROID_KEYSTORE_PASSWORD does not open the key: paste the contents of ANDROID_KEYSTORE_PASSWORD.txt."
+          elif ! keytool -list -keystore "$KS" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" > /dev/null 2>&1; then
+            PROBLEM="ANDROID_KEY_ALIAS is not the key's name: it should be the word upload."
+          elif ! openssl pkcs12 -in "$KS" -nocerts -nodes -passin env:ANDROID_KEY_PASSWORD > /dev/null 2>&1; then
+            PROBLEM="ANDROID_KEY_PASSWORD does not open the key: paste the contents of ANDROID_KEY_PASSWORD.txt."
+          fi
+          if [ -z "$PROBLEM" ]; then
+            echo "ANDROID_KEYSTORE_PATH=$KS" >> "$GITHUB_ENV"
             echo "APP_SIGNED=true" >> "$GITHUB_ENV"
           else
-            echo "::warning::No signing key secret; this APK uses a temporary debug key."
+            rm -f "$KS"
+            echo "::warning::$PROBLEM This APK uses a temporary debug key and is not published (see CONTRIBUTING.md, Signing)."
           fi
 
       - name: Build Android app (APK)
