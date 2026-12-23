@@ -16,6 +16,15 @@ Newest first. The owner can reverse any of these.
 - Owner asked for an automatic reply when a complaint is solved, by email through a login. The login has its own plan;
   until then, and for people without an account, the app itself asks once a day and shows the answer.
 
+### Textbook research and an earlier "first look" stage on My path
+- Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
+  and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
+- Judgment calls: converts' and university introductions weighted most for the first stages (owner agreed); books from
+  six countries compared. Applied only the part of the proposal that the prerequisite graph allows: three lessons
+  (`aqeedah.unseen.1`, `aqeedah.eschatology.1`, `fiqh.akhlaq.1`) moved into a new stage after "The story". The school
+  debates on prophethood, destiny and faith stay later. Progress is per lesson, so nothing is lost; reverting the pull
+  request restores the old order.
+
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
   update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings
@@ -700,3 +709,25 @@ Each entry names the audit item it closes.
   - *Fix found while writing:* the music summary said all Sunni manuals allow the frame drum at a
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
+
+## Lessons batch 9 (2026-12-23)
+
+- **What:** fiqh.prayer.2 (travel prayer) and fiqh.food.1 (halal food) written from placeholders;
+  foundations.core-beliefs.1 gets its two open Twelver sources and is marked sourced.
+- **Judgment calls:**
+  - *Gaps picked:* both topics come from the forum-questions report and were already on the roadmap
+    as placeholders, so no new ids or path changes were needed.
+  - *Zahiri column only where checked:* Ibn Hazm is quoted in the travel lesson; the food lesson
+    leaves him out (the passage was not found reliably) and lists that as an open issue.
+  - *Opponents' reports kept as reports:* where al-Hidaya reports Malik's or al-Shafi'i's view, the
+    lesson shows the school's own manual next to it in a "disputed" note instead of choosing.
+  - *Two myth boxes in the food lesson, one from each direction* ("never halal" for meat of Jews and
+    Christians, "all seafood is halal").
+  - *New terms:* rukhsa, azima, dhakat, tasmiya, mayta, ahl-al-kitab (records in terms.json). The
+    `sunna` gloss now also gives its sense as a ruling (recommended, not required).
+- **Independent review:** a reviewer agent read every quote in context. Its 6 must-fix points were
+  applied after checking each one on Shamela: al-Hidaya's own verdict that the dislike of horse meat is
+  prohibitive, the Ja'fari scaleless fish and shrimp, Khalil's water dog and pig, the food intro limited
+  to land animals, Khalil's note that the Mudawwana requires being pressed to combine, and al-Hilli's
+  report of the other view on shared prayer times. Its "consider" points were also applied.
+

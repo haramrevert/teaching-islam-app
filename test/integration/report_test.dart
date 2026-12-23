@@ -13,6 +13,7 @@ import 'package:teaching_islam/screens/about_screen.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/state/track.dart';
+import 'package:teaching_islam/widgets/blocks.dart';
 
 void main() {
   late List<ProblemReport> arrived;
@@ -35,8 +36,8 @@ void main() {
   tearDown(() => reportService = ReportService());
 
   Future<void> open(WidgetTester tester, Widget screen) async {
-    // Tall enough to show the whole form.
-    tester.view.physicalSize = const Size(1200, 4200);
+    // Tall enough to show whole screens.
+    tester.view.physicalSize = const Size(1200, 9000);
     tester.view.devicePixelRatio = 3;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(
@@ -195,6 +196,17 @@ void main() {
     reportService = ReportService();
     await open(tester, const SettingsScreen());
     expect(find.text('Report a problem'), findsNothing);
+    await tester.pumpWidget(const SizedBox());
+
+    await open(tester, const AboutScreen());
+    expect(find.text('Report a problem'), findsNothing);
+    expect(find.textContaining('is being prepared'), findsOneWidget);
+    // Only the source code download may lead to the project's site.
+    final links = tester.widgetList<OpenPageLink>(find.byType(OpenPageLink));
+    expect(
+      links.where((l) => l.url.contains('github.com')).map((l) => l.label),
+      ['Download the source code'],
+    );
   });
 
   testWidgets('no screen here mentions GitHub', (tester) async {

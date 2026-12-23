@@ -94,11 +94,12 @@ class AboutScreen extends StatelessWidget {
             'Anything not yet checked against its source is listed in the lesson\'s open issues.',
           ),
           heading('Corrections'),
-          para(
-            'The content is open for correction. If a quote, page link, translation or summary '
-            'is wrong, please report it so it can be checked against the source and fixed.',
-          ),
-          if (reportService.enabled)
+          if (reportService.enabled) ...[
+            para(
+              'The content is open for correction. If a quote, page link, translation or '
+              'summary is wrong, please report it so it can be checked against the source '
+              'and fixed.',
+            ),
             Align(
               alignment: Alignment.centerLeft,
               child: OutlinedButton.icon(
@@ -106,12 +107,11 @@ class AboutScreen extends StatelessWidget {
                 icon: const Icon(Icons.flag_outlined),
                 label: const Text('Report a problem'),
               ),
-            )
-          else
-            const OpenPageLink(
-              url: '$_repoUrl/issues',
-              label: 'Report a correction',
-              showHost: false,
+            ),
+          ] else
+            para(
+              'The content is open for correction. A way to report a mistake from inside '
+              'the app is being prepared.',
             ),
           heading('Licence'),
           para(
