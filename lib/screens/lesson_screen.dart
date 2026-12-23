@@ -138,6 +138,8 @@ class LessonScreen extends StatelessWidget {
               lessonId: lesson.id,
               color: section.color,
               blockData: visible,
+              // Offered once to beginners; testers' answers will settle the default.
+              offerSteps: track.knowledge == 'new',
               head: [
                 if (lesson.status != 'reviewed')
                   _StatusBanner(status: lesson.status),

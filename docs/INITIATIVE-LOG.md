@@ -736,4 +736,7 @@ Each entry names the audit item it closes.
     and a resumed lesson offers "Start from the beginning".
   - The end of the lesson (words, Leads to, note, Check yourself, Mark as done) comes on the last
     step only.
+  - Off by default, as the coordinator decided (reversible): a beginner ("Little or nothing") is
+    offered it once at the top of a long lesson, with "Try steps" and "Keep the whole page". Once the
+    feedback page (PR 90) is on main, it asks "whole lesson or in steps" so testers settle the default.
 

@@ -22,6 +22,9 @@ class ReadingPrefs extends ChangeNotifier {
   /// Lessons are shown in short steps with Next and Back, instead of one long page.
   bool lessonSteps = false;
 
+  /// Whether a beginner has been offered "Lessons in steps" once already.
+  bool stepsOffered = false;
+
   static const spacingLevels = 3;
 
   /// Extra letter and word spacing, in logical pixels, for a spacing level. The widest
@@ -44,6 +47,7 @@ class ReadingPrefs extends ChangeNotifier {
   static const _spacingKey = 'reading.spacing';
   static const _calmKey = 'reading.calmMotion';
   static const _stepsKey = 'reading.lessonSteps';
+  static const _offeredKey = 'reading.stepsOffered';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -57,6 +61,7 @@ class ReadingPrefs extends ChangeNotifier {
     spacing = (p.getInt(_spacingKey) ?? 0).clamp(0, spacingLevels - 1);
     calmMotion = p.getBool(_calmKey) ?? false;
     lessonSteps = p.getBool(_stepsKey) ?? false;
+    stepsOffered = p.getBool(_offeredKey) ?? false;
     notifyListeners();
   }
 
@@ -79,6 +84,14 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setBool(_calmKey, value);
+  }
+
+  /// Records that the offer was answered, so it is never shown again.
+  Future<void> markStepsOffered() async {
+    stepsOffered = true;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_offeredKey, true);
   }
 
   Future<void> setLessonSteps(bool value) async {
