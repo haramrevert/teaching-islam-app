@@ -197,9 +197,11 @@ class _RootScreenState extends State<RootScreen> {
       appBar: AppBar(
         backgroundColor: _indigoBase,
         foregroundColor: Colors.white,
-        title: Text(
-          'Root ${widget.root}',
-          style: const TextStyle(fontWeight: FontWeight.w700),
+        // The root itself is the first thing on the page: Arabic never shares a line
+        // with English.
+        title: const Text(
+          'Root',
+          style: TextStyle(fontWeight: FontWeight.w700),
         ),
       ),
       body: FutureBuilder<(QuranRoot?, QuranData)>(
