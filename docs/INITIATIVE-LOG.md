@@ -26,6 +26,15 @@ Newest first. The owner can reverse any of these.
 - English: Pickthall (1930), because it is out of copyright. Saheeh International, planned earlier, belongs to its
   publisher and needs permission before it can be shipped. Pickthall's English is old-fashioned ("begetteth").
 - No page numbers: two editions of the Medina printing start 25 of the 604 pages at different verses.
+### App icons
+- Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.
+- Judgment calls: the default is the star-and-book mix, because it still reads at the smallest size; no crescent,
+  Arabic text, people or anything that looks like a country's or school's emblem; tile colours are not in
+  rainbow order; nine icons are free and three are earned (1, 3 and 6 branch tests, agreed with the game layer),
+  hidden until branch tests exist; an earned icon stays earned after "Start over".
+- How it works: Android has one home screen entry per icon and one is on. The default entry keeps the old name
+  `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
+- Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
 
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
