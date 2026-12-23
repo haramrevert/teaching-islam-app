@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/reading/phone_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
+import 'package:teaching_islam/features/reading/screen_list.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
 
 double contrast(Color a, Color b) {
@@ -131,13 +132,14 @@ void main() {
     },
   );
 
-  test('phones are recognised by maker, model and always-on display', () {
+  test('phones are recognised by maker, model and always-on display', () async {
+    final list = await ScreenList.load();
     bool oled(String maker, String model, {bool alwaysOn = false}) =>
         PhoneScreen(
           manufacturer: maker,
           model: model,
           alwaysOn: alwaysOn,
-        ).isOled;
+        ).isOled(list);
     expect(oled('Google', 'Pixel 8a'), isTrue);
     expect(oled('Google', 'Pixel 4a (5G)'), isTrue);
     expect(oled('Google', 'Pixel Tablet'), isFalse);
@@ -146,10 +148,80 @@ void main() {
     expect(oled('samsung', 'SM-F741B'), isTrue);
     expect(oled('samsung', 'SM-A325F'), isTrue, reason: 'A32');
     expect(oled('samsung', 'SM-A326B'), isFalse, reason: 'A32 5G is LCD');
-    expect(oled('samsung', 'SM-A146P'), isFalse, reason: 'A14 5G is LCD');
+    expect(oled('Xiaomi', '2211133G'), isTrue, reason: 'Xiaomi 13');
+    expect(oled('OnePlus', 'BE2029'), isFalse, reason: 'Nord N10 is LCD');
+    expect(oled('Nothing', 'A065'), isTrue);
+    // Not in the list: Android's always-on display setting decides.
     expect(oled('Xiaomi', 'unknown', alwaysOn: true), isTrue);
     expect(oled('Xiaomi', 'unknown'), isFalse);
-    expect(const PhoneScreen().isOled, isFalse);
+    // The list counts more than that setting.
+    expect(oled('samsung', 'SM-A326B', alwaysOn: true), isFalse);
+    expect(const PhoneScreen().isOled(list), isFalse);
+  });
+
+  group('the downloaded list of screens', () {
+    const newer =
+        '{"format": 1, "updated": "2099-01-01", '
+        '"oled": {"acme": ["One"]}, "lcd": {}}';
+
+    setUp(() => SharedPreferences.setMockInitialValues({}));
+
+    test('replaces an older one', () async {
+      expect((await ScreenList.load()).isOled('Acme', 'One'), isNull);
+      expect(await ScreenList.refresh(fetch: () async => newer), isTrue);
+      expect((await ScreenList.load()).isOled('Acme', 'One'), isTrue);
+    });
+
+    test('is not used when the app came with a newer one', () async {
+      final old = newer.replaceFirst('2099', '2001');
+      expect(await ScreenList.refresh(fetch: () async => old), isTrue);
+      expect((await ScreenList.load()).isOled('Acme', 'One'), isNull);
+    });
+
+    test('is fetched once a week, and again after a failure', () async {
+      final start = DateTime(2027);
+      var asked = 0;
+      Future<bool> refresh(int days, {bool offline = false}) =>
+          ScreenList.refresh(
+            now: start.add(Duration(days: days)),
+            fetch: () async {
+              asked++;
+              if (offline) throw Exception('no connection');
+              return newer;
+            },
+          );
+      expect(await refresh(0, offline: true), isFalse);
+      expect(await refresh(0), isTrue);
+      expect(await refresh(6), isFalse);
+      expect(asked, 2);
+      expect(await refresh(8), isTrue);
+    });
+
+    test('is ignored when it is damaged', () async {
+      for (final bad in ['', '<html>', '{"format": 2}', '[]']) {
+        expect(await ScreenList.refresh(fetch: () async => bad), isFalse);
+      }
+      expect((await ScreenList.load()).isOled('Google', 'Pixel 8'), isTrue);
+    });
+
+    test('switches a newly listed phone to true black at once', () async {
+      const channel = MethodChannel('org.teachingislam/device');
+      final messenger =
+          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+      messenger.setMockMethodCallHandler(
+        channel,
+        (_) async => {'manufacturer': 'Acme', 'model': 'One'},
+      );
+      addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+      final prefs = ReadingPrefs();
+      await prefs.load();
+      expect(prefs.trueBlack, isFalse);
+      var told = 0;
+      prefs.addListener(() => told++);
+      await prefs.refreshScreenList(fetch: () async => newer);
+      expect(prefs.trueBlack, isTrue);
+      expect(told, 1);
+    });
   });
 
   test('the appearance choice is saved', () async {

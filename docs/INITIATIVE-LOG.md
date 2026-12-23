@@ -6,14 +6,22 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### An online list of phone screens
+- Owner asked to look the phone's screen up online by default when there is a connection. I found no free
+  official database, and the big ones seem copied from GSMArena without a licence for reuse. So the app fetches our own list (`assets/content/screens.json` on
+  `main`) and looks the phone up in it on the phone. That gives the same answer without sending the model anywhere.
+- Judgment calls: once a week, from GitHub like the updates, and only while "Look for updates by itself" is on. The
+  list holds only screens seen in a source (named in `tool/build_screen_list.py`). Where sources disagreed (Redmi Note
+  10 and 11) the phone was left out. IMEI is not used: normal apps cannot read it since Android 10.
+
 ### Dark mode for OLED, AMOLED and QLED
 - Owner asked for a better dark mode on these screens and liked having both a soft dark and a true black. True black
   is a switch under Settings > Reading.
 - The owner then asked to detect the screen from the phone model. Android has no direct question for it, so
   `phone_screen.dart` combines three clues: Pixel phones, a list of Samsung codes, and Android's own always-on display
   setting for all other makers. Recognised phones start in true black; an unknown phone keeps soft dark. The learner's
-  own choice always wins. The model is read on the phone only and never sent. New OLED phones by Samsung need a line in
-  the list only if they don't report the always-on display.
+  own choice always wins. The model is read on the phone only and never sent. The list later moved to
+  `screens.json`, see above.
 - Judgment calls: soft dark also changed, for all screens (page tint 22% to 6%, top bars 60% of the subject colour),
   because large coloured areas glow on QLED too. The light mode and the subject colours themselves are unchanged.
   The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full

@@ -110,6 +110,8 @@ an APK on the GitHub Releases page.
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
   appear once the app has chapter tests to earn them with.
+- More phones are recognised as OLED or LCD (OnePlus, Xiaomi, Redmi, Sony, Nothing). With a connection the app fetches
+  the newest list of screens once a week, unless "Look for updates by itself" is off. Your phone's model is never sent.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.

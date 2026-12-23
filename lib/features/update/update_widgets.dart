@@ -258,7 +258,10 @@ class _UpdateSettingsState extends State<UpdateSettings> {
         SwitchListTile(
           secondary: const Icon(Icons.schedule),
           title: const Text('Look for updates by itself'),
-          subtitle: const Text('When the app opens, at most every 4 hours'),
+          subtitle: const Text(
+            'When the app opens, at most every 4 hours. Also fetches the list '
+            'of phone screens for dark mode, once a week.',
+          ),
           value: _auto ?? true,
           onChanged: _auto == null
               ? null
