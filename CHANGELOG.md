@@ -79,6 +79,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Quran root cards for ʿazīma (ʿ-z-m), dhakāt (dh-k-w) and mayta (m-w-t), checked by hand; ahl al-kitāb,
+  rukhṣa and tasmiya have none, with the reason recorded.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
