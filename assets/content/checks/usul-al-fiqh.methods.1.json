@@ -1,0 +1,203 @@
+{
+  "lesson": "usul-al-fiqh.methods.1",
+  "questions": [
+    {
+      "id": "unrestricted-benefit",
+      "prompt": "What is the \"unrestricted benefit\" (al-maslaha al-mursala)?",
+      "options": [
+        "A benefit that comes from strict analogy",
+        "A benefit that a text has ruled out",
+        "A benefit that a clear text commands",
+        "A benefit that no specific text confirms or rejects"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Ghazali and al-Qarafi both sort benefits by the law's testimony. The law confirms some, rejects others, and is silent about a third kind. That third kind is the disputed one.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "testifies neither that it counts nor that it is void"
+      }
+    },
+    {
+      "id": "shafii-basis",
+      "prompt": "According to al-Shafi'i in the Risala, on what may a jurist base a ruling?",
+      "options": [
+        "On a text, or on his own sense of what is better",
+        "On a text only, never on analogy",
+        "On a text, or on analogy with a text",
+        "On whatever serves the common good"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Shafi'i says scholars follow the report where there is one, and use analogy on it where there is none. Without that limit, he says, any intelligent person could rule by what occurs to him.",
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "use analogy on the report"
+      }
+    },
+    {
+      "id": "sarakhsi-istihsan",
+      "prompt": "The Hanafi al-Sarakhsi says istihsan can mean evidence that runs against the obvious analogy. Why is it followed?",
+      "options": [
+        "Careful thought shows that it is the stronger evidence",
+        "It is always more obvious than the analogy",
+        "The jurist personally finds its result more pleasing",
+        "It makes the ruling easier for people to carry out"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Sarakhsi rejects the charge of following whim. For him, istihsan of this kind means acting on the stronger of two proofs, and that is obligatory.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "the evidence opposing that analogy is stronger"
+      }
+    },
+    {
+      "id": "leaving-analogy",
+      "prompt": "In al-Sarakhsi's summing up, for which reasons is analogy abandoned? Pick all that apply.",
+      "options": [
+        "A text",
+        "Consensus",
+        "The order of a ruler",
+        "The jurist's own taste",
+        "Necessity"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "explain": "Al-Sarakhsi names a text, consensus and necessity. His examples are the advance sale, made-to-order goods, and the purification of wells.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "sometimes because of consensus"
+      }
+    },
+    {
+      "id": "advance-sale",
+      "prompt": "According to al-Sarakhsi, analogy would not allow the advance sale (salam). Why do the Hanafis allow it?",
+      "options": [
+        "Because the thing sold exists at the contract",
+        "Because it resembles another lawful sale",
+        "Because people cannot live without it",
+        "Because a text overrides the analogy"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Analogy is against this sale because the thing sold does not exist at the time of the contract. Al-Sarakhsi says his school left the analogy because of a text.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "we abandoned it because of a text"
+      }
+    },
+    {
+      "id": "ghazali-word",
+      "prompt": "Some Hanafis explain istihsan as ruling by evidence. How does the Shafi'i al-Ghazali respond to that explanation?",
+      "options": [
+        "It is void, like ruling by a hunch",
+        "Only the name is open to objection",
+        "It shows that analogy is not a proof",
+        "It makes the jurist a lawgiver"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Ghazali rejects istihsan when it means ruling by what one happens to find good. When it means ruling by evidence, he says, the dispute is only about the word.",
+      "ref": {
+        "block": 10,
+        "source": 1,
+        "find": "The objection comes down only to the word"
+      }
+    },
+    {
+      "id": "king-fast",
+      "prompt": "A scholar told a rich king to fast two months instead of freeing a slave, to deter him. Why does al-Ghazali call this view void?",
+      "options": [
+        "It rests on analogy, which al-Ghazali rejects",
+        "It goes against the text of the Quran for a benefit",
+        "It serves no benefit of any kind",
+        "It punishes the king less than he deserved"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "This is al-Ghazali's example of a benefit that the law has rejected. The aim was to deter the king, but it went against the text of the Book.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "goes against the text of the Book"
+      }
+    },
+    {
+      "id": "shield-features",
+      "prompt": "Al-Ghazali discusses an enemy that shields itself with Muslim captives. Which three features make the benefit count there? Pick all that apply.",
+      "options": [
+        "It is based on a specific source",
+        "It is a necessity",
+        "It is certain",
+        "It is easy to carry out",
+        "It is universal"
+      ],
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "explain": "Al-Ghazali says this benefit is not reached by analogy on a specific source. It counts because it is a necessity, certain, and concerns the whole community. He then also accepts a probability close to certainty.",
+      "ref": {
+        "block": 16,
+        "source": 1,
+        "find": "it is a necessity, it is certain, and it is universal"
+      }
+    },
+    {
+      "id": "companions",
+      "prompt": "Why does the Maliki al-Qarafi mention that the Companions wrote the Quran into a single copy?",
+      "options": [
+        "To show that only the Companions could rule by benefit",
+        "To show that they acted for benefit without a text ordering it",
+        "To show that they used analogy on an earlier command",
+        "To show that they avoided anything without a precedent"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Qarafi says there was neither a command nor a precedent for it. He gives it as support for the unrestricted benefit, which is a proof for Malik.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "writing the Quran into a single copy"
+      }
+    },
+    {
+      "id": "tusi-analogy",
+      "prompt": "What does the Twelver scholar al-Tusi say about analogy?",
+      "options": [
+        "It is not a proof, and using it is forbidden",
+        "It is weaker than consensus, but still valid",
+        "It is a proof only when istihsan supports it",
+        "It is allowed where there is no report"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Tusi says that for the Twelvers analogy and ijtihad are not proofs. The Sunni authors in this lesson argue over when to leave analogy, but he rejects analogy itself.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "they are not proofs; using them is forbidden"
+      }
+    }
+  ]
+}

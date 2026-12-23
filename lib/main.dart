@@ -4,6 +4,8 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
 import 'features/feedback/feedback_store.dart';
+import 'features/game/game_store.dart';
+import 'features/game/game_sync.dart';
 import 'features/grid/rulings_grid.dart';
 import 'features/practice/practice_screen.dart';
 import 'features/quran/quran_data.dart';
@@ -29,12 +31,14 @@ Future<void> main() async {
   final reading = ReadingPrefs();
   final review = ReviewStore();
   final feedback = FeedbackStore();
+  final game = GameStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
     review.load(),
     feedback.load(),
+    game.load(),
   ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
@@ -42,12 +46,14 @@ Future<void> main() async {
   await Future.wait([bank.load(), grids.load(), search.load()]);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
+  await GameSync(track: track, bank: bank, review: review, game: game).sync();
   runApp(
     TeachingIslamApp(
       content: content,
       track: track,
       reading: reading,
       review: review,
+      game: game,
       bank: bank,
       grids: grids,
       search: search,
@@ -63,6 +69,7 @@ class TeachingIslamApp extends StatefulWidget {
     required this.track,
     this.reading,
     this.review,
+    this.game,
     this.bank,
     this.grids,
     this.search,
@@ -76,6 +83,7 @@ class TeachingIslamApp extends StatefulWidget {
   /// get empty ones.
   final ReadingPrefs? reading;
   final ReviewStore? review;
+  final GameStore? game;
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
@@ -88,6 +96,7 @@ class TeachingIslamApp extends StatefulWidget {
 class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final GameStore _game = widget.game ?? GameStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final FeedbackStore _feedback = widget.feedback ?? FeedbackStore();
   late final GridBank _grids = widget.grids ?? GridBank();
@@ -124,15 +133,18 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           prefs: _reading,
           child: ReviewScope(
             store: _review,
-            child: BankScope(
-              bank: _bank,
-              child: GridScope(
-                bank: _grids,
-                child: QuranScope(
-                  data: _quran,
-                  child: SearchScope(
-                    index: _search,
-                    child: FeedbackScope(store: _feedback, child: app),
+            child: GameScope(
+              store: _game,
+              child: BankScope(
+                bank: _bank,
+                child: GridScope(
+                  bank: _grids,
+                  child: QuranScope(
+                    data: _quran,
+                    child: SearchScope(
+                      index: _search,
+                      child: FeedbackScope(store: _feedback, child: app),
+                    ),
                   ),
                 ),
               ),

@@ -1,0 +1,201 @@
+{
+  "lesson": "usul-al-fiqh.rulings.1",
+  "questions": [
+    {
+      "id": "obligatory-or-recommended",
+      "prompt": "The law can require an act. According to al-Ghazali, what makes that act obligatory and not just recommended?",
+      "options": [
+        "A promise of reward for doing it",
+        "The good that reason sees in it",
+        "The agreement of all the schools on it",
+        "A sign of punishment for leaving it"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Ghazali starts from how the law addresses people. If it requires an act and signals punishment for leaving it, the act is obligatory. Without that signal it is recommended.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "indication of punishment for leaving the act"
+      }
+    },
+    {
+      "id": "makruh",
+      "prompt": "How does the Maliki al-Qarafi define the disliked (makruh)?",
+      "options": [
+        "The law prefers leaving it, without blame for doing it",
+        "The law blames a person for doing it",
+        "The law regards doing and leaving it as equal",
+        "The law prefers doing it, without blame for leaving it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For al-Qarafi, blame for doing an act makes it forbidden. The disliked is only better left. The recommended is the reverse: better done, without blame for leaving it.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "prefers to be left rather than done"
+      }
+    },
+    {
+      "id": "hilli-start",
+      "prompt": "The Twelver scholar al-Hilli counts the same five rulings. Where does his division start?",
+      "options": [
+        "From whether the act itself is good or bad",
+        "From whether the person intends to obey God",
+        "From whether God's address commands or forbids it",
+        "From whether its evidence is certain or probable"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli first divides acts into bad and good. The bad is the forbidden, and the good divides into the other four rulings. Al-Ghazali starts from God's address instead.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "which is the bad (qabih)"
+      }
+    },
+    {
+      "id": "before-revelation",
+      "prompt": "Was there any ruling on acts before revelation came? What does al-Ghazali say?",
+      "options": [
+        "No, because people did not yet know right from wrong",
+        "Yes, because every act was permitted at first",
+        "Yes, because reason knows good and bad",
+        "No, because a ruling means God's address"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "For al-Ghazali a ruling is nothing but God's address, and there is no address before revelation. For al-Hilli, reason can know that some acts are good or bad.",
+      "ref": {
+        "block": 10,
+        "source": 1,
+        "find": "there is no address before revelation comes"
+      }
+    },
+    {
+      "id": "fard-evidence",
+      "prompt": "In the Hanafi book of al-Sarakhsi, what separates the fard from the wajib?",
+      "options": [
+        "How hard it is to perform",
+        "How often it must be performed",
+        "How great the reward for it is",
+        "How certain the evidence for it is"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Sarakhsi says the fard rests on evidence that gives certain knowledge. The wajib rests on evidence with some doubt in how it reached us. Both must be done.",
+      "ref": {
+        "block": 12,
+        "source": 2,
+        "find": "some doubt in the way it reached us"
+      }
+    },
+    {
+      "id": "denier",
+      "prompt": "According to al-Sarakhsi, how is someone judged who denies a wajib because he rejects the solitary report behind it?",
+      "options": [
+        "He is an unbeliever, as with the fard",
+        "He is astray, but not an unbeliever",
+        "He is free of any blame",
+        "He is excused if he still performs it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Sarakhsi says denying the fard is unbelief because its evidence is certain. The evidence for the wajib is not certain, so its denier is not an unbeliever, but rejecting the report makes him astray.",
+      "ref": {
+        "block": 15,
+        "position": 0,
+        "source": 4,
+        "find": "whoever denies it is judged astray"
+      }
+    },
+    {
+      "id": "wajib-examples",
+      "prompt": "Which of these does al-Sarakhsi give as examples of the wajib, as distinct from the fard? Pick all that apply.",
+      "options": [
+        "Reciting al-Fatiha in particular in the prayer",
+        "The 'umra",
+        "The five daily prayers",
+        "The witr prayer",
+        "Bowing and prostrating as such"
+      ],
+      "answers": [
+        3,
+        1,
+        0
+      ],
+      "multiple": true,
+      "explain": "Al-Sarakhsi lists the witr, the 'umra and reciting al-Fatiha in particular as wajib. Bowing and prostrating as such are established by the text itself. In his story, Abu Hanifa counts five fard prayers and calls the witr wajib.",
+      "ref": {
+        "block": 12,
+        "source": 2,
+        "find": "and the witr prayer"
+      }
+    },
+    {
+      "id": "prayer-composure",
+      "prompt": "Someone prays without composure in the postures, which al-Sarakhsi counts as wajib. What does he say about that prayer?",
+      "options": [
+        "It is void and does not count",
+        "It is valid only if he forgot",
+        "It is deficient, but not void",
+        "It is complete, with nothing lacking"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Sarakhsi says calling the prayer void would raise the solitary report above its rank. Calling it complete would lower the report below its rank. So the prayer is deficient.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "raise the solitary report above its rank"
+      }
+    },
+    {
+      "id": "ghazali-synonyms",
+      "prompt": "How does the Shafi'i al-Ghazali see the Hanafi split between fard and wajib?",
+      "options": [
+        "As a denial of consensus, which must be rejected",
+        "As a real difference, which his own school shares",
+        "As an error, since all obligations are equally certain",
+        "As a choice of terms, since for him the words are synonyms"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Ghazali says there is no difference between the two words in his school. He accepts that some obligations are certain and others probable, and says there is no restriction on terminology.",
+      "ref": {
+        "block": 15,
+        "position": 1,
+        "source": 0,
+        "find": "They are synonyms"
+      }
+    },
+    {
+      "id": "i-dislike",
+      "prompt": "According to al-Ghazali, what does al-Shafi'i often mean when he writes \"I dislike it\"?",
+      "options": [
+        "That it is permitted",
+        "That it is recommended",
+        "That it is forbidden",
+        "That its ruling is unknown"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Ghazali warns that \"disliked\" has several meanings among jurists. One of them is \"forbidden\", and he says al-Shafi'i often uses it so.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "when he means it is forbidden"
+      }
+    }
+  ]
+}

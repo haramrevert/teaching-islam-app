@@ -47,6 +47,9 @@ List<String> brokenTexts(WidgetTester tester) {
     final paragraph = element.renderObject! as RenderParagraph;
     if (!paragraph.hasSize) continue;
     final text = paragraph.text.toPlainText();
+    if (_arabic.hasMatch(text) && _latin.hasMatch(text)) {
+      broken.add('"$text" mixes Arabic and English on one line');
+    }
     for (final word in _word.allMatches(text)) {
       final boxes = paragraph.getBoxesForSelection(
         TextSelection(baseOffset: word.start, extentOffset: word.end),
@@ -66,6 +69,9 @@ List<String> brokenTexts(WidgetTester tester) {
   }
   return broken.toList();
 }
+
+final _arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
+final _latin = RegExp(r'\p{Script=Latin}', unicode: true);
 
 /// A run of letters, marks, digits and the signs that belong to a word.
 final _word = RegExp(r"[\p{L}\p{M}\p{N}.,'’ʿʾ]+", unicode: true);
