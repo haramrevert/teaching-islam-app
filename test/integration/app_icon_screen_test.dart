@@ -70,14 +70,14 @@ void main() {
   ) async {
     await open(tester);
     expect(find.text('Lamp'), findsNothing);
-    expect(find.textContaining('branch test'), findsNothing);
+    expect(find.textContaining('chapter test'), findsNothing);
   });
 
   testWidgets('a locked icon says how to earn it, and opens once earned', (
     tester,
   ) async {
     await open(tester, branchTests: 1);
-    expect(find.text('Pass 3 branch tests'), findsOneWidget);
+    expect(find.text('Pass 3 chapter tests'), findsOneWidget);
     await tapAndWait(tester, find.text('Gold'));
     expect(current, 'MainActivity');
     expect(find.textContaining('To earn this icon'), findsOneWidget);

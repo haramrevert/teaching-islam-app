@@ -90,7 +90,7 @@ class _AppIconScreenState extends State<AppIconScreen> {
   }
 
   static String _condition(AppIcon i) =>
-      'pass ${i.branchTests} branch ${i.branchTests == 1 ? 'test' : 'tests'}';
+      'pass ${i.branchTests} chapter ${i.branchTests == 1 ? 'test' : 'tests'}';
 
   @override
   Widget build(BuildContext context) {

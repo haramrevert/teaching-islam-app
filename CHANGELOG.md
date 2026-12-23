@@ -61,6 +61,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
+  dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
 - A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
   published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
   the key secret are ignored.
@@ -82,7 +84,12 @@ an APK on the GitHub Releases page.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
-  appear once the app has branch tests to earn them with.
+  appear once the app has chapter tests to earn them with.
+- Lessons: the title no longer slides over the labels above it while you scroll.
+- Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
+  grid was too dark to read. The grid's key now fits on small phones with large text.
+- Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
+- Quotes from English web pages are no longer set like Arabic, right to left in large letters.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
