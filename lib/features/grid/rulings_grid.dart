@@ -9,6 +9,7 @@ import '../../models/content.dart';
 import '../../state/track.dart';
 import '../../widgets/blocks.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 
 /// One cell: what a school's manual says about one item.
 class GridCell {
@@ -340,11 +341,13 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   children: [
                     _Mark(verdict: v, color: color, small: true),
                     const SizedBox(width: 4),
-                    Text(
-                      grid.label(v),
-                      style: TextStyle(
-                        fontSize: 12,
-                        color: AppColors.of(context).muted,
+                    Flexible(
+                      child: Text(
+                        grid.label(v),
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: AppColors.of(context).muted,
+                        ),
                       ),
                     ),
                   ],
@@ -354,7 +357,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
           const SizedBox(height: 8),
           Table(
             columnWidths: {
-              0: const FlexColumnWidth(2.4),
+              // More room for the row names with large text; the marks shrink a little.
+              0: FlexColumnWidth(
+                MediaQuery.textScalerOf(context).scale(10) > 12 ? 3.2 : 2.4,
+              ),
               for (var i = 1; i <= columns.length; i++)
                 i: const FlexColumnWidth(1),
             },
@@ -366,18 +372,21 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   for (final s in columns)
                     Container(
                       color: s == mine ? color.withValues(alpha: 0.10) : null,
-                      padding: const EdgeInsets.symmetric(vertical: 6),
+                      padding: const EdgeInsets.symmetric(
+                        vertical: 6,
+                        horizontal: 2,
+                      ),
                       child: Semantics(
                         label: schoolNames[s],
                         child: ExcludeSemantics(
-                          child: Text(
+                          child: OneLine(
                             onlyMine ? (schoolNames[s] ?? s) : (_short[s] ?? s),
-                            textAlign: TextAlign.center,
+                            alignment: Alignment.center,
                             style: TextStyle(
                               fontSize: 12,
                               fontWeight: FontWeight.w700,
                               color: s == mine
-                                  ? color
+                                  ? AppColors.of(context).readable(color)
                                   : AppColors.of(context).muted,
                             ),
                           ),
@@ -418,10 +427,16 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                             child: ExcludeSemantics(
                               child: SizedBox(
                                 height: 48,
-                                child: Center(
-                                  child: _Mark(
-                                    verdict: row.cells[s]?.verdict ?? 'none',
-                                    color: color,
+                                child: Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 2,
+                                  ),
+                                  child: FittedBox(
+                                    fit: BoxFit.scaleDown,
+                                    child: _Mark(
+                                      verdict: row.cells[s]?.verdict ?? 'none',
+                                      color: color,
+                                    ),
                                   ),
                                 ),
                               ),
@@ -448,7 +463,9 @@ class _RulingsGridViewState extends State<RulingsGridView> {
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton(
-                style: TextButton.styleFrom(foregroundColor: color),
+                style: TextButton.styleFrom(
+                  foregroundColor: AppColors.of(context).readable(color),
+                ),
                 onPressed: () => setState(() => _showAll = !_showAll),
                 child: Text(
                   _showAll ? 'Show only my school' : 'Show the other schools',
@@ -471,7 +488,8 @@ class _Mark extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final size = small ? 20.0 : 30.0;
+    // Grows with the text size, so the word always fits inside the circle.
+    final size = MediaQuery.textScalerOf(context).scale(small ? 20 : 30);
     final text = _verdictText[verdict] ?? '?';
     if (verdict == 'none') {
       return SizedBox(
@@ -481,7 +499,7 @@ class _Mark extends StatelessWidget {
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: small ? 13 : 16,
-            color: const Color(0xFF94A3B8),
+            color: AppColors.of(context).muted,
           ),
         ),
       );

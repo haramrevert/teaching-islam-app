@@ -8,6 +8,24 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
+  Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
+  Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
+  vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
+  schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
+  four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
+- "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
+  al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
+  "deserves lasting punishment".
+- New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
+  how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
+  from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
+  al-Muhalla, with a "You may have heard..." box on combining being only a Shia practice.
+- New lesson "Halal and haram food" (Fiqh, food): meat slaughtered by Jews and Christians, saying God's name at
+  slaughter, sea animals, predators and the horse, from al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama and
+  Shara'i' al-Islam, with two "You may have heard..." boxes.
+- "The shahada" now cites al-Kafi's definition of Islam (Sama'a's report, with al-Majlisi's and al-Behbudi's
+  gradings) and al-Sistani's ruling that the testimony to Ali is recommended but not part of the call to prayer.
 - "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
   2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
@@ -49,6 +67,11 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
+  dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
+- A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
+  published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
+  the key secret are ignored.
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
   tapped through by the scripts in `e2e/flows/`. A test agent that looks at the app like a learner has a written brief.
   See docs/TESTING.md.
@@ -64,6 +87,18 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Backup: Android's own backup now copies your choices and progress to your Google account only when they are
+  encrypted with your phone's screen lock. Settings > Backup says what is saved, where, and how to turn it off.
+- Lessons: the title no longer slides over the labels above it while you scroll.
+- Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
+  grid was too dark to read. The grid's key now fits on small phones with large text.
+- Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
+- Quotes from English web pages are no longer set like Arabic, right to left in large letters.
+- Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
+  ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
+- My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
+  afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
+  faith and ethics this early (docs/textbooks-report.md). Your progress is kept.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.

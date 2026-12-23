@@ -97,6 +97,10 @@ translation, every id exists).
 Android. `startApp` in `test/support/app_driver.dart` starts the whole app;
 `journeys_test.dart` shows how to use it.
 
+`every_screen_test.dart` opens every lesson, word, book, question and screen on a small phone
+with the largest text, in light and dark mode, and lists each text that does not fit, is cut off,
+splits a word in two or is too pale. New lessons are included by themselves; add a new kind of screen to it.
+
 ## End-to-end scripts: `e2e/flows/`
 
 [Maestro](https://docs.maestro.dev) scripts, readable without knowing code
@@ -117,6 +121,9 @@ flutter test test/unit
 flutter test test/integration
 flutter build web --release --no-web-resources-cdn   # then see tool/e2e/drive.js
 ```
+
+The job ends with `tool/e2e/backup.sh`: progress must come back after a reinstall from an encrypted Android backup,
+and must not be copied without encryption.
 
 To run the emulator job by hand: GitHub > Actions > Build app > Run workflow.
 

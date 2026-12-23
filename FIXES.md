@@ -288,7 +288,62 @@ check still passes:
 4. `aqeedah.quran-created.1` (placeholder, the mihna) lists the Mu'tazili lesson but not
    `aqeedah.schools.3` (Athari), the side Ahmad ibn Hanbal stood for. Add it when the lesson is written.
 
+### F25. Ten small slips in lessons on main (writer, P2)
+Each was checked against the Arabic it cites. Block numbers count from 0.
+1. `fiqh.hajj.1` b12: "the duty is the standing there after dawn". The Hidaya quote gives no time. Write
+   "For the Hanafis the standing there is a duty, and missing it without an excuse costs a sacrifice".
+   The final clause, "can even stand in for a missed 'Arafa", leaves out the Shara'i' limit "ناسيا". Cut it:
+   the parenthesis earlier in the block already says it correctly.
+2. `fiqh.dress.1` b7: drop "at once". The quote has only "وجب عليها ستر رأسها".
+3. `fiqh.music.1` b10-11: say where each places the break. Ibn Hazm puts it between al-Bukhari and Sadaqa
+   ibn Khalid; Ibn al-Salah reports the claim as a break between al-Bukhari and Hisham. Block 10 also
+   leaves out Ibn Hazm's "وكل ما فيه فموضوع".
+4. `fiqh.zakat.1` b11: Shara'i' limits the recommended zakat to what is measured by volume or weight,
+   "عدا الخضر كالقت والباذنجان والخيار". Add the exception.
+5. `foundations.core-beliefs.3` b20: "He adds..." reads as Ibn Makhdum, but both quotes are al-Hilli's;
+   write "Al-Hilli adds". Also keep "واستحق العقاب الدائم", which is now left out. In b0, the previous
+   lesson does not "end with" the hadith of Jibril (it is in its blocks 4-6): write "quoted".
+6. `foundations.method.1` b1: in the Minhaj, "في الأظهر" qualifies only the exception for a close
+   relative. Write "skin contact between a man and a woman does, except, on the more evident view, with a
+   close relative (mahram)". "Apart from intimate contact" for al-Mabsut is not in its quote: source it or
+   cut it.
+7. `foundations.schools-intro.3` b3: al-Subki's "فضلاء" qualifies only the Hanbalis. Write "The Hanafis,
+   Shafi'is and Malikis, and the best of the Hanbalis, are Ash'ari in creed." In b1, "a few ... drawn to the
+   Mu'tazila" softens "رعاع ... لحقوا" (riff-raff who joined): keep his wording.
+8. `usul-al-fiqh.rulings.1` b0 says "all the schools quoted here" count five rulings. The only Hanafi
+   quoted, al-Sarakhsi, divides prescribed acts into four. Name the four schools that count five, and
+   mention al-Sarakhsi's four.
+9. `sects.early.1` openIssues[0] refers to an Ibadi sentence that is no longer in the lesson. Leave only
+   "The opening paragraph is an overview, not yet quoted from a source."
+10. `foundations.map.1` b2: "the Ibadis themselves reject, as shown below", but nothing below shows it.
+    Add al-Warjalani's two-groups quote from sects.early.1, or soften the sentence.
+11. `quranic-sciences.compilation.1` b9: "did only only" in a quoteTranslation (the second writer's area).
+
 ## Open branches checked
+
+- PR #76 (Arabic path stage 1, nine lessons and their questions): content check 0 errors. Letter
+  sounds, joining, vowels, shadda, hamza, tanwin, sun and moon letters, the joining hamza and pausing are
+  all described correctly. Every gloss fits its verse, and every question has the right answers marked.
+  All four Shamela quotes were confirmed on their pages (al-Shafiya 122235/38 = p. 96; al-Ajurrumiyya
+  11371/1 = p. 5; Shadha al-'Arf 11243/162 = p. 146 and 11243/127 = p. 120). Sent to the writer to fix
+  before merging: the sun-letter phonetics sentence is set under al-Hamalawi but isn't on his page; the
+  Ajurrumiyya cut drops the fourth sign of a noun (prepositions); the silent wāw of ulāʾika needs a
+  note; and one match question uses a word the lesson doesn't teach.
+- PR #78 (299 quiz questions for 30 lessons): no answer marked wrongly, no pick-all question missing a
+  right answer, and no question taking a side. Six small proof or wording fixes were sent to the
+  gamification thread.
+
+- Full re-check of main (23 Dec, 108 lessons): `tool/check_content.py` 0 errors, 0 warnings. 1,003 quotes
+  were re-cut: 964 match OpenITI word for word, and all 73 ketabonline quotes match (kverify 0 bad). The
+  14 OpenITI misses are the copy differences already recorded above: a verse reference inside al-Ibana,
+  a split word in Luma', "العرض" and a footnote in al-I'tiqadat, the Ri'aya editor's footnote,
+  al-Albani's footnote, and al-Risala's mid-sentence page marker. The rest were checked earlier by their
+  own sites: al-Insaf on ketabonline, al-Sistani on sistani.org, and Irshad al-Fuhul on Shamela.
+  Every Shamela link was compared with its book's offset. All the breaks are known drifts inside a book
+  (al-Milal, al-Risala, Ibn Kathir, al-Hidaya), or pages confirmed one by one; this time al-Itqan
+  11728/39 = 1/46 and al-Risala 8180/132 = p. 39 were opened. Death dates agree across lessons and
+  books.json, and the three Hillis (Ibn Idris 598, al-Muhaqqiq 676, al-'Allama 726) are told apart
+  everywhere. No new fix items.
 
 - PR #60 (lessons batch 9: fiqh.prayer.2, fiqh.food.1, sources for foundations.core-beliefs.1):
   `tool/check_content.py` 0 errors. All 90 book quotes match OpenITI, including the Faqih passage on the
