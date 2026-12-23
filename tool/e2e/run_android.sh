@@ -23,6 +23,8 @@ look() { # opens the app without clearing it and prints what the first screen sa
   adb shell am force-stop $APP
 }
 again() { adb uninstall $APP; adb install "$APK"; sleep 5; say "$1 file after reinstall: $(saved)"; look "$1"; }
+# Android refuses to back up an app that was force-stopped, so open it and go to the home screen.
+awake() { adb shell am start -W -n $APP/.MainActivity > /dev/null; sleep 8; adb shell input keyevent HOME; sleep 5; say "stopped flag: $(adb shell dumpsys package $APP | grep -oE 'stopped=(true|false)' | head -1)"; }
 say "START file: $(saved)"
 say "transports: $(adb shell bmgr list transports | tr '\n' ' ')"
 adb shell dumpsys package $APP | grep -iE 'flags=|ALLOW_BACKUP' | head
@@ -31,6 +33,7 @@ adb shell bmgr enable true
 say "=== CLOUD (local transport)"
 adb shell bmgr transport com.android.localtransport/.LocalTransport
 adb shell settings put secure backup_local_transport_parameters 'is_encrypted=true'
+awake
 say "backup: $(adb shell bmgr backupnow $APP | tr '\n' ' ')"
 again CLOUD
 
@@ -39,6 +42,7 @@ adb shell settings put secure backup_enable_d2d_test_mode 1
 D=com.google.android.gms/.backup.migrate.service.D2dTransport
 say "$(adb shell bmgr transport $D)"
 adb shell bmgr init $D
+awake
 say "backup: $(adb shell bmgr backupnow $APP | tr '\n' ' ')"
 adb uninstall $APP
 adb shell bmgr transport com.google.android.gms/.backup.BackupTransportService
