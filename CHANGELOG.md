@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
+  Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
+  Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
+  vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
+  schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
+  four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
 - "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
   al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
   "deserves lasting punishment".
@@ -61,6 +67,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### Build
+- A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
+  dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
 - A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
   published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
   the key secret are ignored.
@@ -83,6 +91,11 @@ an APK on the GitHub Releases page.
   them. The first two questions are about reward sounds and vibrations.
 - Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you
   achieve something. Both are off until you switch them on, and both follow your phone's silent mode.
+- Lessons: the title no longer slides over the labels above it while you scroll.
+- Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
+  grid was too dark to read. The grid's key now fits on small phones with large text.
+- Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
+- Quotes from English web pages are no longer set like Arabic, right to left in large letters.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
