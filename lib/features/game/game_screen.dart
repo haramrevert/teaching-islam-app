@@ -124,6 +124,7 @@ class _WeekPanel extends StatelessWidget {
         Text(
           game.goalChosen
               ? '${weekText(game)}. Weeks kept so far: ${week.weeksKept}.'
+                    '${game.goalStartsNextWeek ? ' Your new goal starts on Monday.' : ''}'
               : 'How many days a week suit you? A goal you can keep in a busy week '
                     'works better than a high one.',
           style: note,
@@ -136,7 +137,7 @@ class _WeekPanel extends StatelessWidget {
             for (final g in _goals)
               ChoiceChip(
                 label: Text(g == 7 ? 'Every day' : '$g days'),
-                selected: game.goalChosen && week.goal == g,
+                selected: game.goalChosen && game.chosenGoal == g,
                 onSelected: (_) => unawaited(game.setGoal(g)),
               ),
           ],

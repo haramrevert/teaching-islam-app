@@ -145,6 +145,13 @@ class ReviewStore extends ChangeNotifier {
   /// When a card comes back next, or null if it isn't in the store.
   DateTime? nextDue(String id) => _cards[id]?.due;
 
+  /// Days between the last answer to a question and the next time it is due.
+  int intervalDays(String id) {
+    final card = _cards[id];
+    final last = card?.lastReview;
+    return last == null ? 0 : card!.due.difference(last).inDays;
+  }
+
   /// Records one answer. A card not yet in the store is added first.
   Future<void> record(String id, {required bool remembered}) async {
     final card = _cards[id] ?? fsrs.Card(cardId: _nextCardId++, due: _clock());

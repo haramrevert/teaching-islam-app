@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import '../../state/track.dart';
 import '../practice/question.dart';
 import '../review/review_store.dart';
@@ -31,7 +33,13 @@ class GameSync {
     final first = !game.migrated;
     if (first) {
       await game.migrate(
-        recalls: review.recalls,
+        // Only a count of right answers was kept, not their days. A question that now
+        // waits a week or more must have been recalled on different days; same-day
+        // repeats do not get it there.
+        recalls: {
+          for (final e in review.recalls.entries)
+            e.key: review.intervalDays(e.key) >= 7 ? e.value : min(e.value, 1),
+        },
         knownTopics: {
           for (final id in track.done)
             if (_share(id, (q) => (review.recalls[q] ?? 0) >= 1)) id,
