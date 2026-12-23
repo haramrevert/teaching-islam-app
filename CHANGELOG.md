@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Two passages are hidden while they are checked, because their quotes stopped before an exception and so gave a
+  wrong ruling: al-Sistani on acts done without following a scholar, in
+  "Taqlid and the marja' in Twelver Shia law", and the Maliki rule on touching and kissing in "Wudu: what breaks it".
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
