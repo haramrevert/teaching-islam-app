@@ -108,9 +108,12 @@ MEANINGS = {
  'فتح':'open; victory; judge',
  'فتي':'youth; give an opinion, explain',
  'رجأ':'put off, defer',
+ 'عزم':'resolve, be determined','ذكو':'slaughter in the lawful way','موت':'die; death',
+ 'نسب':'kinship, lineage','لقب':'nickname, title',
 }
 # Glossary term -> root. Only roots in quran_roots_reviewed.json may appear here.
 TERM_ROOTS = {
+ 'azima':'عزم','dhakat':'ذكو','mayta':'موت',
  'adl':'عدل','ahad':'وحد','amal-ahl-al-madina':'عمل','aqeedah':'عقد','athar':'أثر','athari':'أثر','batin':'بطن',
  'bila-kayf':'كيف','hadath':'حدث','hadith':'حدث','haram':'حرم','ihtiyat':'حوط','ijma':'جمع','ijtihad':'جهد',
  'ilah':'أله','imam':'أمم','imama':'أمم','isma':'عصم','isnad':'سند','istihada':'حيض','istihsan':'حسن',

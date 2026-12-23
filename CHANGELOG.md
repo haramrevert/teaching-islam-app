@@ -103,6 +103,8 @@ an APK on the GitHub Releases page.
   grid was too dark to read. The grid's key now fits on small phones with large text.
 - Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
 - Quotes from English web pages are no longer set like Arabic, right to left in large letters.
+- Quran root cards for ʿazīma (ʿ-z-m), dhakāt (dh-k-w) and mayta (m-w-t), checked by hand; ahl al-kitāb,
+  rukhṣa and tasmiya have none, with the reason recorded.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
