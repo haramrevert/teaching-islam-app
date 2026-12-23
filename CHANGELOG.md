@@ -106,6 +106,10 @@ an APK on the GitHub Releases page.
 - Glossary: every word the lessons explain, A to Z, with a filter, from the top of Explore. Each word
   opens its word page.
 - My note: a card at the end of every written lesson for the learner's own note, kept on the phone.
+- Lessons in steps (Settings > Reading): a long lesson comes in short parts with Next and Back and a
+  progress bar, and opens again on the step where the learner left it.
+- Reading settings: wider space between letters and words for English and transliteration (Arabic
+  stays joined), and Calmer motion, which changes screens without sliding or zooming.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.

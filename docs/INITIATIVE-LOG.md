@@ -778,4 +778,31 @@ Each entry names the audit item it closes.
     what is kept. Emptying the note removes it.
   - Kept on the phone only (shared preferences), capped at 4,000 characters per lesson.
   - Not shown on lessons that are not written yet.
+## Easier reading: spacing and calmer motion (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **Why:** the owner asked what neurodivergent learners need. The research is in
+  docs/gamification-research.md (gamification thread): wider letter spacing helped readers with
+  dyslexia most clearly; autistic students asked for movement only where it helps.
+- **Judgment calls:**
+  - Ordinary settings under Reading, for anyone; no diagnosis is asked or stored.
+  - Three steps (Normal, Wider, Widest); the widest is about the WCAG 1.4.12 amounts at body size.
+  - Arabic is never spaced, because its letters join; every Arabic style sets spacing to 0.
+  - No special dyslexia font: the studies for one were not checked.
+  - Calmer motion also tells widgets that animations are off. "Back to the default sizes"
+    resets spacing too, but not motion or appearance.
+
+## Lessons in steps (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **Why:** from the neurodivergent-learner research (docs/gamification-research.md): long text in
+  sections, and finding one's place again. Lessons have no headings, so a heading list was not
+  possible; steps give the same help.
+- **Judgment calls:**
+  - A setting, off by default; the full page stays the default.
+  - A step closes after about 700 characters, at the next text or note block, so an Arabic line
+    or verse stays with the text that introduces it. A school comparison is a step of its own.
+  - The step is remembered per lesson on the phone; returning after the last step starts over,
+    and a resumed lesson offers "Start from the beginning".
+  - The end of the lesson (words, Leads to, note, Check yourself, Mark as done) comes on the last
+    step only.
+  - Off by default, as the coordinator decided (reversible): a beginner ("Little or nothing") is
+    offered it once at the top of a long lesson, with "Try steps" and "Keep the whole page". Once the
+    feedback page (PR 90) is on main, it asks "whole lesson or in steps" so testers settle the default.
 
