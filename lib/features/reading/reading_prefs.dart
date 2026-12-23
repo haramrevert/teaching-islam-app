@@ -2,6 +2,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../theme/app_colors.dart';
+import '../../theme/app_look.dart';
+import '../update/update_service.dart';
 import 'phone_screen.dart';
 
 /// How the learner likes to read: Arabic size and overall text size. Saved on the device.
@@ -49,8 +51,11 @@ class ReadingPrefs extends ChangeNotifier {
   /// OLED screen; the learner's own choice always wins.
   bool get trueBlack => _blackChoice ?? oledScreen;
 
+  /// The look of the whole app. Testers can try another one while the choice is open.
+  AppLook look = AppLook.standard;
+
   /// The colours that dark mode uses.
-  AppColors get darkColors => trueBlack ? AppColors.black : AppColors.dark;
+  AppColors get darkColors => trueBlack ? look.black : look.dark;
 
   static const minArabic = 0.8;
   static const maxArabic = 1.6;
@@ -65,6 +70,7 @@ class ReadingPrefs extends ChangeNotifier {
   static const _stepsKey = 'reading.lessonSteps';
   static const _offeredKey = 'reading.stepsOffered';
   static const _blackKey = 'reading.trueBlack';
+  static const _lookKey = 'reading.look';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -80,6 +86,9 @@ class ReadingPrefs extends ChangeNotifier {
     lessonSteps = p.getBool(_stepsKey) ?? false;
     stepsOffered = p.getBool(_offeredKey) ?? false;
     _blackChoice = p.getBool(_blackKey);
+    // Only testers have the page to switch back on, so nobody else can be left in a trial look.
+    final trying = currentBuild == 0 || await UpdateService.testBuildsEnabled();
+    look = trying ? AppLook.byId(p.getString(_lookKey)) : AppLook.standard;
     oledScreen = (await PhoneScreen.detect()).isOled;
     notifyListeners();
   }
@@ -118,6 +127,13 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setBool(_stepsKey, value);
+  }
+
+  Future<void> setLook(AppLook value) async {
+    look = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setString(_lookKey, value.id);
   }
 
   Future<void> setTrueBlack(bool value) async {

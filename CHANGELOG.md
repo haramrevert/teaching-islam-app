@@ -135,6 +135,8 @@ an APK on the GitHub Releases page.
   "I already know this sura", and settings for the size of a portion, the order, and the lines under the Arabic.
 - The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
   how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
+- Testers can try five looks for the whole app (Graph, Ledger, Geometric, Manuscript, Desert) under Settings >
+  Feedback on new options, put one on the app with a tap, rate them, and go back. Everyone else keeps the usual look.
 - Test versions only: "Feedback on new options" in Settings, where you try things that are not decided yet and rate
   them. The first two questions are about reward sounds and vibrations.
 - Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you

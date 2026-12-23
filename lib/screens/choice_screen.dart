@@ -74,8 +74,7 @@ class _ChoiceScreenState extends State<ChoiceScreen> {
               margin: const EdgeInsets.only(top: 4),
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: AppColors.of(context)
-                    .tint(const Color(0xFF7E22CE), const Color(0xFFF3E8FD)),
+                color: AppColors.of(context).accentPanel,
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Text(

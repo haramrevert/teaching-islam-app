@@ -989,3 +989,15 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
+
+## Five looks to try in the test app (2026-12-23)
+
+- **What:** question "app-looks" on the testers' feedback page, with a real switch. All colours, typefaces and
+  corners of a look are in `lib/theme/app_look.dart`; the usual look is unchanged and stays the default.
+- **Judgment calls:**
+  - *Only the clothes change, not the layout.* The pictures also show a new start screen with a map; that is built
+    once the owner has chosen a look and a map. The question says so.
+  - *A trial look goes away* when "Get test versions" is switched off, since the page to undo it goes away too.
+  - *Subject pages* use the look's own background instead of the subject's tint; bars keep the subject's colour.
+  - *Typefaces:* only ones that have every transliteration letter (such as ḥ and ʿ). They are cut down to the
+    letters needed, 0.7 MB together, under the SIL Open Font License. Drop the unused ones after the choice.

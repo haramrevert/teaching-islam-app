@@ -3,7 +3,9 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../screens/settings_screen.dart' show appVersion;
+import '../../theme/app_look.dart';
 import '../experiments/experiments_screen.dart';
+import '../reading/reading_prefs.dart';
 import 'update_service.dart';
 
 /// Shows the update offer, then downloads the APK and opens Android's installer.
@@ -280,6 +282,12 @@ class _UpdateSettingsState extends State<UpdateSettings> {
               : (v) {
                   setState(() => _test = v);
                   unawaited(UpdateService.setTestBuilds(v));
+                  // The page for trying looks goes away with this switch.
+                  if (!v) {
+                    unawaited(
+                      ReadingScope.maybeOf(context)?.setLook(AppLook.standard),
+                    );
+                  }
                 },
         ),
         if (_test ?? false) const ExperimentsTile(),
