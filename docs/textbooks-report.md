@@ -195,7 +195,7 @@ Applied in `roadmap.json` in this pull request. `tool/check_content.py` reports 
 | Stage | Change |
 |---|---|
 | The story | Unchanged now. Put the new *Arabia before Islam* lesson first once it is written. |
-| **New: Beliefs and ethics, a first look** (after "The story", before "Sunni and Shia"; optional for learners who say they are advanced) | `aqeedah.unseen.1` (angels and jinn, already written), `aqeedah.eschatology.1` (death, judgement, heaven and hell), `fiqh.akhlaq.1` (akhlaq and adab). Moved here from "Belief in depth" and "Ethics and the inner life". |
+| **New: Beliefs and ethics, a first look** (after "The story", before "Sunni and Shia"; optional, like the first two stages, for learners who say they know the basics) | `aqeedah.unseen.1` (angels and jinn, already written), `aqeedah.eschatology.1` (death, judgement, heaven and hell), `fiqh.akhlaq.1` (akhlaq and adab). Moved here from "Belief in depth" and "Ethics and the inner life". |
 | Belief in depth | Loses those two lessons; keeps the school debates. |
 | Ethics and the inner life | Keeps the Sufi orders and the Sufism debate. |
 
