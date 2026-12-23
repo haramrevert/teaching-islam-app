@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Sounds and vibrations for the moments something is achieved
+- Owner liked the idea of a soft sound or short vibration, off by default, and asked for several variants and research
+  into what feels satisfying. Built six sound sets and four vibration styles: `docs/sounds-and-vibrations.md`.
+- Judgment calls: every sound is calculated by `tool/make_sounds.py`, so there is no licence to clear; three sets sound
+  like things and three like instruments; nothing plays for a single right answer or for a wrong one; no new package,
+  only a small Android class; a new Android permission, VIBRATE, which Android grants without asking.
+- In silent mode nothing plays or vibrates; in the phone's vibrate mode only the vibration does.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

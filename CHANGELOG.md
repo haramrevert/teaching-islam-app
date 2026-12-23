@@ -76,6 +76,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you
+  achieve something. Both are off until you switch them on, and both follow your phone's silent mode.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
   afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
   faith and ethics this early (docs/textbooks-report.md). Your progress is kept.

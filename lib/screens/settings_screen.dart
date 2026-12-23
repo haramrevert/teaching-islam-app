@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/feedback/feedback_screen.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/review/review_store.dart';
 import '../features/update/update_widgets.dart';
@@ -51,6 +52,15 @@ class SettingsScreen extends StatelessWidget {
             trailing: const Icon(Icons.chevron_right),
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.vibration),
+            title: const Text('Sounds and vibrations'),
+            subtitle: const Text('When you achieve something'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const FeedbackScreen()),
             ),
           ),
           const Divider(),

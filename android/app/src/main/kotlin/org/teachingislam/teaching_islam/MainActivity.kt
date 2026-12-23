@@ -11,8 +11,15 @@ import io.flutter.plugin.common.MethodChannel
 import java.io.File
 
 class MainActivity : FlutterActivity() {
+    private var feedback: FeedbackPlayer? = null
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        // Sounds and vibrations (lib/features/feedback/).
+        feedback = FeedbackPlayer(applicationContext).also {
+            MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/feedback")
+                .setMethodCallHandler(it)
+        }
         // In-app updates (lib/features/update/): where to save the APK, whether this
         // app may install it, and handing it to the Android installer.
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/updates")
@@ -63,5 +70,11 @@ class MainActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+    }
+
+    override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        feedback?.release()
+        feedback = null
+        super.cleanUpFlutterEngine(flutterEngine)
     }
 }

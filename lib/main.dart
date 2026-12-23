@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/feedback/feedback_store.dart';
 import 'features/grid/rulings_grid.dart';
 import 'features/practice/practice_screen.dart';
 import 'features/quran/quran_data.dart';
@@ -27,11 +28,13 @@ Future<void> main() async {
   final track = Track();
   final reading = ReadingPrefs();
   final review = ReviewStore();
+  final feedback = FeedbackStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
     review.load(),
+    feedback.load(),
   ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
@@ -48,6 +51,7 @@ Future<void> main() async {
       bank: bank,
       grids: grids,
       search: search,
+      feedback: feedback,
     ),
   );
 }
@@ -62,6 +66,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.bank,
     this.grids,
     this.search,
+    this.feedback,
   });
 
   final ContentRepository content;
@@ -74,6 +79,7 @@ class TeachingIslamApp extends StatefulWidget {
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
+  final FeedbackStore? feedback;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -83,6 +89,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReadingPrefs _reading = widget.reading ?? ReadingPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
+  late final FeedbackStore _feedback = widget.feedback ?? FeedbackStore();
   late final GridBank _grids = widget.grids ?? GridBank();
   final QuranData _quran = QuranData();
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
@@ -123,7 +130,10 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
                 bank: _grids,
                 child: QuranScope(
                   data: _quran,
-                  child: SearchScope(index: _search, child: app),
+                  child: SearchScope(
+                    index: _search,
+                    child: FeedbackScope(store: _feedback, child: app),
+                  ),
                 ),
               ),
             ),
