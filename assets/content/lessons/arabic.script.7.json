@@ -1,0 +1,218 @@
+{
+  "kind": "lesson",
+  "id": "arabic.script.7",
+  "section": "arabic",
+  "module": "script",
+  "order": 7,
+  "stage": "sources",
+  "title": "Read your first sura",
+  "summary": "The opening formula of the Quran and the short sura 112, letter by letter and then without vowel marks.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "You know every letter and every sign. Now read a whole passage. Say each word aloud before you tap it.\n\n**When you stop**, drop the last short vowel: at the end of a verse *aḥadun* is said *aḥad*. This is why a recited sura rhymes on -ad although the written endings differ."
+    },
+    {
+      "type": "reading",
+      "title": "The opening formula (basmala)",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "1"
+      },
+      "words": [
+        {
+          "arabic": "بِسْمِ",
+          "transliteration": "bi-smi",
+          "translation": "in the name",
+          "note": "bi- (in, with) joined to ism, \"name\"; its alif is left out here",
+          "ref": "1:1"
+        },
+        {
+          "arabic": "اللَّهِ",
+          "transliteration": "Allāhi",
+          "translation": "of God",
+          "ref": "1:1"
+        },
+        {
+          "arabic": "الرَّحْمَنِ",
+          "transliteration": "al-raḥmāni",
+          "translation": "the Merciful",
+          "note": "sun letter r: said ar-raḥmāni; the long ā is not written",
+          "ref": "1:1"
+        },
+        {
+          "arabic": "الرَّحِيمِ",
+          "transliteration": "al-raḥīmi",
+          "translation": "the Compassionate",
+          "note": "sun letter r: said ar-raḥīmi",
+          "ref": "1:1"
+        }
+      ],
+      "transliteration": "bi-smi llāhi l-raḥmāni l-raḥīm",
+      "translation": "In the name of God, the Merciful, the Compassionate."
+    },
+    {
+      "type": "text",
+      "markdown": "This line stands at the head of 113 of the 114 suras, and Muslims also say it before many everyday acts. Now sura 112, *al-Ikhlāṣ*, in four verses:"
+    },
+    {
+      "type": "reading",
+      "title": "Verse 1",
+      "source": {
+        "kind": "quran",
+        "surah": 112,
+        "ayah": "1"
+      },
+      "words": [
+        {
+          "arabic": "قُلْ",
+          "transliteration": "qul",
+          "translation": "say!",
+          "ref": "112:1"
+        },
+        {
+          "arabic": "هُوَ",
+          "transliteration": "huwa",
+          "translation": "he, it is",
+          "ref": "112:1"
+        },
+        {
+          "arabic": "اللَّهُ",
+          "transliteration": "Allāhu",
+          "translation": "God",
+          "ref": "112:1"
+        },
+        {
+          "arabic": "أَحَدٌ",
+          "transliteration": "aḥadun",
+          "translation": "one",
+          "note": "at a stop: aḥad",
+          "ref": "112:1"
+        }
+      ],
+      "transliteration": "qul huwa llāhu aḥad",
+      "translation": "Say: He is God, One."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 2",
+      "source": {
+        "kind": "quran",
+        "surah": 112,
+        "ayah": "2"
+      },
+      "words": [
+        {
+          "arabic": "اللَّهُ",
+          "transliteration": "Allāhu",
+          "translation": "God",
+          "ref": "112:2"
+        },
+        {
+          "arabic": "الصَّمَدُ",
+          "transliteration": "al-ṣamadu",
+          "translation": "the one all turn to",
+          "note": "sun letter ṣ: said aṣ-ṣamadu; translators differ: \"the Eternal\", \"the Everlasting Refuge\"",
+          "ref": "112:2"
+        }
+      ],
+      "transliteration": "Allāhu l-ṣamad",
+      "translation": "God, to whom all turn."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 3",
+      "source": {
+        "kind": "quran",
+        "surah": 112,
+        "ayah": "3"
+      },
+      "words": [
+        {
+          "arabic": "لَمْ",
+          "transliteration": "lam",
+          "translation": "did not",
+          "ref": "112:3"
+        },
+        {
+          "arabic": "يَلِدْ",
+          "transliteration": "yalid",
+          "translation": "beget",
+          "note": "he did not beget",
+          "ref": "112:3"
+        },
+        {
+          "arabic": "وَلَمْ",
+          "transliteration": "wa-lam",
+          "translation": "and did not",
+          "ref": "112:3"
+        },
+        {
+          "arabic": "يُولَدْ",
+          "transliteration": "yūlad",
+          "translation": "was he begotten",
+          "ref": "112:3"
+        }
+      ],
+      "transliteration": "lam yalid wa-lam yūlad",
+      "translation": "He did not beget, and He was not begotten."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 4",
+      "source": {
+        "kind": "quran",
+        "surah": 112,
+        "ayah": "4"
+      },
+      "words": [
+        {
+          "arabic": "وَلَمْ",
+          "transliteration": "wa-lam",
+          "translation": "and did not",
+          "ref": "112:4"
+        },
+        {
+          "arabic": "يَكُنْ",
+          "transliteration": "yakun",
+          "translation": "there be",
+          "ref": "112:4"
+        },
+        {
+          "arabic": "لَهُ",
+          "transliteration": "lahu",
+          "translation": "to him",
+          "ref": "112:4"
+        },
+        {
+          "arabic": "كُفُوًا",
+          "transliteration": "kufuwan",
+          "translation": "equal, comparable",
+          "ref": "112:4"
+        },
+        {
+          "arabic": "أَحَدٌ",
+          "transliteration": "aḥadun",
+          "translation": "anyone",
+          "note": "the same word as in the first verse, here \"any one\"",
+          "ref": "112:4"
+        }
+      ],
+      "transliteration": "wa-lam yakun lahu kufuwan aḥad",
+      "translation": "And there is no one comparable to Him."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Read the sura again with \"Hide the vowels\" on. If you can still say it, you are reading words, not only spelling out letters."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The word al-ṣamad is translated in different ways by the commentators; their explanations belong to a tafsir lesson and are not quoted here."
+    ]
+  }
+}

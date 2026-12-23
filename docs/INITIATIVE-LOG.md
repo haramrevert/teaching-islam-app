@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Classical Arabic path, stage 1
+- Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
+  short lessons, compared with Jones, Thackston, the Madinah books and al-Ajurrumiyya.
+- Judgment calls: nouns before verbs, as those courses do; the path lives in the Arabic section and stays optional,
+  with only the five lessons that were already planned on My path; examples are real Quran words, cut by script; the
+  l of "the" is always written (al-shams) as elsewhere in the app, with the spoken form in a note; endings are
+  written in the Arabic lessons and dropped at stops. No sound yet, because it needs a new package or recordings.
+
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
   update channels on one `main` instead of a second git branch: every signed build is a test version, a Settings

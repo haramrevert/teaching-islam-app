@@ -1,0 +1,230 @@
+{
+  "lesson": "arabic.script.6",
+  "questions": [
+    {
+      "id": "sun-how",
+      "prompt": "How is this word said?",
+      "arabic": "الشَّمْسُ",
+      "options": [
+        "ash-shamsu",
+        "al-shamsu",
+        "a-shamsu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Shīn is a sun letter: the l is not said and the sh is doubled.",
+      "reveal": {
+        "arabic": "الشَّمْسُ",
+        "transliteration": "al-shamsu",
+        "translation": "the sun"
+      }
+    },
+    {
+      "id": "moon-how",
+      "prompt": "How is this word said?",
+      "arabic": "الْقَمَرُ",
+      "options": [
+        "al-qamaru",
+        "aq-qamaru",
+        "a-qamaru"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Qāf is a moon letter: the l is heard.",
+      "reveal": {
+        "arabic": "الْقَمَرُ",
+        "transliteration": "al-qamaru",
+        "translation": "the moon"
+      }
+    },
+    {
+      "id": "sign",
+      "prompt": "How can you see in vowelled Arabic that the l of \"the\" is not said?",
+      "options": [
+        "The next letter has a shadda",
+        "The alif has a hamza",
+        "The lām is missing",
+        "The word ends in -u"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lām stays on paper without a mark, and the shadda shows the doubling."
+    },
+    {
+      "id": "pick-sun",
+      "prompt": "In which words is the l of \"the\" not said?",
+      "arabicOptions": true,
+      "options": [
+        "السَّاعَةُ",
+        "النَّاسِ",
+        "الْكِتَابُ",
+        "الْفَلَقِ"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Sīn and nūn are sun letters; kāf and fāʾ are moon letters."
+    },
+    {
+      "id": "sunletters",
+      "prompt": "Which of these are sun letters?",
+      "arabicOptions": true,
+      "options": [
+        "ر",
+        "د",
+        "م",
+        "ق"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Sun letters are made with the front of the tongue, as the l is."
+    },
+    {
+      "id": "why",
+      "prompt": "What are the sun letters named after?",
+      "options": [
+        "The word for sun, which begins with one",
+        "The order of the alphabet",
+        "The time of day they are taught"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The word for sun begins with shīn, the word for moon with qāf."
+    },
+    {
+      "id": "wasl",
+      "prompt": "How is this word read?",
+      "arabic": "وَالشَّمْسِ",
+      "options": [
+        "wa-sh-shamsi",
+        "wa-al-shamsi",
+        "wa-ash-shamsi"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After wa- the alif is silent, and shīn swallows the l.",
+      "reveal": {
+        "arabic": "وَالشَّمْسِ",
+        "transliteration": "wa-l-shamsi",
+        "translation": "by the sun"
+      }
+    },
+    {
+      "id": "drop",
+      "prompt": "When does the joining hamza drop?",
+      "options": [
+        "When the word is joined to what is before it",
+        "At the start of a sentence",
+        "Always",
+        "When the next letter is a sun letter"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is only there to help you start.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "it drops when"
+      }
+    },
+    {
+      "id": "hidden",
+      "prompt": "Which words have a long ā that is not written?",
+      "arabicOptions": true,
+      "options": [
+        "ذَلِكَ",
+        "هَذَا",
+        "النَّاسِ",
+        "الْكِتَابُ"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "dhālika (that) and hādhā (this) are spelled without that alif."
+    },
+    {
+      "id": "mean",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "الشَّمْسُ",
+          "the sun"
+        ],
+        [
+          "الْقَمَرُ",
+          "the moon"
+        ],
+        [
+          "الْكِتَابُ",
+          "the book"
+        ],
+        [
+          "النَّاسِ",
+          "people, mankind"
+        ],
+        [
+          "الْأَرْضِ",
+          "the earth"
+        ]
+      ],
+      "explain": "All five have al-. Only shams and nās begin with a sun letter."
+    },
+    {
+      "id": "build-kitab",
+      "kind": "build",
+      "prompt": "Build the word al-kitābu, \"the book\".",
+      "tiles": [
+        "ا",
+        "لْ",
+        "كِ",
+        "تَ",
+        "ا",
+        "بُ"
+      ],
+      "extra": [
+        "نَّ"
+      ],
+      "explain": "The l is said, so it carries the sign for no vowel.",
+      "reveal": {
+        "arabic": "الْكِتَابُ",
+        "transliteration": "al-kitābu",
+        "translation": "the book"
+      }
+    },
+    {
+      "id": "build-nas",
+      "kind": "build",
+      "prompt": "Build the word for \"people\", said an-nāsi.",
+      "tiles": [
+        "ا",
+        "ل",
+        "نَّ",
+        "ا",
+        "سِ"
+      ],
+      "extra": [
+        "لْ"
+      ],
+      "explain": "The l is written without a mark; the n carries the shadda.",
+      "reveal": {
+        "arabic": "النَّاسِ",
+        "transliteration": "al-nāsi",
+        "translation": "people, mankind"
+      }
+    }
+  ]
+}

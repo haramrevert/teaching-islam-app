@@ -1,0 +1,160 @@
+{
+  "kind": "lesson",
+  "id": "arabic.script.5",
+  "section": "arabic",
+  "module": "script",
+  "order": 5,
+  "stage": "sources",
+  "title": "Hamza, tanwin and the special endings",
+  "summary": "The hamza on its seats, the feminine ending, alif written as yāʾ, and the endings -un, -in, -an.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "## Hamza\n\nThe hamza is the catch in the throat that this app writes ʾ. It is a small sign that sits on alif, wāw or yāʾ (without dots), or stands alone on the line. The seat is not said. At the start of a word the app leaves the ʾ out."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "label": "on alif",
+          "arabic": "سَأَلَ",
+          "transliteration": "saʾala",
+          "translation": "he asked",
+          "ref": "70:1"
+        },
+        {
+          "label": "on wāw",
+          "arabic": "يُؤْمِنُونَ",
+          "transliteration": "yuʾminūna",
+          "translation": "they believe",
+          "ref": "2:3"
+        },
+        {
+          "label": "on a yāʾ without dots",
+          "arabic": "سَائِلٌ",
+          "transliteration": "sāʾilun",
+          "translation": "someone who asks",
+          "ref": "70:1"
+        },
+        {
+          "label": "on the line",
+          "arabic": "شَيْءٍ",
+          "transliteration": "shayʾin",
+          "translation": "thing",
+          "ref": "2:20"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A hamza followed by a long ā is written as one alif with a wavy line above it."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "آمَنُوا",
+          "transliteration": "āmanū",
+          "translation": "they believed",
+          "ref": "2:9"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The feminine ending\n\nMany feminine nouns end in a round letter that looks like a hāʾ with two dots, *tāʾ marbūṭa*. It is said **t** when a vowel follows, and the word ends in **-a** when you stop."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "لَيْلَةُ",
+          "transliteration": "laylatu",
+          "translation": "night",
+          "ref": "97:3"
+        },
+        {
+          "arabic": "رَحْمَةً",
+          "transliteration": "raḥmatan",
+          "translation": "a mercy",
+          "ref": "28:86"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Alif in the shape of yāʾ\n\nAt the end of some words a long ā is written with the shape of a yāʾ without dots."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "عَلَى",
+          "transliteration": "ʿalā",
+          "translation": "on, upon",
+          "ref": "2:5"
+        },
+        {
+          "arabic": "إِلَى",
+          "transliteration": "ilā",
+          "translation": "to, towards",
+          "ref": "2:14"
+        },
+        {
+          "arabic": "مُوسَى",
+          "transliteration": "mūsā",
+          "translation": "Moses",
+          "ref": "2:51"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## -un, -in, -an\n\nA vowel mark written **twice** at the end of a noun adds an n: -un, -in, -an. This is *tanwīn*, and it often means \"a\" or \"some\": a word without \"the\". With -an an extra alif is usually written, which is not said."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "label": "-un",
+          "arabic": "خَيْرٌ",
+          "transliteration": "khayrun",
+          "translation": "better",
+          "ref": "97:3"
+        },
+        {
+          "label": "-in",
+          "arabic": "بَيْتٍ",
+          "transliteration": "baytin",
+          "translation": "a house",
+          "ref": "3:96"
+        },
+        {
+          "label": "-an",
+          "arabic": "رِزْقًا",
+          "transliteration": "rizqan",
+          "translation": "a provision",
+          "ref": "2:25"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The tanwīn is one of the signs by which Ibn Ajurrum (d. 723 AH), the author of a widely taught beginner's grammar, tells you to recognise a noun:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "5",
+          "url": "https://shamela.ws/book/11371/1",
+          "quote": "فالاسم يُعرَفُ: بالخَفضِ، والتنوينِ، ودخولِ الألف واللام",
+          "quoteTranslation": "The noun is known by the genitive, by tanwīn, and by its taking alif and lām (\"the\")."
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
+  sura"), with letter cards, real words from the Quran and 100 practice questions.
 - "Angels, jinn and the unseen": the al-Tabarsi quotes are now checked on their lib.eshia.ir pages (1/162,
   2/205-206), all word for word, so that open issue is closed.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
@@ -47,6 +49,10 @@ an APK on the GitHub Releases page.
 - New lesson "Istihsan and maslaha" (Usul al-fiqh): al-Shafi'i's Risala, al-Sarakhsi, al-Ghazali's al-Mustasfa,
   al-Qarafi, and the Twelver al-Tusi and Ibn Idris; three new book records.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
+
+### App
+- Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
+  Arabic script. Reading passages open word by word and can hide their vowels.
 
 ### Build
 - Tests now run in steps, cheapest first: unit tests, integration tests, then the finished APK on an Android emulator,
