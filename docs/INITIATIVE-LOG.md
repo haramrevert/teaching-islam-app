@@ -818,3 +818,24 @@ Each entry names the audit item it closes.
   Malik, who did not return it. Other fixes: "all manuals" claims narrowed to the manuals actually
   quoted, Ahmad's words given whole, al-Ghazali's exception for justice, and the Risala's rule on the
   reply quoted to its end.
+## Lessons batch 12: the calendar (2026-12-24, night)
+
+- **What:** new lesson foundations.calendar.1 (new module "The Islamic calendar" in Foundations, on My
+  path after foundations.vocabulary.1, built on foundations.core-beliefs.2), from the textbook
+  report's ranking.
+- **Judgment calls:**
+  - *Starting out, but with the schools:* the textbooks teach the calendar early, so it sits in the first
+    stage. The fiqh questions (the day of doubt, far-away sightings) are kept as short position tables
+    rather than left for later, because they explain why Muslims start Ramadan on different days.
+  - *General facts listed as open:* the month names, the year of about 354 days and the list of main dates
+    are not quoted from a book; they are listed in openIssues instead of being given false sources.
+  - *'Ashura from both sides:* the Sunni manuals' fast and the Ja'fari manual's fast "in the manner of
+    grief" are shown side by side; the reason for the grief is not given, because the passage does not
+    give it.
+  - *New terms:* hilal, ashhur-hurum, nasi, yawm-al-shakk, ashura (root decisions asked of the Arabic
+    path thread).
+- **Independent review:** a reviewer agent found 12 points, none severe; all were checked and applied:
+  the summary no longer says all manuals agree on thirty days (one report from Ahmad differs), the bans
+  on fasting the Eids are credited to the two manuals quoted, al-Hidaya's ruling on intending Ramadan on
+  the day of doubt is added, the Hanbali 'Ashura passage is added, and the 'Ashura report now names the
+  Jews of Medina (al-Bukhari 2004).

@@ -26,6 +26,9 @@ an APK on the GitHub Releases page.
   Zaydi and Ismaili fiqh (the Book only; the menstruation argument credited to al-Kafi), the Maturidi, Mu'tazili
   and Ismaili creeds (no poet named, no unsourced claim on later theology, al-Musta'li marked as not yet
   quoted), the Shia definition ("a designation", not "an explicit" one) and the Maliki commentary.
+- New lesson "The Islamic calendar" (Foundations, on My path in "Starting out"): the lunar months and the four
+  sacred months, why Ramadan moves through the seasons, counting the years from the hijra, how a month begins,
+  the day of doubt and far-away sightings in the five schools, and 'Ashura, with 15 knowledge-check questions.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
