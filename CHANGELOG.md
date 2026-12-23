@@ -10,6 +10,13 @@ an APK on the GitHub Releases page.
 ### Lessons
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
+- New lesson "Akhlaq and adab" (Fiqh, ethics): what character and manners mean, whether character can be
+  changed, virtue as a middle between two vices, and the rules for greeting, including greeting Jews and
+  Christians, from al-Ghazali, Miskawayh, the four Sunni schools and al-Kafi, with 14 knowledge-check questions.
+- New lesson "Death, the funeral prayer and burial" (Fiqh, worship): prompting the dying, washing and
+  shrouding, four takbirs or five, martyrs, weeping and wailing, who is not prayed over, and what a Muslim
+  does when a non-Muslim relative dies, from the five schools' manuals, with 17 knowledge-check questions.
+  It joins My path after the prayer lessons.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green

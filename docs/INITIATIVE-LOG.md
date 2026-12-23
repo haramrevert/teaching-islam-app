@@ -787,3 +787,28 @@ Each entry names the audit item it closes.
   to land animals, Khalil's note that the Mudawwana requires being pressed to combine, and al-Hilli's
   report of the other view on shared prayer times. Its "consider" points were also applied.
 
+## Lessons batch 11: character and funerals (2026-12-23, night)
+
+- **What:** fiqh.akhlaq.1 written from its placeholder; new lesson fiqh.funerals.1 (new module
+  "Death and funerals" in Fiqh, on My path after fiqh.prayer.2, built on fiqh.prayer.3 and
+  aqeedah.eschatology.1). Both come from the textbook report's ranking.
+- **Judgment calls:**
+  - *Hard rulings kept whole (owner's no-sugarcoating rule):* al-Hidaya's washing of an unbelieving
+    relative "the way an impure garment is washed" and throwing the body into a hole; al-Hidaya's
+    reason for not greeting dhimmis first ("the dhimmi is humiliated"); Ahmad's refusal to attend a
+    Jahmi's or a Rafidi's funeral, with his "whoever wishes may attend them".
+  - *Both directions in the myth boxes:* answering a Jew's greeting ("not allowed" is a minority view
+    al-Nawawi reports from Malik) and greeting them first (the schools quoted say no); women at funerals
+    (disliked in the Hanbali manual, not forbidden) and the "24 hours" burial rule (no manual quoted sets
+    hours).
+  - *A dispute inside one collection:* 'Umar's "the dead are punished by their family's weeping" and
+    'A'isha's reply are both shown from Sahih al-Bukhari, without choosing.
+  - *Batch 10 still needs its people lines:* lesson_people.json is not on main yet (PR 86), so the
+    lines for batches 10 and 11 wait for it.
+  - *New terms:* khuluq, adab, riyada, salam, dhimmi, janaza, fard-kifaya, talqin, shahid, niyaha, taziya.
+- **Independent review:** a reviewer agent read every quote in context and found 15 points. Each was
+  checked in the Arabic and applied. The one severe point: the akhlaq myth box said every text
+  explains how to answer a Jew's greeting, but al-Nawawi reports a group, and a transmission from
+  Malik, who did not return it. Other fixes: "all manuals" claims narrowed to the manuals actually
+  quoted, Ahmad's words given whole, al-Ghazali's exception for justice, and the Risala's rule on the
+  reply quoted to its end.

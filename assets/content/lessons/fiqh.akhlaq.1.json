@@ -6,14 +6,587 @@
   "order": 1,
   "stage": "specialist",
   "title": "Akhlaq and adab",
-  "summary": "Part of “Ethics and manners” in Fiqh.",
+  "summary": "What character (akhlaq) and manners (adab) mean, whether character can be changed, the virtue as a middle between two vices, and the rules for greeting, including greeting Jews and Christians, from al-Ghazali, Miskawayh, the four Sunni schools and al-Kafi.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Islamic books on ethics use two words. **Akhlaq** (singular *khuluq*) is character: the settled dispositions a person acts from, such as generosity, patience or anger. **Adab** is manners: the right way of doing things, from greeting to eating to speaking to one's parents. The law (fiqh) rules on outward acts; the books on akhlaq ask what kind of person those acts come from. Al-Ghazali (d. 505 AH), the Shafi'i jurist and Sufi whose *Revival of the Religious Sciences* (Ihya' 'Ulum al-Din) is the best-known Sunni work on the subject, defines character like this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "3",
+          "page": "53",
+          "url": "https://shamela.ws/book/9472/799",
+          "quote": "فالخلق عبارة عن هيئة في النفس راسخة عنها تصدر الأفعال بسهولة ويسر من غير حاجة إلى فكر وروية فإن كانت الهيئة بحيث تصدر عنها الأفعال الجميلة المحمودة عقلا وشرعا سميت تلك الهيئة خلقا حسنا وإن كان الصادر عنها الأفعال القبيحة سميت الهيئة التي هي المصدر خلقا سيئا",
+          "quoteTranslation": "Character (khuluq) is a firmly rooted disposition of the soul from which actions issue easily and readily, with no need for thought or deliberation. If the disposition is such that beautiful actions, praised by reason and by the law, issue from it, it is called good character; if what issues from it is ugly actions, the disposition from which they issue is called bad character."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خلق",
+        "transliteration": "khuluq",
+        "translation": "character, a settled disposition (plural akhlaq)"
+      },
+      "terms": [
+        "khuluq"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أدب",
+        "transliteration": "adab",
+        "translation": "manners, right conduct"
+      },
+      "terms": [
+        "adab"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 68,
+      "ayah": "4"
+    },
+    {
+      "type": "text",
+      "markdown": "The Quran addresses Muhammad as being \"of a great character\" (68:4). Two reports in the Sunni hadith collections tie good character to a person's worth and to righteousness:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "3559",
+        "url": "https://sunnah.com/bukhari:3559"
+      },
+      "narrator": "'Abd Allah ibn 'Amr",
+      "text": {
+        "arabic": "إن من خياركم أحسنكم أخلاقا",
+        "transliteration": "Inna min khiyārikum aḥsanakum akhlāqā",
+        "translation": "Among the best of you are those of you with the best character."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "3559",
+            "url": "https://sunnah.com/bukhari:3559"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-muslim",
+        "number": "2553a",
+        "url": "https://sunnah.com/muslim:2553a"
+      },
+      "narrator": "al-Nawwas ibn Sam'an",
+      "text": {
+        "arabic": "البر حسن الخلق، والإثم ما حاك في صدرك، وكرهت أن يطلع عليه الناس",
+        "transliteration": "Al-birru ḥusnu l-khuluq, wa-l-ithmu mā ḥāka fī ṣadrik, wa-karihta an yaṭṭaliʿa ʿalayhi l-nās",
+        "translation": "Righteousness is good character, and sin is what wavers in your breast and what you would hate people to find out."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "muslim",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-muslim",
+            "number": "2553a",
+            "url": "https://sunnah.com/muslim:2553a"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Character as a balance.** Al-Ghazali describes courage and temperance as the balanced state of a power of the soul, with a vice on either side (justice, he adds, has only one opposite):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "3",
+          "page": "54",
+          "url": "https://shamela.ws/book/9472/800",
+          "quote": "وحسن القوة الغضبية واعتدالها يعبر عنه بالشجاعة وحسن قوة الشهوة واعتدالها يعبر عنه بالعفة فإن مالت قوة الغضب عن الاعتدال إلى طرف الزيادة تسمى تهورا وإن مالت إلى الضعف والنقضان تسمى جبنا وخورا وإن مالت قوة الشهوة إلى طرف الزيادة تسمى شرها وإن مالت إلى النقصان تسمى جمودا والمحمود هو الوسط وهو الفضيلة والطرفان رذيلتان مذمومتان والعدل إذا فات فليس له طرفا زيادة ونقصان بل له ضد واحد ومقابل وهو الجور",
+          "quoteTranslation": "When the power of anger is sound and balanced, this is called courage; when the power of desire is sound and balanced, this is called temperance. If the power of anger leans away from balance towards excess, it is called recklessness; if it leans towards weakness and deficiency, it is called cowardice and feebleness. If the power of desire leans towards excess, it is called greed; if it leans towards deficiency, torpor. What is praised is the middle, which is virtue; the two extremes are blameworthy vices. Justice, when it is lost, has no excess and deficiency, but a single opposite: injustice (jawr)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He does not want anger or desire removed, only brought to the middle. His example of anger rightly used is the verse that calls the Companions \"harsh against the unbelievers, merciful among themselves\", and he concludes that without anger there would be no jihad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "3",
+          "page": "57",
+          "url": "https://shamela.ws/book/9472/803",
+          "quote": "وليس المطلوب إماطة ذلك بالكلية بل المطلوب ردها إلى الاعتدال الذي هو وسط بين الإفراط والتفريط والمطلوب في صفة الغضب حسن الحمية وذلك بأن يخلو عن التهور وعن الجبن جميعا وبالجملة أن يكون في نفسه قويا ومع قوته منقادا للعقل ولذلك قال الله تعالى أشداء على الكفار رحماء بينهم وصفهم بالشدة وإنما تصدر الشدة عن الغضب ولو بطل الغضب لبطل الجهاد",
+          "quoteTranslation": "What is sought is not to remove it entirely, but to bring it back to balance, which is a middle between excess and deficiency. What is sought in anger is a sound zeal, free of both recklessness and cowardice: in short, that it be strong in itself and, with its strength, obedient to reason. That is why God said \"harsh against the unbelievers, merciful among themselves\", describing them with harshness; harshness issues only from anger, and if anger were abolished, jihad would be abolished."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Can character be changed?** Miskawayh (d. 421 AH), a philosopher and historian of Rayy and the author of *Refinement of Character* (Tahdhib al-Akhlaq), reports that people disagreed about this. Both answer yes; al-Ghazali adds that anger and desire can be tamed but never removed."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رياضة",
+        "transliteration": "riyada",
+        "translation": "discipline, training of the soul"
+      },
+      "terms": [
+        "riyada"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Can a person change their character?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "aqeedah": "ashari",
+              "label": "al-Ghazali, Ihya' 'Ulum al-Din"
+            }
+          ],
+          "position": "Yes. Otherwise all advice and training would be pointless. Anger and desire cannot be removed altogether, but discipline and striving can make them obey.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ihya-ulum-al-din",
+              "volume": "3",
+              "page": "55",
+              "url": "https://shamela.ws/book/9472/801",
+              "quote": "لو كانت الأخلاق لا تقبل التغيير لبطلت الوصايا والمواعظ والتأديبات",
+              "quoteTranslation": "If character could not be changed, all advice, admonition and moral training would be pointless."
+            },
+            {
+              "kind": "book",
+              "book": "ihya-ulum-al-din",
+              "volume": "3",
+              "page": "56",
+              "url": "https://shamela.ws/book/9472/802",
+              "quote": "فكذلك الغضب والشهوة لو أردنا قمعهما وقهرهما بالكلية حتى لا يبقى لهما أثر لم نقدر عليه أصلا ولو أردنا سلاستهما وقودهما بالرياضة والمجاهدة قدرنا عليه",
+              "quoteTranslation": "Likewise anger and desire: if we wanted to suppress and subdue them entirely, so that no trace of them remained, we could not do it at all; but if we wanted to make them tractable and lead them by discipline (riyada) and striving, we could do it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Miskawayh, Tahdhib al-Akhlaq (philosopher)"
+            }
+          ],
+          "position": "Yes. No character is natural in the sense of fixed; people change through training and admonition, quickly or slowly. To deny this would leave people as \"neglected savages\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tahdhib-al-akhlaq",
+              "page": "41",
+              "url": "https://shamela.ws/book/12720/30",
+              "quote": "ثم اختلف الناس أيضا اختلافا ثانيا فقال بعضهم من كان له خلق طبيعي لم ينتقل عنه وقال آخرون ليس شيء من الأخلاق طبيعيا للإنسان ولا نقول أنه غير طبيعي. وذلك أنا مطبوعون على قبول الخلق بل ننتقل بالتأديب والمواعظ إما سريعا أو بطيئا. وهذا الرأي الأخير هو الذي نختاره لأنا نشاهده عيانا ولأن الرأى الأول يؤدي إلى أبطال قوة التمييز والعقل وإلى رفض السياسات كلها وترك الناس همجا مهملين وإلى ترك الأحداث والصبيان على ما يتفق أن يكونوا عليه بغير سياسة ولا تعليم وهذا ظاهر الشناعة جدا",
+              "quoteTranslation": "People then disagreed a second time. Some said: whoever has a natural character does not move away from it. Others said: no character is natural to man, though we do not say it is unnatural either, for we are made by nature able to take on character; rather, we change through training and admonition, either quickly or slowly. This last view is the one we choose, because we see it with our own eyes, and because the first view would make the power of discernment and reason useless, reject all forms of governance, leave people as neglected savages, and leave the young and children as chance would have them, without guidance or teaching, which is plainly abhorrent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A report in al-Kafi, the main Twelver hadith collection, divides character into what is innate and what is acquired by effort, and ranks the second higher. Al-Majlisi, the Twelver hadith scholar who graded al-Kafi, calls its chain weak:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "al-kafi",
+        "number": "vol. 2, p. 101, Bab husn al-khuluq, no. 11",
+        "url": "https://thaqalayn.com/hadith/2/1/49/11"
+      },
+      "narrator": "Ishaq ibn 'Ammar, from Abu 'Abd Allah (Ja'far al-Sadiq)",
+      "text": {
+        "arabic": "إن الخلق منيحة يمنحها الله عز وجل خلقه، فمنه سجية ومنه نية، فقلت، فأيتهما أفضل؟ فقال: صاحب السجية، هو مجبول لا يستطيع غيره وصاحب النية يصبر على الطاعة تصبرا، فهو أفضلهما",
+        "transliteration": "Inna l-khuluqa manīḥatun yamnaḥuhā llāhu ʿazza wa-jalla khalqah, fa-minhu sajiyyatun wa-minhu niyya. Fa-qultu: fa-ayyatuhumā afḍal? Fa-qāla: ṣāḥibu l-sajiyya huwa majbūlun lā yastaṭīʿu ghayrah, wa-ṣāḥibu l-niyyati yaṣbiru ʿalā l-ṭāʿati taṣabbura, fa-huwa afḍaluhumā",
+        "translation": "Character is a gift that God, mighty and majestic, grants his creatures. Some of it is innate disposition, and some of it is intention. I asked: which of the two is better? He said: the one with the innate disposition is made that way and cannot do otherwise; the one with the intention holds himself to obedience by effort, so he is the better of the two."
+      },
+      "gradings": [
+        {
+          "grade": "da'if according to the well-known view (al-Majlisi, Mir'at al-'Uqul 8/171)",
+          "by": "al-majlisi",
+          "source": {
+            "kind": "hadith",
+            "collection": "al-kafi",
+            "number": "vol. 2, p. 101, Bab husn al-khuluq, no. 11",
+            "url": "https://thaqalayn.com/hadith/2/1/49/11"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "twelver"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Harshness and mercy.** Al-Ghazali also says that neither harshness nor mercy is right in every case. Each has its place:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "3",
+          "page": "55",
+          "url": "https://shamela.ws/book/9472/801",
+          "quote": "فقد وصف الله تعالى الصحابة فقال أشداء على الكفار رحماء بينهم إشارة إلى أن للشدة موضعا وللرحمة موضعا فليس الكمال في الشدة بكل حال ولا في الرحمة بكل حال",
+          "quoteTranslation": "God described the Companions, saying \"harsh against the unbelievers, merciful among themselves\" [Quran 48:29], pointing out that harshness has its place and mercy has its place. Perfection is neither in harshness in every case nor in mercy in every case."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The greeting.** Adab begins with the greeting *al-salamu 'alaykum* (\"peace be upon you\"). The manuals set out who greets whom. Ibn Abi Zayd's Maliki *Risala*, for example:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "161",
+          "url": "https://shamela.ws/book/11373/191",
+          "quote": "وليسلم الراكب على الماشي والماشي على الجالس والمصافحة حسنة وكره مالك المعانقة وأجازها ابن عيينة",
+          "quoteTranslation": "The rider should greet the one walking, and the one walking should greet the one sitting. Shaking hands is good. Malik disliked embracing, and Ibn 'Uyayna allowed it."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "السلام عليكم",
+        "transliteration": "al-salāmu ʿalaykum",
+        "translation": "peace be upon you"
+      },
+      "terms": [
+        "salam"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The manuals also have rules for greeting Jews and Christians, especially the protected non-Muslims under Muslim rule, the **dhimmis**. The Sunni texts that give a proof cite this report in Sahih Muslim:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ذمي",
+        "transliteration": "dhimmi",
+        "translation": "a non-Muslim under the protection of Muslim rule, who pays the poll tax (jizya)"
+      },
+      "terms": [
+        "dhimmi"
+      ]
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-muslim",
+        "number": "2167a",
+        "url": "https://sunnah.com/muslim:2167a"
+      },
+      "narrator": "Abu Hurayra",
+      "text": {
+        "arabic": "لا تبدءوا اليهود ولا النصارى بالسلام، فإذا لقيتم أحدهم في طريق، فاضطروه إلى أضيقه",
+        "transliteration": "Lā tabdaʾū l-yahūda wa-lā l-naṣārā bi-l-salām, fa-idhā laqītum aḥadahum fī ṭarīqin fa-ḍṭarrūhu ilā aḍyaqih",
+        "translation": "Do not greet the Jews and the Christians first. When you meet one of them on a road, force him to its narrowest part."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "muslim",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-muslim",
+            "number": "2167a",
+            "url": "https://sunnah.com/muslim:2167a"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May a Muslim greet a Jew or a Christian first, and how is their greeting answered?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No. In the chapter on the poll tax, al-Hidaya says the dhimmi is not greeted first and \"the road is made narrow for him\", because \"the Muslim is honoured and the dhimmi is humiliated\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "404",
+              "url": "https://shamela.ws/book/11820/543",
+              "quote": "ولأن المسلم يكرم والذمي يهان ولا يبتدأ بالسلام ويضيق عليه الطريق",
+              "quoteTranslation": "[He explains why dhimmis must wear distinguishing marks:] and because the Muslim is honoured and the dhimmi is humiliated: he is not greeted first, and the road is made narrow for him."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. Jews and Christians are not greeted first; if one has greeted a dhimmi, he does not take it back. Ibn Abi Zayd's Risala says a Jew's or Christian's greeting is answered with \"'alayk\" (\"on you\"), and notes that replying \"'alayka al-silam\" (\"stones on you\") has also been said.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "161",
+              "url": "https://shamela.ws/book/11373/191",
+              "quote": "ولا تبتدأ اليهود والنصارى بالسلام فمن سلم على ذمي فلا يستقيله وإن سلم عليه اليهودي أو النصراني فليقل عليك ومن قال عليك السلام بكسر السين وهي الحجارة فقد قيل ذلك",
+              "quoteTranslation": "Jews and Christians are not to be greeted first. Whoever has greeted a dhimmi does not ask for his greeting back. If a Jew or a Christian greets him, he should say: \"'alayk\" (\"on you\"). Whoever says \"'alayka al-silam\", with an i in silam, meaning stones: that too has been said."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Nawawi, Sharh Sahih Muslim"
+            }
+          ],
+          "position": "Greeting them first is forbidden, and returning their greeting with \"wa-'alaykum\" or \"'alaykum\" is obligatory; he says most scholars agree. He records a group, among them Ibn 'Abbas and a view within his own school, who allowed greeting them first, rejects their argument as invalid, and calls weak the view of some Shafi'is that it is only disliked. He reports from Qadi 'Iyad that some allowed it out of need, and he allows greeting a mixed gathering first, intending the Muslims.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-minhaj-sharh-muslim",
+              "volume": "14",
+              "page": "145",
+              "url": "https://shamela.ws/book/1711/3179",
+              "quote": "واختلف العلماء في رد السلام على الكفار وابتدائهم به فمذهبنا تحريم ابتدائهم به ووجوب رده عليهم بأن يقول وعليكم أو عليكم فقط ودليلنا في الابتداء قوله صلى الله عليه وسلم لاتبدأوا اليهود ولاالنصارى بالسلام وفي الرد قوله صلى الله عليه وسلم فقولوا وعليكم وبهذا الذي ذكرناه عن مذهبنا قال أكثر العلماء وعامة السلف وذهبت طائفة إلى جواز ابتدائنا لهم بالسلام روي ذلك عن بن عباس وأبي أمامة وبن أبي محيريز وهو وجه لبعض أصحابنا حكاه الماوردى",
+              "quoteTranslation": "The scholars disagreed about returning the greeting of unbelievers and about greeting them first. Our school holds that greeting them first is forbidden, and that returning their greeting is obligatory, by saying \"wa-'alaykum\" or just \"'alaykum\". Our proof for the first is his saying \"Do not greet the Jews and the Christians first\", and for the reply his saying \"then say: wa-'alaykum\". Most scholars and the generality of the early generations held what we have said of our school. A group held that we may greet them first; this is reported from Ibn 'Abbas, Abu Umama and Ibn Muhayriz, and it is a view held by some of our [Shafi'i] colleagues, reported by al-Mawardi."
+            },
+            {
+              "kind": "book",
+              "book": "al-minhaj-sharh-muslim",
+              "volume": "14",
+              "page": "145",
+              "url": "https://shamela.ws/book/1711/3179",
+              "quote": "واحتج هؤلاء بعموم الأحاديث وبإفشاء السلام وهي حجة باطلة لأنه عام مخصوص بحديث لاتبدأو اليهود ولاالنصارى بالسلام وقال بعض أصحابنا يكره ابتداؤهم بالسلام ولايحرم وهذا ضعيف أيضا لأن النهي للتحريم فالصواب تحريم ابتدائهم وحكى القاضي عن جماعة أنه يجوز ابتداؤهم به للضرورة والحاجة أو سبب وهو قول علقمة والنخعي",
+              "quoteTranslation": "These [who allowed it] argued from the general wording of the hadiths and from spreading the greeting. This is an invalid argument, because it is a general text made specific by the hadith \"Do not greet the Jews and the Christians first.\" Some of our colleagues said greeting them first is disliked, not forbidden; this too is weak, because the prohibition means it is forbidden. So the correct view is that greeting them first is forbidden. Al-Qadi ['Iyad] reported from a group that greeting them first is allowed out of necessity and need, or for a reason; this is the view of 'Alqama and al-Nakha'i."
+            },
+            {
+              "kind": "book",
+              "book": "al-minhaj-sharh-muslim",
+              "volume": "14",
+              "page": "145",
+              "url": "https://shamela.ws/book/1711/3179",
+              "quote": "ويجوز الابتداء بالسلام على جمع فيهم مسلمون وكفار أو مسلم وكفار ويقصد المسلمين",
+              "quoteTranslation": "It is allowed to greet first a gathering that includes Muslims and unbelievers, or one Muslim and unbelievers, intending the Muslims."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "In the chapter on the conditions laid on dhimmis: no, with the hadith about forcing them to the narrowest part of the road. Their greeting is answered with \"wa-'alaykum\". Where Muslims are present with them, Ahmad allowed greeting the gathering, intending the Muslims.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "4",
+              "page": "178",
+              "url": "https://shamela.ws/book/21731/1348",
+              "quote": "ولا يبدءون بالسلام، لما روى أبو هريرة قال: قال رسول الله صلى الله عليه وسلم : «إذا لقيتم اليهود في الطريق فاضطرهم إلى أضيقها، ولا تبدءوهم بالسلام» . وإن سلموا عليه، قال: وعليكم، لما روى أبو بصرة قال: قال رسول الله صلى الله عليه وسلم : «إنا غادون، فلا تبدءوهم بالسلام، وإن سلموا عليكم، فقولوا: وعليكم» . قيل لأحمد: فإنا نأتيهم في منازلهم وعندهم قوم مسلمون، أفنسلم عليهم؟ قال: نعم، ننوي السلام على المسلمين",
+              "quoteTranslation": "They are not greeted first, because Abu Hurayra reported that the Messenger of God said: \"When you meet the Jews on the road, force them to its narrowest part, and do not greet them first.\" If they greet him, he says \"wa-'alaykum\", because Abu Basra reported that the Messenger of God said: \"We are setting out [to them] in the morning, so do not greet them first; and if they greet you, say: wa-'alaykum.\" Ahmad was asked: \"We come to them in their houses when Muslims are with them; do we greet them?\" He said: \"Yes, intending the greeting for the Muslims.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi (Twelver hadith)"
+            }
+          ],
+          "position": "No: a report from Ali says not to greet the People of the Book first and to answer with \"wa-'alaykum\" (al-Majlisi: reliable, muwaththaq). Another report says the reply is \"salam\" (al-Majlisi: of unknown standing, majhul).",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "648",
+              "url": "https://thaqalayn.com/hadith/2/4/11/2",
+              "quote": "لا تبدؤوا أهل الكتاب بالتسليم وإذا سلموا عليكم فقولوا: وعليكم",
+              "quoteTranslation": "[Ja'far al-Sadiq, from Ali:] Do not greet the People of the Book first; and if they greet you, say: \"wa-'alaykum\"."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "649",
+              "url": "https://thaqalayn.com/hadith/2/4/11/6",
+              "quote": "تقول في الرد على اليهودي والنصراني سلام",
+              "quoteTranslation": "[Ja'far al-Sadiq:] In replying to a Jew or a Christian you say: \"salam\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Muslims are not allowed to answer a greeting from a Jew or a Christian.",
+      "markdown": "Every text quoted here except al-Hidaya's says how to answer it, usually with \"wa-'alaykum\" (\"and on you\") or \"'alayk\" (\"on you\"). Al-Nawawi says most scholars held his school's view, which makes answering obligatory. He also reports that a group of scholars held that their greeting is not returned, and that Ibn Wahb and Ashhab, two of Malik's students, reported this from Malik.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-minhaj-sharh-muslim",
+          "volume": "14",
+          "page": "145",
+          "url": "https://shamela.ws/book/1711/3179",
+          "quote": "واختلف العلماء في رد السلام على الكفار وابتدائهم به فمذهبنا تحريم ابتدائهم به ووجوب رده عليهم بأن يقول وعليكم أو عليكم فقط ودليلنا في الابتداء قوله صلى الله عليه وسلم لاتبدأوا اليهود ولاالنصارى بالسلام وفي الرد قوله صلى الله عليه وسلم فقولوا وعليكم وبهذا الذي ذكرناه عن مذهبنا قال أكثر العلماء وعامة السلف وذهبت طائفة إلى جواز ابتدائنا لهم بالسلام روي ذلك عن بن عباس وأبي أمامة وبن أبي محيريز وهو وجه لبعض أصحابنا حكاه الماوردى",
+          "quoteTranslation": "The scholars disagreed about returning the greeting of unbelievers and about greeting them first. Our school holds that greeting them first is forbidden, and that returning their greeting is obligatory, by saying \"wa-'alaykum\" or just \"'alaykum\". Our proof for the first is his saying \"Do not greet the Jews and the Christians first\", and for the reply his saying \"then say: wa-'alaykum\". Most scholars and the generality of the early generations held what we have said of our school. A group held that we may greet them first; this is reported from Ibn 'Abbas, Abu Umama and Ibn Muhayriz, and it is a view held by some of our [Shafi'i] colleagues, reported by al-Mawardi."
+        },
+        {
+          "kind": "book",
+          "book": "al-minhaj-sharh-muslim",
+          "volume": "14",
+          "page": "145",
+          "url": "https://shamela.ws/book/1711/3179",
+          "quote": "وقالت طائفة من العلماء لايرد عليهم السلام ورواه بن وهب وأشهب عن مالك",
+          "quoteTranslation": "A group of scholars said their greeting is not returned; Ibn Wahb and Ashhab reported this from Malik."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "161",
+          "url": "https://shamela.ws/book/11373/191",
+          "quote": "ولا تبتدأ اليهود والنصارى بالسلام فمن سلم على ذمي فلا يستقيله وإن سلم عليه اليهودي أو النصراني فليقل عليك ومن قال عليك السلام بكسر السين وهي الحجارة فقد قيل ذلك",
+          "quoteTranslation": "Jews and Christians are not to be greeted first. Whoever has greeted a dhimmi does not ask for his greeting back. If a Jew or a Christian greets him, he should say: \"'alayk\" (\"on you\"). Whoever says \"'alayka al-silam\", with an i in silam, meaning stones: that too has been said."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi-fi-fiqh-ahmad",
+          "volume": "4",
+          "page": "178",
+          "url": "https://shamela.ws/book/21731/1348",
+          "quote": "ولا يبدءون بالسلام، لما روى أبو هريرة قال: قال رسول الله صلى الله عليه وسلم : «إذا لقيتم اليهود في الطريق فاضطرهم إلى أضيقها، ولا تبدءوهم بالسلام» . وإن سلموا عليه، قال: وعليكم، لما روى أبو بصرة قال: قال رسول الله صلى الله عليه وسلم : «إنا غادون، فلا تبدءوهم بالسلام، وإن سلموا عليكم، فقولوا: وعليكم» . قيل لأحمد: فإنا نأتيهم في منازلهم وعندهم قوم مسلمون، أفنسلم عليهم؟ قال: نعم، ننوي السلام على المسلمين",
+          "quoteTranslation": "They are not greeted first, because Abu Hurayra reported that the Messenger of God said: \"When you meet the Jews on the road, force them to its narrowest part, and do not greet them first.\" If they greet him, he says \"wa-'alaykum\", because Abu Basra reported that the Messenger of God said: \"We are setting out [to them] in the morning, so do not greet them first; and if they greet you, say: wa-'alaykum.\" Ahmad was asked: \"We come to them in their houses when Muslims are with them; do we greet them?\" He said: \"Yes, intending the greeting for the Muslims.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "648",
+          "url": "https://thaqalayn.com/hadith/2/4/11/2",
+          "quote": "لا تبدؤوا أهل الكتاب بالتسليم وإذا سلموا عليكم فقولوا: وعليكم",
+          "quoteTranslation": "[Ja'far al-Sadiq, from Ali:] Do not greet the People of the Book first; and if they greet you, say: \"wa-'alaykum\"."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "The schools have always taught that Muslims should greet Jews and Christians first, like anyone else.",
+      "markdown": "The Hanafi, Maliki, Shafi'i and Hanbali texts quoted here, and the Twelver report graded reliable, say not to greet them first, and al-Hidaya ties this to the dhimmi's lower standing. Allowing it is a minority view, which al-Nawawi reports from Ibn 'Abbas and others.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "404",
+          "url": "https://shamela.ws/book/11820/543",
+          "quote": "ولأن المسلم يكرم والذمي يهان ولا يبتدأ بالسلام ويضيق عليه الطريق",
+          "quoteTranslation": "[He explains why dhimmis must wear distinguishing marks:] and because the Muslim is honoured and the dhimmi is humiliated: he is not greeted first, and the road is made narrow for him."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "161",
+          "url": "https://shamela.ws/book/11373/191",
+          "quote": "ولا تبتدأ اليهود والنصارى بالسلام فمن سلم على ذمي فلا يستقيله وإن سلم عليه اليهودي أو النصراني فليقل عليك ومن قال عليك السلام بكسر السين وهي الحجارة فقد قيل ذلك",
+          "quoteTranslation": "Jews and Christians are not to be greeted first. Whoever has greeted a dhimmi does not ask for his greeting back. If a Jew or a Christian greets him, he should say: \"'alayk\" (\"on you\"). Whoever says \"'alayka al-silam\", with an i in silam, meaning stones: that too has been said."
+        },
+        {
+          "kind": "book",
+          "book": "al-minhaj-sharh-muslim",
+          "volume": "14",
+          "page": "145",
+          "url": "https://shamela.ws/book/1711/3179",
+          "quote": "واختلف العلماء في رد السلام على الكفار وابتدائهم به فمذهبنا تحريم ابتدائهم به ووجوب رده عليهم بأن يقول وعليكم أو عليكم فقط ودليلنا في الابتداء قوله صلى الله عليه وسلم لاتبدأوا اليهود ولاالنصارى بالسلام وفي الرد قوله صلى الله عليه وسلم فقولوا وعليكم وبهذا الذي ذكرناه عن مذهبنا قال أكثر العلماء وعامة السلف وذهبت طائفة إلى جواز ابتدائنا لهم بالسلام روي ذلك عن بن عباس وأبي أمامة وبن أبي محيريز وهو وجه لبعض أصحابنا حكاه الماوردى",
+          "quoteTranslation": "The scholars disagreed about returning the greeting of unbelievers and about greeting them first. Our school holds that greeting them first is forbidden, and that returning their greeting is obligatory, by saying \"wa-'alaykum\" or just \"'alaykum\". Our proof for the first is his saying \"Do not greet the Jews and the Christians first\", and for the reply his saying \"then say: wa-'alaykum\". Most scholars and the generality of the early generations held what we have said of our school. A group held that we may greet them first; this is reported from Ibn 'Abbas, Abu Umama and Ibn Muhayriz, and it is a view held by some of our [Shafi'i] colleagues, reported by al-Mawardi."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi-fi-fiqh-ahmad",
+          "volume": "4",
+          "page": "178",
+          "url": "https://shamela.ws/book/21731/1348",
+          "quote": "ولا يبدءون بالسلام، لما روى أبو هريرة قال: قال رسول الله صلى الله عليه وسلم : «إذا لقيتم اليهود في الطريق فاضطرهم إلى أضيقها، ولا تبدءوهم بالسلام» . وإن سلموا عليه، قال: وعليكم، لما روى أبو بصرة قال: قال رسول الله صلى الله عليه وسلم : «إنا غادون، فلا تبدءوهم بالسلام، وإن سلموا عليكم، فقولوا: وعليكم» . قيل لأحمد: فإنا نأتيهم في منازلهم وعندهم قوم مسلمون، أفنسلم عليهم؟ قال: نعم، ننوي السلام على المسلمين",
+          "quoteTranslation": "They are not greeted first, because Abu Hurayra reported that the Messenger of God said: \"When you meet the Jews on the road, force them to its narrowest part, and do not greet them first.\" If they greet him, he says \"wa-'alaykum\", because Abu Basra reported that the Messenger of God said: \"We are setting out [to them] in the morning, so do not greet them first; and if they greet you, say: wa-'alaykum.\" Ahmad was asked: \"We come to them in their houses when Muslims are with them; do we greet them?\" He said: \"Yes, intending the greeting for the Muslims.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "648",
+          "url": "https://thaqalayn.com/hadith/2/4/11/2",
+          "quote": "لا تبدؤوا أهل الكتاب بالتسليم وإذا سلموا عليكم فقولوا: وعليكم",
+          "quoteTranslation": "[Ja'far al-Sadiq, from Ali:] Do not greet the People of the Book first; and if they greet you, say: \"wa-'alaykum\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** Al-Ghazali and Miskawayh agree that character can be trained; al-Ghazali makes courage and temperance a middle between two vices, and counts harshness towards unbelievers, rightly placed, as part of good character. On greeting, the Sunni texts quoted and the Twelver report graded reliable agree that Jews and Christians are not greeted first; all but al-Hidaya say how their greeting is answered. Al-Hidaya gives the dhimmi's humiliation as the reason; al-Nawawi and Ibn Qudama cite the hadith; the Risala gives none. A minority, reported by al-Nawawi, allowed greeting them first, and another group, reported from Malik, did not return their greeting."
     }
   ],
+  "terms": [
+    "khuluq",
+    "adab",
+    "riyada",
+    "salam",
+    "dhimmi",
+    "ahl-al-kitab"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Al-Hidaya's ruling on greeting dhimmis comes in its chapter on the poll tax; the Hanafi chapter on manners (kitab al-karahiya) is not quoted.",
+      "No Twelver ethics manual (for example al-Naraqi's Jami' al-Sa'adat) or Twelver fiqh manual is quoted; the Twelver view rests on al-Kafi's reports.",
+      "Miskawayh's Tahdhib al-Akhlaq is cited from the Shamela text (Maktabat al-Thaqafa al-Diniyya, ed. Ibn al-Khatib); the date of that printing is not given there.",
+      "Other adab topics (parents, neighbours, speech, eating, visiting the sick) and the main vices (envy, pride, backbiting) are left to later lessons."
+    ]
   }
 }
