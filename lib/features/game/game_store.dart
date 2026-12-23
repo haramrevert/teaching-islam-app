@@ -68,6 +68,11 @@ class GameStore extends ChangeNotifier {
   final Set<String> _recalledLater = {};
   final Set<String> _days = {};
   final Map<String, int> _goals = {};
+  final Map<String, String> _look = {};
+
+  /// Rewards the learner has been told about. Null until the first look, so that what was
+  /// earned before rewards existed is not announced all at once.
+  Set<String>? _told;
   final List<GameMoment> _moments = [];
 
   void signal(GameMoment moment) => _moments.add(moment);
@@ -101,6 +106,8 @@ class GameStore extends ChangeNotifier {
   /// Branches whose mixed test was passed, by `TreeDef.branchKey`.
   bool passedBranch(String key) => _awarded.contains('branch:$key');
   int get branchTests => _awarded.where((k) => k.startsWith('branch:')).length;
+  int branchTestsIn(String section) =>
+      _awarded.where((k) => k.startsWith('branch:$section/')).length;
   bool isRecalledLater(String questionId) =>
       _recalledLater.contains(questionId);
 
@@ -148,6 +155,10 @@ class GameStore extends ChangeNotifier {
         final migrated = j['migrated'] as bool? ?? false;
         final goalChosen = j['goalChosen'] as bool? ?? false;
         final plan = j['plan'] as String?;
+        final look = ((j['look'] as Map<String, dynamic>?) ?? const {})
+            .cast<String, String>();
+        final told = j['told'] == null ? null : strings('told');
+        _look.addAll(Map.of(look));
         _awarded.addAll(strings('awarded'));
         _passed.addAll(strings('passed'));
         _rooted.addAll(strings('rooted'));
@@ -160,6 +171,7 @@ class GameStore extends ChangeNotifier {
         _migrated = migrated;
         _goalChosen = goalChosen;
         _plan = plan;
+        _told = told;
       } catch (_) {
         // A damaged store must not stop the app; credit is given again from the lessons
         // and reviews, which are saved separately.
@@ -180,6 +192,8 @@ class GameStore extends ChangeNotifier {
     }
     _bySection.clear();
     _goals.clear();
+    _look.clear();
+    _told = null;
     _moments.clear();
   }
 
@@ -201,6 +215,8 @@ class GameStore extends ChangeNotifier {
         'later': _recalledLater.toList(),
         'days': _days.toList(),
         'goals': _goals,
+        'look': _look,
+        'told': _told?.toList(),
       }),
     );
   }
@@ -361,6 +377,30 @@ class GameStore extends ChangeNotifier {
     final t = text?.trim() ?? '';
     _plan = t.isEmpty ? null : t;
     return _save();
+  }
+
+  /// A choice for the learner's profile: name, title, pattern, frame or color.
+  String? look(String kind) => _look[kind];
+
+  Future<void> setLook(String kind, String value) {
+    final v = value.trim();
+    v.isEmpty ? _look.remove(kind) : _look[kind] = v;
+    return _save();
+  }
+
+  /// Whether the learner's rewards were never looked at.
+  bool get rewardsUntold => _told == null;
+
+  /// Which of the [earned] rewards the learner has not been told about yet.
+  Set<String> takeNewRewards(Set<String> earned) {
+    final told = _told;
+    final fresh = told == null ? <String>{} : earned.difference(told);
+    if (told == null || fresh.isNotEmpty) {
+      _told = {...?told, ...earned};
+      // Not while a screen is being built.
+      Future<void>.microtask(_save);
+    }
+    return fresh;
   }
 
   /// Clears all progress. The choice to see the game layer or not is kept.

@@ -1,8 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../main.dart';
 import '../../theme/app_colors.dart';
+import 'emblem.dart';
 import 'game_screen.dart';
 import 'game_store.dart';
+import 'profile_screen.dart';
+import 'rewards.dart';
 import 'rhythm.dart';
 import 'skill_tree.dart';
 
@@ -111,6 +115,8 @@ class GameRow extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
             child: Row(
               children: [
+                Emblem.own(context, game, size: 44),
+                const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -198,6 +204,7 @@ class XpEarnedCard extends StatefulWidget {
 
 class _XpEarnedCardState extends State<XpEarnedCard> {
   GameMoment? _moment;
+  List<Reward> _rewards = const [];
   bool _asked = false;
 
   @override
@@ -206,7 +213,11 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
     // Once per summary: asking again would find nothing.
     if (_asked) return;
     _asked = true;
-    _moment = GameScope.maybeOf(context)?.takeMoment();
+    final game = GameScope.maybeOf(context);
+    if (game == null) return;
+    _moment = game.takeMoment();
+    final content = ContentScope.of(context);
+    _rewards = takeNewRewards(game, content);
   }
 
   /// What just happened, in words, or null when the XP line says enough.
@@ -259,6 +270,24 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
               color: c.ink,
             ),
           ),
+          if (_rewards.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(
+              'New for your profile: ${_rewards.map((r) => r.name).join(', ')}',
+              style: TextStyle(fontSize: 14, height: 1.4, color: c.ink),
+            ),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ProfileScreen(),
+                  ),
+                ),
+                child: const Text('Have a look'),
+              ),
+            ),
+          ],
         ],
       ),
     );

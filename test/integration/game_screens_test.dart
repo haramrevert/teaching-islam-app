@@ -261,6 +261,7 @@ void main() {
     await tapAndWait(tester, find.text('Chapter test').first);
     expect(find.textContaining('of $branchTestLength'), findsOne);
     await answerAll(tester, right: true);
+    expect(find.textContaining('Tested in Fiqh'), findsOne);
     await scrollAndTap(tester, find.text('Done'));
     expect(app.game.branchTests, 1);
     expect(app.game.passedBranch('fiqh/schools'), isTrue);
@@ -276,6 +277,26 @@ void main() {
     );
     await tapAndWait(tester, find.text('Just 5'));
     expect(find.textContaining(RegExp('^5 of \\d+ due today')), findsOne);
+  });
+
+  testWidgets('a name, a title and an emblem can be chosen', (tester) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.textContaining('Level 1'));
+    await tapAndWait(tester, find.text('Choose a name, title and emblem'));
+    await tester.enterText(find.byType(TextField), 'Noor');
+    await tapAndWait(tester, find.bySemanticsLabel('Octagon'));
+    expect(app.game.look('pattern'), 'octagon');
+    // What is not earned says what earns it and is not chosen.
+    await tapAndWait(
+      tester,
+      find.bySemanticsLabel(RegExp('^Ten-pointed star. Locked')),
+    );
+    expect(find.text('Ten-pointed star: Reach level 3.'), findsOne);
+    expect(app.game.look('pattern'), 'octagon');
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('Noor'), findsOne);
+    expect(find.text('Newcomer'), findsOne);
   });
 
   testWidgets('without the game layer there is no Knowledge map', (
@@ -297,6 +318,17 @@ void main() {
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.textContaining('Level 1'));
+    await tapAndWait(tester, find.text('Choose a name, title and emblem'));
+    for (var i = 0; i < 6; i++) {
+      await tester.drag(find.byType(ListView).last, const Offset(0, -400));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+    }
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.pageBack();
+    await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('Map'));
     await tapAndWait(tester, find.text('Foundations'));
     await tester.drag(find.byType(ListView).last, const Offset(0, -300));
