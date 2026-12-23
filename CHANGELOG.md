@@ -17,6 +17,9 @@ an APK on the GitHub Releases page.
   shrouding, four takbirs or five, martyrs, weeping and wailing, who is not prayed over, and what a Muslim
   does when a non-Muslim relative dies, from the five schools' manuals, with 17 knowledge-check questions.
   It joins My path after the prayer lessons.
+- Four Quran lessons: "God, prophets and the last day in the Quran", the new "The prophets' stories in the Quran"
+  (what differs from the Bible, the son of the sacrifice, stories taken from the People of the Book), "Why
+  translations differ" and "Muhkam and mutashabih" (Q 3:7 as four schools use it). Twelve quiz questions each.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green

@@ -1,0 +1,243 @@
+{
+  "lesson": "quran.translations.1",
+  "questions": [
+    {
+      "id": "salman",
+      "prompt": "What did the Persians ask Salman for, in the story from the Hanafi manual?",
+      "options": [
+        "A dictionary of Arabic",
+        "Al-Fatiha written in Persian",
+        "Permission to skip the prayer until they knew Arabic",
+        "A teacher from Medina"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The manual says that they recited it in the prayer until their tongues became used to Arabic.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "The Persians wrote"
+      }
+    },
+    {
+      "id": "hanafi",
+      "prompt": "When did Abu Hanifa's two students accept Persian recitation in the prayer?",
+      "options": [
+        "Always",
+        "When the person does not know Arabic well",
+        "Only when travelling",
+        "Never"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Abu Hanifa himself held it valid in both cases, though disliked. A later Hanafi manual reports that he came round to his students' view.",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 0,
+        "find": "the two of them it is not valid"
+      }
+    },
+    {
+      "id": "majmu",
+      "prompt": "What is the Shafi'i position on reciting the Quran in another language, as quoted here?",
+      "options": [
+        "It is allowed outside the prayer only",
+        "It is allowed for those who know no Arabic",
+        "It is not allowed, in the prayer or outside it",
+        "It is valid but disliked"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "It makes no difference whether the person can recite in Arabic or not.",
+      "ref": {
+        "block": 4,
+        "position": 2,
+        "source": 0,
+        "find": "Our school"
+      }
+    },
+    {
+      "id": "mughni",
+      "prompt": "What does Ibn Qudama's Hanbali manual call a Quran whose wording has been changed into another language?",
+      "options": [
+        "An explanation of the Quran",
+        "The Quran itself, as long as the meaning is right",
+        "A copy with the same rank as the Quran",
+        "A new revelation"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that the Quran is a miracle in its wording and its meaning. If it is changed, it is neither the Quran nor like it.",
+      "ref": {
+        "block": 4,
+        "position": 3,
+        "source": 0,
+        "find": "only an explanation"
+      }
+    },
+    {
+      "id": "khilaf",
+      "prompt": "What does the Ja'fari (Twelver) book say about reciting in Persian in the prayer?",
+      "options": [
+        "It is Quran, and the prayer counts",
+        "It is Quran, but the prayer does not count",
+        "It is not Quran, and the prayer does not count",
+        "It leaves the question open"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "It sets this against Abu Hanifa's view, in which the Persian recitation is Quran.",
+      "ref": {
+        "block": 4,
+        "position": 4,
+        "source": 0,
+        "find": "In our view it is not Quran"
+      }
+    },
+    {
+      "id": "shatibi",
+      "prompt": "What does al-Shatibi say was allowed by agreement?",
+      "options": [
+        "Reciting the Quran in Persian in the prayer, for everyone",
+        "Making the Quran's meaning clear to ordinary people",
+        "Writing the Quran without Arabic",
+        "Changing the order of the surahs"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He separates the basic message, which can be said in any language, from what a language adds by its own means.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "by agreement"
+      }
+    },
+    {
+      "id": "ibn-taymiyya",
+      "prompt": "What is the community commanded to convey, according to Ibn Taymiyya?",
+      "options": [
+        "The Quran's wording",
+        "The Quran's meaning",
+        "Nothing but the verses about law",
+        "Only the verses about the prophets"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "He adds that conveying it to people who are not Arabs may need a translation, \"as far as possible\".",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "wording and its meaning"
+      }
+    },
+    {
+      "id": "qur",
+      "prompt": "Which meanings can the word qur' have, according to al-Raghib's dictionary?",
+      "options": [
+        "A year",
+        "Menstruation",
+        "A bride price",
+        "The time of purity"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "He says that the word brings the two together and is used for each of them.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "Al-qur' is in reality"
+      }
+    },
+    {
+      "id": "qur-schools",
+      "prompt": "How do the Hanafi and Shafi'i manuals quoted here read the three quru'?",
+      "options": [
+        "Hanafi: times of purity. Shafi'i: menstruations",
+        "Both schools: menstruations, but counted in different ways",
+        "Hanafi: menstruations. Shafi'i: times of purity",
+        "Both: times of purity"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Each school chooses one of the word's two meanings, so they count the waiting period differently.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "menstruations, in our view"
+      }
+    },
+    {
+      "id": "alaq",
+      "prompt": "Which two ideas does the Twelver commentary join when it explains 'alaq?",
+      "options": [
+        "Blood",
+        "Dust",
+        "Clinging",
+        "Light"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "It speaks of a clotted piece of blood that clings to what it passes by. English translators usually show only one of the two.",
+      "ref": {
+        "block": 18,
+        "source": 2,
+        "find": "piece of blood that clings"
+      }
+    },
+    {
+      "id": "brackets",
+      "prompt": "Which of the three translations of 4:34 adds a softening word in brackets?",
+      "options": [
+        "\"strike them\"",
+        "\"and scourge them\"",
+        "\"beat them (lightly)\"",
+        "None of them"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The brackets show that the word is not in the Arabic of the verse.",
+      "ref": {
+        "block": 22,
+        "source": 2,
+        "find": "(lightly)"
+      }
+    },
+    {
+      "id": "lightly",
+      "prompt": "How do the jurists explain a striking that is \"not severe\", as Ibn Kathir reports?",
+      "options": [
+        "It is done in front of witnesses from both families",
+        "It breaks no limb and leaves no mark",
+        "It is only a threat in words",
+        "It is allowed once a year"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "This limit comes from a hadith and the jurists. The verse itself has only the word for \"strike them\".",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "not severe"
+      }
+    }
+  ]
+}

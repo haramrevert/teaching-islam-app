@@ -12,6 +12,12 @@ Newest first. The owner can reverse any of these.
 - Judgment calls: most XP comes from questions recalled when they are due, and same-day repeats earn nothing; a weekly
   goal with spare days replaces a streak, because the owner ruled out streaks that punish; earlier work is credited
   once; XP does not depend on the chosen school; the layer is on by default and can be hidden, and keeps counting then.
+### Quran lessons, with the prophets' stories as a new one
+- "The prophets' stories in the Quran" is new (asked for in the forum and textbook reports). It sits right after
+  the themes lesson on My path.
+- Judgment calls: al-Tabari (Isaac) and Ibn Kathir (Ishmael) are both quoted on the son of the sacrifice; English
+  translations under copyright are quoted only by a phrase. The owner's upload "Hadiths.zip" holds English Quran
+  translations scraped from quran.com, most of them under copyright, so nothing from it was used.
 
 ### App icons
 - Owner asked for an icon that fits the topic, and agreed to a choice of icons in "all" styles with variants.

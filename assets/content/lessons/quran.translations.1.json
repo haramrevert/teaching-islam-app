@@ -4,16 +4,451 @@
   "section": "quran",
   "module": "translations",
   "order": 1,
-  "stage": "specialist",
+  "stage": "sources",
   "title": "Why translations differ",
-  "summary": "Part of “English translations” in Quran.",
+  "summary": "Can the Quran be recited in another language, what the law schools said, and why one Arabic word gives several English ones, shown on three verses.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Put two English translations of the Quran next to each other and look up the same verse. One says the human being was made from \"a clot\", the other from \"a clinging substance\". One tells a divorced woman to wait three \"periods\", another three \"cycles\". Did somebody make a mistake?\n\nUsually the answer lies in the Arabic. This lesson shows where such differences come from. It starts with an older question that Muslim jurists argued over: can the Quran be put into another language at all?"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَرْجَمَة",
+        "transliteration": "tarjama",
+        "translation": "translation"
+      },
+      "terms": [
+        "tarjama"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An old story.** Not everyone who became Muslim spoke Arabic. A manual of the Hanafi law school tells what Persians asked of Salman, a Companion of Muhammad (someone who knew him) who was himself a Persian. It gives no chain of narrators for the story. Al-Fatiha is the first surah and part of the prayer:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mabsut",
+          "volume": "1",
+          "page": "37",
+          "url": "https://shamela.ws/book/5423/36",
+          "quote": "أن الفرس كتبوا إلى سلمان - رضي الله عنه - أن يكتب لهم الفاتحة بالفارسية فكانوا يقرءون ذلك في الصلاة حتى لانت ألسنتهم للعربية",
+          "quoteTranslation": "The Persians wrote to Salman asking him to write al-Fatiha for them in Persian. They used to recite that in the prayer, until their tongues became supple enough for Arabic."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The jurists' question.** Reciting from the Quran is part of the prayer. If someone recites it in Persian, has he recited the Quran? Abu Hanifa (d. 150 AH), the scholar the Hanafi school is named after, said that the prayer counts. His two best-known students and the other schools disagreed with him:"
+    },
+    {
+      "type": "positions",
+      "question": "Does reciting the Quran in another language count in the prayer?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Abu Hanifa: it counts, though it is disliked. His two best-known students: only for someone who does not know Arabic well. A later Hanafi manual relies on the students' view and reports that Abu Hanifa came round to it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mabsut",
+              "volume": "1",
+              "page": "37",
+              "url": "https://shamela.ws/book/5423/36",
+              "quote": "إذا قرأ في صلاته بالفارسية جاز عند أبي حنيفة - رحمه الله - ويكره، وعندهما لا يجوز إذا كان يحسن العربية، وإذا كان لا يحسنها يجوز",
+              "quoteTranslation": "If he recites in Persian in his prayer, it is valid according to Abu Hanifa, and disliked. According to the two of them it is not valid if he knows Arabic well. If he does not know it well, it is valid."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "49",
+              "url": "https://shamela.ws/book/11820/60",
+              "quote": "ويروى رجوعه في أصل المسألة إلى قولهما وعليه الاعتماد",
+              "quoteTranslation": "It is reported that he went back, on the root of the question, to the view of the two of them, and that is what is relied on."
+            }
+          ],
+          "reasoning": "For Abu Hanifa: the Quran is a proof to all people, and what no one can match lies in its meaning. For the students: it lies in the wording and the meaning together."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "Al-Qurtubi (Maliki, d. 671 AH)"
+            }
+          ],
+          "position": "It does not count for someone who knows Arabic well. He gives this as the view of most scholars.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "1",
+              "page": "126",
+              "url": "https://shamela.ws/book/20855/132",
+              "quote": "لا تجزئ صلاة من قرأ بالفارسية وهو يحسن العربية في قول الجمهور",
+              "quoteTranslation": "The prayer of someone who recites in Persian although he knows Arabic well is not sufficient, according to the majority."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Reciting it in another language is never allowed, in the prayer or outside it. A prayer with a translation in place of the recitation is not valid.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-majmu",
+              "volume": "3",
+              "page": "379–380",
+              "url": "https://shamela.ws/book/2186/1509",
+              "quote": "مذهبنا أنه لا يجوز قراءة القرآن بغير لسان العرب سواء أمكنه العربية أو عجز عنها وسواء كان في الصلاة أو غيرها فإن أتى بترجمته في صلاة بدلا عن القراءة لم تصح صلاته سواء أحسن القراءة أم لا",
+              "quoteTranslation": "Our school is that it is not allowed to recite the Quran in anything but the language of the Arabs, whether he is able to do it in Arabic or not, and whether he is in the prayer or outside it. If he gives its translation in a prayer in place of the recitation, his prayer is not valid, whether he can recite well or not."
+            }
+          ],
+          "reasoning": "Salman, al-Nawawi says, wrote an explanation of al-Fatiha for the Persians, not al-Fatiha itself."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "It does not count, whether or not the person can recite in Arabic.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "1",
+              "page": "350–351",
+              "url": "https://shamela.ws/book/8463/348",
+              "quote": "ولا تجزئه القراءة بغير العربية، ولا إبدال لفظها بلفظ عربي، سواء أحسن قراءتها بالعربية أو لم يحسن ... ولأن القرآن معجزة؛ لفظه، ومعناه، فإذا غير خرج عن نظمه، فلم يكن قرآنا ولا مثله، وإنما يكون تفسيرا له",
+              "quoteTranslation": "It is not sufficient for him to recite in anything but Arabic, nor to replace its wording with other Arabic wording, whether he can recite it well in Arabic or not ... And because the Quran is a miracle, in its wording and its meaning. If it is changed, it loses its arrangement, and is then neither the Quran nor like it. It is only an explanation of it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "It is not the Quran, and the prayer does not count.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-khilaf",
+              "volume": "1",
+              "page": "344",
+              "quote": "إذا قرأ بالفارسية هل يكون قرآنا، أم لا، فعندنا لا يكون قرآنا، وعنده يكون قرآنا. والثالثة: إذا فعل هل تجزيه صلاته أم لا، فعندنا لا تجزيه",
+              "quoteTranslation": "If he recites in Persian, is it Quran or not? In our view it is not Quran, and in his view [Abu Hanifa's] it is Quran. The third: if he does so, is his prayer sufficient or not? In our view it is not sufficient."
+            }
+          ],
+          "reasoning": "The Quran says that it was sent down in clear Arabic (26:195), so whatever is not Arabic is not the Quran."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Then why translate?** Because reciting and explaining are two different things. Al-Shatibi (d. 790 AH), a Maliki legal thinker, separates two layers of speech. One is the basic message, which can be said in any language. The other is what a language adds by its own means: word order, emphasis, what is hinted at and what is said openly. An earlier scholar, he reports, had denied that the second layer of the Quran can be translated. Of the first he says:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "107",
+          "url": "https://shamela.ws/book/11435/764",
+          "quote": "فأما على الوجه الأول، فهو ممكن، ومن جهته صح تفسير القرآن وبيان معناه للعامة ومن ليس له فهم يقوى على تحصيل معانيه، وكان ذلك جائزا باتفاق أهل الإسلام",
+          "quoteTranslation": "As for the first way, it is possible. It is on that side that explaining the Quran is sound, and making its meaning clear to ordinary people and to those whose understanding is not strong enough to get at its meanings. That was allowed by agreement of the people of Islam."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two voices for translating.** Al-Zamakhshari (d. 538 AH), a commentator of the Mu'tazili school of theology, asks why the Quran came in only one language if it is for everyone. Ibn Taymiyya (d. 728 AH), a Hanbali scholar, speaks of the duty to pass it on:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kashshaf",
+          "volume": "2",
+          "page": "539",
+          "url": "https://shamela.ws/book/23627/1238",
+          "quote": "فلا حاجة إلى نزوله بجميع الألسنة، لأن الترجمة تنوب عن ذلك وتكفى التطويل",
+          "quoteTranslation": "There is no need for it to come down in all languages, because translation takes the place of that and saves the length."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "4",
+          "page": "116–117",
+          "url": "https://shamela.ws/book/7289/1438",
+          "quote": "ومعلوم أن الأمة مأمورة بتبليغ القرآن لفظه ومعناه ... وأن تبليغه إلى العجم قد يحتاج إلى ترجمة لهم فيترجم لهم بحسب الإمكان",
+          "quoteTranslation": "It is known that the community is commanded to convey the Quran, its wording and its meaning ... and that conveying it to non-Arabs may need a translation for them. So it is translated for them as far as possible."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What gets lost.** A classic handbook on the Quran passes on the reasoning of a Shafi'i scholar. Someone who explains may give part of what God meant and fail at the rest. Someone who claims to recite the Quran in Persian would have to give all of it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "378",
+          "url": "https://shamela.ws/book/11728/371",
+          "quote": "فلا يمكن أن يأتي بجميع مراد الله تعالى لأن الترجمة إبدال لفظة بلفظة تقوم مقامها وذلك غير ممكن بخلاف التفسير",
+          "quoteTranslation": "He cannot bring everything that God Most High meant, because translation is replacing one word with another that stands in its place, and that is not possible, unlike explanation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Example 1: a word with two meanings.** The Quran says how long a divorced woman waits before she may marry again. The unit is a word with two meanings:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قُرْء",
+        "transliteration": "qurʾ",
+        "translation": "a menstruation, or the time of purity between two"
+      },
+      "terms": [
+        "qur"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "228",
+      "comment": "Divorced women wait by themselves for three quru' (the plural of qur')."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Raghib (d. 502 AH), who wrote a dictionary of the Quran's words, says that the word names the passage from one to the other. Al-Tabari (d. 310 AH), whose commentary gathers the views of the early generations, shows how readers split over it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mufradat",
+          "page": "668",
+          "url": "https://shamela.ws/book/23636/650",
+          "quote": "والقرء في الحقيقة: اسم للدخول في الحيض عن طهر. ولما كان اسما جامعا للأمرين الطهر والحيض المتعقب له أطلق على كل واحد منهما",
+          "quoteTranslation": "Al-qur' is in reality a name for entering menstruation from purity. Because it is a name that brings the two things together, the purity and the menstruation that follows it, it is used for each one of them."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "4",
+          "page": "513",
+          "url": "https://shamela.ws/book/43/2240",
+          "quote": "فرأى بعضهم أن الذي أمرت به المرأة المطلقة ذات الأقراء من الأقراء، أقراء الحيض ... فأوجب عليها تربص ثلاث حيض ... ورأى آخرون: أن الذي أمرت به من ذلك، إنما هو أقراء الطهر ... فأوجب عليها تربص ثلاث أطهار",
+          "quoteTranslation": "Some of them held that what the divorced woman who has these times was commanded is the quru' of menstruation ... and so they obliged her to wait three menstruations ... Others held that what she was commanded of this is the quru' of purity ... and so they obliged her to wait three times of purity."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "This decides when she is free to marry, so the law schools had to choose. Two manuals chose differently:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "274",
+          "url": "https://shamela.ws/book/11820/366",
+          "quote": "والأقراء الحيض عندنا",
+          "quoteTranslation": "[Hanafi:] The quru' are menstruations, in our view."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "253",
+          "url": "https://shamela.ws/book/12096/282",
+          "quote": "وعدة حرة ذات أقراء ثلاثة والقرء الطهر",
+          "quoteTranslation": "[Shafi'i:] The waiting period of a free woman who has these times is three, and the qur' is the time of purity."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "An English translator meets the same fork. These are the words three translations use for the three quru': Saheeh International, Marmaduke Pickthall, and Muhammad Sarwar.",
+      "sources": [
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=2&verse=228",
+          "quote": "three periods"
+        },
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=2&verse=228",
+          "quote": "three (monthly) courses"
+        },
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=2&verse=228",
+          "quote": "three menstrual cycles"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "When a translator picks one English word for a word with two meanings, the other meaning disappears from the page. The reader cannot see that there was a choice."
+    },
+    {
+      "type": "text",
+      "markdown": "**Example 2: a word with a picture inside.** Surah 96 says what the human being was created from. The Arabic word comes from a root about clinging:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَلَق",
+        "transliteration": "ʿalaq",
+        "translation": "clotted blood; something that clings"
+      },
+      "terms": [
+        "alaq"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 96,
+      "ayah": "2",
+      "comment": "He created the human being from 'alaq."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Raghib lists several meanings under this root, among them clinging, a leech, and clotted blood. He links the verse to the last. Al-Tabari says simply \"blood\". A Twelver Shia commentary joins the two ideas, the blood and the clinging:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mufradat",
+          "page": "579",
+          "url": "https://shamela.ws/book/23636/561",
+          "quote": "العلق: التشبث بالشيء ... والعلق: الدم الجامد ومنه: العلقة التي يكون منها الولد",
+          "quoteTranslation": "Al-'alaq: clinging to something ... And al-'alaq: clotted blood, and from it comes al-'alaqa, from which the child comes to be."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "24",
+          "page": "519",
+          "url": "https://shamela.ws/book/43/14413",
+          "quote": "يعني: من الدم",
+          "quoteTranslation": "He means: from blood."
+        },
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "396–397",
+          "quote": "القطعة الجامدة من الدم التي تعلق لرطوبتها بما تمر به",
+          "quoteTranslation": "The clotted piece of blood that clings, because of its moisture, to what it passes by."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Pickthall and Abdullah Yusuf Ali put the blood into English. Saheeh International puts the clinging:",
+      "sources": [
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=96&verse=2",
+          "quote": "Createth man from a clot"
+        },
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=96&verse=2",
+          "quote": "out of a (mere) clot of congealed blood"
+        },
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=96&verse=2",
+          "quote": "from a clinging substance"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Example 3: words added in brackets.** Look at the word \"(mere)\" above. The brackets say that it is not in the Arabic. Brackets matter most in verses with hard rulings. Verse 4:34 tells husbands what to do about wives whose defiance (nushuz) they fear: admonish them, leave them alone in bed, and the third step is one Arabic word:"
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "34",
+      "comment": "The third step is \"wa-dribuhunna\": and strike them."
+    },
+    {
+      "type": "text",
+      "markdown": "Three translations, by Saheeh International, Pickthall and Yusuf Ali. Only the last softens it, and only in brackets:",
+      "sources": [
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=4&verse=34",
+          "quote": "strike them"
+        },
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=4&verse=34",
+          "quote": "and scourge them"
+        },
+        {
+          "kind": "web",
+          "url": "https://corpus.quran.com/translation.jsp?chapter=4&verse=34",
+          "quote": "beat them (lightly)"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The word \"lightly\" is not in the verse. The limit comes from a hadith and the jurists, whom commentators quote at this place. Ibn Kathir (d. 774 AH), a Sunni commentator, takes the words \"not severe\" from a hadith on Muhammad's last pilgrimage:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "2",
+          "page": "258",
+          "url": "https://shamela.ws/book/23604/827",
+          "quote": "فلكم أن تضربوهن ضربا غير مبرح ... وقال الفقهاء: هو أن لا يكسر فيها عضوا ولا يؤثر فيها شيئا",
+          "quoteTranslation": "You may strike them with a striking that is not severe ... The jurists said: it is that he does not break a limb of hers and leaves no mark on her."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "With any translation, ask three things. Does the Arabic word have more than one meaning? Are there brackets, and who filled them? Which commentary or law school does the choice agree with?"
+    },
+    {
+      "type": "text",
+      "markdown": "**In these lessons.** When a lesson quotes an Arabic book, the English was made for the lesson, and the Arabic stands above it so that it can be checked. What a lesson says about a verse in its own words is a description, not a full translation. When you read a complete English Quran, look first for the translator's name. By the reasoning of most of the jurists above, all of these are explanations, and none of them is the Quran itself."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Most of the jurists quoted here say that a translation is not the Quran itself. Al-Shatibi adds that explaining its meaning was allowed by agreement. Translations differ because a word can have two meanings, because it can carry a picture that one English word does not catch, and because translators add explanations. When two translations disagree, look up what the commentators say about the Arabic word."
     }
   ],
+  "terms": [
+    "tarjama",
+    "qur",
+    "alaq",
+    "tafsir"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The words of the modern translations are short phrases read on corpus.quran.com, not checked against the printed editions.",
+      "Al-Tusi's al-Khilaf (vol. 1) and al-Tabarsi's Majma' al-Bayan (vol. 10) were checked only in the OpenITI copies, so there are no page links.",
+      "The Maliki position rests on al-Qurtubi, who speaks of the view of the majority. A Maliki law manual was not checked.",
+      "The earlier scholar who denied that the second layer can be translated is Ibn Qutayba, as al-Shatibi reports him. His own book was not checked."
+    ]
   }
 }
