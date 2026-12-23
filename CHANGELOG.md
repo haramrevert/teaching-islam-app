@@ -16,6 +16,12 @@ an APK on the GitHub Releases page.
   vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
   schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
   four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
+- New lesson "Marriage and divorce" (Law): the guardian, witnesses, a father marrying off a daughter
+  without her consent (including minors), temporary marriage and the triple divorce, in five schools, with
+  two "You may have heard..." boxes and 14 check questions.
+- New lesson "Death, judgement, heaven and hell" (Belief): the grave, the resurrection, the scale and the
+  bridge, grave sinners and the fire, intercession, whether paradise and the fire exist now, and children who
+  die young, from al-Tahawi, al-Ash'ari, a Mu'tazili manual, al-Saduq and al-Mufid, with 14 check questions.
 - "Core beliefs: Sunni articles and Shia roots": the passage on knowing the roots by proof is now credited to
   al-Hilli by name (it read as if his commentator said it) and keeps his words that whoever is ignorant of them
   "deserves lasting punishment".
