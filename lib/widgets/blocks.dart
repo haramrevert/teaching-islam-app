@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content_repository.dart';
+import '../features/arabic/arabic_blocks.dart';
 import '../features/library/library.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
@@ -78,6 +79,14 @@ class LessonBlock extends StatelessWidget {
         block: block,
         color: content.section('library').color,
         content: content,
+      ),
+      'letters' => LettersBlock(block: block),
+      'words' => _withSources(WordsBlock(block: block), block, content),
+      'table' => _withSources(TableBlock(block: block), block, content),
+      'reading' => ReadingBlock(
+        block: block,
+        content: content,
+        color: section.color,
       ),
       _ => const SizedBox.shrink(),
     };

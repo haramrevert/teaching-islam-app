@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
+  sura"), with letter cards, real words from the Quran and 100 practice questions.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
@@ -76,6 +78,10 @@ an APK on the GitHub Releases page.
 - New lesson "Istihsan and maslaha" (Usul al-fiqh): al-Shafi'i's Risala, al-Sarakhsi, al-Ghazali's al-Mustasfa,
   al-Qarafi, and the Twelver al-Tusi and Ibn Idris; three new book records.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
+
+### App
+- Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
+  Arabic script. Reading passages open word by word and can hide their vowels.
 
 ### Build
 - A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and

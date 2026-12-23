@@ -1,0 +1,226 @@
+{
+  "lesson": "arabic.script.1",
+  "questions": [
+    {
+      "id": "names",
+      "kind": "match",
+      "prompt": "Match each letter with its sound.",
+      "pairs": [
+        [
+          "ب",
+          "b"
+        ],
+        [
+          "ت",
+          "t"
+        ],
+        [
+          "ث",
+          "th"
+        ],
+        [
+          "ن",
+          "n"
+        ],
+        [
+          "ي",
+          "y"
+        ]
+      ],
+      "explain": "One dot below is b, two above t, three above th, one above n, two below y."
+    },
+    {
+      "id": "two-below",
+      "prompt": "Which letter has two dots below?",
+      "arabicOptions": true,
+      "options": [
+        "ي",
+        "ت",
+        "ب",
+        "ن"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Two dots below is yāʾ; two dots above is tāʾ."
+    },
+    {
+      "id": "start-n",
+      "prompt": "Which is nūn at the start of a word?",
+      "arabicOptions": true,
+      "options": [
+        "ن‍",
+        "ب‍",
+        "ت‍",
+        "ي‍"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Nūn has one dot above. At the start of a word it is a tooth like the others."
+    },
+    {
+      "id": "sukun",
+      "prompt": "What does the small circle above a letter mean?",
+      "options": [
+        "No vowel follows",
+        "The letter is doubled",
+        "The vowel is long",
+        "The letter is silent"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The letter is said, and the next letter follows at once."
+    },
+    {
+      "id": "read-bina",
+      "prompt": "How is this word read?",
+      "arabic": "بِنَا",
+      "options": [
+        "binā",
+        "banā",
+        "bīna",
+        "nabā"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "b with i below, then n with a and alif: bi-nā.",
+      "reveal": {
+        "arabic": "بِنَا",
+        "transliteration": "binā",
+        "translation": "for us"
+      }
+    },
+    {
+      "id": "read-taba",
+      "prompt": "How is this word read?",
+      "arabic": "تَابَ",
+      "options": [
+        "tāba",
+        "bāta",
+        "thāba",
+        "taba"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Two dots above is t. The alif makes the first a long.",
+      "reveal": {
+        "arabic": "تَابَ",
+        "transliteration": "tāba",
+        "translation": "he repented"
+      }
+    },
+    {
+      "id": "read-tubtu",
+      "prompt": "How is this word read?",
+      "arabic": "تُبْتُ",
+      "options": [
+        "tubtu",
+        "tabta",
+        "bubtu",
+        "tūbtu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both tāʾs carry u; the bāʾ between them has no vowel.",
+      "reveal": {
+        "arabic": "تُبْتُ",
+        "transliteration": "tubtu",
+        "translation": "I have repented"
+      }
+    },
+    {
+      "id": "find-bayna",
+      "prompt": "Which word reads bayna?",
+      "arabicOptions": true,
+      "options": [
+        "بَيْنَ",
+        "بِنَا",
+        "بَيْتِيَ",
+        "نَبَاتَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "b with a, then y without a vowel, then n with a.",
+      "reveal": {
+        "arabic": "بَيْنَ",
+        "transliteration": "bayna",
+        "translation": "between"
+      }
+    },
+    {
+      "id": "build-bayna",
+      "kind": "build",
+      "prompt": "Build the word bayna, \"between\".",
+      "tiles": [
+        "بَ",
+        "يْ",
+        "نَ"
+      ],
+      "extra": [
+        "تَ"
+      ],
+      "explain": "The three letters join, because none of them is a letter that breaks the line.",
+      "reveal": {
+        "arabic": "بَيْنَ",
+        "transliteration": "bayna",
+        "translation": "between"
+      }
+    },
+    {
+      "id": "build-nabata",
+      "kind": "build",
+      "prompt": "Build the word nabāta, \"plants\".",
+      "tiles": [
+        "نَ",
+        "بَ",
+        "ا",
+        "تَ"
+      ],
+      "extra": [
+        "بُ"
+      ],
+      "explain": "After the alif the line breaks: the last t stands on its own.",
+      "reveal": {
+        "arabic": "نَبَاتَ",
+        "transliteration": "nabāta",
+        "translation": "plants"
+      }
+    },
+    {
+      "id": "long",
+      "prompt": "Which one has a long vowel?",
+      "arabicOptions": true,
+      "options": [
+        "بِي",
+        "بِ",
+        "بَنْ",
+        "بُ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "i followed by yāʾ without a vowel of its own is one long ī."
+    },
+    {
+      "id": "gap",
+      "prompt": "Why does the last letter of this word stand alone?",
+      "arabic": "نَبَاتَ",
+      "options": [
+        "Alif never joins the letter after it",
+        "It is the last letter of the word",
+        "It has no vowel",
+        "It is a different word"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Alif joins only the letter before it."
+    }
+  ]
+}

@@ -23,6 +23,7 @@ import sys
 from jsonschema import Draft202012Validator
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import arabic_translit  # noqa: E402
 import curriculum_order  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -105,6 +106,39 @@ def check_prose(lid, where, text):
             warnings[lid].append(f"{where}: {name} is shown literally")
     if "—" in text:
         warnings[lid].append(f"{where}: em dash")
+
+
+def load_verses():
+    path = os.path.join(ROOT, "assets", "quran", "verses.tsv")
+    with open(path, encoding="utf-8") as f:
+        # The dataset writes the ending -an on its silent alif; the lessons write it before the
+        # alif, as printed books do.
+        return {f"{s}:{a}": re.sub("\u064e([اى])\u064b", "\u064b\\1", text) for s, a, text in (line.rstrip("\n").split("\t") for line in f)}
+
+
+verses = load_verses()
+
+
+def check_arabic_word(lid, where, w):
+    """A word of the Arabic lessons: real Quran text where it says so, and a transliteration
+    that says what the vowels say."""
+    if not ARABIC.search(w["arabic"]):
+        errors[lid].append(f"{where}: the arabic line has no Arabic script")
+    for key in ("transliteration", "translation", "label", "note"):
+        check_prose(lid, f"{where} {key}", w.get(key))
+    if "ref" in w and f' {w["arabic"]} ' not in f' {verses.get(w["ref"], "")} ':
+        errors[lid].append(f'{where}: "{w["arabic"]}" is not in Quran {w["ref"]}')
+    words = w["arabic"].split()
+    said = arabic_translit.plain(w["transliteration"])
+    reads = []
+    # The first word may start with up to three attached particles (and, for, the like of).
+    for lead in range(4):
+        try:
+            reads.append(arabic_translit.sentence(words, [lead] + [0] * (len(words) - 1)))
+        except (ValueError, KeyError, IndexError):
+            break
+    if reads and said not in {arabic_translit.plain(r) for r in reads}:
+        warnings[lid].append(f'{where}: the vowels read "{reads[0]}", the transliteration "{w["transliteration"]}"')
 
 
 def main():
@@ -224,6 +258,21 @@ def main():
                             errors[lid].append(f"{w}: {key} has no sources")
                         for j, c in enumerate(b[key].get("sources") or []):
                             check_citation(lid, c, f"{w} {key} source {j}")
+            elif t == "letters":
+                for j, letter in enumerate(b["letters"]):
+                    for key in ("name", "transliteration", "sound"):
+                        check_prose(lid, f"{w} letter {j} {key}", letter[key])
+            elif t in ("words", "table"):
+                check_prose(lid, w + " title", b.get("title"))
+                cells = b["words"] if t == "words" else [c for r in b["rows"] for c in r["cells"]]
+                for j, word in enumerate(cells):
+                    check_arabic_word(lid, f"{w} word {j}", word)
+            elif t == "reading":
+                check_citation(lid, b["source"], w + " source")
+                for key in ("title", "transliteration", "translation"):
+                    check_prose(lid, f"{w} {key}", b.get(key))
+                for j, word in enumerate(b["words"]):
+                    check_arabic_word(lid, f"{w} word {j}", word)
             elif t == "libraryLink":
                 kind, _, ref = b["ref"].partition(":")
                 if kind == "book" and ref not in books:

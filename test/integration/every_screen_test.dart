@@ -7,6 +7,7 @@ import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/presentation/presentation_screen.dart';
+import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
@@ -179,9 +180,25 @@ void main() {
             questions: [question],
           ),
           then: () async {
-            await tester.tap(find.text(question.options.first).last);
-            await tester.pump();
-            await tester.tap(find.text('Check'));
+            Future<void> tap(Finder what) async {
+              await tester.ensureVisible(what);
+              await tester.pump();
+              await tester.tap(what);
+              await tester.pump();
+            }
+
+            switch (question.kind) {
+              case QuestionKind.build:
+                await tap(find.byKey(const ValueKey('tile-0')));
+              case QuestionKind.match:
+                for (var i = 0; i < question.pairs.length; i++) {
+                  await tap(find.byKey(ValueKey('arabic-$i')));
+                  await tap(find.byKey(ValueKey('other-$i')));
+                }
+              default:
+                await tap(find.text(question.options.first).last);
+            }
+            await tap(find.text('Check'));
           },
         );
       }

@@ -1,0 +1,205 @@
+{
+  "lesson": "arabic.alphabet.1",
+  "questions": [
+    {
+      "id": "direction",
+      "prompt": "In which direction is Arabic read?",
+      "options": [
+        "From right to left",
+        "From left to right",
+        "From top to bottom"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Lines of Arabic start on the right."
+    },
+    {
+      "id": "count",
+      "prompt": "How many letters does the Arabic alphabet have?",
+      "options": [
+        "28",
+        "22",
+        "26",
+        "32"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There are 28 letters."
+    },
+    {
+      "id": "nonjoin",
+      "prompt": "Which of these letters never joins the letter after it?",
+      "arabicOptions": true,
+      "options": [
+        "د",
+        "ب",
+        "س",
+        "م"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Six letters never join the next one: alif, dāl, dhāl, rāʾ, zāy and wāw."
+    },
+    {
+      "id": "nonjoin2",
+      "prompt": "How many letters never join the letter after them?",
+      "options": [
+        "Six",
+        "None",
+        "Three",
+        "Ten"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They are alif, dāl, dhāl, rāʾ, zāy and wāw."
+    },
+    {
+      "id": "dots",
+      "prompt": "What tells these three letters apart?",
+      "arabic": "ب ت ث",
+      "options": [
+        "Their dots",
+        "Their size",
+        "Their place in the word",
+        "Their vowel marks"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Bāʾ has one dot below, tāʾ two above, thāʾ three above."
+    },
+    {
+      "id": "findb",
+      "prompt": "Which letter is bāʾ (b)?",
+      "arabicOptions": true,
+      "options": [
+        "ب",
+        "ت",
+        "ث",
+        "ن",
+        "ي"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Bāʾ has one dot below."
+    },
+    {
+      "id": "place",
+      "prompt": "This is the letter bāʾ. Where in a word does it look like this?",
+      "arabic": "ب‍",
+      "options": [
+        "At the start",
+        "At the end",
+        "Only when it stands alone"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It has lost its tail and reaches out to the letter that follows on its left."
+    },
+    {
+      "id": "vowel-i",
+      "prompt": "Which one says bi?",
+      "arabicOptions": true,
+      "options": [
+        "بِ",
+        "بَ",
+        "بُ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The stroke below the letter is i."
+    },
+    {
+      "id": "vowel-a",
+      "prompt": "How is this said?",
+      "arabic": "بَ",
+      "options": [
+        "ba",
+        "bi",
+        "bu",
+        "ab"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The stroke above is a, and a vowel is said after its letter."
+    },
+    {
+      "id": "missing",
+      "prompt": "Most Arabic books for adults leave something out. What?",
+      "options": [
+        "The marks for short vowels",
+        "The dots",
+        "The long vowels",
+        "The gaps between words"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The reader supplies the short vowels from knowing the words and the grammar."
+    },
+    {
+      "id": "names",
+      "kind": "match",
+      "prompt": "Match each letter with its name.",
+      "pairs": [
+        [
+          "ب",
+          "bāʾ"
+        ],
+        [
+          "ج",
+          "jīm"
+        ],
+        [
+          "د",
+          "dāl"
+        ],
+        [
+          "س",
+          "sīn"
+        ],
+        [
+          "م",
+          "mīm"
+        ]
+      ],
+      "explain": "Each name begins with the sound of its letter."
+    },
+    {
+      "id": "sounds",
+      "kind": "match",
+      "prompt": "Match each letter with its sound.",
+      "pairs": [
+        [
+          "ل",
+          "l"
+        ],
+        [
+          "ن",
+          "n"
+        ],
+        [
+          "ف",
+          "f"
+        ],
+        [
+          "ك",
+          "k"
+        ],
+        [
+          "ر",
+          "r"
+        ]
+      ],
+      "explain": "These five sound close to their English counterparts, but the r is tapped or rolled."
+    }
+  ]
+}

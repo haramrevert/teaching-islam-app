@@ -6,6 +6,14 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Classical Arabic path, stage 1
+- Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
+  short lessons, compared with Jones, Thackston, the Madinah books and al-Ajurrumiyya.
+- Judgment calls: nouns before verbs, as those courses do; the path lives in the Arabic section and stays optional,
+  with only the five lessons that were already planned on My path; examples are real Quran words, cut by script; the
+  l of "the" is always written (al-shams) as elsewhere in the app, with the spoken form in a note; endings are
+  written in the Arabic lessons and dropped at stops. No sound yet, because it needs a new package or recordings.
+
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.
