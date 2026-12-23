@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/cards/flash_pile.dart';
 import 'features/game/game_store.dart';
 import 'features/game/game_sync.dart';
 import 'features/grid/rulings_grid.dart';
@@ -30,13 +31,16 @@ Future<void> main() async {
   final reading = ReadingPrefs();
   final review = ReviewStore();
   final game = GameStore();
+  final flashes = FlashPile(track: track, content: content);
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
     review.load(),
     game.load(),
+    flashes.load(),
   ]);
+  await flashes.sync();
   final bank = QuestionBank(content);
   final grids = GridBank();
   final search = SearchIndex(content);
@@ -54,6 +58,7 @@ Future<void> main() async {
       bank: bank,
       grids: grids,
       search: search,
+      flashes: flashes,
     ),
   );
 }
@@ -69,6 +74,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.bank,
     this.grids,
     this.search,
+    this.flashes,
   });
 
   final ContentRepository content;
@@ -82,6 +88,7 @@ class TeachingIslamApp extends StatefulWidget {
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
+  final FlashPile? flashes;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -94,6 +101,8 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
   final QuranData _quran = QuranData();
+  late final FlashPile _flashes =
+      widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
   @override
@@ -134,7 +143,10 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
                   bank: _grids,
                   child: QuranScope(
                     data: _quran,
-                    child: SearchScope(index: _search, child: app),
+                    child: FlashPileScope(
+                      pile: _flashes,
+                      child: SearchScope(index: _search, child: app),
+                    ),
                   ),
                 ),
               ),

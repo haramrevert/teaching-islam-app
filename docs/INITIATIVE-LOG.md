@@ -6,6 +6,12 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Lessons as cards, and flash cards
+- Owner asked to make learning more card oriented, with flash cards, learning from Duolingo. Research and rules: docs/cards.md.
+- Judgment calls: cards are made from the lesson files word for word, so there is no second text that can be wrong; the
+  lesson page stays the default until the owner has tried the cards; flash cards give no XP, because learners judge
+  themselves; at most ten new ones a day; no card can be removed from the pile, because dropping cards hurts learning.
+
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.

@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
@@ -45,6 +46,7 @@ Future<RunningApp> startApp(
   final search = SearchIndex(content);
   late final ReviewSync sync;
   late final GameSync gameSync;
+  late final FlashPile flashes;
   await tester.runAsync(() async {
     await content.load();
     await Future.wait([bank.load(), grids.load(), search.load()]);
@@ -54,9 +56,12 @@ Future<RunningApp> startApp(
     await sync.sync();
     gameSync = GameSync(track: track, bank: bank, review: review, game: game);
     await gameSync.sync();
+    flashes = FlashPile(track: track, content: content);
+    await flashes.sync();
   });
   addTearDown(sync.dispose);
   addTearDown(gameSync.dispose);
+  addTearDown(flashes.dispose);
   await tester.pumpWidget(
     TeachingIslamApp(
       content: content,
@@ -67,6 +72,7 @@ Future<RunningApp> startApp(
       bank: bank,
       grids: grids,
       search: search,
+      flashes: flashes,
     ),
   );
   await tester.pumpAndSettle();

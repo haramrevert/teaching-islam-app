@@ -401,9 +401,12 @@ Widget _pill(String text, Color color, Color tint) => Builder(
 
 /// Minimal markdown: paragraphs, `## ` headings, `- ` list items, **bold** and *italic*.
 class RichMarkdown extends StatelessWidget {
-  const RichMarkdown(this.source, {super.key});
+  const RichMarkdown(this.source, {super.key, this.scale = 1});
 
   final String source;
+
+  /// Makes the text larger than on a lesson page, for a card with little on it.
+  final double scale;
 
   static final _inline = RegExp(
     r'\*\*(.+?)\*\*|(?<![\w*])\*(?=\S)(.+?)(?<=\S)\*(?![\w*])',
@@ -436,7 +439,7 @@ class RichMarkdown extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final base = TextStyle(
-      fontSize: 15,
+      fontSize: 15 * scale,
       height: 1.55,
       color: AppColors.of(context).ink,
     );
@@ -453,7 +456,7 @@ class RichMarkdown extends StatelessWidget {
             child: Text.rich(
               TextSpan(children: spans(para.replaceFirst(RegExp(r'^#+ '), ''))),
               style: base.copyWith(
-                fontSize: 17,
+                fontSize: 17 * scale,
                 fontWeight: FontWeight.w700,
                 height: 1.35,
               ),
