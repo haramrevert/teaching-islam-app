@@ -13,6 +13,14 @@ Newest first. The owner can reverse any of these.
   because large coloured areas glow on QLED too. The light mode and the subject colours themselves are unchanged.
   The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full
   brightness, and black against dark grey differs by far less.
+### Textbook research and an earlier "first look" stage on My path
+- Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
+  and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
+- Judgment calls: converts' and university introductions weighted most for the first stages (owner agreed); books from
+  six countries compared. Applied only the part of the proposal that the prerequisite graph allows: three lessons
+  (`aqeedah.unseen.1`, `aqeedah.eschatology.1`, `fiqh.akhlaq.1`) moved into a new stage after "The story". The school
+  debates on prophethood, destiny and faith stay later. Progress is per lesson, so nothing is lost; reverting the pull
+  request restores the old order.
 
 ### Test versions before everyone gets them
 - Owner asked for "a separate test branch for new updates" to check them before users get them. Built it as two
