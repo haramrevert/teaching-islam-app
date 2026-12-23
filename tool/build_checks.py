@@ -23,9 +23,21 @@ def resolve(lesson, ref):
             out['source'] = si; return out, e
     raise SystemExit(f"no source matching {ref} in {lesson['id']} block {ref['block']}")
 
+def questions_of(lessons):
+    """A lesson's questions from every spec file: a later batch can add to an earlier one."""
+    out = {lid: [] for lid in lessons}
+    folder = f'{REPO}/tool/check_specs'
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith('.json'): continue
+        for lid, qs in json.load(open(f'{folder}/{name}')).items():
+            if lid in out: out[lid] += qs
+    for lid, qs in out.items():
+        ids = [q['id'] for q in qs]
+        if len(set(ids)) != len(ids): raise SystemExit(f'an id is used twice in {lid}')
+    return out
+
 def build(spec_path):
-    spec = json.load(open(spec_path))
-    for lid, qs in spec.items():
+    for lid, qs in questions_of(json.load(open(spec_path))).items():
         lesson = json.load(open(f'{REPO}/assets/content/lessons/{lid}.json'))
         out = []
         for q in qs:
