@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../features/grid/rulings_grid.dart';
@@ -30,41 +32,82 @@ class LessonScreen extends StatelessWidget {
       return track.canSee(showFor);
     }).toList();
 
+    // The bar is as high as the title needs at this width and text size, so the
+    // title is never cut off and never runs into the labels above it.
+    const titleStyle = TextStyle(
+      fontSize: 17,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+    );
+    const titleStart = 56.0;
+    const edge = 16.0;
+    final scaler = MediaQuery.textScalerOf(context);
+    final titleWidth = MediaQuery.sizeOf(context).width - titleStart - edge;
+    final label = '${module.title} · Lesson ${lesson.order}';
+    final theme = Theme.of(context);
+    double heightOf(String text, TextStyle? style, double width) {
+      final painter = TextPainter(
+        text: TextSpan(text: text, style: style),
+        textDirection: TextDirection.ltr,
+        textScaler: scaler,
+      )..layout(maxWidth: width);
+      final height = painter.height;
+      painter.dispose();
+      return height;
+    }
+
+    // The styles these texts are drawn in: the bar's own, then what is set here.
+    final drawnTitle = theme.primaryTextTheme.titleLarge?.merge(titleStyle);
+    final drawnLabel = theme.textTheme.bodyMedium?.copyWith(fontSize: 12);
+    // Large text is already large: it does not grow further in the open bar.
+    final titleGrowth = scaler.scale(1) > 1.15 ? 1.0 : 1.5;
+    final closedHeight = math.max(
+      kToolbarHeight,
+      heightOf(lesson.title, drawnTitle, titleWidth) + 20,
+    );
+    final labelsHeight =
+        heightOf(section.short, drawnLabel, titleWidth) +
+        heightOf(label, drawnLabel, titleWidth - 22) +
+        18;
+    final openHeight = math.max(
+      196.0,
+      kToolbarHeight +
+          labelsHeight +
+          heightOf(lesson.title, drawnTitle, titleWidth / titleGrowth) *
+              titleGrowth +
+          28,
+    );
+
     return Scaffold(
       backgroundColor: section.tintIn(context),
       body: CustomScrollView(
         slivers: [
           SliverAppBar(
             pinned: true,
-            // Grows with the system text size so a two-line title is never clipped.
-            expandedHeight: MediaQuery.textScalerOf(context)
-                .scale(196)
-                .clamp(196, 340)
-                .toDouble(),
+            collapsedHeight: closedHeight,
+            expandedHeight: openHeight,
             backgroundColor: section.color,
             foregroundColor: Colors.white,
             flexibleSpace: FlexibleSpaceBar(
+              expandedTitleScale: titleGrowth,
               titlePadding: const EdgeInsetsDirectional.only(
-                start: 56,
-                bottom: 14,
-                end: 16,
+                start: titleStart,
+                bottom: 10,
+                end: edge,
               ),
-              title: Text(
-                lesson.title,
-                maxLines: 3,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  fontSize: 17,
-                  fontWeight: FontWeight.w700,
-                  color: Colors.white,
-                ),
-              ),
+              title: Text(lesson.title, style: titleStyle),
               background: Padding(
-                padding: const EdgeInsets.fromLTRB(56, 56, 16, 0),
+                padding: const EdgeInsets.fromLTRB(
+                  titleStart,
+                  kToolbarHeight,
+                  edge,
+                  0,
+                ),
                 child: Align(
                   alignment: Alignment.topLeft,
                   child: Wrap(
                     spacing: 8,
+                    runSpacing: 4,
                     children: [
                       SubjectChip(section: section, onDark: true),
                       Container(
@@ -77,7 +120,7 @@ class LessonScreen extends StatelessWidget {
                           borderRadius: BorderRadius.circular(999),
                         ),
                         child: Text(
-                          '${module.title} · Lesson ${lesson.order}',
+                          label,
                           style: const TextStyle(
                             fontSize: 12,
                             color: Colors.white,

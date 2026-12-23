@@ -40,9 +40,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       if (_answers['tradition'] == 'sunni') flow.addAll(['aqeedah', 'madhab']);
     }
     flow.add('knowledge');
-    final hasMadhab =
-        (_answers['madhab'] != null && _answers['madhab'] != 'unsure') ||
-        (_answers['branch'] != null && _answers['branch'] != 'unsure');
+    // Only answers to questions still being asked count: after going back and
+    // changing one, the answers that hung on it no longer apply.
+    bool chosen(String id) =>
+        flow.contains(id) && _answers[id] != null && _answers[id] != 'unsure';
+    final hasMadhab = chosen('madhab') || chosen('branch');
     if (hasMadhab) flow.add('rulingsView');
     return flow;
   }
