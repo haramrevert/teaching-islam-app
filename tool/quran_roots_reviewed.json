@@ -3,6 +3,7 @@
  "about_no_root": "Glossary terms that deliberately have no root card, with the reason. tool/check_content.py warns about any term that is neither in TERM_ROOTS (tool/build_quran.py) nor here.",
  "no_root": {
   "ahl-al-bayt": "a phrase of several words; no single root",
+  "ahl-al-kitab": "a phrase of several words; no single root",
   "ahl-al-sunna": "a phrase of several words; no single root",
   "al-manzila-bayna-al-manzilatayn": "a phrase of several words; no single root",
   "al-yawm-al-akhir": "a phrase of several words; no single root",
@@ -15,7 +16,10 @@
   "ibadi": "the name of a school, after a person",
   "iblis": "root disputed: Arabic b-l-s, or a loan word",
   "ismaili": "the name of a school, after a person",
+  "kunya": "the root k-n-y does not occur in the Quran",
   "maturidi": "the name of a school, after a person",
+  "rukhsa": "the root r-kh-s does not occur in the Quran",
+  "tasmiya": "root of ism disputed: s-m-w (Basran grammarians) or w-s-m (Kufan); not checked",
   "ulum-al-hadith": "a phrase of several words; no single root",
   "usul-al-din": "a phrase of several words; no single root",
   "usul-al-fiqh": "a phrase of several words; no single root",
@@ -1844,6 +1848,54 @@
    },
    {
     "stem": "رجي"
+   }
+  ],
+  "عزم": [
+   {
+    "stem": "عزم"
+   }
+  ],
+  "ذكو": [
+   {
+    "stem": "ذكي",
+    "tags": [
+     "PV"
+    ],
+    "gloss": "slaughter"
+   }
+  ],
+  "موت": [
+   {
+    "stem": "موت"
+   },
+   {
+    "stem": "ميت"
+   },
+   {
+    "stem": "موتى"
+   },
+   {
+    "stem": "مات"
+   },
+   {
+    "stem": "أمات"
+   },
+   {
+    "stem": "ممات"
+   },
+   {
+    "stem": "مت",
+    "gloss": "die|dead"
+   }
+  ],
+  "نسب": [
+   {
+    "stem": "نسب"
+   }
+  ],
+  "لقب": [
+   {
+    "stem": "ألقاب"
    }
   ]
  }
