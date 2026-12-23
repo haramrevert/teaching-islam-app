@@ -236,7 +236,8 @@ void main() {
       findsNothing,
       reason: 'the first stage card should be scrolled away and disposed',
     );
-    await tester.drag(list, const Offset(0, 3000));
+    // Back to the very top, however long My path has grown.
+    await tester.drag(list, const Offset(0, 100000));
     await tester.pumpAndSettle();
     expect(lessonTitle, findsOneWidget);
   });
