@@ -1,0 +1,200 @@
+{
+  "lesson": "quran.structure.1",
+  "questions": [
+    {
+      "id": "surah-count",
+      "prompt": "How many surahs does the Quran have, according to the consensus al-Suyuti reports?",
+      "options": [
+        "112",
+        "113",
+        "114",
+        "116"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Suyuti reports 114 by the consensus of those whose view counts. The other numbers come from a dissenting view or from the codices of single Companions.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "بإجماع من يعتد به"
+      }
+    },
+    {
+      "id": "count-113",
+      "prompt": "Al-Suyuti mentions a view that there are 113 surahs. How does it reach that number?",
+      "options": [
+        "It leaves out the opening surah, al-Fatiha",
+        "It counts al-Anfal and Bara'a as one surah",
+        "It leaves out the last surah of the Quran",
+        "It counts al-Fil and Li-ilaf as one surah"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "This view makes surahs 8 and 9, al-Anfal and Bara'a, a single surah. Bara'a is also called al-Tawba.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "بجعل الأنفال وبراءة"
+      }
+    },
+    {
+      "id": "ibn-masud",
+      "prompt": "Why did Ibn Mas'ud's codex have 112 surahs, according to al-Suyuti?",
+      "options": [
+        "He joined two pairs of surahs into one",
+        "He copied it before the Quran was complete",
+        "He lost the sheets with two of the surahs",
+        "He did not write surahs 113 and 114"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Suyuti says he did not write the two mu'awwidhas, surahs 113 and 114. Ubayy's codex went the other way: it had two extra surahs at its end.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "المعوذتين"
+      }
+    },
+    {
+      "id": "fil-reply",
+      "prompt": "In Ubayy's codex al-Fil and Li-ilaf were one surah. How does al-Suyuti argue against counting them as one?",
+      "options": [
+        "He cites a hadith that calls Li-ilaf a surah about Quraysh alone",
+        "He says that Ubayy's codex was never seen by any scholar",
+        "He cites a hadith that lists the names of all the surahs",
+        "He says that all Shia scholars also count them as two"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He cites a report from Umm Hani': God sent down about Quraysh a surah in which no one else is mentioned with them, Li-ilaf Quraysh. The Twelver manual Shara'i' al-Islam, by contrast, reports that the two are one surah.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "لم يذكر فيها معهم غيرهم"
+      }
+    },
+    {
+      "id": "sharai-pairs",
+      "prompt": "Which pairs of surahs count as a single surah in the passage from the Twelver manual Shara'i' al-Islam? Pick all that apply.",
+      "options": [
+        "Al-Duha and Alam Nashrah",
+        "Al-Anfal and Bara'a",
+        "Al-Fil and Li-ilaf",
+        "The two mu'awwidhas"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Muhaqqiq al-Hilli reports that his fellow Imami scholars passed on both pairings. The view that joins al-Anfal and Bara'a is mentioned by al-Suyuti, not in this passage.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "سورة واحدة"
+      }
+    },
+    {
+      "id": "sharai-prayer",
+      "prompt": "What rule for prayer does Shara'i' al-Islam draw from its paired surahs?",
+      "options": [
+        "Neither surah of a pair may be recited in prayer",
+        "The two must be recited in two different rak'as",
+        "Neither may be recited in a rak'a without the other",
+        "The basmala must be repeated between the two"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Because each pair is treated as one surah, al-Muhaqqiq does not allow one without its companion in any rak'a. On the view he finds more evident, no basmala is needed between them.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "فلا يجوز إفراد"
+      }
+    },
+    {
+      "id": "verse-count",
+      "prompt": "What did the early authorities agree on about the number of verses, according to al-Dani?",
+      "options": [
+        "That it is exactly 6,236",
+        "That it is at least 6,000",
+        "That it is exactly 6,616",
+        "That it cannot be counted at all"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Dani says they agreed on six thousand and then differed over what goes beyond it. Some added nothing, and others gave figures up to 6,236.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "أجمعوا على أن عدد آيات القرآن"
+      }
+    },
+    {
+      "id": "why-differ",
+      "prompt": "Al-Suyuti quotes a scholar on why the early generations counted the verses differently. What reason does he give?",
+      "options": [
+        "Some of them had copies with extra words",
+        "Some of them counted the surah titles as verses",
+        "The Prophet changed the order of the verses",
+        "The Prophet did not always pause where a verse ended"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The Prophet paused at verse ends to show where they were. Later he read on without pausing, and a listener could think no verse ended there. The explanation is about where verses end, not about different words.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "رؤوس الآي"
+      }
+    },
+    {
+      "id": "seven-portions",
+      "prompt": "In the report of Aws ibn Hudhayfa, how did the Companions divide the Quran for reading?",
+      "options": [
+        "Into seven portions made of whole surahs",
+        "Into thirty parts of equal length",
+        "Into sixty portions counted by letters",
+        "Into five portions made of whole surahs"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They named three surahs, five, seven, nine, eleven, thirteen, and then the mufassal on its own. That makes seven portions, each ending where a surah ends. The lesson notes that al-Albani grades this report weak.",
+      "ref": {
+        "block": 21,
+        "source": 0,
+        "find": "وحزب المفصل"
+      }
+    },
+    {
+      "id": "later-division",
+      "prompt": "What does Ibn Taymiyya say about the division into twenty-eight, thirty and sixty parts? Pick all that apply.",
+      "options": [
+        "It was counted by letters",
+        "Its parts can end in the middle of a surah",
+        "The Companions already used it in Medina",
+        "It spread from Iraq"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "Ibn Taymiyya dates this division to the time of al-Hajjaj and after, and says the people of Medina did not know it. The Companions divided the Quran by whole surahs.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "تجزئة ثمانية وعشرين"
+      }
+    }
+  ]
+}
