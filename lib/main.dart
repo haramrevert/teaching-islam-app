@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
 import 'features/grid/rulings_grid.dart';
+import 'features/people/people_store.dart';
 import 'features/practice/practice_screen.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
@@ -27,11 +28,13 @@ Future<void> main() async {
   final track = Track();
   final reading = ReadingPrefs();
   final review = ReviewStore();
+  final people = PeopleStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
     review.load(),
+    people.load(),
   ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
@@ -48,6 +51,7 @@ Future<void> main() async {
       bank: bank,
       grids: grids,
       search: search,
+      people: people,
     ),
   );
 }
@@ -62,6 +66,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.bank,
     this.grids,
     this.search,
+    this.people,
   });
 
   final ContentRepository content;
@@ -74,6 +79,7 @@ class TeachingIslamApp extends StatefulWidget {
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
+  final PeopleStore? people;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -84,6 +90,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
+  late final PeopleStore _people = widget.people ?? PeopleStore();
   final QuranData _quran = QuranData();
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
@@ -123,7 +130,10 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
                 bank: _grids,
                 child: QuranScope(
                   data: _quran,
-                  child: SearchScope(index: _search, child: app),
+                  child: SearchScope(
+                    index: _search,
+                    child: PeopleScope(store: _people, child: app),
+                  ),
                 ),
               ),
             ),
@@ -139,8 +149,11 @@ class ContentScope extends InheritedWidget {
 
   final ContentRepository content;
 
-  static ContentRepository of(BuildContext context) =>
-      context.dependOnInheritedWidgetOfExactType<ContentScope>()!.content;
+  static ContentRepository of(BuildContext context) => maybeOf(context)!;
+
+  /// The content, or null in a widget test that builds one block on its own.
+  static ContentRepository? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<ContentScope>()?.content;
 
   @override
   bool updateShouldNotify(ContentScope oldWidget) =>

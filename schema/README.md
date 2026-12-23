@@ -36,6 +36,16 @@ A **scholar** profile holds the name in Arabic, transliteration and common Engli
 
 A **book** profile holds the author, field, genre, method and focus; a **usage** rating (standard, widely used, specialist, rarely used) with the reason; **strengths** and **weaknesses**, each credited to named scholars who made the assessment; and **comparisons** with peer books (this is where Tabari vs. Ibn Kathir vs. Qurtubi lives).
 
+## People
+
+`assets/content/people.json` holds short cards on the people the lessons name most, so a learner can tap a name and see who it is. `assets/content/lesson_people.json` lists the people each lesson turns on.
+
+- **people:** `id`, `name` (the one short name used everywhere), `arabic`, `transliteration`, `died` (AH; `diedNote` for a second date), `role` (who this is, 65 characters at most), `why` (why the learner meets them, 190 at most), `also` (other spellings the lessons use), `nameMeaning`, `notToConfuse` (someone with a similar name) and `sources`.
+- **links:** how two people are connected, stored once with a wording for each card (`fromText`, `toText`) and at least one source.
+- **circles:** groups of at most five people with a two- or three-sentence story. Every person is in exactly one.
+- Every card and every link has a source with a quote. A connection nobody's book states is left out.
+- Leave a name out of `also` when several people share it (plain "Muslim", "Ahmad" or "al-Hilli").
+
 ## The example
 
 `example-lesson.json` is the shahada lesson. Read as the app would show it:

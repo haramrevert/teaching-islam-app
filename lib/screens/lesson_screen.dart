@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import '../features/grid/rulings_grid.dart';
+import '../features/people/people_to_know.dart';
 import '../features/review/review_widgets.dart';
 import '../main.dart';
 import '../models/content.dart';
@@ -150,6 +151,11 @@ class LessonScreen extends StatelessWidget {
                     lessonIds: before,
                     color: section.color,
                   ),
+                  const SizedBox(height: 16),
+                ],
+                if (content.people.toKnowIn(lesson.id) case final people
+                    when people.isNotEmpty && !lesson.isPlaceholder) ...[
+                  PeopleToKnow(people: people, color: section.color),
                   const SizedBox(height: 16),
                 ],
                 for (final block in visible) ...[

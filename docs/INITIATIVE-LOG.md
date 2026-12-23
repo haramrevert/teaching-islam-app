@@ -691,6 +691,26 @@ Each entry names the audit item it closes.
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
 
+## Names and people (2026-12-23)
+
+- **Why:** the owner gets lost in the number of Arabic and scholars' names, and asked that learners see how people are
+  connected or why they matter, without too much at once. Some lessons name more than 20 people and titles.
+- **What:** people.json (cards, connections, groups), lesson_people.json, tappable names, "People to know" in lessons,
+  "Who's who" with a check, the lesson foundations.names.1, and naming rules for writers in CONTRIBUTING.md.
+- **Basis:** learners do better when they meet the main names and what they do before the explanation (Mayer's
+  pre-training principle), and when material comes in parts. A bare name is hard to remember because it means nothing
+  by itself, so the cards tie it to one fact, one connection and, where a source gives it, the meaning of the name.
+- **Judgment calls:**
+  - *Three per lesson, five per group.* Everyone else is explicitly optional.
+  - *The card stays short.* Arabic, sources and books are one tap further.
+  - *A quiet dotted underline,* only at the first mention in a passage and never inside italics, where a name is part of a
+    book title.
+  - *Groups name no later people.* A tie is shown only once both people have been introduced.
+  - *Sources:* al-Dhahabi's Siyar and al-Zirikli's al-A'lam for most cards. Twelver scholars rest on Twelver books
+    (al-Najashi, al-Tusi's Fihrist, al-Hurr al-'Amili, Muhsin al-Amin, al-Kafi). Al-Dhahabi's hostile entry on
+    al-Qadi al-Nu'man is not used.
+  - *Separate files,* so that lesson writers and this feature do not edit the same files.
+
 ## Lessons batch 9 (2026-12-23)
 
 - **What:** fiqh.prayer.2 (travel prayer) and fiqh.food.1 (halal food) written from placeholders;
