@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../features/notes/lesson_note.dart';
 import '../features/grid/rulings_grid.dart';
 import '../features/review/review_widgets.dart';
 import '../features/saved/saved_screen.dart';
@@ -230,6 +231,8 @@ class LessonScreen extends StatelessWidget {
                   ),
                 ],
                 const SizedBox(height: 24),
+                if (!lesson.isPlaceholder)
+                  LessonNoteCard(lessonId: lesson.id, color: section.color),
                 CheckYourselfCard(
                   lessonId: lesson.id,
                   title: lesson.title,

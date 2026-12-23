@@ -105,6 +105,7 @@ an APK on the GitHub Releases page.
   the top of My path and Explore), newest first, with undo. Saved items stay on the phone.
 - Glossary: every word the lessons explain, A to Z, with a filter, from the top of Explore. Each word
   opens its word page.
+- My note: a card at the end of every written lesson for the learner's own note, kept on the phone.
 - Test versions: Settings > Get test versions (off by default) offers new builds before they are approved for
   everyone. Everyone else is only offered approved versions. The app now looks for updates at most every
   4 hours instead of once a day, so an urgent fix arrives the same day.
