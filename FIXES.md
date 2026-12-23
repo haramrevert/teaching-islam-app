@@ -290,6 +290,18 @@ check still passes:
 
 ## Open branches checked
 
+- Full re-check of main (23 Dec, 108 lessons): `tool/check_content.py` 0 errors, 0 warnings. 1,003 quotes
+  were re-cut: 964 match OpenITI word for word, and all 73 ketabonline quotes match (kverify 0 bad). The
+  14 OpenITI misses are the copy differences already recorded above: a verse reference inside al-Ibana,
+  a split word in Luma', "العرض" and a footnote in al-I'tiqadat, the Ri'aya editor's footnote,
+  al-Albani's footnote, and al-Risala's mid-sentence page marker. The rest were checked earlier by their
+  own sites: al-Insaf on ketabonline, al-Sistani on sistani.org, and Irshad al-Fuhul on Shamela.
+  Every Shamela link was compared with its book's offset. All the breaks are known drifts inside a book
+  (al-Milal, al-Risala, Ibn Kathir, al-Hidaya), or pages confirmed one by one; this time al-Itqan
+  11728/39 = 1/46 and al-Risala 8180/132 = p. 39 were opened. Death dates agree across lessons and
+  books.json, and the three Hillis (Ibn Idris 598, al-Muhaqqiq 676, al-'Allama 726) are told apart
+  everywhere. No new fix items.
+
 - PR #60 (lessons batch 9: fiqh.prayer.2, fiqh.food.1, sources for foundations.core-beliefs.1):
   `tool/check_content.py` 0 errors. All 90 book quotes match OpenITI, including the Faqih passage on the
   adhan. The 15 Shara'i' quotes match ketabonline (kverify 0 bad). The part 5 links follow the rule label
