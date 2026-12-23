@@ -63,6 +63,8 @@ zero: Quran, hadith, law, belief, sects, Sufism, history, and the scholars and b
   progress, publishing a named release, adding anything that costs money, collects data or
   uses the network, or adding a new package to the app.
 - **Merge only when the owner has said so,** for that pull request or for a stated period.
+- **When the owner dislikes a merged change,** undo it with a new pull request that reverts it
+  (`git revert`), never by rewriting `main`. Say what the learner will see change back.
 - **Don't hand the owner work a test can do.** Ask them to try the app only for matters of
   taste, or for what no automated test can reach, and say exactly what to look at.
 - **Say what you checked.** Never report something as tested, sourced or fixed unless you saw it.
