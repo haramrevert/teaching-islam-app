@@ -3,11 +3,7 @@
 appId: org.teachingislam.teaching_islam
 name: Choose a school and change it
 ---
-- launchApp:
-    clearState: true
-- extendedWaitUntil:
-    visible: 'Are you Muslim\?'
-    timeout: 60000
+- runFlow: ../common/open-new.yaml
 - tapOn: 'Yes'
 - tapOn: 'Next'
 - tapOn: 'Sunni'

@@ -17,6 +17,26 @@ adb install -r "$APK" || exit 1
 adb logcat -c
 
 STATUS=0
+
+# The texts on the screen, read by Android itself.
+screen() {
+  adb shell uiautomator dump /sdcard/screen.xml > /dev/null 2>&1 &&
+    adb shell cat /sdcard/screen.xml
+}
+
+# The app must open from nothing every time, within 20 seconds.
+for start in 1 2 3 4 5; do
+  adb shell pm clear "$APP" > /dev/null
+  adb shell am start -W -n "$APP/.MainActivity" | grep TotalTime
+  for ((t = 0; t < 10; t++)); do
+    screen | grep -q 'Are you Muslim' && continue 2
+    sleep 2
+  done
+  echo "::error::The app did not show its first question (start $start of 5)"
+  adb exec-out screencap -p > "$OUT/start-$start-failed.png"
+  STATUS=1
+done
+
 for ((n = 1; n <= TIMES; n++)); do
   for flow in e2e/flows/*.yaml; do
     name=$(basename "$flow" .yaml)-run$n
@@ -25,8 +45,7 @@ for ((n = 1; n <= TIMES; n++)); do
     echo "::error::End-to-end script failed: $flow (run $n)"
     adb exec-out screencap -p > "$OUT/$name-failed.png"
     echo "--- Texts on the screen at that moment"
-    adb shell uiautomator dump /sdcard/screen.xml > /dev/null &&
-      adb shell cat /sdcard/screen.xml |
+    screen |
       grep -oE '(text|content-desc)="[^"]+"[^>]*bounds="[^"]+"' |
       sed -E 's/" .*bounds=/" /' | cut -c1-200
   done

@@ -1,11 +1,7 @@
 # A fresh install, answered as someone who is not Muslim and knows nothing yet.
 appId: org.teachingislam.teaching_islam
 ---
-- launchApp:
-    clearState: true
-- extendedWaitUntil:
-    visible: 'Are you Muslim\?'
-    timeout: 60000
+- runFlow: open-new.yaml
 - tapOn: 'No'
 - tapOn: 'Next'
 - tapOn: '.*Little or nothing.*'

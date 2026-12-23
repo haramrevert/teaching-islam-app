@@ -41,7 +41,7 @@ Sort a problem by what it does to a learner, not by how hard it is to fix.
 | **Pull request** | Its own, with nothing but the fix | Its own, or with related fixes | Several in one |
 | **Unit, integration, end-to-end scripts** | all | all | all |
 | **Agent** | The broken part only, right away | The changed screens | Once for the whole batch |
-| **Owner tries it before users get it** | Opens it once | About a day | With the feature, about three days |
+| **Owner tries it before users get it** | Opens it once; not needed for undoing a recent change | About a day | With the feature, about three days |
 
 Not sure between two? Take the more severe one.
 
@@ -56,7 +56,9 @@ Not sure between two? Take the more severe one.
    about 4 for a lesson. None is skipped: a rushed fix is the likeliest to break something else.
 5. **Start the agent as soon as the checks are green**, and tell it this is a severe fix.
 6. **Release it.** A phone cannot go back to an older version, so an undo also ships as a
-   new build. Ask the owner to approve it and say that it is severe.
+   new build. Undoing a recent change may reach users without the owner's approval, once
+   every check is green; tell the owner at once. For any other severe fix, ask the owner to
+   approve the build and say that it is severe.
 7. **Afterwards**, write in the pull request why the tests missed it.
 
 What the time goes to is mostly noticing the problem, the owner's approval, and phones that
@@ -91,7 +93,7 @@ Android. `startApp` in `test/support/app_driver.dart` starts the whole app;
 
 [Maestro](https://docs.maestro.dev) scripts, readable without knowing code
 (`tapOn: 'Next'`). The `e2e` job installs the APK that `build` made on an Android 14
-emulator, runs every script, and fails if the app crashed or logged an error, even when all
+emulator, opens it five times, runs every script, and fails if the app crashed or logged an error, even when all
 scripts passed. Screenshots are under the run's **Summary > Artifacts > e2e-screenshots**.
 
 Scripts find things by the text on the screen and must match all of it, so a changed
