@@ -6,6 +6,13 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Quran lessons, with the prophets' stories as a new one
+- "The prophets' stories in the Quran" is new (asked for in the forum and textbook reports). It sits right after
+  the themes lesson on My path.
+- Judgment calls: al-Tabari (Isaac) and Ibn Kathir (Ishmael) are both quoted on the son of the sacrifice; English
+  translations under copyright are quoted only by a phrase. The owner's upload "Hadiths.zip" holds English Quran
+  translations scraped from quran.com, most of them under copyright, so nothing from it was used.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

@@ -6,14 +6,430 @@
   "order": 1,
   "stage": "specialist",
   "title": "Muhkam and mutashabih",
-  "summary": "Part of “Clear and ambiguous verses” in Quranic sciences.",
+  "summary": "Clear and unclear verses in Q 3:7: how the words were defined, the two ways to pause in the verse, and how Athari, Ash'ari, Mu'tazili and Twelver authors use it, each from its own book.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "One verse of the Quran says that the Quran has two kinds of verses: some are clear, and some are not. It warns against people who go after the unclear ones to cause trouble. The schools of theology disagree about which verses are the unclear ones, and about whether anyone but God can explain them. Even the place where the reader pauses for breath is part of the argument.\n\nYou will meet this verse again when the lessons turn to belief, because authors of several schools quote it."
+    },
+    {
+      "type": "quran",
+      "surah": 3,
+      "ayah": "7",
+      "comment": "God sent down the Book. In it are verses that are muhkamat: they are \"the mother of the Book\". Others are mutashabihat. Those with deviation in their hearts follow what is mutashabih in it, seeking discord (fitna) and seeking its ta'wil. Ta'wil means something like interpretation. What exactly it means here is part of the dispute, and this lesson comes back to it. Then come the disputed words: \"and none knows its ta'wil except God and those firmly rooted in knowledge say: we believe in it, all of it is from our Lord\"."
+    },
+    {
+      "type": "text",
+      "markdown": "**The two words.** A clear verse is called **muhkam**, an unclear one **mutashabih**:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُحْكَم",
+        "transliteration": "muḥkam",
+        "translation": "made firm; clear in meaning"
+      },
+      "terms": [
+        "muhkam"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُتَشَابِه",
+        "transliteration": "mutashābih",
+        "translation": "resembling one another; open to more than one reading"
+      },
+      "terms": [
+        "mutashabih"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three verses to reconcile.** The Quran also calls all its verses \"made firm\" (11:1), and calls itself a \"mutashabih\" book as a whole (39:23). Al-Suyuti (d. 911 AH), who wrote a classic handbook on the Quran, reports that some therefore called all of it clear, others all of it unclear. He calls a third view the sound one: 3:7 divides the verses. The other two verses use the same words in a different sense:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "3",
+          "url": "https://shamela.ws/book/11728/767",
+          "quote": "المراد بإحكامه إتقانه وعدم تطرق النقص والاختلاف إليه وبتشابهه كونه يشبه بعضه بعضا في الحق والصدق والإعجاز",
+          "quoteTranslation": "What is meant by its being made firm is that it is perfected, and that no defect or disagreement finds a way into it. What is meant by its being mutashabih is that parts of it resemble one another in truth, in truthfulness and in being beyond imitation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What makes a verse unclear?** Al-Suyuti collects a long list of definitions. Two of them matter most for what follows:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "4",
+          "url": "https://shamela.ws/book/11728/768",
+          "quote": "المحكم ما عرف المراد منه إما بالظهور وإما بالتأويل والمتشابه ما استأثر الله بعلمه كقيام الساعة وخروج الدجال والحروف المقطعة في أوائل السور",
+          "quoteTranslation": "The muhkam is that whose intended meaning is known, either because it is apparent or by interpretation. The mutashabih is what God has kept to His own knowledge, such as the coming of the Hour [the end of the world], the appearance of the Dajjal [the deceiver expected before it], and the separate letters at the beginnings of the surahs."
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "4",
+          "url": "https://shamela.ws/book/11728/768",
+          "quote": "المحكم ما لا يحتمل من التأويل إلا وجها واحدا والمتشابه ما احتمل أوجها",
+          "quoteTranslation": "The muhkam is that which allows only one way of interpreting it. The mutashabih is that which may bear several."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "By the first definition, no one can explain an unclear verse, because God kept its meaning to Himself. By the second, an unclear verse has several possible meanings, and a scholar may be able to choose between them. Much of the later debate depends on which definition an author starts from."
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Tabari's choice.** Al-Tabari (d. 310 AH), whose commentary gathers the views of the early generations, lists their opinions. Some said the clear verses are the ones that are acted on and the unclear ones are those that a later verse has replaced. Others said the clear ones have one meaning. He himself keeps the unclear part very small: it is what nobody needs to know, such as the exact time of the signs of the end.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "6",
+          "page": "181",
+          "url": "https://shamela.ws/book/43/3080",
+          "quote": "وذلك هو العلم الذي استأثر الله جل ثناؤه به دون خلقه، فحجبه عنهم",
+          "quoteTranslation": "That is the knowledge which God, great is His praise, has kept to Himself apart from His creation, and veiled from them."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "6",
+          "page": "181",
+          "url": "https://shamela.ws/book/43/3080",
+          "quote": "فإذ كان المتشابه هو ما وصفنا، فكل ما عداه فمحكم",
+          "quoteTranslation": "Since the mutashabih is what we have described, everything other than it is muhkam."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The warning.** 'A'isha, the Prophet's wife, reports that he recited this verse and then said:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4547",
+          "url": "https://shamela.ws/book/1681/6642",
+          "quote": "فإذا رأيت الذين يتبعون ما تشابه منه، فأولئك الذين سمى الله، فاحذروهم",
+          "quoteTranslation": "So when you see those who follow what is mutashabih in it, they are the ones God has named. Beware of them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two ways to pause.** The words alone do not settle where one sentence ends and the next begins. In 3:7 there are two possibilities. The people named in the verse are \"those firmly rooted in knowledge\":"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلرَّاسِخُونَ فِي ٱلْعِلْمِ",
+        "transliteration": "ar-rāsikhūna fī l-ʿilm",
+        "translation": "those firmly rooted in knowledge"
+      },
+      "terms": [
+        "rasikhun"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Pause after \"God\":** \"None knows its ta'wil except God. And those firmly rooted in knowledge say: we believe in it.\" Then only God knows.\n\n**Read on:** \"None knows its ta'wil except God and those firmly rooted in knowledge. They say: we believe in it.\" Then some people know too."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Suyuti says that only a small group read on. He gives a report that puts Ibn 'Abbas among them, a Companion (someone who knew Muhammad) famous for explaining the Quran. The other reading, he says, had more supporters, and he finds it better reported from Ibn 'Abbas too:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "6",
+          "url": "https://shamela.ws/book/11728/770",
+          "quote": "أنا ممن يعلم تأويله",
+          "quoteTranslation": "[Ibn 'Abbas:] I am one of those who know its ta'wil."
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "6",
+          "url": "https://shamela.ws/book/11728/770",
+          "quote": "وأما الأكثرون من الصحابة والتابعين وأتباعهم ومن بعدهم خصوصا أهل السنة فذهبوا إلى الثاني وهو أصح الروايات عن ابن عباس",
+          "quoteTranslation": "As for most of the Companions, the Followers [the generation after them], those who followed them and those after them, especially the people of the Sunna (the Sunnis), they held the second view, and it is the soundest of the reports from Ibn 'Abbas."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Who knows the ta'wil of the unclear verses?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "Al-Razi (Ash'ari, d. 606 AH)"
+            }
+          ],
+          "position": "Only God. The sentence stops after \"God\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mafatih-al-ghayb",
+              "volume": "7",
+              "page": "145",
+              "url": "https://shamela.ws/book/23635/1292",
+              "quote": "فمنهم من قال: تم الكلام هاهنا، ثم الواو في قوله والراسخون في العلم واو الابتداء، وعلى هذا القول: لا يعلم المتشابه إلا الله ... وهو المختار عندنا",
+              "quoteTranslation": "Some of them said: the sentence is complete here, and the \"and\" in His words \"and those firmly rooted in knowledge\" is the \"and\" of a new beginning. On this view only God knows the mutashabih ... and it is the view chosen by us."
+            }
+          ],
+          "reasoning": "The rooted are praised for believing. If they knew the meaning in detail, believing in it would be nothing special to praise."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Nawawi (Shafi'i, d. 676 AH)"
+            }
+          ],
+          "position": "God and the rooted in knowledge.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim",
+              "volume": "16",
+              "page": "218",
+              "url": "https://shamela.ws/book/1711/3709",
+              "quote": "والأصح الأول وأن الراسخين يعلمونه لأنه يبعد أن يخاطب الله عباده بما لا سبيل لأحد من الخلق إلى معرفته",
+              "quoteTranslation": "The sounder view is the first, that the rooted know it, because it is far-fetched that God would address His servants with something that no creature has a way of knowing."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Taymiyya (Athari, d. 728 AH)"
+            }
+          ],
+          "position": "Most scholars stop after \"God\", and the two readings do not contradict each other. They use the word ta'wil in different senses.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "3",
+              "page": "54–55",
+              "url": "https://shamela.ws/book/7289/931",
+              "quote": "وجمهور سلف الأمة وخلفها على أن الوقف على قوله: {وما يعلم تأويله إلا الله ... ولا منافاة بين القولين عند التحقيق فإن لفظ التأويل قد صار بتعدد الاصطلاحات مستعملا في ثلاثة معان",
+              "quoteTranslation": "The majority of the community's early and later generations hold that the pause is at His words \"and none knows its ta'wil except God\" ... There is no contradiction between the two views when one looks closely, because the word ta'wil has come to be used, through different conventions, in three senses."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Al-Zamakhshari (Mu'tazili, d. 538 AH)"
+            }
+          ],
+          "position": "God and the rooted in knowledge. He mentions the other pause and prefers this one.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kashshaf",
+              "volume": "1",
+              "page": "338",
+              "url": "https://shamela.ws/book/23627/341",
+              "quote": "لا يهتدى إلى تأويله الحق الذي يجب أن يحمل عليه إلا الله ... وعباده الذين رسخوا في العلم، أى ثبتوا فيه وتمكنوا",
+              "quoteTranslation": "No one is guided to its true ta'wil, the one it must be understood by, except God ... and His servants who are rooted in knowledge, meaning those who stand firm in it and have mastered it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "God and the rooted in knowledge, and these are the imams.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "1",
+              "page": "213",
+              "url": "https://thaqalayn.com/hadith/1/4/22/1",
+              "quote": "نحن الراسخون في العلم ونحن نعلم تأويله",
+              "quoteTranslation": "[Ja'far al-Sadiq:] We are the ones firmly rooted in knowledge, and we know its ta'wil."
+            }
+          ],
+          "reasoning": "Al-Tabarsi (d. 548 AH), a Twelver commentator, gives a similar report from the fifth imam: Muhammad was the best of the rooted, and he and his successors know all of it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Schools do not line up neatly.** Al-Razi and al-Nawawi are both Sunnis and choose opposite pauses. Al-Razi also notes that an earlier leading Mu'tazili stopped after \"God\", unlike al-Zamakhshari."
+    },
+    {
+      "type": "text",
+      "markdown": "**One word, three senses.** Ibn Taymiyya's three senses of ta'wil help to follow the argument. First, later theologians use it for turning a word away from its likelier meaning to a less likely one, because of some proof. Second, commentators such as al-Tabari use it for explanation (tafsir). Third, in the Quran it can mean the reality that words come to, as when Joseph's parents and brothers bow to him and he says: \"this is the ta'wil of my dream\" (12:100). People can know the explanation, he says. The reality of God's attributes and of the next world only God knows."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَأْوِيل",
+        "transliteration": "taʾwīl",
+        "translation": "interpretation in a non-obvious sense"
+      },
+      "terms": [
+        "tawil"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**My verse is clear, yours is not.** Which verses are unclear? Al-Razi observes that everyone answers in his own favour:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mafatih-al-ghayb",
+          "volume": "7",
+          "page": "139",
+          "url": "https://shamela.ws/book/23635/1286",
+          "quote": "إن كل واحد من أصحاب المذاهب يدعي أن الآيات الموافقة لمذهبه محكمة، وأن الآيات الموافقة لقول خصمه متشابهة",
+          "quoteTranslation": "Each one of the followers of the schools claims that the verses that agree with his school are muhkam, and that the verses that agree with his opponent's view are mutashabih."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Zamakhshari's commentary gives an example. He takes \"eyes do not perceive Him\" (6:103) as clear, and \"looking at their Lord\" (75:23) as unclear, to be understood through the first:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kashshaf",
+          "volume": "1",
+          "page": "338",
+          "url": "https://shamela.ws/book/23627/341",
+          "quote": "أصل الكتاب تحمل المتشابهات عليها وترد إليها، ومثال ذلك (لا تدركه الأبصار)، (إلى ربها ناظرة",
+          "quoteTranslation": "[\"The mother of the Book\":] the root of the Book. The mutashabih verses are understood by them and traced back to them. An example of that is \"eyes do not perceive Him\" and \"looking at their Lord\"."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What should be done when a verse about God seems unclear?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Qudama (Athari, d. 620 AH)"
+            }
+          ],
+          "position": "Affirm the wording and leave its meaning to God. Seeking its ta'wil is what the verse blames.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "6",
+              "url": "https://shamela.ws/book/30855/2",
+              "quote": "وما أشكل من ذلك وجب إثباته لفظا، وترك التعرض لمعناه ونرد علمه إلى قائله ... فجعل ابتغاء التأويل علامة على الزيغ، وقرنه بابتغاء الفتنة في الذم",
+              "quoteTranslation": "Whatever of this is difficult must be affirmed in its wording, and its meaning must not be gone into. We return the knowledge of it to the One who said it ... He made seeking ta'wil a sign of deviation, and joined it with seeking discord in the blame."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "Al-Razi (Ash'ari)"
+            }
+          ],
+          "position": "If certain proofs show that the apparent sense cannot be meant, hold that it is not meant, and leave to God what is.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mafatih-al-ghayb",
+              "volume": "7",
+              "page": "146",
+              "url": "https://shamela.ws/book/23635/1293",
+              "quote": "فإذا سمعوا آية ودلت الدلائل القطعية على أنه لا يجوز أن يكون ظاهرها مراد الله تعالى، بل مراده منه غير ذلك الظاهر، ثم فوضوا تعيين ذلك المراد إلى علمه",
+              "quoteTranslation": "When they hear a verse, and certain proofs show that its apparent sense cannot be what God Most High means, but that He means something other than that apparent sense, they then leave it to His knowledge to specify what is meant."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Al-Qadi 'Abd al-Jabbar (Mu'tazili, d. 415 AH)"
+            }
+          ],
+          "position": "Work out what it means. God says nothing that people cannot come to understand.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mutashabih-al-quran",
+              "page": "16",
+              "quote": "أنه ليس فى كتاب الله عز وجل شيء الا وقد أراد عز وجل به ما يمكن المكلف أن يعرفه",
+              "quoteTranslation": "There is nothing in the Book of God, mighty and exalted, by which He did not mean something that a person held responsible is able to know."
+            }
+          ],
+          "reasoning": "Otherwise God would address people without purpose, like someone speaking to Arabs in a language they do not know."
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "twelver",
+              "label": "Al-Tabarsi (Twelver)"
+            }
+          ],
+          "position": "Weigh the possible meanings and exclude the one that cannot be true of God. His example is God's \"rising over\" (istiwa) the Throne.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "2",
+              "page": "239",
+              "quote": "يحتمل في اللغة أن يكون كاستواء الجالس على سريره، وأن يكون بمعنى القهر والاستيلاء. والوجه الأول لا يجوز عليه سبحانه",
+              "quoteTranslation": "In the language it may be like the istiwa of someone sitting on his seat, and it may have the meaning of subduing and taking control. The first way is not possible for Him, glory be to Him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What comes next.** That last example, the verse about the Throne, is where the schools met this question head on. The lesson on God's attributes puts their answers side by side. When you read it, watch for two things: which verse each author treats as the clear one, and in which sense he uses the word ta'wil."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Q 3:7 divides verses into clear and unclear ones and warns against misusing the unclear ones. A pause decides whether only God knows their ta'wil, or also those rooted in knowledge. The schools use the same verse for different ends, and even inside one school authors differ."
     }
   ],
+  "terms": [
+    "muhkam",
+    "mutashabih",
+    "rasikhun",
+    "tawil"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Al-Tabarsi (vol. 2) and 'Abd al-Jabbar were checked only in the OpenITI copies, so there are no page links.",
+      "Ibn Taymiyya's three senses of ta'wil are summarised from Majmu' al-Fatawa 3/55-57, and al-Razi's note on the Mu'tazili Abu 'Ali al-Jubba'i from 7/145, not quoted in full.",
+      "No Maturidi or Ibadi author is quoted yet."
+    ]
   }
 }

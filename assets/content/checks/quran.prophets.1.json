@@ -1,0 +1,244 @@
+{
+  "lesson": "quran.prophets.1",
+  "questions": [
+    {
+      "id": "how-many",
+      "prompt": "How many prophets and messengers are named in the Quran, by the count quoted in the lesson?",
+      "options": [
+        "Seven",
+        "Twelve",
+        "Twenty-five",
+        "One hundred and twenty-four thousand"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The handbook counts twenty-five names. The number 124,000 comes from a disputed hadith about all prophets, named or not.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "twenty-five"
+      }
+    },
+    {
+      "id": "dhu-al-kifl",
+      "prompt": "Which name does Ibn Kathir include \"according to many commentators\"?",
+      "options": [
+        "Dhu al-Kifl",
+        "Noah",
+        "Jesus",
+        "Aaron"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He gives the other names without this remark.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "Dhu al-Kifl according to many"
+      }
+    },
+    {
+      "id": "abu-dharr",
+      "prompt": "What did two hadith scholars say about the hadith with 124,000 prophets?",
+      "options": [
+        "Both called it authentic",
+        "Both called it a forgery",
+        "One called it authentic, the other listed it among forgeries",
+        "Neither of them had heard of it before Ibn Kathir showed it to them"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Kathir reports both judgements side by side: Ibn Hibban marked it authentic, Ibn al-Jawzi put it in his book of forged hadiths.",
+      "ref": {
+        "block": 4,
+        "source": 1,
+        "find": "forged hadiths"
+      }
+    },
+    {
+      "id": "eve",
+      "prompt": "Where does the scene come from in which Eve eats first and then tells Adam to eat?",
+      "options": [
+        "From surah 20",
+        "From surah 7",
+        "From a report that al-Tabari prints in his commentary",
+        "From a hadith in which Muhammad retells the story"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The report goes back to the early commentator al-Suddi. The verses say that Satan whispered, and that both of them ate.",
+      "ref": {
+        "block": 7,
+        "source": 4,
+        "find": "Eve went forward"
+      }
+    },
+    {
+      "id": "moses-raised",
+      "prompt": "Why does Ibn Kathir find the story of Moses and Pharaoh so astonishing?",
+      "options": [
+        "Moses never met Pharaoh",
+        "Pharaoh raised the very one he feared in his own house",
+        "Pharaoh gave his throne to Moses",
+        "Moses defeated Pharaoh without any help from God or his people"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Pharaoh was on his guard against him in every way, and yet Moses grew up on his bed and at his table.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "the very one he feared"
+      }
+    },
+    {
+      "id": "jesus-middle",
+      "prompt": "What is the Quran's position on Jesus, as Ibn Kathir puts it?",
+      "options": [
+        "He is one of God's servants",
+        "He is one of God's prophets",
+        "He is an angel",
+        "He is God's son"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Ibn Kathir calls this the middle position: Jesus is \"one of God's servants, prophets and messengers\".",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "middle position"
+      }
+    },
+    {
+      "id": "likeness-differ",
+      "prompt": "What does al-Tabari report about how it was \"made to look so\" in the matter of Jesus?",
+      "options": [
+        "All commentators gave one and the same account of it",
+        "The verse explains it in detail",
+        "Nobody asked about it",
+        "The commentators differed about how it happened"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The verse itself does not explain it, and several accounts were passed on.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "interpreters differed"
+      }
+    },
+    {
+      "id": "volunteer",
+      "prompt": "What does the volunteer receive in the story of Jesus that Ibn Kathir tells?",
+      "options": [
+        "The staff of Moses",
+        "The likeness of Jesus",
+        "The promise of being his companion in the Garden",
+        "A ship to escape in"
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Jesus asks who will have his likeness cast on him and be his companion in the Garden. A young man volunteers three times.",
+      "ref": {
+        "block": 19,
+        "source": 1,
+        "find": "Which of you"
+      }
+    },
+    {
+      "id": "dhabih-tabari",
+      "prompt": "Which son did al-Tabari think Abraham was told to sacrifice?",
+      "options": [
+        "Ishmael",
+        "Jacob",
+        "Isaac",
+        "He refused to choose"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He argues from the plain text of the Quran, which gives Abraham good news of Isaac by name.",
+      "ref": {
+        "block": 22,
+        "position": 0,
+        "source": 0,
+        "find": "he was Isaac"
+      }
+    },
+    {
+      "id": "dhabih-ibn-kathir",
+      "prompt": "Where does Ibn Kathir think the view that it was Isaac came from?",
+      "options": [
+        "From a verse in the surah of Joseph that names Isaac as the one",
+        "From learned men of the People of the Book",
+        "From a clear hadith of Muhammad",
+        "From the poets of Mecca"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that it is in neither the Book nor the Sunna. He admits that a number of early scholars held it.",
+      "ref": {
+        "block": 22,
+        "position": 1,
+        "source": 1,
+        "find": "learned men of the People"
+      }
+    },
+    {
+      "id": "dhabih-tabarsi",
+      "prompt": "What does al-Tabarsi say about the reports of the imams on this question?",
+      "options": [
+        "Only Isaac is reported from them",
+        "Only Ishmael is reported from them",
+        "They refused to speak about it and forbade others to ask",
+        "Both are reported, and Ishmael is the clearer one"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says that his companions transmitted both views from the imams, and that Ishmael is the more apparent one in the reports.",
+      "ref": {
+        "block": 22,
+        "position": 2,
+        "source": 0,
+        "find": "both views"
+      }
+    },
+    {
+      "id": "israiliyyat",
+      "prompt": "What does Ibn Kathir say about stories that nothing confirms and nothing contradicts?",
+      "options": [
+        "Do not believe them",
+        "Do not call them lies",
+        "Telling them is allowed",
+        "They must be added to the Quran",
+        "Telling them is forbidden"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "This is the third of his three kinds. He adds that most of it is of no benefit in any religious matter.",
+      "ref": {
+        "block": 26,
+        "source": 0,
+        "find": "We do not believe it"
+      }
+    }
+  ]
+}
