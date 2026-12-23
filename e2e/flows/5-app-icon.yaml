@@ -1,0 +1,15 @@
+# Change the app's icon: the app stays open, and Android shows the new one afterwards
+# (tool/e2e/run_android.sh checks that part, and that an update keeps it).
+appId: org.teachingislam.teaching_islam
+name: Change the app icon
+---
+- runFlow: ../common/start-as-newcomer.yaml
+- tapOn: 'Settings'
+- scrollUntilVisible:
+    element: '(?s).*App icon.*'
+- tapOn: '(?s).*App icon.*'
+- assertVisible: '(?s).*Night blue.*'
+- takeScreenshot: icons
+- tapOn: '(?s).*Woven star.*'
+- assertVisible: '(?s).*Woven star.*In use.*'
+- takeScreenshot: woven-star
