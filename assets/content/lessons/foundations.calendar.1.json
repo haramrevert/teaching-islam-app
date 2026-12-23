@@ -1,0 +1,624 @@
+{
+  "kind": "lesson",
+  "id": "foundations.calendar.1",
+  "section": "foundations",
+  "module": "calendar",
+  "order": 1,
+  "stage": "foundations",
+  "title": "The Islamic calendar",
+  "summary": "The lunar months and the four sacred months, why the calendar moves through the seasons, counting the years from the hijra, how a month begins with the new moon, the day of doubt and far-away sightings in the five schools, and the main dates of the year.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Islamic law runs on a **lunar calendar**. Each month begins with the **new moon** (*hilal*), the first thin crescent seen after sunset, and lasts 29 or 30 days. The Quran ties the new moons to the times of worship:"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "189"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "هلال",
+        "transliteration": "hilāl",
+        "translation": "the new moon: the first crescent of a lunar month"
+      },
+      "terms": [
+        "hilal"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Twelve such months make a year of about 354 days, some eleven days shorter than the solar year. So Ramadan, the month of fasting, and the hajj move through the seasons: over about 33 years each falls once in every season. The Maliki manual states the month's length:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "59",
+          "url": "https://shamela.ws/book/11373/73",
+          "quote": "وصوم شهر رمضان فريضة يصام لرؤية الهلال ويفطر لرؤيته كان ثلاثين يوما أو تسعة وعشرين يوما فإن غم الهلال فيعد ثلاثين يوما من غرة الشهر الذي قبله ثم يصام وكذلك في الفطر",
+          "quoteTranslation": "Fasting the month of Ramadan is an obligation. The fast begins when the new moon is seen and ends when it is seen, whether that makes thirty days or twenty-nine. If the new moon is hidden, thirty days are counted from the first of the month before, and then the fast begins; the same holds for ending it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The twelve months.** In order: Muharram, Safar, Rabi' al-Awwal, Rabi' al-Thani, Jumada al-Ula, Jumada al-Akhira, Rajab, Sha'ban, Ramadan, Shawwal, Dhu al-Qa'da and Dhu al-Hijja. The Quran counts twelve months and calls four of them **sacred**:"
+    },
+    {
+      "type": "quran",
+      "surah": 9,
+      "ayah": "36"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الأشهر الحرم",
+        "transliteration": "al-ashhur al-ḥurum",
+        "translation": "the sacred months"
+      },
+      "terms": [
+        "ashhur-hurum"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A report in Sahih al-Bukhari, from a sermon of Muhammad, names the four:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "3197",
+        "url": "https://sunnah.com/bukhari:3197"
+      },
+      "narrator": "Abu Bakra",
+      "text": {
+        "arabic": "الزمان قد استدار كهيئته يوم خلق الله السموات والأرض، السنة اثنا عشر شهرا، منها أربعة حرم، ثلاثة متواليات: ذو القعدة وذو الحجة والمحرم، ورجب مضر، الذي بين جمادى وشعبان",
+        "transliteration": "Al-zamānu qad istadāra ka-hayʾatihi yawma khalaqa llāhu l-samāwāti wa-l-arḍ. Al-sanatu thnā ʿashara shahran, minhā arbaʿatun ḥurum: thalāthatun mutawāliyāt, dhū l-qaʿdati wa-dhū l-ḥijjati wa-l-muḥarram, wa-rajabu muḍara lladhī bayna jumādā wa-shaʿbān",
+        "translation": "Time has come round to how it was on the day God created the heavens and the earth. The year is twelve months, of which four are sacred: three in a row, Dhu al-Qa'da, Dhu al-Hijja and Muharram, and the Rajab of Mudar, which comes between Jumada and Sha'ban."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "3197",
+            "url": "https://sunnah.com/bukhari:3197"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The next verse condemns **al-nasi'**, the postponing of a sacred month to another time of year:"
+    },
+    {
+      "type": "quran",
+      "surah": 9,
+      "ayah": "37"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "النسيء",
+        "transliteration": "al-nasīʾ",
+        "translation": "postponing a sacred month to a later time"
+      },
+      "terms": [
+        "nasi"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The year one.** Years are counted from the **hijra**, Muhammad's emigration from Mecca to Medina. A report in Sahih al-Bukhari says the Companions chose that event, not his call to prophethood or his death:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "3934",
+        "url": "https://sunnah.com/bukhari:3934"
+      },
+      "narrator": "Sahl ibn Sa'd",
+      "text": {
+        "arabic": "ما عدوا من مبعث النبي صلى الله عليه وسلم ولا من وفاته، ما عدوا إلا من مقدمه المدينة",
+        "transliteration": "Mā ʿaddū min mabʿathi l-nabiyyi ṣallā llāhu ʿalayhi wa-sallam wa-lā min wafātih, mā ʿaddū illā min maqdamihi l-madīna",
+        "translation": "They did not count [the years] from the Prophet's mission, nor from his death. They counted only from his arrival in Medina."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "3934",
+            "url": "https://sunnah.com/bukhari:3934"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Years are written with \"AH\" (*anno Hegirae*, \"in the year of the hijra\"), so a scholar who \"died in 676 AH\" died 676 lunar years after it."
+    },
+    {
+      "type": "text",
+      "markdown": "**How a month begins.** The month begins when the new moon is seen. If it is not seen on the evening of the 29th, the month is given 30 days. The manuals build on this report:"
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "1909",
+        "url": "https://sunnah.com/bukhari:1909"
+      },
+      "narrator": "Abu Hurayra",
+      "text": {
+        "arabic": "صوموا لرؤيته وأفطروا لرؤيته، فإن غبي عليكم فأكملوا عدة شعبان ثلاثين",
+        "transliteration": "Ṣūmū li-ruʾyatihi wa-afṭirū li-ruʾyatih, fa-in ghubbiya ʿalaykum fa-akmilū ʿiddata shaʿbāna thalāthīn",
+        "translation": "Fast when you see it [the new moon], and stop fasting when you see it. If it is hidden from you, complete thirty days of Sha'ban."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "1909",
+            "url": "https://sunnah.com/bukhari:1909"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Hidaya, the Hanafi manual, turns it into a rule:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "117",
+          "url": "https://shamela.ws/book/11820/169",
+          "quote": "وينبغي للناس أن يلتمسوا الهلال في اليوم التاسع والعشرين من شعبان فإن رأوه صاموا وإن غم عليهم أكملوا عدة شعبان ثلاثين يوما ثم صاموا",
+          "quoteTranslation": "[The base text:] \"People should look for the new moon on the twenty-ninth day of Sha'ban. If they see it, they fast. If it is hidden from them, they complete thirty days of Sha'ban, then fast.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The schools differ when clouds hide the sky on the evening of the 29th of Sha'ban, the month before Ramadan. The next day, the 30th, may already be Ramadan. Some call it the **day of doubt** (*yawm al-shakk*)."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "يوم الشك",
+        "transliteration": "yawm al-shakk",
+        "translation": "the day of doubt: the 30th of Sha'ban, when it is unclear whether Ramadan has begun"
+      },
+      "terms": [
+        "yawm-al-shakk"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "If the new moon of Ramadan is not seen on the 29th of Sha'ban, is the next day fasted?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, Sha'ban is given thirty days. The day of doubt is fasted only as a voluntary fast.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "117",
+              "url": "https://shamela.ws/book/11820/169",
+              "quote": "وينبغي للناس أن يلتمسوا الهلال في اليوم التاسع والعشرين من شعبان فإن رأوه صاموا وإن غم عليهم أكملوا عدة شعبان ثلاثين يوما ثم صاموا",
+              "quoteTranslation": "[The base text:] \"People should look for the new moon on the twenty-ninth day of Sha'ban. If they see it, they fast. If it is hidden from them, they complete thirty days of Sha'ban, then fast.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "117",
+              "url": "https://shamela.ws/book/11820/169",
+              "quote": "ولا يصومون يوم الشك إلا تطوعا",
+              "quoteTranslation": "[The base text:] \"They do not fast the day of doubt, except as a voluntary fast.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No, thirty days are counted. The day of doubt is not fasted as a precaution for Ramadan; if someone does, it does not count even if it was Ramadan. A voluntary fast on it is allowed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "59",
+              "url": "https://shamela.ws/book/11373/73",
+              "quote": "وصوم شهر رمضان فريضة يصام لرؤية الهلال ويفطر لرؤيته كان ثلاثين يوما أو تسعة وعشرين يوما فإن غم الهلال فيعد ثلاثين يوما من غرة الشهر الذي قبله ثم يصام وكذلك في الفطر",
+              "quoteTranslation": "Fasting the month of Ramadan is an obligation. The fast begins when the new moon is seen and ends when it is seen, whether that makes thirty days or twenty-nine. If the new moon is hidden, thirty days are counted from the first of the month before, and then the fast begins; the same holds for ending it."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "59",
+              "url": "https://shamela.ws/book/11373/73",
+              "quote": "ولا يصام يوم الشك ليحتاط به من رمضان ومن صامه كذلك لم يجزه وإن وافقه من رمضان ولمن شاء صومه تطوعا أن يفعل",
+              "quoteTranslation": "The day of doubt is not fasted as a precaution for Ramadan. Whoever fasts it that way, it does not count for him, even if it turns out to be a day of Ramadan. Whoever wishes may fast it as a voluntary fast."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No: Ramadan begins only with thirty days of Sha'ban or a sighting. A voluntary fast on the day of doubt is not lawful without a reason, and clouds alone do not make the day doubtful.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "74",
+              "url": "https://shamela.ws/book/12096/87",
+              "quote": "يجب صوم رمضان بإكمال شعبان ثلاثين أو رؤية الهلال",
+              "quoteTranslation": "Fasting Ramadan becomes obligatory when Sha'ban has completed thirty days, or when the new moon is seen."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "76",
+              "url": "https://shamela.ws/book/12096/89",
+              "quote": "ولا يحل التطوع يوم الشك بلا سبب ... وهو يوم الثلاثين من شعبان إذا تحدث الناس برؤيته أو شهد بها صبيان أو عبيد أو فسقة وليس إطباق العيم بشك",
+              "quoteTranslation": "A voluntary fast on the day of doubt is not lawful without a reason. ... It is the thirtieth of Sha'ban, when people talk of having seen the moon, or children, slaves or sinners testify to it. Clouds covering the sky do not make it doubtful."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The manual reports three answers from Ahmad when clouds or haze hide the moon: fasting is obligatory; he does not fast; or the people follow the ruler.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "1",
+              "page": "436",
+              "url": "https://shamela.ws/book/21731/419",
+              "quote": "ولا يجب صوم رمضان إلا بأحد ثلاثة أشياء: كمال شعبان ثلاثين يوما؛ لأنه تيقن به دخول رمضان، ورؤية الهلال ... الثالث: أن يحول دون مطلع الهلال ليلة الثلاثين من شعبان غيم أو قتر، وفيه ثلاث روايات",
+              "quoteTranslation": "Fasting Ramadan becomes obligatory only by one of three things: Sha'ban completing thirty days, since that makes the start of Ramadan certain; the new moon being seen; ... the third: that clouds or haze hide the place where the new moon rises on the night of the thirtieth of Sha'ban. On this there are three reports [from Ahmad]."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "1",
+              "page": "437",
+              "url": "https://shamela.ws/book/21731/420",
+              "quote": "إحداهن: يجب الصيام ... والثانية: لا يصوم ... الثالثة: الناس تبع للإمام إن صام صاموا وإن أفطر أفطروا",
+              "quoteTranslation": "The first: fasting is obligatory. ... The second: he does not fast. ... The third: the people follow the ruler (imam): if he fasts, they fast, and if he does not, they do not."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Fasting it with the intention of the obligatory fast is forbidden, but fasting it as a recommended fast is recommended, and if it turns out to be Ramadan, it counts.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "437",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=436",
+              "quote": "ويستحب : صوم الثلاثين من شعبان بنية الندب ، فإن انكشف من الشهر أجزأ",
+              "quoteTranslation": "It is recommended to fast the thirtieth of Sha'ban with the intention of a recommended fast; if it turns out to be part of the month [of Ramadan], it counts."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "460",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=459",
+              "quote": "والمحظورات تسعة : صوم العيدين ، وأيام التشريق لمن كان بمنى على الأشهر ، وصوم يوم الثلاثين من شعبان بنية الفرض",
+              "quoteTranslation": "The forbidden [fasts] are nine: fasting on the two Eids; on the days of Tashriq for whoever is at Mina, on the better-known view; and fasting the thirtieth of Sha'ban with the intention of the obligatory fast."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "If the new moon is seen in one country, must people elsewhere follow it?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Only lands near the place it was seen. Al-Nawawi measures \"near\" by whether the moon rises at a different place, and calls that sounder than the distance at which prayer is shortened.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "74",
+              "url": "https://shamela.ws/book/12096/87",
+              "quote": "وإذا رؤى ببلد لزم حكمه البلد القريب دون البعيد في الأصح ومسافة البعيد مسافة القصر وقيل: باختلاف المطالع. قلت: هذا أصح",
+              "quoteTranslation": "When it is seen in one land, its ruling binds a land near to it but not one far away, on the soundest view. \"Far\" is the distance at which prayer is shortened on a journey; it has also been said: by a difference in the places where the moon rises. [Al-Nawawi:] I say: this is sounder."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes: when the people of one land see it, all people must fast.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "1",
+              "page": "437",
+              "url": "https://shamela.ws/book/21731/420",
+              "quote": "وإذا رأى الهلال أهل بلد لزم الناس كلهم الصوم",
+              "quoteTranslation": "When the people of one land see the new moon, all people are bound to fast."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Only lands close to each other, like Kufa and Baghdad, not lands far apart, like Iraq and Khurasan. The manual also takes no account of astronomical tables or of counting.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "437",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=436",
+              "quote": "وإذا رئي في البلاد المتقاربة كالكوفة وبغداد وجب الصوم على ساكنيهما أجمع ، دون المتباعدة كالعراق وخراسان ، بل ، يلزم حيث رئي",
+              "quoteTranslation": "If it is seen in lands close to each other, like Kufa and Baghdad, all who live in them must fast; not in lands far apart, like Iraq and Khurasan: there it binds only where it was seen."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "437",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=436",
+              "quote": "ولا اعتبار بالجدول ، ولا بالعدد",
+              "quoteTranslation": "No account is taken of the [astronomical] table, nor of counting."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "437",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=436",
+              "quote": "فيعلم الشهر برؤية الهلال . فمن رآه وجب عليه الصوم ، ولو انفرد [ برؤيته ] ... ومن لم يره ، لا يجب عليه الصوم ، إلا : أن يمضي من شعبان ثلاثون يوما ، أو يرى رؤية شائعة",
+              "quoteTranslation": "The month is known by seeing the new moon. Whoever sees it must fast, even if he alone saw it. ... Whoever has not seen it need not fast, unless thirty days of Sha'ban have passed, or the sighting is widely reported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Dates that matter.** The year's main dates, by month:\n\n- **Ramadan** (9th month): the month of fasting.\n- **Shawwal 1**: *Eid al-Fitr*, the feast that ends the fast.\n- **Dhu al-Hijja** (12th month): the hajj. The 9th is the day of 'Arafa, and the 10th is *Eid al-Adha*, the feast of sacrifice, followed by the days of Tashriq.\n- **Muharram 10**: *'Ashura*.\n\nFasting on the Eids is not allowed:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "76",
+          "url": "https://shamela.ws/book/12096/89",
+          "quote": "ولا يصح صوم العيد وكذا التشريق في الجديد",
+          "quoteTranslation": "Fasting on the day of the Eid is not valid, nor on the days of Tashriq [the days after the Eid of sacrifice], according to [al-Shafi'i's] new doctrine."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "460",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=459",
+          "quote": "والمحظورات تسعة : صوم العيدين ، وأيام التشريق لمن كان بمنى على الأشهر ، وصوم يوم الثلاثين من شعبان بنية الفرض",
+          "quoteTranslation": "The forbidden [fasts] are nine: fasting on the two Eids; on the days of Tashriq for whoever is at Mina, on the better-known view; and fasting the thirtieth of Sha'ban with the intention of the obligatory fast."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Ashura.** Muhammad is reported to have fasted 'Ashura after coming to Medina:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عاشوراء",
+        "transliteration": "ʿāshūrāʾ",
+        "translation": "'Ashura, the tenth day of Muharram"
+      },
+      "terms": [
+        "ashura"
+      ]
+    },
+    {
+      "type": "hadith",
+      "source": {
+        "kind": "hadith",
+        "collection": "sahih-bukhari",
+        "number": "3397",
+        "url": "https://sunnah.com/bukhari:3397"
+      },
+      "narrator": "Ibn 'Abbas",
+      "text": {
+        "arabic": "لما قدم المدينة، وجدهم يصومون يوما، يعني عاشوراء، فقالوا: هذا يوم عظيم، وهو يوم نجى الله فيه موسى، وأغرق آل فرعون، فصام موسى شكرا لله، فقال «أنا أولى بموسى منهم» فصامه وأمر بصيامه",
+        "transliteration": "Lammā qadima l-madīna, wajadahum yaṣūmūna yawman, yaʿnī ʿāshūrāʾ, fa-qālū: hādhā yawmun ʿaẓīm, wa-huwa yawmun najjā llāhu fīhi mūsā wa-aghraqa āla firʿawn, fa-ṣāma mūsā shukran li-llāh. Fa-qāla: ana awlā bi-mūsā minhum. Fa-ṣāmahu wa-amara bi-ṣiyāmih",
+        "translation": "When he [Muhammad] came to Medina, he found them [the Jews] fasting on a day, meaning 'Ashura. They said: \"This is a great day: the day on which God saved Moses and drowned Pharaoh's people, and Moses fasted it in thanks to God.\" He said: \"I have more right to Moses than they do.\" So he fasted it and ordered that it be fasted."
+      },
+      "gradings": [
+        {
+          "grade": "sahih",
+          "by": "bukhari",
+          "source": {
+            "kind": "hadith",
+            "collection": "sahih-bukhari",
+            "number": "3397",
+            "url": "https://sunnah.com/bukhari:3397"
+          }
+        }
+      ],
+      "acceptedBy": [
+        "sunni"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Sunni manuals encourage fasting it. The Ja'fari manual, Shara'i' al-Islam, recommends it too, but \"in the manner of grief\", in a list that also includes fasting on the day of Ghadir and on the Prophet's birthday:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "123",
+          "url": "https://shamela.ws/book/11820/176",
+          "quote": "وقد ندب النبي صلى الله عليه وسلم إلى الاكتحال يوم عاشوراء وإلى الصوم فيه",
+          "quoteTranslation": "The Prophet recommended applying kohl on the day of 'Ashura, and fasting on it."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "148",
+          "url": "https://shamela.ws/book/11373/175",
+          "quote": "والتنفل بالصوم مرغب فيه وكذلك صوم يوم عاشوراء ورجب وشعبان ويوم عرفة والتروية",
+          "quoteTranslation": "Voluntary fasting is encouraged, and so is fasting the day of 'Ashura, Rajab and Sha'ban, the day of 'Arafa and the day of Tarwiya."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "79",
+          "url": "https://shamela.ws/book/12096/93",
+          "quote": "يسن صوم الاثنين والخميس وعرفة وعاشوراء وتاسوعاء وأيام البيض وستة من شوال",
+          "quoteTranslation": "It is a sunna to fast on Mondays and Thursdays, on the day of 'Arafa, on 'Ashura and Tasu'a [the tenth and ninth of Muharram], on the white days [the 13th to 15th of each month], and six days of Shawwal."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "458",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=457",
+          "quote": "وصوم يوم الغدير ، وصوم يوم مولد النبي عليه السلام ، ويوم مبعثه ، ويوم دحو الأرض ، وصوم يوم عرفة لمن لم يضعفه عن الدعاء وتحقق الهلال ، وصوم عاشوراء على وجه الحزن",
+          "quoteTranslation": "[Among the recommended fasts:] fasting the day of Ghadir, the day of the Prophet's birth, the day of his mission, the day the earth was spread out, the day of 'Arafa for whoever it does not weaken for prayer and when the new moon was certain, and fasting 'Ashura in the manner of grief."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "The Islamic calendar counts from Muhammad's birth, or from the start of his prophethood.",
+      "markdown": "It counts from the hijra. The report in Sahih al-Bukhari says the Companions counted \"neither from his mission nor from his death\", but from his arrival in Medina.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3934",
+          "url": "https://sunnah.com/bukhari:3934"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Every school says a sighting anywhere starts Ramadan for Muslims everywhere.",
+      "markdown": "The Hanbali manual says so. The Shafi'i and Ja'fari manuals limit a sighting to nearby lands, and the Ja'fari manual gives Iraq and Khurasan as lands too far apart.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi-fi-fiqh-ahmad",
+          "volume": "1",
+          "page": "437",
+          "url": "https://shamela.ws/book/21731/420",
+          "quote": "وإذا رأى الهلال أهل بلد لزم الناس كلهم الصوم",
+          "quoteTranslation": "When the people of one land see the new moon, all people are bound to fast."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "74",
+          "url": "https://shamela.ws/book/12096/87",
+          "quote": "وإذا رؤى ببلد لزم حكمه البلد القريب دون البعيد في الأصح ومسافة البعيد مسافة القصر وقيل: باختلاف المطالع. قلت: هذا أصح",
+          "quoteTranslation": "When it is seen in one land, its ruling binds a land near to it but not one far away, on the soundest view. \"Far\" is the distance at which prayer is shortened on a journey; it has also been said: by a difference in the places where the moon rises. [Al-Nawawi:] I say: this is sounder."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "437",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=436",
+          "quote": "وإذا رئي في البلاد المتقاربة كالكوفة وبغداد وجب الصوم على ساكنيهما أجمع ، دون المتباعدة كالعراق وخراسان ، بل ، يلزم حيث رئي",
+          "quoteTranslation": "If it is seen in lands close to each other, like Kufa and Baghdad, all who live in them must fast; not in lands far apart, like Iraq and Khurasan: there it binds only where it was seen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** The manuals agree that a month begins with the sighting of the new moon or, failing that, after thirty days, and that the Eids are not fasted. They differ on the day of doubt (from forbidden as a voluntary fast without a reason, in the Shafi'i manual, to recommended as a voluntary fast, in the Ja'fari manual, with three answers reported from Ahmad) and on how far one country's sighting reaches."
+    }
+  ],
+  "terms": [
+    "hilal",
+    "ashhur-hurum",
+    "nasi",
+    "hijra",
+    "yawm-al-shakk",
+    "ashura"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "The list of the twelve month names, the year length (about 354 days) and the 33-year cycle through the seasons are not quoted from a source.",
+      "The list of main dates is not quoted from one source; only the bans on fasting the Eids are.",
+      "The passage quoted from the Ja'fari manual does not say why 'Ashura is fasted \"in the manner of grief\"; a source on this is not quoted.",
+      "Whether fighting in the sacred months is still forbidden (a dispute in the tafsir books on 9:36 and 2:217) is not covered.",
+      "Disputes over celebrating the Prophet's birthday (mawlid) in the Sunni schools are not covered.",
+      "The Hanafi and Maliki manuals are not quoted on sightings in far-away lands."
+    ]
+  }
+}

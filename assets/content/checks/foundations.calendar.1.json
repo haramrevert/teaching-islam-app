@@ -1,0 +1,272 @@
+{
+  "lesson": "foundations.calendar.1",
+  "questions": [
+    {
+      "id": "lunar",
+      "prompt": "What kind of calendar does Islamic law use?",
+      "options": [
+        "A lunar calendar: each month begins with the new moon",
+        "A solar calendar like the Gregorian one",
+        "A calendar with an extra month every few years",
+        "A calendar fixed to the seasons"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Each month begins with the new moon (hilal) and lasts 29 or 30 days."
+    },
+    {
+      "id": "length",
+      "prompt": "How long can a month be, according to the Maliki Risala?",
+      "options": [
+        "Thirty days or twenty-nine",
+        "Always thirty days",
+        "Twenty-eight days",
+        "Thirty-one days"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"...whether that makes thirty days or twenty-nine.\"",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "كان ثلاثين يوما أو تسعة وعشرين"
+      }
+    },
+    {
+      "id": "seasons",
+      "prompt": "Why does Ramadan move through the seasons?",
+      "options": [
+        "Twelve lunar months make a year about eleven days shorter than the solar year",
+        "Because scholars move it every year",
+        "Because it is set by the harvest",
+        "It does not move"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A lunar year is about 354 days, so Ramadan comes about eleven days earlier each solar year."
+    },
+    {
+      "id": "sacred",
+      "prompt": "Which are the four sacred months? Pick all that apply.",
+      "options": [
+        "Dhu al-Qa'da",
+        "Dhu al-Hijja",
+        "Muharram",
+        "Rajab",
+        "Ramadan",
+        "Sha'ban"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "The report in al-Bukhari: \"three in a row, Dhu al-Qa'da, Dhu al-Hijja and Muharram, and the Rajab of Mudar\"."
+    },
+    {
+      "id": "year-one",
+      "prompt": "From which event are the Islamic years counted?",
+      "options": [
+        "Muhammad's arrival in Medina (the hijra)",
+        "Muhammad's birth",
+        "The start of his prophethood",
+        "His death"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"They did not count from the Prophet's mission, nor from his death. They counted only from his arrival in Medina.\""
+    },
+    {
+      "id": "hidden",
+      "prompt": "What does al-Hidaya say people do if the new moon of Ramadan is hidden on the 29th of Sha'ban?",
+      "options": [
+        "Complete thirty days of Sha'ban, then fast",
+        "Fast the next day anyway",
+        "Ask an astronomer",
+        "Wait three days"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"If it is hidden from them, they complete thirty days of Sha'ban, then fast.\"",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "أكملوا عدة شعبان ثلاثين يوما ثم صاموا"
+      }
+    },
+    {
+      "id": "shakk-maliki",
+      "prompt": "In the Maliki Risala, does a precautionary fast on the day of doubt count if the day turns out to be Ramadan?",
+      "options": [
+        "No, it does not count",
+        "Yes, it counts",
+        "Only if two witnesses saw the moon",
+        "Only for travellers"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Whoever fasts it that way, it does not count for him, even if it turns out to be a day of Ramadan.\"",
+      "ref": {
+        "block": 20,
+        "position": 1,
+        "source": 1,
+        "find": "لم يجزه وإن وافقه من رمضان"
+      }
+    },
+    {
+      "id": "shakk-jafari",
+      "prompt": "What does the Ja'fari manual say about fasting the 30th of Sha'ban?",
+      "options": [
+        "Recommended as a recommended fast, and it counts if it turns out to be Ramadan; forbidden with the intention of the obligatory fast",
+        "Always forbidden",
+        "Always obligatory",
+        "It does not mention it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Shara'i' recommends it \"with the intention of a recommended fast\" and lists fasting it \"with the intention of the obligatory fast\" among the forbidden fasts.",
+      "ref": {
+        "block": 20,
+        "position": 4,
+        "source": 0,
+        "find": "بنية الندب"
+      }
+    },
+    {
+      "id": "hanbali-three",
+      "prompt": "How many answers does the Hanbali manual report from Ahmad when clouds hide the new moon on the 30th night of Sha'ban?",
+      "options": [
+        "Three",
+        "One",
+        "Two",
+        "None"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Fasting is obligatory; he does not fast; or the people follow the ruler.",
+      "ref": {
+        "block": 20,
+        "position": 3,
+        "source": 0,
+        "find": "ثلاث روايات"
+      }
+    },
+    {
+      "id": "clouds-shafii",
+      "prompt": "According to the Shafi'i Minhaj, do clouds covering the sky make the 30th of Sha'ban a day of doubt?",
+      "options": [
+        "No",
+        "Yes",
+        "Only in winter",
+        "Only if the ruler says so"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Clouds covering the sky do not make it doubtful.\" The day of doubt is when people talk of a sighting, or unreliable witnesses report one."
+    },
+    {
+      "id": "far",
+      "prompt": "Which manuals limit a sighting of the new moon to nearby lands? Pick all that apply.",
+      "options": [
+        "The Shafi'i Minhaj",
+        "The Ja'fari Shara'i' al-Islam",
+        "The Hanbali al-Kafi"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The Minhaj: near lands, not far ones. Shara'i': Kufa and Baghdad, but not Iraq and Khurasan. The Hanbali manual says all people must fast.",
+      "ref": {
+        "block": 21,
+        "position": 0,
+        "source": 0,
+        "find": "دون البعيد"
+      }
+    },
+    {
+      "id": "tables",
+      "prompt": "What does the Ja'fari manual say about astronomical tables for starting the month?",
+      "options": [
+        "No account is taken of them",
+        "They are required",
+        "They are preferred to sighting",
+        "It allows them only for Ramadan"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"No account is taken of the [astronomical] table, nor of counting.\"",
+      "ref": {
+        "block": 21,
+        "position": 2,
+        "source": 1,
+        "find": "ولا اعتبار بالجدول"
+      }
+    },
+    {
+      "id": "eid",
+      "prompt": "Is fasting on the day of the Eid allowed?",
+      "options": [
+        "No",
+        "Yes, it is recommended",
+        "Only for travellers",
+        "Only on Eid al-Adha"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Minhaj: \"Fasting on the day of the Eid is not valid.\" Shara'i' lists fasting the two Eids among the forbidden fasts.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "ولا يصح صوم العيد"
+      }
+    },
+    {
+      "id": "ashura",
+      "prompt": "According to the report in al-Bukhari, why did Muhammad fast 'Ashura?",
+      "options": [
+        "The Jews of Medina fasted it for God's saving of Moses, and he said he had more right to Moses than they did",
+        "It was the day of his birth",
+        "It was the day of the hijra",
+        "It was the first day of Ramadan"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"This is the day on which God saved Moses ... He said: I have more right to Moses than they do. So he fasted it and ordered that it be fasted.\""
+    },
+    {
+      "id": "ashura-jafari",
+      "prompt": "How does the Ja'fari manual recommend fasting 'Ashura?",
+      "options": [
+        "\"In the manner of grief\"",
+        "As a feast",
+        "It forbids it",
+        "Only for women"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Shara'i' recommends \"fasting 'Ashura in the manner of grief\".",
+      "ref": {
+        "block": 26,
+        "source": 3,
+        "find": "على وجه الحزن"
+      }
+    }
+  ]
+}
