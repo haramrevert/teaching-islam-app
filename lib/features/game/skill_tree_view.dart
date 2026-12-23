@@ -191,6 +191,11 @@ class _TopicRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
     final (icon, label) = _stateLook[topic.state]!;
+    // Nearly everything builds on Foundations, so saying it each time tells nothing.
+    final subjects = {
+      for (final l in topic.links)
+        if (l.treeId != 'foundations') l.subject,
+    };
     final quiet =
         topic.state == TopicState.planned || topic.state == TopicState.locked;
     return ListTile(
@@ -202,8 +207,7 @@ class _TopicRow extends StatelessWidget {
       subtitle: Text(
         [
           label,
-          if (topic.links.isNotEmpty)
-            'Links to ${{for (final l in topic.links) l.subject}.join(', ')}',
+          if (subjects.isNotEmpty) 'Links to ${subjects.join(', ')}',
         ].join('\n'),
         style: TextStyle(fontSize: 13, color: c.muted),
       ),
