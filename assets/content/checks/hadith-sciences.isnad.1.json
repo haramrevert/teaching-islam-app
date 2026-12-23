@@ -1,0 +1,201 @@
+{
+  "lesson": "hadith-sciences.isnad.1",
+  "questions": [
+    {
+      "id": "matn",
+      "prompt": "What is the matn of a hadith, according to Ibn Jama'a?",
+      "options": [
+        "The first narrator in the chain",
+        "The speech at which the chain ends",
+        "The book in which the hadith is recorded",
+        "The judgement on whether it is sound"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The matn is the text, the words that the chain leads to. The chain of people who passed them on is the sanad or isnad.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "ما ينتهي إليه غاية السند"
+      }
+    },
+    {
+      "id": "bukhari-example",
+      "prompt": "In the first hadith of Sahih al-Bukhari, which part is the matn?",
+      "options": [
+        "\"Al-Humaydi told us: Sufyan told us\"",
+        "\"I heard 'Umar ibn al-Khattab say on the pulpit\"",
+        "\"Muhammad ibn Ibrahim al-Taymi informed me\"",
+        "\"Actions are only by intentions\""
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The matn is the wording that is passed on. The other three phrases name people who passed it on, so they belong to the isnad.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "إنما الأعمال بالنيات"
+      }
+    },
+    {
+      "id": "kafi-example",
+      "prompt": "With whom does the chain of the first report in al-Kafi, the main Twelver collection, end?",
+      "options": [
+        "The Prophet Muhammad",
+        "The caliph 'Umar",
+        "The fifth imam, al-Baqir",
+        "The first imam, 'Ali"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The report goes back to Abu Ja'far, the fifth imam, not to the Prophet. For the Twelvers, what comes from an imam has the same standing as what comes from the Prophet.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "عن أبي جعفر عليه السلام"
+      }
+    },
+    {
+      "id": "sanad-origin",
+      "prompt": "Which origins does Ibn Jama'a suggest for the word \"sanad\"? Pick all that apply.",
+      "options": [
+        "What rises up from the foot of a mountain",
+        "A rope that ties several things together",
+        "Someone who is relied on",
+        "A gate through which people enter"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "The transmitter raises the report to the one who said it, like ground that rises from the foot of a mountain. And hadith masters rely on the sanad to judge a hadith sound or weak.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "سفح الجبل"
+      }
+    },
+    {
+      "id": "sanad-sunni",
+      "prompt": "How do Ibn Jama'a and al-Tibi define the sanad, as quoted by al-Suyuti?",
+      "options": [
+        "The report of the route by which the text came",
+        "The words that the Prophet spoke",
+        "The narrators themselves, not the report about them",
+        "The place where the hadith was first heard"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For them it is the report of the route: the statement of who heard it from whom. Al-Shahid al-Thani prefers to say that the sanad is the route itself, that is, the narrators.",
+      "ref": {
+        "block": 11,
+        "position": 0,
+        "source": 0,
+        "find": "الإخبار عن طريق المتن"
+      }
+    },
+    {
+      "id": "sanad-twelver",
+      "prompt": "What is the sanad on the definition that the Twelver al-Shahid al-Thani prefers?",
+      "options": [
+        "The report that names the narrators",
+        "The wording that carries the meaning",
+        "The act of writing the hadith down",
+        "The route itself, that is, all its narrators"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He finds this definition \"more evident\". The report that names the narrators is, in his view, better called the isnad.",
+      "ref": {
+        "block": 11,
+        "position": 1,
+        "source": 0,
+        "find": "جملة من رواه"
+      }
+    },
+    {
+      "id": "sanad-reason",
+      "prompt": "What reason does al-Shahid al-Thani give for his definition of the sanad?",
+      "options": [
+        "The Prophet himself used the word in this way",
+        "Soundness and weakness are judged by the narrators",
+        "All Sunni and Twelver scholars agreed on it",
+        "The oldest books of hadith have no chains"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says a route is called sound or weak because of its narrators, not because of the report about them. So the sanad should mean the narrators.",
+      "ref": {
+        "block": 11,
+        "position": 1,
+        "source": 0,
+        "find": "باعتبار رواته"
+      }
+    },
+    {
+      "id": "same-or-two",
+      "prompt": "In practice, how do hadith scholars use the words sanad and isnad, according to Ibn Jama'a?",
+      "options": [
+        "Sanad for the chain and isnad for the text",
+        "Isnad for sound reports and sanad for weak ones",
+        "Both words for one and the same thing",
+        "Neither word, because jurists invented them"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Jama'a says they use the two words for the same thing. On al-Shahid al-Thani's preferred definition, they are two different things.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "لشيء واحد"
+      }
+    },
+    {
+      "id": "leads-back",
+      "prompt": "To whom does an isnad raise a hadith, in al-Shahid al-Thani's definition?",
+      "options": [
+        "A prophet, an imam, or one of the same standing",
+        "The Prophet Muhammad and nobody else",
+        "An imam, but never a prophet",
+        "A prophet or a Companion, but never an imam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He defines isnad as raising the hadith to the one who said it and names prophets and imams. The editor's note gives a Companion or a Successor as examples of \"the same standing\".",
+      "ref": {
+        "block": 12,
+        "position": 1,
+        "source": 0,
+        "find": "رفع الحديث إلى قائله"
+      }
+    },
+    {
+      "id": "ibn-mubarak",
+      "prompt": "Why is the isnad \"part of religion\", according to Ibn al-Mubarak's saying?",
+      "options": [
+        "Reciting the names of narrators is an act of worship",
+        "The Quran lists the names of trusted narrators",
+        "Without it, no one could understand the text",
+        "Without it, anyone could say whatever he wished"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The saying presents the chain as a check on what people claim. Al-Suyuti quotes it and notes that Muslim recorded it.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "لقال من شاء ما شاء"
+      }
+    }
+  ]
+}

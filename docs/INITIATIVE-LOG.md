@@ -743,6 +743,31 @@ Each entry names the audit item it closes.
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
 
+## Lessons batch 10: marriage and the afterlife (2026-12-23, evening)
+
+- **What:** fiqh.family.1 and aqeedah.eschatology.1, each with 14 check questions (the owner asked for
+  quizzes; pass mark 80%), and five glossary terms (qiyama, sirat, mizan, adhab-al-qabr, shafaa).
+- **Judgment calls:**
+  - *Hard rulings kept whole.* Following the owner's note that school textbooks sugarcoat, the marriage
+    lesson states plainly that the Maliki, Shafi'i and Hanbali manuals let a father marry off an adult
+    virgin without her permission, and that minors may be married off; the afterlife lesson includes the
+    creed that leaves the fate of dead children to God's will, a topic a Saudi textbook removed in 2019
+    (textbooks report, PR 68). The striking in Quran 4:34 is left to a later lesson on the spouses' duties
+    and listed as an open issue, so that it is quoted in full there, not in passing here.
+  - *The Mu'tazila from their own book.* Al-Ash'ari reports that the Mu'tazila deny the punishment of the
+    grave; their own manual says they affirm it. Both are quoted in a "disputed" note, and the position
+    follows the Mu'tazili book.
+  - *Names kept to three in the prose* (al-Tahawi, al-Ash'ari, al-Saduq), with others in the source
+    labels, per the people-cards thread's rules.
+  - *Stage left alone:* the eschatology lesson keeps its placeholder stage; the curricula thread's PR 68
+    moves it into the new early belief stage.
+- **Checks:** every quote matched in its OpenITI copy (qcheck) and the Shara'i' quotes on ketabonline; all
+  Shamela page ids opened. The Twelver pages on lib.eshia.ir were checked from the owner's PC.
+- **Independent review:** a reviewer agent found 17 points, mostly cuts that stopped before a qualifier
+  (al-Hidaya's report that Abu Hanifa voided a marriage to an unequal husband and the minor's option at
+  puberty; the Maliki executor and the orphan of ten; al-Tahawi's "he may punish them in the fire first";
+  the Mu'tazili manual putting the grave punishment between the two trumpet blasts). Each was checked in
+  the Arabic and fixed.
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms
   that had no root card. The owner's earlier call (hand-checked roots for lesson words) covers it.
