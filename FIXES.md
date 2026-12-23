@@ -290,6 +290,18 @@ check still passes:
 
 ## Open branches checked
 
+- PR #60 (lessons batch 9: fiqh.prayer.2, fiqh.food.1, sources for foundations.core-beliefs.1):
+  `tool/check_content.py` 0 errors. All 90 book quotes match OpenITI, including the Faqih passage on the
+  adhan. The 15 Shara'i' quotes match ketabonline (kverify 0 bad). The part 5 links follow the rule label
+  = page - 1999 (2058 = 5/59, 2060 = 5/61, 2090 = 5/91, 2092 = 5/93, 2093 = 5/94). On the web: al-Sistani's
+  mas'ala on the testimony to Ali matches sistani.org 23720/4636, al-Kafi 2/25 matches thaqalayn
+  2/1/15/1 with both gradings as given (al-Majlisi muwaththaq, al-Behbudi sahih), and Bukhari 8 matches
+  sunnah.com. The Maliki rows on horses and predators say what Khalil and the Risala say. Two optional
+  wording points: "Ibn Abi Zayd reports the prohibition" could read "reports the Prophet's prohibition",
+  since the Risala quotes the hadith rather than ruling in its own words. And al-Hidaya's horse passage
+  credits Malik with "disliked" ("وهو قول مالك"), while Khalil says forbidden, which the Maliki row could
+  mention. No new fix items.
+
 - PR #54 (myth boxes in fiqh.dress.1 and fiqh.music.1, and the music summary fix): `tool/check_content.py`
   0 errors. Every quote in the four boxes is one the lessons already used. All 85 quotes in the two
   lessons match OpenITI, and the Shara'i' quotes match ketabonline. One kverify run showed 3 misses
