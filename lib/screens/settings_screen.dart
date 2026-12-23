@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/presentation/presentation_prefs.dart';
+import '../features/presentation/presentation_screen.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
 import '../features/cards/deck_screen.dart';
@@ -68,6 +70,20 @@ class SettingsScreen extends StatelessWidget {
               onChanged: game.setOn,
             ),
           const AppIconSetting(),
+          if (PresentationPrefs.anyInUse)
+            ListTile(
+              leading: const Icon(Icons.music_off_outlined),
+              title: const Text('Sounds and pictures'),
+              subtitle: const Text(
+                'Music, pictures of living beings, celebrations',
+              ),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => const PresentationScreen(),
+                ),
+              ),
+            ),
           const Divider(),
           ListTile(
             title: const Text('Start over'),
