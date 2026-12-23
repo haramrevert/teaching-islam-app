@@ -155,6 +155,22 @@ lessons it directly builds on (not everything before it). The app shows them as
 fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
 it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
 
+### Names of people
+
+Too many names lose the learner, so:
+
+- At most three people to remember per lesson, listed in
+  `assets/content/lesson_people.json`. The content check enforces the limit.
+- Say who someone is at the first mention, in a few words ("the Maliki jurist
+  al-Qarafi"), not only the name and a date.
+- One short name per person, spelled as in `people.json` and `books.json`.
+- If a name does no work in the sentence, leave it to the source line.
+- When a short name means another person than its card (an "Abu Bakr" who is
+  not the caliph), write the fuller name, or add the phrase to `notWhen` in
+  `people.json`. The app underlines every name it knows.
+- Someone who comes back in several lessons gets a card in `people.json`
+  (format: `schema/README.md`, *People*).
+
 ### What lessons never do
 
 These come from comparing the app with established curricula

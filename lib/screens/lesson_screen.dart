@@ -9,6 +9,7 @@ import '../features/grid/rulings_grid.dart';
 import '../features/reading/lesson_steps.dart';
 import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
+import '../features/people/people_to_know.dart';
 import '../features/review/review_widgets.dart';
 import '../features/saved/saved_screen.dart';
 import '../features/saved/saved_store.dart';
@@ -165,6 +166,11 @@ class LessonScreen extends StatelessWidget {
                     lessonIds: before,
                     color: section.color,
                   ),
+                  const SizedBox(height: 16),
+                ],
+                if (content.people.toKnowIn(lesson.id) case final people
+                    when people.isNotEmpty && !lesson.isPlaceholder) ...[
+                  PeopleToKnow(people: people, color: section.color),
                   const SizedBox(height: 16),
                 ],
               ],

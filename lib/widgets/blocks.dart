@@ -4,6 +4,8 @@ import 'package:url_launcher/url_launcher.dart';
 import '../data/content_repository.dart';
 import '../features/arabic/arabic_blocks.dart';
 import '../features/library/library.dart';
+import '../features/people/name_text.dart';
+import '../features/people/person_sheet.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -227,8 +229,9 @@ class CitationView extends StatelessWidget {
           ],
           if (translation != null) ...[
             const SizedBox(height: 6),
-            Text(
-              translation,
+            // A translation may set a book title in *italics*, like lesson text.
+            Text.rich(
+              TextSpan(children: RichMarkdown.spans(translation)),
               style: TextStyle(
                 fontSize: 14,
                 height: 1.5,
@@ -421,7 +424,8 @@ Widget _pill(String text, Color color, Color tint) => Builder(
 );
 
 /// Minimal markdown: paragraphs, `## ` headings, `- ` list items, **bold** and *italic*.
-class RichMarkdown extends StatelessWidget {
+/// Names that have a card (people.json) can be tapped at their first mention.
+class RichMarkdown extends StatefulWidget {
   const RichMarkdown(this.source, {super.key});
 
   final String source;
@@ -455,13 +459,21 @@ class RichMarkdown extends StatelessWidget {
   }
 
   @override
+  State<RichMarkdown> createState() => _RichMarkdownState();
+}
+
+class _RichMarkdownState extends State<RichMarkdown> with NameLinks {
+  @override
   Widget build(BuildContext context) {
+    final seen = <String>{};
+    List<InlineSpan> spans(String text) =>
+        linkNames(RichMarkdown.spans(text), seen);
     final base = TextStyle(
       fontSize: 15,
       height: 1.55,
       color: AppColors.of(context).ink,
     );
-    final paragraphs = source.split(RegExp(r'\n\s*\n'));
+    final paragraphs = widget.source.split(RegExp(r'\n\s*\n'));
     final children = <Widget>[];
     for (final raw in paragraphs) {
       final para = raw.trim();
@@ -472,7 +484,11 @@ class RichMarkdown extends StatelessWidget {
           Semantics(
             header: true,
             child: Text.rich(
-              TextSpan(children: spans(para.replaceFirst(RegExp(r'^#+ '), ''))),
+              TextSpan(
+                children: RichMarkdown.spans(
+                  para.replaceFirst(RegExp(r'^#+ '), ''),
+                ),
+              ),
               style: base.copyWith(
                 fontSize: 17,
                 fontWeight: FontWeight.w700,
@@ -839,7 +855,7 @@ class _PositionsState extends State<_Positions> {
                     ),
                   ),
                   const SizedBox(height: 4),
-                  Text(
+                  NameText(
                     e.p['position'] as String,
                     style: TextStyle(
                       fontSize: 14,
@@ -849,7 +865,7 @@ class _PositionsState extends State<_Positions> {
                   ),
                   if (e.p['reasoning'] != null) ...[
                     const SizedBox(height: 4),
-                    Text(
+                    NameText(
                       e.p['reasoning'] as String,
                       style: TextStyle(
                         fontSize: 13,
@@ -1012,7 +1028,14 @@ class _LibraryLink extends StatelessWidget {
     final isBook = ref.first == 'book';
     final name = isBook
         ? content.books[ref.last]?.title ?? displayName(ref.last)
-        : displayName(ref.last);
+        : content.people.byId[ref.last]?.name ?? displayName(ref.last);
+    final VoidCallback? open = isBook
+        ? (content.books.containsKey(ref.last)
+              ? () => openBook(context, ref.last)
+              : null)
+        : (content.people.byId.containsKey(ref.last)
+              ? () => showPerson(context, ref.last)
+              : null);
     final card = _card(
       Row(
         children: [
@@ -1041,9 +1064,11 @@ class _LibraryLink extends StatelessWidget {
                     ),
                   ),
                 Text(
-                  isBook && content.books.containsKey(ref.last)
+                  open == null
+                      ? 'Profile coming soon.'
+                      : isBook
                       ? 'Open the book record'
-                      : 'Profile coming soon.',
+                      : 'See who this is',
                   style: TextStyle(
                     fontSize: 12,
                     color: AppColors.of(context).muted,
@@ -1052,7 +1077,7 @@ class _LibraryLink extends StatelessWidget {
               ],
             ),
           ),
-          if (isBook && content.books.containsKey(ref.last))
+          if (open != null)
             Icon(
               Icons.chevron_right,
               color: AppColors.of(context).readable(color),
@@ -1060,7 +1085,6 @@ class _LibraryLink extends StatelessWidget {
         ],
       ),
     );
-    if (!isBook || !content.books.containsKey(ref.last)) return card;
-    return InkWell(onTap: () => openBook(context, ref.last), child: card);
+    return open == null ? card : InkWell(onTap: open, child: card);
   }
 }

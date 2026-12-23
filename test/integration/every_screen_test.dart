@@ -14,6 +14,9 @@ import 'package:teaching_islam/features/memorize/memorize_screen.dart';
 import 'package:teaching_islam/features/memorize/mushaf.dart';
 import 'package:teaching_islam/features/memorize/revise_screen.dart';
 import 'package:teaching_islam/features/memorize/sura_screen.dart';
+import 'package:teaching_islam/features/people/people_quiz.dart';
+import 'package:teaching_islam/features/people/people_screen.dart';
+import 'package:teaching_islam/features/people/person_sheet.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/presentation/presentation_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
@@ -164,6 +167,14 @@ void main() {
         await saved.toggle(SavedKind.word, content.terms.keys.first);
       });
       await open('Saved', const SavedScreen());
+      await open("Who's who", const PeopleScreen());
+      for (final circle in content.people.circles) {
+        await open('Group ${circle.id}', CircleScreen(circle: circle));
+        await open('Check ${circle.id}', PeopleQuizScreen(circle: circle));
+      }
+      for (final id in content.people.byId.keys) {
+        await open('Person $id', Scaffold(body: PersonCard(id: id)));
+      }
       for (final key in choices.keys) {
         await open('Choice $key', ChoiceScreen(choiceKey: key));
       }

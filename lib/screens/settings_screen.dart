@@ -8,6 +8,7 @@ import '../features/experiments/experiments_screen.dart';
 import '../features/feedback/feedback_screen.dart';
 import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
+import '../features/people/people_store.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
@@ -129,6 +130,9 @@ class SettingsScreen extends StatelessWidget {
                 await t.reset();
                 if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
+                  await PeopleScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
                   await GameScope.maybeOf(context)?.reset();

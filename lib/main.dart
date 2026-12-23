@@ -7,6 +7,7 @@ import 'features/feedback/feedback_store.dart';
 import 'features/game/game_store.dart';
 import 'features/game/game_sync.dart';
 import 'features/grid/rulings_grid.dart';
+import 'features/people/people_store.dart';
 import 'features/practice/practice_screen.dart';
 import 'features/memorize/memorize_store.dart';
 import 'features/memorize/mushaf.dart';
@@ -41,6 +42,7 @@ Future<void> main() async {
   final memorize = MemorizeStore();
   final feedback = FeedbackStore();
   final game = GameStore();
+  final people = PeopleStore();
   await Future.wait([
     content.load(),
     track.load(),
@@ -51,6 +53,7 @@ Future<void> main() async {
     memorize.load(),
     feedback.load(),
     game.load(),
+    people.load(),
   ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
@@ -73,6 +76,7 @@ Future<void> main() async {
       grids: grids,
       search: search,
       feedback: feedback,
+      people: people,
     ),
   );
 }
@@ -92,6 +96,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.grids,
     this.search,
     this.feedback,
+    this.people,
   });
 
   final ContentRepository content;
@@ -109,6 +114,7 @@ class TeachingIslamApp extends StatefulWidget {
   final GridBank? grids;
   final SearchIndex? search;
   final FeedbackStore? feedback;
+  final PeopleStore? people;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -126,6 +132,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final GridBank _grids = widget.grids ?? GridBank();
   late final MemorizeStore _memorize = widget.memorize ?? MemorizeStore();
   final Mushaf _mushaf = Mushaf();
+  late final PeopleStore _people = widget.people ?? PeopleStore();
   final QuranData _quran = QuranData();
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
@@ -177,6 +184,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => SearchScope(index: _search, child: child),
       (child) => SavedScope(store: _saved, child: child),
       (child) => FeedbackScope(store: _feedback, child: child),
+      (child) => PeopleScope(store: _people, child: child),
     ];
     return scopes.reversed.fold<Widget>(app, (child, scope) => scope(child));
   }
@@ -187,8 +195,11 @@ class ContentScope extends InheritedWidget {
 
   final ContentRepository content;
 
-  static ContentRepository of(BuildContext context) =>
-      context.dependOnInheritedWidgetOfExactType<ContentScope>()!.content;
+  static ContentRepository of(BuildContext context) => maybeOf(context)!;
+
+  /// The content, or null in a widget test that builds one block on its own.
+  static ContentRepository? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<ContentScope>()?.content;
 
   @override
   bool updateShouldNotify(ContentScope oldWidget) =>

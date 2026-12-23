@@ -817,6 +817,30 @@ Each entry names the audit item it closes.
   puberty; the Maliki executor and the orphan of ten; al-Tahawi's "he may punish them in the fire first";
   the Mu'tazili manual putting the grave punishment between the two trumpet blasts). Each was checked in
   the Arabic and fixed.
+
+## Names and people (2026-12-23)
+
+- **Why:** the owner gets lost in the number of Arabic and scholars' names, and asked that learners see how people are
+  connected or why they matter, without too much at once. Some lessons name more than 20 people and titles.
+- **What:** people.json (cards, connections, groups), lesson_people.json, tappable names, "People to know" in lessons,
+  "Who's who" with a check, the lesson foundations.names.1, and naming rules for writers in CONTRIBUTING.md.
+- **Basis:** learners do better when they meet the main names and what they do before the explanation (Mayer's
+  pre-training principle), and when material comes in parts. A bare name is hard to remember because it means nothing
+  by itself, so the cards tie it to one fact, one connection and, where a source gives it, the meaning of the name.
+- **Judgment calls:**
+  - *Three per lesson, five per group.* Everyone else is explicitly optional.
+  - *The card stays short.* Arabic, sources and books are one tap further.
+  - *A quiet dotted underline,* only at the first mention in a passage and never inside italics, where a name is part of a
+    book title.
+  - *Groups name no later people.* A tie is shown only once both people have been introduced.
+  - *Sources:* al-Dhahabi's Siyar and al-Zirikli's al-A'lam for most cards. Twelver scholars rest on Twelver books
+    (al-Najashi, al-Tusi's Fihrist, al-Hurr al-'Amili, Muhsin al-Amin, al-Kafi). Al-Dhahabi's hostile entry on
+    al-Qadi al-Nu'man is not used.
+  - *Separate files,* so that lesson writers and this feature do not edit the same files.
+- **Same name, other person:** a card can list phrases where its name means someone else (`notWhen`), because two
+  lessons mention a later Abu Bakr. The "al-Juwayni" whom al-Suyuti quotes on memorizing may be the father of
+  Imam al-Haramayn, so that name is left without a card there. All underlined names in all lessons were read once against their sentence.
+
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms
   that had no root card. The owner's earlier call (hand-checked roots for lesson words) covers it.
