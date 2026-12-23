@@ -1,0 +1,438 @@
+{
+  "lesson": "fiqh.jihad.1",
+  "questions": [
+    {
+      "id": "meaning",
+      "prompt": "In the fiqh manuals' chapter on jihad, what does the word \"jihad\" mean?",
+      "options": [
+        "Fighting",
+        "Inner struggle against the self",
+        "Any good deed",
+        "Preaching Islam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Qudama's al-Kafi says in passing: \"jihad is fighting\". It is mainly against unbelievers; the Ja'fari manual also lists Muslim rebels.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "ولأن الجهاد القتال"
+      }
+    },
+    {
+      "id": "siyar",
+      "prompt": "What do Hanafi books call the chapter on war?",
+      "options": [
+        "Siyar",
+        "Hudud",
+        "Mu'amalat",
+        "Ibadat"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya: siyar is the plural of sira, \"the way [of doing] things\", and in the law means the Prophet's ways in his campaigns.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "السير جمع سيرة"
+      }
+    },
+    {
+      "id": "kifaya",
+      "prompt": "What kind of obligation do all five manuals make jihad when the enemy is in its own lands?",
+      "options": [
+        "A communal obligation: once enough people do it, the rest are free",
+        "An individual obligation on every Muslim",
+        "A recommended act only",
+        "Forbidden until the enemy attacks"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya: \"when one group of people carries it out, it falls from the rest\". The Minhaj, the Risala, al-Kafi and Shara'i' say the same.",
+      "ref": {
+        "block": 9,
+        "position": 0,
+        "source": 0,
+        "find": "إذا قام به فريق من الناس سقط عن الباقين"
+      }
+    },
+    {
+      "id": "ayn",
+      "prompt": "According to the Shafi'i Minhaj, what changes when unbelievers enter a Muslim town?",
+      "options": [
+        "Its people must repel them with whatever they can",
+        "Nothing: it stays a communal duty",
+        "Only the ruler's army may fight",
+        "The people must leave the town"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"The second: they enter a town of ours. Then its people must repel them with whatever they can.\"",
+      "ref": {
+        "block": 9,
+        "position": 2,
+        "source": 0,
+        "find": "فيلزم أهلها الدفع بالممكن"
+      }
+    },
+    {
+      "id": "start",
+      "prompt": "According to al-Hidaya, is fighting the unbelievers obligatory if they have not started the fighting?",
+      "options": [
+        "Yes, even if they do not start",
+        "No, only in self-defence",
+        "Only if they refuse to trade",
+        "Only in the sacred months"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Fighting the unbelievers is obligatory, even if they do not start [the fighting].\"",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "وإن لم يبدءوا"
+      }
+    },
+    {
+      "id": "stages",
+      "prompt": "In al-Sarakhsi's account, what was the last stage of the Quran's commands on fighting?",
+      "options": [
+        "The command to start the fighting",
+        "The command to forgive and turn away",
+        "The command to preach in the best way",
+        "The command to fight only those who attack"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He lists forgiving, preaching, fighting those who start, \"then he was commanded to start the fighting\".",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "ثم أمر بالبداية بالقتال"
+      }
+    },
+    {
+      "id": "year",
+      "prompt": "Which manuals set a minimum of once a year for jihad? Pick all that apply.",
+      "options": [
+        "The Hanbali al-Kafi",
+        "The Ja'fari Shara'i' al-Islam",
+        "The Maliki Risala",
+        "None of them"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Kafi: \"The least that jihad is carried out is once every year.\" Shara'i': \"at least once every year\".",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "وأقل ما يفعل الجهاد مرة في كل عام"
+      }
+    },
+    {
+      "id": "ata",
+      "prompt": "What did 'Ata', as reported by al-Qurtubi, say about the duty to fight in Quran 2:216?",
+      "options": [
+        "It was an individual duty for the Companions only, and became communal once the law was settled",
+        "It binds every Muslim individually, forever",
+        "It applies only to rulers",
+        "It was never a duty"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "'Ata' and al-Awza'i: an individual duty for the Companions, which \"became communal\" once the law was settled. Asked about the verse, 'Ata' said: \"It was prescribed only for those [people].\" Sa'id ibn al-Musayyab held that it binds every Muslim individually, forever.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "إنما كتب على أولئك"
+      }
+    },
+    {
+      "id": "imam",
+      "prompt": "What condition does the Ja'fari manual set for jihad as a communal duty?",
+      "options": [
+        "The presence of the imam, or someone he has appointed for jihad",
+        "That the enemy has attacked first",
+        "A decision by a council of scholars",
+        "That the Muslims outnumber the enemy"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Shara'i': \"on condition of the presence of the imam, or of someone he has appointed for jihad\".",
+      "ref": {
+        "block": 9,
+        "position": 4,
+        "source": 0,
+        "find": "بشرط : وجود الإمام"
+      }
+    },
+    {
+      "id": "call",
+      "prompt": "According to Ibn Qudama's al-Kafi, must the enemy be called to Islam before being fought?",
+      "options": [
+        "It is recommended, not obligatory, because the call has reached everyone",
+        "Yes, always",
+        "No, it is forbidden",
+        "Only if they are People of the Book"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"The call is not obligatory; Ahmad stated this explicitly. He said: the call has reached everyone.\"",
+      "ref": {
+        "block": 18,
+        "position": 2,
+        "source": 0,
+        "find": "ولا تجب الدعوة"
+      }
+    },
+    {
+      "id": "three",
+      "prompt": "In the report in Sahih Muslim, what are the enemy called to, in order?",
+      "options": [
+        "Islam, then the jizya, then fighting",
+        "The jizya, then Islam, then fighting",
+        "Fighting, then Islam",
+        "A truce, then Islam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Call them to Islam ... If they refuse, ask them for the jizya ... If they refuse, seek God's help and fight them.\""
+    },
+    {
+      "id": "jizya-hanafi",
+      "prompt": "According to al-Hidaya, from whom is only Islam accepted, not the jizya? Pick all that apply.",
+      "options": [
+        "Apostates",
+        "Idol-worshippers among the Arabs",
+        "Christians",
+        "Magians"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "\"For those from whom it is not accepted, such as apostates and the idol-worshippers among the Arabs ... nothing but Islam is accepted from them.\"",
+      "ref": {
+        "block": 20,
+        "position": 0,
+        "source": 0,
+        "find": "كالمرتدين وعبدة الأوثان من العرب"
+      }
+    },
+    {
+      "id": "old",
+      "prompt": "On killing old men and the blind in war, how do the Hanafi and Shafi'i manuals differ?",
+      "options": [
+        "The Hanafi manual forbids it, because the reason for killing is fighting; the Shafi'i manual allows it on the more evident view",
+        "Both forbid it",
+        "Both allow it",
+        "The Hanafi manual allows it and the Shafi'i forbids it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya: what makes killing lawful \"is fighting\", and al-Shafi'i disagrees \"because for him what makes it lawful is unbelief\". The Minhaj allows killing the old and the blind \"on the more evident view\".",
+      "ref": {
+        "block": 25,
+        "position": 0,
+        "source": 0,
+        "find": "لأن المبيح عنده الكفر"
+      }
+    },
+    {
+      "id": "hanbali-reason",
+      "prompt": "What second reason does the Hanbali al-Kafi give for not killing enemy women and children?",
+      "options": [
+        "They become slaves and property of the Muslims, so killing them destroys the Muslims' property",
+        "They are innocent of unbelief",
+        "Killing them brings bad luck",
+        "They cannot be held responsible"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"...because they become slaves and property of the Muslims, so killing them destroys the Muslims' property.\"",
+      "ref": {
+        "block": 25,
+        "position": 3,
+        "source": 0,
+        "find": "فقتلهما إتلاف لمال المسلمين"
+      }
+    },
+    {
+      "id": "night",
+      "prompt": "According to al-Kafi, may the enemy be attacked by night with catapults and fire if women and children will die?",
+      "options": [
+        "Yes",
+        "No, never",
+        "Only with the women's permission",
+        "Only after a truce ends"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"It is permitted to attack the unbelievers by night ... even if this involves the destruction of women and children.\" The Ja'fari manual, by contrast, calls night raids disliked.",
+      "ref": {
+        "block": 29,
+        "position": 2,
+        "source": 0,
+        "find": "وإن تضمن ذلك إتلاف النساء والصبيان"
+      }
+    },
+    {
+      "id": "flee",
+      "prompt": "When do the four manuals quoted on it forbid fleeing from battle?",
+      "options": [
+        "When the enemy is no more than twice the Muslims' number",
+        "Always",
+        "Never",
+        "When the enemy is ten times the Muslims' number"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Risala: fleeing is a major sin \"if they are twice the number of the Muslims or fewer\". The Minhaj, al-Kafi and Shara'i' allow leaving to manoeuvre or to join another Muslim force.",
+      "ref": {
+        "block": 30,
+        "source": 0,
+        "find": "إذا كانوا مثلي عدد"
+      }
+    },
+    {
+      "id": "captives-women",
+      "prompt": "In the Shafi'i, Hanbali and Ja'fari manuals, what happens to enemy women and children who are captured?",
+      "options": [
+        "They become slaves by being captured",
+        "They are set free",
+        "They are killed",
+        "They are exchanged for Muslim captives"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Minhaj: they \"become slaves when they are captured\". Al-Kafi: \"by the very act of capture\". Shara'i': \"Females become owned by being captured\".",
+      "ref": {
+        "block": 36,
+        "position": 3,
+        "source": 3,
+        "find": "فإنهم يصيرون رقيقا بنفس السبي"
+      }
+    },
+    {
+      "id": "captives-jafari",
+      "prompt": "In the Ja'fari manual, what may the imam do with adult men captured while the war is still going on?",
+      "options": [
+        "Behead them, or cut off their hands and feet on opposite sides and leave them to bleed to death",
+        "Release them for free",
+        "Enslave them",
+        "Exchange them for money"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Shara'i': \"if he wishes, he strikes off their heads, and if he wishes, he cuts off their hands and feet on opposite sides and leaves them to bleed until they die\". Men captured after the war are released, ransomed or enslaved.",
+      "ref": {
+        "block": 36,
+        "position": 4,
+        "source": 0,
+        "find": "وتركهم ينزفون حتى يموتوا"
+      }
+    },
+    {
+      "id": "fida",
+      "prompt": "According to al-Hidaya, who does not allow captives to be exchanged for Muslim captives?",
+      "options": [
+        "Abu Hanifa",
+        "Abu Yusuf and Muhammad",
+        "Al-Shafi'i",
+        "All of them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Captives are not exchanged, according to Abu Hanifa. The two said: they are exchanged for Muslim captives.\" This is also al-Shafi'i's view.",
+      "ref": {
+        "block": 36,
+        "position": 0,
+        "source": 2,
+        "find": "ولا يفادى بالأسارى عند أبي حنيفة"
+      }
+    },
+    {
+      "id": "aman",
+      "prompt": "According to the Maliki Risala, whose grant of safety to an enemy binds the other Muslims? Pick all that apply.",
+      "options": [
+        "The lowest of the Muslims",
+        "A woman",
+        "A child who understands what safety is",
+        "Only the ruler"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "\"The grant of safety made by the lowest of the Muslims binds the rest of them, and so does a woman's, and a child's if he understands what safety is.\"",
+      "ref": {
+        "block": 38,
+        "source": 0,
+        "find": "ويجوز أمان أدنى المسلمين"
+      }
+    },
+    {
+      "id": "truce",
+      "prompt": "According to the Shafi'i Minhaj, how long may a truce last when the Muslims are weak?",
+      "options": [
+        "Up to ten years",
+        "Four months at most",
+        "Forever",
+        "One year"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"For weakness, ten years are allowed, and no more.\" When they are not weak, four months.",
+      "ref": {
+        "block": 41,
+        "position": 1,
+        "source": 0,
+        "find": "ولضعف تجويز عشر سنين فقط"
+      }
+    },
+    {
+      "id": "nabdh",
+      "prompt": "In al-Hidaya, what must the ruler do before ending a truce early?",
+      "options": [
+        "Give the enemy notice, to avoid treachery",
+        "Nothing: he may attack at once",
+        "Ask the scholars",
+        "Pay compensation"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"He gives them notice and fights them ... Notice is necessary, to guard against treachery.\"",
+      "ref": {
+        "block": 41,
+        "position": 0,
+        "source": 1,
+        "find": "فلا بد من النبذ تحرزا عن الغدر"
+      }
+    }
+  ]
+}
