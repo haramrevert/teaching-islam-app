@@ -197,6 +197,28 @@ def check_people(files):
                 errors["lesson_people.json"].append(f"{lid}: {i} has no card in people.json")
 
 
+
+def check_key_words(terms_of):
+    """key_words.json: which words a lesson with more than six shows first."""
+    key = "key_words.json"
+    data = load(key)
+    for lid in [*data["lessons"], *data["showAll"]]:
+        if lid not in terms_of:
+            errors[key].append(f"names {lid}, which has no lesson file")
+    for lid, words in data["lessons"].items():
+        if not 1 <= len(words) <= 6:
+            errors[key].append(f"{lid}: {len(words)} key words; one to six is the limit")
+        if len(set(words)) != len(words):
+            errors[key].append(f"{lid}: a word is listed twice")
+        for w in words:
+            if w not in terms_of.get(lid, []):
+                errors[key].append(f"{lid}: {w} is not one of the lesson's words")
+    for lid, terms in sorted(terms_of.items()):
+        if len(terms) > 6 and lid not in data["lessons"] and lid not in data["showAll"]:
+            warnings[lid].append(
+                f"{len(terms)} words but no line in key_words.json; the first six are shown first")
+
+
 def main():
     # A file merged from two branches can hold the same id twice; the app keeps only one.
     for name, key in (("books.json", "books"), ("terms.json", "terms")):
@@ -253,6 +275,7 @@ def main():
                 "after checking it, or a reason to no_root in tool/quran_roots_reviewed.json)")
 
     counts = collections.Counter()
+    terms_of = {}
     for lid, path in sorted(files.items()):
         try:
             with open(path, encoding="utf-8") as f:
@@ -262,6 +285,7 @@ def main():
             continue
         for e in validator.iter_errors(d):
             errors[lid].append(f"schema: {e.message[:160]} at {list(e.absolute_path)}")
+        terms_of[lid] = d.get("terms") or []
         if d.get("id") != lid:
             errors[lid].append(f"id field is {d.get('id')}")
         if lid in listed:
@@ -336,6 +360,7 @@ def main():
                 if kind == "book" and ref not in books:
                     errors[lid].append(f"{w}: library link to unknown book {ref}")
 
+    check_key_words(terms_of)
     print(f"{len(files)} lessons: " + ", ".join(f"{n} {s}" for s, n in sorted(counts.items(), key=str)))
     for title, found in (("Warnings", warnings), ("Errors", errors)):
         n = sum(len(v) for v in found.values())

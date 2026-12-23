@@ -17,8 +17,8 @@ import '../main.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 import '../widgets/blocks.dart';
+import '../widgets/lesson_words.dart';
 import 'explore_screen.dart';
-import 'word_screen.dart';
 import '../theme/app_colors.dart';
 
 class LessonScreen extends StatelessWidget {
@@ -199,44 +199,7 @@ class LessonScreen extends StatelessWidget {
                   ],
               ],
               tail: [
-                if (lesson.terms.isNotEmpty) ...[
-                  Text(
-                    'Words in this lesson',
-                    style: TextStyle(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w600,
-                      color: AppColors.of(context).muted,
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final t in lesson.terms)
-                        ActionChip(
-                          label: _TermLabel(term: content.terms[t], id: t),
-                          backgroundColor: AppColors.of(context).tint(
-                            const Color(0xFF3730A3),
-                            const Color(0xFFE8EDFF),
-                          ),
-                          labelStyle: TextStyle(
-                            color: AppColors.of(context).readable(
-                              const Color(0xFF3730A3),
-                              const Color(0xFFE8EDFF),
-                            ),
-                            fontWeight: FontWeight.w600,
-                          ),
-                          side: BorderSide.none,
-                          onPressed: () => Navigator.of(context).push(
-                            MaterialPageRoute<void>(
-                              builder: (_) => WordScreen(termId: t),
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
-                ],
+                if (lesson.terms.isNotEmpty) LessonWords(lesson: lesson),
                 if (lesson.openIssues.isNotEmpty && !lesson.isPlaceholder) ...[
                   const SizedBox(height: 8),
                   _OpenIssues(issues: lesson.openIssues),
@@ -373,42 +336,6 @@ class _StatusBanner extends StatelessWidget {
         text,
         style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
       ),
-    );
-  }
-}
-
-/// A word chip's label: the Arabic word above its transliteration, never a bare id.
-class _TermLabel extends StatelessWidget {
-  const _TermLabel({required this.term, required this.id});
-
-  final Term? term;
-  final String id;
-
-  @override
-  Widget build(BuildContext context) {
-    final t = term;
-    if (t == null) return Text(displayName(id));
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Text.rich(
-          TextSpan(text: t.arabic, locale: ArabicText.locale),
-          textDirection: TextDirection.rtl,
-          locale: ArabicText.locale,
-          style: const TextStyle(
-            fontFamily: 'NotoNaskhArabic',
-            // Arabic letters join, so the spacing setting never applies.
-            letterSpacing: 0,
-            wordSpacing: 0,
-            fontSize: 17,
-            height: 1.5,
-          ),
-        ),
-        Text(
-          t.transliteration,
-          style: const TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic),
-        ),
-      ],
     );
   }
 }
