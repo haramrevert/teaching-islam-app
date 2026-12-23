@@ -30,6 +30,38 @@ The agent uses the web build in a phone-sized browser, because Claude's containe
 run Android. The Dart code is the same. What differs (installing, the back gesture, a
 phone's speed) is for step 3 or a real phone.
 
+## How urgent is it? Severe problems first
+
+Sort a problem by what it does to a learner, not by how hard it is to fix.
+
+| | Severe | Medium | Low |
+|---|---|---|---|
+| **What it is** | The app does not open, progress is lost, an update cannot be installed, or a quote or ruling is false or credited to the wrong source | A feature fails or misses its purpose, but the learner can go on | Looks, wording, small annoyances |
+| **When** | At once, before all other work | In the next pull request | Collected in a list, fixed together with the next feature |
+| **Pull request** | Its own, with nothing but the fix | Its own, or with related fixes | Several in one |
+| **Unit, integration, end-to-end scripts** | all | all | all |
+| **Agent** | The broken part only, right away | The changed screens | Once for the whole batch |
+| **Owner tries it before users get it** | Opens it once | About a day | With the feature, about three days |
+
+Not sure between two? Take the more severe one.
+
+**Severe, step by step**
+
+1. **Tell the owner** what is wrong and who is affected, in one or two sentences.
+2. **Undo or repair?** If a recent change caused it and the repair is not obvious within
+   about 15 minutes, undo that change (`git revert`) and repair it later without hurry.
+3. **Show the problem in a test** that fails now, at the cheapest level that can. While
+   repairing, run only that test file; it takes seconds.
+4. **Open the pull request.** The checks take about 10 minutes (build 4, emulator 6), or
+   about 4 for a lesson. None is skipped: a rushed fix is the likeliest to break something else.
+5. **Start the agent as soon as the checks are green**, and tell it this is a severe fix.
+6. **Release it.** A phone cannot go back to an older version, so an undo also ships as a
+   new build. Ask the owner to approve it and say that it is severe.
+7. **Afterwards**, write in the pull request why the tests missed it.
+
+What the time goes to is mostly noticing the problem, the owner's approval, and phones that
+look for updates once a day, not the tests.
+
 ## What a change needs
 
 | Change | Unit | Integration | End-to-end script | Agent |

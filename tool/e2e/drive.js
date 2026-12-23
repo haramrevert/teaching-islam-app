@@ -13,7 +13,9 @@
 //          --fresh     forget the saved profile first, like a new install
 //          --dark      system dark mode
 //          --size WxH  screen size (default 412x915)
-//          --build DIR the web build (default build/web)
+//          --text N    the app's text size, 0.85 to 1.5 (saved, like in Settings > Reading)
+//          --arabic N  the app's Arabic size, 0.8 to 1.6 (saved)
+//          --build DIR the web build (default build/web in the current folder)
 // Each run opens the app anew, so a second run without --fresh is a restart.
 //
 // Steps, one per line ("#" starts a comment):
@@ -24,8 +26,12 @@
 //   type TEXT     type into the focused field
 //   scroll N      scroll N pixels (negative goes up)
 //   back          the app's own back arrow
+//   click X Y     tap a position, for what has no text (see it with shot first)
 //   shot NAME     save NAME.png
 //   read          print every text on the screen
+//
+// Known limit: after "Check yourself" shows a quote, texts below it are reported too low,
+// so "find Next question" can fail while the button is visible. Use shot, then click.
 //
 // Prints one line per step and exits with 1 at the first failure (after a screenshot).
 // Needs Playwright with Chromium, which Claude's cloud container has.
@@ -143,7 +149,15 @@ async function run(page, line) {
       return scroll(page, Number(arg));
     case 'back':
       return run(page, 'tap Back');
+    case 'click': {
+      const [x, y] = arg.split(/\s+/).map(Number);
+      await page.mouse.click(x, y);
+      return page.waitForTimeout(700);
+    }
     case 'shot':
+      // A resting pointer would show a tooltip over the picture.
+      await page.mouse.move(0, height - 1);
+      await page.waitForTimeout(300);
       return page.screenshot({ path: path.join(out, `${arg}.png`) });
     case 'read':
       for (const n of await nodesOnScreen(page)) {
@@ -172,6 +186,11 @@ async function main() {
   let failed = false;
   try {
     const page = browser.pages()[0] || await browser.newPage();
+    await page.addInitScript((sizes) => {
+      for (const [key, value] of Object.entries(sizes)) {
+        if (value) localStorage.setItem(`flutter.reading.${key}`, value);
+      }
+    }, { textScale: option('--text'), arabicScale: option('--arabic') });
     page.on('pageerror', (e) => {
       failed = true;
       console.log(`APP ERROR ${e.message}`);

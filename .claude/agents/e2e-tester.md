@@ -17,7 +17,8 @@ Read the checks of the pull request's newest commit:
     gh api repos/haramrevert/teaching-islam-app/commits/<sha>/check-runs --jq '.check_runs[] | [.name, .status, .conclusion] | @tsv'
 
 - `build` must be `success`. `e2e` must be `success`, or `skipped` when the app's code did
-  not change. Otherwise answer `NOT RUN`, name the check, and end.
+  not change. If a name appears twice, the pull request's own run counts, not a manual
+  one. Otherwise answer `NOT RUN`, name the check, and end.
 - The working folder must be that commit with nothing uncommitted (`git rev-parse HEAD`,
   `git status --short`). Otherwise answer `NOT RUN` and say so.
 
@@ -30,12 +31,18 @@ Read the description and `git diff origin/main...HEAD -- lib assets android`. Wr
 - three ways it could break: odd order of taps, going back halfway, an empty or very long
   state, another school or branch chosen.
 
+If nothing in `lib`, `assets` or `android` changed, say so and do only the core round.
+
+If you were told this is a **severe fix**, speed counts: check only that the problem is gone,
+the screens that share its code, and a restart. Skip the core round and say so.
+
 The scripts in `e2e/flows` and the tests in `test/` already ran. Do not repeat them; look
 for what they cannot judge.
 
 ## 3. Use the app
 
-Build once, then drive it with the script (its header lists every step):
+Work in the repository's root folder. Build once, then drive it with the script (its header
+lists every step):
 
     flutter build web --release --no-web-resources-cdn
     node tool/e2e/drive.js --out /tmp/e2e --fresh <<'STEPS'
@@ -48,14 +55,14 @@ Build once, then drive it with the script (its header lists every step):
 
 `docs/TESTING.md` says how to install Flutter if it is missing. Put many steps in one run.
 Use `read` (text, cheap) to check content and `shot` (a picture, expensive) only to judge
-looks. Open at most 15 screenshots.
+looks. Open at most 15 pictures; put small ones side by side in one picture to save some.
 
 Always do these, in this order:
 
 1. **The change itself**: the normal way, then the three ways it could break.
 2. **Restart**: run again without `--fresh`; what was saved is still there.
 3. **The changed screens** in dark mode (`--dark`), on a small phone (`--size 320x640`),
-   and with the largest text size (Settings > Reading).
+   and with the largest text size (`--text 1.5`).
 4. **Core round**: starting questions as a Twelver Shia; the path; one lesson to its end;
    "Check yourself" with one wrong answer; Explore; search for a word and open it;
    Settings; back to the path.
@@ -91,5 +98,7 @@ Answer in this form, and nothing else:
     gesture, phone speed; plus anything you skipped and why>
 
 `FAIL` means at least one problem marked `blocks`: a learner cannot finish something, loses
-progress, sees wrong or unreadable text, or the change does not do what it says. Never
+progress, sees wrong or unreadable text, a feature works but misses its purpose, or the
+change does not do what it says. A `FAIL` for a problem that was already there does not stop
+the pull request, but it is still reported. Never
 answer `PASS` for something you did not open.
