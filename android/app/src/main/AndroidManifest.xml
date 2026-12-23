@@ -6,6 +6,8 @@
     <!-- Lets the app hand a downloaded update to the Android installer. Android still
          asks the learner to allow it once and to confirm every install. -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <!-- Short vibrations when something is achieved. Off until the learner turns them on. -->
+    <uses-permission android:name="android.permission.VIBRATE"/>
     <application
         android:label="Learn Islam"
         android:name="${applicationName}"

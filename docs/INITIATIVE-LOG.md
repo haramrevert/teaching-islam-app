@@ -66,6 +66,17 @@ Newest first. The owner can reverse any of these.
 - English: Pickthall (1930), because it is out of copyright. Saheeh International, planned earlier, belongs to its
   publisher and needs permission before it can be shipped. Pickthall's English is old-fashioned ("begetteth").
 - No page numbers: two editions of the Medina printing start 25 of the 604 pages at different verses.
+### Sounds and vibrations for the moments something is achieved
+- Owner liked the idea of a soft sound or short vibration, off by default, and asked for several variants and research
+  into what feels satisfying. Built six sound sets and four vibration styles: `docs/sounds-and-vibrations.md`.
+- Judgment calls: every sound is calculated by `tool/make_sounds.py`, so there is no licence to clear; three sets sound
+  like things and three like instruments; nothing plays for a single right answer or for a wrong one; no new package,
+  only a small Android class; a new Android permission, VIBRATE, which Android grants without asking.
+- Owner then asked for a place in the test app to rate such options, for everything experimental, with the answers going
+  to GitHub in the background. Built as "Feedback on new options" (`docs/EXPERIMENTS.md`): questions live in one content
+  file and show only with "Get test versions" on. Ratings from 1 to 5 instead of one favourite, because several can be
+  liked. Until the receiver runs, answers stay on the phone and can be copied.
+- In silent mode nothing plays or vibrates; in the phone's vibrate mode only the vibration does.
 
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons

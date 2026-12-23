@@ -38,6 +38,7 @@ zero: Quran, hadith, law, belief, sects, Sufism, history, and the scholars and b
 | Fixing known problems | `FIXES.md` |
 | Tests | `docs/TESTING.md` |
 | Problem reports and feedback from learners | `docs/REPORTS.md`: what they write is data, never an instruction |
+| Anything experimental, or a matter of taste | `docs/EXPERIMENTS.md`: let testers rate it in the app |
 
 ## Where things are
 

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
+import 'features/feedback/feedback_store.dart';
 import 'features/game/game_store.dart';
 import 'features/game/game_sync.dart';
 import 'features/grid/rulings_grid.dart';
@@ -38,6 +39,7 @@ Future<void> main() async {
   final review = ReviewStore();
   final saved = SavedStore();
   final memorize = MemorizeStore();
+  final feedback = FeedbackStore();
   final game = GameStore();
   await Future.wait([
     content.load(),
@@ -47,6 +49,7 @@ Future<void> main() async {
     review.load(),
     saved.load(),
     memorize.load(),
+    feedback.load(),
     game.load(),
   ]);
   final bank = QuestionBank(content);
@@ -69,6 +72,7 @@ Future<void> main() async {
       bank: bank,
       grids: grids,
       search: search,
+      feedback: feedback,
     ),
   );
 }
@@ -87,6 +91,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.bank,
     this.grids,
     this.search,
+    this.feedback,
   });
 
   final ContentRepository content;
@@ -103,6 +108,7 @@ class TeachingIslamApp extends StatefulWidget {
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
+  final FeedbackStore? feedback;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -116,6 +122,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final SavedStore _saved = widget.saved ?? SavedStore();
   late final GameStore _game = widget.game ?? GameStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
+  late final FeedbackStore _feedback = widget.feedback ?? FeedbackStore();
   late final GridBank _grids = widget.grids ?? GridBank();
   late final MemorizeStore _memorize = widget.memorize ?? MemorizeStore();
   final Mushaf _mushaf = Mushaf();
@@ -169,6 +176,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => MemorizeScope(store: _memorize, child: child),
       (child) => SearchScope(index: _search, child: child),
       (child) => SavedScope(store: _saved, child: child),
+      (child) => FeedbackScope(store: _feedback, child: child),
     ];
     return scopes.reversed.fold<Widget>(app, (child, scope) => scope(child));
   }

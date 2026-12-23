@@ -4,12 +4,15 @@ import '../features/presentation/presentation_prefs.dart';
 import '../features/presentation/presentation_screen.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/experiments/experiments_screen.dart';
+import '../features/feedback/feedback_screen.dart';
 import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
 import '../features/review/review_store.dart';
+import '../features/update/update_service.dart' show currentBuild;
 import '../features/update/update_widgets.dart';
 import 'about_screen.dart';
 import 'choice_screen.dart';
@@ -57,6 +60,15 @@ class SettingsScreen extends StatelessWidget {
             trailing: const Icon(Icons.chevron_right),
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.vibration),
+            title: const Text('Sounds and vibrations'),
+            subtitle: const Text('When you achieve something'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const FeedbackScreen()),
             ),
           ),
           if (GameScope.maybeOf(context) case final game?)
@@ -148,6 +160,8 @@ class SettingsScreen extends StatelessWidget {
             ),
           ),
           const UpdateSettings(),
+          // Builds made for development are test versions too.
+          if (currentBuild == 0) const ExperimentsTile(),
           const ListTile(
             leading: Icon(Icons.info_outline),
             title: Text('App version'),

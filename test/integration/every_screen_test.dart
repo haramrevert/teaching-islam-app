@@ -2,6 +2,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/glossary/glossary_screen.dart';
+import 'package:teaching_islam/features/experiments/experiment.dart';
+import 'package:teaching_islam/features/experiments/experiments_screen.dart';
+import 'package:teaching_islam/features/feedback/feedback_screen.dart';
+import 'package:teaching_islam/features/feedback/feedback_store.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
@@ -137,6 +141,14 @@ void main() {
       check('Explore');
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
+      final feedback = FeedbackScope.read(navigator.context)!;
+      await feedback.setSoundOn(true);
+      await feedback.setVibrationOn(true);
+      await open('Sounds and vibrations', const FeedbackScreen());
+      await open('New options', const ExperimentsScreen());
+      for (final e in (await tester.runAsync(loadExperiments))!) {
+        await open('Experiment ${e.id}', ExperimentScreen(experiment: e));
+      }
       await open('App icon', const AppIconScreen(branchTests: 0));
       await open('About', const AboutScreen());
       await open('Report a problem', const ReportScreen());

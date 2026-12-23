@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../screens/settings_screen.dart' show appVersion;
+import '../experiments/experiments_screen.dart';
 import 'update_service.dart';
 
 /// Shows the update offer, then downloads the APK and opens Android's installer.
@@ -281,6 +282,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
                   unawaited(UpdateService.setTestBuilds(v));
                 },
         ),
+        if (_test ?? false) const ExperimentsTile(),
       ],
     );
   }
