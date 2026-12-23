@@ -263,9 +263,28 @@ class GameStore extends ChangeNotifier {
     return _save();
   }
 
-  /// Sets the goal from this week on. Earlier weeks keep the goal they had.
+  /// The goal the learner chose last. It can start next week; see [setGoal].
+  int get chosenGoal => _goals.isEmpty
+      ? Rhythm.defaultGoal
+      : _goals[_goals.keys.reduce((a, b) => a.compareTo(b) > 0 ? a : b)]!;
+
+  /// Whether the chosen goal starts next week.
+  bool get goalStartsNextWeek => _goals.containsKey(_nextMonday);
+
+  String get _nextMonday => dayKey(addDays(mondayOf(_clock()), 7));
+
+  /// Sets the goal from this week on; earlier weeks keep the goal they had. When this
+  /// week's goal was already reached, a higher one starts next week, so that raising it
+  /// never takes a kept week away.
   Future<void> setGoal(int daysPerWeek) {
-    _goals[dayKey(mondayOf(_clock()))] = daysPerWeek.clamp(1, 7);
+    final goal = daysPerWeek.clamp(1, 7);
+    final week = rhythm;
+    _goals.remove(_nextMonday);
+    if (week.keptThisWeek && goal > week.goal) {
+      _goals[_nextMonday] = goal;
+    } else {
+      _goals[dayKey(mondayOf(_clock()))] = goal;
+    }
     _goalChosen = true;
     return _save();
   }

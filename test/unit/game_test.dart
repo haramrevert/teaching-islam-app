@@ -76,12 +76,15 @@ void main() {
       await store.enroll(['q:x:1']);
       await store.record('q:x:1', remembered: true);
       await store.record('q:x:1', remembered: true);
+      await store.record('q:x:1', remembered: true);
+      expect(store.intervalDays('q:x:1'), lessThan(7), reason: 'same day');
       now = store.nextDue('q:x:1')!;
       await store.record('q:x:1', remembered: true);
-      expect(seen.map((a) => a.wasDue), [true, false, true]);
+      expect(store.intervalDays('q:x:1'), greaterThanOrEqualTo(7));
+      expect(seen.map((a) => a.wasDue), [true, false, false, true]);
       expect(seen[0].daysSinceLast, isNull);
       expect(seen[1].daysSinceLast, 0);
-      expect(seen[2].daysSinceLast, greaterThanOrEqualTo(1));
+      expect(seen[3].daysSinceLast, greaterThanOrEqualTo(1));
     });
   });
 
@@ -196,6 +199,32 @@ void main() {
       expect(r.goal, 7);
       expect(r.weeksKept, 1);
       expect(r.keptThisWeek, isFalse);
+    });
+
+    test('raising the goal never takes a kept week away', () async {
+      var now = DateTime(2026, 12, 21, 9);
+      final g = GameStore(clock: () => now);
+      await g.setGoal(2);
+      await g.awardOnce('a', xp: 1);
+      now = DateTime(2026, 12, 22, 9);
+      await g.awardOnce('b', xp: 1);
+      expect(g.rhythm.weeksKept, 1);
+      expect(g.rhythm.spares, 2);
+      await g.setGoal(7);
+      expect(g.rhythm.weeksKept, 1);
+      expect(g.rhythm.spares, 2);
+      expect(g.chosenGoal, 7);
+      expect(g.goalStartsNextWeek, isTrue);
+      now = DateTime(2026, 12, 29, 9);
+      expect(g.rhythm.weeksKept, 1);
+      expect(g.rhythm.goal, 7);
+      expect(g.goalStartsNextWeek, isFalse);
+      // Changing one's mind in the same week leaves nothing behind.
+      now = DateTime(2026, 12, 22, 9);
+      await g.setGoal(2);
+      expect(g.chosenGoal, 2);
+      now = DateTime(2026, 12, 29, 9);
+      expect(g.rhythm.goal, 2);
     });
 
     test('clock changes do not skip or repeat a day', () {
