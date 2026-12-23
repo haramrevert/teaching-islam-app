@@ -15,7 +15,7 @@ an APK on the GitHub Releases page.
   schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
   four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
 - Six new lessons on reciting aloud (Quranic sciences, new module "Reciting aloud (tajweed)"): what tajweed is and
-  whether it is a duty (Ibn al-Jazari, the views al-Shirazi reports, Ibn Taymiyya, al-Yazdi); the rules for n; the
+  whether it is a duty (Ibn al-Jazari, the views al-Shirazi reports, a modern editor, Ibn Taymiyya, al-Yazdi); the rules for n; the
   rules for m, doubled letters and letters that merge; bouncing, heavy and thin letters; long vowels and their
   lengths; and Hafs and Warsh compared. Quotes from Tuhfat al-Atfal with al-Dabba's notes, al-Muqaddima
   al-Jazariyya, al-Nashr, al-Dani's al-Taysir and Hidayat al-Qari, each rule shown in a real verse, with 69 check

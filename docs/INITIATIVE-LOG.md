@@ -18,8 +18,8 @@ Newest first. The owner can reverse any of these.
 
 ### Lessons on tajweed
 - Owner asked for a tajweed trainer. These six lessons give the rules behind it, in a new module of Quranic sciences.
-- Judgment calls: whether tajweed is a duty is shown as four attributed views (Ibn al-Jazari, a group reported by
-  al-Shirazi, Ibn Taymiyya, al-Yazdi), none called right. Lengths are given as the range in al-Dabba's notes, plus
+- Judgment calls: whether tajweed is a duty is shown as six attributed views (Ibn al-Jazari, two groups reported by
+  al-Shirazi, the editor of the poem, Ibn Taymiyya, al-Yazdi), none called right. Lengths are given as the range in al-Dabba's notes, plus
   al-Marsafi's figure for Hafs. Hafs is compared with Warsh only, from al-Dani. Example words in Warsh's reading were
   spelled from al-Dani's rules, which the lesson says. The halves of a poem's line are parted by a stroke, because
   three dots would look like something left out.
