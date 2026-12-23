@@ -50,9 +50,12 @@ ones marked ✓; run it locally before pushing.
   the right group (*Lessons*, *App*, *Build*), written for the learner.
 - **docs/INITIATIVE-LOG.md**: changes Claude made without the owner asking, and
   the judgment calls behind them, newest first.
-- **Conflicts** usually hit `CHANGELOG.md`, `docs/INITIATIVE-LOG.md` and
-  `assets/content/terms.json`. Keep both sides' lines; for `terms.json`, take
-  `main`'s file and append only your new ids (repeated ids fail the content check).
+- **Conflicts** in the shared lists (`CHANGELOG.md`, `docs/INITIATIVE-LOG.md`,
+  `books.json`, `terms.json`, `prerequisites.json`) are solved by a script. Commit,
+  then run `python3 tool/sync_main.py`: it merges `main` and keeps both sides'
+  records. It leaves other conflicts, and records that both sides changed, to you.
+  Merge `main` when GitHub reports a conflict, not after every merge: a pull
+  request that conflicts gets no checks at all.
 - ✓ **Never commit** build output, APKs, signing keys, `key.properties`,
   `local.properties`, `.env` files or `.claude/settings.local.json`.
 - ✓ Text files use LF line endings (`.gitattributes` enforces it, also on Windows),

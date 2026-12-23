@@ -85,6 +85,7 @@ jobs:
         run: |
           python -m pip install --quiet jsonschema
           python tool/check_content.py
+          python tool/test_sync_main.py
 
       - name: Check the Quran text against its sources
         run: python tool/check_quran.py

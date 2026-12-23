@@ -967,3 +967,13 @@ Each entry names the audit item it closes.
   - CHANGELOG.md and this file keep both sides when branches are merged (`.gitattributes`).
   - The lesson title test dragged past the end of a short lesson, where Android stretches the whole
     screen for a moment. It now scrolls exactly to the end and checks the title at every step on the way.
+
+## Seven finished features in one pull request, and fewer conflicts (2026-12-24, queue thread, owner's 48-hour hand-over)
+- **Why:** each of them conflicted with the next in `lib/main.dart`, so every merge cost the others a full
+  round of checks.
+- **Judgment calls:**
+  - `lib/main.dart` lists what every screen can reach one per line, instead of nesting it. Nothing changes in use.
+  - The "My note" card takes its place at once. It used to appear a moment later and pushed "Mark as done" down
+    just as the learner reached it. Found when two tests failed on the combined features.
+  - `tool/sync_main.py` merges `main` and joins the shared book, word and prerequisite lists record by record.
+    When two pull requests add the same new id, the one on `main` stays.

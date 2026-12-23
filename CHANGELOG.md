@@ -90,10 +90,12 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### App
+- The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
 - Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
   Arabic script. Reading passages open word by word and can hide their vowels.
 
 ### Build
+- `python3 tool/sync_main.py` merges `main` into a branch and joins the shared lists by itself.
 - A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
   dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
 - A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
