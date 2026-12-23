@@ -75,6 +75,10 @@ The path change for points 3 and 4 is **applied in the same pull request**. The 
 | **Iran** (state schools) | *Heavenly Gifts* (grade 2), Religious Studies (6 to 8), *Religion and Life* (10 to 12) | Lower grades teach religious themes through stories and feeling, high school states the doctrines (the five roots of religion) explicitly *(order inside the books not checked)*. |
 | **Israel**, Islam curriculum for Arab state schools (2018) | Grades 2 to 12 | Six strands (creed, Quran, Sunna, fiqh, sira, self-discipline), designed as a spiral: grade 2 starts with tawhid and the angels; later grades add the pillars, particular suras, hadith terminology, the Prophet's life. |
 
+### Other sources used in part 5
+- [AQA GCSE Religious Studies A specification (8062)](https://filestore.aqa.org.uk/resources/rs/specifications/AQA-8062-SP-2016.PDF)
+- [Al-Azhar's approach to tajdid: fiqh textbooks (IIUM)](https://journals.iium.edu.my/at-tajdid/index.php/tajdid/article/view/1114)
+
 ### University (confessional)
 
 Saudi universities require all students to take a series of *Islamic Culture* courses. King Saud University's
@@ -230,6 +234,48 @@ Ids are suggestions; the lesson-writing threads decide. This ranked list was sen
   schools' rulings first, then how modern fatwa bodies apply them (for example organ transplants), all attributed.
 
 ---
+
+## 5. What the textbooks leave out or soften, and where the path fills it in
+
+The owner asked (23 December) that the app should not sugarcoat, and should slowly undo the sugarcoating learners may
+already carry with them. One way to do this is to check the chain (*isnad*) of a famous story with the tradition's own
+hadith critics. The textbooks above show where softening happens. Each gap is listed with the place it was seen and
+the stage of My path that should fill it. "Seen in" names the textbook and gives its page where the review quotes
+one. The textbooks were not opened page by page for this report; the reviews are IMPACT-se and the AQA specification.
+
+### What the books changed or left out
+
+| What was softened | Seen in | Fill it in at |
+|---|---|---|
+| The verse on men's authority over women and on striking a wife (4:34) | Saudi *Tafsir 2*: in the 2017 edition, removed in 2019 (IMPACT-se, *KSA's Winding Road*, 2016-19) | "Law beyond worship": `fiqh.family.1` and the forum report's `tafsir.comparing.3`, with the verse and each school's commentary in full |
+| Jihad material cut down | Saudi *Hadith and Islamic Culture 3*, 2017 vs 2019 (same report); Egypt's reformed grade 5 *Islamic Religious Education* has no jihad or martyrdom examples (IMPACT-se, *Egypt's Quest*, 2023) | `fiqh.jihad.1`, with the manuals' own chapter on *siyar* |
+| The hadith on the children of polytheists in the afterlife | Saudi grade 4 *Tawhid*: footnote removed between 2018 and 2019 (*KSA's Winding Road*) | "Beliefs and ethics, a first look": `aqeedah.eschatology.1`, with the schools' different views on the fate of children |
+| Medina's Jewish tribes: the Qaynuqa' lesson was removed, and the Charter of Medina is taught as giving Jews "freedom of religion and equal rights" | Egypt grade 4 (Qaynuqa', removed) and grade 5 vol. 1, pp. 71-76 (Charter), in *Egypt's Quest* | "The story": `sira.medina.1`. Give the Charter, and the Qaynuqa', Nadir and Qurayza episodes, as Ibn Ishaq and al-Waqidi tell them (the forum report already asks for Qurayza) |
+| A comparison of the 1973 war with the victory over the Banu Nadir, removed | Egypt grade 5 (*Egypt's Quest*) | Not a gap in the sources. Shows that textbooks retell sira for present-day politics; the method lesson can mention this |
+| "Greater and lesser jihad" taught as two kinds of jihad | AQA GCSE specification 8062, Islam, practices: "Jihad (greater and lesser)" | The chain check (below). The report behind "greater jihad" is graded weak by hadith critics *(to be confirmed from al-Bayhaqi's* al-Zuhd *and the critics who graded it; not checked here)* |
+| Unsupported "science in the Quran" claims | Iran grade 7 Quran textbook (Freedom House, 2008) | The forum report's inimitability lesson (`quranic-sciences.ijaz.1`), with al-Shatibi's consistency point |
+| The four caliphs not all covered, while 'Ali gets his own unit | Pakistan SNC *Islamiyat*, grade 5 (PIDE working paper) | "The story": `history.rashidun.1` covers all four, and each tradition's view of them |
+| The classical manuals swapped for simplified versions | Al-Azhar, 2013 (*Taysir al-Iqna'*, IIUM study) | Nothing to fill. This is why lessons quote the classical manuals themselves, not school abridgments |
+
+### A chain check of a famous story (owned by the Quran, hadith and history thread)
+
+The step-by-step way to undo a softened story, in the order the path already teaches the tools:
+
+1. **"The story" stage:** tell each episode as the sira sources tell it, hard parts included, with who reports it.
+   Where a popular version has no source, a "You may have heard..." box says so and names who said so.
+2. **"How the sources are judged" stage**, after isnad and grading: one lesson takes a famous story and checks its
+   chain with the critics' own books. Who transmits it, which critic graded it, and how, with sources quoted. Where
+   critics disagree, all of them are shown.
+3. **Later lessons:** each time a well-known report comes up, its grading is given next to it.
+
+Candidates for the chain check, to be sourced by the lesson writer (from general knowledge, **not checked here**):
+the "greater jihad" report; "seek knowledge even unto China"; "the disagreement of my community is a mercy"; and the
+story of the woman who threw rubbish on the Prophet's path, which is often said to have no source at all. The
+gradings must be cut from the critics' books (for example Ibn al-Jawzi's *al-Mawdu'at* or al-Sakhawi's
+*al-Maqasid al-Hasana*), not from memory or modern websites.
+
+This stays inside the app's stance. It uses the tradition's own tools and names who graded each report. It does not
+use outside historians' dating, which the owner ruled out.
 
 ## Sources
 
