@@ -64,6 +64,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- New: "Memorize the Quran" in Explore, and on My path once you start. Each day has three parts: recent revision, old
+  revision and a new portion. A new verse is read aloud, said with some words covered, then from memory, and joined to
+  the verses before. You mark your own slips, and those verses come back sooner. Includes tips, all 114 suras to read,
+  "I already know this sura", and settings for the size of a portion, the order, and the lines under the Arabic.
 - The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
   how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
   The mode that uses it follows.

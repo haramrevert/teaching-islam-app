@@ -395,10 +395,12 @@ class _SuraTile extends StatelessWidget {
             )
           : SizedBox(
               width: 32,
-              child: Text(
-                '$sura',
-                textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 14, color: c.muted),
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  '$sura',
+                  style: TextStyle(fontSize: 14, color: c.muted),
+                ),
               ),
             ),
       title: Text(
@@ -439,6 +441,7 @@ class MemorizeSettings extends StatelessWidget {
           const SizedBox(height: 8),
           Wrap(
             spacing: 8,
+            runSpacing: 8,
             children: [
               for (final n in MemorizeStore.newPerDayChoices)
                 ChoiceChip(

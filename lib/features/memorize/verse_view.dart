@@ -80,10 +80,12 @@ class _PassageViewState extends State<PassageView> {
       arabic = QuranText(words.join(' '), fontSize: widget.fontSize);
       sound = Text(spoken.join(' '), style: spokenStyle(context));
     } else {
-      Widget cover(int i, Widget child) => shown(i) || _peeked.contains(i)
+      Widget cover(int i, Widget child, double y) =>
+          shown(i) || _peeked.contains(i)
           ? child
           : _Cover(
               label: 'Covered word ${i + 1} of ${words.length}. Tap to see it.',
+              y: y,
               onTap: () => setState(() => _peeked.add(i)),
               child: child,
             );
@@ -92,7 +94,7 @@ class _PassageViewState extends State<PassageView> {
         spacing: 8,
         children: [
           for (final (i, w) in words.indexed)
-            cover(i, QuranText(w, fontSize: widget.fontSize)),
+            cover(i, QuranText(w, fontSize: widget.fontSize), 0.4),
         ],
       );
       sound = Wrap(
@@ -100,7 +102,7 @@ class _PassageViewState extends State<PassageView> {
         runSpacing: 4,
         children: [
           for (final (i, w) in spoken.indexed)
-            cover(i, Text(w, style: spokenStyle(context))),
+            cover(i, Text(w, style: spokenStyle(context)), 0),
         ],
       );
     }
@@ -108,7 +110,7 @@ class _PassageViewState extends State<PassageView> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         arabic,
-        if (store.showTransliteration) ...[const SizedBox(height: 6), sound],
+        if (store.showTransliteration) ...[const SizedBox(height: 12), sound],
         if (store.showEnglish) ...[
           const SizedBox(height: 8),
           Text(p.verse.english, style: englishStyle(context)),
@@ -120,9 +122,17 @@ class _PassageViewState extends State<PassageView> {
 
 /// Hides a word but keeps its place and width.
 class _Cover extends StatelessWidget {
-  const _Cover({required this.label, required this.onTap, required this.child});
+  const _Cover({
+    required this.label,
+    required this.y,
+    required this.onTap,
+    required this.child,
+  });
 
   final String label;
+
+  /// Where the bar sits: 0 in the middle, 1 at the bottom.
+  final double y;
   final VoidCallback onTap;
   final Widget child;
 
@@ -143,7 +153,8 @@ class _Cover extends StatelessWidget {
             child: child,
           ),
           Positioned.fill(
-            child: Center(
+            child: Align(
+              alignment: Alignment(0, y),
               child: Container(
                 height: 20,
                 decoration: BoxDecoration(
