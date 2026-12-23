@@ -14,6 +14,7 @@ import 'features/presentation/presentation_prefs.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/saved/saved_screen.dart';
 import 'features/saved/saved_store.dart';
+import 'features/report/report_screen.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
@@ -208,6 +209,7 @@ class _AppShellState extends State<AppShell> {
     // Looks for a newer version at launch, at most every 4 hours (Settings > Check for updates).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) unawaited(offerUpdateIfAny(context));
+      if (mounted) unawaited(syncReports(context));
     });
   }
 
@@ -272,7 +274,8 @@ class _AppShellState extends State<AppShell> {
   }
 }
 
-/// The app theme for light or dark mode, with the app's own colours attached. [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
+/// The app theme for light or dark mode, with the app's own colours attached.
+/// [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
 /// [calmMotion] makes screens change without sliding or zooming.
 ThemeData appTheme(AppColors c, {int spacing = 0, bool calmMotion = false}) {
   final base = ThemeData(

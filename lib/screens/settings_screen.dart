@@ -7,6 +7,8 @@ import '../state/track.dart';
 import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
 import '../features/reading/reading_screen.dart';
+import '../features/report/report_screen.dart';
+import '../features/report/report_service.dart';
 import '../features/review/review_store.dart';
 import '../features/update/update_widgets.dart';
 import 'about_screen.dart';
@@ -124,6 +126,14 @@ class SettingsScreen extends StatelessWidget {
             },
           ),
           const Divider(),
+          if (reportService.enabled)
+            ListTile(
+              leading: const Icon(Icons.flag_outlined),
+              title: const Text('Report a problem'),
+              subtitle: const Text('Tell us what is wrong or does not work'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => openReport(context),
+            ),
           ListTile(
             leading: const Icon(Icons.menu_book_outlined),
             title: const Text('About this app'),

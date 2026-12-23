@@ -107,6 +107,14 @@ an APK on the GitHub Releases page.
 - Dark mode is darker and calmer: a subject's pages are nearly black with a hint of its colour, and the bar at the
   top is a deeper shade. New switch in Settings > Reading, "True black in dark mode", for OLED and AMOLED screens.
   It is on from the start when the app recognises such a screen from the phone's model. That check stays on the phone.
+- Problem reports are deleted for good 90 days after they were solved.
+- Groundwork for giving feedback on experimental options in test versions: answers wait on the phone and are sent in the
+  background, separate from problem reports (docs/REPORTS.md).
+- "Report a problem" in Settings, on the About page and at the end of every written lesson: the whole form is in the app, shows
+  exactly what is sent, and keeps the report on the phone when there is no internet.
+- When a problem you reported is solved, the app tells you the next time it opens, without an account or email address.
+- The About page offers the source code of your version as a direct download, and screens no longer name the site the
+  app is built on.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The

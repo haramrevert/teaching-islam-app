@@ -14,6 +14,7 @@ import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
 import 'package:teaching_islam/features/saved/saved_screen.dart';
 import 'package:teaching_islam/features/saved/saved_store.dart';
+import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/search/search_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
@@ -133,6 +134,7 @@ void main() {
       await open('Reading', const ReadingScreen());
       await open('App icon', const AppIconScreen(branchTests: 0));
       await open('About', const AboutScreen());
+      await open('Report a problem', const ReportScreen());
       await open('Your map', const ProgressScreen());
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());

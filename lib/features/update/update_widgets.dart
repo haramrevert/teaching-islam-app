@@ -58,13 +58,13 @@ class _UpdateDialogState extends State<UpdateDialog> {
       });
       _path = path;
       await _install();
-    } on Object catch (e) {
+    } on Object {
       if (!mounted) return;
       setState(() {
         _step = _Step.failed;
         _error =
             'The download did not finish. Check your internet connection '
-            'and try again.\n\n($e)';
+            'and try again.';
       });
     }
   }
@@ -220,7 +220,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
       messenger.showSnackBar(
         const SnackBar(
           content: Text(
-            'Could not reach GitHub. Check your internet connection.',
+            'Could not look for updates. Check your internet connection.',
           ),
         ),
       );
@@ -235,9 +235,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
       return const ListTile(
         leading: Icon(Icons.system_update_outlined),
         title: Text('Updates'),
-        subtitle: Text(
-          'Only builds downloaded from GitHub can update themselves.',
-        ),
+        subtitle: Text('This copy of the app cannot update itself.'),
       );
     }
     return Column(

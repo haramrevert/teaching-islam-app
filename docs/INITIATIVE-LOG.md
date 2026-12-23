@@ -26,6 +26,27 @@ Newest first. The owner can reverse any of these.
   because large coloured areas glow on QLED too. The light mode and the subject colours themselves are unchanged.
   The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full
   brightness, and black against dark grey differs by far less.
+### Old problem reports are deleted
+- Owner agreed that solved reports are deleted after 90 days. Judgment calls: the receiver does it, because it already
+  holds the key; at most 20 a day; reports closed without a change stay, because the owner's yes was for solved ones.
+
+### Feedback on experiments: how answers travel and are used
+- Owner asked for feedback on experimental options in the test app, sent in the background, readable by Claude and
+  used for development. The answers use the receiver for problem reports but stay a separate kind of entry.
+- Judgment calls: choices are short names, so they can be counted without reading free text; a changed answer
+  replaces the earlier one; fewer than five phones is called a hint, not a result; feedback alone never changes a
+  lesson, the stance, what is sent or a setting that protects the learner.
+
+### Problem reports from inside the app
+- Owner asked for a "report a problem" button with the form inside the app, turned into something usable for
+  development in the background, without users seeing anything about GitHub, and asked whether a branch is the right place.
+- Judgment calls: private issues instead of a branch; a small receiver, because a key inside a public app can be
+  copied; no contact field and nothing about the learner's choices; the lesson can be left out; reports wait on
+  the phone without internet; the button stays hidden until the receiver exists. The licence (GPL v3) promises
+  users the source code, so the About page keeps it as a direct download without naming or opening the project's page.
+- Owner asked for an automatic reply when a complaint is solved, by email through a login. The login has its own plan;
+  until then, and for people without an account, the app itself asks once a day and shows the answer.
+
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.

@@ -245,10 +245,18 @@ class CitationView extends StatelessWidget {
 
 /// A small "Open page" link that opens a source page in the browser.
 class OpenPageLink extends StatelessWidget {
-  const OpenPageLink({super.key, required this.url, this.label = 'Open page'});
+  const OpenPageLink({
+    super.key,
+    required this.url,
+    this.label = 'Open page',
+    this.showHost = true,
+  });
 
   final String url;
   final String label;
+
+  /// Whether to say which website the link opens.
+  final bool showHost;
 
   @override
   Widget build(BuildContext context) {
@@ -258,7 +266,7 @@ class OpenPageLink extends StatelessWidget {
       alignment: Alignment.centerLeft,
       child: Semantics(
         link: true,
-        hint: uri.host,
+        hint: showHost ? uri.host : null,
         child: TextButton.icon(
           style: TextButton.styleFrom(
             minimumSize: const Size(48, 48),
@@ -271,14 +279,18 @@ class OpenPageLink extends StatelessWidget {
               mode: LaunchMode.externalApplication,
             );
             if (!ok && context.mounted) {
-              ScaffoldMessenger.maybeOf(
-                context,
-              )?.showSnackBar(SnackBar(content: Text('Could not open $url')));
+              ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+                SnackBar(
+                  content: Text(
+                    'Could not open ${showHost ? url : 'the link'}',
+                  ),
+                ),
+              );
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
           label: Text(
-            '$label · ${uri.host.replaceFirst('www.', '')}',
+            showHost ? '$label · ${uri.host.replaceFirst('www.', '')}' : label,
             style: const TextStyle(fontSize: 13),
           ),
         ),
