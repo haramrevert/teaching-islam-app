@@ -5,6 +5,7 @@ import '../../main.dart';
 import '../../models/content.dart';
 import '../../theme/app_colors.dart';
 import 'library.dart';
+import '../../widgets/one_line.dart';
 
 /// One author on the timeline, with the books of theirs the lessons quote.
 class TimelineEntry {
@@ -109,7 +110,7 @@ class _TimelineScreenState extends State<TimelineScreen> {
       appBar: AppBar(
         backgroundColor: library.color,
         foregroundColor: Colors.white,
-        title: const Text('Scholars through time'),
+        title: const OneLine('Scholars through time'),
       ),
       body: Column(
         children: [

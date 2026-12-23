@@ -103,8 +103,7 @@ class LessonScreen extends StatelessWidget {
                   edge,
                   0,
                 ),
-                child: Align(
-                  alignment: Alignment.topLeft,
+                child: _FadesOnScroll(
                   child: Wrap(
                     spacing: 8,
                     runSpacing: 4,
@@ -240,6 +239,28 @@ class LessonScreen extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// The labels above the title in the open bar. They are gone after the first few
+/// pixels of scrolling, before the title slides up to where they are.
+class _FadesOnScroll extends StatelessWidget {
+  const _FadesOnScroll({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final bar = context
+        .dependOnInheritedWidgetOfExactType<FlexibleSpaceBarSettings>();
+    final scrolled = bar == null ? 0.0 : bar.maxExtent - bar.currentExtent;
+    return Align(
+      alignment: Alignment.topLeft,
+      child: Opacity(
+        opacity: (1 - scrolled / 12).clamp(0, 1).toDouble(),
+        child: child,
       ),
     );
   }
