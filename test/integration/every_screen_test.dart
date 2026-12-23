@@ -15,13 +15,15 @@ import 'package:teaching_islam/screens/section_screen.dart';
 import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/screens/word_screen.dart';
 import 'package:teaching_islam/state/choices.dart';
+import 'package:teaching_islam/widgets/blocks.dart' show ArabicText;
 
 import '../support/app_driver.dart';
 import '../support/readable.dart';
 
 /// Opens every lesson, section, word and other screen once on a small phone with the
 /// largest text, in light and dark mode. Fails on any layout error (text that does not
-/// fit shows up as one) and on text that is too pale to read.
+/// fit shows up as one), on text that is too pale to read, on words split over two
+/// lines, on cut-off titles, and on other languages shown as Arabic.
 void main() {
   setUpAll(loadRealFonts);
 
@@ -77,8 +79,18 @@ void main() {
         if (error != null) {
           problems.add('$name: ${error.toString().split('\n').first}');
         }
-        for (final text in paleTexts(tester)) {
+        for (final text in [...paleTexts(tester), ...brokenTexts(tester)]) {
           problems.add('$name: $text');
+        }
+        for (final arabic in tester.widgetList<ArabicText>(
+          find.byType(ArabicText),
+        )) {
+          if (!RegExp(
+            r'\p{Script=Arabic}',
+            unicode: true,
+          ).hasMatch(arabic.text)) {
+            problems.add('$name: "${arabic.text}" is shown as Arabic');
+          }
         }
       }
 

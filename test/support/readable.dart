@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -37,6 +38,37 @@ List<String> paleTexts(WidgetTester tester) {
   }
   return pale.toList();
 }
+
+/// The words on the screen that are split over two lines ("Phon-e"), and the titles in
+/// the bar at the top that are cut off. Neither is a layout error to Flutter.
+List<String> brokenTexts(WidgetTester tester) {
+  final broken = <String>{};
+  for (final element in find.byType(RichText).evaluate()) {
+    final paragraph = element.renderObject! as RenderParagraph;
+    if (!paragraph.hasSize) continue;
+    final text = paragraph.text.toPlainText();
+    for (final word in _word.allMatches(text)) {
+      final boxes = paragraph.getBoxesForSelection(
+        TextSelection(baseOffset: word.start, extentOffset: word.end),
+      );
+      if (boxes.isEmpty) continue;
+      // A second line starts below the middle of the first.
+      final first = boxes.first;
+      final middle = (first.top + first.bottom) / 2;
+      if (boxes.any((b) => b.top > middle)) {
+        broken.add('"${word[0]}" is split over two lines');
+      }
+    }
+    if (paragraph.didExceedMaxLines &&
+        element.findAncestorWidgetOfExactType<AppBar>() != null) {
+      broken.add('the title "$text" is cut off');
+    }
+  }
+  return broken.toList();
+}
+
+/// A run of letters, marks, digits and the signs that belong to a word.
+final _word = RegExp(r"[\p{L}\p{M}\p{N}.,'’ʿʾ]+", unicode: true);
 
 double _contrast(Color a, Color b) {
   final light = math.max(a.computeLuminance(), b.computeLuminance());

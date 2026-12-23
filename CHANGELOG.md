@@ -59,7 +59,7 @@ an APK on the GitHub Releases page.
 
 ### Build
 - A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
-  dark mode, and fails if something does not fit or is too pale to read.
+  dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
 - A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
   published for updates, and the build names the secret to paste again. Spaces, line breaks and quotes pasted into
   the key secret are ignored.
@@ -81,6 +81,8 @@ an APK on the GitHub Releases page.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.
+- Large text: "Yes" in the rulings grid was cut to "Ye", and some words and titles were cut off or split in two.
+- Quotes from English web pages are no longer set like Arabic, right to left in large letters.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
   afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
   faith and ethics this early (docs/textbooks-report.md). Your progress is kept.

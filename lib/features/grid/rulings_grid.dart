@@ -9,6 +9,7 @@ import '../../models/content.dart';
 import '../../state/track.dart';
 import '../../widgets/blocks.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 
 /// One cell: what a school's manual says about one item.
 class GridCell {
@@ -356,7 +357,10 @@ class _RulingsGridViewState extends State<RulingsGridView> {
           const SizedBox(height: 8),
           Table(
             columnWidths: {
-              0: const FlexColumnWidth(2.4),
+              // More room for the row names with large text; the marks shrink a little.
+              0: FlexColumnWidth(
+                MediaQuery.textScalerOf(context).scale(10) > 12 ? 3.2 : 2.4,
+              ),
               for (var i = 1; i <= columns.length; i++)
                 i: const FlexColumnWidth(1),
             },
@@ -368,13 +372,16 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                   for (final s in columns)
                     Container(
                       color: s == mine ? color.withValues(alpha: 0.10) : null,
-                      padding: const EdgeInsets.symmetric(vertical: 6),
+                      padding: const EdgeInsets.symmetric(
+                        vertical: 6,
+                        horizontal: 2,
+                      ),
                       child: Semantics(
                         label: schoolNames[s],
                         child: ExcludeSemantics(
-                          child: Text(
+                          child: OneLine(
                             onlyMine ? (schoolNames[s] ?? s) : (_short[s] ?? s),
-                            textAlign: TextAlign.center,
+                            alignment: Alignment.center,
                             style: TextStyle(
                               fontSize: 12,
                               fontWeight: FontWeight.w700,
@@ -420,10 +427,16 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                             child: ExcludeSemantics(
                               child: SizedBox(
                                 height: 48,
-                                child: Center(
-                                  child: _Mark(
-                                    verdict: row.cells[s]?.verdict ?? 'none',
-                                    color: color,
+                                child: Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 2,
+                                  ),
+                                  child: FittedBox(
+                                    fit: BoxFit.scaleDown,
+                                    child: _Mark(
+                                      verdict: row.cells[s]?.verdict ?? 'none',
+                                      color: color,
+                                    ),
                                   ),
                                 ),
                               ),
@@ -475,7 +488,8 @@ class _Mark extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final size = small ? 20.0 : 30.0;
+    // Grows with the text size, so the word always fits inside the circle.
+    final size = MediaQuery.textScalerOf(context).scale(small ? 20 : 30);
     final text = _verdictText[verdict] ?? '?';
     if (verdict == 'none') {
       return SizedBox(
