@@ -8,6 +8,15 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- New lesson "Shortening and combining prayers on a journey" (Fiqh, prayer): whether a traveller must shorten,
+  how far the journey must be, whether a sinful journey counts, how long a stay ends it, and who allows combining,
+  from al-Hidaya, al-Mabsut, the Risala, Khalil, al-Nawawi, Ibn Qudama, Zad al-Mustaqni', Shara'i' al-Islam and
+  al-Muhalla, with a "You may have heard..." box on combining being only a Shia practice.
+- New lesson "Halal and haram food" (Fiqh, food): meat slaughtered by Jews and Christians, saying God's name at
+  slaughter, sea animals, predators and the horse, from al-Hidaya, the Risala, Khalil, al-Nawawi, Ibn Qudama and
+  Shara'i' al-Islam, with two "You may have heard..." boxes.
+- "The shahada" now cites al-Kafi's definition of Islam (Sama'a's report, with al-Majlisi's and al-Behbudi's
+  gradings) and al-Sistani's ruling that the testimony to Ali is recommended but not part of the call to prayer.
 - New lesson "How this app describes Islam" (Foundations, new module "How the lessons work"): why every view is
   attributed, why each school is quoted from its own books, why terms stay in Arabic, why no school is called
   right, and what a consistency note is.
