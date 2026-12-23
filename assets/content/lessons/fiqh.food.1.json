@@ -6,14 +6,682 @@
   "order": 1,
   "stage": "specialist",
   "title": "Halal and haram food",
-  "summary": "Part of “Food and drink” in Fiqh.",
+  "summary": "Who may slaughter, what happens when God's name is not said, which sea animals may be eaten, and the rulings on predators and the horse, in each school's own manual.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Every school agrees that some food is lawful (**halal**) and some forbidden (**haram**), and that meat is lawful only when the animal is itself lawful and has been slaughtered in the right way (**dhakat**). The schools differ on who may slaughter, on what happens when God's name is not said, and on which animals may be eaten at all. This lesson takes four questions and gives each school's answer from its own manual."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ذَكَاة",
+        "transliteration": "dhakāt",
+        "translation": "ritual slaughter that makes an animal lawful to eat"
+      },
+      "terms": [
+        "dhakat"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَسْمِيَة",
+        "transliteration": "tasmiya",
+        "translation": "saying God's name (\"In the name of God\") at the slaughter"
+      },
+      "terms": [
+        "tasmiya"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَيْتَة",
+        "transliteration": "mayta",
+        "translation": "carrion: an animal that died without valid slaughter, forbidden to eat"
+      },
+      "terms": [
+        "mayta"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَهْل الكِتَاب",
+        "transliteration": "ahl al-kitāb",
+        "translation": "the People of the Book: Jews and Christians"
+      },
+      "terms": [
+        "ahl-al-kitab"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 5,
+      "ayah": "5",
+      "comment": "The verse that makes \"the food of those who were given the Book\" lawful. The Hanafi, Maliki, Shafi'i and Hanbali manuals below read it as covering the animals Jews and Christians slaughter; the Ja'fari manual does not allow their slaughter."
+    },
+    {
+      "type": "positions",
+      "question": "May Muslims eat meat slaughtered by Jews and Christians?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. The slaughterer must belong to a religion of God's oneness, by belief like the Muslim or by claim like the scriptuary. A Zoroastrian's slaughter is not eaten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "346",
+              "url": "https://shamela.ws/book/11820/1001",
+              "quote": "ومن شرطه أن يكون الذابح صاحب ملة التوحيد إما اعتقادا كالمسلم أو دعوى كالكتابي ... قال: وذبيحة المسلم والكتابي حلال ... قال: ولا تؤكل ذبيحة المجوسي",
+              "quoteTranslation": "One of its conditions is that the slaughterer belongs to a religion of God's oneness, either by belief, like the Muslim, or by claim, like the scriptuary (kitabi). ... [Al-Quduri] said: \"The slaughtered animal of a Muslim and of a scriptuary is lawful.\" ... He said: \"The slaughtered animal of a Zoroastrian (majusi) is not eaten.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. Ibn Abi Zayd dislikes, without forbidding, the fat of animals slaughtered by Jews; Khalil defines slaughter as done by someone \"whom one may marry\". A Zoroastrian's slaughter is not eaten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "82",
+              "url": "https://shamela.ws/book/11373/100",
+              "quote": "ولا بأس بطعام أهل الكتاب وذبائحهم وكره أكل شحوم اليهود منهم من غير تحريم ولا يؤكل ما ذكاه المجوسي",
+              "quoteTranslation": "There is no harm in the food of the People of the Book (ahl al-kitab) and their slaughtered animals. Eating the fat of [animals slaughtered by] the Jews among them is disliked, without being forbidden. What a Zoroastrian slaughters is not eaten."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "78",
+              "url": "https://shamela.ws/book/11355/108",
+              "quote": "الذكاة قطع مميز يناكح تمام الحلقوم والودجين",
+              "quoteTranslation": "Ritual slaughter (dhakat) is the cutting, by someone of discernment whom one may marry [a Muslim or a scriptuary], of the whole windpipe and the two jugular veins."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes. The condition is that one may marry someone of the slaughterer's religion, which takes in Jews and Christians.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "317",
+              "url": "https://shamela.ws/book/12096/351",
+              "quote": "وشرط ذابح وصائد حل مناكحته وتحل ذكاة أمة كتابية",
+              "quoteTranslation": "The condition for the slaughterer and the hunter is that one may marry [someone of their religion]. The slaughter of a scriptuary slave woman is lawful."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes. The slaughterer must be a Muslim or a scriptuary; an unbeliever who is not a scriptuary may not slaughter.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "116",
+              "url": "https://shamela.ws/book/11315/208",
+              "quote": "أهلية المذكي وهو أن يكون عاقلا قادرا على الذبح مسلما أو كتابيا فأما الطفل والمجنون والسكران والكافر الذي ليس بكتابي فلا تحل ذبيحته",
+              "quoteTranslation": "[The first condition is] the slaughterer's capacity: he must be sane, able to slaughter, and a Muslim or a scriptuary. The slaughtered animal of a small child, a madman, a drunk, or an unbeliever who is not a scriptuary is not lawful."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, on the better-known report. The slaughterer must be a Muslim. Al-Hilli records two reports on the scriptuary, and a third that allows a protected non-Muslim's slaughter if he is heard saying God's name, which he sets aside.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "59",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2058",
+              "quote": "أما الذابح : فيشترط فيه : الإسلام أو حكمه . ولا يتولاه الوثني . فلو ذبح كان المذبوح ميتة . وفي الكتابي روايتان : أشهرهما المنع . فلا تؤكل ذباحة اليهودي ، ولا النصراني ، ولا المجوسي . وفي رواية ثالثة ، تؤكل ذباحة الذمي ، إذا سمعت تسميته ، وهي مطرحة",
+              "quoteTranslation": "As for the slaughterer, the condition is Islam, or having the legal status of a Muslim [such as a Muslim's child]. An idolater may not do it; if he slaughters, the animal is carrion. On the scriptuary there are two reports, the better known of which forbids it. So the slaughter of a Jew, a Christian or a Zoroastrian is not eaten. A third report says that the slaughter of a protected non-Muslim (dhimmi) is eaten if he is heard saying God's name; that report is set aside."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 6,
+      "ayah": "121",
+      "comment": "The verse that forbids eating \"that over which the name of God has not been mentioned\". The schools differ on whether it covers an animal over which the name was left out by forgetting."
+    },
+    {
+      "type": "positions",
+      "question": "What if the slaughterer does not say God's name?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Left out deliberately, the animal is carrion and is not eaten; left out by forgetting, it is eaten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "347",
+              "url": "https://shamela.ws/book/11820/1002",
+              "quote": "وإن ترك الذابح التسمية عمدا فالذبيحة ميتة لا تؤكل وإن تركها ناسيا أكل وقال الشافعي: أكل في الوجهين. وقال مالك: لا يؤكل في الوجهين",
+              "quoteTranslation": "[The base text:] \"If the slaughterer deliberately leaves out saying God's name (tasmiya), the animal is carrion (mayta) and is not eaten; if he leaves it out by forgetting, it is eaten.\" [Al-Marghinani:] Al-Shafi'i said: it is eaten in both cases. Malik said: it is not eaten in either case."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The same: forgotten, it is eaten; left out deliberately, it is not. Khalil makes saying the name required \"if he remembers\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "80",
+              "url": "https://shamela.ws/book/11373/98",
+              "quote": "ومن نسي التسمية في ذبح أضحية أو غيرها فإنها تؤكل وإن تعمد ترك التسمية لم تؤكل وكذلك عند إرسال الجوارح على الصيد",
+              "quoteTranslation": "Whoever forgets to say God's name when slaughtering a sacrificial animal or any other, it is eaten; if he deliberately leaves out saying God's name, it is not eaten. The same holds when sending trained hunting animals after game."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "78",
+              "url": "https://shamela.ws/book/11355/108",
+              "quote": "ووجب نيتها وتسمية إن ذكر",
+              "quoteTranslation": "The intention to slaughter is required, and saying God's name if he remembers."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Al-Nawawi lists saying \"In the name of God\" among the recommended (sunna) acts of slaughter, not among its conditions. Al-Marghinani reports al-Shafi'i's view as: it is eaten in both cases.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "318",
+              "url": "https://shamela.ws/book/12096/352",
+              "quote": "ويسن نحر إبل وذبح بقر وغنم ... وأن يقول بسم الله ويصلى على النبي صلى الله عليه وسلم ولا يقل باسم الله واسم محمد",
+              "quoteTranslation": "It is sunna to slaughter camels by a stab at the base of the neck and cattle and sheep by cutting the throat ... and to say \"In the name of God\" and to invoke blessings on the Prophet; he should not say \"In the name of God and the name of Muhammad\"."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "347",
+              "url": "https://shamela.ws/book/11820/1002",
+              "quote": "وإن ترك الذابح التسمية عمدا فالذبيحة ميتة لا تؤكل وإن تركها ناسيا أكل وقال الشافعي: أكل في الوجهين. وقال مالك: لا يؤكل في الوجهين",
+              "quoteTranslation": "[The base text:] \"If the slaughterer deliberately leaves out saying God's name (tasmiya), the animal is carrion (mayta) and is not eaten; if he leaves it out by forgetting, it is eaten.\" [Al-Marghinani:] Al-Shafi'i said: it is eaten in both cases. Malik said: it is not eaten in either case."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Left out deliberately, it is not lawful; by oversight, it is lawful. In hunting it is stricter: game over which the name was left out is not lawful, deliberately or by oversight.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "116",
+              "url": "https://shamela.ws/book/11315/208",
+              "quote": "أن يذكر اسم الله تعالى عند الذبح وإرسال الآلة في الصيد ... فإن ترك التسمية على الذبيحة عامدا لم تحل وإن تركها ساهيا حلت وإن تركها على الصيد لم يحل عمدا كان أو سهوا",
+              "quoteTranslation": "[The second condition is] that he mentions the name of God at the slaughter, and when releasing the weapon in hunting. ... If he deliberately leaves out God's name over the slaughtered animal, it is not lawful; if he leaves it out by oversight, it is lawful. If he leaves it out over game, it is not lawful, whether deliberately or by oversight."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Left out deliberately, it is not lawful; forgotten, it is not forbidden.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "61",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2060",
+              "quote": "الثاني : التسمية وهي أن يذكر الله سبحانه ، فلو تركها عامدا لم يحل ، ولو نسي لم تحرم",
+              "quoteTranslation": "The second [condition]: saying God's name, which means mentioning God. If he leaves it out deliberately, the animal is not lawful; if he forgets, it is not forbidden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "Al-Marghinani (Hanafi) reports Malik as holding that the animal is not eaten in either case, and calls al-Shafi'i's view, that it is eaten in both, a breach of consensus: he says no one before al-Shafi'i disputed the deliberate case, and the only disagreement was over the forgotten case. The two Maliki manuals quoted above allow the forgotten case, so his report of Malik does not match them. The al-Shafi'i view he describes matches al-Nawawi, who treats the naming as recommended.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "347",
+          "url": "https://shamela.ws/book/11820/1002",
+          "quote": "وإن ترك الذابح التسمية عمدا فالذبيحة ميتة لا تؤكل وإن تركها ناسيا أكل وقال الشافعي: أكل في الوجهين. وقال مالك: لا يؤكل في الوجهين",
+          "quoteTranslation": "[The base text:] \"If the slaughterer deliberately leaves out saying God's name (tasmiya), the animal is carrion (mayta) and is not eaten; if he leaves it out by forgetting, it is eaten.\" [Al-Marghinani:] Al-Shafi'i said: it is eaten in both cases. Malik said: it is not eaten in either case."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "347",
+          "url": "https://shamela.ws/book/11820/1002",
+          "quote": "وهذا القول من الشافعي مخالف للإجماع فإنه لا خلاف فيمن كان قبله في حرمة متروك التسمية عامدا، وإنما الخلاف بينهم في متروك التسمية ناسيا",
+          "quoteTranslation": "This view of al-Shafi'i goes against consensus: among those before him there was no disagreement that an animal over which God's name was deliberately left out is forbidden. Their disagreement was only over one where it was left out by forgetting."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "80",
+          "url": "https://shamela.ws/book/11373/98",
+          "quote": "ومن نسي التسمية في ذبح أضحية أو غيرها فإنها تؤكل وإن تعمد ترك التسمية لم تؤكل وكذلك عند إرسال الجوارح على الصيد",
+          "quoteTranslation": "Whoever forgets to say God's name when slaughtering a sacrificial animal or any other, it is eaten; if he deliberately leaves out saying God's name, it is not eaten. The same holds when sending trained hunting animals after game."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "318",
+          "url": "https://shamela.ws/book/12096/352",
+          "quote": "ويسن نحر إبل وذبح بقر وغنم ... وأن يقول بسم الله ويصلى على النبي صلى الله عليه وسلم ولا يقل باسم الله واسم محمد",
+          "quoteTranslation": "It is sunna to slaughter camels by a stab at the base of the neck and cattle and sheep by cutting the throat ... and to say \"In the name of God\" and to invoke blessings on the Prophet; he should not say \"In the name of God and the name of Muhammad\"."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Which sea animals may be eaten?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Only fish. Al-Marghinani notes that Malik and others allowed everything in the sea.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "353",
+              "url": "https://shamela.ws/book/11820/1009",
+              "quote": "ولا يؤكل من حيوان الماء إلا السمك وقال مالك وجماعة من أهل العلم بإطلاق جميع ما في البحر",
+              "quoteTranslation": "[The base text:] \"Of the animals of the water, only fish is eaten.\" [Al-Marghinani:] Malik and a group of scholars held that everything in the sea is permitted."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "All sea animals, even ones found dead.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "80",
+              "url": "https://shamela.ws/book/11355/110",
+              "quote": "المباح طعام طاهر والبحري وإن ميتا وطير ولو جلالة وذا مخلب ... والمحرم النجس وبغل وفرس وحمار ولو وحشيا دجن والمكروه سبع وضبع وثعلب وذئب وهر وإن وحشيا وفيل",
+              "quoteTranslation": "What is permitted: pure food, sea animals even if found dead, and birds, even ones that feed on filth, and ones with talons. ... What is forbidden: what is impure, the mule, the horse, and the donkey, even a wild one that has become tame. What is disliked: the predator, the hyena, the fox, the wolf, the cat, even a wild one, and the elephant."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Fish, however it died, and on the soundest view the other sea animals too. What lives on land and in the sea, like the frog, the crab and the snake, is forbidden.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "322",
+              "url": "https://shamela.ws/book/12096/356",
+              "quote": "حيوان البحر السمك منه حلال كيف مات وكذا غيره في الأصح وقيل: لا وقيل: إن أكل مثله في البر حل وإلا فلا ككلب وحمار وما يعيش في بر وبحر كضفدع وسرطان وحية حرام",
+              "quoteTranslation": "Of the animals of the sea, fish is lawful however it died, and so are the others, on the soundest view. Some said: they are not. Some said: if its like on land is eaten, it is lawful, otherwise not, like the [sea] dog and [sea] donkey. What lives both on land and in the sea, like the frog, the crab and the snake, is forbidden."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "All sea animals except the snake, the frog and the crocodile.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "115",
+              "url": "https://shamela.ws/book/11315/207",
+              "quote": "فأما البحري فكله حلال إلا الحية والضفدع والتمساح وأما البري فيحرم منه كل ذي ناب من السباع وكل ذي مخلب من الطير",
+              "quoteTranslation": "Sea animals are all lawful, except the snake, the frog and the crocodile. Of land animals, every predator with fangs and every bird with talons is forbidden."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Only fish with scales. The turtle, the frog, the crab and other sea animals are not eaten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "91",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2090",
+              "quote": "ولا يؤكل منه ، إلا ما كان سمكا له فلس ، سواء بقي عليه كالشبوط والبياح ، أو لم يبق كالكنعت ... ولا يؤكل : السلحفاة ، ولا الضفادع ، ولا السرطان ، ولا شيء من حيوان البحر ككلبه وخنزيره",
+              "quoteTranslation": "Of sea animals, only fish with scales is eaten, whether the scales stay on it, like the shabbut and the bayyah, or do not, like the kan'at. ... The turtle, the frog and the crab are not eaten, nor any [other] sea animal, such as its dog and its pig."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Predators, and the horse",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Predators with fangs and birds with talons are forbidden, and the hyena and the fox come under this, against al-Shafi'i. Horse meat is disliked according to Abu Hanifa; his two students Abu Yusuf and Muhammad saw no harm in it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "351",
+              "url": "https://shamela.ws/book/11820/1007",
+              "quote": "ولا يجوز أكل ذي ناب من السباع ولا ذي مخلب من الطيور ... ويدخل فيه الضبع والثعلب، فيكون الحديث حجة على الشافعي رحمه الله في إباحتهما",
+              "quoteTranslation": "[The base text:] \"It is not permitted to eat any predator with fangs, nor any bird with talons.\" ... The hyena and the fox are included in this, so the hadith is a proof against al-Shafi'i, who allows them."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "352",
+              "url": "https://shamela.ws/book/11820/1008",
+              "quote": "ويكره لحم الفرس عند أبي حنيفة وهو قول مالك. وقال أبو يوسف ومحمد والشافعي رحمهم الله: لا بأس بأكله",
+              "quoteTranslation": "[The base text:] \"Horse meat is disliked (yukrah) according to Abu Hanifa.\" [Al-Marghinani:] That is also Malik's view. Abu Yusuf, Muhammad [al-Shaybani] and al-Shafi'i said: there is no harm in eating it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The two manuals differ in wording. Ibn Abi Zayd reports the prohibition of predators with fangs, puts horses and mules with domestic donkeys, and allows birds of prey. Khalil lists the horse, the mule and the donkey as forbidden, and the predator, the hyena, the fox and the wolf as disliked, not forbidden; birds with talons are permitted.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "152-153",
+              "url": "https://shamela.ws/book/11373/179",
+              "quote": "ونهى عليه السلام عن أكل كل ذي ناب من السباع وعن أكل لحوم الحمر الأهلية ودخل مدخلها لحوم الخيل والبغال ... ولا بأس بأكل سباع الطير وكل ذي مخلب منها",
+              "quoteTranslation": "He [Mohammed] forbade eating any predator with fangs and eating the meat of domestic donkeys, and the meat of horses and mules came under the same heading. ... There is no harm in eating birds of prey and any bird with talons."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "80",
+              "url": "https://shamela.ws/book/11355/110",
+              "quote": "المباح طعام طاهر والبحري وإن ميتا وطير ولو جلالة وذا مخلب ... والمحرم النجس وبغل وفرس وحمار ولو وحشيا دجن والمكروه سبع وضبع وثعلب وذئب وهر وإن وحشيا وفيل",
+              "quoteTranslation": "What is permitted: pure food, sea animals even if found dead, and birds, even ones that feed on filth, and ones with talons. ... What is forbidden: what is impure, the mule, the horse, and the donkey, even a wild one that has become tame. What is disliked: the predator, the hyena, the fox, the wolf, the cat, even a wild one, and the elephant."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Predators with fangs and birds with talons are forbidden, but the hyena and the fox are lawful, and so is the horse.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "322",
+              "url": "https://shamela.ws/book/12096/356",
+              "quote": "وحيوان البر يحل منه الأنعام والخيل وبقر وحش وحماره وظبي وضبع وضب وأرنب وثعلب ويربوع وفنك وسمور ويحرم بغل وحمار أهلي وكل ذي ناب من السباع ومخلب من الطير",
+              "quoteTranslation": "Of land animals, the following are lawful: livestock, horses, wild cattle and the wild ass, the gazelle, the hyena, the dabb lizard, the hare, the fox, the jerboa, the fennec and the sable. Forbidden are the mule, the domestic donkey, every predator with fangs and every bird with talons."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Predators with fangs and birds with talons are forbidden; the horse and the hyena are permitted.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "115",
+              "url": "https://shamela.ws/book/11315/207",
+              "quote": "فأما البحري فكله حلال إلا الحية والضفدع والتمساح وأما البري فيحرم منه كل ذي ناب من السباع وكل ذي مخلب من الطير",
+              "quoteTranslation": "Sea animals are all lawful, except the snake, the frog and the crocodile. Of land animals, every predator with fangs and every bird with talons is forbidden."
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "115",
+              "url": "https://shamela.ws/book/11315/207",
+              "quote": "ويباح أكل الخيل والضبع",
+              "quoteTranslation": "It is permitted to eat horses and the hyena."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Predators, strong or weak, including the fox, the hyena and the jackal, are forbidden, and so are the hare and the dabb lizard. Horses, mules and domestic donkeys are lawful but disliked.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "94",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2093",
+              "quote": "ويحرم منها ما كان سبعا ، وهو ما كان له ظفر أو ناب ، يفرس به ، قويا كان كالأسد والنمر والفهد والذئب ، أو ضعيفا كالثعلب والضبع وابن آوى . ويحرم : الأرنب ، والضب",
+              "quoteTranslation": "Of [wild animals] those that are predators are forbidden, meaning those with a claw or fang with which they kill prey, whether strong, like the lion, the leopard, the cheetah and the wolf, or weak, like the fox, the hyena and the jackal. The hare and the dabb lizard are forbidden."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "93",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2092",
+              "quote": "ويؤكل من الإنسية : الإبل ، والبقر ، والغنم . وتكره : الخيل والبغال والحمر الأهلية على تفاوت بينها في الكراهية",
+              "quoteTranslation": "Of domestic animals, camels, cattle and sheep are eaten. Horses, mules and domestic donkeys are disliked, to different degrees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Meat slaughtered by Jews or Christians is never halal.",
+      "markdown": "The Hanafi, Maliki, Shafi'i and Hanbali manuals all allow it: al-Marghinani and Ibn Qudama name the scriptuary alongside the Muslim, Ibn Abi Zayd says there is no harm in their slaughtered animals, and al-Nawawi makes the test whether one may marry someone of the slaughterer's religion. The Ja'fari manual is the one that forbids it, on the better-known of its reports. The Sunni manuals still require the other conditions, such as saying God's name in the schools that require it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "346",
+          "url": "https://shamela.ws/book/11820/1001",
+          "quote": "ومن شرطه أن يكون الذابح صاحب ملة التوحيد إما اعتقادا كالمسلم أو دعوى كالكتابي ... قال: وذبيحة المسلم والكتابي حلال ... قال: ولا تؤكل ذبيحة المجوسي",
+          "quoteTranslation": "One of its conditions is that the slaughterer belongs to a religion of God's oneness, either by belief, like the Muslim, or by claim, like the scriptuary (kitabi). ... [Al-Quduri] said: \"The slaughtered animal of a Muslim and of a scriptuary is lawful.\" ... He said: \"The slaughtered animal of a Zoroastrian (majusi) is not eaten.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "82",
+          "url": "https://shamela.ws/book/11373/100",
+          "quote": "ولا بأس بطعام أهل الكتاب وذبائحهم وكره أكل شحوم اليهود منهم من غير تحريم ولا يؤكل ما ذكاه المجوسي",
+          "quoteTranslation": "There is no harm in the food of the People of the Book (ahl al-kitab) and their slaughtered animals. Eating the fat of [animals slaughtered by] the Jews among them is disliked, without being forbidden. What a Zoroastrian slaughters is not eaten."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "317",
+          "url": "https://shamela.ws/book/12096/351",
+          "quote": "وشرط ذابح وصائد حل مناكحته وتحل ذكاة أمة كتابية",
+          "quoteTranslation": "The condition for the slaughterer and the hunter is that one may marry [someone of their religion]. The slaughter of a scriptuary slave woman is lawful."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "116",
+          "url": "https://shamela.ws/book/11315/208",
+          "quote": "أهلية المذكي وهو أن يكون عاقلا قادرا على الذبح مسلما أو كتابيا فأما الطفل والمجنون والسكران والكافر الذي ليس بكتابي فلا تحل ذبيحته",
+          "quoteTranslation": "[The first condition is] the slaughterer's capacity: he must be sane, able to slaughter, and a Muslim or a scriptuary. The slaughtered animal of a small child, a madman, a drunk, or an unbeliever who is not a scriptuary is not lawful."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "59",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2058",
+          "quote": "أما الذابح : فيشترط فيه : الإسلام أو حكمه . ولا يتولاه الوثني . فلو ذبح كان المذبوح ميتة . وفي الكتابي روايتان : أشهرهما المنع . فلا تؤكل ذباحة اليهودي ، ولا النصراني ، ولا المجوسي . وفي رواية ثالثة ، تؤكل ذباحة الذمي ، إذا سمعت تسميته ، وهي مطرحة",
+          "quoteTranslation": "As for the slaughterer, the condition is Islam, or having the legal status of a Muslim [such as a Muslim's child]. An idolater may not do it; if he slaughters, the animal is carrion. On the scriptuary there are two reports, the better known of which forbids it. So the slaughter of a Jew, a Christian or a Zoroastrian is not eaten. A third report says that the slaughter of a protected non-Muslim (dhimmi) is eaten if he is heard saying God's name; that report is set aside."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "All seafood is halal.",
+      "markdown": "That is close to the Maliki view, which allows all sea animals even when found dead. The Hanafi manual allows only fish, the Ja'fari manual only fish with scales, the Shafi'i manual excludes the frog, the crab and the snake, and the Hanbali manual the snake, the frog and the crocodile.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mukhtasar-khalil",
+          "page": "80",
+          "url": "https://shamela.ws/book/11355/110",
+          "quote": "المباح طعام طاهر والبحري وإن ميتا وطير ولو جلالة وذا مخلب ... والمحرم النجس وبغل وفرس وحمار ولو وحشيا دجن والمكروه سبع وضبع وثعلب وذئب وهر وإن وحشيا وفيل",
+          "quoteTranslation": "What is permitted: pure food, sea animals even if found dead, and birds, even ones that feed on filth, and ones with talons. ... What is forbidden: what is impure, the mule, the horse, and the donkey, even a wild one that has become tame. What is disliked: the predator, the hyena, the fox, the wolf, the cat, even a wild one, and the elephant."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "353",
+          "url": "https://shamela.ws/book/11820/1009",
+          "quote": "ولا يؤكل من حيوان الماء إلا السمك وقال مالك وجماعة من أهل العلم بإطلاق جميع ما في البحر",
+          "quoteTranslation": "[The base text:] \"Of the animals of the water, only fish is eaten.\" [Al-Marghinani:] Malik and a group of scholars held that everything in the sea is permitted."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "91",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2090",
+          "quote": "ولا يؤكل منه ، إلا ما كان سمكا له فلس ، سواء بقي عليه كالشبوط والبياح ، أو لم يبق كالكنعت ... ولا يؤكل : السلحفاة ، ولا الضفادع ، ولا السرطان ، ولا شيء من حيوان البحر ككلبه وخنزيره",
+          "quoteTranslation": "Of sea animals, only fish with scales is eaten, whether the scales stay on it, like the shabbut and the bayyah, or do not, like the kan'at. ... The turtle, the frog and the crab are not eaten, nor any [other] sea animal, such as its dog and its pig."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "322",
+          "url": "https://shamela.ws/book/12096/356",
+          "quote": "حيوان البحر السمك منه حلال كيف مات وكذا غيره في الأصح وقيل: لا وقيل: إن أكل مثله في البر حل وإلا فلا ككلب وحمار وما يعيش في بر وبحر كضفدع وسرطان وحية حرام",
+          "quoteTranslation": "Of the animals of the sea, fish is lawful however it died, and so are the others, on the soundest view. Some said: they are not. Some said: if its like on land is eaten, it is lawful, otherwise not, like the [sea] dog and [sea] donkey. What lives both on land and in the sea, like the frog, the crab and the snake, is forbidden."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "115",
+          "url": "https://shamela.ws/book/11315/207",
+          "quote": "فأما البحري فكله حلال إلا الحية والضفدع والتمساح وأما البري فيحرم منه كل ذي ناب من السباع وكل ذي مخلب من الطير",
+          "quoteTranslation": "Sea animals are all lawful, except the snake, the frog and the crocodile. Of land animals, every predator with fangs and every bird with talons is forbidden."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** Four of the manuals forbid predators with fangs; Khalil's Maliki manual lists them as disliked, although Ibn Abi Zayd reports the prohibition. Four schools let Muslims eat what Jews and Christians slaughter; the Ja'fari manual does not. Four schools make deliberate omission of God's name forbid the animal and forgive forgetting; al-Nawawi counts the naming as only recommended. On sea animals the range runs from \"only scaled fish\" (Ja'fari) and \"only fish\" (Hanafi) to \"everything in the sea\" (Maliki). The horse is lawful for the Shafi'is and Hanbalis, disliked for Abu Hanifa and the Ja'faris, and forbidden in Khalil's Maliki manual."
     }
   ],
+  "terms": [
+    "halal",
+    "haram",
+    "dhakat",
+    "tasmiya",
+    "mayta",
+    "ahl-al-kitab"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Ibn Hazm (Zahiri) is not quoted yet.",
+      "Later Hanafi verdicts on whether Abu Hanifa's dislike of horse meat means near-prohibition or mild dislike are not checked.",
+      "Which sea creatures count as \"fish\" (for example shrimp) in the Hanafi and Ja'fari schools is not covered.",
+      "Wine and other drinks, need (darura), and modern questions such as machine slaughter and stunning are left to later lessons.",
+      "The hadith reports each school relies on (for example on predators with fangs and on horse meat at Khaybar) are not set out."
+    ]
   }
 }
