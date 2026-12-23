@@ -121,7 +121,10 @@ class CircleScreen extends StatelessWidget {
     final index = ContentScope.of(context).people;
     final colors = AppColors.of(context);
     return Scaffold(
-      appBar: AppBar(backgroundColor: colors.canvas, title: Text(circle.title)),
+      appBar: AppBar(
+        backgroundColor: colors.canvas,
+        title: const Text("Who's who"),
+      ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
         children: [
