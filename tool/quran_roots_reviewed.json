@@ -1,5 +1,26 @@
 {
  "about": "Hand-checked root families for the roots that lesson terms are built on. MASAQ gives each Quran word's stem but not its root, so every stem below was matched to a root by hand from the stem, its grammar tag and its gloss. A rule is a stem, optionally narrowed by tag (any of the listed tags), by a regular expression on MASAQ's English gloss, or by a regular expression on the vowelled word. A root with no rules has no word in the Quran and gets only its meaning.",
+ "about_no_root": "Glossary terms that deliberately have no root card, with the reason. tool/check_content.py warns about any term that is neither in TERM_ROOTS (tool/build_quran.py) nor here.",
+ "no_root": {
+  "ahl-al-bayt": "a phrase of several words; no single root",
+  "ahl-al-sunna": "a phrase of several words; no single root",
+  "al-manzila-bayna-al-manzilatayn": "a phrase of several words; no single root",
+  "al-yawm-al-akhir": "a phrase of several words; no single root",
+  "arkan-al-iman": "a phrase of several words; no single root",
+  "arkan-al-islam": "a phrase of several words; no single root",
+  "ashari": "the name of a school, after a person",
+  "basmala": "a coined word (naht) from bismi llah",
+  "ghina": "root disputed: singing (gh-n-y) shares letters with \"being rich\"; not checked",
+  "hashiya": "root disputed between h-sh-w and h-sh-y; not checked",
+  "ibadi": "the name of a school, after a person",
+  "iblis": "root disputed: Arabic b-l-s, or a loan word",
+  "ismaili": "the name of a school, after a person",
+  "maturidi": "the name of a school, after a person",
+  "ulum-al-hadith": "a phrase of several words; no single root",
+  "usul-al-din": "a phrase of several words; no single root",
+  "usul-al-fiqh": "a phrase of several words; no single root",
+  "zaydi": "the name of a school, after a person"
+ },
  "roots": {
   "أثر": [
    {

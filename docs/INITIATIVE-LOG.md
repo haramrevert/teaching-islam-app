@@ -702,3 +702,6 @@ Each entry names the audit item it closes.
     q-y-s and w-ḍ-ʾ); their cards show the meaning only.
   - Shown forms: verbs keep their own prefix (ya-, tu-), and a dropped hamzat al-wasl is put back
     after "and"/"so" is removed (istakbarta, not stakbarta).
+  - The content check now warns (not fails) when a glossary term has no root decision: either a
+    root in TERM_ROOTS or a reason in no_root (tool/quran_roots_reviewed.json). The coordinator
+    agreed to it as a warning.

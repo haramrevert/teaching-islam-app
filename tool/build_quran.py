@@ -111,7 +111,7 @@ MEANINGS = {
 }
 # Glossary term -> root. Only roots in quran_roots_reviewed.json may appear here.
 TERM_ROOTS = {
- 'adl':'عدل','amal-ahl-al-madina':'عمل','aqeedah':'عقد','athar':'أثر','athari':'أثر','batin':'بطن',
+ 'adl':'عدل','ahad':'وحد','amal-ahl-al-madina':'عمل','aqeedah':'عقد','athar':'أثر','athari':'أثر','batin':'بطن',
  'bila-kayf':'كيف','hadath':'حدث','hadith':'حدث','haram':'حرم','ihtiyat':'حوط','ijma':'جمع','ijtihad':'جهد',
  'ilah':'أله','imam':'أمم','imama':'أمم','isma':'عصم','isnad':'سند','istihada':'حيض','istihsan':'حسن',
  'jam':'جمع','jamaa':'جمع','kaffara':'كفر','kalam':'كلم','khalifa':'خلف','madhab':'ذهب','mahram':'حرم',
