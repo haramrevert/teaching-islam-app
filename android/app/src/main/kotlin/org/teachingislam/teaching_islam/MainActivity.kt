@@ -11,8 +11,70 @@ import io.flutter.plugin.common.MethodChannel
 import java.io.File
 
 class MainActivity : FlutterActivity() {
+    // Saving and loading a progress file (lib/features/backup/): the learner picks the
+    // place with Android's own file screens, so the app needs no storage permission.
+    private var pendingFile: MethodChannel.Result? = null
+    private var pendingText: String? = null
+
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode != SAVE_FILE && requestCode != OPEN_FILE) return
+        val result = pendingFile ?: return
+        pendingFile = null
+        val uri = data?.data
+        if (resultCode != RESULT_OK || uri == null) {
+            result.success(null)
+            return
+        }
+        try {
+            if (requestCode == SAVE_FILE) {
+                contentResolver.openOutputStream(uri, "wt")!!.use {
+                    it.write((pendingText ?: "").toByteArray(Charsets.UTF_8))
+                }
+                result.success(true)
+            } else {
+                val text = contentResolver.openInputStream(uri)!!.use {
+                    // A progress file is small; anything over 20 MB is not one.
+                    val bytes = it.readBytes()
+                    if (bytes.size > 20_000_000) null else String(bytes, Charsets.UTF_8)
+                }
+                result.success(text)
+            }
+        } catch (e: Exception) {
+            result.error("file-failed", e.message, null)
+        } finally {
+            pendingText = null
+        }
+    }
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/files")
+            .setMethodCallHandler { call, result ->
+                if (pendingFile != null) {
+                    result.error("busy", "Another file screen is open", null)
+                    return@setMethodCallHandler
+                }
+                when (call.method) {
+                    "saveText" -> {
+                        pendingFile = result
+                        pendingText = call.argument<String>("text")
+                        val intent = Intent(Intent.ACTION_CREATE_DOCUMENT)
+                            .addCategory(Intent.CATEGORY_OPENABLE)
+                            .setType("application/json")
+                            .putExtra(Intent.EXTRA_TITLE, call.argument<String>("name"))
+                        startActivityForResult(intent, SAVE_FILE)
+                    }
+                    "openText" -> {
+                        pendingFile = result
+                        val intent = Intent(Intent.ACTION_OPEN_DOCUMENT)
+                            .addCategory(Intent.CATEGORY_OPENABLE)
+                            .setType("*/*")
+                        startActivityForResult(intent, OPEN_FILE)
+                    }
+                    else -> result.notImplemented()
+                }
+            }
         // In-app updates (lib/features/update/): where to save the APK, whether this
         // app may install it, and handing it to the Android installer.
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/updates")
@@ -63,5 +125,10 @@ class MainActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+    }
+
+    companion object {
+        private const val SAVE_FILE = 4101
+        private const val OPEN_FILE = 4102
     }
 }

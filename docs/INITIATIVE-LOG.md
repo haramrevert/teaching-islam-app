@@ -745,3 +745,16 @@ Each entry names the audit item it closes.
   to land animals, Khalil's note that the Mudawwana requires being pressed to combine, and al-Hilli's
   report of the other view on shared prayer times. Its "consider" points were also applied.
 
+## Progress file for a new phone (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **What:** Settings > Progress file: "Save my progress to a file" and "Load progress from a file".
+- **Judgment calls:**
+  - No new package: Android's own "save as" and "open" screens through a small channel in
+    MainActivity, so the app needs no storage permission and the learner picks the place.
+  - The file holds every saved value (all stores use shared preferences), so new features such as
+    levels or memorising are included without changes. Only device-only values are left out
+    (`ProgressFile.deviceOnly`; today the last update check).
+  - Loading replaces, never merges: two phones' progress cannot be combined safely. The file is
+    checked first; on any write error the phone's own progress is put back. The app then asks to
+    be closed and reopened, because every screen read its progress at start.
+  - The screen says plainly that the file shows whether the learner is Muslim and their school.
+
