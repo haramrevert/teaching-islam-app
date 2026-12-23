@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
 import '../features/game/game_store.dart';
+import '../features/icons/app_icon_screen.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/review/review_store.dart';
 import '../features/update/update_widgets.dart';
@@ -64,6 +65,7 @@ class SettingsScreen extends StatelessWidget {
               value: game.on,
               onChanged: game.setOn,
             ),
+          const AppIconSetting(),
           const Divider(),
           ListTile(
             title: const Text('Start over'),
