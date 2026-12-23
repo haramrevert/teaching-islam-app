@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
+import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/features/review/review_widgets.dart';
@@ -11,10 +12,11 @@ import 'package:teaching_islam/state/track.dart';
 
 /// The whole app with its real lessons, wired together as in `main()`.
 class RunningApp {
-  RunningApp(this.track, this.review);
+  RunningApp(this.track, this.review, this.memorize);
 
   final Track track;
   final ReviewStore review;
+  final MemorizeStore memorize;
 }
 
 /// Starts the whole app for an integration test. [profile] answers the starting
@@ -23,11 +25,13 @@ class RunningApp {
 Future<RunningApp> startApp(
   WidgetTester tester, {
   void Function(Track track)? profile,
+  MemorizeStore? memorize,
 }) async {
   SharedPreferences.setMockInitialValues({});
   final content = ContentRepository();
   final track = Track();
   final review = ReviewStore();
+  memorize ??= MemorizeStore();
   final bank = QuestionBank(content);
   final grids = GridBank();
   final search = SearchIndex(content);
@@ -46,13 +50,14 @@ Future<RunningApp> startApp(
       content: content,
       track: track,
       review: review,
+      memorize: memorize,
       bank: bank,
       grids: grids,
       search: search,
     ),
   );
   await tester.pumpAndSettle();
-  return RunningApp(track, review);
+  return RunningApp(track, review, memorize);
 }
 
 /// Taps [finder] after scrolling it into view, then waits for saving and animations.

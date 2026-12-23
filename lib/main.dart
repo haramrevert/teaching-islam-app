@@ -5,6 +5,8 @@ import 'package:material_ui/material_ui.dart';
 import 'data/content_repository.dart';
 import 'features/grid/rulings_grid.dart';
 import 'features/practice/practice_screen.dart';
+import 'features/memorize/memorize_store.dart';
+import 'features/memorize/mushaf.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
@@ -27,11 +29,13 @@ Future<void> main() async {
   final track = Track();
   final reading = ReadingPrefs();
   final review = ReviewStore();
+  final memorize = MemorizeStore();
   await Future.wait([
     content.load(),
     track.load(),
     reading.load(),
     review.load(),
+    memorize.load(),
   ]);
   final bank = QuestionBank(content);
   final grids = GridBank();
@@ -45,6 +49,7 @@ Future<void> main() async {
       track: track,
       reading: reading,
       review: review,
+      memorize: memorize,
       bank: bank,
       grids: grids,
       search: search,
@@ -59,6 +64,7 @@ class TeachingIslamApp extends StatefulWidget {
     required this.track,
     this.reading,
     this.review,
+    this.memorize,
     this.bank,
     this.grids,
     this.search,
@@ -71,6 +77,7 @@ class TeachingIslamApp extends StatefulWidget {
   /// get empty ones.
   final ReadingPrefs? reading;
   final ReviewStore? review;
+  final MemorizeStore? memorize;
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
@@ -84,6 +91,8 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final GridBank _grids = widget.grids ?? GridBank();
+  late final MemorizeStore _memorize = widget.memorize ?? MemorizeStore();
+  final Mushaf _mushaf = Mushaf();
   final QuranData _quran = QuranData();
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
@@ -123,7 +132,13 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
                 bank: _grids,
                 child: QuranScope(
                   data: _quran,
-                  child: SearchScope(index: _search, child: app),
+                  child: MushafScope(
+                    mushaf: _mushaf,
+                    child: MemorizeScope(
+                      store: _memorize,
+                      child: SearchScope(index: _search, child: app),
+                    ),
+                  ),
                 ),
               ),
             ),

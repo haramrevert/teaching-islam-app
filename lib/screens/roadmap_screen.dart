@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/memorize/memorize_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/review/review_widgets.dart';
 import '../main.dart';
@@ -95,6 +96,7 @@ class RoadmapScreen extends StatelessWidget {
             style: TextStyle(fontSize: 14, color: AppColors.of(context).ink),
           ),
         const ReviewEntryCard(),
+        const MemorizeEntryCard(onlyWhenStarted: true),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],
