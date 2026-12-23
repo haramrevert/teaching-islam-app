@@ -62,4 +62,33 @@ void main() {
     expect(find.text('Note removed.'), findsOne);
     expect(find.text('Add a note'), findsOne);
   });
+
+  testWidgets('a note being written is kept when the learner leaves', (
+    tester,
+  ) async {
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.text('Continue with'));
+    final lesson = tester
+        .widget<LessonScreen>(find.byType(LessonScreen))
+        .lesson;
+    await tester.scrollUntilVisible(
+      find.text('Add a note'),
+      400,
+      scrollable: find.byType(Scrollable).first,
+      maxScrolls: 200,
+    );
+    await tapAndWait(tester, find.text('Add a note'));
+    await tester.enterText(
+      find.descendant(
+        of: find.byType(LessonNoteCard),
+        matching: find.byType(TextField),
+      ),
+      'half a thought',
+    );
+    await tapAndWait(tester, find.byTooltip('Back'));
+    expect(
+      await tester.runAsync(() => LessonNotes.read(lesson.id)),
+      'half a thought',
+    );
+  });
 }

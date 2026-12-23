@@ -65,6 +65,11 @@ class _LessonNoteCardState extends State<LessonNoteCard> {
 
   @override
   void dispose() {
+    // Leaving the lesson while writing keeps what was typed, so nothing is lost.
+    final text = _controller.text.trim();
+    if (_editing && text.isNotEmpty && text != _note) {
+      LessonNotes.write(widget.lessonId, text);
+    }
     _controller.dispose();
     super.dispose();
   }
