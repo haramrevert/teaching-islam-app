@@ -1,3 +1,6 @@
+import 'dart:io';
+
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
@@ -6,6 +9,7 @@ import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/practice/question.dart';
+import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/features/search/search_index.dart';
@@ -23,16 +27,20 @@ class RunningApp {
 
 /// Starts the whole app for an integration test. [profile] answers the starting
 /// questions; without it the app opens on the first question, as on a new phone.
+/// [reading] sets text sizes and light or dark mode.
 /// What the test saves goes to an in-memory store that starts empty.
 Future<RunningApp> startApp(
   WidgetTester tester, {
   void Function(Track track)? profile,
+  void Function(ReadingPrefs reading)? reading,
 }) async {
   SharedPreferences.setMockInitialValues({});
   final content = ContentRepository();
   final track = Track();
   final review = ReviewStore();
   final game = GameStore();
+  final prefs = ReadingPrefs();
+  reading?.call(prefs);
   final bank = QuestionBank(content);
   final grids = GridBank();
   final search = SearchIndex(content);
@@ -56,6 +64,7 @@ Future<RunningApp> startApp(
     TeachingIslamApp(
       content: content,
       track: track,
+      reading: prefs,
       review: review,
       game: game,
       trees: trees,
@@ -77,4 +86,21 @@ Future<void> tapAndWait(WidgetTester tester, Finder finder) async {
     () => Future<void>.delayed(const Duration(milliseconds: 20)),
   );
   await tester.pumpAndSettle();
+}
+
+/// Loads the fonts a phone uses. Without them every letter in a test is a wide square,
+/// and text that fits on a phone seems not to.
+Future<void> loadRealFonts() async {
+  Future<ByteData> read(String path) async =>
+      ByteData.sublistView(File(path).readAsBytesSync());
+  final flutter = Platform.environment['FLUTTER_ROOT']!;
+  final fonts = '$flutter/bin/cache/artifacts/material_fonts';
+  final roboto = FontLoader('Roboto');
+  for (final weight in ['Regular', 'Medium', 'Bold', 'Italic']) {
+    roboto.addFont(read('$fonts/Roboto-$weight.ttf'));
+  }
+  await roboto.load();
+  await (FontLoader(
+    'NotoNaskhArabic',
+  )..addFont(read('assets/fonts/NotoNaskhArabic.ttf'))).load();
 }

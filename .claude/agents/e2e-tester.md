@@ -36,7 +36,8 @@ If nothing in `lib`, `assets` or `android` changed, say so and do only the core 
 If you were told this is a **severe fix**, speed counts: check only that the problem is gone,
 the screens that share its code, and a restart. Skip the core round and say so.
 
-The scripts in `e2e/flows` and the tests in `test/` already ran. Do not repeat them; look
+The scripts in `e2e/flows` and the tests in `test/` already ran. One of them opens every
+screen with large text and in dark mode to find text that does not fit or is too pale. Do not repeat them; look
 for what they cannot judge.
 
 ## 3. Use the app

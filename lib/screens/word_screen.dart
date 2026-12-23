@@ -5,6 +5,7 @@ import '../main.dart';
 import '../models/content.dart';
 import '../widgets/blocks.dart';
 import '../theme/app_colors.dart';
+import '../widgets/one_line.dart';
 
 /// Word study page. Shows the word in Arabic, transliteration and English
 /// (from assets/content/terms.json), its root and its place in the Quran;
@@ -33,7 +34,7 @@ class WordScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: indigo,
         foregroundColor: Colors.white,
-        title: Text(term?.transliteration ?? displayName(termId)),
+        title: OneLine(term?.transliteration ?? displayName(termId)),
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

@@ -260,6 +260,30 @@ void main() {
             lessThan(tester.getRect(title).top),
             reason: '$reason: the label runs into the title',
           );
+          // Part of the way, the title may pass the label only once it is invisible.
+          final position = tester
+              .state<ScrollableState>(find.byType(Scrollable).first)
+              .position;
+          for (var y = 4.0; y <= 200; y += 4) {
+            position.jumpTo(y);
+            await tester.pump();
+            if (label.evaluate().isEmpty) break;
+            final overlap = tester
+                .getRect(label)
+                .overlaps(tester.getRect(title));
+            final opacity = tester
+                .widget<Opacity>(
+                  find
+                      .ancestor(of: label, matching: find.byType(Opacity))
+                      .first,
+                )
+                .opacity;
+            expect(
+              overlap && opacity > 0,
+              isFalse,
+              reason: '$reason: the title covers the label at $y',
+            );
+          }
           await tester.drag(
             find.byType(CustomScrollView),
             const Offset(0, -500),
