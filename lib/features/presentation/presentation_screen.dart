@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
 import 'presentation_prefs.dart';
+import '../../widgets/one_line.dart';
 
 /// The line shown once when the starting questions turn the stricter choices on.
 const muslimPresetNotice =
@@ -17,7 +18,7 @@ class PresentationScreen extends StatelessWidget {
     final prefs = PresentationScope.maybeOf(context)!;
     final colors = AppColors.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Sounds and pictures')),
+      appBar: AppBar(title: const OneLine('Sounds and pictures')),
       body: ListenableBuilder(
         listenable: prefs,
         builder: (context, _) => ListView(

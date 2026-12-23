@@ -369,6 +369,7 @@ Each entry names the audit item it closes.
     the quote. This caught a real shift when the Ash'ari lesson gained al-Baqillani's quotes.
   - Deferred: dark mode (touches every screen's colours; better after the fix PRs merge), more grids,
     lessons in steps, audio.
+
 ## 2026-12-11 (lesson-writing thread, branch claude/overnight-lessons)
 
 ### Lessons written in path order
@@ -640,6 +641,7 @@ Each entry names the audit item it closes.
 - **Next uses** (after batch 7, PR #48, merges): "Islam bans all music with no exceptions"
   (the manuals allow the frame drum at weddings) and "the schools agree a woman's face is awra"
   (in prayer every manual quoted excepts the face).
+
 ## Lessons batch 7 (2026-12-11, afternoon)
 
 - **What:** two lessons from the forum-questions report: "Awra and hijab across the schools"
@@ -696,6 +698,7 @@ Each entry names the audit item it closes.
   Ibn Qudama's excuse limited to points without decisive proof), Khalil's "a group" (not "students")
   and his disputed death date, unsupported wording on al-Azhar and the hawza removed, and a claim
   about a Library feature that does not exist replaced with Ibn Khaldun's account of graded teaching.
+
 ## More "You may have heard..." boxes (2026-12-11, afternoon)
 
 - **What:** two boxes each in fiqh.music.1 and fiqh.dress.1, answered only from quotes the
@@ -734,6 +737,7 @@ Each entry names the audit item it closes.
   - The content check now warns (not fails) when a glossary term has no root decision: either a
     root in TERM_ROOTS or a reason in no_root (tool/quran_roots_reviewed.json). The coordinator
     agreed to it as a warning.
+
 ## Lessons batch 9 (2026-12-23)
 
 - **What:** fiqh.prayer.2 (travel prayer) and fiqh.food.1 (halal food) written from placeholders;
@@ -764,6 +768,7 @@ Each entry names the audit item it closes.
   - A saved lesson or word that a later version removes is hidden, not deleted, so it comes back
     if the item returns.
   - Removing shows Undo, in the list and on the page, so a stray tap loses nothing.
+
 ## Glossary A to Z (2026-12-23, improvements thread, owner's 48-hour hand-over)
 - **What:** a Glossary screen at the top of Explore listing every term in terms.json.
 - **Judgment calls:**
@@ -771,6 +776,7 @@ Each entry names the audit item it closes.
     is under A and al-fātiḥa under F. A beginner knows the sound, not the Arabic spelling.
   - The filter uses the same spelling-tolerant matching as search, over the transliteration,
     the meaning and the Arabic.
+
 ## Private notes per lesson (2026-12-23, improvements thread, owner's 48-hour hand-over)
 - **What:** a "My note" card at the end of each written lesson, above Check yourself.
 - **Judgment calls:**
@@ -778,6 +784,7 @@ Each entry names the audit item it closes.
     what is kept. Emptying the note removes it.
   - Kept on the phone only (shared preferences), capped at 4,000 characters per lesson.
   - Not shown on lessons that are not written yet.
+
 ## Easier reading: spacing and calmer motion (2026-12-23, improvements thread, owner's 48-hour hand-over)
 - **Why:** the owner asked what neurodivergent learners need. The research is in
   docs/gamification-research.md (gamification thread): wider letter spacing helped readers with
@@ -805,6 +812,7 @@ Each entry names the audit item it closes.
   - Off by default, as the coordinator decided (reversible): a beginner ("Little or nothing") is
     offered it once at the top of a long lesson, with "Try steps" and "Keep the whole page". Once the
     feedback page (PR 90) is on main, it asks "whole lesson or in steps" so testers settle the default.
+
 ## Sounds and pictures preset for Muslims (2026-12-23, improvements thread, owner's 48-hour hand-over)
 - **Why:** the owner asked for a more restricted app for people who say they are Muslim, and agreed
   to one app with an openly shown preset that everyone can change and anyone can switch on.
@@ -816,3 +824,11 @@ Each entry names the audit item it closes.
     where to change it.
   - Lessons stay the same for everyone; the owner has not said otherwise.
 
+## Six waiting features in one pull request (2026-12-23, failed-checks thread, owner's 48-hour hand-over)
+- **Why:** the pull requests for Saved, Glossary, My note, reading comfort, lessons in steps, and sounds and
+  pictures all touched the same files and got no checks any more after other work was merged.
+- **Judgment calls:**
+  - Combined into one, unchanged except for conflicts and one cut-off title ("Sounds and pictures").
+  - CHANGELOG.md and this file keep both sides when branches are merged (`.gitattributes`).
+  - The lesson title test dragged past the end of a short lesson, where Android stretches the whole
+    screen for a moment. It now scrolls exactly to the end and checks the title at every step on the way.

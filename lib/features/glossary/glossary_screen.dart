@@ -6,6 +6,7 @@ import '../../screens/word_screen.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
 import '../search/search_index.dart';
+import '../../widgets/one_line.dart';
 
 const _indigo = Color(0xFF4338CA);
 
@@ -68,7 +69,7 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
       appBar: AppBar(
         backgroundColor: _indigo,
         foregroundColor: Colors.white,
-        title: const Text('Glossary'),
+        title: const OneLine('Glossary'),
       ),
       body: CustomScrollView(
         slivers: [

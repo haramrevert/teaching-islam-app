@@ -7,6 +7,7 @@ import '../../screens/word_screen.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
 import 'saved_store.dart';
+import '../../widgets/one_line.dart';
 
 const _accent = Color(0xFF475569);
 
@@ -88,7 +89,7 @@ class SavedScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: _accent,
         foregroundColor: Colors.white,
-        title: const Text('Saved'),
+        title: const OneLine('Saved'),
       ),
       body: lessons.isEmpty && words.isEmpty
           ? Padding(
