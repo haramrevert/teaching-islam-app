@@ -237,6 +237,9 @@ an APK on the GitHub Releases page.
 - Quotes from Shia hadith books on thaqalayn.com now link to the hadith there (first: al-Saduq's
   comment on the adhan in Man la yahduruhu al-faqih).
 
+### Docs
+- FIXES.md records the audits of PRs 81, 82, 84, 86 and 88 and of Arabic stages 2 to 4.
+
 ## [0.1.0] - 2026-12-10
 
 First test release.
