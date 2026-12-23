@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/memorize/memorize_screen.dart';
 import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/memorize/mushaf.dart';
+import 'package:teaching_islam/features/memorize/verse_view.dart';
+import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
 
@@ -150,6 +152,43 @@ void main() {
     expect(covered, findsNWidgets(2), reason: 'Arabic and transliteration');
     await tapAndWait(tester, covered.first);
     expect(find.bySemanticsLabel(RegExp('^Covered word')), findsNothing);
+  });
+
+  testWidgets('a portion goes on where it was left', (tester) async {
+    await openFromExplore(tester);
+    await press(tester, 'New portion');
+    for (var i = 0; i < 3; i++) {
+      await tapAndWait(tester, find.textContaining('I read it aloud'));
+    }
+    await tapAndWait(tester, find.text('I said it'));
+    expect(find.text('Only the first word'), findsOne);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await press(tester, 'New portion');
+    expect(find.text('Only the first word'), findsOne);
+  });
+
+  testWidgets('the bars over covered words stand out from the card', (
+    tester,
+  ) async {
+    for (final brightness in Brightness.values) {
+      late AppColors colors;
+      await tester.pumpWidget(
+        Theme(
+          key: ValueKey(brightness),
+          data: ThemeData(brightness: brightness),
+          child: Builder(
+            builder: (context) {
+              colors = AppColors.of(context);
+              return const SizedBox();
+            },
+          ),
+        ),
+      );
+      final a = coverColor(colors).computeLuminance() + 0.05;
+      final b = colors.card.computeLuminance() + 0.05;
+      expect(a > b ? a / b : b / a, greaterThan(2), reason: '$brightness');
+    }
   });
 
   testWidgets('settings change the size of a portion', (tester) async {

@@ -22,19 +22,40 @@ class LearnScreen extends StatefulWidget {
 class _LearnScreenState extends State<LearnScreen> {
   static const _readings = 3;
 
-  late final List<LearnStep> _steps = stepsFor(widget.portion);
+  late final List<LearnStep> _plan = stepsFor(widget.portion);
+  late final List<LearnStep> _steps = [..._plan];
+  late final List<String> _refs = [for (final v in widget.portion) v.ref];
   int _at = 0;
+
+  /// How many steps of the plan are done, without the extra practice.
+  int _planned = 0;
+  bool _saving = false;
   int _read = 0;
   bool _revealed = false;
   bool _firstWord = false;
 
   bool get _done => _at >= _steps.length;
 
+  @override
+  void initState() {
+    super.initState();
+    final store = context.getInheritedWidgetOfExactType<MemorizeScope>()!;
+    final done = store.notifier!.stepsDone(_refs);
+    if (done < _plan.length) _at = _planned = done;
+  }
+
   Future<void> _next() async {
+    if (_saving) return;
+    _saving = true;
+    final store = MemorizeScope.of(context);
     final last = _at + 1 >= _steps.length;
     if (last) {
-      await MemorizeScope.of(context).learned(widget.portion.map((v) => v.ref));
+      await store.learned(_refs);
+    } else {
+      if (identical(_steps[_at], _plan[_planned])) _planned++;
+      await store.keepPlace(_refs, _planned);
     }
+    _saving = false;
     if (!mounted) return;
     setState(() {
       _at++;

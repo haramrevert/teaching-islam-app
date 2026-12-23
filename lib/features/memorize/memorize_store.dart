@@ -46,6 +46,7 @@ class MemorizeStore extends ChangeNotifier {
   static const newPerDayChoices = [1, 2, 3, 5, 10];
 
   static const _key = 'memorize.v1';
+  static const _placeKey = 'memorize.place.v1';
 
   final fsrs.Scheduler _scheduler = fsrs.Scheduler(
     learningSteps: const [],
@@ -69,6 +70,9 @@ class MemorizeStore extends ChangeNotifier {
 
   bool showTransliteration = true;
   bool showEnglish = true;
+
+  /// The portion being learned and how many of its steps are done, with the day.
+  ({String portion, int step, int day})? _unfinished;
 
   /// The day of the last new portion, so that one a day is suggested.
   int? _lastNewDay;
@@ -97,6 +101,17 @@ class MemorizeStore extends ChangeNotifier {
         await p.setString('$_key.damaged', raw);
       }
     }
+    if (p.getStringList(_placeKey) case [
+      final portion,
+      final step,
+      final day,
+    ]) {
+      _unfinished = (
+        portion: portion,
+        step: int.tryParse(step) ?? 0,
+        day: int.tryParse(day) ?? 0,
+      );
+    }
     notifyListeners();
   }
 
@@ -109,6 +124,7 @@ class MemorizeStore extends ChangeNotifier {
     showTransliteration = true;
     showEnglish = true;
     _lastNewDay = null;
+    _unfinished = null;
   }
 
   void _read(Map<String, dynamic> json) {
@@ -210,6 +226,20 @@ class MemorizeStore extends ChangeNotifier {
     return int.parse(s) * 1000 + int.parse(a);
   }
 
+  /// How many steps of this portion were done before the learner left it, today or
+  /// yesterday. After a longer break it starts from its first step.
+  int stepsDone(Iterable<String> portion) => switch (_unfinished) {
+    final p? when p.portion == portion.join(' ') && p.day >= today - 1 =>
+      p.step,
+    _ => 0,
+  };
+
+  Future<void> keepPlace(Iterable<String> portion, int step) async {
+    _unfinished = (portion: portion.join(' '), step: step, day: today);
+    final p = await SharedPreferences.getInstance();
+    await p.setStringList(_placeKey, [_unfinished!.portion, '$step', '$today']);
+  }
+
   /// Puts a new portion among the recent verses, to be recited from tomorrow on.
   Future<void> learned(Iterable<String> refs) async {
     for (final ref in refs) {
@@ -223,7 +253,9 @@ class MemorizeStore extends ChangeNotifier {
       );
     }
     _lastNewDay = today;
+    _unfinished = null;
     await _save();
+    await (await SharedPreferences.getInstance()).remove(_placeKey);
   }
 
   /// Takes in verses the learner already knew. They come up for old revision over the
@@ -311,6 +343,7 @@ class MemorizeStore extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.remove(_key);
+    await p.remove(_placeKey);
   }
 }
 

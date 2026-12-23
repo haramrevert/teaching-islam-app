@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import '../quran/quran_data.dart' show suraNames;
 import 'memorize_plan.dart';
 import 'memorize_screen.dart';
@@ -16,7 +17,7 @@ class MemorizeSura extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: Text(suraNames[sura])),
+    appBar: AppBar(title: OneLine(suraNames[sura])),
     body: WithMushaf(
       builder: (context, mushaf) {
         final verses = mushaf.sura(sura);

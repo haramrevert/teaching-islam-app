@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import '../quran/quran_data.dart' show suraNames;
 import 'learn_screen.dart';
 import 'memorize_plan.dart';
@@ -50,7 +51,7 @@ class MemorizeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: const Text('Memorize the Quran'),
+      title: const OneLine('Memorize the Quran'),
       actions: [
         IconButton(
           tooltip: 'Memorizing settings',
@@ -432,7 +433,7 @@ class MemorizeSettings extends StatelessWidget {
     final store = MemorizeScope.of(context);
     const heading = TextStyle(fontWeight: FontWeight.w700);
     return Scaffold(
-      appBar: AppBar(title: const Text('Memorizing settings')),
+      appBar: AppBar(title: const OneLine('Memorizing settings')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [

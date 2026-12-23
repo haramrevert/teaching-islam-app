@@ -6,6 +6,7 @@ import '../main.dart';
 import '../models/content.dart';
 import 'lesson_screen.dart';
 import '../theme/app_colors.dart';
+import '../widgets/one_line.dart';
 
 class SectionScreen extends StatelessWidget {
   const SectionScreen({super.key, required this.section});
@@ -20,7 +21,7 @@ class SectionScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: section.color,
         foregroundColor: Colors.white,
-        title: Text(section.title),
+        title: OneLine(section.title),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
@@ -56,14 +57,20 @@ class SectionScreen extends StatelessWidget {
             ),
             Card(
               elevation: 0,
-              color: Colors.white,
+              color: AppColors.of(context).card,
               child: ListTile(
-                leading: Icon(Icons.timeline, color: section.color),
+                leading: Icon(
+                  Icons.timeline,
+                  color: AppColors.of(context).readable(section.color),
+                ),
                 title: const Text('Scholars through time'),
                 subtitle: const Text(
                   'The authors the lessons quote, by year of death and field.',
                 ),
-                trailing: Icon(Icons.chevron_right, color: section.color),
+                trailing: Icon(
+                  Icons.chevron_right,
+                  color: AppColors.of(context).readable(section.color),
+                ),
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (_) => const TimelineScreen(),

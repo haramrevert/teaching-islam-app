@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import '../reading/reading_prefs.dart';
 import 'memorize_plan.dart';
 import 'memorize_store.dart';
@@ -113,12 +114,24 @@ class _PassageViewState extends State<PassageView> {
         if (store.showTransliteration) ...[const SizedBox(height: 12), sound],
         if (store.showEnglish) ...[
           const SizedBox(height: 8),
+          if (!p.isWhole)
+            Text(
+              'English of the whole verse:',
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
+            ),
           Text(p.verse.english, style: englishStyle(context)),
         ],
       ],
     );
   }
 }
+
+/// Strong enough to count the covered words, in light and in dark mode.
+Color coverColor(AppColors c) =>
+    Color.alphaBlend(c.readable(memorizeColor).withValues(alpha: 0.55), c.card);
 
 /// Hides a word but keeps its place and width.
 class _Cover extends StatelessWidget {
@@ -158,8 +171,7 @@ class _Cover extends StatelessWidget {
               child: Container(
                 height: 20,
                 decoration: BoxDecoration(
-                  color: AppColors.of(context)
-                      .tint(memorizeColor, const Color(0xFFBFE3D5)),
+                  color: coverColor(AppColors.of(context)),
                   borderRadius: BorderRadius.circular(6),
                 ),
               ),
@@ -200,11 +212,11 @@ AppBar sessionBar({
   title: Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text(
+      OneLine(
         title,
         style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 18),
       ),
-      Text(subtitle, style: const TextStyle(fontSize: 12.5)),
+      OneLine(subtitle, style: const TextStyle(fontSize: 12.5)),
     ],
   ),
   bottom: PreferredSize(

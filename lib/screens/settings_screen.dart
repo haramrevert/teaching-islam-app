@@ -57,7 +57,8 @@ class SettingsScreen extends StatelessWidget {
           ListTile(
             title: const Text('Start over'),
             subtitle: const Text(
-              'Answer the starting questions again. Your progress is cleared.',
+              'Answer the starting questions again. Your progress is cleared, except the '
+              'verses you memorized.',
             ),
             leading: const Icon(Icons.restart_alt),
             onTap: () async {

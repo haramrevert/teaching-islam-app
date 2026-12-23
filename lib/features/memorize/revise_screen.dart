@@ -34,14 +34,18 @@ class _ReviseScreenState extends State<ReviseScreen> {
   int _at = 0;
   bool _revealed = false;
   bool _firstWord = false;
+  bool _saving = false;
   final Set<String> _slips = {};
   int _right = 0;
   final List<String> _missed = [];
 
   Future<void> _record() async {
+    if (_saving) return;
+    _saving = true;
     final stretch = _stretches[_at];
     await MemorizeScope.of(context)
         .recited({for (final v in stretch) v.ref: !_slips.contains(v.ref)});
+    _saving = false;
     if (!mounted) return;
     setState(() {
       _right += stretch.length - _slips.length;
