@@ -1,0 +1,201 @@
+{
+  "lesson": "fiqh.music.1",
+  "questions": [
+    {
+      "id": "hidaya",
+      "prompt": "What does al-Hidaya (Hanafi) conclude about instruments of amusement?",
+      "options": [
+        "All of them are forbidden, even singing to the beat of a stick",
+        "All of them are permitted, unless they accompany drinking wine",
+        "Wind instruments are forbidden, but stringed ones are permitted",
+        "All of them are disliked, but listening at a feast is permitted"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya also points to Abu Hanifa's words \"I was tried\", and says that one is tried only by what is forbidden.",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 0,
+        "find": "even singing to the beat of a stick"
+      }
+    },
+    {
+      "id": "daff",
+      "prompt": "Which instrument does Ibn Abi Zayd (Maliki) except from the ban when it is played at a wedding?",
+      "options": [
+        "The lute",
+        "The pipe",
+        "The cymbals",
+        "The frame drum"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "His Risala excepts the frame drum (daff) at a wedding and says there is disagreement about the large drum. It names the pipe and the lute among the instruments to stay away from.",
+      "ref": {
+        "block": 4,
+        "position": 1,
+        "source": 1,
+        "find": "except the frame drum (daff) at a wedding"
+      }
+    },
+    {
+      "id": "reed-flute",
+      "prompt": "The base text of the Shafi'i Minhaj says the reed flute is not forbidden. What does al-Nawawi add?",
+      "options": [
+        "It is allowed at weddings and circumcisions only",
+        "The soundest view is that it is only disliked",
+        "The soundest view is that it is forbidden",
+        "All scholars agree that it is not forbidden"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Nawawi corrects the base text in his own voice. Ibn Taymiyya also mentions that some later Shafi'is gave two views on this flute.",
+      "ref": {
+        "block": 4,
+        "position": 2,
+        "source": 0,
+        "find": "the soundest view is that it is forbidden"
+      }
+    },
+    {
+      "id": "shafii-singing",
+      "prompt": "How does al-Nawawi's Minhaj (Shafi'i) rule on singing without an instrument?",
+      "options": [
+        "It is permitted without dislike",
+        "It is recommended",
+        "It is disliked",
+        "It is forbidden"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The Minhaj calls both the singing and listening to it disliked. Camel-driving chants are permitted. Al-Hidaya and the Risala are stricter about singing.",
+      "ref": {
+        "block": 5,
+        "position": 2,
+        "source": 0,
+        "find": "Singing without an instrument, and listening to it, is disliked"
+      }
+    },
+    {
+      "id": "singing-forbidden",
+      "prompt": "Which of these books do not allow singing, or listening to it, even without instruments? Pick all that apply.",
+      "options": [
+        "Shara'i' al-Islam (Ja'fari)",
+        "The Risala of Ibn Abi Zayd (Maliki)",
+        "Al-Hidaya (Hanafi)",
+        "Al-Muhalla of Ibn Hazm (Zahiri)",
+        "The Minhaj of al-Nawawi (Shafi'i)"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The Minhaj calls it disliked, not forbidden. For Ibn Hazm it depends on the intention of the listener.",
+      "ref": {
+        "block": 5,
+        "position": 4,
+        "source": 1,
+        "find": "what is forbidden in itself, such as making three-dimensional images, and singing"
+      }
+    },
+    {
+      "id": "hanbali-split",
+      "prompt": "Ahmad ibn Hanbal said he did not like singing. How did his followers rule on it, according to Ibn Qudama?",
+      "options": [
+        "Some recommended it, others permitted it with dislike",
+        "They all forbade it, and none recorded another view",
+        "Some forbade it, others permitted it with dislike",
+        "They all permitted it, and none recorded any dislike"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Qudama names Abu Bakr, al-Khallal and al-Qadi Abu Ya'la among those who held it permitted but disliked. Others held it forbidden.",
+      "ref": {
+        "block": 5,
+        "position": 3,
+        "source": 0,
+        "find": "Our colleagues disagreed about it"
+      }
+    },
+    {
+      "id": "intention",
+      "prompt": "What does the ruling on listening to singing depend on, according to Ibn Hazm (Zahiri)?",
+      "options": [
+        "The listener's intention",
+        "The singer's reputation",
+        "The kind of occasion",
+        "The language of the song"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Hazm calls it sin if meant as a help to disobedience, and good if meant as refreshment for doing good. With neither intention he calls it idle play that is pardoned.",
+      "ref": {
+        "block": 5,
+        "position": 5,
+        "source": 0,
+        "find": "Whoever intends neither obedience nor disobedience"
+      }
+    },
+    {
+      "id": "muallaq",
+      "prompt": "What is a \"mu'allaq\" (suspended) report?",
+      "options": [
+        "One whose chain includes a narrator known to lie",
+        "One whose chain is left out at the compiler's end",
+        "One whose text contradicts another sound report",
+        "One whose chain stops before it reaches the Prophet"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Bukhari writes \"Hisham ibn 'Ammar said\" and not \"Hisham ibn 'Ammar told us\". That is why the main hadith on instruments is called suspended."
+    },
+    {
+      "id": "ibn-hazm-chain",
+      "prompt": "Ibn Hazm rejects the main hadith on instruments. What does he say would make him act on such a report?",
+      "options": [
+        "A second report through the same broken chain",
+        "A verse of the Quran with the same words",
+        "A connected chain of reliable narrators",
+        "A consensus of the four Sunni schools"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Hazm calls the report disconnected and says nothing on the subject is sound. He swears he would not hesitate if even one report had a connected chain of reliable narrators.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "we would not hesitate to act on it"
+      }
+    },
+    {
+      "id": "ibn-al-salah",
+      "prompt": "How does Ibn al-Salah answer Ibn Hazm about the main hadith on instruments?",
+      "options": [
+        "The chain is broken, but a verse gives the same ruling",
+        "The chain is connected, but the hadith is not about music",
+        "The hadith is weak, but the consensus of scholars replaces it",
+        "The hadith is sound, and its chain is known to be connected"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Ibn Hajar quotes him and adds that a connected version in the work of another master removes the difficulty. He then cites such chains.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "the hadith is sound (sahih), known to be connected"
+      }
+    }
+  ]
+}

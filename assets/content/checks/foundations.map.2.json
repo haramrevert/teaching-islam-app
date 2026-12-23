@@ -1,0 +1,199 @@
+{
+  "lesson": "foundations.map.2",
+  "questions": [
+    {
+      "id": "two-kinds",
+      "prompt": "Ibn Khaldun divides all sciences into two kinds. To which kind do the religious sciences belong?",
+      "options": [
+        "Transmitted: taken from the one who laid them down",
+        "Transmitted: found by each person through travel",
+        "Natural: found by man through his own thinking",
+        "Natural: taken from watching the physical world"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun says natural sciences are those man finds by his own thinking, such as philosophy. Transmitted sciences are taken from the one who laid them down.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "which he takes from the one who laid it down"
+      }
+    },
+    {
+      "id": "tafsir-first",
+      "prompt": "In the order a scholar needs to reach the law, what does Ibn Khaldun put first in studying the Quran?",
+      "options": [
+        "Explaining its words (tafsir)",
+        "Comparing the reciters' versions (qira'at)",
+        "Defending its beliefs by argument (kalam)",
+        "Deriving rulings from it (usul al-fiqh)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He lists tafsir first, then the readings, the hadith sciences, usul al-fiqh and finally fiqh.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "first by explaining its words"
+      }
+    },
+    {
+      "id": "readings",
+      "prompt": "What does the science of the readings (qira'at) study, according to Ibn Khaldun?",
+      "options": [
+        "The transmission of the Quran and the differences between reciters",
+        "The transmission of the Sunna and the honesty of its narrators",
+        "The meaning of the Quran's words and the reasons behind them",
+        "The rulings of the Quran and the way they are derived"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The readings trace the Quran's transmission back to the Prophet. Studying the narrators of the Sunna belongs to the hadith sciences.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "the differences between the reciters' versions"
+      }
+    },
+    {
+      "id": "narrators",
+      "prompt": "Why do the hadith sciences study the narrators, according to Ibn Khaldun?",
+      "options": [
+        "So that their reports can be trusted",
+        "So that their schools can be ranked",
+        "So that their opinions can replace the law",
+        "So that their families can be honoured"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says scholars discuss the narrators' circumstances and probity to know which reports must be acted on.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "so that their reports can be trusted"
+      }
+    },
+    {
+      "id": "usul",
+      "prompt": "What does usul al-fiqh give a scholar, according to Ibn Khaldun?",
+      "options": [
+        "A rule-governed method for deriving rulings",
+        "A complete list of the rulings themselves",
+        "A way to defend beliefs by rational proofs",
+        "A record of how each narrator lived"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Usul al-fiqh is about how rulings are derived from their sources. The rulings themselves are fiqh.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "a rule-governed method"
+      }
+    },
+    {
+      "id": "fruit",
+      "prompt": "Which discipline does Ibn Khaldun describe as \"the fruit\" reached after the others?",
+      "options": [
+        "Fiqh: knowledge of God's rulings on people's acts",
+        "Kalam: rational proofs for the articles of faith",
+        "Tafsir: explaining the words of the Quran",
+        "Tasawwuf: the way of life of the early ascetics"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Fiqh is knowledge of God's rulings on the acts of those who are legally responsible. It comes after the Quran, the hadith and usul al-fiqh have been studied.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "After this the fruit is reached"
+      }
+    },
+    {
+      "id": "kalam",
+      "prompt": "What is kalam, as Ibn Khaldun describes it?",
+      "options": [
+        "Arguing for the articles of faith with rational proofs",
+        "Deriving the rulings on bodily acts from the sources",
+        "Purifying the inner life by following the early ascetics",
+        "Tracing the reports about the Prophet to their source"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He separates duties of the body from duties of the heart. Kalam argues for what the heart must believe, such as God's attributes, the resurrection and the decree.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "Arguing for them with rational proofs"
+      }
+    },
+    {
+      "id": "language-sciences",
+      "prompt": "Which of these does Ibn Khaldun count among the sciences of language? Pick all that apply.",
+      "options": [
+        "Grammar",
+        "Lexicography",
+        "Rhetoric",
+        "Kalam",
+        "Usul al-fiqh"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "He lists lexicography, grammar, rhetoric and literature. They must come before the study of the Quran and hadith, because that study depends on them.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "lexicography, grammar, rhetoric"
+      }
+    },
+    {
+      "id": "sufism",
+      "prompt": "What does Ibn Khaldun say about the root of Sufism?",
+      "options": [
+        "It is the way that the early generations had followed",
+        "It is an outside practice that Muslims later took over",
+        "It is a branch of the philosophy that reason discovers",
+        "It is a method for deriving legal rulings from the Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says the science itself arose later within the community. But its way had always been that of the Companions, the Successors and those after them.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "the way of truth and guidance"
+      }
+    },
+    {
+      "id": "qudama-kalam",
+      "prompt": "What does the Hanbali jurist Ibn Qudama say about kalam?",
+      "options": [
+        "It leads the one who pursues it to heresy",
+        "It is a duty for every student of law",
+        "It is the root of all religious sciences",
+        "It is useful once grammar is mastered"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Qudama says the imams condemned kalam and that it leads to heresy, innovation and failure. Ibn Khaldun lists it among the religious sciences, so not every scholar agreed on it.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "it leads the one who pursues it to heresy"
+      }
+    }
+  ]
+}

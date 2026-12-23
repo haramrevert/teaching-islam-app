@@ -1,0 +1,209 @@
+{
+  "lesson": "fiqh.prayer.3",
+  "questions": [
+    {
+      "id": "sadl",
+      "prompt": "Khalil's Maliki manual lists \"sadl\" among the recommended acts of prayer. What is sadl?",
+      "options": [
+        "Holding the left hand with the right",
+        "Resting the forehead on bare ground",
+        "Letting the arms hang at the sides",
+        "Raising the hands at the bowing"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Khalil recommends letting the arms hang, and calls holding the hands (qabd) disliked in obligatory prayers. So arms at the sides is not only a Shia practice.",
+      "ref": {
+        "block": 7,
+        "position": 1,
+        "source": 0,
+        "find": "letting his arms hang (sadl)"
+      }
+    },
+    {
+      "id": "below-navel",
+      "prompt": "Which of these manuals tell the worshipper to place the hands below the navel while standing? Pick all that apply.",
+      "options": [
+        "Khalil's Mukhtasar (Maliki)",
+        "Al-Hidaya (Hanafi)",
+        "Al-Nawawi's Minhaj (Shafi'i)",
+        "Ibn Qudama's 'Umda (Hanbali)"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya and the 'Umda both say below the navel. The Minhaj says below the chest, and Khalil recommends letting the arms hang.",
+      "ref": {
+        "block": 7,
+        "position": 3,
+        "source": 0,
+        "find": "places them below his navel"
+      }
+    },
+    {
+      "id": "jafari-hands",
+      "prompt": "How does the Ja'fari manual Shara'i' al-Islam treat placing the right hand on the left on purpose?",
+      "options": [
+        "It invalidates the prayer, though with some hesitation",
+        "It is required, though a forgotten one is excused",
+        "It is disliked, but the prayer remains valid",
+        "It is recommended, but only in voluntary prayers"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli lists it among the things that invalidate the prayer when done deliberately, and notes hesitation about it. The Hanafi, Shafi'i and Hanbali manuals tell the worshipper to hold the hands.",
+      "ref": {
+        "block": 7,
+        "position": 4,
+        "source": 0,
+        "find": "what invalidates it only when done deliberately"
+      }
+    },
+    {
+      "id": "fatiha-hanafi",
+      "prompt": "Al-Hidaya (Hanafi) says the Fatiha must be recited but is not a pillar. What is its reason?",
+      "options": [
+        "The reports about the Fatiha were judged to be forged",
+        "A solitary report cannot add a pillar to the Qur'an",
+        "The Fatiha is only recommended, like the sura after it",
+        "The Qur'an names a different sura to recite in prayer"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The Qur'an says \"recite what is easy\". For al-Hidaya a solitary report cannot add a pillar to that, but it does make the act obligatory (wajib).",
+      "ref": {
+        "block": 12,
+        "source": 2,
+        "find": "Adding to it on the strength of a solitary report"
+      }
+    },
+    {
+      "id": "basmala-maliki",
+      "prompt": "What does Ibn Abi Zayd's Maliki Risala say about the basmala when reciting the Fatiha in the dawn prayer?",
+      "options": [
+        "It is said quietly before the Fatiha",
+        "It is not said at the start of the Fatiha",
+        "It is said only before the sura that follows",
+        "It is said aloud before the Fatiha"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The Risala leaves it out before both the Fatiha and the sura after it. The Hanafi and Hanbali manuals have it said quietly.",
+      "ref": {
+        "block": 14,
+        "position": 1,
+        "source": 0,
+        "find": "You do not begin with"
+      }
+    },
+    {
+      "id": "basmala-shafii",
+      "prompt": "Why must the basmala be recited in every rak'a, according to al-Nawawi's Shafi'i Minhaj?",
+      "options": [
+        "It is part of the Fatiha, which is required",
+        "It is part of the opening takbir, which is required",
+        "It is a supplication, and supplication is required",
+        "It replaces the Fatiha for someone who arrives late"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Nawawi says the Fatiha is required in every rak'a, with an exception for the latecomer, and that the basmala is part of it. The Ja'fari manual also calls it a verse of the Fatiha.",
+      "ref": {
+        "block": 14,
+        "position": 2,
+        "source": 0,
+        "find": "the basmala is part of it"
+      }
+    },
+    {
+      "id": "amin-loud",
+      "prompt": "When the imam recites aloud, how is amin said according to al-Hidaya (Hanafi) and Ibn Qudama (Hanbali)?",
+      "options": [
+        "Al-Hidaya: aloud. Ibn Qudama: quietly.",
+        "Al-Hidaya: quietly. Ibn Qudama: aloud.",
+        "Both of them: aloud.",
+        "Both of them: quietly."
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Hidaya argues that amin is a supplication, and supplication is by nature quiet. Ibn Qudama cites Wa'il ibn Hujr, who reported that the Prophet raised his voice with it.",
+      "ref": {
+        "block": 16,
+        "position": 3,
+        "source": 0,
+        "find": "aloud in the prayers where the recitation is aloud"
+      }
+    },
+    {
+      "id": "amin-jafari",
+      "prompt": "What is the first view that the Ja'fari manual Shara'i' al-Islam gives on saying amin at the end of the Fatiha?",
+      "options": [
+        "It is sunna, said quietly",
+        "It is sunna, said aloud",
+        "It is said only by the imam",
+        "It is not allowed"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Hilli says it is not allowed, and adds that \"it has been said\" that it is only disliked. The four Sunni manuals all have amin, and differ on who says it and how loudly.",
+      "ref": {
+        "block": 16,
+        "position": 4,
+        "source": 0,
+        "find": "saying amin at the end of the Fatiha is not allowed"
+      }
+    },
+    {
+      "id": "raising-hands",
+      "prompt": "Al-Hidaya (Hanafi) says the hands are not raised at the bowing. What does it cite?",
+      "options": [
+        "A verse telling the worshipper to keep still",
+        "A report that raising the hands was only for teaching",
+        "A report that Anas never saw the hands raised",
+        "A report that hands are raised only in seven places"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The seven places include the opening takbir but not the bowing. The Shafi'i, Hanbali and Ja'fari manuals quoted in the lesson do raise the hands when bowing.",
+      "ref": {
+        "block": 17,
+        "position": 0,
+        "source": 0,
+        "find": "Hands are raised only in seven places"
+      }
+    },
+    {
+      "id": "forehead-jafari",
+      "prompt": "There is no necessity. What may the forehead rest on, according to the Ja'fari manual Shara'i' al-Islam? Pick all that apply.",
+      "options": [
+        "Paper",
+        "Bread",
+        "Wool",
+        "Gold",
+        "Earth"
+      ],
+      "answers": [
+        0,
+        4
+      ],
+      "multiple": true,
+      "explain": "Al-Hilli allows earth, what grows from it and is not usually eaten, and paper. Wool is not earth, gold is a mineral, and bread is food.",
+      "ref": {
+        "block": 18,
+        "position": 3,
+        "source": 0,
+        "find": "Prostrating on paper is allowed"
+      }
+    }
+  ]
+}
