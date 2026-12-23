@@ -4,6 +4,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/grid/rulings_grid.dart';
 import '../features/review/review_widgets.dart';
+import '../features/saved/saved_screen.dart';
+import '../features/saved/saved_store.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -39,8 +41,10 @@ class LessonScreen extends StatelessWidget {
     );
     const titleStart = 56.0;
     const edge = 16.0;
+    // Room for the bookmark button at the end of the bar.
+    const titleEnd = 56.0;
     final scaler = MediaQuery.textScalerOf(context);
-    final titleWidth = MediaQuery.sizeOf(context).width - titleStart - edge;
+    final titleWidth = MediaQuery.sizeOf(context).width - titleStart - titleEnd;
     final label = '${module.title} · Lesson ${lesson.order}';
     final theme = Theme.of(context);
     double heightOf(String text, TextStyle? style, double width) {
@@ -86,12 +90,13 @@ class LessonScreen extends StatelessWidget {
             expandedHeight: openHeight,
             backgroundColor: section.color,
             foregroundColor: Colors.white,
+            actions: [SaveButton(kind: SavedKind.lesson, id: lesson.id)],
             flexibleSpace: FlexibleSpaceBar(
               expandedTitleScale: titleGrowth,
               titlePadding: const EdgeInsetsDirectional.only(
                 start: titleStart,
                 bottom: 10,
-                end: edge,
+                end: titleEnd,
               ),
               title: Text(lesson.title, style: titleStyle),
               background: Padding(

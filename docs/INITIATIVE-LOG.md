@@ -690,3 +690,14 @@ Each entry names the audit item it closes.
   - *Fix found while writing:* the music summary said all Sunni manuals allow the frame drum at a
     wedding; al-Hidaya's passage does not mention it (checked in the OpenITI copy), so the
     sentence now names the Maliki, Shafi'i and Hanbali manuals only.
+
+## Saved lessons and words (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **What:** a bookmark button on lesson and word pages, and a Saved screen from the top bar.
+- **Judgment calls:**
+  - One list for lessons and words, lessons first, newest first in each; no folders or notes
+    yet, to keep it simple for a beginner. Notes can come later on the same store.
+  - Saved items are kept on the phone only (shared preferences), like progress; nothing leaves it.
+  - A saved lesson or word that a later version removes is hidden, not deleted, so it comes back
+    if the item returns.
+  - Removing shows Undo, in the list and on the page, so a stray tap loses nothing.
+
