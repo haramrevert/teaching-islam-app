@@ -62,7 +62,7 @@ Not sure between two? Take the more severe one.
    about 15 minutes, undo that change (`git revert`) and repair it later without hurry.
 3. **Show the problem in a test** that fails now, at the cheapest level that can. While
    repairing, run only that test file; it takes seconds.
-4. **Open the pull request.** The checks take about 10 minutes (build 4, emulator 6), or
+4. **Open the pull request.** The checks take about 12 minutes (build 4, emulator 8), or
    about 4 for a lesson. None is skipped: a rushed fix is the likeliest to break something else.
 5. **Start the agent as soon as the checks are green**, and tell it this is a severe fix.
 6. **Release it.** A phone cannot go back to an older version, so an undo also ships as a
