@@ -3,11 +3,12 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../presentation/presentation_prefs.dart';
 import 'game_widgets.dart';
 
 /// The learner's emblem at a level, a goal or a passed chapter: it turns into place once
 /// while a ring closes around it, and then stands still. Without animations it is simply
-/// there.
+/// there, and so it is for a learner who chose quiet celebrations.
 class CelebratedEmblem extends StatelessWidget {
   const CelebratedEmblem({super.key, required this.child});
 
@@ -15,7 +16,9 @@ class CelebratedEmblem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final still = MediaQuery.disableAnimationsOf(context);
+    final still =
+        MediaQuery.disableAnimationsOf(context) ||
+        (PresentationScope.maybeOf(context)?.quietCelebrations ?? false);
     final c = AppColors.of(context);
     return TweenAnimationBuilder<double>(
       tween: Tween(begin: still ? 1 : 0, end: 1),

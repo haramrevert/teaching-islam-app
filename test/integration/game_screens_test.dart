@@ -9,6 +9,7 @@ import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/game_widgets.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
+import 'package:teaching_islam/features/presentation/presentation_prefs.dart';
 import 'package:teaching_islam/features/practice/question_view.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/data/content_repository.dart';
@@ -332,6 +333,21 @@ void main() {
     expect(opacity(), 1);
     await show(still: true);
     expect(opacity(), 1);
+    expect(tester.hasRunningAnimations, isFalse);
+
+    SharedPreferences.setMockInitialValues({});
+    final prefs = PresentationPrefs();
+    await tester.runAsync(() => prefs.set(quiet: true));
+    await tester.pumpWidget(
+      PresentationScope(
+        prefs: prefs,
+        child: MaterialApp(
+          theme: appTheme(AppColors.light),
+          home: const CelebratedEmblem(child: Text('emblem')),
+        ),
+      ),
+    );
+    expect(opacity(), 1, reason: 'quiet celebrations');
     expect(tester.hasRunningAnimations, isFalse);
   });
 

@@ -140,7 +140,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     // The line only shows once a feature uses one of the choices.
     if (preset && PresentationPrefs.anyInUse) {
       messenger?.showSnackBar(
-        const SnackBar(
+        SnackBar(
           content: Text(muslimPresetNotice),
           duration: Duration(seconds: 10),
           showCloseIcon: true,
