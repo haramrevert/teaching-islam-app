@@ -35,6 +35,25 @@ void main() {
             in (json['questions'] as List).cast<Map<String, dynamic>>()) {
           final q = Question.fromJson(lessonId, raw);
           expect(ids.add(q.id), isTrue, reason: 'duplicate ${q.id}');
+          expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
+          if (q.kind == QuestionKind.build) {
+            expect(q.tiles.length, greaterThanOrEqualTo(2), reason: q.id);
+            expect(
+              q.tiles.join(q.joiner),
+              isNot(q.target),
+              reason: '${q.id} shows its answer',
+            );
+            continue;
+          }
+          if (q.kind == QuestionKind.match) {
+            expect(q.pairs.length, greaterThanOrEqualTo(3), reason: q.id);
+            expect(
+              {for (final p in q.pairs) p.$1}.length,
+              q.pairs.length,
+              reason: '${q.id} repeats an item',
+            );
+            continue;
+          }
           expect(q.options.length, greaterThanOrEqualTo(2), reason: q.id);
           expect(
             q.options.toSet().length,
@@ -52,7 +71,6 @@ void main() {
             q.answers.length > 1,
             reason: '${q.id}: "multiple" must match the answers',
           );
-          expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
           if (raw['ref'] != null) {
             final c = q.ref!.citationIn(lesson);
             expect(c, isNotNull, reason: '${q.id} points at nothing');
@@ -86,6 +104,7 @@ void main() {
         for (final id in s.modules.expand((m) => m.lessonIds)) {
           for (final q in bank.forLesson(id)) {
             if (!q.id.startsWith('q:') || q.multiple) continue;
+            if (q.kind != QuestionKind.choose) continue;
             places.update(q.answers.single, (n) => n + 1, ifAbsent: () => 1);
           }
         }
@@ -397,7 +416,8 @@ void main() {
         final ids = index.search(q).map((h) => h.id).toList();
         expect(ids, contains('fiqh.purity.1'), reason: q);
       }
-      expect(index.search('zzzqqq'), isEmpty);
+      // Doubled letters fold together, so this must not fold into part of a real word.
+      expect(index.search('vvvxxx'), isEmpty);
     });
 
     test('previews keep Arabic, transliteration and English apart', () async {

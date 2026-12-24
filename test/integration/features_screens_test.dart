@@ -95,7 +95,7 @@ void main() {
         expect(find.text('Arabic size'), findsOneWidget);
         expect(find.text('Text size'), findsNothing);
 
-        await tester.tap(find.byType(Switch));
+        await tester.tap(find.text('Text size follows my phone'));
         await tester.runAsync(
           () => Future<void>.delayed(const Duration(milliseconds: 20)),
         );

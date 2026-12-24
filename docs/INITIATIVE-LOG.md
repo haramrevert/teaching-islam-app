@@ -6,6 +6,85 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
+### Classical Arabic path, stage 1
+- Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
+  short lessons, compared with Jones, Thackston, the Madinah books and al-Ajurrumiyya.
+- Judgment calls: nouns before verbs, as those courses do; the path lives in the Arabic section and stays optional,
+  with only the five lessons that were already planned on My path; examples are real Quran words, cut by script; the
+  l of "the" is always written (al-shams) as elsewhere in the app, with the spoken form in a note; endings are
+  written in the Arabic lessons and dropped at stops. No sound yet, because it needs a new package or recordings.
+
+### Dark mode for OLED, AMOLED and QLED
+- Owner asked for a better dark mode on these screens and liked having both a soft dark and a true black. True black
+  is a switch under Settings > Reading.
+- The owner then asked to detect the screen from the phone model. Android has no direct question for it, so
+  `phone_screen.dart` combines three clues: Pixel phones, a list of Samsung codes, and Android's own always-on display
+  setting for all other makers. Recognised phones start in true black; an unknown phone keeps soft dark. The learner's
+  own choice always wins. The model is read on the phone only and never sent. New OLED phones by Samsung need a line in
+  the list only if they don't report the always-on display.
+- Judgment calls: soft dark also changed, for all screens (page tint 22% to 6%, top bars 60% of the subject colour),
+  because large coloured areas glow on QLED too. The light mode and the subject colours themselves are unchanged.
+  The switch promises only "some battery": Purdue measured 3 to 9% from dark mode at normal brightness, 39 to 47% at full
+  brightness, and black against dark grey differs by far less.
+### Old problem reports are deleted
+- Owner agreed that solved reports are deleted after 90 days. Judgment calls: the receiver does it, because it already
+  holds the key; at most 20 a day; reports closed without a change stay, because the owner's yes was for solved ones.
+
+### Feedback on experiments: how answers travel and are used
+- Owner asked for feedback on experimental options in the test app, sent in the background, readable by Claude and
+  used for development. The answers use the receiver for problem reports but stay a separate kind of entry.
+- Judgment calls: choices are short names, so they can be counted without reading free text; a changed answer
+  replaces the earlier one; fewer than five phones is called a hint, not a result; feedback alone never changes a
+  lesson, the stance, what is sent or a setting that protects the learner.
+
+### Problem reports from inside the app
+- Owner asked for a "report a problem" button with the form inside the app, turned into something usable for
+  development in the background, without users seeing anything about GitHub, and asked whether a branch is the right place.
+- Judgment calls: private issues instead of a branch; a small receiver, because a key inside a public app can be
+  copied; no contact field and nothing about the learner's choices; the lesson can be left out; reports wait on
+  the phone without internet; the button stays hidden until the receiver exists. The licence (GPL v3) promises
+  users the source code, so the About page keeps it as a direct download without naming or opening the project's page.
+- Owner asked for an automatic reply when a complaint is solved, by email through a login. The login has its own plan;
+  until then, and for people without an account, the app itself asks once a day and shows the answer.
+### Memorizing the Quran
+- The day has the three parts many Quran schools use (in the Indian subcontinent: sabaq, sabqi, manzil): a new
+  portion, recent revision, old revision. New verses are recited daily for 7 days; after that the app's review
+  algorithm (FSRS) picks the day, never more than 30 days ahead. A verse with a slip goes back to daily for 3 days.
+- The app cannot hear the learner, so the learner judges their own recital. The screen says so, and says that Muslims
+  traditionally learn recitation from a teacher.
+- Default: al-Fatiha, then from the last sura backwards, at most 3 verses a day. Nothing is locked, missed days cost
+  nothing, and at most 250 old verses come up in one day.
+- No recitation audio: no recording was found whose licence clearly allows shipping it, and it would make the app
+  large. It needs a reciter's or publisher's written permission.
+
+### The Quran text for memorizing
+- Owner asked for a mode for memorizing the Quran. Tanzil's Uthmani text was chosen: it is widely used, may be
+  copied freely with credit, and is in the spelling of printed copies. Its licence forbids changing it, so it ships as
+  a separate, unchanged data file next to the GPL code. `tool/check_quran.py` stops any change to it.
+- The verse text the app already had (MASAQ, on word pages) was not used: it spells some endings in a way no printed
+  copy does (كُفُوَاً for كُفُوًا). Word pages still use it, because their word numbers depend on it.
+- English: Pickthall (1930), because it is out of copyright. Saheeh International, planned earlier, belongs to its
+  publisher and needs permission before it can be shipped. Pickthall's English is old-fashioned ("begetteth").
+- No page numbers: two editions of the Medina printing start 25 of the 604 pages at different verses.
+### Sounds and vibrations for the moments something is achieved
+- Owner liked the idea of a soft sound or short vibration, off by default, and asked for several variants and research
+  into what feels satisfying. Built six sound sets and four vibration styles: `docs/sounds-and-vibrations.md`.
+- Judgment calls: every sound is calculated by `tool/make_sounds.py`, so there is no licence to clear; three sets sound
+  like things and three like instruments; nothing plays for a single right answer or for a wrong one; no new package,
+  only a small Android class; a new Android permission, VIBRATE, which Android grants without asking.
+- Owner then asked for a place in the test app to rate such options, for everything experimental, with the answers going
+  to GitHub in the background. Built as "Feedback on new options" (`docs/EXPERIMENTS.md`): questions live in one content
+  file and show only with "Get test versions" on. Ratings from 1 to 5 instead of one favourite, because several can be
+  liked. Until the receiver runs, answers stay on the phone and can be copied.
+- In silent mode nothing plays or vibrates; in the phone's vibrate mode only the vibration does.
+### One voice recorder for all speaking exercises
+- Owner asked for speaking tests and a tajweed trainer, and said speaking should not hold learners up much. The
+  tajweed trainer, the Arabic path and the memorizing mode share this recorder (`lib/features/voice/`).
+- Judgment calls: the learner compares and rates themselves, because no pronunciation check that works offline has
+  been shown to be reliable; the recording is deleted on leaving the page; reading aloud without recording, and "I
+  can't speak right now", are always offered. Written for Android directly, without adding a package.
+- New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
+
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.
@@ -745,6 +824,30 @@ Each entry names the audit item it closes.
   puberty; the Maliki executor and the orphan of ten; al-Tahawi's "he may punish them in the fire first";
   the Mu'tazili manual putting the grave punishment between the two trumpet blasts). Each was checked in
   the Arabic and fixed.
+
+## Names and people (2026-12-23)
+
+- **Why:** the owner gets lost in the number of Arabic and scholars' names, and asked that learners see how people are
+  connected or why they matter, without too much at once. Some lessons name more than 20 people and titles.
+- **What:** people.json (cards, connections, groups), lesson_people.json, tappable names, "People to know" in lessons,
+  "Who's who" with a check, the lesson foundations.names.1, and naming rules for writers in CONTRIBUTING.md.
+- **Basis:** learners do better when they meet the main names and what they do before the explanation (Mayer's
+  pre-training principle), and when material comes in parts. A bare name is hard to remember because it means nothing
+  by itself, so the cards tie it to one fact, one connection and, where a source gives it, the meaning of the name.
+- **Judgment calls:**
+  - *Three per lesson, five per group.* Everyone else is explicitly optional.
+  - *The card stays short.* Arabic, sources and books are one tap further.
+  - *A quiet dotted underline,* only at the first mention in a passage and never inside italics, where a name is part of a
+    book title.
+  - *Groups name no later people.* A tie is shown only once both people have been introduced.
+  - *Sources:* al-Dhahabi's Siyar and al-Zirikli's al-A'lam for most cards. Twelver scholars rest on Twelver books
+    (al-Najashi, al-Tusi's Fihrist, al-Hurr al-'Amili, Muhsin al-Amin, al-Kafi). Al-Dhahabi's hostile entry on
+    al-Qadi al-Nu'man is not used.
+  - *Separate files,* so that lesson writers and this feature do not edit the same files.
+- **Same name, other person:** a card can list phrases where its name means someone else (`notWhen`), because two
+  lessons mention a later Abu Bakr. The "al-Juwayni" whom al-Suyuti quotes on memorizing may be the father of
+  Imam al-Haramayn, so that name is left without a card there. All underlined names in all lessons were read once against their sentence.
+
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms
   that had no root card. The owner's earlier call (hand-checked roots for lesson words) covers it.
@@ -865,6 +968,15 @@ Each entry names the audit item it closes.
   - The lesson title test dragged past the end of a short lesson, where Android stretches the whole
     screen for a moment. It now scrolls exactly to the end and checks the title at every step on the way.
 
+## Seven finished features in one pull request, and fewer conflicts (2026-12-24, queue thread, owner's 48-hour hand-over)
+- **Why:** each of them conflicted with the next in `lib/main.dart`, so every merge cost the others a full
+  round of checks.
+- **Judgment calls:**
+  - `lib/main.dart` lists what every screen can reach one per line, instead of nesting it. Nothing changes in use.
+  - The "My note" card takes its place at once. It used to appear a moment later and pushed "Mark as done" down
+    just as the learner reached it. Found when two tests failed on the combined features.
+  - `tool/sync_main.py` merges `main` and joins the shared book, word and prerequisite lists record by record.
+    When two pull requests add the same new id, the one on `main` stays.
 ## Quran verses with a missing word (2026-12-23, improvements thread, owner's 48-hour hand-over)
 - **Why:** the audit compared the verse text on the word pages with Tanzil and found 40:38 without
   yā qawmi and 37:102 without yā abati; checking every verse found 20:94 without lā as well.
