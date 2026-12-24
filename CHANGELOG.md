@@ -18,6 +18,35 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- "The story" on My path is written: nine lessons instead of four empty ones. New: "Arabia before Islam", a second
+  Mecca lesson (opposition, exile, the night journey), two more on Medina (the Jewish tribes; from Hudaybiyya to
+  the Prophet's death) and "Karbala". Filled in: early life and first revelation, the hijra and Medina, the four first
+  caliphs, the first civil war. From Ibn Hisham, al-Tabari, Ibn Sa'd, al-Waqidi, al-Bukhari and Muslim, and from
+  al-Mufid and al-Kafi for the Twelver side; hard episodes are told whole. Twelve or more quiz questions each.
+- Nine hadith lessons: the Six Books, the Four Books, the kinds of collections, the grades from sahih to mawdu',
+  how narrators were judged, how Sunni and Shia criticism differ, and the first writers of the Prophet's life.
+  Two new lessons check chains step by step: "Checking the chain of a famous story" ("the greater jihad", "seek
+  knowledge even in China") and "The same test on an uncomfortable story" (the "satanic verses" report), with every
+  critic named, also those who disagree. Twelve quiz questions each.
+- Five lessons on how the Quran is studied: occasions of revelation, abrogation (its three kinds and the
+  "verse of the sword"), the readings (qira'at), tafsir by transmission and by opinion, and legal, linguistic,
+  Sufi and Shia tafsir shown on one and the same verse. Twelve quiz questions each.
+- The Library opens: six lessons on scholars and books. How the tradition weighs a scholar, al-Tabari, al-Qurtubi and
+  Ibn Kathir compared, al-Zamakhshari, al-Razi and al-Tabarsi, the men behind the hadith books, and the law and creed
+  books of each school with the order in which they are studied. Praise and criticism both name the scholar who said
+  it. Twelve quiz questions each.
+- Four history lessons: the Umayyads and Abbasids, the Fatimids and Mamluks, the new "Ottomans, Safavids and Mughals",
+  and the modern era from the French in Egypt to the end of the caliphate. Twelve quiz questions each.
+- Three new lessons on questions learners often ask: "Quran only?" (does hadith bind, then and now), the Quran's
+  inimitability with the modern "scientific miracle" claims and those who reject them, and verse 4:34 on husbands
+  and wives as six commentators read it. Twelve quiz questions each.
+- Foundations lessons, second reading: quotes now run on where they had stopped before a harder line or a
+  condition (al-Tahawi on the Companions, two reports in al-Kafi, al-Shahrastani on the Ibadis, al-Nawawi on the
+  ijaza, Ibn Khaldun on the four schools). Several sentences are worded closer to their sources, and claims that
+  have no quote yet are listed as still being checked.
+- Belief and sects lessons, second reading: quotes run on to each school's own exceptions and harder lines
+  (Ash'ari "speech in the self", the Zaydi groups on Abu Bakr and later Zaydis against it, al-Mufid on the Throne,
+  al-Nawawi on children who die young, the Ibadis against the Khawarij, al-Qushayri's complaint about his time).
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
@@ -30,6 +59,13 @@ an APK on the GitHub Releases page.
 - "How Muslims memorize the Quran" and "Memorizing that lasts": more context for five passages: al-Suyuti's exception
   for the Companions, what Ibn Khaldun adds about al-Andalus and the East and about the early critic, and what
   al-Nawawi's own Rawda says about forgetting the Quran.
+- Four Quran lessons: "God, prophets and the last day in the Quran", the new "The prophets' stories in the Quran"
+  (what differs from the Bible, the son of the sacrifice, stories taken from the People of the Book), "Why
+  translations differ" and "Muhkam and mutashabih" (Q 3:7 as four schools use it). Twelve quiz questions each.
+- "al-Tabari, Ibn Kathir and al-Qurtubi compared": Malik's view now keeps its condition, that touching breaks
+  wudu only when there is pleasure in it, and the kiss report is no longer described as resting on one chain.
+- "Wash or wipe the feet?": al-Qurtubi's final explanation of the second reading is added, with the third
+  explanation on the washing side, al-Tabarsi's answers to it, and al-Tusi's report that the Prophet himself wiped.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - Three page links now open the right Shamela page: al-Hidaya on music (p. 365), Lum'at al-I'tiqad on the
