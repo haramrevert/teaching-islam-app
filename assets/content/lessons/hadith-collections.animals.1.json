@@ -1,0 +1,881 @@
+{
+  "kind": "lesson",
+  "id": "hadith-collections.animals.1",
+  "section": "hadith-collections",
+  "module": "animals",
+  "order": 1,
+  "stage": "sources",
+  "title": "Animals: cats, dogs, geckos",
+  "summary": "The woman and the cat, the thirsty dog and the weeping camel, and on the other side the order to kill dogs, the black dog and the gecko: the reports as they stand, and how commentators and schools dealt with them.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Two hadiths about animals are quoted everywhere: a woman goes to the Fire because of a cat, and a sinner is forgiven because of a dog. The same collections also say that the Prophet ordered the dogs of Medina to be killed, that a black dog is a devil, and that killing a gecko earns a reward. This lesson reads both kinds side by side, with the commentators who tried to fit them together.\n\nThree people are worth remembering. **Ibn Qutayba** (d. 276 AH) wrote a book defending hadiths that critics called contradictory. **Ibn 'Abd al-Barr** (d. 463 AH) was a Maliki scholar from Cordoba. **Al-Nawawi** (d. 676 AH) was a Shafi'i scholar who explained Muslim's collection."
+    },
+    {
+      "type": "text",
+      "markdown": "**The cat and the thirsty dog.** Ibn 'Umar, a son of the second caliph, reports the first. The second is about a man at a well. **Stories Muhammad told** quotes both at length. It also shows the dispute over the woman: was she a Muslim punished for the cat, or an unbeliever? Al-Nawawi adds a rule from the first story: an owner must feed his animal (third quote):",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3318",
+          "url": "https://shamela.ws/book/1681/5167",
+          "quote": "دخلت امرأة النار في هرة ربطتها فلم تطعمها ولم تدعها تأكل من خشاش الأرض",
+          "quoteTranslation": "\"A woman entered the Fire because of a cat. She tied it up and did not feed it, and she did not let it eat of the small creatures of the earth.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2244",
+          "url": "https://shamela.ws/book/1727/5790",
+          "quote": "لقد بلغ هذا الكلب من العطش مثل الذي كان بلغ مني. فنزل البئر فملأ خفه ماء ثم أمسكه بفيه حتى رقي. فسقى الكلب فشكر الله له. فغفر له قالوا يا رسول الله! وإن لنا في هذه البهائم لأجرا؟ فقال في كل كبد رطبة أجر",
+          "quoteTranslation": "\"'This dog has been struck by the same thirst that had struck me.' He went down into the well, filled his shoe with water, held it in his mouth until he had climbed up, and gave the dog water. God thanked him for it and forgave him.\" They said: \"Messenger of God, do we have a reward in these animals?\" He said: \"In every moist liver there is a reward.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "14",
+          "page": "240–241",
+          "url": "https://shamela.ws/book/1711/3271",
+          "quote": "وفيه وجوب نفقة الحيوان على مالكه",
+          "quoteTranslation": "In it is [proof] that the upkeep of an animal is a duty of its owner."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ",
+        "transliteration": "fī kulli kabidin raṭbatin ajr",
+        "translation": "In every moist liver there is a reward (for good done to any living being)"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "**A cat at the washing water.** Abu Qatada, a Companion (someone who knew the Prophet), wants to wash for prayer. A cat comes and drinks, and he tilts the vessel for it. His son's wife stares at him:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "75",
+          "url": "https://shamela.ws/book/1726/114",
+          "quote": "فسكبت له وضوءا، فجاءت هرة فشربت منه، فأصغى لها الإناء حتى شربت، قالت كبشة: فرآني أنظر إليه، فقال: أتعجبين يا ابنة أخي؟ فقلت: نعم، فقال: إن رسول الله صلى الله عليه وسلم قال: «إنها ليست بنجس، إنها من الطوافين عليكم والطوافات",
+          "quoteTranslation": "I poured out washing water for him. A cat came and drank from it, and he tilted the vessel for it until it had drunk. Kabsha said: He saw me looking at him and said: \"Are you surprised, daughter of my brother?\" I said: \"Yes.\" He said: \"The Messenger of God, God bless him and grant him peace, said: 'It is not impure. It is one of those, male and female, who go around among you.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The camel that complained.** 'Abd Allah ibn Ja'far, a young relative of the Prophet, once rode behind him. They came to the garden of one of the Helpers, the Muslims of Medina:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "2549",
+          "url": "https://shamela.ws/book/1726/3457",
+          "quote": "فدخل حائطا لرجل الأنصار فإذا جمل، فلما رأى النبي صلى الله عليه وسلم حن وذرفت عيناه، فأتاه النبي صلى الله عليه وسلم فمسح ذفراه فسكت، فقال: «من رب هذا الجمل، لمن هذا الجمل؟»، فجاء فتى من الأنصار فقال: لي يا رسول الله. فقال: «أفلا تتقي الله في هذه البهيمة التي ملكك الله إياها؟، فإنه شكا إلي أنك تجيعه وتدئبه",
+          "quoteTranslation": "He entered a garden of a man of the Helpers, and there was a camel. When it saw the Prophet, God bless him and grant him peace, it moaned and its eyes ran with tears. The Prophet went to it and stroked the back of its head, and it fell silent. He said: \"Who is the master of this camel? Whose is this camel?\" A young man of the Helpers came and said: \"It is mine, Messenger of God.\" He said: \"Will you not fear God about this animal that God has made you own? It has complained to me that you starve it and wear it out.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Birds and ants.** Ibn Mas'ud, an early Companion, tells of a stop on a journey. In the second report a prophet of old is told off for burning a whole nest of ants:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "2675",
+          "url": "https://shamela.ws/book/1726/3658",
+          "quote": "فرأينا حمرة معها فرخان فأخذنا فرخيها، فجاءت الحمرة فجعلت تفرش، فجاء النبي صلى الله عليه وسلم فقال: «من فجع هذه بولدها؟ ردوا ولدها إليها». ورأى قرية نمل قد حرقناها فقال: «من حرق هذه؟» قلنا: نحن. قال: «إنه لا ينبغي أن يعذب بالنار إلا رب النار",
+          "quoteTranslation": "We saw a small bird with two chicks, and we took its two chicks. The bird came and began to flutter over us. The Prophet, God bless him and grant him peace, came and said: \"Who has hurt this one through its young? Give its young back to it.\" And he saw an ants' nest that we had burned. He said: \"Who burned this?\" We said: \"We did.\" He said: \"Nobody should punish with fire except the Lord of the Fire.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3019",
+          "url": "https://shamela.ws/book/1681/4787",
+          "quote": "قرصت نملة نبيا من الأنبياء فأمر بقرية النمل فأحرقت فأوحى الله إليه: أن قرصتك نملة أحرقت أمة من الأمم تسبح",
+          "quoteTranslation": "\"An ant bit one of the prophets. He gave an order about the ants' nest, and it was burned. Then God revealed to him: 'Because an ant bit you, you have burned one of the communities that praise [God].'\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 6,
+      "ayah": "38",
+      "comment": "The Quran calls animals communities like you. The word is umma, the same word that the hadiths below use for ants and dogs."
+    },
+    {
+      "type": "text",
+      "markdown": "**Killing well.** Animals are slaughtered for food in Islam, and **Halal and haram food** has the rules. One hadith asks for care in it. Another forbids tying up a living animal as a target. A third is about the face:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1955",
+          "url": "https://shamela.ws/book/1727/4989",
+          "quote": "إن الله كتب الإحسان على كل شيء. فإذا قتلتم فأحسنوا القتلة. وإذا ذبحتم فأحسنوا الذبح. وليحد أحدكم شفرته. فليرح ذبيحته",
+          "quoteTranslation": "\"God has prescribed doing well in everything. So when you kill, kill well, and when you slaughter, slaughter well. Let each of you sharpen his blade, and let him give his animal relief.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5513",
+          "url": "https://shamela.ws/book/1681/8251",
+          "quote": "فرأى غلمانا أو فتيانا نصبوا دجاجة يرمونها، فقال أنس: نهى النبي صلى الله عليه وسلم أن تصبر البهائم",
+          "quoteTranslation": "[Anas] saw boys, or young men, who had set up a hen and were shooting at it. Anas said: \"The Prophet, God bless him and grant him peace, forbade tying up animals to be killed [as targets].\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2117",
+          "url": "https://shamela.ws/book/1727/5483",
+          "quote": "مر عليه حمار قد وسم في وجهه. فقال (لعن الله الذي وسمه",
+          "quoteTranslation": "A donkey passed him that had been branded on its face. He said: \"God curse the one who branded it.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Now the other side.** Ibn 'Umar reports a different order, and Jabir, a Companion from Medina, tells how far it went. Ibn Mughaffal, another Companion, heard a question that seems to call it off:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1570",
+          "url": "https://shamela.ws/book/1727/3950",
+          "quote": "أمر رسول الله صلى الله عليه وسلم بقتل الكلاب. فأرسل في أقطار المدينة أن تقتل",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, ordered the dogs to be killed. He sent word to all sides of Medina that they were to be killed."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1572",
+          "url": "https://shamela.ws/book/1727/3953",
+          "quote": "أمرنا رسول الله صلى الله عليه وسلم بقتل الكلاب. حتى إن المرأة تقدم من البادية بكلبها فنقتله. ثم نهى النبي صلى الله عليه وسلم عن قتلها. وقال (عليكم بالأسود البهيم ذي النقطتين. فإنه شيطان",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, ordered us to kill the dogs. A woman would even come in from the desert with her dog, and we would kill it. Then the Prophet, God bless him and grant him peace, forbade killing them. He said: \"Go for the pure black one with the two spots, for it is a devil.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1573",
+          "url": "https://shamela.ws/book/1727/3954",
+          "quote": "أمر رسول الله صلى الله عليه وسلم بقتل الكلاب. ثم قال (ما بالهم وبال الكلاب؟) ثم رخص في كلب الصيد وكلب الغنم",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, ordered the dogs to be killed. Then he said: \"What have they to do with the dogs?\" Then he gave leave for the hunting dog and the sheepdog."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The reason given.** In Abu Dawud's collection Ibn Mughaffal has another saying. Al-Khattabi (d. 388 AH), an early commentator on that book, explains it:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "2845",
+          "url": "https://shamela.ws/book/1726/3912",
+          "quote": "لولا أن الكلاب أمة من الأمم لأمرت بقتلها، فاقتلوا منها الأسود البهيم",
+          "quoteTranslation": "\"If dogs were not one of the communities, I would have ordered them to be killed. So kill, of them, the pure black one.\""
+        },
+        {
+          "kind": "book",
+          "book": "maalim-al-sunan",
+          "volume": "4",
+          "page": "289",
+          "url": "https://shamela.ws/book/1442/1284",
+          "quote": "معناه أنه كره إفناء أمة من الأمم وإعدام جيل من الخلق حتى يأتي عليه كله فلا يبقي منه باقية لأنه ما من خلق لله تعالى إلا وفيه نوع من الحكمة وضرب من المصلحة. يقول إذا كان الأمر على هذا ولا سبيل إلى قتلهن كلهن فاقتلوا شرارهن وهي السود البهم وأبقوا ما سواها لتنتفعوا بهن في الحراسة. ويقال إن السود منها شرارها وعقرها",
+          "quoteTranslation": "It means that he disliked wiping out one of the communities and destroying a kind of creature until nothing is left of it. For there is no creature of God, exalted is He, without some wisdom in it and some benefit. He is saying: if that is how it is, and there is no way to kill them all, then kill the worst of them, the pure black ones, and leave the others, so that you may have the use of them for guarding. It is said that the black ones are the worst of them and those that bite."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A boy's puppy.** The killing did not stop with the Prophet. Ibn 'Abd al-Barr passes on, without a chain of names, a story about Abu Bakr, the first caliph. It is told by his stepson. In the second text he says who else did the same:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tamhid",
+          "volume": "14",
+          "page": "226",
+          "url": "https://shamela.ws/book/1719/4601",
+          "quote": "وروي عن عبد الله بن جعفر أن أبا بكر أمر بقتل الكلاب قال عبد الله وكانت أمي تحته وكان جرو لي تحت السرير فقلت له يا أبي وكلبي أيضا فقال لا تقتلوا كلب ابني ثم أشار بأصبعه أن خذوه من تحت السرير فأخذ وأنا لا أدري فقتل",
+          "quoteTranslation": "It is narrated from 'Abd Allah ibn Ja'far that Abu Bakr ordered the dogs to be killed. 'Abd Allah said: My mother was married to him, and a puppy of mine was under the bed. I said to him: \"Father, my dog too?\" He said: \"Do not kill my son's dog.\" Then he made a sign with his finger: take it from under the bed. It was taken without my knowing, and it was killed."
+        },
+        {
+          "kind": "book",
+          "book": "al-tamhid",
+          "volume": "14",
+          "page": "226",
+          "url": "https://shamela.ws/book/1719/4601",
+          "quote": "فهذا أبو بكر الصديق وابن عمر قد عملا بقتل الكلاب بعد رسول الله صلى الله عليه وسلم وجاء نحو ذلك عن عمر وعثمان فصار ذلك سنة معمولا بها عند الخلفاء لم ينسخها عند من عمل بها شيء وإلى هذا ذهب مالك بن أنس",
+          "quoteTranslation": "So here are Abu Bakr al-Siddiq and Ibn 'Umar, who acted on the killing of dogs after the Messenger of God, God bless him and grant him peace. Something similar has come down from 'Umar and 'Uthman. So it became a practice acted on among the caliphs, and for those who acted on it nothing abrogated it. This is what Malik ibn Anas held."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نَسْخ",
+        "transliteration": "naskh",
+        "translation": "Abrogation: ending an earlier ruling by a later text"
+      },
+      "terms": [
+        "naskh"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May a dog that does no harm be killed?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Malik (d. 179 AH), as Ibn 'Abd al-Barr and al-Qadi 'Iyad report him",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The order stands, except for dogs that people are allowed to keep. A governor may order the killing.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-tamhid",
+              "volume": "14",
+              "page": "226",
+              "url": "https://shamela.ws/book/1719/4601",
+              "quote": "قال ابن وهب سمعت مالكا يقول في قتل الكلاب لا أرى بأسا أن يأمر الوالي بقتلها",
+              "quoteTranslation": "Ibn Wahb said: I heard Malik say about killing dogs: I see no harm in the governor ordering them to be killed."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim-nawawi",
+              "volume": "10",
+              "page": "235",
+              "url": "https://shamela.ws/book/1711/2340",
+              "quote": "وقال القاضي عياض ذهب كثير من العلماء إلى الأخذ بالحديث في قتل الكلاب إلا ما استثنى من كلب الصيد وغيره قال وهذا مذهب مالك وأصحابه",
+              "quoteTranslation": "The judge 'Iyad said: Many scholars went by the hadith on killing dogs, except for the hunting dog and the others that were excepted. He said: This is the school of Malik and his companions."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn 'Abd al-Barr",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. He leaves his own school's founder here. No dog may be killed that hurts nobody.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-tamhid",
+              "volume": "14",
+              "page": "233",
+              "url": "https://shamela.ws/book/1719/4608",
+              "quote": "والذي اختاره في هذا الباب أن لا يقتل شيء من الكلاب إذا لم تضر بأحد ولم تعقر أحدا لنهيه صلى الله عليه وسلم أن يتخذ شيء فيه الروح غرضا ولما تقدم ذكرنا له من حجة من اخترنا قوله ومن الحجة أيضا لما ذهبنا إليه في أن الأمر بقتل الكلاب منسوخ ترك قتلها في كل الأمصار على اختلاف الأعصار بعد مالك رحمه الله وفيهم العلماء والفضلاء ممن يذهب مذهب مالك وغيره",
+              "quoteTranslation": "What I choose in this matter is that no dog is to be killed if it harms nobody and wounds nobody. For he, God bless him and grant him peace, forbade taking a living thing as a target, and because of the arguments we mentioned before of those whose view we have chosen. Another argument for our position, that the order to kill dogs is abrogated, is that the killing of them has been given up in all cities through the different ages after Malik, God have mercy on him, though there were scholars and men of merit there who followed the school of Malik and others."
+            }
+          ],
+          "reasoning": "He also points to the forgiven woman who gave a dog water: \"This is merit enough in kindness to a dog. So where does killing it stand beside that?\""
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Juwayni (d. 478 AH), whom al-Nawawi quotes",
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. The order came in steps. First all dogs, then only the black one, and in the end no harmless dog of any colour.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim-nawawi",
+              "volume": "10",
+              "page": "235",
+              "url": "https://shamela.ws/book/1711/2340",
+              "quote": "أجمع العلماء على قتل الكلب الكلب والكلب العقور واختلفوا في قتل مالا ضرر فيه فقال إمام الحرمين من أصحابنا أمر النبي صلى الله عليه وسلم أولا بقتلها كلها ثم نسخ ذلك ونهي عن قتلها إلا الأسود البهيم ثم استقر الشرع على النهي عن قتل جميع الكلاب التي لا ضرر فيها سواء الأسود وغيره",
+              "quoteTranslation": "The scholars agree on killing the rabid dog and the biting dog. They disagree on killing those in which there is no harm. The Imam of the Two Sanctuaries, one of our companions, said: The Prophet, God bless him and grant him peace, first ordered all of them to be killed. Then that was abrogated and killing them was forbidden, except for the pure black one. Then the law settled on the ban on killing all dogs in which there is no harm, the black one and others alike."
+            }
+          ],
+          "reasoning": "Al-Nawawi himself says that the hadiths read more like the opinion of 'Iyad: the black dog stayed excepted."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Hanafi: Ibn 'Abidin's commentary, with its base text",
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, if it does no harm. The order is abrogated.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "570",
+              "url": "https://shamela.ws/book/21613/1226",
+              "quote": "لكن لا يحل قتل ما لا يؤذي، ولذا قالوا لم يحل قتل الكلب الأهلي إذا لم يؤذ والأمر بقتل الكلاب منسوخ كما في الفتح: أي إذا لم تضر",
+              "quoteTranslation": "But it is not lawful to kill what does no harm. That is why they said: it is not lawful to kill a domestic dog if it does no harm. The order to kill dogs is abrogated, as in the *Fath*, that is, if they do no harm."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Qudama (d. 620 AH)",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The harmless one, no. The pure black one and the biting one, yes, even a trained one. Killing a trained dog of another kind is forbidden.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "4",
+              "page": "190–191",
+              "url": "https://shamela.ws/book/8463/1653",
+              "quote": "أما قتل المعلم فحرام، وفاعله مسيء ظالم، وكذلك كل كلب مباح إمساكه؛ لأنه محل منتفع به يباح اقتناؤه، فحرم إتلافه، كالشاة ... فإن الكلب الأسود البهيم يباح قتله؛ لأنه شيطان ... ويقتل كل واحد من هذين، وإن كان معلما؛ للخبرين. وعلى قياس الكلب العقور، كل ما آذى الناس، وضرهم في أنفسهم. وأموالهم، يباح قتله؛ لأنه يؤذي بلا نفع، أشبه الذئب، وما لا مضرة فيه، لا يباح قتله",
+              "quoteTranslation": "To kill a trained one is forbidden, and the one who does it does evil and wrong. The same goes for every dog that may be kept, for it is a thing of use that one may own, so it is forbidden to destroy it, like a sheep ... The pure black dog may be killed, because it is a devil ... Each of these two [the black and the biting dog] is killed, even if it is trained, because of the two reports. By analogy with the biting dog, whatever hurts people and harms them in their persons and property may be killed, because it hurts without benefit, so it is like the wolf. What does no harm may not be killed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"A devil.\"** What does that mean? Ibn Qutayba answers critics who laughed at these hadiths. He first praises dogs: they guard houses, feed desert people by hunting, and defend an owner who beats them. Then he leaves two ways open. Perhaps dogs are beasts, or perhaps they come from the *jinn*, unseen beings made of fire:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tawil-mukhtalif-al-hadith",
+          "page": "208–209",
+          "url": "https://shamela.ws/book/7292/194",
+          "quote": "فإن كانت من السباع، فإنما أمر بقتل الأسود منها، وقال: هو شيطان؛ لأن الأسود البهيم منها أضرها وأعقرها، والكلب إليه أسرع منه إلى جمعها، وهو -مع هذا أقلها نفعا وأسوؤها حراسة، وأبعدها من الصيد، وأكثرها نعاسا. وقال: هو شيطان يريد: أنه أخبثها، كما يقال فلان شيطان، وما هو إلا شيطان مارد، وما هو إلا أسد عاد، وما هو إلا ذئب عاد -يراد: أنه شبيه بذلك ... وإن كانت الكلاب من الجن، أو كانت ممسوخا من الجن، فإنما أراد أن الأسود منها شيطانها، فاقتلوه لضره",
+          "quoteTranslation": "If they are of the beasts, then he ordered only the black ones to be killed and said \"it is a devil\" because the pure black one is the most harmful of them and the most given to biting. Rabies comes to it faster than to all the others. With this it is the least useful of them, the worst at guarding, the furthest from hunting and the sleepiest. He said \"it is a devil\", meaning that it is the vilest of them. So one says: \"So-and-so is a devil\", \"he is nothing but a rebellious demon\", \"he is nothing but an attacking lion\", \"he is nothing but an attacking wolf\", meaning that he is like that ... And if dogs are of the jinn, or were changed from the jinn, then he only meant that the black one among them is their devil, so kill it for its harm."
+        },
+        {
+          "kind": "book",
+          "book": "al-tamhid",
+          "volume": "14",
+          "page": "234",
+          "url": "https://shamela.ws/book/1719/4609",
+          "quote": "وأما قول من ذهب إلى قتل الأسود منها بأنه شيطان على ما روي في ذلك فلا حجة فيه لأن الله عز وجل قد سمى من غلب عليه الشر من الإنس والجن شيطانا بقوله شياطين الإنس والجن ولم يجب بذلك قتله",
+          "quoteTranslation": "[Ibn 'Abd al-Barr:] As for those who hold that the black one is killed because it is a devil, by what is narrated about it: there is no proof in that. For God, mighty and glorious, has named those among humans and jinn who are overcome by evil a devil, in His words \"devils from humans and jinn\", and that does not make it a duty to kill them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The black dog has one more place in the law, together with the donkey and the woman: passing in front of someone who prays. **Hadith about women, read closely** has that report and 'A'isha's protest."
+    },
+    {
+      "type": "text",
+      "markdown": "**Angels and dogs.** 'A'isha, the Prophet's wife, tells why he was once left waiting:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2104",
+          "url": "https://shamela.ws/book/1727/5442",
+          "quote": "واعد رسول الله صلى الله عليه وسلم جبريل عليه السلام، في ساعة يأتيه فيها. فجاءت تلك الساعة ولم يأته. وفي يده عصا فألقاها من يده. وقال (ما يخلف الله وعده، ولا رسله) ثم التفت فإذا جرو كلب تحت سريره. فقال (يا عائشة! متى دخل هذا الكلب ههنا؟) فقالت: والله! ما دريت. فأمر به فأخرج. فجاء جبريل. فقال رسول الله صلى الله عليه وسلم (واعدتني فجلست لك فلم تأت). فقال: منعني الكلب الذي كان في بيتك. إنا لا ندخل بيتا فيه كلب ولا صورة",
+          "quoteTranslation": "Gabriel had agreed with the Messenger of God, God bless him and grant him peace, on an hour in which he would come to him. The hour came and he did not come. He had a stick in his hand and threw it down. He said: \"God does not break His promise, nor do His messengers.\" Then he turned, and there was a puppy under his bed. He said: \"'A'isha! When did this dog come in here?\" She said: \"By God, I did not notice.\" He gave the order and it was put out. Then Gabriel came. The Messenger of God, God bless him and grant him peace, said: \"You made an appointment with me, and I sat waiting for you, and you did not come.\" He said: \"The dog that was in your house kept me away. We do not enter a house in which there is a dog or an image.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which angels, and which dogs?** Al-Nawawi lists reasons: dogs eat much filth, some are called devils, and they smell. He says that the angels who record deeds come in all the same. On dogs that one may keep, he disagrees with al-Khattabi:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "14",
+          "page": "84",
+          "url": "https://shamela.ws/book/1711/3121",
+          "quote": "وأما هؤلاء الملائكة لذين لايدخلون بيتا فيه كلب أو صورة فهم ملائكة يطوفونبالرحمة والتبريك والاستغفار وأما الحفظة فيدخلون في كل بيت ولايفارقون بني آدم في كل حال لأنهم مأمورون باحصاء أعمالهم وكتابتها قال الخطابى وانما لاتدخل الملائكة بيتا فيه كلب أو صورة مما يحرم اقتناؤه من الكلاب والصور فأما ما ليس بحرام من كلب الصيد والزرع والماشية والصورة التي تمتهن في البساط والوسادة وغيرهما فلا يمتنع دخول الملائكة بسببه وأشار القاضي إلى نحو ما قاله الخطابي والأظهر أنه عام في كل كلب وكل صورة وأنهم يمتنعون من الجميع لإطلاق الأحاديث",
+          "quoteTranslation": "These angels who do not enter a house in which there is a dog or an image are angels who go about with mercy, blessing and prayers for forgiveness. As for the recording angels, they enter every house, and they do not part from human beings in any state, because they are ordered to count their deeds and write them down. Al-Khattabi said: The angels only stay out of a house with a dog or image that is forbidden to keep. As for what is not forbidden, such as the dog for hunting, crops and livestock, and the image that is trodden on in a carpet or a cushion and so on, the entry of the angels is not prevented by it. The judge ['Iyad] pointed to something like what al-Khattabi said. The more evident view is that it is general for every dog and every image, and that they stay away from all, because the hadiths are not limited."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قِيرَاط",
+        "transliteration": "qīrāṭ",
+        "translation": "A small weight or coin; here a measure of reward that is lost each day"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "**Keeping a dog.** Several Companions report that a dog kept without need costs its owner reward each day. The versions differ: one *qirat* or two, and with or without the farm dog. Ibn 'Umar, told that Abu Hurayra adds the farm dog, remarked that Abu Hurayra had a farm. Al-Nawawi says that this was no doubt about him: a man learns well what concerns him:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5480",
+          "url": "https://shamela.ws/book/1681/8200",
+          "quote": "من اقتنى كلبا ليس بكلب ماشية أو ضارية، نقص كل يوم من عمله قيراطان",
+          "quoteTranslation": "\"Whoever keeps a dog that is not a dog for livestock or hunting, two qirats are taken from his deeds each day.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2322",
+          "url": "https://shamela.ws/book/1681/3688",
+          "quote": "من أمسك كلبا، فإنه ينقص كل يوم من عمله قيراط، إلا كلب حرث أو ماشية",
+          "quoteTranslation": "\"Whoever keeps a dog, a qirat is taken from his deeds each day, except for a dog for a field or for livestock.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May one keep a dog to guard a house?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Fath al-Qadir, by Ibn al-Humam (d. 861 AH)",
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, for hunting and for guarding livestock, houses and crops. But one should not have it inside the house unless one fears thieves or enemies.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "fath-al-qadir",
+              "volume": "7",
+              "page": "119",
+              "url": "https://shamela.ws/book/21744/3215",
+              "quote": "للصيد وحراسة الماشية والبيوت والزرع فيجوز بالإجماع، لكن لا ينبغي أن يتخذه في داره إلا إن خاف لصوصا أو أعداء",
+              "quoteTranslation": "[As for keeping it] for hunting and for guarding livestock, houses and crops, that is allowed by consensus. But he should not keep it in his house, unless he fears thieves or enemies."
+            }
+          ],
+          "reasoning": "He calls this a consensus. The Maliki and Hanbali texts below show that other schools were stricter."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "The Risala of Ibn Abi Zayd (d. 386 AH)",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No dog in houses, in town or country, except for crops, livestock or hunting for a living.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "166",
+              "url": "https://shamela.ws/book/11373/197",
+              "quote": "ولا يتخذ كلب في الدور في الحضر ولا في دور البادية إلا لزرع أو ماشية يصحبها في الصحراء ثم يروح معها أو لصيد يصطاده لعيشه لا للهو",
+              "quoteTranslation": "A dog is not kept in the houses in town, nor in the houses of the countryside, except for crops, or for livestock that it goes with into the open land and comes home with, or for game that one hunts to live on, not for sport."
+            },
+            {
+              "kind": "book",
+              "book": "al-tamhid",
+              "volume": "14",
+              "page": "220",
+              "url": "https://shamela.ws/book/1719/4595",
+              "quote": "وإن كنت ما أحب لأحد أن يتخذ كلبا ولا يقتنيه إلا لصيد أو ماشية في بادية أو ما يجري مجرى البادية من المواضع المخوف فيها الطرق والسرق فيجوز حينئذ اتخاذ الكلاب فيها للزرع وغيره لما يخشى من عادية الوحش وغيره والله أعلم وقد سئل هشام بن عروة عن الكلب يتخذ للدار فقال لا بأس به إذا كانت الدار مخوفة",
+              "quoteTranslation": "[Ibn 'Abd al-Barr:] ... though I do not like anyone to take or keep a dog except for hunting or livestock, in the countryside, or in places like the countryside where one fears night visitors and theft. Then it is allowed to keep dogs there for crops and other things, because of the danger from wild animals and others. And God knows best. Hisham ibn 'Urwa was asked about a dog kept for the house. He said: There is no harm in it if the house is in danger."
+            }
+          ],
+          "reasoning": "Ibn 'Abd al-Barr adds that dogs without need are disliked, not forbidden: a loss of reward is not how a ban is worded. Ibn Hajar (d. 852 AH), a Shafi'i, answers that this does not follow. The keeping may well be forbidden."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Nawawi",
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Without need it is forbidden. For hunting, crops and livestock it is allowed, and on the sounder of two views for houses and roads as well.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim-nawawi",
+              "volume": "10",
+              "page": "236",
+              "url": "https://shamela.ws/book/1711/2341",
+              "quote": "وأما اقتناء الكلاب فمذهبنا أنه يحرم اقتناء الكلب بغير حاجة ويجوز اقتناؤه للصيد وللزرع وللماشية وهل يجوز لحفظ الدور والدروب ونحوها فيه وجهان أحدهما لا يجوز لظواهر الأحاديث فإنها مصرحة بالنهي إلا لزرع أو صيد أو ماشية وأصحها يجوز قياسا على الثلاثة عملا بالعلة المفهومة من الأحاديث وهي الحاجة",
+              "quoteTranslation": "As for keeping dogs, our school is that it is forbidden to keep a dog without need, and allowed to keep it for hunting, for crops and for livestock. Is it allowed for guarding houses, streets and the like? There are two views on it. One is that it is not allowed, by the apparent sense of the hadiths, for they state the ban plainly except for crops, hunting or livestock. The sounder of them is that it is allowed, by analogy with the three, acting on the reason that is understood from the hadiths, which is need."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Qudama",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Not for a house. He mentions that it might be allowed, and prefers the ban.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "4",
+              "page": "191",
+              "url": "https://shamela.ws/book/8463/1654",
+              "quote": "وإن اقتناه لحفظ البيوت، لم يجز؛ للخبر. ويحتمل الإباحة. وهو قول أصحاب الشافعي؛ لأنه في معنى الثلاثة، فيقاس عليها. والأول أصح؛ لأن قياس غير الثلاثة عليها، يبيح ما يتناول الخبر تحريمه. قال القاضي: وليس هو في معناها، فقد يحتال اللص لإخراجه بشيء يطعمه إياه، ثم يسرق المتاع. وأما الذئب، فلا يحتمل هذا في حقه، ولأن اقتناءه في البيوت يؤذي المارة، بخلاف الصحراء",
+              "quoteTranslation": "If he keeps it to guard houses, it is not allowed, because of the report. It may be that it is allowed. This is the view of the companions of al-Shafi'i, because it has the sense of the three, so it is compared with them. The first is sounder. For to compare others with the three makes lawful what the report covers with its ban. The judge [Abu Ya'la] said: It does not have their sense. For the thief may use a trick to get it out, with something he gives it to eat, and then steal the goods. The wolf cannot do that with it. And keeping it in the houses hurts people who pass, unlike in open land."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Reports in al-Kafi"
+            }
+          ],
+          "position": "Disliked in a house. One report has 'Ali say that there is good only in dogs for hunting or livestock. A hunting dog may be kept if a door is closed between it and the people.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "6",
+              "page": "552",
+              "url": "https://thaqalayn.com/chapter/6/8/12",
+              "quote": "يكره أن يكون في دار الرجل المسلم الكلب ... لا خير في الكلاب إلا كلب صيد أو كلب ماشية ... سألته عن كلب الصيد يمسك في الدار؟ قال: إذا كان يغلق دونه الباب فلا بأس",
+              "quoteTranslation": "[Ja'far al-Sadiq, the sixth imam:] It is disliked that there should be a dog in the house of a Muslim man ... ['Ali:] There is no good in dogs except a hunting dog or a dog for livestock ... I asked him about the hunting dog, whether it is kept in the house. He said: If the door is closed on it, there is no harm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A dog's tongue in the vessel.** Abu Hurayra reports what to do when a dog has drunk from a bowl:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "279",
+          "url": "https://shamela.ws/book/1727/594",
+          "quote": "طهور إناء أحدكم، إذا ولغ فيه الكلب، أن يغسله سبع مرات. أولاهن بالتراب",
+          "quoteTranslation": "\"The purifying of a vessel of one of you, when a dog has lapped from it, is that he washes it seven times, the first of them with earth.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is the dog impure, and how often is the vessel washed?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Hidaya, by al-Marghinani (d. 593 AH)",
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "What a dog leaves is impure. Three washings.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "25–26",
+              "url": "https://shamela.ws/book/11820/25",
+              "quote": "وسؤر الكلب نجس ويغسل الإناء من ولوغه ثلاثا لقوله عليه الصلاة والسلام يغسل الإناء من ولوغ الكلب ثلاثا ولسانه يلاقي الماء دون الإناء فلما تنجس الإناء فالماء أولى وهذا يفيد النجاسة والعدد في الغسل وهو حجة على الشافعي رحمه الله في اشتراط السبع ولأن ما يصيبه بوله يطهر بالثلاث فما يصيبه سؤره وهو دونه أولى والأمر الوارد بالسبع محمول على ابتداء الإسلام",
+              "quoteTranslation": "\"What a dog leaves is impure\", and the vessel is washed three times after its lapping, because of his words, blessing and peace be upon him: \"The vessel is washed three times after a dog has lapped from it.\" Its tongue meets the water and not the vessel, so when the vessel becomes impure, the water does so all the more. This shows the impurity and the number of washings, and it is a proof against al-Shafi'i, God have mercy on him, who makes seven a condition. Also, what its urine touches becomes pure with three, so what its leavings touch, which is less, does so all the more. The order that has come down with seven is referred to the beginning of Islam."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Malik, in al-Mudawwana",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The dog is not like other beasts. If at all, one washes for water only. Milk or butter from which it has lapped is eaten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mudawwana",
+              "volume": "1",
+              "page": "115",
+              "url": "https://shamela.ws/book/587/3",
+              "quote": "قد جاء هذا الحديث وما أدري ما حقيقته، قال: وكأنه كان يرى أن الكلب كأنه من أهل البيت وليس كغيره من السباع، وكان يقول: إن كان يغسل ففي الماء وحده وكان يضعفه، وكان يقول: لا يغسل من سمن ولا لبن ويؤكل ما ولغ فيه من ذلك وأراه عظيما أن يعمد إلى رزق من رزق الله فيلقى الكلب ولغ فيه",
+              "quoteTranslation": "Malik said: This hadith has come down, and I do not know what it really means. [Ibn al-Qasim] said: It was as if he saw the dog as one of the people of the house, and not like other beasts. He used to say: If there is washing, then for water alone. He used to call it weak. He used to say: One does not wash because of butter or milk, and what it has lapped from of these is eaten. I find it a grave thing that someone should take a provision that God has provided and throw it away because a dog has lapped from it."
+            },
+            {
+              "kind": "book",
+              "book": "al-mudawwana",
+              "volume": "1",
+              "page": "116",
+              "url": "https://shamela.ws/book/587/4",
+              "quote": "يؤكل صيده فكيف يكره لعابه",
+              "quoteTranslation": "Malik said: What it hunts is eaten, so how can its saliva be disliked?"
+            },
+            {
+              "kind": "book",
+              "book": "al-istidhkar",
+              "volume": "1",
+              "page": "206",
+              "url": "https://shamela.ws/book/1722/196",
+              "quote": "فجملة مذهب مالك عند أصحابه اليوم أن الكلب طاهر وأن الإناء يغسل منه سبعا عبادة ولا يهرق شيء مما ولغ فيه غير الماء وحده",
+              "quoteTranslation": "[Ibn 'Abd al-Barr:] The sum of Malik's school among his companions today is that the dog is pure, that the vessel is washed seven times because of it as an act of worship, and that nothing it has lapped from is poured away except water alone."
+            }
+          ],
+          "reasoning": "Other reports of Malik are stricter. Al-Nawawi counts four opinions in his school, one of which calls what a dog leaves impure."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Nawawi",
+              "madhab": "shafii"
+            },
+            {
+              "tradition": "sunni",
+              "label": "Ibn Qudama",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The dog is impure. Seven washings, one of them with earth. One report from Ahmad ibn Hanbal has eight. Ibn Qudama calls the one with seven sounder.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim-nawawi",
+              "volume": "3",
+              "page": "184",
+              "url": "https://shamela.ws/book/1711/663",
+              "quote": "ففيه دلالة ظاهرة لمذهب الشافعي وغيره رضي الله عنه ممن يقول بنجاسة الكلب لأن الطهارة تكون عن حدث أو نجس وليس هنا حدث فتعين النجس",
+              "quoteTranslation": "In it is a clear proof for the school of al-Shafi'i, God be pleased with him, and others who say that the dog is impure. For purifying is either from a state of the body or from something impure. Here there is no state of the body, so it must be the impure thing."
+            },
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "1",
+              "page": "39",
+              "url": "https://shamela.ws/book/8463/37",
+              "quote": "أحدهما؛ نجاسة الكلب والخنزير والمتولد منهما، فهذا لا يختلف المذهب في أنه يجب غسلها سبعا، إحداهن بالتراب، وهو قول الشافعي. وعن أحمد: أنه يجب غسلها ثمانيا، إحداهن بالتراب، وروي ذلك عن الحسن",
+              "quoteTranslation": "One of them is the impurity of the dog, the pig and what is born of either. On this there is no dispute in the school: it is a duty to wash it seven times, one of them with earth. This is the view of al-Shafi'i. From Ahmad [it is also narrated] that it is a duty to wash it eight times, one of them with earth. That is narrated from al-Hasan."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Muhaqqiq al-Hilli (d. 676 AH)"
+            }
+          ],
+          "position": "Three washings, the first with earth.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "45",
+              "quote": "ويغسل الإناء: من ولوغ الكلب ثلاثا، أولاهن بالتراب، على الأصح",
+              "quoteTranslation": "The vessel is washed three times after a dog has lapped from it, the first of them with earth, on the soundest view."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Five \"wicked\" animals.** 'A'isha reports a list. The *haram* is the sacred area around Mecca, where hunting is forbidden. In other versions the snake appears, or only four animals are named. Al-Nawawi says that most scholars take \"the biting dog\" for any beast that attacks, such as a lion or a wolf. *Fawasiq*, the word used here, is the word for people who break God's law:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3314",
+          "url": "https://shamela.ws/book/1681/5163",
+          "quote": "خمس فواسق يقتلن في الحرم الفأرة والعقرب والحديا والغراب والكلب العقور",
+          "quoteTranslation": "\"Five wicked ones are killed in the *haram*: the mouse, the scorpion, the kite, the crow and the biting dog.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How can an animal be \"wicked\"?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Nawawi"
+            }
+          ],
+          "position": "It is a matter of language. The root means going out, and these animals step out of the way of most others by their harm.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim-nawawi",
+              "volume": "8",
+              "page": "114",
+              "url": "https://shamela.ws/book/1711/1758",
+              "quote": "وأصل الفسق في كلام العرب الخروج وسمي الرجل الفاسق لخروجه عن أمر الله تعالى وطاعته فسميت هذه فواسق لخروجها بالإيذاء والإفساد عن طريق معظم الدواب",
+              "quoteTranslation": "The root of *fisq* in the language of the Arabs is going out. The wicked man is called *fasiq* because he goes out from the command of God, exalted is He, and obedience to Him. These were called *fawasiq* because, by hurting and spoiling, they go out from the way of most animals."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Qutayba"
+            }
+          ],
+          "position": "It can be meant as it stands. In the Quran Solomon threatens the hoopoe with punishment, so an animal can sin.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tawil-mukhtalif-al-hadith",
+              "page": "211",
+              "url": "https://shamela.ws/book/7292/197",
+              "quote": "ولا يجوز أن يعذبه إلا على ذنب ومعصية، والذنوب والمعاصي تسمى فسوقا وما جاز أن يسمى عاصيا، جاز أن يسمى فاسقا",
+              "quoteTranslation": "He could not punish it except for a sin and an act of disobedience, and sins and acts of disobedience are called *fusuq*. What may be called disobedient may be called *fasiq*."
+            }
+          ],
+          "reasoning": "The story is in Quran 27:20-21."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The gecko.** Umm Sharik, a woman of the Meccan clan of 'Amir ibn Lu'ayy, says that the Prophet ordered geckos killed, and gives a reason from the story of Abraham in the fire. Abu Hurayra passes on the reward. Another version says seventy good deeds instead of a hundred. 'A'isha limits what she herself heard:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3359",
+          "url": "https://shamela.ws/book/1681/5220",
+          "quote": "أمر بقتل الوزغ. وقال: كان ينفخ على إبراهيم عليه السلام",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, ordered the gecko to be killed. He said: \"It was blowing on Abraham, peace be upon him.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2240",
+          "url": "https://shamela.ws/book/1727/5778",
+          "quote": "من قتل وزغا في أول ضربة كتبت له مائة حسنة. وفي الثانية دون ذلك. وفي الثالثة دون ذلك",
+          "quoteTranslation": "\"Whoever kills a gecko with the first blow, a hundred good deeds are written for him, with the second less than that, and with the third less than that.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2239",
+          "url": "https://shamela.ws/book/1727/5776",
+          "quote": "قال للوزغ (الفويسق). زاد حرملة: قالت: ولم أسمعه أمر بقتله",
+          "quoteTranslation": "[The Messenger of God] said of the gecko: \"The little wicked one.\" Harmala added: She said: \"I did not hear him order it to be killed.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'A'isha's spear.** Yet another report has her keep a spear at home to kill geckos, because of that same story. Ibn Hajar, who wrote the best-known commentary on al-Bukhari, weighs the two. Al-Nawawi explains the reward: the first blow counts most because a gecko that is hit badly gets away:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "6",
+          "page": "353–354",
+          "url": "https://shamela.ws/book/1673/3547",
+          "quote": "قد جاء عن عائشة من وجه آخر عند أحمد، وابن ماجه أنه كان في بيتها رمح موضوع، فسئلت فقالت: نقتل به الوزغ، فإن النبي صلى الله عليه وسلم أخبرنا أن إبراهيم لما ألقي في النار لم يكن في الأرض دابة إلا أطفأت عنه النار إلا الوزغ فإنها كانت تنفخ عليه، فأمر النبي صلى الله عليه وسلم بقتلها انتهى. والذي في الصحيح أصح، ولعل عائشة سمعت ذلك من بعض الصحابة. وأطلقت لفظ أخبرنا مجازا أي أخبر الصحابة",
+          "quoteTranslation": "It has come from 'A'isha by another way, in Ahmad and Ibn Majah, that there was a spear lying in her house. She was asked about it and said: \"We kill the gecko with it. For the Prophet, God bless him and grant him peace, told us that when Abraham was thrown into the fire there was no animal on earth that did not try to put it out for him, except the gecko, for it was blowing on it. So the Prophet, God bless him and grant him peace, ordered it to be killed.\" What is in the *Sahih* is sounder. Perhaps 'A'isha heard that from one of the Companions and used the words \"he told us\" loosely, meaning: he told the Companions."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "14",
+          "page": "236–237",
+          "url": "https://shamela.ws/book/1711/3267",
+          "quote": "واتفقوا على أن الوزغ من الحشرات المؤذيات وجمعه أوزاغ ووزغان وأمر النبي صلى الله عليه وسلم بقتله وحث عليه ورغب فيه لكونه من المؤذيات وأما سبب تكثير الثواب في قتله بأول ضربة ثم ما يليها فالمقصود به الحث على المبادرة بقتله والاعتناء به وتحريس قاتله على أن يقتله بأول ضربة فإنه إذا أراد أن يضربه ضربات ربما انفلت وفات قتله",
+          "quoteTranslation": "They agree that the gecko is one of the harmful crawling creatures ... The Prophet, God bless him and grant him peace, ordered it to be killed, and urged and encouraged it, because it is one of the harmful ones. As for the reason why there is more reward for killing it with the first blow and then with the next, the aim is to urge people to be quick in killing it, to take care over it, and to spur the one who kills it to do so with the first blow. For if he means to strike it several times, it may slip away and escape being killed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Twelver reports.** *Al-Kafi*, the chief Twelver Shia collection, has the same two sides. In the first text the sixth imam, Ja'far al-Sadiq, gives an animal six rights. In the second 'Ali, the first imam, is sent to Medina with a harsh order. In the third the imam ties the gecko to politics: the Umayyads were the dynasty of caliphs whom Shia held to be enemies of the Prophet's family. 'Abd al-Malik ibn Marwan was one of them. Al-Majlisi (d. 1110 AH), a Twelver commentator on this book, calls the chains of the first two weak by the well-known view:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "6",
+          "page": "537",
+          "url": "https://thaqalayn.com/hadith/6/8/2/1",
+          "quote": "للدابة على صاحبها ستة حقوق لا يحملها فوق طاقتها، ولا يتخذ ظهرها مجالس يتحدث عليها، ويبدء بعلفها إذا نزل، ولا يسمها ولا يضربها في وجهها فإنها تسبح، ويعرض عليها الماء إذا مر به",
+          "quoteTranslation": "\"An animal has six rights over its owner: he does not load it beyond its strength, he does not use its back as a seat for conversation, he begins with its fodder when he dismounts, he does not brand it, he does not strike it on the face, for it praises [God], and he offers it water when he passes by some.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "6",
+          "page": "528",
+          "url": "https://thaqalayn.com/hadith/6/7/65/14",
+          "quote": "بعثني رسول الله صلى الله عليه وآله إلى المدينة فقال: لا تدع صورة إلا محوتها، ولا قبرا إلا سويته، ولا كلبا إلا قتلته",
+          "quoteTranslation": "['Ali:] The Messenger of God, God bless him and his family, sent me to Medina and said: \"Leave no image without wiping it out, no grave without levelling it, and no dog without killing it.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "8",
+          "page": "232–233",
+          "quote": "سألت أبا عبد الله (عليه السلام) عن الوزغ فقال: رجس وهو مسخ كله فإذا قتلته فاغتسل فقال: إن أبي كان قاعدا في الحجر ومعه رجل يحدثه فإذا هو بوزغ يولول بلسانه فقال أبي للرجل: أتدري ما يقول هذا الوزغ؟ قال: لا علم لي بما يقول، قال: فإنه يقول: والله لئن ذكرتم عثمان بشتيمة لأشتمن عليا حتى يقوم من ههنا، قال: وقال: أبي ليس يموت من بني أمية ميت إلا مسخ وزغا، قال: وقال: إن عبد الملك بن مروان لما نزل به الموت مسخ وزغا فذهب من بين يدي من كان عنده وكان عنده ولده فلما أن فقدوه عظم ذلك عليهم فلم يدروا كيف يصنعون ثم اجتمع أمرهم على أن يأخذوا جذعا فيصنعوه كهيئة الرجل قال: ففعلوا ذلك وألبسوا الجذع درع حديد ثم لفوه في الأكفان فلم يطلع عليه أحد من الناس إلا أنا وولده",
+          "quoteTranslation": "I asked Abu 'Abd Allah [Ja'far al-Sadiq] about the gecko. He said: \"It is filth, and it is all a creature changed from another. When you kill it, take a full bath.\" He said: \"My father was sitting in the enclosure [at the Kaaba], and with him was a man who was talking with him. There was a gecko, wailing with its tongue. My father said to the man: 'Do you know what this gecko is saying?' He said: 'I have no knowledge of what it says.' He said: 'It is saying: By God, if you mention 'Uthman with an insult, I will insult 'Ali until he gets up from here.'\" He said: \"And my father said: 'No one of the Umayyads dies without being changed into a gecko.'\" He said: \"And when death came down on 'Abd al-Malik ibn Marwan he was changed into a gecko, and it went away from before those who were with him. His children were with him. When they missed him, this weighed on them heavily, and they did not know what to do. Then they agreed to take a tree trunk and make it like the shape of a man. They did so, dressed the trunk in an iron coat of mail and wrapped it in the shrouds. No one of the people learned of it except me and his children.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Islam says that dogs are impure and that no Muslim may keep one.",
+      "markdown": "The hadiths in this lesson make exceptions for hunting, herding and farming, and Muslims disagreed on guard dogs. Malik wondered how a dog's saliva could be disliked when what it hunts is eaten. Among his followers, as Ibn 'Abd al-Barr sums them up, the dog is pure.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2322",
+          "url": "https://shamela.ws/book/1681/3688",
+          "quote": "من أمسك كلبا، فإنه ينقص كل يوم من عمله قيراط، إلا كلب حرث أو ماشية",
+          "quoteTranslation": "\"Whoever keeps a dog, a qirat is taken from his deeds each day, except for a dog for a field or for livestock.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-mudawwana",
+          "volume": "1",
+          "page": "116",
+          "url": "https://shamela.ws/book/587/4",
+          "quote": "يؤكل صيده فكيف يكره لعابه",
+          "quoteTranslation": "Malik said: What it hunts is eaten, so how can its saliva be disliked?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The collections hold both kinds of report: water for a thirsty dog and an order to kill dogs, a camel whose complaint is heard and a reward for killing a gecko. Commentators did not drop either kind. Some said that the harsh order was later withdrawn, some limited it, and some kept it for the black dog. On keeping a dog, and on what its tongue touches, the schools still give different answers."
+    }
+  ],
+  "terms": [
+    "naskh",
+    "jinn",
+    "makruh"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The quotations from al-Kafi and from al-Hilli's Shara'i' al-Islam were checked in the OpenITI digital copies of the printed editions, not on a page image.",
+      "Al-Majlisi's gradings of the reports in al-Kafi were read on thaqalayn.com, not in his own book Mir'at al-'Uqul. No grading was looked up for the gecko report.",
+      "The short descriptions of persons and places (the narrators, the book of Ibn Qutayba, the Umayyads) still need a source."
+    ]
+  }
+}
