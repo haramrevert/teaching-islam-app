@@ -4,16 +4,204 @@
   "section": "arabic",
   "module": "alphabet",
   "order": 2,
-  "stage": "sources",
+  "stage": "foundations",
   "title": "How this app writes Arabic in Latin letters",
-  "summary": "Part of “Alphabet and transliteration” in Arabic for learners.",
+  "summary": "Reading the transliteration: long vowels, dotted letters, the two signs that look like apostrophes, and al-.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Under every Arabic phrase in this app stands its **transliteration**: the same sounds in Latin letters. The system is close to the one used in university books. Once you know it, you can say any word in the app, even before you can read the Arabic script."
+    },
+    {
+      "type": "text",
+      "markdown": "## Long and short vowels\n\nA line over a vowel makes it long. Hold it about twice as long as a short one. The difference can change the meaning, so the line is not decoration."
+    },
+    {
+      "type": "words",
+      "title": "Long vowels in words from the Quran",
+      "words": [
+        {
+          "label": "long ā",
+          "arabic": "كَانَ",
+          "transliteration": "kāna",
+          "translation": "he was",
+          "ref": "2:75"
+        },
+        {
+          "label": "short a, then y",
+          "arabic": "غَيْرِ",
+          "transliteration": "ghayri",
+          "translation": "other than",
+          "ref": "1:7"
+        },
+        {
+          "label": "long ī",
+          "arabic": "فِيهِ",
+          "transliteration": "fīhi",
+          "translation": "in it",
+          "ref": "2:2"
+        },
+        {
+          "label": "long ū",
+          "arabic": "بُيُوتِ",
+          "transliteration": "buyūti",
+          "translation": "houses",
+          "ref": "24:61"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Two letters, one sound\n\n**th**, **dh**, **kh**, **gh** and **sh** each stand for one Arabic letter. The th is always the sound in \"think\"; dh is the sound in \"this\"."
+    },
+    {
+      "type": "letters",
+      "grid": true,
+      "letters": [
+        {
+          "letter": "ث",
+          "name": "thāʾ",
+          "transliteration": "th",
+          "sound": "As in \"think\", never as in \"this\"."
+        },
+        {
+          "letter": "ذ",
+          "name": "dhāl",
+          "transliteration": "dh",
+          "sound": "As the th in \"this\".",
+          "joins": false
+        },
+        {
+          "letter": "خ",
+          "name": "khāʾ",
+          "transliteration": "kh",
+          "sound": "As in Scottish \"loch\" or German \"Bach\"."
+        },
+        {
+          "letter": "غ",
+          "name": "ghayn",
+          "transliteration": "gh",
+          "sound": "Close to the r of Parisian French: a voiced gargle."
+        },
+        {
+          "letter": "ش",
+          "name": "shīn",
+          "transliteration": "sh",
+          "sound": "As in \"ship\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## A dot below makes a heavy letter\n\nThe letters **ṣ ḍ ṭ ẓ** are the heavy partners of s, d, t and dh. The back of the tongue is raised, which darkens the vowel beside them. The **ḥ** also has a dot but is not one of them: it is a breathy h from the throat."
+    },
+    {
+      "type": "letters",
+      "grid": true,
+      "letters": [
+        {
+          "letter": "ص",
+          "name": "ṣād",
+          "transliteration": "ṣ",
+          "sound": "A heavy s: say s with the back of the tongue raised."
+        },
+        {
+          "letter": "ض",
+          "name": "ḍād",
+          "transliteration": "ḍ",
+          "sound": "A heavy d: say d with the back of the tongue raised."
+        },
+        {
+          "letter": "ط",
+          "name": "ṭāʾ",
+          "transliteration": "ṭ",
+          "sound": "A heavy t: say t with the back of the tongue raised."
+        },
+        {
+          "letter": "ظ",
+          "name": "ẓāʾ",
+          "transliteration": "ẓ",
+          "sound": "A heavy dh: say the th of \"this\" with the back of the tongue raised."
+        },
+        {
+          "letter": "ح",
+          "name": "ḥāʾ",
+          "transliteration": "ḥ",
+          "sound": "A strong, breathy h from the middle of the throat. English has no such sound."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Two small signs: ʿ and ʾ\n\nThey look alike and are easy to skip, but each is a full consonant.\n\n- **ʿ** (open to the right) is the letter ʿayn, a voiced squeeze in the throat.\n- **ʾ** (open to the left) is the hamza, the small catch between the two halves of \"uh-oh\"."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "label": "with ʿayn",
+          "arabic": "بَعْدِ",
+          "transliteration": "baʿdi",
+          "translation": "after",
+          "ref": "2:27"
+        },
+        {
+          "label": "with hamza",
+          "arabic": "يُؤْمِنُونَ",
+          "transliteration": "yuʾminūna",
+          "translation": "they believe",
+          "ref": "2:3"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The grammarian Ibn al-Hajib (d. 646 AH) lists where each sound is made. The throat has three places, and English uses only the deepest:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-shafiya",
+          "page": "96",
+          "url": "https://shamela.ws/book/122235/38",
+          "quote": "فللهمزة والهاء والألف أقصى الحلق، وللعين والحاء وسطه، وللغين والخاء أدناه، وللقاف أقصى اللّسان وما فوقه من الحنك",
+          "quoteTranslation": "The hamza, the hāʾ and the alif have the far end of the throat; the ʿayn and the ḥāʾ its middle; the ghayn and the khāʾ its near end; the qāf the far end of the tongue and what is above it of the palate."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## al- and hyphens\n\n**al-** is \"the\". It is written onto its word in Arabic, and this app sets it off with a hyphen. Other small words that Arabic writes together with the next one get a hyphen too: **wa-** (and), **bi-** (with, by), **li-** (for, to).\n\nAfter a vowel the a of al- is not said. So the app writes *wa-l-kitāb*, \"and the book\", and never *wa-al-kitāb*."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "الْكِتَابُ",
+          "transliteration": "al-kitābu",
+          "translation": "the book",
+          "ref": "2:2"
+        },
+        {
+          "arabic": "لِلَّهِ",
+          "transliteration": "li-llāhi",
+          "translation": "to God",
+          "note": "li- (to) joined to Allāh",
+          "ref": "1:2"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Endings\n\nIn careful reading most Arabic words end in a short vowel that shows their job in the sentence. When the reader stops, that last short vowel is dropped. The Arabic lessons write it so that you can learn it: *al-kitābu*. The rest of the app usually writes words as they sound when you stop: *al-kitāb*."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Names that English already knows, such as Quran, Mecca or al-Bukhari, keep their usual spelling in English sentences."
     }
   ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23"
   }
 }
