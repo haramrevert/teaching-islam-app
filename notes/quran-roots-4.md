@@ -1,5 +1,5 @@
 ### App
-- Word cards with Quran roots for about 220 more glossary words: nikāḥ, ṭalāq, qiyāma, mīzān and shafāʿa from
+- Word cards with Quran roots for about 120 more glossary words: nikāḥ, ṭalāq, qiyāma, mīzān and shafāʿa from
   lessons batch 81; nasab, nisba and laqab; and the words of the law, hadith, Quran, history and sira lessons that
   came with PRs 141 and 163, such as ghusl, ribā, ḥadd, ridda, naskh, qibla, shirk, waḥy, fitna and bidʿa.
 - Fourteen roots for the belief words of lesson batches 13 and 14 (kasb, muʿjiza, taṣdīq, mahdī, makhlūq...) are
