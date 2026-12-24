@@ -196,7 +196,7 @@ void main() {
   testWidgets('a closed stage stays closed after scrolling it off screen', (
     tester,
   ) async {
-    tester.view.physicalSize = const Size(390, 500);
+    tester.view.physicalSize = const Size(390, 600);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues({
@@ -253,6 +253,8 @@ void main() {
           child: const MaterialApp(home: SettingsScreen()),
         ),
       );
+      await tester.ensureVisible(find.text('About this app'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('About this app'));
       await tester.pumpAndSettle();
       expect(find.textContaining('does not assume'), findsOneWidget);

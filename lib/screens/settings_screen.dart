@@ -1,9 +1,19 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/presentation/presentation_prefs.dart';
+import '../features/presentation/presentation_screen.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
+import '../features/experiments/experiments_screen.dart';
+import '../features/feedback/feedback_screen.dart';
+import '../features/game/game_store.dart';
+import '../features/icons/app_icon_screen.dart';
+import '../features/people/people_store.dart';
 import '../features/reading/reading_screen.dart';
+import '../features/report/report_screen.dart';
+import '../features/report/report_service.dart';
 import '../features/review/review_store.dart';
+import '../features/update/update_service.dart' show currentBuild;
 import '../features/update/update_widgets.dart';
 import 'about_screen.dart';
 import 'choice_screen.dart';
@@ -53,11 +63,46 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
             ),
           ),
+          ListTile(
+            leading: const Icon(Icons.vibration),
+            title: const Text('Sounds and vibrations'),
+            subtitle: const Text('When you achieve something'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const FeedbackScreen()),
+            ),
+          ),
+          if (GameScope.maybeOf(context) case final game?)
+            SwitchListTile(
+              secondary: const Icon(Icons.emoji_events_outlined),
+              title: const Text('XP and levels'),
+              subtitle: const Text(
+                'Off hides them everywhere. Your progress is still counted.',
+              ),
+              value: game.on,
+              onChanged: game.setOn,
+            ),
+          const AppIconSetting(),
+          if (PresentationPrefs.anyInUse)
+            ListTile(
+              leading: const Icon(Icons.music_off_outlined),
+              title: const Text('Sounds and pictures'),
+              subtitle: const Text(
+                'Music, pictures of living beings, celebrations',
+              ),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => const PresentationScreen(),
+                ),
+              ),
+            ),
           const Divider(),
           ListTile(
             title: const Text('Start over'),
             subtitle: const Text(
-              'Answer the starting questions again. Your progress is cleared.',
+              'Answer the starting questions again. Your progress is cleared, except the '
+              'verses you memorized.',
             ),
             leading: const Icon(Icons.restart_alt),
             onTap: () async {
@@ -66,7 +111,8 @@ class SettingsScreen extends StatelessWidget {
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
                   content: const Text(
-                    'Your choices and the lessons you marked as done will be cleared.',
+                    'Your choices, the lessons you marked as done, your reviews and your XP will be cleared. '
+                    'The verses you memorized are kept.',
                   ),
                   actions: [
                     TextButton(
@@ -86,12 +132,26 @@ class SettingsScreen extends StatelessWidget {
                   await ReviewScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
+                  await PeopleScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
+                  await GameScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
                   Navigator.of(context).popUntil((r) => r.isFirst);
                 }
               }
             },
           ),
           const Divider(),
+          if (reportService.enabled)
+            ListTile(
+              leading: const Icon(Icons.flag_outlined),
+              title: const Text('Report a problem'),
+              subtitle: const Text('Tell us what is wrong or does not work'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => openReport(context),
+            ),
           ListTile(
             leading: const Icon(Icons.menu_book_outlined),
             title: const Text('About this app'),
@@ -104,6 +164,8 @@ class SettingsScreen extends StatelessWidget {
             ),
           ),
           const UpdateSettings(),
+          // Builds made for development are test versions too.
+          if (currentBuild == 0) const ExperimentsTile(),
           const ListTile(
             leading: Icon(Icons.info_outline),
             title: Text('App version'),

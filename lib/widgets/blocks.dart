@@ -2,7 +2,10 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../data/content_repository.dart';
+import '../features/arabic/arabic_blocks.dart';
 import '../features/library/library.dart';
+import '../features/people/name_text.dart';
+import '../features/people/person_sheet.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -79,6 +82,14 @@ class LessonBlock extends StatelessWidget {
         color: content.section('library').color,
         content: content,
       ),
+      'letters' => LettersBlock(block: block),
+      'words' => _withSources(WordsBlock(block: block), block, content),
+      'table' => _withSources(TableBlock(block: block), block, content),
+      'reading' => ReadingBlock(
+        block: block,
+        content: content,
+        color: section.color,
+      ),
       _ => const SizedBox.shrink(),
     };
   }
@@ -137,6 +148,11 @@ String citationLabel(Map<String, dynamic> c, ContentRepository content) {
 
 final _arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
 
+final _latin = RegExp(r'\p{Script=Latin}', unicode: true);
+
+/// Whether [text] is Arabic script, and not English with an Arabic word in it.
+bool isArabic(String text) => _arabic.hasMatch(text) && !_latin.hasMatch(text);
+
 /// A source line, then the quotation in Arabic, its transliteration if given,
 /// and its English translation, each on its own line.
 class CitationView extends StatelessWidget {
@@ -188,7 +204,7 @@ class CitationView extends StatelessWidget {
             ),
           if (quote != null) ...[
             const SizedBox(height: 8),
-            if (_arabic.hasMatch(quote))
+            if (isArabic(quote))
               ArabicText(quote, fontSize: 19, height: 1.9)
             else
               Text(
@@ -213,8 +229,9 @@ class CitationView extends StatelessWidget {
           ],
           if (translation != null) ...[
             const SizedBox(height: 6),
-            Text(
-              translation,
+            // A translation may set a book title in *italics*, like lesson text.
+            Text.rich(
+              TextSpan(children: RichMarkdown.spans(translation)),
               style: TextStyle(
                 fontSize: 14,
                 height: 1.5,
@@ -231,10 +248,18 @@ class CitationView extends StatelessWidget {
 
 /// A small "Open page" link that opens a source page in the browser.
 class OpenPageLink extends StatelessWidget {
-  const OpenPageLink({super.key, required this.url, this.label = 'Open page'});
+  const OpenPageLink({
+    super.key,
+    required this.url,
+    this.label = 'Open page',
+    this.showHost = true,
+  });
 
   final String url;
   final String label;
+
+  /// Whether to say which website the link opens.
+  final bool showHost;
 
   @override
   Widget build(BuildContext context) {
@@ -244,7 +269,7 @@ class OpenPageLink extends StatelessWidget {
       alignment: Alignment.centerLeft,
       child: Semantics(
         link: true,
-        hint: uri.host,
+        hint: showHost ? uri.host : null,
         child: TextButton.icon(
           style: TextButton.styleFrom(
             minimumSize: const Size(48, 48),
@@ -257,14 +282,18 @@ class OpenPageLink extends StatelessWidget {
               mode: LaunchMode.externalApplication,
             );
             if (!ok && context.mounted) {
-              ScaffoldMessenger.maybeOf(
-                context,
-              )?.showSnackBar(SnackBar(content: Text('Could not open $url')));
+              ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+                SnackBar(
+                  content: Text(
+                    'Could not open ${showHost ? url : 'the link'}',
+                  ),
+                ),
+              );
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
           label: Text(
-            '$label · ${uri.host.replaceFirst('www.', '')}',
+            showHost ? '$label · ${uri.host.replaceFirst('www.', '')}' : label,
             style: const TextStyle(fontSize: 13),
           ),
         ),
@@ -395,7 +424,8 @@ Widget _pill(String text, Color color, Color tint) => Builder(
 );
 
 /// Minimal markdown: paragraphs, `## ` headings, `- ` list items, **bold** and *italic*.
-class RichMarkdown extends StatelessWidget {
+/// Names that have a card (people.json) can be tapped at their first mention.
+class RichMarkdown extends StatefulWidget {
   const RichMarkdown(this.source, {super.key});
 
   final String source;
@@ -429,13 +459,21 @@ class RichMarkdown extends StatelessWidget {
   }
 
   @override
+  State<RichMarkdown> createState() => _RichMarkdownState();
+}
+
+class _RichMarkdownState extends State<RichMarkdown> with NameLinks {
+  @override
   Widget build(BuildContext context) {
+    final seen = <String>{};
+    List<InlineSpan> spans(String text) =>
+        linkNames(RichMarkdown.spans(text), seen);
     final base = TextStyle(
       fontSize: 15,
       height: 1.55,
       color: AppColors.of(context).ink,
     );
-    final paragraphs = source.split(RegExp(r'\n\s*\n'));
+    final paragraphs = widget.source.split(RegExp(r'\n\s*\n'));
     final children = <Widget>[];
     for (final raw in paragraphs) {
       final para = raw.trim();
@@ -446,7 +484,11 @@ class RichMarkdown extends StatelessWidget {
           Semantics(
             header: true,
             child: Text.rich(
-              TextSpan(children: spans(para.replaceFirst(RegExp(r'^#+ '), ''))),
+              TextSpan(
+                children: RichMarkdown.spans(
+                  para.replaceFirst(RegExp(r'^#+ '), ''),
+                ),
+              ),
               style: base.copyWith(
                 fontSize: 17,
                 fontWeight: FontWeight.w700,
@@ -517,6 +559,9 @@ class ArabicText extends StatelessWidget {
     textAlign: textAlign,
     style: TextStyle(
       fontFamily: 'NotoNaskhArabic',
+      // Arabic letters join, so the spacing setting never applies.
+      letterSpacing: 0,
+      wordSpacing: 0,
       fontSize: arabicSize(context, fontSize),
       height: height,
       color: AppColors.of(context).ink,
@@ -810,7 +855,7 @@ class _PositionsState extends State<_Positions> {
                     ),
                   ),
                   const SizedBox(height: 4),
-                  Text(
+                  NameText(
                     e.p['position'] as String,
                     style: TextStyle(
                       fontSize: 14,
@@ -820,7 +865,7 @@ class _PositionsState extends State<_Positions> {
                   ),
                   if (e.p['reasoning'] != null) ...[
                     const SizedBox(height: 4),
-                    Text(
+                    NameText(
                       e.p['reasoning'] as String,
                       style: TextStyle(
                         fontSize: 13,
@@ -983,7 +1028,14 @@ class _LibraryLink extends StatelessWidget {
     final isBook = ref.first == 'book';
     final name = isBook
         ? content.books[ref.last]?.title ?? displayName(ref.last)
-        : displayName(ref.last);
+        : content.people.byId[ref.last]?.name ?? displayName(ref.last);
+    final VoidCallback? open = isBook
+        ? (content.books.containsKey(ref.last)
+              ? () => openBook(context, ref.last)
+              : null)
+        : (content.people.byId.containsKey(ref.last)
+              ? () => showPerson(context, ref.last)
+              : null);
     final card = _card(
       Row(
         children: [
@@ -1012,9 +1064,11 @@ class _LibraryLink extends StatelessWidget {
                     ),
                   ),
                 Text(
-                  isBook && content.books.containsKey(ref.last)
+                  open == null
+                      ? 'Profile coming soon.'
+                      : isBook
                       ? 'Open the book record'
-                      : 'Profile coming soon.',
+                      : 'See who this is',
                   style: TextStyle(
                     fontSize: 12,
                     color: AppColors.of(context).muted,
@@ -1023,7 +1077,7 @@ class _LibraryLink extends StatelessWidget {
               ],
             ),
           ),
-          if (isBook && content.books.containsKey(ref.last))
+          if (open != null)
             Icon(
               Icons.chevron_right,
               color: AppColors.of(context).readable(color),
@@ -1031,7 +1085,6 @@ class _LibraryLink extends StatelessWidget {
         ],
       ),
     );
-    if (!isBook || !content.books.containsKey(ref.last)) return card;
-    return InkWell(onTap: () => openBook(context, ref.last), child: card);
+    return open == null ? card : InkWell(onTap: open, child: card);
   }
 }

@@ -1,6 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../theme/app_colors.dart';
+import 'phone_screen.dart';
+
 /// How the learner likes to read: Arabic size and overall text size. Saved on the device.
 class ReadingPrefs extends ChangeNotifier {
   /// Multiplies every Arabic font size. 1.0 is the app's default.
@@ -12,6 +15,43 @@ class ReadingPrefs extends ChangeNotifier {
   /// Light, dark, or following the phone.
   ThemeMode themeMode = ThemeMode.system;
 
+  /// Extra space between letters and words of Latin text: 0 normal, 1 wider, 2 widest.
+  /// Arabic is never spaced, because its letters join.
+  int spacing = 0;
+
+  /// Screens change without sliding or zooming.
+  bool calmMotion = false;
+
+  /// Lessons are shown in short steps with Next and Back, instead of one long page.
+  bool lessonSteps = false;
+
+  /// Whether a beginner has been offered "Lessons in steps" once already.
+  bool stepsOffered = false;
+
+  static const spacingLevels = 3;
+
+  /// Extra letter and word spacing, in logical pixels, for a spacing level. The widest
+  /// is about the WCAG 1.4.12 amounts (0.12 em letters, 0.16 em words) at body size.
+  static ({double letter, double word}) spacingFor(int level) =>
+      switch (level) {
+        1 => (letter: 0.9, word: 2.4),
+        2 => (letter: 1.8, word: 4.8),
+        _ => (letter: 0.0, word: 0.0),
+      };
+
+  /// Whether this phone was recognised as having an OLED screen.
+  bool oledScreen = false;
+
+  /// The learner's own choice for [trueBlack]. Null until they touch the switch.
+  bool? _blackChoice;
+
+  /// In dark mode, a true black background instead of the soft dark one. On by itself on an
+  /// OLED screen; the learner's own choice always wins.
+  bool get trueBlack => _blackChoice ?? oledScreen;
+
+  /// The colours that dark mode uses.
+  AppColors get darkColors => trueBlack ? AppColors.black : AppColors.dark;
+
   static const minArabic = 0.8;
   static const maxArabic = 1.6;
   static const minText = 0.85;
@@ -20,6 +60,11 @@ class ReadingPrefs extends ChangeNotifier {
   static const _arabicKey = 'reading.arabicScale';
   static const _textKey = 'reading.textScale';
   static const _modeKey = 'reading.themeMode';
+  static const _spacingKey = 'reading.spacing';
+  static const _calmKey = 'reading.calmMotion';
+  static const _stepsKey = 'reading.lessonSteps';
+  static const _offeredKey = 'reading.stepsOffered';
+  static const _blackKey = 'reading.trueBlack';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -30,6 +75,12 @@ class ReadingPrefs extends ChangeNotifier {
       (m) => m.name == p.getString(_modeKey),
       orElse: () => ThemeMode.system,
     );
+    spacing = (p.getInt(_spacingKey) ?? 0).clamp(0, spacingLevels - 1);
+    calmMotion = p.getBool(_calmKey) ?? false;
+    lessonSteps = p.getBool(_stepsKey) ?? false;
+    stepsOffered = p.getBool(_offeredKey) ?? false;
+    _blackChoice = p.getBool(_blackKey);
+    oledScreen = (await PhoneScreen.detect()).isOled;
     notifyListeners();
   }
 
@@ -38,6 +89,42 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setString(_modeKey, mode.name);
+  }
+
+  Future<void> setSpacing(int level) async {
+    spacing = level.clamp(0, spacingLevels - 1);
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setInt(_spacingKey, spacing);
+  }
+
+  Future<void> setCalmMotion(bool value) async {
+    calmMotion = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_calmKey, value);
+  }
+
+  /// Records that the offer was answered, so it is never shown again.
+  Future<void> markStepsOffered() async {
+    stepsOffered = true;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_offeredKey, true);
+  }
+
+  Future<void> setLessonSteps(bool value) async {
+    lessonSteps = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_stepsKey, value);
+  }
+
+  Future<void> setTrueBlack(bool value) async {
+    _blackChoice = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_blackKey, value);
   }
 
   Future<void> setArabicScale(double value) async {
@@ -61,10 +148,12 @@ class ReadingPrefs extends ChangeNotifier {
   Future<void> reset() async {
     arabicScale = 1.0;
     textScale = null;
+    spacing = 0;
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.remove(_arabicKey);
     await p.remove(_textKey);
+    await p.remove(_spacingKey);
   }
 }
 

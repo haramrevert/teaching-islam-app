@@ -94,6 +94,62 @@ class ReadingScreen extends StatelessWidget {
           ],
           const SizedBox(height: 24),
           const Text(
+            'Space between letters and words',
+            style: TextStyle(fontWeight: FontWeight.w700),
+          ),
+          const SizedBox(height: 8),
+          // Chips wrap to a new line instead of breaking a word on a small phone.
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final (level, label) in const [
+                (0, 'Normal'),
+                (1, 'Wider'),
+                (2, 'Widest'),
+              ])
+                ChoiceChip(
+                  label: Text(label),
+                  selected: prefs.spacing == level,
+                  onSelected: (_) => prefs.setSpacing(level),
+                ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Text(
+            'More space between letters makes English and transliteration easier to '
+            'read for many people, including many with dyslexia. Arabic stays as it '
+            'is, because its letters join.',
+            style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
+          ),
+          const SizedBox(height: 16),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text(
+              'Calmer motion',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
+            subtitle: const Text(
+              'Screens change at once, without sliding or zooming.',
+            ),
+            value: prefs.calmMotion,
+            onChanged: prefs.setCalmMotion,
+          ),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text(
+              'Lessons in steps',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
+            subtitle: const Text(
+              'A long lesson comes in short parts with Next and Back, and opens '
+              'again where you left it.',
+            ),
+            value: prefs.lessonSteps,
+            onChanged: prefs.setLessonSteps,
+          ),
+          const SizedBox(height: 24),
+          const Text(
             'Appearance',
             style: TextStyle(fontWeight: FontWeight.w700),
           ),
@@ -124,13 +180,32 @@ class ReadingScreen extends StatelessWidget {
             '"Phone" follows the light or dark setting of your phone.',
             style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
           ),
+          const SizedBox(height: 8),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text(
+              'True black in dark mode',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
+            subtitle: Text(
+              prefs.oledScreen
+                  ? 'Your phone seems to have an OLED or AMOLED screen, where '
+                        'black parts switch off. That can save some battery. Turn '
+                        'this off if text smears while you scroll.'
+                  : 'For OLED and AMOLED screens, where black parts switch off. '
+                        'That can save some battery. The app did not recognise '
+                        'your screen as one of these.',
+            ),
+            value: prefs.trueBlack,
+            onChanged: prefs.setTrueBlack,
+          ),
           const SizedBox(height: 16),
           Align(
             alignment: Alignment.centerLeft,
             child: TextButton.icon(
               onPressed: prefs.reset,
               icon: const Icon(Icons.restart_alt),
-              label: const Text('Back to the default sizes'),
+              label: const Text('Back to the default sizes and spacing'),
             ),
           ),
         ],
