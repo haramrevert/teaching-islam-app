@@ -2,7 +2,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
 import '../../theme/app_look.dart';
+import '../../widgets/blocks.dart' show ArabicText;
 import '../game/skill_tree.dart';
+import '../reading/reading_prefs.dart' show arabicSize;
 import '../game/skill_tree_view.dart';
 import 'map_moment.dart';
 import 'map_paint.dart';
@@ -18,6 +20,7 @@ class SubjectMap extends StatefulWidget {
     required this.branches,
     required this.onTopic,
     required this.onBranchTest,
+    this.term,
     this.nextId,
     this.moment = MomentKind.usual,
     this.bottomLeft,
@@ -28,6 +31,9 @@ class SubjectMap extends StatefulWidget {
   final List<BranchLook> branches;
   final void Function(String topicId) onTopic;
   final void Function(int branchIndex) onBranchTest;
+
+  /// Shown over the subject's own circle, so that learners pick the word up.
+  final SubjectTerm? term;
 
   /// The topic to work on now. The map opens there.
   final String? nextId;
@@ -136,6 +142,7 @@ class _SubjectMapState extends State<SubjectMap>
       widget.branches,
       labelHeight: (t, w) => height(t, _labelStyle(style, strong: true), w),
       chapterHeight: (t) => height(t, _chapterStyle(style), 250) + 14,
+      above: widget.term == null ? 0 : SubjectTermText.heightIn(context) + 8,
     );
   }
 
@@ -156,6 +163,16 @@ class _SubjectMapState extends State<SubjectMap>
       ),
     ),
   );
+
+  /// From the top, with the subject's name, unless the next topic is too far
+  /// down to be seen from there.
+  static MapSpot _start(Size view, Rect bounds, Offset? next) {
+    final zoom = (view.width / SubjectPlan.width).clamp(0.3, 1.15);
+    final seen = bounds.top + (view.height - 190) / zoom;
+    return next == null || next.dy < seen
+        ? (Offset(0, bounds.top + view.height / 2 / zoom), zoom)
+        : (next, zoom);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -199,10 +216,7 @@ class _SubjectMapState extends State<SubjectMap>
           buttons: widget.buttons,
           // A map that is only looked at shows all of itself.
           start: (view) => widget.buttons
-              ? (
-                  next?.at ?? bounds.topCenter,
-                  (view.width / SubjectPlan.width).clamp(0.3, 1.15),
-                )
+              ? _start(view, bounds, next?.at)
               : (bounds.center, 0.01),
           builder: (context, camera) => ListenableBuilder(
             listenable: camera,
@@ -238,6 +252,13 @@ class _SubjectMapState extends State<SubjectMap>
                     ),
                   ),
                 ),
+                if (widget.term case final term?)
+                  Positioned(
+                    left: 0,
+                    right: 0,
+                    top: 8,
+                    child: SubjectTermText(term),
+                  ),
                 for (final (i, ch) in plan.chapters.indexed)
                   _chapter(ch, bounds, style, i),
                 for (final n in plan.nodes) _topic(n, bounds, style),
@@ -323,6 +344,50 @@ class _SubjectMapState extends State<SubjectMap>
 
   void _tap(MapNode n) =>
       n.isTest ? widget.onBranchTest(n.chapter) : widget.onTopic(n.id);
+}
+
+/// A subject's Arabic name, with its transliteration on a line of its own.
+class SubjectTermText extends StatelessWidget {
+  const SubjectTermText(this.term, {super.key, this.align = TextAlign.center});
+
+  final SubjectTerm term;
+  final TextAlign align;
+
+  static const _arabicSize = 24.0;
+  static const _arabicHeight = 1.6;
+
+  /// How tall it is, for the map to keep room.
+  static double heightIn(BuildContext context) =>
+      MediaQuery.textScalerOf(context)
+          .scale(arabicSize(context, _arabicSize) * _arabicHeight + 14 * 1.5);
+
+  @override
+  Widget build(BuildContext context) {
+    final style = MapStyle.of(context);
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: align == TextAlign.center
+          ? CrossAxisAlignment.center
+          : CrossAxisAlignment.start,
+      children: [
+        ArabicText(
+          term.arabic,
+          fontSize: _arabicSize,
+          height: _arabicHeight,
+          textAlign: align,
+        ),
+        Text(
+          term.transliteration,
+          textAlign: align,
+          style: TextStyle(
+            fontSize: 14,
+            fontStyle: FontStyle.italic,
+            color: style.colors.muted,
+          ),
+        ),
+      ],
+    );
+  }
 }
 
 class _SubjectPainter extends CustomPainter {

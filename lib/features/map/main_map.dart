@@ -8,6 +8,7 @@ import '../../theme/app_look.dart';
 import 'map_paint.dart';
 import 'map_plan.dart';
 import 'map_view.dart';
+import 'subject_map.dart' show SubjectTermText;
 
 /// Every subject on one map. Tapping one shows what it builds on and opens its own map.
 class MainMap extends StatefulWidget {
@@ -170,6 +171,11 @@ class _SubjectCard extends StatelessWidget {
                 ),
               ],
             ),
+            if (subject.term case final term?)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: SubjectTermText(term, align: TextAlign.start),
+              ),
             for (final (words, names) in [
               ('Builds on', from),
               ('Leads to', to),
@@ -304,9 +310,15 @@ class _MainPainter extends CustomPainter {
           style: base.merge(style.label(strong: true)).copyWith(color: color),
         ),
         textDirection: TextDirection.ltr,
+        textAlign: TextAlign.center,
         textScaler: scaler,
+        // Two words stand below each other, so that neighbours keep their room.
       )..layout();
-      for (final (i, at) in places.indexed) {
+      text.layout(maxWidth: math.max(text.minIntrinsicWidth, scaler.scale(88)));
+      // Where every place touches another name, the one that covers least.
+      Rect? best;
+      var least = double.infinity;
+      for (final at in places) {
         final c = Offset(
           at.dx.clamp(
             text.width / 2 + 4,
@@ -319,10 +331,20 @@ class _MainPainter extends CustomPainter {
           width: text.width + 6,
           height: text.height,
         );
-        if (taken.any(box.overlaps) && i < places.length - 1) continue;
-        taken.add(box);
-        text.paint(canvas, box.topLeft + const Offset(3, 0));
-        break;
+        var covered = 0.0;
+        for (final t in taken.where(box.overlaps)) {
+          final both = box.intersect(t);
+          covered += both.width * both.height;
+        }
+        if (covered < least) {
+          least = covered;
+          best = box;
+        }
+        if (covered == 0) break;
+      }
+      if (best != null) {
+        taken.add(best);
+        text.paint(canvas, best.topLeft + const Offset(3, 0));
       }
       text.dispose();
     }
@@ -340,11 +362,13 @@ class _MainPainter extends CustomPainter {
       final at = camera.toScreen(h.at);
       if (!(Offset.zero & size).inflate(20).contains(at)) continue;
       name(h.subject, [
-        for (final r
-            in z > 0.6
-                ? const [312.0, 262.0]
-                : const [440.0, 500.0, 560.0, 310.0, 620.0, 362.0])
-          camera.toScreen(Offset.fromDirection(h.angle, r)),
+        for (final aside in const [0.0, 10.0, -10.0, 20.0, -20.0])
+          for (final r
+              in z > 0.6
+                  ? const [312.0, 262.0]
+                  : const [440.0, 500.0, 560.0, 310.0, 620.0, 362.0])
+            camera.toScreen(Offset.fromDirection(h.angle, r)) +
+                Offset(0, aside),
       ]);
     }
   }

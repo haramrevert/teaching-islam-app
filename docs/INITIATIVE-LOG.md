@@ -91,6 +91,9 @@ Newest first. The owner can reverse any of these.
 - Judgment calls: tapping a subject first names what it builds on and leads to; only passing a topic or chapter test moves
   anything, once, when the learner is back on the map; the list stays one tap away and is where large text starts;
   topics of one subject lock each other, lines between subjects only inform.
+- Plain English names: the short names in `sections.json` (made from `tool/curriculum.py`) are now English everywhere,
+  because "Ulum", "Mustalah" and "Usul" say nothing to a beginner. The long titles in Explore are unchanged. Arabic
+  words sit beside them in the same file; Basics, Sects, History and Library have none.
 - Left for later: the web view of one topic, person or word with its neighbours. It needs the people cards.
 
 ### Game layer, part 2: knowledge checks and the knowledge map

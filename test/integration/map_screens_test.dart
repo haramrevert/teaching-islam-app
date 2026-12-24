@@ -29,13 +29,16 @@ void main() {
     await _openMap(tester);
     expect(find.byType(MainMap), findsOne);
     // As a screen reader does it: by the subject's name, not by its place.
-    tester.semantics.tap(find.semantics.byLabel('Hadith sciences'));
+    tester.semantics.tap(find.semantics.byLabel('Hadith grading'));
     await tester.pumpAndSettle();
     expect(find.textContaining('Leads to: '), findsOne);
     await tester.tap(find.text('Open its map'));
     await tester.pumpAndSettle();
     expect(find.byType(SubjectMap), findsOne);
     expect(find.text('Chains and numbers'), findsOne);
+    // The Arabic word and its transliteration, each on its own line.
+    expect(find.text('عُلُومُ ٱلْحَدِيث'), findsOne);
+    expect(find.text('ʿulūm al-ḥadīth'), findsOne);
 
     await tester.tap(find.text('Whole map'));
     await tester.pumpAndSettle();
@@ -154,7 +157,7 @@ void main() {
     await tester.tap(find.byTooltip('Show as a list'));
     await tester.pumpAndSettle();
     expect(find.byType(MainMap), findsNothing);
-    await tapAndWait(tester, find.text('Foundations'));
+    await tapAndWait(tester, find.text('Basics'));
     expect(find.byType(SubjectMap), findsNothing);
     await tester.tap(find.byTooltip('Show as a map'));
     await tester.pumpAndSettle();

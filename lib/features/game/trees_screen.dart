@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../data/content_repository.dart';
 import '../../main.dart';
+import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
 import '../../state/track.dart';
 import '../../theme/app_colors.dart';
@@ -72,7 +73,7 @@ class TreeProgress {
                   TopicLink(
                     topicId: id,
                     treeId: _content.sectionOfLesson(id).id,
-                    subject: _content.sectionOfLesson(id).title,
+                    subject: _content.sectionOfLesson(id).short,
                   ),
               ],
             ),
@@ -198,13 +199,21 @@ class MapBar extends StatelessWidget {
   }
 }
 
+Section? _section(BuildContext context, TreeDef tree) =>
+    ContentScope.of(context).sections.where((s) => s.id == tree.id).firstOrNull;
+
 /// A subject's short name. Trees that are not a section have only their title.
 String shortName(BuildContext context, TreeDef tree) =>
-    ContentScope.of(context).sections
-        .where((s) => s.id == tree.id)
-        .firstOrNull
-        ?.short ??
-    tree.title;
+    _section(context, tree)?.short ?? tree.title;
+
+SubjectTerm? _term(BuildContext context, TreeDef tree) =>
+    switch (_section(context, tree)) {
+      Section(:final arabic?, :final transliteration?) => (
+        arabic: arabic,
+        transliteration: transliteration,
+      ),
+      _ => null,
+    };
 
 class _SubjectsMap extends StatelessWidget {
   const _SubjectsMap();
@@ -224,8 +233,9 @@ class _SubjectsMap extends StatelessWidget {
         for (final p in all)
           MapSubject(
             id: p.tree.id,
-            title: p.tree.title,
+            title: shortName(context, p.tree),
             short: shortName(context, p.tree),
+            term: _term(context, p.tree),
             color: p.tree.color,
             branches: p.branches,
             progress: p.total == 0 ? 0 : p.passed / p.total,
@@ -252,7 +262,7 @@ class _SubjectList extends StatelessWidget {
     ];
     final planned = [
       for (final p in all)
-        if (p.total == 0) p.tree.title,
+        if (p.total == 0) shortName(context, p.tree),
     ];
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
@@ -338,7 +348,7 @@ class _TreeCard extends StatelessWidget {
               ),
               const SizedBox(height: 6),
               Text(
-                tree.title,
+                shortName(context, tree),
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 15,
@@ -411,7 +421,7 @@ class TreeScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: tree.color,
         foregroundColor: Colors.white,
-        title: OneLine(tree.title),
+        title: OneLine(shortName(context, tree)),
       ),
       body: MapOrList(
         builder: (context, asList, choose) => Column(
@@ -455,6 +465,7 @@ class TreeScreen extends StatelessWidget {
                   : SubjectMap(
                       color: tree.color,
                       branches: p.branches,
+                      term: _term(context, tree),
                       nextId: next?.id,
                       onTopic: onTopic,
                       onBranchTest: onTest,

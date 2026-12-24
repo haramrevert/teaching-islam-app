@@ -94,13 +94,14 @@ List<List<String>> chapterRows(BranchLook chapter) {
 /// The map of one subject. It runs downwards from the subject's own circle at (0, 0), is
 /// always [width] wide, and every topic has room for its name.
 class SubjectPlan {
-  SubjectPlan._(this.nodes, this.edges, this.chapters, this.bottom);
+  SubjectPlan._(this.nodes, this.edges, this.chapters, this.bottom, this.above);
 
   /// [labelHeight] measures a name that may be as wide as the second argument.
   factory SubjectPlan(
     List<BranchLook> branches, {
     required double Function(String text, double width) labelHeight,
     required double Function(String text) chapterHeight,
+    double above = 0,
   }) {
     final nodes = <MapNode>[];
     final edges = <MapEdge>[];
@@ -255,7 +256,7 @@ class SubjectPlan {
       addChapter(i, b);
     }
     addSingles(singles);
-    return SubjectPlan._(nodes, edges, chapters, y + clear + 44);
+    return SubjectPlan._(nodes, edges, chapters, y + clear + 44, above);
   }
 
   static const width = 372.0;
@@ -269,8 +270,13 @@ class SubjectPlan {
   final List<ChapterLabel> chapters;
   final double bottom;
 
-  Rect get bounds => Rect.fromLTRB(-width / 2, top, width / 2, bottom);
+  /// Room kept over the subject's circle for its Arabic name.
+  final double above;
+
+  Rect get bounds => Rect.fromLTRB(-width / 2, top - above, width / 2, bottom);
 }
+
+typedef SubjectTerm = ({String arabic, String transliteration});
 
 /// What the main map needs to know about a subject.
 class MapSubject {
@@ -281,10 +287,14 @@ class MapSubject {
     required this.color,
     required this.branches,
     required this.progress,
+    this.term,
   });
 
   final String id;
   final String title;
+
+  /// The subject's Arabic name and its transliteration.
+  final SubjectTerm? term;
 
   /// A name short enough to stand on the map.
   final String short;

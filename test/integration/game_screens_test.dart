@@ -185,7 +185,7 @@ void main() {
     final app = await startApp(tester, profile: (t) => t.muslim = 'no');
     await tapAndWait(tester, find.text('Map'));
     await tapAndWait(tester, find.byTooltip('Show as a list'));
-    await tapAndWait(tester, find.text('Foundations'));
+    await tapAndWait(tester, find.text('Basics'));
     expect(find.text('Next: The shahada: the declaration of faith'), findsOne);
 
     // A locked topic says what opens it, and can still be read.
@@ -253,7 +253,7 @@ void main() {
     await tapAndWait(tester, find.text('Map'));
     await tapAndWait(tester, find.byTooltip('Show as a list'));
     await tester.scrollUntilVisible(
-      find.text('Fiqh'),
+      find.text('Law'),
       200,
       scrollable: find
           .descendant(
@@ -262,7 +262,7 @@ void main() {
           )
           .last,
     );
-    await tapAndWait(tester, find.text('Fiqh'));
+    await tapAndWait(tester, find.text('Law'));
     await scrollAndTap(tester, find.text('Chapter test').first);
     expect(find.textContaining('of $branchTestLength'), findsOne);
     await answerAll(tester, right: true);
@@ -303,7 +303,7 @@ void main() {
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await startApp(tester, profile: (t) => t.muslim = 'no');
     await tapAndWait(tester, find.text('Map'));
-    await tapAndWait(tester, find.text('Foundations'));
+    await tapAndWait(tester, find.text('Basics'));
     await tester.drag(find.byType(ListView).last, const Offset(0, -300));
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('The five pillars'));
