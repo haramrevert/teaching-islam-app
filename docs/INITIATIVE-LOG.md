@@ -4,15 +4,6 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
-## 2026-12-24
-
-### Deeper lessons on the Prophet's life, hadith and history
-- Owner asked for more content. Topics grow as deeper lessons instead of longer ones, so the marriages and the
-  battles became two lessons each.
-- Judgment calls: killings, captives and the age reports about 'A'isha are told from the early books with each
-  critic's verdict, limited to the chain it speaks of. Al-Andalus is told from Muslim authors on both the good and
-  the violent years; the lesson names what no Christian or Jewish author is quoted for.
-
 ## 2026-12-23
 
 ### Classical Arabic path, stage 1

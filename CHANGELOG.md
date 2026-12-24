@@ -18,9 +18,6 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- Eight deeper lessons: the Prophet's marriages (two), his raids and battles (two), hadith that seem to conflict,
-  tracing a hadith yourself step by step, Muslim Spain in its own words, and how knowledge was organised (circles,
-  colleges, hospitals, the quarrel over philosophy). Twelve quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
