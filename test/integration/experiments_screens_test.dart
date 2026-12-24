@@ -1,7 +1,9 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/features/cards/deck_screen.dart';
 import 'package:teaching_islam/features/experiments/answer_store.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
 
 import '../support/app_driver.dart';
 
@@ -80,5 +82,26 @@ void main() {
     );
     expect(await AnswerStore.load(), isEmpty);
     expect(find.textContaining('Answered.'), findsNothing);
+  });
+
+  testWidgets('a tester opens the same lesson as a page and as cards', (
+    tester,
+  ) async {
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    final entry = find.text('Feedback on new options');
+    await tester.scrollUntilVisible(entry, 200);
+    await tapAndWait(tester, entry);
+    await tapAndWait(tester, find.text('How do you like to learn a lesson?'));
+
+    await tapAndWait(tester, find.text('Try it').first);
+    final page = tester.widget<LessonScreen>(find.byType(LessonScreen));
+    await tapAndWait(tester, find.byTooltip('Back'));
+
+    await tapAndWait(tester, find.text('Try it').last);
+    final deck = tester.widget<DeckScreen>(find.byType(DeckScreen));
+    expect(deck.lesson.id, page.lesson.id);
+    await tapAndWait(tester, find.byType(CloseButton));
+    expect(find.text('Your opinion'), findsOneWidget);
   });
 }

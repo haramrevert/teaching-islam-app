@@ -107,8 +107,9 @@ class _PracticeScreenState extends State<PracticeScreen> {
       if (q.personId case final person? when right) {
         unawaited(PeopleScope.maybeOf(context)?.setKnown(person, true));
       }
-      // Word questions only fill up a check; they are not kept for the daily review.
-      if (!q.id.startsWith('t:')) {
+      // Word questions only fill up a check, and exercises with sources are made anew each
+      // time; neither is kept for the daily review.
+      if (!q.id.startsWith('t:') && !q.id.startsWith('s:')) {
         await ReviewScope.maybeOf(context)?.record(q.id, remembered: right);
       }
     }
