@@ -1,0 +1,248 @@
+{
+  "lesson": "arabic.script.2",
+  "questions": [
+    {
+      "id": "hooks",
+      "kind": "match",
+      "prompt": "Match each letter with its sound.",
+      "pairs": [
+        [
+          "ج",
+          "j"
+        ],
+        [
+          "ح",
+          "ḥ"
+        ],
+        [
+          "خ",
+          "kh"
+        ],
+        [
+          "د",
+          "d"
+        ],
+        [
+          "ذ",
+          "dh"
+        ]
+      ],
+      "explain": "In the hook family the dot inside is j, no dot ḥ, the dot above kh."
+    },
+    {
+      "id": "curves",
+      "kind": "match",
+      "prompt": "Match each letter with its sound.",
+      "pairs": [
+        [
+          "ر",
+          "r"
+        ],
+        [
+          "ز",
+          "z"
+        ],
+        [
+          "د",
+          "d"
+        ],
+        [
+          "و",
+          "w"
+        ]
+      ],
+      "explain": "Rāʾ and zāy drop below the line; dāl has a corner and sits on it."
+    },
+    {
+      "id": "no-dot",
+      "prompt": "Which of these has no dot?",
+      "arabicOptions": true,
+      "options": [
+        "ح",
+        "ج",
+        "خ",
+        "ذ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The ḥāʾ is the hook without a dot."
+    },
+    {
+      "id": "read-nahnu",
+      "prompt": "How is this word read?",
+      "arabic": "نَحْنُ",
+      "options": [
+        "naḥnu",
+        "nakhnu",
+        "najnu",
+        "naḥna"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hook has no dot, so it is ḥ.",
+      "reveal": {
+        "arabic": "نَحْنُ",
+        "transliteration": "naḥnu",
+        "translation": "we"
+      }
+    },
+    {
+      "id": "read-buyut",
+      "prompt": "How is this word read?",
+      "arabic": "بُيُوتِ",
+      "options": [
+        "buyūti",
+        "bayti",
+        "buyūtu",
+        "bayūti"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "b with u, then y with u and wāw: a long ū.",
+      "reveal": {
+        "arabic": "بُيُوتِ",
+        "transliteration": "buyūti",
+        "translation": "houses"
+      }
+    },
+    {
+      "id": "silent-alif",
+      "prompt": "Which letter of this word is not said?",
+      "arabic": "تَابُوا",
+      "options": [
+        "The last one, an alif",
+        "The first one",
+        "The wāw",
+        "None: every letter is said"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Verbs for \"they did\" end in a long ū; the alif after it is only written.",
+      "reveal": {
+        "arabic": "تَابُوا",
+        "transliteration": "tābū",
+        "translation": "they repented"
+      }
+    },
+    {
+      "id": "read-rayba",
+      "prompt": "How is this word read?",
+      "arabic": "رَيْبَ",
+      "options": [
+        "rayba",
+        "rība",
+        "zayba",
+        "rabya"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "a followed by yāʾ glides as ay.",
+      "reveal": {
+        "arabic": "رَيْبَ",
+        "transliteration": "rayba",
+        "translation": "doubt"
+      }
+    },
+    {
+      "id": "find-khayru",
+      "prompt": "Which word reads khayru?",
+      "arabicOptions": true,
+      "options": [
+        "خَيْرُ",
+        "يَخْرُجُ",
+        "حَيْثُ",
+        "حِينَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Hook with a dot above, then yāʾ, then rāʾ.",
+      "reveal": {
+        "arabic": "خَيْرُ",
+        "transliteration": "khayru",
+        "translation": "best"
+      }
+    },
+    {
+      "id": "build-wajadna",
+      "kind": "build",
+      "prompt": "Build the word wajadnā, \"we found\".",
+      "tiles": [
+        "وَ",
+        "جَ",
+        "دْ",
+        "نَ",
+        "ا"
+      ],
+      "extra": [
+        "خَ"
+      ],
+      "explain": "Wāw and dāl do not join what follows, so the word has three parts.",
+      "reveal": {
+        "arabic": "وَجَدْنَا",
+        "transliteration": "wajadnā",
+        "translation": "we found"
+      }
+    },
+    {
+      "id": "build-yakhruju",
+      "kind": "build",
+      "prompt": "Build the word yakhruju, \"it comes out\".",
+      "tiles": [
+        "يَ",
+        "خْ",
+        "رُ",
+        "جُ"
+      ],
+      "extra": [
+        "حْ"
+      ],
+      "explain": "The rāʾ does not join the jīm after it.",
+      "reveal": {
+        "arabic": "يَخْرُجُ",
+        "transliteration": "yakhruju",
+        "translation": "it comes out"
+      }
+    },
+    {
+      "id": "hina",
+      "prompt": "How is this word read?",
+      "arabic": "حِينَ",
+      "options": [
+        "ḥīna",
+        "khīna",
+        "ḥayna",
+        "jīna"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "i followed by yāʾ is a long ī.",
+      "reveal": {
+        "arabic": "حِينَ",
+        "transliteration": "ḥīna",
+        "translation": "when"
+      }
+    },
+    {
+      "id": "joins",
+      "prompt": "Which of these joins the letter after it?",
+      "arabicOptions": true,
+      "options": [
+        "ج",
+        "د",
+        "ر",
+        "و"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hook letters join on both sides."
+    }
+  ]
+}
