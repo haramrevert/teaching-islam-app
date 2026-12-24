@@ -847,6 +847,10 @@ Each entry names the audit item it closes.
 - **Same name, other person:** a card can list phrases where its name means someone else (`notWhen`), because two
   lessons mention a later Abu Bakr. The "al-Juwayni" whom al-Suyuti quotes on memorizing may be the father of
   Imam al-Haramayn, so that name is left without a card there. All underlined names in all lessons were read once against their sentence.
+  lessons mention a later Abu Bakr. All underlined names in all lessons were read once against their sentence.
+- **Words, six first:** nine lessons listed 7 to 11 Arabic words. The six shown first are the ones the lesson turns on;
+  words taught in an earlier lesson, synonyms and side terms wait behind a tap. "Twenty words every learner meets
+  first" still shows all twenty, because the list is the lesson.
 
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms
