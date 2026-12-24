@@ -16,19 +16,6 @@ class ReadingPrefs extends ChangeNotifier {
   /// Light, dark, or following the phone.
   ThemeMode themeMode = ThemeMode.system;
 
-  /// Whether this phone was recognised as having an OLED screen.
-  bool oledScreen = false;
-
-  /// The learner's own choice for [trueBlack]. Null until they touch the switch.
-  bool? _blackChoice;
-
-  /// In dark mode, a true black background instead of the soft dark one. On by itself on an
-  /// OLED screen; the learner's own choice always wins.
-  bool get trueBlack => _blackChoice ?? oledScreen;
-
-  /// The colours that dark mode uses.
-  AppColors get darkColors => trueBlack ? AppColors.black : AppColors.dark;
-
   /// Extra space between letters and words of Latin text: 0 normal, 1 wider, 2 widest.
   /// Arabic is never spaced, because its letters join.
   int spacing = 0;
@@ -53,6 +40,19 @@ class ReadingPrefs extends ChangeNotifier {
         _ => (letter: 0.0, word: 0.0),
       };
 
+  /// Whether this phone was recognised as having an OLED screen.
+  bool oledScreen = false;
+
+  /// The learner's own choice for [trueBlack]. Null until they touch the switch.
+  bool? _blackChoice;
+
+  /// In dark mode, a true black background instead of the soft dark one. On by itself on an
+  /// OLED screen; the learner's own choice always wins.
+  bool get trueBlack => _blackChoice ?? oledScreen;
+
+  /// The colours that dark mode uses.
+  AppColors get darkColors => trueBlack ? AppColors.black : AppColors.dark;
+
   static const minArabic = 0.8;
   static const maxArabic = 1.6;
   static const minText = 0.85;
@@ -61,11 +61,11 @@ class ReadingPrefs extends ChangeNotifier {
   static const _arabicKey = 'reading.arabicScale';
   static const _textKey = 'reading.textScale';
   static const _modeKey = 'reading.themeMode';
-  static const _blackKey = 'reading.trueBlack';
   static const _spacingKey = 'reading.spacing';
   static const _calmKey = 'reading.calmMotion';
   static const _stepsKey = 'reading.lessonSteps';
   static const _offeredKey = 'reading.stepsOffered';
+  static const _blackKey = 'reading.trueBlack';
 
   Future<void> load() async {
     final p = await SharedPreferences.getInstance();
@@ -76,12 +76,12 @@ class ReadingPrefs extends ChangeNotifier {
       (m) => m.name == p.getString(_modeKey),
       orElse: () => ThemeMode.system,
     );
-    _blackChoice = p.getBool(_blackKey);
-    await _detectScreen();
     spacing = (p.getInt(_spacingKey) ?? 0).clamp(0, spacingLevels - 1);
     calmMotion = p.getBool(_calmKey) ?? false;
     lessonSteps = p.getBool(_stepsKey) ?? false;
     stepsOffered = p.getBool(_offeredKey) ?? false;
+    _blackChoice = p.getBool(_blackKey);
+    await _detectScreen();
     notifyListeners();
   }
 
@@ -106,13 +106,6 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setString(_modeKey, mode.name);
-  }
-
-  Future<void> setTrueBlack(bool value) async {
-    _blackChoice = value;
-    notifyListeners();
-    final p = await SharedPreferences.getInstance();
-    await p.setBool(_blackKey, value);
   }
 
   Future<void> setSpacing(int level) async {
@@ -142,6 +135,13 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setBool(_stepsKey, value);
+  }
+
+  Future<void> setTrueBlack(bool value) async {
+    _blackChoice = value;
+    notifyListeners();
+    final p = await SharedPreferences.getInstance();
+    await p.setBool(_blackKey, value);
   }
 
   Future<void> setArabicScale(double value) async {

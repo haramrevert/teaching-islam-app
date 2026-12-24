@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../features/glossary/glossary_screen.dart';
+import '../features/memorize/memorize_screen.dart';
+import '../features/people/people_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'section_screen.dart';
@@ -40,6 +42,11 @@ class ExploreScreen extends StatelessWidget {
             ),
           ),
         ),
+        const MemorizeEntryCard(),
+        if (content.people.circles.isNotEmpty) ...[
+          const SizedBox(height: 16),
+          const _PeopleTile(),
+        ],
         for (final family in content.families) ...[
           Padding(
             padding: const EdgeInsets.only(top: 20, bottom: 8),
@@ -57,6 +64,39 @@ class ExploreScreen extends StatelessWidget {
             _SectionTile(section: s),
         ],
       ],
+    );
+  }
+}
+
+/// Opens the groups of people the lessons name most.
+class _PeopleTile extends StatelessWidget {
+  const _PeopleTile();
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = AppColors.of(context);
+    return Material(
+      color: colors.card,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(12),
+        side: BorderSide(color: colors.line),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: ListTile(
+        leading: Icon(Icons.people_outline, color: colors.muted),
+        title: const Text(
+          "Who's who",
+          style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+        ),
+        subtitle: Text(
+          'Lost in the names? Meet the people behind the lessons, a few at a time.',
+          style: TextStyle(fontSize: 13, color: colors.muted),
+        ),
+        trailing: Icon(Icons.chevron_right, color: colors.muted),
+        onTap: () => Navigator.of(
+          context,
+        ).push(MaterialPageRoute<void>(builder: (_) => const PeopleScreen())),
+      ),
     );
   }
 }

@@ -54,7 +54,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   _Question _question(String id) => switch (id) {
     'muslim' => const _Question(
       'Are you Muslim?',
-      'This only shapes where your path starts. Nothing leaves your phone.',
+      'This only shapes where your path starts. Your answer never leaves your phone.',
       [
         Option('yes', 'Yes', ''),
         Option('no', 'No', ''),

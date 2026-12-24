@@ -41,8 +41,21 @@ class QuestionRef {
   }
 }
 
-/// A multiple-choice question about one lesson. Questions ask what a school, book or
-/// scholar holds, never which view is correct.
+/// How a question is answered.
+enum QuestionKind {
+  /// Pick one or more options.
+  choose,
+
+  /// Tap tiles in the right order to form a word or a sentence.
+  build,
+
+  /// Pair each Arabic item with its meaning or sound.
+  match,
+}
+
+/// A question about one lesson. Questions ask what a school, book or scholar holds,
+/// never which view is correct. The Arabic lessons also use the kinds `build` and `match`,
+/// which have no [options].
 class Question {
   Question({
     required this.id,
@@ -54,12 +67,61 @@ class Question {
     this.explain,
     this.ref,
     this.phrase,
+    this.kind = QuestionKind.choose,
+    this.arabic,
+    this.arabicOptions = false,
+    this.tiles = const [],
+    this.target,
+    this.joiner = '',
+    this.pairs = const [],
+    this.reveal,
   });
 
   /// The files list the right answer first more often than not, so the options are
   /// put in another order here: always the same one for the same question.
   factory Question.fromJson(String lessonId, Map<String, dynamic> json) {
     final id = 'q:$lessonId:${json['id']}';
+    final kind = QuestionKind.values.byName(
+      json['kind'] as String? ?? QuestionKind.choose.name,
+    );
+    final reveal = json['reveal'] as Map<String, dynamic>?;
+    final ref = json['ref'] == null
+        ? null
+        : QuestionRef.fromJson(json['ref'] as Map<String, dynamic>);
+    if (kind == QuestionKind.build) {
+      final parts = (json['tiles'] as List).cast<String>();
+      final extra = ((json['extra'] as List?) ?? const []).cast<String>();
+      return Question(
+        id: id,
+        lessonId: lessonId,
+        prompt: json['prompt'] as String,
+        options: const [],
+        answers: const {},
+        explain: json['explain'] as String?,
+        ref: ref,
+        kind: kind,
+        tiles: _shuffled([...parts, ...extra], parts, id),
+        target: parts.join(json['joiner'] as String? ?? ''),
+        joiner: json['joiner'] as String? ?? '',
+        reveal: reveal,
+      );
+    }
+    if (kind == QuestionKind.match) {
+      return Question(
+        id: id,
+        lessonId: lessonId,
+        prompt: json['prompt'] as String,
+        options: const [],
+        answers: const {},
+        explain: json['explain'] as String?,
+        ref: ref,
+        kind: kind,
+        pairs: [
+          for (final p in (json['pairs'] as List).cast<List<dynamic>>())
+            (p[0] as String, p[1] as String),
+        ],
+      );
+    }
     final options = (json['options'] as List).cast<String>();
     final answers = (json['answers'] as List).cast<int>();
     final order = [for (var i = 0; i < options.length; i++) i]
@@ -72,10 +134,27 @@ class Question {
       answers: {for (final a in answers) order.indexOf(a)},
       multiple: json['multiple'] as bool? ?? false,
       explain: json['explain'] as String?,
-      ref: json['ref'] == null
-          ? null
-          : QuestionRef.fromJson(json['ref'] as Map<String, dynamic>),
+      ref: ref,
+      arabic: json['arabic'] as String?,
+      arabicOptions: json['arabicOptions'] as bool? ?? false,
+      reveal: reveal,
     );
+  }
+
+  /// The tiles in an order that stays the same for the same question and does not
+  /// already spell the answer.
+  static List<String> _shuffled(
+    List<String> tiles,
+    List<String> answer,
+    String id,
+  ) {
+    final random = Random(_seed(id));
+    final out = [...tiles];
+    for (var i = 0; i < 20; i++) {
+      out.shuffle(random);
+      if (out.take(answer.length).join() != answer.join()) break;
+    }
+    return out;
   }
 
   /// A number made from the id. Unlike `hashCode` it is the same on every platform.
@@ -96,6 +175,28 @@ class Question {
 
   /// For questions about an Arabic phrase: the phrase, shown in its three lines.
   final Map<String, dynamic>? phrase;
+
+  final QuestionKind kind;
+
+  /// An Arabic word or sentence the question is about, shown large above the answers.
+  final String? arabic;
+
+  /// Whether the options are in Arabic script.
+  final bool arabicOptions;
+
+  /// For `build`: the tiles to tap, the text they must form, and what goes between them.
+  final List<String> tiles;
+  final String? target;
+  final String joiner;
+
+  /// For `match`: each Arabic item with what it goes with.
+  final List<(String, String)> pairs;
+
+  /// Arabic, transliteration and English shown once the question is answered.
+  final Map<String, dynamic>? reveal;
+
+  /// The seed for anything about this question that is put in a random but fixed order.
+  int get seed => _seed(id);
 
   bool isRight(Set<int> picked) =>
       picked.length == answers.length && picked.every(answers.contains);
