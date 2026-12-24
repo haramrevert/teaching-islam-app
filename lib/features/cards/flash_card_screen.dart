@@ -12,9 +12,16 @@ import 'flash_pile.dart';
 /// A sitting with the learner's flash cards: every card that is due, and those not known
 /// yet once more at the end.
 class FlashCardScreen extends StatefulWidget {
-  const FlashCardScreen({super.key, required this.cards});
+  const FlashCardScreen({
+    super.key,
+    required this.cards,
+    this.doneLabel = 'Done',
+  });
 
   final List<Flash> cards;
+
+  /// The button at the end. It closes the screen with `true`; leaving earlier does not.
+  final String doneLabel;
 
   @override
   State<FlashCardScreen> createState() => _FlashCardScreenState();
@@ -143,8 +150,8 @@ class _FlashCardScreenState extends State<FlashCardScreen> {
                       width: double.infinity,
                       child: FilledButton(
                         style: style,
-                        onPressed: () => Navigator.of(context).pop(),
-                        child: const Text('Done'),
+                        onPressed: () => Navigator.of(context).pop(true),
+                        child: Text(widget.doneLabel),
                       ),
                     )
                   : _turned
@@ -165,74 +172,6 @@ class _FlashCardScreenState extends State<FlashCardScreen> {
                     ),
             ),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-/// The flash cards on My path. Hidden until a finished lesson has brought words.
-class FlashCardsEntry extends StatelessWidget {
-  const FlashCardsEntry({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final pile = FlashPileScope.maybeOf(context);
-    if (pile == null || pile.store.total == 0) return const SizedBox.shrink();
-    final c = AppColors.of(context);
-    final due = pile.due();
-    final ink = c.accentInk;
-    return Padding(
-      padding: const EdgeInsets.only(top: 12),
-      child: Material(
-        color: due.isEmpty ? c.accentPanel : c.card,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-          side: BorderSide(color: c.accentBorder),
-        ),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(16),
-          onTap: due.isEmpty
-              ? null
-              : () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => FlashCardScreen(cards: due),
-                  ),
-                ),
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Row(
-              children: [
-                Icon(Icons.style_outlined, color: ink),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        due.isEmpty
-                            ? 'Flash cards: all done for now'
-                            : 'Flash cards: ${due.length} '
-                                  '${due.length == 1 ? 'card' : 'cards'}',
-                        style: TextStyle(
-                          fontWeight: FontWeight.w700,
-                          fontSize: 15,
-                          color: c.ink,
-                        ),
-                      ),
-                      Text(
-                        due.isEmpty
-                            ? 'Cards come back here when they are due.'
-                            : 'Words and views from your lessons',
-                        style: TextStyle(fontSize: 13, color: c.muted),
-                      ),
-                    ],
-                  ),
-                ),
-                if (due.isNotEmpty) Icon(Icons.arrow_forward, color: ink),
-              ],
-            ),
-          ),
         ),
       ),
     );

@@ -1,5 +1,6 @@
 {
   "lesson": "arabic.alphabet.1",
+  "keyboard": "ابتث",
   "questions": [
     {
       "id": "direction",
@@ -200,6 +201,28 @@
         ]
       ],
       "explain": "These five sound close to their English counterparts, but the r is tapped or rolled."
+    },
+    {
+      "id": "type-b",
+      "kind": "type",
+      "prompt": "Find this letter on the keyboard and type it.",
+      "arabic": "ب",
+      "answer": "ب",
+      "explain": "The keys stay where they are. Each letter you learn later fills one of the gaps."
+    },
+    {
+      "id": "type-th",
+      "kind": "type",
+      "prompt": "Type the letter thāʾ (th).",
+      "answer": "ث",
+      "explain": "Thāʾ is the one with three dots above."
+    },
+    {
+      "id": "type-join",
+      "kind": "type",
+      "prompt": "Type three letters, one after another: tāʾ, alif, bāʾ.",
+      "answer": "تاب",
+      "explain": "You type each letter once, and the shapes join by themselves, from right to left. The bāʾ stands alone because alif never joins the letter after it."
     }
   ]
 }

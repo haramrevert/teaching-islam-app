@@ -12,14 +12,17 @@ import 'features/game/game_sync.dart';
 import 'features/game/skill_tree.dart';
 import 'features/game/trees_screen.dart';
 import 'features/grid/rulings_grid.dart';
+import 'features/leagues/league_store.dart';
 import 'features/people/people_store.dart';
 import 'features/practice/practice_screen.dart';
+import 'features/memorize/memorize_progress.dart';
 import 'features/memorize/memorize_store.dart';
 import 'features/memorize/mushaf.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
 import 'features/presentation/presentation_prefs.dart';
+import 'features/presentation/presentation_screen.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/saved/saved_screen.dart';
 import 'features/saved/saved_store.dart';
@@ -30,6 +33,7 @@ import 'theme/app_colors.dart';
 import 'theme/app_look.dart';
 import 'widgets/one_line.dart';
 import 'features/review/review_store.dart';
+import 'features/skills/skill_store.dart';
 import 'features/review/review_widgets.dart';
 import 'features/update/update_widgets.dart';
 import 'screens/explore_screen.dart';
@@ -45,6 +49,7 @@ Future<void> main() async {
   final reading = ReadingPrefs();
   final presentation = PresentationPrefs();
   final review = ReviewStore();
+  final skills = SkillStore();
   final saved = SavedStore();
   final memorize = MemorizeStore();
   final feedback = FeedbackStore();
@@ -65,6 +70,7 @@ Future<void> main() async {
     reading.load(),
     presentation.load(),
     review.load(),
+    skills.load(),
     saved.load(),
     memorize.load(),
     feedback.load(),
@@ -80,7 +86,9 @@ Future<void> main() async {
   final trees = await SkillTrees.load(content);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
+  SkillReviewLink(skills: skills, bank: bank, store: review);
   await GameSync(track: track, bank: bank, review: review, game: game).sync();
+  await syncSuras(game, memorize, studied: false);
   runApp(
     TeachingIslamApp(
       content: content,
@@ -88,6 +96,7 @@ Future<void> main() async {
       reading: reading,
       presentation: presentation,
       review: review,
+      skills: skills,
       saved: saved,
       memorize: memorize,
       game: game,
@@ -110,6 +119,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.reading,
     this.presentation,
     this.review,
+    this.skills,
     this.saved,
     this.memorize,
     this.game,
@@ -130,6 +140,7 @@ class TeachingIslamApp extends StatefulWidget {
   final ReadingPrefs? reading;
   final PresentationPrefs? presentation;
   final ReviewStore? review;
+  final SkillStore? skills;
   final SavedStore? saved;
   final MemorizeStore? memorize;
   final GameStore? game;
@@ -150,6 +161,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final PresentationPrefs _presentation =
       widget.presentation ?? PresentationPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final SkillStore _skills = widget.skills ?? SkillStore();
   late final SavedStore _saved = widget.saved ?? SavedStore();
   late final GameStore _game = widget.game ?? GameStore();
   late final SkillTrees _trees = widget.trees ?? SkillTrees.of(widget.content);
@@ -163,6 +175,24 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final FlashPile _flashes =
       widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
+
+  @override
+  void initState() {
+    super.initState();
+    registerTree(memorizeTree());
+    unawaited(_reading.refreshScreenList());
+    _presentation.addListener(_applyNoMusic);
+    _applyNoMusic();
+  }
+
+  @override
+  void dispose() {
+    _presentation.removeListener(_applyNoMusic);
+    super.dispose();
+  }
+
+  /// "No music" leaves out the sounds that resemble an instrument.
+  void _applyNoMusic() => _feedback.naturalOnly = _presentation.noMusic;
 
   @override
   Widget build(BuildContext context) {
@@ -214,6 +244,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => MemorizeScope(store: _memorize, child: child),
       (child) => SearchScope(index: _search, child: child),
       (child) => SavedScope(store: _saved, child: child),
+      (child) => SkillScope(store: _skills, child: child),
       (child) => FeedbackScope(store: _feedback, child: child),
       (child) => PeopleScope(store: _people, child: child),
       (child) => FlashPileScope(pile: _flashes, child: child),
@@ -250,12 +281,18 @@ class AppShell extends StatefulWidget {
 class _AppShellState extends State<AppShell> {
   _Tab _tab = _Tab.path;
 
+  /// Whether to tell, above My path, that the stricter choices were switched on.
+  bool _presetNotice = false;
+
   @override
   void initState() {
     super.initState();
     // Looks for a newer version at launch, at most every 4 hours (Settings > Check for updates).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) unawaited(offerUpdateIfAny(context));
+      // This week's points, if the learner joined a league and shows the game layer.
+      final game = mounted ? GameScope.shownOf(context) : null;
+      if (game != null) unawaited(leagueStore.sync(game));
       if (mounted) unawaited(syncReports(context));
     });
   }
@@ -264,7 +301,12 @@ class _AppShellState extends State<AppShell> {
   Widget build(BuildContext context) {
     final track = TrackScope.of(context);
     if (!track.onboarded) {
-      return OnboardingScreen(onDone: () => setState(() => _tab = _Tab.path));
+      return OnboardingScreen(
+        onDone: ({required presetApplied}) => setState(() {
+          _tab = _Tab.path;
+          _presetNotice = presetApplied && PresentationPrefs.anyInUse;
+        }),
+      );
     }
     final tabs = [
       _Tab.path,
@@ -305,10 +347,27 @@ class _AppShellState extends State<AppShell> {
           ),
         ],
       ),
-      body: IndexedStack(
-        index: tabs.indexOf(tab),
+      body: Column(
         children: [
-          for (final t in tabs) KeyedSubtree(key: ValueKey(t), child: t.screen),
+          if (_presetNotice && tab == _Tab.path)
+            MaterialBanner(
+              content: Text(muslimPresetNotice()),
+              actions: [
+                TextButton(
+                  onPressed: () => setState(() => _presetNotice = false),
+                  child: const Text('OK'),
+                ),
+              ],
+            ),
+          Expanded(
+            child: IndexedStack(
+              index: tabs.indexOf(tab),
+              children: [
+                for (final t in tabs)
+                  KeyedSubtree(key: ValueKey(t), child: t.screen),
+              ],
+            ),
+          ),
         ],
       ),
       bottomNavigationBar: NavigationBar(

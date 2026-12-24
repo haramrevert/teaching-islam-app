@@ -48,6 +48,10 @@ A **book** profile holds the author, field, genre, method and focus; a **usage**
 - `notWhen` lists phrases in which the name is someone else, so it is not underlined there: "al-Qadi Abu Bakr" is al-Baqillani, not the caliph.
 - Leave a name out of `also` when several people share it (plain "Muslim", "Ahmad" or "al-Hilli").
 
+## Key words
+
+A lesson with more than six `terms` shows six of them first and the rest behind "more words". `assets/content/key_words.json` names those six per lesson, in the order to learn them: the words the lesson cannot be understood without, not ones taught earlier. `showAll` lists lessons whose point is the whole list. Without a line, the first six of `terms` are shown and the content check warns.
+
 ## The example
 
 `example-lesson.json` is the shahada lesson. Read as the app would show it:

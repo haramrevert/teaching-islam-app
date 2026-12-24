@@ -6,6 +6,7 @@ import '../../data/content_repository.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
 import '../../widgets/whole_words.dart';
+import '../tracing/trace_screen.dart';
 
 /// The blocks that only the Arabic lessons use: `letters`, `words`, `table` and `reading`.
 /// In all of them Arabic, transliteration and English sit on separate lines.
@@ -84,9 +85,10 @@ TextStyle _noteStyle(BuildContext context) =>
 
 /// Letters to learn: a card each, or with `grid` small tiles that open one card at a time.
 class LettersBlock extends StatefulWidget {
-  const LettersBlock({super.key, required this.block});
+  const LettersBlock({super.key, required this.block, required this.color});
 
   final Map<String, dynamic> block;
+  final Color color;
 
   @override
   State<LettersBlock> createState() => _LettersBlockState();
@@ -98,6 +100,14 @@ class _LettersBlockState extends State<LettersBlock> {
 
   final _card = GlobalKey();
   int? _open;
+
+  void _trace(List<Map<String, dynamic>> letters, int first) =>
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) =>
+              TraceScreen(letters: letters, first: first, color: widget.color),
+        ),
+      );
 
   void _tap(int i) {
     setState(() => _open = _open == i ? null : i);
@@ -131,7 +141,7 @@ class _LettersBlockState extends State<LettersBlock> {
         children: [
           for (final (i, l) in letters.indexed) ...[
             if (i > 0) const SizedBox(height: 8),
-            _LetterCard(letter: l),
+            _LetterCard(letter: l, onTrace: () => _trace(letters, i)),
           ],
         ],
       );
@@ -167,7 +177,10 @@ class _LettersBlockState extends State<LettersBlock> {
                 Semantics(
                   key: _card,
                   liveRegion: true,
-                  child: _LetterCard(letter: letters[_open!]),
+                  child: _LetterCard(
+                    letter: letters[_open!],
+                    onTrace: () => _trace(letters, _open!),
+                  ),
                 ),
               ],
             ],
@@ -232,9 +245,10 @@ class _LetterTile extends StatelessWidget {
 }
 
 class _LetterCard extends StatelessWidget {
-  const _LetterCard({required this.letter});
+  const _LetterCard({required this.letter, required this.onTrace});
 
   final Map<String, dynamic> letter;
+  final VoidCallback onTrace;
 
   @override
   Widget build(BuildContext context) {
@@ -300,6 +314,14 @@ class _LetterCard extends StatelessWidget {
               textAlign: TextAlign.center,
               style: _noteStyle(context),
             ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              onPressed: onTrace,
+              icon: const Icon(Icons.gesture),
+              label: const Text('Trace it with your finger'),
+            ),
+          ),
         ],
       ),
     );
@@ -366,7 +388,7 @@ class WordsBlock extends StatelessWidget {
                               ).copyWith(fontWeight: FontWeight.w600),
                             ),
                           if (w['ref'] != null)
-                            Text(
+                            WholeWords(
                               'Quran ${w['ref']}',
                               style: _noteStyle(context),
                             ),
@@ -403,19 +425,19 @@ class _Word extends StatelessWidget {
           height: 1.7,
           textAlign: align,
         ),
-        Text(
+        WholeWords(
           word['transliteration'] as String,
           textAlign: align,
           style: _translitStyle(context, center ? 13 : 14),
         ),
         if (word['translation'] != null)
-          Text(
+          WholeWords(
             word['translation'] as String,
             textAlign: align,
             style: _meaningStyle(context, center ? 13 : 14),
           ),
         if (word['note'] != null)
-          Text(
+          WholeWords(
             word['note'] as String,
             textAlign: align,
             style: _noteStyle(context),
@@ -446,7 +468,7 @@ class TableBlock extends StatelessWidget {
             children: [
               for (final name in columns)
                 Expanded(
-                  child: Text(
+                  child: WholeWords(
                     name,
                     textAlign: TextAlign.center,
                     style: _meaningStyle(

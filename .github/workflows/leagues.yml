@@ -1,0 +1,24 @@
+name: League server
+
+# Tests server/leagues. Putting a new version online is a separate step, see docs/LEAGUES.md.
+on:
+  pull_request:
+    paths: ['server/leagues/**', '.github/workflows/leagues.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  server:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run tests
+        run: node --test
+        working-directory: server/leagues
+      - name: Check the server that is online
+        run: node live-check.mjs
+        working-directory: server/leagues
