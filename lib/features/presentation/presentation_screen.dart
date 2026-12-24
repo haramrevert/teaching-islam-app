@@ -5,13 +5,17 @@ import 'presentation_prefs.dart';
 import '../../widgets/one_line.dart';
 
 /// The line shown once when the starting questions turn the stricter choices on.
-String get muslimPresetNotice => [
-  if (PresentationPrefs.musicInUse || PresentationPrefs.imagesInUse)
-    'Some Muslims avoid music and pictures of living beings, so these are off.',
-  if (PresentationPrefs.celebrationsInUse)
-    'Celebrations are quiet: nothing moves.',
-  'You can change this in Settings > Sounds and pictures.',
-].join(' ');
+/// Names only what the app really changes.
+String muslimPresetNotice() {
+  final avoided = [
+    if (PresentationPrefs.musicInUse) 'music',
+    if (PresentationPrefs.imagesInUse) 'pictures of living beings',
+  ];
+  final reason = avoided.isEmpty
+      ? 'Celebrations are quiet at first. '
+      : 'Some Muslims avoid ${avoided.join(' and ')}, so the app leaves that out. ';
+  return '${reason}You can change this in Settings > Sounds and pictures.';
+}
 
 /// Settings for sounds, pictures and celebrations.
 class PresentationScreen extends StatelessWidget {
@@ -29,8 +33,8 @@ class PresentationScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           children: [
             Text(
-              'Some Muslims avoid musical instruments and pictures of living '
-              'beings. These choices change only how the app sounds and looks; '
+              'Stricter choices about ${PresentationPrefs.topics}, which some '
+              'Muslims prefer. They change only how the app sounds and looks; '
               'the lessons are the same for everyone.',
               style: TextStyle(fontSize: 14, height: 1.4, color: colors.body),
             ),

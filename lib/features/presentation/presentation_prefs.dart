@@ -29,6 +29,17 @@ class PresentationPrefs extends ChangeNotifier {
   /// True when at least one choice changes something in the app.
   static bool get anyInUse => musicInUse || imagesInUse || celebrationsInUse;
 
+  /// Names what the choices in use are about, such as "music and celebrations".
+  static String get topics {
+    final names = [
+      if (musicInUse) 'music',
+      if (imagesInUse) 'pictures of living beings',
+      if (celebrationsInUse) 'celebrations',
+    ];
+    if (names.length < 2) return names.join();
+    return '${names.take(names.length - 1).join(', ')} and ${names.last}';
+  }
+
   static const _musicKey = 'presentation.noMusic';
   static const _imagesKey = 'presentation.noLivingImages';
   static const _quietKey = 'presentation.quietCelebrations';

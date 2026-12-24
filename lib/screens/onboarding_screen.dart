@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../features/presentation/presentation_prefs.dart';
-import '../features/presentation/presentation_screen.dart';
 import '../state/choices.dart';
 import '../state/track.dart';
 import '../theme/app_colors.dart';
@@ -11,7 +10,9 @@ import '../theme/app_colors.dart';
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({super.key, required this.onDone});
 
-  final VoidCallback onDone;
+  /// Called once the answers are saved. Tells whether they switched the stricter sounds
+  /// and pictures on.
+  final void Function({required bool presetApplied}) onDone;
 
   @override
   State<OnboardingScreen> createState() => _OnboardingScreenState();
@@ -133,20 +134,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     // Someone who says they are Muslim gets the stricter sounds and pictures, once,
     // and is told so in one line. Every part can be changed in Settings.
     final presentation = mounted ? PresentationScope.maybeOf(context) : null;
-    final messenger = mounted ? ScaffoldMessenger.maybeOf(context) : null;
     final preset =
         t.muslim == 'yes' && (await presentation?.applyMuslimPreset() ?? false);
-    widget.onDone();
-    // The line only shows once a feature uses one of the choices.
-    if (preset && PresentationPrefs.anyInUse) {
-      messenger?.showSnackBar(
-        SnackBar(
-          content: Text(muslimPresetNotice),
-          duration: Duration(seconds: 10),
-          showCloseIcon: true,
-        ),
-      );
-    }
+    widget.onDone(presetApplied: preset);
   }
 
   @override
