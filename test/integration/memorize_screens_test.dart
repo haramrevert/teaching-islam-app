@@ -4,6 +4,7 @@ import 'package:teaching_islam/features/memorize/memorize_screen.dart';
 import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/memorize/mushaf.dart';
 import 'package:teaching_islam/features/memorize/verse_view.dart';
+import 'package:teaching_islam/features/today/today_box.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
@@ -116,9 +117,7 @@ void main() {
     await tester.runAsync(() => store.choose(sura: 112));
     await tester.pumpAndSettle();
     expect(find.text('3 verses to revise today'), findsOne);
-    final mushaf = MushafScope.of(
-      tester.element(find.byType(MemorizeEntryCard).first),
-    );
+    final mushaf = MushafScope.of(tester.element(find.byType(TodayEntry)));
     await tester.runAsync(mushaf.load);
     await tapAndWait(tester, find.text('Memorize the Quran'));
     await press(tester, 'Recent revision');

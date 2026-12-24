@@ -62,6 +62,7 @@ class PracticeScreen extends StatefulWidget {
     required this.questions,
     this.retryWrong = false,
     this.goal,
+    this.doneLabel = 'Done',
   });
 
   final String title;
@@ -74,6 +75,9 @@ class PracticeScreen extends StatefulWidget {
 
   /// Set for a check or test that can be passed; null for review.
   final CheckGoal? goal;
+
+  /// The button on the summary. It closes the screen with `true`; leaving earlier does not.
+  final String doneLabel;
 
   @override
   State<PracticeScreen> createState() => _PracticeScreenState();
@@ -192,6 +196,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
               before: _before!,
               goal: widget.goal,
               onRetry: _retry,
+              doneLabel: widget.doneLabel,
             )
           : ListView(
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
@@ -274,6 +279,7 @@ class _Summary extends StatelessWidget {
     required this.before,
     required this.goal,
     required this.onRetry,
+    required this.doneLabel,
   });
 
   final int right;
@@ -283,6 +289,7 @@ class _Summary extends StatelessWidget {
   final int before;
   final CheckGoal? goal;
   final VoidCallback onRetry;
+  final String doneLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -366,8 +373,8 @@ class _Summary extends StatelessWidget {
               foregroundColor: Colors.white,
               minimumSize: const Size.fromHeight(48),
             ),
-            onPressed: () => Navigator.of(context).pop(),
-            child: const Text('Done'),
+            onPressed: () => Navigator.of(context).pop(true),
+            child: Text(doneLabel),
           ),
       ],
     );

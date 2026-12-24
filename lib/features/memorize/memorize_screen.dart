@@ -501,18 +501,26 @@ class MemorizeSettings extends StatelessWidget {
   }
 }
 
+/// What memorizing asks for now, in a few words.
+String memorizeStatus(MemorizeStore store) {
+  final due = store.recentDue().length + store.oldDue().length;
+  return !store.started
+      ? 'A few verses a day, with revision, as Quran schools do it'
+      : due > 0
+      ? '${count(due, 'verse')} to revise today'
+      : store.learnedToday
+      ? 'Done for today'
+      : 'A new portion is ready';
+}
+
 /// The way into memorizing: on Explore always, on My path once it was started.
 class MemorizeEntryCard extends StatelessWidget {
-  const MemorizeEntryCard({super.key, this.onlyWhenStarted = false});
-
-  final bool onlyWhenStarted;
+  const MemorizeEntryCard({super.key});
 
   @override
   Widget build(BuildContext context) {
     final store = MemorizeScope.of(context);
-    if (onlyWhenStarted && !store.started) return const SizedBox.shrink();
     final c = AppColors.of(context);
-    final due = store.recentDue().length + store.oldDue().length;
     return Padding(
       padding: const EdgeInsets.only(top: 12),
       child: Material(
@@ -548,13 +556,7 @@ class MemorizeEntryCard extends StatelessWidget {
                         ),
                       ),
                       Text(
-                        !store.started
-                            ? 'A few verses a day, with revision, as Quran schools do it'
-                            : due > 0
-                            ? '${count(due, 'verse')} to revise today'
-                            : store.learnedToday
-                            ? 'Done for today'
-                            : 'A new portion is ready',
+                        memorizeStatus(store),
                         style: TextStyle(fontSize: 13, color: c.muted),
                       ),
                     ],

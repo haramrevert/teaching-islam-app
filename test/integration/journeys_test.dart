@@ -55,9 +55,8 @@ void main() {
         ..muslim = 'no'
         ..done.add('fiqh.purity.1'),
     );
-    final card = find.textContaining(RegExp(r'^Review \d+ questions?$'));
-    expect(card, findsOne);
-    await tapAndWait(tester, card);
+    expect(find.textContaining(RegExp(r'^\d+ questions?, ')), findsOne);
+    await tapAndWait(tester, find.text('Start'));
     expect(find.textContaining('due today'), findsOne);
     expect(find.text('Check'), findsOne);
   });

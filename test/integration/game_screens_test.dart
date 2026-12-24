@@ -364,7 +364,8 @@ void main() {
         ..muslim = 'no'
         ..done.addAll(['fiqh.purity.1', 'fiqh.prayer.1']),
     );
-    await tapAndWait(tester, find.text('Just 5'));
+    await tapAndWait(tester, find.text('Only one part'));
+    await tapAndWait(tester, find.text('Just 5 questions'));
     expect(find.textContaining(RegExp('^5 of \\d+ due today')), findsOne);
   });
 

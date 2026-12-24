@@ -100,6 +100,12 @@ class GameStore extends ChangeNotifier {
   /// Whether the learner has done anything that counts yet.
   bool get started => _xp > 0 || _days.isNotEmpty;
 
+  /// Whether the learner studied on a day before this one.
+  bool get studiedBefore {
+    final today = dayKey(_clock());
+    return _days.any((d) => d != today);
+  }
+
   /// XP earned in the current level, and how much the level needs.
   int get xpInLevel => _xp - xpForLevel(level);
   int get xpOfLevel => xpForLevel(level + 1) - xpForLevel(level);
@@ -339,14 +345,15 @@ class GameStore extends ChangeNotifier {
   }
 
   /// Counts one answered question. Only a question that was due for review earns XP, so
-  /// answering the same questions again on one day earns nothing.
+  /// answering the same questions again on one day earns nothing. The first time counts as
+  /// one day later, because a lesson's questions wait until the day after it.
   Future<void> answered(ReviewAnswer a) async {
     _touchDay();
     final days = a.daysSinceLast;
     if (days != null && days >= 1 && a.remembered) _recalledLater.add(a.id);
-    if (days != null && a.wasDue) {
+    if (a.wasDue && a.waited) {
       _add(
-        a.remembered ? Xp.recalled(days) : Xp.tried,
+        a.remembered ? Xp.recalled(days ?? 1) : Xp.tried,
         _sectionOf(lessonOfQuestionId(a.id) ?? ''),
         recalled: a.remembered,
       );
