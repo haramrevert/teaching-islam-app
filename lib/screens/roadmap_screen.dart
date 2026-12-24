@@ -107,13 +107,16 @@ class PathProgress extends StatelessWidget {
         ],
       ),
       const SizedBox(height: 6),
-      ClipRRect(
-        borderRadius: BorderRadius.circular(999),
-        child: LinearProgressIndicator(
-          value: total == 0 ? 0 : done / total,
-          minHeight: 8,
-          color: AppColors.of(context).accent,
-          backgroundColor: AppColors.of(context).accentBorder,
+      // The bar repeats the words above it, so it is not read out.
+      ExcludeSemantics(
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(999),
+          child: LinearProgressIndicator(
+            value: total == 0 ? 0 : done / total,
+            minHeight: 8,
+            color: AppColors.of(context).accent,
+            backgroundColor: AppColors.of(context).accentBorder,
+          ),
         ),
       ),
     ],
