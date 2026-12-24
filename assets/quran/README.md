@@ -35,3 +35,45 @@ Download `MASAQ.tsv` from the page above (its SHA-256 is
 `python3 tool/build_quran.py MASAQ.tsv`. To add a root, add its stems to
 `tool/quran_roots_reviewed.json` after checking each one against MASAQ's gloss, add its meaning
 and any terms to `tool/build_quran.py`, and rebuild. The build fails if a rule matches nothing.
+
+# The Quran for memorizing: `mushaf/`
+
+One line for each verse, `sura|verse|text`. `python3 tool/check_quran.py` checks these files on
+every pull request.
+
+| File | What it is | Source and licence |
+|---|---|---|
+| `tanzil-uthmani.txt` | The Arabic in the spelling of printed copies (Uthmani), with pause signs. The reading of Hafs from Asim. | Tanzil Project, Uthmani text 1.1, https://tanzil.net. CC BY 3.0; the text may be copied but **not changed**. Its notice is at the top of the file. |
+| `transliteration.txt` | How each word sounds | Made by `tool/quran_translit.py` for this app |
+| `pickthall.txt` | English | Marmaduke Pickthall (1875-1936), *The Meaning of the Glorious Koran*, first published 1930. Public domain. Digital text from Tanzil. |
+
+**Never edit the Arabic.** The licence forbids it and the check fails on a single changed vowel. To
+take over a newer Tanzil version, replace the whole file, compare it again (below), and update its
+checksum in `tool/check_quran.py`.
+
+## How the text was checked (23 December 2026)
+
+tanzil.net could not be reached from the machine that did this, so the text was taken from a copy
+(npm package `quran-validator` 1.3.0) and compared, verse by verse, with:
+
+1. Tanzil's own Uthmani 1.1 file, with its notice, in the Python package `quran-transcript` 0.11.0.
+   That copy was downloaded without pause signs and with extra marks for the shape of the tanwin.
+   Apart from those signs: no difference in 6,236 verses.
+2. The older Tanzil text in the LaTeX package `quran` (TeX Live 2026). The only differences are the
+   quarter marks and the spelling of "ʾā" after a lam, which is what Tanzil changed in version 1.1.
+3. The text the King Fahd Complex publishes for its Medina printing (UthmanicHafs 3.0, 2026), in the
+   npm package `@quran.ws/text` 0.1.0. The two use different characters for the same marks. After
+   bringing them to one form, two words differ in how a sound is written, not in the sound:
+   2:72 *faddāraʾtum* and 17:7 *liyasūʾū*. The lengthening sign (madda) is not compared.
+
+The transliteration was compared word by word with Tanzil's English transliteration (in the same
+LaTeX package). Every kind of difference was looked at: what remains is the other system's way of
+writing and typing mistakes in it. It writes words as they join in one breath, and the last word as
+it sounds when one stops there. It does not write the finer rules of recitation (tajwid).
+
+Pickthall's text was compared with a scan of the 1930 London printing
+(https://archive.org/details/dli.csl.3756). It has small revisions made after 1930, for example
+"Master of the Day of Judgment" for "Owner". Six typing mistakes of the digital copy were
+corrected: 2:102, 3:1, 12:1, 22:76, 47:36, 74:6.
+
+The font `assets/fonts/AmiriQuran.ttf` is Amiri Quran (SIL Open Font License 1.1).

@@ -134,6 +134,9 @@ class _RootLines extends StatelessWidget {
           textAlign: center ? TextAlign.center : TextAlign.right,
           style: TextStyle(
             fontFamily: 'NotoNaskhArabic',
+            // Arabic letters join, so the spacing setting never applies.
+            letterSpacing: 0,
+            wordSpacing: 0,
             fontSize: arabicSize(context, 30),
             height: 1.6,
             color: AppColors.of(context).ink,
@@ -190,9 +193,9 @@ class _RootScreenState extends State<RootScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.of(context).tint(_indigoBase, _tintBase),
+      backgroundColor: AppColors.of(context).page(_indigoBase, _tintBase),
       appBar: AppBar(
-        backgroundColor: _indigoBase,
+        backgroundColor: AppColors.of(context).bar(_indigoBase),
         foregroundColor: Colors.white,
         // The root itself is the first thing on the page: Arabic never shares a line
         // with English.
@@ -324,6 +327,9 @@ class _RootScreenState extends State<RootScreen> {
                             textAlign: TextAlign.right,
                             style: TextStyle(
                               fontFamily: 'NotoNaskhArabic',
+                              // Arabic letters join, so the spacing setting never applies.
+                              letterSpacing: 0,
+                              wordSpacing: 0,
                               fontSize: arabicSize(context, 20),
                               height: 1.6,
                               color: AppColors.of(context).ink,
@@ -476,6 +482,9 @@ class _OccurrenceTile extends StatelessWidget {
         final i = occurrence.word - 1;
         final base = TextStyle(
           fontFamily: 'NotoNaskhArabic',
+          // Arabic letters join, so the spacing setting never applies.
+          letterSpacing: 0,
+          wordSpacing: 0,
           fontSize: arabicSize(context, 19),
           height: 1.9,
           color: AppColors.of(context).ink,

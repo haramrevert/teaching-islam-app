@@ -4,8 +4,15 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/game/game_store.dart';
 import '../features/game/game_widgets.dart';
+import '../features/notes/lesson_note.dart';
 import '../features/grid/rulings_grid.dart';
+import '../features/reading/lesson_steps.dart';
+import '../features/report/report_screen.dart';
+import '../features/report/report_service.dart';
+import '../features/people/people_to_know.dart';
 import '../features/review/review_widgets.dart';
+import '../features/saved/saved_screen.dart';
+import '../features/saved/saved_store.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -41,8 +48,10 @@ class LessonScreen extends StatelessWidget {
     );
     const titleStart = 56.0;
     const edge = 16.0;
+    // Room for the bookmark button at the end of the bar.
+    const titleEnd = 56.0;
     final scaler = MediaQuery.textScalerOf(context);
-    final titleWidth = MediaQuery.sizeOf(context).width - titleStart - edge;
+    final titleWidth = MediaQuery.sizeOf(context).width - titleStart - titleEnd;
     final label = '${module.title} · Lesson ${lesson.order}';
     final theme = Theme.of(context);
     double heightOf(String text, TextStyle? style, double width) {
@@ -79,21 +88,22 @@ class LessonScreen extends StatelessWidget {
     );
 
     return Scaffold(
-      backgroundColor: section.tintIn(context),
+      backgroundColor: section.pageIn(context),
       body: CustomScrollView(
         slivers: [
           SliverAppBar(
             pinned: true,
             collapsedHeight: closedHeight,
             expandedHeight: openHeight,
-            backgroundColor: section.color,
+            backgroundColor: section.barIn(context),
             foregroundColor: Colors.white,
+            actions: [SaveButton(kind: SavedKind.lesson, id: lesson.id)],
             flexibleSpace: FlexibleSpaceBar(
               expandedTitleScale: titleGrowth,
               titlePadding: const EdgeInsetsDirectional.only(
                 start: titleStart,
                 bottom: 10,
-                end: edge,
+                end: titleEnd,
               ),
               title: Text(lesson.title, style: titleStyle),
               background: Padding(
@@ -134,8 +144,13 @@ class LessonScreen extends StatelessWidget {
           ),
           SliverPadding(
             padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
-            sliver: SliverList.list(
-              children: [
+            sliver: LessonBody(
+              lessonId: lesson.id,
+              color: section.color,
+              blockData: visible,
+              // Offered once to beginners; testers' answers will settle the default.
+              offerSteps: track.knowledge == 'new',
+              head: [
                 if (lesson.status != 'reviewed')
                   _StatusBanner(status: lesson.status),
                 Text(
@@ -153,27 +168,37 @@ class LessonScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 16),
                 ],
-                for (final block in visible) ...[
-                  if (GridScope.maybeOf(context)
-                          ?.before(lesson.id, lesson.blocks.indexOf(block))
-                      case final grid?) ...[
-                    RulingsGridView(
-                      grid: grid,
-                      lesson: lesson,
+                if (content.people.toKnowIn(lesson.id) case final people
+                    when people.isNotEmpty && !lesson.isPlaceholder) ...[
+                  PeopleToKnow(people: people, color: section.color),
+                  const SizedBox(height: 16),
+                ],
+              ],
+              blocks: [
+                for (final block in visible)
+                  [
+                    if (GridScope.maybeOf(context)
+                            ?.before(lesson.id, lesson.blocks.indexOf(block))
+                        case final grid?) ...[
+                      RulingsGridView(
+                        grid: grid,
+                        lesson: lesson,
+                        section: section,
+                        track: track,
+                        content: content,
+                      ),
+                      const SizedBox(height: 16),
+                    ],
+                    LessonBlock(
+                      block: block,
                       section: section,
                       track: track,
                       content: content,
                     ),
                     const SizedBox(height: 16),
                   ],
-                  LessonBlock(
-                    block: block,
-                    section: section,
-                    track: track,
-                    content: content,
-                  ),
-                  const SizedBox(height: 16),
-                ],
+              ],
+              tail: [
                 if (lesson.terms.isNotEmpty) ...[
                   Text(
                     'Words in this lesson',
@@ -227,6 +252,8 @@ class LessonScreen extends StatelessWidget {
                   ),
                 ],
                 const SizedBox(height: 24),
+                if (!lesson.isPlaceholder)
+                  LessonNoteCard(lessonId: lesson.id, color: section.color),
                 CheckYourselfCard(
                   lessonId: lesson.id,
                   title: lesson.title,
@@ -235,6 +262,21 @@ class LessonScreen extends StatelessWidget {
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
                   _DoneButton(lessonId: lesson.id, color: section.color),
+                if (reportService.enabled && !lesson.isPlaceholder) ...[
+                  const SizedBox(height: 8),
+                  TextButton.icon(
+                    style: TextButton.styleFrom(
+                      foregroundColor: AppColors.of(context).muted,
+                    ),
+                    onPressed: () => openReport(
+                      context,
+                      lessonId: lesson.id,
+                      lessonTitle: lesson.title,
+                    ),
+                    icon: const Icon(Icons.flag_outlined, size: 18),
+                    label: const Text('Report a problem with this lesson'),
+                  ),
+                ],
               ],
             ),
           ),
@@ -355,6 +397,9 @@ class _TermLabel extends StatelessWidget {
           locale: ArabicText.locale,
           style: const TextStyle(
             fontFamily: 'NotoNaskhArabic',
+            // Arabic letters join, so the spacing setting never applies.
+            letterSpacing: 0,
+            wordSpacing: 0,
             fontSize: 17,
             height: 1.5,
           ),
