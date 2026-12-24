@@ -36,6 +36,8 @@ final Map<String, VariantPreview> previews = {
       TryMapMoment(name: v.title, kind: MomentKind.values.byName(v.id)),
   'look': (context, v) => _TryLook(name: v.title, look: AppLook.byId(v.id)),
   'lesson': (context, v) => _TryLesson(variant: v),
+  'lesson-steps': (context, v) =>
+      _UseSteps(steps: v.id == 'steps', name: v.title),
 };
 
 /// Changes the look of the whole app, and back again.
@@ -96,6 +98,43 @@ class _TryLesson extends StatelessWidget {
       label: Text('Try it', semanticsLabel: 'Try it, ${variant.title}'),
     ),
   );
+}
+
+/// Turns lessons in steps on or off, so the tester can read a lesson that way.
+class _UseSteps extends StatelessWidget {
+  const _UseSteps({required this.steps, required this.name});
+
+  final bool steps;
+  final String name;
+
+  @override
+  Widget build(BuildContext context) {
+    final prefs = ReadingScope.maybeOf(context);
+    if (prefs == null) return const SizedBox.shrink();
+    if (prefs.lessonSteps == steps) {
+      return const Text('This is how lessons are shown now.');
+    }
+    return OutlinedButton.icon(
+      onPressed: () async {
+        await prefs.setLessonSteps(steps);
+        if (!context.mounted) return;
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(
+            SnackBar(
+              content: Text(
+                'Lessons are now shown: $name. Open one to try it.',
+              ),
+            ),
+          );
+      },
+      icon: const Icon(Icons.chrome_reader_mode_outlined),
+      label: Text(
+        'Use this for lessons',
+        semanticsLabel: 'Use this for lessons, $name',
+      ),
+    );
+  }
 }
 
 /// Two buttons: the moment that comes most often, and a big one.
