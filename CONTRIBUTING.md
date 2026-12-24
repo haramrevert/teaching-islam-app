@@ -55,7 +55,8 @@ ones marked ✓; run it locally before pushing.
   then run `python3 tool/sync_main.py`: it merges `main` and keeps both sides'
   records. It leaves other conflicts, and records that both sides changed, to you.
   Merge `main` when GitHub reports a conflict, not after every merge: a pull
-  request that conflicts gets no checks at all.
+  request that conflicts gets no checks at all. `--tidy` only corrects the lists'
+  layout, which the checks ask for.
 - ✓ **Never commit** build output, APKs, signing keys, `key.properties`,
   `local.properties`, `.env` files or `.claude/settings.local.json`.
 - ✓ Text files use LF line endings (`.gitattributes` enforces it, also on Windows),
