@@ -3,17 +3,23 @@
   "questions": [
     {
       "id": "no-condition",
-      "prompt": "According to the lesson, do the Sunni schools of law make a school of creed a condition of membership?",
+      "prompt": "Does al-Subki say that everyone in the four schools of law follows al-Ash'ari in creed?",
       "options": [
-        "Yes, each school of law requires its own creed",
-        "Only the Maliki school makes it a condition",
-        "No, though history paired the two in practice",
-        "Only the Hanbali school makes it a condition"
+        "Yes, without exception",
+        "No: after calling them \"one hand in creed\", he names some Hanafis and Shafi'is who joined the Mu'tazila and some Hanbalis who joined the anthropomorphists",
+        "No: he says each school of law has its own creed",
+        "He does not discuss the schools of law"
       ],
       "answers": [
-        2
+        1
       ],
-      "explain": "The lesson says no Sunni school of law sets such a condition; that statement is not yet backed by a quote. Al-Subki still counts those who joined the Mu'tazila among the Hanafis and Shafi'is. Schools of law and creed were paired through history, and Sunni authors describe the pairings differently."
+      "explain": "Al-Subki, himself an Ash'ari, puts the four schools on al-Ash'ari's way and then makes exceptions, which he describes in his own words (\"riff-raff\"). Al-Saffarini, a Hanbali, gives a different picture.",
+      "ref": {
+        "block": 3,
+        "position": 0,
+        "source": 0,
+        "find": "رعاع من الحنفية والشافعية"
+      }
     },
     {
       "id": "subki-who",
