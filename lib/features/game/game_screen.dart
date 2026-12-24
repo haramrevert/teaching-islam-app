@@ -5,8 +5,11 @@ import 'package:material_ui/material_ui.dart';
 import '../../main.dart';
 import '../../theme/app_colors.dart';
 import '../leagues/league_panel.dart';
-import '../../widgets/one_line.dart';
+import '../practice/question.dart' show arabicSection;
+import '../skills/skill_store.dart';
+import '../skills/skills_screen.dart';
 import '../tajweed/tajweed_xp.dart';
+import '../progress/progress_screen.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
@@ -68,6 +71,22 @@ class GameScreen extends StatelessWidget {
                   ),
               ],
             ),
+          const _ArabicPanel(),
+          Card(
+            elevation: 0,
+            color: c.card,
+            margin: const EdgeInsets.only(bottom: 12),
+            clipBehavior: Clip.antiAlias,
+            child: ListTile(
+              leading: const Icon(Icons.grid_view_rounded),
+              title: const Text('Your reading'),
+              subtitle: const Text('Which lessons you read, by subject'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+              ),
+            ),
+          ),
           const _Panel(title: 'How you earn XP', children: [_XpTable()]),
         ],
       ),
@@ -102,7 +121,9 @@ class _ProfileRow extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    OneLine(
+                    // A long name goes on to the next line, even inside a word: that is
+                    // easier to read than tiny letters.
+                    Text(
                       look.name ?? look.title.name,
                       style: TextStyle(
                         fontSize: 18,
@@ -338,6 +359,39 @@ class _SubjectBar extends StatelessWidget {
   }
 }
 
+/// The learner's level in reading, writing, listening and speaking Arabic, once they have
+/// begun with one of them.
+class _ArabicPanel extends StatelessWidget {
+  const _ArabicPanel();
+
+  @override
+  Widget build(BuildContext context) {
+    final skills = SkillScope.maybeOf(context);
+    if (skills == null || !Skill.values.any((s) => skills.levelOf(s).started)) {
+      return const SizedBox.shrink();
+    }
+    final color = ContentScope.of(context).section(arabicSection).color;
+    return _Panel(
+      title: 'Your Arabic',
+      children: [
+        SkillLevels(color: color),
+        const SizedBox(height: 8),
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: TextButton(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => SkillsScreen(color: color),
+              ),
+            ),
+            child: const Text('How these levels grow'),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
 class _XpTable extends StatelessWidget {
   const _XpTable();
 
@@ -353,6 +407,7 @@ class _XpTable extends StatelessWidget {
       ('Remember a topic on a later day', '${Xp.rooted}'),
       ('Pass a chapter test', '${Xp.branchTest}'),
       ('Learn a Quran verse by heart', '${Xp.verse}'),
+      ('Know every verse of a sura by heart', '${Xp.passed}'),
       (
         'Recite a passage on a later day',
         '${Xp.recalled(1)} to ${Xp.recalled(30)}',

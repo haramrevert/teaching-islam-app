@@ -13,7 +13,7 @@ and run it again; never edit a sound file.
 | Set | Kind |
 |---|---|
 | Pen and paper, Tiles, Water | natural: sound like a thing |
-| Wooden bars, Plucked string, Glass | resemble an instrument; hidden while *No music* is on (Settings > Sounds and pictures) |
+| Wooden bars, Plucked string, Glass | resemble an instrument; hidden while *No music* is on (Settings > Stricter choices) |
 
 ## The moments
 

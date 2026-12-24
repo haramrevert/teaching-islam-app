@@ -7,6 +7,8 @@ import '../../main.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
 import '../library/library.dart';
+import '../web/web_index.dart';
+import '../web/web_screen.dart';
 import 'people.dart';
 import 'people_store.dart';
 
@@ -122,6 +124,10 @@ class _PersonCardState extends State<PersonCard> {
                   selected: known,
                   onSelected: (v) => store.setKnown(p.id, v),
                 ),
+              TextButton(
+                onPressed: () => openWeb(context, WebKind.person, p.id),
+                child: const Text('See connections'),
+              ),
               TextButton(
                 onPressed: () => setState(() => _more = !_more),
                 child: Text(_more ? 'Show less' : 'Name, books and sources'),

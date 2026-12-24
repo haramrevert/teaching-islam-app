@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_look.dart';
 import '../../widgets/one_line.dart';
 import 'emblem.dart';
 import 'game_store.dart';
@@ -252,14 +253,14 @@ class _Choice extends StatelessWidget {
       child: Material(
         color: c.card,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: AppLook.of(context).round(14),
           side: BorderSide(
             color: chosen ? c.ink : c.line,
             width: chosen ? 2 : 1,
           ),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: AppLook.of(context).round(14),
           onTap: onTap,
           child: SizedBox.square(
             dimension: 72,

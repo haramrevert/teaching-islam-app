@@ -89,7 +89,6 @@ class SkillsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
     final skills = SkillScope.maybeOf(context)!;
-    final counts = _questionsPerSkill(context);
     final waiting = _waiting(context, skills);
     return Scaffold(
       appBar: AppBar(
@@ -106,9 +105,7 @@ class SkillsScreen extends StatelessWidget {
             'Each letter you trace in all its shapes counts for writing.',
             style: TextStyle(fontSize: 14, height: 1.5, color: c.body),
           ),
-          for (final s in Skill.values)
-            if (counts.containsKey(s))
-              _SkillRow(skill: s, level: skills.levelOf(s), color: color),
+          SkillLevels(color: color),
           if (waiting.isNotEmpty) ...[
             const SizedBox(height: 24),
             FilledButton(
@@ -164,6 +161,28 @@ class SkillsScreen extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// The level of each skill that the lessons have questions for.
+class SkillLevels extends StatelessWidget {
+  const SkillLevels({super.key, required this.color});
+
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    final skills = SkillScope.maybeOf(context);
+    if (skills == null) return const SizedBox.shrink();
+    final counts = _questionsPerSkill(context);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (final s in Skill.values)
+          if (counts.containsKey(s))
+            _SkillRow(skill: s, level: skills.levelOf(s), color: color),
+      ],
     );
   }
 }

@@ -7,6 +7,7 @@ import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/game/skill_tree_view.dart';
 import 'package:teaching_islam/features/map/map_moment.dart';
 import 'package:teaching_islam/features/map/map_plan.dart';
+import 'package:teaching_islam/features/memorize/memorize_progress.dart';
 
 /// The real subjects, with nothing passed yet.
 Future<List<(TreeDef, List<BranchLook>)>> _subjects() async {
@@ -276,46 +277,123 @@ void main() {
     }
   });
 
+  /// No topic lies outside the map or on another, and no line touches a topic that it does
+  /// not lead to or come from.
+  void expectClear(MainPlan plan) {
+    final all = [for (final l in plan.nodes.values) ...l];
+    for (final n in all) {
+      expect(n.at.distance, lessThan(plan.outer), reason: n.id);
+    }
+    for (var i = 0; i < all.length; i++) {
+      for (var j = i + 1; j < all.length; j++) {
+        expect(
+          (all[i].at - all[j].at).distance,
+          greaterThan(all[i].radius + all[j].radius),
+          reason: '${all[i].id} touches ${all[j].id}',
+        );
+      }
+    }
+    // No line touches a topic that it does not lead to or come from.
+    for (final e in [for (final l in plan.edges.values) ...l]) {
+      for (final n in all) {
+        if (n == e.from || n == e.to) continue;
+        for (var i = 1; i < e.points.length; i++) {
+          for (var k = 0; k <= 60; k++) {
+            expect(
+              (Offset.lerp(e.points[i - 1], e.points[i], k / 60)! - n.at)
+                  .distance,
+              greaterThan(n.radius),
+              reason: '${e.from?.id} - ${e.to?.id} runs through ${n.id}',
+            );
+          }
+        }
+      }
+    }
+  }
+
   test(
     'the main map shows every subject and topic, and none on another',
     () async {
       final plan = MainPlan(_mapSubjects(await _subjects()));
       expect(plan.core?.id, MainPlan.coreId);
       expect(plan.subjects, hasLength(15));
-      final all = [for (final l in plan.nodes.values) ...l];
-      expect(all.where((n) => !n.isTest).length, greaterThan(100));
-      for (final n in all) {
-        expect(n.at.distance, lessThan(MainPlan.outer + 1), reason: n.id);
-      }
-      for (var i = 0; i < all.length; i++) {
-        for (var j = i + 1; j < all.length; j++) {
-          expect(
-            (all[i].at - all[j].at).distance,
-            greaterThan(all[i].radius + all[j].radius),
-            reason: '${all[i].id} touches ${all[j].id}',
-          );
-        }
-      }
-      // No line touches a topic that it does not lead to or come from.
-      for (final e in [for (final l in plan.edges.values) ...l]) {
-        for (final n in all) {
-          if (n == e.from || n == e.to) continue;
-          for (var i = 1; i < e.points.length; i++) {
-            for (var k = 0; k <= 60; k++) {
-              expect(
-                (Offset.lerp(e.points[i - 1], e.points[i], k / 60)! - n.at)
-                    .distance,
-                greaterThan(n.radius),
-                reason: '${e.from?.id} - ${e.to?.id} runs through ${n.id}',
-              );
-            }
-          }
-        }
-      }
+      expect(plan.nodes.values.expand((l) => l).length, greaterThan(100));
+      expectClear(plan);
       expect(plan.links, isNotEmpty);
       expect(plan.links.any((l) => l.from == l.to), isFalse);
     },
   );
+
+  test('the main map has room for many more lessons', () async {
+    final now = _mapSubjects(await _subjects());
+    for (final times in [2, 3]) {
+      for (final grown in [null, 'fiqh']) {
+        expectClear(
+          MainPlan([
+            for (final s in now)
+              if (s.id == MainPlan.coreId || grown != null && s.id != grown)
+                s
+              else
+                MapSubject(
+                  id: s.id,
+                  title: s.title,
+                  short: s.short,
+                  color: s.color,
+                  progress: s.progress,
+                  branches: [
+                    for (var i = 0; i < times; i++)
+                      for (final b in s.branches)
+                        BranchLook(
+                          title: b.title,
+                          test: b.test,
+                          topicsLeft: b.topicsLeft,
+                          topics: [
+                            for (final t in b.topics)
+                              TopicLook(
+                                id: '${t.id}-$i',
+                                title: t.title,
+                                state: t.state,
+                              ),
+                          ],
+                        ),
+                  ],
+                ),
+          ]),
+        );
+      }
+    }
+  });
+
+  test('the whole map holds every topic, also of a wide subject', () {
+    final suras = memorizeTree();
+    final plan = MainPlan([
+      MapSubject(
+        id: suras.id,
+        title: suras.title,
+        short: suras.title,
+        color: suras.color,
+        progress: 0,
+        branches: [
+          for (final b in suras.branches)
+            BranchLook(
+              title: b.title,
+              topics: [
+                for (final t in b.topics)
+                  TopicLook(id: t.id, title: t.title, state: TopicState.open),
+              ],
+              test: null,
+              topicsLeft: b.topics.length,
+            ),
+        ],
+      ),
+    ]);
+    final all = [for (final l in plan.nodes.values) ...l];
+    expect(all, hasLength(114));
+    for (final n in all) {
+      final room = Rect.fromCircle(center: n.at, radius: n.radius + 10);
+      expect(plan.bounds.expandToInclude(room), plan.bounds, reason: n.id);
+    }
+  });
 
   test('a subject the map does not know yet still gets a place', () {
     final plan = MainPlan([

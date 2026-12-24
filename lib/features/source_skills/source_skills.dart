@@ -21,6 +21,11 @@ enum SourceSkill {
     'Check the dates',
     'Who lived first, and could one have heard the other?',
     'when you finish lessons that quote more books',
+  ),
+  judgeChain(
+    'Judge a chain',
+    'Is a link missing, and what do the critics\' words mean?',
+    'when you finish the lessons on grading hadith and judging narrators',
   );
 
   const SourceSkill(this.title, this.description, this.opens);
@@ -46,6 +51,7 @@ class SourceSkills {
   SourceSkills({
     required this.content,
     required this.grids,
+    this.chains = const [],
     required Iterable<String> finished,
     Random? random,
   }) : _random = random ?? Random() {
@@ -58,6 +64,9 @@ class SourceSkills {
 
   final ContentRepository content;
   final GridBank grids;
+
+  /// The written exercises in judging a chain (`assets/content/chains.json`).
+  final List<Question> chains;
   final Random _random;
   final List<Lesson> _finished = [];
 
@@ -96,6 +105,10 @@ class SourceSkills {
       SourceSkill.compareSchools => _compareSchools(),
       SourceSkill.readReference => _readReference(),
       SourceSkill.followDates => _followDates(),
+      SourceSkill.judgeChain => [
+        for (final q in chains)
+          if (_finished.any((l) => l.id == q.lessonId)) q,
+      ],
     }..shuffle(_random);
     if (all.length < _shortestRound) return const [];
     return all.take(roundLength).toList();
@@ -185,9 +198,12 @@ class SourceSkills {
     String name(Book b) => '${b.title}, by ${b.author}';
     for (final MapEntry(key: book, value: lesson) in _books.entries) {
       final school = lawSchool(book);
+      // The same book can have a record for each edition. By its name, it is offered once.
       final others = [
-        for (final b in books)
-          if (lawSchool(b) != null && lawSchool(b) != school) b,
+        ...{
+          for (final b in books)
+            if (lawSchool(b) != null && lawSchool(b) != school) name(b): b,
+        }.values,
       ]..shuffle(_random);
       if (school != null && !_names(book, school) && others.length >= 3) {
         out.add(
