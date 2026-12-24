@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../features/cards/deck_screen.dart';
 import '../features/game/game_store.dart';
 import '../features/game/game_widgets.dart';
 import '../features/notes/lesson_note.dart';
@@ -158,6 +159,7 @@ class LessonScreen extends StatelessWidget {
                   style: const TextStyle(fontSize: 15, height: 1.5),
                 ),
                 const SizedBox(height: 16),
+                LearnWithCardsButton(section: section, lesson: lesson),
                 if (content.prerequisitesOf(lesson.id) case final before
                     when before.isNotEmpty) ...[
                   LessonLinks(
@@ -257,7 +259,7 @@ class LessonScreen extends StatelessWidget {
                 CheckYourselfCard(lessonId: lesson.id, color: section.color),
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
-                  _DoneButton(lessonId: lesson.id, color: section.color),
+                  LessonDoneButton(lessonId: lesson.id, color: section.color),
                 if (reportService.enabled && !lesson.isPlaceholder) ...[
                   const SizedBox(height: 8),
                   TextButton.icon(
@@ -304,8 +306,13 @@ class _FadesOnScroll extends StatelessWidget {
   }
 }
 
-class _DoneButton extends StatelessWidget {
-  const _DoneButton({required this.lessonId, required this.color});
+/// Marks a lesson as done, or as not done again.
+class LessonDoneButton extends StatelessWidget {
+  const LessonDoneButton({
+    super.key,
+    required this.lessonId,
+    required this.color,
+  });
 
   final String lessonId;
   final Color color;

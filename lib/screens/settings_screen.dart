@@ -8,6 +8,8 @@ import '../state/choices.dart';
 import '../state/track.dart';
 import '../features/experiments/experiments_screen.dart';
 import '../features/feedback/feedback_screen.dart';
+import '../features/cards/deck_screen.dart';
+import '../features/cards/flash_pile.dart';
 import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
 import '../features/people/people_store.dart';
@@ -152,6 +154,10 @@ class SettingsScreen extends StatelessWidget {
                 if (context.mounted) {
                   await GameScope.maybeOf(context)?.reset();
                 }
+                if (context.mounted) {
+                  await FlashPileScope.maybeOf(context)?.reset();
+                }
+                await DeckPlace.clear();
                 if (context.mounted) {
                   Navigator.of(context).popUntil((r) => r.isFirst);
                 }

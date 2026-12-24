@@ -17,7 +17,7 @@ void main() {
     'tajweed.answers': '{}',
     'people.known': ['malik'],
     'reports.waiting': ['a report this phone still has to send'],
-    'reports.sent': '[]',
+    'reports.sent': ['1'],
     'later.feature': 1,
   };
 

@@ -153,6 +153,11 @@ an APK on the GitHub Releases page.
   name with the build number. Downloads of older versions are deleted once a newer one is installed.
 - Backup: Android's own backup now copies your choices and progress to your Google account only when they are
   encrypted with your phone's screen lock. Settings > Backup says what is saved, where, and how to turn it off.
+- Learn with cards: every written lesson can be studied as cards, one short thing at a time, with a question after every
+  few and what you missed once more at the end. Nothing is shortened, sources stay one tap away, and the deck opens
+  where you left it. The lesson page itself has not changed.
+- Flash cards on My path: the words of the lessons you finished, and how each school answers a question. They come back
+  on later days, sooner when you did not know them, with at most ten new ones a day.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The

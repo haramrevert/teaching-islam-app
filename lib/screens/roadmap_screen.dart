@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/memorize/memorize_screen.dart';
 import '../features/game/game_widgets.dart';
+import '../features/cards/flash_card_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/review/review_widgets.dart';
 import '../main.dart';
@@ -103,6 +104,7 @@ class RoadmapScreen extends StatelessWidget {
           ),
         const ReviewEntryCard(),
         const MemorizeEntryCard(onlyWhenStarted: true),
+        const FlashCardsEntry(),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],

@@ -108,6 +108,11 @@ Newest first. The owner can reverse any of these.
   other subjects inform and never lock; a skip test for people who already know something; the chapter test has 12
   questions, at least 4 of them from older topics, and stands in nobody's way.
 - Every lesson stays readable at all times, also from a locked topic. "Your map" became "Your reading".
+### Lessons as cards, and flash cards
+- Owner asked to make learning more card oriented, with flash cards, learning from Duolingo. Research and rules: docs/cards.md.
+- Judgment calls: cards are made from the lesson files word for word, so there is no second text that can be wrong; the
+  lesson page stays the default until the owner has tried the cards; flash cards give no XP, because learners judge
+  themselves; at most ten new ones a day; no card can be removed from the pile, because dropping cards hurts learning.
 
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons

@@ -188,8 +188,9 @@ class ProgressFile {
       }
     }
     if (count('notes.') > 0) lines.add('Your notes: ${count('notes.')}');
-    if (count('lesson.step.') > 0) {
-      lines.add('Where you stopped in lessons read in steps');
+    if (count('flashcards.') > 0) lines.add('Your flash cards');
+    if (count('lesson.step.') + count('cards.') > 0) {
+      lines.add('Where you stopped in lessons read in steps or cards');
     }
     if (count('game.') > 0) {
       lines.add('Points, levels and the topics you passed');
@@ -216,6 +217,8 @@ class ProgressFile {
       'saved.items',
       'notes.',
       'lesson.step.',
+      'cards.',
+      'flashcards.',
       'game.',
       'icons.',
       'memorize.',
