@@ -1,0 +1,244 @@
+{
+  "lesson": "fiqh.courts.2",
+  "questions": [
+    {
+      "id": "limited-proof",
+      "prompt": "Amr confesses: \"My brother and I owe Salim fifty coins.\" The brother denies it. By al-Hidaya's rule, whom does the confession bind?",
+      "options": [
+        "Amr only",
+        "His brother only",
+        "Both brothers",
+        "Salim"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Marghinani calls a confession a limited proof, because nobody has authority over someone else's debts.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "It is a limited proof"
+      }
+    },
+    {
+      "id": "theft-retract",
+      "prompt": "A man confesses to a theft and then takes it back. What does the Risala say?",
+      "options": [
+        "He keeps his hand but pays for the goods",
+        "He loses his hand and pays",
+        "He keeps his hand and pays nothing",
+        "He must swear fifty oaths"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hand is a matter of God's punishment, while the goods belong to a person.",
+      "ref": {
+        "block": 4,
+        "source": 1,
+        "find": "he is let off, and he pays for the stolen goods"
+      }
+    },
+    {
+      "id": "forced-signs",
+      "prompt": "A man says he confessed only because he was forced. When does the Kashshaf accept his word with an oath, although he has no proof?",
+      "options": [
+        "When he was in chains or in prison",
+        "When he is known to be poor",
+        "When the sum was large",
+        "When he waited a year to say so"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Chains, prison and a guard are themselves signs of force.",
+      "ref": {
+        "block": 5,
+        "source": 2,
+        "find": "such as chains, prison"
+      }
+    },
+    {
+      "id": "dying-heir",
+      "prompt": "On her deathbed Maryam says that she owes her son a large sum. The other heirs object, and there is no proof. Which books still accept the debt from the whole estate?",
+      "options": [
+        "The Minhaj (Shafi'i), in the school's view",
+        "Al-Muhalla by Ibn Hazm",
+        "Al-Hidaya (Hanafi)",
+        "The 'Umda (Hanbali)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Without proof, the Hanafi and Hanbali manuals want the other heirs to confirm it.",
+      "ref": {
+        "block": 6,
+        "position": 5,
+        "source": 0,
+        "find": "takes effect from the whole estate"
+      }
+    },
+    {
+      "id": "judge-letter",
+      "prompt": "A judge knows a colleague's handwriting and seal well. Why does the Kashshaf still want two witnesses to the letter?",
+      "options": [
+        "Handwriting can look alike and a seal can be forged",
+        "Judges may not write letters",
+        "A letter must be read out in a mosque",
+        "The colleague may have been too young"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Hanafis and the Shara'i' give much the same reason.",
+      "ref": {
+        "block": 7,
+        "position": 3,
+        "source": 1,
+        "find": "handwriting can look alike and a seal can be forged"
+      }
+    },
+    {
+      "id": "bayyina",
+      "prompt": "What does the word bayyina mean to Ibn al-Qayyim?",
+      "options": [
+        "Everything that makes the truth clear",
+        "Two male witnesses and nothing else",
+        "A written contract",
+        "The judge's own opinion"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Witnesses are one kind of proof among others for him.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "a name for everything that makes the truth clear"
+      }
+    },
+    {
+      "id": "firasa",
+      "prompt": "A judge looks at a man's face, feels sure that he is guilty and rules against him. What does Ibn Farhun say?",
+      "options": [
+        "That is guessing, and a wrong on the judge's part",
+        "That is the best kind of clue",
+        "It is allowed if the judge is old",
+        "It is allowed on a wedding night"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A clue lies in the circumstances. A hunch does not.",
+      "ref": {
+        "block": 14,
+        "source": 2,
+        "find": "supposition, conjecture and guesswork"
+      }
+    },
+    {
+      "id": "wine-smell",
+      "prompt": "Two people testify that a man's breath smells of wine. Nobody saw him drink, and he does not confess. In which school does he get the fixed punishment for drinking, by the texts quoted?",
+      "options": [
+        "Maliki",
+        "Hanafi",
+        "Shafi'i",
+        "None of the four"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Hanafi and Shafi'i texts refuse the smell as proof. The Hanbali school's view does too.",
+      "ref": {
+        "block": 15,
+        "position": 1,
+        "source": 0,
+        "find": "found to smell of wine"
+      }
+    },
+    {
+      "id": "usama",
+      "prompt": "Why was the Prophet glad about Mujazziz's words, according to the Hanafi al-Sarakhsi?",
+      "options": [
+        "They answered the slur of the pagans",
+        "They proved descent in law",
+        "They ended a war",
+        "They settled an inheritance"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For al-Sarakhsi, Usama's descent was already settled by the lawful tie between his parents.",
+      "ref": {
+        "block": 19,
+        "position": 0,
+        "source": 0,
+        "find": "an answer to the idolaters' slur"
+      }
+    },
+    {
+      "id": "camel",
+      "prompt": "A third man holds a camel and says he does not know whose it is. Two people each bring equally good proof. Who decides by lots and then an oath?",
+      "options": [
+        "The 'Umda (Hanbali)",
+        "The Shara'i' (Ja'fari)",
+        "Al-Hidaya (Hanafi)",
+        "Al-Dasuqi (Maliki)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya and al-Dasuqi divide the camel instead.",
+      "ref": {
+        "block": 21,
+        "position": 3,
+        "source": 0,
+        "find": "they draw lots for the oath"
+      }
+    },
+    {
+      "id": "back-out",
+      "prompt": "Two partners choose an arbiter. Before he rules, one of them alone wants to stop. In which school does the stronger view say that he cannot?",
+      "options": [
+        "Maliki",
+        "Hanafi",
+        "Shafi'i",
+        "None of these three"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For the Malikis both can stop it together. The Hanafi and Shafi'i manuals let one side stop it before the ruling.",
+      "ref": {
+        "block": 25,
+        "position": 1,
+        "source": 0,
+        "find": "neither of them can go back before the judgement"
+      }
+    },
+    {
+      "id": "absent-hanafi",
+      "prompt": "What does al-Hidaya require before a judge rules against an absent person?",
+      "options": [
+        "Someone who takes his place must be there",
+        "He must be gone for ten days",
+        "The claimant must be his relative",
+        "The case must be about theft"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He might have admitted the claim or denied it, and the judge cannot know which.",
+      "ref": {
+        "block": 27,
+        "position": 0,
+        "source": 0,
+        "find": "unless someone who takes his place is present"
+      }
+    }
+  ]
+}

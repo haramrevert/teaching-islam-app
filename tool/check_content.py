@@ -61,6 +61,35 @@ with open(os.path.join(ROOT, "schema", "content.schema.json"), encoding="utf-8")
     validator = Draft202012Validator(json.load(f))
 
 
+# On a small phone with large text a longer word, such as the file name of a digital copy, breaks
+# in the middle. Give the short number of the copy instead.
+LONGEST_WORD = 26
+
+
+def check_long_words(lid, where, text):
+    for word in (text or "").split():
+        if len(word) > LONGEST_WORD:
+            errors[lid].append(f'{where}: "{word}" is too long for one line on a small phone; shorten it')
+
+
+# Letters that only end a word, or a hamza before the article: a space is missing. Digital copies
+# leave it out now and then, and a quote cut from them takes the fault along.
+ARABIC_MARKS = re.compile("[\u064b-\u065f\u0670\u0640]")
+JOINED_WORDS = re.compile("[ء-ي]*(?:ة(?=[ء-ي])|ى(?=[ا-هوي])|[ءأ](?=ال))[ء-ي]+")
+
+
+def check_joined_words(lid, value, where=""):
+    if isinstance(value, dict):
+        for k, v in value.items():
+            check_joined_words(lid, v, f"{where}.{k}" if where else k)
+    elif isinstance(value, list):
+        for i, v in enumerate(value):
+            check_joined_words(lid, v, f"{where}[{i}]")
+    elif isinstance(value, str):
+        for m in JOINED_WORDS.finditer(ARABIC_MARKS.sub("", value)):
+            errors[lid].append(f'{where}: a space is missing in "{m[0]}"')
+
+
 def check_ayah(lid, where, surah, ayah):
     if not isinstance(surah, int) or not 1 <= surah <= 114:
         errors[lid].append(f"{where}: no surah {surah}")
@@ -75,6 +104,7 @@ def check_ayah(lid, where, surah, ayah):
 
 def check_citation(lid, c, where):
     kind = c.get("kind")
+    check_long_words(lid, f"{where}: edition", c.get("edition"))
     if kind == "book":
         b = c.get("book")
         if b not in books:
@@ -250,6 +280,10 @@ def main():
             for i, lid in enumerate(m["lessons"], start=1):
                 listed[lid] = (s["id"], m["id"], i)
     files = {os.path.basename(f)[:-5]: f for f in glob.glob(os.path.join(CONTENT, "lessons", "*.json"))}
+    for bid, book in books.items():
+        for key in ("title", "edition"):
+            check_long_words("books.json", f"{bid}: {key}", book.get(key))
+
     for lid in listed.keys() - files.keys():
         errors["sections.json"].append(f"lists {lid}, which has no file")
     for lid in files.keys() - listed.keys():
@@ -331,9 +365,11 @@ def main():
             continue
         # A check asks 8 questions, and a second try should have others to ask.
         check_marks(lid, d)
+        check_joined_words(lid, d)
         try:
             quiz = load(f"checks/{lid}.json")
             check_marks(lid, quiz, "checks")
+            check_joined_words(lid, quiz, "checks")
             questions = len(quiz["questions"])
         except FileNotFoundError:
             questions = 0
