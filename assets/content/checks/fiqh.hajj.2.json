@@ -1,0 +1,240 @@
+{
+  "lesson": "fiqh.hajj.2",
+  "questions": [
+    {
+      "id": "definition",
+      "prompt": "How does the Hanbali handbook Zad al-Mustaqni' define ihram?",
+      "options": [
+        "The intention of the rite",
+        "The white cloth",
+        "The first tawaf",
+        "The journey to Mecca"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The cloth is what a man wears in ihram. The state itself is defined by the intention.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "the intention of the rite"
+      }
+    },
+    {
+      "id": "trader-passes",
+      "prompt": "A trader from Syria is on his way to Mecca on business. He wants neither hajj nor 'umra. What does the Hanafi Hidaya say when he reaches the station?",
+      "options": [
+        "He must enter ihram",
+        "He must turn back",
+        "He must fast three days there",
+        "He may pass if he pays a sheep"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Hidaya bases it on the purpose of entering Mecca, not on the purpose of making a rite. The Minhaj only recommends it to him.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "must enter ihram, whether he intends hajj or 'umra or does not intend it"
+      }
+    },
+    {
+      "id": "ihram-at-home",
+      "prompt": "A Ja'fari pilgrim enters ihram at home, long before the station. He made no vow, and it is not for an 'umra in Rajab. What does the Shara'i' say?",
+      "options": [
+        "His ihram has not come about",
+        "His ihram counts, and it is better so",
+        "He owes a camel",
+        "He is barred from hajj for ever"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Shara'i' ihram before the station is void, apart from the two exceptions. The Sunni books quoted accept it, but differ on whether it is better.",
+      "ref": {
+        "block": 4,
+        "position": 4,
+        "source": 0,
+        "find": "his ihram does not come about"
+      }
+    },
+    {
+      "id": "far-pilgrim",
+      "prompt": "Which way must a pilgrim from far away take for the hajj he owes, according to the Ja'fari Shara'i'?",
+      "options": [
+        "Tamattu'",
+        "Ifrad",
+        "Qiran",
+        "Any of the three, as he likes"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Shara'i' makes tamattu' the obligation of whoever lives far enough from Mecca, and allows a change only in case of need. The Sunni books quoted ask which way is best.",
+      "ref": {
+        "block": 10,
+        "position": 4,
+        "source": 0,
+        "find": "This kind is the obligation"
+      }
+    },
+    {
+      "id": "umar-reason",
+      "prompt": "Which reasons does 'Umar give in Muslim's collection for forbidding tamattu'?",
+      "options": [
+        "The Quran orders hajj and 'umra to be completed",
+        "He disliked men lying with their wives just before setting out for hajj",
+        "The Prophet had never allowed it",
+        "Mecca had too little water"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "In the same collection 'Umar says that he knows the Prophet and his Companions did it.",
+      "ref": {
+        "block": 13,
+        "source": 2,
+        "find": "I disliked that they should go on lying with them"
+      }
+    },
+    {
+      "id": "ibn-umar",
+      "prompt": "A Syrian told Ibn 'Umar that his father had forbidden tamattu'. What did Ibn 'Umar answer?",
+      "options": [
+        "He asked whether his father's order or the Prophet's was to be followed",
+        "He said that a son must obey his father",
+        "He said that the Prophet had later withdrawn it",
+        "He refused to speak about it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The report is in al-Tirmidhi's collection. Ibn 'Umar calls tamattu' lawful, because the Prophet did it.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "is my father's order to be followed"
+      }
+    },
+    {
+      "id": "shave-lice",
+      "prompt": "A pilgrim in ihram has lice and must shave his head. What does he owe under verse 2:196 and the report of Ka'b?",
+      "options": [
+        "Fasting three days, feeding six poor people, or a sheep",
+        "Another hajj next year",
+        "Nothing at all",
+        "A camel and a cow"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This is the ransom for shaving. The Shara'i' first names ten poor people, and gives six as another view.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "fast three days, or feed six poor people, or sacrifice a sheep"
+      }
+    },
+    {
+      "id": "forgot-shirt",
+      "prompt": "A pilgrim forgets that he is in ihram and puts on a shirt. What does he owe according to the Hanbali 'Umda?",
+      "options": [
+        "Nothing",
+        "A camel",
+        "A new hajj",
+        "Sixty days of fasting"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the 'Umda oversight excuses clothing and scent, but not shaving, cutting nails, intercourse or killing game.",
+      "ref": {
+        "block": 18,
+        "position": 3,
+        "source": 0,
+        "find": "there is nothing if by oversight"
+      }
+    },
+    {
+      "id": "marriage",
+      "prompt": "Two people in ihram conclude a marriage contract. Which school's book quoted here accepts it as valid?",
+      "options": [
+        "The Hanafi Hidaya",
+        "The Maliki Risala",
+        "The Shafi'i Minhaj",
+        "The Ja'fari Shara'i'"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Hidaya relies on the report that the Prophet married Maymuna in ihram. The other books quoted hold the contract to be not allowed or void.",
+      "ref": {
+        "block": 21,
+        "position": 0,
+        "source": 0,
+        "find": "may marry in the state of ihram"
+      }
+    },
+    {
+      "id": "after-arafa",
+      "prompt": "A Hanafi pilgrim has stood at 'Arafa. Before shaving he has intercourse with his wife. What follows, according to the Hidaya?",
+      "options": [
+        "His hajj stands, and he owes a camel",
+        "His hajj is ruined, and he goes home at once",
+        "He owes nothing",
+        "He may never make hajj again"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Hidaya the standing at 'Arafa is the line. Before it, intercourse ruins the hajj. In the Minhaj and the 'Umda the hajj can still be ruined after 'Arafa.",
+      "ref": {
+        "block": 22,
+        "position": 0,
+        "source": 1,
+        "find": "has not ruined his hajj, and he owes a camel"
+      }
+    },
+    {
+      "id": "period",
+      "prompt": "A woman's period begins on the way to Mecca. What did the Prophet tell Aisha to leave out for the time being?",
+      "options": [
+        "The tawaf",
+        "The standing at 'Arafa",
+        "The ihram",
+        "All the rites"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "She does everything else a pilgrim does, and makes the tawaf when she is clean.",
+      "ref": {
+        "block": 25,
+        "source": 0,
+        "find": "you do not make the tawaf of the House until you are clean"
+      }
+    },
+    {
+      "id": "women-tawaf",
+      "prompt": "Which extra step does the Ja'fari Shara'i' ask for in an 'umra that stands alone, after the hair is cut?",
+      "options": [
+        "The tawaf of women",
+        "A second standing at 'Arafa",
+        "The stoning at Mina",
+        "A night at Muzdalifa"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Until this tawaf sex stays forbidden. Men and women both owe it.",
+      "ref": {
+        "block": 27,
+        "source": 4,
+        "find": "When he has performed the tawaf of women"
+      }
+    }
+  ]
+}

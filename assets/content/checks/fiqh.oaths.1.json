@@ -1,0 +1,246 @@
+{
+  "lesson": "fiqh.oaths.1",
+  "questions": [
+    {
+      "id": "supper",
+      "prompt": "A man swore not to eat his supper and then ate it. What did the Prophet tell people in such a case?",
+      "options": [
+        "Do what is better and expiate the oath",
+        "Always keep the oath, whatever happens",
+        "Fast for a whole year",
+        "Forget about the oath, since food is not important"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "An oath about the future can be broken. The expiation makes up for it.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "and then sees something better than it"
+      }
+    },
+    {
+      "id": "father-name",
+      "prompt": "'Umar swore by his father. What did the Prophet tell him?",
+      "options": [
+        "Swear by God or keep silent",
+        "Swear by the Ka'ba instead",
+        "Swear three times, to be sure",
+        "Pay his father for the use of his name"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hadith is in al-Bukhari's collection. Swearing by one's father is forbidden there.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "Truly, God forbids you to swear by your fathers"
+      }
+    },
+    {
+      "id": "jew-oath",
+      "prompt": "A man says \"If I smoke again, I am no Muslim\", meaning only to stop himself. Then he smokes. Who has him pay as for a broken oath?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Hanbali al-Buhuti",
+        "The Shafi'i Rawda",
+        "The Maliki Risala"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "For the Rawda and the Risala no payment is due. The Risala tells him to ask forgiveness.",
+      "ref": {
+        "block": 4,
+        "position": 3,
+        "source": 2,
+        "find": "If he does it, he owes the expiation of an oath"
+      }
+    },
+    {
+      "id": "aisha-laghw",
+      "prompt": "What did Aisha say the verse about careless oaths was about?",
+      "options": [
+        "Saying \"No, by God\" and \"Yes, by God\" in talk",
+        "Oaths before a judge",
+        "Oaths sworn in Mecca",
+        "Oaths between husband and wife only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Shafi'is and Hanbalis quoted here use the same example.",
+      "ref": {
+        "block": 5,
+        "source": 1,
+        "find": "It was revealed about someone saying"
+      }
+    },
+    {
+      "id": "zayd",
+      "prompt": "A man swears \"By God, that is Zayd over there\", and he is sure of it. It turns out to be 'Amr. What does the Maliki Risala say?",
+      "options": [
+        "He owes nothing and has not sinned",
+        "He must feed ten poor people",
+        "He must free a slave",
+        "He has committed a grave sin"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He believed what he swore. For the Risala that is a careless oath.",
+      "ref": {
+        "block": 7,
+        "position": 1,
+        "source": 0,
+        "find": "No expiation is due from him, and there is no sin"
+      }
+    },
+    {
+      "id": "lie-cost",
+      "prompt": "A trader swears, knowing it is a lie, that he paid his supplier yesterday. In which book does he owe an expiation as well as repentance?",
+      "options": [
+        "The Shafi'i Rawda",
+        "The Hanafi al-Hidaya",
+        "The Maliki Risala",
+        "The Hanbali 'Umda"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The others quoted here ask for no payment. For al-Hidaya only repentance is left.",
+      "ref": {
+        "block": 8,
+        "position": 2,
+        "source": 0,
+        "find": "It is one of the grave sins, and expiation is attached to it"
+      }
+    },
+    {
+      "id": "three-days",
+      "prompt": "A poor woman cannot feed or clothe ten people, and she has no slave to free. How long does she fast for a broken oath?",
+      "options": [
+        "Three days",
+        "Ten days",
+        "Thirty days",
+        "Sixty days"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The schools differ on whether the three days must be in a row.",
+      "ref": {
+        "block": 12,
+        "position": 0,
+        "source": 4,
+        "find": "If he is unable to do one of the three things, he fasts three days in a row"
+      }
+    },
+    {
+      "id": "early",
+      "prompt": "A man gives ten people food today, because he plans to break his oath tomorrow. In which books does this not count as his expiation?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Ja'fari Shara'i'",
+        "The Maliki Risala",
+        "The Hanbali 'Umda"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "For al-Hidaya there is no offence yet that needs covering. The Risala allows it, but prefers afterwards.",
+      "ref": {
+        "block": 13,
+        "position": 4,
+        "source": 0,
+        "find": "If he expiates before it, it does not suffice him"
+      }
+    },
+    {
+      "id": "forgot",
+      "prompt": "A woman swore not to enter a shop. A month later she has forgotten and walks in. Who says that her oath is broken?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Maliki al-Dardir",
+        "The Ja'fari Shara'i'",
+        "The Hanbali Zad"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "For al-Dardir it would be different if she had said \"unless I forget\".",
+      "ref": {
+        "block": 15,
+        "position": 0,
+        "source": 1,
+        "find": "Whoever does what he swore about, under force or forgetfully"
+      }
+    },
+    {
+      "id": "divorce-oath",
+      "prompt": "\"If I enter that house, my wife is divorced.\" He enters. What did the later Hanbali Ibn Taymiyya say, if the man only wanted to stop himself?",
+      "options": [
+        "He owes the expiation of an oath, and she is not divorced",
+        "She is divorced three times",
+        "He must marry her again",
+        "She is divorced as soon as she hears of it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Hanbali Zad and in the Hanafi, Maliki and Shafi'i books quoted here, the divorce takes effect.",
+      "ref": {
+        "block": 16,
+        "position": 3,
+        "source": 2,
+        "find": "When he has expiated his oath, the divorce does not take effect by it"
+      }
+    },
+    {
+      "id": "abu-israil",
+      "prompt": "Abu Isra'il vowed to fast, to stand in the sun and to say nothing. What did the Prophet let him keep?",
+      "options": [
+        "Only the fast",
+        "Only the silence",
+        "Only standing in the sun",
+        "All of it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He was told to speak, to go into the shade and to sit down.",
+      "ref": {
+        "block": 25,
+        "source": 0,
+        "find": "Tell him to speak, to seek shade and to sit"
+      }
+    },
+    {
+      "id": "for-god",
+      "prompt": "A man promised himself extra prayers out of thanks, but never said \"for God, I owe\". In al-Kafi he asks Ja'far al-Sadiq whether he may stop. What is the answer?",
+      "options": [
+        "Yes",
+        "No, never",
+        "Only after ten years",
+        "Only if his father dies"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Ja'fari books the wording matters: a vow needs \"for God\".",
+      "ref": {
+        "block": 28,
+        "source": 2,
+        "find": "May I leave them when I wish? He said: Yes"
+      }
+    }
+  ]
+}

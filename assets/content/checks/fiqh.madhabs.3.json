@@ -15,9 +15,182 @@
       ],
       "explain": "After Malik, al-Shafi'i travelled to Iraq, learned from Abu Hanifa's students, and combined the two approaches.",
       "ref": {
-        "block": 0,
+        "block": 1,
         "source": 0,
-        "find": "ومزج"
+        "find": "blended the method"
+      }
+    },
+    {
+      "id": "vouched",
+      "prompt": "In one version of the arrest story, who spoke up for al-Shafi'i before the caliph?",
+      "options": [
+        "Muhammad al-Shaybani, a student of Abu Hanifa",
+        "Malik ibn Anas, his teacher",
+        "Ahmad ibn Hanbal, his pupil",
+        "Al-Nawawi, who wrote the Minhaj"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The caliph's judge said that what was reported against al-Shafi'i was not in his character. Al-Shafi'i then studied with him and later argued against him.",
+      "ref": {
+        "block": 3,
+        "source": 2,
+        "find": "is not in his character"
+      }
+    },
+    {
+      "id": "baghdad-copy",
+      "prompt": "You hold a copy of the book that al-Za'farani read to al-Shafi'i in Baghdad. Which layer of the school do you have in your hands?",
+      "options": [
+        "The old",
+        "The new",
+        "Neither, it is Malik's book",
+        "Both at once"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The book from Baghdad is called the old. The book he wrote in Egypt is called the new.",
+      "ref": {
+        "block": 5,
+        "source": 1,
+        "find": "the Baghdadi and the old"
+      }
+    },
+    {
+      "id": "ashhab",
+      "prompt": "What do the reports say about Ashhab, a student of Malik in Egypt?",
+      "options": [
+        "He prayed that al-Shafi'i would die",
+        "He kept company with al-Shafi'i and studied law with him",
+        "He wrote the Minhaj",
+        "He was a caliph's judge in Baghdad"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Both are reported. A pupil of al-Shafi'i tells of the prayer, and the Maliki Ibn 'Abd al-Barr tells of the shared study.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "let al-Shafi'i die"
+      }
+    },
+    {
+      "id": "mistake",
+      "prompt": "Under a ruling of al-Shafi'i, al-Muzani writes: \"This is a mistake.\" What had he announced at the start of his book?",
+      "options": [
+        "That al-Shafi'i forbade following him blindly",
+        "That he had left the Shafi'i school",
+        "That the book was dictated by Malik",
+        "That no one may ever disagree with al-Shafi'i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He writes that he brings al-Shafi'i's knowledge closer and tells the reader of this ban, so that he looks into the matter for himself.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "forbade following him"
+      }
+    },
+    {
+      "id": "late-hadith",
+      "prompt": "People have followed a ruling of 'Umar for years. Then a letter of the Prophet turns up that says something else, and it is established as his. What follows, according to al-Shafi'i in al-Risala?",
+      "options": [
+        "The hadith is accepted at once, even without earlier practice",
+        "The older practice stays, because it came first",
+        "The two are averaged",
+        "Nothing changes until a caliph acts on it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "That is the case of the finger compensation. A report counts from the time it is established, even if no leader has acted on it before.",
+      "ref": {
+        "block": 11,
+        "source": 1,
+        "find": "even if no practice of the leaders"
+      }
+    },
+    {
+      "id": "practice",
+      "prompt": "What does al-Shafi'i ask the Malikis about \"the practice\" of Medina in the case of the runaway slave?",
+      "options": [
+        "Whose practice they mean, the governor's or Ibn 'Umar's",
+        "Whether Medina had a governor",
+        "Why they accept hadith at all",
+        "Whether slaves must pray"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The governor refused the punishment and Ibn 'Umar ordered it. The Malikis, he says, agree with neither, so he asks where the practice is.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "So where is the practice?"
+      }
+    },
+    {
+      "id": "one-hadith",
+      "prompt": "A student who has read one Shafi'i manual finds a sound hadith that seems to go against it. He announces: \"So this is the Shafi'i ruling.\" What would al-Nawawi say?",
+      "options": [
+        "This is only for a scholar near the rank of ijtihad who has read al-Shafi'i's books",
+        "He is right, a sound hadith is enough for anyone",
+        "No one may ever leave a ruling of al-Shafi'i for a hadith",
+        "He should ask a Maliki judge first"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Nawawi reports al-Shafi'i's words, but sets a hard condition. Al-Shafi'i may have known the hadith and had a reason not to act on it.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "This is a hard condition"
+      }
+    },
+    {
+      "id": "old-new-case",
+      "prompt": "A Shafi'i teacher cannot derive rulings himself. On one question he finds an old view and a new view that contradict each other. Which one must he teach as the ruling, according to al-Nawawi?",
+      "options": [
+        "The new view",
+        "The old view",
+        "The one he likes better",
+        "The one that is easier"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For someone who is not qualified to derive rulings in the school, the new view holds \"without exception\".",
+      "ref": {
+        "block": 16,
+        "source": 2,
+        "find": "without exception"
+      }
+    },
+    {
+      "id": "asahh",
+      "prompt": "The Minhaj says \"on the more correct view\" (al-asahh). Between whom was the disagreement?",
+      "options": [
+        "Between later scholars of the school",
+        "Between al-Shafi'i's own two opinions",
+        "Between Malik and Abu Hanifa",
+        "Between two caliphs"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"The more evident\" (al-azhar) would point to different sayings of al-Shafi'i himself. \"The more correct\" points to the opinions of his followers.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "the more correct"
       }
     },
     {
@@ -34,9 +207,30 @@
       ],
       "explain": "Ibn Khaldun says al-Shafi'i's followers were more numerous in Egypt than anywhere else.",
       "ref": {
-        "block": 1,
+        "block": 19,
         "source": 0,
         "find": "بمصر"
+      }
+    },
+    {
+      "id": "recognise",
+      "prompt": "Which of these rules does this lesson quote from the Shafi'i Minhaj?",
+      "options": [
+        "The basmala is part of the Fatiha",
+        "A supplication (qunut) is recommended in the dawn prayer",
+        "Eating camel meat breaks the wudu",
+        "The arms hang at the sides in prayer"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Both are in the Minhaj. The rule about camel meat is in the Hanbali 'Umda, and letting the arms hang is in a Maliki manual.",
+      "ref": {
+        "block": 21,
+        "source": 1,
+        "find": "the basmala is part of it"
       }
     }
   ]

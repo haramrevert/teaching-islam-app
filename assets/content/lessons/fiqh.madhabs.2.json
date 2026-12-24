@@ -6,7 +6,7 @@
   "order": 2,
   "stage": "choosing-school",
   "title": "The Maliki madhab",
-  "summary": "The school of Malik ibn Anas of Medina, which treats the practice of the people of Medina as a source of law.",
+  "summary": "The school of Malik ibn Anas of Medina: what it means to take a city's practice as proof, who argued against it, and how his pupils, judges and rulers carried the school west.",
   "appliesTo": [
     {
       "tradition": "sunni"
@@ -15,7 +15,30 @@
   "blocks": [
     {
       "type": "text",
-      "markdown": "The **Maliki** school is named after **Malik ibn Anas** of Medina. It grew out of the Hijazi method that leaned on reports. Its best-known feature is that it treats the inherited practice of the people of Medina (**'amal ahl al-Madina**) as evidence in its own right.",
+      "markdown": "Someone owes you money and denies it. You have one witness, not two. Can you still win?\n\n**Malik ibn Anas** of Medina says yes. In a dispute over property you swear an oath beside your one witness, and the money is yours. His proof is that this has always been the way.\n\nHis pupil Yahya ibn Yahya of Cordoba carried Malik's book to al-Andalus, and most people there know it in his version. Yet on this question he left his teacher. He asked for two witnesses, and followed a scholar of Egypt called al-Layth.\n\nCan the habit of one city be a proof of God's law? This lesson follows the Maliki school through that question.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "722",
+          "url": "https://shamela.ws/book/1699/1960",
+          "quote": "مضت السنة في القضاء باليمين مع الشاهد الواحد. يحلف صاحب الحق مع شاهده. ويستحق حقه ... وإنما يكون ذلك في الأموال خاصة",
+          "quoteTranslation": "\"The sunna has always been to judge by the oath together with one witness. The one with the claim swears along with his witness and is entitled to his right\" ... \"This is only in property.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "59",
+          "url": "https://shamela.ws/book/6733/52",
+          "quote": "وخالف يحيى أيضا مالكا في اليمين مع الشاهد فلم ير القضاء به ولا الحكم وأخذ بقول الليث في ذلك وقال لابد من شاهدين رجلين أو رجل وامرأتين",
+          "quoteTranslation": "Yahya also differed from Malik on the oath with the witness. He did not hold with judging or ruling by it, and took up the view of al-Layth ibn Sa'd on this. He said: there must be two male witnesses, or a man and two women."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The **Maliki** school is named after **Malik ibn Anas** of Medina. It grew out of the Hijazi method that leaned on reports. Its best-known feature is that it treats the inherited practice of the people of Medina (**'amal ahl al-Madina**) as evidence in its own right. What exactly counts as that practice, and when it outweighs a hadith, the school itself has argued over.",
       "sources": [
         {
           "kind": "book",
@@ -50,7 +73,422 @@
     },
     {
       "type": "text",
-      "markdown": "**Where it spread.** In Ibn Khaldun's day North Africa and al-Andalus followed Malik almost exclusively:",
+      "markdown": "**A boy in a turban.** Malik asked his mother whether he could go and study. She dressed him in a scholar's clothes, wound a turban around his head and sent him to Rabi'a, a jurist of Medina: \"Learn his manners before his knowledge.\"\n\nOnce his father put a question to him and his brother. The brother was right, and Malik was wrong. \"The pigeons have kept you from learning\", said his father. Malik was angry. He went to another teacher, Ibn Hurmuz, and stayed with him alone for seven years, or eight in another version. He gave the teacher's children dates so that they would tell visitors that the old man was busy.\n\nHis pupil Ibn al-Qasim says that study cost Malik the roof over his head: he took his house's ceiling apart and sold the wood. These stories stand in 'Iyad's book on the scholars of Malik's school.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "130",
+          "url": "https://shamela.ws/book/31215/164",
+          "quote": "كانت أمي تعممنى وتقول لي: اذهب إلى ربيعة فتعلم من أدبه قبل علمه ... أقضي بمالك طلب العلم إلى أن نقض سقف بيته فباع خشبه",
+          "quoteTranslation": "My mother used to wind my turban and say to me: go to Rabi'a and learn from his manners before his knowledge ... The search for knowledge brought Malik to the point that the ceiling of his house was taken down, and he sold its wood."
+        },
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "131",
+          "url": "https://shamela.ws/book/31215/165",
+          "quote": "كان لي أخ في سن ابن شهاب، فألقي أبي علينا يوما مسألة فأصاب أخي وأخطأت، فقال لي أبى: ألهتك الحمام عن طلب العلم، فغضبت وانقطعت إلى ابن هرمز سبع سنين، وفي رواية ثمان سنين، لم أخلطه بغيره، وكنت أجعل في كمى تمرا، وأناوله صبيانه وأقول لهم: إن سألكم أحد عن الشيخ فقولوا: مشغول",
+          "quoteTranslation": "I had a brother of the age of Ibn Shihab. One day my father put a question to us. My brother was right and I was wrong. My father said to me: the pigeons have distracted you from seeking knowledge. I was angry and kept to Ibn Hurmuz alone for seven years, in another report eight, without mixing him with anyone else. I used to put dates in my sleeve and hand them to his children, and say to them: if anyone asks you about the shaykh, say that he is busy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The book he would not impose.** The caliph al-Mansur came on pilgrimage and sent for Malik. He wanted to have the *Muwatta'*, Malik's collection of hadiths and rulings, copied and sent to every city. Everyone was to act by it and leave all else.\n\n\"Do not do this\", Malik says he answered. People had already received teachings and hadiths, each city had taken up what reached it, and turning them away from it would be hard. \"Leave people with what they have.\"\n\nThis is told by al-Waqidi. Another report puts the request in the mouth of the next caliph, al-Mahdi. There Malik answers differently: the West he has already covered, Syria has its own man, and \"the people of Iraq are the people of Iraq\". The historian al-Tabari already noted that the two do not agree.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "41",
+          "url": "https://shamela.ws/book/6733/34",
+          "quote": "لما حج أبو جعفر المنصور دعاني فدخلت عليه فحادثته وسألني فأجبته فقال إني عزمت أن آمر بكتبك هذه التي قد وضعت يعني الموطأ فتنسخ نسخا ثم أبعث إلى كل مصر من أمصار المسلمين منها نسخة وآمرهم أن يعملوا بما فيها ولا يتعدوها إلى غيرها ويدعوا ما سوى ذلك من هذا العلم المحدث فإني رأيت أصل العلم رواية أهل المدينة وعلمهم قال فقلت يا أمير المؤمنين لا تفعل هذا فإن الناس قد سبقت إليهم أقاويل وسمعوا أحاديث ورووا روايات وأخذ كل قوم بما سبق إليهم وعملوا به ودانوا به من اختلاف أصحاب رسول الله صلى الله عليه وسلم وغيرهم وإن ردهم عما اعتقدوه شديد فدع الناس وما هم عليه وما اختار أهل كل بلد لأنفسهم فقال لعمري لو طاوعتني على ذلك لأمرت به",
+          "quoteTranslation": "When Abu Ja'far al-Mansur made the pilgrimage he sent for me. I went in to him, and he talked with me. He asked me and I answered. He said: \"I have decided to give orders for these books of yours that you have composed\", meaning the Muwatta', \"to be copied. Then I will send a copy to every city of the Muslims and order them to act by what is in them, not to go beyond them to anything else, and to leave the rest of this newly made knowledge. For I see that the root of knowledge is what the people of Medina hand down and know.\" I said: \"Commander of the Faithful, do not do this. Sayings have already reached people. They have heard hadiths and passed on reports. Each people has taken up what reached it first, acted by it and held to it as religion, out of the disagreement of the Companions of the Messenger of God, God bless him and grant him peace, and others. To turn them away from what they believe is hard. So leave people with what they have and what the people of each land have chosen for themselves.\" He said: \"By my life, had you agreed with me on this, I would have ordered it.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "40–41",
+          "url": "https://shamela.ws/book/6733/33",
+          "quote": "قال لي المهدي يا أبا عبد الله ضع لي كتابا أحمل الأمة عليه فقلت له يا أمير المؤمنين أما هذا السقع وأشار إلى المغرب فقد كفيتكه وأما الشام ففيهم الرجل الذي علمته يعني الأوزاعي وأما أهل العراق فهم أهل العراق ... وأما محمد بن عمر فذكر هذه القصة عن مالك ... على خلاف ذلك",
+          "quoteTranslation": "Al-Mahdi said to me: \"Abu 'Abd Allah, write me a book to which I can hold the community.\" I said to him: \"Commander of the Faithful, as for this region\", and he pointed to the West, \"I have taken care of it for you. As for Syria, there is the man you know among them\", meaning al-Awza'i, \"and as for the people of Iraq, they are the people of Iraq\" ... [al-Tabari:] As for Muhammad ibn 'Umar [al-Waqidi], he told this story from Malik ... differently."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The whip.** Malik was flogged. Al-Tabari adds at once that people disagree about who had it done and why.\n\nIn one report the caliph al-Mansur had forbidden him to teach the saying \"a man who is forced cannot divorce\". Someone was sent to ask him about it, and he taught it in front of everyone.\n\nIn the other, told by al-Waqidi, enemies went to the governor of Medina. Malik, they said, holds your oaths of loyalty to be worth nothing: if a forced divorce does not count, neither does a forced oath. The governor had him stripped and whipped. His arm was pulled until the shoulder came out of its joint.\n\nAl-Waqidi says that it only raised him in people's eyes, as if the lashes had been jewellery.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "43–44",
+          "url": "https://shamela.ws/book/6733/36",
+          "quote": "وكان مالك قد ضرب بالسياط واختلف فيمن ضربه وفي السبب الذي ضرب فيه ... أن أبا جعفر نهى مالكا عن الحديث (ليس على مستكره طلاق) ... إليه من يسأله عنه فحدث به على رؤس الناس فضربه بالسياط",
+          "quoteTranslation": "Malik had been beaten with whips, and there is disagreement about who beat him and about the reason for it ... that Abu Ja'far forbade Malik the hadith \"No divorce binds a man who is forced\" ... [he then secretly sent] someone to him to ask him about it, and he told it in front of the people, so he beat him with whips."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "44",
+          "url": "https://shamela.ws/book/6733/37",
+          "quote": "فلما ولي جعفر بن سليمان على المدينة سعوا به اليه وكثروا عليه عنده وقالوا لا يرى أيمان بيعتكم هذه بشئ وهو يأخذ بحديث رواه عن ثابت بن الأحنف في طلاق المكره أنه لا يجوز فغضب جعفر بن سليمان فدعا بمالك فاحتج عليه بما رفع إليه عنه ثم جرده ومده فضربه بالسياط ومدت يده حتى انخلعت كتفه وارتكب منه امر عظيم فوالله مازال مالك بعد ذلك الضرب في رفعة من الناس وعلو من أمره وإعظام الناس له وكأنما كانت تلك السياط التي ضرب بها حليا حلى به",
+          "quoteTranslation": "When Ja'far ibn Sulayman was put in charge of Medina, they informed on him to him and said much against him. They said: he holds these oaths of allegiance to you to be nothing, and he follows a hadith that he reports from Thabit ibn al-Ahnaf on the divorce of a man who is forced, that it is not valid. Ja'far ibn Sulayman was angry. He sent for Malik and put to him what had been reported to him about him. Then he had him stripped and stretched out and beat him with whips. His arm was pulled until his shoulder came out, and a terrible thing was done to him. By God, after that beating Malik never ceased to be raised among the people, high in his standing and honoured by them. It was as if those whips with which he was beaten were jewels with which he was adorned."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Tears at the end.** Al-Qa'nabi, a pupil, visited Malik in his last illness and found him weeping. Why? Who has more reason to weep than I, Malik answered. He wished that he had been whipped once for every question he had answered by his own opinion (*ra'y*). \"If only I had not given rulings by opinion.\"\n\nAl-Qa'nabi closes with \"or words like that\", so he does not vouch for each word.\n\nMalik died in Medina in 179 AH, at the age of eighty-five by one report.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jadhwat-al-muqtabis",
+          "page": "347",
+          "url": "https://shamela.ws/book/5742/342",
+          "quote": "دخلت على مالك بن أنس في مرضه الذي مات فيه، فسلمت عليه، ثم جلست فرايته يبكي، فقلت: يا أبا عبد الله، ما الذي يبكيك؟ قال: فقال لي: يا ابن قعنب ومالي لا أبكي، ومن أحق بالبكاء مني؟ والله لوددت أني ضربت لكل مسألة أفتيت فيها برأي بسوط سوط، وقد كانت لي السعة فيما قد سبقت إليه، وليتني لم أفت بالرأي. أو كما قال",
+          "quoteTranslation": "I went in to Malik ibn Anas in the illness of which he died. I greeted him, then sat down, and saw him weeping. I said: \"Abu 'Abd Allah, what makes you weep?\" He said to me: \"Ibn Qa'nab, why should I not weep? And who has more right to weep than I? By God, I wish I had been struck a whip's lash for every question on which I gave a ruling by opinion. I had room enough in what had already been said before me. If only I had not given rulings by opinion.\" Or as he said."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "45",
+          "url": "https://shamela.ws/book/6733/38",
+          "quote": "وكان يوم مات ابن خمس وثمانين سنة قال ابن سعد فذكرت ذلك لمصعب بن عبد الله الزبيري فقال أنا أحفظ الناس لموت مالك مات في صفر سنة تسع وسبعين ومائة",
+          "quoteTranslation": "On the day he died he was eighty-five years old. Ibn Sa'd said: I mentioned this to Mus'ab ibn 'Abd Allah al-Zubayri. He said: I remember Malik's death better than anyone. He died in Safar of the year one hundred and seventy-nine."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A letter to Egypt.** Al-Layth ibn Sa'd was the leading jurist of Egypt. Malik wrote to him: I hear that you give rulings that go against what people here follow.\n\nHis argument is short. People follow Medina. The emigrants came there, the Quran came down there, and the Prophet lived among its people, who saw what he did and did it too. The next generation walked the same road. So when something in Medina is \"open and acted upon\", nobody may go against it, because no other city has such an inheritance.\n\nHe adds that he writes only out of concern for his friend. Both letters stand in a history by al-Fasawi (d. 277 AH).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-marifa-wa-l-tarikh",
+          "volume": "1",
+          "page": "696",
+          "url": "https://shamela.ws/book/12403/690",
+          "quote": "بلغني أنك تفتي بأشياء مخالفة لما عليه جماعة الناس عندنا، وببلدنا الذي نحن فيه ... وإنما الناس تبع لأهل المدينة: إليها كانت الهجرة، وبها تنزل القرآن، وأحل الحلال وحرم الحرام، إذ رسول الله صلى الله عليه وسلم بين أظهرهم، يحضرون الوحي والتنزيل، ويأمرهم فيطيعونه، ويبين لهم فيتبعونه، حتى توفاه الله",
+          "quoteTranslation": "It has reached me that you give rulings on things that go against what the body of the people here among us, and in our city where we are, hold ... People follow the people of Medina. The Emigration was to it, and in it the Quran came down, the lawful was made lawful and the forbidden forbidden, while the Messenger of God, God bless him and grant him peace, was among them. They were present at the revelation. He commanded them and they obeyed him, he explained to them and they followed him, until God took him."
+        },
+        {
+          "kind": "book",
+          "book": "al-marifa-wa-l-tarikh",
+          "volume": "1",
+          "page": "697",
+          "url": "https://shamela.ws/book/12403/691",
+          "quote": "فإذا كان الأمر بالمدينة ظاهرا معمولا به، لم أر لأحد خلافه، للذي في أيديهم من تلك الوراثة التي لا يجوز انتحالها ولا ادعاؤها، ولو ذهب كل أهل الأمصار يقولون: هذا العمل ببلدنا، وهو الذي مضى [عليه] من مضى منا لم يكونوا فيه من ذلك على ثقة، ولم يجز لهم من ذلك مثل الذي جاز لهم ... واعلم أني أرجو أن لا يكون دعاني إلى ما كتبت به إليك إلا النصيحة لله وحده والنظر لك والضن بك",
+          "quoteTranslation": "So when a matter is open and acted upon in Medina, I hold that no one may go against it, because of the inheritance in their hands, which no one may claim or lay title to. If the people of all the cities were to say: \"This is the practice in our land, and this is what those of us who went before held to\", they would not be on sure ground with it, and it would not be allowed to them as it is allowed to them [the people of Medina] ... Know that I hope that nothing has moved me to write this to you but sincere advice for God alone, regard for you and concern for you."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The reply.** Al-Layth agrees with much of it. No one honours the scholars of Medina more, he writes, and he takes up what they agreed on.\n\nBut many of the first Companions left Medina for the armies in Syria, Egypt and Iraq. They hid nothing of what they knew, and the caliphs kept writing to them. If those Companions acted one way until they died, their cities need not change it now.\n\nThen come his examples. Medina judges by one witness and an oath. The Companions elsewhere never did. The caliph 'Umar ibn 'Abd al-'Aziz had judged that way himself in Medina, and dropped it when he saw that Syria did otherwise. In Medina, sunset and night prayer are joined on rainy nights. In Syria, where it rains far more, no leader of the Companions ever did so.\n\nOn another point, a share of booty, he tells Malik that he should not go against the whole community. He ends by wishing him a long life.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-marifa-wa-l-tarikh",
+          "volume": "1",
+          "page": "688",
+          "url": "https://shamela.ws/book/12403/682",
+          "quote": "وما أعد أحدا قد ينسب إليه العلم أكره لشواذ الفتيا ولا أشد تفضيلا لعلماء أهل المدينة الذين مضوا ولا آخذ لفتياهم فيما اتفقوا عليه مني",
+          "quoteTranslation": "I count no one to whom knowledge is ascribed who dislikes odd rulings more than I do, who puts the past scholars of the people of Medina higher, or who takes up their rulings on what they agreed on more than I do."
+        },
+        {
+          "kind": "book",
+          "book": "al-marifa-wa-l-tarikh",
+          "volume": "1",
+          "page": "689",
+          "url": "https://shamela.ws/book/12403/683",
+          "quote": "فإن كثيرا من أولئك السابقين الأولين خرجوا إلى الجهاد في سبيل الله ابتغاء مرضاة الله فجندوا الأجناد واجتمع إليهم الناس فأظهروا بين ظهرانيهم كتاب الله وسنة نبيهم ولم يكتموهم شيئا علموه ... فإذا جاء أمر عملوا به أصحاب رسول الله صلى الله عليه وسلم بمصر والشام والعراق على عهد أبي بكر وعمر وعثمان [و] لم يزالوا عليه حتى قبضوا لم يأمروهم بغيره",
+          "quoteTranslation": "Many of those first forerunners went out to fight in the way of God, seeking God's pleasure. They formed the armies, and people gathered around them. They made known among them the Book of God and the sunna of their Prophet and hid from them nothing that they knew ... So when there was a matter on which the Companions of the Messenger of God, God bless him and grant him peace, acted in Egypt, Syria and Iraq in the time of Abu Bakr, 'Umar and 'Uthman, and they kept to it until they died, they [the caliphs] did not order them to do anything else."
+        },
+        {
+          "kind": "book",
+          "book": "al-marifa-wa-l-tarikh",
+          "volume": "1",
+          "page": "691–692",
+          "url": "https://shamela.ws/book/12403/685",
+          "quote": "ومن ذلك القضاء بشهادة الشاهد ويمين صاحب الحق، وقد عرفت أنه لم يزل يقضى بالمدينة [به]، ولم يقض به أصحاب رسول الله صلى الله عليه وسلم بالشام وبحمص ولا مصر ولا العراق ... إنا كنا نقضي بذلك بالمدينة، فوجدنا أهل الشام على غير ذلك، فلا نقض إلا بشهادة رجلين عدلين أو رجل وامرأتين",
+          "quoteTranslation": "Another example is judging by the testimony of the one witness and the oath of the one with the claim. You know that people have always judged by it in Medina. The Companions of the Messenger of God, God bless him and grant him peace, did not judge by it in Syria, in Hims, in Egypt or in Iraq ... [The caliph 'Umar ibn 'Abd al-'Aziz wrote:] \"We used to judge by that in Medina. Then we found the people of Syria doing otherwise. So we judge only by the testimony of two upright men, or a man and two women.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-marifa-wa-l-tarikh",
+          "volume": "1",
+          "page": "690–691",
+          "url": "https://shamela.ws/book/12403/684",
+          "quote": "أن يجمع أحد من أجناد المسلمين بين الصلاتين ليلة المطر، ومطر الشام أكثر من مطر المدينة بما لا يعلمه إلا الله ... لم يجمع منهم إمام قط في ليلة مطر",
+          "quoteTranslation": "... that anyone in the armies of the Muslims should join the two prayers on a rainy night, when the rain of Syria is more than the rain of Medina by an amount that only God knows; no leader among them ever joined them on a rainy night."
+        },
+        {
+          "kind": "book",
+          "book": "al-marifa-wa-l-tarikh",
+          "volume": "1",
+          "page": "694",
+          "url": "https://shamela.ws/book/12403/688",
+          "quote": "فلم يكن ينبغي لك- وإن كنت سمعته من رجل مرضي- أن تخالف الأمة أجمعين. وقد تركت أشياء كثيرة من أشباه هذا، وأنا أحب توفيق الله إياك وطول بقائك، لما أرجو للناس في ذلك من المنفعة",
+          "quoteTranslation": "It was not right for you, even if you heard it from a man who is well thought of, to go against the whole community. I have left out many things like this. I love that God should give you success and a long life, because of the benefit that I hope for people in that."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What do Malikis mean by practice?** Al-Qadi 'Iyad (d. 544 AH), a Maliki judge from Ceuta in the far west, opens his answer with a complaint. All the other schools stand united against us here, he says, and many attack things we do not hold.\n\nThere are two kinds.\n\n- **Handed down.** Something that everyone in Medina passed on from everyone before, back to the Prophet: the size of his measure for grain, the wording of the call to prayer, no zakat on vegetables. This is certain. A solitary hadith that says otherwise is dropped.\n- **Reasoned out.** Something that Medina's scholars agreed on by their own thinking. Most Malikis say that this is no proof. When a solitary hadith contradicts it, most put the hadith first. Some Malikis disagree.\n\nAbu Yusuf, Abu Hanifa's pupil, came to accept the first kind, he adds, when he saw for himself how it had been handed down.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "47",
+          "url": "https://shamela.ws/book/31215/82",
+          "quote": "أن جميع أرباب المذاهب من الفقهاء والمتكلمين وأصحاب الأثر والنظر إلب واحد على أصحابنا في هذه المسئلة، محطئون لنا فيها بزعمهم، محتجون علينا بما سنح لهم ... فاعلموا أن إجماع أهل المدينة على ضربين: ضرب من طريق النقل والحكاية الذي تأثره الكافة عن الكافة، وعملت به عملا لا يخفى",
+          "quoteTranslation": "All the masters of the schools, the jurists, the theologians, and the people of reports and reasoning, are united as one against our companions on this question. They claim that we are wrong in it and argue against us with whatever occurs to them ... Know that the consensus of the people of Medina is of two kinds. One kind is by way of handing down and telling, which all have passed on from all, and on which they have acted in a way that is not hidden."
+        },
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "48",
+          "url": "https://shamela.ws/book/31215/83",
+          "quote": "كالصاع والمد، وأنه عليه الصلاة والسلام كان يأخذ منهم بذلك صدقاتهم وفطرتهم ... كتركه أخذ الزكاة من الخضراوات مع علمه عليه السلام بكونها عندهم كثيرة ... فهذا النوع من إجماعهم في هذه الوجوه حجة يلزم المصير إليه، ويترك ما خالفه من خبر واحد أو قياس؛ فإن هذا النقل محقق معلومه موجب للعلم",
+          "quoteTranslation": "... such as the sa' and the mudd, and that he, blessings and peace be upon him, used to take their alms and their fast-breaking alms from them by these ... such as his not taking zakat on vegetables, although he knew, peace be upon him, that they had plenty of them ... This kind of consensus of theirs, in these ways, is a proof that one must follow, and a solitary report or analogy that goes against it is left. For this transmission is verified, its content is known, and it brings knowledge."
+        },
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "50",
+          "url": "https://shamela.ws/book/31215/85",
+          "quote": "إجماعهم على عمل من طريق الاجتهاد والاستدلال. فهذا النوع اختلف فيه أصحابنا؛ فذهب معظمهم إلى أنه ليس بحجة، ولا فيه ترجيح",
+          "quoteTranslation": "Their consensus on a practice by way of independent reasoning and inference. On this kind our companions disagreed. Most of them held that it is not a proof, and that it does not tip the scales either."
+        },
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "51",
+          "url": "https://shamela.ws/book/31215/86",
+          "quote": "وذهب بعض المالكية إلى أن هذا النوع النوع حجة كالنوع الأول، وحكوه عن مالك؛ قال القاضي ابن نصر: وعليه يدل كلام أحمد بن المعذل، وأبى مصعب، واليه ذهب القاضي أبو الحسن بن أبي عمر، من البغداديين، وجماعة من المغاربة من أصحابنا، ورأوه مقدما على خبر الواحد والقياس؛ وأطبق المخالفون أنه مذهب مالك. ولا يصح عنه كذا مطلقا",
+          "quoteTranslation": "Some Malikis held that this kind is a proof like the first kind, and told it from Malik. Al-Qadi Ibn Nasr said: the words of Ahmad ibn al-Mu'adhdhal and Abu Mus'ab point to it. Al-Qadi Abu al-Hasan ibn Abi 'Umar, of the Baghdadis, and a number of our companions of the West held it, and saw it as coming before the solitary report and analogy. The opponents are agreed that this is Malik's school. It is not correctly reported from him without restriction like this."
+        },
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "52",
+          "url": "https://shamela.ws/book/31215/87",
+          "quote": "فإن كان إجماعهم من طريق النقل ترك له الخبر بغير خلاف عندنا في ذلك، وعند المحققين من غيرنا على ما تقدم ... وإن كان اجتماعهم اجتهادا قدم الخبر عليه عند الجمهور، وفيه خلاف كما تقدم بين أصحابنا",
+          "quoteTranslation": "If their consensus is by way of handing down, the report is left for it, without disagreement among us on that, and among those outside our school who have verified the matter, as said before ... If their agreement is by reasoning, the report is put before it according to the majority. There is disagreement on it, as said before, among our companions."
+        },
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "49",
+          "url": "https://shamela.ws/book/31215/84",
+          "quote": "وإلى هذا رجع أبو يوسف وغيره من المخالفين ممن ناظر مالكا وغيره من أهل المدينة في مسألة الأوقاف، والمد، والصاع، حين شاهد النقل وتحققه",
+          "quoteTranslation": "To this Abu Yusuf and others came round, of the opponents who debated with Malik and others of the people of Medina on the question of endowments, the mudd and the sa', when he saw the transmission and made sure of it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"No one goes against Medina more than you.\"** Al-Shafi'i, Malik's former pupil, attacks from another side. In *al-Umm* he goes through cases where Malik's followers say \"people here agreed\", and finds other views in Medina itself. Someone tells him that he has only ever followed the people of Medina. I know nobody who claims to follow Medina's scholars, he answers, and goes against them more than you do.\n\nMost of what they call agreed upon is disputed, he says. One should name who held a view, and claim agreement only where nobody denies it.\n\nHis own rule for hadith and practice is told in **The Shafi'i madhab**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-umm",
+          "volume": "7",
+          "page": "282",
+          "url": "https://shamela.ws/book/1655/2041",
+          "quote": "فقال الشافعي ما علمت أحدا انتحل قول أهل العلم من أهل المدينة أشد خلافا لأهل المدينة منكم ... وأكثر ما قلتم الأمر المجتمع عليه مختلف فيه ... ولكن أعزي ذلك إلى من قاله وذلك الصدق ولا أدعي الإجماع إلا حيث لا يدفع أحد أنه إجماع",
+          "quoteTranslation": "Al-Shafi'i said: \"I know no one who lays claim to the view of the scholars of the people of Medina and goes against the people of Medina more than you\" ... Most of what you have called \"the matter agreed upon\" is disagreed upon ... But I ascribe it to those who said it. That is honest. And I only claim consensus where no one denies that it is consensus."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"Let him repent, or be beheaded.\"** Malik reports a hadith: buyer and seller may each withdraw until they part. Under it he writes that in Medina there is no known limit for this and no practice.\n\nIbn Abi Dhi'b, another scholar of Medina, heard that Malik did not act on the hadith. He said that Malik should be told to repent, and beheaded if he did not. Ahmad ibn Hanbal, who tells this, defends Malik: he did not reject the hadith, he read it differently. Yet Ahmad calls Ibn Abi Dhi'b the more pious of the two, and bolder before rulers.\n\nAl-Layth is reported to have counted seventy rulings of Malik that went against the Prophet's sunna. The Maliki Ibn 'Abd al-Barr answers: no scholar sets a hadith aside without a reason, such as a later report, a consensus or a practice he must follow. The effect on sales is in **Partnership, credit and legal devices**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "671",
+          "url": "https://shamela.ws/book/1699/1865",
+          "quote": "المتبايعان كل واحد منهما بالخيار على صاحبه، ما لم يتفرقا إلا بيع الخيار» قال مالك: «وليس لهذا عندنا حد معروف، ولا أمر معمول به فيه",
+          "quoteTranslation": "\"The two parties to a sale each have the option against the other as long as they have not parted, except in a sale with an option.\" Malik said: \"We have no known limit for this, and no matter that is acted upon in it.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "3",
+          "page": "103",
+          "url": "https://shamela.ws/book/23764/989",
+          "quote": "بلغ ابن أبي ذئب أن مالكا لم يأخذ بحديث «البيعين بالخيار». قال: يستتاب وإلا ضربت عنقه. ومالك لم يرد الحديث، ولكن تأوله على غير ذلك. فقال شامي: من أعلم؟ مالك، أو ابن أبي ذئب؟ فقال: ابن أبي ذئب في هذا أكبر من مالك؛ وابن أبي ذئب أصلح في دينه وأورع ورعا، وأقوم بالحق من مالك عند السلاطين",
+          "quoteTranslation": "It reached Ibn Abi Dhi'b that Malik did not take up the hadith \"The two parties to a sale have the option\". He said: \"He is to be asked to repent; if not, his head is struck off.\" But Malik did not reject the hadith; he interpreted it differently. A Syrian said: \"Who knows more, Malik or Ibn Abi Dhi'b?\" He said: \"Ibn Abi Dhi'b is greater in this than Malik. Ibn Abi Dhi'b is sounder in his religion, more scrupulous, and stood up for the truth more than Malik before rulers.\""
+        },
+        {
+          "kind": "book",
+          "book": "jami-bayan-al-ilm",
+          "volume": "2",
+          "page": "1080–1081",
+          "url": "https://shamela.ws/book/22367/1410",
+          "quote": "عن الليث بن سعد، أنه قال: أحصيت على مالك بن أنس سبعين مسألة، كلها مخالفة لسنة رسول الله صلى الله عليه وسلم مما قال فيها برأيه قال: ولقد كتبت إليه أعظه في ذلك ... ليس أحد من علماء الأمة يثبت حديثا عن رسول الله صلى الله عليه وسلم ثم يرده دون ادعاء نسخ ذلك بأثر مثله أو بإجماع أو بعمل يجب على أصله الانقياد إليه أو طعن في سنده، ولو فعل ذلك أحد سقطت عدالته",
+          "quoteTranslation": "From al-Layth ibn Sa'd, that he said: \"I counted seventy questions against Malik ibn Anas, all of them contrary to the sunna of the Messenger of God, God bless him and grant him peace, among those on which he spoke by his opinion. I wrote to him to admonish him about it\" ... There is no scholar of the community who holds a hadith from the Messenger of God, God bless him and grant him peace, to be established and then rejects it without claiming that it is abrogated by a report like it, or by consensus, or by a practice that he must follow on his own principles, or finding fault with its chain. If anyone did that, he would lose his integrity."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Benefit, and how far it goes.** Malik's school is known for ruling by benefit (*maslaha*) where no text speaks. What that means is explained in **Istihsan and maslaha**.\n\nThe Shafi'i al-Ghazali (d. 505 AH) says that it led Malik to a terrible place: to killing a third of the community so that the other two thirds may prosper.\n\nIs that true? Malikis themselves gave two answers, and al-Hattab (d. 954 AH) records both. Al-Mazari, a Maliki, says that the report about Malik is correct. Al-Qarafi, also a Maliki, denies it: nothing of the kind stands in the books of the Malikis. Some copies of the book from which al-Hattab quotes add that it was said about something else, making craftsmen pay for goods lost in their care.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mankhul",
+          "page": "612",
+          "url": "https://shamela.ws/book/3960/546",
+          "quote": "فأما مالك رحمه الله فقد استرسل على المصالح استرسالا جره إلى قتل ثلث الأمة لاستصلاح ثلثيها",
+          "quoteTranslation": "As for Malik, God have mercy on him, he let himself go in following benefits, so far that it drew him to killing a third of the community to set right two thirds of it."
+        },
+        {
+          "kind": "book",
+          "book": "mawahib-al-jalil",
+          "volume": "5",
+          "page": "430",
+          "url": "https://shamela.ws/book/569/2628",
+          "quote": "وذكر أبو المعالي أن مالكا كثيرا ما يبني مذهبه على المصالح، وقد قال: إنه يقتل ثلث العامة لمصلحة الثلثين المازري، وهذا الذي حكاه أبو المعالي عن مالك صحيح انتهى. وفي بعض نسخ التوضيح ولكنه في تضمين الصناع، وانظر كلام القرافي في آخر شرح المحصول فإنه تكلم في مسألة المصالح المرسلة بكلام حسن، وأنكر ما ذكره إمام الحرمين عن مالك، وقال إنه لا يوجد في كتب المالكية",
+          "quoteTranslation": "Abu al-Ma'ali [al-Juwayni] mentioned that Malik often builds his school on benefits, and that he said: a third of the people is killed for the benefit of the two thirds. Al-Mazari: \"What Abu al-Ma'ali has told from Malik is correct.\" In some copies of al-Tawdih: \"but on making craftsmen liable\". See what al-Qarafi says at the end of Sharh al-Mahsul. He speaks well there on the question of unregulated benefits, and denies what Imam al-Haramayn [al-Juwayni] mentioned from Malik. He says that it is not found in the books of the Malikis."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سَدّ الذَّرَائِع",
+        "transliteration": "sadd al-dharāʾiʿ",
+        "translation": "blocking the means: forbidding a harmless act because it leads to harm"
+      },
+      "terms": [
+        "sadd-al-dharai"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Closing the road early.** An act can be harmless in itself and still lead to something forbidden. If so, Malik's school may forbid the act already.\n\nAl-Qarafi (d. 684 AH), a Maliki of Egypt, sorts the cases:\n\n1. Everyone blocks some. You may not dig a well in the middle of a public road.\n2. Nobody blocks others. Growing grapes is allowed, although someone may make wine of them.\n3. Between them lie the disputed ones. His example is a certain kind of credit sale. Malikis see a road to interest there and stop it, and others do not.\n\nSo this is not a private rule of the Malikis, he says. They only use it more than the rest. And it works both ways: a road to something required must be opened.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-tanqih-al-fusul",
+          "page": "448–449",
+          "url": "https://shamela.ws/book/21813/446",
+          "quote": "فمتى كان الفعل السالم عن المفسدة وسيلة إلى المفسدة منعنا من ذلك الفعل وهو مذهب مالك ... فقد اجتمعت الأمة على أنها ثلاثة أقسام أحدها معتبر إجماعا كحفر الآبار في طرق المسلمين ... وثانيها ملغى إجماعا كزراعة العنب فإنه لا يمنع خشية الخمر ... وثالثها مختلف فيه كبيوع الآجال، اعتبرنا نحن الذريعة فيها وخالفنا غيرنا ... فحاصل القضية أنا قلنا ... الذرائع أكثر من غيرنا لا أنها خاصة بنا، واعلم أن الذريعة كما يجب سدها يجب فتحها",
+          "quoteTranslation": "Whenever an act that is free of harm is a means to harm, we forbid that act. This is the school of Malik ... The community has agreed that they are of three kinds. One is taken into account by consensus, such as digging wells in the roads of the Muslims ... The second is disregarded by consensus, such as growing grapes, for it is not forbidden for fear of wine ... On the third there is disagreement, such as sales with a term. We took the means into account in them, and others went against us ... In sum, we speak of ... the means more than others do, not that they are peculiar to us. Know that just as a means must be blocked, it must also be opened."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Pupils who disagreed.** Malik's rulings reached the west through his pupils. The best known is Ibn al-Qasim of Egypt, whose answers fill the *Mudawwana*. How that book came about is told in **Law books: which one speaks for a school?**\n\nThe pupils did not only repeat. Yahya ibn Yahya normally gave rulings by Malik's view. But he left out the *qunut* prayer at dawn, demanded two witnesses, and let land be rented for a share of its harvest, as al-Layth did.\n\nLater Malikis collected such differences. Ibn 'Abd al-Barr wrote a whole book on them, *The Differences between Malik and his Companions*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ulama-al-andalus",
+          "volume": "2",
+          "page": "176",
+          "url": "https://shamela.ws/book/30743/583",
+          "quote": "يفتي برأي مالك بن أنس لا يدع ذلك إلا في القنوت في الصبح فانه تركه لرأي الليث",
+          "quoteTranslation": "He gave rulings by the opinion of Malik ibn Anas and did not leave it, except on the qunut in the dawn prayer, which he left for the opinion of al-Layth."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "59–60",
+          "url": "https://shamela.ws/book/6733/52",
+          "quote": "وكان لا يرى القنوت قى الصبح ولا في سائر الصلوات ... وأخذ بقول الليث في ذلك وقال لابد من شاهدين رجلين أو رجل وامرأتين ... وكان يرى كراء ... الأرض بجزء مما يخرج منها على مذهب الليث",
+          "quoteTranslation": "He did not hold with the qunut in the dawn prayer or in the other prayers ... He took up the view of al-Layth on this and said: there must be two male witnesses, or a man and two women ... He held that renting land ... for a part of what it brings forth [is allowed], on the school of al-Layth."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The books, in order.** Ibn Khaldun tells the line. After the *Muwatta'* came the large collections of Malik's and his pupils' answers: the *Mudawwana* in Kairouan (today in Tunisia), the *Wadiha* and the *'Utbiyya* in al-Andalus.\n\nThen came shorter books. Ibn Abi Zayd and al-Baradhi'i each summed up the *Mudawwana*, and al-Baradhi'i's *Tahdhib* won in North Africa. Ibn Abi Zayd also gathered all the views he could find into the large *Nawadir*.\n\nAt the end of the 600s a handbook by Ibn al-Hajib of Egypt reached the West. It listed the school's views on each question like a table of contents. Not long after Ibn al-Hajib, Khalil wrote the short manual that this app quotes.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "569",
+          "url": "https://shamela.ws/book/12320/567",
+          "quote": "ثم دون العتبي من تلامذته كتاب العتبية ... وعكف أهل القيروان على هذه المدونة وأهل الأندلس على الواضحة والعتبية ... ثم اختصر ابن أبي زيد المدونة والمختلطة في كتابه المسمى بالمختصر ولخصه أيضا أبو سعيد البرادعي من فقهاء القيروان في كتابه المسمى بالتهذيب وأعتمده المشيخة من أهل إفريقية وأخذوا به وتركوا ما سواه ... وجمع ابن أبي زيد جميع ما في الأمهات من المسائل والخلاف والأقوال في كتاب النوادر",
+          "quoteTranslation": "Then al-'Utbi, one of his pupils, wrote the book al-'Utbiyya ... The people of Kairouan kept to this Mudawwana, and the people of al-Andalus to the Wadiha and the 'Utbiyya. Then Ibn Abi Zayd shortened the Mudawwana, also called the Mukhtalita, in his book called the Mukhtasar. Abu Sa'id al-Baradhi'i, one of the jurists of Kairouan, also summed it up in his book called the Tahdhib. The teachers of the people of Ifriqiya relied on it, took it up and left everything else ... Ibn Abi Zayd gathered all the questions, disagreements and views that are in the mother books in the book al-Nawadir."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "570",
+          "url": "https://shamela.ws/book/12320/568",
+          "quote": "إلى أن جاء كتاب أبي عمرو بن الحاجب لخص فيه طرق أهل المذهب في كل باب وتعديد أقوالهم في كل مسألة فجاء كالبرنامج للمذهب",
+          "quoteTranslation": "... until the book of Abu 'Amr ibn al-Hajib came. In it he summed up the ways of the people of the school in each chapter and listed their views on each question. So it was like an index to the school."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Finding the relied-on view.** Khalil set out to give, in his short manual, the view that a fatwa must follow. Which view is that? Al-Dardir, who explains him, says: the well-known one (*mashhur*) or the preferred one (*rajih*).\n\nAnd what makes a view well known? Al-Dasuqi (d. 1230 AH) lists three answers:\n\n- it has the stronger proof;\n- more scholars hold it, and this is the answer relied on;\n- Ibn al-Qasim reports it from Malik in the *Mudawwana*.\n\nA weak view may not be used for a fatwa or a judgment. May you follow it for yourself? The Egyptians say no, and would rather you took a strong view from another school. The western Malikis allow it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "1",
+          "page": "20",
+          "url": "https://shamela.ws/book/21604/19",
+          "quote": "أي للقول الذي تجب (به الفتوى) لكونه المشهور أو المرجح ... والمشهور فيه أقوال قيل إنه ما قوي دليله فيكون بمعنى الراجح وقيل ما كثر قائله وهو المعتمد وقيل رواية ابن القاسم عن مالك في المدونة ... وأما القول الشاذ والمرجح أي الضعيف فلا يفتى بهما وهو كذلك فلا يجوز الإفتاء بواحد منهما ولا الحكم به ولا يجوز العمل به في خاصة النفس بل يقدم العمل بقول الغير عليه؛ لأن قول الغير قوي في مذهبه ... وذكر الحطاب عن ابن عمر جواز العمل بالشاذ في خاصة النفس وأنه يقدم على العمل بمذهب الغير؛ لأنه قول في المذهب والأول هو اختيار المصريين والثاني اختيار المغاربة",
+          "quoteTranslation": "[Al-Dardir on Khalil's words:] that is, for the view by which the fatwa must be given, because it is the well-known or the preferred one ... [Al-Dasuqi:] On the well-known there are several views. It is said to be the one whose proof is strong, and then it means the same as the preferred. It is said to be the one that many hold, and this is the one relied on. It is said to be what Ibn al-Qasim reports from Malik in the Mudawwana ... As for the odd view and the outweighed one, that is, the weak one, no fatwa is given by them. So it is: it is not allowed to give a fatwa by either of them or to judge by it, nor is it allowed to act by it for oneself. Acting by the view of another [school] is put before it, because the other's view is strong in his school ... Al-Hattab mentions from Ibn 'Umar that it is allowed to act by the odd view for oneself, and that it is put before acting by another's school, because it is a view within the school. The first is the choice of the Egyptians, the second the choice of the westerners."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Travellers, judges and swords.** Egypt was the first land after Medina to take up the school, 'Iyad writes. In what is now Tunisia the school of Kufa was strong before it. Then **Sahnun**, who gave the *Mudawwana* its final form, prevailed. He \"broke up the circles of the opponents\". Later the Fatimids, a Shi'i dynasty, gave the judgeships to the Kufans, and the Malikis had to suffer trials.\n\nAl-Andalus followed al-Awza'i of Syria at first. In Malik's own lifetime its ruler Hisham bound everyone to Malik's school, for judging and for fatwas. The people of al-Andalus, 'Iyad says, guarded it \"by the sword\" against every other.\n\nIbn Hazm (d. 456 AH), who belonged to neither school, names another cause: no judge was appointed without the advice of Yahya ibn Yahya, and he advised only his own. Yahya himself never took such a post.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "25–26",
+          "url": "https://shamela.ws/book/31215/60",
+          "quote": "وأما أرض مصر فأول أرض انتشر بها مذهب مالك بعد المدينة ... وأما إفريقية وما وراءها من المغرب فقد كان الغالب عليها في القديم مذهب الكوفيين ... وفض حلق المخالفين ... وكان الظهور في دولة بني عبيد لمذهب الكوفيين ... فجرت على المالكية في تلك المدة محن",
+          "quoteTranslation": "As for the land of Egypt, it was the first land in which the school of Malik spread after Medina ... As for Ifriqiya and what lies beyond it of the West, the school of the Kufans prevailed there of old ... He broke up the circles of the opponents ... Under the rule of the Banu 'Ubayd [the Fatimids] the school of the Kufans had the upper hand ... In that time trials came upon the Malikis."
+        },
+        {
+          "kind": "book",
+          "book": "tartib-al-madarik",
+          "volume": "1",
+          "page": "26–27",
+          "url": "https://shamela.ws/book/31215/61",
+          "quote": "وأما أهل الأندلس فكان رأيهم منذ فتحت على رأى الأوزاعي ... أخذ أمير الأندلس، إذ ذاك هشام بن عبد الرحمن بن معاوية بن هشام بن عبد الملك بن مروان الناس جميعا بالتزام مذهب مالك ... وصير القضاء والفتيا عليه، وذلك في عشرة السبعين ومائة من الهجرة في حياة مالك ... فألتزم الناس بها من يومئذ هذا المذهب وحموه بالسيف عن غيره جملة",
+          "quoteTranslation": "As for the people of al-Andalus, from its conquest their opinion followed that of al-Awza'i ... The emir of al-Andalus at that time, Hisham ibn 'Abd al-Rahman ibn Mu'awiya ibn Hisham ibn 'Abd al-Malik ibn Marwan, bound all the people to keep to the school of Malik ... He made judging and fatwas follow it. That was in the 170s of the Hijra, in the lifetime of Malik ... From that day the people there kept to this school and guarded it by the sword against every other altogether."
+        },
+        {
+          "kind": "book",
+          "book": "jadhwat-al-muqtabis",
+          "page": "383–384",
+          "url": "https://shamela.ws/book/5742/378",
+          "quote": "مذهبان انتشرا في بدء أمرهما بالرياسة والسلطان ... ومذهب مالك بن أنس عندنا فإن يحيى بن يحيى ... مقبول القول في القضاة، فكان لا يلي قاض في أقطارنا إلا بمشورته واختياره، ولايشير إلا بأصحابه ومن كان على مذهبه، والناس سراع إلى الدنيا والرياسة، فأقبلوا على ما يرجون بلوغ أغراضهم به، على أن يحيى بن يحيى لم يل قضاء قط",
+          "quoteTranslation": "Two schools spread at the start through high office and power ... and the school of Malik ibn Anas among us, for Yahya ibn Yahya ... his word was accepted on judges. No judge took office in our lands without his advice and choice, and he only recommended his companions and those who were of his school. People are quick to run after this world and high office, so they turned to that by which they hoped to reach their aims. Yet Yahya ibn Yahya never held a judgeship."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A map from the 1300s.** In Ibn Khaldun's day North Africa and al-Andalus followed Malik almost exclusively. He gives a reason, too: their scholars travelled to Mecca and Medina, and Iraq was not on their road.",
       "sources": [
         {
           "kind": "book",
@@ -60,6 +498,15 @@
           "url": "https://shamela.ws/book/12320/566",
           "quote": "وأما مالك رحمه الله تعالى فاختص بمذهبه أهل المغرب والأندلس",
           "quoteTranslation": "As for Malik, the people of North Africa and al-Andalus followed his school almost exclusively."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "568",
+          "url": "https://shamela.ws/book/12320/566",
+          "quote": "لما أن رحلتهم كانت غالبا إلى الحجاز وهو منتهى سفرهم ... ولم يكن العراق في طريقهم فاقتصروا عن الأخذ عن علماء المدينة",
+          "quoteTranslation": "... because their travels mostly went to the Hijaz, and that was the end of their journey ... Iraq was not on their road, so they limited themselves to learning from the scholars of Medina."
         }
       ]
     },
@@ -70,22 +517,103 @@
     },
     {
       "type": "text",
-      "markdown": "**Books quoted in this app.** **Mukhtasar Khalil** by Khalil ibn Ishaq (d. 776 AH; some sources give 767), the standard short manual of later Maliki law; **al-Jami' li-Ahkam al-Quran** by al-Qurtubi (d. 671 AH), a Maliki commentary on the Quran focused on its legal rulings."
+      "markdown": "**Lying for the school.** Ibn al-Faradi of Cordoba (d. 403 AH) writes about a man of his own city and his own law, Asbagh ibn Khalil. For fifty years fatwas in al-Andalus turned on him. He knew Malikis' opinions by heart and nothing about hadith. He kept away from its scholars and spoke against them.\n\nMalikis there did not raise their hands during the prayer after the opening. To prove it, Asbagh made up a hadith with a chain of narrators. The chain gave him away: one man in it dies too early to have prayed where the hadith puts him.\n\nHe is also quoted as saying that he would rather have a pig's head in his coffin than the hadith collection of Ibn Abi Shayba. \"Yet he was credited with goodness and piety\", the entry ends.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ulama-al-andalus",
+          "volume": "1",
+          "page": "93",
+          "url": "https://shamela.ws/book/30743/86",
+          "quote": "حافظا للرأي على مذهب مالك وأصحابه؛ فقيها في الشروط، بصيرا بالعقود. دارت الفتيا عليه بالأندلس خمسين عاما ... ولم يكن له علم بالحديث، ولا معرفة بطرقه، بل كان يباعده ويطعن على أصحابه. وكان متعصبا لرأي أصحاب مالك، ولابن القاسم من بينهم، وبلغ به التعصب لأصحابه أن أفتعل حدثنا في ترك رفع اليدين في الصلاة بعد الإحرام. ووقف الناس على كذبه فيه ... إن ابن مسعود صلى خلف علي بالكوفة خمس سنين، وابن مسعود مات في خلافة عثمان بن عفان",
+          "quoteTranslation": "He knew the opinions of the school of Malik and his companions by heart, was learned in the law of contracts and had insight into deeds. Fatwas in al-Andalus turned on him for fifty years ... He had no knowledge of hadith and did not know its paths. Rather he kept away from it and spoke against its people. He was a partisan of the opinion of Malik's companions, and of Ibn al-Qasim among them. His partisanship for his companions brought him to the point that he made up a hadith on not raising the hands in prayer after the opening. People discovered his lie in it ... [The fake hadith says] that Ibn Mas'ud prayed behind 'Ali in Kufa for five years. But Ibn Mas'ud died in the caliphate of 'Uthman ibn 'Affan."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ulama-al-andalus",
+          "volume": "1",
+          "page": "94",
+          "url": "https://shamela.ws/book/30743/87",
+          "quote": "لإن يكون في تابوتي رأس خنزير أحب إلي من أن يكون فيه مسند ابن أبي شيبة ... وكان مع ذلك منسوبا إلى الصلاح والورع",
+          "quoteTranslation": "\"That there should be a pig's head in my coffin is dearer to me than that the Musnad of Ibn Abi Shayba should be in it\" ... Yet he was credited with goodness and piety."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How to recognise a Maliki ruling.** The one witness with an oath was the first (**Judges, witnesses and oaths**). Four more:\n\n- A divorce does not count if the man was forced to say it. This is the teaching for which Malik is said to have been whipped (**Ways a marriage ends**).\n- An injured woman is paid the same as a man until the sum reaches a third of a man's blood money. From there she gets half (**Injuries and unsolved killings**).\n- A pregnancy that shows can prove illicit sex. If the woman says she was forced, she is not believed without a sign of it (**Hudud: the fixed punishments**).\n- The arms hang at the sides in the obligatory prayers, as a recommended act (**How the prayer is performed, school by school**).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "2",
+          "page": "367",
+          "url": "https://shamela.ws/book/21604/917",
+          "quote": "على إيقاعه فلا يلزمه شيء في فتوى ولا قضاء لخبر مسلم «لا طلاق في إغلاق» أي إكراه بل لو أكره على واحدة فأوقع أكثر فلا شيء عليه؛ لأن المكره لا يملك نفسه كالمجنون أي ولم يكن قاصدا بطلاقه حل العصمة باطنا وإلا لوقع عليه",
+          "quoteTranslation": "[If he is forced] to pronounce it, nothing binds him, in a fatwa or in a judgment, because of the report of Muslim: \"No divorce under ighlaq\", that is, compulsion. Even if he is forced to one and pronounces more, he owes nothing, because a forced man does not control himself, like a madman. This means: as long as he did not intend by his divorce to undo the marriage bond inwardly. Otherwise it takes effect."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "125",
+          "url": "https://shamela.ws/book/11373/149",
+          "quote": "وتعاقل المرأة الرجل إلى ثلث دية الرجل فإذا بلغتها رجعت إلى عقلها",
+          "quoteTranslation": "The woman is paid the same as the man up to a third of the man's blood money. When she reaches it, she goes back to her own rate."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "128",
+          "url": "https://shamela.ws/book/11373/152",
+          "quote": "ولا يحد الزاني إلا باعتراف أو بحمل يظهر أو بشهادة أربعة رجال",
+          "quoteTranslation": "The one who commits zina is given the hadd only by confession, or by a pregnancy that shows, or by the testimony of four men."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "129",
+          "url": "https://shamela.ws/book/11373/153",
+          "quote": "وإن قالت امرأة بها حمل استكرهت لم تصدق وحدت إلا أن تعرف بينة أنها احتملت حتى غاب عليها أو جاءت مستغيثة عند النازلة أو جاءت تدمي",
+          "quoteTranslation": "If a pregnant woman says \"I was forced\", she is not believed and is given the hadd, unless evidence is known that she was carried off until he was out of sight with her, or she came calling for help when it happened, or she came bleeding."
+        },
+        {
+          "kind": "book",
+          "book": "mukhtasar-khalil",
+          "page": "33",
+          "url": "https://shamela.ws/book/11355/39",
+          "quote": "وسدل يديه وهل يجوز القبض في النفل أو إن طول؟ وهل كراهته في الفرض للاعتماد أو خيفة اعتقاد وجوبه أو إظهار خشوع؟ تأويلات",
+          "quoteTranslation": "[Among the recommended acts is] letting his arms hang (sadl). Is holding [one hand with the other] (qabd) allowed in voluntary prayers, or [only] if he prays long? And is it disliked in obligatory prayers because it means leaning [on the hands], or for fear that it will be thought obligatory, or because it is a show of humility? [These are] interpretations."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Books quoted in this app.** **al-Muwatta'** by Malik himself; **al-Risala** by Ibn Abi Zayd (d. 386 AH), a short early manual; **Mukhtasar Khalil** by Khalil ibn Ishaq (d. 776 AH; some sources give 767), the standard short manual of later Maliki law, often with the notes of **al-Dasuqi** (d. 1230 AH); **al-Jami' li-Ahkam al-Quran** by al-Qurtubi (d. 671 AH), a Maliki commentary on the Quran focused on its legal rulings."
     },
     {
       "type": "note",
       "kind": "tip",
       "markdown": "To see this school next to the others on a concrete question, open **Wudu: what breaks it** in Fiqh."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Malik taught in Medina and took its inherited practice as a proof. Al-Layth and al-Shafi'i, who both honoured him or learned from him, told him and his followers why they did not. His later school narrowed the claim: what the whole city handed down from the Prophet beats a solitary hadith, and what its scholars worked out normally does not. The school reached Egypt, North Africa and al-Andalus with travelling pupils, and rulers and judges made it firm there."
     }
   ],
   "terms": [
-    "madhab"
+    "madhab",
+    "amal-ahl-al-madina",
+    "maslaha",
+    "sadd-al-dharai",
+    "muwatta"
   ],
   "review": {
     "status": "sourced",
-    "updated": "2026-12-10",
+    "updated": "2026-12-24",
     "openIssues": [
-      "Add a Maliki usul source on how 'amal ahl al-Madina is weighed against single reports."
+      "Khalil's place after Ibn al-Hajib and the death dates given for the authors in the list of books are the usual ones; no page is quoted for them here.",
+      "No source was found that counts how often Malik's pupils disagree with him; the lesson gives cases instead of a number.",
+      "The printed Jadhwa has a misprint in the clause on Yahya's standing with the ruler; the quote leaves that clause out."
     ]
   }
 }
