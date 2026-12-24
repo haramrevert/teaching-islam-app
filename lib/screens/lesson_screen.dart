@@ -21,6 +21,7 @@ import '../widgets/blocks.dart';
 import 'explore_screen.dart';
 import 'word_screen.dart';
 import '../theme/app_colors.dart';
+import '../theme/app_look.dart';
 
 class LessonScreen extends StatelessWidget {
   const LessonScreen({super.key, required this.section, required this.lesson});
@@ -42,10 +43,12 @@ class LessonScreen extends StatelessWidget {
 
     // The bar is as high as the title needs at this width and text size, so the
     // title is never cut off and never runs into the labels above it.
-    var titleStyle = const TextStyle(
-      fontSize: 17,
-      fontWeight: FontWeight.w700,
-      color: Colors.white,
+    var titleStyle = AppLook.of(context).title(
+      const TextStyle(
+        fontSize: 17,
+        fontWeight: FontWeight.w700,
+        color: Colors.white,
+      ),
     );
     const titleStart = 56.0;
     const edge = 16.0;
