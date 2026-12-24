@@ -29,7 +29,7 @@
       ],
       "explain": "The report says the Messenger forbade ruling by opinion and analogy and that the first to use analogy was Iblis.",
       "ref": {
-        "block": 2,
+        "block": 4,
         "source": 1,
         "find": "إبليس"
       }
@@ -48,7 +48,7 @@
       ],
       "explain": "Poonawala writes that it \"was officially promulgated as the Fatimid code\". Its author, al-Qadi al-Nu'man, was a judge in the Fatimids' service.",
       "ref": {
-        "block": 0,
+        "block": 1,
         "source": 0,
         "find": "officially promulgated as the Fatimid code"
       }
@@ -67,7 +67,7 @@
       ],
       "explain": "In the report, \"we thought and we used analogy\" is what Abu Hanifa and his companions will say. Ja'far tells him to fear God and not use analogy.",
       "ref": {
-        "block": 1,
+        "block": 2,
         "source": 0,
         "find": "we said, God said and the Messenger of God said"
       }
@@ -86,7 +86,7 @@
       ],
       "explain": "Ja'far says that God has perfected the religion. In this report everything a judge needs is already in the Book and the Sunna.",
       "ref": {
-        "block": 2,
+        "block": 4,
         "source": 0,
         "find": "there is nothing of God's religion"
       }
@@ -107,7 +107,7 @@
       "multiple": true,
       "explain": "The Da'a'im tells judges to rule by the Book and then by the Sunna. It says that whoever rules on God's religion by his own opinion has left his religion.",
       "ref": {
-        "block": 2,
+        "block": 4,
         "source": 1,
         "find": "forbade ruling by personal opinion and analogy"
       }
@@ -126,7 +126,7 @@
       ],
       "explain": "The Da'a'im rejects ra'y together with analogy. The lesson says the Ja'fari school does the same.",
       "ref": {
-        "block": 2,
+        "block": 4,
         "source": 1,
         "find": "personal opinion and analogy"
       }
@@ -145,7 +145,7 @@
       ],
       "explain": "Poonawala notes that the Da'a'im does not cover these affairs, \"where the ultimate authority was the ruling Imam\".",
       "ref": {
-        "block": 4,
+        "block": 11,
         "source": 0,
         "find": "the ruling Imam"
       }
@@ -164,7 +164,7 @@
       ],
       "explain": "The Bohras belong to the Musta'li-Tayyibi branch. The lesson describes the Nizaris differently: they follow a present imam, and he issued their constitution.",
       "ref": {
-        "block": 5,
+        "block": 13,
         "source": 0,
         "find": "a source of supreme authority"
       }
@@ -183,9 +183,47 @@
       ],
       "explain": "The Nizaris follow a present imam, the Aga Khan. For the Bohras, by contrast, the lesson quotes Poonawala on the lasting legal authority of the Da'a'im.",
       "ref": {
-        "block": 6,
+        "block": 14,
         "source": 1,
         "find": "the Imam enjoys full authority"
+      }
+    },
+    {
+      "id": "three-questions",
+      "prompt": "In the Da'a'im, Ja'far asks Abu Hanifa about semen and urine, murder and zina, prayer and fasting. What does he want to show?",
+      "options": [
+        "God's rulings do not follow analogy",
+        "Abu Hanifa does not know the rulings",
+        "Fasting is greater than prayer",
+        "A judge needs four witnesses for murder"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In each pair the graver or greater thing does not have the stricter rule. If the law followed analogy, Ja'far says, it would be the other way round.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "she would have to make up the prayer"
+      }
+    },
+    {
+      "id": "clash",
+      "prompt": "A report gives a dead man's sword and ring to his eldest son alone. How does al-Nu'man deal with it?",
+      "options": [
+        "He takes it to be about the imams only",
+        "He makes it a rule for every family",
+        "He lets the eldest son pay for them",
+        "He strikes it out as a false report"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "As a general rule it would go against the Quran, the Sunna and the word of the imams, he argues. He keeps the report and limits it to what one imam hands on to the next. That the eldest should pay for the things is a colleague's answer, which he rejects.",
+      "ref": {
+        "block": 9,
+        "source": 1,
+        "find": "it is for the imams"
       }
     }
   ]

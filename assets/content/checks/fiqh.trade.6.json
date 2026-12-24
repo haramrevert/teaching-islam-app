@@ -1,0 +1,235 @@
+{
+  "lesson": "fiqh.trade.6",
+  "questions": [
+    {
+      "id": "umar-land",
+      "prompt": "The Prophet answers 'Umar about his land at Khaybar. What happens to the land and what to its yield?",
+      "options": [
+        "The land is held back, and the yield is given away",
+        "The land is given away, and the yield stays with the family",
+        "Both are sold, and the price goes to the poor"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The ground is not sold, given away or inherited. Its yield went to the poor, relatives, slaves to be freed, travellers and guests.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "you hold back the ground itself and give it as charity"
+      }
+    },
+    {
+      "id": "abu-hanifa-binds",
+      "prompt": "By al-Marghinani's account in al-Hidaya, when does the founder's ownership end for Abu Hanifa?",
+      "options": [
+        "When a judge rules so",
+        "As soon as he says the words",
+        "When he dies, if he tied it to his death"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If he tied it to his death, the endowment binds like a bequest, but al-Marghinani says that the ownership does not end. For Abu Yusuf the word alone ends it. For Muhammad it ends when a supervisor has taken it over.",
+      "ref": {
+        "block": 3,
+        "source": 3,
+        "find": "This is right for the judge's ruling"
+      }
+    },
+    {
+      "id": "died-early",
+      "prompt": "A man endows his house by word. He is healthy, but he dies suddenly before anyone has taken it over. What do al-Risala (Maliki) and al-Hilli (Ja'fari) say about the house?",
+      "options": [
+        "It goes to his heirs",
+        "It stays an endowment",
+        "The judge sells it for the poor"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both ask for the handover while the founder is alive. The Hanbali Kashshaf lets the word alone bind.",
+      "ref": {
+        "block": 4,
+        "source": 1,
+        "find": "If he dies before it is taken over from him, it is inheritance"
+      }
+    },
+    {
+      "id": "axes",
+      "prompt": "Which jurist allows endowing axes and cooking pots because people are used to doing so?",
+      "options": [
+        "Muhammad, the pupil of Abu Hanifa",
+        "Abu Hanifa",
+        "Ibn Hazm"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Marghinani says that most jurists of the cities follow Muhammad here. Abu Hanifa endows no movable things, and Ibn Hazm keeps to a short list.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 0,
+        "find": "such as the axe, the spade"
+      }
+    },
+    {
+      "id": "self",
+      "prompt": "May a founder keep the income for himself while he lives? Who says yes?",
+      "options": [
+        "Abu Yusuf",
+        "Ibn Hazm",
+        "Al-Dardir",
+        "Al-Hilli"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "For al-Dardir the founder locks the property up against himself, and al-Hilli calls it not valid.",
+      "ref": {
+        "block": 7,
+        "position": 5,
+        "source": 0,
+        "find": "for himself, and then for whomever he wants"
+      }
+    },
+    {
+      "id": "ruin",
+      "prompt": "An endowed shop has burned down and will never bring in anything again. What does 'Umdat al-Fiqh (Hanbali) say?",
+      "options": [
+        "It is sold, and the price buys something to take its place",
+        "It goes back to the founder's heirs",
+        "It is left as it is and may never be sold"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The manual allows a sale only when the use is wholly lost. The Maliki Risala does not sell an endowment even as a ruin.",
+      "ref": {
+        "block": 10,
+        "position": 3,
+        "source": 0,
+        "find": "something that takes its place is bought with it"
+      }
+    },
+    {
+      "id": "aisha-dates",
+      "prompt": "Why did the dates not belong to 'A'isha when Abu Bakr was dying?",
+      "options": [
+        "She had not yet cut and taken them",
+        "A father may not give anything to his daughter",
+        "He had given them to Asma' instead"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Had you cut them and taken them, they would be yours.\" So they went to all his heirs.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "Had you cut them and taken them"
+      }
+    },
+    {
+      "id": "stranger",
+      "prompt": "Bilal gives a friend, no relative of his, a sword. A month later he wants it back, and the friend refuses. Nothing was given for it, and it is unchanged. What does al-Hidaya (Hanafi) say?",
+      "options": [
+        "He may ask a judge for it, though taking it back is ugly",
+        "He may simply take it from the friend's house",
+        "He has no claim, because only a father may take a gift back"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Without the friend's consent it takes a judge. In the Maliki, Shafi'i and Hanbali manuals quoted, the right belongs to the father, or to parents and ancestors.",
+      "ref": {
+        "block": 16,
+        "position": 0,
+        "source": 0,
+        "find": "Going back is only valid if both agree or by the judge's ruling"
+      }
+    },
+    {
+      "id": "equal",
+      "prompt": "A Hanbali father follows the Zad and the Kashshaf. He gives his daughter 100 dinars. How much must he give his son?",
+      "options": [
+        "200 dinars",
+        "100 dinars",
+        "50 dinars",
+        "Nothing, if he explains why"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Equal treatment here follows the shares of inheritance, so the son gets the share of two daughters. The Shafi'i Minhaj recommends the same amount for both.",
+      "ref": {
+        "block": 18,
+        "position": 3,
+        "source": 1,
+        "find": "dividing so that the male has the share of two females"
+      }
+    },
+    {
+      "id": "umra-die",
+      "prompt": "Salma tells her cousin: \"This house is yours for life.\" The cousin dies. In which books do the cousin's heirs keep the house?",
+      "options": [
+        "Al-Hidaya (Hanafi)",
+        "'Umdat al-Fiqh (Hanbali)",
+        "Al-Risala (Maliki)",
+        "The Shara'i' (Ja'fari)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "There the gift is complete and the end built into it falls away. In the other two only the use was given, so the house goes back to Salma.",
+      "ref": {
+        "block": 22,
+        "position": 3,
+        "source": 0,
+        "find": "it belongs to him and to his heirs after him"
+      }
+    },
+    {
+      "id": "necklace",
+      "prompt": "A borrowed necklace disappears. The borrower was careful, but she has no proof. Must she pay, according to al-Risala (Maliki)?",
+      "options": [
+        "Yes, because it is a thing that can be hidden",
+        "No, a borrower never pays",
+        "Only if she had promised to pay"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "With proof of the loss she would be free, by the view al-Dardir gives. For a borrowed mule that dies, she would not pay unless she had overstepped.",
+      "ref": {
+        "block": 27,
+        "position": 1,
+        "source": 0,
+        "find": "He is liable for what can be put out of sight"
+      }
+    },
+    {
+      "id": "scales",
+      "prompt": "Someone borrows ten silver coins only to test his scales. What does he owe, by al-Hidaya?",
+      "options": [
+        "He uses them for that and gives the same coins back",
+        "He may spend them and pay back ten others",
+        "He owns them, as with any gift"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Without such a purpose, a \"loan for use\" of money is a debt, and he would owe the same amount.",
+      "ref": {
+        "block": 30,
+        "source": 0,
+        "find": "to test a balance with them"
+      }
+    }
+  ]
+}

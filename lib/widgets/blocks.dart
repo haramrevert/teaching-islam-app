@@ -118,6 +118,18 @@ Widget _withSources(
   );
 }
 
+/// The author with the year of death. Some records name a second man with his own year, such
+/// as "Ibn Hisham, from Ibn Ishaq (d. 151 AH)": the author's year then stands after his name.
+String datedAuthor(Book book) {
+  final author = book.author;
+  final died = '(d. ${book.died} AH)';
+  if (book.died == null || author.contains(died)) return author;
+  if (!author.contains('(d. ')) return '$author $died';
+  final end = author.indexOf(RegExp('[,;]'));
+  if (end < 0) return author;
+  return '${author.substring(0, end)} $died${author.substring(end)}';
+}
+
 /// One line naming where a claim comes from, e.g. "al-Nawawi (d. 676 AH), Minhaj al-Talibin, 1/10".
 String citationLabel(Map<String, dynamic> c, ContentRepository content) {
   String where() {
@@ -138,9 +150,7 @@ String citationLabel(Map<String, dynamic> c, ContentRepository content) {
     case 'book':
       final id = c['book'] as String? ?? '';
       final book = content.books[id];
-      final head = book == null
-          ? id
-          : '${book.author}${book.died == null ? '' : ' (d. ${book.died} AH)'}, ${book.title}';
+      final head = book == null ? id : '${datedAuthor(book)}, ${book.title}';
       final w = where();
       return w.isEmpty ? head : '$head, $w';
     default:
@@ -222,6 +232,13 @@ class CitationView extends StatelessWidget {
                   color: AppColors.of(context).ink,
                 ),
               ),
+          ],
+          if (quote == null && citation['kind'] == 'quran') ...[
+            const SizedBox(height: 8),
+            VerseText(
+              surah: citation['surah'] as int,
+              ayah: '${citation['ayah']}',
+            ),
           ],
           if (translit != null) ...[
             const SizedBox(height: 6),

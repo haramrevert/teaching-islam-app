@@ -186,7 +186,12 @@ void main() {
           ),
         ),
       );
-      final button = find.text('Read the texts (7)');
+      // The first view, the Hanafi one. The lesson may be given more texts later.
+      final views =
+          lesson.blocks.firstWhere((b) => b['positions'] != null)['positions']
+              as List;
+      final texts = (views.first as Map)['evidence'] as List;
+      final button = find.text('Read the texts (${texts.length})');
       await tester.scrollUntilVisible(
         button,
         300,
