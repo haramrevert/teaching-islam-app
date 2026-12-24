@@ -292,14 +292,58 @@ class OpenPageLink extends StatelessWidget {
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
-          label: Text(
-            showHost ? '$label · ${uri.host.replaceFirst('www.', '')}' : label,
-            style: const TextStyle(fontSize: 13),
-          ),
+          label: showHost
+              ? _LabelWithHost(
+                  label: label,
+                  host: uri.host.replaceFirst('www.', ''),
+                )
+              : Text(label, style: const TextStyle(fontSize: 13)),
         ),
       ),
     );
   }
+}
+
+/// "Open page · example.org" on one line. A website name too long for the
+/// line goes on a line of its own and shrinks to fit, so that it is never
+/// split in the middle (large text on a small phone).
+class _LabelWithHost extends StatelessWidget {
+  const _LabelWithHost({required this.label, required this.host});
+
+  final String label;
+  final String host;
+
+  static const _style = TextStyle(fontSize: 13);
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) {
+      final painter = TextPainter(
+        text: TextSpan(
+          text: host,
+          style: DefaultTextStyle.of(context).style.merge(_style),
+        ),
+        textDirection: Directionality.of(context),
+        textScaler: MediaQuery.textScalerOf(context),
+        maxLines: 1,
+      )..layout();
+      final fits = painter.width <= constraints.maxWidth;
+      painter.dispose();
+      if (fits) return Text('$label · $host', style: _style);
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text('$label ·', style: _style),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: Alignment.centerLeft,
+            child: Text(host, style: _style, maxLines: 1),
+          ),
+        ],
+      );
+    },
+  );
 }
 
 class _Note extends StatelessWidget {
