@@ -33,7 +33,7 @@
       ],
       "explain": "Abu Hanifa says twice the length (not counting the noon shadow). His students Abu Yusuf and al-Shaybani say once, which is also the view of the other three Sunni manuals.",
       "ref": {
-        "block": 5,
+        "block": 7,
         "position": 0,
         "source": 0
       }
@@ -53,7 +53,7 @@
       ],
       "explain": "For al-Muhaqqiq al-Hilli only the first and last few minutes belong to one prayer alone; the shadow limits others give are only the times of greater merit.",
       "ref": {
-        "block": 5,
+        "block": 7,
         "position": 4,
         "source": 0
       }
@@ -71,7 +71,7 @@
       ],
       "explain": "Abu Hanifa's reason: keeping each prayer in its own time is required by the texts, so the exception is limited to what the law itself brought.",
       "ref": {
-        "block": 9,
+        "block": 22,
         "position": 0,
         "source": 0
       }
@@ -109,7 +109,7 @@
       ],
       "explain": "'Umdat al-Fiqh says the time of choice for Asr ends when the sun yellows. After that, only those with a need may pray it, until sunset.",
       "ref": {
-        "block": 5,
+        "block": 7,
         "position": 3,
         "source": 0,
         "find": "the time of necessity remains until sunset"
@@ -129,7 +129,7 @@
       ],
       "explain": "Khalil allows this for the two evening prayers only, in every mosque, because of rain, or mud together with darkness. He allows Zuhr with Asr for a traveller by land.",
       "ref": {
-        "block": 9,
+        "block": 22,
         "position": 1,
         "source": 1,
         "find": "combining the two evening prayers only"
@@ -153,7 +153,7 @@
       "multiple": true,
       "explain": "The Hanbali manual names sickness, travel and rain. Combining in every situation is the Ja'fari view in al-Khilaf, and the limit to Arafa and Muzdalifa is Hanafi.",
       "ref": {
-        "block": 9,
+        "block": 22,
         "position": 3,
         "source": 1,
         "find": "Combining is permitted for a traveller"
@@ -173,7 +173,7 @@
       ],
       "explain": "If the time is shared, it makes no difference whether one combines in the time of the first prayer or of the second. The Hanafi manuals argue the other way: each prayer must be kept in its own time.",
       "ref": {
-        "block": 9,
+        "block": 22,
         "position": 4,
         "source": 0,
         "find": "because the time is shared"
@@ -192,6 +192,45 @@
         0
       ],
       "explain": "Jam' is praying two prayers one after the other in the time of one of them. Qasr is shortening the four-rak'a prayers on a journey."
+    },
+    {
+      "id": "sun-rises",
+      "prompt": "You began Fajr late. The sun rises before you have finished. For which school is this prayer void?",
+      "options": [
+        "Hanafi",
+        "Maliki, if one rak'a was done in time",
+        "Shafi'i, if one rak'a was done in time",
+        "Hanbali"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For the Hanafis Fajr's time is sound to its last moment, so sunrise ruins the prayer. That day's Asr survives sunset. The Malikis and Shafi'is ask for one rak'a in time, and the Hanbalis only for the opening takbir.",
+      "ref": {
+        "block": 17,
+        "position": 0,
+        "source": 0,
+        "find": "it becomes void when sunrise comes over it"
+      }
+    },
+    {
+      "id": "sleep-through",
+      "prompt": "A man lies down before the time of Asr begins and wakes when it is over. What do the Maliki and Shafi'i commentators in this lesson say about his sleep?",
+      "options": [
+        "It was no sin, and he prays when he wakes",
+        "It was a sin, because he should have stayed awake",
+        "It was no sin, and the prayer falls away",
+        "It was a sin, unless he told someone to wake him"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Prophet said that there is no neglect in sleep. The line is drawn at the start of the time. Once it has begun, someone who expects to sleep through may not lie down without having prayed.",
+      "ref": {
+        "block": 18,
+        "source": 1,
+        "find": "no sin on someone who sleeps before the time"
+      }
     }
   ]
 }

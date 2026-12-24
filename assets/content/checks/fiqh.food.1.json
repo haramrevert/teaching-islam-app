@@ -29,7 +29,7 @@
       ],
       "explain": "Al-Hilli (Ja'fari) has two reports on the matter and follows the better-known one, which forbids it. The Hanafi, Maliki, Shafi'i and Hanbali manuals allow it.",
       "ref": {
-        "block": 6,
+        "block": 7,
         "position": 4,
         "source": 0,
         "find": "أشهرهما المنع"
@@ -49,7 +49,7 @@
       ],
       "explain": "Al-Nawawi ties slaughter to marriage: if one may marry someone of that religion, its followers may slaughter. This takes in Jews and Christians.",
       "ref": {
-        "block": 6,
+        "block": 7,
         "position": 2,
         "source": 0,
         "find": "حل مناكحته"
@@ -69,7 +69,7 @@
       ],
       "explain": "Al-Hidaya calls the animal carrion when the name is left out deliberately, but lets it be eaten when the slaughterer forgot. The Hanbali and Ja'fari manuals rule the same way on slaughter.",
       "ref": {
-        "block": 8,
+        "block": 9,
         "position": 0,
         "source": 0,
         "find": "وإن تركها ناسيا أكل"
@@ -89,7 +89,7 @@
       ],
       "explain": "Al-Nawawi lists it among the recommended acts, not among the conditions. In the Hanafi, Maliki, Hanbali and Ja'fari manuals, leaving it out deliberately makes the animal unlawful.",
       "ref": {
-        "block": 8,
+        "block": 9,
         "position": 2,
         "source": 0,
         "find": "وأن يقول بسم الله"
@@ -109,7 +109,7 @@
       ],
       "explain": "Ibn Abi Zayd says such meat is eaten, and Khalil requires the name only \"if he remembers\". So al-Marghinani's report of Malik does not match these two manuals.",
       "ref": {
-        "block": 9,
+        "block": 10,
         "source": 2,
         "find": "ومن نسي التسمية"
       }
@@ -128,7 +128,7 @@
       ],
       "explain": "The base text of al-Hidaya allows only fish. Al-Marghinani adds that Malik and a group of scholars allowed everything in the sea.",
       "ref": {
-        "block": 10,
+        "block": 12,
         "position": 0,
         "source": 0,
         "find": "إلا السمك"
@@ -152,7 +152,7 @@
       "multiple": true,
       "explain": "Ibn Qudama calls all sea animals lawful except the snake, the frog and the crocodile. The crab is forbidden in the Shafi'i and Ja'fari manuals, and the rule about scales is Ja'fari.",
       "ref": {
-        "block": 10,
+        "block": 12,
         "position": 3,
         "source": 0,
         "find": "إلا الحية والضفدع والتمساح"
@@ -172,7 +172,7 @@
       ],
       "explain": "Al-Hilli allows fish with scales, and says that shrimp is eaten too. He says that the turtle, the frog and the crab are not eaten.",
       "ref": {
-        "block": 10,
+        "block": 12,
         "position": 4,
         "source": 0,
         "find": "irbiyan"
@@ -194,10 +194,49 @@
       "multiple": true,
       "explain": "Al-Nawawi and Ibn Qudama both list the horse as permitted. Khalil lists it as forbidden, and al-Hilli counts it as disliked.",
       "ref": {
-        "block": 11,
+        "block": 13,
         "position": 3,
         "source": 1,
         "find": "ويباح أكل الخيل"
+      }
+    },
+    {
+      "id": "starving",
+      "prompt": "Someone is starving and finds only carrion. In which school's relied-on view may they eat their fill and take some along?",
+      "options": [
+        "The Hanafi school",
+        "The Shafi'i school",
+        "The Maliki school",
+        "The Ja'fari school"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Dardir calls this the relied-on view, and the Risala says the same. The Hanafi, Shafi'i and Ja'fari books here speak of enough to stay alive, and the Shafi'is allow more only if stopping there would do harm.",
+      "ref": {
+        "block": 19,
+        "position": 1,
+        "source": 1,
+        "find": "eats his fill and takes provisions"
+      }
+    },
+    {
+      "id": "stunning",
+      "prompt": "What does Resolution 101 of the Islamic Fiqh Academy in Jeddah (1997) say about an animal that was stunned first?",
+      "options": [
+        "It is lawful if it was certainly still alive when slaughtered",
+        "It is lawful even if the stunning killed it",
+        "It is forbidden, whatever the method was",
+        "It is lawful only if a recording of God's name was played"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Academy prefers slaughter without stunning. It allows the meat if it is certain that the animal did not die before the slaughter, and it rules out some methods.",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "did not die before its slaughter"
       }
     }
   ]

@@ -6,11 +6,11 @@
   "order": 1,
   "stage": "specialist",
   "title": "Halal and haram food",
-  "summary": "Who may slaughter, what happens when God's name is not said, which sea animals may be eaten, and the rulings on predators and the horse, in each school's own manual.",
+  "summary": "Who may slaughter, what happens when God's name is not said, which animals may be eaten, what a starving person may eat, and modern questions about gelatine and stunning, in each school's own books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "Every school agrees that some food is lawful (**halal**) and some forbidden (**haram**), and that the meat of a land animal is lawful only when the animal is itself lawful and has been slaughtered in the right way (**dhakat**); fish and locusts are the usual exceptions, with conditions in some schools. The schools differ on who may slaughter, on what happens when God's name is not said, and on which animals may be eaten at all. This lesson takes four questions and gives each school's answer from its own manual."
+      "markdown": "Every school agrees that some food is lawful (**halal**) and some forbidden (**haram**), and that the meat of a land animal is lawful only when the animal is itself lawful and has been slaughtered in the right way (**dhakat**); fish and locusts are the usual exceptions, with conditions in some schools. The schools differ on who may slaughter, on what happens when God's name is not said, and on which animals may be eaten at all.\n\nThis lesson takes these three questions first. Then come harder ones: animals that eat filth, food in an emergency, gelatine, and stunning. Each school answers from its own books."
     },
     {
       "type": "arabic",
@@ -58,6 +58,12 @@
     },
     {
       "type": "quran",
+      "surah": 2,
+      "ayah": "173",
+      "comment": "This verse names four forbidden things: carrion, blood, pork, and what was dedicated to another than God. It then makes an exception for someone who is forced by need, \"not craving nor going too far\". The books below disagree on what those last words mean."
+    },
+    {
+      "type": "quran",
       "surah": 5,
       "ayah": "5",
       "comment": "The verse that makes \"the food of those who were given the Book\" lawful. The Hanafi, Maliki, Shafi'i and Hanbali manuals below allow the animals Jews and Christians slaughter, and al-Hidaya cites this verse for it; the Ja'fari manual does not allow their slaughter."
@@ -72,7 +78,7 @@
               "madhab": "hanafi"
             }
           ],
-          "position": "Yes. The slaughterer must belong to a religion of God's oneness, by belief like the Muslim or by claim like the scriptuary. A Zoroastrian's slaughter is not eaten. The later manual al-Durr al-Mukhtar makes one exception: if the scriptuary is heard naming the Messiah as he slaughters, the animal is not lawful. Ibn 'Abidin, who comments on it, passes on that some Hanafis also forbid the meat if the slaughterer believes that the Messiah is God, but that this goes against most reports in the school.",
+          "position": "Yes. The slaughterer must belong to a religion of God's oneness, by belief like the Muslim or by claim like the scriptuary. The slaughter of a Zoroastrian, an idolater or someone who has left Islam is not eaten. The later manual al-Durr al-Mukhtar makes one exception: if the scriptuary is heard naming the Messiah as he slaughters, the animal is not lawful. Ibn 'Abidin, who comments on it, passes on that some Hanafis also forbid the meat if the slaughterer believes that the Messiah is God, but that this goes against most reports in the school. He also passes on the advice not to eat it except in need.",
           "evidence": [
             {
               "kind": "book",
@@ -91,6 +97,24 @@
               "url": "https://shamela.ws/book/21613/3739",
               "quote": "أو كتابيا ذميا أو حربيا إلا إذا سمع منه عند الذبح ذكر المسيح فتحل ذبيحتهما ... وفي المبسوط: ويجب أن لا يأكلوا ذبائح أهل الكتاب إن اعتقدوا أن المسيح إله ... وفي المعراج أن اشتراط ما ذكر في النصارى مخالف لعامة الروايات",
               "quoteTranslation": "[The slaughterer is a Muslim] or a scriptuary, whether he lives under Muslim protection or in enemy territory, unless he is heard mentioning the Messiah at the slaughter. So the slaughtered animal of these two is lawful. ... [Ibn 'Abidin:] In the *Mabsut*: they must not eat what the People of the Book slaughter if these believe that the Messiah is a god ... In the *Mi'raj*: to make what was mentioned a condition for Christians goes against most of the reports."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "346",
+              "url": "https://shamela.ws/book/11820/1001",
+              "quote": "قال: والمرتد لأنه لا ملة له ... قال: والوثني لأنه لا يعتقد الملة",
+              "quoteTranslation": "He said: \"Nor that of one who has left Islam\", because he has no religion ... He said: \"nor that of an idolater\", because he does not believe in a religion [of God's oneness]."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "297",
+              "url": "https://shamela.ws/book/21613/3739",
+              "quote": "وتحل ذبيحة النصارى مطلقا سواء قال ثالث ثلاثة أو لا، ومقتضى الدلائل الجواز كما ذكره التمرتاشي في فتاواه، والأولى أن لا يأكل ذبيحتهم ولا يتزوج منهم إلا للضرورة",
+              "quoteTranslation": "[Ibn 'Abidin passes on, from the *Mabsut* of Shams al-A'imma:] The slaughtered animal of the Christians is lawful without restriction, whether he says \"third of three\" or not. What the proofs call for is that it is allowed, as al-Tumurtashi said in his fatwas. It is better that he does not eat what they slaughter and does not marry from among them, except out of need"
             }
           ]
         },
@@ -100,7 +124,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "Yes. Ibn Abi Zayd dislikes, without forbidding, the fat of animals slaughtered by Jews; Khalil defines slaughter as done by someone \"whom one may marry\", requires that the scriptuary slaughters for himself an animal he holds lawful, and records two views, allowed or not, on a scriptuary slaughtering for a Muslim an animal that the Muslim owns. The commentator al-Dasuqi says that a third view carries more weight: eating it is disliked, not forbidden. A Zoroastrian's slaughter is not eaten.",
+          "position": "Yes. Ibn Abi Zayd dislikes, without forbidding, the fat of animals slaughtered by Jews; Khalil defines slaughter as done by someone \"whom one may marry\", requires that the scriptuary slaughters for himself an animal he holds lawful, and records two views, allowed or not, on a scriptuary slaughtering for a Muslim an animal that the Muslim owns. The commentator al-Dasuqi says that a third view carries more weight: eating it is disliked, not forbidden. A Zoroastrian's slaughter is not eaten.\n\nWhat a Christian slaughters for the cross or for Jesus is disliked, not forbidden, if he means its benefit for them. It is forbidden if he means to worship them.",
           "evidence": [
             {
               "kind": "book",
@@ -126,6 +150,15 @@
               "url": "https://shamela.ws/book/21604/652",
               "quote": "ونص ابن عرفة، وفي حل ذبيحة الكتابي لمسلم ملكه بإذنه وحرمتها ثالثها يكره. اه. والراجح من تلك الأقوال بالكراهة. واعلم أن الخلاف المذكور جار في ذبح الكتابي ما يملكه المسلم بتمامه أو جزءا منه",
               "quoteTranslation": "[Al-Dasuqi:] The words of Ibn 'Arafa are: \"On whether the slaughter by a scriptuary, with permission, of what a Muslim owns is lawful or forbidden; the third view is that it is disliked.\" Of these views the weightier one is dislike. Know that this disagreement applies when the scriptuary slaughters what the Muslim owns entirely, or in part."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "2",
+              "page": "102",
+              "url": "https://shamela.ws/book/21604/652",
+              "quote": "و) كره لنا (ذبح) أي ما ذبحه النصراني (لصليب أو عيسى) - عليه السلام - أي لأجل التقرب بنفعهما كما يقصد المسلم الذبح لولي لله أي لنفعه بالثواب، ولو لم يسم الله تعالى؛ لأن التسمية لا تشترط من كافر فلذا لو قصد بالصليب أو عيسى التعبد لمنع كالصنم",
+              "quoteTranslation": "[Khalil with al-Dardir's commentary:] Disliked for us is \"the slaughter\", that is, what the Christian slaughtered, \"for a cross or for Jesus\", peace be upon him, that is, to draw near through their benefit, as the Muslim intends when he slaughters for a friend of God, that is, for him to benefit by the reward, even if he did not name God the Exalted. For naming is not a condition for an unbeliever. So if by the cross or Jesus he meant worship, it is forbidden, like [slaughter for] an idol"
             }
           ]
         },
@@ -135,7 +168,7 @@
               "madhab": "shafii"
             }
           ],
-          "position": "Yes. The condition is that one may marry someone of the slaughterer's religion, which takes in Jews and Christians. Al-Shirbini, who comments on the Minhaj, adds that the conditions for such a marriage count here too. For someone not descended from Israel, it must be known that the family's forebears took up the religion before it was altered and abrogated. If there is doubt about this, the animal is forbidden.",
+          "position": "Yes. The condition is that one may marry someone of the slaughterer's religion, which takes in Jews and Christians. Al-Shirbini, who comments on the Minhaj, adds that the conditions for such a marriage count here too. For someone not descended from Israel, it must be known that the family's forebears took up the religion before it was altered and abrogated. If there is doubt about this, the animal is forbidden. What anyone slaughters for another than God is unlawful, even if he is a Muslim.",
           "evidence": [
             {
               "kind": "book",
@@ -162,6 +195,15 @@
               "url": "https://shamela.ws/book/11444/1973",
               "quote": "فإن لم تكن الكتابية إسرائيلية) بأن لم تكن من بني إسرائيل وهو يعقوب - عليه الصلاة والسلام - بل كانت من الروم ونحوه ... فالأظهر حلها) للمسلم (إن علم دخول قومها) أي آبائها أي أولهم أي أول من تدين منهم (في ذلك الدين) أي دين موسى وعيسى - عليهما الصلاة والسلام - (قبل نسخه وتحريفه) لتمسكهم بذلك الدين حين كان حقا ... قضية كلامه التحريم إذا شك هل دخلوا قبل التحريف أو بعده وهو كذلك، وكذا تحرم ذبائحهم",
               "quoteTranslation": "If the scriptuary woman is not an Israelite, by not being from the children of Israel, who is Jacob, peace be upon him, but from the Romans and the like ... the clearer view is that she is lawful to the Muslim if it is known that her people, that is her forefathers, meaning the first of them, the first who took up the religion, entered that religion, that is, the religion of Moses and Jesus, blessings and peace be upon them, before it was abrogated and altered, because they held to that religion when it was true. ... What he says implies that she is forbidden if there is doubt whether they entered it before the alteration or after it, and so it is. The animals they slaughter are forbidden likewise."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "6",
+              "page": "107",
+              "url": "https://shamela.ws/book/11444/2835",
+              "quote": "لا تحل ذبيحة مسلم ولا غيره لغير الله؛ لأنه مما أهل به لغير الله",
+              "quoteTranslation": "The slaughtered animal of a Muslim or anyone else is not lawful if it is for other than God, because it is among what is dedicated to other than God"
             }
           ]
         },
@@ -198,7 +240,7 @@
               "madhab": "jafari"
             }
           ],
-          "position": "No, on the better-known report. The slaughterer must be a Muslim. Al-Hilli records two reports on the scriptuary, and a third that allows a protected non-Muslim's slaughter if he is heard saying God's name, which he sets aside.",
+          "position": "No, on the better-known report. The slaughterer must be a Muslim. He need not be a Shi'i, but someone who openly shows hostility to the Prophet's family, such as a Kharijite, may not slaughter, even if he professes Islam. Al-Hilli records two reports on the scriptuary, and a third that allows a protected non-Muslim's slaughter if he is heard saying God's name, which he sets aside.",
           "evidence": [
             {
               "kind": "book",
@@ -208,6 +250,15 @@
               "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2058",
               "quote": "أما الذابح : فيشترط فيه : الإسلام أو حكمه . ولا يتولاه الوثني . فلو ذبح كان المذبوح ميتة . وفي الكتابي روايتان : أشهرهما المنع . فلا تؤكل ذباحة اليهودي ، ولا النصراني ، ولا المجوسي . وفي رواية ثالثة ، تؤكل ذباحة الذمي ، إذا سمعت تسميته ، وهي مطرحة",
               "quoteTranslation": "As for the slaughterer, the condition is Islam, or having the legal status of a Muslim [such as a Muslim's child]. An idolater may not do it; if he slaughters, the animal is carrion. On the scriptuary there are two reports, the better known of which forbids it. So the slaughter of a Jew, a Christian or a Zoroastrian is not eaten. A third report says that the slaughter of a protected non-Muslim (dhimmi) is eaten if he is heard saying God's name; that report is set aside."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "59",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2058",
+              "quote": "ولا يشترط الإيمان، وفيه قول بعيد باشتراطه. نعم، لا يصح ذباحة المعلن بالعداوة لأهل البيت عليهم السلام، كالخارجي وإن أظهر الإسلام",
+              "quoteTranslation": "Faith [in the Shi'i sense] is not a condition, and there is a far-fetched view that it is. But the slaughter of one who openly declares hostility to the People of the House, peace be upon them, such as the Kharijite, is not valid, even if he shows Islam."
             }
           ]
         }
@@ -248,7 +299,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "The same: forgotten, it is eaten; left out deliberately, it is not. Khalil makes saying the name required \"if he remembers\".",
+          "position": "The same: forgotten, it is eaten; left out deliberately, it is not. Khalil makes saying the name required \"if he remembers\". His commentator adds that naming is a condition only for a Muslim, not for a Jew or a Christian.",
           "evidence": [
             {
               "kind": "book",
@@ -265,6 +316,15 @@
               "url": "https://shamela.ws/book/11355/108",
               "quote": "ووجب نيتها وتسمية إن ذكر",
               "quoteTranslation": "The intention to slaughter is required, and saying God's name if he remembers."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "2",
+              "page": "106",
+              "url": "https://shamela.ws/book/21604/656",
+              "quote": "سمية) عند التذكية وعند الإرسال في العقر (إن ذكر)، وقدر فلا تجب على ناس، ولا أخرس، ولا مكره فالشرط راجع للتسمية فقط ومحل اشتراطها إن كان المذكي مسلما",
+              "quoteTranslation": "[Naming] at the slaughter and when sending [an arrow or animal] to wound, \"if he remembers\" and is able to. So it is not a duty for one who forgets, nor for a mute, nor for one who is forced. The condition goes back to the naming only. It is a condition only where the slaughterer is a Muslim."
             }
           ]
         },
@@ -274,7 +334,7 @@
               "madhab": "shafii"
             }
           ],
-          "position": "Al-Nawawi lists saying \"In the name of God\" among the recommended (sunna) acts of slaughter, not among its conditions. Al-Marghinani reports al-Shafi'i's view as: it is eaten in both cases.",
+          "position": "Al-Nawawi lists saying \"In the name of God\" among the recommended (sunna) acts of slaughter, not among its conditions. The commentary Mughni al-Muhtaj says plainly: left out on purpose or by oversight, the animal is lawful. Leaving it out on purpose is disliked.",
           "evidence": [
             {
               "kind": "book",
@@ -292,6 +352,24 @@
               "url": "https://shamela.ws/book/11820/1002",
               "quote": "وإن ترك الذابح التسمية عمدا فالذبيحة ميتة لا تؤكل وإن تركها ناسيا أكل وقال الشافعي: أكل في الوجهين. وقال مالك: لا يؤكل في الوجهين",
               "quoteTranslation": "[The base text:] \"If the slaughterer deliberately leaves out saying God's name (tasmiya), the animal is carrion (mayta) and is not eaten; if he leaves it out by forgetting, it is eaten.\" [Al-Marghinani:] Al-Shafi'i said: it is eaten in both cases. Malik said: it is not eaten in either case."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "6",
+              "page": "105",
+              "url": "https://shamela.ws/book/11444/2833",
+              "quote": "ولا تجب، فلو تركها عمدا أو سهوا حل",
+              "quoteTranslation": "It is not a duty. If he leaves it out deliberately or by oversight, it is lawful."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "6",
+              "page": "106",
+              "url": "https://shamela.ws/book/11444/2834",
+              "quote": "ويكره تعمد تركها",
+              "quoteTranslation": "It is disliked to leave it out deliberately."
             }
           ]
         },
@@ -372,6 +450,38 @@
           "url": "https://shamela.ws/book/12096/352",
           "quote": "ويسن نحر إبل وذبح بقر وغنم ... وأن يقول بسم الله ويصلى على النبي صلى الله عليه وسلم ولا يقل باسم الله واسم محمد",
           "quoteTranslation": "It is sunna to slaughter camels by a stab at the base of the neck and cattle and sheep by cutting the throat ... and to say \"In the name of God\" and to invoke blessings on the Prophet; he should not say \"In the name of God and the name of Muhammad\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Meat from the shop.** What if you simply do not know whether God's name was said? People asked the Prophet this about meat brought by new converts. He answered: \"Say the name over it yourselves, and eat.\"\n\nThe Hanbali Kashshaf takes from this that such meat is lawful. Shafi'is take more from it: if the name were a must, he would not have let them eat while in doubt.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5507",
+          "url": "https://shamela.ws/book/1681/8241",
+          "quote": "أن قوما قالوا للنبي صلى الله عليه وسلم: إن قوما يأتونا باللحم لا ندري أذكر اسم الله عليه أم لا، فقال: سموا عليه أنتم وكلوه",
+          "quoteTranslation": "that some people said to the Prophet, may God bless him and give him peace: \"Some people bring us meat, and we do not know whether the name of God was mentioned over it or not.\" He said: \"Say the name over it yourselves, and eat it.\""
+        },
+        {
+          "kind": "book",
+          "book": "kashshaf-al-qina",
+          "volume": "6",
+          "page": "209",
+          "url": "https://shamela.ws/book/21642/2932",
+          "quote": "وإذا لم يعلم أسمى الذابح أم لا أو) لم يعلم (أذكر اسم غير الله أم لا؟ ف) فالذبيحة (حلال",
+          "quoteTranslation": "\"If it is not known whether the slaughterer said the name or not, or\" not known \"whether he mentioned a name other than God's or not\", the slaughtered animal \"is lawful\""
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "6",
+          "page": "106",
+          "url": "https://shamela.ws/book/11444/2834",
+          "quote": "ولو كان واجبا لما أجاز الأكل مع الشك",
+          "quoteTranslation": "If it were a duty, he would not have allowed eating while in doubt"
         }
       ]
     },
@@ -705,6 +815,824 @@
       ]
     },
     {
+      "type": "text",
+      "markdown": "**The hadiths behind these rules.** Several schools lean on the same few reports.\n\nThe Prophet forbade every predator with fangs. At the battle of Khaybar he forbade donkey meat and allowed horse meat. Against that stands a report from Khalid ibn al-Walid, who has him forbid horses too. Abu Dawud, who collected it, calls it abrogated. Al-Hidaya uses it for Abu Hanifa.\n\nIbn 'Abbas, the Prophet's cousin, did not accept a ban on donkeys. He quoted verse 6:145, which lists only carrion, flowing blood, pork and what is dedicated to another than God. All four Sunni manuals here forbid the domestic donkey. The Ja'fari manual only dislikes it.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5530",
+          "url": "https://shamela.ws/book/1681/8271",
+          "quote": "نهى عن أكل كل ذي ناب من السباع",
+          "quoteTranslation": "He forbade eating every predator with fangs."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5520",
+          "url": "https://shamela.ws/book/1681/8260",
+          "quote": "نهى النبي صلى الله عليه وسلم يوم خيبر عن لحوم الحمر ورخص في لحوم الخيل",
+          "quoteTranslation": "The Prophet, may God bless him and give him peace, forbade the meat of donkeys on the day of Khaybar and gave leave for the meat of horses."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "3790",
+          "url": "https://shamela.ws/book/117359/3189",
+          "quote": "أن رسول الله - صلى الله عليه وسلم - نهى عن أكل لحوم الخيل والبغال والحمير ... وهذا منسوخ",
+          "quoteTranslation": "that the Messenger of God, may God bless him and give him peace, forbade eating the meat of horses, mules and donkeys ... [Abu Dawud:] This is abrogated"
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5529",
+          "url": "https://shamela.ws/book/1681/8269",
+          "quote": "يزعمون أن رسول الله صلى الله عليه وسلم نهى عن حمر الأهلية، فقال: قد كان يقول ذاك الحكم بن عمرو الغفاري عندنا بالبصرة،» ولكن أبى ذاك البحر ابن عباس وقرأ: {قل لا أجد فيما أوحي إلي محرما",
+          "quoteTranslation": "[A student asked Jabir ibn Zayd:] \"They claim that the Messenger of God, may God bless him and give him peace, forbade domestic donkeys.\" He said: \"Al-Hakam ibn 'Amr al-Ghifari used to say that among us in Basra. But the sea [of learning], Ibn 'Abbas, refused that and recited: Say: I do not find in what has been revealed to me anything forbidden.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "352",
+          "url": "https://shamela.ws/book/11820/1008",
+          "quote": "ولا يجوز أكل الحمر الأهلية والبغال لما روى خالد بن الوليد رضي الله عنه أن النبي صلى الله عليه وسلم: نهى عن لحوم الخيل والبغال والحمير",
+          "quoteTranslation": "\"Eating domestic donkeys and mules is not allowed\", because of what Khalid ibn al-Walid, may God be pleased with him, reported, that the Prophet, blessings and peace be upon him, forbade the meat of horses, mules and donkeys."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Lizards, insects and locusts: may they be eaten?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Al-Hidaya calls all vermin disliked, and with them the dabb, a large desert lizard. The later al-Durr al-Mukhtar says vermin are not lawful. Locusts are lawful even when they died by themselves.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "352",
+              "url": "https://shamela.ws/book/11820/1008",
+              "quote": "ويكره أكل الضبع والضب والسلحفاة والزنبور والحشرات كلها",
+              "quoteTranslation": "\"Eating the hyena, the dabb lizard, the turtle, the hornet and all vermin is disliked.\""
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "304",
+              "url": "https://shamela.ws/book/21613/3746",
+              "quote": "ولا) (الحشرات) هي صغار دواب الأرض",
+              "quoteTranslation": "[Al-Durr al-Mukhtar: not lawful are] \"vermin\", which are the small creatures of the earth"
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "307",
+              "url": "https://shamela.ws/book/21613/3749",
+              "quote": "وحل الجراد) وإن مات حتف أنفه، بخلاف السمك (وأنواع السمك بلا ذكاة) لحديث «أحلت لنا ميتتان: السمك والجراد، ودمان: الكبد والطحال",
+              "quoteTranslation": "\"Locusts are lawful\", even if they died of themselves, unlike fish, \"and the kinds of fish, without slaughter\", because of the hadith \"Two dead things are lawful for us: fish and locusts, and two bloods: liver and spleen\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. Scorpions, beetles, ants and worms are food, and so is a snake once its poison is made safe. But they must be killed for eating, as an animal is slaughtered. That goes for locusts too, for example by cutting off a wing.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "2",
+              "page": "115",
+              "url": "https://shamela.ws/book/21604/665",
+              "quote": "وحية أمن سمها) إن ذكيت بحلقها ... وخشاش أرض) بالرفع عطف على طعام، وكذا ما بعده أي والمباح خشاش أرض مثلث الأول والكسر أفصح كعقرب وخنفساء وبنات وردان وجندب ونمل ودود وسوس ... واعلم أن الخشاش، وإن كان مباحا، وميتة طاهرة لكنه يفتقر أكله لذكاة كما تقدم",
+              "quoteTranslation": "[Khalil with al-Dardir's commentary: lawful is] \"a snake whose poison is made safe\", if it is slaughtered at its throat ... \"and the creeping things of the earth\" ... such as the scorpion, the beetle, cockroaches, the grasshopper, ants, worms and weevils ... [Al-Dasuqi:] Know that creeping things, even if they are permitted and pure when dead, need slaughter to be eaten, as was said before"
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "79",
+              "url": "https://shamela.ws/book/11355/109",
+              "quote": "وافتقر نحو الجراد لها بما يموت به ولو لم يعجل كقطع جناح",
+              "quoteTranslation": "Locusts and the like need it [slaughter], by what they die of, even if it does not work at once, such as cutting off a wing."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "The dabb and the locust are lawful, and a locust may be eaten dead. Beetles, worms, bees, flies, snakes and scorpions are forbidden. A worm that grew in fruit or vinegar may be eaten along with it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "322",
+              "url": "https://shamela.ws/book/12096/356",
+              "quote": "ويحرم ما ندب قتله كيحة وعقرب وغراب أبتع وحدأة وفأر ... ونحل وذباب وحشرات كخنفساء ودود",
+              "quoteTranslation": "Forbidden is what one is urged to kill, such as the snake, the scorpion, the spotted crow, the kite and the mouse ... and bees, flies and vermin such as the beetle and the worm"
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "317",
+              "url": "https://shamela.ws/book/12096/351",
+              "quote": "وتحل ميتة السمك والجراد ولو صادهما مجوسي وكذا الدود المتولد من طعام كخل وفاكهة إذا أكل معه في الأصح",
+              "quoteTranslation": "Dead fish and locusts are lawful, even if a Zoroastrian caught them, and so is the worm that grows from food, such as vinegar and fruit, if it is eaten with it, on the soundest view"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The dabb is lawful, because it was eaten at the Prophet's table while he looked on. Vermin found foul, such as mice, scorpions, beetles, bees, ants and flies, are forbidden. The locust needs no slaughter.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "115",
+              "url": "https://shamela.ws/book/11315/207",
+              "quote": "وما يستخبث من الحشرات كالفأر ونحوها إلا اليربوع والضب لأنه أكل مائدة رسول الله صلى الله عليه وسلم وهو ينظر وقيل له أحرام هو؟ قال: لا",
+              "quoteTranslation": "and [forbidden are] vermin found foul, such as mice and the like, except the jerboa and the dabb lizard, for it was eaten at the table of the Messenger of God, may God bless him and give him peace, while he looked on. He was asked: \"Is it forbidden?\" He said: \"No\""
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "6",
+              "page": "191",
+              "url": "https://shamela.ws/book/21642/2914",
+              "quote": "والحشرات كلها كديدان وجعلان وبنات وردان) نحو الخنفساء حمراء اللون. وأكثر ما تكون في الحمامات والكنف (وخنافس وأوزاع وصراصر وحرباء وعضاه وجرادين وخلد وفأر وحيات وعقارب وخفاش وخشاف وهو الوطواط وزنبور ونحل ونمل وذباب",
+              "quoteTranslation": "and all vermin, such as worms, dung beetles and cockroaches, a red thing like a beetle, mostly found in bath houses and latrines, and beetles, geckos, crickets, the chameleon, lizards, rats, the mole, mice, snakes, scorpions, the bat of two kinds, the hornet, bees, ants and flies"
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "6",
+              "page": "203",
+              "url": "https://shamela.ws/book/21642/2926",
+              "quote": "إلا الجراد وشبهه) كالجندب فيحل",
+              "quoteTranslation": "[Nothing of the land is lawful without slaughter] \"except the locust and its like\", such as the grasshopper: that is lawful"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "All vermin is forbidden, and so are the dabb, the hedgehog and the jerboa. A locust is lawful if it was taken alive and can already fly. If it died before it was taken, it is not.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "94",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2093",
+              "quote": "ويحرم: الأرنب، والضب، والحشار كلها، كالحية والفأرة والعقرب والجرذان والخنافس والصراصير وبنات وردان والبراغيث والقمل. وكذا يحرم: اليربوع والقنفذ",
+              "quoteTranslation": "Forbidden are the hare, the dabb lizard and all vermin, such as the snake, the mouse, the scorpion, rats, beetles, crickets, cockroaches, fleas and lice. Also forbidden are the jerboa and the hedgehog"
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "73",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2072",
+              "quote": "ذكاة الجراد أخذه، ولا يشترط في أخذه الإسلام. ولو مات قبل أخذه لم يحل. وكذا لو وقع في أجمة نار، فأحرقتها وفيها جراد لم يحل وإن قصده المحرق. ولا يحل الدبا حتى يستقل بالطيران. فلو أخذ قبل استقلاله لم يؤكل",
+              "quoteTranslation": "The slaughter of the locust is to take it, and Islam is not a condition for taking it. If it died before it was taken, it is not lawful. Likewise if fire fell in a thicket and burned it, and there were locusts in it, they are not lawful, even if the one who set the fire meant it. The young locust is not lawful until it can fly on its own. If it is taken before that, it is not eaten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "A hen has been eating filth. May you eat her, and her eggs?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Her meat is lawful. It is disliked once it stinks, and then she is kept in on clean feed first. Some set three days for a hen, four for a sheep, ten for camels and cattle. Al-Sarakhsi says: until the smell is gone.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "306",
+              "url": "https://shamela.ws/book/21613/3748",
+              "quote": "إذا كان علفها نجاسة تحبس الدجاجة ثلاثة أيام، والشاة أربعة، والإبل والبقر عشرة، وهو المختار على الظاهر. وقال السرخسي: الأصح عدم التقدير وتحبس حتى تزول الرائحة المنتنة ... المكروه الجلالة التي إذا قربت وجد منها رائحة فلا تؤكل ولا يشرب لبنها ... ولا تكره الدجاجة المخلاة وإن أكلت النجاسة اه يعني إذا لم تنتن بها",
+              "quoteTranslation": "If its feed is filth, the hen is kept in for three days, the sheep for four, camels and cattle for ten. That is the chosen view, on the main report. Al-Sarakhsi said: the soundest is to set no term. It is kept in until the stinking smell goes ... Disliked is the filth-eater that smells when one comes near it. It is not eaten and its milk is not drunk ... The hen that runs free is not disliked, even if it eats filth. He means: if it does not stink from it"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. Birds and livestock are lawful \"even if they eat filth\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "2",
+              "page": "115",
+              "url": "https://shamela.ws/book/21604/665",
+              "quote": "وطير) بجميع أنواعه (ولو) كان (جلالة) أي مستعملا للنجاسة ... ونعم) إبل وبقر وغنم، ولو جلالة",
+              "quoteTranslation": "\"and birds\", of all kinds, \"even if\" it is \"a filth-eater\", that is, one that consumes filth ... \"and livestock\", camels, cattle and sheep, even if it is a filth-eater"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "If the meat has visibly changed, eating it is disliked, says al-Nawawi. Al-Rafi'i, whose book he shortened, calls it forbidden. Once clean feed has made the meat good again, it is lawful.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "323",
+              "url": "https://shamela.ws/book/12096/357",
+              "quote": "وإذا ظهر تغير لحم جلالة حرم وقيل: يكره. قلت: الأصح يكره والله أعلم فإن علفت طاهر فطاب حل",
+              "quoteTranslation": "When a change shows in the meat of a filth-eating animal, it is forbidden, and it is said: disliked. I [al-Nawawi] say: the soundest is that it is disliked, and God knows best. If it is fed clean things and becomes good, it is lawful"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. An animal fed mostly on filth is forbidden, with its milk and eggs, until it has been kept three days on clean feed. Crops watered or manured with filth are forbidden in the same way, until clean water has washed it out.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "6",
+              "page": "193",
+              "url": "https://shamela.ws/book/21642/2916",
+              "quote": "وهي التي أكثر علفها النجاسة ولبنها",
+              "quoteTranslation": "[Forbidden is the filth-eating animal,] which is one fed mostly on filth, and its milk"
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "6",
+              "page": "194",
+              "url": "https://shamela.ws/book/21642/2917",
+              "quote": "وبيضها) لأنه متولد من النجاسة ... حتى تحبس) الجلالة (ثلاثا) أي ثلاث ليال بأيامهن لأن ابن عمر كان إذا أراد أكلها يحبسها ثلاثا (وتطعم الطاهر وتمنع من النجاسة ... وما سقي) بنجس (أو سمد بنجس) أي أصلح بالسماد كسلام فلا يصلح به الزرع من تراب أو سرجين (من زرع وثمر يحرم وينجس بذلك",
+              "quoteTranslation": "and its eggs, because they come from filth ... until the filth-eater is kept in for three, that is, three nights with their days, because Ibn 'Umar, when he wanted to eat one, kept it in for three, and it is fed what is clean and kept from filth ... What is watered with something impure, or manured with something impure, that is, improved with fertiliser by which the crop thrives, of earth or dung, whether crops or fruit, becomes forbidden and impure by it"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, if she ate nothing but human excrement. Some call it only disliked. She is lawful after three days on clean feed. A camel takes forty days, a cow twenty, a sheep ten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "93",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2092",
+              "quote": "الجلل وهو أن يغتذي عذرة الإنسان لا غير، فيحرم حتى يستبرئ، وقيل: يكره والتحريم أظهر ... والمشهور استبراء الناقة بأربعين يوما، والبقرة بعشرين، وقيل: تستوي البقرة والناقة في الأربعين، والأول أظهر. والشاة بعشرة",
+              "quoteTranslation": "[An animal can become forbidden through] filth-eating, which is to feed on human excrement and nothing else. It is then forbidden until it is cleared. It is said to be disliked, but that it is forbidden is more evident ... The well-known view is that the she-camel is cleared in forty days and the cow in twenty. It is said that the cow and the she-camel are equal at forty, but the first is more evident. The sheep takes ten"
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "95",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2094",
+              "quote": "فتستبرأ البطة وما أشبهها بخمسة أيام، والدجاجة وما أشبهها بثلاثة أيام",
+              "quoteTranslation": "The duck and its like is cleared in five days, the hen and its like in three days"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The hadiths on filth-eating animals.** Ibn 'Umar reports that the Prophet forbade eating them and drinking their milk. The schools split on how strong the ban is.\n\nAnother hadith links it to donkeys. In a year of hunger Ghalib ibn Abjar had only donkeys to feed his family. The Prophet let him, and said he had banned them \"only because of those that eat the filth of the town\".",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "3785",
+          "url": "https://shamela.ws/book/117359/3182",
+          "quote": "نهى رسول الله - صلى الله عليه وسلم - عن أكل الجلالة وألبانها",
+          "quoteTranslation": "The Messenger of God, may God bless him and give him peace, forbade eating the filth-eating animal, and its milk."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "3809",
+          "url": "https://shamela.ws/book/117359/3204",
+          "quote": "أصابتنا سنة، فلم يكن في مالي شيء أطعم أهلي إلا شيء من حمر، وقد كان رسول الله - صلى الله عليه وسلم - حرم لحوم الحمر الأهلية، فأتيت النبي - صلى الله عليه وسلم -، فقلت: يا رسول الله، أصابتنا السنة، ولم يكن في مالي ما أطعم أهلي إلا سمان حمر، وإنك حرمت لحوم الحمر الأهلية، فقال: أطعم أهلك من سمين حمرك، فإنما حرمتها من أجل جوال القرية يعني الجلالة",
+          "quoteTranslation": "A year [of hunger] struck us, and I had nothing among my property to feed my family except some donkeys. The Messenger of God, may God bless him and give him peace, had forbidden the meat of domestic donkeys. So I came to the Prophet, may God bless him and give him peace, and said: \"Messenger of God, the year has struck us, and I have nothing to feed my family among my property but fat donkeys, and you forbade the meat of domestic donkeys.\" He said: \"Feed your family from your fat donkeys. I forbade them only because of the filth-eaters of the town\", meaning the animals that eat filth."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which blood?** Verse 2:173 forbids blood, and 6:145 says \"flowing\" blood. The Ja'fari Shara'i' spells it out: what gushes out at the slaughter is impure and forbidden. What stays behind in the meat is neither.\n\nLiver and spleen are allowed by a hadith that the Hanafi and Hanbali books quote here. The Shara'i' differs on the spleen. It forbids five parts of a slaughtered animal: spleen, penis, dung, blood and testicles.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "99",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2098",
+          "quote": "الدم المسفوح نجس، فلا يحل تناوله ... وما لا يدفعه الحيوان المذبوح، ويستخلف في اللحم، طاهر ليس بنجس ولا حرام",
+          "quoteTranslation": "Flowing blood is impure, so it is not lawful to take it ... What the slaughtered animal does not push out, and what stays behind in the meat, is pure, not impure and not forbidden."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "353",
+          "url": "https://shamela.ws/book/11820/1009",
+          "quote": "أحلت لنا ميتتان ودمان، أما الميتتان فالسمك والجراد وأما الدمان فالكبد والطحال",
+          "quoteTranslation": "\"Two dead things and two bloods are lawful for us. The two dead things are fish and locusts, and the two bloods are the liver and the spleen.\""
+        },
+        {
+          "kind": "book",
+          "book": "kashshaf-al-qina",
+          "volume": "6",
+          "page": "204",
+          "url": "https://shamela.ws/book/21642/2927",
+          "quote": "أحل لنا ميتتان ودمان فأما الميتتان فالحوت والجراد وأما الدمان فالكبد والطحال",
+          "quoteTranslation": "\"Two dead things and two bloods are lawful for us. The two dead things are the fish and the locust, and the two bloods are the liver and the spleen\""
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "97",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2096",
+          "quote": "المحرمات من الذبيحة خمس: الطحال، والقضيب، والفرث، والدم والأنثيان",
+          "quoteTranslation": "What is forbidden of the slaughtered animal is five: the spleen, the penis, the dung, the blood and the testicles."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Someone is starving and has only carrion or pork. How much may they eat, and must they?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "They must eat, enough to ward off death. Whoever refuses and dies has sinned. Another person's food may be taken too, but it has to be paid for.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "338",
+              "url": "https://shamela.ws/book/21613/3780",
+              "quote": "الأكل) للغذاء والشرب للعطش ولو من حرام أو ميتة أو مال غيره وإن ضمنه (فرض) يثاب عليه بحكم الحديث، ولكن (مقدار ما يدفع) الإنسان (الهلاك عن نفسه ... فإن ترك الأكل والشرب حتى هلك فقد عصى؛ لأن فيه إلقاء النفس إلى التهلكة وإنه منهي عنه في محكم التنزيل",
+              "quoteTranslation": "[Al-Durr al-Mukhtar:] \"Eating\" for food and drinking for thirst, even from what is forbidden, or carrion, or another's property, though he owes its value, \"is a duty\", rewarded by the hadith's judgement, but it is \"the amount by which\" a person \"wards off death from himself\" ... [Ibn 'Abidin:] If he leaves off eating and drinking until he dies, he has disobeyed, because that is throwing oneself into ruin, and it is forbidden in the clear revelation"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "They may eat their fill and take some along, says the view relied on, and throw it away once they no longer need it. Khalil's own words allow only enough to keep alive. If there is both, carrion comes before pork.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "2",
+              "page": "115",
+              "url": "https://shamela.ws/book/21604/665",
+              "quote": "وهي الخوف على النفس من الهلاك علما أو ظنا (ما يسد) الرمق، وظاهره أنه لا يجوز له الشبع والمعتمد أن له أن يشبع، ويتزود من الميتة فإذا استغنى عنها طرحها كما في الرسالة",
+              "quoteTranslation": "[Necessity,] which is fear of death for oneself, known or supposed: \"what keeps\" life in him. The plain sense is that he may not eat his fill. The relied-on view is that he may eat his fill and take provisions from the carrion. When he can do without it, he throws it away, as in the *Risala*."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "81",
+              "url": "https://shamela.ws/book/11373/99",
+              "quote": "ولا بأس للمضطر أن يأكل الميتة ويشبع ويتزود فإن استغنى عنها طرحها",
+              "quoteTranslation": "There is no harm if one in need eats carrion, eats his fill and takes provisions. If he can do without it, he throws it away."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "2",
+              "page": "116",
+              "url": "https://shamela.ws/book/21604/666",
+              "quote": "وقدم) وجوبا (الميت) من غير الخنزير (على خنزير) عند اجتماعهما؛ لأنه حرام لذاته وحرمة الميتة عارضة",
+              "quoteTranslation": "\"Carrion\", of other than the pig, must \"come before pork\" when both are there, because pork is forbidden in itself, and the ban on carrion comes from outside"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "They must eat. If lawful food is near, they take only enough to keep alive. If not, the clearer view is the same, unless stopping there would harm them. Then they eat more.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "323",
+              "url": "https://shamela.ws/book/12096/357",
+              "quote": "ومن خاف على نفسه موتا أو مرضا مخوفا ووجد محرما لزمه أكله وقيل: يجوز فإن توقع حلالا قريبا لم يجز غير سد الرمق وإلا ففي قول يشبع والأظهر سد الرمق إلا أن يخاف تلفا إن اقتصر",
+              "quoteTranslation": "Whoever fears death for himself, or a dangerous illness, and finds something forbidden must eat it. It is said: he may. If he expects something lawful soon, only enough to keep alive is allowed. Otherwise, in one view he eats his fill, and the clearer view is enough to keep alive, unless he fears harm if he stops at that."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "They must eat enough to be safe from death, but not their fill. Ibn Qudama and others allow their fill if the need goes on. They may take some along.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "6",
+              "page": "196",
+              "url": "https://shamela.ws/book/21642/2919",
+              "quote": "عليه أن يأكل منه) أي المحرم (ما يسد رمقه) بفتح الميم والقاف أي بقية روحه (ويأمن معه الموت) لقوله تعالى {فمن اضطر غير باغ ولا عاد فلا إثم عليه} [البقرة: 173] وقوله {ولا تلقوا بأيديكم إلى التهلكة} [البقرة: 195] (وليس له) أي المضطر (الشبع) من المحرم لأن الآية دلت على تحريم الميتة واستثنى ما اضطر إليه فإذا اندفعت الضرورة لم يحل الأكل كحالة الابتداء (كما) يحرم ما (فوق الشبع) إجماعا ذكره في الشرح المبدع (وقال الموفق وتبعه جماعة إن كانت الضرورة مستمرة جاز الشبع وإن كانت) الحاجة (مرجوة الزوال فلا) يشبع لعدم الحاجة (وله) أي المضطر (أن يتزود منه) أي المحرم (إن خاف الحاجة",
+              "quoteTranslation": "[It is a duty] \"on him to eat of it\", of what is forbidden, \"what keeps life in him\", that is, the rest of his spirit, \"and by which he is safe from death\", because of His words, exalted is He: \"Whoever is compelled, not craving nor going too far, there is no sin on him\" [2:173], and His words: \"Do not throw yourselves into ruin with your own hands\" [2:195]. \"He may not\", the one in need, \"eat his fill\" of the forbidden, because the verse shows that carrion is forbidden and excepts what he is compelled to. When the need is driven off, eating is not lawful, as at the start, just as what goes beyond a full stomach is forbidden, by consensus, as he says in the commentary, the *Mubdi'*. \"Al-Muwaffaq said, and a group followed him: if the need goes on, eating his fill is allowed. If\" the need \"is hoped to end, then not\", he does not eat his fill, since there is no need. \"He may\", the one in need, \"take provisions from it\", from the forbidden, \"if he fears need\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "They must eat, but only enough to stay alive. Anything beyond that is forbidden.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "110",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2109",
+              "quote": "فالمأذون فيه حفظ الرمق، والتجاوز حرام؛ لأن القصد حفظ النفس، وهل يجب التناول للحفظ ؟ قيل: نعم، وهو الحق. فلو أراد التنزه والحال حالة خوف التلف لم يجز",
+              "quoteTranslation": "What is allowed is to keep life in him, and going beyond is forbidden, because the aim is to keep the person alive. Is it a duty to take it for that? It is said: yes, and that is the truth. If he wants to stay clear of it, while there is fear of death, that is not allowed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "The hardest cases: someone starving on a sinful journey, and someone who has only human flesh",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Human flesh is never allowed, not even if the other person offers his own hand. The reason given is human dignity.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "338",
+              "url": "https://shamela.ws/book/21613/3780",
+              "quote": "وإن قال له آخر اقطع يدي وكلها لا يحل، لأن لحم الإنسان لا يباح في الاضطرار لكرامته",
+              "quoteTranslation": "If another says to him: \"Cut off my hand and eat it\", it is not lawful, because human flesh is not permitted in need, for the sake of human dignity."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The sinner may eat, on the view al-Qarafi calls well known. Others say no. Human flesh is not allowed, living or dead, Muslim or not, even if the starving person dies. Some held that a dead body may be eaten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "2",
+              "page": "116",
+              "url": "https://shamela.ws/book/21604/666",
+              "quote": "كما هو مختار ابن يونس وشهره القرافي خلافا لمن قال لا يباح له تناول الميتة ... وأما الآدمي فلا يجوز تناوله) أي سواء كان حيا أو ميتا، ولو مات المضطر هذا هو المنصوص لأهل المذهب وتقدم آخر الجنائز أن بعضهم صحح أكله للمضطر إذا كان ميتا، ولا فرق بين المسلم والكافر فيما ذكر",
+              "quoteTranslation": "[His words take in one engaged in sin,] as is the choice of Ibn Yunus, and al-Qarafi called it well known, against those who said that he may not take carrion ... \"As for a human being, it is not allowed to take it\", whether alive or dead, even if this person in need dies. That is what is laid down for the people of the school. It was said before, at the end of the funerals, that one of them called it sound for one in need to eat it if it is dead. There is no difference between Muslim and unbeliever in what is said here."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "The sinner on a journey may not eat until he repents. If there is nothing else, a dead human may be eaten, but not a prophet, and not a dead Muslim by an unbeliever. He may kill and eat an apostate or an enemy fighter, and in al-Nawawi's view also the enemy's women and children. He may not kill a non-Muslim under protection.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "6",
+              "page": "159",
+              "url": "https://shamela.ws/book/11444/2887",
+              "quote": "العاصي بسفره، فلا يباح له الأكل حتى يتوب",
+              "quoteTranslation": "[Excepted is] one whose journey is a sin: eating is not permitted to him until he repents"
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "323",
+              "url": "https://shamela.ws/book/12096/357",
+              "quote": "وله أكل آدمي ميت وقتل مرتد حربي لا ذمي ومستأمن وصبي حربي. قلت: الأصح حل قتل الصبي والمرأة الحربيين للأكل",
+              "quoteTranslation": "He may eat a dead human, and kill an apostate and an enemy at war, not one under protection, one with a safe-conduct, or an enemy's child. I [al-Nawawi] say: the soundest view is that it is lawful to kill the child and the woman of the enemy to eat them"
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "6",
+              "page": "160",
+              "url": "https://shamela.ws/book/11444/2888",
+              "quote": "إذا لم يجد ميتة غيره كما قيداه في الشرح والروضة؛ لأن حرمة الحي أعظم من حرمة الميت، ويستثنى من ذلك ما إذا كان الميت نبيا فإنه لا يجوز الأكل منه جزما كما قاله إبراهيم المروزي وأقره وما إذا كان الميت مسلما والمضطر كافرا، فإنه لا يجوز له الأكل منه",
+              "quoteTranslation": "if he finds no other dead thing, as both limited it in the *Sharh* and the *Rawda*, because the sanctity of the living is greater than the sanctity of the dead. Excepted from that is when the dead is a prophet, for then it is not allowed to eat of him, for certain, as Ibrahim al-Marwazi said and he confirmed, and when the dead is a Muslim and the one in need is an unbeliever, for then he may not eat of him"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "A highway robber or a runaway slave may not eat until he repents. A person whose life is protected may not be killed or eaten, alive or dead, Muslim or not. One whose blood may be shed, such as an enemy at war, an apostate or a married adulterer, may be killed and eaten.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "6",
+              "page": "197",
+              "url": "https://shamela.ws/book/21642/2920",
+              "quote": "وليس للمضطر في سفر المعصية كقاطع الطريق و) القن (الآبق الأكل من الميتة ونحوها) من المحرمات. قوله تعالى {فمن اضطر غير باغ ولا عاد} [البقرة: 173] (إلا أن يتوب",
+              "quoteTranslation": "One in need on a journey of sin, such as a highway robber and a runaway slave, may not eat of carrion and the like, of forbidden things. His words, exalted is He: \"Whoever is compelled, not craving nor going too far\" [2:173]. Unless he repents"
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "6",
+              "page": "199",
+              "url": "https://shamela.ws/book/21642/2922",
+              "quote": "إلا آدميا محقون الدم لم يبح قتله ولا إتلاف عضو منه مسلما كان) المحقون (أو كافرا) ذميا أو مستأمنا لأن المعصوم الحي مثل المضطر فلا يجوز له إبقاء نفسه بإتلاف مثله (وإن كان) الآدمي (مباح الدم كالحربي والمرتد والزاني المحصن) والقاتل في المحاربة (حل قتله وأكله) لأنه لا حرمة له فهو بمنزلة السباع (وكذا) للمضطر أكله (بعد موته) لعدم حرمته. (وإن وجد) المضطر آدميا (معصوما ميتا لم يبح أكله",
+              "quoteTranslation": "[If he finds nothing] \"but a human whose blood is protected, it is not permitted to kill him nor to destroy a limb of his, be he a Muslim\", the protected one, \"or an unbeliever\", under protection or with a safe-conduct, because the protected living person is like the one in need, so he may not keep himself alive by destroying his like. \"If\" the human \"is one whose blood may be shed, such as the enemy at war, the apostate, the married adulterer\" and the one who kills in robbery, \"it is lawful to kill him and eat him\", because he has no sanctity, so he is in the place of wild beasts. \"Likewise\" the one in need may eat him \"after his death\", because he has no sanctity. \"If he finds\", the one in need, a human \"who is protected, dead, eating him is not permitted\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "A rebel against the Imam and a highway robber get no such leave. If there is only a dead human, the starving person may eat enough to stay alive. A living person may not be eaten, unless his blood may be shed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "110",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2109",
+              "quote": "ولا يرخص للباغي، وهو الخارج على الإمام، وقيل: الذي يستحل الميتة، ولا العادي، وهو: قاطع الطريق",
+              "quoteTranslation": "No leave is given to the rebel, who is the one that rises against the Imam, and it is said: the one who holds carrion lawful, nor to the aggressor, who is the highway robber"
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "111",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2110",
+              "quote": "وإذا لم يجد المضطر، إلا الآدمي ميتا، حل له إمساك الرمق من لحمه. ولو كان حيا، محقون الدم، لم يحل. ولو كان مباح الدم، حل له منه ما يحل من الميتة",
+              "quoteTranslation": "If one in need finds only a human who is dead, it is lawful for him to keep himself alive from his flesh. If he is alive and his blood is protected, it is not lawful. If his blood may be shed, what is lawful of carrion is lawful to him of this one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "A dead donkey or dog lies in a salt pit until it is salt. Is that salt clean?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, on the chosen view. It is no longer a donkey but salt, so it takes the rule of salt and may be eaten. This is Muhammad's view, and some say Abu Hanifa's as well.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "326",
+              "url": "https://shamela.ws/book/21613/321",
+              "quote": "و) لا (ملح كان حمارا) أو خنزيرا",
+              "quoteTranslation": "[Al-Durr al-Mukhtar: not impure is] \"salt that was a donkey\" or a pig"
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "327",
+              "url": "https://shamela.ws/book/21613/322",
+              "quote": "وهذا قول محمد، وذكر معه في الذخيرة والمحيط أبا حنيفة حلية. قال في الفتح: وكثير من المشايخ اختاروه، وهو المختار؛ لأن الشرع رتب وصف النجاسة على تلك الحقيقة وتنتفي الحقيقة بانتفاء بعض أجزاء مفهومها فكيف بالكل؟ فإن الملح غير العظم واللحم، فإذا صار ملحا ترتب حكم الملح ... يجوز أكل ذلك الملح والصلاة على ذلك الرماد",
+              "quoteTranslation": "This is Muhammad's view, and in the *Dhakhira* and the *Muhit* Abu Hanifa is named with him: *Hilya*. He said in the *Fath*: many of the masters chose it, and it is the chosen view, because the law tied the quality of impurity to that reality, and the reality is gone when some parts of its meaning are gone, so how when all are? Salt is other than bone and flesh, and when it has become salt the rule of salt follows ... It is allowed to eat that salt and to pray on that ash"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The books quoted here speak of ash, not salt. Khalil calls the ash of something impure impure. The view relied on is that it is clean, because fire cleanses. Bread baked over dung is clean.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "57",
+              "url": "https://shamela.ws/book/21604/56",
+              "quote": "بناء على أن النجاسة إذا تغيرت أعراضها لا تتغير عن الحكم الذي كانت عليه عملا بالاستصحاب والمعتمد أنه طاهر ... وأن النار تطهر سواء أكلت النار النجاسة أكلا قويا أو لا ... وعلى المعتمد فالخبز المخبوز بالروث النجس طاهر",
+              "quoteTranslation": "[Al-Dardir, on \"impure ash\":] based on the rule that when the outer qualities of an impure thing change, it does not change from the rule it had, going by what was there before. The relied-on view is that it is clean ... [Al-Dasuqi:] and that fire cleanses, whether the fire has eaten up the impurity strongly or not ... On the relied-on view, bread baked with impure dung is clean"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. A thing impure in itself is not cleansed by washing or by change. A dog that has turned to salt or ash stays impure. Two things are excepted: wine that turns to vinegar by itself, and a hide when it is tanned.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "1",
+              "page": "236",
+              "url": "https://shamela.ws/book/11444/152",
+              "quote": "ولا يطهر نجس العين) بغسل ولا باستحالة كالكلب إذا وقع في ملاحة فصار ملحا، أو احترق فصار رمادا",
+              "quoteTranslation": "\"What is impure in itself is not cleansed\", by washing nor by change, such as a dog that falls into a salt pit and becomes salt, or is burned and becomes ash."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. Impurity is not cleansed by change. The proof given is the filth-eating animal: if change cleansed, it would not have been forbidden. Ash and smoke of impure things are impure. Wine that turns to vinegar by itself is the exception.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "1",
+              "page": "186",
+              "url": "https://shamela.ws/book/21642/179",
+              "quote": "ولا) تطهر (نجاسة باستحالة) لأنه - صلى الله عليه وسلم - نهى عن أكل الجلالة وألبانها لأكلها النجاسة، ولو طهرت بالاستحالة لم ينه عنه (ولا) تطهر نجاسة أيضا ب (نار فالقصر مل) أي: الرماد من الروث النجس نجس (وصابون عمل من زيت نجس، ودخان نجاسة، وغبارها) نجس",
+              "quoteTranslation": "\"Nor is\" impurity cleansed \"by change\", because he, may God bless him and give him peace, forbade eating the filth-eating animal and its milk, because it eats impurity. If it were clean through change, he would not have forbidden it. \"Nor\" is impurity cleansed \"by fire. So ashes\" from impure dung are impure, \"and soap made from impure oil, and the smoke of impurity, and its dust\" are impure"
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "1",
+              "page": "187",
+              "url": "https://shamela.ws/book/21642/180",
+              "quote": "وكذا لو وقع كلب في ملاحة فصار ملحا، أو في صبانة فصار صابونا ... كالماء الذي تنجس بالتغير إذا زال تغيره بنفسه ولا يلزم عليه سائر النجاسات، لكونها لا تطهر بالاستحالة؛ لأن نجاستها لعينها والخمرة نجاستها لأمر زال بالانقلاب",
+              "quoteTranslation": "The same goes if a dog falls into a salt pit and becomes salt, or into a soap works and becomes soap ... [Wine that has turned becomes clean,] like water that became impure through change, when its change goes away by itself. The other impure things are no objection to this, since they are not cleansed by change, because their impurity is in themselves, while the impurity of wine is for a reason that went away when it turned"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Smoke of impure things is clean, says the Shara'i'. So is whatever fire has turned into ash or smoke, though the author is not fully sure. Salt is not named in this passage.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "99",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2098",
+              "quote": "ودواخن الأعيان النجسة عندنا طاهرة، وكذا كل ما أحالته النار فصيرته رمادا أو دخانا، على تردد",
+              "quoteTranslation": "The smoke of impure things is clean with us, and so is all that fire has changed and made into ash or smoke, with some hesitation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Gelatine from pigs.** This old question came back with modern food. Muslims in the West asked the Islamic Fiqh Academy in Jeddah about yeast and gelatine with small traces from pigs. At its third session, in Amman in 1986, the Academy approved an answer: not lawful in food.\n\nIts minutes show the point at issue. A draft had said \"lawful, if the change of substance is certain\". The chairman would not accept that, and the final text says the opposite. It adds that gelatine from plants, or from animals slaughtered by the rules, is enough.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-majma-al-fiqh",
+          "volume": "3",
+          "page": "1311",
+          "url": "https://shamela.ws/book/8356/2535",
+          "quote": "لا يحل للمسلم استعمال الخمائر والجلاتين المأخوذة من الخنازير في الأغذية. وفي الخمائر والجلاتين المتخذة من النباتات أو الحيوانات المذكاة شرعا غنية عن ذلك",
+          "quoteTranslation": "It is not lawful for the Muslim to use yeast and gelatine taken from pigs in foods. Yeast and gelatine taken from plants, or from animals slaughtered by the rules, are enough to do without them."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-majma-al-fiqh",
+          "volume": "3",
+          "page": "1276",
+          "url": "https://shamela.ws/book/8356/2500",
+          "quote": "يحل للمسلم استعمال الخمائر والجلاتين المأخوذة من الخنازير في الأغذية إذا تحققت الاستحالة ... الرئيس: والله، أما في الخمائر والجلاتين المأخوذة من الخنازير فهذه أنا عندي توقف فيها على طول الخط",
+          "quoteTranslation": "[The draft, read out:] It is lawful for the Muslim to use yeast and gelatine taken from pigs in foods, if the change of substance is certain ... The chairman: By God, as for yeast and gelatine taken from pigs, on this I hold back all along the line."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Stunning before slaughter.** In many slaughterhouses the animal is made unconscious first. The danger is that it dies of the shock. Then it is carrion.\n\nThe same Academy decided on this in Jeddah in 1997 (Resolution 101). Slaughter should be without stunning. But a stunned animal is lawful if it was still alive when its throat was cut, and the resolution sets limits for current and time. It forbids stunning by a bolt that enters the skull, by an axe or a hammer. It forbids electric shocks for poultry, because a fair number die of it.\n\nMeat from a country where most people are Jews or Christians is lawful if these rules are kept. Playing a recording of God's name is not enough.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-majma-al-fiqh",
+          "volume": "10",
+          "page": "595",
+          "url": "https://shamela.ws/book/8356/16646",
+          "quote": "الأصل في التذكية الشرعية أن تكون بدون تدويخ للحيوان ... فإن الحيوانات التي تذكى بعد التدويخ ذكاة شرعية يحل أكلها إذا توافرت الشروط الفنية التي يتأكد بها عدم موت الذبيحة قبل تذكيتها ... لا يجوز تدويخ الحيوان المراد تذكيته باستعمال المسدس ذي الإبرة الواقذة أو بالبلطة أو بالمطرقة ... لا يجوز تدويخ الدواجن بالصدمة الكهربائية، لما ثبت بالتجربة من إفضاء ذلك إلى موت نسبة غير قليلة منها قبل التذكية",
+          "quoteTranslation": "The basic rule in lawful slaughter is that it is without stunning of the animal ... The animals that are lawfully slaughtered after stunning are lawful to eat if the technical conditions are met by which it is certain that the animal did not die before its slaughter ... It is not allowed to stun the animal to be slaughtered with a pistol that has a striking bolt, or with the axe or the hammer ... It is not allowed to stun poultry by electric shock, because experience has shown that this leads to the death of a not small share of them before slaughter."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-majma-al-fiqh",
+          "volume": "10",
+          "page": "594",
+          "url": "https://shamela.ws/book/8356/16645",
+          "quote": "أن يذكر المذكي اسم الله تعالى عند التذكية، ولا يكتفى باستعمال آلة تسجيل لذكر التسمية، إلا أن من ترك التسمية ناسيا فذبيحته حلال",
+          "quoteTranslation": "that the slaughterer mentions the name of God the Exalted at the slaughter. It is not enough to use a recording device to mention the name. But if someone leaves out the name by forgetting, his slaughtered animal is lawful."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-majma-al-fiqh",
+          "volume": "10",
+          "page": "596",
+          "url": "https://shamela.ws/book/8356/16647",
+          "quote": "إذا كان استيراد اللحوم من بلاد غالبية سكانها من أهل الكتاب، وتذبح حيواناتها في المجازر الحديثة بمراعاة شروط التذكية الشرعية المبينة في الفقرة (ثانيا) فهي لحوم حلال",
+          "quoteTranslation": "If meat is imported from countries most of whose inhabitants are People of the Book, and their animals are slaughtered in modern slaughterhouses with regard to the conditions of lawful slaughter set out in paragraph two, it is lawful meat."
+        }
+      ]
+    },
+    {
       "type": "note",
       "kind": "myth",
       "claim": "Meat slaughtered by Jews or Christians is never halal.",
@@ -815,7 +1743,7 @@
     },
     {
       "type": "text",
-      "markdown": "**What they agree on and where they differ.** Four of the manuals forbid predators with fangs; Khalil's Maliki manual lists them as disliked, although Ibn Abi Zayd reports the prohibition. Four schools let Muslims eat what Jews and Christians slaughter, within the limits given above; the Ja'fari manual does not. Four schools make deliberate omission of God's name forbid the animal and forgive forgetting; al-Nawawi counts the naming as only recommended. On sea animals the range runs from \"scaled fish\" (Ja'fari) and \"only fish\" (Hanafi) to \"everything in the sea\" (Maliki). The horse is lawful for the Shafi'is and Hanbalis, disliked for Abu Hanifa (prohibitively, on al-Hidaya's sounder view, while other Hanafis give the fatwa that the dislike is mild) and for the Ja'faris, and forbidden in the relied-on view of the Malikis."
+      "markdown": "**What they agree on and where they differ.** All five quote or report a ban on predators with fangs, but Khalil's Maliki manual only calls them disliked. Four schools let Muslims eat what Jews and Christians slaughter, within the limits given above. The Ja'fari manual does not. Four schools forbid the animal when a Muslim leaves out God's name on purpose, and forgive forgetting. For Shafi'is naming is only recommended.\n\nOn sea animals the range runs from \"scaled fish\" (Ja'fari) and \"only fish\" (Hanafi) to \"everything in the sea\" (Maliki). The horse is lawful for Shafi'is and Hanbalis. It is disliked for Abu Hanifa, strongly or mildly as his school reads him, and for the Ja'faris. In the relied-on Maliki view it is forbidden.\n\nTo stay alive, everyone may eat what is otherwise forbidden, though some books shut out people on a sinful journey. *Hunting and fishing* goes on with killed game, and *Wine, hashish, coffee and tobacco* with drink."
     }
   ],
   "terms": [
@@ -832,9 +1760,10 @@
     "openIssues": [
       "Ibn Hazm (Zahiri) is not quoted yet.",
       "Which sea creatures count as \"fish\" in the Hanafi school (for example shrimp) is not covered.",
-      "Wine and other drinks, need (darura), and modern questions such as machine slaughter and stunning are left to later lessons.",
-      "The hadith reports each school relies on (for example on predators with fangs and on horse meat at Khaybar) are not set out.",
-      "Horse meat in the Maliki school: al-Dardir and al-Dasuqi (2/117) do not name a relied-on view in so many words. That comes from al-'Adawi's gloss on al-Kharshi (3/30). Al-Baji, the Talqin and Ibn Habib are quoted through al-Mawwaq, not from their own books. For predators al-Dasuqi reports three views in the school, which are not set out here."
+      "Horse meat in the Maliki school: al-Dardir and al-Dasuqi (2/117) do not name a relied-on view in so many words. That comes from al-'Adawi's gloss on al-Kharshi (3/30). Al-Baji, the Talqin and Ibn Habib are quoted through al-Mawwaq, not from their own books. For predators al-Dasuqi reports three views in the school, which are not set out here.",
+      "Only one body, the Islamic Fiqh Academy in Jeddah, is quoted on gelatine and stunning. Decisions of other bodies were not opened, and no Ja'fari authority of today is quoted on either.",
+      "The other soundness judgements on the hadiths about horses (Khalid) and filth-eating animals were not looked up; only Abu Dawud's own remark is given.",
+      "Whether a Maliki book speaks of an impure animal turned to salt was not checked; the lesson gives its rule on ash only."
     ]
   }
 }

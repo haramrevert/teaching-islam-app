@@ -76,7 +76,7 @@
       "multiple": true,
       "explain": "Al-Nawawi counts five pillars: ihram, standing at 'Arafa, tawaf, sa'y, and shaving the head if it counts as a rite. The night at Muzdalifa and the stoning are not in his list.",
       "ref": {
-        "block": 4,
+        "block": 5,
         "source": 1,
         "find": "The pillars of hajj are five"
       }
@@ -95,7 +95,7 @@
       ],
       "explain": "Al-Hidaya says such wording is used for what is permitted. It adds that pillar status needs decisive proof, so for it the sa'y is a duty (wajib) and not a pillar.",
       "ref": {
-        "block": 7,
+        "block": 8,
         "position": 0,
         "source": 0,
         "find": "there is no blame on him if he goes between them"
@@ -119,7 +119,7 @@
       "multiple": true,
       "explain": "Al-Hidaya calls it a duty and not a pillar. The 'Umda lists it among the duties, so the two Hanbali manuals differ.",
       "ref": {
-        "block": 7,
+        "block": 8,
         "position": 4,
         "source": 0,
         "find": "Sa'y is a pillar"
@@ -139,7 +139,7 @@
       ],
       "explain": "The 'Umda names standing at 'Arafa and the tawaf of visiting. The later Zad al-Mustaqni' adds ihram and the sa'y. In al-Kafi, Ibn Qudama reports two views from Ahmad on those two.",
       "ref": {
-        "block": 8,
+        "block": 10,
         "source": 2,
         "find": "The pillars of hajj are: ihram"
       }
@@ -158,7 +158,7 @@
       ],
       "explain": "Al-Hidaya says the Prophet would not have done that if the standing were a pillar. It counts it as a duty, so missing it without an excuse costs a blood sacrifice.",
       "ref": {
-        "block": 10,
+        "block": 14,
         "position": 0,
         "source": 0,
         "find": "sent the weak members of his family ahead"
@@ -178,7 +178,7 @@
       ],
       "explain": "Al-Hilli says missing it on purpose voids the hajj. Missing it by forgetting does not, if the pilgrim stood at 'Arafa. For al-Hidaya and the 'Umda a missed duty costs a sacrifice.",
       "ref": {
-        "block": 10,
+        "block": 14,
         "position": 4,
         "source": 0,
         "find": "Whoever deliberately does not stand at al-Mash'ar"
@@ -198,9 +198,51 @@
       ],
       "explain": "The Minhaj does not list it, and speaks of a sacrifice for someone absent in the second half of the night.",
       "ref": {
-        "block": 11,
+        "block": 15,
         "source": 1,
         "find": "The pillars of hajj are five"
+      }
+    },
+    {
+      "id": "arafa-night",
+      "prompt": "A pilgrim comes to 'Arafa at noon, goes away before sunset and does not return. For which school has he not done the pillar at all?",
+      "options": [
+        "Hanafi",
+        "Shafi'i",
+        "Maliki",
+        "Hanbali"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "For the Malikis the pillar is a moment after sunset. The day is only a duty. In the other three Sunni schools he has his hajj. Leaving early costs an animal, or for the Shafi'is it is recommended to slaughter one.",
+      "ref": {
+        "block": 12,
+        "position": 1,
+        "source": 0,
+        "find": "standing for a while after sunset is a pillar"
+      }
+    },
+    {
+      "id": "shave-first",
+      "prompt": "A pilgrim shaves before the stoning, on purpose. Who asks him for no animal and no ransom? Pick all that apply.",
+      "options": [
+        "Abu Hanifa",
+        "Abu Yusuf and Muhammad",
+        "The Maliki al-Dardir",
+        "The Shafi'i Minhaj"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "For the Minhaj the order is only recommended. Abu Hanifa's two students say that what was missed is simply made up. Abu Hanifa asks for an animal and al-Dardir for a ransom.",
+      "ref": {
+        "block": 20,
+        "position": 0,
+        "source": 1,
+        "find": "The two said: he owes nothing"
       }
     }
   ]

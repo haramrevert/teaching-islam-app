@@ -32,7 +32,7 @@
       "answers": [
         0
       ],
-      "explain": "The four Sunni manuals agree on this line, though Ibn Qudama also records a report from Ahmad that it is only the private parts. Everything except the face and the hands is al-Nawawi's rule for a free woman.",
+      "explain": "The four Sunni manuals draw this line, though Ibn Qudama also records a report from Ahmad that it is only the private parts, and Malikis do not have a man repeat a prayer because his thigh showed. Everything except the face and the hands is al-Nawawi's rule for a free woman.",
       "ref": {
         "block": 3,
         "source": 1,
@@ -72,7 +72,7 @@
       ],
       "explain": "The 'Umda excepts the face and the hands, while Zad al-Mustaqni' excepts only the face. In al-Kafi, Ibn Qudama records two reports from Ahmad on the hands.",
       "ref": {
-        "block": 4,
+        "block": 5,
         "position": 3,
         "source": 2,
         "find": "All of a free woman is awra except her face"
@@ -92,7 +92,7 @@
       ],
       "explain": "Al-Hilli names a shift and a khimar, which is a head-covering. They cover her whole body except the face, the hands and the tops of the feet, with hesitation about the feet.",
       "ref": {
-        "block": 4,
+        "block": 5,
         "position": 4,
         "source": 0,
         "find": "a shift and a head-covering"
@@ -112,7 +112,7 @@
       ],
       "explain": "The manuals were written for a society with slavery and set a different rule for a slave woman. Al-Nawawi, on the soundest view, and Khalil also give her a man's awra.",
       "ref": {
-        "block": 7,
+        "block": 13,
         "source": 0,
         "find": "The awra of a man and of a slave woman"
       }
@@ -131,7 +131,7 @@
       ],
       "explain": "Al-Hidaya cites 'Ali and Ibn 'Abbas, who said it is the kohl and the ring. It takes this to mean the places where they are worn, and adds that a woman needs to deal with men.",
       "ref": {
-        "block": 10,
+        "block": 16,
         "position": 0,
         "source": 0,
         "find": "what appears of it is the kohl and the ring"
@@ -151,7 +151,7 @@
       ],
       "explain": "\"Is it awra?\" and \"may a man look at it?\" are two questions. Al-Nawawi excepts the face in prayer, yet on the correct view forbids looking even when the man is safe from temptation.",
       "ref": {
-        "block": 11,
+        "block": 17,
         "source": 1,
         "find": "nor, on the correct view, when he is safe from it"
       }
@@ -173,7 +173,7 @@
       "multiple": true,
       "explain": "Al-Nawawi permits looking for business, testimony, teaching and the like. Being safe from temptation is not enough, on what he calls the correct view.",
       "ref": {
-        "block": 10,
+        "block": 16,
         "position": 2,
         "source": 2,
         "find": "looking is permitted for business dealings"
@@ -193,10 +193,49 @@
       ],
       "explain": "Al-Hilli allows a single look with dislike. A man who means to marry the woman may look repeatedly.",
       "ref": {
-        "block": 10,
+        "block": 16,
         "position": 4,
         "source": 0,
         "find": "He may look at her face and hands once"
+      }
+    },
+    {
+      "id": "thigh-maliki",
+      "prompt": "A Maliki man finds out that his thigh was bare while he prayed. What does al-Dardir (Maliki) have him do?",
+      "options": [
+        "Repeat the prayer, however late it is",
+        "Repeat the prayer only while its time lasts",
+        "Nothing: he does not repeat the prayer",
+        "Fast one day to make up for the prayer"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The thigh is awra, but its matter is light. For the buttocks he would repeat within the time, and for the private parts always.",
+      "ref": {
+        "block": 3,
+        "source": 6,
+        "find": "because the matter is light"
+      }
+    },
+    {
+      "id": "cloth",
+      "prompt": "A thick shirt hides the colour of the skin but shows the shape of the body. How do the books quoted here judge a prayer in it?",
+      "options": [
+        "Valid for al-Buhuti (Hanbali), and disliked for a woman for al-Shirbini (Shafi'i)",
+        "Void for al-Buhuti (Hanbali), because the shape of the limbs is part of the awra",
+        "Void for al-Shirbini (Shafi'i), because cloth must hide both the colour and the shape",
+        "Valid for al-Shirbini (Shafi'i) only if the person is alone and in the dark"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both ask that the colour of the skin be hidden. Al-Buhuti sees no harm in the shape. For al-Shirbini it does not harm the prayer, but it is disliked for a woman and better avoided by a man.",
+      "ref": {
+        "block": 9,
+        "position": 2,
+        "source": 0,
+        "find": "for a woman it is disliked"
       }
     }
   ]

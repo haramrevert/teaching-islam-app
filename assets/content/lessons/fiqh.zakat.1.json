@@ -6,7 +6,7 @@
   "order": 1,
   "stage": "specialist",
   "title": "Who pays zakat and how much",
-  "summary": "Who owes zakat, whether a child's or insane person's wealth is liable, and the nisab and rate for gold and silver, in the four Sunni schools and Ja'fari fiqh, quoted from each school's own manual.",
+  "summary": "Who owes zakat, how much is due on gold and silver, and what happens with a child's wealth, jewellery, loans and money that comes and goes during the year, in the four Sunni schools and Ja'fari fiqh, quoted from each school's own books.",
   "blocks": [
     {
       "type": "text",
@@ -65,6 +65,12 @@
       ]
     },
     {
+      "type": "quran",
+      "surah": 9,
+      "ayah": "103",
+      "comment": "\"Take alms from their property.\" The verse gives the purpose too: to cleanse and purify them by it. The Shafi'i commentary Mughni al-Muhtaj quotes it as one of its proofs for zakat."
+    },
+    {
       "type": "text",
       "markdown": "The Ja'fari manual Shara'i' al-Islam lists five conditions: adulthood, sanity, freedom, ownership, and being able to dispose of the wealth.",
       "sources": [
@@ -93,7 +99,7 @@
               "madhab": "hanafi"
             }
           ],
-          "position": "No. Zakat is an act of worship, and worship needs choice, which a child or insane person lacks. Al-Hidaya separates this from the land tax and the tithe on crops, which it treats mainly as charges on the land.",
+          "position": "No. Zakat is an act of worship, and worship needs choice, which a child or insane person lacks. Al-Hidaya separates this from the land tax and the tithe on crops, which it treats mainly as charges on the land. If a man is insane for only part of the year, the soundest report is that this changes nothing and he pays.",
           "evidence": [
             {
               "kind": "book",
@@ -103,6 +109,15 @@
               "url": "https://shamela.ws/book/11820/133",
               "quote": "وليس على الصبي والمجنون زكاة خلافا للشافعي رحمه الله فإنه يقول هي غرامة مالية فتعتبر بسائر المؤن كنفقة الزوجات وصار كالعشر والخراج. ولنا أنها عبادة فلا تتأدى إلا بالاختيار تحقيقا لمعنى الابتلاء ولا اختيار لهما لعدم العقل بخلاف الخراج لأنه مؤنة الأرض وكذلك الغالب في العشر معنى المؤنة ومعنى العبادة تابع",
               "quoteTranslation": "There is no zakat on a child or an insane person. This is against al-Shafi'i, who says it is a financial charge, so it is treated like other financial obligations, such as the maintenance of wives, and is like the tithe ('ushr) and the land tax (kharaj). Our argument is that it is an act of worship, so it can only be performed by choice, so that the meaning of being tested is realised; and they have no choice, since they lack reason. The land tax is different, because it is a charge on the land; likewise in the tithe the main element is that of a charge, and the element of worship is secondary."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "258",
+              "url": "https://shamela.ws/book/21613/914",
+              "quote": "أما العارضي، فإن استوعب كل الحول فكذلك في ظاهر الرواية وهو قول محمد ورواية عن الثاني وهو الأصح وإن لم يستوعبه لغا",
+              "quoteTranslation": "[Insanity] that comes later: if it takes up the whole year, the same applies [no zakat] in the main report. That is Muhammad's view, and a report from the second [Abu Yusuf], and it is the soundest. If it does not take up the whole year, it counts for nothing."
             }
           ]
         },
@@ -112,7 +127,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "Yes. Khalil's rule for gold and silver adds \"even if [the owner is] a child or an insane person\".",
+          "position": "Yes. Khalil's rule for gold and silver adds \"even if [the owner is] a child or an insane person\". But what counts is the school of the guardian. If he follows the Hanafis, he does not pay it.",
           "evidence": [
             {
               "kind": "book",
@@ -121,6 +136,15 @@
               "url": "https://shamela.ws/book/11355/79",
               "quote": "وفي مائتي درهم شرعي أو عشرين دينارا فأكثر أو مجمع منهما بالجزء: ربع العشر وإن لطفل أو مجنون",
               "quoteTranslation": "On two hundred legal dirhams, or twenty dinars or more, or a combination of the two by proportion: a quarter of a tenth, even if [the owner is] a child or an insane person."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "455",
+              "url": "https://shamela.ws/book/21604/454",
+              "quote": "والعبرة بمذهب الوصي في الوجوب وعدمه لا بمذهب أبيه ولا بمذهب الطفل ... فلا يزكيها الوصي إن كان مذهبه يرى سقوطها عن الطفل كالحنفي",
+              "quoteTranslation": "[Al-Dardir's commentary:] What counts for whether it is due is the school of the guardian, not the school of the child's father, nor the school of the child. ... [Al-Dasuqi:] So the guardian does not pay it if his school holds that it does not fall on the child, like a Hanafi."
             }
           ]
         },
@@ -130,7 +154,7 @@
               "madhab": "shafii"
             }
           ],
-          "position": "Yes. The conditions are Islam and freedom, and the Minhaj says outright that zakat is due on the wealth of a child and of an insane person.",
+          "position": "Yes. The conditions are Islam and freedom, and the Minhaj says outright that zakat is due on the wealth of a child and of an insane person. The guardian pays it, if he himself holds that it is due.",
           "evidence": [
             {
               "kind": "book",
@@ -139,6 +163,15 @@
               "url": "https://shamela.ws/book/12096/84",
               "quote": "شرط وجوب زكاة المال الإسلام والحرية وتلزم المرتد إن أبقينا ملكه دون المكاتب وتجب في مال الصبي والمجنون",
               "quoteTranslation": "The conditions for zakat on wealth to be obligatory are Islam and freedom. It binds an apostate if we hold that his ownership remains, but not a slave who has a contract to buy his freedom (mukatab). It is due on the wealth of a child and of an insane person."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "123",
+              "url": "https://shamela.ws/book/11444/651",
+              "quote": "ولأن المقصود من الزكاة سد الخلة وتطهير المال وما لهما قابل لأداء النفقات والغرامات كقيمة ما أتلفاه، وليست الزكاة محض عبادة حتى تختص بالمكلف، والمخاطب بالإخراج وليهما، ومحل وجوبه عليه إذا كان ممن يرى وجوبها في مالهما، فإن كان ممن لا يراه كحنفي فلا وجوب",
+              "quoteTranslation": "And because the aim of zakat is to fill need and to cleanse wealth, and the wealth of these two can bear maintenance and debts, such as the value of what they destroy. Zakat is not pure worship, so that it would belong only to those who bear religious duties. The one told to pay it out is their guardian. This is a duty on him if he is one who holds that it is due on their wealth. If he is one who does not hold that, like a Hanafi, there is no duty."
             }
           ]
         },
@@ -185,7 +218,7 @@
     {
       "type": "note",
       "kind": "tip",
-      "markdown": "Al-Hidaya names its opponent here: according to al-Hidaya, al-Shafi'i treats zakat as a financial charge (like a husband's maintenance of his wife), and so makes the child's wealth liable. No Shafi'i book is quoted for that reasoning yet. Ibn Qudama gives a related argument in his own words: zakat is a sharing of wealth (muwasat), which children and the insane can owe, as they owe maintenance to relatives.",
+      "markdown": "Al-Hidaya names its opponent here: according to al-Hidaya, al-Shafi'i treats zakat as a financial charge (like a husband's maintenance of his wife), and so makes the child's wealth liable. The Shafi'i commentary *Mughni al-Muhtaj* says it for the school: zakat fills need and cleanses wealth, and it is \"not pure worship\". Ibn Qudama gives a related argument in his own words: zakat is a sharing of wealth (muwasat), which children and the insane can owe, as they owe maintenance to relatives.",
       "sources": [
         {
           "kind": "book",
@@ -204,6 +237,15 @@
           "url": "https://shamela.ws/book/21731/364",
           "quote": "وتجب الزكاة على مال الصبي والمجنون. لما روي عن النبي صلى الله عليه وسلم أنه قال: «ابتغوا في أموال اليتامى كيلا تأكلها الزكاة» . أخرجه الترمذي وفي إسناده مقال، وروي موقوفا على عمر رضي الله عنه ، ولأن الزكاة تجب مواساة، وهما من أهلها، ولهذا تجب عليهما نفقة القريب، ويعتق عليهما ذو الرحم، وتخرج عنهما زكاة الفطر والعشر، فأشبها البالغ العاقل",
           "quoteTranslation": "Zakat is due on the wealth of a child and of an insane person, because of what is reported from the Prophet, that he said: \"Trade with the wealth of orphans, so that zakat does not eat it up.\" Al-Tirmidhi recorded it, and its chain has been criticised; it is also reported as the words of 'Umar. And because zakat is owed as a sharing of wealth (muwasat), and they are among those who can owe it. That is why they owe maintenance to a relative, a close relative they come to own is freed on their account, and the zakat of fast-breaking and the tithe are paid on their behalf. So they are like the sane adult."
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "2",
+          "page": "123",
+          "url": "https://shamela.ws/book/11444/651",
+          "quote": "ولأن المقصود من الزكاة سد الخلة وتطهير المال وما لهما قابل لأداء النفقات والغرامات كقيمة ما أتلفاه، وليست الزكاة محض عبادة حتى تختص بالمكلف، والمخاطب بالإخراج وليهما، ومحل وجوبه عليه إذا كان ممن يرى وجوبها في مالهما، فإن كان ممن لا يراه كحنفي فلا وجوب",
+          "quoteTranslation": "And because the aim of zakat is to fill need and to cleanse wealth, and the wealth of these two can bear maintenance and debts, such as the value of what they destroy. Zakat is not pure worship, so that it would belong only to those who bear religious duties. The one told to pay it out is their guardian. This is a duty on him if he is one who holds that it is due on their wealth. If he is one who does not hold that, like a Hanafi, there is no duty."
         }
       ]
     },
@@ -301,6 +343,10 @@
       ]
     },
     {
+      "type": "text",
+      "markdown": "**An example.** Maryam has had 1,000 silver dirhams for a full year. One fortieth of 1,000 is 25, so she owes 25 dirhams and keeps 975. A quick way to work it out is to divide by ten and then by four."
+    },
+    {
       "type": "arabic",
       "phrase": {
         "arabic": "رُبُعُ العُشْر",
@@ -311,7 +357,7 @@
     {
       "type": "note",
       "kind": "disputed",
-      "markdown": "**Amounts above the nisab.** Abu Hanifa held that nothing is due on the excess until it reaches a further four mithqals of gold (or forty dirhams of silver); his two students Abu Yusuf and Muhammad held that it is due in proportion, and al-Hidaya adds that this is al-Shafi'i's view. The Hanbali 'Umda takes the proportional view. The Ja'fari Shara'i' takes the stepped view, and also records a minority view inside the school that gold owes nothing until forty dinars.",
+      "markdown": "**Amounts above the nisab.** Abu Hanifa held that nothing is due on the excess until it reaches a further four mithqals of gold (or forty dirhams of silver); his two students Abu Yusuf and Muhammad held that it is due in proportion, and al-Hidaya adds that this is al-Shafi'i's view. The Maliki, Shafi'i and Hanbali books take the proportional view too.\n\nTake 230 dirhams. For Abu Hanifa 5 dirhams are due, because the extra 30 is short of forty. In proportion it is 5 and three quarters.\n\nThe Ja'fari Shara'i' takes the stepped view, and also records a minority view inside the school that gold owes nothing until forty dinars.",
       "sources": [
         {
           "kind": "book",
@@ -356,12 +402,298 @@
           "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=297",
           "quote": "ولا زكاة في الفضة حتى تبلغ مائتي درهم ، ففيها خمسة دراهم . ثم كلما زادت أربعين كان فيها درهم . وليس فيما ينقص عن الأربعين زكاة",
           "quoteTranslation": "There is no zakat on silver until it reaches two hundred dirhams, and then five dirhams are due on it. Then for every further forty, one dirham is due. Nothing is due on less than forty [of the excess]."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "1",
+          "page": "455",
+          "url": "https://shamela.ws/book/21604/454",
+          "quote": "وفي مائتي درهم شرعي) فأكثر ... فأكثر) فلا وقص في العين كالحرث",
+          "quoteTranslation": "[Khalil with al-Dardir's commentary:] On two hundred legal dirhams or more ... So there is no free amount between the steps in gold and silver, just as with crops."
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "2",
+          "page": "93",
+          "url": "https://shamela.ws/book/11444/621",
+          "quote": "ويجب فيما زاد على النصاب بحسابه كما صرح به في المحرر، والفرق بينه وبين المواشي ضرر المشاركة",
+          "quoteTranslation": "On what exceeds the minimum it is due in proportion, as he says openly in the *Muharrar*. What sets it apart from livestock is the harm of sharing [one animal]."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Yusuf owns 100 silver dirhams and 10 gold dinars. Each is half of its minimum. Does he owe zakat?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, gold and silver are added together. Abu Hanifa goes by value. His two students go by parts, half and half. So 100 dirhams and only 5 dinars, worth 100 dirhams, are enough for him but not for them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "303",
+              "url": "https://shamela.ws/book/21613/959",
+              "quote": "و) يضم (الذهب إلى الفضة) وعكسه بجامع الثمنية (قيمة) وقالا بالإجزاء، فلو له مائة درهم وعشرة دنانير قيمتها مائة وأربعون تجب ستة عنده وخمسة عندهما ... فمن له مائة درهم وخمسة مثاقيل قيمتها مائة عليه زكاتها خلافا لهما",
+              "quoteTranslation": "[Al-Durr al-Mukhtar:] Gold is added to silver, and the reverse, as both are prices, \"by value\". The two [students] said by parts. So if he has a hundred dirhams and ten dinars worth a hundred and forty, six are due in his view and five in theirs ... [Ibn 'Abidin:] Whoever has a hundred dirhams and five mithqals worth a hundred owes zakat on them, against the view of the two."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, by parts. One dinar always stands for ten dirhams, whatever it is worth. So 5 fine dinars worth 100 dirhams, with 100 dirhams, are not enough.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "455",
+              "url": "https://shamela.ws/book/21604/454",
+              "quote": "أو مجمع منهما) كعشرة دنانير ومائة درهم أو خمسة دنانير ومائة وخمسين درهما لأن كل دينار يقابل عشرة دراهم وهو مراده (بالجزء) أي التجزئة والمقابلة لا بالجودة والرداءة والقيمة فلا زكاة في مائة درهم وخمسة دنانير لجودتها قيمتها مائة درهم",
+              "quoteTranslation": "\"Or a sum of the two\", such as ten dinars and a hundred dirhams, or five dinars and a hundred and fifty dirhams, because each dinar stands for ten dirhams. That is what he means by \"by part\", that is, by dividing and matching, not by fineness, poorness or value. So there is no zakat on a hundred dirhams and five dinars whose worth, because they are fine, is a hundred dirhams."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. Gold and silver are two different kinds, like dates and raisins.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "93",
+              "url": "https://shamela.ws/book/11444/621",
+              "quote": "ولا يكمل نصاب أحدهما بالآخر لاختلاف الجنس كما لا يكمل التمر بالزبيب",
+              "quoteTranslation": "The minimum of one of them is not completed with the other, because the kind is different, just as dates are not completed with raisins."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, by parts and not by value, because value is a guess.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "233",
+              "url": "https://shamela.ws/book/21642/737",
+              "quote": "ويكون الضم بالأجزاء) كالنصف والربع، و (لا) يكون الضم (بالقيمة) لأن الضم بالأجزاء متيقن بخلاف القيمة، فإنه ظن وتخمين (فعشرة مثاقيل ذهبا نصف نصاب، ومائة درهم) فضة (نصف) نصاب (فإذا ضما) أي النصفان (كمل النصاب) فتجب الزكاة",
+              "quoteTranslation": "The adding is by parts, such as a half and a quarter. The adding is not by value, because adding by parts is certain, unlike value, which is opinion and estimate. So ten mithqals of gold are half a minimum, and a hundred dirhams of silver are half a minimum. When the two are added, that is, the two halves, the minimum is complete, and zakat is due."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No. Each kind must reach its own minimum.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "306",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=305",
+              "quote": "لا تجب الزكاة حتى يبلغ كل جنس نصابا، ولو قصر كل جنس أو بعضها، لم يجبر بالجنس الآخر، كمن معه عشرة دنانير ومائة درهم",
+              "quoteTranslation": "Zakat is not due until each kind reaches a minimum. If each kind or some of them fall short, that is not made up with the other kind, such as one who has ten dinars and a hundred dirhams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Yusuf has 300 dirhams when the year starts, 150 in the middle, and 300 again at the end. Does he owe zakat?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. Only the start and the end of the year count. But if all of it was gone at some point, the year is broken.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "103",
+              "url": "https://shamela.ws/book/11820/148",
+              "quote": "وإذا كان النصاب كاملا في طرفي الحول فنقصانه فيما بين ذلك لا يسقط الزكاة لأنه يشق اعتبار الكمال في أثنائه أما لا بد منه في ابتدائه للانعقاد وتحقق الغنى وفي انتهائه للوجوب ولا كذلك فيما بين ذلك لأنه حالة البقاء بخلاف ما لو هلك الكل حيث يبطل حكم الحول",
+              "quoteTranslation": "\"If the minimum is complete at the two ends of the year, its falling short in between does not remove the zakat\", because it is hard to require it to be full throughout. It is needed at the start, for [the duty] to take hold and for wealth to be real, and at the end, for it to become due. It is not so in between, because that is a time of lasting. It is otherwise if all of it perished: then the rule of the year is void."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Not yet, if the new money was a gift or an inheritance. The two sums are joined and a new year starts on the day the second came. Money gained by trade is different, as the next card shows.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "463",
+              "url": "https://shamela.ws/book/21604/462",
+              "quote": "وتضم) الفائدة الأولى حال كونها (ناقصة) عن نصاب (وإن) كان نقصها (بعد تمام) بأن كانت نصابا ونقصت قبل أن حال عليها الحول (لثانية) نصابا أو أقل فإن حصل منهما نصاب حسب حولهما من يوم الثانية",
+              "quoteTranslation": "\"The first new money is joined\", when it is short of a minimum, \"even if\" it became short \"after being complete\", in that it was a minimum and fell short before the year had passed over it, \"to a second\", be it a minimum or less. If the two make up a minimum, their year is counted from the day of the second."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No, the year starts again. If part of the minimum leaves his ownership and comes back, the first year is cut off. The commentary says this about herds, and names the money changer's trade in coins as falling under it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "78",
+              "url": "https://shamela.ws/book/11444/606",
+              "quote": "لو زال ملكه في الحول) عن النصاب أو بعضه ببيع أو غيره (فعاد ... استأنف) الحول لانقطاع الأول بما فعله فصار ملكا جديدا فلا بد من حول",
+              "quoteTranslation": "\"If his ownership ends within the year\", of the minimum or part of it, by a sale or otherwise, \"and it comes back\" ... \"he starts\" the year \"anew\", because the first was cut off by what he did, so it became new property, and a year is needed"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No, the year is cut off, since the minimum must be there all year. A tiny lack, such as a grain or two, is forgiven.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "178",
+              "url": "https://shamela.ws/book/21642/682",
+              "quote": "ومتى نقص النصاب في بعض الحول) انقطع لأن وجود النصاب في جميع الحول شرط للوجوب ولم يوجد وظاهره سواء كان النقص في وسط الحول أو طرفيه، وعدم العفو عنه مطلقا، لكن اليسير معفو عنه، كالحبة والحبتين",
+              "quoteTranslation": "Whenever the minimum falls short in part of the year, it is cut off, because the presence of the minimum during the whole year is a condition for the duty, and it is not met. It seems to be the same whether the lack was in the middle of the year or at its two ends, and that it is not forgiven at all. But a little is forgiven, such as a grain or two"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No. The minimum must be there throughout. It is also not due if the coins themselves were exchanged for others during the year.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "299",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=298",
+              "quote": "وحول الحول حتى يكون النصاب موجودا فيه أجمع، فلو نقص في أثنائه، أو تبدلت أعيان النصاب، بغير جنسه أو بجنسه، لم تجب الزكاة",
+              "quoteTranslation": "and that the year passes, so that the minimum is there during all of it. If it falls short in the course of it, or the very pieces of the minimum are exchanged, for another kind or for the same kind, zakat is not due."
+            }
+          ]
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**Which kinds of wealth.** The 'Umda limits zakat to four kinds: grazing livestock, what comes out of the earth (crops, and metals or minerals from a mine), gold and silver, and trade goods. The Shara'i' limits the obligation to nine items: camels, cattle, sheep, gold, silver, wheat, barley, dates and raisins. It calls zakat recommended on other crops measured by volume or weight, except green vegetables such as clover, aubergines and cucumbers, and on female horses; and on trade goods it gives two views and prefers recommendation.",
+      "markdown": "**New money during the year.** Suppose Yusuf has 300 dirhams and is given 100 more in the sixth month. Hanafis add it to the first sum, so all 400 pay at the end of his year. In the other three Sunni schools the gift waits for a full year of its own.\n\nProfit from trade is treated otherwise. For Malikis it follows the year of the money it grew from, even if that was very little. Their example is a man with a single dinar on the first day of the year. He trades until he has twenty. His year runs from that first day.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "100",
+          "url": "https://shamela.ws/book/11820/143",
+          "quote": "ومن كان له نصاب فاستفاد في أثناء الحول من جنسه ضمه إليه وزكاه به",
+          "quoteTranslation": "Whoever has a minimum and in the course of the year gains something of the same kind adds it to it and pays zakat on it with it."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "1",
+          "page": "462",
+          "url": "https://shamela.ws/book/21604/461",
+          "quote": "واستقبل) حولا (بفائدة) وهي (التي تجددت لا عن مال) فقوله تجددت كالجنس وقوله لا عن مال أخرج به الربح والغلة ومثله (كعطية) وميراث",
+          "quoteTranslation": "\"He starts\" a year \"with new money\", which is \"what came newly, not from [his] wealth\". By \"came newly\" he gives the genus, and by \"not from wealth\" he shuts out profit and yield and the like. \"Such as a gift\" and an inheritance."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "1",
+          "page": "461",
+          "url": "https://shamela.ws/book/21604/460",
+          "quote": "لأصله) أي لحول أصله ولو أقل من نصاب ولا يستقبل به من حين ظهوره فمن عنده دينار أول المحرم فتاجر فيه فصار بربحه عشرين فحولها المحرم",
+          "quoteTranslation": "[Profit is joined] \"to its original\", that is, to the year of its original, even if that is less than a minimum. He does not start a year with it from the time it appears. So if someone has a dinar on the first of Muharram, trades with it, and through its profit it becomes twenty, their year is Muharram."
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "2",
+          "page": "77",
+          "url": "https://shamela.ws/book/11444/605",
+          "quote": "ولا يضم المملوك بشراء أو غيره) كهبة وإرث ووصية إلى ما عنده (في الحول ... واحترز بقوله في الحول عن النصاب، فإنه يضم إليه فيه على المذهب",
+          "quoteTranslation": "\"What is owned by purchase or otherwise is not joined\", such as a gift, an inheritance and a bequest, to what he has, \"in the year\" ... By saying \"in the year\" he leaves out the minimum, for in that it is joined to it, on the school's view."
+        },
+        {
+          "kind": "book",
+          "book": "kashshaf-al-qina",
+          "volume": "2",
+          "page": "177",
+          "url": "https://shamela.ws/book/21642/681",
+          "quote": "فإذا استفاد مالا، ولو) كان المال (من غير جنس ما يملكه فلا زكاة فيه حتى يحول عليه الحول) لما تقدم (إلا نتاج السائمة) بكسر النون. (و) إلا (ربح التجارة فإن حوله) أي: ما ذكر من الربح والنتاج (حول أصله) فيضمان إليه (إن كان أصله نصابا",
+          "quoteTranslation": "If he gains property, even if it is of another kind than what he owns, there is no zakat on it until the year has passed over it, except the young of grazing animals and the profit of trade. The year of these, the profit and the young, is the year of their original, so they are joined to it, \"if its original is a minimum\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What is left alone.** Zakat is not a tax on everything a person has. Al-Hidaya lists what is free: the house he lives in, clothes, furniture, animals to ride, slaves who serve in the house, weapons in use, books for those who use them, and a craftsman's tools. These meet a basic need, and they do not grow.\n\nPaying also needs an intention, because zakat is worship. In al-Hidaya he must have it when he hands the money over, or when he sets the sum aside. Who may be given it is the subject of *Who receives zakat*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "96",
+          "url": "https://shamela.ws/book/11820/134",
+          "quote": "وليس في دور السكنى وثياب البدن وأثاث المنازل ودواب الركوب وعبيد الخدمة وسلاح الاستعمال زكاة لأنها مشغولة بالحاجة الأصلية وليست بنامية أيضا وعلى هذا كتب العلم لأهلها وآلات المحترفين ... ولا يجوز أداء الزكاة إلا بنية مقارنة للأداء أو مقارنة لعزل مقدار الواجب لأن الزكاة عبادة فكان من شرطها النية",
+          "quoteTranslation": "\"There is no zakat on houses to live in, clothes for the body, the furniture of homes, animals to ride, slaves who serve, and weapons in use\", because they are taken up by basic need and also do not grow. The same goes for books of learning for those who use them, and craftsmen's tools ... \"Paying zakat is only valid with an intention that goes with the payment, or goes with setting aside the amount due\", because zakat is an act of worship, so intention is one of its conditions."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which kinds of wealth.** The 'Umda limits zakat to four kinds: grazing livestock, what comes out of the earth (crops, and metals or minerals from a mine), gold and silver, and trade goods. The Shara'i' limits the obligation to nine items: camels, cattle, sheep, gold, silver, wheat, barley, dates and raisins. It calls zakat recommended on other crops measured by volume or weight, except green vegetables such as clover, aubergines and cucumbers, and on female horses; and on trade goods it gives two views and prefers recommendation.\n\nThe lesson *Herds, harvests and the feast alms* gives the rules of all five schools for animals, crops and trade goods. It also covers debts the owner owes himself.",
       "sources": [
         {
           "kind": "book",
@@ -392,19 +724,600 @@
     },
     {
       "type": "text",
-      "markdown": "**What they agree on and where they differ.** All five manuals give the same nisab and rate for gold and silver as their own position: 200 dirhams, 20 mithqals, and one fortieth. The Shara'i' limits this to coin. The Hanafis and the Ja'faris exempt a child's gold and silver, and the other three schools do not. The Hanbali and Ja'fari manuals also differ on trade goods: obligatory in the 'Umda, recommended on the sounder view in the Shara'i'."
+      "markdown": "**Gold and silver a woman wears.** Is it wealth, or is it like clothing? Hadiths point both ways.\n\nIn one, a woman comes to the Prophet with her daughter, who wears two heavy gold bracelets. He asks if she pays zakat on them. She says no, and he warns her of bracelets of fire. Against that stands what his wife 'A'isha did. She raised her brother's orphaned daughters, who had jewellery, and took no zakat from it.\n\nThe Hanbali commentary *Kashshaf al-Qina'* says the hadith of the bracelets is weak, and names Abu 'Ubayd and al-Tirmidhi for that. It uses another hadith: \"There is no zakat on jewellery.\"",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "1563",
+          "url": "https://shamela.ws/book/117359/1285",
+          "quote": "أن امرأة أتت رسول الله - صلى الله عليه وسلم - ومعها ابنة لها، وفي يد ابنتها مسكتان غليظتان من ذهب، فقال لها: أتعطين زكاة هذا؟ قالت: لا، قال: أيسرك أن يسورك الله بهما يوم القيامة سوارين من نار؟ قال: فخلعتهما فألقتهما إلى النبي - صلى الله عليه وسلم -، وقالت: هما لله ولرسوله",
+          "quoteTranslation": "A woman came to the Messenger of God, may God bless him and give him peace, and with her was a daughter of hers. On her daughter's arm were two thick bangles of gold. He said to her: \"Do you pay the zakat of this?\" She said: \"No.\" He said: \"Would it please you that God should put on you, in place of them, two bracelets of fire on the Day of Resurrection?\" He said: So she took them off and threw them to the Prophet, may God bless him and give him peace, and said: \"They are for God and His Messenger.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "1",
+          "page": "250",
+          "url": "https://shamela.ws/book/1699/766",
+          "quote": "أن عائشة زوج النبي صلى الله عليه وسلم كانت تلي بنات أخيها يتامى في حجرها لهن الحلي، «فلا تخرج من حليهن الزكاة",
+          "quoteTranslation": "'A'isha, the wife of the Prophet, may God bless him and give him peace, had charge of her brother's daughters, orphans in her care, who had jewellery, and she did not take zakat out of their jewellery."
+        },
+        {
+          "kind": "book",
+          "book": "kashshaf-al-qina",
+          "volume": "2",
+          "page": "234",
+          "url": "https://shamela.ws/book/21642/738",
+          "quote": "لما روى جابر أنه - صلى الله عليه وسلم - قال «ليس في الحلي زكاة ... فهو ضعيف قاله أبو عبيد والترمذي",
+          "quoteTranslation": "because of what Jabir reported, that he, may God bless him and give him peace, said: \"There is no zakat on jewellery\" ... [on the hadith of the bracelets:] so it is weak. Abu 'Ubayd and al-Tirmidhi said this."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Maryam owns gold bracelets above the minimum weight, and she wears them. Does she owe zakat on them?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. Gold and silver are money by nature, so all of it counts, lawful to wear or not, worn or kept.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "103",
+              "url": "https://shamela.ws/book/11820/147",
+              "quote": "وفي تبر الذهب والفضة وحليهما وأوانيهما الزكاة وقال الشافعي رحمه الله لا تجب في حلي النساء وخاتم الفضة للرجال لأنه مبتذل في مباح فشابه ثياب البذلة ولنا أن السبب مال نام ودليل النماء موجود وهو الإعداد للتجارة خلقة والدليل هو المعتبر بخلاف الثياب",
+              "quoteTranslation": "\"On raw gold and silver, their jewellery and their vessels there is zakat.\" Al-Shafi'i, God have mercy on him, said: it is not due on women's jewellery and men's silver rings, because it is put to daily use in something lawful, so it is like clothes for wear. We say: the ground is wealth that grows, and the sign of growth is there, namely that it is made for trade by its nature. The sign is what counts, unlike with clothes."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "298",
+              "url": "https://shamela.ws/book/21613/954",
+              "quote": "ولو تبرا أو حليا مطلقا) مباح الاستعمال أو لا ولو للتجمل والنفقة؛ لأنهما خلقا أثمانا فيزكيهما كيف كانا",
+              "quoteTranslation": "[Al-Durr al-Mukhtar:] even if raw or jewellery, without exception, whether it is lawful to use or not, and even if it is for beauty or for spending. For the two were created as prices, so he pays zakat on them whatever form they have."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No, if it is lawful to wear. Zakat is due if it is crushed, if it is broken and she has not resolved to mend it, or if she keeps it as savings for hard times. It is also due on forbidden pieces.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "460",
+              "url": "https://shamela.ws/book/21604/459",
+              "quote": "في (حلي) جائز اتخاذه ولو لرجل (وإن تكسر إن لم يتهشم ... والمعتمد الزكاة في الثانية فلو قال ونوى إصلاحه لوافق المذهب فالزكاة في خمس صور في المتهشم مطلقا والمتكسر إذا لم ينو إصلاحه بأن نوى عدم الإصلاح أو لا نية له ... إلا محرما) كالأواني والمباخر ومكحلة ومرود ولو لامرأة (أو معدا لعاقبة) ففيه الزكاة",
+              "quoteTranslation": "[Khalil with al-Dardir's commentary: nor is there zakat] on jewellery that it is allowed to have, even for a man, \"even if it is broken, as long as it is not crushed\" ... The relied-on view is that zakat is due in the second case [he has no intention about mending]. If he [Khalil] had said \"and he intends to mend it\", he would have agreed with the school. So zakat is due in five cases: when it is crushed, in any case, and when it is broken and he does not intend to mend it, because he intends not to, or has no intention ... \"except a forbidden piece\", such as vessels, censers, a kohl jar and a kohl stick, even for a woman, \"or one kept for what may come\": on that there is zakat."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No, on the clearer view, because it is for a lawful use. Zakat is due if she got it as a hoard, or if the piece is forbidden. The Minhaj calls gross excess forbidden, such as an anklet of 200 dinars.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "68",
+              "url": "https://shamela.ws/book/12096/78",
+              "quote": "ويزكى المحرم من حلي وغيره لا المباح في الأظهر ... والأصح تحريم المبالغة في السرف كخلخال وزنه مائتا دينار",
+              "quoteTranslation": "Zakat is paid on what is forbidden of jewellery and other things, not on what is lawful, on the clearer view ... The soundest view is that going far into excess is forbidden, such as an anklet whose weight is two hundred dinars."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "96",
+              "url": "https://shamela.ws/book/11444/624",
+              "quote": "ما إذا قصد اتخاذه كنزا فإن الصحيح وجوب الزكاة فيه",
+              "quoteTranslation": "the case when he means to get it as a hoard: the correct view is that zakat is due on it"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No, if it is lawful and kept for wearing or lending. Zakat is due on jewellery kept for hire or as savings, on forbidden pieces, and when it was bought to escape zakat.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "37",
+              "url": "https://shamela.ws/book/11315/46",
+              "quote": "ولا زكاة في الحلي المباح المعد للاستعمال والعارية ... فأما المعد للكراء أو الادخار والمحرم ففيه الزكاة",
+              "quoteTranslation": "There is no zakat on lawful jewellery that is kept for use and for lending ... But on what is kept for hire or for saving, and on what is forbidden, there is zakat."
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "234",
+              "url": "https://shamela.ws/book/21642/738",
+              "quote": "و (لا) تسقط الزكاة عمن اتخذ حليا (فارا منها) أي الزكاة، بل تلزمه",
+              "quoteTranslation": "Zakat does not fall away from one who gets jewellery to flee from it, that is, from zakat. He owes it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, whether the piece is lawful or forbidden. Some call zakat on it recommended. If coins were turned into jewellery to escape zakat, some make it due, but the author prefers to call it recommended. If this was done after the year was complete, it is due by consensus.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "300",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=299",
+              "quote": "ولا تجب الزكاة في الحلي: محللا كالسوار للمرأة. وحلية السيف للرجل، أو محرما كالخلخال للرجل ... وقيل يستحب فيه الزكاة ... وقيل: إذا عملها كذلك فرارا وجبت الزكاة، ولو كان قبل الحول والاستحباب أشبه. أما لو جعل الدراهم والدنانير كذلك بعد الحول وجبت الزكاة إجماعا",
+              "quoteTranslation": "Zakat is not obligatory on jewellery, whether lawful, such as a bracelet for a woman and the ornament of a sword for a man, or forbidden, such as an anklet for a man ... Some say zakat on it is recommended ... Some say that if he makes them so to flee, zakat is due, even if it was before the year [was complete]. That it is recommended is the sounder. But if he makes dirhams and dinars into this after the year, zakat is due by consensus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Yusuf lent a friend 1,000 dirhams three years ago. Who pays zakat on it, and when?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yusuf, for the past years as well. In Abu Hanifa's view he pays one dirham each time he gets back forty. His two students have him pay on any amount he receives.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "305",
+              "url": "https://shamela.ws/book/21613/961",
+              "quote": "فتجب) زكاتها إذا تم نصابا وحال الحول، لكن لا فورا بل (عند قبض أربعين درهما من الدين) القوي كقرض ... وعندهما الديون كلها سواء تجب زكاتها، ويؤدي متى قبض شيئا قليلا أو كثيرا",
+              "quoteTranslation": "[Al-Durr al-Mukhtar:] \"Zakat on it is due\" if it makes up a minimum and the year has passed, not at once, but \"when forty dirhams of the debt are received\", of the strong kind, \"such as a loan\" ... [Ibn 'Abidin:] In the view of the two [students] all debts are alike. Zakat on them is due, and he pays whenever he receives anything, little or much."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "306",
+              "url": "https://shamela.ws/book/21613/962",
+              "quote": "فإذا قبض منه نصابا أو أربعين درهما زكاه عما مضى بانيا على حول الأصل",
+              "quoteTranslation": "When he receives a minimum of it, or forty dirhams, he pays zakat on it for what has passed, building on the year of the original."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yusuf, but for one year only, however long the friend had it, once he has the money back.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "466",
+              "url": "https://shamela.ws/book/21604/465",
+              "quote": "وإنما يزكى دين) ومحط الحصر قوله الآتي لسنة من أصله وقوله إن كان إلخ شروط ليست من المحصور ولا من المحصور فيه الشرط الأول قوله (إن كان أصله عينا بيده ... أي فالمعنى إنما يزكى الدين لسنة من أصله أي لسنة من يوم زكى أصله إن كان قد زكاه أو من يوم ملك أصله إن لم تجب الزكاة فيه بأن لم يقم عنده حولا ولو أقام عند المدين أعواما",
+              "quoteTranslation": "[Khalil with al-Dardir's commentary:] \"Zakat is paid on a debt only\" ... \"if it was at first money in his hand\" ... [Al-Dasuqi:] The meaning is that zakat is paid on a debt only for one year from its original, that is, one year from the day he paid zakat on the original, if he had paid it, or from the day he owned it, if no zakat was due on it because it did not stay with him for a year, even if it stayed with the debtor for years"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yusuf. If the loan has fallen due and the friend can pay, he pays every year, even before he gets it back. That is the view relied on. If the friend cannot or will not pay, or the date has not come, he waits. Once it is back, he pays for the past years.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "125",
+              "url": "https://shamela.ws/book/11444/653",
+              "quote": "إن كان حالا وتعذر أخذه لإعسار وغيره فكمغصوب، وإن تيسر وجبت تزكيته في الحال، أو مؤجلا فالمذهب أنه كمغصوب ... وكلامه يفهم أنه يخرج في الحال وإن لم يقبضه، وهو المعتمد المنصوص في المختصر، وقيل: لا حتى يقبضه فيزكيه لما مضى",
+              "quoteTranslation": "[The Minhaj:] If it is due now, and taking it is not possible, because of poverty or something else, it is like property taken by force. If it is easy [to take], zakat on it is due at once. Or if it is due later, the school's view is that it is like property taken by force ... [The commentary:] His words let it be understood that he pays it out at once, even if he has not received it. That is the relied-on view, stated in the *Mukhtasar*. Some say: not until he receives it, and then he pays zakat on it for what has passed."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "124",
+              "url": "https://shamela.ws/book/11444/652",
+              "quote": "فإذا عاد زكاه للأحوال الماضية بشرطين",
+              "quoteTranslation": "[On property taken by force:] When it comes back he pays zakat on it for the past years, on two conditions"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yusuf, for the past years, when he gets it back. If the friend is penniless, or denies the debt and there is no proof, the 'Umda says no zakat is due. The Kashshaf says it is due even then, for all the past years, once he is paid.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "38",
+              "url": "https://shamela.ws/book/11315/47",
+              "quote": "من كان له دين على مليء أو مال يمكن خلاصه كالمجحود الذي له به بينة والمغصوب الذي يتمكن من أخذه فعليه زكاته إذا قبضه لما مضى وإن كان متعذرا كالدين على مفلس أو على جاحد ولا بينة به والمغصوب والضال الذي لا يرجى وجوده فلا زكاة فيه",
+              "quoteTranslation": "Whoever is owed a debt by someone well off, or has property that can be recovered, such as what is denied but he has proof for, or what was taken by force and he is able to take, owes zakat on it for what has passed when he receives it. If it is out of reach, such as a debt owed by a bankrupt, or by one who denies it when there is no proof, or what was taken by force or lost and is not hoped to be found, there is no zakat on it."
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "173",
+              "url": "https://shamela.ws/book/21642/677",
+              "quote": "وتجب) الزكاة (أيضا في دين على غير مليء) وهو المعسر (و) دين (على مماطل وفي) دين (مؤجل، و) في (مجحود ببينة أو لا) لصحة الحوالة به والإبراء منه، فيزكي ذلك إذا قبضه، لما مضى من السنين",
+              "quoteTranslation": "Zakat is also due on a debt owed by someone not well off, that is, one who cannot pay, on a debt owed by one who puts off paying, on one due later, and on one that is denied, with proof or without, because such a debt can be transferred and forgiven. He pays zakat on it when he receives it, for the past years."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The friend, if he keeps the borrowed money untouched for a year. Yusuf owes nothing until it is back in his hands.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "303",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=302",
+              "quote": "مال القرض إن تركه المقترض بحاله حولا وجبت الزكاة عليه دون المقرض",
+              "quoteTranslation": "The money of a loan: if the borrower leaves it as it is for a year, zakat is due on him, not on the lender."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "279",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=278",
+              "quote": "ولا القرض، حتى يرجع إلى صاحبه",
+              "quoteTranslation": "nor [is zakat due on] a loan, until it returns to its owner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What about bank notes?** The old books speak of dirhams and dinars. In the lesson *Modern money: banks and insurance*, two modern councils give paper money the rules of gold and silver, and two Ja'fari jurists take no zakat from it.\n\nGold and silver no longer have the same worth, so 200 dirhams and 20 mithqals are now two different sums. The Council of Senior Scholars in Saudi Arabia decided for the lower of the two.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "abhath-hayat-kibar",
+          "volume": "1",
+          "page": "93",
+          "url": "https://shamela.ws/book/21759/89",
+          "quote": "وجوب زكاتها إذا بلغت قيمتها أدنى النصابين من ذهب أو فضة أو كانت تكمل النصاب مع غيرها من الأثمان والعروض المعدة للتجارة إذا كانت مملوكة لأهل وجوبها",
+          "quoteTranslation": "that zakat on them is a duty when their value reaches the lower of the two minimums, of gold or silver, or when they complete the minimum together with other prices and goods meant for trade, if they are owned by people on whom it is a duty."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Al-Hidaya asks for a free Muslim. What of a slave, a non-Muslim, and someone who has left Islam?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "None of them pays. A slave owns nothing. If a man leaves Islam, even zakat that was already due falls away.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "259",
+              "url": "https://shamela.ws/book/21613/915",
+              "quote": "فلا زكاة على كافر لعدم خطابه بالفروع سواء كان أصليا أو مرتدا ... حتى لو ارتد بعد وجوبها سقط ... فلا تجب على عبد، ولو مكاتبا أو مستسعى لأن العبد لا ملك له",
+              "quoteTranslation": "There is no zakat on an unbeliever, since he is not addressed by the detailed rules, whether he was always one or has left Islam ... so that if he leaves Islam after it was due, it falls away ... It is not due on a slave, even one who is buying or working off his freedom, because the slave owns nothing"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No zakat on a slave's property, because his ownership is not complete. If his master takes it from him, a new year starts.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "459",
+              "url": "https://shamela.ws/book/21604/458",
+              "quote": "ولا) في (مال رقيق) وإن بشائبة كمكاتب لعدم تمام ملكه فإن انتزعه منه سيده استقبل به",
+              "quoteTranslation": "\"Nor\" on \"the property of a slave\", even one with a share of freedom, such as one buying his freedom, because his ownership is not complete. If his master takes it from him, he starts a new year with it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Not on a slave, nor on someone who never was a Muslim. For someone who left Islam, the years after wait on whether he comes back. What was due before is taken from his property.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "121",
+              "url": "https://shamela.ws/book/11444/649",
+              "quote": "فلا تجب على الكافر الأصلي بالمعنى السابق في الصلاة",
+              "quoteTranslation": "So it is not due on one who was always an unbeliever, in the sense given before under prayer"
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "122",
+              "url": "https://shamela.ws/book/11444/650",
+              "quote": "لعدم ملكه، وعلى القديم يملك بتمليك سيده ملكا ضعيفا، ومع ذلك لا زكاة عليه ولا على سيده على الأصح ... وإن قلنا بالوقف، وهو الأظهر فموقوفة ... أما إذا وجبت الزكاة عليه في الإسلام ثم ارتد فإنها تؤخذ من ماله على المشهور",
+              "quoteTranslation": "[on a slave:] because he does not own. On the old view he owns weakly what his master makes him own, and even so there is no zakat on him, nor on his master, on the soundest view ... [on one who left Islam:] If we say it waits, and that is the clearer view, then it waits ... But if zakat became due on him while in Islam, and then he left it, it is taken from his property, on the well-known view"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The 'Umda asks for \"every free Muslim\". No unbeliever pays, not even one who has left Islam, and leaving Islam cuts off the year. What was due before is still taken.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "168",
+              "url": "https://shamela.ws/book/21642/672",
+              "quote": "على كل كافر) أي: فرد من أفراد الكفار على اختلاف أنواعهم ... ولو) كان الكافر (مرتدا) سواء حكمنا ببقاء الملك مع الردة أو زواله",
+              "quoteTranslation": "[There is no zakat] on any unbeliever, that is, any one of them, of whatever kind ... even if the unbeliever is one who left Islam, whether we judge that ownership stays with apostasy or ends"
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "178",
+              "url": "https://shamela.ws/book/21642/682",
+              "quote": "أو ارتد مالكه) أي: النصاب (انقطع الحول) لفوات أهليته للوجوب",
+              "quoteTranslation": "or its owner leaves Islam: the year is cut off, because he is no longer fit to owe it"
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "256",
+              "url": "https://shamela.ws/book/21642/760",
+              "quote": "وأخذت) الزكاة منه إن كانت وجبت عليه قبل كفره، لكونها لا تسقط به، كالدين",
+              "quoteTranslation": "The zakat is taken from him if it was due on him before his unbelief, because it does not fall away through it, like a debt."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "A non-Muslim does owe zakat, but he cannot validly pay it. If the wealth is lost he does not have to make it good. A slave owes none, whether or not he can own. Some say he can own and owes it, others that his master does.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "279",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=278",
+              "quote": "والكافر تجب عليه الزكاة، لكن لا يصح منه أداؤها، فإذا تلفت لا يجب عليه ضمانها وإن أهمل",
+              "quoteTranslation": "Zakat is due on the unbeliever, but it is not valid for him to pay it. If it is lost he does not have to make it good, even if he was careless."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "277",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=276",
+              "quote": "والمملوك لا تجب عليه الزكاة، سواء قلنا يملك أو أحلنا ذلك. ولو ملكه سيده مالا، وصرفه فيه، لم تجب عليه الزكاة، وقيل: يملك ويجب عليه الزكاة، وقيل: لا يملك والزكاة على مولاه",
+              "quoteTranslation": "Zakat is not due on a slave, whether we say he owns or call that impossible. If his master makes him own property and lets him dispose of it, no zakat is due on him. Some say he owns and zakat is due on him. Some say he does not own and the zakat is on his master."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Keeping it back.** The Quran threatens those who hoard gold and silver (9:34-35). In a hadith the unpaid wealth becomes a snake that says \"I am your treasure\".\n\nAfter the Prophet's death some of the Arabs broke away. Abu Bakr, his successor, decided to fight those who kept back zakat. 'Umar objected: the Prophet had said that whoever says \"There is no god but God\" is safe. Then he came to agree. The law books lean on this event.",
+      "sources": [
+        {
+          "kind": "quran",
+          "surah": 9,
+          "ayah": "34-35"
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1403",
+          "url": "https://shamela.ws/book/1681/2257",
+          "quote": "من آتاه الله مالا، فلم يؤد زكاته، مثل له يوم القيامة شجاعا أقرع، له زبيبتان، يطوقه يوم القيامة، ثم يأخذ بلهزميه، يعني شدقيه، ثم يقول: أنا مالك، أنا كنزك",
+          "quoteTranslation": "Whoever is given wealth by God and does not pay its zakat, it will be made to look to him on the Day of Resurrection like a bald snake with two black spots. It will be wound round him on the Day of Resurrection, then it will seize him by the two sides of his mouth, meaning the corners of his jaw, and say: \"I am your wealth, I am your treasure.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1400",
+          "url": "https://shamela.ws/book/1681/2252",
+          "quote": "لما توفي رسول الله صلى الله عليه وسلم وكان أبو بكر رضي الله عنه، وكفر من كفر من العرب، فقال عمر رضي الله عنه: كيف تقاتل الناس؟ وقد قال رسول الله صلى الله عليه وسلم: أمرت أن أقاتل الناس حتى يقولوا لا إله إلا الله، فمن قالها فقد عصم مني ماله ونفسه إلا بحقه ... والله لأقاتلن من فرق بين الصلاة والزكاة، فإن الزكاة حق المال، والله لو منعوني عناقا كانوا يؤدونها إلى رسول الله صلى الله عليه وسلم لقاتلتهم على منعها قال عمر رضي الله عنه: فوالله ما هو إلا أن قد شرح الله صدر أبي بكر رضي الله عنه. فعرفت أنه الحق",
+          "quoteTranslation": "When the Messenger of God, may God bless him and give him peace, died, and Abu Bakr, may God be pleased with him, was there, and those of the Arabs who disbelieved did so, 'Umar, may God be pleased with him, said: \"How do you fight the people, when the Messenger of God, may God bless him and give him peace, said: I was commanded to fight the people until they say 'There is no god but God'. Whoever says it has protected his property and his life from me, except where it is due\" ... He [Abu Bakr] said: \"By God, I will fight whoever separates prayer from zakat, for zakat is what is due on wealth. By God, if they held back from me a young she-goat that they used to hand over to the Messenger of God, may God bless him and give him peace, I would fight them for holding it back.\" 'Umar, may God be pleased with him, said: \"By God, it was only that God had opened the breast of Abu Bakr, may God be pleased with him, and I knew that it was the truth.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What happens to a Muslim who refuses to pay zakat, or who says it is no duty at all?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "He is jailed until he pays it himself, since a payment torn from him is no act of worship. On animals and other open wealth the fatwa is that what the collector takes by force does count.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "290",
+              "url": "https://shamela.ws/book/21613/946",
+              "quote": "ولو أخذها الساعي جبرا لم تقع زكاة لكونها بلا اختيار ولكن يجبر بالحبس ليؤدي بنفسه لأن الإكراه لا ينافي الاختيار. وفي التجنيس: المفتى به سقوطها في الأموال الظاهرة لا الباطنة",
+              "quoteTranslation": "[Al-Durr al-Mukhtar:] If the collector takes it by force, it does not count as zakat, because there was no choice in it. But he is forced by prison to pay it himself, because force of that kind does not rule out choice. In the *Tajnis*: the fatwa is that it is discharged for open wealth, not for hidden wealth."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "It is taken from him by force, even by fighting, and he is punished. The aim must not be to kill him. If he kills someone he is killed for it, and if he is killed nothing is owed for his blood.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "503",
+              "url": "https://shamela.ws/book/21604/502",
+              "quote": "كرها) بضم الكاف وفتحها (وإن بقتال ... وأدب) الممتنع ... ولا يقصد قتله فإن اتفق أنه قتل أحدا قتل به، وإن قتله أحد كان هدرا",
+              "quoteTranslation": "[Khalil with al-Dardir's commentary: it is taken from the one who refuses] \"by force, even by fighting\" ... and the one who refuses is \"punished\" ... [Al-Dasuqi:] and killing him is not aimed at. If it happens that he kills someone, he is killed for him. If someone kills him, his blood goes without compensation."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Whoever denies the duty is an unbeliever, even if he pays. Whoever only refuses is fought, and it is taken by force. Denying a kind the scholars dispute, such as zakat on a child's wealth, is not unbelief.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "2",
+              "page": "62",
+              "url": "https://shamela.ws/book/11444/590",
+              "quote": "يكفر جاحدها وإن أتى بها، ويقاتل الممتنع من أدائها عليها، وتؤخذ منه قهرا كما فعل الصديق - رضي الله تعالى عنه -، والكلام في الزكاة المجمع عليها. أما المختلف فيها كزكاة التجار والركاز وزكاة الثمار والزروع في الأرض الخراجية أو الزكاة في مال غير المكلف فلا يكفر جاحدها لاختلاف العلماء في وجوبها",
+              "quoteTranslation": "One who denies it is an unbeliever even if he pays it. One who refuses to pay it is fought over it, and it is taken from him by force, as the Truthful One [Abu Bakr], may God the Exalted be pleased with him, did. This is about the zakat that is agreed on. As for what is disputed, such as the zakat of trade, of buried treasure, of fruit and crops on land-tax land, or zakat on the property of one who does not bear religious duties, one who denies it is not an unbeliever, because the scholars differ on whether it is due."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Whoever knows the duty and denies it is an unbeliever. He gets three days to repent, and then he is killed. A miser is punished and the zakat is taken. If it cannot be taken, he too gets three days, and is then killed. That is a set punishment, and he is not called an unbeliever.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "256",
+              "url": "https://shamela.ws/book/21642/760",
+              "quote": "فإن أصر) على جحد الوجوب بعد أن عرف (أو كان عالما بوجوبها كفر) إجماعا لأنه مكذب لله ورسوله وإجماع الأمة، ولو أخرجها ... واستتيب ثلاثة أيام وجوبا) كغيره من المرتدين (فإن لم يتب) بأن يقر بوجوبها مع الإتيان بالشهادتين (قتل كفرا وجوبا",
+              "quoteTranslation": "If he persists in denying the duty after he was told, or knew that it was due, he is an unbeliever, by consensus, because he calls God, His Messenger and the consensus of the community liars, even if he pays it ... He must be asked to repent for three days, like others who leave Islam. If he does not repent, by accepting that it is due and saying the two testimonies, he must be killed for unbelief."
+            },
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "2",
+              "page": "257",
+              "url": "https://shamela.ws/book/21642/761",
+              "quote": "وإن لم يمكن أخذها) أي الزكاة بالتغييب أو غيره (استتيب ثلاثة أيام وجوبا ... فإن تاب) و (أخرج) كف عنه (وإلا) أي وإن لم يخرج (قتل) لاتفاق الصحابة على قتال مانعها (حدا) لا كفرا",
+              "quoteTranslation": "If it cannot be taken, that is, the zakat, because he hid it or for another reason, he must be asked to repent for three days ... If he repents and pays it out, he is left alone. If not, that is, if he does not pay it out, he is killed, because the Companions agreed on fighting those who hold it back, as a set punishment, not for unbelief"
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "If he withholds it without calling that lawful, he has not left Islam. He may be fought until he pays.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "2",
+              "page": "211",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=710",
+              "quote": "من منع الزكاة، لا مستحلا، فليس بمرتد. ويجوز قتاله حتى يدفعها",
+              "quoteTranslation": "Whoever withholds zakat, without holding that to be lawful, is not an apostate. It is allowed to fight him until he hands it over."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What they agree on and where they differ.** All five manuals give the same minimum and rate for gold and silver as their own position: 200 dirhams, 20 mithqals, and one fortieth. The Shara'i' limits this to coin. The Hanafis and the Ja'faris exempt a child's gold and silver, and the other three schools do not.\n\nHanafis, Malikis and Hanbalis add gold and silver together. Shafi'is and Ja'faris do not. Only the Hanafis let the wealth sink below the minimum in mid-year. Only they take zakat from every piece of jewellery, worn or not. All five books here allow the ruler to force a man who refuses to pay, but they differ on how far."
     }
   ],
   "review": {
     "status": "sourced",
     "updated": "2026-12-24",
     "openIssues": [
-      "The Maliki and Shafi'i lists of zakatable wealth, and their rulings on trade goods, are not yet compared; only the Hanbali 'Umda and the Ja'fari Shara'i' are quoted on this.",
-      "The Maliki and Shafi'i rulings on amounts above the nisab are not yet quoted from their own manuals (al-Hidaya reports al-Shafi'i as taking the proportional view).",
       "Khalil also counts a nisab that is short in weight but circulates as full; this detail is not yet explained in the lesson.",
       "Modern weight equivalents of the nisab (grams of gold and silver) are not given, because they have not yet been sourced.",
-      "Who may receive zakat (the eight categories of Q 9:60) is left for a later lesson.",
-      "The rulings of the Maliki, Shafi'i and Hanbali manuals on jewellery are not covered."
+      "What the Maliki books say about zakat and a person who is not a Muslim or who has left Islam was not looked up; that row covers only slaves.",
+      "The hadiths on jewellery are graded only as far as the Kashshaf quotes a judgement; other judgements on them were not opened."
     ]
   },
   "terms": [

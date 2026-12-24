@@ -37,7 +37,7 @@
       ],
       "explain": "The report says that if the Sunna is reasoned about by analogy, the religion is wiped out. Al-Majlisi grades it \"unknown, like sound\"; al-Behbudi includes it as sound.",
       "ref": {
-        "block": 4,
+        "block": 7,
         "source": 0,
         "find": "تقضي صومها"
       }
@@ -56,7 +56,7 @@
       ],
       "explain": "Before this step, the report prefers the more just, learned and truthful judge, and then the report agreed on among the imams' followers.",
       "ref": {
-        "block": 7,
+        "block": 15,
         "source": 0,
         "find": "وخالف العامة"
       }
@@ -92,7 +92,7 @@
       "multiple": true,
       "explain": "Al-Mufid names exactly three kinds. A single report needs some indication that testifies to its truth.",
       "ref": {
-        "block": 2,
+        "block": 4,
         "source": 0,
         "find": "of three kinds"
       }
@@ -111,7 +111,7 @@
       ],
       "explain": "Al-Mufid says they produce no knowledge and do not point to any truth. The lesson contrasts this with the four Sunni schools.",
       "ref": {
-        "block": 3,
+        "block": 6,
         "source": 0,
         "find": "they are void in the Law"
       }
@@ -130,7 +130,7 @@
       ],
       "explain": "Al-Mufid says analogy is void in the Law. In a report in al-Kafi, Ja'far al-Sadiq says the religion is wiped out if the Sunna is reasoned about in this way.",
       "ref": {
-        "block": 4,
+        "block": 7,
         "source": 0,
         "find": "reasoned about by analogy"
       }
@@ -149,7 +149,7 @@
       ],
       "explain": "When two reports from the imams conflict, this report prefers the one that agrees with the Book and the Sunna and differs from the 'amma, the Sunni majority.",
       "ref": {
-        "block": 7,
+        "block": 15,
         "source": 0,
         "find": "differs from the 'amma"
       }
@@ -181,6 +181,45 @@
         0
       ],
       "explain": "Al-Khilaf goes through Shia and Sunni rulings question by question. The other Ja'fari law book named in the lesson, Shara'i' al-Islam, is a standard manual."
+    },
+    {
+      "id": "wine-reason",
+      "prompt": "\"Wine is forbidden because it intoxicates.\" Why does al-Muhaqqiq al-Hilli not extend this ban to other drinks from this sentence alone?",
+      "options": [
+        "The reason might be the intoxication of wine only",
+        "Other drinks do not intoxicate",
+        "The imams allowed every other drink",
+        "He holds that reason decides every question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "As long as that is possible, extending the ban would be analogy. His nephew al-'Allama reads the sentence as a ban on everything that intoxicates.",
+      "ref": {
+        "block": 10,
+        "position": 0,
+        "source": 0,
+        "find": "the intoxication of wine"
+      }
+    },
+    {
+      "id": "yaqtin",
+      "prompt": "Why did Musa al-Kazim first tell 'Ali ibn Yaqtin to do wudu in a way no Shia did?",
+      "options": [
+        "To protect him from the caliph's suspicion",
+        "Because the rule on wudu had changed for everyone",
+        "To test whether he knew the Quran",
+        "Because he had asked for the longest form"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The caliph watched him wash and cleared him. Then a second letter told him to wash and wipe \"as God commanded\", since the danger had passed.",
+      "ref": {
+        "block": 19,
+        "source": 1,
+        "find": "What was feared for you has passed"
+      }
     }
   ]
 }

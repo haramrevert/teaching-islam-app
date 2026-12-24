@@ -6,7 +6,7 @@
   "order": 1,
   "stage": "specialist",
   "title": "The five daily prayers",
-  "summary": "The five daily prayers and their times in the four Sunni schools and Ja'fari fiqh, quoted from each school's own manual: when Zuhr ends and Asr begins, and when two prayers may be combined.",
+  "summary": "When each of the five daily prayers begins and ends in the four Sunni schools and Ja'fari fiqh, quoted from their own books: the shadow, the twilight, the two dawns, the late time, sleeping through, and when two prayers may be combined.",
   "blocks": [
     {
       "type": "text",
@@ -80,6 +80,26 @@
     },
     {
       "type": "text",
+      "markdown": "**Two days with Gabriel.** Who fixed the times? In a hadith the angel Gabriel leads the Prophet in prayer beside the Ka'ba on two days. On the first day he prays each prayer as soon as its time begins. On the second he comes back later for most of them. Then he says: \"The time is between these two times.\"\n\nThis report stands behind much of what follows, and its gaps caused disputes. Gabriel prayed Maghrib at the same moment on both days. Does it have only one short time? And he prayed Asr on the first day when a shadow was as long as the thing itself, and Zuhr at that very point on the second. Do the two share a moment?",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "393",
+          "url": "https://shamela.ws/book/117359/422",
+          "quote": "أمني جبريل عند البيت مرتين، فصلى بي الظهر حين زالت الشمس وكانت قدر الشراك، وصلى بي العصر حين كان ظله مثله، وصلي بي -يعنى المغرب- حين أفطر الصائم, وصلى بي العشاء حين غاب الشفق, وصلى بي الفجر حين حرم الطعام والشراب على الصائم، فلما كان الغد صلى بي الظهر حين كان ظله مثله، وصلى بي العصر حين كان ظله مثليه، وصلى بي المغرب حين أفطر الصائم، وصلى بي العشاء إلى ثلث الليل، وصلى بي الفجر فأسفر، ثم التفت إلي فقال: يا محمد، هذا وقت الأنبياء، من قبلك، والوقت ما بين هذين الوقتين",
+          "quoteTranslation": "[The Prophet:] \"Gabriel led me in prayer at the House twice. He prayed Zuhr with me when the sun had passed its height and it [the shadow] was as wide as a sandal strap. He prayed Asr with me when a thing's shadow was equal to it. He prayed with me [that is, Maghrib] when the one who fasts breaks his fast. He prayed Isha with me when the twilight had gone, and he prayed Fajr with me when food and drink become forbidden to the one who fasts. The next day he prayed Zuhr with me when a thing's shadow was equal to it, Asr when its shadow was twice as long, Maghrib when the one who fasts breaks his fast, Isha at the third of the night, and Fajr when it had grown light. Then he turned to me and said: Muhammad, this is the time of the prophets before you, and the time is between these two times.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 17,
+      "ayah": "78",
+      "comment": "\"The going down of the sun\": al-Shirbini names this verse when he explains why the books start with Zuhr."
+    },
+    {
+      "type": "text",
       "markdown": "After zawal, shadows grow longer. The schools disagree on how long a shadow must become before Zuhr's time ends and Asr's begins."
     },
     {
@@ -129,7 +149,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "When the shadow equals the thing's length (not counting the noon shadow); that is the start of Asr. Zuhr and Asr share a short span at that point.",
+          "position": "When the shadow equals the thing's length (not counting the noon shadow); that is the start of Asr. Zuhr and Asr share a short span at that point, as long as one of the two prayers. Al-Dardir says that Malikis disagree whether it lies before or after the line. Ibn Habib, an early Maliki, and Ibn al-'Arabi deny that there is any shared span. All this is the chosen time. In need, both prayers may be prayed until sunset.",
           "evidence": [
             {
               "kind": "book",
@@ -139,6 +159,24 @@
               "url": "https://shamela.ws/book/11355/27",
               "quote": "الوقت المختار للظهر: من زوال الشمس لآخر القامة بغير ظل الزوال وهو أول وقت العصر للإصفرار واشتركا بقدر إحداهما",
               "quoteTranslation": "The chosen time for Zuhr runs from the sun's passing the meridian to the end of one [shadow-]length, not counting the noon shadow. That is the start of the time of Asr, which runs until the sun yellows. The two share a span as long as one of them."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "177",
+              "url": "https://shamela.ws/book/21604/176",
+              "quote": "وهل) الاشتراك (في آخر القامة الأولى) قبل تمامها بقدر ما يسع العصر وهو المشهور عند سند وغيره وهو الذي قدمه المصنف فمن صلى العصر في آخر القامة بحيث إذا سلم منها فرغت القامة صحت صلاته ولو أخر الظهر عن القامة بحيث أوقعها في أول الثانية أثم (أو) في (أول) القامة (الثانية) فالظهر داخلة على العصر فمن أخرها لأول الثانية فلا إثم ومن قدم العصر في آخر الأولى بطلت بناء على أن أول وقت العصر أول الثانية وشهر أيضا (خلاف) في التشهير ... وقال ابن حبيب لا اشتراك بينهما فآخر وقت الظهر آخر القامة الأولى وأول وقت العصر أول القامة الثانية قال ابن العربي تالله ما بينهما اشتراك ولقد زل فيه أقدام العلماء",
+              "quoteTranslation": "[Al-Dardir, Khalil's words in brackets:] (And is) the sharing (at the end of the first length), before it is complete, by as much time as Asr takes? That is the well-known view for Sanad and others, and it is the one the author put first. So if someone prays Asr at the end of the length, so that the length is complete when he ends with the greeting, his prayer is valid. If he delays Zuhr beyond the length, so that he prays it at the start of the second, he sins. (Or is it at) the start of the (second) length? Then Zuhr reaches into Asr: whoever delays it to the start of the second does not sin, and whoever brings Asr forward to the end of the first, it is void, on the ground that Asr's time begins with the second. This too is called well-known. (There is disagreement) on which is the well-known view ... [Al-Dasuqi:] Ibn Habib said: there is no sharing between them. The time of Zuhr ends with the end of the first length, and the time of Asr begins with the start of the second. Ibn al-'Arabi said: By God, there is no sharing between them, and the feet of scholars have slipped here."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "181",
+              "url": "https://shamela.ws/book/21604/180",
+              "quote": "يمتد ضروري الظهر الخاص بها من دخول مختار العصر ويمتد ضروري العصر من دخول الاصفرار ويستمر (للغروب في الظهرين",
+              "quoteTranslation": "[Al-Dardir:] The time of necessity that belongs to Zuhr alone runs from the start of Asr's chosen time, and Asr's time of necessity runs from the start of the yellowing, and it goes on (until sunset for the two midday prayers)."
             }
           ]
         },
@@ -184,7 +222,7 @@
               "volume": "1",
               "page": "433",
               "url": "https://shamela.ws/book/21609/431",
-              "quote": "إلى اصفرار الشمس هذا إحدى الروايتين عن أحمد. اختارها المصنف... وعنه إلى أن يصير ظل كل شيء مثليه، وهو المذهب. وعليه الجمهور",
+              "quote": "إلى اصفرار الشمس هذا إحدى الروايتين عن أحمد. اختارها المصنف ... وعنه إلى أن يصير ظل كل شيء مثليه، وهو المذهب. وعليه الجمهور",
               "quoteTranslation": "His words \"until the sun yellows\": this is one of the two reports from Ahmad. The author [Ibn Qudama] chose it ... Also from him: until the shadow of each thing becomes twice its length. That is the school's view, and most hold it."
             }
           ]
@@ -225,6 +263,738 @@
     },
     {
       "type": "text",
+      "markdown": "**Try it with a stick.** Put a stick one metre long upright in level ground. Its shadow shrinks all morning. Say it is 20 centimetres when it stops shrinking. That is the noon shadow. When it starts to grow, Zuhr has begun.\n\nAt 120 centimetres (20 plus one length) Asr begins for the Maliki, Shafi'i and Hanbali books and for Abu Hanifa's two students. For Abu Hanifa it begins at 220 (20 plus two lengths). Between the two marks Zuhr is late for the first group, and Asr is too early for Abu Hanifa. A piece of advice that Ibn 'Abidin passes on avoids both: pray Zuhr before the first mark and Asr after the second. Then both are on time for everyone. What if the group prays earlier? Ibn 'Abidin thinks that someone convinced by Abu Hanifa's view should still wait.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "1",
+          "page": "299",
+          "url": "https://shamela.ws/book/11444/215",
+          "quote": "وإذا أردت معرفة الزوال فاعتبره بقامتك أو شاخص تقيمه في أرض مستوية، وعلم على رأس الظل، فما زال الظل ينقص من الخط فهو قبل الزوال، وإن وقف لا يزيد ولا ينقص فهو وقت الاستواء، وإن أخذ الظل في الزيادة علم أن الشمس زالت",
+          "quoteTranslation": "[Al-Shirbini:] If you want to know when the sun passes its height, use your own body or an upright object that you set up on level ground, and mark the tip of the shadow. As long as the shadow keeps shrinking from the line, it is before that point. If it stands still, neither growing nor shrinking, it is the time when the sun is at its height. If the shadow starts to grow, one knows that the sun has passed its height."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "359",
+          "url": "https://shamela.ws/book/21613/354",
+          "quote": "والأحسن ما في السراج عن شيخ الإسلام أن الاحتياط أن لا يؤخر الظهر إلى المثل، وأن لا يصلي العصر حتى يبلغ المثلين ليكون مؤديا للصلاتين في وقتهما بالإجماع، وانظر هل إذا لزم من تأخيره العصر إلى المثلين فوت الجماعة يكون الأولى التأخير أم لا، والظاهر الأول بل يلزم لمن اعتقد رجحان قول الإمام تأمل",
+          "quoteTranslation": "[Ibn 'Abidin:] Best is what stands in the *Siraj* from Shaykh al-Islam: to be careful is not to delay Zuhr until one length, and not to pray Asr until two lengths are reached, so that one prays both in their time by consensus. Consider: if delaying Asr until two lengths means missing the group prayer, is delay still better or not? It seems the first. Indeed it is required for whoever is convinced that the Imam's view is the weightier. Think about it."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الشَّفَق",
+        "transliteration": "al-shafaq",
+        "translation": "the glow in the sky after sunset, first red and then white"
+      },
+      "terms": [
+        "shafaq"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How long does the time of Maghrib last?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Until the twilight has gone. For Abu Hanifa that is the white glow after the red, for his two students the red one. Al-Durr al-Mukhtar takes the red as the school's view and says that Abu Hanifa went back to it. Ibn 'Abidin quotes a scholar, Qasim, who denies this and calls Abu Hanifa's view the sounder. Yet people in most lands, he adds, act by the students' view. Waiting until the stars crowd the sky is disliked, close to forbidden, unless there is a reason such as a journey.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "40",
+              "url": "https://shamela.ws/book/11820/46",
+              "quote": "وأول وقت المغرب إذا غربت الشمس وآخر وقتها مالم يغب الشفق ... ثم الشفق هو البياض الذي في الأفق بعد الحمرة عند أبي حنيفة رحمه الله تعالى وعندهما هو الحمرة وهو رواية عن أبي حنيفة",
+              "quoteTranslation": "The time of Maghrib begins when the sun has set, and it ends when the twilight has gone ... The twilight is the white in the horizon after the red according to Abu Hanifa. According to the two it is the red, and that is also a report from Abu Hanifa."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "361",
+              "url": "https://shamela.ws/book/21613/356",
+              "quote": "المغرب منه إلى) غروب (الشفق وهو الحمرة) عندهما، وبه قالت الثلاثة وإليه رجع الإمام كما في شروح المجمع وغيرها، فكان هو المذهب ... وقال تلميذه العلامة قاسم في تصحيح القدوري: إن رجوعه لم يثبت، لما نقله الكافة من لدن الأئمة الثلاثة إلى اليوم من حكاية القولين ... قال العلامة قاسم: فثبت أن قول الإمام هو الأصح، ومشى عليه في البحر مؤيدا له بما قدمناه عنه، من أنه لا يعدل عن قول الإمام إلا لضرورة من ضعف دليل أو تعامل بخلافه كالمزارعة، لكن تعامل الناس اليوم في عامة البلاد على قولهما",
+              "quoteTranslation": "[Al-Haskafi, the base text in brackets:] (Maghrib: from then until) the disappearance of (the twilight, which is the red), according to the two. The three [other imams] hold this too, and the Imam went back to it, as the commentaries on the *Majma'* and others say, so it became the school's view ... [Ibn 'Abidin:] His [Ibn al-Humam's] pupil, the learned Qasim, said in his *Tashih al-Quduri*: That he went back is not established, because everyone from the three imams until today has passed on both views ... The learned Qasim said: So it is established that the Imam's view is the soundest. The *Bahr* follows this and supports it with what we quoted from it before, that one departs from the Imam's view only where it is necessary, because its proof is weak or because practice goes against it, as in sharecropping. But the practice of people today in most lands is by the view of the two."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "368–369",
+              "url": "https://shamela.ws/book/21613/363",
+              "quote": "المغرب إلى اشتباك النجوم) أي كثرتها (كره ... أي التأخير لا الفعل لأنه مأمور به (تحريما) إلا بعذر كسفر",
+              "quoteTranslation": "[Al-Haskafi, the base text in brackets:] [And if he delays] (Maghrib until the stars are crowded together), that is, many, (it is disliked) ... that is, the delay, not the act, for that is commanded: (close to forbidden, except with an excuse such as a journey)."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The chosen time is short: as long as it takes to get ready and pray three rak'as. Whoever begins in it may draw the prayer out until the red twilight has gone. Travellers may ride on for a mile or so. Another report from Malik lets the time run until the twilight has gone, and Ibn al-'Arabi calls it the sound one. Al-Dasuqi answers that it has some force but is weak, and that the short time is relied on. In need, Maghrib may be prayed until dawn.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "177–178",
+              "url": "https://shamela.ws/book/21604/176",
+              "quote": "المختار (للمغرب) (غروب) أي غياب جميع قرص (الشمس) وهو مضيق (يقدر بفعلها) ثلاث ركعات (بعد) تحصيل (شروطها ... لجواز التطويل بعد الدخول فيها لمغيب الشفق لا بعده وبالنسبة للمقيم وأما المسافرون فلا بأس أن يمدوا أي يسيروا بعد الغروب الميل ونحوه ثم ينزلون ويصلون كما في المدونة ... وروى غيره عن مالك امتداد وقت المغرب المختار للشفق قال ابن العربي والرجراجي وهو الصحيح من مذهب مالك ولكن الحق أن القول بالامتداد ضعيف وإن كان فيه نوع قوة والمعتمد ما مشى عليه المصنف من رواية ابن القاسم",
+              "quoteTranslation": "[Al-Dardir, Khalil's words in brackets:] The chosen time (for Maghrib is the setting), the disappearance of the whole disc, (of the sun), and it is narrow, (measured by doing it), three rak'as, (after) having met (its conditions) ... [Al-Dasuqi:] for it is allowed to draw it out, once one has begun it, until the twilight has gone, not after that. This is also for the resident. As for travellers, there is no harm if they go on, that is, ride on after sunset for a mile or so and then dismount and pray, as in the *Mudawwana* ... Others transmitted from Malik that the chosen time of Maghrib extends to the twilight. Ibn al-'Arabi and al-Rajraji said: this is the sound view of Malik's school. But the truth is that the view of extension is weak, although it has some force, and the one relied on is what the author followed, the transmission of Ibn al-Qasim."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "181",
+              "url": "https://shamela.ws/book/21604/180",
+              "quote": "ضروري المغرب من مضي ما يسعها وشروطها وضروري العشاء من الثلث الأول ويستمر (للفجر في العشاءين",
+              "quoteTranslation": "[Al-Dardir:] The time of necessity for Maghrib begins when as much time has passed as it and its conditions need, and that for Isha from the first third, and it goes on (until dawn for the two evening prayers)."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Until the red twilight has gone. This was al-Shafi'i's older view, and al-Nawawi calls it the more evident one. In the newer view the time is over after as long as it takes to wash, dress, call to prayer and pray five rak'as. Whoever begins in time may go on until the glow has gone. Al-Shirbini reports that al-Nawawi counts the longer time as a new view too, because al-Shafi'i tied it in a late book to the hadith being established.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "21",
+              "url": "https://shamela.ws/book/12096/21",
+              "quote": "والمغرب بالغروب ويبقى حتى يغيب الشفق الأحمر في القديم وفي الجديد ينقضي بمضي قدر وضوء وستر عورة وأذان وإقامة وخمس ركعات ولو شرع في الوقت ومد حتى غاب الشفق الأحمر جاز على الصحيح. قلت: القديم أظهر والله أعلم",
+              "quoteTranslation": "Maghrib: at sunset, and it lasts until the red twilight has gone, in the old view. In the new it ends when as much time has passed as is needed for wudu, covering oneself, the call, the iqama and five rak'as. If he begins within the time and draws it out until the red twilight has gone, it is allowed on the sound view. I say: the old view is more evident, and God knows best."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "1",
+              "page": "301–302",
+              "url": "https://shamela.ws/book/11444/217",
+              "quote": "قال في المجموع: بل جديد أيضا؛ لأن الشافعي - رضي الله تعالى عنه - علق القول به ... في الإملاء وهو من الكتب الجديدة على ثبوت الحديث فيه",
+              "quoteTranslation": "[Al-Shirbini:] In the *Majmu'* he said: Rather it is new as well, because al-Shafi'i made it depend, in the *Imla'*, which is one of the new books, on the hadith on it being established."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Until the red twilight has gone. In another report from Ahmad a person at home waits for the white glow to go, and only a traveller goes by the red.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "22",
+              "url": "https://shamela.ws/book/11315/19",
+              "quote": "ووقت المغرب إلى أن يغيب الشفق الأحمر",
+              "quoteTranslation": "The time of Maghrib is until the red twilight has gone."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "1",
+              "page": "434",
+              "url": "https://shamela.ws/book/21609/432",
+              "quote": "ووقتها من مغيب الشمس إلى مغيب الشفق الأحمر) هذا المذهب. وعليه جماهير الأصحاب وقطع به كثير منهم. وعنه إلى مغيب الشفق الأبيض في الحضر، والأحمر في غيره",
+              "quoteTranslation": "His words on Maghrib, \"its time is from sunset until the red twilight has gone\": this is the school's view. Most of the companions [of the school] hold it, and many of them state it without question. Also from him [Ahmad]: until the white twilight has gone when at home, and the red elsewhere."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Until midnight. The first moments belong to Maghrib alone and the last to Isha alone. What lies between is shared. Al-Hilli knows two ways to tell sunset: the disc disappears, or the redness in the east has gone. The second is the better known. Others end Maghrib when the red in the west has gone, for people without an excuse. For al-Hilli that is only the better time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "91",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=90",
+              "quote": "وكذا إذا غربت الشمس دخل وقت المغرب، ويختص من أوله بمقدار ثلاث ركعات، ثم يشاركها العشاء حتى ينتصف الليل. ويختص العشاء الآخرة من آخر الوقت بمقدار أربع ركعات ... والغروب: باستتار القرص، وقيل: بذهاب الحمرة من المشرق، وهو الأشهر ... وكذا من غروب الشمس إلى ذهاب الحمرة للمغرب، والعشاء من ذهاب الحمرة إلى ثلث الليل للمختار، وما زاد عليه حتى ينتصف الليل للمضطر، وقيل: إلى طلوع الفجر. وما بين طلوع الفجر إلى طلوع الحمرة للمختار في الصبح، وما زاد على ذلك حتى تطلع الشمس للمعذور. وعندي أن ذلك كله للفضيلة",
+              "quoteTranslation": "So too, when the sun has set the time of Maghrib begins. It alone has the beginning, as long as three rak'as take. Then Isha shares it until midnight. Isha alone has the end of the time, as long as four rak'as take ... And sunset [is known] by the disc being hidden. It is said: by the redness going from the east, and that is better known ... And likewise from sunset until the redness goes is for Maghrib, and Isha is from when the redness goes until the third of the night, for one who has a choice. What goes beyond that until midnight is for one who is compelled. It is said: until dawn. And what is between dawn and the appearance of the redness is for one who has a choice, in Subh, and what goes beyond that until sunrise is for one with an excuse. In my view all of that is [only] about merit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Red or white?** After sunset the sky glows red, then white, then it is dark. The red fades first. By an astronomer's reckoning that Ibn 'Abidin copies, the two glows lie only three degrees apart.\n\nWhy argue about it? Maghrib ends and Isha begins at that point. *Al-Hidaya* sets two sayings side by side: \"The twilight is the red\" and \"Maghrib ends when the horizon turns black\". It remarks that the first goes back only to the Companion Ibn 'Umar, and that the Companions disagreed. Al-Shirbini argues from the language: in Arabic, he says, the known meaning of *shafaq* is the red.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "40–41",
+          "url": "https://shamela.ws/book/11820/46",
+          "quote": "لقوله عليه الصلاة والسلام الشفق الحمرة ولأبي حنيفة رحمه الله تعالى قوله عليه الصلاة والسلام وآخر وقت المغرب إذا اسود الأفق ... وما رواه موقوف على ابن عمر رضي الله عنهما ذكره مالك رحمه الله في الموطأ وفيه اختلاف الصحابة",
+          "quoteTranslation": "because the Prophet said: \"The twilight is the red.\" Abu Hanifa has the Prophet's saying: \"The end of the time of Maghrib is when the horizon has turned black.\" What he [al-Shafi'i] transmitted goes back only to Ibn 'Umar. Malik mentioned it in the *Muwatta'*. The Companions disagreed on it."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "359",
+          "url": "https://shamela.ws/book/21613/354",
+          "quote": "أن التفاوت بين الفجرين وكذا بين الشفقين الأحمر والأبيض إنما هو بثلاث درج",
+          "quoteTranslation": "[Ibn 'Abidin quotes a note on a treatise on the astrolabe:] that the difference between the two dawns, and likewise between the two twilights, the red and the white, is only three degrees."
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "1",
+          "page": "300",
+          "url": "https://shamela.ws/book/11444/216",
+          "quote": "لأن المعروف في اللغة أن الشفق هو الحمرة كذا ذكره الجوهري والأزهري وغيرهما",
+          "quoteTranslation": "[Al-Shirbini:] because what is known in the language is that the twilight is the red. So say al-Jawhari, al-Azhari and others."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Isha begins when the twilight has gone. Until when may it be prayed?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Until true dawn. It is best before the first third of the night is over, and to wait until midnight is still allowed. After that it is disliked, because fewer people then come to the group. Ibn 'Abidin finds it more evident that this dislike is mild, and quotes another scholar that it does not touch someone who prays at home.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "41",
+              "url": "https://shamela.ws/book/11820/47",
+              "quote": "وأول وقت العشاء إذا غاب الشفق وآخر وقتها مالم يطلع الفجر الثاني",
+              "quoteTranslation": "The time of Isha begins when the twilight has gone, and it ends when the second dawn breaks."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "41",
+              "url": "https://shamela.ws/book/11820/48",
+              "quote": "وتأخير العشاء إلى ما قبل ثلث الليل لقوله عليه الصلاة والسلام لولا أن اشق على أمتي لأخرت العشاء إلى ثلث الليل ... والتأخير إلى نصف الليل مباح لأن دليل الكراهة وهو تقليل الجماعة عارضه دليل الندب وهو قطع السمر بواحدة فتثبت الإباحة وإلى النصف الأخير مكروه لما فيه من تقليل الجماعة وقد انقطع السمر قبله",
+              "quoteTranslation": "And [it is recommended] to delay Isha until before the third of the night, because the Prophet said: \"Were it not that I would burden my community, I would have delayed Isha to the third of the night\" ... Delay until midnight is permitted, because the proof for dislike, the smaller group, is met by the proof for recommending it, that it puts an end to the evening talk once and for all. So permission stands. And until the last half it is disliked, because it makes the group smaller, and the evening talk has ended before it."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "368",
+              "url": "https://shamela.ws/book/21613/363",
+              "quote": "كره) أي تحريما كما يأتي تقييده في المتن أو تنزيها وهو الأظهر كما نذكره عن الحلية ... يفيد أن المصلي في بيته يؤخرها لعدم الجماعة في حقه، تأمل رملي: أي لو أخرها لا يكره",
+              "quoteTranslation": "[Ibn 'Abidin:] \"it is disliked\": that is, close to forbidden, as the base text will qualify it, or mildly, and that is the more evident, as we shall mention from the *Hilya* ... This tells us that someone who prays at home may delay it, since there is no group in his case. Think about it. Ramli. That is, if he delays it, it is not disliked."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The chosen time ends with the first third of the night, counted from sunset. After that comes the time of necessity, until dawn. Al-Dasuqi mentions another view: the chosen time runs until dawn. There is ease in it, he says.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "178",
+              "url": "https://shamela.ws/book/21604/177",
+              "quote": "المختار (للعشاء) من غروب حمرة الشفق للثلث (الأول) من الليل ... أي محسوبا من الغروب وقيل إن اختياري العشاء يمتد لطلوع الفجر وعليه فلا ضروري لها وهو مذهب الشافعية وفيه فسحة",
+              "quoteTranslation": "[Al-Dardir:] The chosen time (for Isha is from the disappearance of the red of the twilight to the first third) of the night ... [Al-Dasuqi:] that is, counted from sunset. It is said that the chosen time of Isha extends to dawn, and then it has no time of necessity. That is the school of the Shafi'is, and there is ease in it."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "181",
+              "url": "https://shamela.ws/book/21604/180",
+              "quote": "وضروري العشاء من الثلث الأول ويستمر (للفجر في العشاءين",
+              "quoteTranslation": "[Al-Dardir:] and the time of necessity for Isha from the first third, and it goes on (until dawn for the two evening prayers)."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Until dawn. By choice one does not delay it beyond the first third of the night, or beyond half in another view.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "21",
+              "url": "https://shamela.ws/book/12096/21",
+              "quote": "والعشاء بمغيب الشفق ويبقى إلى الفجر والاختيار أن لا تؤخر عن ثلث الليل وفي قول نصفه",
+              "quoteTranslation": "Isha: when the twilight has gone, and it lasts until dawn. The preferred practice is not to delay it beyond the third of the night, and in one view the half."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The free time ends at midnight in the 'Umda, but after the first third in the school's view. After that only the time of necessity is left, until true dawn.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "22",
+              "url": "https://shamela.ws/book/11315/19",
+              "quote": "ووقت العشاء من ذلك إلى نصف الليل ثم يبقى وقت الضرورة إلى طلوع الفجر الثاني",
+              "quoteTranslation": "The time of Isha is from then until midnight. Then the time of necessity remains until the second dawn breaks."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "1",
+              "page": "435–436",
+              "url": "https://shamela.ws/book/21609/433",
+              "quote": "ووقتها من مغيب الشفق إلى ثلث الليل) يعني وقت الاختيار. وهذا المذهب نص عليه. وعليه الجمهور ... وعنه نصفه جزم به ... في العمدة وقدمه في المبهج، وابن تميم، والفائق ... ثم يذهب وقت الاختيار، ويبقى وقت الضرورة إلى طلوع الفجر الثاني) هذا المذهب",
+              "quoteTranslation": "His words on Isha, \"its time is from when the twilight has gone until the third of the night\", that is, the time of choice: this is the school's view. He [Ahmad] stated it, and most hold it ... Also from him: the half of it. The *'Umda* states it, and the *Mubhij*, Ibn Tamim and the *Fa'iq* put it first ... \"Then the time of choice ends and the time of necessity remains until the second dawn breaks\": this is the school's view."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Until midnight. Its last moments, as long as four rak'as take, belong to Isha alone. Al-Hilli also reports a view that someone who is compelled has until dawn.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "91",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=90",
+              "quote": "ثم يشاركها العشاء حتى ينتصف الليل. ويختص العشاء الآخرة من آخر الوقت بمقدار أربع ركعات ... والعشاء من ذهاب الحمرة إلى ثلث الليل للمختار، وما زاد عليه حتى ينتصف الليل للمضطر، وقيل: إلى طلوع الفجر",
+              "quoteTranslation": "Then Isha shares it until midnight. Isha alone has the end of the time, as long as four rak'as take ... Isha is from when the redness goes until the third of the night, for one who has a choice, and what goes beyond that until midnight is for one who is compelled. It is said: until dawn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The two dawns.** Before sunrise a narrow pale streak may stand up in the sky like a wolf's tail. Then it is dark again. That is the *false dawn*. Al-Dardir says that it appears only in winter. The *true dawn* spreads sideways along the horizon. With it the fast begins, and Fajr may be prayed.\n\nFajr can be prayed until the sun rises. For the Malikis the chosen time ends earlier, when one can make out faces. Another report from Malik lets it run until sunrise. Al-Dasuqi finds the first better known and stronger. Best is to pray it early, in the dark, or when it has grown light? The *Hidaya* likes the light. The Hanbali al-Buhuti wants it in the dark, and the Shafi'i *Minhaj* recommends the start of the time as a rule. A dispute about two hadiths lies behind this: see *When two proofs clash*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "40",
+          "url": "https://shamela.ws/book/11820/46",
+          "quote": "أول وقت الفجر إذا طلع الفجر الثاني وهو البياض المعترض في الأفق وآخر وقتها ما لم تطلع الشمس ... ولا معتبر بالفجر الكاذب وهو البياض الذي يبدو طولا ثم يعقبه الظلام لقوله عليه الصلاة والسلام لا يغرنكم أذان بلال ولا الفجر المستطيل، وإنما الفجر المستطير في الأفق أي المنتشر فيه",
+          "quoteTranslation": "The time of Fajr begins when the second dawn breaks, which is the white that lies across the horizon, and it ends when the sun rises ... The false dawn does not count. It is the white that appears lengthwise and is followed by darkness, because the Prophet said: \"Let not Bilal's call deceive you, nor the dawn that stretches lengthwise. The dawn is the one that spreads in the horizon\", that is, extends across it."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "1",
+          "page": "178–179",
+          "url": "https://shamela.ws/book/21604/177",
+          "quote": "الصادق) وهو المستطير أي المنتشر ضياؤه حتى يعم الأفق احترازا من الكاذب وهو المستطيل باللام وهو الذي لا ينتشر بل يطلب وسط السماء دقيقا يشبه ذنب السرحان ... ولا يكون في جميع الأزمان بل في الشتاء ثم يظهر بعده ظلام ثم يظهر الفجر الحقيقي وينتهي المختار (للإسفار) أي الضوء (الأعلى) أي البين الواضح وهو الذي تتميز فيه الوجوه ... وقيل يمتد اختياري الصبح لطلوع الشمس وعليه فلا ضروري لها وهو رواية ابن وهب في المدونة والأكثر وعزاه عياض لكافة العلماء وأئمة الفتوى قال وهو مشهور قول مالك ... والحاصل أن كلا من القولين قد شهر لكن ما مشى عليه المصنف أشهر وأقوى كما قال شيخنا",
+          "quoteTranslation": "[Al-Dardir:] the (true) dawn is the one that spreads: its light extends until it fills the horizon. This excludes the false one, which goes lengthwise. It does not spread but reaches for the middle of the sky, thin, like the tail of a wolf ... It is not there at all times, but in winter. After it darkness appears, and then the real dawn appears. The chosen time ends (at the high brightness), that is, the clear and plain one, in which faces can be told apart ... [Al-Dasuqi:] It is said that the chosen time of Subh extends to sunrise, and then it has no time of necessity. That is what Ibn Wahb transmitted in the *Mudawwana*, and most, and 'Iyad ascribes it to all scholars and the imams of fatwa. He said: it is Malik's well-known view ... In sum, each of the two views has been called well-known. But the one the author followed is better known and stronger, as our teacher said."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "41",
+          "url": "https://shamela.ws/book/11820/48",
+          "quote": "ويستحب الإسفار بالفجر لقوله عليه الصلاة والسلام أسفروا بالفجر فإنه أعظم للأجر",
+          "quoteTranslation": "It is recommended to pray Fajr when it is light, because the Prophet said: \"Pray Fajr when it is light, for that brings a greater reward.\""
+        },
+        {
+          "kind": "book",
+          "book": "kashshaf-al-qina",
+          "volume": "1",
+          "page": "256",
+          "url": "https://shamela.ws/book/21642/249",
+          "quote": "وتعجيلها) أول الوقت (أفضل) «لقول عائشة كن نساء المؤمنات يشهدن مع النبي - صلى الله عليه وسلم - صلاة الفجر متلفعات بمروطهن، ثم ينقلبن إلى بيوتهن حين يقضين الصلاة، ما يعرفهن أحد من الغلس",
+          "quoteTranslation": "[Al-Buhuti, the base text in brackets:] (To pray it early), at the start of the time, (is better), because of 'A'isha's words: \"The believing women used to attend the Fajr prayer with the Prophet, wrapped in their cloaks. Then they went back to their homes when they had finished the prayer, and nobody recognised them because of the dark.\""
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "21",
+          "url": "https://shamela.ws/book/12096/21",
+          "quote": "ويسن تعجيل الصلاة لأول الوقت وفي قول تأخير العشاء أفضل ويسن الإبراد بالظهر في شدة الحر",
+          "quoteTranslation": "It is sunna to pray at the start of the time. In one view it is better to delay Isha. It is sunna to wait with Zuhr until it is cooler in strong heat."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A good time and a late time.** So the Maliki and Hanbali books divide the time of a prayer in two. The *time of choice* is open to everyone. The *time of necessity* is meant for people with a reason, such as a woman whose period ends late in the day, or someone who wakes up late.\n\nWhat about someone who has no reason? Visitors came to the Companion Anas in Basra straight from Zuhr in the mosque. He had them pray Asr at once. Then he quoted the Prophet on the man who sits watching the sun until it is \"between the two horns of the devil\" and then pecks out four quick rak'as.\n\nAt sunrise, at high noon and at sunset, prayer is restricted anyway. *Witr, tarawih and extra prayers* has the rules.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "622",
+          "url": "https://shamela.ws/book/1727/1353",
+          "quote": "تلك صلاة المنافق. يجلس يرقب الشمس. حتى إذا كانت بين قرني الشيطان. قام فنقرها أربعا. لا يذكر الله فيها إلا قليلا",
+          "quoteTranslation": "[The Prophet:] \"That is the prayer of the hypocrite. He sits watching the sun, and when it is between the two horns of the devil he gets up and pecks four [rak'as], in which he remembers God only a little.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Someone has no excuse but puts Asr off until the sun is about to set. Is that a sin?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "The prayer counts, but the delay is disliked, close to forbidden, once the sun has changed so that one can look at it without being dazzled. Some let a journey excuse it. Ibn 'Abidin cites a book that allows it neither to the sick nor to the traveller. Whoever began earlier and is still praying then does nothing disliked.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "367–369",
+              "url": "https://shamela.ws/book/21613/362",
+              "quote": "و) تأخير (عصر) صيفا وشتاء توسعة للنوافل (ما لم يتغير ذكاء) بأن لا تحار العين فيها في الأصح ... و) أخر (العصر إلى اصفرار ذكاء) فلو شرع فيه قبل التغير فمده إليه لا يكره ... المغرب إلى اشتباك النجوم) أي كثرتها (كره ... أي التأخير لا الفعل لأنه مأمور به (تحريما) إلا بعذر كسفر ... لكن ذكر في الإمداد في تأخير العصر إلى الاصفرار عن المعراج أنه لا يباح التأخير لمرض أو سفر اه ومثله في الحلية",
+              "quoteTranslation": "[Al-Haskafi, the base text in brackets:] [It is recommended] (to delay Asr), in summer and winter, to leave more room for extra prayers, (as long as the sun has not changed), so that the eye is not dazzled by it, on the soundest view ... [If] he delays (Asr until the sun yellows). If he begins it before the change and draws it out until then, it is not disliked ... (Maghrib until the stars are crowded together), that is, many, (it is disliked) ... that is, the delay, not the act, for that is commanded: (close to forbidden, except with an excuse such as a journey) ... [Ibn 'Abidin:] But the *Imdad*, on delaying Asr until the yellowing, mentions from the *Mi'raj* that the delay is not permitted because of illness or travel. The *Hilya* says the like."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. Whoever prays all of it in the time of necessity without an excuse sins, though the prayer counts as on time. One rak'a before that time saves him from the sin. Excuses are fainting, madness, sleep, forgetting, menstruation, and not having been an adult or a Muslim before. Being drunk by one's own fault is none.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "183",
+              "url": "https://shamela.ws/book/21604/182",
+              "quote": "وأثم) من أوقع الصلاة كلها في الضروري وإن كان مؤديا (إلا) أن يكون تأخيره له (لعذر) فلا يأثم ... أي وأما لو أوقع بعضا منها ولو ركعة في الاختياري وباقيها في الضروري فلا إثم",
+              "quoteTranslation": "[Al-Dardir, Khalil's words in brackets:] (He sins), whoever prays the whole prayer in the time of necessity, even though he prays on time, (unless) he delays it (because of an excuse): then he does not sin ... [Al-Dasuqi:] But if he prays a part of it, even one rak'a, in the time of choice and the rest in the time of necessity, there is no sin."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "183",
+              "url": "https://shamela.ws/book/21604/182",
+              "quote": "بكفر) أصلي بل (وإن) حصل (بردة وصبا) فإذا بلغ في الضروري ولو بإدراك ركعة صلاها ولا إثم عليه",
+              "quoteTranslation": "[Al-Dardir, Khalil's words in brackets, on the excuses:] (unbelief), from birth, and indeed (even if) it came about (by apostasy, and childhood): if he reaches adulthood in the time of necessity, even if he catches only one rak'a, he prays it, and there is no sin on him."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "184",
+              "url": "https://shamela.ws/book/21604/183",
+              "quote": "وإغماء وجنون ونوم) ولا إثم على النائم قبل الوقت ولو علم استغراق الوقت وأما لو دخل الوقت فلا يجوز النوم بلا صلاة إن ظن الاستغراق (وغفلة) ولما كان الحيض مانعا شرعيا عرفت مانعيته من الشارع ولا استقلال للعقل به جعله أصلا فشبه به ما قبله بقوله (كحيض) ومثله النفاس لتآخيهما في الأحكام (لا سكر) حرام فليس بعذر لإدخاله على نفسه",
+              "quoteTranslation": "[Al-Dardir, Khalil's words in brackets, on the excuses:] (fainting, madness and sleep). There is no sin on someone who sleeps before the time, even if he knows that he will sleep through all of it. But if the time has begun, sleeping without having prayed is not allowed if he thinks that he will sleep through. (And forgetting.) Since menstruation is something that prevents by law, which is known to prevent only from the Lawgiver and which reason cannot find by itself, he made it the basis and compared the things before it to it, and said: (like menstruation). Childbirth is the same, because the two are alike in their rulings. (Not drunkenness) that is forbidden: it is no excuse, because he brought it on himself."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Al-Shirbini divides the time of Asr more finely. First come the best and the preferred time, then a time that is allowed without dislike, then one with dislike. Last comes the point when too little time is left for the whole prayer. To delay it until then is forbidden, even if the prayer still counts as on time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "1",
+              "page": "300",
+              "url": "https://shamela.ws/book/11444/216",
+              "quote": "وللعصر سبعة أوقات: وقت فضيلة أول الوقت، ووقت اختيار، ووقت عذر وقت الظهر لمن يجمع، ووقت ضرورة، ووقت جواز بلا كراهة، ووقت كراهة، ووقت حرمة وهو آخر وقتها بحيث لا يسعها وإن قلنا: إنها أداء. قال بعض المتأخرين: وفي هذا نظر فإن الوقت ليس بوقت حرمة، وإنما يحرم التأخير إليه",
+              "quoteTranslation": "Asr has seven times: a time of merit at the start; a time of choice; a time of excuse, which is the time of Zuhr for one who combines; a time of necessity; a time that is allowed without dislike; a time of dislike; and a forbidden time, which is the end of its time, when it is too short for the prayer, even if we say that it counts as on time. One of the later scholars said: this calls for a second look, for the time is not a forbidden time. Only delaying until then is forbidden."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, on the sound view of the school: delay into the time of necessity needs an excuse. Another view only dislikes it. In the school's view Zuhr, Maghrib and Fajr have no such late part.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "1",
+              "page": "436",
+              "url": "https://shamela.ws/book/21609/434",
+              "quote": "لا يجوز تأخير الصلاة ولا بعضها إلى وقت ضرورة ما لم يكن عذر على الصحيح من المذهب",
+              "quoteTranslation": "It is not allowed to delay the prayer, or a part of it, into a time of necessity as long as there is no excuse, on the sound view of the school."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "1",
+              "page": "436",
+              "url": "https://shamela.ws/book/21609/434",
+              "quote": "ويحرم التأخير بلا عذر إلى وقت ضرورة في الأصح. وقاله أبو المعالي وغيره في العصر وجزم به المصنف في المغني، والشارح، وابن رزين في شرحه، وابن عبيدان، وابن تميم، والزركشي، ومجمع البحرين. وغيرهم وقدمه في الفائق. وقيل: يكره قدمه في الرعايتين. وجزم به في الإفادات",
+              "quoteTranslation": "Delay without an excuse into a time of necessity is forbidden, on the soundest view. Abu al-Ma'ali and others said this of Asr. The author states it in the *Mughni*, and so do the *Sharh*, Ibn Razin in his commentary, Ibn 'Ubaydan, Ibn Tamim, al-Zarkashi, *Majma' al-Bahrayn* and others, and the *Fa'iq* puts it first. It is also said: it is disliked. The two *Ri'aya* books put this first, and the *Ifadat* states it."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "1",
+              "page": "438",
+              "url": "https://shamela.ws/book/21609/436",
+              "quote": "أنه ليس لها وقت ضرورة، بل وقت فضيلة وجواز. كما في المغرب والظهر",
+              "quoteTranslation": "[On Fajr, the sound view of the school is] that it has no time of necessity but a time of merit and a time in which it is allowed, as with Maghrib and Zuhr."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "For al-Hilli no, since the whole time is open and only the merit is lost. He also reports others, who leave the later part to people with an excuse.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "91",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=90",
+              "quote": "هذا للمختار، وما زاد على ذلك حتى تغرب الشمس وقت لذوي الأعذار ... وعندي أن ذلك كله للفضيلة",
+              "quoteTranslation": "This is for one who has a choice, and what goes beyond that until sunset is time for those with an excuse ... In my view all of that is [only] about merit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "The time runs out while you are praying. Is the prayer still on time?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Asr yes, Fajr no. If the sun rises during Fajr, the prayer is void. If it sets during that day's Asr, the prayer stands. There is a hadith that treats both alike (it is in the other rows), but another forbids praying at sunrise and sunset. Where the two collide, the Hanafis decide by analogy: Asr's own time already has a weak end, while Fajr's time is sound to the last moment. One Hanafi, al-Tahawi, holds that Asr too becomes void.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "373",
+              "url": "https://shamela.ws/book/21613/368",
+              "quote": "أي فإنه لا يؤدي فجر يومه وقت الطلوع؛ لأن وقت الفجر كله كامل فوجبت كاملة، فتبطل بطرو الطلوع الذي هو وقت فساد ... أجيب بأن التعارض لما وقع بينه وبين النهي عن الصلاة في الأوقات الثلاثة رجعنا إلى القياس كما هو حكم التعارض، فرجحنا حكم هذا الحديث في صلاة العصر وحكم النهي في صلاة الفجر ... على أن الإمام الطحاوي قال: إن الحديث منسوخ بالنصوص الناهية، وادعى أن العصر يبطل أيضا كالفجر",
+              "quoteTranslation": "[Ibn 'Abidin:] that is, he does not perform that day's Fajr at the time of sunrise, because the time of Fajr is all of it perfect, so it became due as a perfect prayer, and it becomes void when sunrise comes over it, which is a time of invalidity ... The answer is that, when a conflict arose between it [the hadith of one rak'a] and the ban on praying at the three times, we went back to analogy, as is the rule in a conflict. So we gave weight to the ruling of this hadith for the Asr prayer, and to the ruling of the ban for the Fajr prayer ... Besides, Imam al-Tahawi said that the hadith is abrogated by the texts that forbid it, and he claimed that Asr too becomes void, like Fajr."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "42",
+              "url": "https://shamela.ws/book/11820/50",
+              "quote": "إلا عصر يومه عند الغروب لأن السبب هو الجزء القائم من الوقت لأنه لو تعلق بالكل لوجب الأداء بعده ولو تعلق بالجزء الماضي فالمؤدى في آخر الوقت قاض وإذا كان كذلك فقد أداها كما وجبت بخلاف غيرها من الصلوات لأنها وجبت كاملة فلا تتأدى بالنقص",
+              "quoteTranslation": "except that day's Asr at sunset, because the cause [of the duty] is the part of the time that is present. If it hung on the whole, it would have to be performed afterwards, and if it hung on the part that has gone, then whoever performs it at the end of the time would be making it up. Since that is so, he has performed it as it became due. It is different with other prayers, because they became due as perfect ones, so they are not fulfilled by something deficient."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, if one whole rak'a with its two prostrations was finished in time. Then all of it counts as on time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "182",
+              "url": "https://shamela.ws/book/21604/181",
+              "quote": "وتدرك فيه) أي في الضروري (الصبح) أداء ووجوبا عند زوال العذر (بركعة) بسجدتيها مع قراءة فاتحة قراءة معتدلة وطمأنينة واعتدالا ويجب ترك السنن كالسورة وكذا الاختياري يدرك بركعة (لا أقل) من ركعة بسجدتيها خلافا لأشهب (والكل) ما فعل أي في الوقت وخارجه (أداء) حقيقة لا حكما",
+              "quoteTranslation": "[Al-Dardir, Khalil's words in brackets:] (In it), that is, in the time of necessity, (Subh is caught) as performed on time and as a duty when an excuse ends, (by one rak'a) with its two prostrations, with the Fatiha recited at a moderate pace, with stillness and standing straight. The sunnas, such as the sura, must be left out. The time of choice too is caught by one rak'a, (not by less) than a rak'a with its two prostrations, against Ashhab. (And all) that he does, within the time and outside it, (counts as performed on time), in reality and not only in law."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, if one rak'a fell within the time. With less than that it counts as made up. Even so, whoever delayed it that far on purpose has sinned, says al-Shirbini.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "1",
+              "page": "307",
+              "url": "https://shamela.ws/book/11444/223",
+              "quote": "فالأصح أنه إن وقع) في الوقت (ركعة) أو أكثر كما فهم بالأولى (فالجميع أداء) لخبر الصحيحين «من أدرك ركعة من الصلاة فقد أدرك الصلاة» أي مؤداة (وإلا) بأن وقع فيه أقل من ركعة (فقضاء) لمفهوم الخبر المتقدم إذ مفهومه أن من لم يدرك ركعة لا يدرك الصلاة مؤداة ... وعلى القضاء يأثم المصلي بالتأخير إلى ذلك، وكذا على الأداء نظرا للتحقيق، وقيل لا نظرا إلى الظاهر",
+              "quoteTranslation": "[Al-Shirbini, al-Nawawi's words in brackets:] (The soundest view is that if there fell) within the time (one rak'a) or more, as is understood all the more, (then all of it is performed on time), because of the report in the two *Sahihs*: \"Whoever catches one rak'a of the prayer has caught the prayer\", that is, as performed on time. (If not), if less than a rak'a fell within it, (then it is made up), because of what the report just quoted implies: whoever does not catch a rak'a does not catch the prayer as performed on time ... If it counts as made up, the one who prays sins by delaying it to that point, and so too if it counts as on time, if one looks at how things really are. It is also said: no, if one looks at the outward form."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, even if only the opening takbir was said in time, and even if one delayed it on purpose. Another report from Ahmad asks for a whole rak'a.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kashshaf-al-qina",
+              "volume": "1",
+              "page": "257",
+              "url": "https://shamela.ws/book/21642/250",
+              "quote": "تدرك مكتوبة أداء كلها بتكبيرة إحرام في وقتها) أي: وقت تلك المكتوبة، سواء أخرها لعذر، كحائض تطهر، ومجنون يفيق، أو لغيره ... ولا تبطل) الصلاة (بخروج الوقت وهو فيها، ولو) كان (أخرها عمدا",
+              "quoteTranslation": "[Al-Buhuti, the base text in brackets:] (A prescribed prayer is caught as performed on time, all of it, by an opening takbir said within its time), the time of that prescribed prayer, whether he delayed it for an excuse, like a menstruating woman who becomes clean or a madman who recovers, or for something else ... The prayer (does not become void when the time ends while he is in it, even if) he (delayed it on purpose)."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "1",
+              "page": "439",
+              "url": "https://shamela.ws/book/21609/437",
+              "quote": "وهذا المذهب. وعليه جماهير الأصحاب وقطع به كثير منهم وعليه العمل في المذهب. ولو كان آخر وقت الثانية من المجموعتين لمن أراد جمعهما. وعنه لا يدركها إلا بركعة",
+              "quoteTranslation": "[That the opening takbir within the time is enough:] this is the school's view. Most of the companions [of the school] hold it, many of them state it without question, and it is acted upon in the school, even at the end of the time of the second of two combined prayers, for one who wants to combine them. Also from him [Ahmad]: he catches it only with a rak'a."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Al-Hilli answers for someone whose excuse has just ended, such as a woman after her period. If there is time to wash and pray one rak'a, she must pray, and on the more evident view she has prayed on time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "94",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=93",
+              "quote": "ولو زال المانع، فإن أدرك الطهارة وركعة من الفريضة، لزمه أداؤها، ويكون مؤديا على الأظهر",
+              "quoteTranslation": "If what prevented it ends, then if he has time for purification and one rak'a of the obligatory prayer, he must perform it, and on the more evident view he performs it on time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The morning the Prophet slept.** On a night march a group of seven riders, the Prophet among them, stopped by the road to sleep. \"Keep watch over our prayer for us\", he said. They all slept. He was the first to wake, with the sun on his back. They rode on until the sun was higher and prayed. The men whispered: how do we atone for this? He told them that there is no neglect in sleep. Neglect is to let a prayer go by, awake, until the next one is due.\n\nMay you lie down, then, if you will probably sleep through? The Maliki al-Dardir and the Shafi'i al-Shirbini draw the line at the same point. Before the time begins it is no sin. Once it has begun it is not allowed, if you expect to sleep through. Al-Dasuqi lets you sleep if someone is told to wake you.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "681",
+          "url": "https://shamela.ws/book/1727/1499",
+          "quote": "فمال رسول الله صلى الله عليه وسلم عن الطريق. فوضع رأسه. ثم قال احفظوا علينا صلاتنا. فكان أول من استيقظ رسول الله صلى اله عليه وسلم والشمس في ظهره. قال فقمنا فزعين ... فجعل بعضنا يهمس إلى بعض: ما كفارة ما صنعنا بتفريطنا في صلاتنا؟ ثم قال أما لكم في أسوة؟ ثم قال ليس في النوم تفريط. إنما التفريط على من لم يصل الصلاة حتى يجيء وقت الصلاة الأخرى. فمن فعل ذلك فليصلها حين ينتبه لها. فإذا كان الغد فليصلها عند وقتها",
+          "quoteTranslation": "[Abu Qatada:] The Messenger of God turned off the road and laid down his head. Then he said: \"Keep watch over our prayer for us.\" The first to wake was the Messenger of God, with the sun on his back. We got up in alarm ... We began to whisper to each other: \"What atones for what we have done, for our neglect of our prayer?\" Then he said: \"Do you not have an example in me?\" Then he said: \"There is no neglect in sleep. Neglect is only in one who does not pray the prayer until the time of the next prayer comes. Whoever has done that, let him pray it when he becomes aware of it. And the next day let him pray it at its time.\""
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "1",
+          "page": "184",
+          "url": "https://shamela.ws/book/21604/183",
+          "quote": "ولا إثم على النائم قبل الوقت ولو علم استغراق الوقت وأما لو دخل الوقت فلا يجوز النوم بلا صلاة إن ظن الاستغراق ... كما يجوز له النوم بعد دخول الوقت إذا ظن الاستغراق ووكل وكيلا يوقظه قبل خروج الوقت",
+          "quoteTranslation": "[Al-Dardir:] There is no sin on someone who sleeps before the time, even if he knows that he will sleep through all of it. But if the time has begun, sleeping without having prayed is not allowed if he thinks that he will sleep through ... [Al-Dasuqi:] just as he may sleep after the time has begun, thinking that he will sleep through, if he appoints someone to wake him before the time is over."
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "1",
+          "page": "304",
+          "url": "https://shamela.ws/book/11444/220",
+          "quote": "ومحله إذا ظن تيقظه في الوقت وإلا حرم عليه، ولو تيقظ في الوقت إلا أنه غلبه النوم فلا يعصي بل ولا يكره له ذلك لعذره ... والظاهر عدم الكراهة قبل دخول الوقت؛ لأنه لم يخاطب بها ولا يحرم عليه إذا غلب على ظنه استغراق الوقت لما ذكر",
+          "quoteTranslation": "[Al-Shirbini, on the dislike of sleeping before a prayer:] This applies if he thinks that he will wake within the time. Otherwise it is forbidden to him. If he expected to wake within the time but sleep overpowered him, he does not sin, and it is not even disliked for him, because he has an excuse ... It seems that it is not disliked before the time begins, because he has not been addressed by it yet, and it is not forbidden to him if he thinks it likely that he will sleep through the time, for the reason given."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where the night never gets dark.** The jurists heard of the land of Bulghar in the far north. On the shortest nights dawn comes there before the twilight has gone. Isha has no time at all. Is it still owed?\n\nTwo Hanafis fell out over it. Al-Hulwani said yes. Al-Baqqali said no. Al-Hulwani sent a man to ask him whether someone who drops one of the five prayers is an unbeliever. Al-Baqqali asked back: \"How many duties has the wudu of a man whose hands or feet are cut off?\" \"Three.\" \"So it is with the prayer.\" Al-Hulwani gave way. Other Hanafis kept to the duty, and Ibn 'Abidin counts both views as approved. The Shafi'is reckon by the nearest land where the twilight does go. A Maliki has no text of his own school, says al-Dasuqi, and some lean to the Shafi'i answer.\n\nBehind it stands a hadith on the end of time. One day will last a year. Is one day's prayer enough then? \"No. Reckon it out.\"",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "362–365",
+          "url": "https://shamela.ws/book/21613/357",
+          "quote": "وفاقد وقتهما) كبلغار، فإن فيها يطلع الفجر قبل غروب الشفق في أربعينية الشتاء (مكلف بهما فيقدر لهما ... فأفتى البقالي بعدم الوجوب، وكان الحلواني يفتي بوجوب القضاء ثم وافق البقالي لما أرسل إليه الحلواني من يسأله عمن أسقط صلاة من الخمس أيكفر؟ فأجاب السائل بقوله: من قطعت يداه أو رجلاه كم فروض وضوئه؟ فقال له: ثلاث، لفوات المحل، قال فكذلك الصلاة، فبلغ الحلواني ذلك فاستحسنه ورجع إلى قول البقالي بعدم الوجوب ... وما روي «أنه - صلى الله عليه وسلم - ذكر الدجال، قلنا: ما لبثه في الأرض؟ قال أربعون يوما، يوم كسنة، ويوم كشهر، ويوم كجمعة، وسائر أيامه كأيامكم، قلنا يا رسول الله فذلك اليوم الذي كسنة أتكفينا فيه صلاة يوم؟ قال: لا، اقدروا له» رواه مسلم ... والحاصل أنهما قولان مصححان",
+          "quoteTranslation": "[Al-Haskafi, the base text in brackets:] (Someone who lacks the time of these two) [Isha and witr], as in Bulghar, where dawn breaks before the twilight has gone in the forty days of winter, (is bound by both, and a time is reckoned for them) ... [Ibn 'Abidin:] Al-Baqqali gave the fatwa that it is not a duty. Al-Hulwani used to give the fatwa that it must be made up. Then he came to agree with al-Baqqali, after he had sent someone to ask him about a person who drops one of the five prayers: is he an unbeliever? Al-Baqqali answered the man: \"Someone whose hands or feet are cut off, how many are the duties of his wudu?\" He said: \"Three, because the place is missing.\" He said: \"So it is with the prayer.\" This reached al-Hulwani. He found it good and went back to al-Baqqali's view that it is not a duty ... It is related that he [the Prophet] mentioned the Dajjal [the false messiah]. We said: \"How long will he stay on earth?\" He said: \"Forty days: a day like a year, a day like a month, a day like a week, and the rest of his days like your days.\" We said: \"Messenger of God, that day which is like a year, is the prayer of one day enough for us in it?\" He said: \"No. Reckon it out.\" Muslim relates it ... In sum, they are two views, both declared sound."
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "1",
+          "page": "302",
+          "url": "https://shamela.ws/book/11444/218",
+          "quote": "ومن لا عشاء لهم بأن يكونوا بنواح لا يغيب فيها شفقهم يقدرون قدر ما يغيب فيه الشفق بأقرب البلاد إليهم",
+          "quoteTranslation": "[Al-Shirbini:] Those who have no Isha, because they are in regions where their twilight does not go, reckon as much time as it takes the twilight to go in the land nearest to them."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "1",
+          "page": "179",
+          "url": "https://shamela.ws/book/21604/178",
+          "quote": "وفي بعض البلاد الليل من المغرب للعشاء فيخرج الفجر وقت العشاء فعند الحنفية تسقط عنهم العشاء وعند الشافعية يقدرون بأقرب البلاد إليهم ولا نص عندنا ولكن استظهر بعضهم الرجوع في ذلك لمذهب الشافعي",
+          "quoteTranslation": "[Al-Dasuqi:] In some lands the night lasts from Maghrib to Isha, and dawn comes at the time of Isha. According to the Hanafis Isha then falls away for them. According to the Shafi'is they reckon by the land nearest to them. We have no text on it, but some thought it right to go back to the school of al-Shafi'i in this."
+        }
+      ]
+    },
+    {
+      "type": "text",
       "markdown": "**Combining two prayers.** Praying two prayers one after the other in the time of one of them is called **jam'**. The schools' rules on the time decide how freely they allow it."
     },
     {
@@ -248,7 +1018,7 @@
               "madhab": "hanafi"
             }
           ],
-          "position": "No, at home or travelling, except for pilgrims at Arafa and Muzdalifa. At Arafa, Abu Hanifa allows it only to those who pray in congregation with the imam, while his two students allow it to someone praying alone too. His reason: keeping each prayer in its time is required by the texts, so the exception is limited to what the law itself brought.",
+          "position": "No, at home or travelling, except for pilgrims at Arafa and Muzdalifa. At Arafa, Abu Hanifa allows it only to those who pray in congregation with the imam, while his two students allow it to someone praying alone too. His reason: keeping each prayer in its time is required by the texts, so the exception is limited to what the law itself brought. Al-Durr al-Mukhtar spells out the result: the prayer brought forward does not count, and the one put back counts as made up, but the delay is forbidden. It adds that in need there is no harm in following another school, if one keeps its conditions.",
           "evidence": [
             {
               "kind": "book",
@@ -276,6 +1046,15 @@
               "url": "https://shamela.ws/book/11820/198",
               "quote": "ومن صلى الظهر في رحله وحده صلى العصر في وقته عند أبي حنيفة رحمه الله وقالا يجمع بينهما المنفرد",
               "quoteTranslation": "Whoever prays Zuhr alone where he is camped prays Asr in its own time, according to Abu Hanifa. The two said: someone praying alone combines them."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "381–382",
+              "url": "https://shamela.ws/book/21613/376",
+              "quote": "ولا جمع بين فرضين في وقت بعذر) سفر ومطر خلافا للشافعي ... فإن جمع فسد لو قدم) الفرض على وقته (وحرم لو عكس) أي أخره عنه (وإن صح) بطريق القضاء (إلا لحاج بعرفة ومزدلفة) كما سيجيء ... ولا بأس بالتقليد عند الضرورة لكن بشرط أن يلتزم جميع ما يوجبه ذلك الإمام لما قدمنا أن الحكم الملفق باطل بالإجماع",
+              "quoteTranslation": "[Al-Haskafi, the base text in brackets:] (Two obligatory prayers are not combined in one time because of an excuse), travel or rain, against al-Shafi'i ... (If he does combine, it is void if he brings) the obligatory prayer (forward) before its time (and it is forbidden if he does the reverse), that is, delays it past it, (although it is valid) by way of making up, (except for a pilgrim at 'Arafa and Muzdalifa), as will come ... There is no harm in following [another imam] in case of need, but on condition that he keeps to all that this imam requires, because, as we said before, a ruling patched together [from several schools] is void by consensus."
             }
           ]
         },
@@ -285,7 +1064,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "Yes, Zuhr with Asr for a traveller by land, even on a short journey; and Maghrib with Isha in any mosque because of rain, or mud with darkness.",
+          "position": "Yes. A traveller by land may join Zuhr and Asr, even on a short journey. If he leaves after noon and will stop only after sunset, he prays both before he leaves. If he will stop in good time, he prays Zuhr and leaves Asr for later. Maghrib and Isha follow the same pattern, in the reading al-Dardir prefers. The mosque congregation may join Maghrib and Isha because of rain, or mud with darkness. A woman or a weak person praying at home next to the mosque may not. Someone who fears fainting or fever at the second prayer may bring it forward.",
           "evidence": [
             {
               "kind": "book",
@@ -304,6 +1083,33 @@
               "url": "https://shamela.ws/book/11355/57",
               "quote": "وفي جمع العشاءين فقط بكل مسجد لمطر أو طين مع ظلمة",
               "quoteTranslation": "... and [it is allowed] in combining the two evening prayers only, in every mosque, because of rain, or mud together with darkness."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "368",
+              "url": "https://shamela.ws/book/21604/367",
+              "quote": "زالت) الشمس وهو (به) أي بالمنهل. (ونوى) عند الرحيل (النزول بعد الغروب) فيجمعهما جمع تقديم بأن يصلي الظهر في أول وقتها الاختياري ويقدم العصر فيصليها معها قبل رحيله لأنه وقت ضروري لها اغتفر إيقاعها فيه لمشقة النزول (و) إن نوى النزول (قبل الاصفرار) صلى الظهر أول وقتها و (أخر العصر) وجوبا فيما يظهر ليوقعها في وقتها الاختياري فإن قدمها مع الظهر أجزأت",
+              "quoteTranslation": "[Al-Dardir, Khalil's words in brackets:] If the sun (passes its height) while he is (at) the stopping place, (and he means) when he sets out (to stop after sunset), he joins the two by bringing forward: he prays Zuhr at the start of its chosen time and brings Asr forward and prays it with Zuhr before he sets out, because that is a time of necessity for it. Praying it then is excused because of the hardship of stopping. And if he means to stop (before the yellowing), he prays Zuhr at the start of its time (and delays Asr), as a duty, so it seems, so that he prays it in its chosen time. If he does bring it forward with Zuhr, it counts."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "369",
+              "url": "https://shamela.ws/book/21604/368",
+              "quote": "وهل العشاءان كذلك) أي كالظهرين في التفصيل المتقدم بتنزيل الفجر منزلة الغروب والثلث الأول منزلة ما قبل الاصفرار وما بعده وما بعده للفجر منزلة الاصفرار أو ليسا كذلك فلا يجمعهما بحال بل يصلي كل صلاة بوقتها لأن وقتهما ليس وقت رحيل (تأويلان) فيمن غربت عليه نازلا وإلا اتفق على أنهما كذلك والراجح التأويل الأول ... خائف) حصول (الإغماء) عند الثانية (و) خائف الحمى (النافض و) خائف (الميد) أي الدوخة التي لا يستطيع معها الصلاة على وجهان",
+              "quoteTranslation": "(And are the two evening prayers the same), that is, like the two midday prayers in the details just given, with dawn taking the place of sunset, the first third [of the night] the place of what is before the yellowing, and what comes after it until dawn the place of the yellowing? Or are they not the same, so that he does not combine them at all but prays each in its time, because their time is not a time for setting out? (Two readings), for someone who is at the stopping place at sunset. Otherwise it is agreed that they are the same. The first reading is preferred ... (Someone who fears) that (fainting) will come at the time of the second, (and) someone who fears (shivering) fever, (and) someone who fears (dizziness), which makes him unable to pray properly, [brings the second forward]."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "1",
+              "page": "372",
+              "url": "https://shamela.ws/book/21604/371",
+              "quote": "تجمع (المرأة والضعيف ببيتهما) المجاور للمسجد إذ لا ضرر عليهما في عدم الجمع (ولا) يجمع (منفرد بمسجد) متعلق بيجمع المقدر أي بل ينصرف ليصلي العشاء ببيته إلا أن يكون راتبا فيجمع كما تقدم (كجماعة لا حرج) أي لا مشقة (عليهم) في إيقاع كل صلاة في وقتها كأهل الزوايا والربط",
+              "quoteTranslation": "[Nor] do (a woman and a weak person in their homes) next to the mosque combine, since they suffer no harm from not combining. (Nor) does (someone alone in a mosque) combine. He leaves to pray Isha at home, unless he is the appointed imam, who does combine, as said before. (Like a group who have no trouble), no hardship, in praying each prayer in its time, such as the people of the Sufi lodges and the frontier posts."
             }
           ]
         },
@@ -313,7 +1119,7 @@
               "madhab": "shafii"
             }
           ],
-          "position": "Yes, on a long journey, in the time of either prayer (a short journey too, on one view); and because of rain, but only in the time of the first prayer and, on the more evident view, only for someone who prays in congregation at a distant mosque and would be troubled by the rain on the way.",
+          "position": "Yes, on a long journey, in the time of either prayer (a short journey too, on one view); and because of rain, but only in the time of the first prayer and, on the more evident view, only for someone who prays in congregation at a distant mosque and would be troubled by the rain on the way. Illness, mud, wind and fear are no reason, on the well-known view. Al-Shirbini adds that al-Nawawi calls the opposite view very strong for illness and mud, and that he chose it for illness.",
           "evidence": [
             {
               "kind": "book",
@@ -332,6 +1138,15 @@
               "url": "https://shamela.ws/book/12096/49",
               "quote": "ويجوز الجمع بالمطر تقديما والجديد منعه تأخيرا ... والأظهر تخصيص الرخصة بالمصلي جماعة بمسجد بعيد يتأذى بالمطر في طريقه",
               "quoteTranslation": "Combining because of rain is permitted by bringing the second prayer forward. The new school [al-Shafi'i's later teaching] forbids it by delaying the first. ... The more evident view is that the concession is only for someone praying in congregation at a distant mosque who is troubled by the rain on his way."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "1",
+              "page": "534",
+              "url": "https://shamela.ws/book/11444/450",
+              "quote": "لا جمع بغير السفر والمطر كمرض وريح وظلمة وخوف ووحل وهو المشهور لأنه لم ينقل، ولخبر المواقيت فلا يخالف إلا بصريح. وحكى في المجموع عن جماعة من أصحابنا جوازه بالمذكورات وقال: وهو قوي جدا في المرض والوحل، واختاره في الروضة، لكن فرضه في المرض",
+              "quoteTranslation": "[Al-Shirbini:] There is no combining for anything other than travel and rain, such as illness, wind, darkness, fear and mud. That is the well-known view, because it has not been passed on, and because of the report on the times, which may be departed from only for something explicit. In the *Majmu'* he [al-Nawawi] reports from a number of our companions that it is allowed for the things mentioned, and he said: this is very strong for illness and mud. In the *Rawda* he chose it, but stated it for illness."
             }
           ]
         },
@@ -341,7 +1156,7 @@
               "madhab": "hanbali"
             }
           ],
-          "position": "Yes, for a sick person who finds each prayer in its time hard, for a traveller who may shorten his prayers, and Maghrib with Isha because of rain.",
+          "position": "Yes, for a sick person who finds each prayer in its time hard, for a traveller who may shorten his prayers, and Maghrib with Isha because of rain. That is the 'Umda. Al-Mardawi, who sorts out the school's views, adds for these two prayers mud and a strong cold wind, and says that a person at home may use the rain too. For the traveller he says that leaving it is better.",
           "evidence": [
             {
               "kind": "book",
@@ -360,6 +1175,24 @@
               "url": "https://shamela.ws/book/11315/33",
               "quote": "ويجوز الجمع للمسافر الذي له القصر ويجوز في المطر بين العشائين",
               "quoteTranslation": "Combining is permitted for a traveller who is allowed to shorten his prayers, and because of rain between Maghrib and Isha."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "2",
+              "page": "334",
+              "url": "https://shamela.ws/book/21609/829",
+              "quote": "يؤخذ من قول المصنف ويجوز الجمع أنه ليس بمستحب. وهو كذلك، بل تركه أفضل. على الصحيح من المذهب",
+              "quoteTranslation": "It is understood from the author's words \"combining is allowed\" that it is not recommended. And so it is: leaving it is better, on the sound view of the school."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "2",
+              "page": "338–339",
+              "url": "https://shamela.ws/book/21609/833",
+              "quote": "وهل يجوز لأجل الوحل؟). على وجهين عند الأكثر. وهما روايتان عند الحلواني. وأطلقهما في الهداية، والخلاصة، والبلغة، وشرح ابن منجا، والرعايتين، والحاويين، والفائق، والمحرر، والشرح، أحدهما: يجوز. وهو المذهب ... وهل يجوز لأجل الريح الشديدة الباردة؟) على وجهين عند الأكثر ... واعلم أن الحكم هنا كالحكم في الوحل خلافا ومذهبا ... وهل يجوز لمن يصلي في بيته، أو في مسجد طريقه تحت ساباط) ؟ (على وجهين). وكذا لو ناله شيء يسير ... أحدهما: يجوز. وهو المذهب، قال القاضي: هذا ظاهر كلام أحمد",
+              "quoteTranslation": "[Al-Mardawi, on Ibn Qudama's text:] His words \"And is it allowed because of mud?\": two views according to most ... One of them: it is allowed. That is the school's view ... \"And is it allowed because of a strong cold wind?\": two views according to most ... Know that the ruling here is like the ruling on mud, in the disagreement and in the school's view ... \"And is it allowed for someone who prays at home, or in a mosque to which his way is roofed over?\": two views. The same goes if only a little reaches him ... One of them: it is allowed. That is the school's view. The Qadi said: this is what Ahmad's words show."
             }
           ]
         },
@@ -385,24 +1218,69 @@
       ]
     },
     {
+      "type": "text",
+      "markdown": "**The day without rain.** Ibn 'Abbas, the Prophet's cousin, says that the Prophet once joined the prayers in Medina itself, with no danger and no journey. Asked why, he said: so that he would not put a burden on anyone of his community.\n\nEach side has to explain this. Malik and al-Shafi'i thought of rain. Al-Nawawi answers that another version says \"no danger and no rain\". Al-Shirbini passes on a reply to that: the version with \"no journey\" is the one most transmitters have. The Hanafis say that the Prophet prayed the first prayer at the end of its time and the second at the start of its own. The two only touched. For the Ja'faris it needs no explanation, since the time is shared.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "705",
+          "url": "https://shamela.ws/book/1727/1563",
+          "quote": "صلى رسول الله صلى الله عليه وسلم الظهر والعصر جميعا. والمغرب والعشاء جميعا. في غير خوف ولا سفر",
+          "quoteTranslation": "The Messenger of God prayed Zuhr and Asr together, and Maghrib and Isha together, without fear and without a journey."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "705",
+          "url": "https://shamela.ws/book/1727/1564",
+          "quote": "فسألت سعيدا: لم فعل ذلك؟ فقال: سألت ابن عباس كما سألتني. فقال: أراد أن لا يحرج أحدا من أمته",
+          "quoteTranslation": "[Abu al-Zubayr:] I asked Sa'id: \"Why did he do that?\" He said: \"I asked Ibn 'Abbas what you have asked me, and he said: He wanted not to put a hardship on anyone of his community.\""
+        },
+        {
+          "kind": "book",
+          "book": "mughni-al-muhtaj",
+          "volume": "1",
+          "page": "533–534",
+          "url": "https://shamela.ws/book/11444/449",
+          "quote": "قال الشافعي كمالك: أرى ذلك بعذر المطر. قال في المجموع: وهذا التأويل مردود برواية مسلم ... من غير خوف ولا مطر». قال: وأجاب البيهقي بأن الأولى رواية الجمهور فهي أولى. قال: يعني البيهقي، وقد روينا عن ابن عباس وابن عمر: الجمع بالمطر وهو يؤيد التأويل",
+          "quoteTranslation": "[Al-Shirbini:] Al-Shafi'i said, like Malik: \"I think that this was because of rain.\" In the *Majmu'* he [al-Nawawi] said: This interpretation is refuted by Muslim's version: \"without fear and without rain\". He said: Al-Bayhaqi answered that the first is the version of most, so it has the better claim. He, that is al-Bayhaqi, said: And we have transmitted from Ibn 'Abbas and Ibn 'Umar combining because of rain, and that supports the interpretation."
+        },
+        {
+          "kind": "book",
+          "book": "al-mabsut",
+          "volume": "1",
+          "page": "149",
+          "url": "https://shamela.ws/book/5423/148",
+          "quote": "وتأويل الأخبار أن الجمع بينهما كان فعلا لا وقتا وبه نقول، وبيان الجمع فعلا أن المسافر يؤخر الظهر إلى آخر الوقت ثم ينزل فيصلي الظهر ثم يمكث ساعة حتى يدخل وقت العصر فيصليها في أول الوقت",
+          "quoteTranslation": "[Al-Sarakhsi:] The interpretation of the reports is that the two were joined in the act, not in the time, and that we also hold. Joining in the act means that the traveller delays Zuhr to the end of the time, then dismounts and prays Zuhr, then waits a while until the time of Asr begins and prays it at the start of the time."
+        }
+      ]
+    },
+    {
       "type": "note",
       "kind": "tip",
       "markdown": "Combining (jam') is not the same as shortening (qasr), which reduces the four-rak'a prayers to two on a journey. Shortening has its own lesson, **Shortening and combining prayers on a journey**."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The sun sets the times: its height, the length of a shadow, its setting, the glow after it, and the light before it rises. The five schools read the same signs and draw some of the lines in different places. The largest gaps are the start of Asr, the length of Maghrib, and whether two prayers may share one time. A prayer missed in sleep is prayed on waking, and what to do about prayers missed in other ways is the subject of *Mistakes and missed prayers*."
     }
   ],
   "review": {
     "status": "sourced",
     "updated": "2026-12-24",
     "openIssues": [
-      "Fajr, Maghrib and Isha times are quoted in passing only; the disagreement on the end of Maghrib (Hanafi and the old Shafi'i view against the new) is not yet a position block.",
-      "Maliki and Shafi'i internal disagreements on rain combining (e.g. Khalil's 'two interpretations' on the evening prayers when travelling) are not covered.",
-      "Khalil's conditions for a traveller's combining (where he is at noon and when he means to stop) are not explained."
+      "The noon shadow of 20 centimetres in the example with the stick is made up. The real one changes with place and season.",
+      "Ibn 'Abidin corrects al-Haskafi's \"forty days of winter\" for Bulghar to the shortest nights of summer. The lesson follows the correction; the quote keeps al-Haskafi's word.",
+      "How to find the time under a clouded sky, and what is owed after a prayer said too early, are left for a later lesson."
     ]
   },
   "terms": [
     "salat",
     "zawal",
     "jam",
-    "qasr"
+    "qasr",
+    "shafaq"
   ]
 }

@@ -71,7 +71,7 @@
       ],
       "explain": "Al-Hidaya calls zakat an act of worship that can only be performed by choice, and says a child or an insane person has no choice because they lack reason. It reports that al-Shafi'i sees zakat as a financial charge instead.",
       "ref": {
-        "block": 6,
+        "block": 7,
         "position": 0,
         "source": 0,
         "find": "it can only be performed by choice"
@@ -91,7 +91,7 @@
       ],
       "explain": "He points out that children already owe other payments, such as maintenance to a relative. He also cites a hadith about trading with the wealth of orphans, and notes that its chain has been criticised.",
       "ref": {
-        "block": 6,
+        "block": 7,
         "position": 3,
         "source": 0,
         "find": "zakat is owed as a sharing of wealth"
@@ -115,7 +115,7 @@
       "multiple": true,
       "explain": "Khalil (Maliki), al-Nawawi (Shafi'i) and Ibn Qudama (Hanbali) all make it due. Al-Hidaya (Hanafi) says a child owes none, and the Ja'fari manual makes adulthood a condition for gold and silver.",
       "ref": {
-        "block": 6,
+        "block": 7,
         "position": 1,
         "source": 0,
         "find": "even if [the owner is] a child"
@@ -135,7 +135,7 @@
       ],
       "explain": "The rate on gold and silver is a quarter of a tenth, which is one fortieth. One fortieth of 200 is 5.",
       "ref": {
-        "block": 8,
+        "block": 9,
         "source": 0,
         "find": "five dirhams are due on it"
       }
@@ -154,7 +154,7 @@
       ],
       "explain": "Half a mithqal is due on 20. The Ja'fari manual also records a minority view of forty dinars, but calls the first view better known. The figure 200 belongs to silver, in dirhams.",
       "ref": {
-        "block": 8,
+        "block": 9,
         "source": 1,
         "find": "less than twenty mithqals of gold"
       }
@@ -173,7 +173,7 @@
       ],
       "explain": "Al-Hidaya reports this split inside the Hanafi school. Abu Hanifa counts in steps of forty dirhams, while Abu Yusuf and Muhammad count every extra amount in proportion.",
       "ref": {
-        "block": 10,
+        "block": 12,
         "source": 0,
         "find": "Nothing is due on the excess until it reaches forty dirhams"
       }
@@ -192,9 +192,49 @@
       ],
       "explain": "The 'Umda counts trade goods among the four kinds of wealth on which zakat is due. The Shara'i' records two views and calls recommendation the sounder.",
       "ref": {
-        "block": 11,
+        "block": 17,
         "source": 1,
         "find": "on trade goods there are two views"
+      }
+    },
+    {
+      "id": "jewellery",
+      "prompt": "Whose books take zakat from lawful gold jewellery that a woman wears?",
+      "options": [
+        "The Hanbali books",
+        "The Shafi'i books",
+        "The Maliki books",
+        "The Hanafi books"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Hidaya sees gold and silver as money by nature. The other schools here leave out lawful jewellery that is worn, though several of them take zakat from jewellery kept as savings.",
+      "ref": {
+        "block": 19,
+        "position": 0,
+        "source": 0,
+        "find": "their jewellery and their vessels there is zakat"
+      }
+    },
+    {
+      "id": "dip-in-year",
+      "prompt": "A man's silver falls below the minimum in mid-year, but is above it again when the year ends. What does al-Hidaya (Hanafi) say?",
+      "options": [
+        "He owes zakat, because the start and the end count",
+        "He owes nothing, because the year starts again",
+        "He owes half, because half the year was full",
+        "He owes zakat only on what never left his hands"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya asks for a full minimum at the two ends of the year. Only if all of it was lost is the year broken.",
+      "ref": {
+        "block": 14,
+        "position": 0,
+        "source": 0,
+        "find": "complete at the two ends of the year"
       }
     }
   ]

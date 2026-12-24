@@ -173,7 +173,7 @@
       ],
       "explain": "Ibn Hazm calls the report disconnected and says nothing on the subject is sound. He swears he would not hesitate if even one report had a connected chain of reliable narrators.",
       "ref": {
-        "block": 10,
+        "block": 14,
         "source": 0,
         "find": "we would not hesitate to act on it"
       }
@@ -192,9 +192,48 @@
       ],
       "explain": "Ibn Hajar quotes him and adds that a connected version in the work of another master removes the difficulty. He then cites such chains.",
       "ref": {
-        "block": 11,
+        "block": 15,
         "source": 0,
         "find": "the hadith is sound (sahih), known to be connected"
+      }
+    },
+    {
+      "id": "guest",
+      "prompt": "You arrive at a wedding and only then hear a lute. You ask them to stop, they refuse, and the way home is safe. What does al-Shirbini (Shafi'i) have you do?",
+      "options": [
+        "Stay, because accepting the invitation comes first",
+        "Stay and listen, since you did not know beforehand",
+        "Leave the feast",
+        "Stay, but sit with your back to the player"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Leaving is a duty for him once they refuse to stop. Only someone who fears harm, such as at night, may stay, with dislike in the heart and without listening.",
+      "ref": {
+        "block": 7,
+        "position": 2,
+        "source": 0,
+        "find": "If they do not stop, he must leave"
+      }
+    },
+    {
+      "id": "ghazali-wine",
+      "prompt": "Why, according to al-Ghazali, are strings and certain pipes forbidden?",
+      "options": [
+        "Because every beautiful sound distracts the heart",
+        "Because they went with wine and those who drink it",
+        "Because the human voice alone may make music",
+        "Because they cost money that belongs to the poor"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that they are not forbidden for the pleasure in them. A nightingale's song pleases too, and no one forbids it.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "the emblem of drinkers"
       }
     }
   ]
