@@ -12,14 +12,16 @@ class ProgressFile {
   static const format = 'learn-islam-progress';
   static const version = 1;
 
-  /// Values that belong to this phone and are never copied: when it last looked
-  /// for an update or an answer, and reports it still has to send (this phone sends
-  /// them, so a copy would send them twice). A new store that keeps such a value adds
-  /// its key here.
+  /// Values that belong to this phone and are never copied: when it last looked for an
+  /// update or an answer, the list of phone screens, and reports it still has to send
+  /// (this phone sends them, so a copy would send them twice). A new store that keeps
+  /// such a value adds its key here.
   static const deviceOnly = {
     'updates.lastCheck',
     'reports.waiting',
     'reports.lastAsk',
+    'screens.lastFetch',
+    'screens.list',
     // Whoever has its secret is that learner in the leagues.
     'leagues.v1',
   };

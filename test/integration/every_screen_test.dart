@@ -109,8 +109,10 @@ void main() {
       final bank = BankScope.of(navigator.context);
       final questions = [
         for (final s in content.sections)
-          for (final id in s.modules.expand((m) => m.lessonIds))
+          for (final id in s.modules.expand((m) => m.lessonIds)) ...[
             ...bank.forLesson(id).where((q) => q.id.startsWith('q:')),
+            ...bank.peopleOf(id),
+          ],
       ];
       expect(roots.length, greaterThan(10));
       expect(questions.length, greaterThan(50));
@@ -123,6 +125,17 @@ void main() {
         }
         for (final text in [...paleTexts(tester), ...brokenTexts(tester)]) {
           problems.add('$name: $text');
+        }
+        // A page left in the soft dark would glow on an OLED screen.
+        if (black) {
+          for (final page in tester.elementList(find.byType(Scaffold))) {
+            final colour =
+                (page.widget as Scaffold).backgroundColor ??
+                Theme.of(page).scaffoldBackgroundColor;
+            if (colour != const Color(0xFF000000)) {
+              problems.add('$name: the page is not black in true black mode');
+            }
+          }
         }
         for (final arabic in tester.widgetList<ArabicText>(
           find.byType(ArabicText),

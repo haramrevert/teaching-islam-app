@@ -65,9 +65,9 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
           );
     final groups = glossaryGroups(shown);
     return Scaffold(
-      backgroundColor: colors.tint(_indigo, const Color(0xFFE8EDFF)),
+      backgroundColor: colors.page(_indigo, const Color(0xFFE8EDFF)),
       appBar: AppBar(
-        backgroundColor: _indigo,
+        backgroundColor: colors.bar(_indigo),
         foregroundColor: Colors.white,
         title: const OneLine('Glossary'),
       ),

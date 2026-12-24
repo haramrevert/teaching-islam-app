@@ -202,12 +202,13 @@ class VerseCard extends StatelessWidget {
 }
 
 /// The app bar of a session: what it is, where one is, and a progress line.
-AppBar sessionBar({
+AppBar sessionBar(
+  BuildContext context, {
   required String title,
   required String subtitle,
   required double value,
 }) => AppBar(
-  backgroundColor: memorizeColor,
+  backgroundColor: AppColors.of(context).bar(memorizeColor),
   foregroundColor: Colors.white,
   title: Column(
     crossAxisAlignment: CrossAxisAlignment.start,

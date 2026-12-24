@@ -155,6 +155,12 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
   @override
+  void initState() {
+    super.initState();
+    unawaited(_reading.refreshScreenList());
+  }
+
+  @override
   Widget build(BuildContext context) {
     final app = ListenableBuilder(
       listenable: _reading,
