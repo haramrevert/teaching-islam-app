@@ -1,933 +1,214 @@
 {
  "note": "People to know in each lesson: at most three, the ones the lesson turns on. Ids from people.json. Every other name can be tapped but need not be remembered.",
  "lessons": {
-  "tasawwuf.orders.2": [
-   "al-qushayri",
-   "al-ghazali",
-   "ibn-taymiyya"
-  ],
-  "tasawwuf.debate.2": [
-   "ibn-taymiyya",
-   "ibn-qayyim-al-jawziyya",
-   "al-mufid"
-  ],
-  "aqeedah.quran-created.2": [
-   "al-bukhari",
-   "al-ghazali",
-   "ibn-taymiyya"
-  ],
-  "aqeedah.imamate.2": [
-   "al-mufid",
-   "al-saduq",
-   "al-murtada"
-  ],
-  "aqeedah.religions.2": [
-   "ibn-hazm",
-   "ibn-qayyim-al-jawziyya",
-   "al-kulayni"
-  ],
-  "aqeedah.religions.1": [
-   "al-ghazali",
-   "ibn-taymiyya",
-   "ibn-hazm"
-  ],
-  "aqeedah.attributes.2": [
-   "al-ashari",
-   "al-zamakhshari",
-   "ibn-taymiyya"
-  ],
-  "aqeedah.eschatology.2": [
-   "ibn-qayyim-al-jawziyya",
-   "abd-al-jabbar",
-   "al-mufid"
-  ],
-  "tasawwuf.concepts.2": [
-   "al-qushayri",
-   "al-ghazali",
-   "ibn-taymiyya"
-  ],
-  "sects.shia-branches.2": [
-   "al-tusi",
-   "al-mufid",
-   "ibn-taymiyya"
-  ],
-  "aqeedah.attributes.1": [
-   "al-juwayni",
-   "ibn-qudama",
-   "ibn-taymiyya"
-  ],
-  "aqeedah.eschatology.1": [
-   "al-tahawi",
-   "al-ashari",
-   "al-saduq"
-  ],
-  "aqeedah.imamate.1": [
-   "al-saduq",
-   "al-mufid",
-   "al-allama-al-hilli"
-  ],
-  "aqeedah.iman.1": [
-   "al-tahawi",
-   "ibn-qudama",
-   "al-baqillani"
-  ],
-  "aqeedah.prophethood.1": [
-   "al-saduq",
-   "al-mufid",
-   "ibn-taymiyya"
-  ],
-  "aqeedah.qadar.1": [
-   "al-ashari",
-   "al-juwayni",
-   "al-shahrastani"
-  ],
-  "aqeedah.quran-created.1": [
-   "ahmad-ibn-hanbal",
-   "al-ashari"
-  ],
-  "aqeedah.schools.1": [
-   "al-ashari",
-   "al-baqillani"
-  ],
-  "aqeedah.schools.2": [
-   "al-maturidi",
-   "al-ashari"
-  ],
-  "aqeedah.schools.3": [
-   "ibn-qudama",
-   "ahmad-ibn-hanbal"
-  ],
-  "aqeedah.schools.4": [
-   "abd-al-jabbar",
-   "al-ashari"
-  ],
-  "aqeedah.schools.5": [
-   "al-mufid",
-   "al-saduq"
-  ],
-  "aqeedah.schools.6": [
-   "al-hadi-ila-al-haqq",
-   "al-shahrastani"
-  ],
-  "aqeedah.schools.7": [
-   "jafar-al-sadiq",
-   "al-qadi-al-numan"
-  ],
-  "aqeedah.unseen.1": [
-   "ibn-taymiyya",
-   "al-qurtubi",
-   "al-ashari"
-  ],
-  "arabic.reading.3": [
-   "al-bukhari"
-  ],
-  "arabic.reading.5": [
-   "ibn-qudama"
-  ],
-  "fiqh.akhlaq.1": [
-   "al-ghazali",
-   "ibn-abi-zayd",
-   "al-nawawi"
-  ],
-  "fiqh.apostasy.1": [
-   "al-sarakhsi",
-   "ibn-qudama",
-   "abu-yusuf"
-  ],
-  "fiqh.crime.1": [
-   "al-marghinani",
-   "ibn-abi-zayd",
-   "ibn-hazm"
-  ],
-  "fiqh.crime.2": [
-   "al-marghinani",
-   "ibn-qudama",
-   "al-muhaqqiq-al-hilli"
-  ],
-  "fiqh.dress.1": [
-   "al-nawawi",
-   "ibn-qudama"
-  ],
-  "fiqh.family.1": [
-   "ibn-abi-zayd",
-   "abu-hanifa",
-   "ibn-qudama"
-  ],
-  "fiqh.fasting.1": [
-   "al-nawawi",
-   "malik"
-  ],
-  "fiqh.fasting.2": [
-   "abu-hurayra",
-   "jafar-al-sadiq",
-   "ibn-abbas"
-  ],
-  "fiqh.fasting.3": [
-   "aisha",
-   "ibn-abbas",
-   "al-shafii"
-  ],
-  "fiqh.food.1": [
-   "al-marghinani",
-   "al-shafii",
-   "malik"
-  ],
-  "fiqh.funerals.1": [
-   "umar",
-   "aisha",
-   "abu-hanifa"
-  ],
-  "fiqh.governance.1": [
-   "al-nawawi",
-   "al-allama-al-hilli",
-   "ibn-khaldun"
-  ],
-  "fiqh.hajj.1": [
-   "ibn-abi-zayd",
-   "al-nawawi",
-   "ibn-qudama"
-  ],
-  "fiqh.jihad.1": [
-   "al-sarakhsi",
-   "al-shafii",
-   "al-qurtubi"
-  ],
-  "fiqh.madhabs.1": [
-   "abu-hanifa",
-   "abu-yusuf",
-   "al-shaybani"
-  ],
-  "fiqh.madhabs.2": [
-   "malik",
-   "khalil"
-  ],
-  "fiqh.madhabs.3": [
-   "al-shafii",
-   "al-nawawi"
-  ],
-  "fiqh.madhabs.4": [
-   "ahmad-ibn-hanbal",
-   "ibn-qudama"
-  ],
-  "fiqh.madhabs.5": [
-   "ibn-qayyim-al-jawziyya",
-   "ibn-taymiyya"
-  ],
-  "fiqh.madhabs.6": [
-   "jafar-al-sadiq",
-   "al-mufid",
-   "al-muhaqqiq-al-hilli"
-  ],
-  "fiqh.madhabs.7": [
-   "al-hadi-ila-al-haqq"
-  ],
-  "fiqh.madhabs.8": [
-   "al-qadi-al-numan",
-   "jafar-al-sadiq"
-  ],
-  "fiqh.madhabs.9": [
-   "al-saduq"
-  ],
-  "fiqh.music.1": [
-   "ibn-hazm",
-   "al-bukhari",
-   "ibn-hajar"
-  ],
-  "fiqh.prayer.1": [
-   "abu-hanifa"
-  ],
-  "fiqh.prayer.2": [
-   "ibn-abi-zayd",
-   "ibn-hazm",
-   "al-nawawi"
-  ],
-  "fiqh.prayer.3": [
-   "ibn-abi-zayd",
-   "al-shafii"
-  ],
-  "fiqh.prayer.4": [
-   "abu-hanifa",
-   "al-nawawi",
-   "al-muhaqqiq-al-hilli"
-  ],
-  "fiqh.purity.1": [
-   "abu-hanifa",
-   "abu-yusuf"
-  ],
-  "fiqh.purity.2": [
-   "aisha",
-   "al-muhaqqiq-al-hilli",
-   "al-nawawi"
-  ],
-  "fiqh.purity.3": [
-   "umar",
-   "ibn-masud",
-   "jafar-al-sadiq"
-  ],
-  "fiqh.trade.1": [
-   "ibn-abbas",
-   "al-nawawi",
-   "al-shafii"
-  ],
-  "fiqh.zakat.1": [
-   "al-shafii",
-   "ibn-qudama"
-  ],
-  "fiqh.zakat.2": [
-   "umar",
-   "al-tabari",
-   "al-shafii"
-  ],
-  "foundations.authority.1": [
-   "al-ghazali",
-   "al-qarafi",
-   "malik"
-  ],
-  "foundations.authority.2": [
-   "ibn-khaldun",
-   "al-nawawi",
-   "khalil"
-  ],
-  "foundations.choosing-tradition.1": [
-   "al-tahawi",
-   "ibn-khaldun"
-  ],
-  "foundations.choosing-tradition.2": [
-   "ali",
-   "al-mufid",
-   "jafar-al-sadiq"
-  ],
-  "foundations.choosing-tradition.3": [
-   "ali",
-   "abu-bakr",
-   "umar"
-  ],
-  "foundations.choosing-tradition.4": [
-   "ibn-taymiyya",
-   "al-hadi-ila-al-haqq"
-  ],
-  "foundations.core-beliefs.1": [
-   "ali"
-  ],
-  "foundations.core-beliefs.2": [
-   "al-qadi-al-numan",
-   "al-baqir"
-  ],
-  "foundations.core-beliefs.3": [
-   "al-tahawi"
-  ],
-  "foundations.map.1": [
-   "ali",
-   "al-shahrastani"
-  ],
-  "foundations.map.2": [
-   "ibn-khaldun"
-  ],
-  "foundations.schools-intro.1": [
-   "abu-hanifa",
-   "malik",
-   "al-shafii"
-  ],
-  "foundations.schools-intro.2": [
-   "al-shahrastani"
-  ],
-  "foundations.schools-intro.3": [
-   "ahmad-ibn-hanbal",
-   "al-ashari"
-  ],
-  "hadith-collections.basics.1": [
-   "ibn-hajar",
-   "al-nawawi",
-   "al-shahid-al-thani"
-  ],
-  "hadith-collections.forty.1": [
-   "al-nawawi",
-   "abu-dawud"
-  ],
-  "hadith-collections.genres.1": [
-   "malik",
-   "ahmad-ibn-hanbal"
-  ],
-  "hadith-collections.qudsi.1": [
-   "al-bukhari",
-   "al-dhahabi",
-   "ibn-taymiyya"
-  ],
-  "hadith-collections.shia.1": [
-   "al-kulayni",
-   "al-saduq",
-   "al-tusi"
-  ],
-  "hadith-collections.shia.2": [
-   "ali",
-   "zayd-ibn-ali",
-   "al-qadi-al-numan"
-  ],
-  "hadith-collections.sunni.1": [
-   "al-bukhari",
-   "muslim",
-   "abu-dawud"
-  ],
-  "hadith-collections.sunni.2": [
-   "al-bukhari",
-   "ibn-hajar"
-  ],
-  "hadith-sciences.companions.1": [
-   "ali",
-   "muawiya",
-   "al-mufid"
-  ],
-  "hadith-sciences.conflict.1": [
-   "al-tahawi",
-   "al-tusi"
-  ],
-  "hadith-sciences.criteria.1": [
-   "ibn-hajar",
-   "al-dhahabi",
-   "al-tusi"
-  ],
-  "hadith-sciences.defects.1": [
-   "al-bukhari",
-   "muslim",
-   "ibn-hajar"
-  ],
-  "hadith-sciences.fabrication.1": [
-   "ali",
-   "muawiya",
-   "al-dhahabi"
-  ],
-  "hadith-sciences.grading.1": [
-   "ibn-hajar"
-  ],
-  "hadith-sciences.grading.2": [
-   "ibn-hajar"
-  ],
-  "hadith-sciences.grading.3": [
-   "ibn-hajar",
-   "al-razi",
-   "al-tabari"
-  ],
-  "hadith-sciences.isnad.1": [
-   "al-bukhari",
-   "al-kulayni",
-   "al-suyuti"
-  ],
-  "hadith-sciences.matn.1": [
-   "aisha",
-   "malik",
-   "al-nawawi"
-  ],
-  "hadith-sciences.quran-only.1": [
-   "al-shafii",
-   "al-suyuti",
-   "rida"
-  ],
-  "hadith-sciences.rijal.1": [
-   "ibn-hajar",
-   "al-dhahabi"
-  ],
-  "hadith-sciences.rijal.2": [
-   "ibn-abbas",
-   "ibn-hajar",
-   "jafar-al-sadiq"
-  ],
-  "hadith-sciences.tracing.1": [
-   "al-bukhari",
-   "muslim"
-  ],
-  "hadith-sciences.transmission.1": [
-   "al-sarakhsi",
-   "al-suyuti",
-   "al-shahid-al-thani"
-  ],
-  "hadith-sciences.writing.1": [
-   "umar",
-   "ali",
-   "ibn-hajar"
-  ],
-  "history.andalus.1": [
-   "ibn-hazm"
-  ],
-  "history.conquests.1": [
-   "umar",
-   "abu-yusuf",
-   "al-tabari"
-  ],
-  "history.empires.1": [
-   "zayd-ibn-ali"
-  ],
-  "history.empires.2": [
-   "al-qadi-al-numan",
-   "ibn-khaldun"
-  ],
-  "history.fitna.1": [
-   "ali",
-   "muawiya",
-   "aisha"
-  ],
-  "history.fitna.2": [
-   "al-husayn",
-   "yazid"
-  ],
-  "history.fitna.3": [
-   "yazid",
-   "al-husayn",
-   "ibn-kathir"
-  ],
-  "history.learning.1": [
-   "al-ghazali",
-   "ibn-khaldun"
-  ],
-  "history.minorities.1": [
-   "umar",
-   "abu-yusuf",
-   "ibn-qayyim-al-jawziyya"
-  ],
-  "history.modern.1": [
-   "al-jabarti",
-   "rida"
-  ],
-  "history.mongols.1": [
-   "ibn-taymiyya",
-   "ibn-kathir",
-   "al-dhahabi"
-  ],
-  "history.rashidun.1": [
-   "abu-bakr",
-   "umar",
-   "uthman"
-  ],
-  "history.reform.1": [
-   "abduh"
-  ],
-  "history.ridda.1": [
-   "abu-bakr",
-   "umar",
-   "ibn-ishaq"
-  ],
-  "history.science.1": [
-   "al-ghazali",
-   "ibn-khaldun"
-  ],
-  "history.slavery.1": [
-   "umar",
-   "malik",
-   "ibn-qudama"
-  ],
-  "history.slavery.2": [
-   "ibn-khaldun",
-   "al-tabari"
-  ],
-  "history.small-states.1": [
-   "zayd-ibn-ali",
-   "al-hadi-ila-al-haqq",
-   "jafar-al-sadiq"
-  ],
-  "history.small-states.2": [
-   "ali"
-  ],
-  "history.succession.1": [
-   "abu-bakr",
-   "umar",
-   "ali"
-  ],
-  "history.timeline.1": [
-   "ali",
-   "muawiya",
-   "al-husayn"
-  ],
-  "history.women.1": [
-   "aisha"
-  ],
-  "history.women.2": [
-   "aisha",
-   "ibn-hajar"
-  ],
-  "library.commentators.1": [
-   "al-tabari",
-   "al-qurtubi",
-   "ibn-kathir"
-  ],
-  "library.commentators.2": [
-   "al-zamakhshari",
-   "al-razi",
-   "al-tabarsi"
-  ],
-  "library.creed-books.1": [
-   "al-tahawi",
-   "al-ghazali",
-   "al-mufid"
-  ],
-  "library.hadith-scholars.1": [
-   "al-bukhari",
-   "ibn-hajar",
-   "al-kulayni"
-  ],
-  "library.historians.1": [
-   "al-tabari",
-   "ibn-khaldun"
-  ],
-  "library.how-to.1": [
-   "al-dhahabi",
-   "ibn-hajar"
-  ],
-  "library.law-books.1": [
-   "ibn-qudama",
-   "al-nawawi",
-   "malik"
-  ],
-  "library.modern-authors.1": [
-   "rida",
-   "abduh"
-  ],
-  "library.philosophers.1": [
-   "al-ghazali"
-  ],
-  "library.philosophers.2": [
-   "al-ghazali",
-   "ibn-taymiyya"
-  ],
-  "library.shia-scholars.1": [
-   "al-mufid",
-   "al-murtada",
-   "al-tusi"
-  ],
-  "library.sufi-books.1": [
-   "al-qushayri",
-   "al-ghazali"
-  ],
-  "quran.memorizing.1": [
-   "ibn-khaldun",
-   "al-suyuti"
-  ],
-  "quran.memorizing.2": [
-   "al-nawawi"
-  ],
-  "quran.prophets.1": [
-   "al-tabari",
-   "ibn-kathir"
-  ],
-  "quran.stories.1": [
-   "al-tabari",
-   "ibn-kathir",
-   "al-razi"
-  ],
-  "quran.stories.2": [
-   "al-tabari",
-   "ibn-kathir",
-   "ibn-ishaq"
-  ],
-  "quran.stories.3": [
-   "al-tabari",
-   "ibn-kathir",
-   "al-razi"
-  ],
-  "quran.stories.4": [
-   "al-tabari",
-   "al-razi",
-   "ibn-kathir"
-  ],
-  "quran.stories.5": [
-   "al-tabari",
-   "ibn-ishaq",
-   "al-razi"
-  ],
-  "quran.stories.6": [
-   "al-tabari",
-   "ibn-kathir",
-   "al-qurtubi"
-  ],
-  "quran.structure.1": [
-   "al-suyuti",
-   "ibn-taymiyya"
-  ],
-  "quran.structure.2": [
-   "al-suyuti",
-   "al-tabarsi"
-  ],
-  "quran.surahs.1": [
-   "al-qurtubi"
-  ],
-  "quran.surahs.2": [
-   "ibn-masud",
-   "al-tabari",
-   "ibn-kathir"
-  ],
-  "quran.surahs.3": [
-   "al-suyuti",
-   "al-tabari"
-  ],
-  "quran.surahs.4": [
-   "al-tabari",
-   "ibn-ishaq",
-   "ibn-abbas"
-  ],
-  "quran.themes.1": [
-   "al-tabari",
-   "ibn-kathir"
-  ],
-  "quran.themes.2": [
-   "al-tabari",
-   "al-zamakhshari",
-   "al-tusi"
-  ],
-  "quran.translations.1": [
-   "abu-hanifa"
-  ],
-  "quranic-sciences.asbab.1": [
-   "al-suyuti"
-  ],
-  "quranic-sciences.chronology.1": [
-   "ibn-abbas",
-   "al-suyuti"
-  ],
-  "quranic-sciences.compilation.1": [
-   "abu-bakr",
-   "uthman",
-   "al-tabarsi"
-  ],
-  "quranic-sciences.compilation.2": [
-   "al-baqillani",
-   "al-mufid",
-   "ibn-masud"
-  ],
-  "quranic-sciences.ijaz.1": [
-   "al-baqillani",
-   "al-murtada"
-  ],
-  "quranic-sciences.language.1": [
-   "aisha",
-   "uthman",
-   "al-suyuti"
-  ],
-  "quranic-sciences.letters.1": [
-   "al-tabari",
-   "al-razi",
-   "al-suyuti"
-  ],
-  "quranic-sciences.muhkam.1": [
-   "ibn-taymiyya",
-   "al-razi",
-   "al-tabarsi"
-  ],
-  "quranic-sciences.naskh.1": [
-   "al-suyuti",
-   "al-tusi"
-  ],
-  "quranic-sciences.qiraat.1": [
-   "uthman"
-  ],
-  "quranic-sciences.qiraat.2": [
-   "aisha",
-   "al-tabari",
-   "al-qurtubi"
-  ],
-  "quranic-sciences.tajweed.1": [
-   "ibn-taymiyya"
-  ],
-  "quranic-sciences.tajweed.5": [
-   "ibn-masud"
-  ],
-  "sects.early.1": [
-   "al-shahrastani",
-   "al-hasan-al-basri",
-   "wasil-ibn-ata"
-  ],
-  "sects.heresiography.1": [
-   "al-shahrastani",
-   "al-ashari",
-   "ibn-hazm"
-  ],
-  "sects.modern.1": [
-   "ibn-taymiyya"
-  ],
-  "sects.shia-branches.1": [
-   "ali",
-   "jafar-al-sadiq",
-   "al-shahrastani"
-  ],
-  "sira.battles.1": [
-   "ibn-ishaq",
-   "al-waqidi"
-  ],
-  "sira.battles.2": [
-   "al-waqidi",
-   "ibn-ishaq",
-   "al-nawawi"
-  ],
-  "sira.family.1": [
-   "khadija",
-   "uthman",
-   "ali"
-  ],
-  "sira.ghadir.1": [
-   "ali",
-   "al-mufid",
-   "ibn-taymiyya"
-  ],
-  "sira.letters.1": [
-   "ibn-ishaq",
-   "al-waqidi",
-   "al-bukhari"
-  ],
-  "sira.marriages.1": [
-   "khadija",
-   "aisha",
-   "al-shafii"
-  ],
-  "sira.marriages.2": [
-   "aisha",
-   "al-qurtubi",
-   "ibn-hajar"
-  ],
-  "sira.mecca.1": [
-   "khadija",
-   "ibn-ishaq",
-   "aisha"
-  ],
-  "sira.mecca.2": [
-   "abu-bakr",
-   "umar",
-   "ibn-ishaq"
-  ],
-  "sira.medina.1": [
-   "ibn-ishaq",
-   "abu-bakr"
-  ],
-  "sira.medina.2": [
-   "al-waqidi",
-   "ibn-ishaq"
-  ],
-  "sira.medina.3": [
-   "ali",
-   "aisha",
-   "ibn-ishaq"
-  ],
-  "sira.medina.4": [
-   "ibn-ishaq",
-   "al-waqidi",
-   "ali"
-  ],
-  "sira.miracles.1": [
-   "ibn-kathir",
-   "al-dhahabi",
-   "abd-al-jabbar"
-  ],
-  "sira.person.1": [
-   "aisha"
-  ],
-  "sira.sources.1": [
-   "ibn-ishaq",
-   "ibn-hisham",
-   "al-waqidi"
-  ],
-  "sira.tabuk.1": [
-   "ali",
-   "ibn-ishaq",
-   "al-waqidi"
-  ],
-  "tafsir.comparing.1": [
-   "al-tabari",
-   "ibn-kathir",
-   "al-qurtubi"
-  ],
-  "tafsir.comparing.10": [
-   "ibn-taymiyya",
-   "ibn-qayyim-al-jawziyya",
-   "al-tabari"
-  ],
-  "tafsir.comparing.11": [
-   "al-tabari",
-   "al-qurtubi",
-   "ibn-kathir"
-  ],
-  "tafsir.comparing.2": [
-   "al-tabari",
-   "al-qurtubi",
-   "al-tabarsi"
-  ],
-  "tafsir.comparing.3": [
-   "al-tabari",
-   "al-qurtubi",
-   "rida"
-  ],
-  "tafsir.comparing.4": [
-   "ibn-abbas",
-   "al-tabari",
-   "ibn-kathir"
-  ],
-  "tafsir.comparing.5": [
-   "al-tabari",
-   "al-qurtubi",
-   "rida"
-  ],
-  "tafsir.comparing.6": [
-   "ali",
-   "al-tabari",
-   "al-tusi"
-  ],
-  "tafsir.comparing.7": [
-   "abduh",
-   "rida",
-   "al-tabari"
-  ],
-  "tafsir.comparing.8": [
-   "umar",
-   "al-tabari",
-   "al-razi"
-  ],
-  "tafsir.comparing.9": [
-   "al-tabari",
-   "al-razi",
-   "ibn-kathir"
-  ],
-  "tafsir.types.1": [
-   "ibn-taymiyya",
-   "al-tusi"
-  ],
-  "tafsir.types.2": [
-   "al-zamakhshari",
-   "al-razi"
-  ],
-  "tafsir.types.3": [
-   "abduh",
-   "rida"
-  ],
-  "tasawwuf.concepts.1": [
-   "al-qushayri"
-  ],
-  "tasawwuf.debate.1": [
-   "al-ghazali",
-   "ibn-taymiyya",
-   "al-suyuti"
-  ],
-  "tasawwuf.orders.1": [
-   "al-qushayri"
-  ],
-  "usul-al-fiqh.maxims.1": [
-   "al-suyuti",
-   "al-qarafi"
-  ],
-  "usul-al-fiqh.methods.1": [
-   "al-shafii",
-   "al-ghazali",
-   "al-qarafi"
-  ],
-  "usul-al-fiqh.methods.2": [
-   "al-ghazali"
-  ],
-  "usul-al-fiqh.rulings.1": [
-   "al-ghazali",
-   "al-sarakhsi"
-  ],
-  "usul-al-fiqh.sources.1": [
-   "al-shafii",
-   "ibn-hazm"
-  ],
-  "usul-al-fiqh.sources.2": [
-   "ibn-qayyim-al-jawziyya",
-   "abu-hanifa",
-   "malik"
-  ]
+  "tasawwuf.orders.2": ["al-qushayri", "al-ghazali", "ibn-taymiyya"],
+  "tasawwuf.debate.2": ["ibn-taymiyya", "ibn-qayyim-al-jawziyya", "al-mufid"],
+  "aqeedah.quran-created.2": ["al-bukhari", "al-ghazali", "ibn-taymiyya"],
+  "aqeedah.imamate.2": ["al-mufid", "al-saduq", "al-murtada"],
+  "aqeedah.religions.2": ["ibn-hazm", "ibn-qayyim-al-jawziyya", "al-kulayni"],
+  "aqeedah.religions.1": ["al-ghazali", "ibn-taymiyya", "ibn-hazm"],
+  "aqeedah.attributes.2": ["al-ashari", "al-zamakhshari", "ibn-taymiyya"],
+  "aqeedah.eschatology.2": ["ibn-qayyim-al-jawziyya", "abd-al-jabbar", "al-mufid"],
+  "tasawwuf.concepts.2": ["al-qushayri", "al-ghazali", "ibn-taymiyya"],
+  "sects.shia-branches.2": ["al-tusi", "al-mufid", "ibn-taymiyya"],
+  "aqeedah.attributes.1": ["al-juwayni", "ibn-qudama", "ibn-taymiyya"],
+  "aqeedah.eschatology.1": ["al-tahawi", "al-ashari", "al-saduq"],
+  "aqeedah.imamate.1": ["al-saduq", "al-mufid", "al-allama-al-hilli"],
+  "aqeedah.iman.1": ["al-tahawi", "ibn-qudama", "al-baqillani"],
+  "aqeedah.prophethood.1": ["al-saduq", "al-mufid", "ibn-taymiyya"],
+  "aqeedah.qadar.1": ["al-ashari", "al-juwayni", "al-shahrastani"],
+  "aqeedah.quran-created.1": ["ahmad-ibn-hanbal", "al-ashari"],
+  "aqeedah.schools.1": ["al-ashari", "al-baqillani"],
+  "aqeedah.schools.2": ["al-maturidi", "al-ashari"],
+  "aqeedah.schools.3": ["ibn-qudama", "ahmad-ibn-hanbal"],
+  "aqeedah.schools.4": ["abd-al-jabbar", "al-ashari"],
+  "aqeedah.schools.5": ["al-mufid", "al-saduq"],
+  "aqeedah.schools.6": ["al-hadi-ila-al-haqq", "al-shahrastani"],
+  "aqeedah.schools.7": ["jafar-al-sadiq", "al-qadi-al-numan"],
+  "aqeedah.unseen.1": ["ibn-taymiyya", "al-qurtubi", "al-ashari"],
+  "arabic.reading.3": ["al-bukhari"],
+  "arabic.reading.5": ["ibn-qudama"],
+  "fiqh.akhlaq.1": ["al-ghazali", "ibn-abi-zayd", "al-nawawi"],
+  "fiqh.apostasy.1": ["al-sarakhsi", "ibn-qudama", "abu-yusuf"],
+  "fiqh.crime.1": ["al-marghinani", "ibn-abi-zayd", "ibn-hazm"],
+  "fiqh.crime.2": ["al-marghinani", "ibn-qudama", "al-muhaqqiq-al-hilli"],
+  "fiqh.dress.1": ["al-nawawi", "ibn-qudama"],
+  "fiqh.family.1": ["ibn-abi-zayd", "abu-hanifa", "ibn-qudama"],
+  "fiqh.fasting.1": ["al-nawawi", "malik"],
+  "fiqh.fasting.2": ["abu-hurayra", "jafar-al-sadiq", "ibn-abbas"],
+  "fiqh.fasting.3": ["aisha", "ibn-abbas", "al-shafii"],
+  "fiqh.food.1": ["al-marghinani", "al-shafii", "malik"],
+  "fiqh.funerals.1": ["umar", "aisha", "abu-hanifa"],
+  "fiqh.governance.1": ["al-nawawi", "al-allama-al-hilli", "ibn-khaldun"],
+  "fiqh.hajj.1": ["ibn-abi-zayd", "al-nawawi", "ibn-qudama"],
+  "fiqh.jihad.1": ["al-sarakhsi", "al-shafii", "al-qurtubi"],
+  "fiqh.madhabs.1": ["abu-hanifa", "abu-yusuf", "al-shaybani"],
+  "fiqh.madhabs.2": ["malik", "khalil"],
+  "fiqh.madhabs.3": ["al-shafii", "al-nawawi"],
+  "fiqh.madhabs.4": ["ahmad-ibn-hanbal", "ibn-qudama"],
+  "fiqh.madhabs.5": ["ibn-qayyim-al-jawziyya", "ibn-taymiyya"],
+  "fiqh.madhabs.6": ["jafar-al-sadiq", "al-mufid", "al-muhaqqiq-al-hilli"],
+  "fiqh.madhabs.7": ["al-hadi-ila-al-haqq"],
+  "fiqh.madhabs.8": ["al-qadi-al-numan", "jafar-al-sadiq"],
+  "fiqh.madhabs.9": ["al-saduq"],
+  "fiqh.music.1": ["ibn-hazm", "al-bukhari", "ibn-hajar"],
+  "fiqh.prayer.1": ["abu-hanifa"],
+  "fiqh.prayer.2": ["ibn-abi-zayd", "ibn-hazm", "al-nawawi"],
+  "fiqh.prayer.3": ["ibn-abi-zayd", "al-shafii"],
+  "fiqh.prayer.4": ["abu-hanifa", "al-nawawi", "al-muhaqqiq-al-hilli"],
+  "fiqh.purity.1": ["abu-hanifa", "abu-yusuf"],
+  "fiqh.purity.2": ["aisha", "al-muhaqqiq-al-hilli", "al-nawawi"],
+  "fiqh.purity.3": ["umar", "ibn-masud", "jafar-al-sadiq"],
+  "fiqh.trade.1": ["ibn-abbas", "al-nawawi", "al-shafii"],
+  "fiqh.zakat.1": ["al-shafii", "ibn-qudama"],
+  "fiqh.zakat.2": ["umar", "al-tabari", "al-shafii"],
+  "foundations.authority.1": ["al-ghazali", "al-qarafi", "malik"],
+  "foundations.authority.2": ["ibn-khaldun", "al-nawawi", "khalil"],
+  "foundations.choosing-tradition.1": ["al-tahawi", "ibn-khaldun"],
+  "foundations.choosing-tradition.2": ["ali", "al-mufid", "jafar-al-sadiq"],
+  "foundations.choosing-tradition.3": ["ali", "abu-bakr", "umar"],
+  "foundations.choosing-tradition.4": ["ibn-taymiyya", "al-hadi-ila-al-haqq"],
+  "foundations.core-beliefs.1": ["ali"],
+  "foundations.core-beliefs.2": ["al-qadi-al-numan", "al-baqir"],
+  "foundations.core-beliefs.3": ["al-tahawi"],
+  "foundations.map.1": ["ali", "al-shahrastani"],
+  "foundations.map.2": ["ibn-khaldun"],
+  "foundations.schools-intro.1": ["abu-hanifa", "malik", "al-shafii"],
+  "foundations.schools-intro.2": ["al-shahrastani"],
+  "foundations.schools-intro.3": ["ahmad-ibn-hanbal", "al-ashari"],
+  "hadith-collections.basics.1": ["ibn-hajar", "al-nawawi", "al-shahid-al-thani"],
+  "hadith-collections.forty.1": ["al-nawawi", "abu-dawud"],
+  "hadith-collections.genres.1": ["malik", "ahmad-ibn-hanbal"],
+  "hadith-collections.qudsi.1": ["al-bukhari", "al-dhahabi", "ibn-taymiyya"],
+  "hadith-collections.shia.1": ["al-kulayni", "al-saduq", "al-tusi"],
+  "hadith-collections.shia.2": ["ali", "zayd-ibn-ali", "al-qadi-al-numan"],
+  "hadith-collections.sunni.1": ["al-bukhari", "muslim", "abu-dawud"],
+  "hadith-collections.sunni.2": ["al-bukhari", "ibn-hajar"],
+  "hadith-sciences.companions.1": ["ali", "muawiya", "al-mufid"],
+  "hadith-sciences.conflict.1": ["al-tahawi", "al-tusi"],
+  "hadith-sciences.criteria.1": ["ibn-hajar", "al-dhahabi", "al-tusi"],
+  "hadith-sciences.defects.1": ["al-bukhari", "muslim", "ibn-hajar"],
+  "hadith-sciences.fabrication.1": ["ali", "muawiya", "al-dhahabi"],
+  "hadith-sciences.grading.1": ["ibn-hajar"],
+  "hadith-sciences.grading.2": ["ibn-hajar"],
+  "hadith-sciences.grading.3": ["ibn-hajar", "al-razi", "al-tabari"],
+  "hadith-sciences.isnad.1": ["al-bukhari", "al-kulayni", "al-suyuti"],
+  "hadith-sciences.matn.1": ["aisha", "malik", "al-nawawi"],
+  "hadith-sciences.quran-only.1": ["al-shafii", "al-suyuti", "rida"],
+  "hadith-sciences.rijal.1": ["ibn-hajar", "al-dhahabi"],
+  "hadith-sciences.rijal.2": ["ibn-abbas", "ibn-hajar", "jafar-al-sadiq"],
+  "hadith-sciences.tracing.1": ["al-bukhari", "muslim"],
+  "hadith-sciences.transmission.1": ["al-sarakhsi", "al-suyuti", "al-shahid-al-thani"],
+  "hadith-sciences.writing.1": ["umar", "ali", "ibn-hajar"],
+  "history.andalus.1": ["ibn-hazm"],
+  "history.conquests.1": ["umar", "abu-yusuf", "al-tabari"],
+  "history.empires.1": ["zayd-ibn-ali"],
+  "history.empires.2": ["al-qadi-al-numan", "ibn-khaldun"],
+  "history.fitna.1": ["ali", "muawiya", "aisha"],
+  "history.fitna.2": ["al-husayn", "yazid"],
+  "history.fitna.3": ["yazid", "al-husayn", "ibn-kathir"],
+  "history.learning.1": ["al-ghazali", "ibn-khaldun"],
+  "history.minorities.1": ["umar", "abu-yusuf", "ibn-qayyim-al-jawziyya"],
+  "history.modern.1": ["al-jabarti", "rida"],
+  "history.mongols.1": ["ibn-taymiyya", "ibn-kathir", "al-dhahabi"],
+  "history.rashidun.1": ["abu-bakr", "umar", "uthman"],
+  "history.reform.1": ["abduh"],
+  "history.ridda.1": ["abu-bakr", "umar", "ibn-ishaq"],
+  "history.science.1": ["al-ghazali", "ibn-khaldun"],
+  "history.slavery.1": ["umar", "malik", "ibn-qudama"],
+  "history.slavery.2": ["ibn-khaldun", "al-tabari"],
+  "history.small-states.1": ["zayd-ibn-ali", "al-hadi-ila-al-haqq", "jafar-al-sadiq"],
+  "history.small-states.2": ["ali"],
+  "history.succession.1": ["abu-bakr", "umar", "ali"],
+  "history.timeline.1": ["ali", "muawiya", "al-husayn"],
+  "history.women.1": ["aisha"],
+  "history.women.2": ["aisha", "ibn-hajar"],
+  "library.commentators.1": ["al-tabari", "al-qurtubi", "ibn-kathir"],
+  "library.commentators.2": ["al-zamakhshari", "al-razi", "al-tabarsi"],
+  "library.creed-books.1": ["al-tahawi", "al-ghazali", "al-mufid"],
+  "library.hadith-scholars.1": ["al-bukhari", "ibn-hajar", "al-kulayni"],
+  "library.historians.1": ["al-tabari", "ibn-khaldun"],
+  "library.how-to.1": ["al-dhahabi", "ibn-hajar"],
+  "library.law-books.1": ["ibn-qudama", "al-nawawi", "malik"],
+  "library.modern-authors.1": ["rida", "abduh"],
+  "library.philosophers.1": ["al-ghazali"],
+  "library.philosophers.2": ["al-ghazali", "ibn-taymiyya"],
+  "library.shia-scholars.1": ["al-mufid", "al-murtada", "al-tusi"],
+  "library.sufi-books.1": ["al-qushayri", "al-ghazali"],
+  "quran.memorizing.1": ["ibn-khaldun", "al-suyuti"],
+  "quran.memorizing.2": ["al-nawawi"],
+  "quran.prophets.1": ["al-tabari", "ibn-kathir"],
+  "quran.stories.1": ["al-tabari", "ibn-kathir", "al-razi"],
+  "quran.stories.2": ["al-tabari", "ibn-kathir", "ibn-ishaq"],
+  "quran.stories.3": ["al-tabari", "ibn-kathir", "al-razi"],
+  "quran.stories.4": ["al-tabari", "al-razi", "ibn-kathir"],
+  "quran.stories.5": ["al-tabari", "ibn-ishaq", "al-razi"],
+  "quran.stories.6": ["al-tabari", "ibn-kathir", "al-qurtubi"],
+  "quran.structure.1": ["al-suyuti", "ibn-taymiyya"],
+  "quran.structure.2": ["al-suyuti", "al-tabarsi"],
+  "quran.surahs.1": ["al-qurtubi"],
+  "quran.surahs.2": ["ibn-masud", "al-tabari", "ibn-kathir"],
+  "quran.surahs.3": ["al-suyuti", "al-tabari"],
+  "quran.surahs.4": ["al-tabari", "ibn-ishaq", "ibn-abbas"],
+  "quran.themes.1": ["al-tabari", "ibn-kathir"],
+  "quran.themes.2": ["al-tabari", "al-zamakhshari", "al-tusi"],
+  "quran.translations.1": ["abu-hanifa"],
+  "quranic-sciences.asbab.1": ["al-suyuti"],
+  "quranic-sciences.chronology.1": ["ibn-abbas", "al-suyuti"],
+  "quranic-sciences.compilation.1": ["abu-bakr", "uthman", "al-tabarsi"],
+  "quranic-sciences.compilation.2": ["al-baqillani", "al-mufid", "ibn-masud"],
+  "quranic-sciences.ijaz.1": ["al-baqillani", "al-murtada"],
+  "quranic-sciences.language.1": ["aisha", "uthman", "al-suyuti"],
+  "quranic-sciences.letters.1": ["al-tabari", "al-razi", "al-suyuti"],
+  "quranic-sciences.muhkam.1": ["ibn-taymiyya", "al-razi", "al-tabarsi"],
+  "quranic-sciences.naskh.1": ["al-suyuti", "al-tusi"],
+  "quranic-sciences.qiraat.1": ["uthman"],
+  "quranic-sciences.qiraat.2": ["aisha", "al-tabari", "al-qurtubi"],
+  "quranic-sciences.tajweed.1": ["ibn-taymiyya"],
+  "quranic-sciences.tajweed.5": ["ibn-masud"],
+  "sects.early.1": ["al-shahrastani", "al-hasan-al-basri", "wasil-ibn-ata"],
+  "sects.heresiography.1": ["al-shahrastani", "al-ashari", "ibn-hazm"],
+  "sects.modern.1": ["ibn-taymiyya"],
+  "sects.shia-branches.1": ["ali", "jafar-al-sadiq", "al-shahrastani"],
+  "sira.battles.1": ["ibn-ishaq", "al-waqidi"],
+  "sira.battles.2": ["al-waqidi", "ibn-ishaq", "al-nawawi"],
+  "sira.family.1": ["khadija", "uthman", "ali"],
+  "sira.ghadir.1": ["ali", "al-mufid", "ibn-taymiyya"],
+  "sira.letters.1": ["ibn-ishaq", "al-waqidi", "al-bukhari"],
+  "sira.marriages.1": ["khadija", "aisha", "al-shafii"],
+  "sira.marriages.2": ["aisha", "al-qurtubi", "ibn-hajar"],
+  "sira.mecca.1": ["khadija", "ibn-ishaq", "aisha"],
+  "sira.mecca.2": ["abu-bakr", "umar", "ibn-ishaq"],
+  "sira.medina.1": ["ibn-ishaq", "abu-bakr"],
+  "sira.medina.2": ["al-waqidi", "ibn-ishaq"],
+  "sira.medina.3": ["ali", "aisha", "ibn-ishaq"],
+  "sira.medina.4": ["ibn-ishaq", "al-waqidi", "ali"],
+  "sira.miracles.1": ["ibn-kathir", "al-dhahabi", "abd-al-jabbar"],
+  "sira.person.1": ["aisha"],
+  "sira.sources.1": ["ibn-ishaq", "ibn-hisham", "al-waqidi"],
+  "sira.tabuk.1": ["ali", "ibn-ishaq", "al-waqidi"],
+  "tafsir.comparing.1": ["al-tabari", "ibn-kathir", "al-qurtubi"],
+  "tafsir.comparing.10": ["ibn-taymiyya", "ibn-qayyim-al-jawziyya", "al-tabari"],
+  "tafsir.comparing.11": ["al-tabari", "al-qurtubi", "ibn-kathir"],
+  "tafsir.comparing.2": ["al-tabari", "al-qurtubi", "al-tabarsi"],
+  "tafsir.comparing.3": ["al-tabari", "al-qurtubi", "rida"],
+  "tafsir.comparing.4": ["ibn-abbas", "al-tabari", "ibn-kathir"],
+  "tafsir.comparing.5": ["al-tabari", "al-qurtubi", "rida"],
+  "tafsir.comparing.6": ["ali", "al-tabari", "al-tusi"],
+  "tafsir.comparing.7": ["abduh", "rida", "al-tabari"],
+  "tafsir.comparing.8": ["umar", "al-tabari", "al-razi"],
+  "tafsir.comparing.9": ["al-tabari", "al-razi", "ibn-kathir"],
+  "tafsir.types.1": ["ibn-taymiyya", "al-tusi"],
+  "tafsir.types.2": ["al-zamakhshari", "al-razi"],
+  "tafsir.types.3": ["abduh", "rida"],
+  "tasawwuf.concepts.1": ["al-qushayri"],
+  "tasawwuf.debate.1": ["al-ghazali", "ibn-taymiyya", "al-suyuti"],
+  "tasawwuf.orders.1": ["al-qushayri"],
+  "usul-al-fiqh.maxims.1": ["al-suyuti", "al-qarafi"],
+  "usul-al-fiqh.methods.1": ["al-shafii", "al-ghazali", "al-qarafi"],
+  "usul-al-fiqh.methods.2": ["al-ghazali"],
+  "usul-al-fiqh.rulings.1": ["al-ghazali", "al-sarakhsi"],
+  "usul-al-fiqh.sources.1": ["al-shafii", "ibn-hazm"],
+  "usul-al-fiqh.sources.2": ["ibn-qayyim-al-jawziyya", "abu-hanifa", "malik"]
  }
 }
