@@ -6,7 +6,7 @@
   "order": 1,
   "stage": "choosing-school",
   "title": "The Hanafi madhab",
-  "summary": "The school of Abu Hanifa: born in Iraq, known for reasoning by analogy and juristic preference, and for open disagreement among its founders.",
+  "summary": "The school of Abu Hanifa, the silk seller of Kufa: why he was attacked and defended, how often his pupils disagreed with him, and how the school finds its answers.",
   "appliesTo": [
     {
       "tradition": "sunni"
@@ -15,7 +15,40 @@
   "blocks": [
     {
       "type": "text",
-      "markdown": "The **Hanafi** school is named after **Abu Hanifa** al-Nu'man ibn Thabit of Kufa in Iraq. It grew out of the Iraqi method that leaned on reasoning by analogy (**qiyas**) and juristic preference (**istihsan**).",
+      "markdown": "A grown woman wants to marry. She speaks the words of the contract herself, and no father or brother speaks for her. Is she married?\n\n*Al-Hidaya*, a manual of the Hanafi school, says yes. That is the view of Abu Hanifa and, in the version the school treats as well attested, of his pupil Abu Yusuf. Another pupil, Muhammad, makes the marriage wait for her guardian's approval, though one report says that he came round to their view. If she marries beneath her, her guardian may object. A later Hanafi handbook, *al-Durr al-Mukhtar*, gives a stricter fatwa here, \"because the times are corrupt\": such a marriage is not valid at all. Its commentator Ibn 'Abidin explains that this is for a woman whose guardian did not agree beforehand. He adds that many Hanafis still gave the fatwa by the older rule. Malik and al-Shafi'i, the founders of two other schools, do not let a woman's words make a marriage at all.\n\nWhere does such a school come from? Who was the man behind it, and why did he have such fierce enemies?",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "191",
+          "url": "https://shamela.ws/book/11820/262",
+          "quote": "وينعقد نكاح الحرة العاقلة البالغة برضاها وإن لم يعقد عليها ولى بكرا كانت أو ثيبا عند أبي حنيفة وأبي يوسف رحمهما الله في ظاهر الرواية وعن أبي يوسف رحمه الله أنه لا ينعقد إلا بولي وعند محمد ينعقد موقوفا وقال مالك والشافعي رحمهما الله لا ينعقد النكاح بعبارة النساء أصلا",
+          "quoteTranslation": "\"The marriage of a free, sane, adult woman is concluded by her consent, even if no guardian has concluded it for her, whether she is a virgin or was married before, according to Abu Hanifa and Abu Yusuf\", God have mercy on them, \"in the manifest transmission. From Abu Yusuf\", God have mercy on him, \"[it is also reported] that it is only concluded by a guardian. According to Muhammad it is concluded but suspended.\" Malik and al-Shafi'i, God have mercy on them, said: marriage is not concluded by the words of women at all."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "191",
+          "url": "https://shamela.ws/book/11820/262",
+          "quote": "ثم في ظاهر الرواية لا فرق بين الكفء وغير الكفء ولكن للولي الاعتراض في غير الكفء وعن أبي حنيفة وأبي يوسف أنه لا يجوز في غير الكفء لأنه كم من واقع لا يرفع ويروي رجوع محمد إلى قولهما",
+          "quoteTranslation": "Then in the manifest transmission there is no difference between a suitable match and an unsuitable one, but the guardian may object to an unsuitable one. From Abu Hanifa and Abu Yusuf [it is also reported] that it is not allowed in an unsuitable match, because many a thing that has happened cannot be undone. It is reported that Muhammad went back to the view of the two of them."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "3",
+          "page": "56–57",
+          "url": "https://shamela.ws/book/21613/1338",
+          "quote": "ويفتى) في غير الكفء ... بعدم جوازه أصلا) وهو المختار للفتوى (لفساد الزمان ... هذه رواية الحسن عن أبي حنيفة، وهذا إذا كان لها ولي لم يرض به قبل العقد ... وبه أفتى كثير من المشايخ فقد اختلف الإفتاء بحر لكن علمت أن الثاني أقرب إلى الاحتياط",
+          "quoteTranslation": "[Al-Durr al-Mukhtar:] For a man who is not her equal, the fatwa is given ... that it is not allowed at all. This is what is chosen for the fatwa, because the times are corrupt ... [Ibn 'Abidin:] This is al-Hasan's report from Abu Hanifa. It applies if she has a guardian who did not agree to it before the contract ... [On the first view, the main transmission:] Many of the masters gave the fatwa by it, so the fatwas differ: al-Bahr. But you know that the second is closer to caution."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The **Hanafi** school is named after **Abu Hanifa** al-Nu'man ibn Thabit of Kufa in Iraq. It grew out of the Iraqi method that leaned on reasoning by analogy (**qiyas**) and juristic preference (**istihsan**).\n\nThis map comes from Ibn Khaldun, a historian of the Maliki school, so it is drawn from outside. The school's own words come further down.",
       "sources": [
         {
           "kind": "book",
@@ -39,7 +72,441 @@
     },
     {
       "type": "text",
-      "markdown": "**Three founders, not one.** Hanafi books report the views of Abu Hanifa and of his two students **Abu Yusuf** and **Muhammad al-Shaybani**, who often disagree with him. The school's later scholars then say which view is followed. One example from purity law: on 'intimate contact', Abu Hanifa and Abu Yusuf say it breaks wudu by istihsan, while Muhammad follows analogy and says it does not.",
+      "markdown": "**The silk seller of Kufa.** Abu Hanifa was born in 80 AH and died in 150. He sold silk and had a shop in Kufa, in Iraq.\n\nTwo of his grandsons tell the family story differently. 'Umar says that Abu Hanifa's grandfather was from Kabul, was owned as a slave by an Arab tribe, and was freed. The father was born a Muslim. Isma'il swears by God that slavery never touched the family. They were free Persians, he says.\n\nBoth stories stand side by side in the *History of Baghdad* by al-Khatib al-Baghdadi, a Shafi'i (d. 463 AH). He also passes on a claim that the father was still a Christian when Abu Hanifa was born.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "331",
+          "url": "https://shamela.ws/book/23764/5851",
+          "quote": "ولد أبو حنيفة سنة ثمانين وكان له يوم مات سبعون سنة، ومات في سنة خمسين ومائة",
+          "quoteTranslation": "Abu Hanifa was born in the year eighty. He was seventy years old on the day he died, and he died in the year one hundred and fifty."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "326",
+          "url": "https://shamela.ws/book/23764/5846",
+          "quote": "سمعت ابن أسباط يقول: ولد أبو حنيفة وأبوه نصراني ... عمر بن حماد بن أبي حنيفة قال: أبو حنيفة النعمان ابن ثابت بن زوطى، فأما زوطى فإنه من أهل كابل، وولد ثابت على الإسلام، وكان زوطى مملوكا لبني تيم الله بن ثعلبة فأعتق، فولاؤه لبني تيم الله بن ثعلبة، ثم لبني قفل. وكان أبو حنيفة خزازا ودكانه معروف في دار عمرو بن حريث",
+          "quoteTranslation": "I heard Ibn Asbat say: Abu Hanifa was born while his father was a Christian ... 'Umar ibn Hammad ibn Abi Hanifa said: Abu Hanifa is al-Nu'man ibn Thabit ibn Zuta. As for Zuta, he was one of the people of Kabul, and Thabit was born into Islam. Zuta was a slave owned by the Banu Taym Allah ibn Tha'laba and was freed, so his bond of loyalty is to the Banu Taym Allah ibn Tha'laba, then to the Banu Qafal. Abu Hanifa was a silk seller, and his shop is known, in the house of 'Amr ibn Hurayth."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "327",
+          "url": "https://shamela.ws/book/23764/5847",
+          "quote": "أنا إسماعيل بن حماد ابن النعمان بن ثابت بن النعمان بن المرزبان من أبناء فارس الأحرار، والله ما وقع علينا رق قط، ولد جدي في سنة ثمانين",
+          "quoteTranslation": "I am Isma'il ibn Hammad ibn al-Nu'man ibn Thabit ibn al-Nu'man ibn al-Marzuban, of the free sons of Persia. By God, slavery never fell on us. My grandfather was born in the year eighty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A question he could not answer.** His pupil Zufar tells how Abu Hanifa came to law. At first he debated doctrine (*kalam*) and was famous for it. One day a woman asked him how a man should divorce his wife in the proper way. He did not know. He sent her to **Hammad ibn Abi Sulayman**, a jurist who taught nearby, and asked her to come back with the answer.\n\nWhen he heard it, he said: \"I have no need of *kalam*.\" He picked up his sandals and sat down with Hammad.\n\nAfter ten years he wanted a circle of his own, but could not bring himself to leave. Then Hammad was away for two months and left him in his seat. Abu Hanifa answered some sixty questions that were new to him. Hammad agreed with forty of the answers and disagreed with twenty. Abu Hanifa swore to stay until Hammad died, and he did. Other reports count the years differently.\n\nHammad had been a pupil of Ibrahim al-Nakha'i, an earlier jurist of Kufa. So Abu Hanifa's law grew out of his city's own teachers.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "333",
+          "url": "https://shamela.ws/book/23764/5853",
+          "quote": "سمعت أبا حنيفة يقول: كنت أنظر في الكلام حتى بلغت فيه مبلغا يشار إلي فيه بالأصابع، وكنا نجلس بالقرب من حلقة حماد بن أبي سليمان فجاءتني امرأة يوما فقالت لي: رجل له امرأة أمة أراد أن يطلقها للسنة ... فلم أدر ما أقول فأمرتها أن تسأل حمادا ثم ترجع فتخبرني ... فقلت: لا حاجة لي في الكلام. وأخذت نعلي فجلست إلى حماد فكنت أسمع مسائله فاحفظ قوله ثم يعيدها من الغد، فاحفظها ويخطئ أصحابه، فقال: لا يجلس في صدر الحلقة بحذائي غير أبي حنيفة. فصحبته عشر سنين",
+          "quoteTranslation": "I heard Abu Hanifa say: I used to study kalam until I reached a point in it where people pointed at me with their fingers. We used to sit near the circle of Hammad ibn Abi Sulayman. One day a woman came to me and said: a man has a wife who is a slave and wants to divorce her according to the sunna ... I did not know what to say. I told her to ask Hammad and then come back and tell me ... I said: I have no need of kalam. I took my sandals and sat with Hammad. I would listen to his questions and memorise what he said. The next day he repeated them, and I had them by heart while his companions made mistakes. So he said: no one shall sit at the head of the circle beside me except Abu Hanifa. I stayed with him for ten years."
+        },
+        {
+          "kind": "book",
+          "book": "manaqib-abi-hanifa-dhahabi",
+          "page": "19",
+          "url": "https://shamela.ws/book/10461/7",
+          "quote": "تفقه بحماد بن أبي سليمان صاحب إبراهيم النخعي وبغيره، وقال: اختلفت إلى حماد خمس عشرة سنة وفي رواية أخرى عنه، قال: صحبته عشرة أعوام",
+          "quoteTranslation": "He learned law from Hammad ibn Abi Sulayman, the companion of Ibrahim al-Nakha'i, and from others. He said: I went to Hammad for fifteen years. In another report from him he said: I kept his company for ten years."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "333–334",
+          "url": "https://shamela.ws/book/23764/5853",
+          "quote": "ثم نازعتني نفسي الطلب للرئاسة فأحببت أن أعتزله وأجلس في حلقة لنفسي، فخرجت يوما بالعشي وعزمي أن أفعل فلما دخلت المسجد فرأيته لم تطب نفسي أن اعتزله فجئت وجلست معه، فجاءه في تلك الليلة نعي قرابة له قد مات بالبصرة. وترك مالا وليس له وارث غيره فأمرني أن أجلس مكانه. فما هو إلا أن خرج حتى وردت علي مسائل لم أسمعها منه، فكنت أجيب وأكتب جوابي فغاب شهرين. ثم قدم فعرضت عليه المسائل- وكانت نحوا من ستين مسألة- فوافقني في أربعين وخالفني في عشرين فآليت على نفسي ألا أفارقه حتى يموت فلم أفارقه حتى مات",
+          "quoteTranslation": "Then my soul pressed me to seek leadership, and I wished to leave him and sit in a circle of my own. One evening I went out, resolved to do it. When I entered the mosque and saw him, I could not bring myself to leave him, so I came and sat with him. That night he received news that a relative of his had died in Basra, leaving money and no heir but him. He told me to sit in his place. Hardly had he left when questions came to me that I had not heard from him. I answered and wrote down my answers. He was away for two months. Then he came back and I showed him the questions, which were about sixty. He agreed with me on forty and disagreed with me on twenty. So I swore to myself that I would not leave him until he died, and I did not leave him until he died."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The man who would not be a judge.** The governor of Iraq, Ibn Hubayra, wanted him as judge of Kufa. Abu Hanifa refused. He was given ten lashes a day until he had received a hundred and ten. He is quoted as saying that his mother's grief was harder on him than the blows.\n\nLater the caliph al-Mansur called him to Baghdad and swore that he would take the post. Abu Hanifa swore that he would not. He was sent to prison. One of al-Khatib's sources says it is correct that he died there.\n\nThere are other endings. In one he gives in, sits as judge for two days, falls ill and dies. The man who tells it does not say from whom he has it. In one from Zufar, he had spoken out loudly \"in the days of Ibrahim\" and was then poisoned in Baghdad. (Ibrahim led a revolt against al-Mansur.)",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "328",
+          "url": "https://shamela.ws/book/23764/5848",
+          "quote": "كلم ابن هبيرة أبا حنيفة أن يلي له قضاء الكوفة فأبى عليه فضربه مائة سوط وعشرة أسواط في كل يوم عشرة أسواط وهو على الامتناع، فلما رأى ذلك خلى سبيله ... كان غم والدتي أشد علي من الضرب",
+          "quoteTranslation": "Ibn Hubayra spoke to Abu Hanifa about becoming judge of Kufa for him. He refused, so he had him given a hundred and ten lashes, ten lashes each day, while he kept refusing. When he saw that, he let him go ... \"My mother's grief was harder on me than the beating.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "329",
+          "url": "https://shamela.ws/book/23764/5849",
+          "quote": "أشخص أبو جعفر أمير المؤمنين أبا حنيفة، فأراده على أن يوليه القضاء فأبى، فحلف عليه ليفعلن، فحلف أبو حنيفة أن لا يفعل ... وأبى أن يلي، فأمر به إلى الحبس في الوقت ... والصحيح أنه توفي وهو في السجن",
+          "quoteTranslation": "Abu Ja'far, the Commander of the Faithful, had Abu Hanifa brought and wanted to make him judge. He refused. [The caliph] swore that he would do it, and Abu Hanifa swore that he would not ... He refused the post, so [the caliph] ordered him to prison at once ... What is correct is that he died while he was in prison."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "330–331",
+          "url": "https://shamela.ws/book/23764/5850",
+          "quote": "حدثونا عن المنصور أنه لما بنى مدينته ونزلها ... أرسل إلى أبي حنيفة، فجيء به فعرض عليه قضاء الرصافة، فأبى فقال له: إن لم تفعل ضربتك بالسياط، قال: أو تفعل؟ قال: نعم، فقعد في القضاء يومين فلم يأته أحد ... فلما كان بعد يومين اشتكى أبو حنيفة. فمرض ستة أيام ثم مات ... كان أبو حنيفة يجهر بالكلام أيام إبراهيم جهارا شديدا فقلت له: والله ما أنت بمنته حتى توضع الحبال في أعناقنا ... فحمله إلى بغداد فعاش خمسة عشر يوما ثم سقاه فمات، وذلك في سنة خمسين",
+          "quoteTranslation": "[Al-'Abbas al-Duri said:] They told us about al-Mansur, that when he had built his city and settled in it ... he sent for Abu Hanifa. He was brought, and [the caliph] offered him the post of judge of al-Rusafa. He refused. He said to him: \"If you do not do it, I will have you beaten with whips.\" He said: \"Would you do that?\" He said: \"Yes.\" So he sat as judge for two days, and no one came to him ... Two days later Abu Hanifa complained of illness. He was sick for six days and then died ... [Zufar:] Abu Hanifa used to speak out very loudly in the days of Ibrahim. I said to him: by God, you will not stop until ropes are put around our necks ... He had him taken to Baghdad. He lived for fifteen days. Then he gave him something to drink and he died. That was in the year fifty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Weak in hadith?** Many who collected hadiths did not trust his. Al-Nasa'i (d. 303 AH), author of one of the six main Sunni hadith collections, puts him in his book of weak narrators: \"not strong in hadith\". Ibn 'Adi (d. 365 AH) goes further. Of some three hundred hadiths, he says, only ten-odd are sound, because Abu Hanifa was not a man of hadith.\n\nIbn Abi Shayba (d. 235 AH) gave him a whole chapter of his large collection, headed \"what Abu Hanifa contradicted\". Under each topic he sets out reports and then adds one line with Abu Hanifa's view. One example is the tithe on crops. In the hadith nothing is due on less than five loads (*awsuq*). Abu Hanifa says that something is due on little and much.\n\nThe Hanafi manual *al-Hidaya* gives his answer. Another hadith puts a tenth on what the land brings forth, with no lower limit, and the five loads are about trade goods. His two pupils kept the limit.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-duafa-al-nasai",
+          "page": "100",
+          "url": "https://shamela.ws/book/10805/90",
+          "quote": "نعمان بن ثابت أبو حنيفة ليس بالقوي في الحديث كوفي",
+          "quoteTranslation": "Nu'man ibn Thabit Abu Hanifa: not strong in hadith, from Kufa."
+        },
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "8",
+          "page": "246",
+          "url": "https://shamela.ws/book/12579/4023",
+          "quote": "وأبو حنيفة له أحاديث صالحة وعامة ما يرويه غلط وتصاحيف وزيادات في أسانيدها ومتونها وتصاحيف في الرجال وعامة ما يرويه كذلك ولم يصح له في جميع ما يوريه إلا بضعة عشر حديثا وقد روى من الحديث لعله أرجح من ثلاثمئة حديث من مشاهير وغرائب وكله على هذه الصورة لأنه ليس هو من أهل الحديث، ولا يحمل على من تكون هذه صورته في الحديث",
+          "quoteTranslation": "Abu Hanifa has some acceptable hadiths. But most of what he reports is error, misreading and additions in the chains and texts, and misread names of men; most of what he reports is like that. In everything he reports only ten-odd hadiths are sound. He reported perhaps more than three hundred hadiths, well known and rare ones, and all of it is in this state, because he is not one of the people of hadith. Hadith is not to be taken from someone who is in this state in hadith."
+        },
+        {
+          "kind": "book",
+          "book": "musannaf-ibn-abi-shayba",
+          "volume": "7",
+          "page": "277",
+          "url": "https://shamela.ws/book/9944/40687",
+          "quote": "هذا ما خالف به أبو حنيفة الأثر الذي جاء عن رسول الله صلى الله عليه وسلم",
+          "quoteTranslation": "This is where Abu Hanifa contradicted the report that has come from the Messenger of God, God bless him and grant him peace."
+        },
+        {
+          "kind": "book",
+          "book": "musannaf-ibn-abi-shayba",
+          "volume": "7",
+          "page": "325",
+          "url": "https://shamela.ws/book/9944/41295",
+          "quote": "ليس فيما دون خمسة أوساق صدقة» وذكر أن أبا حنيفة قال: في قليل ما يخرج وكثيره صدقة",
+          "quoteTranslation": "\"No sadaqa is due on less than five awsuq.\" It is mentioned that Abu Hanifa said: on little and much of what [the land] brings forth, sadaqa is due."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "107–108",
+          "url": "https://shamela.ws/book/11820/155",
+          "quote": "وقالا لا يجب العشر إلا فيما له ثمرة باقية إذا بلغ خمسة أوسق ... ولأبي حنيفة رحمه الله قوله عليه الصلاة والسلام ما أخرجت الأرض ففيه العشر من غير فصل وتأويل ما روياه زكاة التجارة، لأنهم كانوا يتبايعون بالأوساق وقيمة الوسق أربعون درهما",
+          "quoteTranslation": "\"The two [pupils] said: the tenth is only due on what has a lasting fruit, when it reaches five awsuq\" ... Abu Hanifa, God have mercy on him, has the saying of the Prophet, blessings and peace be upon him: \"On what the earth brings forth the tenth is due\", without distinction. The meaning of what the two of them report is the zakat on trade, because they used to trade by the wasq, and the value of a wasq was forty dirhams."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"No one more harmful.\"** Others attacked the man as well as his hadiths. Al-Bukhari, author of the best-known Sunni hadith collection, records that Sufyan praised God at the news of his death: he had been undoing Islam knot by knot. Al-Khatib has the same scene and names him as Sufyan al-Thawri, a hadith scholar of Kufa. He also reports, through a man called al-Hunayni, that Malik said no one more harmful to Muslims had been born in Islam.\n\nWhat was the charge? In al-Hunayni's report Malik goes on to blame opinion (*ra'y*): follow the reports, not opinion, or the next clever man will talk you into something else. In another report Sufyan and al-Awza'i, a jurist of Syria, call him a Murji'i, a name for those who did not count deeds as part of faith. The same report says that he \"believed in the sword\", in armed revolt.\n\nHow al-Khatib explains why he copied such things is told in the lesson **How each madhab ranks its sources**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tarikh-al-awsat",
+          "volume": "2",
+          "page": "100",
+          "url": "https://shamela.ws/book/5782/425",
+          "quote": "حدثنا الفزاري قال كنت عند سفيان فنعي النعمان فقال الحمد لله كان ينقض الإسلام عروة ما ولد في الإسلام أشأم منه",
+          "quoteTranslation": "Al-Fazari told us: I was with Sufyan when the death of al-Nu'man was announced. He said: \"Praise be to God. He was undoing Islam knot by knot. No one more ill-omened than he has been born in Islam.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "398",
+          "url": "https://shamela.ws/book/23764/5918",
+          "quote": "كنا- وفي حديث ابن مهدي كنت- عند سفيان الثوري إذ جاء نعي أبي حنيفة. فقال: الحمد لله الذي أراح المسلمين منه. لقد كان ينقض عرى الإسلام عروة عروة، ما ولد في الإسلام مولود أشأم على أهل الإسلام منه",
+          "quoteTranslation": "We were, and in Ibn Mahdi's version \"I was\", with Sufyan al-Thawri when the news of Abu Hanifa's death came. He said: \"Praise be to God, who has relieved the Muslims of him. He was undoing the knots of Islam one by one. No one more ill-omened for the people of Islam than he has been born in Islam.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "396",
+          "url": "https://shamela.ws/book/23764/5916",
+          "quote": "إسحاق بن إبراهيم الحنيني قال: قال مالك: ما ولد في الإسلام مولود أضر على أهل الإسلام من أبي حنيفة. وكان يعيب الرأي ويقول: قبض رسول الله صلى الله عليه وسلم وقد تم هذا الأمر واستكمل، فإنما ينبغي أن تتبع آثار رسول الله صلى الله عليه وسلم وأصحابه، ولا تتبع الرأي، وإنه متى اتبع الرأي جاء رجل آخر أقوى منك فاتبعته",
+          "quoteTranslation": "Ishaq ibn Ibrahim al-Hunayni told us: Malik said: \"No one has been born in Islam who was more harmful to the people of Islam than Abu Hanifa.\" He used to find fault with opinion and say: \"The Messenger of God, God bless him and grant him peace, was taken when this matter was finished and complete. One should only follow the traces of the Messenger of God, God bless him and grant him peace, and his Companions, and not follow opinion. When opinion is followed, another man comes who is stronger than you, and you follow him.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "385",
+          "url": "https://shamela.ws/book/23764/5905",
+          "quote": "سمعت سفيان الثوري والأوزاعي يقولان: ما ولد في الإسلام مولود أشأم على هذه الأمة من أبي حنيفة، وكان أبو حنيفة مرجئا يرى السيف",
+          "quoteTranslation": "I heard Sufyan al-Thawri and al-Awza'i say: \"No one more ill-omened for this community than Abu Hanifa has been born in Islam. Abu Hanifa was a Murji'i who believed in the sword.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who passes these stories on?** The critic Ibn 'Adi, quoted above on Abu Hanifa's hadiths, writes about these transmitters too. Both accounts of the scene with Sufyan come through one man, Nu'aym ibn Hammad. Ibn 'Adi heard a charge against him from one of his own teachers, who does not say who made it: Nu'aym made up hadiths to support the Sunna, and lying stories from scholars to run down Abu Hanifa.\n\nThat teacher is questioned as well. The biographer al-Dhahabi (d. 748 AH) quotes Ibn 'Adi's warning: he is suspect in what he says, because he stood firm for the people of opinion, the side of Abu Hanifa.\n\nAhmad ibn Hanbal counted Nu'aym among the reliable. Ibn 'Adi lists his mistakes and hopes that the rest of his hadith is sound. Al-Dhahabi says that no one may use him as proof.\n\nAl-Khatib also has similar words of Sufyan that do not come through Nu'aym.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "8",
+          "page": "251",
+          "url": "https://shamela.ws/book/12579/4028",
+          "quote": "نعيم بن حماد المروزي خزاعي يعرف بالفارض سكن مصر حمل إلى العراق ومات في الحبس ... قال ابن حماد قال غيره كان يضع الحديث في تقوية السنة وحكايات عن العلماء في ثلب أبي حنيفة مزورة كذب ... سألت أحمد بن حنبل عن نعيم بن حماد فقال لقد كان من الثقات",
+          "quoteTranslation": "Nu'aym ibn Hammad al-Marwazi, of Khuza'a, known as al-Farid. He lived in Egypt, was brought to Iraq and died in prison ... Ibn Hammad [Ibn 'Adi's teacher, not Nu'aym] said: someone else said: he used to forge hadiths to strengthen the Sunna, and forged, lying stories from scholars to run down Abu Hanifa ... I asked Ahmad ibn Hanbal about Nu'aym ibn Hammad. He said: \"He was one of the reliable.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "8",
+          "page": "256",
+          "url": "https://shamela.ws/book/12579/4033",
+          "quote": "وقد أثنى عليه قوم وضعفه قوم وكان ممن يتصلب في السنة ومات في محنة القرآن في الحبس وعامة ما أنكر عليه هو هذا الذي ذكرته وارجوا ان يكون باقي حديثه مستقيما",
+          "quoteTranslation": "Some praised him and some called him weak. He was one of those who stood firm on the Sunna, and he died in prison in the inquisition over the Quran. Most of what was held against him is what I have mentioned, and I hope that the rest of his hadith is sound."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "398",
+          "url": "https://shamela.ws/book/23764/5918",
+          "quote": "سمعت سفيان الثوري يقول: ما ولد في الإسلام مولود أشأم على أهل الإسلام منه",
+          "quoteTranslation": "[Through Jarir, from Tha'laba:] I heard Sufyan al-Thawri say: \"No one more ill-omened for the people of Islam than he has been born in Islam.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "609",
+          "url": "https://shamela.ws/book/10906/6858",
+          "quote": "ثم قال ابن حماد: وقال غيره: كان يضع الحديث في تقوية السنة، وحكايات عن العلماء في ثلب أبي فلان كذب. ثم قال ابن عدي: ابن حماد متهم فيما يقول؛ لصلابته في أهل الرأي ... قلت: لا يجوز لأحد أن يحتج به، وقد صنف كتاب (الفتن)، فأتى فيه بعجائب ومناكير",
+          "quoteTranslation": "Then Ibn Hammad said: someone else said: he used to forge hadiths to strengthen the Sunna, and lying stories from scholars to run down Abu So-and-so. Then Ibn 'Adi said: Ibn Hammad is suspect in what he says, because of his firmness for the people of opinion ... I [al-Dhahabi] say: No one may use him [Nu'aym] as proof. He wrote the book \"al-Fitan\" [Trials] and brought strange and rejected things in it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The man behind the words on the sword.** The words of Sufyan and al-Awza'i, that Abu Hanifa \"believed in the sword\", come through Abu Ishaq al-Fazari. Nu'aym names the same man as his source for the scene with Sufyan.\n\nAl-Fazari also tells a story of his own. His brother had asked Abu Hanifa whether to join Ibrahim's revolt. Abu Hanifa told him to join, and the brother was killed. \"May God not reward you with good\", al-Fazari said to him. \"This is my opinion\", said Abu Hanifa. Al-Fazari then quoted a hadith against it, and by his account Abu Hanifa called it a fable.\n\nThis version comes through Yazid ibn Yusuf, a man from Syria. Al-Khatib collects what critics said of him. One scholar counted him among the two learned men of his district. Ibn Ma'in called him unreliable, and al-Nasa'i wrote that his hadith is abandoned. Al-Daraqutni called him abandoned too, but another time said that he does not deserve that.\n\nA second version from al-Fazari comes without Yazid. It has no fatwa and no fable. Abu Hanifa tells him that it would have been better for him to be killed with his brother. Why did he not go himself, then? He held deposits and other things that belonged to people, he answers, or he would not have held back.\n\nThe charge does not rest on al-Fazari alone. Abu 'Awana, another hadith scholar, is quoted with the same words, and he adds that Abu Hanifa's teacher Hammad was his master in this. Al-Khatib also has a report in which Abu Yusuf, Abu Hanifa's own pupil, confirms the charge. But that one comes through al-Naqqash. In his life of al-Naqqash, al-Khatib passes on that the man used to lie in hadith. About two hadiths of his, al-Khatib himself writes that less than this is enough to stop using a transmitter as proof.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "384",
+          "url": "https://shamela.ws/book/23764/5904",
+          "quote": "حدثني يزيد بن يوسف قال: قال لي أبو إسحاق الفزاري: جاءني نعي أخي من العراق- وخرج مع إبراهيم بن عبد الله الطالبي- فقدمت الكوفة، فأخبروني أنه قتل وأنه قد استشار سفيان الثوري وأبا حنيفة، فأتيت سفيان أنبئه مصيبتي بأخي، وأخبرت أنه استفتاك؟ قال: نعم، قد جاءني فاستفتاني، فقلت: ماذا أفتيته؟ قال: قلت: لا آمرك بالخروج ولا أنهاك، قال: فأتيت أبا حنيفة، فقلت له بلغني أن أخي أتاك فاستفتاك؟ قال: قد أتاني واستفتاني، قال: قلت: فبم أفتيته؟ قال: أفتيته بالخروج. قال: فأقبلت عليه فقلت: لا جزاك الله خيرا. قال: هذا رأيي. قال: فحدثته بحديث عن النبي صلى الله عليه وسلم في الرد لهذا، فقال هذه خرافة- يعني حديث النبي صلى الله عليه وسلم",
+          "quoteTranslation": "Yazid ibn Yusuf told me: Abu Ishaq al-Fazari said to me: The news of my brother's death reached me from Iraq. He had gone out with Ibrahim ibn 'Abd Allah al-Talibi. I came to Kufa, and they told me that he had been killed and that he had asked Sufyan al-Thawri and Abu Hanifa for advice. I went to Sufyan to tell him of my loss of my brother, [and said:] I was told that he asked you for a fatwa? He said: \"Yes, he came to me and asked me for a fatwa.\" I said: \"What fatwa did you give him?\" He said: \"I said: I do not order you to go out, and I do not forbid you.\" I went to Abu Hanifa and said to him: \"I have heard that my brother came to you and asked you for a fatwa?\" He said: \"He came to me and asked me for a fatwa.\" I said: \"What fatwa did you give him?\" He said: \"I gave him the fatwa to go out.\" I turned to him and said: \"May God not reward you with good.\" He said: \"This is my opinion.\" I told him a hadith from the Prophet, God bless him and grant him peace, that rejects this. He said: \"This is a fable\", meaning the hadith of the Prophet, God bless him and grant him peace."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "385",
+          "url": "https://shamela.ws/book/23764/5905",
+          "quote": "أخبرنا محمد بن الحسن بن زياد النقاش أن محمد بن علي أخبره عن سعيد بن سالم قال: قلت لقاضي القضاة أبي يوسف: سمعت أهل خراسان يقولون: إن أبا حنيفة جهمي مرجئ؟ قال لي: صدقوا، ويرى السيف أيضا. قلت له: فأين أنت منه؟ فقال: إنما كنا نأتيه يدرسنا الفقه، ولم نكن نقلده ديننا",
+          "quoteTranslation": "Muhammad ibn al-Hasan ibn Ziyad al-Naqqash told us that Muhammad ibn 'Ali told him, from Sa'id ibn Salim, who said: I said to the chief judge Abu Yusuf: \"I heard the people of Khurasan say that Abu Hanifa is a Jahmi [a follower of Jahm] and a Murji'i?\" He said to me: \"They are right, and he believes in the sword too.\" I said to him: \"And where do you stand on him?\" He said: \"We only came to him so that he would teach us law. We did not follow him in our religion.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "14",
+          "page": "335–336",
+          "url": "https://shamela.ws/book/23764/6349",
+          "quote": "سمعت سعيد بن عبد العزيز يقول: عالما هذا الجند بعد الأوزاعي يزيد بن السمط، ويزيد بن يوسف ... يزيد بن يوسف شامي ليس بثقة ... يزيد بن يوسف متروك الحديث شامي ... سألت أبا الحسن الدارقطني عن يزيد بن يوسف الدمشقي فقال: متروك حميري يروي عن الأوزاعي ... وقال لنا مرة أخرى: اختلفوا فيه فيحيى بن معين يغمز عليه وليس يستحق عندي الترك",
+          "quoteTranslation": "I heard Sa'id ibn 'Abd al-'Aziz say: \"The two learned men of this district after al-Awza'i are Yazid ibn al-Simt and Yazid ibn Yusuf.\" ... [Ibn Ma'in:] Yazid ibn Yusuf, a Syrian, is not reliable ... [Al-Nasa'i:] Yazid ibn Yusuf: his hadith is abandoned; a Syrian ... I asked Abu al-Hasan al-Daraqutni about Yazid ibn Yusuf of Damascus. He said: \"Abandoned. A Himyari, he passes on from al-Awza'i.\" ... Another time he said to us: \"They disagreed about him. Yahya ibn Ma'in finds fault with him, but to me he does not deserve to be abandoned.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "384–385",
+          "url": "https://shamela.ws/book/23764/5904",
+          "quote": "قتل أخي مع إبراهيم الفاطمي بالبصرة، فركبت لأنظر في تركته، فلقيت أبا حنيفة. فقال لي: من أين أقبلت وأين أردت؟ فأخبرته أني أقبلت من المصيصة وأردت أخا لي قتل مع إبراهيم، فقال: لو أنك قتلت مع أخيك كان خيرا لك من المكان الذي جئت منه. قلت: فما منعك أنت من ذاك؟ قال: لولا ودائع كانت عندي وأشياء للناس ما استأنيت في ذلك",
+          "quoteTranslation": "My brother was killed with Ibrahim al-Fatimi in Basra. I rode out to see to what he had left, and I met Abu Hanifa. He said to me: \"Where have you come from, and where are you going?\" I told him that I had come from al-Massisa and was going on account of a brother of mine who had been killed with Ibrahim. He said: \"If you had been killed with your brother, it would have been better for you than the place you have come from.\" I said: \"And what kept you from it?\" He said: \"Were it not for deposits that were with me, and things that belong to people, I would not have held back from it.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "385",
+          "url": "https://shamela.ws/book/23764/5905",
+          "quote": "سمعت أبا عوانة يقول: كان أبو حنيفة مرجئا يرى السيف. فقيل له: فحماد بن أبي سليمان؟ قال: كان أستاذه في ذلك",
+          "quoteTranslation": "I heard Abu 'Awana say: \"Abu Hanifa was a Murji'i who believed in the sword.\" Someone said to him: \"And Hammad ibn Abi Sulayman?\" He said: \"He was his master in that.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "2",
+          "page": "201",
+          "url": "https://shamela.ws/book/23764/628",
+          "quote": "وأقل مما شرح في هذين الحديثين تسقط به عدالة المحدث ويترك الاحتجاج به. حدثني عبيد الله بن أبي الفتح عن طلحة بن محمد بن جعفر أنه ذكر النقاش فقال: كان يكذب في الحديث والغالب عليه القصص. سألت أبا بكر البرقاني عن النقاش فقال: كل حديثه منكر",
+          "quoteTranslation": "[Al-Khatib:] Less than what has been explained about these two hadiths is enough for a transmitter to lose his standing and for people to stop using him as proof. 'Ubayd Allah ibn Abi al-Fath told me, from Talha ibn Muhammad ibn Ja'far, that he mentioned al-Naqqash and said: \"He used to lie in hadith, and he was mostly given to telling stories.\" I asked Abu Bakr al-Barqani about al-Naqqash. He said: \"All his hadith is rejected.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**And the words of Malik?** They come through several people. Of al-Hunayni, quoted above, al-Bukhari said that his hadith is open to doubt. Ibn 'Adi calls him weak, but says that his hadith may be written down.\n\nHabib, Malik's scribe, has Malik say that Abu Hanifa did this community more harm than Iblis, the devil. Ibn 'Adi writes that Habib forged hadiths in Malik's name. Ahmad ibn Hanbal said that he lied. (Ibn 'Adi has the verdicts of al-Bukhari and Ahmad through the teacher whom he himself suspected.)\n\nOther hard words of Malik come through neither of these two men. In one report he says that Abu Hanifa plotted against religion, and that whoever does so has no religion. In another, his pupil Ibn al-Qasim has him count Abu Hanifa as part of \"the incurable disease\", ruin in religion.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "1",
+          "page": "554",
+          "url": "https://shamela.ws/book/12579/476",
+          "quote": "قال البخاري: إسحاق بن إبراهيم الحنيني عن مالك، وهشام بن سعد، في حديثه نظر",
+          "quoteTranslation": "Al-Bukhari said: Ishaq ibn Ibrahim al-Hunayni, from Malik and Hisham ibn Sa'd: his hadith is open to doubt."
+        },
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "1",
+          "page": "555",
+          "url": "https://shamela.ws/book/12579/477",
+          "quote": "والحنيني مع ضعفه يكتب حديثه",
+          "quoteTranslation": "Al-Hunayni, for all his weakness, is one whose hadith is written down."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "396",
+          "url": "https://shamela.ws/book/23764/5916",
+          "quote": "حبيب كاتب مالك بن أنس عن مالك بن أنس قال: كانت فتنة أبي حنيفة أضر على هذه الأمة من فتنة إبليس في الوجهين جميعا، في الإرجاء، وما وضع من نقض السنن",
+          "quoteTranslation": "[From] Habib, the scribe of Malik ibn Anas, from Malik ibn Anas, that he said: \"The trial of Abu Hanifa was more harmful to this community than the trial of Iblis, in both ways together: in irja' [the teaching of the Murji'is] and in what he set up to undo the sunnas.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "3",
+          "page": "324–326",
+          "url": "https://shamela.ws/book/12579/1326",
+          "quote": "كاتب مالك بن أنس يضع الحديث ... سمعت أبي وذكر حبيب الذي قرأ على مالك بن أنس فقال ليس بثقة كان حبيب يحيل الحديث ويكذب وأثنى عليه شرا وسوءا ... ويكثر حديث حبيب عن مالك الأحاديث الذي وضعها عليه فاستغنيت بمقدار ما ذكرته من رواياته عن مالك ليستدل بهذا القليل عن الكثير وهذه الأحاديث التي ذكرتها عن مالك مع غيرها من رواياته عنه كلها موضوعة",
+          "quoteTranslation": "The scribe of Malik ibn Anas. He forges hadiths ... ['Abd Allah, the son of Ahmad ibn Hanbal:] I heard my father, when he mentioned Habib, who read to Malik ibn Anas. He said: \"He is not reliable. Habib used to alter hadiths and lie.\" He spoke badly and ill of him ... [Ibn 'Adi:] The hadiths of Habib from Malik, which he forged in his name, are many. I have made do with the amount of his reports from Malik that I have mentioned, so that from this little the many may be inferred. These hadiths that I have mentioned from Malik, along with others of his reports from him, are all forged."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "401",
+          "url": "https://shamela.ws/book/23764/5921",
+          "quote": "سمعت منصور بن أبي مزاحم يقول: سمعت مالكا يقول: إن أبا حنيفة كاد الدين ومن كاد الدين فليس له دين",
+          "quoteTranslation": "I heard Mansur ibn Abi Muzahim say: I heard Malik say: \"Abu Hanifa plotted against religion, and whoever plots against religion has no religion.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "8",
+          "page": "236–237",
+          "url": "https://shamela.ws/book/12579/4013",
+          "quote": "عن الحارث بن مسكين عن ابن القاسم، قال: قال مالك الداء العضال الهلاك في الدين، وأبو حنيفة من الداء العضال",
+          "quoteTranslation": "[A report with this chain:] from al-Harith ibn Miskin, from Ibn al-Qasim, who said: Malik said: \"The incurable disease is ruin in religion, and Abu Hanifa is part of the incurable disease.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What the defenders said.** Al-Shafi'i, founder of another school, is quoted: \"In law, people are the dependants of Abu Hanifa.\" Yahya al-Qattan, a hadith critic of Basra, said that he had heard nothing better than Abu Hanifa's opinions and had taken up most of them. Yet the same Yahya, asked about his hadith, said that he was no man of hadith.\n\nAl-Dhahabi puts the two halves together. Scholars are divided on his hadith, he writes. Some accept it and some call it weak because he made many mistakes. His mind was on the Quran and the law, and a man who gives himself to one field falls short in another. He was too noble to lie.\n\nThe critic Ibn Ma'in is quoted on both sides: \"reliable\", but also \"his hadith is not to be written down\".",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "345",
+          "url": "https://shamela.ws/book/23764/5865",
+          "quote": "سمعت يحيى بن سعيد القطان يقول: لا نكذب الله ما سمعنا أحسن من رأى أبي حنيفة، ولقد أخذنا بأكثر أقواله ... سمعت الشافعي يقول: الناس عيال على أبي حنيفة في الفقه",
+          "quoteTranslation": "I heard Yahya ibn Sa'id al-Qattan say: \"We do not lie to God: we have not heard anything better than the opinion of Abu Hanifa, and we have taken up most of his views\" ... I heard al-Shafi'i say: \"In law, people are the dependants of Abu Hanifa.\""
+        },
+        {
+          "kind": "book",
+          "book": "manaqib-abi-hanifa-dhahabi",
+          "page": "44–45",
+          "url": "https://shamela.ws/book/10461/32",
+          "quote": "اختلفوا في حديثه على قولين، فمنهم من قبله ورآه حجة، ومنهم من لينه لكثرة غلطه في الحديث ليس إلا ... لم يكن بصاحب حديث ... قلت: لم يصرف الإمام همته لضبط الألفاظ والإسناد، وإنما كانت همته القرآن والفقه، وكذلك حال كل من أقبل على فن، فإنه يقصر عن غيره ... وما ذاك لضعف في عدالة الرجل، بل لقلة إتقانه للحديث، ثم هو أنبل من أن يكذب، وقال ابن معين فيما رواه عنه صالح بن محمد جزرة وغيره: أبو حنيفة ثقة",
+          "quoteTranslation": "They are divided over his hadith into two views. Some accepted it and saw it as proof. Others called him weak because of his many mistakes in hadith, and for no other reason ... [Yahya al-Qattan:] \"He was not a man of hadith\" ... I say: the imam did not direct his energy to fixing the wordings and the chains. His energy went to the Quran and the law. So it is with everyone who gives himself to one field: he falls short in another ... That is not because of a weakness in the man's integrity but because he had little mastery of hadith. And he is too noble to lie. Ibn Ma'in said, in what Salih ibn Muhammad Jazara and others report from him: \"Abu Hanifa is reliable.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kamil-ibn-adi",
+          "volume": "8",
+          "page": "236",
+          "url": "https://shamela.ws/book/12579/4013",
+          "quote": "سألت يحيى بن معين، عن أبي حنيفة؟ قال: لا يكتب حديثه",
+          "quoteTranslation": "I asked Yahya ibn Ma'in about Abu Hanifa. He said: \"His hadith is not to be written down.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Maliki weighs it up.** Ibn 'Abd al-Barr (d. 463 AH) finds fault on both sides. The hadith scholars went beyond all bounds in blaming Abu Hanifa, he writes. Their reason was that he let opinion and analogy count against the reports. Most scholars, he adds, drop analogy once a report is sound. When he set a hadith aside, he had a possible reading of it. Mostly he was following the teachers of his own city, and every scholar has done the same with some text.\n\nThen he turns to Abu Hanifa's side. He and his pupils went too far in answering invented cases by opinion and *istihsan*. That led them to many departures from the early Muslims. And what others did a little, he did a lot.\n\nOn the next page he comes to the charge of being a Murji'i. Many scholars were called that. But nobody collected the ugly things said about them as people did with Abu Hanifa, because he was a leading figure. He was also envied, and things were made up about him.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-bayan-al-ilm",
+          "volume": "2",
+          "page": "1080",
+          "url": "https://shamela.ws/book/22367/1409",
+          "quote": "وأفرط أصحاب الحديث في ذم أبي حنيفة رحمه الله وتجاوزوا الحد في ذلك، والسبب الموجب لذلك عندهم إدخاله الرأي والقياس على الآثار واعتبارهما، وأكثر أهل العلم يقولون: إذا صح الأثر من جهة الإسناد بطل القياس والنظر، وكان رده لما رد من الأحاديث بتأويل محتمل، وكثير منه قد تقدمه إليه غيره وتابعه عليه مثله ممن قال بالرأي، وجل ما يوجد له من ذلك ما كان منه اتباعا لأهل بلده كإبراهيم النخعي وأصحاب ابن مسعود إلا أنه أغرق وأفرط في تنزيل النوازل هو وأصحابه والجواب فيها برأيهم واستحسانهم، فيأتي منهم من ذلك خلاف كثير للسلف وشنع هي عند مخالفيهم بدع وما أعلم أحدا من أهل العلم إلا وله تأويل في آية أو مذهب في سنة رد من أجل ذلك المذهب بسنة أخرى بتأويل سائغ أو ادعاء نسخ، إلا أن لأبي حنيفة من ذلك كثيرا وهو يوجد لغيره قليلا",
+          "quoteTranslation": "The people of hadith went too far in blaming Abu Hanifa, God have mercy on him, and passed the limit in it. The cause of this for them was that he brought opinion and analogy to bear on the reports and gave them weight. Most of the people of knowledge say: when a report is sound in its chain, analogy and reasoning fall away. He rejected the hadiths he rejected because of a possible reading. In much of it others had gone before him, and others like him who held by opinion followed him. Most of what is found of this from him was following the people of his city, such as Ibrahim al-Nakha'i and the companions of Ibn Mas'ud. But he and his companions went deep and went too far in setting up imagined cases and answering them by their opinion and their istihsan. From this came many departures from the early Muslims, and odious things that their opponents call innovations. I know no one among the people of knowledge who does not have a reading of a verse, or a position on a sunna, for the sake of which he rejected another sunna by an acceptable reading or by claiming abrogation. But Abu Hanifa has much of this, and in others it is found a little."
+        },
+        {
+          "kind": "book",
+          "book": "jami-bayan-al-ilm",
+          "volume": "2",
+          "page": "1081",
+          "url": "https://shamela.ws/book/22367/1410",
+          "quote": "ونقموا أيضا على أبي حنيفة الإرجاء، ومن أهل العلم من ينسب إلى الإرجاء كثير لم يعن أحد بنقل قبيح ما قيل فيه كما عنوا بذلك في أبي حنيفة لإمامته، وكان أيضا مع هذا يحسد وينسب إليه ما ليس فيه ويختلق عليه ما لا يليق به وقد أثنى عليه جماعة من العلماء وفضلوه",
+          "quoteTranslation": "They also held irja' [being a Murji'i] against Abu Hanifa. Among the people of knowledge there are many to whom irja' is ascribed, but no one took such trouble to pass on the ugly things said about them as they did with Abu Hanifa, because he was an imam. Along with this he was also envied. Things that were not in him were ascribed to him, and things unworthy of him were made up about him. A number of scholars praised him and placed him high."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "The Prophet foretold Abu Hanifa by name.",
+      "markdown": "A hadith has the Prophet say: there will be a man in my community called al-Nu'man, known as Abu Hanifa; he is the lamp of my community.\n\nAl-Khatib quotes it and rejects it in the same breath: it is fabricated, and one man alone passed it on, a certain al-Buraqi. The hadith critic al-Hakim reports more about this man. In Iraq he added a second line: there will be a man called Muhammad ibn Idris, whose trial for my community is worse than that of Satan. Muhammad ibn Idris is al-Shafi'i.\n\nBy this account one man made up hadiths about the founders of two schools. Al-Khatib asks how this man could dare to lie like that.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "13",
+          "page": "336",
+          "url": "https://shamela.ws/book/23764/5856",
+          "quote": "إن في أمتي رجلا- وفي حديث القصري- يكون في أمتي رجل اسمه النعمان وكنيته أبو حنيفة، هو سراج أمتي، هو سراج أمتي، هو سراج أمتي ... وهو حديث موضوع تفرد بروايته البورقي",
+          "quoteTranslation": "\"In my community there is a man\", and in al-Qasri's version: \"there will be in my community a man whose name is al-Nu'man and who is known as Abu Hanifa. He is the lamp of my community, he is the lamp of my community, he is the lamp of my community\" ... It is a fabricated hadith, which al-Buraqi alone reports."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "2",
+          "page": "379",
+          "url": "https://shamela.ws/book/23764/806",
+          "quote": "ثم حدث به بالعراق بإسناده، وزاد فيه أنه قال: «وسيكون في أمتي رجل يقال له محمد بن إدريس فتنته على أمتي أضر من فتنة إبليس». قلت: ما كان أجرأ هذا الرجل على الكذب",
+          "quoteTranslation": "Then he passed it on in Iraq with its chain and added to it that [the Prophet] said: \"There will be in my community a man called Muhammad ibn Idris, whose trial for my community is more harmful than the trial of Iblis.\" I say: how daring this man was in lying!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three founders, not one.** Hanafi books report the views of Abu Hanifa and of his two students **Abu Yusuf** and **Muhammad al-Shaybani**, who often disagree with him. The school's later scholars then say which view is followed. One example from purity law is \"intimate contact\". A man touches his wife with desire and is aroused. No cloth is between them, but he sees nothing wet. Abu Hanifa and Abu Yusuf say that this breaks his wudu, by *istihsan*. Muhammad follows the analogy and says that it does not. A touch that does not arouse him, even one with desire, leaves the wudu whole for most scholars, the book adds.\n\n*Istihsan* is the subject of a later block.",
       "sources": [
         {
           "kind": "book",
@@ -47,8 +514,221 @@
           "volume": "1",
           "page": "29",
           "url": "https://shamela.ws/book/8183/28",
-          "quote": "فعند أبي حنيفة، وأبي يوسف يكون حدثا استحسانا والقياس أن لا يكون حدثا، وهو قول محمد",
-          "quoteTranslation": "For Abu Hanifa and Abu Yusuf it is a hadath, by juristic preference (istihsan); by analogy (qiyas) it would not be a hadath, and that is the view of Muhammad."
+          "quote": "المباشرة الفاحشة وهو أن يباشر الرجل المرأة بشهوة، وينتشر لها، وليس بينهما ثوب، ولم ير بللا فعند أبي حنيفة، وأبي يوسف يكون حدثا استحسانا والقياس أن لا يكون حدثا، وهو قول محمد",
+          "quoteTranslation": "\"Intimate contact\" is that the man touches the woman with desire and is aroused by her, with no cloth between them, and he sees no wetness. For Abu Hanifa and Abu Yusuf it is a hadath, by juristic preference (istihsan); by analogy (qiyas) it would not be a hadath, and that is the view of Muhammad."
+        },
+        {
+          "kind": "book",
+          "book": "badai-al-sanai",
+          "volume": "1",
+          "page": "30",
+          "url": "https://shamela.ws/book/8183/29",
+          "quote": "ولو لمس امرأته بشهوة، أو غير شهوة فرجها أو سائر أعضائها من غير حائل ولم ينشر لها لا ينتقض وضوءه عند عامة العلماء",
+          "quoteTranslation": "If he touches his wife, with desire or without desire, on her private parts or the rest of her limbs, with nothing in between, and is not aroused by her, his wudu is not broken for most of the scholars."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Flour, dough and bread.** A Hanafi rhyme pictures the school as a loaf. Ibn Mas'ud, a Companion of the Prophet who taught in Kufa, sowed the grain. After two more teachers it came to Abu Hanifa, who ground it. Abu Yusuf kneaded the dough. Muhammad baked it, and everyone eats his bread.\n\nHow often do the pupils go their own way? The Hanafi Ibn 'Abidin (d. 1252 AH) passes on: in about a third of the school. In most of those cases the master's view is still the one relied on. The Shafi'i al-Ghazali (d. 505 AH) counts two thirds, and uses it against Abu Hanifa: they saw many blunders, muddles and contradictions in it, he writes.\n\nAbu Hanifa had told his pupils to follow a proof if they saw one. They are also reported to have sworn that every view of theirs was one he had once held himself.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "50",
+          "url": "https://shamela.ws/book/21613/45",
+          "quote": "الفقه زرع ابن مسعود وعلقمة... حصاده ثم إبراهيم دواس نعمان طاحنه يعقوب عاجنه... محمد خابز والآكل الناس",
+          "quoteTranslation": "Law is the crop of Ibn Mas'ud, and 'Alqama is its reaper, then Ibrahim its thresher. / Nu'man is its miller, Ya'qub its kneader, Muhammad the baker, and the people eat."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "67",
+          "url": "https://shamela.ws/book/21613/62",
+          "quote": "إن توجه لكم دليل فقولوا به ... فحصل المخالفة من الصاحبين في نحو ثلث المذهب، ولكن الأكثر في الاعتماد على قول الإمام ... أنهم قالوا: ما قلنا في مسألة قولا إلا وهو روايتنا عن أبي حنيفة وأقسموا عليه أيمانا غلاظا",
+          "quoteTranslation": "[Al-Haskafi's text:] \"If a proof presents itself to you, hold by it\" ... [Ibn 'Abidin's notes:] So the two companions came to differ in about a third of the school, but in most cases the view of the imam is relied on ... They said: we have never held a view on a question without its being our report from Abu Hanifa; and they swore solemn oaths on it."
+        },
+        {
+          "kind": "book",
+          "book": "al-mankhul",
+          "page": "608",
+          "url": "https://shamela.ws/book/3960/542",
+          "quote": "ولذلك استكنف كان ابو يوسف ومحمد من اتباعه في ثلثي مذهبه لما رأوا فيه من كثرة الخبط والتخليط والتورط في المناقضات",
+          "quoteTranslation": "That is why Abu Yusuf and Muhammad were too proud to follow him in two thirds of his school, because of the many blunders and muddles and the falling into contradictions that they saw in it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"Without any proof.\"** One case shows how sharp the pupils could be. A man gives a house as an endowment (*waqf*), so that its rent goes to the poor for ever. For Abu Hanifa the gift is allowed but does not bind him: he may take the house back. It becomes binding if he leaves it in his will, or if a judge rules that it stands.\n\nAl-Sarakhsi (d. 483 AH), a Hanafi, reports what Muhammad wrote about this. He called it laying down the law for people without proof. He added that if scholars could simply be followed, those before Abu Hanifa would have a better claim. Al-Sarakhsi says that Muhammad was not praised for this. Had Abu Hanifa been alive, he would have crushed him.\n\nAbu Yusuf first agreed with his teacher. Then he went on pilgrimage with the caliph Harun al-Rashid, saw the endowments of the Companions in Medina, and changed his ruling. Later Hanafis give their fatwas by the pupils' view: he cannot take the endowment back.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mabsut",
+          "volume": "12",
+          "page": "27",
+          "url": "https://shamela.ws/book/5423/2507",
+          "quote": "أما أبو حنيفة - رضي الله تعالى عنه - فكان لا يجيز ذلك ومراده أن لا يجعله لازما. فأما أصل الجواز ثابت عنده؛ لأنه يجعل الواقف حابسا للعين على ملكه صارفا للمنفعة إلى الجهة التي سماها فيكون بمنزلة العارية والعارية جائزة غير لازمة؛ ولهذا قال لو أوصى به بعد موته يكون لازما بمنزلة الوصية بالمنفعة بعد الموت",
+          "quoteTranslation": "As for Abu Hanifa, God be pleased with him, he did not allow it; what is meant is that he did not make it binding. But that it is allowed in principle is established for him, because he has the founder keep the thing itself in his ownership and direct its use to the purpose he named. So it is like a loan for use, and a loan for use is allowed but not binding. For this reason he said: if he leaves it in a will for after his death, it is binding, like a will that leaves the use of a thing after death."
+        },
+        {
+          "kind": "book",
+          "book": "al-mabsut",
+          "volume": "12",
+          "page": "28",
+          "url": "https://shamela.ws/book/5423/2508",
+          "quote": "وكان أبو يوسف - رحمه الله - يقول أولا بقول أبي حنيفة - رحمه الله -، ولكنه لما حج مع الرشيد - رحمه الله - فرأى وقوف الصحابة - رضوان الله عليهم - بالمدينة ونواحيها رجع فأفتى بلزوم الوقف ... وقد استبعد محمد - رحمه الله - قول أبي حنيفة في الكتاب لهذا وسماه تحكما على الناس من غير حجة فقال ما أخذ الناس بقول أبي حنيفة وأصحابه إلا بتركهم التحكم على الناس. فإذا كانوا هم الذين يتحكمون على الناس بغير أثر، ولا قياس لم يقلدوا هذه الأشياء، ولو جاز التقليد كان من مضى من قبل أبي حنيفة مثل الحسن البصري وإبراهيم النخعي رحمهما الله أحرى أن يقلدوا ولم يحمد على ما قال ... ولو كان أبو حنيفة - رضي الله تعالى عنه - في الأحياء حين قال ما قال لدمر عليه",
+          "quoteTranslation": "Abu Yusuf, God have mercy on him, at first held the view of Abu Hanifa, God have mercy on him. But when he went on pilgrimage with al-Rashid, God have mercy on him, and saw the endowments of the Companions, God's good pleasure be on them, in Medina and around it, he went back on it and ruled that an endowment is binding ... Muhammad, God have mercy on him, found Abu Hanifa's view far-fetched in his book for this reason. He called it laying down the law for people without proof. He said: people only took up the view of Abu Hanifa and his companions because they had left off laying down the law for people. If they are the ones who lay down the law for people without a report or an analogy, they are not to be followed in these things. If following were allowed, those who came before Abu Hanifa, such as al-Hasan al-Basri and Ibrahim al-Nakha'i, God have mercy on them, would have a better claim to be followed. He was not praised for what he said ... Had Abu Hanifa, God be pleased with him, been among the living when he said what he said, he would have crushed him."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "15",
+          "url": "https://shamela.ws/book/11820/580",
+          "quote": "قال أبو حنيفة: لا يزول ملك الواقف عن الوقف إلا أن يحكم به الحاكم أو يعلقه بموته فيقول إذا مت فقد وقفت داري على كذا",
+          "quoteTranslation": "\"Abu Hanifa said: the founder's ownership of the endowment does not end unless the judge rules so or he ties it to his death and says: when I die, I have made my house an endowment for such and such.\""
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "4",
+          "page": "339",
+          "url": "https://shamela.ws/book/21613/2470",
+          "quote": "فيلزم، فلا يجوز له إبطاله ولا يورث عنه وعليه الفتوى",
+          "quoteTranslation": "[Al-Durr al-Mukhtar, on the view of the two pupils:] So it is binding. He may not cancel it, and it is not inherited from him. The fatwa follows this."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Analogy, and when to leave it.** *Qiyas*, analogy, carries a ruling from a known case to a new one that shares its cause. Sometimes the analogy that first comes to mind points one way and a second look points another. Going with the second is **istihsan**, \"judging better\". The case of intimate contact and wudu above was one.\n\nIs this just taste? Al-Shafi'i said so. Al-Sarakhsi answers in his book on legal method. *Istihsan* is a proof that stands against the obvious analogy, he says, and closer study shows it to be stronger. Leaving a proof for a whim is not what the word means.\n\nThe whole argument, with both sides, is in the lesson **Istihsan and maslaha**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "2",
+          "page": "200",
+          "url": "https://shamela.ws/book/6301/571",
+          "quote": "والنوع الآخر هو الدليل الذي يكون معارضا للقياس الظاهر الذي تسبق إليه الأوهام قبل إنعام التأمل فيه وبعد إنعام التأمل في حكم الحادثة وأشباهها من الأصول يظهر أن الدليل الذي عارضه فوقه في القوة فإن العمل به هو الواجب",
+          "quoteTranslation": "The other kind is the proof that stands against the obvious analogy, the one that comes to mind first before the matter is looked at closely. After looking closely at the ruling of the case and the similar cases among the established ones, it becomes clear that the proof that stands against it is above it in strength; so acting on it is what is required."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What everyone needs to know.** Does touching the private parts break wudu? A hadith says so. By al-Sarakhsi's account one woman, Busra, was the only one to pass it on. The Hanafis do not act on it. Why not?\n\nAl-Sarakhsi gives the rule. It concerns a solitary hadith (*ahad*), one that few people passed on, about something that everybody has to do. The Prophet had to teach such a thing to everyone, and they would have handed it on widely. If only one person reports it, it is a slip or was later abrogated, that is, cancelled. By the same rule he sets aside the hadith on raising the hands at the bow.\n\nHe puts the obvious objection himself: you do accept such a report for the *witr* prayer at night. His answer is that the prayer itself was widely known. Only its being obligatory rests on the solitary report.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "368–369",
+          "url": "https://shamela.ws/book/6301/360",
+          "quote": "وهو الغريب فيما يعم به البلوى ويحتاج الخاص والعام إلى معرفته للعمل به فإنه زيف لأن صاحب الشرع كان مأمورا بأن يبين للناس ما يحتاجون إليه وقد أمرهم بأن ينقلوا عنه ما يحتاج إليه من بعدهم فإذا كانت الحادثة مما تعم به البلوى فالظاهر أن صاحب الشرع لم يترك بيان ذلك للكافة وتعليمهم وأنهم لم يتركوا نقله على وجه الاستفاضة فحين لم يشتهر النقل عنهم عرفنا أنه سهو أو منسوخ ... لم نعمل بحديث الوضوء من مس الذكر لأن بسرة تفردت بروايته مع عموم الحاجة لهم إلى معرفته ... وخبر رفع اليدين عند الركوع وعند رفع الرأس من الركوع لأنه لم يشتهر النقل فيها مع حاجة الخاص والعام إلى معرفته",
+          "quoteTranslation": "This is the isolated report on something that affects everybody, which both the learned and the ordinary person need to know in order to act on it. It is spurious, because the bringer of the law was commanded to explain to people what they need, and he commanded them to pass on from him what those after them would need. If the matter is one that affects everybody, the evident thing is that the bringer of the law did not fail to explain it to all and teach them, and that they did not fail to pass it on widely. So when transmission from them is not well known, we know that it is a slip or abrogated ... We do not act on the hadith on wudu from touching the penis, because Busra alone reported it, although they all needed to know it ... and the report on raising the hands at the bow and on raising the head from the bow, because transmission about it did not become well known, although the learned and the ordinary need to know it."
+        },
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "369",
+          "url": "https://shamela.ws/book/6301/361",
+          "quote": "فإن قيل فقد قبلتم الخبر الدال على وجوب الوتر وعلى وجوب المضمضة والاستنشاق في الجنابة وهو خبر الواحد فيما تعم به البلوى قلنا لأنه قد اشتهر أن النبي عليه السلام فعله وأمر بفعله فأما الوجوب حكم آخر سوى الفعل وذلك مما يجوز أن يوقف عليه بعض الخواص لينقلوه إلى غيرهم فإنما قبلنا خبر الواحد في هذا الحكم فأما أصل الفعل فإنما أثبتناه بالنقل المستفيض",
+          "quoteTranslation": "If it is said: but you have accepted the report that shows that the witr is obligatory, and that rinsing the mouth and nose is obligatory after major impurity, and that is a solitary report on something that affects everybody, we say: it is well known that the Prophet, peace be upon him, did it and commanded doing it. Obligation is another ruling, beyond the act. It is possible that some particular people are told of it so that they pass it on to others. We accepted the solitary report only for this ruling. The act itself we established by widespread transmission."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ظَاهِر الرِّوَايَة",
+        "transliteration": "ẓāhir al-riwāya",
+        "translation": "the manifest transmission: the teachings in Muhammad's best-attested books"
+      },
+      "terms": [
+        "zahir-al-riwaya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Six books at the bottom.** Abu Hanifa's teaching reached later Hanafis mainly through Muhammad. Ibn 'Abidin sorts it into three layers:\n\n1. **The manifest transmission.** Six books by Muhammad, passed on by reliable people. A rhyme lists them: the small and large *Jami'*, the small and large *Siyar*, the *Ziyadat* and the *Mabsut*.\n2. **The rare reports** (*nawadir*). Teachings of the same masters in other books, less well attested.\n3. **The new cases.** Answers of later jurists to questions on which they found nothing. Sometimes they even went against the founders.\n\nLater al-Hakim gathered the first layer in his *Kafi*. Al-Sarakhsi's commentary on it is the *Mabsut* that this app quotes, not to be confused with Muhammad's book of that name.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "50",
+          "url": "https://shamela.ws/book/21613/45",
+          "quote": "وكتب ظاهر الرواية أتت... ستا لكل ثابت عنهم حوت صنفها محمد الشيباني... حرر فيها المذهب النعماني الجامع الصغير والكبير... والسير الكبير والصغير ثم الزيادات مع المبسوط... تواترت بالسند المضبوط",
+          "quoteTranslation": "The books of the manifest transmission came as six; they hold what is established from them all. / Muhammad al-Shaybani composed them; in them he set down the school of al-Nu'man. / The small Jami' and the large, and the large Siyar and the small, / then the Ziyadat with the Mabsut: they are mass-transmitted with a sound chain."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "69",
+          "url": "https://shamela.ws/book/21613/64",
+          "quote": "الأولى مسائل الأصول، وتسمى ظاهر الرواية أيضا، وهي مسائل مروية عن أصحاب المذهب، وهم أبو حنيفة وأبو يوسف ومحمد، ويلحق بهم زفر والحسن بن زياد وغيرهما ممن أخذ عن الإمام ... الثانية مسائل النوادر، وهي المروية عن أصحابنا المذكورين لكن لا في الكتب المذكورة ... الثالثة الواقعات، وهي مسائل استنبطها المجتهدون المتأخرون لما سئلوا عنها ولم يجدوا فيها رواية ... وقد يتفق لهم أن يخالفوا أصحاب المذهب لدلائل وأسباب ظهرت لهم ... كتاب الكافي للحاكم الشهيد، وهو كتاب معتمد في نقل المذهب، شرحه جماعة من المشايخ، منهم الإمام شمس الأئمة السرخسي وهو المشهور بمبسوط السرخسي",
+          "quoteTranslation": "The first: the questions of the foundations, also called the manifest transmission. They are questions reported from the masters of the school, who are Abu Hanifa, Abu Yusuf and Muhammad; to them are added Zufar, al-Hasan ibn Ziyad and others who learned from the imam ... The second: the questions of the rare reports. They are reported from our masters just mentioned, but not in the books mentioned ... The third: the occurrences. They are questions that later jurists worked out when they were asked about them and found no report on them ... It may happen that they go against the masters of the school because of proofs and causes that became clear to them ... the book al-Kafi by al-Hakim al-Shahid. It is a book relied on for passing on the school. A number of masters commented on it, among them the imam Shams al-A'imma al-Sarakhsi; that is what is known as the Mabsut of al-Sarakhsi."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Whose view counts?** Suppose a judge finds two answers in the books. *Al-Durr al-Mukhtar*, the handbook on which Ibn 'Abidin wrote his notes, gives him an order. First comes Abu Hanifa, then Abu Yusuf, then Muhammad, then Zufar and al-Hasan ibn Ziyad. He may not pick for himself, unless he is a jurist who can weigh the evidence.\n\nThere are exceptions:\n\n- In matters of the court, Abu Yusuf's view is followed, because he had more experience as a judge.\n- If both pupils stand against Abu Hanifa, some still follow him. Others let the judge choose. Where the two differ from him only because times had changed, he takes their view. He also takes it where later scholars agreed on it, as in sharecropping.\n- If later masters of the school have marked a view as the correct one, today's mufti follows them.\n\nWhich Hanafi handbooks a mufti should not use on their own is told in **Law books: which one speaks for a school?**",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "5",
+          "page": "360",
+          "url": "https://shamela.ws/book/21613/3093",
+          "quote": "القاضي كالمفتي (بقول أبي حنيفة على الإطلاق ثم بقول أبي يوسف ثم بقول محمد ثم بقول زفر والحسن بن زياد) وهو الأصح ... ولا يخير إلا إذا كان مجتهدا ... أن الفتوى على قول أبي يوسف فيما يتعلق بالقضاء لزيادة تجربته ... أنه لو معه أحد صاحبيه أخذ بقوله: وإن خالفاه قيل كذلك وقيل يخير إلا فيما كان الاختلاف بحسب تغير الزمان كالحكم بظاهر العدالة وفيما أجمع المتأخرون عليه كالمزارعة والمعاملة فيختار قولهما",
+          "quoteTranslation": "[Al-Durr al-Mukhtar: he takes, that is] the judge, like the mufti, the view of Abu Hanifa without restriction, then the view of Abu Yusuf, then the view of Muhammad, then the view of Zufar and al-Hasan ibn Ziyad. This is the most correct ... He does not have a choice unless he is a mujtahid ... [Ibn 'Abidin:] that the fatwa follows the view of Abu Yusuf in what concerns judging, because of his greater experience ... that if one of his two companions is with him, his view is taken. If both go against him, some say the same. It is also said that he has a choice, except where the disagreement follows a change of times, such as judging by outward integrity, and in what the later scholars agreed on, such as sharecropping and tending trees for a share; there he chooses the view of the two."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "5",
+          "page": "360",
+          "url": "https://shamela.ws/book/21613/3093",
+          "quote": "وصحح في الحاوي اعتبار قوة المدرك والأول أضبط ... لأن ما في الحاوي خاص فيمن له اطلاع على الكتاب والسنة وصار له ملكة النظر في الأدلة واستنباط الأحكام منها",
+          "quoteTranslation": "[Al-Durr al-Mukhtar:] In al-Hawi, giving weight to the strength of the evidence is called correct; the first is more precise ... [Ibn 'Abidin:] because what is in al-Hawi applies only to someone who knows the Book and the Sunna and has gained the ability to look into the proofs and derive the rulings from them."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "77",
+          "url": "https://shamela.ws/book/21613/72",
+          "quote": "وأما نحن فعلينا اتباع ما رجحوه وما صححوه كما لو أفتوا في حياتهم",
+          "quoteTranslation": "[Al-Durr al-Mukhtar:] As for us, we must follow what they [the later masters of the school] have preferred and what they have declared correct, as if they had given us the fatwa in their lifetime."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Judges carried it.** Abu Yusuf had been a poor student whom Abu Hanifa supported with money. He became the first man to be called \"judge of judges\". A report in the *History of Baghdad* says that without him nobody would speak of Abu Hanifa.\n\nIbn Hazm (d. 456 AH), a jurist of al-Andalus who belonged to neither school, says it more bluntly. Two schools first spread through power. One was Abu Hanifa's: once Abu Yusuf was chief judge, he named only men of his own school as judges, from the far end of the east to the edge of North Africa. People hurry after this world and high office, he says, and took to what would get them there. After that they simply grew up with it. The other school he means is Malik's.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "14",
+          "page": "247–248",
+          "url": "https://shamela.ws/book/23764/6261",
+          "quote": "وهو أول من خوطب بقاضي القضاة ... دفع إلى صرة، وقال: استمتع بهذه، فنظرت فإذا فيها مائة درهم. فقال لي: الزم الحلقة وإذا نفدت هذه فأعلمني ... لولا أبو يوسف ما ذكر أبو حنيفة ولا ابن أبي ليلى، ولكنه هو نشر قولهما وبث علمهما",
+          "quoteTranslation": "He was the first to be addressed as judge of judges ... He handed me a purse and said: use this. I looked, and there were a hundred dirhams in it. He said to me: keep to the circle, and when this is used up, let me know ... Were it not for Abu Yusuf, Abu Hanifa would not be mentioned, nor Ibn Abi Layla. It was he who spread their views and made their learning known."
+        },
+        {
+          "kind": "book",
+          "book": "jadhwat-al-muqtabis",
+          "page": "383–384",
+          "url": "https://shamela.ws/book/5742/378",
+          "quote": "مذهبان انتشرا في بدء أمرهما بالرياسة والسلطان؛ مذهب أبي حنيفة، فإنه لما ولى قضاء القضاة أبو يوسف كانت القضاة من قبله، فكان لا يولى قضاء البلاد من أقصى المشرق إلى أقصى أعمال إفريقية إلا أصحابه والمنتمين إلى مذهبه ... والناس سراع إلى الدنيا والرياسة، فأقبلوا على ما يرجون بلوغ أغراضهم به ... ثم نشأ الناس على ما انتشر",
+          "quoteTranslation": "Two schools spread at the start through high office and power: the school of Abu Hanifa, for when Abu Yusuf was put in charge of the judges, the judges were of his choosing, and from the far east to the furthest districts of Ifriqiya he put only his companions and those who belonged to his school in charge of judging the towns ... People are quick to run after this world and high office, so they turned to that by which they hoped to reach their aims ... Then people grew up with what had spread."
         }
       ]
     },
@@ -74,22 +754,178 @@
     },
     {
       "type": "text",
-      "markdown": "**Books quoted in this app.** **al-Hidaya** by al-Marghinani (d. 593 AH), a standard teaching text; **al-Mabsut** by al-Sarakhsi (d. 483 AH), a long commentary; **Bada'i' al-Sana'i'** by al-Kasani (d. 587 AH), a systematic work."
+      "markdown": "**How to recognise a Hanafi ruling.** The woman who marries without a guardian was the first (**Marriage and divorce**). Four more from *al-Hidaya*, each different from a rule of al-Shafi'i:\n\n- A divorce counts even if the husband was forced to say it (**Ways a marriage ends**).\n- A Muslim who murders a *dhimmi*, a non-Muslim living under Muslim rule, is executed for it (**Retaliation, blood money and ta'zir**).\n- A woman who leaves Islam is not killed. She is locked up until she becomes a Muslim again. One report adds that she is beaten every few days (**Apostasy and blasphemy in the fiqh books**).\n- Two false witnesses swear that a man and a woman are married, and the judge believes them. For Abu Hanifa she may now live with him as his wife. Muhammad says no, and Abu Yusuf came round to no. *Al-Durr al-Mukhtar* gives the fatwa by the two pupils. Ibn 'Abidin answers that the school's base texts follow Abu Hanifa (**Judges, witnesses and oaths**).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "224",
+          "url": "https://shamela.ws/book/11820/303",
+          "quote": "وطلاق المكره واقع خلافا للشافعي",
+          "quoteTranslation": "\"The divorce of a man who was forced takes effect\", against al-Shafi'i."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "444",
+          "url": "https://shamela.ws/book/11820/1117",
+          "quote": "والمسلم بالذمي خلافا للشافعي",
+          "quoteTranslation": "\"And the Muslim [is killed] for the dhimmi\", against al-Shafi'i."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "406–407",
+          "url": "https://shamela.ws/book/11820/547",
+          "quote": "وأما المرتدة فلا تقتل وقال الشافعي رحمه الله تقتل لما روينا ... ولكن تحبس حتى تسلم",
+          "quoteTranslation": "\"As for the woman who leaves Islam, she is not killed.\" Al-Shafi'i, God have mercy on him, said: she is killed, because of what we have reported ... \"But she is imprisoned until she becomes a Muslim.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "191",
+          "url": "https://shamela.ws/book/11820/261",
+          "quote": "ومن ادعت عليه امرأة أنه تزوجها وأقامت بينة فجعلها القاضي امرأته ولم يكن تزوجها وسعها المقام معه وأن تدعه يجامعها وهذا عند أبي حنيفة رحمه الله وهو قول أبي يوسف رحمه الله أولا وفي قوله الآخر وهو قول محمد رحمه الله لا يسعه أن يطأها وهو قول الشافعي رحمه الله لأن القاضي أخطأ الحجة إذ الشهود كذبة",
+          "quoteTranslation": "\"If a woman claims of a man that he married her and brings evidence, and the judge makes her his wife though he had not married her, she may stay with him and let him have intercourse with her.\" This is according to Abu Hanifa, God have mercy on him, and it was first the view of Abu Yusuf, God have mercy on him. In his later view, which is the view of Muhammad, God have mercy on him, he may not have intercourse with her; and this is the view of al-Shafi'i, God have mercy on him, because the judge was mistaken about the proof, since the witnesses are liars."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "2",
+          "page": "407",
+          "url": "https://shamela.ws/book/11820/548",
+          "quote": "ويروى تضرب في كل أيام مبالغة في الحمل على الإسلام",
+          "quoteTranslation": "It is also reported that she is beaten every few days, to press her more strongly towards Islam."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "5",
+          "page": "406",
+          "url": "https://shamela.ws/book/21613/3139",
+          "quote": "وقالا وزفر والثلاثة ظاهرا فقط وعليه الفتوى ... نقله أيضا في القهستاني عن الحقائق، وفي البحر عن أبي الليث لكن قال: وفي الفتح من النكاح، وقول أبي حنيفة هو الوجه اه. قلت: وقد حقق العلامة قاسم في رسالته قول الإمام بما لا مزيد عليه ثم أورد عليه إشكالا، وأجاب عنه وعليه المتون",
+          "quoteTranslation": "[Al-Durr al-Mukhtar:] The two [pupils], Zufar and the three [other founders] said: outwardly only, and the fatwa follows this ... [Ibn 'Abidin:] Al-Quhistani also passed this on from al-Haqa'iq, and al-Bahr from Abu al-Layth. But he said: in the Fath, in [the chapter on] marriage: \"The view of Abu Hanifa is the right one.\" I say: the learned Qasim has established the Imam's view in his treatise as fully as can be. Then he raised a difficulty against it and answered it. The base texts follow it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"He turned the law upside down.\"** Al-Ghazali attacks the school in *al-Mankhul*, a book on legal method that keeps to what his teacher al-Juwayni had said. He draws what he says is the shortest prayer that Abu Hanifa would accept. A man washes by plunging into date wine, wears a tanned dog skin, says the opening words in Turkish, and pecks at the ground twice. To Abu Hanifa, he says, this is the bare minimum, and the rest is good manners and sunna. No prophet was ever sent for such a prayer, he writes. The case of the false witnesses, for him, tears down the law of Muhammad. He also insists that he is being fair.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mankhul",
+          "page": "613–617",
+          "url": "https://shamela.ws/book/3960/547",
+          "quote": "وأما ابو حنيفة رحمه الله فقد قلب الشريعة ظهرا لبطن وشوش مسلكها وغير نظامها ... فإن من انغمس في مستنقع نبيذ فخرج في جلد كلب مدبوغ ولم ينو ويحرم بالصلاة مبدلا صيغة التكبير بترجمته تركيا او هنديا ويقتصر من قراءة القرآن على ترجمة قوله تعالى مدهامتان ثم يترك الركوع وينقر نقرتين ولا قعود بينهما ولا يقرأ التشهد ثم يحدث عمدا في آخر صلاته بدل التسليم ولو انفلتت منه بأنه سبقه الحدث يعيد الوضوء في اثناء صلاته ويحدث بعده عمدا فإنه لم يكن قاصدا في حدثه الاول تحلل عن صلاته على الصحة والذي ينبغي ان يقطع به كل ذي دين ان مثل هذه الصلاة لا يبعث الله لها نبيا ... وقد زعم ان هذا القدر أقل الواجب فهي الصلاة التي بعث لها النبي وما عداها آداب وسنن ... وهيهات فلسنا فيه إلا منصفين",
+          "quoteTranslation": "As for Abu Hanifa, God have mercy on him, he turned the law upside down, confused its paths and changed its order ... Take a man who plunges into a pool of date wine, comes out in the tanned skin of a dog, makes no intention, begins the prayer by replacing the words of the takbir with a translation in Turkish or Hindi, and limits his recitation of the Quran to a translation of His word, exalted is He, \"dark green\" [55:64]; then he leaves out the bow and pecks twice without sitting between them, and does not recite the tashahhud; then he deliberately breaks his purity at the end of his prayer in place of the greeting. If it slips out before he can stop it, he renews his wudu in the middle of his prayer and then breaks it deliberately, for he did not intend by the first to leave his prayer in a valid state. What every person of religion must hold for certain is that God does not send a prophet for a prayer like this ... He claims that this much is the least that is obligatory. So this is the prayer with which the Prophet was sent, and all else is good manners and sunnas ... Far from it: in this we are nothing but fair."
+        },
+        {
+          "kind": "book",
+          "book": "al-mankhul",
+          "page": "616",
+          "url": "https://shamela.ws/book/3960/550",
+          "quote": "ثم أردف جميع قواعد الشريعة بأصل هدم به شرع محمد صلى الله عليه وسلم قطعا",
+          "quoteTranslation": "Then he added to all the rules of the law a principle by which he definitely tore down the law of Muhammad, God bless him and grant him peace."
+        },
+        {
+          "kind": "book",
+          "book": "al-mankhul",
+          "page": "618",
+          "url": "https://shamela.ws/book/3960/553",
+          "quote": "والاقتصار على ما ذكره امام الحرمين رحمه الله في تعاليقه من غير تبديل وتزييد في المعنى",
+          "quoteTranslation": "[The book] limits itself to what Imam al-Haramayn [al-Juwayni], God have mercy on him, said in his notes, without changing or adding to the meaning."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Hanafi side.** *Al-Hidaya* agrees with part of this picture. It tells that Abu Hanifa let a man who knows Arabic open the prayer and recite in Persian. His two pupils did not. Of the recitation it adds that the man still does wrong, because he goes against the practice handed down. Abu Hanifa is also reported to have come round to the pupils' view, and that, it says, is relied on.\n\nHow far did he come round? For the recitation, writes the later Hanafi Ibn 'Abidin. On the opening words, he says, most books report the disagreement and no change of mind. There he finds Abu Hanifa's argument the stronger one: the opening is meant to name and honour God, and any language can do that. Saying exactly *Allahu akbar* is still a duty, he adds, but not one of the parts without which there is no prayer.\n\nThe bow is another matter. Al-Ghazali's man leaves it out, but *al-Hidaya* counts it among the six parts that a prayer must have. Below these six it names other duties, such as reciting the Fatiha, the first chapter of the Quran.\n\nIn another of his books, *Ihya' 'Ulum al-Din*, al-Ghazali writes about the founders as men. There Abu Hanifa is a worshipper who gave up the world, feared God and sought Him with his learning. Ibn 'Abidin answers with this passage. He does not name *al-Mankhul*, but writes that what is ascribed to al-Ghazali is refuted by the *Ihya'*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "47",
+          "url": "https://shamela.ws/book/11820/58",
+          "quote": "فرائض الصلاة ستة: التحريمة ... والقيام ... والقراءة ... والركوع والسجود ... والقعدة في آخر الصلاة مقدار التشهد ... وما سوى ذلك فهو سنة أطلق اسم السنة وفيها واجبات كقراءة الفاتحة",
+          "quoteTranslation": "The obligatory parts of the prayer are six: the opening takbir ... standing ... reciting ... bowing and prostrating ... and sitting at the end of the prayer for as long as the tashahhud takes ... \"What is beyond that is sunna.\" He used the name sunna, though among it there are duties (wajibat), such as reciting the Fatiha."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "48–49",
+          "url": "https://shamela.ws/book/11820/59",
+          "quote": "فإن افتتح الصلاة بالفارسية أو قرأ فيها بالفارسية أو ذبح وسمى بالفارسية وهو يحسن العربية أجزأه عند أبي حنيفة رحمه الله تعالى وقالا لا يجزئه إلا في الذبيحة وإن لم يحسن العربية أجزأه ... ولهذا يجوز عند العجز إلا أنه يصير مسيئا لمخالفته السنة المتوارثة ... ويروى رجوعه في أصل المسألة إلى قولهما وعليه الاعتماد",
+          "quoteTranslation": "If he opens the prayer in Persian, or recites in it in Persian, or slaughters and says the name of God in Persian, while he knows Arabic well, it is enough for him according to Abu Hanifa, God, exalted is He, have mercy on him. The two [pupils] said: it is not enough for him, except in slaughtering. If he does not know Arabic well, it is enough for him ... [On reciting, for Abu Hanifa:] That is why it is allowed when one is unable; but he does wrong, because he goes against the sunna that has been handed down ... It is reported that he went back to the view of the two in the root of the question, and that is relied on."
+        },
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "1",
+          "page": "28",
+          "url": "https://shamela.ws/book/9472/28",
+          "quote": "وأما أبو حنيفة رحمه الله تعالى فلقد كان أيضا عابدا زاهدا بالله تعالى خائفا منه مريدا وجه الله تعالى بعلمه",
+          "quoteTranslation": "As for Abu Hanifa, God, exalted is He, have mercy on him, he too was a worshipper, one who gave up the world, [knew] God, exalted is He, feared Him, and sought the face of God, exalted is He, with his learning."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "55",
+          "url": "https://shamela.ws/book/21613/50",
+          "quote": "وما ينسب إلى الإمام الغزالي يرده ما ذكره في إحيائه المتواتر عنه حيث ترجم الأئمة الأربعة وقال: وأما أبو حنيفة فلقد كان أيضا عابدا زاهدا عارفا بالله تعالى، خائفا منه، مريدا وجه الله تعالى بعلمه",
+          "quoteTranslation": "What is ascribed to Imam al-Ghazali is refuted by what he says in his Ihya', which is passed on from him by so many that it is certain. There he gives an account of the four imams and says: \"As for Abu Hanifa, he too was a worshipper, one who gave up the world, who knew God, exalted is He, feared Him, and sought the face of God, exalted is He, with his learning.\""
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "484",
+          "url": "https://shamela.ws/book/21613/479",
+          "quote": "وإنما المنقول أنه رجع إلى قولهما في اشتراط القراءة بالعربية إلا عند العجز. وأما مسألة الشروع فالمذكور في عامة الكتب حكاية الخلاف فيها بلا ذكر رجوع أصلا ... أما الشروع بالفارسية فالدليل فيه للإمام أقوى، وهو كون المطلوب في الشروع الذكر والتعظيم، وذلك حاصل بأي لفظ كان وأي لسان كان، نعم لفظ الله أكبر واجب للمواظبة عليه لا فرض",
+          "quoteTranslation": "What is passed on is only that he went back to the view of the two that the recitation must be in Arabic, except when one is unable. As for the question of opening the prayer, what most books mention is the report of the disagreement on it, with no mention at all of his going back ... As for opening in Persian, the proof on it is stronger for the imam [Abu Hanifa]. It is that what is wanted in the opening is mention [of God] and honouring [Him], and that is reached with any words and in any tongue. Yes, the words \"Allahu akbar\" are a duty (wajib), because [the Prophet] always kept to them, not an obligatory part (fard)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Books quoted in this app.** **al-Hidaya** by al-Marghinani (d. 593 AH), a standard teaching text; **al-Mabsut** by al-Sarakhsi (d. 483 AH), a long commentary; **Bada'i' al-Sana'i'** by al-Kasani (d. 587 AH), a systematic work; **Radd al-Muhtar** by Ibn 'Abidin (d. 1252 AH), notes on an older handbook."
     },
     {
       "type": "note",
       "kind": "tip",
       "markdown": "To see this school next to the others on a concrete question, open **Wudu: what breaks it** in Fiqh."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The Hanafi school grew out of Kufa's own teachers. Its rulings come from Abu Hanifa and his pupils, who often disagreed with him, and later Hanafis fixed an order for choosing between them. It trusts analogy, leaves it for *istihsan*, and doubts a hadith from a single person on what everyone must do. For this Abu Hanifa was attacked harshly in his own time and after. He was also defended, by scholars of his own school and of others."
     }
   ],
   "terms": [
-    "madhab"
+    "madhab",
+    "istihsan",
+    "qiyas",
+    "ahad",
+    "zahir-al-riwaya"
   ],
   "review": {
     "status": "sourced",
-    "updated": "2026-12-10",
+    "updated": "2026-12-24",
     "openIssues": [
-      "Add a quote that defines istihsan from a Hanafi usul work."
+      "Al-Humaydi's text of Ibn Hazm's remark is quoted from the Shamela copy; its other half, on the Maliki school, is in fiqh.madhabs.2.",
+      "That the Ibrahim of Zufar's report is the Ibrahim whose revolt al-Fazari's brother joined, and that the revolt was against al-Mansur, is common knowledge; no page is quoted for it.",
+      "The word \"knew\" in the quote from the Ihya' is supplied in brackets because the print lacks it; Ibn 'Abidin's quotation of the same sentence has it. Neither was compared with a scan.",
+      "The chains of the two reports from Malik that name neither al-Hunayni nor Habib were not examined.",
+      "Ibn 'Adi's warning about his teacher Ibn Hammad is quoted from al-Dhahabi; the Shamela text of al-Kamil does not have it at this place.",
+      "Some later Hanafis held that Abu Hanifa came round on the opening words too. Ibn 'Abidin names them and disagrees (Radd al-Muhtar 1:484-485).",
+      "The rest of the chains of Abu 'Awana's words and of al-Fazari's second version was not examined.",
+      "On reciting in Persian, al-Hidaya writes \"he does wrong\" without saying whom it means. The lesson reads it of the man who knows Arabic, since the dispute is about him. The commentary Fath al-Qadir (1:285-286) does not explain the words."
     ]
   }
 }
