@@ -111,6 +111,19 @@ void main() {
     semantics.dispose();
   });
 
+  testWidgets('memorizing is a button of its own when nothing is due', (
+    tester,
+  ) async {
+    final semantics = tester.ensureSemantics();
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tester.runAsync(() => app.memorize.learned(['112:1']));
+    await tester.pumpAndSettle();
+    expect(find.text('Start'), findsNothing);
+    final line = tester.getSemantics(find.text('Memorize the Quran'));
+    expect(line.label, startsWith('Memorize the Quran'));
+    semantics.dispose();
+  });
+
   testWidgets('closing a part ends the sitting and keeps the rest due', (
     tester,
   ) async {
