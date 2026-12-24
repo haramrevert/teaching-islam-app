@@ -4,7 +4,7 @@
   "section": "fiqh",
   "module": "trade",
   "order": 4,
-  "stage": "sources",
+  "stage": "specialist",
   "title": "Pledges, guarantees and bankruptcy",
   "summary": "What secures a debt, what happens when the debtor has nothing left, and who may be barred from his own property, with the dispute over a wife's gifts.",
   "blocks": [
@@ -14,7 +14,7 @@
     },
     {
       "type": "text",
-      "markdown": "**The pledge.** The Arabic word means holding something back. *Al-Hidaya*, a Hanafi manual by al-Marghinani, says that the contract binds once the lender has taken the object. Until then the owner may still change his mind.\n\nThe lesson \"Partnership, credit and hire\" asked who may *use* a pledge. Here the question is who carries the loss.",
+      "markdown": "**The pledge.** The Arabic word means holding something back. *Al-Hidaya*, a Hanafi manual by al-Marghinani, says that the contract binds once the lender has taken the object. Until then the owner may still change his mind.\n\nThe lesson \"Partnership, credit and legal devices\" asked who may *use* a pledge. Here the question is who carries the loss.",
       "sources": [
         {
           "kind": "book",
@@ -67,7 +67,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "It depends on the object. The lender answers for things that can be hidden, but not for things that cannot. Al-Dardir, who explains the manual of Khalil, gives as examples of the first jewellery, weapons, clothes and books. If witnesses testify to the loss, he does not pay.",
+          "position": "It depends on the object. The lender answers for things that can be hidden, but not for things that cannot. Al-Dardir, who explains the manual of Khalil, gives as examples of the first jewellery, weapons, clothes and books. If witnesses testify to the loss, he does not pay. If the contract says that he need not pay, he pays all the same; Ashhab, an early Maliki, disagrees.",
           "evidence": [
             {
               "kind": "book",
@@ -92,8 +92,8 @@
               "volume": "3",
               "page": "254",
               "url": "https://shamela.ws/book/21604/1337",
-              "quote": "ولم تشهد بينة) أو شاهد مع يمين (بكحرقه) أو سرقته أو تلفه؛ لأن الضمان للتهمة عند ابن القاسم فيضمن مع الشروط المذكورة",
-              "quoteTranslation": "(and no proof has testified), or one witness with an oath, (to its burning, for example), or its theft or destruction. For the liability is because of suspicion, according to Ibn al-Qasim, so he is liable when the conditions mentioned are met."
+              "quote": "ولم تشهد بينة) أو شاهد مع يمين (بكحرقه) أو سرقته أو تلفه؛ لأن الضمان للتهمة عند ابن القاسم فيضمن مع الشروط المذكورة (ولو شرط) المرتهن في عقد الرهن (البراءة) أي عدم الضمان؛ لأنه من إسقاط الشيء قبل وجوبه والتهمة موجودة خلافا لأشهب القائل بعدم الضمان عند الشرط",
+              "quoteTranslation": "(and no proof has testified), or one witness with an oath, (to its burning, for example), or its theft or destruction. For the liability is because of suspicion, according to Ibn al-Qasim, so he is liable when the conditions mentioned are met, (even if) the pledgee (made it a condition) in the contract of pledge (that he is cleared), that is, that he is not liable; for that is dropping a thing before it has become due, and the suspicion is there. This is against Ashhab, who says that there is no liability when it is made a condition."
             }
           ],
           "reasoning": "Al-Dardir gives the reason of Ibn al-Qasim, a pupil of Malik: suspicion. A ring can be hidden and called lost."
@@ -165,16 +165,16 @@
     },
     {
       "type": "text",
-      "markdown": "**The dead horse and the clause.** The Hanafi manual cites a hadith: a pledged horse died with the lender, and the Prophet told him, \"Your right is gone.\" Al-Shafi'i cites another: \"The pledge is not forfeited\", with the words \"his is its gain and on him is its loss\", said of the owner.\n\nMalik reads that second hadith as a ban on one clause: \"If I don't pay by this date, the pledge is yours.\" His verdict is that the clause is void. The Shafi'i, Hanbali and Ja'fari manuals reject it too. If the debtor does not pay, the pledge is sold and the lender is paid from the price.",
+      "markdown": "**The dead horse and the clause.** The Hanafi manual cites a hadith: a pledged horse died with the lender, and the Prophet told him, \"Your right is gone.\" Al-Shafi'i cites another: \"The pledge is not forfeited\", with the words \"his is its gain and on him is its loss\", said of the owner. The manual replies that this only keeps the pledge from becoming the lender's property.\n\nMalik reads that second hadith as a ban on one clause: \"If I don't pay by this date, the pledge is yours.\" His verdict is that the clause is void. The Shafi'i, Hanbali and Ja'fari manuals reject it too. In the Hanbali *Zad* the judge makes a debtor who refuses pay or sell the pledge. If he does neither, the judge sells it and pays the lender.",
       "sources": [
         {
           "kind": "book",
           "book": "al-hidaya",
           "volume": "4",
-          "page": "412",
+          "page": "412–413",
           "url": "https://shamela.ws/book/11820/1079",
-          "quote": "وقال الشافعي رحمه الله: هو أمانة في يده، ولا يسقط شيء من الدين بهلاكه لقوله عليه الصلاة والسلام: لا يغلق الرهن، قالها ثلاثة، لصاحبه غنمه وعليه غرمه ... ولنا قوله عليه الصلاة والسلام للمرتهن بعد ما نفق فرس الرهن عنده ذهب حقك",
-          "quoteTranslation": "Al-Shafi'i said: it is a trust in his hand, and nothing of the debt falls away through its destruction, because of his words, blessings and peace be upon him: \"The pledge is not forfeited\", he said it three times, \"to its owner belongs its gain and on him is its loss.\" ... Our proof is what he, blessings and peace be upon him, said to the pledgee after the pledged horse had died with him: \"Your right is gone.\""
+          "quote": "وقال الشافعي رحمه الله: هو أمانة في يده، ولا يسقط شيء من الدين بهلاكه لقوله عليه الصلاة والسلام: لا يغلق الرهن، قالها ثلاثة، لصاحبه غنمه وعليه غرمه ... ولنا قوله عليه الصلاة والسلام للمرتهن بعد ما نفق فرس الرهن عنده ذهب حقك ... والمراد بقوله عليه الصلاة والسلام: لا يغلق الرهن على ما قالوا الاحتباس الكلي والتمكن بأن يصير مملوكا له",
+          "quoteTranslation": "Al-Shafi'i said: it is a trust in his hand, and nothing of the debt falls away through its destruction, because of his words, blessings and peace be upon him: \"The pledge is not forfeited\", he said it three times, \"to its owner belongs its gain and on him is its loss.\" ... Our proof is what he, blessings and peace be upon him, said to the pledgee after the pledged horse had died with him: \"Your right is gone.\" ... What is meant by his words, blessings and peace be upon him, \"The pledge is not forfeited\", is, by what they said, being held completely and being taken over, by its becoming his [the lender's] property"
         },
         {
           "kind": "book",
@@ -274,7 +274,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "No, says the manual of Khalil: not while the debtor is present and able to pay. Al-Dasuqi, who wrote notes on al-Dardir, reports that Malik first gave the creditor the choice and then changed his view. The earlier view, he adds, is the one practised in Fez. The creditor may also agree beforehand that he can ask either.",
+          "position": "No, says the manual of Khalil: not while the debtor is present and able to pay, or is away but has property that is easy to get at. Al-Dardir, who explains the manual, adds that the debtor must not be one who dodges his debts. Al-Dasuqi, who wrote notes on al-Dardir, reports that Malik first gave the creditor the choice and then changed his view. The earlier view, he adds, is the one practised in Fez. The creditor may also agree beforehand that he can ask either.",
           "evidence": [
             {
               "kind": "book",
@@ -282,7 +282,7 @@
               "page": "176",
               "url": "https://shamela.ws/book/11355/240",
               "quote": "ولا يطالب إن حضر الغريم موسرا أو لم يبعد إثباته عليه ... وأفاد شرط أخذ أيهما شاء",
-              "quoteTranslation": "He is not asked if the debtor is present and able to pay, or if it is not hard to establish the claim against him ... and a condition that he may take from whichever of the two he wishes has effect."
+              "quoteTranslation": "He is not asked if the debtor is present and able to pay, or [if he is away and] it is not hard for him [the creditor] to establish it [the debtor's property] ... and a condition that he may take from whichever of the two he wishes has effect."
             },
             {
               "kind": "book",
@@ -292,6 +292,15 @@
               "url": "https://shamela.ws/book/21604/1420",
               "quote": "ما ذكره المصنف من أن الكفيل لا يطالب بالحق في ملاء المكفول عنه وحضوره هو الذي رجع إليه مالك وأخذ به ابن القاسم ورواه ابن وهب ابن رشد وهو أظهر والقول المرجوع عنه أن الطالب مخير بين طلب الغريم أو طلب الضامن قال بن وبه جرى العمل بفاس",
               "quoteTranslation": "What the author mentioned, that the guarantor is not asked for the right while the one guaranteed is able to pay and present, is what Malik went back to. Ibn al-Qasim took it and Ibn Wahb transmitted it. Ibn Rushd: it is the stronger. The view he left is that the claimant may choose between asking the debtor and asking the guarantor. Bannani said: and this is the practice in Fez."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "3",
+              "page": "337",
+              "url": "https://shamela.ws/book/21604/1420",
+              "quote": "إن حضر الغريم موسرا) تأخذه الأحكام غير ملد ... غاب الغريم (ولم يبعد إثباته) أي إثبات مال الغائب والنظر فيه (عليه) أي على الطالب بل تيسر عليه ذلك فلا مطالبة له على الضامن وإلا طالبه ... فإن كان ملدا توجه الطلب على الضامن ... وظاهر كلام ابن رشد أن التقييد به هو المعتمد",
+              "quoteTranslation": "(if the debtor is present and able to pay), within reach of the judgements and not a dodger ... the debtor is away (and it is not hard to establish), that is, to establish the property of the absent man and see to it, (for him), that is, for the claimant, but is easy for him: then he has no claim on the guarantor; otherwise he asks him. ... [Al-Dasuqi:] If he is a dodger, the claim turns to the guarantor ... The plain sense of Ibn Rushd's words is that this restriction is what is relied on"
             }
           ]
         },
@@ -374,7 +383,7 @@
     },
     {
       "type": "text",
-      "markdown": "**Does the guarantor get his money back?** In the *Minhaj*, the Shafi'i manual of al-Nawawi, he may claim it from the debtor if the debtor had given leave for the guarantee and the payment. Without either, he may not. *Shara'i' al-Islam*, the Ja'fari manual of al-Hilli, looks only at the guarantee: did the debtor allow it or not?\n\nIbn Hazm, the author of *al-Muhalla*, refuses even when the debtor had asked for it. The one exception is a debtor who said that the payment would be a loan to him.",
+      "markdown": "**Does the guarantor get his money back?** In the *Minhaj*, the Shafi'i manual of al-Nawawi, he may claim it from the debtor if the debtor had given leave for the guarantee and the payment. By the sounder view, leave for the guarantee alone is enough. Without either, he may not. *Shara'i' al-Islam*, the Ja'fari manual of al-Hilli, looks only at the guarantee: did the debtor allow it or not?\n\nIbn Hazm, the author of *al-Muhalla*, refuses even when the debtor had asked for it. The one exception is a debtor who said that the payment would be a loan to him.",
       "sources": [
         {
           "kind": "book",
@@ -465,7 +474,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "He pays the debt, after a short wait if Zayd is only a day or so away. If he had excluded the money, he must look for Zayd, and pays only if he was negligent or helped him to flee. A husband may cancel his wife's guarantee of a person.",
+          "position": "He pays the debt: after a short wait if Zayd is in town or only a day or so away, at once if he is farther off. Al-Dardir, explaining Khalil, frees him if he proves that Zayd is away and had nothing when the debt fell due, or that Zayd died before the judgement. If he had excluded the money, he must look for Zayd, and pays only if he was negligent or helped him to flee. A husband may cancel such a promise that his wife made without his leave.",
           "evidence": [
             {
               "kind": "book",
@@ -474,6 +483,15 @@
               "url": "https://shamela.ws/book/11355/241",
               "quote": "وصح بالوجه وللزوج: رده من زوجته ... وإلا أغرم بعد خفيف تلوم إن قربت غيبة غريمه: كاليوم ... أو اشترط نفي المال أو قال: لا أضمن إلا وجهه وطلبه بما يقوى عليه وحلف ما قصر وغرم إن فرط أو هربه وعوقب",
               "quoteTranslation": "It [the guarantee] is valid for the face [that is, for the person], and the husband may cancel it for his wife. ... Otherwise he is made to pay, after a light delay if his debtor's absence is close by, such as a day. ... or he made it a condition that the money is excluded, or he said, \"I vouch only for his face.\" He [then] looks for him as far as he is able and swears that he did not fall short. He pays if he was negligent or helped him to flee, and he is punished."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "3",
+              "page": "344–346",
+              "url": "https://shamela.ws/book/21604/1427",
+              "quote": "وللزوج رده) أي رد ضمان الوجه إذا صدر (من زوجته ... وهذا إذا كان بغير إذن زوجها وإلا فلا رد له ... أغرم) الضامن (بعد خفيف تلوم) ومحل التلوم الخفيف (إن قربت غيبة غريمه) وهو المضمون (كاليوم) ونحوه فإن بعدت غرم الكفيل مكانه بلا تلوم ومثل قريب الغيبة في التلوم الحاضر ... لا إن أثبت عدمه) عند حلول الأجل أي أثبت أنه كان معسرا عنده فلا غرم عليه ... أثبت (موته) أي أثبت الضامن أنه مات قبل الحكم عليه بالغرم فلا يغرم",
+              "quoteTranslation": "(The husband may cancel it), that is, cancel the guarantee of the face when it comes (from his wife) ... This is when it was without her husband's leave; otherwise he may not cancel it. ... the guarantor (is made to pay after a light delay). The light delay applies (if his debtor's absence is close by), that is, the one guaranteed, (such as a day) or about that. If he is far away, the guarantor pays on the spot, without delay. Like the one whose absence is close by, for the delay, is the one who is present ... (Not if he proves that he had nothing) when the term fell due, that is, proves that he was without means at that time: then he does not pay ... he proves (his death), that is, the guarantor proves that he died before he was judged liable to pay: then he does not pay"
             }
           ]
         },
@@ -501,7 +519,7 @@
               "madhab": "hanbali"
             }
           ],
-          "position": "He owes what Zayd owed.",
+          "position": "He owes what Zayd owed, unless Zayd has died.",
           "evidence": [
             {
               "kind": "book",
@@ -556,7 +574,7 @@
     },
     {
       "type": "text",
-      "markdown": "**When the man is accused of a crime.** Can someone vouch that an accused man will appear? The *Minhaj* says yes where the penalty is owed to a person, as with retaliation for a killing, and no for the fixed punishments owed to God. In *al-Hidaya* Abu Hanifa, after whom the Hanafi school is named, forces no one to give a guarantor in either case. If the accused offers one himself, it is valid.\n\nAl-Hilli adds a hard case. Whoever frees a killer by force from the hands of those who hold a claim on him must bring him back or pay the blood money.",
+      "markdown": "**When the man is accused of a crime.** Can someone vouch that an accused man will appear? The *Minhaj* says yes where the penalty is owed to a person, as with retaliation for a killing, and no for the fixed punishments owed to God. In *al-Hidaya* Abu Hanifa, after whom the Hanafi school is named, forces no one to give a guarantor in either case. His two pupils do, for retaliation and for a false charge of zina, but not for punishments owed to God alone. If the accused offers one himself, it is valid.\n\nAl-Hilli adds a hard case. Whoever frees a killer by force from the hands of those who hold a claim on him must bring him back or pay the blood money.",
       "sources": [
         {
           "kind": "book",
@@ -572,8 +590,8 @@
           "volume": "3",
           "page": "89",
           "url": "https://shamela.ws/book/11820/669",
-          "quote": "ولا تجوز الكفالة بالنفس في الحدود والقصاص عند أبي حنيفة رحمه الله معناه: لا يجبر عليها عنده ... ولو سمحت نفسه به يصح بالإجماع",
-          "quoteTranslation": "\"The guarantee of a person is not allowed in the hudud and retaliation according to Abu Hanifa.\" Its meaning is: he is not forced to it, in his view. ... \"If he agrees to it of his own accord, it is valid by consensus.\""
+          "quote": "ولا تجوز الكفالة بالنفس في الحدود والقصاص عند أبي حنيفة رحمه الله معناه: لا يجبر عليها عنده، وقالا: يجبر في حد القذف لأن فيه حق العبد وفي القصاص لأنه خالص حق العبد فيليق بهما الاستيثاق كما في التعزير، بخلاف الحدود الخالصة لله تعالى ... ولو سمحت نفسه به يصح بالإجماع",
+          "quoteTranslation": "\"The guarantee of a person is not allowed in the hudud and retaliation according to Abu Hanifa.\" Its meaning is: he is not forced to it, in his view. The two said: he is forced in the hadd for a false charge of zina, because there is a human being's right in it, and in retaliation, because it is purely a human being's right; so it is fitting to secure both, as with discretionary punishment, unlike the hudud that are purely God's, exalted is He. ... \"If he agrees to it of his own accord, it is valid by consensus.\""
         },
         {
           "kind": "book",
@@ -680,7 +698,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "No, even if Salim goes bankrupt or denies the debt. The exception is a Zayd who knew of the bankruptcy and kept quiet.",
+          "position": "No, even if Salim goes bankrupt or denies the debt afterwards. The exception, as al-Dardir explains Khalil: Zayd knew that Salim was bankrupt, penniless or a man who dodges his debts, and Khalid did not. Then Zayd deceived him, and Khalid may go back. Al-Dasuqi adds a case: Khalid had made it a condition that he may return if Salim goes bankrupt. Ibn Rushd knows of no dispute that this holds; Ibn 'Arafa objects that it contradicts the contract.",
           "evidence": [
             {
               "kind": "book",
@@ -688,7 +706,16 @@
               "page": "175",
               "url": "https://shamela.ws/book/11355/239",
               "quote": "ويتحول حق المحال على المحال عليه وإن أفلس أو جحد إلا أن يعلم المحيل بإفلاسه فقط",
-              "quoteTranslation": "The creditor's right moves to the one to whom it is transferred, even if he goes bankrupt or denies it, except only if the one who transferred knows of his bankruptcy."
+              "quoteTranslation": "The creditor's right moves to the one to whom it is transferred, even if he goes bankrupt or denies it, except if the one who transferred, and he alone, knows of his bankruptcy."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "3",
+              "page": "328",
+              "url": "https://shamela.ws/book/21604/1411",
+              "quote": "إلا أن يعلم المحيل بإفلاسه) أي إفلاس المحال عليه (فقط) أي دون المحال فله الرجوع على المحيل؛ لأنه غره والظاهر أن الظن القوي كالعلم ومثل علمه بإفلاسه علمه بلدده أو عدمه ... سمع سحنون المغيرة أن شرط المحال على المحيل إن أفلس المحال عليه رجع على المحيل فله شرطه ونقله الباجي كأنه المذهب وقال ابن رشد هذا صحيح لا أعلم فيه خلافا اه ابن عرفة وفيه نظر لأن شرطه هذا مناقض لعقد الحوالة وأصل المذهب في الشرط المناقض للعقد أنه يفسده",
+              "quoteTranslation": "(except if the one who transferred knows of his bankruptcy), that is, of the one to whom it is transferred, (alone), that is, and not the creditor: then he may go back to the one who transferred, because he deceived him. It appears that a strong suspicion is like knowledge. Like his knowing of the bankruptcy is his knowing that he is a dodger or has nothing ... [Al-Dasuqi, from Ibn 'Arafa:] Sahnun heard al-Mughira say that if the creditor made it a condition on the one who transferred that he goes back to him if the other goes bankrupt, he has his condition. Al-Baji passed it on as if it were the position of the school. Ibn Rushd said: this is sound; I know of no disagreement about it. Ibn 'Arafa: this needs a second look, because this condition contradicts the contract of transfer, and the principle of the school on a condition that contradicts the contract is that it spoils it"
             }
           ]
         },
@@ -780,7 +807,7 @@
     },
     {
       "type": "text",
-      "markdown": "**May the court step in?** Zayd owes more than he has, and his creditors go to the judge.\n\n- **Abu Hanifa** will not take over the property: that would treat a grown man as if his acts did not count. But he keeps him in prison until he sells it himself.\n- **His two pupils** let the judge bar the man from selling, sell his goods if he refuses, and divide the price.\n- **The Shafi'i *Minhaj*** has the judge bar him at the creditors' request, and sell soon.",
+      "markdown": "**May the court step in?** Zayd owes more than he has, and his creditors go to the judge.\n\n- **Abu Hanifa** will not take over the property: that would treat a grown man as if his acts did not count. But he keeps him in prison until he sells it himself. Only money of the kind he owes does the judge pay out without asking him, and on that all agree.\n- **His two pupils** let the judge bar the man from selling below value, sell his goods if he refuses, and divide the price.\n- **The Shafi'i *Minhaj*** has the judge bar him at the creditors' request, and sell soon.",
       "sources": [
         {
           "kind": "book",
@@ -806,6 +833,15 @@
           "url": "https://shamela.ws/book/12096/145",
           "quote": "يبادر القاضي بعد الحجر ببيع ماله وقسمه بين الغرماء",
           "quoteTranslation": "After barring him, the judge hastens to sell his property and divide it among the creditors."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "282",
+          "url": "https://shamela.ws/book/11820/923",
+          "quote": "ومعنى قولهما ومنعه من البيع أن يكون بأقل من ثمن المثل ... وإن كان دينه دراهم وله دراهم قضى القاضي بغير أمره وهذا بالإجماع",
+          "quoteTranslation": "The meaning of their words \"and prevents him from selling\" is: that it is for less than the usual price ... \"If his debt is dirhams and he has dirhams, the judge pays without his order.\" This is by consensus"
         }
       ]
     },
@@ -887,7 +923,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "The seller may take the horse. But if the buyer has died after taking it, the seller shares with the rest.",
+          "position": "The seller may take the horse, unless the other creditors pay him its price. The goods must be as they were: wheat that has been ground is lost to him. If the buyer has died after taking the horse, the seller shares with the rest.",
           "evidence": [
             {
               "kind": "book",
@@ -897,6 +933,15 @@
               "url": "https://shamela.ws/book/21604/1365",
               "quote": "لا) المحاز عنه في (الموت) فلا يأخذه ربه لخراب ذمته، فصار بثمنه أسوة الغرماء",
               "quoteTranslation": "(Not) what had been taken over from him, in the case of (death). Its owner does not take it, because the man's liability has come to an end; so for its price he is on a par with the creditors."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "3",
+              "page": "282–283",
+              "url": "https://shamela.ws/book/21604/1365",
+              "quote": "وللغريم) أي رب الدين ومن تنزل منزلته من وارث وموهوب له الثمن (أخذ عين ما له) الثابت له ببينة أو بإقرار المفلس قبل الفلس (المحاز) صوابه المحوز من حاز، ولا يقال أحاز (عنه) عن الغريم (في الفلس ... إن لم يفده غرماؤه) بثمنه الذي على المفلس، فإن فدوه (ولو بمالهم) وأولى بمال المفلس لم يأخذه ... ولم ينتقل) عين ماله عما كان عليه حين البيع، فإن انتقل فالحصاص (لا إن طحنت الحنطة) فلا رجوع",
+              "quoteTranslation": "(The creditor), that is, the owner of the debt, and whoever stands in his place, an heir or someone to whom the price was given, (may take the very thing that is his), established as his by proof or by the bankrupt's acknowledgement before the bankruptcy, (which has been taken over from him), the creditor, (in the case of bankruptcy) ... (if his creditors do not ransom it) with its price that the bankrupt owes. If they ransom it, (even with their own money), and all the more with the bankrupt's, he does not take it ... (and it has not changed), his very property, from what it was at the time of the sale. If it has changed, he shares [with the others], (not if the wheat has been ground): then there is no going back"
             }
           ]
         },
@@ -1025,7 +1070,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "Yes. The guardian may cancel his sales, and must cancel his gifts.",
+          "position": "Yes. The guardian may cancel his sales, and must cancel his gifts. The early Malikis differ on what a grown man without a guardian did before he was barred. For Malik it stands, and al-Dardir calls that the stronger view. For Ibn al-Qasim it does not.",
           "evidence": [
             {
               "kind": "book",
@@ -1035,6 +1080,15 @@
               "url": "https://shamela.ws/book/21604/1377",
               "quote": "وللولي) أب أو غيره (رد تصرف) شخص (مميز) ذكر أو أنثى بمعاوضة من غير إذن وليه وأما بغير معاوضة كهبة وعتق فيتعين رده ومراده بالمميز المحجور عليه ولو صرح به لكان أولى ليشمل الصبي والبالغ السفيه",
               "quoteTranslation": "(The guardian), a father or another, (may cancel the dealing) of someone (who has discernment), male or female, for an exchange without his guardian's leave. As for what is not an exchange, such as a gift or freeing a slave, it must be cancelled. By \"someone who has discernment\" he means the one who is barred; had he said so openly it would have been better, so that it covers the child and the foolish adult."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "3",
+              "page": "297–298",
+              "url": "https://shamela.ws/book/21604/1380",
+              "quote": "وتصرفه) أي السفيه الذكر البالغ المهمل المحقق السفه (قبل الحجر) عليه محمول (على الإجازة) فلا يرد ولو تصرف بغير عوض كعتق (عند مالك) وكبراء أصحابه كابن كنانة وابن نافع وهو الراجح؛ لأن العلة في رد تصرفه الحجر ولم يوجد ... الإمام عبد الرحمن بن القاسم)؛ لأن العلة السفه وهو موجود",
+              "quoteTranslation": "(His dealing), that is, of the foolish man, male, of age, without a guardian and certainly foolish, (before the bar) was laid on him, is taken (as in force) and is not cancelled, even if he dealt without a return, such as freeing a slave, (according to Malik) and his leading companions, such as Ibn Kinana and Ibn Nafi'. This is the stronger view, because the reason for cancelling his dealing is the bar, and there was none ... [not according to] the imam 'Abd al-Rahman (ibn al-Qasim), because the reason is the foolishness, and it is there"
             }
           ]
         },
@@ -1206,7 +1260,7 @@
     },
     {
       "type": "text",
-      "markdown": "**The wife's own money.** What a wife owns is hers. But may she give it away without asking her husband? One hadith says no. In *al-Mughni* the wife of Ka'b ibn Malik brings her jewellery to the Prophet as a gift, and he first sends to Ka'b to ask whether he allowed it.\n\nIbn Qudama then calls this hadith of his opponents weak, and its other version broken in its chain. Al-Shafi'i (died 820) writes of such a report: \"We have heard it, and it is not established.\"\n\nAl-Bukhari's collection has a story that points the other way. The Prophet's wife Maymuna freed a slave girl and told him afterwards. He did not cancel it. He said that giving the girl to her uncles would have brought her more reward.",
+      "markdown": "**The wife's own money.** What a wife owns is hers. But may she give it away without asking her husband? One hadith says no. In *al-Mughni* the wife of Ka'b ibn Malik brings her jewellery to the Prophet as a gift, and he first sends to Ka'b to ask whether he allowed it.\n\nIbn Qudama then calls this hadith of his opponents weak, and its other version broken in its chain. Al-Shafi'i (d. 204 AH) writes of such a report: \"We have heard it, and it is not established.\"\n\nAl-Bukhari's collection has a story that points the other way. The Prophet's wife Maymuna freed a slave girl and told him afterwards. He did not cancel it. He said that giving the girl to her uncles would have brought her more reward.",
       "sources": [
         {
           "kind": "book",
@@ -1275,7 +1329,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "Up to a third of it. If she gives more to someone other than him, the husband may cancel the whole gift. It stands until he does, and for good if he hears of it only after the marriage has ended. She may sell without his leave.",
+          "position": "Up to a third of it. If she gives more to someone other than him, the husband may cancel the whole gift. It stands until he does, and for good if he hears of it only after the marriage has ended. She may sell without his leave, as the Hanafi al-Jassas reports from Malik.",
           "evidence": [
             {
               "kind": "book",
@@ -1404,15 +1458,15 @@
     },
     {
       "type": "text",
-      "markdown": "**And a daughter who has not yet married?** In Khalil's manual a girl under her father's guard stays barred after she comes of age. The bar ends when she has married, the husband has gone in to her, and witnesses confirm that she manages well.\n\n*Al-Mughni* hands a girl her property once she is of age and of sound judgement, married or not. It also gives another report from Ahmad: she must wait for a child or a year in her husband's house. That report rests on an instruction of the caliph 'Umar to his judge Shurayh. Ibn Qudama doubts whether it is sound and says that it speaks only of gifts.",
+      "markdown": "**And a daughter who has not yet married?** In Khalil's manual a girl under her father's guard stays barred after she comes of age. The bar ends when she has married, the husband has gone in to her, and witnesses confirm that she manages well. By the practice, al-Dasuqi notes, a year of marriage was asked for too. Her father may free her earlier, even if nobody else knows her to be sensible.\n\n*Al-Mughni* hands a girl her property once she is of age and of sound judgement, married or not. It also gives another report from Ahmad: she must wait for a child or a year in her husband's house. That report rests on an instruction of the caliph 'Umar to his judge Shurayh. Ibn Qudama doubts whether it is sound and says that it speaks only of gifts.",
       "sources": [
         {
           "kind": "book",
           "book": "mukhtasar-khalil",
           "page": "172",
           "url": "https://shamela.ws/book/11355/235",
-          "quote": "وزيد في الأنثى دخول زوج بها وشهادة العدول على صلاح حالها",
-          "quoteTranslation": "For the female there is added that a husband has gone in to her, and the testimony of upright witnesses that her state is sound."
+          "quote": "وزيد في الأنثى دخول زوج بها وشهادة العدول على صلاح حالها ... وللأب ترشيدها قبل دخولها كالوصي ولو لم يعرف رشدها",
+          "quoteTranslation": "For the female there is added that a husband has gone in to her, and the testimony of upright witnesses that her state is sound ... Her father may declare her of sound judgement before the husband goes in to her, like the appointed guardian, even if her sound judgement is not known."
         },
         {
           "kind": "book",
@@ -1431,6 +1485,15 @@
           "url": "https://shamela.ws/book/8463/1811",
           "quote": "عهد إلي عمر بن الخطاب - رضي الله عنه - أن لا أجيز لجارية عطية حتى تحول في بيت زوجها حولا، أو تلد ولدا ... وحديث عمر إن صح، فلم يعلم انتشاره في الصحابة، ولا يترك به الكتاب والقياس، على أن حديث عمر مختص بمنع العطية، فلا يلزم منه المنع من تسليم مالها إليها، ومنعها من سائر التصرفات",
           "quoteTranslation": "'Umar ibn al-Khattab, may God be pleased with him, charged me not to let a girl's gift pass until she has been a year in her husband's house or has given birth to a child. ... As for the report from 'Umar, if it is sound, it is not known to have spread among the companions, and the Book and analogy are not abandoned for it. Besides, the report from 'Umar is limited to barring the gift, so it does not follow that her property may not be handed to her, or that she is barred from other dealings."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "3",
+          "page": "298",
+          "url": "https://shamela.ws/book/21604/1381",
+          "quote": "فلو قال المصنف وزيد في الأنثى مضي سنة بعد الدخول وشهادة العدول بصلاح حالها لكان ماشيا على ما به العمل ... بأن يقول لها رشدتك ورفعت الحجر عنك فإذا قال لها ذلك ارتفع الحجر عنها وصارت تصرفاتها ماضية قال لها ذلك قبل دخولها أو بعده شهدت العدول بصلاح حالها أو لا",
+          "quoteTranslation": "If the author had said, \"for the female there is added that a year has passed after the husband went in to her, and the testimony of upright witnesses that her state is sound\", he would have followed what is practised ... by saying to her: \"I declare you of sound judgement and lift the bar from you.\" When he says this to her, the bar is lifted from her and her dealings are in force, whether he says it before the husband goes in to her or after, and whether or not upright witnesses testify that her state is sound"
         }
       ]
     },
@@ -1485,7 +1548,6 @@
     "openIssues": [
       "The opening case is made up to introduce the questions; its people are not historical.",
       "The passage from al-Tusi's al-Mabsut comes from the OpenITI text and has no page link; its volume and page are the ones marked there.",
-      "Khalil's Mukhtasar is very terse. The glosses of al-Dardir and al-Dasuqi were read for the pledge, the guarantee of money, the seller's goods, the spendthrift and the wife's gifts, but not for the transfer of debt and the guarantee of a person.",
       "The hadith gradings are those of Ibn Qudama and al-Shafi'i. Hadith cited inside al-Hidaya, such as the one about the dead horse, are quoted as the book gives them, and their grading was not checked.",
       "Left for a later lesson: the bar on slaves and on the dying, the guardian's use of an orphan's property, and pledges that are slaves."
     ]
