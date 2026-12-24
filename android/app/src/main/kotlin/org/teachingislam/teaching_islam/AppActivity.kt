@@ -191,13 +191,13 @@ class AppActivity : FlutterActivity() {
                             result.error("no-icon", "This version has no such icon", null)
                         } else {
                             try {
-                                val staysOpen = forgetOpeningIcon()
+                                forgetOpeningIcon()
                                 // The new one goes on before the others go off, so the app is
                                 // never without an entry on the home screen.
                                 switch(chosen, true)
                                 entries.filter { it.name != chosen.name && isOn(it) }
                                     .forEach { switch(it, false) }
-                                result.success(staysOpen)
+                                result.success(null)
                             } catch (e: Exception) {
                                 result.error("not-switched", e.message, null)
                             }
@@ -245,17 +245,16 @@ class AppActivity : FlutterActivity() {
      * about a second after that entry is switched off (RecentTasks.cleanupDisabledPackageTasksLocked).
      * Opening the screen that is already open, by its own name, replaces what Android remembers
      * and changes nothing the learner sees (launchMode is singleTop). Before Android 10 this
-     * would open a second copy of the app instead, so there the app does close; the learner
-     * is told. Returns whether the app stays open.
+     * would open a second copy of the app instead, so there the app does close; the icon
+     * page says so.
      */
-    private fun forgetOpeningIcon(): Boolean {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return false
+    private fun forgetOpeningIcon() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return
         startActivity(
             Intent(Intent.ACTION_MAIN)
                 .setClass(this, AppActivity::class.java)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP)
         )
-        return true
     }
 
     private fun ActivityInfo.shortName() = name.substringAfterLast('.')

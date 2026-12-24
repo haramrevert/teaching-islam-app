@@ -1,6 +1,6 @@
 ### App
 - Changing the app icon no longer closes the app about a second later (Android 10 and newer). Android 9 and
-  older still close it, and the app says so.
+  older still close it, and the App icon page says so.
 
 ## Initiative
 ### Changing the icon closed the app

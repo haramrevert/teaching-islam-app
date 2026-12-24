@@ -13,20 +13,18 @@ void main() {
   const channel = MethodChannel('org.teachingislam/icon');
   late String current;
   late bool works;
-  late bool staysOpen;
 
   setUp(() {
     SharedPreferences.setMockInitialValues({});
     current = 'MainActivity';
     works = true;
-    staysOpen = true;
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(channel, (call) async {
           if (call.method == 'current') return current;
           if (!works) throw PlatformException(code: 'not-switched');
           final args = call.arguments as Map<Object?, Object?>;
           current = args['entry']! as String;
-          return staysOpen;
+          return null;
         });
   });
 
@@ -99,16 +97,6 @@ void main() {
     await tapAndWait(tester, find.text('Arch'));
     expect(find.textContaining('could not be changed'), findsOneWidget);
     expect(inUse('Night blue'), findsOneWidget);
-  });
-
-  testWidgets('warns when an old Android is about to close the app', (
-    tester,
-  ) async {
-    staysOpen = false;
-    await open(tester);
-    await tapAndWait(tester, find.text('Arch'));
-    expect(current, 'arch');
-    expect(find.textContaining('now closes the app'), findsOneWidget);
   });
 
   testWidgets('fits a small phone with large text', (tester) async {

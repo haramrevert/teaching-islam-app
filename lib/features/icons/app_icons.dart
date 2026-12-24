@@ -73,10 +73,8 @@ abstract final class AppIconService {
     return null;
   }
 
-  /// Returns whether the app stays open. Android 9 and older close an app shortly after
-  /// the icon it was opened with is switched off.
-  static Future<bool> choose(AppIcon icon) async =>
-      await _channel.invokeMethod<bool>('set', {'entry': icon.entry}) ?? true;
+  static Future<void> choose(AppIcon icon) =>
+      _channel.invokeMethod<void>('set', {'entry': icon.entry});
 
   /// The highest number of passed branch tests ever seen: an earned icon stays earned,
   /// also after "Start over".
