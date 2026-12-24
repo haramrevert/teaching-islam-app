@@ -18,6 +18,7 @@ import '../features/reading/reading_screen.dart';
 import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
 import '../features/review/review_store.dart';
+import '../features/skills/skill_store.dart';
 import '../features/update/update_service.dart' show currentBuild;
 import '../features/tajweed/tajweed_store.dart';
 import '../features/update/update_widgets.dart';
@@ -150,6 +151,9 @@ class SettingsScreen extends StatelessWidget {
                 await LessonPlace.reset();
                 if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
+                  await SkillScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
                   await PeopleScope.maybeOf(context)?.reset();

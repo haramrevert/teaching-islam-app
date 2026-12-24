@@ -83,7 +83,7 @@ class LessonBlock extends StatelessWidget {
         color: content.section('library').color,
         content: content,
       ),
-      'letters' => LettersBlock(block: block),
+      'letters' => LettersBlock(block: block, color: section.color),
       'words' => _withSources(WordsBlock(block: block), block, content),
       'table' => _withSources(TableBlock(block: block), block, content),
       'reading' => ReadingBlock(
@@ -585,7 +585,11 @@ class ArabicTriad extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ArabicText(phrase['arabic'] as String, fontSize: 26, height: 1.8),
+        WholeWords.arabic(
+          phrase['arabic'] as String,
+          fontSize: 26,
+          height: 1.8,
+        ),
         const SizedBox(height: 8),
         Text(
           phrase['transliteration'] as String,

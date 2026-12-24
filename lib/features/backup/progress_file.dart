@@ -202,6 +202,7 @@ class ProgressFile {
     if (count('icons.') > 0) lines.add('App icons you earned');
     if (count('memorize.') > 0) lines.add('The verses you memorized');
     if (count('tajweed.') > 0) lines.add('Your tajweed practice');
+    if (count('skills.') > 0) lines.add('Your Arabic levels');
     if (count('people.') > 0) lines.add('The scholars and people you know');
     if (count('reports.') + count('experiments.') + count('feedback.answers') >
         0) {
@@ -228,6 +229,7 @@ class ProgressFile {
       'memorize.',
       'tajweed.',
       'people.',
+      'skills.',
       'reports.',
       'experiments.',
       'feedback.',

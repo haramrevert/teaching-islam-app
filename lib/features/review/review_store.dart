@@ -58,6 +58,17 @@ class ReviewStore extends ChangeNotifier {
 
   int _nextCardId = 1;
 
+  /// Cards that stay out of [due] for now: tests the learner put off or switched off.
+  bool Function(String id)? _skip;
+
+  /// Whether a card stays out of the daily review for now.
+  bool skips(String id) => _skip?.call(id) ?? false;
+
+  void skipWhere(bool Function(String id) test) {
+    _skip = test;
+    notifyListeners();
+  }
+
   /// Told about every recorded answer. The game layer uses it to give XP.
   Future<void> Function(ReviewAnswer answer)? onAnswer;
 
@@ -145,7 +156,7 @@ class ReviewStore extends ChangeNotifier {
     final seen = <String>[];
     final fresh = <String>[];
     for (final e in _cards.entries) {
-      if (e.value.due.isAfter(now)) continue;
+      if (e.value.due.isAfter(now) || skips(e.key)) continue;
       (e.value.lastReview == null ? fresh : seen).add(e.key);
     }
     seen.sort((a, b) => _cards[a]!.due.compareTo(_cards[b]!.due));

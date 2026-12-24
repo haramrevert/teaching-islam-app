@@ -32,6 +32,7 @@ import 'theme/app_colors.dart';
 import 'theme/app_look.dart';
 import 'widgets/one_line.dart';
 import 'features/review/review_store.dart';
+import 'features/skills/skill_store.dart';
 import 'features/review/review_widgets.dart';
 import 'features/update/update_widgets.dart';
 import 'screens/explore_screen.dart';
@@ -47,6 +48,7 @@ Future<void> main() async {
   final reading = ReadingPrefs();
   final presentation = PresentationPrefs();
   final review = ReviewStore();
+  final skills = SkillStore();
   final saved = SavedStore();
   final memorize = MemorizeStore();
   final feedback = FeedbackStore();
@@ -67,6 +69,7 @@ Future<void> main() async {
     reading.load(),
     presentation.load(),
     review.load(),
+    skills.load(),
     saved.load(),
     memorize.load(),
     feedback.load(),
@@ -82,6 +85,7 @@ Future<void> main() async {
   final trees = await SkillTrees.load(content);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
+  SkillReviewLink(skills: skills, bank: bank, store: review);
   await GameSync(track: track, bank: bank, review: review, game: game).sync();
   runApp(
     TeachingIslamApp(
@@ -90,6 +94,7 @@ Future<void> main() async {
       reading: reading,
       presentation: presentation,
       review: review,
+      skills: skills,
       saved: saved,
       memorize: memorize,
       game: game,
@@ -112,6 +117,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.reading,
     this.presentation,
     this.review,
+    this.skills,
     this.saved,
     this.memorize,
     this.game,
@@ -132,6 +138,7 @@ class TeachingIslamApp extends StatefulWidget {
   final ReadingPrefs? reading;
   final PresentationPrefs? presentation;
   final ReviewStore? review;
+  final SkillStore? skills;
   final SavedStore? saved;
   final MemorizeStore? memorize;
   final GameStore? game;
@@ -152,6 +159,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final PresentationPrefs _presentation =
       widget.presentation ?? PresentationPrefs();
   late final ReviewStore _review = widget.review ?? ReviewStore();
+  late final SkillStore _skills = widget.skills ?? SkillStore();
   late final SavedStore _saved = widget.saved ?? SavedStore();
   late final GameStore _game = widget.game ?? GameStore();
   late final SkillTrees _trees = widget.trees ?? SkillTrees.of(widget.content);
@@ -223,6 +231,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => MemorizeScope(store: _memorize, child: child),
       (child) => SearchScope(index: _search, child: child),
       (child) => SavedScope(store: _saved, child: child),
+      (child) => SkillScope(store: _skills, child: child),
       (child) => FeedbackScope(store: _feedback, child: child),
       (child) => PeopleScope(store: _people, child: child),
       (child) => FlashPileScope(pile: _flashes, child: child),

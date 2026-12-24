@@ -15,6 +15,7 @@ import 'package:teaching_islam/features/quran/quran_data.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/features/search/search_index.dart';
+import 'package:teaching_islam/features/typing/arabic_keyboard.dart';
 import 'package:teaching_islam/state/track.dart';
 
 void main() {
@@ -35,7 +36,11 @@ void main() {
         final ids = <String>{};
         for (final raw
             in (json['questions'] as List).cast<Map<String, dynamic>>()) {
-          final q = Question.fromJson(lessonId, raw);
+          final q = Question.fromJson(
+            lessonId,
+            raw,
+            keyboard: json['keyboard'] as String?,
+          );
           expect(ids.add(q.id), isTrue, reason: 'duplicate ${q.id}');
           expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
           if (q.kind == QuestionKind.build) {
@@ -45,6 +50,25 @@ void main() {
               isNot(q.target),
               reason: '${q.id} shows its answer',
             );
+            continue;
+          }
+          if (q.kind == QuestionKind.type) {
+            final signs = q.vowels ? arabicMarkKeys : '';
+            final keys =
+                ' $signs${q.keys ?? '${arabicKeyRows.join()}$arabicHeldKeys'}';
+            for (final letter in q.target!.split('')) {
+              expect(
+                keys.contains(letter),
+                isTrue,
+                reason: '${q.id}: no key for "$letter"',
+              );
+            }
+            continue;
+          }
+          if (q.kind == QuestionKind.say) {
+            for (final line in ['arabic', 'transliteration', 'translation']) {
+              expect(q.reveal![line], isNotEmpty, reason: '${q.id}: $line');
+            }
             continue;
           }
           if (q.kind == QuestionKind.match) {

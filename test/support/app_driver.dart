@@ -15,15 +15,17 @@ import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/features/search/search_index.dart';
+import 'package:teaching_islam/features/skills/skill_store.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/state/track.dart';
 
 /// The whole app with its real lessons, wired together as in `main()`.
 class RunningApp {
-  RunningApp(this.track, this.review, this.game, this.memorize);
+  RunningApp(this.track, this.review, this.game, this.memorize, this.skills);
 
   final Track track;
   final ReviewStore review;
+  final SkillStore skills;
   final GameStore game;
   final MemorizeStore memorize;
 }
@@ -42,6 +44,7 @@ Future<RunningApp> startApp(
   final content = ContentRepository();
   final track = Track();
   final review = ReviewStore();
+  final skills = SkillStore();
   memorize ??= MemorizeStore();
   final game = GameStore();
   final prefs = ReadingPrefs();
@@ -50,6 +53,7 @@ Future<RunningApp> startApp(
   final grids = GridBank();
   final search = SearchIndex(content);
   late final ReviewSync sync;
+  late final SkillReviewLink link;
   late final GameSync gameSync;
   late final SkillTrees trees;
   late final FlashPile flashes;
@@ -61,12 +65,14 @@ Future<RunningApp> startApp(
     await track.save();
     sync = ReviewSync(track: track, bank: bank, store: review);
     await sync.sync();
+    link = SkillReviewLink(skills: skills, bank: bank, store: review);
     gameSync = GameSync(track: track, bank: bank, review: review, game: game);
     await gameSync.sync();
     flashes = FlashPile(track: track, content: content);
     await flashes.sync();
   });
   addTearDown(sync.dispose);
+  addTearDown(link.dispose);
   addTearDown(gameSync.dispose);
   addTearDown(flashes.dispose);
   await tester.pumpWidget(
@@ -75,6 +81,7 @@ Future<RunningApp> startApp(
       track: track,
       reading: prefs,
       review: review,
+      skills: skills,
       memorize: memorize,
       game: game,
       trees: trees,
@@ -85,7 +92,7 @@ Future<RunningApp> startApp(
     ),
   );
   await tester.pumpAndSettle();
-  return RunningApp(track, review, game, memorize);
+  return RunningApp(track, review, game, memorize, skills);
 }
 
 /// Taps [finder] after scrolling it into view, then waits for saving and animations.
