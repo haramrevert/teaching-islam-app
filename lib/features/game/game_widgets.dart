@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_look.dart';
 import '../feedback/feedback_store.dart';
 import '../feedback/moments.dart';
 import 'celebration.dart';
@@ -113,11 +114,11 @@ class GameRow extends StatelessWidget {
       child: Material(
         color: c.card,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: AppLook.of(context).round(16),
           side: BorderSide(color: c.line),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: AppLook.of(context).round(16),
           onTap: () => Navigator.of(
             context,
           ).push(MaterialPageRoute<void>(builder: (_) => const GameScreen())),
@@ -286,7 +287,7 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: c.gamePanel,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: AppLook.of(context).round(14),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

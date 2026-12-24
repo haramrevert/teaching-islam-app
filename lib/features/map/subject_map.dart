@@ -28,6 +28,7 @@ class SubjectMap extends StatefulWidget {
     this.moment = MomentKind.usual,
     this.bottomLeft,
     this.buttons = true,
+    this.excerpt = false,
   });
 
   final Color color;
@@ -43,6 +44,9 @@ class SubjectMap extends StatefulWidget {
   final MomentKind moment;
   final Widget? bottomLeft;
   final bool buttons;
+
+  /// True for a small window on the map that shows the part around [nextId].
+  final bool excerpt;
 
   @override
   State<SubjectMap> createState() => _SubjectMapState();
@@ -222,7 +226,9 @@ class _SubjectMapState extends State<SubjectMap>
           bottomLeft: widget.bottomLeft,
           buttons: widget.buttons,
           // A map that is only looked at shows all of itself.
-          start: (view) => widget.buttons
+          start: (view) => widget.excerpt && next != null
+              ? (next.at, (view.width / SubjectPlan.width).clamp(0.3, 1.15))
+              : widget.buttons
               ? _start(view, bounds, next?.at)
               : (bounds.center, 0.01),
           builder: (context, camera) => ListenableBuilder(

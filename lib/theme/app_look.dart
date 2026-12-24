@@ -20,6 +20,7 @@ class AppLook extends ThemeExtension<AppLook> {
     this.headWeight = FontWeight.w700,
     this.corner,
     this.letterGap = 1,
+    this.mapOnStart = false,
   });
 
   /// The look the app starts with.
@@ -34,6 +35,7 @@ class AppLook extends ThemeExtension<AppLook> {
   static final graph = AppLook._(
     id: 'graph',
     name: 'Graph',
+    mapOnStart: true,
     bodyFont: 'Commissioner',
     corner: 6,
     light: _light(
@@ -184,6 +186,9 @@ class AppLook extends ThemeExtension<AppLook> {
   /// How much of the learner's extra letter spacing is added. Lexend is drawn wide and widely
   /// spaced already, for easier reading.
   final double letterGap;
+
+  /// My path begins with a piece of the knowledge map around the next lesson.
+  final bool mapOnStart;
 
   static AppLook of(BuildContext context) =>
       Theme.of(context).extension<AppLook>() ?? standard;

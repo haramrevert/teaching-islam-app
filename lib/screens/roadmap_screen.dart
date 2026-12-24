@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/game/game_widgets.dart';
 import '../features/progress/progress_screen.dart';
+import '../features/start/map_window.dart';
 import '../features/today/today_box.dart';
 import '../main.dart';
 import '../models/content.dart';
@@ -46,26 +47,40 @@ class RoadmapScreen extends StatelessWidget {
       (n, v) => n + v.steps.where((s) => stepDone(s, track)).length,
     );
 
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
-      children: [
-        const GameRow(),
-        PathProgress(done: doneCount, total: total),
-        const SizedBox(height: 16),
-        if (next != null)
-          NextCard(step: next)
-        else if (optionalNext != null)
-          NextCard(
+    final progress = PathProgress(done: doneCount, total: total);
+    final upNext = next != null
+        ? NextCard(step: next)
+        : optionalNext != null
+        ? NextCard(
             step: optionalNext,
             label: 'Only optional stages are left. Next:',
           )
-        else if (views.isNotEmpty &&
-            views.every((v) => v.status == StageStatus.done))
-          Text(
+        : views.isNotEmpty && views.every((v) => v.status == StageStatus.done)
+        ? Text(
             'You have finished every stage on your path. Explore has the rest of the app.',
             style: TextStyle(fontSize: 14, color: AppColors.of(context).ink),
-          ),
-        const TodayEntry(),
+          )
+        : const SizedBox.shrink();
+    final nextLesson = (next ?? optionalNext)?.lessonId;
+
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+      children: [
+        if (AppLook.of(context).mapOnStart) ...[
+          if (nextLesson != null) MapWindow(lessonId: nextLesson),
+          upNext,
+          const SizedBox(height: 12),
+          const GameRow(),
+          const TodayEntry(),
+          const SizedBox(height: 12),
+          progress,
+        ] else ...[
+          const GameRow(),
+          progress,
+          const SizedBox(height: 16),
+          upNext,
+          const TodayEntry(),
+        ],
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],
