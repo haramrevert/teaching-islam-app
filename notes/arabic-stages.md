@@ -10,9 +10,6 @@
 - Classical Arabic, stage 2: how words grow out of three-letter roots and common patterns, and eight lessons on the
   most frequent small words, pronouns, question words, nouns and verbs of the Quran, with 138 practice questions.
 
-### Fixed
-- "Find the right book" could offer the same book twice among the answers, when the lessons quote it in two editions.
-
 ## Initiative
 ### Classical Arabic path, stage 6
 - Six reading lessons: al-Fatiha, two short suras, two hadith, and one line each of grammar (al-Ajurrumiyya), law and
