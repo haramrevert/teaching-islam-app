@@ -1,0 +1,236 @@
+{
+  "lesson": "hadith-sciences.conflict.1",
+  "questions": [
+    {
+      "id": "steps",
+      "prompt": "In which order does Ibn Hajar put the four things to do with two conflicting hadith?",
+      "options": [
+        "Prefer, abrogate, join, suspend",
+        "Join, abrogate, prefer, suspend",
+        "Suspend, join, prefer, abrogate",
+        "Abrogate, prefer, suspend, join"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Joining comes first, if it is possible. Suspending comes last, when nothing else decides.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "Joining, if possible"
+      }
+    },
+    {
+      "id": "suspend-word",
+      "prompt": "Why does Ibn Hajar say \"suspend\" and not \"both fall away\"?",
+      "options": [
+        "Because a hadith in al-Bukhari may never be left out",
+        "Because a judge must always give an answer",
+        "Because what is hidden from one scholar may become clear to another",
+        "Because both hadith are then weak"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The reports themselves are not thrown out. Only the scholar looking at them now cannot decide.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "may become clear to someone else"
+      }
+    },
+    {
+      "id": "weak-vs-strong",
+      "prompt": "A weak report contradicts a sound one. What does Ibn Hajar say?",
+      "options": [
+        "The two must be joined",
+        "The weak one has no effect",
+        "Both are suspended",
+        "The later one wins"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The rules for conflict are for two reports that are both accepted.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "The second has no effect"
+      }
+    },
+    {
+      "id": "shafii",
+      "prompt": "Al-Shafi'i cannot join two hadith and finds no abrogation. What does he look at in the passage quoted here?",
+      "options": [
+        "Which one is shorter",
+        "Which one was written down in Medina",
+        "Which one more people like",
+        "Which one is closer to the Quran, the other practices of the Prophet, or analogy"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says that such a hadith \"has more right to be followed\".",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "closer to analogy"
+      }
+    },
+    {
+      "id": "hanafi",
+      "prompt": "Where does the Hanafi book of Ibn Amir Hajj put joining?",
+      "options": [
+        "After abrogation and preference",
+        "Before everything else",
+        "Between abrogation and preference",
+        "It never allows joining"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "First abrogate if the later one is known, then prefer, and only then join.",
+      "ref": {
+        "block": 10,
+        "position": 3,
+        "source": 0,
+        "find": "Then to join them"
+      }
+    },
+    {
+      "id": "tahawi-drinking",
+      "prompt": "Al-Tahawi has reports that forbid drinking while standing and reports that the Prophet did it. How does he deal with them?",
+      "options": [
+        "He suspends judgement",
+        "He rejects all of them as weak",
+        "He joins them: the ban was a warning about health",
+        "He says that the ban abrogated the permission"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He relies on al-Sha'bi's explanation that the ban was given because of the harm that was feared from it.",
+      "ref": {
+        "block": 12,
+        "source": 1,
+        "find": "because of the harm that is feared"
+      }
+    },
+    {
+      "id": "abu-hurayra",
+      "prompt": "What does Muslim report about Abu Hurayra and \"no contagion\"?",
+      "options": [
+        "He once narrated it, later fell silent about it and refused to acknowledge it",
+        "He never narrated it",
+        "He narrated it all his life and dropped the other report",
+        "He said that he had invented it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "His pupil Abu Salama did not know whether he forgot it or whether one saying abrogated the other.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "fell silent"
+      }
+    },
+    {
+      "id": "no-contagion-at-all",
+      "prompt": "Who explains the order to keep the sick away as fear that people would say \"the first infected it\", while denying contagion altogether?",
+      "options": [
+        "Ibn Qutayba",
+        "Al-Tahawi",
+        "Ibn al-Salah",
+        "Abu Salama"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn Qutayba affirms a contagion of leprosy, and Ibn al-Salah speaks of a cause that God has made.",
+      "ref": {
+        "block": 16,
+        "position": 1,
+        "source": 0,
+        "find": "The first infected it"
+      }
+    },
+    {
+      "id": "ibn-qutayba-omen",
+      "prompt": "What does Ibn Qutayba do with the report that bad luck is in a woman, a house and a riding animal?",
+      "options": [
+        "He joins it with \"no contagion\"",
+        "He calls it abrogated",
+        "He prefers it to all others",
+        "He suspects that Abu Hurayra made a mistake"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He supports this with a report in which 'A'isha rejects it sharply and says that the Prophet was speaking of what people before Islam believed.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "a mistake by Abu Hurayra is suspected"
+      }
+    },
+    {
+      "id": "busra-talq",
+      "prompt": "Al-Shafi'i and al-Tahawi disagree on touching the private part. What do they have in common?",
+      "options": [
+        "Both prefer one of the two hadith, but not the same one",
+        "Both join the two hadith",
+        "Both suspend judgement",
+        "Both prefer Busra's hadith"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shafi'i calls the other side's hadith unknown and prefers Busra's. Al-Tahawi calls Talq's chain straight and Busra's chains confused.",
+      "ref": {
+        "block": 21,
+        "position": 1,
+        "source": 0,
+        "find": "has more right than the reports"
+      }
+    },
+    {
+      "id": "twelver-extra",
+      "prompt": "In 'Umar ibn Hanzala's report, one of two well-known reports agrees with the Sunnis and the other differs from them. Which one is taken?",
+      "options": [
+        "The one that agrees with the Sunnis",
+        "Whichever you like",
+        "The one that differs from the Sunnis",
+        "Neither, you must wait at once"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "\"In what differs from the 'amma is right guidance.\" Twelver scholars explain that a report which agrees with the Sunnis may have been spoken out of taqiyya.",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "In what differs from the 'amma"
+      }
+    },
+    {
+      "id": "maqbula",
+      "prompt": "Why is the report of 'Umar ibn Hanzala called \"the accepted one\", according to al-Shahid al-Thani?",
+      "options": [
+        "Because al-Bukhari accepted it",
+        "Because every man in its chain is trustworthy",
+        "Because it was heard by many Companions",
+        "Because the community accepted its text in spite of two weak men in its chain"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He names Muhammad ibn 'Isa and Dawud ibn al-Husayn. Al-Majlisi graded the chain as reliable (muwaththaq).",
+      "ref": {
+        "block": 27,
+        "source": 0,
+        "find": "our companions accepted its text"
+      }
+    }
+  ]
+}

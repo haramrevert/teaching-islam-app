@@ -6,6 +6,7 @@ import '../../widgets/blocks.dart';
 import 'exercises.dart';
 import 'question.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/whole_words.dart';
 
 const _rightBase = Color(0xFF047857);
 const _rightTintBase = Color(0xFFE6F4EF);
@@ -206,7 +207,7 @@ class _QuestionViewState extends State<QuestionView> {
                     ArabicText(q.target!, fontSize: 24, height: 1.8),
                   if (q.explain != null) ...[
                     const SizedBox(height: 6),
-                    Text(
+                    WholeWords(
                       q.explain!,
                       style: TextStyle(
                         fontSize: 14,
@@ -362,7 +363,7 @@ class _Option extends StatelessWidget {
                   Expanded(
                     child: arabic
                         ? ArabicText(text, fontSize: 24, height: 1.7)
-                        : Text(
+                        : WholeWords(
                             text,
                             style: TextStyle(
                               fontSize: 15,
