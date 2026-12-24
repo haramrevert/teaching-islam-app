@@ -1,0 +1,1546 @@
+{
+  "kind": "lesson",
+  "id": "fiqh.courts.1",
+  "section": "fiqh",
+  "module": "courts",
+  "order": 1,
+  "stage": "specialist",
+  "title": "Judges, witnesses and oaths",
+  "summary": "How a case is decided in the law books: who may judge, who must prove what, whose testimony counts and why two women stand for one man, what an oath can do, and whether a judgement makes a thing lawful before God.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Two people stand before a judge. One says the other owes him money, and the other denies it. Who has to prove what? Who may testify, and does every witness count the same? If the judge gets it wrong, may the winner keep what he won? This lesson follows a case through the court, from choosing the judge to the day a witness admits that he lied. It uses the manuals of five schools, the verse on witnesses and the hadiths the books argue from."
+    },
+    {
+      "type": "text",
+      "markdown": "**A duty people feared.** Someone has to judge, so the books call it a duty on the community: if enough people do it, the others are free of it. *Al-Hidaya*, the Hanafi manual by al-Marghinani, also gives a reason. Judging is a way of commanding what is right. Yet the hadiths warn whoever takes the post. Abu Dawud, who collected the first two, calls the one about three judges the soundest report on the subject. The Twelver collection *al-Kafi* has a stricter saying of Ja'far al-Sadiq, the sixth Imam: even a right judgement leads to the Fire if the judge did not know that it was right.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "101",
+          "url": "https://shamela.ws/book/11820/684",
+          "quote": "ولا بأس بالدخول في القضاء لمن يثق بنفسه أن يؤدي فرضه لأن الصحابة رضي الله عنهم تقلدوه وكفى بهم قدوة، ولأنه فرض كفاية لكونه أمرا بالمعروف",
+          "quoteTranslation": "\"There is no harm in entering the office of judge for someone who trusts himself to fulfil its duty\", because the Companions, God be pleased with them, took it on, and they are example enough; and because it is a duty on the community, since it is commanding what is right."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "3572",
+          "url": "https://shamela.ws/book/117359/3008",
+          "quote": "من جعل قاضيا بين الناس فقد ذبح بغير سكين",
+          "quoteTranslation": "Whoever is made a judge among people has been slaughtered without a knife."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "3573",
+          "url": "https://shamela.ws/book/117359/3008",
+          "quote": "القضاة ثلاثة: واحد في الجنة، واثنان في النار، فأما الذي في الجنة فرجل عرف الحق فقضى به، ورجل عرف الحق فجار في الحكم، فهو في النار، ورجل قضى للناس على جهل، فهو في النار ... وهذا أصح شيء فيه، يعني حديث ابن بريدة: القضاة ثلاثة",
+          "quoteTranslation": "\"Judges are three. One is in the Garden and two are in the Fire. The one in the Garden is a man who knew what was right and judged by it. A man who knew what was right and was unjust in his judgement is in the Fire. And a man who judged for people in ignorance is in the Fire.\" ... [Abu Dawud said:] This is the soundest thing on it, meaning the hadith of Ibn Burayda: \"Judges are three.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "7",
+          "page": "407",
+          "quote": "القضاة أربعة ثلاثة في النار وواحد في الجنة: رجل قضى بجور وهو يعلم فهو في النار، ورجل قضى بجور وهو لا يعلم فهو في النار، ورجل قضى بالحق وهو لا يعلم فهو في النار، ورجل قضى بالحق وهو يعلم فهو في الجنة",
+          "quoteTranslation": "Judges are four. Three are in the Fire and one is in the Garden. A man who judged unjustly and knows it is in the Fire. A man who judged unjustly and does not know it is in the Fire. A man who judged rightly and does not know it is in the Fire. A man who judged rightly and knows it is in the Garden."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قَاضٍ",
+        "transliteration": "qāḍin",
+        "translation": "a judge"
+      },
+      "terms": [
+        "qadi"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Should you want the job?** *Al-Hidaya* says that nobody should ask for it. Someone who fears that he will fail or be unjust is discouraged from taking it, unless he is the only one fit for it: then he must. The Shafi'i manual, the *Minhaj* by al-Nawawi, also obliges a person who is the only one fit, and even has him apply. Al-Marghinani adds that one may accept the post from an unjust ruler, as long as that ruler lets him judge by what is right. His example is al-Hajjaj, a governor known for his harshness.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "102",
+          "url": "https://shamela.ws/book/11820/685",
+          "quote": "ويكره الدخول فيه لمن يخاف العجز عنه ولا بأس على نفسه الحيف فيه ... إلا إذا كان هو أهلا للقضاء دون غيره فحينئذ يفترض عليه التقلد صيانة لحقوق العباد وإخلاء للعالم عن الفساد ... وينبغي أن لا يطلب الولاية ولا يسألها لقوله عليه الصلاة والسلام: من طلب القضاء وكل إلى نفسه ومن أجبر عليه نزل عليه ملك يسدده ... ثم يجوز التقلد من السلطان الجائر كما يجوز من العادل لأن الصحابة رضي الله عنهم تقلدوه من معاوية رضي الله عنه والحق كان بيد علي رضي الله عنه في نوبته، والتابعين تقلدوه من الحجاج وكان جائزا إلا إذا كان لا يمكنه من القضاء بحق لأن المقصود لا يحصل بالتقلد، بخلاف ما إذا كان يمكنه",
+          "quoteTranslation": "\"It is disliked to enter it for someone who fears that he is unable to do it and does not trust himself not to be unjust in it\" ... unless he is fit to be a judge and no one else is. Then he must take it on, to protect people's rights and to rid the world of corruption ... \"He should not seek the office or ask for it\", because of his words, blessing and peace be upon him: \"Whoever seeks to be a judge is left to himself, and whoever is forced into it, an angel comes down to him and guides him right.\" ... \"Then it is allowed to accept appointment from an unjust ruler, as it is from a just one\", because the Companions, God be pleased with them, accepted it from Mu'awiya, God be pleased with him, though the right was in the hand of 'Ali, God be pleased with him, in his turn; and the Successors accepted it from al-Hajjaj, and he was unjust. Except when he does not enable him to judge rightly, because the aim is not reached by accepting, unlike when he does enable him."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "336",
+          "url": "https://shamela.ws/book/12096/370",
+          "quote": "هو فرض كفاية فإن تعين لزمه طلبه",
+          "quoteTranslation": "It is a duty on the community. If he is the only one [fit for it], he must seek it."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Who may be a judge, and may a woman?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Whoever can be a witness can be a judge, so a woman may judge, except in cases of *hudud* (fixed punishments) and retaliation. A sinner should not be appointed, but his appointment is valid. So is that of an unlearned man, who can judge by someone else's legal opinion. The later manual *al-Durr al-Mukhtar* adds that whoever appoints a woman sins, though her rulings count.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "101",
+              "url": "https://shamela.ws/book/11820/684",
+              "quote": "ولا تصح ولاية القاضي حتى يجتمع في المولى شرائط الشهادة ويكون من أهل الاجتهاد ... والفاسق أهل للقضاء حتى لو قلد يصح، إلا أنه لا ينبغي أن يقلد ... فالصحيح أن أهلية الاجتهاد شرط الأولوية. فأما تقليد الجاهل فصحيح عندنا ... أنه يمكنه أن يقضي بفتوى غيره",
+              "quoteTranslation": "\"The appointment of the judge is not valid until the conditions of testimony come together in the one appointed, and he is among those capable of ijtihad [working out rulings himself]\" ... The sinner is fit to be a judge, so that if he is appointed it is valid, except that he should not be appointed ... The sound view is that being capable of ijtihad is a condition for being the better choice. As for appointing someone unlearned, it is valid with us ... that he can judge by the legal opinion of someone else."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "106",
+              "url": "https://shamela.ws/book/11820/692",
+              "quote": "ويجوز قضاء المرأة في كل شيء إلا في الحدود والقصاص اعتبارا بشهادتها",
+              "quoteTranslation": "\"The judgement of a woman is allowed in everything except the hudud and retaliation\", by analogy with her testimony."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "5",
+              "page": "440",
+              "url": "https://shamela.ws/book/21613/3173",
+              "quote": "والمرأة تقضي في غير حد وقود وإن أثم المولي لها) لخبر البخاري «لن يفلح قوم ولوا أمرهم امرأة",
+              "quoteTranslation": "(A woman judges in anything but a hadd and retaliation, even if the one who appoints her sins,) because of the report in al-Bukhari: \"A people who put a woman in charge of their affairs will never prosper.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Upright, male and sharp-witted, and that includes being Muslim, adult, sane and free. He should be able to work out rulings himself. If nobody can, the best of those who follow a school is chosen, and in the sounder view a follower may be appointed even when such a scholar exists.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "129",
+              "url": "https://shamela.ws/book/21604/1761",
+              "quote": "ولا يستحقه شرعا إلا من توفرت فيه شروط أربعة أشار لذلك المصنف بقوله (أهل القضاء) (عدل) أي مستحقه عدل أي عدل شهادة ولو عتيقا عند الجمهور والعدالة تستلزم الإسلام والبلوغ والعقل والحرية وعدم الفسق (ذكر) محقق لا أنثى ولا خنثى (فطن) ضد المغفل الذي ينخدع بتحسين الكلام ولا يتفطن لما يوجب الإقرار والإنكار وتناقض الكلام فالفطنة جودة الذهن وقوة إدراكه لمعاني الكلام (مجتهد إن وجد) فلا تصح ولاية المقلد عند وجود المجتهد المطلق (وإلا) يوجد مجتهد مطلق (فأمثل مقلد) هو المستحق للقضاء وهو الذي له فقه كامل بضبط المسائل المنقولة واستخراج ما ليس فيه نص بقياس على المنقول في مذهب إمامه، أو باعتبار أصل والأصح أنه يصح تولية المقلد مع وجود المجتهد",
+              "quoteTranslation": "[Al-Dardir explains Khalil's words, given in brackets:] By the law only someone who meets four conditions deserves it. The author pointed to them with his words: (Those fit to judge) (upright), that is, the one who deserves it is upright, meaning upright as a witness, even if a freed slave, according to most. Uprightness includes Islam, adulthood, sanity, freedom and not being a sinner. (Male), established as such, not a female and not a hermaphrodite. (Sharp-witted), the opposite of the inattentive man who is taken in by fine speech and does not notice what makes a confession or denial binding, or contradictions in speech. Sharpness is a good mind and a strong grasp of the meanings of speech. (Capable of ijtihad, if there is one), so the appointment of a follower is not valid when an unrestricted mujtahid is there. (If not), if there is no unrestricted mujtahid, (then the best follower) is the one who deserves the office: the one who has complete understanding, with command of the transmitted cases, and who draws out what has no text by analogy with what is transmitted in his imam's school, or by reference to a principle. The sounder view is that appointing a follower is valid even when a mujtahid is there."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Muslim, adult and sane, free, male, upright, with sight, hearing and speech, able, and capable of working out rulings. If such a man cannot be found and a ruler with power appoints a sinner or a follower, his judgements count, out of necessity.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "336",
+              "url": "https://shamela.ws/book/12096/370",
+              "quote": "وشرط القاضي مسلم مكلف حر ذكر عدل سميع بصير ناطق كاف مجتهد ... فإن تعذر جمع هذه الشروط فولى سلطان له شوكة فاسقا أو مقلدا نفذ قضاؤه للضرورة",
+              "quoteTranslation": "The conditions of the judge: a Muslim, legally responsible, free, male, upright, hearing, seeing, speaking, able, capable of ijtihad ... If it is impossible to find these conditions together, and a ruler with power appoints a sinner or a follower, his judgement takes effect, out of necessity."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Ten qualities, among them being male and free. He must be able to work out rulings, even if only within his own school.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "235",
+              "url": "https://shamela.ws/book/11230/307",
+              "quote": "ويشترط في القاضي عشر صفات: كونه بالغا عاقلا ذكرا حرا مسلما عدلا سميعا بصيرا متكلما مجتهدا ولو في مذهبه",
+              "quoteTranslation": "Ten qualities are required in the judge: that he is adult, sane, male, free, Muslim, upright, hearing, seeing, speaking, and capable of ijtihad, even if within his school."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Adult, sane, a believer (a Twelver), upright, of lawful birth, learned and male. Relying on other scholars' opinions is not enough. Being free is not a condition, in the author's view. A woman cannot be a judge even if she meets every other condition. Where the public good calls for it, someone who falls short can still be appointed, though the book mentions an objection to this.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "379–381",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2378",
+              "quote": "ويشترط فيه: البلوغ، وكمال العقل، والإيمان، والعدالة، وطهارة المولد، والعلم، والذكورة ... وكذا لا ينعقد لغير العالم، المستقل بأهلية الفتوى، ولا يكفيه فتوى العلماء ... ولا ينعقد القضاء: للمرأة، وإن استكملت الشرائط ... وهل يشترط الحرية ؟ قال في المبسوط: نعم، والأقرب أنه ليس شرطا",
+              "quoteTranslation": "Required in him are adulthood, full reason, faith, uprightness, purity of birth, knowledge and being male ... Likewise it is not conferred on someone who is not a scholar able to give legal opinions on his own, and the opinions of the scholars are not enough for him ... Judging is not conferred on a woman, even if she meets the conditions ... Is freedom a condition? He [al-Tusi] said in the *Mabsut*: yes. The closer view is that it is not a condition."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "391",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2390",
+              "quote": "إذا اقتضت المصلحة تولية من لم يستكمل الشرائط، انعقدت ولايته، مراعاة للمصلحة في نظر الإمام، كما اتفق لبعض القضاة في زمان علي عليه السلام. وربما منع من ذلك",
+              "quoteTranslation": "When the public good calls for appointing someone who does not meet the conditions, his appointment is conferred, out of regard for the public good as the Imam sees it, as happened with some judges in the time of 'Ali, peace be upon him. This has at times been denied."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri"
+            }
+          ],
+          "position": "Ibn Hazm: a woman may be a judge, and so may a slave.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "8",
+              "page": "527–528",
+              "url": "https://shamela.ws/book/767/3736",
+              "quote": "وجائز أن تلي المرأة الحكم - وهو قول أبي حنيفة - وقد روي عن عمر بن الخطاب: أنه ولى الشفاء امرأة من قومه السوق ... وجائز أن يلي العبد القضاء؛ لأنه مخاطب بالأمر بالمعروف والنهي عن المنكر",
+              "quoteTranslation": "It is allowed for a woman to take on judging, and that is the view of Abu Hanifa. It has been reported from 'Umar ibn al-Khattab that he put al-Shifa', a woman of his people, in charge of the market ... It is allowed for a slave to take on judging, because he is addressed by the command to order what is right and forbid what is wrong."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The argument about women.** Al-Tabari, the historian and Quran commentator, is reported to have allowed a woman to judge in every kind of case. We have this from later authors, not from a book of his. The Shafi'i judge al-Mawardi calls him a lone voice against consensus. Those who refuse her quote a hadith that Muhammad spoke when the Persians made a king's daughter their queen. Ibn Qudama, a Hanbali, adds that a woman lacks reason and judgement. Ibn Hazm replies that the hadith is about the caliphate only. Ibn Rushd, a Maliki judge, gives the reasoning of the wider view: whoever is able to settle disputes may do so, unless consensus makes an exception.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "110",
+          "url": "https://shamela.ws/book/22881/105",
+          "quote": "وشذ ابن جرير الطبري فجوز قضاءها في جميع الأحكام، ولا اعتبار بقول يرده الإجماع مع قول الله تعالى: {الرجال قوامون على النساء بما فضل الله بعضهم على بعض}. يعني: في العقل والرأي، فلم يجز أن يقمن على الرجال",
+          "quoteTranslation": "Ibn Jarir al-Tabari stood alone and allowed her to judge in all rulings. No weight is given to a view that consensus rejects, together with the words of God the Exalted: \"Men are in charge of women, because God has favoured some of them over others\" [Q 4:34]. He means: in reason and judgement. So it is not allowed that they should be in charge of men."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4425",
+          "url": "https://shamela.ws/book/1681/6467",
+          "quote": "لما بلغ رسول الله صلى الله عليه وسلم: أن أهل فارس قد ملكوا عليهم بنت كسرى، قال: لن يفلح قوم ولوا أمرهم امرأة",
+          "quoteTranslation": "When it reached the Messenger of God, God bless him and grant him peace, that the people of Persia had made the daughter of Khosrow their queen, he said: \"A people who put a woman in charge of their affairs will never prosper.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "10",
+          "page": "36",
+          "url": "https://shamela.ws/book/8463/4569",
+          "quote": "ولأن القاضي يحضر محافل الخصوم والرجال، ويحتاج فيه إلى كمال الرأي وتمام العقل والفطنة، والمرأة ناقصة العقل، قليلة الرأي، ليست أهلا للحضور في محافل الرجال، ولا تقبل شهادتها، ولو كان معها ألف امرأة مثلها، ما لم يكن معهن رجل، وقد نبه الله تعالى على ضلالهن ونسيانهن بقوله تعالى {أن تضل إحداهما فتذكر إحداهما الأخرى",
+          "quoteTranslation": "And because the judge is present at gatherings of litigants and men, and needs full judgement, complete reason and sharpness for it. The woman is deficient in reason, has little judgement, and is not fit to be present at gatherings of men. Her testimony is not accepted, even if there were a thousand women like her with her, as long as there is no man with them. God the Exalted pointed to their erring and forgetting with His words: \"so that if one of them errs, the other reminds her\" [Q 2:282]."
+        },
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "8",
+          "page": "528",
+          "url": "https://shamela.ws/book/767/3737",
+          "quote": "إنما قال ذلك رسول الله - صلى الله عليه وسلم - في الأمر العام الذي هو الخلافة",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, said that only about the general command, which is the caliphate."
+        },
+        {
+          "kind": "book",
+          "book": "bidayat-al-mujtahid",
+          "volume": "4",
+          "page": "243",
+          "url": "https://shamela.ws/book/21739/930",
+          "quote": "ومن رأى حكمها نافذا في كل شيء قال: إن الأصل هو أن كل من يتأتى منه الفصل بين الناس فحكمه جائز إلا ما خصصه الإجماع من الإمامة الكبرى",
+          "quoteTranslation": "Whoever holds that her judgement takes effect in everything says: the basic rule is that the judgement of anyone who is able to settle matters between people is allowed, except for what consensus has singled out, the supreme leadership."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Equal treatment.** 'Ali, later the fourth caliph, tells how Muhammad sent him to Yemen as a young judge, with the advice in the first text below. The manuals turn this into rules of conduct. The judge gives both sides the same seat and the same look, does not whisper to one of them or hint at an argument, and does not invite one of them alone. Religion makes a difference in two of the manuals. In the sounder view of the *Minhaj* the Muslim is seated higher than a *dhimmi* (a non-Muslim living under Muslim rule). *Shara'i' al-Islam*, the Ja'fari manual by al-Muhaqqiq al-Hilli, requires equal treatment only where both are Muslims or both are not.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "3582",
+          "url": "https://shamela.ws/book/117359/3016",
+          "quote": "فإذا جلس بين يديك الخصمان، فلا تقضين حتى تسمع من الآخر كما سمعت من الأول، فإنه أحرى أن يتبين لك القضاء",
+          "quoteTranslation": "When the two parties sit before you, do not judge until you hear from the second as you heard from the first, for that makes it more likely that the judgement will become clear to you."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "103",
+          "url": "https://shamela.ws/book/11820/686",
+          "quote": "ولا يضيف أحد الخصمين دون خصمه ... وإذا حضرا سوى بينهما في الجلوس والإقبال لقوله عليه الصلاة والسلام: إذا ابتلي أحدكم بالقضاء فليسو بينهم في المجلس والإشارة والنظر ولا يسار أحدهما ولا يشير إليه ولا يلقنه حجة للتهمة ولأن فيه مكسرة لقلب الآخر فيترك حقه ولا يضحك في وجه أحدهما لأنه يجترئ على خصمه ولا يمازحهم ولا واحدا منهم",
+          "quoteTranslation": "\"He does not take in one of the two parties as a guest without his opponent\" ... \"When they are present he makes them equal in where they sit and in how he turns to them\", because of his words, blessing and peace be upon him: \"If one of you is tried with judging, let him make them equal in seating, gesture and look.\" \"He does not speak in secret to one of them, or make signs to him, or prompt him with an argument\", because of the suspicion, and because it breaks the heart of the other, so that he gives up his right. \"He does not laugh in the face of one of them\", because that one becomes bold towards his opponent. \"He does not joke with them, nor with any of them.\""
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "339",
+          "url": "https://shamela.ws/book/12096/373",
+          "quote": "ليسو بين الخصمين في دخول عليه وقيام لهما واستماع وطلاقه وجه وجواب سلام ومجلس والأصح رفع مسلم على ذمي فيه",
+          "quoteTranslation": "Let him treat the two parties equally in entering to him, standing up for them, listening, a cheerful face, answering a greeting, and seating. In the sounder view a Muslim is raised above a dhimmi in this [seating]."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "413",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2412",
+          "quote": "وإنما تجب التسوية، مع التساوي في الإسلام أو الكفر. ولو كان أحدهما مسلما، جاز أن يكون الذمي قائما، والمسلم قاعدا أو أعلى منزلا",
+          "quoteTranslation": "Equal treatment is only a duty when they are equal in Islam or in unbelief. If one of them is a Muslim, it is allowed that the dhimmi stands while the Muslim sits, or that he is placed higher."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Anger, hunger, gifts.** The Hanbali *Zad al-Mustaqni'* forbids judging in great anger, hunger, pain from cold or need of sleep. The *Minhaj* and the *Shara'i'* call it disliked. In the *Zad* and the *Shara'i'* a judgement given in that state still stands if it was right. A bribe is forbidden. A gift is refused too, unless it comes from someone who already gave such gifts before the appointment and has no case. *Al-Hidaya* also lets him accept one from a close relative who has no case. On whoever pays a bribe the *Shara'i'* makes a distinction: he sins if he buys a false judgement, but not if he pays to get his own right.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "7158",
+          "url": "https://shamela.ws/book/1681/10674",
+          "quote": "لا يقضين حكم بين اثنين وهو غضبان",
+          "quoteTranslation": "No judge should judge between two people while he is angry."
+        },
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "236",
+          "url": "https://shamela.ws/book/11230/308",
+          "quote": "ويحرم القضاء وهو غضبان كثيرا أو حاقن أو في شدة جوع أو عطش أو هم أو ملل, أو كسل أو نعاس أو برد مؤلم أو حر مزعج وإن خالف فأصاب الحق نفذ ويحرم قبول رشوة وكذا هدية إلا ممن كان يهاديه قبل ولايته إذا لم تكن له حكومة",
+          "quoteTranslation": "Judging is forbidden while he is very angry, or holding in urine, or in severe hunger or thirst, or worry, weariness, laziness, sleepiness, painful cold or troubling heat. If he does it anyway and hits on what is right, it takes effect. Accepting a bribe is forbidden, and likewise a gift, except from someone who used to give him gifts before his appointment, if he has no case."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "338",
+          "url": "https://shamela.ws/book/12096/372",
+          "quote": "ويكره أن يقضي في حال غضب وجوع وشبع مفرطين وكل حال يسوء خلقه",
+          "quoteTranslation": "It is disliked that he judges in a state of anger, or excessive hunger or fullness, and in any state that spoils his temper."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "103",
+          "url": "https://shamela.ws/book/11820/686",
+          "quote": "ولا يقبل هدية إلا من ذي رحم محرم أو ممن جرت عادته قبل القضاء بمهاداته لأن الأول صلة الرحم والثاني ليس للقضاء بل جرى على العادة، وفيما وراء ذلك يصير آكلا بقضائه، حتى لو كانت للقريب خصومة لا يقبل هديته",
+          "quoteTranslation": "\"He does not accept a gift except from a close relative, or from someone whose habit it was to give him gifts before he became a judge\", because the first is keeping up family ties, and the second is not for the judging but follows the habit. Beyond that he would be living off his judging. So if the relative has a case, he does not accept his gift."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "395",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2394",
+          "quote": "وأن يقضي وهو غضبان، وكذا يكره مع كل وصف، يساوي الغضب في شغل النفس، كالجوع والعطش والغم والفرح والوجع، ومدافعة الأخبثين وغلبة النعاس ولو قضى والحال هذه، نفذ إذا وقع حقا",
+          "quoteTranslation": "[Among the disliked things:] that he judges while he is angry. It is likewise disliked with every condition that occupies the mind as anger does, such as hunger, thirst, grief, joy, pain, holding in urine or stool, and being overcome by sleepiness. If he judges in this state, it takes effect if it turns out right."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "411",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2410",
+          "quote": "الرشوة حرام على آخذها، ويأثم الدافع لها إن توصل بها إلى الحكم له بالباطل. ولو كان إلى حق، لم يأثم",
+          "quoteTranslation": "The bribe is forbidden to the one who takes it. The one who pays it sins if he uses it to get a false judgement in his favour. If it was to reach what is right, he does not sin."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who has to prove it?** The books repeat one rule: proof is on the one who claims, the oath on the one who denies. Muslim's hadith collection has a report that gives the reason. *Al-Hidaya* explains who counts as the claimant: the one who could drop the case. So the lender who says \"he owes me\" must bring proof. If he has none, he can demand that the other swear. In *al-Risala*, the Maliki manual by Ibn Abi Zayd, he cannot demand even that until some dealing between the two, or ground for suspicion, is shown.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1711",
+          "url": "https://shamela.ws/book/1727/4409",
+          "quote": "لو يعطى الناس بدعواهم، لادعى ناس دماء رجال وأموالهم. ولكن اليمين على المدعى عليه",
+          "quoteTranslation": "If people were given what they claim, some would claim the blood and the property of others. But the oath is on the one the claim is made against."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "155–156",
+          "url": "https://shamela.ws/book/11820/754",
+          "quote": "ولا ترد اليمين على المدعي لقوله عليه الصلاة والسلام: البينة على المدعي واليمين على من أنكر",
+          "quoteTranslation": "\"The oath is not turned back to the claimant\", because of his words, blessing and peace be upon him: \"Proof is on the claimant and the oath is on the one who denies.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "154",
+          "url": "https://shamela.ws/book/11820/752",
+          "quote": "المدعي من لا يجبر على الخصومة إذا تركها والمدعى عليه من يجبر على الخصومة",
+          "quoteTranslation": "\"The claimant is the one who is not forced to go on with the dispute if he drops it, and the one the claim is made against is the one who is forced into the dispute.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "131",
+          "url": "https://shamela.ws/book/11373/156",
+          "quote": "والبينة على المدعي واليمين على من أنكر ولا يمين حتى تثبت الخلطة أو الظنة كذلك قضى حكام أهل المدينة",
+          "quoteTranslation": "Proof is on the claimant and the oath is on the one who denies. There is no oath until dealings or suspicion are established. That is how the judges of the people of Medina judged."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بَيِّنَة",
+        "transliteration": "bayyina",
+        "translation": "proof, above all witnesses"
+      },
+      "terms": [
+        "bayyina"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "282",
+      "comment": "The longest verse of the Quran. It tells people who lend for a fixed term to write the debt down and call witnesses: two men, or one man and two women \"so that if one of them errs, the other reminds her\". It speaks of loans. How far the rule reaches beyond them is what the schools dispute."
+    },
+    {
+      "type": "positions",
+      "question": "How many witnesses are needed, and may women testify?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "*Zina* (sex outside a lawful bond): four men. Other hudud and retaliation: two men. All other rights, marriage and divorce included: two men, or a man and two women. Birth, virginity and women's hidden defects: one woman is enough.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "116",
+              "url": "https://shamela.ws/book/11820/705",
+              "quote": "منها الشهادة في الزنا يعتبر فيها أربعة من الرجال ... ولا تقبل فيها شهادة النساء لحديث الزهري رضي الله عنه: مضت السنة من لدن رسول الله عليه الصلاة والسلام والخليفتين من بعده أن لا شهادة للنساء في الحدود والقصاص ... ومنها الشهادة ببقية الحدود والقصاص تقبل فيها شهادة رجلين ... وما سوى ذلك من الحقوق يقبل فيها شهادة رجلين أو رجل وامرأتين سواء كان الحق مالا أو غير مال مثل: النكاح والطلاق",
+              "quoteTranslation": "\"Among them is testimony to zina, for which four men are required\" ... \"The testimony of women is not accepted for it\", because of the report of al-Zuhri, God be pleased with him: The practice since the Messenger of God, blessing and peace be upon him, and the two caliphs after him has been that women have no testimony in the hudud and retaliation ... \"Among them is testimony to the other hudud and to retaliation, for which the testimony of two men is accepted\" ... \"For all other rights the testimony of two men, or a man and two women, is accepted, whether the right is property or not\", such as marriage and divorce."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "117",
+              "url": "https://shamela.ws/book/11820/706",
+              "quote": "وتقبل في الولادة والبكارة والعيوب بالنساء في موضع لا يطلع عليه الرجال شهادة امرأة واحدة",
+              "quoteTranslation": "\"In birth, virginity and the defects of women, in a place that men do not get to see, the testimony of one woman is accepted.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Women testify only about property and about what men do not get to see. In property two women, or a hundred, count as one man. In birth and the like two women are enough on their own.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "132",
+              "url": "https://shamela.ws/book/11373/157",
+              "quote": "ولا تجوز شهادة النساء إلا في الأموال ومائة امرأة كامرأتين وذلك كرجل واحد يقضى بذلك مع رجل أو مع اليمين فيما يجوز فيه شاهد ويمين وشهادة امرأتين فقط فيما لا يطلع عليه الرجال من الولادة والاستهلال وشبهه جائزة",
+              "quoteTranslation": "The testimony of women is not allowed except about property. A hundred women are like two women, and that is like one man. Judgement is given by it together with a man, or together with the oath where one witness and an oath are allowed. The testimony of two women alone about what men do not get to see, such as birth, a newborn's cry and the like, is allowed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Zina: four men. Property: two men, or a man and two women. Marriage, divorce, punishments and other matters men normally see: two men. What women know or men do not normally see: also four women.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "347",
+              "url": "https://shamela.ws/book/12096/383",
+              "quote": "ويشترط للزنا أربعة رجال ... ولمال وعقد مالي كبيع وإقالة وحوالة وضمان وحق مالي كخيار وأجل رجلان أو رجل وامرأتان ولغير ذلك من عقوبة الله تعالى أو لآدمي وما يطلع عليه رجال غالبا كنكاح وطلاق ورجعة وإسلام وردة وجرح وتعديل وموت وإعسار ووكالة ووصاية وشهادة على شهادة رجلان وما يختص بمعرفته النساء أو لا يراه رجال غالبا كبكارة وولادة وحيض ورضاع وعيوب تحت الثياب يثبت بما سبق وبأربع",
+              "quoteTranslation": "Four men are required for zina ... For property and property contracts, such as sale, cancelling a sale, transfer of debt and surety, and for a property right, such as an option or a deadline: two men or a man and two women. For anything else, a punishment owed to God the Exalted or to a human being, and what men normally get to see, such as marriage, divorce, taking back a wife, Islam, apostasy, discrediting and approving witnesses, death, poverty, agency, guardianship, and testimony about testimony: two men. What women especially know, or men do not normally see, such as virginity, birth, menstruation, breastfeeding, and defects under the clothes, is established by the above and by four [women]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Zina: four men. Property: two men, a man and two women, or a man and the claimant's oath. Other matters men get to see: two men. What men do not see: one upright woman.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "151",
+              "url": "https://shamela.ws/book/11315/275",
+              "quote": "أحدها: الزنا وما يوجب حده فلا يثبت إلا بأربعة رجال أحرار عدول. الثاني: المال وما يقصد به المال فيثبت بشاهدين أو رجل وامرأتين وبرجل مع يمين الطالب. الثالث: ما عدا هذين مما يطلع عليه الرجال في غالب الأحوال فلا يثبت إلا بشهادة رجلين. الرابع: ما لا يطلع عليه الرجال كالولادة والحيض والعدة والعيوب تحت الثياب فيثبت بشهادة امرأة عدل",
+              "quoteTranslation": "The first: zina and what brings its hadd. It is established only by four men, free and upright. The second: property and what is meant for property. It is established by two witnesses, or a man and two women, and by a man with the oath of the one who claims. The third: anything apart from these two that men get to see in most cases. It is established only by the testimony of two men. The fourth: what men do not get to see, such as birth, menstruation, the waiting period and defects under the clothes. It is established by the testimony of an upright woman."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Zina: four men, or three men and two women. Two men and four women bring lashes but not stoning. Other hudud and divorce: two men. Property, and in the clearer view marriage, retaliation and freeing a slave: also a man and two women. Birth and women's inner defects: women alone, and then four. One woman's word brings a quarter of a bequest, or of what a baby inherits who is said to have cried at birth.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "40–42",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2539",
+              "quote": "ما لا يثبت إلا بأربعة رجال: كالزنا واللواط والسحق ... ويثبت الزنى خاصة: بثلاثة رجال وامرأتين، وبرجلين وأربع نساء؛ غير أن الأخير لا يثبت به الرجم، ويثبت به الجلد ... ومنه ما يثبت بشاهدين، وهو ما عدا ذلك، من الجنايات الموجبة للحدود كالسرقة وشرب الخمر والردة، ولا يثبت شيء من حقوق الله [ تعالى ]: بشاهد وامرأتين، ولا بشاهد ويمين، ولا بشهادة النساء منفردات ولو كثرن ... ما لا يثبت إلا بشاهدين وهو: الطلاق، والخلع، والوكالة، والوصية إليه، والنسب، ورؤية الأهلة وفي العتق، والقصاص، والنكاح، تردد، أظهره ثبوته بالشاهد والمرأتين",
+              "quoteTranslation": "What is established only by four men: such as zina, sodomy and sex between women ... Zina in particular is established by three men and two women, and by two men and four women, except that stoning is not established by the last, and flogging is ... Among them is what is established by two witnesses: the other crimes that bring the hudud, such as theft, drinking wine and apostasy. No right of God the Exalted is established by one witness and two women, or by a witness and an oath, or by the testimony of women alone, however many they are ... What is established only by two witnesses: divorce, divorce for a payment, agency, being appointed guardian, parentage, and the sighting of new moons. On freeing a slave, retaliation and marriage there is hesitation. The clearest is that they are established by a witness and two women."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "43–44",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2542",
+              "quote": "ومنها ما يثبت: بشاهدين، وشاهد وامرأتين، وشاهد ويمين وهو: الديون، والأموال كالقرض ... وهو: الولادة والاستهلال، وعيوب النساء الباطنة ... وتقبل شهادة المرأة الواحدة: في ربع ميراث المستهل، وفي ربع الوصية، وكل موضع تقبل فيه شهادة النساء لا يثبت بأقل من أربع",
+              "quoteTranslation": "Among them is what is established by two witnesses, by a witness and two women, and by a witness and an oath: debts and property, such as a loan ... [What is established by men and by women, alone or together,] is birth, a newborn's cry, and women's inner defects ... The testimony of one woman is accepted for a quarter of the inheritance of the one who cried [at birth], and for a quarter of a bequest. Everywhere that the testimony of women is accepted, it is not established by fewer than four."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why two women for one man? The hadith.** The report most often quoted comes from Abu Sa'id al-Khudri, a Companion. It links the rule on testimony to women's reason. This is al-Bukhari's text.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "304",
+          "url": "https://shamela.ws/book/1681/520",
+          "quote": "خرج رسول الله صلى الله عليه وسلم في أضحى أو فطر إلى المصلى، فمر على النساء فقال: يا معشر النساء تصدقن فإني أريتكن أكثر أهل النار. فقلن: وبم يا رسول الله؟ قال: تكثرن اللعن، وتكفرن العشير، ما رأيت من ناقصات عقل ودين أذهب للب الرجل الحازم من إحداكن. قلن: وما نقصان ديننا وعقلنا يا رسول الله؟ قال: أليس شهادة المرأة مثل نصف شهادة الرجل؟ قلن: بلى. قال: فذلك من نقصان عقلها، أليس إذا حاضت لم تصل ولم تصم؟ قلن: بلى. قال: فذلك من نقصان دينها",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, went out to the prayer ground on the feast of sacrifice or of breaking the fast, and passed by the women. He said: \"Women, give alms, for I have been shown you as most of the people of the Fire.\" They said: \"Why, Messenger of God?\" He said: \"You curse a lot, and you are ungrateful to your husband. I have not seen anyone deficient in reason and religion more able to take away the good sense of a resolute man than one of you.\" They said: \"What is the deficiency in our religion and our reason, Messenger of God?\" He said: \"Is not the testimony of a woman like half the testimony of a man?\" They said: \"Yes.\" He said: \"That is from the deficiency of her reason. When she menstruates, is it not so that she does not pray and does not fast?\" They said: \"Yes.\" He said: \"That is from the deficiency of her religion.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why two women for one man? The commentators.** The verse itself gives forgetting as the reason, and al-Tabari reads it that way: the second woman reminds the first. He reports another reading from Sufyan ibn 'Uyayna, an early scholar of Mecca: the two together become like a male. Al-Tabari calls that a mistake. Al-Jassas, a Hanafi commentator, keeps both meanings and supports them with the hadith. *Al-Hidaya* reports that al-Shafi'i starts from refusing women's testimony, because of a lack of reason, memory and authority, and lets it in for property only out of need. Its own answer: a woman sees, remembers and reports, so her testimony is accepted to begin with. Her greater forgetfulness is made good by the second woman. Some doubt remains, so it does not count where doubt blocks a punishment. And why not four women without a man? So that they do not go out often, it says.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "6",
+          "page": "65",
+          "url": "https://shamela.ws/book/43/2966",
+          "quote": "والصواب من القراءة عندنا في ذلك، قراءة من قرأه بفتحأن من قوله:أن تضل إحداهما، وبتشديد الكاف من قوله:فتذكر إحداهما الأخرى. ونصب الراء منه، بمعنى: فإن لم يكونا رجلين، فليشهد رجل وامرأتان، كي إن ضلت إحداهما ذكرتها الأخرى",
+          "quoteTranslation": "The correct reading, in our view, is that of those who read \"so that if one of them errs\" with an a in *an*, and \"reminds the other\" with a double k, with the meaning: if there are not two men, let a man and two women testify, so that if one of them errs, the other reminds her."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "6",
+          "page": "66",
+          "url": "https://shamela.ws/book/43/2967",
+          "quote": "وأما ما حكي عن ابن عيينة من التأويل الذي ذكرناه، فتأويل خطأ لا معنى له، لوجوه شتى: أحدها: أنه خلاف لقول جميع أهل التأويل",
+          "quoteTranslation": "As for the reading reported from Ibn 'Uyayna that we mentioned, it is a mistaken reading with no meaning, for several reasons. One of them: it goes against what all the people of interpretation say."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-al-quran-jassas",
+          "volume": "2",
+          "page": "245",
+          "url": "https://shamela.ws/book/23579/643",
+          "quote": "فيكون قوله تعالى فتذكر بالتخفيف تجعلهما جميعا بمنزلة رجل واحد في ضبط الشهادة وحفظها وإتقانها وقوله تعالى فتذكر من التذكير عند النسيان ... ويدل على ذلك أيضا قول النبي صلى الله عليه وسلم ما رأيت ناقصات عقل ودين أغلب لعقول ذوي الألباب منهن قيل يا رسول الله وما نقصان عقلهن قال جعل شهادة امرأتين بشهادة رجل فهذا موافق لمعنى من تأول فتذكر إحداهما الأخرى على أنهما تصيران في ضبط الشهادة وحفظها بمنزلة رجل",
+          "quoteTranslation": "So His words, exalted is He, read as *tudhkir* [with a single k] make the two together equal to one man in retaining, keeping and mastering the testimony, and His words read as *tudhakkir* are from reminding when one forgets ... This is also shown by the words of the Prophet, God bless him and grant him peace: \"I have not seen anyone deficient in reason and religion more able to overcome the minds of people of good sense than them.\" It was said: \"Messenger of God, what is the deficiency of their reason?\" He said: \"The testimony of two women was made [equal] to the testimony of a man.\" This agrees with the meaning of those who interpreted \"the other reminds her\" as saying that in retaining and keeping the testimony the two become equal to a man."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "117",
+          "url": "https://shamela.ws/book/11820/706",
+          "quote": "وقال الشافعي رحمه الله: لا تقبل شهادة النساء مع الرجال إلا في الأموال وتوابعها لأن الأصل فيها عدم القبول لنقصان العقل واختلال الضبط وقصور الولاية فإنها لا تصلح للإمارة ولهذا لا تقبل في الحدود، ولا تقبل شهادة الأربع منهن وحدهن إلا أنها قبلت في الأموال ضرورة، والنكاح أعظم خطرا وأقل وقوعا فلا يلحق بما هو أدنى خطرا وأكثر وجودا. ولنا أن الأصل فيها القبول لوجود ما يبتنى عليه أهلية الشهادة وهو المشاهدة والضبط والأداء، إذ بالأول يحصل العلم للشاهد، وبالثاني يبقى، وبالثالث يحصل العلم للقاضي ولهذا يقبل إخبارها في الأخبار، ونقصان الضبط بزيادة النسيان انجبر بضم الأخرى إليها فلم يبق بعد ذلك إلا الشبهة فلهذا لا تقبل فيما يندرئ بالشبهات، وهذه الحقوق تثبت مع الشبهات وعدم قبول الأربع على خلاف القياس كي لا يكثر خروجهن",
+          "quoteTranslation": "Al-Shafi'i, God have mercy on him, said: The testimony of women together with men is accepted only about property and what follows from it, because the basic rule about it is that it is not accepted, on account of deficient reason, faulty retention and lack of authority: she is not fit for command, and for this reason it is not accepted in the hudud, and the testimony of four of them alone is not accepted. But it was accepted in property out of necessity. Marriage is weightier and happens less often, so it is not joined to what weighs less and is more frequent. Our argument is that the basic rule about it is acceptance, because what fitness to testify rests on is present, namely seeing, retaining and delivering. By the first the witness gains knowledge, by the second it stays, and by the third the judge gains knowledge. For this reason her reporting is accepted in reports [hadith]. The deficiency of retention through greater forgetfulness is made good by joining the other woman to her, so after that only doubt remains, and for this reason it is not accepted where doubts avert [a punishment]. These rights are established in spite of doubts. That four are not accepted goes against analogy, so that they do not go out often."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Voices that went further.** Two Hanbalis of Damascus read the verse more narrowly. Ibn al-Qayyim holds that two women's minds and memory stand for one man's. But the second woman, he says, is there for the moment people call their witnesses. Once a trustworthy woman does remember, her report serves its purpose. His teacher Ibn Taymiyya found it defensible to judge by one woman and the claimant's oath. Ibn Hazm lets two women stand for one man in every kind of case but suckling, where one woman is enough. So eight women could prove zina, he says. He also collects early reports. In one the caliph 'Umar accepts four women as witnesses to a divorce. In another 'Ata' ibn Abi Rabah, a jurist of early Mecca, says that he would stone on the word of eight.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilam-al-muwaqqiin",
+          "volume": "1",
+          "page": "75",
+          "url": "https://shamela.ws/book/11496/73",
+          "quote": "وهو سبحانه أمر بإشهاد امرأتين لتوكيد الحفظ؛ لأن عقل المرأتين وحفظهما يقوم مقام عقل رجل وحفظه، ولهذا جعلت على النصف من الرجل في الميراث والدية ... ولا ريب أن هذه الحكمة في التعدد هي في التحمل، فأما إذا عقلت المرأة وحفظت وكانت ممن يوثق بدينها فإن المقصود حاصل بخبرها كما يحصل بأخبار الديانات، ولهذا تقبل شهادتها وحدها في مواضع، ويحكم بشهادة امرأتين ويمين الطالب في أصح القولين، وهو قول مالك وأحد الوجهين في مذهب أحمد. قال شيخنا قدس الله روحه: ولو قيل يحكم بشهادة امرأة ويمين الطالب لكان متوجها",
+          "quoteTranslation": "He, glory be to Him, commanded that two women be made witnesses to strengthen the memory, because the reason and memory of two women take the place of the reason and memory of one man. For this reason she was put at half of the man in inheritance and blood money ... There is no doubt that this wisdom in the number is for taking on the testimony. But if the woman has understood and remembered, and is someone whose religion is trusted, then the aim is reached by her report, as it is reached by reports on religious matters. For this reason her testimony alone is accepted in some places, and judgement is given by the testimony of two women and the oath of the claimant in the sounder of the two views, which is the view of Malik and one of the two positions in the school of Ahmad. Our shaykh [Ibn Taymiyya], God sanctify his spirit, said: \"If it were said that judgement is given by the testimony of one woman and the oath of the claimant, that would be defensible.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "8",
+          "page": "476",
+          "url": "https://shamela.ws/book/767/3685",
+          "quote": "ولا يجوز أن يقبل في الزنى أقل من أربعة رجال عدول مسلمين، أو مكان كل رجل امرأتان مسلمتان عدلتان، فيكون ذلك ثلاثة رجال وامرأتين، أو رجلين وأربع نسوة، أو رجلا واحدا وست نسوة، أو ثمان نسوة فقط. ولا يقبل في سائر الحقوق كلها من الحدود والدماء، وما فيه القصاص والنكاح، والطلاق، والرجعة، والأموال، إلا رجلان مسلمان عدلان؛ أو رجلان وامرأتان كذلك، أو أربع نسوة كذلك ... ويقبل في الرضاع وحده امرأة واحدة عدلة أو رجل واحد عدل",
+          "quoteTranslation": "It is not allowed to accept for zina fewer than four men, upright and Muslim, or in place of each man two women, Muslim and upright. So that is three men and two women, or two men and four women, or one man and six women, or eight women only. For all other rights, the hudud, blood, what brings retaliation, marriage, divorce, taking back a wife, and property, only two men, Muslim and upright, are accepted, or two men [so the printed text] and two women likewise, or four women likewise ... In suckling alone one upright woman or one upright man is accepted."
+        },
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "8",
+          "page": "479",
+          "url": "https://shamela.ws/book/767/3688",
+          "quote": "إن سكران طلق امرأته ثلاثا، فشهد عليه أربع نسوة، فرفع إلى عمر بن الخطاب، فأجاز شهادة النسوة، وفرق بينهما",
+          "quoteTranslation": "A drunk man divorced his wife three times, and four women testified against him. It was brought to 'Umar ibn al-Khattab, and he accepted the testimony of the women and separated the two."
+        },
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "8",
+          "page": "480",
+          "url": "https://shamela.ws/book/767/3689",
+          "quote": "لو شهد عندي ثماني نسوة على امرأة بالزنى لرجمتها",
+          "quoteTranslation": "['Ata' ibn Abi Rabah said:] If eight women testified before me against a woman of zina, I would stone her."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Upright witnesses.** The verse asks for witnesses \"you approve of\", so the witness must be upright: no grave sins, and more good than bad. Abu Hanifa let the judge presume this of any Muslim, except in hudud and retaliation, until the other side objects. His pupils Abu Yusuf and Muhammad had every witness checked, and the school's ruling follows them. The Shafi'i *Minhaj* also wants dignity, and that can be lost by eating in the market or endless joking.\n\n**Belief.** The *Shara'i'* accepts only a believer in its own sense, a Twelver, even against someone who is not one. *Al-Hidaya* accepts Muslims of other sects, apart from one group that it counts as extreme Shia, and anyone who openly insults the first Muslims. When an unbeliever may testify is told in the lesson on dhimma.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "124",
+          "url": "https://shamela.ws/book/11820/715",
+          "quote": "وإن كانت الحسنات أغلب من السيئات والرجل ممن يجتنب الكبائر قبلت شهادته وإن ألم بمعصية",
+          "quoteTranslation": "\"If the good deeds outweigh the bad and the man is one who avoids grave sins, his testimony is accepted, even if he has fallen into a sin.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "118",
+          "url": "https://shamela.ws/book/11820/707",
+          "quote": "قال أبو حنيفة رحمه الله: يقتصر الحاكم على ظاهر العدالة في المسلم ولا يسأل عن حال الشهود حتى يطعن الخصم ... إلا في الحدود والقصاص فإنه يسأل عن الشهود ... وقال أبو يوسف ومحمد رحمهما الله: لا بد أن يسأل عنهم في السر والعلانية في سائر الحقوق ... والفتوى على قولهما في هذا الزمان",
+          "quoteTranslation": "\"Abu Hanifa, God have mercy on him, said: The judge goes by the outward uprightness of a Muslim and does not ask about the state of the witnesses until the opponent challenges them\" ... \"except in the hudud and retaliation, where he asks about the witnesses\" ... \"Abu Yusuf and Muhammad, God have mercy on them, said: He must ask about them, in secret and in public, in all rights\" ... and the ruling given in this time follows their view."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "345",
+          "url": "https://shamela.ws/book/12096/381",
+          "quote": "شرط الشاهد مسلم حر مكلف عدل ذو مروءوة غير متهم ... والمروءة تخلق بخلق أمثاله في زمانه ومكانه فالأكل في سوق والمشي مكشوف الرأس وقبلة زوجة وأمة بحضرة الناس وإكثار حكايات مضحكة",
+          "quoteTranslation": "The conditions of the witness: a Muslim, free, legally responsible, upright, with dignity, not suspected ... Dignity is to behave as people like him do in his time and place. So eating in a market, walking with the head uncovered, kissing a wife or slave woman in front of people, telling many funny stories ... [take it away]."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "7",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2506",
+          "quote": "فلا تقبل شهادة غير المؤمن وإن اتصف بالإسلام، لا على مؤمن ولا على غيره، لاتصافه بالفسق والظلم المانع من قبول الشهادة",
+          "quoteTranslation": "So the testimony of someone who is not a believer is not accepted, even if he has the quality of Islam, neither against a believer nor against anyone else, because he has the quality of sinfulness and wrongdoing that prevents testimony from being accepted."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "123",
+          "url": "https://shamela.ws/book/11820/714",
+          "quote": "ولا تقبل شهادة من يظهر سب السلف لظهور فسقه بخلاف من يكتمه ... وتقبل شهادة أهل الأهواء إلا الخطابية ... أما الخطابية فهم من غلاة الروافض",
+          "quoteTranslation": "\"The testimony of someone who openly insults the first generations is not accepted\", because his sinfulness is open, unlike someone who hides it ... \"The testimony of the people of erring opinions is accepted, except the Khattabiyya.\" ... As for the Khattabiyya, they are among the extreme Rafidis [an insulting name for Shia]."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Can a slave, a relative or an enemy testify?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "A slave cannot. Nor can parents and children, or husband and wife, for each other. A brother can. An enemy can as well, as Ibn Rushd reports Abu Hanifa's view.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "121–122",
+              "url": "https://shamela.ws/book/11820/712",
+              "quote": "ولا المملوك لأن الشهادة من باب الولاية وهو لا يلي نفسه فأولى أن لا تثبت له الولاية على غيره ... ولا شهادة الوالد لولده وولد ولده، ولا شهادة الولد لأبويه وأجداده ... ولا تقبل شهادة أحد الزوجين للآخر ... وتقبل شهادة الأخ لأخيه وعمه لانعدام التهمة",
+              "quoteTranslation": "\"Nor the slave\", because testimony is a kind of authority, and he has no authority over himself, so all the more he should have none over others ... \"Nor the testimony of a father for his child and his child's child, nor the testimony of a child for his parents and grandparents\" ... \"The testimony of one of the two spouses for the other is not accepted\" ... \"The testimony of a brother for his brother and his uncle is accepted\", because there is no suspicion."
+            },
+            {
+              "kind": "book",
+              "book": "bidayat-al-mujtahid",
+              "volume": "4",
+              "page": "247",
+              "url": "https://shamela.ws/book/21739/934",
+              "quote": "ومن هذا الباب اختلافهم في قبول شهادة العدو على عدوه، فقال مالك والشافعي: لا تقبل، وقال أبو حنيفة: تقبل",
+              "quoteTranslation": "Under this heading comes their disagreement on accepting the testimony of an enemy against his enemy. Malik and al-Shafi'i said: it is not accepted. Abu Hanifa said: it is accepted."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "A slave, an opponent and a suspected person cannot. Nor can parents and children, or husband and wife, for each other. An upright brother can.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "132–133",
+              "url": "https://shamela.ws/book/11373/157",
+              "quote": "ولا تجوز شهادة خصم ولا ظنين ولا يقبل إلا العدول ... ولا شهادة عبد ولا صبي ولا كافر ... ولا تجوز شهادة الابن للأبوين ولا هما له ولا الزوج للزوجة ولا هي له وتجوز شهادة الأخ العدل لأخيه",
+              "quoteTranslation": "The testimony of an opponent in the dispute or of a suspected person is not allowed, and only the upright are accepted ... nor the testimony of a slave, a child or an unbeliever ... The testimony of the son for the parents is not allowed, nor theirs for him, nor the husband's for the wife, nor hers for him. The testimony of the upright brother for his brother is allowed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Only the free can testify. Parents and children cannot testify for each other, but they can against. Husband and wife can, and so can brothers and friends. An enemy cannot testify against his enemy, unless the enmity is over religion.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "345–346",
+              "url": "https://shamela.ws/book/12096/381",
+              "quote": "شرط الشاهد مسلم حر مكلف عدل ذو مروءوة غير متهم ... ولا تقبل لأصل ولا فرع وتقبل عليهما ... وتقبل لكل من الزوجين ولأخ وصديق والله أعلم ولا تقبل من عدو وهو من يبغضه بحيث يتمنى زوال نعمته ويحزن بسروره ويفرح بمصيبته وتقبل له وكذا عليه في عدواة دين ككافر ومبتدع",
+              "quoteTranslation": "The conditions of the witness: a Muslim, free, legally responsible, upright, with dignity, not suspected ... It is not accepted for an ancestor or a descendant, and it is accepted against them ... It is accepted for either of the two spouses, and for a brother and a friend, and God knows best. It is not accepted from an enemy: one who hates him so much that he wishes his good fortune to end, grieves at his joy and rejoices at his misfortune. It is accepted for him, and also against him where the enmity is over religion, as with an unbeliever or an innovator."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "A slave can, except in hudud and retaliation. A slave woman can wherever women can. Parents, children, spouses, an owner and his slave cannot testify for each other, nor an enemy against his enemy. A brother or friend can.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "151–152",
+              "url": "https://shamela.ws/book/11315/275",
+              "quote": "وتقبل شهادة العبد في كل شيء إلا الحدود والقصاص وتقبل شهادة الأمة فيما تقبل فيه شهادة النساء للخبر ... وشهادة الأخ لأخيه والصديق لصديقه ... ولا شهادة والد وإن علا لولده ولا ولد لوالده ولا سيد لعبيده ولا مكاتبه ولا شهادتهما له ولا أحد الزوجين لصاحبه ... ولا العدو على عدوه",
+              "quoteTranslation": "The testimony of a slave is accepted in everything except the hudud and retaliation, and the testimony of a slave woman is accepted where the testimony of women is accepted, because of the report ... and the testimony of a brother for his brother, and of a friend for his friend ... nor the testimony of a father, however far up, for his child, nor of a child for his father, nor of an owner for his slave or for his slave with a freedom contract, nor their testimony for him, nor of one of the two spouses for the other ... nor of an enemy against his enemy."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Kinship is no bar, nor is marriage. One exception: in the clearer view a son cannot testify against his father. On slaves the book lists several views; the best known accepts them, except against their owner. Worldly enmity is a bar, religious enmity is not.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "20–21",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2519",
+              "quote": "العداوة الدينية لا تمنع القبول، فإن المسلم تقبل شهادته على الكافر أما الدنيوية فإنها تمنع، سواء تضمنت فسقا أو لم تتضمن ... النسب وإن قرب لا يمنع قبول الشهادة، كالأب لولده وعليه والولد لوالده، والأخ لأخيه وعليه. وفي قبول شهادة الولد على والده خلاف، والمنع أظهر ... وكذا تقبل شهادة الزوج لزوجته، والزوجة لزوجها مع غيرها من أهل العدالة",
+              "quoteTranslation": "Religious enmity does not prevent acceptance, for the testimony of the Muslim against the unbeliever is accepted. Worldly enmity does prevent it, whether it involves sin or not ... Kinship, however close, does not prevent the testimony from being accepted, such as the father for his child and against him, the child for his father, and the brother for his brother and against him. On accepting the testimony of the child against his father there is disagreement, and refusing it is clearer ... Likewise the testimony of the husband for his wife is accepted, and of the wife for her husband, together with someone else who is upright."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "25",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2524",
+              "quote": "قيل: لا تقبل شهادة المملوك أصلا، وقيل: تقبل مطلقا، وقيل: تقبل إلا على مولاه ومنهم من عكس، والأشهر القبول إلا على المولى",
+              "quoteTranslation": "It is said: the testimony of a slave is not accepted at all. It is said: it is accepted without restriction. It is said: it is accepted except against his owner, and some of them hold the reverse. The best known is that it is accepted, except against the owner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An old dispute about slaves.** Al-Bukhari heads a chapter with early voices for accepting them, among them the Companion Anas and the judge Shurayh. The story he tells under it is about a man whose wife had been suckled with him as a baby, which would forbid the marriage. The only witness was a slave woman.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2659",
+          "url": "https://shamela.ws/book/1681/4211",
+          "quote": "باب شهادة الإماء والعبيد وقال أنس شهادة العبد جائزة إذا كان عدلا وأجازه شريح وزرارة بن أوفى وقال ابن سيرين شهادته جائزة إلا العبد لسيده ... فجاءت أمة سوداء، فقالت: قد أرضعتكما، فذكرت ذلك للنبي صلى الله عليه وسلم فأعرض عني، قال: فتنحيت فذكرت ذلك له، قال: وكيف وقد زعمت أن قد أرضعتكما فنهاه عنها",
+          "quoteTranslation": "Chapter: the testimony of slave women and slaves. Anas said: The testimony of the slave is allowed if he is upright. Shurayh and Zurara ibn Awfa accepted it. Ibn Sirin said: His testimony is allowed, except the slave for his owner ... [The husband, 'Uqba ibn al-Harith, tells:] A black slave woman came and said: \"I suckled you both.\" I mentioned that to the Prophet, God bless him and grant him peace, and he turned away from me. I moved to the other side and mentioned it to him. He said: \"How can it be, when she has claimed that she suckled you both?\" And he forbade her to him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Children.** Boys play and fight where no adult is looking. If one is hurt, may the others testify? Malik's *Muwatta'*, an early book of hadith and law from Medina, says that the Companion 'Abd Allah ibn al-Zubayr judged by children's testimony on wounds they gave one another. Malik calls this the agreed practice of his city, as long as they have not yet split up or been coached. Later Malikis extended it to killing, for free boys only. Women who were alone together at a wedding are not believed in the same case, because the law does not call for such gatherings. The *Shara'i'* accepts them on wounds from the age of ten, if they were together for something lawful and have not split up. The Hanafis, the *Minhaj* and the Hanbali *'Umda* accept no child. Al-Jassas argues that the boys may be blaming others for what they did themselves. He also reports that Ibn al-Zubayr rejected such testimony, the opposite of the *Muwatta'*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "726",
+          "url": "https://shamela.ws/book/1699/1964",
+          "quote": "أن عبد الله بن الزبير كان «يقضي بشهادة الصبيان فيما بينهم من الجراح» قال مالك: الأمر المجتمع عليه عندنا، أن شهادة الصبيان تجوز فيما بينهم من الجراح، ولا تجوز على غيرهم، وإنما تجوز شهادتهم فيما بينهم من الجراح وحدها، لا تجوز في غير ذلك. إذا كان ذلك قبل أن يتفرقوا. أو يخببوا أو يعلموا. فإن افترقوا فلا شهادة لهم، إلا أن يكونوا قد أشهدوا العدول على شهادتهم. قبل أن يتفرقوا",
+          "quoteTranslation": "'Abd Allah ibn al-Zubayr used to judge by the testimony of children about the wounds between them. Malik said: The agreed practice with us is that the testimony of children is allowed about the wounds between them, and is not allowed against others. Their testimony is only allowed about the wounds between them, and nothing else, if that is before they split up, or are corrupted or coached. If they have split up they have no testimony, unless they had upright people witness their testimony before they split up."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "4",
+          "page": "184",
+          "url": "https://shamela.ws/book/21604/1816",
+          "quote": "إلا الصبيان فتجوز شهادتهم في قتل أو جرح فقط فلا تصح شهادتهم في الأموال ... والفرق أن اجتماعهن غير مشروع بخلاف الصبيان فإنه مطلوب لتدريبهم على تعلم الرمي والصراع ونحوهما مما يوصلهم على حمل السلاح والكر والفر فلو لم تقبل منهم حينئذ والغالب عدم حضور الكبار معهم لأدى عدم القبول إلى هدر دمائهم ... والشاهد) منهم (حر) وتضمن ذلك اشتراط إسلامه فلا تقبل من رقيق أو كافر (مميز) لأن غيره لا يضبط ما يقول وأن يكون ابن عشر سنين وهذا لا يفهم من كلامه لأن شأن من دونها لا يثبت على كلام (ذكر) لا أنثى ولو تعددت",
+          "quoteTranslation": "[Al-Dasuqi:] ... except the children, whose testimony is allowed about killing or wounding only, so their testimony about property is not valid ... [Al-Dardir:] The difference is that a gathering of women [as at a wedding] is not something the law provides for, unlike the boys, for whom it is desired, to train them in learning to shoot, to wrestle and the like, which leads them on to carrying weapons, attacking and retreating. If it were not accepted from them then, when adults are mostly not present with them, not accepting it would lead to their blood going unavenged ... (The witness) among them is (free), which implies the condition that he is a Muslim, so it is not accepted from a slave or an unbeliever; (who can discern), because another does not retain what he says, and that he is ten years old, which is not understood from his words, because those below this age are not usually steady in what they say; (male), not female, even if there are several."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "5",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2504",
+          "quote": "فالأولى الاقتصار على القبول في الجراح بالشروط الثلاثة: بلوغ العشر، وبقاء الاجتماع، إذا كان على مباح",
+          "quoteTranslation": "So it is better to keep to accepting it in wounds, with the three conditions: reaching ten, still being together, and that it was for something allowed."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-al-quran-jassas",
+          "volume": "2",
+          "page": "225–226",
+          "url": "https://shamela.ws/book/23579/623",
+          "quote": "فقال أبو حنيفة وأبو يوسف ومحمد وزفر لا تجوز شهادة الصبيان في شيء ... روي عن ابن عباس وعثمان وابن الزبير إبطال شهادة الصبيان ... لأنه جائز أن يكون هؤلاء الشهود هم الجناة ويكون الذي حملهم على الشهادة الخوف من أن يؤخذوا به",
+          "quoteTranslation": "Abu Hanifa, Abu Yusuf, Muhammad and Zufar said: The testimony of children is not allowed about anything ... It is reported from Ibn 'Abbas, 'Uthman and Ibn al-Zubayr that the testimony of children is void ... because it is possible that these witnesses are the ones who did the harm, and that what drives them to testify is the fear of being held to account for it."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "345",
+          "url": "https://shamela.ws/book/12096/381",
+          "quote": "شرط الشاهد مسلم حر مكلف عدل ذو مروءوة غير متهم",
+          "quoteTranslation": "The conditions of the witness: a Muslim, free, legally responsible, upright, with dignity, not suspected."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "152",
+          "url": "https://shamela.ws/book/11315/276",
+          "quote": "لا تقبل شهادة صبي ولا زائل العقل ولا أخرس ولا كافر ولا فاسق",
+          "quoteTranslation": "The testimony of a child, of someone out of his mind, of a mute person, of an unbeliever or of a sinner is not accepted."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is one witness enough if the claimant swears as well?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, in no case. The verse names two men, or a man and two women, and less than that goes against it, argues al-Jassas.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ahkam-al-quran-jassas",
+              "volume": "2",
+              "page": "247–248",
+              "url": "https://shamela.ws/book/23579/645",
+              "quote": "فقال أبو حنيفة وأبو يوسف ومحمد وزفر وابن شبرمة لا يحكم إلا بشاهدين ولا يقبل شاهد ويمين في شيء ... وفي تجويز أقل منه مخالفة الكتاب",
+              "quoteTranslation": "Abu Hanifa, Abu Yusuf, Muhammad, Zufar and Ibn Shubruma said: Judgement is given only by two witnesses, and a witness and an oath are not accepted for anything ... To allow fewer than that is to go against the Book."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, in cases about property only. *Al-Risala* also lets two women take the place of the man. It reports a second view that accepts it for wounds too.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muwatta",
+              "volume": "2",
+              "page": "722",
+              "url": "https://shamela.ws/book/1699/1960",
+              "quote": "مضت السنة في القضاء باليمين مع الشاهد الواحد. يحلف صاحب الحق مع شاهده. ويستحق حقه. فإن نكل وأبى أن يحلف، أحلف المطلوب. فإن حلف سقط عنه ذلك الحق. وإن أبى أن يحلف ثبت عليه الحق لصاحبه ... وإنما يكون ذلك في الأموال خاصة. ولا يقع ذلك في شيء من الحدود",
+              "quoteTranslation": "[Malik said:] The practice has been to judge by the oath with one witness. The one with the right swears together with his witness, and is entitled to his right. If he backs off and refuses to swear, the one from whom it is claimed is made to swear. If he swears, that right falls away from him, and if he refuses to swear, the right is established against him for its owner ... That is only for property, and it does not happen in any of the hudud."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "132",
+              "url": "https://shamela.ws/book/11373/157",
+              "quote": "ويقضى بشاهد ويمين في الأموال ولا يقضى بذلك في نكاح أو طلاق أو حد ولا في دم عمد أو نفس إلا مع القسامة في النفس وقد قيل يقضى بذلك في الجراح ... ومائة امرأة كامرأتين وذلك كرجل واحد يقضى بذلك مع رجل أو مع اليمين فيما يجوز فيه شاهد ويمين",
+              "quoteTranslation": "Judgement is given by a witness and an oath about property. It is not given by that in marriage, divorce, a hadd, blood shed on purpose, or a life, except with the collective oath (qasama) for a life. It is also said: it is given by that for wounds ... A hundred women are like two women, and that is like one man. Judgement is given by it together with a man, or together with the oath where one witness and an oath are allowed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, wherever a man and two women would be enough, apart from women's defects and the like. Two women and an oath are never enough.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "347",
+              "url": "https://shamela.ws/book/12096/383",
+              "quote": "وما لا يثبت برجل وامرأتين لا يثبت برجل ويمين وما ثبت بهم ثبت برجل ويمين إلا عيوب النساء ونحوها ولا يثبت شيء بامرأتين ويمين",
+              "quoteTranslation": "What is not established by a man and two women is not established by a man and an oath. What is established by them is established by a man and an oath, except women's defects and the like. Nothing is established by two women and an oath."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, in cases about property and what leads to it, because the Prophet judged that way.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "153",
+              "url": "https://shamela.ws/book/11315/280",
+              "quote": "ويجوز القضاء في الأموال وأسبابها بشاهد ويمين لأن النبي صلى الله عليه وسلم قضى بشاهد ويمين",
+              "quoteTranslation": "It is allowed to judge about property and its causes by a witness and an oath, because the Prophet, God bless him and grant him peace, judged by a witness and an oath."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, for property and claims that aim at property, on the practice of the Prophet and of 'Ali. The witness must speak first, then the oath. Two women and an oath are accepted as well.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "447",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2446",
+              "quote": "يقضى بالشاهد واليمين في الجملة، استنادا إلى قضاء رسول الله صلى الله عليه وآله، وقضاء علي عليه الصلاة والسلام بعده. ويشترط شهادة الشاهد أولا، وثبوت عدالتهم ثم اليمين. ولو بدأ باليمين، وقعت لاغية، وافتقر إلى إعادتها بعد الإقامة ... وضابطه ما كان مالا، أو المقصود منه المال",
+              "quoteTranslation": "Judgement is given by the witness and the oath in general, on the basis of the judgement of the Messenger of God, God bless him and his family, and the judgement of 'Ali, blessing and peace be upon him, after him. It is required that the witness testifies first and that their uprightness is established, then the oath. If he starts with the oath, it is empty, and he needs to repeat it after the testimony has been given ... The rule for it is what is property, or what aims at property."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "44",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2543",
+              "quote": "وتقبل: شهادة امرأتين مع رجل - في الديون والأموال - وشهادة امرأتين مع اليمين",
+              "quoteTranslation": "The testimony of two women with a man is accepted, in debts and property, and the testimony of two women with the oath."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The hadith behind this.** Muslim has a report from Ibn 'Abbas that the Prophet judged this way. Against it al-Jassas sets another report, in which the claimant had no witnesses and the Prophet told him that he could have only his two witnesses or the other man's oath.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1712",
+          "url": "https://shamela.ws/book/1727/4411",
+          "quote": "أن رسول الله صلى الله عليه وسلم قضى بيمين وشاهد",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, judged by an oath and a witness."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-al-quran-jassas",
+          "volume": "2",
+          "page": "249",
+          "url": "https://shamela.ws/book/23579/647",
+          "quote": "فقال النبي صلى الله عليه وسلم للحضرمي شاهداك أو يمينه ليس لك إلا ذلك فنفى النبي صلى الله عليه وسلم أن يستحق شيئا بغير شاهدين",
+          "quoteTranslation": "The Prophet, God bless him and grant him peace, said to the man from Hadramawt: \"Your two witnesses or his oath. You have nothing but that.\" So the Prophet, God bless him and grant him peace, denied that he is entitled to anything without two witnesses."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How the oath is sworn.** By God, whether the person is a Muslim or not. *Al-Hidaya* has a Jew swear by God who sent down the Torah to Moses, and a Christian by God who sent down the Gospel to Jesus. *Al-Risala* adds weight to the place for a quarter dinar or more: in Medina at the Prophet's pulpit, elsewhere in the main mosque. *Al-Hidaya* does not require any special time or place.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "158",
+          "url": "https://shamela.ws/book/11820/758",
+          "quote": "واليمين بالله عز وجل دون غيره لقوله عليه الصلاة والسلام: من كان منكم حالفا فليحلف بالله أو ليذر ... ويستحلف اليهودي بالله الذي أنزل التوراة على موسى عليه السلام، والنصراني بالله الذي أنزل الإنجيل على عيسى عليه السلام",
+          "quoteTranslation": "\"The oath is by God, mighty and majestic, and by nothing else\", because of his words, blessing and peace be upon him: \"Whoever among you swears, let him swear by God or leave it.\" ... \"The Jew is made to swear by God who sent down the Torah to Moses, peace be upon him, and the Christian by God who sent down the Gospel to Jesus, peace be upon him.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "132",
+          "url": "https://shamela.ws/book/11373/157",
+          "quote": "واليمين بالله الذي لا إله إلا هو ويحلف قائما وعند منبر الرسول صلى الله عليه وسلم في ربع دينار فأكثر وفي غير المدينة يحلف في ذلك في الجامع وموضع يعظم منه ويحلف الكافر بالله حيث يعظم",
+          "quoteTranslation": "The oath is by God, apart from whom there is no god. He swears standing, and at the pulpit of the Messenger, God bless him and grant him peace, for a quarter dinar or more. Outside Medina he swears for that in the main mosque and in the part of it that is held in honour. The unbeliever swears by God where he holds [a place] in honour."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "159",
+          "url": "https://shamela.ws/book/11820/759",
+          "quote": "ولا يجب تغليظ اليمين على المسلم بزمان ولا مكان",
+          "quoteTranslation": "\"It is not required to make the oath weightier for the Muslim by a time or a place.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "The one who denies refuses to swear. Has he lost?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. Refusing shows that he gives in or admits it. The oath is never handed to the claimant. The judge should warn him, offering the oath three times.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "156",
+              "url": "https://shamela.ws/book/11820/755",
+              "quote": "وإذا نكل المدعى عليه عن اليمين قضي عليه بالنكول وألزمه ما ادعى عليه ... ولنا أن النكول دل على كونه باذلا أو مقرا ... وينبغي للقاضي أن يقول له إني أعرض عليك اليمين ثلاثا، فإن حلفت وإلا قضيت عليك بما ادعاه",
+              "quoteTranslation": "\"If the one the claim is made against refuses the oath, judgement is given against him for the refusal, and he is held to what was claimed against him\" ... Our argument is that the refusal shows that he gives it up or admits it ... \"The judge should say to him: I offer you the oath three times. If you swear, [good], and if not, I judge against you for what he claims.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Not yet. The claimant must swear first, where he claims to know the facts himself.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "132",
+              "url": "https://shamela.ws/book/11373/157",
+              "quote": "وإذا نكل المدعى عليه لم يقض للطالب حتى يحلف فيما يدعي فيه معرفة",
+              "quoteTranslation": "If the one the claim is made against refuses [the oath], judgement is not given for the claimant until he swears, where he claims to have knowledge of it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. The claimant swears and then wins. The refusal alone decides nothing.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "353–354",
+              "url": "https://shamela.ws/book/12096/389",
+              "quote": "وإذا نكل حلف المدعي وقضى له ولا يقضي بنكوله",
+              "quoteTranslation": "If he refuses, the claimant swears and judgement is given for him. He does not judge by his refusal."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The Hanbali manuals differ in wording. The *Zad* judges against him for refusing. The older *'Umda* has the claimant swear if the oath is handed back to him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "237",
+              "url": "https://shamela.ws/book/11230/310",
+              "quote": "وإن نكل قضي عليه فيقول: إن حلفت وإلا قضيت عليك فإن لم يحلف قضي عليه",
+              "quoteTranslation": "If he refuses, judgement is given against him. He [the judge] says: \"Swear, or else I judge against you.\" If he does not swear, judgement is given against him."
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "147",
+              "url": "https://shamela.ws/book/11315/268",
+              "quote": "وإن نكل عن اليمين وردها على المدعي استحلفه وحكم له وإن نكل أيضا صرفهما",
+              "quoteTranslation": "If he refuses the oath and hands it back to the claimant, he makes him swear and judges for him. If he refuses too, he sends them both away."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Two views. The clearer one, says the author, is that he loses. The other hands the oath to the claimant. The denier may also choose to hand the oath over himself. Then the claimant must swear, and if he refuses, his claim falls.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "5",
+              "page": "426–427",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2425",
+              "quote": "وإن رد اليمين على المدعي، لزمه الحلف، ولو نكل سقطت دعواه ... وإن نكل المنكر، بمعنى أنه لم يحلف ولم يرد، قال الحاكم: إن حلفت وإلا جعلتك ناكلا. ويكرر ذلك ثلاثا، استظهارا لا فرضا. فإن أصر، قيل: يقضي عليه بالنكول؛ وقيل: بل يرد اليمين على المدعي، فإن حلف ثبت حقه وإن امتنع سقط، والأول أظهر وهو المروي",
+              "quoteTranslation": "If he hands the oath back to the claimant, he must swear, and if he refuses, his claim falls ... If the denier refuses, meaning that he does not swear and does not hand it back, the judge says: \"Swear, or else I count you as refusing.\" He repeats that three times, to be careful, not as a duty. If he persists, it is said: he judges against him for the refusal. It is also said: he hands the oath to the claimant; if he swears, his right is established, and if he declines, it falls. The first is clearer, and it is what has been reported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**May he use what he saw himself?** Suppose the judge knows the truth, but nobody can prove it. The *Zad* does not let him judge by his own knowledge. The *Minhaj* does, in the clearer view, except for punishments owed to God. The *Shara'i'* does so for the Imam without limit, and for other judges too in the sounder of two views.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "237",
+          "url": "https://shamela.ws/book/11230/310",
+          "quote": "ولا يحكم بعلمه",
+          "quoteTranslation": "He does not judge by his knowledge."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "339",
+          "url": "https://shamela.ws/book/12096/373",
+          "quote": "ولا يقضى بخلاف علمه بالإجماع والأظهر أنه يقضي بعلمه إلا في حدود الله تعالى",
+          "quoteTranslation": "He does not judge against his knowledge, by consensus. The clearer view is that he judges by his knowledge, except in the hudud of God the Exalted."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "396",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2395",
+          "quote": "الإمام عليه السلام يقضي بعلمه مطلقا، وغيره من القضاة يقضي بعلمه في حقوق الناس وفي حقوق الله سبحانه، على قولين أصحهما القضاء",
+          "quoteTranslation": "The Imam, peace be upon him, judges by his knowledge without restriction. Other judges judge by their knowledge about the rights of people. About the rights of God, glory be to Him, there are two views, and the sounder is that they judge [by it]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A piece of fire.** What if a judge follows all the rules and the wrong side wins? In a hadith from the Prophet's wife Umm Salama he says that this could happen in his own court.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "7169",
+          "url": "https://shamela.ws/book/1681/10691",
+          "quote": "إنما أنا بشر، وإنكم تختصمون إلي، ولعل بعضكم أن يكون ألحن بحجته من بعض، فأقضي نحو ما أسمع، فمن قضيت له بحق أخيه شيئا فلا يأخذه، فإنما أقطع له قطعة من النار",
+          "quoteTranslation": "I am only a human being. You bring your disputes to me, and perhaps one of you is better at making his argument than the other, so I judge according to what I hear. If I judge that someone gets something of his brother's right, he should not take it. I am only cutting off a piece of the Fire for him."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does a judgement won with false witnesses make the thing lawful?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "For a plain claim to property, no. For making or ending a contract, Abu Hanifa says yes. If a woman claims a man as her husband and two false witnesses support her, she may live with him and let him have sex with her. His pupil Muhammad says no, and Abu Yusuf came round to no as well.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "191",
+              "url": "https://shamela.ws/book/11820/261",
+              "quote": "ومن ادعت عليه امرأة أنه تزوجها وأقامت بينة فجعلها القاضي امرأته ولم يكن تزوجها وسعها المقام معه وأن تدعه يجامعها وهذا عند أبي حنيفة رحمه الله وهو قول أبي يوسف رحمه الله أولا وفي قوله الآخر وهو قول محمد رحمه الله لا يسعه أن يطأها وهو قول الشافعي رحمه الله لأن القاضي أخطأ الحجة إذ الشهود كذبة فصار كما إذا ظهر أنهم عبيد أو كفار ولأبي حنيفة أن للشهود صدقة عنده وهو الحجة لتعذر الوقوف على حقيقة الصدق بخلاف الكفر والرق لأن الوقوف عليهما متيسر وإذا ابتنى القضاء على الحجة وأمكن تنفيذه باطنا بتقديم النكاح نفذ قطعا للمنازعة بخلاف الأملاك المرسلة لأن في الأسباب تزاحما",
+              "quoteTranslation": "\"If a woman claims against a man that he married her, and brings proof, and the judge makes her his wife, though he had not married her, she may stay with him and let him have sex with her.\" This is according to Abu Hanifa, God have mercy on him, and it was the first view of Abu Yusuf, God have mercy on him. In his later view, which is the view of Muhammad, God have mercy on him, he may not have sex with her, and that is the view of al-Shafi'i, God have mercy on him, because the judge missed the proof, since the witnesses are liars, so it is as if it turned out that they are slaves or unbelievers. Abu Hanifa's argument is that the witnesses are truthful as far as he [the judge] can see, and that is the proof, since the reality of truthfulness cannot be reached, unlike unbelief and slavery, which can easily be found out. When the judgement is built on proof, and it can be made effective inwardly by placing the marriage before it, it takes effect, to cut off the dispute; unlike property claimed without naming a cause, because there are competing causes."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "107",
+              "url": "https://shamela.ws/book/11820/693",
+              "quote": "وكل شيء قضى به القاضي في الظاهر بتحريم فهو في الباطن كذلك عند أبي حنيفة رحمه الله وكذا إذا قضى بإحلال، وهذا إذا كانت الدعوى بسبب معين وهي مسألة قضاء القاضي في العقود والفسوخ بشهادة الزور",
+              "quoteTranslation": "\"Everything that the judge outwardly judges to be forbidden is so inwardly too, according to Abu Hanifa, God have mercy on him\", and likewise when he judges something lawful. This is when the claim names a specific cause. It is the question of the judge's judgement on contracts and their cancellation by false testimony."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No, in marriage and in property alike. A man who wins a wife with false witnesses may not sleep with her, and a man who wins a false debt may not keep the money.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "156",
+              "url": "https://shamela.ws/book/21604/1788",
+              "quote": "يعني أن حكم الحاكم المستوفي للشروط المتقدمة لا يحل الحرام للمحكوم له إذا كان ظالما في نفس الأمر فمن ادعى نكاح امرأة وهو كاذب في دعواه وأقام شاهدي زور على نكاحها ... فحكم بأنها زوجة له فحكمه لا يحل وطأها له خلافا للحنفية ... فلا يحل للمدعي إذا كان كاذبا أن يتملك هذا الدين",
+              "quoteTranslation": "This means that the judgement of a judge that meets the conditions mentioned does not make what is forbidden lawful for the one it is given for, if in reality he is in the wrong. So if someone claims to be married to a woman, and is lying in his claim, and brings two false witnesses to the marriage ... and he judges that she is his wife, his judgement does not make sex with her lawful for him, against the Hanafis ... The claimant, if he is lying, may not take possession of this debt."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. The judgement works outwardly, not inwardly.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "339",
+              "url": "https://shamela.ws/book/12096/373",
+              "quote": "والقضاء ينفذ ظاهرا لا باطنا",
+              "quoteTranslation": "The judgement takes effect outwardly, not inwardly."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. A woman given to a false husband must resist as far as she can. If he forces her, the sin is his. Another report from Ahmad ibn Hanbal agrees with Abu Hanifa, but it is not the school's view.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "10",
+              "page": "53–54",
+              "url": "https://shamela.ws/book/8463/4586",
+              "quote": "وحكم الحاكم لا يزيل الشيء عن صفته] فصل: وحكم الحاكم لا يزيل الشيء عن صفته، في قول جمهور العلماء ... فإذا شهد على امرأة بنكاح، وحكم به الحاكم، ولم تكن زوجته، فإنها لا تحل له، ويلزمها في الظاهر، وعليها أن تمتنع ما أمكنها، فإن أكرهها عليه، فالإثم عليه دونها ... وحكى أبو الخطاب، عن أحمد، رواية أخرى، مثل مذهب أبي حنيفة، في أن حكم الحاكم يزيل الفسوخ والعقود. والأول هو المذهب",
+              "quoteTranslation": "The judgement of the judge does not take away what a thing is, in the view of most scholars ... If testimony is given that a woman is married, and the judge judges by it, and she was not his wife, she is not lawful for him. It binds her outwardly, and she must hold back as far as she can. If he forces her to it, the sin is on him and not on her ... Abu l-Khattab reported another report from Ahmad, like the view of Abu Hanifa, that the judgement of the judge ends contracts and cancellations. The first is the view of the school."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No. The winner may keep it only if he knows the testimony was true, or does not know that it was false.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "46",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2545",
+              "quote": "وبالجملة الحكم ينفذ عندنا، ظاهرا لا باطنا، ولا يستبيح المشهود له، ما حكم له إلا مع العلم بصحة الشهادة أو الجهل بحالها",
+              "quoteTranslation": "In short, with us the judgement takes effect outwardly, not inwardly. What was judged for him is not lawful for the one the testimony favours, except when he knows that the testimony is sound, or does not know how it stands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The false witness.** A hadith puts false speech among the gravest sins, next to worshipping others beside God. What does the court do to him? Abu Hanifa has him paraded in the market and not beaten. His two pupils beat and imprison him, on the example of 'Umar, who is reported to have given one forty lashes and blackened his face. The Malikis have him beaten and paraded, but do not blacken his face.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2654",
+          "url": "https://shamela.ws/book/1681/4204",
+          "quote": "ألا أنبئكم بأكبر الكبائر، ثلاثا، قالوا: بلى يا رسول الله، قال: الإشراك بالله، وعقوق الوالدين وجلس وكان متكئا، فقال ألا وقول الزور قال: فما زال يكررها حتى قلنا: ليته سكت",
+          "quoteTranslation": "\"Shall I not tell you the gravest of the grave sins?\" He said it three times. They said: \"Yes, Messenger of God.\" He said: \"Making partners for God, and defying one's parents.\" He had been reclining, and he sat up and said: \"And also false speech.\" He kept repeating it until we said: \"If only he would be silent.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "131",
+          "url": "https://shamela.ws/book/11820/725",
+          "quote": "قال أبو حنيفة رحمه الله: شاهد الزور أشهره في السوق ولا أعزره. وقالا: نوجعه ضربا ونحبسه وهو قول الشافعي رحمه الله. لهما ما روي عن عمر رضي الله عنه أنه ضرب شاهد الزور أربعين سوطا وسخم وجهه",
+          "quoteTranslation": "\"Abu Hanifa, God have mercy on him, said: I make the false witness known in the market, and I do not give him ta'zir [a beating set by the judge]. The two [pupils] said: We beat him painfully and imprison him\", and that is the view of al-Shafi'i, God have mercy on him. Their argument is what is reported from 'Umar, God be pleased with him, that he beat a false witness forty lashes and blackened his face."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "4",
+          "page": "141",
+          "url": "https://shamela.ws/book/21604/1773",
+          "quote": "وهو من شهد بما لم يعلم، وإن صادف الواقع (في الملإ) بالهمز مقصورا أي الجماعة من الناس بالضرب الموجع (بنداء) أي مع نداء عليه والطواف به في الأسواق والجماعات، وإشهار أمره ليرتدع هو وغيره (ولا يحلق رأسه، أو لحيته ولا يسخمه)",
+          "quoteTranslation": "He is someone who testified to what he did not know, even if it happened to be true, (before the public), that is, a group of people, by a painful beating, (with an announcement), that is, together with an announcement about him, walking him round the markets and gatherings, and making his case known, so that he and others are deterred. (His head and beard are not shaved, and his face is not blackened.)"
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Two witnesses get a man executed, then say: we lied. What happens to them?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "They pay blood money, but are not executed, because they neither did the killing themselves nor caused it: the family could still have pardoned.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "134",
+              "url": "https://shamela.ws/book/11820/728",
+              "quote": "وإن شهدوا بقصاص ثم رجعوا بعد القتل ضمنوا الدية ولا يقتص منهم ... ولنا أن القتل مباشرة لم يوجد، وكذا تسبيبا لأن التسبيب ما يفضي إليه غالبا، وهاهنا لا يفضي لأن العفو مندوب",
+              "quoteTranslation": "\"If they testified to retaliation and then took it back after the execution, they pay the blood money, and no retaliation is taken from them\" ... Our argument is that there was no killing by their own hand, and none by causing it either, because causing is what mostly leads to a thing, and here it does not, since pardoning is recommended."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Reported by Ibn Rushd: two leading pupils of Malik differ. Ashhab has them executed, Ibn al-Qasim does not. If they say it was a mistake, they pay blood money.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "bidayat-al-mujtahid",
+              "volume": "4",
+              "page": "257",
+              "url": "https://shamela.ws/book/21739/944",
+              "quote": "وإن كان دما فإن ادعوا الغلط ضمنوا الدية، وإن أقروا أقيد منهم على قول أشهب، ولم يقتص منهم على قول ابن القاسم",
+              "quoteTranslation": "If it was blood: if they claim a mistake, they pay the blood money, and if they confess, retaliation is taken from them in the view of Ashhab, and no retaliation is taken from them in the view of Ibn al-Qasim."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Retaliation, or the heavier blood money. If the judge too says that he did it on purpose, it applies to him as well.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "350",
+              "url": "https://shamela.ws/book/12096/386",
+              "quote": "فإن كان المستوفى قصاصا أو قتل ردة أو رجم زنا أو جلده ومات وقالوا تعمدنا فعليهم قصاص أودية مغلظة وعلى القاضي قصاص إن قال تعمدت",
+              "quoteTranslation": "If what was carried out was retaliation, or an execution for apostasy, or stoning for zina, or flogging for it and he died, and they say: \"We did it on purpose\", they owe retaliation or the heavier blood money. The judge owes retaliation if he says: \"I did it on purpose.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Retaliation. If they say it was a mistake, they pay.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "153",
+              "url": "https://shamela.ws/book/11315/279",
+              "quote": "وإن كان المشهود به قتلا أو جرحا فقالوا تعمدنا فعليهم القصاص وإن قالوا أخطأنا غرموا الدية وأرش الجرح",
+              "quoteTranslation": "If what was testified to was a killing or a wound and they say: \"We did it on purpose\", they owe retaliation. If they say: \"We made a mistake\", they pay the blood money, or the compensation for the wound."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Retaliation. If they say it was a mistake, blood money.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "6",
+              "page": "61",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2560",
+              "quote": "المشهود به إن كان قتلا أو جرحا فاستوفي ثم رجعوا، فإن قالوا: تعمدنا اقتص منهم، وإن قالوا: أخطأنا كان عليهم الدية",
+              "quoteTranslation": "If what was testified to was a killing or a wound, and it was carried out and then they took it back: if they say \"We did it on purpose\", retaliation is taken from them, and if they say \"We made a mistake\", they owe the blood money."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When is a judgement overturned?** If witnesses take back a claim about money after the ruling, *al-Hidaya*, the *Minhaj*, the *'Umda* and the *Shara'i'* let it stand and make the witnesses pay. A second judge may not undo a ruling only because he holds another view. *Al-Hidaya* has him overturn it if it goes against the Quran, the Sunna or consensus. The *Minhaj* adds clear analogy. The *Shara'i'* goes further: whatever turns out to be a mistake is undone, and if the testimony is proved to have been false, the judgement falls and the property goes back.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "132",
+          "url": "https://shamela.ws/book/11820/726",
+          "quote": "فإن حكم بشهادتهم ثم رجعوا لم يفسخ الحكم لأن آخر كلامهم يناقض أوله فلا ينقض الحكم بالتناقض ولأنه في الدلالة على الصدق مثل الأول، وقد ترجح الأول باتصال القضاء به وعليهم ضمان ما أتلفوه بشهادتهم",
+          "quoteTranslation": "\"If he judged by their testimony and then they took it back, the judgement is not cancelled\", because the end of what they said contradicts its beginning, so the judgement is not undone by the contradiction; and because it points to the truth no more than the first did, and the first has gained weight by being joined to the judgement. \"They owe compensation for what they destroyed by their testimony.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "107",
+          "url": "https://shamela.ws/book/11820/693",
+          "quote": "وإذا رفع إلى القاضي حكم حاكم أمضاه إلا أن يخالف الكتاب أو السنة أو الإجماع بأن يكون قولا لا دليل عليه",
+          "quoteTranslation": "\"When the judgement of a judge is brought to the judge, he carries it out, unless it goes against the Book, the Sunna or consensus, by being a view with no proof for it.\""
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "339",
+          "url": "https://shamela.ws/book/12096/373",
+          "quote": "وإذا حكم باجتهاد ثم بان خلاف نصل الكتاب أو السنة أو الإجماع أو قياس جلي نقضه هو وغيره لا خفي",
+          "quoteTranslation": "If he judged by ijtihad and then it turned out to go against a text of the Book or the Sunna, or consensus, or a clear analogy, he and others overturn it, but not [for] a hidden [analogy]."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "350",
+          "url": "https://shamela.ws/book/12096/386",
+          "quote": "ولو رجع شهود مال غرموا في الأظهر",
+          "quoteTranslation": "If witnesses to property take it back, they pay, in the clearer view."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "153",
+          "url": "https://shamela.ws/book/11315/279",
+          "quote": "وإن رجع الشهود بعد الحكم بشهادتهم لم ينقض الحكم ولم يمنع الاستيفاء إلا في الحدود والقصاص وعليهم غرامة ما فات بشهادتهم بمثله إن كان مثليا وقيمته إن لم يكن مثليا",
+          "quoteTranslation": "If the witnesses take it back after judgement was given by their testimony, the judgement is not overturned and collecting is not prevented, except in the hudud and retaliation. They owe the loss that came about by their testimony: the like of it if it has a like, and its value if it has none."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "398",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2397",
+          "quote": "وكذا كل حكم قضى به الأول، وبان للثاني فيه الخطأ، فإنه ينقضه. وكذا لو حكم هو ثم تبين الخطأ، فإنه يبطل الأول، ويستأنف الحكم بما علمه حقا",
+          "quoteTranslation": "Likewise every judgement that the first gave and in which the mistake became clear to the second: he overturns it. Likewise if he gave a judgement and then the mistake became clear, he voids the first and judges anew by what he knows to be right."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "62",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2561",
+          "quote": "إذا ثبت أنهم شهدوا بالزور، نقض الحكم واستعيد المال، فإن تعذر، غرم الشهود",
+          "quoteTranslation": "If it is established that they testified falsely, the judgement is overturned and the property is taken back. If that is impossible, the witnesses pay."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "6",
+          "page": "60",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=6&page=2559",
+          "quote": "ولو رجعا بعد الحكم والاستيفاء وتلف المحكوم به، لم ينقض الحكم وكان الضمان على الشهود",
+          "quoteTranslation": "If they take it back after the judgement and its collection, and what was judged has been destroyed, the judgement is not overturned, and the compensation is on the witnesses."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Proof is on the claimant and the oath on the one who denies. The verse on loans asks for two men, or a man and two women. The schools differ on how far that reaches, and on whether one witness and an oath can do. Most of the manuals here want a man as judge, while the Hanafis let a woman judge outside hudud and retaliation. A judge follows what he hears. In the hadith of Umm Salama, whoever wins what is not his is carrying off a piece of the Fire."
+    }
+  ],
+  "terms": [
+    "qadi",
+    "bayyina"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "Al-Tabari's view on women as judges is quoted from a later author (al-Mawardi). A book of his own that states it was not found. Abu Hanifa's view on enemies as witnesses is taken from Ibn Rushd, a Maliki, and not yet from a Hanafi book.",
+      "The page of al-Kafi (volume 7, page 407) was checked in the OpenITI copy only.",
+      "Misprints in the online editions: in al-Hidaya (volume 3, page 102) \"does not trust himself\" is printed as \"there is no harm for himself\"; in the Minhaj (page 347) the word for \"women\" after \"four\" is printed with two letters swapped, so the quote stops before it; in al-Muhalla (volume 8, page 476) \"two men and two women\" is printed where \"a man and two women\" seems meant. Printed editions should be checked.",
+      "The hadiths that al-Hidaya quotes on seating the parties and on seeking the office are given as the book quotes them. Their chains were not checked.",
+      "Left for a later lesson: testimony about someone else's testimony, a judge's letter to another judge, judging someone who is absent, arbitration, dividing shared property, two proofs that contradict each other, prison for debt, the collective oath (qasama), the oaths of husband and wife (li'an), confession, the court of complaints (mazalim) and the market inspector (hisba), and Zaydi, Ismaili and Ibadi books.",
+      "A Twelver commentator's reason for two women in place of one man is not quoted yet."
+    ]
+  }
+}
