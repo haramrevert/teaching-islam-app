@@ -896,10 +896,6 @@ Each entry names the audit item it closes.
 - **Same name, other person:** a card can list phrases where its name means someone else (`notWhen`), because two
   lessons mention a later Abu Bakr. The "al-Juwayni" whom al-Suyuti quotes on memorizing may be the father of
   Imam al-Haramayn, so that name is left without a card there. All underlined names in all lessons were read once against their sentence.
-  lessons mention a later Abu Bakr. All underlined names in all lessons were read once against their sentence.
-- **Names in the review:** one "Who is this?" card per person, from the day after the lesson, so that the learner has to
-  recall the name instead of reading it off the screen. The lesson's own check is unchanged. The wrong options come
-  from the person's own group and may include people not met yet.
 
 ## Quran roots, second batch (2026-12-23, improvements thread)
 - **What:** 72 more hand-checked roots in tool/quran_roots_reviewed.json, for 77 glossary terms
@@ -1067,15 +1063,6 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
-
-## 2026-12-24: Twelve more people cards
-- **Why:** the new Quran, hadith and history lessons name them, most of them in two or more lessons.
-- **Judgment calls:**
-  - One card per person who returns. People who appear in one lesson only (Abu Talib, Shah Isma'il, Khomeini) stay in the text;
-    Muhammad 'Abduh has a card because he explains who Rashid Rida learned from.
-  - Yazid's and Mu'awiya's cards quote a Sunni and a Twelver source each, by name. Al-Husayn's card names
-    both his Sunni and his Twelver standing. Masar al-Shi'a was read in the OpenITI copy and has no page link.
-  - Khadija's card gives her death relative to the move to Medina, because the calendar counts from there.
 ## Lessons batch 12: the calendar (2026-12-24, night)
 
 - **What:** new lesson foundations.calendar.1 (new module "The Islamic calendar" in Foundations, on My

@@ -1,12 +1,12 @@
 /// The few moments that get a sound or a vibration. They are the same ones at which the
-/// tree moves; a failed check has none.
+/// learner's emblem moves; a failed check has none.
 enum Moment {
   topicPassed('topic_passed', 'A topic passed', 150),
   topicRooted('topic_rooted', 'A topic remembered on a later day', 150),
   goalReached('goal_reached', 'Weekly goal reached', 150),
-  branchPassed('branch_passed', 'A branch test passed', 150),
+  branchPassed('branch_passed', 'A chapter test passed', 150),
   levelGained('level_gained', 'A new level', 2400),
-  treeFinished('tree_finished', 'A whole tree finished', 2400);
+  treeFinished('tree_finished', 'Every topic of a subject passed', 2400);
 
   const Moment(this.file, this.title, this.hitMs);
 

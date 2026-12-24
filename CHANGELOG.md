@@ -11,15 +11,11 @@ an APK on the GitHub Releases page.
 - Names in lesson text can be tapped: a short card says who the person is, why they matter and whom they are
   connected to. The name's parts, the books and the quoted sources stay behind one more tap. 60 people have a card.
 - Each written lesson opens with the one to three people worth knowing, and says that no other name needs remembering.
-- The people a lesson introduces come back in your daily review from the next day ("Who is this?"), only for lessons
-  you marked as done and once per person.
 - "Start over" in Settings also clears the names you ticked. Book titles in translated quotes show in italics, without stray asterisks.
 - New "Who's who" on Explore: the same people in 13 groups of at most five, each with a short story, the ties between
   them, and a "Who is this?" check that asks again for the names you missed.
 - New lesson "How Arabic names work" (Foundations): ibn, bint, Abu, Umm, place names and titles, and what to do with
   a name you do not know. Added to My path after the first words.
-- Twelve more people have a card, 72 in all: among them Khadija, al-Husayn, Mu'awiya, Ibn Ishaq, Ibn Hisham, al-Dhahabi,
-  Fakhr al-Din al-Razi and Rashid Rida. Three new groups in Who's who: the life of Muhammad, the first civil war and modern Egypt.
 
 ### Lessons
 - "The story" on My path is written: nine lessons instead of four empty ones. New: "Arabia before Islam", a second

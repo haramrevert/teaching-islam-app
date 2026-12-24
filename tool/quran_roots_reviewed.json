@@ -2,42 +2,97 @@
  "about": "Hand-checked root families for the roots that lesson terms are built on. MASAQ gives each Quran word's stem but not its root, so every stem below was matched to a root by hand from the stem, its grammar tag and its gloss. A rule is a stem, optionally narrowed by tag (any of the listed tags), by a regular expression on MASAQ's English gloss, or by a regular expression on the vowelled word. A root with no rules has no word in the Quran and gets only its meaning.",
  "about_no_root": "Glossary terms that deliberately have no root card, with the reason. tool/check_content.py warns about any term that is neither in TERM_ROOTS (tool/build_quran.py) nor here.",
  "no_root": {
+  "adhab-al-qabr": "a phrase of several words; no single root",
   "ahl-al-bayt": "a phrase of several words; no single root",
+  "ahl-al-hall-wal-aqd": "a phrase of several words; no single root",
   "ahl-al-kitab": "a phrase of several words; no single root",
   "ahl-al-sunna": "a phrase of several words; no single root",
+  "al-andalus": "a place name taken into Arabic from another language",
   "al-manzila-bayna-al-manzilatayn": "a phrase of several words; no single root",
   "al-yawm-al-akhir": "a phrase of several words; no single root",
+  "amr-bayna-amrayn": "a phrase of several words; no single root",
   "arkan-al-iman": "a phrase of several words; no single root",
   "arkan-al-islam": "a phrase of several words; no single root",
   "ashari": "the name of a school, after a person",
+  "ashhur-hurum": "a phrase of several words; no single root",
+  "ayat-al-ahkam": "a phrase of several words; no single root",
+  "ayat-al-kursi": "a phrase of several words; no single root",
+  "baqt": "a loanword from Greek (pakton, \"agreement\")",
   "basmala": "a coined word (naht) from bismi llah",
+  "bimaristan": "a loanword from Persian",
+  "falsafa": "a loanword from Greek (philosophia)",
+  "fard-kifaya": "a phrase of several words; no single root",
+  "fi-sabil-allah": "a phrase of several words; no single root",
+  "gharaniq": "a bird name whose root and origin are disputed",
+  "ghayr-mubarrih": "a phrase of several words; no single root",
   "ghina": "root disputed: singing (gh-n-y) shares letters with \"being rich\"; not checked",
+  "ghunna": "a technical word of the reciters; the Quran does not use it in this sense",
   "hashiya": "root disputed between h-sh-w and h-sh-y; not checked",
   "ibadi": "the name of a school, after a person",
   "iblis": "root disputed: Arabic b-l-s, or a loan word",
+  "idgham": "a technical word of the reciters; the Quran does not use it in this sense",
+  "ifranj": "a people's name taken into Arabic from another language",
+  "ikhfa": "a technical word of the reciters; the Quran does not use it in this sense",
+  "ilm-al-bayan": "a phrase of several words; no single root",
+  "ilm-al-maani": "a phrase of several words; no single root",
+  "ilm-al-rijal": "a phrase of several words; no single root",
+  "iqlab": "a technical word of the reciters; the Quran does not use it in this sense",
   "ismaili": "the name of a school, after a person",
+  "israiliyyat": "made from a name (Israʼil, Jacob); no Arabic root",
+  "izhar": "a technical word of the reciters; the Quran does not use it in this sense",
+  "janissaries": "a Turkish word (yeniçeri), not Arabic",
+  "juz-hadith": "a phrase of several words; no single root",
+  "kalam-nafsi": "a phrase of several words; no single root",
+  "khatam-al-nabiyyin": "a phrase of several words; no single root",
+  "khulafa-rashidun": "a phrase of several words; no single root",
+  "kufr-nima": "a phrase of several words; no single root",
   "kunya": "the root k-n-y does not occur in the Quran",
+  "kutub-arbaa": "a phrase of several words; no single root",
+  "kutub-sitta": "a phrase of several words; no single root",
+  "la-asla-lah": "a phrase of several words; no single root",
+  "lahn": "a technical word of the reciters; the Quran does not use it in this sense",
+  "ma-malakat-aymanukum": "a phrase of several words; no single root",
+  "madd": "a technical word of the reciters; the Quran does not use it in this sense",
+  "maqasid": "a phrase of several words; no single root",
   "maturidi": "the name of a school, after a person",
+  "muallafa": "a phrase of several words; no single root",
+  "mukhtalif-al-hadith": "a phrase of several words; no single root",
+  "muluk-al-tawaif": "a phrase of several words; no single root",
+  "mutarrifiyya": "the name of a school, after a person",
+  "qahramana": "a loanword from Persian",
+  "qaida-fiqhiyya": "a phrase of several words; no single root",
+  "qalqala": "a technical word of the reciters; the Quran does not use it in this sense",
+  "qasr-recitation": "a technical word of the reciters; the Quran does not use it in this sense",
+  "rasikhun": "a phrase of several words; no single root",
+  "riba-al-fadl": "a phrase of several words; no single root",
+  "riba-al-nasia": "a phrase of several words; no single root",
+  "riwaya": "a technical word of the reciters; the Quran does not use it in this sense",
   "rukhsa": "the root r-kh-s does not occur in the Quran",
+  "sabab-al-nuzul": "a phrase of several words; no single root",
+  "sirat": "root disputed (the word is also read with s, sirat); not checked",
+  "tafkhim": "a technical word of the reciters; the Quran does not use it in this sense",
+  "tafsir-bil-mathur": "a phrase of several words; no single root",
+  "tafsir-bil-ray": "a phrase of several words; no single root",
+  "tahaddi": "root disputed: ḥ-d-w or ḥ-d-y",
+  "tajwid": "a technical word of the reciters; the Quran does not use it in this sense",
+  "tanwin": "a technical word of the reciters; the Quran does not use it in this sense",
+  "tarikh": "root disputed: Arabic ʾ-r-kh or a loanword; not checked",
+  "tark-al-awla": "a phrase of several words; no single root",
+  "tarqiq": "a technical word of the reciters; the Quran does not use it in this sense",
+  "tartib-al-nuzul": "a phrase of several words; no single root",
   "tasmiya": "root of ism disputed: s-m-w (Basran grammarians) or w-s-m (Kufan); not checked",
+  "tatar": "a people's name taken into Arabic from another language",
   "ulum-al-hadith": "a phrase of several words; no single root",
+  "umm-walad": "a phrase of several words; no single root",
   "usul-al-din": "a phrase of several words; no single root",
   "usul-al-fiqh": "a phrase of several words; no single root",
+  "wahdat-al-wujud": "a phrase of several words; no single root",
+  "wali-al-nikah": "a phrase of several words; no single root",
+  "wilayat-al-faqih": "a phrase of several words; no single root",
+  "yawm-al-shakk": "a phrase of several words; no single root",
   "zaydi": "the name of a school, after a person",
-  "tajwid": "a technical word of the reciters; the Quran does not use it in this sense",
-  "lahn": "a technical word of the reciters; the Quran does not use it in this sense",
-  "tanwin": "a technical word of the reciters; the Quran does not use it in this sense",
-  "izhar": "a technical word of the reciters; the Quran does not use it in this sense",
-  "idgham": "a technical word of the reciters; the Quran does not use it in this sense",
-  "iqlab": "a technical word of the reciters; the Quran does not use it in this sense",
-  "ikhfa": "a technical word of the reciters; the Quran does not use it in this sense",
-  "ghunna": "a technical word of the reciters; the Quran does not use it in this sense",
-  "qalqala": "a technical word of the reciters; the Quran does not use it in this sense",
-  "tafkhim": "a technical word of the reciters; the Quran does not use it in this sense",
-  "tarqiq": "a technical word of the reciters; the Quran does not use it in this sense",
-  "madd": "a technical word of the reciters; the Quran does not use it in this sense",
-  "qasr-recitation": "a technical word of the reciters; the Quran does not use it in this sense",
-  "riwaya": "a technical word of the reciters; the Quran does not use it in this sense"
+  "zindiq": "a loanword from Persian; no Arabic root",
+  "ziyadat-al-thiqa": "a phrase of several words; no single root"
  },
  "roots": {
   "أثر": [
@@ -1911,6 +1966,1692 @@
    {
     "stem": "ألقاب"
    }
-  ]
+  ],
+  "نكح": [
+   {
+    "stem": "نكح"
+   },
+   {
+    "stem": "نكاح"
+   },
+   {
+    "stem": "أنكح"
+   },
+   {
+    "stem": "ستنكح"
+   }
+  ],
+  "جبر": [
+   {
+    "stem": "جبار"
+   }
+  ],
+  "طلق": [
+   {
+    "stem": "طلق"
+   },
+   {
+    "stem": "طلاق"
+   },
+   {
+    "stem": "مطلق"
+   },
+   {
+    "stem": "انطلق"
+   },
+   {
+    "stem": "نطلق"
+   }
+  ],
+  "قوم": [
+   {
+    "stem": "قوم",
+    "tags": [
+     "NOUN_CONCRETE",
+     "IV",
+     "CV"
+    ]
+   },
+   {
+    "stem": "قيام"
+   },
+   {
+    "stem": "مستقيم"
+   },
+   {
+    "stem": "قائم"
+   },
+   {
+    "stem": "قيم"
+   },
+   {
+    "stem": "أقام"
+   },
+   {
+    "stem": "أقيم"
+   },
+   {
+    "stem": "مقيم"
+   },
+   {
+    "stem": "مقام"
+   },
+   {
+    "stem": "قام"
+   },
+   {
+    "stem": "قم"
+   },
+   {
+    "stem": "أقم"
+   },
+   {
+    "stem": "أقوم"
+   },
+   {
+    "stem": "استقام"
+   },
+   {
+    "stem": "قيوم"
+   },
+   {
+    "stem": "قوام"
+   },
+   {
+    "stem": "استقيم"
+   },
+   {
+    "stem": "إقام"
+   },
+   {
+    "stem": "استقم"
+   },
+   {
+    "stem": "ستقيم"
+   },
+   {
+    "stem": "تقويم"
+   },
+   {
+    "stem": "قمن",
+    "tags": [
+     "CV"
+    ]
+   }
+  ],
+  "وزن": [
+   {
+    "stem": "ميزان"
+   },
+   {
+    "stem": "وزن"
+   },
+   {
+    "stem": "موزون"
+   },
+   {
+    "stem": "موازين"
+   },
+   {
+    "stem": "زن",
+    "gloss": "weigh"
+   }
+  ],
+  "شفع": [
+   {
+    "stem": "شفيع"
+   },
+   {
+    "stem": "شفاع"
+   },
+   {
+    "stem": "شفع"
+   },
+   {
+    "stem": "شفعاء"
+   },
+   {
+    "stem": "شفعاؤ"
+   },
+   {
+    "stem": "شافع"
+   }
+  ],
+  "كسب": [
+   {
+    "stem": "كسب"
+   },
+   {
+    "stem": "اكتسب"
+   },
+   {
+    "stem": "ٱكتسب"
+   }
+  ],
+  "عجز": [
+   {
+    "stem": "معجز"
+   },
+   {
+    "stem": "عجز"
+   },
+   {
+    "stem": "عجوز"
+   },
+   {
+    "stem": "معاجز"
+   },
+   {
+    "stem": "أعجاز"
+   }
+  ],
+  "صغر": [
+   {
+    "stem": "صغير"
+   },
+   {
+    "stem": "صاغر"
+   },
+   {
+    "stem": "أصغر"
+   },
+   {
+    "stem": "صغار"
+   }
+  ],
+  "سهو": [
+   {
+    "stem": "ساه"
+   }
+  ],
+  "صدق": [
+   {
+    "stem": "صادق"
+   },
+   {
+    "stem": "صدق"
+   },
+   {
+    "stem": "مصدق"
+   },
+   {
+    "stem": "صدقة"
+   },
+   {
+    "stem": "صديق"
+   },
+   {
+    "stem": "متصدق"
+   },
+   {
+    "stem": "تصدق"
+   },
+   {
+    "stem": "أصدق"
+   },
+   {
+    "stem": "تصديق"
+   }
+  ],
+  "قرر": [
+   {
+    "stem": "قرار"
+   },
+   {
+    "stem": "مستقر"
+   },
+   {
+    "stem": "ٱستقر"
+   },
+   {
+    "stem": "أقرر"
+   },
+   {
+    "stem": "قرت"
+   },
+   {
+    "stem": "قوارير"
+   },
+   {
+    "stem": "قر",
+    "tags": [
+     "IV",
+     "NOUN_ABSTRACT"
+    ]
+   },
+   {
+    "stem": "قر",
+    "tags": [
+     "CV"
+    ],
+    "gloss": "cool"
+   }
+  ],
+  "لطف": [
+   {
+    "stem": "لطيف"
+   },
+   {
+    "stem": "تلطف"
+   }
+  ],
+  "نصص": [],
+  "هدي": [
+   {
+    "stem": "هدي"
+   },
+   {
+    "stem": "هدى"
+   },
+   {
+    "stem": "هتد"
+   },
+   {
+    "stem": "مهتد"
+   },
+   {
+    "stem": "هدا"
+   },
+   {
+    "stem": "أهدى"
+   },
+   {
+    "stem": "اهتدى"
+   },
+   {
+    "stem": "هتدي"
+   },
+   {
+    "stem": "اهتد"
+   },
+   {
+    "stem": "اهتدي"
+   },
+   {
+    "stem": "اهد"
+   },
+   {
+    "stem": "مهتدي"
+   },
+   {
+    "stem": "هد",
+    "tags": [
+     "IV",
+     "PV_PASS",
+     "CV"
+    ]
+   },
+   {
+    "stem": "هادي"
+   },
+   {
+    "stem": "هاد",
+    "tags": [
+     "NOUN_ACTIVE_PART"
+    ]
+   }
+  ],
+  "برأ": [
+   {
+    "stem": "بريء"
+   },
+   {
+    "stem": "بريئ"
+   },
+   {
+    "stem": "تبرأ"
+   },
+   {
+    "stem": "تبرء"
+   },
+   {
+    "stem": "برئ"
+   },
+   {
+    "stem": "براء"
+   },
+   {
+    "stem": "مبرء"
+   },
+   {
+    "stem": "برأ"
+   },
+   {
+    "stem": "بارئ"
+   }
+  ],
+  "خير": [
+   {
+    "stem": "خير"
+   },
+   {
+    "stem": "أخيار"
+   },
+   {
+    "stem": "تخير"
+   },
+   {
+    "stem": "اختار"
+   },
+   {
+    "stem": "اختر"
+   },
+   {
+    "stem": "ختار",
+    "tags": [
+     "IV"
+    ]
+   }
+  ],
+  "خلق": [
+   {
+    "stem": "خلق"
+   },
+   {
+    "stem": "خالق"
+   },
+   {
+    "stem": "خلاق"
+   },
+   {
+    "stem": "مخلق"
+   },
+   {
+    "stem": "اختلاق"
+   }
+  ],
+  "محن": [
+   {
+    "stem": "امتحن"
+   },
+   {
+    "stem": "متحن"
+   }
+  ],
+  "لفظ": [
+   {
+    "stem": "لفظ"
+   }
+  ],
+  "هلل": [
+   {
+    "stem": "أهل",
+    "gloss": "new-moon|dedicated"
+   }
+  ],
+  "نسأ": [
+   {
+    "stem": "نسيء"
+   },
+   {
+    "stem": "منسأ"
+   }
+  ],
+  "عشر": [
+   {
+    "stem": "عشر"
+   },
+   {
+    "stem": "معشر"
+   },
+   {
+    "stem": "عشير"
+   },
+   {
+    "stem": "عاشر"
+   },
+   {
+    "stem": "معشار"
+   },
+   {
+    "stem": "عشار"
+   }
+  ],
+  "جنب": [
+   {
+    "stem": "جانب"
+   },
+   {
+    "stem": "جنب"
+   },
+   {
+    "stem": "جنوب"
+   },
+   {
+    "stem": "اجتنب"
+   },
+   {
+    "stem": "جتنب"
+   },
+   {
+    "stem": "تجنب"
+   }
+  ],
+  "فدي": [
+   {
+    "stem": "فدي",
+    "gloss": "^(?!.*blood)"
+   },
+   {
+    "stem": "افتد"
+   },
+   {
+    "stem": "فاد"
+   },
+   {
+    "stem": "افتدى"
+   },
+   {
+    "stem": "فتد"
+   },
+   {
+    "stem": "فداء"
+   },
+   {
+    "stem": "فتدي"
+   }
+  ],
+  "حجم": [],
+  "صعد": [
+   {
+    "stem": "صعيد"
+   },
+   {
+    "stem": "صعد"
+   },
+   {
+    "stem": "صعود"
+   }
+  ],
+  "خطب": [
+   {
+    "stem": "خطب"
+   },
+   {
+    "stem": "خاطب"
+   },
+   {
+    "stem": "خطاب"
+   }
+  ],
+  "بيع": [
+   {
+    "stem": "بيع"
+   },
+   {
+    "stem": "بايع"
+   },
+   {
+    "stem": "تبايع"
+   }
+  ],
+  "ربو": [
+   {
+    "stem": "ربا",
+    "gloss": "usury"
+   },
+   {
+    "stem": "رب",
+    "tags": [
+     "PV",
+     "IV"
+    ]
+   },
+   {
+    "stem": "ربو"
+   },
+   {
+    "stem": "رابي"
+   },
+   {
+    "stem": "ربي"
+   },
+   {
+    "stem": "أربى"
+   }
+  ],
+  "غرر": [
+   {
+    "stem": "غر"
+   },
+   {
+    "stem": "غرر"
+   },
+   {
+    "stem": "غرور"
+   }
+  ],
+  "عرف": [
+   {
+    "stem": "معروف"
+   },
+   {
+    "stem": "عرف"
+   },
+   {
+    "stem": "اعترف"
+   },
+   {
+    "stem": "أعراف"
+   },
+   {
+    "stem": "تعارف"
+   },
+   {
+    "stem": "عرفات"
+   }
+  ],
+  "ضرر": [
+   {
+    "stem": "ضر"
+   },
+   {
+    "stem": "ضراء"
+   },
+   {
+    "stem": "ضار"
+   },
+   {
+    "stem": "مضار"
+   },
+   {
+    "stem": "ضرر"
+   },
+   {
+    "stem": "اضطر"
+   },
+   {
+    "stem": "ضطر"
+   },
+   {
+    "stem": "اضطرر"
+   },
+   {
+    "stem": "مضطر"
+   }
+  ],
+  "حوج": [
+   {
+    "stem": "حاج",
+    "tags": [
+     "NOUN_ABSTRACT"
+    ]
+   }
+  ],
+  "حدد": [
+   {
+    "stem": "حادد"
+   },
+   {
+    "stem": "حدود"
+   },
+   {
+    "stem": "حديد"
+   },
+   {
+    "stem": "حداد"
+   },
+   {
+    "stem": "حاد",
+    "tags": [
+     "IV",
+     "NOUN_ACTIVE_PART"
+    ]
+   }
+  ],
+  "قصص": [
+   {
+    "stem": "قص"
+   },
+   {
+    "stem": "قصص"
+   },
+   {
+    "stem": "قصاص"
+   }
+  ],
+  "عزر": [
+   {
+    "stem": "عزر"
+   }
+  ],
+  "ودي": [
+   {
+    "stem": "دي"
+   },
+   {
+    "stem": "وادي"
+   },
+   {
+    "stem": "أودي"
+   },
+   {
+    "stem": "فدي",
+    "gloss": "blood"
+   },
+   {
+    "stem": "واد",
+    "tags": [
+     "NOUN_CONCRETE"
+    ]
+   }
+  ],
+  "حصن": [
+   {
+    "stem": "محصن"
+   },
+   {
+    "stem": "أحصن"
+   },
+   {
+    "stem": "حصن"
+   },
+   {
+    "stem": "تحصن"
+   },
+   {
+    "stem": "حصون"
+   }
+  ],
+  "ردد": [
+   {
+    "stem": "رد"
+   },
+   {
+    "stem": "رتد"
+   },
+   {
+    "stem": "ردد"
+   },
+   {
+    "stem": "ارتد"
+   },
+   {
+    "stem": "رتدد"
+   },
+   {
+    "stem": "تردد"
+   },
+   {
+    "stem": "مرد",
+    "tags": [
+     "GERUND_MEEM"
+    ]
+   },
+   {
+    "stem": "راد",
+    "tags": [
+     "NOUN_ACTIVE_PART"
+    ]
+   }
+  ],
+  "توب": [
+   {
+    "stem": "تاب"
+   },
+   {
+    "stem": "توب"
+   },
+   {
+    "stem": "تواب"
+   },
+   {
+    "stem": "تائب"
+   },
+   {
+    "stem": "متاب"
+   },
+   {
+    "stem": "تب",
+    "tags": [
+     "PV",
+     "CV",
+     "IV"
+    ]
+   }
+  ],
+  "سبب": [
+   {
+    "stem": "سبب"
+   },
+   {
+    "stem": "أسباب"
+   },
+   {
+    "stem": "سب",
+    "tags": [
+     "IV"
+    ]
+   }
+  ],
+  "فيأ": [
+   {
+    "stem": "أفاء"
+   },
+   {
+    "stem": "فيء"
+   },
+   {
+    "stem": "تفيأ"
+   },
+   {
+    "stem": "فاء",
+    "tags": [
+     "PV"
+    ]
+   }
+  ],
+  "بغي": [
+   {
+    "stem": "بتغ"
+   },
+   {
+    "stem": "بغي"
+   },
+   {
+    "stem": "ابتغاء"
+   },
+   {
+    "stem": "نبغي"
+   },
+   {
+    "stem": "ابتغ"
+   },
+   {
+    "stem": "بتغي"
+   },
+   {
+    "stem": "باغ"
+   },
+   {
+    "stem": "ابتغى"
+   },
+   {
+    "stem": "بغى"
+   },
+   {
+    "stem": "بغاء"
+   },
+   {
+    "stem": "ابتغاؤ"
+   },
+   {
+    "stem": "ابتغي"
+   },
+   {
+    "stem": "بغ",
+    "tags": [
+     "IV",
+     "PV"
+    ]
+   }
+  ],
+  "صرف": [
+   {
+    "stem": "صرف"
+   },
+   {
+    "stem": "تصريف"
+   },
+   {
+    "stem": "انصرف"
+   },
+   {
+    "stem": "مصروف"
+   },
+   {
+    "stem": "مصرف"
+   },
+   {
+    "stem": "اصرف"
+   }
+  ],
+  "نظم": [],
+  "نشز": [
+   {
+    "stem": "نشوز"
+   },
+   {
+    "stem": "انشز"
+   },
+   {
+    "stem": "نشز"
+   }
+  ],
+  "جزي": [
+   {
+    "stem": "جزي"
+   },
+   {
+    "stem": "جزاء"
+   },
+   {
+    "stem": "جز"
+   },
+   {
+    "stem": "جزاؤ"
+   },
+   {
+    "stem": "جزى"
+   },
+   {
+    "stem": "جاز"
+   },
+   {
+    "stem": "جازي"
+   },
+   {
+    "stem": "جزا"
+   }
+  ],
+  "عصب": [
+   {
+    "stem": "عصب"
+   },
+   {
+    "stem": "عصيب"
+   }
+  ],
+  "رقق": [
+   {
+    "stem": "رق",
+    "tags": [
+     "NOUN_CONCRETE"
+    ]
+   }
+  ],
+  "طبق": [
+   {
+    "stem": "طباق"
+   },
+   {
+    "stem": "طبق"
+   }
+  ],
+  "جرح": [
+   {
+    "stem": "جروح"
+   },
+   {
+    "stem": "جرح"
+   },
+   {
+    "stem": "اجترح"
+   },
+   {
+    "stem": "جوارح"
+   }
+  ],
+  "سأل": [
+   {
+    "stem": "سأل"
+   },
+   {
+    "stem": "تساءل"
+   },
+   {
+    "stem": "سائل"
+   },
+   {
+    "stem": "مسئول"
+   },
+   {
+    "stem": "سئل"
+   },
+   {
+    "stem": "سؤل"
+   },
+   {
+    "stem": "اسأل"
+   },
+   {
+    "stem": "سؤال"
+   },
+   {
+    "stem": "سل",
+    "tags": [
+     "CV"
+    ]
+   }
+  ],
+  "عمد": [
+   {
+    "stem": "عمد"
+   },
+   {
+    "stem": "متعمد"
+   },
+   {
+    "stem": "تعمد"
+   },
+   {
+    "stem": "عماد"
+   }
+  ],
+  "نسخ": [
+   {
+    "stem": "نسخ"
+   },
+   {
+    "stem": "ستنسخ"
+   }
+  ],
+  "حرف": [
+   {
+    "stem": "حرف"
+   },
+   {
+    "stem": "متحرف"
+   }
+  ],
+  "شذذ": [],
+  "تبع": [
+   {
+    "stem": "اتبع"
+   },
+   {
+    "stem": "أتبع"
+   },
+   {
+    "stem": "تابع"
+   },
+   {
+    "stem": "اتباع"
+   },
+   {
+    "stem": "متتابع"
+   },
+   {
+    "stem": "متبع"
+   },
+   {
+    "stem": "تبيع"
+   },
+   {
+    "stem": "تبع",
+    "tags": [
+     "IV",
+     "PV",
+     "CV",
+     "GERUND",
+     "IV_PASS"
+    ]
+   }
+  ],
+  "قبل": [
+   {
+    "stem": "قبل"
+   },
+   {
+    "stem": "أقبل"
+   },
+   {
+    "stem": "متقابل"
+   },
+   {
+    "stem": "تقبل"
+   },
+   {
+    "stem": "قبيل"
+   },
+   {
+    "stem": "قبول"
+   },
+   {
+    "stem": "قابل"
+   },
+   {
+    "stem": "مستقبل"
+   },
+   {
+    "stem": "أقب",
+    "gloss": "came-forward"
+   }
+  ],
+  "شور": [
+   {
+    "stem": "تشاور"
+   },
+   {
+    "stem": "شاور"
+   },
+   {
+    "stem": "أشار"
+   },
+   {
+    "stem": "شورى"
+   }
+  ],
+  "شرك": [
+   {
+    "stem": "شرك"
+   },
+   {
+    "stem": "مشرك"
+   },
+   {
+    "stem": "أشرك"
+   },
+   {
+    "stem": "شركاء"
+   },
+   {
+    "stem": "شريك"
+   },
+   {
+    "stem": "مشترك"
+   },
+   {
+    "stem": "شارك"
+   }
+  ],
+  "ترجم": [],
+  "جهل": [
+   {
+    "stem": "جاهل"
+   },
+   {
+    "stem": "جهل"
+   },
+   {
+    "stem": "جهال"
+   },
+   {
+    "stem": "جهول"
+   }
+  ],
+  "صنم": [
+   {
+    "stem": "أصنام"
+   }
+  ],
+  "حنف": [
+   {
+    "stem": "حنيف"
+   },
+   {
+    "stem": "حنفاء"
+   }
+  ],
+  "وحي": [
+   {
+    "stem": "أوحي"
+   },
+   {
+    "stem": "وحى"
+   },
+   {
+    "stem": "وحي"
+   },
+   {
+    "stem": "أوحى"
+   },
+   {
+    "stem": "وح",
+    "tags": [
+     "IV"
+    ]
+   }
+  ],
+  "سري": [
+   {
+    "stem": "سري"
+   },
+   {
+    "stem": "أسر",
+    "tags": [
+     "CV"
+    ]
+   },
+   {
+    "stem": "سر",
+    "tags": [
+     "CV"
+    ]
+   },
+   {
+    "stem": "سر",
+    "gloss": "^it-passes"
+   },
+   {
+    "stem": "أسرى",
+    "gloss": "^took"
+   }
+  ],
+  "عرج": [
+   {
+    "stem": "عرج"
+   },
+   {
+    "stem": "معارج"
+   },
+   {
+    "stem": "أعرج"
+   }
+  ],
+  "سبي": [],
+  "عمر": [
+   {
+    "stem": "عمر"
+   },
+   {
+    "stem": "اعتمر"
+   },
+   {
+    "stem": "عمار"
+   },
+   {
+    "stem": "استعمر"
+   },
+   {
+    "stem": "معمر"
+   },
+   {
+    "stem": "معمور"
+   }
+  ],
+  "فتن": [
+   {
+    "stem": "فتن"
+   },
+   {
+    "stem": "فتون"
+   },
+   {
+    "stem": "فاتن"
+   },
+   {
+    "stem": "مفتون"
+   }
+  ],
+  "صحح": [],
+  "ضعف": [
+   {
+    "stem": "ضاعف"
+   },
+   {
+    "stem": "ضعف"
+   },
+   {
+    "stem": "مستضعف"
+   },
+   {
+    "stem": "استضعف"
+   },
+   {
+    "stem": "ضعفاء"
+   },
+   {
+    "stem": "ضعيف"
+   },
+   {
+    "stem": "أضعاف"
+   },
+   {
+    "stem": "أضعف"
+   },
+   {
+    "stem": "مضاعف"
+   },
+   {
+    "stem": "ضعاف"
+   },
+   {
+    "stem": "ستضعف"
+   },
+   {
+    "stem": "مضعف"
+   }
+  ],
+  "وضع": [
+   {
+    "stem": "ضع"
+   },
+   {
+    "stem": "وضع"
+   },
+   {
+    "stem": "مواضع"
+   },
+   {
+    "stem": "أوضع"
+   },
+   {
+    "stem": "موضوع"
+   }
+  ],
+  "علل": [],
+  "وثق": [
+   {
+    "stem": "ميثاق"
+   },
+   {
+    "stem": "موثق"
+   },
+   {
+    "stem": "وثقى"
+   },
+   {
+    "stem": "واثق"
+   },
+   {
+    "stem": "وثاق"
+   },
+   {
+    "stem": "وثق"
+   }
+  ],
+  "ضبط": [],
+  "بدع": [
+   {
+    "stem": "بديع"
+   },
+   {
+    "stem": "بدع"
+   },
+   {
+    "stem": "ابتدع"
+   }
+  ],
+  "سير": [
+   {
+    "stem": "سير"
+   },
+   {
+    "stem": "سار"
+   },
+   {
+    "stem": "سيار"
+   }
+  ],
+  "غزو": [
+   {
+    "stem": "غزى"
+   }
+  ],
+  "عجم": [
+   {
+    "stem": "أعجم"
+   }
+  ],
+  "درك": [
+   {
+    "stem": "درك"
+   },
+   {
+    "stem": "ادارك"
+   },
+   {
+    "stem": "أدرك"
+   },
+   {
+    "stem": "مدرك"
+   },
+   {
+    "stem": "تدارك"
+   }
+  ],
+  "أصل": [
+   {
+    "stem": "أصيل"
+   },
+   {
+    "stem": "آصال"
+   },
+   {
+    "stem": "أصل"
+   },
+   {
+    "stem": "أصول"
+   }
+  ],
+  "كعب": [
+   {
+    "stem": "كعب"
+   }
+  ],
+  "ذبح": [
+   {
+    "stem": "ذبح"
+   }
+  ],
+  "وطأ": [
+   {
+    "stem": "طئ"
+   },
+   {
+    "stem": "واطئ"
+   },
+   {
+    "stem": "موطئ"
+   },
+   {
+    "stem": "وطئ"
+   }
+  ],
+  "نصر": [
+   {
+    "stem": "نصر"
+   },
+   {
+    "stem": "نصير"
+   },
+   {
+    "stem": "ناصر"
+   },
+   {
+    "stem": "أنصار"
+   },
+   {
+    "stem": "منتصر"
+   },
+   {
+    "stem": "نتصر"
+   },
+   {
+    "stem": "انتصر"
+   },
+   {
+    "stem": "استنصر"
+   },
+   {
+    "stem": "منصور"
+   },
+   {
+    "stem": "تناصر"
+   }
+  ],
+  "أدب": [],
+  "جلب": [
+   {
+    "stem": "أجلب"
+   },
+   {
+    "stem": "جلابيب"
+   }
+  ],
+  "جنز": [],
+  "حلق": [
+   {
+    "stem": "حلق"
+   },
+   {
+    "stem": "محلق"
+   }
+  ],
+  "خصص": [
+   {
+    "stem": "ختص"
+   },
+   {
+    "stem": "خاص"
+   },
+   {
+    "stem": "خصاص"
+   }
+  ],
+  "درس": [
+   {
+    "stem": "درس"
+   },
+   {
+    "stem": "دراس"
+   }
+  ],
+  "ذمم": [
+   {
+    "stem": "ذم"
+   },
+   {
+    "stem": "مذموم"
+   }
+  ],
+  "رجح": [],
+  "روض": [
+   {
+    "stem": "روض",
+    "tags": [
+     "NOUN_CONCRETE"
+    ]
+   }
+  ],
+  "صمد": [
+   {
+    "stem": "صمد"
+   }
+  ],
+  "عزي": [],
+  "عوذ": [
+   {
+    "stem": "عوذ"
+   },
+   {
+    "stem": "استعذ"
+   },
+   {
+    "stem": "معاذ"
+   },
+   {
+    "stem": "عذ"
+   },
+   {
+    "stem": "عيذ"
+   }
+  ],
+  "قنت": [
+   {
+    "stem": "قانت"
+   },
+   {
+    "stem": "اقنت"
+   },
+   {
+    "stem": "قنت"
+   }
+  ],
+  "كرس": [
+   {
+    "stem": "كرسي"
+   }
+  ],
+  "لقن": [],
+  "مثل": [
+   {
+    "stem": "مثل"
+   },
+   {
+    "stem": "أمثال"
+   },
+   {
+    "stem": "تماثيل"
+   },
+   {
+    "stem": "مثلى"
+   },
+   {
+    "stem": "أمثل"
+   }
+  ],
+  "نوح": [],
+  "هدن": [],
+  "وقف": [
+   {
+    "stem": "وقف"
+   },
+   {
+    "stem": "موقوف"
+   },
+   {
+    "stem": "قف",
+    "tags": [
+     "CV"
+    ]
+   }
+  ],
+  "وقي": [
+   {
+    "stem": "اتق"
+   },
+   {
+    "stem": "متق"
+   },
+   {
+    "stem": "تقوى"
+   },
+   {
+    "stem": "اتقى"
+   },
+   {
+    "stem": "وقا"
+   },
+   {
+    "stem": "تقا"
+   },
+   {
+    "stem": "قي"
+   },
+   {
+    "stem": "واق"
+   },
+   {
+    "stem": "وق"
+   },
+   {
+    "stem": "تقوا"
+   },
+   {
+    "stem": "اتقي"
+   },
+   {
+    "stem": "أتقا"
+   },
+   {
+    "stem": "أتقى"
+   },
+   {
+    "stem": "تق",
+    "tags": [
+     "IV",
+     "CV"
+    ]
+   },
+   {
+    "stem": "تقي",
+    "tags": [
+     "ADJ_QUALIT",
+     "IV"
+    ]
+   },
+   {
+    "stem": "ق",
+    "tags": [
+     "CV",
+     "IV"
+    ]
+   }
+  ],
+  "كشف": [
+   {
+    "stem": "كشف"
+   },
+   {
+    "stem": "كاشف"
+   }
+  ],
+  "شمل": [
+   {
+    "stem": "شمال"
+   },
+   {
+    "stem": "اشتمل"
+   }
+  ],
+  "حسب": [
+   {
+    "stem": "حسب"
+   },
+   {
+    "stem": "حساب"
+   },
+   {
+    "stem": "حسيب"
+   },
+   {
+    "stem": "حتسب"
+   },
+   {
+    "stem": "حاسب"
+   },
+   {
+    "stem": "حسبان"
+   },
+   {
+    "stem": "تحسب"
+   }
+  ],
+  "ظلم": [
+   {
+    "stem": "ظالم"
+   },
+   {
+    "stem": "ظلم"
+   },
+   {
+    "stem": "أظلم"
+   },
+   {
+    "stem": "ظلام"
+   },
+   {
+    "stem": "مظلم"
+   },
+   {
+    "stem": "ظلوم"
+   },
+   {
+    "stem": "مظلوم"
+   }
+  ],
+  "دعو": [
+   {
+    "stem": "دع",
+    "gloss": "^(?!.*(disregard|thrust|repulses))"
+   },
+   {
+    "stem": "دعا",
+    "gloss": "^(?!.*thrust)"
+   },
+   {
+    "stem": "دعو"
+   },
+   {
+    "stem": "دعاء"
+   },
+   {
+    "stem": "دعوا"
+   },
+   {
+    "stem": "داع"
+   },
+   {
+    "stem": "دعائ"
+   },
+   {
+    "stem": "دعي"
+   },
+   {
+    "stem": "داعي"
+   },
+   {
+    "stem": "أدعياء"
+   },
+   {
+    "stem": "ادع"
+   },
+   {
+    "stem": "دعى"
+   }
+  ],
+  "رفض": []
  }
 }

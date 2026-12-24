@@ -22,12 +22,23 @@ class PresentationPrefs extends ChangeNotifier {
   /// launch, only show once a feature uses it: set the flag to true here in the
   /// same pull request as the feature (sounds read [noMusic], pictures read
   /// [noLivingImages], celebrations read [quietCelebrations]).
-  static bool musicInUse = false;
+  static bool musicInUse = true;
   static bool imagesInUse = false;
-  static bool celebrationsInUse = false;
+  static bool celebrationsInUse = true;
 
   /// True when at least one choice changes something in the app.
   static bool get anyInUse => musicInUse || imagesInUse || celebrationsInUse;
+
+  /// Names what the choices in use are about, such as "music and celebrations".
+  static String get topics {
+    final names = [
+      if (musicInUse) 'music',
+      if (imagesInUse) 'pictures of living beings',
+      if (celebrationsInUse) 'celebrations',
+    ];
+    if (names.length < 2) return names.join();
+    return '${names.take(names.length - 1).join(', ')} and ${names.last}';
+  }
 
   static const _musicKey = 'presentation.noMusic';
   static const _imagesKey = 'presentation.noLivingImages';

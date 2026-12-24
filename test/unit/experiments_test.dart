@@ -5,6 +5,8 @@ import 'package:teaching_islam/features/experiments/experiment.dart';
 import 'package:teaching_islam/features/experiments/experiments_screen.dart';
 import 'package:teaching_islam/features/experiments/previews.dart';
 import 'package:teaching_islam/features/feedback/moments.dart';
+import 'package:teaching_islam/features/report/feedback_answer.dart';
+import 'package:teaching_islam/features/report/report_service.dart';
 
 import 'dart:io';
 
@@ -44,30 +46,67 @@ void main() {
     );
   });
 
-  test(
-    'an answer is kept, replaced by a newer one, and can be copied',
-    () async {
-      ExperimentAnswer answer(int rating) => ExperimentAnswer(
-        experiment: 'reward-sounds',
-        version: 1,
-        ratings: {'water': rating},
+  test('answers can be copied as text', () async {
+    final answers = {
+      'reward-sounds': FeedbackAnswer(
+        question: 'reward-sounds',
+        answers: {'water': '5'},
         comment: 'Soft.',
-      );
-      await AnswerStore.save(answer(2));
-      await AnswerStore.save(answer(5));
-      final saved = await AnswerStore.load();
-      expect(saved.keys, ['reward-sounds']);
-      expect(
-        answersAsText(await loadExperiments(), saved),
-        'Which sound feels like a reward? (1 = Not at all, 5 = Very much)\n'
-        '- Water: 5\n'
-        'Comment: Soft.',
-      );
-    },
-  );
+      ),
+    };
+    expect(
+      answersAsText(await loadExperiments(), answers),
+      'Which sound feels like a reward? (1 = Not at all, 5 = Very much)\n'
+      '- Water: 5\n'
+      'Comment: Soft.',
+    );
+  });
 
-  test('damaged answers do not stop the page', () async {
-    SharedPreferences.setMockInitialValues({'experiments.answers': '[{'});
-    expect(await AnswerStore.load(), isEmpty);
+  group('answers saved before they could be sent', () {
+    late List<Map<String, dynamic>> arrived;
+    setUp(() {
+      arrived = [];
+      reportService = ReportService(
+        url: 'https://reports.example/',
+        send: (_, r) async {
+          arrived.add(r);
+          return (status: 201, number: 1);
+        },
+      );
+    });
+    tearDown(() => reportService = ReportService());
+
+    const old =
+        '[{"experiment":"reward-sounds","version":1,"ratings":{"pen":4},'
+        '"comment":""},{"experiment":"Broken one"},'
+        '{"experiment":"reward-vibrations","version":1,"ratings":{},'
+        '"comment":"Too long."}]';
+
+    test('are sent once, without the ones that make no sense', () async {
+      SharedPreferences.setMockInitialValues({'experiments.answers': old});
+      await handOverOldAnswers();
+      await handOverOldAnswers();
+      expect(arrived, hasLength(2));
+      expect(arrived.first['answers'], {'pen': '4'});
+      expect(arrived.last['comment'], 'Too long.');
+      expect(await reportService.savedFeedback(), hasLength(2));
+    });
+
+    test('never replace a newer answer', () async {
+      SharedPreferences.setMockInitialValues({'experiments.answers': old});
+      await reportService.sendFeedback(
+        FeedbackAnswer(question: 'reward-sounds', answers: {'pen': '1'}),
+      );
+      await handOverOldAnswers();
+      final saved = await reportService.savedFeedback();
+      expect(saved['reward-sounds']!.answers, {'pen': '1'});
+      expect(saved, contains('reward-vibrations'));
+    });
+
+    test('are dropped when damaged', () async {
+      SharedPreferences.setMockInitialValues({'experiments.answers': '[{'});
+      await handOverOldAnswers();
+      expect(arrived, isEmpty);
+    });
   });
 }

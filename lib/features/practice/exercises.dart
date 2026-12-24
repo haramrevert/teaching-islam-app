@@ -3,7 +3,6 @@ import 'dart:math';
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
-import '../../widgets/blocks.dart';
 import '../../widgets/whole_words.dart';
 import 'question.dart';
 
@@ -78,7 +77,7 @@ class _BuildExerciseState extends State<BuildExercise> {
                   label: _placed.isEmpty ? 'Your answer, still empty' : null,
                   child: _placed.isEmpty
                       ? const SizedBox(height: 54)
-                      : ArabicText(_text, fontSize: 32, height: 1.7),
+                      : WholeWords.arabic(_text, fontSize: 32, height: 1.7),
                 ),
               ),
             ],
@@ -96,7 +95,7 @@ class _BuildExerciseState extends State<BuildExercise> {
                 enabled: !_checked && !_placed.contains(i),
                 color: widget.color,
                 onTap: () => setState(() => _placed.add(i)),
-                child: ArabicText(
+                child: WholeWords.arabic(
                   tile,
                   fontSize: 26,
                   height: 1.6,
@@ -287,7 +286,11 @@ class _MatchExerciseState extends State<MatchExercise> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    ArabicText(pairs[e.key].$1, fontSize: 24, height: 1.6),
+                    WholeWords.arabic(
+                      pairs[e.key].$1,
+                      fontSize: 24,
+                      height: 1.6,
+                    ),
                     Text(
                       pairs[e.key].$2,
                       textAlign: TextAlign.right,

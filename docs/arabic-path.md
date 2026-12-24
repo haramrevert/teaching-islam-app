@@ -22,10 +22,10 @@ real that the learner can now read, so stopping after any stage still leaves som
 | Stage (module) | Lessons | At the end the learner can |
 |---|---|---|
 | 1. Alphabet and transliteration; Read the script | `alphabet.1-2`, `script.1-7` | read vowelled words aloud; read sura 112 |
-| 2. Roots and patterns; Words | `roots.1-2`, `words.1-5` | find a word's root and recognise the most frequent words of the Quran |
-| 3. The noun and its endings | `nouns.1-8` | say why a noun ends in -u, -a or -i |
-| 4. The verb | `verbs.1-8` | tell who did what, and when |
-| 5. The sentence | `sentences.1-6` | follow a verse or a legal rule clause by clause |
+| 2. Roots and patterns; The most frequent words | `roots.1-2`, `words.1-8` | find a word's root and recognise the most frequent words of the Quran |
+| 3. The noun and its endings | `nouns.1-9` | say why a noun ends in -u, -a or -i |
+| 4. The verb | `verbs.1-10` | tell who did what, and when |
+| 5. The sentence | `sentences.1-7` | follow a verse or a legal rule clause by clause |
 | 6. Read real passages | `reading.1-6` | read al-Fatiha, short suras, a hadith, and lines of grammar, law and tafsir |
 
 Lessons are short: one idea, a table or a list of real words, one quote from a grammar book, and
@@ -46,18 +46,37 @@ must make sense without the others.
 
 ## Exercises
 
-Question files (`assets/content/checks/`) have three kinds, all answered and reviewed the same way:
+Question files (`assets/content/checks/`) have five kinds, all answered and reviewed the same way:
 
 | `kind` | What the learner does | Fields |
 |---|---|---|
 | `choose` (default) | Pick one or more answers | `options`, `answers`; `arabicOptions` for Arabic answers; `arabic` for a word shown above |
 | `build` | Tap letters or words in the right order | `tiles` in the right order, `extra` wrong tiles, `joiner` (`" "` for sentences) |
 | `match` | Pair Arabic with meaning or sound | `pairs` |
+| `type` | Type a letter, a word or a sentence | `answer` without vowel signs, or with them and `vowels: true`; the file's top-level `keyboard` lists the letters taught so far (leave it out for all) |
+| `say` | Read aloud, compare, and rate their own reading | `reveal`, whose Arabic is shown to read |
 
 `reveal` shows Arabic, transliteration and English once the question is answered.
+
+## Typing and skill levels
+
+- **The app's keyboard** (`lib/features/typing/`) has the letters in the places of Android's own Arabic
+  keyboard (`rowkeys_arabic1` to `3` in the Android Open Source Project's LatinIME). Letters not taught yet
+  leave a gap, so known letters never move. Letters with a hamza get a row of their own, because on a phone
+  they are hidden behind a long press.
+- **Tracing** (`lib/features/tracing/`): the target is the letter as the app's own font draws it, so every shape
+  is covered without hand-made stroke data. Limits are in `TraceResult`.
+- **The phone's keyboard:** no Android app may switch a keyboard language on. "Your Arabic" has a guide, a
+  button to the phone's keyboard settings, and a field to try it. Steps are from Google's and Samsung's help pages.
+- **Typing tests have no other way to answer** (owner's decision). They can be put off for later or
+  switched off in "Your Arabic"; nothing already earned is lost.
+- **Speaking tests** use the shared recorder (`lib/features/voice/`). The learner judges the reading; the app does
+  not listen to it. "Nearly" passes the question, only "Good" raises the speaking level. They too can wait or be
+  switched off.
+- **Levels** (`lib/features/skills/`): `choose` and `match` count for reading, `build` and `type` for writing.
+  A level rises with the number of different questions answered right: 5, 15, 30, 50, 75 and so on.
 
 ## Not done, and why
 
 - **Sound.** Recordings or a speech engine would help most with ḥ, ʿayn and the heavy letters. That needs
   a new package or licensed recordings, which is the owner's decision.
-- **Writing by finger** is a possible later exercise.

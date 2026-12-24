@@ -1,16 +1,23 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
-import 'package:teaching_islam/features/game/game_screen.dart';
-import 'package:teaching_islam/features/game/skill_tree.dart';
-import 'package:teaching_islam/features/game/trees_screen.dart';
-import 'package:teaching_islam/features/glossary/glossary_screen.dart';
+import 'package:teaching_islam/features/backup/backup_screen.dart';
+import 'package:teaching_islam/features/cards/deck.dart';
+import 'package:teaching_islam/features/cards/deck_screen.dart';
+import 'package:teaching_islam/features/cards/flash_card_screen.dart';
+import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/features/experiments/experiment.dart';
 import 'package:teaching_islam/features/experiments/experiments_screen.dart';
 import 'package:teaching_islam/features/feedback/feedback_screen.dart';
 import 'package:teaching_islam/features/feedback/feedback_store.dart';
+import 'package:teaching_islam/features/game/game_screen.dart';
+import 'package:teaching_islam/features/game/profile_screen.dart';
+import 'package:teaching_islam/features/game/skill_tree.dart';
+import 'package:teaching_islam/features/game/trees_screen.dart';
+import 'package:teaching_islam/features/glossary/glossary_screen.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
-import 'package:teaching_islam/features/backup/backup_screen.dart';
+import 'package:teaching_islam/features/leagues/league_screen.dart';
+import 'package:teaching_islam/features/leagues/league_store.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/memorize/learn_screen.dart';
@@ -21,16 +28,17 @@ import 'package:teaching_islam/features/memorize/sura_screen.dart';
 import 'package:teaching_islam/features/people/people_quiz.dart';
 import 'package:teaching_islam/features/people/people_screen.dart';
 import 'package:teaching_islam/features/people/person_sheet.dart';
-import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/presentation/presentation_screen.dart';
-import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
+import 'package:teaching_islam/features/skills/skills_screen.dart';
+import 'package:teaching_islam/features/tracing/trace_screen.dart';
+import 'package:teaching_islam/features/typing/phone_keyboard.dart';
+import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/saved/saved_screen.dart';
 import 'package:teaching_islam/features/saved/saved_store.dart';
-import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/search/search_screen.dart';
 import 'package:teaching_islam/features/tajweed/marked_sura_screen.dart';
 import 'package:teaching_islam/features/tajweed/rule_screen.dart';
@@ -43,20 +51,17 @@ import 'package:teaching_islam/screens/about_screen.dart';
 import 'package:teaching_islam/screens/choice_screen.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/screens/section_screen.dart';
+import 'package:teaching_islam/screens/onboarding_screen.dart';
 import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/screens/word_screen.dart';
 import 'package:teaching_islam/state/choices.dart';
-import 'package:teaching_islam/theme/app_look.dart';
-import 'package:teaching_islam/widgets/blocks.dart' show ArabicText;
 
 import '../support/app_driver.dart';
-import '../support/readable.dart';
+import '../support/fake_league_server.dart';
+import '../support/screen_checker.dart';
 
-/// Another look than the usual one, for a run by hand after changing a look:
-/// `flutter test --dart-define=LOOK=desert test/integration/every_screen_test.dart`.
-final _look = AppLook.byId(const String.fromEnvironment('LOOK'));
-
-/// Opens every lesson, section, word and other screen once on a small phone with the
+/// Opens every lesson, section, word and other screen but the questions (they are in
+/// every_question_test.dart) once on a small phone with the
 /// largest text, in light and both dark modes. Fails on any layout error (text that does not
 /// fit shows up as one), on text that is too pale to read, on words split over two
 /// lines, on cut-off titles, on Arabic and English on one line, and on other languages
@@ -64,41 +69,22 @@ final _look = AppLook.byId(const String.fromEnvironment('LOOK'));
 void main() {
   setUpAll(loadRealFonts);
 
-  for (final (name, mode, black) in [
-    ('light', ThemeMode.light, false),
-    ('soft dark', ThemeMode.dark, false),
-    ('true black', ThemeMode.dark, true),
-  ]) {
+  for (final (name, mode, black) in screenModes) {
     testWidgets('every screen fits and is readable, $name mode', (
       tester,
     ) async {
-      addTearDown(tester.view.reset);
-      tester.view.devicePixelRatio = 1;
-      // As narrow as a small phone, and long enough to lay out a whole lesson at once.
-      tester.view.physicalSize = const Size(320, 6000);
-      final app = await startApp(
+      final checker = await ScreenChecker.start(
         tester,
-        profile: (t) => t
-          ..muslim = 'yes'
-          ..setFamily('sunni')
-          ..aqeedah = 'maturidi'
-          ..madhab = 'hanafi'
-          ..done.add('fiqh.purity.1'),
-        reading: (r) => r
-          ..textScale = 1.5
-          ..spacing = 2
-          ..arabicScale = 1.6
-          ..look = _look
-          ..themeMode = mode
-          ..oledScreen = black,
+        mode: mode,
+        black: black,
       );
+      final ScreenChecker(:app, :navigator, :problems, :check, :open) = checker;
       final ContentRepository content = ContentScope.of(
         tester.element(find.byType(AppShell)),
       );
-      final navigator = tester.state<NavigatorState>(
-        find.byType(Navigator).first,
-      );
-      // Load the Quran data first: a word page does not wait for it.
+      // Load the Quran data first: word pages and lessons do not wait for it.
+      final mushaf = MushafScope.of(navigator.context);
+      await tester.runAsync(mushaf.load);
       final quran = QuranScope.maybeOf(navigator.context)!;
       final roots = <String>{};
       await tester.runAsync(() async {
@@ -108,54 +94,7 @@ void main() {
         }
         await quran.verse('1:1');
       });
-      final bank = BankScope.of(navigator.context);
-      final questions = [
-        for (final s in content.sections)
-          for (final id in s.modules.expand((m) => m.lessonIds)) ...[
-            ...bank.forLesson(id).where((q) => q.id.startsWith('q:')),
-            ...bank.peopleOf(id),
-          ],
-      ];
       expect(roots.length, greaterThan(10));
-      expect(questions.length, greaterThan(50));
-      final problems = <String>[];
-
-      void check(String name) {
-        final error = tester.takeException();
-        if (error != null) {
-          problems.add('$name: ${error.toString().split('\n').first}');
-        }
-        for (final text in [...paleTexts(tester), ...brokenTexts(tester)]) {
-          problems.add('$name: $text');
-        }
-        for (final arabic in tester.widgetList<ArabicText>(
-          find.byType(ArabicText),
-        )) {
-          if (!RegExp(
-            r'\p{Script=Arabic}',
-            unicode: true,
-          ).hasMatch(arabic.text)) {
-            problems.add('$name: "${arabic.text}" is shown as Arabic');
-          }
-        }
-      }
-
-      Future<void> open(
-        String name,
-        Widget screen, {
-        Future<void> Function()? then,
-      }) async {
-        navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
-        await tester.pumpAndSettle();
-        check(name);
-        if (then != null) {
-          await then();
-          await tester.pumpAndSettle();
-          check('$name, used');
-        }
-        navigator.pop();
-        await tester.pumpAndSettle();
-      }
 
       check('My path');
       await tester.tap(find.text('Explore'));
@@ -165,9 +104,41 @@ void main() {
       await tester.pumpAndSettle();
       check('Knowledge map');
       for (final tree in TreesScope.maybeOf(navigator.context)!.all) {
+        await open('List of ${tree.id}', TreeScreen(treeId: tree.id));
+      }
+      // Large text starts with the list; the drawn map has to hold it too.
+      await tester.tap(find.byTooltip('Show as a map'));
+      await tester.pumpAndSettle();
+      check('Drawn knowledge map');
+      for (final tree in TreesScope.maybeOf(navigator.context)!.all) {
         await open('Map of ${tree.id}', TreeScreen(treeId: tree.id));
       }
       await open('Your progress', const GameScreen());
+      await open('Your profile', const ProfileScreen());
+      final leagues = leagueStore;
+      final server = FakeLeagueServer()
+        ..wide = true
+        ..others = [
+          ([12, 8, 88], 500, 4),
+          ([13, 36, 99], 0, 3),
+        ];
+      leagueStore = LeagueStore(
+        url: 'https://leagues.example',
+        call: server.call,
+      );
+      await open(
+        'Leagues',
+        const LeagueScreen(),
+        then: () async {
+          await leagueStore.joinLeague(app.game);
+          await leagueStore.createGroup(app.game);
+        },
+      );
+      leagueStore = leagues;
+      await open(
+        'First question',
+        OnboardingScreen(onDone: ({required presetApplied}) {}),
+      );
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
       final feedback = FeedbackScope.read(navigator.context)!;
@@ -183,10 +154,32 @@ void main() {
       await open('About', const AboutScreen());
       await open('Report a problem', const ReportScreen());
       await open('Your reading', const ProgressScreen());
+      await open('Your Arabic', const SkillsScreen(color: Colors.indigo));
+      await open('Phone keyboard', const PhoneKeyboardScreen());
+      await open(
+        'Trace a letter',
+        const TraceScreen(
+          letters: [
+            {'letter': 'ص', 'name': 'ṣād'},
+          ],
+          color: Colors.indigo,
+        ),
+      );
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
       await open('Sounds and pictures', const PresentationScreen());
       await open('Glossary', const GlossaryScreen());
+      final wudu = content.lessonNow('fiqh.purity.1');
+      await open(
+        'Lesson as cards',
+        DeckScreen(
+          section: content.section('fiqh'),
+          lesson: wudu,
+          cards: const [ReadCard('One card.')],
+        ),
+      );
+      final pile = FlashPileScope.maybeOf(navigator.context)!;
+      await open('Flash cards', FlashCardScreen(cards: pile.due()));
       await open('Nothing saved', const SavedScreen());
       final saved = SavedScope.maybeOf(navigator.context)!;
       await tester.runAsync(() async {
@@ -241,39 +234,6 @@ void main() {
         await open('Book $id', BookScreen(bookId: id));
       }
       await open('Two books', CompareBooksScreen(a: books[0], b: books[1]));
-      for (final question in questions) {
-        await open(
-          'Question ${question.id}',
-          PracticeScreen(
-            title: 'Check yourself',
-            subtitle: content.lessonNow(question.lessonId).title,
-            color: content.sectionOfLesson(question.lessonId).color,
-            questions: [question],
-          ),
-          then: () async {
-            Future<void> tap(Finder what) async {
-              await tester.ensureVisible(what);
-              await tester.pump();
-              await tester.tap(what);
-              await tester.pump();
-            }
-
-            switch (question.kind) {
-              case QuestionKind.build:
-                await tap(find.byKey(const ValueKey('tile-0')));
-              case QuestionKind.match:
-                for (var i = 0; i < question.pairs.length; i++) {
-                  await tap(find.byKey(ValueKey('arabic-$i')));
-                  await tap(find.byKey(ValueKey('other-$i')));
-                }
-              default:
-                await tap(find.text(question.options.first).last);
-            }
-            await tap(find.text('Check'));
-          },
-        );
-      }
-
       // The rulings grid with only the learner's own school.
       app.track.rulingsView = 'mine';
       await open(
@@ -295,8 +255,6 @@ void main() {
         ),
       );
       // Memorizing: a short and a long verse, through every kind of step.
-      final mushaf = MushafScope.of(navigator.context);
-      await tester.runAsync(mushaf.load);
       await tester.runAsync(
         () => app.memorize.alreadyKnown(['112:1', '112:2', '2:14']),
       );

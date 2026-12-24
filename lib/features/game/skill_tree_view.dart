@@ -11,6 +11,7 @@ class TopicLook {
     required this.id,
     required this.title,
     required this.state,
+    this.read = false,
     this.buildsOn = const [],
     this.links = const [],
   });
@@ -18,6 +19,20 @@ class TopicLook {
   final String id;
   final String title;
   final TopicState state;
+
+  /// Whether the lesson was marked as done. Reading does not pass a topic, but the learner
+  /// should see that it was noticed.
+  final bool read;
+
+  /// The state in words, so that colour or shape is never the only cue.
+  String get words => switch (state) {
+    TopicState.planned => 'Not written yet',
+    TopicState.locked =>
+      read ? 'Read, not checked yet. Opens later' : 'Opens later',
+    TopicState.open => read ? 'Read, not checked yet' : 'Open',
+    TopicState.passed => 'Passed',
+    TopicState.rooted => 'Remembered: you still knew it days later',
+  };
 
   /// The topics of this subject directly before this one.
   final List<String> buildsOn;
@@ -163,16 +178,14 @@ class _BranchCard extends StatelessWidget {
   }
 }
 
-/// Each state has its own icon and words, so colour is never the only cue.
-const _stateLook = {
-  TopicState.planned: (Icons.more_horiz, 'Not written yet'),
-  TopicState.locked: (Icons.lock_outline, 'Opens later'),
-  TopicState.open: (Icons.radio_button_unchecked, 'Open'),
-  TopicState.passed: (Icons.check_circle, 'Passed'),
-  TopicState.rooted: (
-    Icons.verified,
-    'Remembered: you still knew it days later',
-  ),
+/// Each state has its own icon beside its words, so colour is never the only cue.
+IconData _iconOf(TopicLook topic) => switch (topic.state) {
+  TopicState.planned => Icons.more_horiz,
+  TopicState.locked => Icons.lock_outline,
+  TopicState.open =>
+    topic.read ? Icons.menu_book_outlined : Icons.radio_button_unchecked,
+  TopicState.passed => Icons.check_circle,
+  TopicState.rooted => Icons.verified,
 };
 
 class _TopicRow extends StatelessWidget {
@@ -189,7 +202,6 @@ class _TopicRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
-    final (icon, label) = _stateLook[topic.state]!;
     // Nearly everything builds on Foundations, so saying it each time tells nothing.
     final subjects = {
       for (final l in topic.links)
@@ -198,14 +210,14 @@ class _TopicRow extends StatelessWidget {
     final quiet =
         topic.state == TopicState.planned || topic.state == TopicState.locked;
     return ListTile(
-      leading: Icon(icon, color: quiet ? c.muted : c.readable(color)),
+      leading: Icon(_iconOf(topic), color: quiet ? c.muted : c.readable(color)),
       title: Text(
         topic.title,
         style: TextStyle(fontSize: 15, color: quiet ? c.muted : c.ink),
       ),
       subtitle: Text(
         [
-          label,
+          topic.words,
           if (subjects.isNotEmpty) 'Links to ${subjects.join(', ')}',
         ].join('\n'),
         style: TextStyle(fontSize: 13, color: c.muted),

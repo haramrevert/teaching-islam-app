@@ -3,10 +3,16 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
-import '../../models/content.dart';
 import '../../theme/app_colors.dart';
+import '../leagues/league_panel.dart';
+import '../../widgets/one_line.dart';
+import '../tajweed/tajweed_xp.dart';
+import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
+import 'skill_tree.dart';
+import 'profile_screen.dart';
+import 'rewards.dart';
 
 /// The learner's own page: level, week, and XP by subject.
 class GameScreen extends StatelessWidget {
@@ -15,11 +21,11 @@ class GameScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final game = GameScope.maybeOf(context)!;
-    final content = ContentScope.of(context);
     final c = AppColors.of(context);
+    // Also what is not made of lessons, such as memorizing.
     final subjects = [
-      for (final s in content.sections)
-        if (game.xpIn(s.id) > 0) s,
+      for (final t in TreesScope.maybeOf(context)?.all ?? const <TreeDef>[])
+        if (game.xpIn(t.id) > 0) t,
     ]..sort((a, b) => game.xpIn(b.id).compareTo(game.xpIn(a.id)));
     return Scaffold(
       appBar: AppBar(title: const Text('Your progress')),
@@ -28,6 +34,8 @@ class GameScreen extends StatelessWidget {
         children: [
           _Panel(
             children: [
+              const _ProfileRow(),
+              const SizedBox(height: 14),
               Text(
                 'Level ${game.level}',
                 style: TextStyle(
@@ -47,13 +55,14 @@ class GameScreen extends StatelessWidget {
             ],
           ),
           const _WeekPanel(),
+          const LeaguePanel(),
           if (subjects.isNotEmpty)
             _Panel(
               title: 'XP by subject',
               children: [
                 for (final s in subjects)
                   _SubjectBar(
-                    section: s,
+                    subject: s,
                     xp: game.xpIn(s.id),
                     most: game.xpIn(subjects.first.id),
                   ),
@@ -61,6 +70,59 @@ class GameScreen extends StatelessWidget {
             ),
           const _Panel(title: 'How you earn XP', children: [_XpTable()]),
         ],
+      ),
+    );
+  }
+}
+
+/// The emblem, name and title. Opens the page where they are chosen.
+class _ProfileRow extends StatelessWidget {
+  const _ProfileRow();
+
+  @override
+  Widget build(BuildContext context) {
+    final game = GameScope.maybeOf(context)!;
+    final look = Look(game, ContentScope.of(context));
+    final c = AppColors.of(context);
+    return Semantics(
+      button: true,
+      container: true,
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const ProfileScreen()),
+          ),
+          child: Row(
+            children: [
+              Emblem.own(context, game, size: 64),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    OneLine(
+                      look.name ?? look.title.name,
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.w700,
+                        color: c.ink,
+                      ),
+                    ),
+                    Text(
+                      look.name == null
+                          ? 'Choose a name, title and emblem'
+                          : look.title.name,
+                      style: TextStyle(fontSize: 14, color: c.muted),
+                    ),
+                  ],
+                ),
+              ),
+              Icon(Icons.chevron_right, color: c.muted),
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -230,12 +292,12 @@ class _PlanDialogState extends State<_PlanDialog> {
 
 class _SubjectBar extends StatelessWidget {
   const _SubjectBar({
-    required this.section,
+    required this.subject,
     required this.xp,
     required this.most,
   });
 
-  final Section section;
+  final TreeDef subject;
   final int xp;
   final int most;
 
@@ -251,7 +313,7 @@ class _SubjectBar extends StatelessWidget {
             children: [
               Expanded(
                 child: Text(
-                  section.title,
+                  subject.title,
                   style: TextStyle(fontSize: 14, color: c.ink),
                 ),
               ),
@@ -265,7 +327,7 @@ class _SubjectBar extends StatelessWidget {
               child: LinearProgressIndicator(
                 value: xp / most,
                 minHeight: 6,
-                color: c.readable(section.color),
+                color: c.readable(subject.color),
                 backgroundColor: c.subtle,
               ),
             ),
@@ -288,9 +350,16 @@ class _XpTable extends StatelessWidget {
       ('Remember a question after 1 to 6 days', '${Xp.recalled(1)}'),
       ('After 7 to 29 days', '${Xp.recalled(7)}'),
       ('After 30 days or more', '${Xp.recalled(30)}'),
-      ('Still know a topic days later', '${Xp.rooted}'),
+      ('Remember a topic on a later day', '${Xp.rooted}'),
       ('Pass a chapter test', '${Xp.branchTest}'),
+      ('Learn a Quran verse by heart', '${Xp.verse}'),
+      (
+        'Recite a passage on a later day',
+        '${Xp.recalled(1)} to ${Xp.recalled(30)}',
+      ),
       ('Try a due question and miss it', '${Xp.tried}'),
+      ('Tajweed: the first round of a day', '$roundXp'),
+      ('Tajweed: know a rule for the first time', '${Xp.passed}'),
     ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -320,8 +389,9 @@ class _XpTable extends StatelessWidget {
         const SizedBox(height: 4),
         Text(
           'Most XP comes from remembering things days later, in your daily review. '
-          'Answering the same question twice on one day earns nothing extra. The school '
-          'or tradition you choose makes no difference.',
+          'Answering the same question twice on one day earns nothing extra. Flash cards '
+          'and quizzes about people count as a study day, without XP. The school or '
+          'tradition you choose makes no difference.',
           style: TextStyle(fontSize: 13, height: 1.45, color: c.muted),
         ),
       ],

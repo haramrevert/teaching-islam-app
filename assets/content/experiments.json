@@ -31,6 +31,18 @@
       ]
     },
     {
+      "id": "leagues",
+      "version": 1,
+      "title": "Whom do you want to compare your week with?",
+      "intro": "Try it first: tap your level at the top of My path, then \"Open leagues\". Rate how much each one makes you want to come back next week.",
+      "scale": ["Puts me off", "Makes me come back"],
+      "variants": [
+        { "id": "own-weeks", "title": "My own earlier weeks" },
+        { "id": "group", "title": "People I know", "description": "A private group with a code." },
+        { "id": "league", "title": "Other learners in my league", "description": "Under a made-up name." }
+      ]
+    },
+    {
       "id": "app-looks",
       "version": 1,
       "title": "Which look should the app start with?",
@@ -68,6 +80,74 @@
           "description": "Sand and clay colours, with dunes drawn as lines.",
           "image": "assets/looks/desert.webp"
         }
+      ]
+    },
+    {
+      "id": "map-moments",
+      "version": 1,
+      "title": "What should happen on the map when you pass a topic?",
+      "intro": "Press each one a few times. A good one is still pleasant the tenth time. If your phone is set to reduce movement, the map only changes, without the light.",
+      "scale": ["Not at all", "Very much"],
+      "preview": "map-moment",
+      "variants": [
+        {
+          "id": "light",
+          "title": "Line of light",
+          "description": "The topic fills, then light runs along the lines to what it opens. This is what the app does now."
+        },
+        {
+          "id": "ring",
+          "title": "Widening ring",
+          "description": "The topic fills and one wide ring spreads from it."
+        },
+        {
+          "id": "path",
+          "title": "Whole path",
+          "description": "Light runs along the path that led to the topic, and then it fills."
+        }
+      ]
+    },
+    {
+      "id": "map-start",
+      "version": 1,
+      "title": "What should the Map tab open on?",
+      "intro": "Think of coming back to the app after a day or two. The other one is always a tap away.",
+      "scale": ["Not at all", "Very well"],
+      "variants": [
+        {
+          "id": "whole",
+          "title": "The whole map",
+          "description": "Every subject at once. This is what the app does now."
+        },
+        {
+          "id": "current",
+          "title": "The subject you are working on",
+          "description": "Straight to your next topic, with the whole map one tap away."
+        }
+      ]
+    },
+    {
+      "id": "lesson-form",
+      "version": 1,
+      "title": "How do you like to learn a lesson?",
+      "intro": "Both hold the same lesson, word for word. Open each one, go through a part of it, and come back. Which one would you still open on a tired evening?",
+      "scale": ["Not for me", "Exactly right"],
+      "preview": "lesson",
+      "variants": [
+        { "id": "page", "title": "One page", "description": "The whole lesson under each other, with the questions at the end." },
+        { "id": "cards", "title": "Cards", "description": "One short card at a time, with a question every few cards and flash cards at the end." }
+      ]
+    },
+    {
+      "id": "lesson-steps",
+      "version": 1,
+      "title": "Whole lesson or in short steps?",
+      "intro": "Turn one on, read a long lesson with it, then come back and rate it. You can switch at any time in Settings > Reading.",
+      "scale": ["Hard to follow", "Easy to follow"],
+      "preview": "lesson-steps",
+      "variants": [
+        { "id": "whole", "title": "Whole lesson", "description": "The lesson is one page you scroll." },
+        { "id": "steps", "title": "In short steps", "description": "The lesson comes a few paragraphs at a time, with Next step at the bottom." }
       ]
     }
   ]

@@ -7,6 +7,7 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 
+import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
@@ -15,6 +16,7 @@ import 'package:teaching_islam/features/quran/quran_data.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/features/search/search_index.dart';
+import 'package:teaching_islam/features/typing/arabic_keyboard.dart';
 import 'package:teaching_islam/state/track.dart';
 
 void main() {
@@ -35,7 +37,11 @@ void main() {
         final ids = <String>{};
         for (final raw
             in (json['questions'] as List).cast<Map<String, dynamic>>()) {
-          final q = Question.fromJson(lessonId, raw);
+          final q = Question.fromJson(
+            lessonId,
+            raw,
+            keyboard: json['keyboard'] as String?,
+          );
           expect(ids.add(q.id), isTrue, reason: 'duplicate ${q.id}');
           expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
           if (q.kind == QuestionKind.build) {
@@ -45,6 +51,25 @@ void main() {
               isNot(q.target),
               reason: '${q.id} shows its answer',
             );
+            continue;
+          }
+          if (q.kind == QuestionKind.type) {
+            final signs = q.vowels ? arabicMarkKeys : '';
+            final keys =
+                ' $signs${q.keys ?? '${arabicKeyRows.join()}$arabicHeldKeys'}';
+            for (final letter in q.target!.split('')) {
+              expect(
+                keys.contains(letter),
+                isTrue,
+                reason: '${q.id}: no key for "$letter"',
+              );
+            }
+            continue;
+          }
+          if (q.kind == QuestionKind.say) {
+            for (final line in ['arabic', 'transliteration', 'translation']) {
+              expect(q.reveal![line], isNotEmpty, reason: '${q.id}: $line');
+            }
             continue;
           }
           if (q.kind == QuestionKind.match) {
@@ -203,6 +228,39 @@ void main() {
         final people = [for (final id in names()) bank.byId(id)!.personId!];
         expect(people, hasLength(people.toSet().length));
         expect(people.toSet(), {...lessons[a]!, ...lessons[b]!});
+      },
+    );
+
+    test(
+      'questions and flash cards of a lesson wait until the next day',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        final content = ContentRepository();
+        await content.load();
+        final bank = QuestionBank(content);
+        await bank.load();
+        var now = DateTime(2027, 1, 1, 9);
+        final questions = ReviewStore(clock: () => now.toUtc());
+        final track = Track();
+        final sync = ReviewSync(track: track, bank: bank, store: questions);
+        addTearDown(sync.dispose);
+        final pile = FlashPile(
+          track: track,
+          content: content,
+          store: ReviewStore(clock: () => now.toUtc(), key: 'flashcards.v1'),
+          clock: () => now,
+        );
+        addTearDown(pile.dispose);
+
+        await track.toggleDone('fiqh.purity.1');
+        await pumpEventQueue();
+        expect(questions.total, greaterThan(0));
+        expect(pile.store.total, greaterThan(0));
+        expect(questions.due(), isEmpty);
+        expect(pile.due(), isEmpty);
+        now = DateTime(2027, 1, 2, 7);
+        expect(questions.due(), isNotEmpty);
+        expect(pile.due(), isNotEmpty);
       },
     );
 

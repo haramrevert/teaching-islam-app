@@ -83,6 +83,30 @@ void main() {
       'quranic-sciences.ijaz.1': ['al-dhahabi'],
       // Ibn Abi Hatim al-Razi and Abu Zur'a al-Razi, hadith critics.
       'hadith-sciences.rijal.1': ['al-razi'],
+      // Malik ibn Nuwayra again, in the lesson on the Ridda wars.
+      'history.ridda.1': ['malik', 'al-razi'],
+      // Nasir al-Din al-Tusi, the astronomer and philosopher.
+      'history.mongols.1': ['al-tusi'],
+      'library.philosophers.2': ['al-tusi'],
+      // The chronicler 'Uthman ibn Bishr and 'Uthman ibn Fudi.
+      'history.reform.1': ['uthman'],
+      // Two narrators called Yazid.
+      'hadith-sciences.rijal.2': ['yazid'],
+      'history.conquests.1': ['yazid'],
+      // The Yemeni imam Ahmad ibn Yahya al-Murtada.
+      'history.small-states.1': ['al-murtada'],
+      // The Maliki judge Abu Bakr.
+      'history.women.2': ['abu-bakr'],
+      // The Almohad caliph Abu Yusuf.
+      'history.learning.1': ['abu-yusuf'],
+      // The commentator on Muslim, d. 656 AH.
+      'hadith-sciences.writing.1': ['al-qurtubi'],
+      // The judge Abu Bakr al-Ash'ari.
+      'tasawwuf.debate.1': ['al-ashari'],
+      // A later al-Qushayri, whom al-Qurtubi quotes.
+      'quranic-sciences.qiraat.2': ['al-qushayri'],
+      'sira.miracles.1': ['al-qushayri'],
+      'tafsir.comparing.6': ['al-qushayri'],
     };
     for (final MapEntry(key: lesson, value: ids) in namesakes.entries) {
       final blocks = _read('lessons/$lesson.json')['blocks'] as List;
