@@ -4,61 +4,144 @@
       "id": "start",
       "title": "Starting out",
       "summary": "What Islam is, its core beliefs and words, and a first map of its groups and fields of study.",
-      "optionalFor": ["basics", "advanced"],
+      "optionalFor": [
+        "basics",
+        "advanced"
+      ],
       "steps": [
-        { "lesson": "foundations.core-beliefs.1" },
-        { "lesson": "foundations.method.1" },
-        { "lesson": "arabic.alphabet.1" },
-        { "lesson": "foundations.core-beliefs.2" },
-        { "lesson": "foundations.core-beliefs.3" },
-        { "lesson": "foundations.vocabulary.1" },
-        { "lesson": "foundations.names.1" },
-        { "lesson": "foundations.calendar.1" },
-        { "lesson": "arabic.alphabet.2" },
-        { "lesson": "foundations.map.1" },
-        { "lesson": "foundations.map.2" },
-        { "lesson": "foundations.authority.1" }
+        {
+          "lesson": "foundations.core-beliefs.1"
+        },
+        {
+          "lesson": "foundations.method.1"
+        },
+        {
+          "lesson": "arabic.alphabet.1"
+        },
+        {
+          "lesson": "foundations.core-beliefs.2"
+        },
+        {
+          "lesson": "foundations.core-beliefs.3"
+        },
+        {
+          "lesson": "foundations.vocabulary.1"
+        },
+        {
+          "lesson": "foundations.names.1"
+        },
+        {
+          "lesson": "foundations.calendar.1"
+        },
+        {
+          "lesson": "arabic.alphabet.2"
+        },
+        {
+          "lesson": "foundations.map.1"
+        },
+        {
+          "lesson": "foundations.map.2"
+        },
+        {
+          "lesson": "foundations.authority.1"
+        }
       ]
     },
     {
       "id": "story",
       "title": "The story",
       "summary": "Muhammad in Mecca and Medina, the first caliphs and the first civil war: the events that every later split goes back to.",
-      "optionalFor": ["basics", "advanced"],
+      "optionalFor": [
+        "basics",
+        "advanced"
+      ],
       "steps": [
-        { "lesson": "history.arabia.1" },
-        { "lesson": "sira.timeline.1" },
-        { "lesson": "sira.mecca.1" },
-        { "lesson": "sira.mecca.2" },
-        { "lesson": "sira.mecca.3" },
-        { "lesson": "sira.medina.1" },
-        { "lesson": "sira.medina.2" },
-        { "lesson": "sira.medina.3" },
-        { "lesson": "sira.medina.4" },
-        { "lesson": "history.timeline.1" },
-        { "lesson": "history.rashidun.1" },
-        { "lesson": "history.rashidun.2" },
-        { "lesson": "history.succession.1" },
-        { "lesson": "history.ridda.1" },
-        { "lesson": "history.conquests.1" },
-        { "lesson": "history.minorities.1" },
-        { "lesson": "history.fitna.1" },
-        { "lesson": "history.fitna.2" },
-        { "lesson": "sira.companions.3" },
-        { "lesson": "history.fitna.3" },
-        { "lesson": "history.imams.1" },
-        { "lesson": "history.imams.2" }
+        {
+          "lesson": "history.arabia.1"
+        },
+        {
+          "lesson": "sira.timeline.1"
+        },
+        {
+          "lesson": "sira.mecca.1"
+        },
+        {
+          "lesson": "sira.mecca.2"
+        },
+        {
+          "lesson": "sira.mecca.3"
+        },
+        {
+          "lesson": "sira.medina.1"
+        },
+        {
+          "lesson": "sira.medina.2"
+        },
+        {
+          "lesson": "sira.medina.3"
+        },
+        {
+          "lesson": "sira.medina.4"
+        },
+        {
+          "lesson": "history.timeline.1"
+        },
+        {
+          "lesson": "history.rashidun.1"
+        },
+        {
+          "lesson": "history.rashidun.2"
+        },
+        {
+          "lesson": "history.succession.1"
+        },
+        {
+          "lesson": "history.ridda.1"
+        },
+        {
+          "lesson": "history.conquests.1"
+        },
+        {
+          "lesson": "history.minorities.1"
+        },
+        {
+          "lesson": "history.fitna.1"
+        },
+        {
+          "lesson": "history.fitna.2"
+        },
+        {
+          "lesson": "sira.companions.3"
+        },
+        {
+          "lesson": "history.fitna.3"
+        },
+        {
+          "lesson": "history.imams.1"
+        },
+        {
+          "lesson": "history.imams.2"
+        }
       ]
     },
     {
       "id": "first-beliefs",
       "title": "Beliefs and ethics, a first look",
       "summary": "Angels and jinn, death and the afterlife, and the ethics literature, before the schools of theology.",
-      "optionalFor": ["basics", "advanced"],
+      "optionalFor": [
+        "basics",
+        "advanced"
+      ],
       "steps": [
-        { "lesson": "aqeedah.unseen.1" },
-        { "lesson": "aqeedah.eschatology.1" },
-        { "lesson": "fiqh.akhlaq.1" }
+        {
+          "lesson": "aqeedah.unseen.1"
+        },
+        {
+          "lesson": "aqeedah.eschatology.1"
+        },
+        {
+          "lesson": "fiqh.akhlaq.1"
+        }
       ]
     },
     {
@@ -66,75 +149,191 @@
       "title": "Sunni and Shia",
       "summary": "What defines each tradition, where they agree and where they split. At the end you choose which one to follow on this path.",
       "steps": [
-        { "lesson": "foundations.choosing-tradition.1" },
-        { "lesson": "foundations.choosing-tradition.2" },
-        { "lesson": "foundations.choosing-tradition.3" },
-        { "choice": "family" }
+        {
+          "lesson": "foundations.choosing-tradition.1"
+        },
+        {
+          "lesson": "foundations.choosing-tradition.2"
+        },
+        {
+          "lesson": "foundations.choosing-tradition.3"
+        },
+        {
+          "choice": "family"
+        }
       ]
     },
     {
       "id": "shia-branch",
       "title": "The Shia branches",
       "summary": "Twelvers, Zaydis and Ismailis. Your branch also settles your school of law and theology.",
-      "when": { "family": "shia" },
+      "when": {
+        "family": "shia"
+      },
       "steps": [
-        { "lesson": "sects.shia-branches.1" },
-        { "choice": "branch" }
+        {
+          "lesson": "sects.shia-branches.1"
+        },
+        {
+          "choice": "branch"
+        }
       ]
     },
     {
       "id": "sources",
       "title": "The sources",
       "summary": "The Quran, the hadith collections your tradition relies on, and how law is drawn from them.",
-      "optionalFor": ["advanced"],
+      "optionalFor": [
+        "advanced"
+      ],
       "steps": [
-        { "lesson": "quran.structure.1" },
-        { "lesson": "quran.structure.2" },
-        { "lesson": "quran.daily.1" },
-        { "lesson": "arabic.roots.1" },
-        { "lesson": "quran.themes.1" },
-        { "lesson": "quran.themes.2" },
-        { "lesson": "quran.themes.3" },
-        { "lesson": "quran.prophets.1" },
-        { "lesson": "quran.translations.1" },
-        { "lesson": "quran.surahs.1" },
-        { "lesson": "quran.surahs.2" },
-        { "lesson": "quran.surahs.4" },
-        { "lesson": "quran.surahs.5" },
-        { "lesson": "quran.surahs.7" },
-        { "lesson": "quran.surahs.6" },
-        { "lesson": "quran.surahs.8" },
-        { "lesson": "quran.surahs.9" },
-        { "lesson": "quran.stories.1" },
-        { "lesson": "quran.stories.2" },
-        { "lesson": "quran.stories.3" },
-        { "lesson": "quran.stories.4" },
-        { "lesson": "quran.stories.5" },
-        { "lesson": "quran.stories.6" },
-        { "lesson": "quran.stories.7" },
-        { "lesson": "quran.stories.8" },
-        { "lesson": "quran.stories.9" },
-        { "lesson": "quran.stories.10" },
-        { "lesson": "quran.stories.11" },
-        { "lesson": "quran.stories.12" },
-        { "lesson": "hadith-collections.basics.1" },
-        { "lesson": "hadith-collections.daily.1" },
-        { "lesson": "hadith-collections.tales.1" },
-        { "lesson": "hadith-collections.medicine.1" },
-        { "lesson": "hadith-collections.sunni.1", "when": { "family": "sunni" } },
-        { "lesson": "hadith-collections.forty.1" },
-        { "lesson": "hadith-collections.qudsi.1" },
-        { "lesson": "hadith-collections.shia.1", "when": { "family": "shia" } },
-        { "lesson": "hadith-collections.shia.2" },
-        { "lesson": "hadith-collections.zaydi-ibadi.1" },
-        { "lesson": "library.how-to.1" },
-        { "lesson": "library.lives.1" },
-        { "lesson": "library.lives.2" },
-        { "lesson": "library.lives.3" },
-        { "lesson": "arabic.roots.2" },
-        { "lesson": "foundations.authority.2" },
-        { "lesson": "usul-al-fiqh.sources.1" },
-        { "lesson": "usul-al-fiqh.rulings.1" }
+        {
+          "lesson": "quran.structure.1"
+        },
+        {
+          "lesson": "quran.structure.2"
+        },
+        {
+          "lesson": "quran.daily.1"
+        },
+        {
+          "lesson": "arabic.roots.1"
+        },
+        {
+          "lesson": "quran.themes.1"
+        },
+        {
+          "lesson": "quran.themes.2"
+        },
+        {
+          "lesson": "quran.themes.3"
+        },
+        {
+          "lesson": "quran.prophets.1"
+        },
+        {
+          "lesson": "quran.translations.1"
+        },
+        {
+          "lesson": "quran.surahs.1"
+        },
+        {
+          "lesson": "quran.surahs.2"
+        },
+        {
+          "lesson": "quran.surahs.4"
+        },
+        {
+          "lesson": "quran.surahs.5"
+        },
+        {
+          "lesson": "quran.surahs.7"
+        },
+        {
+          "lesson": "quran.surahs.6"
+        },
+        {
+          "lesson": "quran.surahs.8"
+        },
+        {
+          "lesson": "quran.surahs.9"
+        },
+        {
+          "lesson": "quran.stories.1"
+        },
+        {
+          "lesson": "quran.stories.2"
+        },
+        {
+          "lesson": "quran.stories.3"
+        },
+        {
+          "lesson": "quran.stories.4"
+        },
+        {
+          "lesson": "quran.stories.5"
+        },
+        {
+          "lesson": "quran.stories.6"
+        },
+        {
+          "lesson": "quran.stories.7"
+        },
+        {
+          "lesson": "quran.stories.8"
+        },
+        {
+          "lesson": "quran.stories.9"
+        },
+        {
+          "lesson": "quran.stories.10"
+        },
+        {
+          "lesson": "quran.stories.11"
+        },
+        {
+          "lesson": "quran.stories.12"
+        },
+        {
+          "lesson": "hadith-collections.basics.1"
+        },
+        {
+          "lesson": "hadith-collections.daily.1"
+        },
+        {
+          "lesson": "hadith-collections.tales.1"
+        },
+        {
+          "lesson": "hadith-collections.medicine.1"
+        },
+        {
+          "lesson": "hadith-collections.sunni.1",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "hadith-collections.forty.1"
+        },
+        {
+          "lesson": "hadith-collections.qudsi.1"
+        },
+        {
+          "lesson": "hadith-collections.shia.1",
+          "when": {
+            "family": "shia"
+          }
+        },
+        {
+          "lesson": "hadith-collections.shia.2"
+        },
+        {
+          "lesson": "hadith-collections.zaydi-ibadi.1"
+        },
+        {
+          "lesson": "library.how-to.1"
+        },
+        {
+          "lesson": "library.lives.1"
+        },
+        {
+          "lesson": "library.lives.2"
+        },
+        {
+          "lesson": "library.lives.3"
+        },
+        {
+          "lesson": "arabic.roots.2"
+        },
+        {
+          "lesson": "foundations.authority.2"
+        },
+        {
+          "lesson": "usul-al-fiqh.sources.1"
+        },
+        {
+          "lesson": "usul-al-fiqh.rulings.1"
+        }
       ]
     },
     {
@@ -142,15 +341,57 @@
       "title": "Schools of theology",
       "summary": "What an aqeedah school is and how the schools differ. Sunni learners choose one at the end.",
       "steps": [
-        { "lesson": "foundations.schools-intro.2" },
-        { "lesson": "aqeedah.schools.1", "when": { "family": "sunni" } },
-        { "lesson": "aqeedah.schools.2", "when": { "family": "sunni" } },
-        { "lesson": "aqeedah.schools.3", "when": { "family": "sunni" } },
-        { "lesson": "aqeedah.schools.4", "when": { "family": "sunni" } },
-        { "lesson": "aqeedah.schools.5", "when": { "tradition": "twelver" } },
-        { "lesson": "aqeedah.schools.6", "when": { "tradition": "zaydi" } },
-        { "lesson": "aqeedah.schools.7", "when": { "tradition": "ismaili" } },
-        { "choice": "aqeedah", "when": { "family": "sunni" } }
+        {
+          "lesson": "foundations.schools-intro.2"
+        },
+        {
+          "lesson": "aqeedah.schools.1",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "aqeedah.schools.2",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "aqeedah.schools.3",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "aqeedah.schools.4",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "aqeedah.schools.5",
+          "when": {
+            "tradition": "twelver"
+          }
+        },
+        {
+          "lesson": "aqeedah.schools.6",
+          "when": {
+            "tradition": "zaydi"
+          }
+        },
+        {
+          "lesson": "aqeedah.schools.7",
+          "when": {
+            "tradition": "ismaili"
+          }
+        },
+        {
+          "choice": "aqeedah",
+          "when": {
+            "family": "sunni"
+          }
+        }
       ]
     },
     {
@@ -158,17 +399,66 @@
       "title": "Schools of law",
       "summary": "What a madhab is, which choices are tied together, and the schools themselves. Sunni learners choose one at the end.",
       "steps": [
-        { "lesson": "foundations.schools-intro.1" },
-        { "lesson": "foundations.schools-intro.3" },
-        { "lesson": "fiqh.madhabs.1", "when": { "family": "sunni" } },
-        { "lesson": "fiqh.madhabs.2", "when": { "family": "sunni" } },
-        { "lesson": "fiqh.madhabs.3", "when": { "family": "sunni" } },
-        { "lesson": "fiqh.madhabs.4", "when": { "family": "sunni" } },
-        { "lesson": "fiqh.madhabs.5", "when": { "family": "sunni" } },
-        { "lesson": "fiqh.madhabs.6", "when": { "tradition": "twelver" } },
-        { "lesson": "fiqh.madhabs.7", "when": { "tradition": "zaydi" } },
-        { "lesson": "fiqh.madhabs.8", "when": { "tradition": "ismaili" } },
-        { "choice": "madhab", "when": { "family": "sunni" } }
+        {
+          "lesson": "foundations.schools-intro.1"
+        },
+        {
+          "lesson": "foundations.schools-intro.3"
+        },
+        {
+          "lesson": "fiqh.madhabs.1",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.2",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.3",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.4",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.5",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.6",
+          "when": {
+            "tradition": "twelver"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.7",
+          "when": {
+            "tradition": "zaydi"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.8",
+          "when": {
+            "tradition": "ismaili"
+          }
+        },
+        {
+          "choice": "madhab",
+          "when": {
+            "family": "sunni"
+          }
+        }
       ]
     },
     {
@@ -176,7 +466,9 @@
       "title": "How you see rulings",
       "summary": "Choose whether rulings show only your own school, or your school first and the others below it.",
       "steps": [
-        { "choice": "rulingsView" }
+        {
+          "choice": "rulingsView"
+        }
       ]
     },
     {
@@ -184,9 +476,24 @@
       "title": "Further choices",
       "summary": "Optional: Sufism for Sunni learners, and following a marja' for Twelver learners.",
       "steps": [
-        { "lesson": "tasawwuf.concepts.1", "when": { "family": "sunni" } },
-        { "choice": "sufism", "when": { "family": "sunni" } },
-        { "lesson": "fiqh.madhabs.9", "when": { "tradition": "twelver" } }
+        {
+          "lesson": "tasawwuf.concepts.1",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "choice": "sufism",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "fiqh.madhabs.9",
+          "when": {
+            "tradition": "twelver"
+          }
+        }
       ]
     },
     {
@@ -194,32 +501,90 @@
       "title": "Worship in your school",
       "summary": "Purity, prayer, funerals, fasting, zakat and hajj, as your school rules on them.",
       "steps": [
-        { "lesson": "fiqh.purity.1" },
-        { "lesson": "fiqh.purity.2" },
-        { "lesson": "fiqh.purity.3" },
-        { "lesson": "fiqh.purity.4" },
-        { "lesson": "fiqh.purity.5" },
-        { "lesson": "fiqh.prayer.1" },
-        { "lesson": "fiqh.prayer.3" },
-        { "lesson": "fiqh.prayer.2" },
-        { "lesson": "fiqh.prayer.4" },
-        { "lesson": "fiqh.funerals.1" },
-        { "lesson": "fiqh.prayer.5" },
-        { "lesson": "fiqh.prayer.6" },
-        { "lesson": "fiqh.prayer.7" },
-        { "lesson": "fiqh.prayer.8" },
-        { "lesson": "fiqh.prayer.9" },
-        { "lesson": "fiqh.dress.1" },
-        { "lesson": "fiqh.fasting.1" },
-        { "lesson": "fiqh.fasting.2" },
-        { "lesson": "fiqh.fasting.3" },
-        { "lesson": "fiqh.fasting.4" },
-        { "lesson": "fiqh.zakat.1" },
-        { "lesson": "fiqh.zakat.2" },
-        { "lesson": "fiqh.hajj.1" },
-        { "lesson": "fiqh.hajj.2" },
-        { "lesson": "fiqh.zaydi.1", "when": { "tradition": "zaydi" } },
-        { "lesson": "fiqh.ismaili.1", "when": { "tradition": "ismaili" } }
+        {
+          "lesson": "fiqh.purity.1"
+        },
+        {
+          "lesson": "fiqh.purity.2"
+        },
+        {
+          "lesson": "fiqh.purity.3"
+        },
+        {
+          "lesson": "fiqh.purity.4"
+        },
+        {
+          "lesson": "fiqh.purity.5"
+        },
+        {
+          "lesson": "fiqh.prayer.1"
+        },
+        {
+          "lesson": "fiqh.prayer.3"
+        },
+        {
+          "lesson": "fiqh.prayer.2"
+        },
+        {
+          "lesson": "fiqh.prayer.4"
+        },
+        {
+          "lesson": "fiqh.funerals.1"
+        },
+        {
+          "lesson": "fiqh.prayer.5"
+        },
+        {
+          "lesson": "fiqh.prayer.6"
+        },
+        {
+          "lesson": "fiqh.prayer.7"
+        },
+        {
+          "lesson": "fiqh.prayer.8"
+        },
+        {
+          "lesson": "fiqh.prayer.9"
+        },
+        {
+          "lesson": "fiqh.dress.1"
+        },
+        {
+          "lesson": "fiqh.fasting.1"
+        },
+        {
+          "lesson": "fiqh.fasting.2"
+        },
+        {
+          "lesson": "fiqh.fasting.3"
+        },
+        {
+          "lesson": "fiqh.fasting.4"
+        },
+        {
+          "lesson": "fiqh.zakat.1"
+        },
+        {
+          "lesson": "fiqh.zakat.2"
+        },
+        {
+          "lesson": "fiqh.hajj.1"
+        },
+        {
+          "lesson": "fiqh.hajj.2"
+        },
+        {
+          "lesson": "fiqh.zaydi.1",
+          "when": {
+            "tradition": "zaydi"
+          }
+        },
+        {
+          "lesson": "fiqh.ismaili.1",
+          "when": {
+            "tradition": "ismaili"
+          }
+        }
       ]
     },
     {
@@ -227,24 +592,75 @@
       "title": "Belief in depth",
       "summary": "God's attributes, predestination, faith and the afterlife, as your school teaches them.",
       "steps": [
-        { "lesson": "quranic-sciences.muhkam.1" },
-        { "lesson": "quranic-sciences.letters.1" },
-        { "lesson": "quranic-sciences.oaths.1" },
-        { "lesson": "aqeedah.attributes.1" },
-        { "lesson": "aqeedah.qadar.1" },
-        { "lesson": "aqeedah.qadar.2" },
-        { "lesson": "sects.early.1" },
-        { "lesson": "foundations.choosing-tradition.4" },
-        { "lesson": "sects.early.2" },
-        { "lesson": "aqeedah.iman.1" },
-        { "lesson": "aqeedah.eschatology.2" },
-        { "lesson": "aqeedah.eschatology.3" },
-        { "lesson": "aqeedah.prophethood.1" },
-        { "lesson": "aqeedah.imamate.1", "when": { "family": "shia" } },
-        { "lesson": "sects.shia-branches.2", "when": { "family": "shia" } },
-        { "lesson": "aqeedah.religions.1" },
-        { "lesson": "sects.heresiography.1" },
-        { "lesson": "library.creed-books.1" }
+        {
+          "lesson": "quranic-sciences.muhkam.1"
+        },
+        {
+          "lesson": "quranic-sciences.letters.1"
+        },
+        {
+          "lesson": "quranic-sciences.oaths.1"
+        },
+        {
+          "lesson": "aqeedah.attributes.1"
+        },
+        {
+          "lesson": "aqeedah.qadar.1"
+        },
+        {
+          "lesson": "aqeedah.qadar.2"
+        },
+        {
+          "lesson": "sects.early.1"
+        },
+        {
+          "lesson": "foundations.choosing-tradition.4"
+        },
+        {
+          "lesson": "sects.early.2"
+        },
+        {
+          "lesson": "aqeedah.iman.1"
+        },
+        {
+          "lesson": "aqeedah.eschatology.2"
+        },
+        {
+          "lesson": "aqeedah.eschatology.3"
+        },
+        {
+          "lesson": "aqeedah.prophethood.1"
+        },
+        {
+          "lesson": "aqeedah.imamate.1",
+          "when": {
+            "family": "shia"
+          }
+        },
+        {
+          "lesson": "sects.shia-branches.2",
+          "when": {
+            "family": "shia"
+          }
+        },
+        {
+          "lesson": "aqeedah.religions.1"
+        },
+        {
+          "lesson": "sects.heresiography.1"
+        },
+        {
+          "lesson": "library.creed-books.1"
+        },
+        {
+          "lesson": "aqeedah.imamate.2",
+          "when": {
+            "family": "shia"
+          }
+        },
+        {
+          "lesson": "aqeedah.religions.2"
+        }
       ]
     },
     {
@@ -252,88 +668,255 @@
       "title": "How the sources are judged",
       "summary": "Hadith grading, the compilation of the Quran, and how the commentators differ.",
       "steps": [
-        { "lesson": "hadith-sciences.isnad.1" },
-        { "lesson": "hadith-sciences.writing.1" },
-        { "lesson": "hadith-sciences.transmission.1" },
-        { "lesson": "hadith-sciences.grading.1" },
-        { "lesson": "hadith-sciences.grading.2" },
-        { "lesson": "hadith-sciences.grading.3" },
-        { "lesson": "hadith-sciences.fabrication.1" },
-        { "lesson": "hadith-sciences.famous.1" },
-        { "lesson": "hadith-collections.women.1" },
-        { "lesson": "hadith-sciences.rijal.1" },
-        { "lesson": "hadith-sciences.criteria.1" },
-        { "lesson": "quran.surahs.3" },
-        { "lesson": "hadith-sciences.defects.1" },
-        { "lesson": "hadith-sciences.matn.1" },
-        { "lesson": "hadith-collections.sunni.2" },
-        { "lesson": "hadith-collections.sunni.3" },
-        { "lesson": "hadith-sciences.rijal.2" },
-        { "lesson": "hadith-sciences.companions.1" },
-        { "lesson": "hadith-sciences.conflict.1" },
-        { "lesson": "hadith-sciences.tracing.1" },
-        { "lesson": "library.hadith-scholars.1" },
-        { "lesson": "library.shia-scholars.1" },
-        { "lesson": "hadith-sciences.quran-only.1" },
-        { "lesson": "hadith-collections.genres.1", "when": { "family": "sunni" } },
-        { "lesson": "hadith-collections.early.1" },
-        { "lesson": "sira.sources.1" },
-        { "lesson": "library.historians.1" },
-        { "lesson": "library.reference.1" },
-        { "lesson": "library.travellers.1" },
-        { "lesson": "library.adab.1" },
-        { "lesson": "sira.marriages.1" },
-        { "lesson": "sira.marriages.2" },
-        { "lesson": "sira.family.1" },
-        { "lesson": "sira.companions.1" },
-        { "lesson": "sira.companions.2" },
-        { "lesson": "sira.battles.1" },
-        { "lesson": "sira.battles.2" },
-        { "lesson": "sira.battles.3" },
-        { "lesson": "sira.wealth.1" },
-        { "lesson": "sira.letters.1" },
-        { "lesson": "sira.tabuk.1" },
-        { "lesson": "sira.delegations.1" },
-        { "lesson": "sira.farewell.1" },
-        { "lesson": "sira.person.1" },
-        { "lesson": "sira.daily.1" },
-        { "lesson": "sira.ghadir.1" },
-        { "lesson": "sira.miracles.1" },
-        { "lesson": "fiqh.music.1" },
-        { "lesson": "fiqh.images.1" },
-        { "lesson": "quranic-sciences.compilation.1" },
-        { "lesson": "quranic-sciences.mushaf.1" },
-        { "lesson": "quranic-sciences.compilation.2" },
-        { "lesson": "quranic-sciences.chronology.1" },
-        { "lesson": "quranic-sciences.qiraat.1" },
-        { "lesson": "quranic-sciences.qiraat.2" },
-        { "lesson": "quranic-sciences.asbab.1" },
-        { "lesson": "quranic-sciences.naskh.1" },
-        { "lesson": "tafsir.types.1" },
-        { "lesson": "tafsir.types.2" },
-        { "lesson": "library.commentators.1" },
-        { "lesson": "library.commentators.2" },
-        { "lesson": "quranic-sciences.ijaz.1" },
-        { "lesson": "aqeedah.prophethood.2" },
-        { "lesson": "aqeedah.prophethood.3" },
-        { "lesson": "quranic-sciences.science.1" },
-        { "lesson": "quranic-sciences.language.1" },
-        { "lesson": "tafsir.types.3" },
-        { "lesson": "arabic.reading.1" },
-        { "lesson": "tafsir.comparing.1" },
-        { "lesson": "tafsir.comparing.2" },
-        { "lesson": "tafsir.comparing.4" },
-        { "lesson": "tafsir.comparing.5" },
-        { "lesson": "tafsir.comparing.8" },
-        { "lesson": "tafsir.comparing.9" },
-        { "lesson": "tafsir.comparing.10" },
-        { "lesson": "tafsir.comparing.11" },
-        { "lesson": "tafsir.comparing.13" },
-        { "lesson": "tafsir.comparing.14" },
-        { "lesson": "tafsir.comparing.15" },
-        { "lesson": "tafsir.comparing.16" },
-        { "lesson": "tafsir.comparing.17" },
-        { "lesson": "tafsir.comparing.6" }
+        {
+          "lesson": "hadith-sciences.isnad.1"
+        },
+        {
+          "lesson": "hadith-sciences.writing.1"
+        },
+        {
+          "lesson": "hadith-sciences.transmission.1"
+        },
+        {
+          "lesson": "hadith-sciences.grading.1"
+        },
+        {
+          "lesson": "hadith-sciences.grading.2"
+        },
+        {
+          "lesson": "hadith-sciences.grading.3"
+        },
+        {
+          "lesson": "hadith-sciences.fabrication.1"
+        },
+        {
+          "lesson": "hadith-sciences.famous.1"
+        },
+        {
+          "lesson": "hadith-collections.women.1"
+        },
+        {
+          "lesson": "hadith-sciences.rijal.1"
+        },
+        {
+          "lesson": "hadith-sciences.criteria.1"
+        },
+        {
+          "lesson": "quran.surahs.3"
+        },
+        {
+          "lesson": "hadith-sciences.defects.1"
+        },
+        {
+          "lesson": "hadith-sciences.matn.1"
+        },
+        {
+          "lesson": "hadith-collections.sunni.2"
+        },
+        {
+          "lesson": "hadith-collections.sunni.3"
+        },
+        {
+          "lesson": "hadith-sciences.rijal.2"
+        },
+        {
+          "lesson": "hadith-sciences.companions.1"
+        },
+        {
+          "lesson": "hadith-sciences.conflict.1"
+        },
+        {
+          "lesson": "hadith-sciences.tracing.1"
+        },
+        {
+          "lesson": "library.hadith-scholars.1"
+        },
+        {
+          "lesson": "library.shia-scholars.1"
+        },
+        {
+          "lesson": "hadith-sciences.quran-only.1"
+        },
+        {
+          "lesson": "hadith-collections.genres.1",
+          "when": {
+            "family": "sunni"
+          }
+        },
+        {
+          "lesson": "hadith-collections.early.1"
+        },
+        {
+          "lesson": "sira.sources.1"
+        },
+        {
+          "lesson": "library.historians.1"
+        },
+        {
+          "lesson": "library.reference.1"
+        },
+        {
+          "lesson": "library.travellers.1"
+        },
+        {
+          "lesson": "library.adab.1"
+        },
+        {
+          "lesson": "sira.marriages.1"
+        },
+        {
+          "lesson": "sira.marriages.2"
+        },
+        {
+          "lesson": "sira.family.1"
+        },
+        {
+          "lesson": "sira.companions.1"
+        },
+        {
+          "lesson": "sira.companions.2"
+        },
+        {
+          "lesson": "sira.battles.1"
+        },
+        {
+          "lesson": "sira.battles.2"
+        },
+        {
+          "lesson": "sira.battles.3"
+        },
+        {
+          "lesson": "sira.wealth.1"
+        },
+        {
+          "lesson": "sira.letters.1"
+        },
+        {
+          "lesson": "sira.tabuk.1"
+        },
+        {
+          "lesson": "sira.delegations.1"
+        },
+        {
+          "lesson": "sira.farewell.1"
+        },
+        {
+          "lesson": "sira.person.1"
+        },
+        {
+          "lesson": "sira.daily.1"
+        },
+        {
+          "lesson": "sira.ghadir.1"
+        },
+        {
+          "lesson": "sira.miracles.1"
+        },
+        {
+          "lesson": "fiqh.music.1"
+        },
+        {
+          "lesson": "fiqh.images.1"
+        },
+        {
+          "lesson": "quranic-sciences.compilation.1"
+        },
+        {
+          "lesson": "quranic-sciences.mushaf.1"
+        },
+        {
+          "lesson": "quranic-sciences.compilation.2"
+        },
+        {
+          "lesson": "quranic-sciences.chronology.1"
+        },
+        {
+          "lesson": "quranic-sciences.qiraat.1"
+        },
+        {
+          "lesson": "quranic-sciences.qiraat.2"
+        },
+        {
+          "lesson": "quranic-sciences.asbab.1"
+        },
+        {
+          "lesson": "quranic-sciences.naskh.1"
+        },
+        {
+          "lesson": "tafsir.types.1"
+        },
+        {
+          "lesson": "tafsir.types.2"
+        },
+        {
+          "lesson": "library.commentators.1"
+        },
+        {
+          "lesson": "library.commentators.2"
+        },
+        {
+          "lesson": "quranic-sciences.ijaz.1"
+        },
+        {
+          "lesson": "aqeedah.prophethood.2"
+        },
+        {
+          "lesson": "aqeedah.prophethood.3"
+        },
+        {
+          "lesson": "quranic-sciences.science.1"
+        },
+        {
+          "lesson": "quranic-sciences.language.1"
+        },
+        {
+          "lesson": "tafsir.types.3"
+        },
+        {
+          "lesson": "arabic.reading.1"
+        },
+        {
+          "lesson": "tafsir.comparing.1"
+        },
+        {
+          "lesson": "tafsir.comparing.2"
+        },
+        {
+          "lesson": "tafsir.comparing.4"
+        },
+        {
+          "lesson": "tafsir.comparing.5"
+        },
+        {
+          "lesson": "tafsir.comparing.8"
+        },
+        {
+          "lesson": "tafsir.comparing.9"
+        },
+        {
+          "lesson": "tafsir.comparing.10"
+        },
+        {
+          "lesson": "tafsir.comparing.11"
+        },
+        {
+          "lesson": "tafsir.comparing.13"
+        },
+        {
+          "lesson": "tafsir.comparing.14"
+        },
+        {
+          "lesson": "tafsir.comparing.15"
+        },
+        {
+          "lesson": "tafsir.comparing.16"
+        },
+        {
+          "lesson": "tafsir.comparing.17"
+        },
+        {
+          "lesson": "tafsir.comparing.6"
+        }
       ]
     },
     {
@@ -341,69 +924,204 @@
       "title": "Law beyond worship",
       "summary": "Trade, food, family, crime, war, non-Muslims, apostasy and government, in the order the classical manuals use, then the methods behind them.",
       "steps": [
-        { "lesson": "usul-al-fiqh.sources.2" },
-        { "lesson": "library.law-books.1" },
-        { "lesson": "library.fatwas.1" },
-        { "lesson": "fiqh.trade.1" },
-        { "lesson": "fiqh.trade.2" },
-        { "lesson": "fiqh.trade.3" },
-        { "lesson": "fiqh.trade.4" },
-        { "lesson": "fiqh.trade.5" },
-        { "lesson": "fiqh.trade.6" },
-        { "lesson": "fiqh.trade.8" },
-        { "lesson": "fiqh.trade.7" },
-        { "lesson": "fiqh.food.1" },
-        { "lesson": "fiqh.food.2" },
-        { "lesson": "fiqh.food.3" },
-        { "lesson": "fiqh.oaths.1" },
-        { "lesson": "fiqh.zakat.3" },
-        { "lesson": "fiqh.hajj.3" },
-        { "lesson": "fiqh.family.1" },
-        { "lesson": "tafsir.comparing.3" },
-        { "lesson": "tafsir.comparing.7" },
-        { "lesson": "fiqh.family.2" },
-        { "lesson": "fiqh.family.3" },
-        { "lesson": "fiqh.family.4" },
-        { "lesson": "fiqh.family.5" },
-        { "lesson": "fiqh.family.6" },
-        { "lesson": "fiqh.family.8" },
-        { "lesson": "fiqh.inheritance.1" },
-        { "lesson": "fiqh.inheritance.2" },
-        { "lesson": "fiqh.zaydi.2", "when": { "tradition": "zaydi" } },
-        { "lesson": "fiqh.ismaili.2", "when": { "tradition": "ismaili" } },
-        { "lesson": "tafsir.comparing.12" },
-        { "lesson": "fiqh.crime.1" },
-        { "lesson": "fiqh.crime.2" },
-        { "lesson": "fiqh.crime.3" },
-        { "lesson": "fiqh.medicine.1" },
-        { "lesson": "fiqh.jihad.1" },
-        { "lesson": "fiqh.non-muslims.1" },
-        { "lesson": "fiqh.slavery.1" },
-        { "lesson": "fiqh.inheritance.3" },
-        { "lesson": "fiqh.apostasy.1" },
-        { "lesson": "fiqh.family.7" },
-        { "lesson": "aqeedah.iman.2" },
-        { "lesson": "aqeedah.iman.3" },
-        { "lesson": "aqeedah.unseen.2" },
-        { "lesson": "fiqh.crime.4" },
-        { "lesson": "fiqh.governance.1" },
-        { "lesson": "fiqh.courts.1" },
-        { "lesson": "fiqh.courts.2" },
-        { "lesson": "fiqh.zaydi.3", "when": { "tradition": "zaydi" } },
-        { "lesson": "fiqh.governance.2" },
-        { "lesson": "fiqh.governance.3" },
-        { "lesson": "fiqh.games.1" },
-        { "lesson": "usul-al-fiqh.methods.1" },
-        { "lesson": "usul-al-fiqh.sources.3" },
-        { "lesson": "usul-al-fiqh.sources.4" },
-        { "lesson": "usul-al-fiqh.sources.5" },
-        { "lesson": "usul-al-fiqh.language.1" },
-        { "lesson": "usul-al-fiqh.language.2" },
-        { "lesson": "usul-al-fiqh.methods.3" },
-        { "lesson": "usul-al-fiqh.ijtihad.1" },
-        { "lesson": "usul-al-fiqh.methods.2" },
-        { "lesson": "usul-al-fiqh.maxims.1" },
-        { "lesson": "usul-al-fiqh.maxims.2" }
+        {
+          "lesson": "usul-al-fiqh.sources.2"
+        },
+        {
+          "lesson": "library.law-books.1"
+        },
+        {
+          "lesson": "library.fatwas.1"
+        },
+        {
+          "lesson": "fiqh.trade.1"
+        },
+        {
+          "lesson": "fiqh.trade.2"
+        },
+        {
+          "lesson": "fiqh.trade.3"
+        },
+        {
+          "lesson": "fiqh.trade.4"
+        },
+        {
+          "lesson": "fiqh.trade.5"
+        },
+        {
+          "lesson": "fiqh.trade.6"
+        },
+        {
+          "lesson": "fiqh.trade.8"
+        },
+        {
+          "lesson": "fiqh.trade.7"
+        },
+        {
+          "lesson": "fiqh.food.1"
+        },
+        {
+          "lesson": "fiqh.food.2"
+        },
+        {
+          "lesson": "fiqh.food.3"
+        },
+        {
+          "lesson": "fiqh.oaths.1"
+        },
+        {
+          "lesson": "fiqh.zakat.3"
+        },
+        {
+          "lesson": "fiqh.hajj.3"
+        },
+        {
+          "lesson": "fiqh.family.1"
+        },
+        {
+          "lesson": "tafsir.comparing.3"
+        },
+        {
+          "lesson": "tafsir.comparing.7"
+        },
+        {
+          "lesson": "fiqh.family.2"
+        },
+        {
+          "lesson": "fiqh.family.3"
+        },
+        {
+          "lesson": "fiqh.family.4"
+        },
+        {
+          "lesson": "fiqh.family.5"
+        },
+        {
+          "lesson": "fiqh.family.6"
+        },
+        {
+          "lesson": "fiqh.family.8"
+        },
+        {
+          "lesson": "fiqh.inheritance.1"
+        },
+        {
+          "lesson": "fiqh.inheritance.2"
+        },
+        {
+          "lesson": "fiqh.zaydi.2",
+          "when": {
+            "tradition": "zaydi"
+          }
+        },
+        {
+          "lesson": "fiqh.ismaili.2",
+          "when": {
+            "tradition": "ismaili"
+          }
+        },
+        {
+          "lesson": "tafsir.comparing.12"
+        },
+        {
+          "lesson": "fiqh.crime.1"
+        },
+        {
+          "lesson": "fiqh.crime.2"
+        },
+        {
+          "lesson": "fiqh.crime.3"
+        },
+        {
+          "lesson": "fiqh.medicine.1"
+        },
+        {
+          "lesson": "fiqh.jihad.1"
+        },
+        {
+          "lesson": "fiqh.non-muslims.1"
+        },
+        {
+          "lesson": "fiqh.slavery.1"
+        },
+        {
+          "lesson": "fiqh.inheritance.3"
+        },
+        {
+          "lesson": "fiqh.apostasy.1"
+        },
+        {
+          "lesson": "fiqh.family.7"
+        },
+        {
+          "lesson": "aqeedah.iman.2"
+        },
+        {
+          "lesson": "aqeedah.iman.3"
+        },
+        {
+          "lesson": "aqeedah.unseen.2"
+        },
+        {
+          "lesson": "fiqh.crime.4"
+        },
+        {
+          "lesson": "fiqh.governance.1"
+        },
+        {
+          "lesson": "fiqh.courts.1"
+        },
+        {
+          "lesson": "fiqh.courts.2"
+        },
+        {
+          "lesson": "fiqh.zaydi.3",
+          "when": {
+            "tradition": "zaydi"
+          }
+        },
+        {
+          "lesson": "fiqh.governance.2"
+        },
+        {
+          "lesson": "fiqh.governance.3"
+        },
+        {
+          "lesson": "fiqh.games.1"
+        },
+        {
+          "lesson": "usul-al-fiqh.methods.1"
+        },
+        {
+          "lesson": "usul-al-fiqh.sources.3"
+        },
+        {
+          "lesson": "usul-al-fiqh.sources.4"
+        },
+        {
+          "lesson": "usul-al-fiqh.sources.5"
+        },
+        {
+          "lesson": "usul-al-fiqh.language.1"
+        },
+        {
+          "lesson": "usul-al-fiqh.language.2"
+        },
+        {
+          "lesson": "usul-al-fiqh.methods.3"
+        },
+        {
+          "lesson": "usul-al-fiqh.ijtihad.1"
+        },
+        {
+          "lesson": "usul-al-fiqh.methods.2"
+        },
+        {
+          "lesson": "usul-al-fiqh.maxims.1"
+        },
+        {
+          "lesson": "usul-al-fiqh.maxims.2"
+        }
       ]
     },
     {
@@ -411,12 +1129,30 @@
       "title": "Ethics and the inner life",
       "summary": "The akhlaq literature, the Sufi orders and the debate over Sufism.",
       "steps": [
-        { "lesson": "tasawwuf.orders.1" },
-        { "lesson": "tasawwuf.debate.1" },
-        { "lesson": "tasawwuf.concepts.2" },
-        { "lesson": "library.sufi-books.1" },
-        { "lesson": "library.philosophers.1" },
-        { "lesson": "library.philosophers.2" }
+        {
+          "lesson": "tasawwuf.orders.1"
+        },
+        {
+          "lesson": "tasawwuf.debate.1"
+        },
+        {
+          "lesson": "tasawwuf.debate.2"
+        },
+        {
+          "lesson": "tasawwuf.concepts.2"
+        },
+        {
+          "lesson": "tasawwuf.orders.2"
+        },
+        {
+          "lesson": "library.sufi-books.1"
+        },
+        {
+          "lesson": "library.philosophers.1"
+        },
+        {
+          "lesson": "library.philosophers.2"
+        }
       ]
     },
     {
@@ -424,38 +1160,105 @@
       "title": "From empires to today",
       "summary": "The later caliphates and empires, the createdness trial, colonial rule, reform and modern movements.",
       "steps": [
-        { "lesson": "history.empires.1" },
-        { "lesson": "history.umayyads.1" },
-        { "lesson": "history.abbasids.1" },
-        { "lesson": "history.baghdad.1" },
-        { "lesson": "history.andalus.1" },
-        { "lesson": "history.small-states.1" },
-        { "lesson": "history.small-states.2" },
-        { "lesson": "history.spread.1" },
-        { "lesson": "history.learning.1" },
-        { "lesson": "history.courts.1" },
-        { "lesson": "history.science.1" },
-        { "lesson": "history.slavery.1" },
-        { "lesson": "history.slavery.2" },
-        { "lesson": "history.women.1" },
-        { "lesson": "history.women.2" },
-        { "lesson": "history.empires.2" },
-        { "lesson": "history.crusades.1" },
-        { "lesson": "history.mongols.1" },
-        { "lesson": "history.plague.1" },
-        { "lesson": "history.ismailis.1" },
-        { "lesson": "history.sanctuaries.1" },
-        { "lesson": "history.sanctuaries.2" },
-        { "lesson": "history.empires.3" },
-        { "lesson": "history.india.1" },
-        { "lesson": "history.reform.1" },
-        { "lesson": "aqeedah.quran-created.1" },
-        { "lesson": "sects.early.3" },
-        { "lesson": "aqeedah.attributes.2" },
-        { "lesson": "aqeedah.attributes.3" },
-        { "lesson": "history.modern.1" },
-        { "lesson": "library.modern-authors.1" },
-        { "lesson": "sects.modern.1" }
+        {
+          "lesson": "history.empires.1"
+        },
+        {
+          "lesson": "history.umayyads.1"
+        },
+        {
+          "lesson": "history.abbasids.1"
+        },
+        {
+          "lesson": "history.baghdad.1"
+        },
+        {
+          "lesson": "history.andalus.1"
+        },
+        {
+          "lesson": "history.small-states.1"
+        },
+        {
+          "lesson": "history.small-states.2"
+        },
+        {
+          "lesson": "history.spread.1"
+        },
+        {
+          "lesson": "history.learning.1"
+        },
+        {
+          "lesson": "history.courts.1"
+        },
+        {
+          "lesson": "history.science.1"
+        },
+        {
+          "lesson": "history.slavery.1"
+        },
+        {
+          "lesson": "history.slavery.2"
+        },
+        {
+          "lesson": "history.women.1"
+        },
+        {
+          "lesson": "history.women.2"
+        },
+        {
+          "lesson": "history.empires.2"
+        },
+        {
+          "lesson": "history.crusades.1"
+        },
+        {
+          "lesson": "history.mongols.1"
+        },
+        {
+          "lesson": "history.plague.1"
+        },
+        {
+          "lesson": "history.ismailis.1"
+        },
+        {
+          "lesson": "history.sanctuaries.1"
+        },
+        {
+          "lesson": "history.sanctuaries.2"
+        },
+        {
+          "lesson": "history.empires.3"
+        },
+        {
+          "lesson": "history.india.1"
+        },
+        {
+          "lesson": "history.reform.1"
+        },
+        {
+          "lesson": "aqeedah.quran-created.1"
+        },
+        {
+          "lesson": "sects.early.3"
+        },
+        {
+          "lesson": "aqeedah.attributes.2"
+        },
+        {
+          "lesson": "aqeedah.attributes.3"
+        },
+        {
+          "lesson": "history.modern.1"
+        },
+        {
+          "lesson": "library.modern-authors.1"
+        },
+        {
+          "lesson": "sects.modern.1"
+        },
+        {
+          "lesson": "aqeedah.quran-created.2"
+        }
       ]
     }
   ]
