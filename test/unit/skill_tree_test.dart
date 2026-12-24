@@ -135,16 +135,18 @@ void main() {
       expect(first.intersection(second), isEmpty);
     });
 
-    test('a second try has new questions where a lesson has ten', () {
+    // Two questions about one word count once, as the check never asks both.
+    test('a second try has new questions where a lesson has more', () {
       final checks = CheckBuilder(content, bank, random: Random(2));
       for (final t in trees.all) {
         for (final x in t.written) {
-          if (bank.questionsIfAny(x.id).length < checkLength + 2) continue;
+          final spare = checks.differentQuestions(x.id) - checkLength;
+          if (spare <= 0) continue;
           final first = {for (final q in checks.forTopic(x.id)) q.id};
           final again = {for (final q in checks.forTopic(x.id)) q.id};
           expect(
             again.difference(first).length,
-            greaterThanOrEqualTo(2),
+            greaterThanOrEqualTo(min(2, spare)),
             reason: x.id,
           );
         }
