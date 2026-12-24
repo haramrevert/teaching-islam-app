@@ -32,6 +32,9 @@ class CheckBuilder {
   /// How many questions the check of one lesson will have.
   int lengthFor(String lessonId) => min(checkLength, _pool(lessonId).length);
 
+  /// How many different questions a lesson has, one per word.
+  int differentQuestions(String lessonId) => _pool(lessonId).length;
+
   /// The check after one lesson.
   List<Question> forTopic(String lessonId) {
     final picked = _pick(lessonId, checkLength);
