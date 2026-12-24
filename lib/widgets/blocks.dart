@@ -143,7 +143,12 @@ String citationLabel(Map<String, dynamic> c, ContentRepository content) {
       final w = where();
       return w.isEmpty ? head : '$head, $w';
     default:
-      return c['url'] as String? ?? '';
+      // Only the website: the rest of an address is no help to a reader and can be a long
+      // row of signs. The link under the quote opens the page itself.
+      final host = Uri.tryParse(c['url'] as String? ?? '')?.host ?? '';
+      return host.isEmpty
+          ? 'Website'
+          : 'Website ${host.replaceFirst('www.', '')}';
   }
 }
 
