@@ -5,12 +5,12 @@
   "module": "fasting",
   "order": 2,
   "stage": "specialist",
-  "title": "What breaks the fast, and who is excused",
-  "summary": "What ends a fast, when the heavy expiation is due, and what the sick, the traveller, women in menstruation, pregnancy or nursing, and the old owe instead, in the four Sunni schools and Ja'fari fiqh, from each school's own books.",
+  "title": "What breaks the fast",
+  "summary": "What ends a fast and what does no harm, when the heavy expiation is due, and who must pay it, in the four Sunni schools and Ja'fari fiqh, from each school's own books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "Someone fasting in Ramadan wants to know three things. What ends my fast? What do I owe if that happens? And who does not have to fast at all? The law books answer all three, and the answers can cost anything from one extra day to two months.\n\nThe first lesson on fasting showed what fasting is, and what each school says about eating by mistake because you forgot. This lesson goes on to everything else. It quotes mainly these manuals: *al-Hidaya* (Hanafi), *al-Risala* and Khalil's *Mukhtasar* (Maliki), the *Minhaj* (Shafi'i), the *'Umda* (Hanbali) and the *Shara'i'* (Ja'fari)."
+      "markdown": "Someone fasting in Ramadan wants to know two things. What ends my fast? And what do I owe if that happens? The answers in the law books run from one extra day to two months of fasting, and some of them add a punishment by the ruler.\n\nThe lesson \"Fasting in Ramadan\" showed what fasting is, and what each school says about eating by mistake because you forgot. This lesson goes on to everything else that can break a fast. Who may leave the fast, for example when ill or on a journey, is the subject of the next lesson. The books quoted most are *al-Hidaya* (Hanafi), *al-Risala* and Khalil's *Mukhtasar* (Maliki), the *Minhaj* (Shafi'i), the *'Umda* and the *Kafi* of Ibn Qudama (Hanbali) and the *Shara'i'* (Ja'fari)."
     },
     {
       "type": "quran",
@@ -52,7 +52,7 @@
     },
     {
       "type": "text",
-      "markdown": "**What does no harm.** Some things cannot be avoided, and the manuals let them pass: a fly in the throat, or a wet dream. Dust is on the Shafi'i, Hanbali and Maliki lists too, and *al-Hidaya* gives the same reason for the fly as for dust and smoke: nobody can keep them out. The Ja'fari *Shara'i'* is stricter about dust: letting it reach the throat spoils the fast.\n\n**Vomiting.** The rule is the same in all five: if it comes by itself, the fast stands. If you make yourself vomit, the day must be made up. (*Making up* a day means fasting another day later. The Arabic word is *qada'*.)",
+      "markdown": "**What does no harm.** Some things cannot be avoided, and the manuals let them pass: a fly in the throat, or a wet dream. Dust is on the Shafi'i, Hanbali and Maliki lists too, and *al-Hidaya* gives the same reason for the fly as for dust and smoke: nobody can keep them out. The Ja'fari *Shara'i'* is stricter about dust: letting it reach the throat spoils the fast.\n\n**Vomiting.** The rule is nearly the same in all five. If it comes by itself, the fast stands. If you make yourself vomit, the day must be made up. (*Making up* a day means fasting another day later. The Arabic word is *qada'*.) *Al-Hidaya* says this of a mouthful. About less than that, two students of Abu Hanifa disagree: for Muhammad the fast is lost, for Abu Yusuf it is not.",
       "sources": [
         {
           "kind": "book",
@@ -147,6 +147,15 @@
           "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=416",
           "quote": "يجب القضاء في الصوم الواجب، المتعين بتسعة أشياء ... وتعمد القيء، ولو ذرعه لم يفطر",
           "quoteTranslation": "In an obligatory fast tied to a set time, making up is required for nine things: ... and vomiting on purpose; if it overcame him, he has not broken his fast."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "121",
+          "url": "https://shamela.ws/book/11820/174",
+          "quote": "وإن كان أقل من ملء الفم فكذلك عند محمد رحمه الله لإطلاق الحديث وعند أبي يوسف رحمه الله لا يفسد لعدم الخروج حكما",
+          "quoteTranslation": "If it is less than a mouthful, the same holds according to Muhammad, God have mercy on him, because the hadith is unrestricted. According to Abu Yusuf, God have mercy on him, it does not spoil [the fast], because in the eyes of the law nothing has come out."
         }
       ]
     },
@@ -202,7 +211,7 @@
     },
     {
       "type": "text",
-      "markdown": "**Still unwashed at dawn.** After sex a full wash (*ghusl*) is needed before prayer. Must it be done before the fast begins? The Maliki *Risala* says the fast counts even if you wash after dawn. The *Shara'i'* says the opposite about someone who delays on purpose: the fast is spoiled, and as the last quote above shows, the heavy penalty is due. It also discusses two acts that are not on the other lists: lying about God, His Messenger or the Imams, and putting the head under water. Al-Hilli, its author, forbids both to someone fasting and holds that neither spoils the fast, though others in his school said so.",
+      "markdown": "**Still unwashed at dawn.** After sex a full wash (*ghusl*) is needed before prayer. Must it be done before the fast begins? The Maliki *Risala* says the fast counts even if you wash after dawn. The *Shara'i'* says the opposite about someone who delays on purpose and without need: the fast is spoiled, and as the last quote above shows, the heavy penalty is due. Someone who fell asleep once, meaning to wash, keeps the fast.\n\nThe *Shara'i'* also discusses two acts that are not on the other lists: lying about God, His Messenger or the Imams, and putting the head under water. Al-Hilli, its author, forbids both to someone fasting and holds that neither spoils the fast, though others in his school said so.",
       "sources": [
         {
           "kind": "book",
@@ -220,6 +229,15 @@
           "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=398",
           "quote": "وعن الكذب على الله وعلى رسوله وعلى الأئمة عليهم السلام، وهل يفسد الصوم بذلك ؟ قيل: نعم، وقيل لا، وهو الأشبه، وعن الارتماس، وقيل: لا يحرم بل يكره والأول أظهر، وهل يفسد بفعله ؟ الأشبه لا. وفي إيصال الغبار إلى الحلق خلاف، الأظهر التحريم وفساد الصوم، وعن البقاء على الجنابة عامدا حتى يطلع الفجر من غير ضرورة على الأشهر",
           "quoteTranslation": "And from lying about God, about His Messenger and about the Imams, peace be upon them. Is the fast spoiled by that? Some say yes and some say no, and that is the more fitting view. And from immersion. Some say it is not forbidden but disliked, and the first is more evident. Is it spoiled by doing it? The more fitting view is that it is not. About letting dust reach the throat there is disagreement; the most evident view is that it is forbidden and that the fast is spoiled. And from deliberately staying in a state of major impurity until dawn breaks, without necessity, on the better-known view."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "400",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=399",
+          "quote": "ولو أجنب فنام غير ناو للغسل فطلع الفجر، فسد الصوم. ولو كان نوى الغسل، صح صومه. ولو انتبه ثم نام ناويا للغسل، فأصبح نائما، فسد صومه وعليه قضاؤه",
+          "quoteTranslation": "If he came into a state of major impurity and slept without intending to wash, and dawn broke, the fast is spoiled. If he had intended to wash, his fast is valid. If he woke and then slept again intending to wash, and was asleep when morning came, his fast is spoiled and he must make it up."
         }
       ]
     },
@@ -368,7 +386,7 @@
     },
     {
       "type": "text",
-      "markdown": "**The heavy penalty.** One story stands behind the whole law of *expiation*. Abu Hurayra, a Companion, tells it in the first quote below.\n\nAll five schools keep the three acts named there: freeing a slave, fasting two months in a row, or feeding sixty poor people. The books take it for granted that people own slaves. The *Minhaj* adds that the slave must be a believer.\n\nA shorter version from the same Companion, in *Sahih Muslim*, is worded differently. It says only that the man \"broke his fast\", not how. And it joins the three acts with \"or\". Both words matter for the next two questions.",
+      "markdown": "**The heavy penalty.** One story stands behind most of the law of *expiation*. Abu Hurayra, a Companion, tells it in the first quote below.\n\nAll five schools keep the three acts named there: freeing a slave, fasting two months in a row, or feeding sixty poor people. The books take it for granted that people own slaves. The *Minhaj* adds that the slave must be a believer.\n\nA shorter version from the same Companion, in *Sahih Muslim*, is worded differently. It says only that the man \"broke his fast\", not how. And it joins the three acts with \"or\". Both words matter for the next two questions.",
       "sources": [
         {
           "kind": "hadith",
@@ -425,7 +443,7 @@
               "madhab": "maliki"
             }
           ],
-          "position": "Eating and drinking too, if done on purpose and without thinking it was allowed.",
+          "position": "Eating and drinking too, if done on purpose and without thinking it was allowed. Khalil narrows that excuse: a far-fetched reason, such as thinking that backbiting had already ended the fast, does not free a person from the expiation.",
           "evidence": [
             {
               "kind": "book",
@@ -434,6 +452,23 @@
               "url": "https://shamela.ws/book/11373/75",
               "quote": "وكل من أفطر متأولا فلا كفارة عليه وإنما الكفارة على من أفطر متعمدا بأكل أو شرب أو جماع مع القضاء",
               "quoteTranslation": "Whoever breaks his fast on the strength of an interpretation owes no expiation. Expiation is only for the one who breaks his fast deliberately by eating, drinking or intercourse, together with making up the day."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "62",
+              "url": "https://shamela.ws/book/11355/91",
+              "quote": "وكفر إن تعمد بلا تأويل قريب وجهل في رمضان فقط ... بخلاف بعيد التأويل: كراء ولم يقبل أو أفطر لحمى ثم حم أو لحيض ثم حصل أو حجامة أو غيبة",
+              "quoteTranslation": "He gives expiation if he acted deliberately, without a near interpretation and [without] ignorance, in Ramadan only ... A far-fetched interpretation is different: such as someone who saw [the new moon] and was not believed, or who broke the fast for a fever and then had the fever, or for a period that then came, or for cupping or backbiting."
+            },
+            {
+              "kind": "book",
+              "book": "mawahib-al-jalil",
+              "volume": "2",
+              "page": "440",
+              "url": "https://shamela.ws/book/569/990",
+              "quote": "وأن ابن القاسم يقول بسقوط الكفارة فيها أيضا لما ذكرناه، وأن قوله أظهر من قول ابن حبيب ... أعني من اغتاب في نهار رمضان فظن أن ذلك يبطل صومه فأفطر لذلك - ولكني لم أر فيها إلا قول ابن حبيب بوجوب الكفارة",
+              "quoteTranslation": "[Al-Hattab on Khalil's last two examples. On cupping:] ... and that Ibn al-Qasim says that the expiation falls away in it too, because of what we have mentioned, and that his view is more evident than the view of Ibn Habib ... [On backbiting:] I mean someone who spoke ill of an absent person during a day of Ramadan, thought that this makes his fast void, and broke it because of that; but on this I have seen only Ibn Habib's view, that the expiation is due."
             }
           ]
         },
@@ -587,7 +622,7 @@
               "madhab": "jafari"
             }
           ],
-          "position": "Free choice. Two other views are recorded: a fixed order; and all three acts together if the fast was broken with something forbidden.",
+          "position": "Free choice. Two other views are recorded: a fixed order; and all three acts together if the fast was broken with something forbidden. Someone who is unable to fast the two months fasts eighteen days. Someone who cannot fast at all asks God for forgiveness.",
           "evidence": [
             {
               "kind": "book",
@@ -605,6 +640,15 @@
               "page": "101–102",
               "quote": "في رجل أفطر من شهر رمضان متعمدا يوما واحدا من غير عذر قال: يعتق نسمة أو يصوم شهرين متتابعين أو يطعم ستين مسكينا فإن لم يقدر تصدق بما يطيق",
               "quoteTranslation": "[Ja'far al-Sadiq,] on a man who deliberately breaks one day of the month of Ramadan without excuse, said: \"He frees a slave, or fasts two months in a row, or feeds sixty poor people. If he is not able to, he gives in alms what he can.\""
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "430",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=429",
+              "quote": "كل من وجب عليه شهران متتابعان، فعجز [ عن صومهما ]، صام ثمانية عشر يوما، ولو عجز عن الصوم أصلا، استغفر الله فهو كفارته",
+              "quoteTranslation": "Everyone who owes two months in a row and is unable to fast them fasts eighteen days. If he is unable to fast at all, he asks God for forgiveness, and that is his expiation."
             }
           ]
         }
@@ -612,7 +656,7 @@
     },
     {
       "type": "text",
-      "markdown": "**And the wife?** In the hadith only the man is told what to do. The manuals disagree about the woman:\n\n- *Al-Hidaya*: she owes her own expiation.\n- The *Minhaj*: the husband owes one, on his own account. Other views in the school say one for both, or a second one from her.\n- Ibn Qudama's *Kafi* (Hanbali): two reports from Ahmad. If she forgot or was forced, she owes none.\n- Khalil and the *Shara'i'*: a husband who forces his wife pays for her too. Khalil adds the slave woman a man has sex with. His commentator al-Hattab explains that her consent makes no difference, because a slave's consent counts as force. He adds, from an earlier Maliki, that she owes it herself if she asked the man for it.\n\nIf the wife agreed, the *Shara'i'* asks each of the two for one expiation, and adds a punishment of twenty-five lashes. A report from Ja'far al-Sadiq, the sixth Imam, in the Twelver hadith collection *al-Kafi* gives that number for each of them, and fifty lashes for a man who forces his wife.",
+      "markdown": "**And the wife?** In the hadith only the man is told what to do. The manuals disagree about the woman:\n\n- *Al-Hidaya*: she owes her own expiation. The Prophet said \"whoever breaks the fast\", and that covers women too.\n- The *Minhaj*: the husband owes one, on his own account. Other views in the school say one for both, or a second one from her.\n- Ibn Qudama's *Kafi* (Hanbali): two reports from Ahmad about a woman who took part willingly. If she forgot or was forced, she owes none.\n- Khalil and the *Shara'i'*: a husband who forces his wife pays for her too. In Khalil, if he has no means, she gives it herself and claims the cost back from him, unless she did it by fasting. Khalil adds the slave woman a man has sex with. His commentator al-Hattab explains that her consent makes no difference, because a slave's consent counts as force. He adds, from an earlier Maliki, that she owes it herself if she asked the man for it.\n\nIf the wife agreed, the *Shara'i'* asks each of the two for one expiation, and adds a punishment of twenty-five lashes. A report from Ja'far al-Sadiq, the sixth Imam, in the Twelver hadith collection *al-Kafi* gives that number for each of them, and fifty lashes for a man who forces his wife.",
       "sources": [
         {
           "kind": "book",
@@ -620,8 +664,8 @@
           "volume": "1",
           "page": "122",
           "url": "https://shamela.ws/book/11820/175",
-          "quote": "ثم عندنا كما تجب الكفارة بالوقاع على الرجل تجب على المرأة وقال الشافعي رحمه الله في قول لا تجب عليها لأنها متعلقة بالجماع وهو فعله وإنما هي محل الفعل وفي قول تجب ويتحمل الرجل عنها اعتبارا بماء الاغتسال",
-          "quoteTranslation": "For us, just as expiation for intercourse is due from the man, it is due from the woman. Al-Shafi'i, God have mercy on him, said in one view: it is not due from her, because it is tied to intercourse, and that is his act; she is only the place of the act. In another view it is due, and the man bears it for her, like the water for washing."
+          "quote": "ثم عندنا كما تجب الكفارة بالوقاع على الرجل تجب على المرأة وقال الشافعي رحمه الله في قول لا تجب عليها لأنها متعلقة بالجماع وهو فعله وإنما هي محل الفعل وفي قول تجب ويتحمل الرجل عنها اعتبارا بماء الاغتسال. ولنا قوله صلى الله عليه وسلم من أفطر في رمضان فعليه ما على المظاهر وكلمة من تنتظم الذكور أو الإناث ولأن السبب جناية الإفساد لا نفس الوقاع وقد شاركته فيها",
+          "quoteTranslation": "For us, just as expiation for intercourse is due from the man, it is due from the woman. Al-Shafi'i, God have mercy on him, said in one view: it is not due from her, because it is tied to intercourse, and that is his act; she is only the place of the act. In another view it is due, and the man bears it for her, like the water for washing. Our argument is his saying, God bless him and grant him peace: \"Whoever breaks the fast in Ramadan owes what the man who has sworn zihar owes.\" The word \"whoever\" takes in males and females; and because the cause is the offence of spoiling the fast, not the intercourse itself, and she took part in it with him."
         },
         {
           "kind": "book",
@@ -645,8 +689,8 @@
           "book": "mukhtasar-khalil",
           "page": "62",
           "url": "https://shamela.ws/book/11355/91",
-          "quote": "وعن أمة وطئها أو زوجة أكرهها نيابة",
-          "quoteTranslation": "[He gives expiation] also on behalf of a slave woman he has had intercourse with, or a wife he has forced, in her place."
+          "quote": "وعن أمة وطئها أو زوجة أكرهها نيابة ... وإن أعسر كفرت ورجعت إن لم تصم بالأقل من الرقبة وكيل الطعام",
+          "quoteTranslation": "[He gives expiation] also on behalf of a slave woman he has had intercourse with, or a wife he has forced, in her place. ... If he is without means, she gives the expiation and claims back, if she did not do it by fasting, the lesser of [the price of] the slave and the measure of food."
         },
         {
           "kind": "book",
@@ -679,7 +723,7 @@
     {
       "type": "note",
       "kind": "historical",
-      "markdown": "**Punished by the ruler.** Some manuals go further than the expiation. Khalil has a person who breaks the fast on purpose disciplined, unless he comes forward repenting. The *Shara'i'* has him punished the first time and the second time, and killed the third time.\n\nThe same *al-Kafi* has two reports on this. In one, a man has been brought before the ruler three times for breaking the fast. The answer is that he is killed at the third. In the other, witnesses say that a man broke the fast on three days. The fifth Imam, Muhammad al-Baqir, wants him asked whether he thinks it a sin. If he says no, the ruler must kill him. If he says yes, the ruler must have him beaten severely.",
+      "markdown": "**Punished by the ruler.** Some manuals go further than the expiation. Khalil has a person who breaks the fast on purpose disciplined, unless he comes forward repenting. The *Shara'i'* has him punished the first time and the second time, and killed the third time.\n\nThe same *al-Kafi* has two reports on this. In one, a man has been brought before the ruler three times for breaking the fast. The answer is that he is killed at the third. The text does not say which Imam gave it. In the other, witnesses say that a man broke the fast on three days. The fifth Imam, Muhammad al-Baqir, wants him asked whether he thinks it a sin. If he says no, the ruler must kill him. If he says yes, the ruler must have him beaten severely.",
       "sources": [
         {
           "kind": "book",
@@ -717,684 +761,42 @@
       ]
     },
     {
-      "type": "text",
-      "markdown": "**Who is excused.** The Quran names the sick and the traveller. It then adds a sentence about people who \"are able to\" fast, which the commentators struggled with (more on that below)."
-    },
-    {
-      "type": "quran",
-      "surah": 2,
-      "ayah": "184-185"
-    },
-    {
-      "type": "text",
-      "markdown": "**Sickness.** Illness as such is not enough. The fast must make things worse. How bad must it be? *Al-Hidaya* is content with the fear that the illness will grow. The *Minhaj* asks for severe harm. Khalil allows it for the same fear, and makes it a duty when a person fears death or severe harm, and the *Shara'i'* makes it a duty whenever the fast would make the illness worse.",
-      "sources": [
-        {
-          "kind": "book",
-          "book": "al-hidaya",
-          "volume": "1",
-          "page": "123–124",
-          "url": "https://shamela.ws/book/11820/177",
-          "quote": "ومن كان مريضا في رمضان فخاف إن صام ازداد مرضه أفطر وقضى وقال الشافعي رحمه الله: لا يفطر هو يعتبر خوف الهلاك أو فوات العضو كما يعتبر في التيمم ونحن نقول إن زيادة المرض وامتداده قد يفضي إلى الهلاك فيجب الاحتراز عنه",
-          "quoteTranslation": "\"Whoever is sick in Ramadan and fears that his illness will grow if he fasts, breaks the fast and makes it up.\" Al-Shafi'i, God have mercy on him, said: he does not break it; he looks to the fear of death or of losing a limb, as he does for tayammum [purifying with earth]. We say: the growth of the illness and its lasting longer may lead to death, so it is obligatory to guard against it."
-        },
-        {
-          "kind": "book",
-          "book": "minhaj-al-talibin",
-          "page": "77",
-          "url": "https://shamela.ws/book/12096/90",
-          "quote": "ويباح تركه للمريض إذا وجد به ضررا شديدا",
-          "quoteTranslation": "It is allowed for the sick person to leave it if he finds severe harm in it."
-        },
-        {
-          "kind": "book",
-          "book": "mukhtasar-khalil",
-          "page": "63",
-          "url": "https://shamela.ws/book/11355/92",
-          "quote": "وبمرض خاف: زيادته أو تماديه ووجب إن خاف هلاكا أو شديد أذى",
-          "quoteTranslation": "[Breaking the fast is allowed] for an illness that he fears will grow or last longer, and it is obligatory if he fears death or severe harm."
-        },
-        {
-          "kind": "book",
-          "book": "sharai-al-islam",
-          "volume": "1",
-          "page": "461",
-          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=460",
-          "quote": "المرض الذي يجب معه الإفطار، ما يخاف به الزيادة بالصوم. ويبني في ذلك على ما يعلمه من نفسه أو يظنه، لأمارة كقول عارف. ولو صام مع تحقق الضرر متكلف، قضاه",
-          "quoteTranslation": "The illness with which breaking the fast is obligatory is one that he fears will grow through fasting. In this he goes by what he knows of himself, or thinks likely because of a sign, such as the word of someone who knows. If someone burdens himself and fasts although the harm is certain, he makes it up."
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "markdown": "**Travel.** Some of the Prophet's companions fasted on journeys and some did not. Anas, who had served the Prophet, says that nobody criticised anybody:",
-      "sources": [
-        {
-          "kind": "hadith",
-          "collection": "sahih-muslim",
-          "number": "1118",
-          "url": "https://shamela.ws/book/1727/2549",
-          "quote": "سافرنا مع رسول الله صلى الله عليه وسلم في رمضان. فلم يعب الصائم على المفطر ولا المفطر على الصائم",
-          "quoteTranslation": "We travelled with the Messenger of God, God bless him and grant him peace, in Ramadan. The one who fasted did not find fault with the one who broke the fast, nor the one who broke it with the one who fasted."
-        },
-        {
-          "kind": "hadith",
-          "collection": "sahih-bukhari",
-          "number": "1946",
-          "url": "https://shamela.ws/book/1681/3105",
-          "quote": "كان رسول الله صلى الله عليه وسلم في سفر فرأى زحاما ورجلا قد ظلل عليه، فقال: ما هذا، فقالوا: صائم فقال: ليس من البر الصوم في السفر",
-          "quoteTranslation": "[Jabir reports:] The Messenger of God, God bless him and grant him peace, was on a journey and saw a crowd, and a man who was being shaded. He said: \"What is this?\" They said: \"Someone fasting.\" He said: \"Fasting on a journey is no part of piety.\""
-        }
-      ]
-    },
-    {
-      "type": "positions",
-      "question": "Should someone on a long journey in Ramadan fast?",
-      "positions": [
-        {
-          "heldBy": [
-            {
-              "madhab": "hanafi"
-            }
-          ],
-          "position": "Fasting is better if it does not harm him. Breaking it is allowed. The words \"no part of piety\" are about a person in distress.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-hidaya",
-              "volume": "1",
-              "page": "124",
-              "url": "https://shamela.ws/book/11820/178",
-              "quote": "وإن كان مسافرا لا يستضر بالصوم فصومه أفضل وإن أفطر جاز ... ولنا أن رمضان أفضل الوقتين فكان الأداء فيه أولى وما رواه محمول على حالة الجهد",
-              "quoteTranslation": "\"If he is a traveller who is not harmed by fasting, his fasting is better, and if he breaks it, that is allowed\" ... Our argument is that Ramadan is the better of the two times, so performing it then comes first. What he [al-Shafi'i] reported is taken to be about a state of distress."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "maliki"
-            }
-          ],
-          "position": "Fasting is preferred, but he may break it even without hardship.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-risala",
-              "page": "61",
-              "url": "https://shamela.ws/book/11373/75",
-              "quote": "ومن سافر سفرا تقصر فيه الصلاة فله أن يفطر وإن لم تنله ضرورة وعليه القضاء والصوم أحب إلينا",
-              "quoteTranslation": "Whoever goes on a journey in which the prayer is shortened may break the fast, even if no need has struck him, and he must make it up. Fasting is what we prefer."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "shafii"
-            }
-          ],
-          "position": "Fasting is better unless it harms him.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "minhaj-al-talibin",
-              "page": "45",
-              "url": "https://shamela.ws/book/12096/48",
-              "quote": "والصوم أفضل من الفطر إن لم يتضرر به",
-              "quoteTranslation": "Fasting is better than breaking the fast if he is not harmed by it."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "hanbali"
-            }
-          ],
-          "position": "Breaking the fast is better, for the traveller as for the sick. A fast done anyway counts.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "umdat-al-fiqh",
-              "page": "41",
-              "url": "https://shamela.ws/book/11315/55",
-              "quote": "أحدها: المريض الذي يتضرر به والمسافر الذي له القصر فالفطر لهما أفضل وعليهما القضاء وإن صاما أجزأهما",
-              "quoteTranslation": "The first: the sick person who is harmed by it, and the traveller who may shorten the prayer. Breaking the fast is better for them, and they must make it up. If they fast, it counts for them."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "jafari"
-            }
-          ],
-          "position": "He must not fast. If he does so knowingly, the fast does not count and the day is still owed. If he did not know the rule, it counts. People who travel all the time, such as sailors, are treated as residents.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "sharai-al-islam",
-              "volume": "1",
-              "page": "439",
-              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=438",
-              "quote": "والإقامة أو حكمها: فلا يجب على المسافر، ولا يصح منه، بل، يلزمه القضاء. ولو صام لم يجزه مع العلم، ويجزيه مع الجهل ... وفي حكم الإقامة كثرة السفر كالمكاري والملاح وشبههما، ما لم يحصل لهم الإقامة عشرة أيام",
-              "quoteTranslation": "[A condition is] being resident, or having the status of a resident. So it is not obligatory for the traveller and is not valid from him; rather he must make it up. If he fasted, it does not count for him if he knew, and it counts for him if he did not know. ... Frequent travel has the status of residence, as with the man who hires out animals, the sailor and those like them, as long as they do not come to stay ten days."
-            },
-            {
-              "kind": "book",
-              "book": "al-kafi",
-              "volume": "4",
-              "page": "127",
-              "quote": "الصائم في السفر في شهر رمضان كالمفطر فيه في الحضر",
-              "quoteTranslation": "[Ja'far al-Sadiq said:] \"The one who fasts on a journey in the month of Ramadan is like the one who breaks the fast in it at home.\""
-            }
-          ]
-        }
-      ]
-    },
-    {
       "type": "note",
       "kind": "tip",
-      "markdown": "**Read each school in its own book.** *Al-Hidaya* reports al-Shafi'i on three points of this lesson, and the Shafi'i *Minhaj* says something else each time:\n\n- the traveller: *al-Hidaya* has him prefer breaking the fast, while the *Minhaj* prefers fasting;\n- the expiation: *al-Hidaya* gives him a free choice, while the *Minhaj* gives a fixed order;\n- the sick: *al-Hidaya* has him ask for fear of death or a lost limb, while the *Minhaj* asks for severe harm.\n\nIt also says that Malik does not require the two months of fasting to be in a row, while the Maliki *Risala* says \"in a row\".\n\nThat is why each position here is quoted from the school that holds it.",
+      "markdown": "**Read each school in its own book.** *Al-Hidaya* is a Hanafi book, but it often reports what al-Shafi'i or Malik said. How well does that fit their own schools' manuals?\n\n- Eating on purpose: *al-Hidaya* says that al-Shafi'i asks for no expiation. The Shafi'i *Minhaj* says the same.\n- The three acts: *al-Hidaya* says that al-Shafi'i leaves a free choice. The *Minhaj* has a fixed order.\n- The two months of fasting: *al-Hidaya* says that Malik does not require them to be in a row. The Maliki *Risala* says \"in a row\".\n\nThat is why each position here is quoted from the school that holds it.",
       "sources": [
         {
           "kind": "book",
           "book": "al-hidaya",
           "volume": "1",
-          "page": "124",
-          "url": "https://shamela.ws/book/11820/178",
-          "quote": "وقال الشافعي رحمه الله الفطر أفضل لقوله صلى الله عليه وسلم ليس من البر الصيام في السفر",
-          "quoteTranslation": "Al-Shafi'i, God have mercy on him, said: breaking the fast is better, because the Prophet, God bless him and grant him peace, said: \"Fasting on a journey is no part of piety.\""
+          "page": "122",
+          "url": "https://shamela.ws/book/11820/175",
+          "quote": "وهو حجة على الشافعي في قوله يخير لأن مقتضاه الترتيب وعلى مالك في نفي التتابع للنص عليه",
+          "quoteTranslation": "[The hadith] is an argument against al-Shafi'i in his saying that one may choose, because what it requires is an order; and against Malik in denying that [the fasting] is consecutive, because the text states it."
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**Menstruation.** Here the five schools agree. A woman does not fast during her period or during the bleeding after childbirth. A fast done anyway is not valid, and she makes the days up later. Missed prayers are not made up. Why the difference? A woman named Mu'adha asked 'A'isha, the Prophet's wife, who first asked back whether she was a *Haruri*, a member of the Kharijite sect:",
-      "sources": [
-        {
-          "kind": "hadith",
-          "collection": "sahih-muslim",
-          "number": "335",
-          "url": "https://shamela.ws/book/1727/708",
-          "quote": "سألت عائشة فقلت: ما بال الحائض تقضي الصوم ولا تقضي الصلاة؟ فقالت: أحرورية أنت؟ قلت: لست بحرورية. ولكني أسأل. قالت: كان يصيبنا ذلك فنؤمر بقضاء الصوم ولا نؤمر بقضاء الصلاة",
-          "quoteTranslation": "I asked 'A'isha: \"Why does the menstruating woman make up the fast and not the prayer?\" She said: \"Are you a Haruri?\" I said: \"I am not a Haruri, but I am asking.\" She said: \"That used to happen to us, and we were ordered to make up the fast and were not ordered to make up the prayer.\""
-        },
-        {
-          "kind": "book",
-          "book": "al-hidaya",
-          "volume": "1",
-          "page": "33",
-          "url": "https://shamela.ws/book/11820/35",
-          "quote": "والحيض يسقط عن الحائض الصلاة ويحرم عليها الصوم وتقضي الصوم ولا تقضي الصلاة ... ولأن في قضاء الصلاة حرجا لتضاعفها ولا حرج في قضاء الصوم",
-          "quoteTranslation": "\"Menstruation lifts the prayer from the menstruating woman and makes fasting forbidden to her. She makes up the fast and does not make up the prayer\" ... and because there is hardship in making up the prayer, since it multiplies, and there is no hardship in making up the fast."
-        },
-        {
-          "kind": "book",
-          "book": "minhaj-al-talibin",
-          "page": "76",
-          "url": "https://shamela.ws/book/12096/89",
-          "quote": "شرط الصوم الإسلام والعقل والنقاء عن الحيض والنفاس جميع النهار",
-          "quoteTranslation": "The condition of the fast is Islam, sanity, and being free of menstruation and of bleeding after childbirth for the whole day."
-        },
-        {
-          "kind": "book",
-          "book": "umdat-al-fiqh",
-          "page": "41",
-          "url": "https://shamela.ws/book/11315/55",
-          "quote": "الثاني: الحائض والنفساء تفطران وتقضيان وإن صامتا لم يجزئهما",
-          "quoteTranslation": "The second: the menstruating woman and the woman bleeding after childbirth break the fast and make it up. If they fast, it does not count for them."
-        },
-        {
-          "kind": "book",
-          "book": "sharai-al-islam",
-          "volume": "1",
-          "page": "439",
-          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=438",
-          "quote": "والخلو من الحيض والنفاس: فلا يجب عليهما، ولا يصح منهما، وعليهما القضاء",
-          "quoteTranslation": "And being free of menstruation and of bleeding after childbirth: so it is not obligatory for them and is not valid from them, and they must make it up."
-        },
-        {
-          "kind": "book",
-          "book": "mukhtasar-khalil",
-          "page": "26",
-          "url": "https://shamela.ws/book/11355/26",
-          "quote": "ومنع صحة صلاة وصوم ووجوبهما",
-          "quoteTranslation": "It [menstruation] prevents prayer and fasting from being valid, and from being obligatory."
-        }
-      ]
-    },
-    {
-      "type": "arabic",
-      "phrase": {
-        "arabic": "فِدْيَة",
-        "transliteration": "fidya",
-        "translation": "ransom: food given to a poor person in place of a day of fasting"
-      },
-      "terms": [
-        "fidya"
-      ]
-    },
-    {
-      "type": "positions",
-      "question": "A pregnant or nursing woman breaks the fast. What does she owe?",
-      "positions": [
-        {
-          "heldBy": [
-            {
-              "madhab": "hanafi"
-            }
-          ],
-          "position": "Make up the days, nothing more, whether she feared for herself or for the child.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-hidaya",
-              "volume": "1",
-              "page": "124",
-              "url": "https://shamela.ws/book/11820/178",
-              "quote": "والحامل والمرضع إذا خافتا على أنفسهما أو ولديهما أفطرتا وقضتا دفعا للحرج ولا كفارة عليهما لأنه إفطار بعذر ولا فدية عليهما خلافا للشافعي رحمه الله فيما إذا خافت على الولد هو يعتبره بالشيخ الفاني",
-              "quoteTranslation": "\"If the pregnant and the nursing woman fear for themselves or their children, they break the fast and make it up\", to ward off hardship, \"and they owe no expiation\", because it is breaking the fast with an excuse, \"and they owe no ransom (fidya)\". Al-Shafi'i, God have mercy on him, disagrees for the case where she fears for the child; he compares it to the frail old man."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "maliki"
-            }
-          ],
-          "position": "The two cases differ. A pregnant woman makes up the days without feeding anyone (another view says she feeds). A nursing woman who cannot hire someone to nurse the child makes them up and feeds a poor person for each day.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-risala",
-              "page": "60",
-              "url": "https://shamela.ws/book/11373/74",
-              "quote": "وإذا خافت الحامل على ما في بطنها أفطرت ولم تطعم وقد قيل تطعم وللمرضع إن خافت على ولدها ولم تجد من تستأجر له أو لم يقبل غيرها أن تفطر وتطعم ... والإطعام في هذا كله مد عن كل يوم يقضيه",
-              "quoteTranslation": "If the pregnant woman fears for what is in her womb, she breaks the fast and does not feed; and it has been said that she feeds. The nursing woman, if she fears for her child and does not find someone to hire for it, or it accepts no one but her, may break the fast and feeds ... The feeding in all of this is one mudd for each day that he makes up."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "shafii"
-            }
-          ],
-          "position": "If she feared for herself, she makes up the days. If she feared for the child, she also owes the ransom, on the more evident view.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "minhaj-al-talibin",
-              "page": "78",
-              "url": "https://shamela.ws/book/12096/91",
-              "quote": "وأما الحامل والمرضع فإن أفطرتا خوفا على نفسهما وجب القضاء بلا فدية أو على الولد لزمتهما الفدية في الأظهر",
-              "quoteTranslation": "As for the pregnant and the nursing woman: if they break the fast out of fear for themselves, making up is due without a ransom. If it is for the child, the ransom is required of them on the more evident view."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "hanbali"
-            }
-          ],
-          "position": "The same division: for herself, make-up days only; for the child, make-up days and feeding.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "umdat-al-fiqh",
-              "page": "41",
-              "url": "https://shamela.ws/book/11315/55",
-              "quote": "الثالث: الحامل والمرضع إذا خافتا على أنفسهما أفطرتا وقضتا وإن خافتا على ولديهما أفطرتا وقضتا وأطعمتا عن كل يوم مسكينا",
-              "quoteTranslation": "The third: the pregnant and the nursing woman. If they fear for themselves they break the fast and make it up. If they fear for their children they break the fast, make it up, and feed a poor person for each day."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "jafari"
-            }
-          ],
-          "position": "A woman close to giving birth and a nursing woman with little milk may break the fast. Both make it up and give food for each day.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "sharai-al-islam",
-              "volume": "1",
-              "page": "467",
-              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=466",
-              "quote": "الحامل المقرب والمرضع القليلة اللبن، يجوز لهما الإفطار في رمضان، وتقضيان مع الصدقة عن كل يوم بمد من طعام",
-              "quoteTranslation": "The pregnant woman near her time and the nursing woman with little milk may break the fast in Ramadan. They make it up, with alms of a mudd of food for each day."
-            },
-            {
-              "kind": "book",
-              "book": "al-kafi",
-              "volume": "4",
-              "page": "117",
-              "quote": "الحامل المقرب والمرضع القليلة اللبن لا حرج عليهما أن يفطرا في شهر رمضان لأنهما لا تطيقان الصوم وعليهما أن يتصدق كل واحد منهما في كل يوم يفطر فيه بمد من طعام وعليهما قضاء كل يوم أفطرتا فيه تقضيانه بعد",
-              "quoteTranslation": "[Muhammad al-Baqir said:] \"There is no blame on the pregnant woman near her time and the nursing woman with little milk if they break the fast in the month of Ramadan, because they are not able to fast. Each of them must give in alms a mudd of food for every day on which she breaks the fast, and they must make up every day on which they broke it, afterwards.\""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "markdown": "**The old, and a disputed verse.** Verse 2:184 says that those who \"are able to\" fast owe a ransom, the feeding of a poor person. Why would the able be let off? Two Companions explain it in opposite ways. Salama ibn al-Akwa' says it was a free choice at first, and the next verse cancelled it. Ibn 'Abbas read one word differently, as \"those on whom it is laid as a burden\", and said the verse still stands, for the old:",
-      "sources": [
-        {
-          "kind": "hadith",
-          "collection": "sahih-bukhari",
-          "number": "4507",
-          "url": "https://shamela.ws/book/1681/6577",
-          "quote": "لما نزلت: {وعلى الذين يطيقونه فدية طعام مسكين} كان من أراد أن يفطر ويفتدي، حتى نزلت الآية التي بعدها فنسختها",
-          "quoteTranslation": "[Salama said:] When \"and on those who are able to do it, a ransom: feeding a poor person\" came down, whoever wanted to break the fast and give the ransom did so, until the verse after it came down and abrogated it."
-        },
-        {
-          "kind": "hadith",
-          "collection": "sahih-bukhari",
-          "number": "4505",
-          "url": "https://shamela.ws/book/1681/6574",
-          "quote": "سمع ابن عباس يقرأ: (وعلى الذين يطوقونه فدية طعام مسكين). قال ابن عباس: ليست بمنسوخة، هو الشيخ الكبير، والمرأة الكبيرة، لا يستطيعان أن يصوما، فليطعمان مكان كل يوم مسكينا",
-          "quoteTranslation": "['Ata'] heard Ibn 'Abbas recite: \"and on those on whom it is laid (yutawwaqunahu), a ransom: feeding a poor person\". Ibn 'Abbas said: \"It is not abrogated. It is the old man and the old woman who are not able to fast. Let them feed a poor person in place of each day.\""
-        }
-      ]
-    },
-    {
-      "type": "positions",
-      "question": "What does an old person owe who can no longer fast?",
-      "positions": [
-        {
-          "heldBy": [
-            {
-              "madhab": "hanafi"
-            }
-          ],
-          "position": "He feeds a poor person for each day. If he regains the strength to fast, the ransom no longer counts and he must fast.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-hidaya",
-              "volume": "1",
-              "page": "124",
-              "url": "https://shamela.ws/book/11820/178",
-              "quote": "والشيخ الفاني الذي لا يقدر على الصيام يفطر ويطعم لكل يوم مسكينا كما يطعم في الكفارات والأصل فيه قوله تعالى: {وعلى الذين يطيقونه فدية طعام مسكين} قيل معناه لا يطيقونه ولو قدر على الصوم يبطل حكم الفداء لأن شرط الخلفية استمرار العجز",
-              "quoteTranslation": "\"The frail old man who is not able to fast breaks it and feeds a poor person for every day, as he feeds in expiations.\" The basis for it is His word, exalted is He: \"and on those who are able to do it, a ransom: feeding a poor person\" [2:184]. It has been said that its meaning is: \"are not able to do it\". If he becomes able to fast, the ruling of the ransom is void, because the condition for a substitute is that the inability lasts."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "maliki"
-            }
-          ],
-          "position": "Feeding is recommended, not required.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-risala",
-              "page": "60",
-              "url": "https://shamela.ws/book/11373/74",
-              "quote": "ويستحب للشيخ الكبير إذا أفطر أن يطعم",
-              "quoteTranslation": "It is recommended for the old man, if he breaks the fast, to feed [the poor]."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "shafii"
-            }
-          ],
-          "position": "One mudd of food for each day is required, on the more evident view.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "minhaj-al-talibin",
-              "page": "78",
-              "url": "https://shamela.ws/book/12096/91",
-              "quote": "والأظهر وجوب المد على من أفطر للكبر",
-              "quoteTranslation": "The more evident view is that the mudd is obligatory for someone who breaks the fast because of old age."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "hanbali"
-            }
-          ],
-          "position": "He feeds a poor person for each day. The same goes for someone with an illness that is not expected to heal.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "umdat-al-fiqh",
-              "page": "41",
-              "url": "https://shamela.ws/book/11315/55",
-              "quote": "الرابع: العاجر عن الصيام لكبر أو مرض لا يرجى برؤه فإنه يطعم عن كل يوم مسكينا",
-              "quoteTranslation": "The fourth: the one unable to fast because of old age or an illness not expected to heal. He feeds a poor person for each day."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "jafari"
-            }
-          ],
-          "position": "One mudd of food for each day. If making up later becomes possible, it is due as well.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "sharai-al-islam",
-              "volume": "1",
-              "page": "466",
-              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=465",
-              "quote": "الهم والكبيرة وذو العطاش يفطرون في رمضان. ويتصدقون عن كل يوم بمد من طعام. ثم إن أمكن القضاء وجب وإلا سقط. وقيل: إن عجز الشيخ والشيخة، سقط التكفير كما يسقط الصوم. وإن أطاقا بمشقة كفرا، والأول أظهر",
-              "quoteTranslation": "The frail old man, the old woman and the person with the thirst disease break the fast in Ramadan and give in alms a mudd of food for each day. Then, if making up is possible, it is due, and if not, it falls away. Some say: if the old man and old woman are unable, the feeding falls away as the fast does, and if they could fast with hardship they give it. The first is more evident."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "markdown": "**Making up the days.** 'A'isha reports that she could only do hers in Sha'ban, the last month before the next Ramadan. A transmitter adds that the Prophet kept her occupied:",
-      "sources": [
-        {
-          "kind": "hadith",
-          "collection": "sahih-bukhari",
-          "number": "1950",
-          "url": "https://shamela.ws/book/1681/3113",
-          "quote": "كان يكون علي الصوم من رمضان، فما أستطيع أن أقضي إلا في شعبان. قال يحيى: الشغل من النبي، أو بالنبي صلى الله عليه وسلم",
-          "quoteTranslation": "\"I would owe fasting from Ramadan, and I could not make it up except in Sha'ban.\" Yahya said: \"Being busy on account of the Prophet\", or \"with the Prophet, God bless him and grant him peace.\""
-        }
-      ]
-    },
-    {
-      "type": "positions",
-      "question": "What if the next Ramadan arrives and the days are still owed?",
-      "positions": [
-        {
-          "heldBy": [
-            {
-              "madhab": "hanafi"
-            }
-          ],
-          "position": "He makes them up afterwards. There is no ransom, because making up has no deadline.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-hidaya",
-              "volume": "1",
-              "page": "124",
-              "url": "https://shamela.ws/book/11820/178",
-              "quote": "وإن أخره حتى دخل رمضان آخر صام الثاني لأنه في وقته وقضى الأول بعده لأنه وقت القضاء ولا فدية عليه لأن وجوب القضاء على التراخي حتى كان له أن يتطوع",
-              "quoteTranslation": "\"If he delays it until another Ramadan comes in, he fasts the second\", because it is in its time, \"and makes up the first after it\", because that is the time for making up, \"and he owes no ransom\", because making up may be done with delay, so much so that he may fast voluntarily [before it]."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "maliki"
-            }
-          ],
-          "position": "If he was careless, he makes them up and also feeds a poor person one mudd for each day. Khalil exempts someone whose illness lasted.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "al-risala",
-              "page": "60",
-              "url": "https://shamela.ws/book/11373/74",
-              "quote": "والإطعام في هذا كله مد عن كل يوم يقضيه وكذلك يطعم من فرط في قضاء رمضان حتى دخل عليه رمضان آخر",
-              "quoteTranslation": "The feeding in all of this is one mudd for each day that he makes up. Likewise, whoever was careless in making up Ramadan until another Ramadan came upon him feeds."
-            },
-            {
-              "kind": "book",
-              "book": "mukhtasar-khalil",
-              "page": "63",
-              "url": "https://shamela.ws/book/11355/92",
-              "quote": "وإطعام مده عليه الصلاة والسلام لمفرط في قضاء رمضان لمثله: عن كل يوم لمسكين ولا يعتد بالزائد إن أمكن قضاؤه بشعبان لا إن اتصل مرضه",
-              "quoteTranslation": "And [obligatory is] feeding his mudd [the Prophet's], blessing and peace be upon him, from someone careless in making up Ramadan until its like: for each day to one poor person, and anything above that is not counted, if making it up in Sha'ban was possible; not if his illness continued."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "shafii"
-            }
-          ],
-          "position": "If he could have made them up, he owes a mudd for each day as well, and again for each further year.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "minhaj-al-talibin",
-              "page": "78",
-              "url": "https://shamela.ws/book/12096/91",
-              "quote": "ومن أخر قضاء رمضان مع إمكانه حتى دخل رمضان آخر لزمه مع القضاء لكل يوم مد والأصح تكرره بتكرر السنين",
-              "quoteTranslation": "Whoever delays making up Ramadan, although he could do it, until another Ramadan comes in, owes one mudd for each day together with making it up. The soundest view is that it is repeated as the years repeat."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "hanbali"
-            }
-          ],
-          "position": "With an excuse, only the days. If he was careless, he also feeds a poor person for each day.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "umdat-al-fiqh",
-              "page": "42",
-              "url": "https://shamela.ws/book/11315/56",
-              "quote": "ومن أخر القضاء لعذر حتى أدرك رمضان آخر فليس عليه غير القضاء وإن فرط أطعم مع القضاء لكل يوم مسكينا",
-              "quoteTranslation": "Whoever delays making up because of an excuse until he reaches another Ramadan owes nothing but making it up. If he was careless, he feeds a poor person for each day together with making it up."
-            }
-          ]
-        },
-        {
-          "heldBy": [
-            {
-              "madhab": "jafari"
-            }
-          ],
-          "position": "Three cases. If the illness lasted the whole year, the days fall away and he gives a mudd for each. If he recovered and meant to make them up, he only makes them up. If he neglected it, he does both.",
-          "evidence": [
-            {
-              "kind": "book",
-              "book": "sharai-al-islam",
-              "volume": "1",
-              "page": "443",
-              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=442",
-              "quote": "وإن استمر به المرض إلى رمضان آخر، سقط عنه قضاؤه على الأظهر، وكفر عن كل يوم من السالف بمد من الطعام. وإن برئ بينهما، وأخره عازما على القضاء، قضاه ولا كفارة. وإن تركه تهاونا، قضاه وكفر عن كل يوم من السالف بمد من طعام",
-              "quoteTranslation": "If the illness lasts until another Ramadan, making it up falls away from him, on the most evident view, and he expiates each day of the past one with a mudd of food. If he recovers between the two and delays it while resolved to make it up, he makes it up and owes no expiation. If he leaves it out of neglect, he makes it up and expiates each day of the past one with a mudd of food."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "markdown": "**Dying with days still owed.** 'A'isha reports the saying: \"Whoever dies owing a fast, his guardian fasts for him.\" The schools do not all apply it. In *al-Hidaya* nobody can fast for another; food is given if the dead person asked for it in his will. The *Minhaj* first gives food from the estate as the later view of al-Shafi'i. Then al-Nawawi, its author, prefers the earlier view: a relative may fast. The Hanbali *'Umda* asks for nothing if there was an excuse, for food if there was none, and has others fast only for a vow. In the *Shara'i'* the eldest son must fast the days that the dead person could have made up and neglected. Whether this also holds for a dead woman's days, the author leaves undecided.",
-      "sources": [
-        {
-          "kind": "hadith",
-          "collection": "sahih-muslim",
-          "number": "1147",
-          "url": "https://shamela.ws/book/1727/2618",
-          "quote": "من مات وعليه صيام، صام عنه وليه",
-          "quoteTranslation": "\"Whoever dies owing a fast, his guardian fasts for him.\""
-        },
-        {
-          "kind": "book",
-          "book": "al-hidaya",
-          "volume": "1",
-          "page": "124–125",
-          "url": "https://shamela.ws/book/11820/178",
-          "quote": "ومن مات وعليه قضاء رمضان فأوصى به أطعم عنه وليه لكل مسكينا نصف صاع من بر أو صاعا من تمر أو شعير لأنه عجز عن الأداء في آخر عمره ... ولا يصوم عنه الولي ولا يصلي لقوله صلى الله عليه وسلم لا يصوم احد عن أحد ولا يصلي أحد عن أحد",
-          "quoteTranslation": "\"Whoever dies owing the making up of Ramadan and has left it in his will, his guardian feeds for him, for every [day] a poor person, half a sa' of wheat or a sa' of dates or barley\", because he was unable to perform it at the end of his life ... \"His guardian does not fast for him and does not pray for him\", because the Prophet, God bless him and grant him peace, said: \"No one fasts for another and no one prays for another.\""
-        },
-        {
-          "kind": "book",
-          "book": "minhaj-al-talibin",
-          "page": "77–78",
-          "url": "https://shamela.ws/book/12096/90",
-          "quote": "وإن مات بعد التمكن لم يصم عنه وليه في الجديد بل يخرج من تركته لكل يوم مد طعام ... قلت: القديم هنا أظهر والولي كل قريب على المختار",
-          "quoteTranslation": "If he dies after being able to [make it up], his guardian does not fast for him in the later view; rather, for each day a mudd of food is taken from his estate ... I say: the earlier view is more evident here, and the guardian is any relative, on the preferred view."
-        },
-        {
-          "kind": "book",
-          "book": "umdat-al-fiqh",
-          "page": "42",
-          "url": "https://shamela.ws/book/11315/56",
-          "quote": "وإن ترك القضاء حتى مات لعذر فلا شيء عليه وإن كان لغير عذر أطعم عنه لكل يوم مسكينا إلا أن يكون الصوم منذورا فإنه يصام عنه وكذلك كل نذر طاعة",
-          "quoteTranslation": "If he left making up until he died, because of an excuse, he owes nothing. If it was without an excuse, a poor person is fed for him for each day, unless the fast was vowed: then it is fasted for him, and so with every vow of obedience."
-        },
-        {
-          "kind": "book",
-          "book": "sharai-al-islam",
-          "volume": "1",
-          "page": "444",
-          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=443",
-          "quote": "يجب على الولي أن يقضي ما فات [ من ] الميت من صيام واجب، رمضان كان أو غيره، سواء فات لمرض أو غيره. ولا يقضي الولي إلا ما تمكن الميت من قضائه وأهمله، إلا ما يفوت بالسفر، فإنه يقضى ولو مات مسافرا على رواية، والولي هو أكبر أولاده الذكور ... وهل يقضى عن المرأة ما فاتها ؟ فيه تردد",
-          "quoteTranslation": "The guardian must make up the obligatory fasting that the dead person missed, whether Ramadan or something else, whether it was missed through illness or something else. The guardian makes up only what the dead person was able to make up and neglected, except what is missed through travel: that is made up even if he died as a traveller, according to a report. The guardian is the eldest of his male children. ... Is what a woman missed made up for her? There is hesitation about it."
-        }
-      ]
-    },
-    {
-      "type": "text",
-      "markdown": "**What to take with you.** All five schools count eating, drinking, sex and vomiting on purpose as ending the fast. They part over cupping, over whether a deliberate meal needs the heavy expiation or just one make-up day, and over whether its three acts come in order. The sick, the traveller, the menstruating woman, the pregnant or nursing woman and the old each have their own rule, and most of them owe days, food or both. For the traveller the range is widest: from \"fasting is better\" to \"the fast does not count\"."
+      "markdown": "**What to take with you.** All five schools count eating, drinking, sex and vomiting on purpose as ending the fast. They part over cupping, over whether a deliberate meal needs the heavy expiation or just one make-up day, over whether its three acts come in order, and over what the wife owes. The Ja'fari *Shara'i'* adds dust and staying unwashed on purpose until dawn, and has the ruler kill a person who breaks the fast on purpose for the third time."
     }
   ],
   "terms": [
     "kaffara",
     "qada",
-    "hijama",
-    "fidya"
+    "hijama"
   ],
   "review": {
     "status": "sourced",
     "updated": "2026-12-24",
     "openIssues": [
-      "Quotes from al-Kulayni's al-Kafi were cut from the OpenITI copy of the Ghaffari edition. The pages were not opened online, so they carry no link. Their chains were not assessed. In the second report on punishment, the text does not name the Imam who answers.",
-      "The Minhaj text on Shamela has two printing slips in passages quoted here (\"bi-l-qasd\" for \"bi-l-fasd\", bloodletting, and \"fa-ifsad\" for \"bi-ifsad\", by spoiling), and the 'Umda has one (\"al-'ajir\" for \"al-'ajiz\", unable). The translations follow the sense. A printed copy was not checked.",
-      "On menstruation, Khalil is quoted for the rule that the fast is neither valid nor obligatory. That the Malikis have the days made up is not quoted here.",
-      "On sickness the 'Umda is quoted under travel, and the Maliki rule for someone who dies owing days is not quoted.",
-      "The three differences between al-Hidaya and the Minhaj about al-Shafi'i are shown from these two books only. Al-Shafi'i's own al-Umm was not checked, and earlier views of his may lie behind al-Hidaya's reports.",
-      "How the commentators read the sentence on those who \"are able to\" fast is shown through two Companions only.",
+      "Quotes from al-Kulayni's al-Kafi were cut from the OpenITI copy of the Ghaffari edition. The pages were not opened online, so they carry no link. Their chains were not assessed.",
+      "The Minhaj text on Shamela has two printing slips in passages quoted here (\"bi-l-qasd\" for \"bi-l-fasd\", bloodletting, and \"fa-ifsad\" for \"bi-ifsad\", by spoiling). The translations follow the sense. A printed copy was not checked.",
+      "That al-Hidaya and the Minhaj differ about al-Shafi'i, and al-Hidaya and the Risala about Malik, is shown from these books only. Al-Shafi'i's own al-Umm was not checked, and earlier views of his may lie behind al-Hidaya's reports.",
       "The mudd is described as a double handful, which is a common explanation and is not quoted.",
-      "Left for a later lesson: the intention and its timing, sighting the new moon, eating when unsure of dawn or sunset, voluntary fasts, and modern questions such as injections and inhalers.",
-      "That missed prayers are not made up after menstruation is shown from 'A'isha's hadith and al-Hidaya only. That 'Haruri' means a member of the Kharijite sect, and that Anas served the Prophet, are explanations not quoted from a source.",
       "In the Shara'i' passage on husband and wife, the verb for the twenty-five lashes is singular in this edition. It is read as applying to each of the two, as in the report in al-Kafi 4/104 quoted beside it.",
+      "Khalil's line on a husband without means is very short. That it speaks of the wife follows from the order of the text. The commentators were not checked on it.",
+      "Left for a later lesson: the intention and its timing, sighting the new moon, eating when unsure of dawn or sunset, voluntary fasts, and modern questions such as injections and inhalers.",
       "Zaydi, Isma'ili and Ibadi rulings are not covered."
     ]
   }

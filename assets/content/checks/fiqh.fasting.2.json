@@ -40,6 +40,25 @@
       }
     },
     {
+      "id": "unwashed-at-dawn",
+      "prompt": "After sex at night, someone puts off the full wash on purpose until after dawn. What do the two books quoted say about the fast of that day?",
+      "options": [
+        "The Risala: it counts. The Shara'i': it is spoiled",
+        "The Risala: it is spoiled. The Shara'i': it counts",
+        "Both: it counts",
+        "Both: it is spoiled"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Maliki Risala says the fast counts even if the washing comes after dawn. The Ja'fari Shara'i' says that delaying it on purpose and without need spoils the fast.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "the fast of that day counts for them"
+      }
+    },
+    {
       "id": "cupping",
       "prompt": "Which school's book says that cupping breaks the fast of both people involved?",
       "options": [
@@ -122,6 +141,64 @@
       }
     },
     {
+      "id": "can-do-none",
+      "prompt": "What if a person can neither free a slave, nor fast two months, nor feed sixty poor people?",
+      "options": [
+        "Shafi'i Minhaj: he still owes it. Ibn Qudama (Hanbali): it falls away",
+        "Shafi'i Minhaj: it falls away. Ibn Qudama (Hanbali): he still owes it",
+        "Both: his family must pay for him",
+        "Both: he is whipped instead"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Minhaj the expiation stays with him as a debt, on the more evident view. Ibn Qudama lets it fall away, because the man in the story was told to eat the dates himself.",
+      "ref": {
+        "block": 12,
+        "position": 2,
+        "source": 0,
+        "find": "it remains in his debt"
+      }
+    },
+    {
+      "id": "forced-wife",
+      "prompt": "A husband forces his wife to have sex while both are fasting in Ramadan. Who owes the expiation in the Shara'i'?",
+      "options": [
+        "He owes two expiations, and she owes none",
+        "Each of them owes one",
+        "She owes one, and he owes none",
+        "Nobody owes any"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If she agreed, each of them owes one, and both are punished with twenty-five lashes. In al-Kafi, Ja'far al-Sadiq gives the man fifty lashes if he forced her.",
+      "ref": {
+        "block": 13,
+        "source": 4,
+        "find": "owes two expiations, and she owes none"
+      }
+    },
+    {
+      "id": "wife-hidaya",
+      "prompt": "Why does al-Hidaya ask the wife for an expiation of her own?",
+      "options": [
+        "The Prophet's word \"whoever\" covers women too",
+        "The wife is mentioned in the story of the man and the dates",
+        "She always owns more than her husband",
+        "Women fast on different days"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the story only the man is told what to do. Al-Hidaya argues from another saying, \"Whoever breaks the fast in Ramadan\", and adds that she took part in the act.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "takes in males and females"
+      }
+    },
+    {
       "id": "repeat-punishment",
       "prompt": "What does the Shara'i' rule for someone who breaks the Ramadan fast deliberately for the third time?",
       "options": [
@@ -141,101 +218,22 @@
       }
     },
     {
-      "id": "ja-fari-traveller",
-      "prompt": "How does the Ja'fari book differ from the Sunni books on a long journey in Ramadan?",
+      "id": "own-book",
+      "prompt": "What does al-Hidaya say about Malik that does not fit the Maliki Risala?",
       "options": [
-        "The fast of a traveller who knows the rule does not count",
-        "Travellers must fast like everyone else",
-        "Only rich travellers may stop fasting",
-        "The traveller owes nothing at all afterwards"
+        "That the two months of fasting need not be in a row",
+        "That eating on purpose needs no expiation",
+        "That feeding the poor is not allowed",
+        "That cupping breaks the fast"
       ],
       "answers": [
         0
       ],
-      "explain": "The four Sunni schools count a traveller's fast and differ on whether it is better. The Shara'i' says it is not valid and the day must be made up.",
+      "explain": "The Risala asks for \"two months in a row\". This is why each position in the lesson is quoted from the school's own book.",
       "ref": {
-        "block": 19,
-        "position": 4,
+        "block": 15,
         "source": 0,
-        "find": "it does not count for him if he knew"
-      }
-    },
-    {
-      "id": "menstruation",
-      "prompt": "What did 'A'isha say about menstruating women?",
-      "options": [
-        "They were ordered to make up the fast and not the prayer",
-        "They were ordered to make up both",
-        "They were ordered to make up neither",
-        "They were ordered to fast but not to pray"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "She gave no other reason than the order. Al-Hidaya adds one: prayers multiply, so making them up would be a hardship.",
-      "ref": {
-        "block": 21,
-        "source": 0,
-        "find": "ordered to make up the fast and were not ordered"
-      }
-    },
-    {
-      "id": "nursing-fear",
-      "prompt": "A nursing woman breaks the fast only because she fears for her child. What does the Hanbali 'Umda ask of her?",
-      "options": [
-        "To make up the days and feed a poor person for each",
-        "Only to make up the days",
-        "Only to feed a poor person for each day",
-        "Nothing"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "If she had feared for herself, the days alone would be enough. Al-Hidaya never asks for the feeding.",
-      "ref": {
-        "block": 23,
-        "position": 3,
-        "source": 0,
-        "find": "If they fear for their children they break the fast"
-      }
-    },
-    {
-      "id": "disputed-verse",
-      "prompt": "How did Ibn 'Abbas understand the verse on the ransom of feeding a poor person?",
-      "options": [
-        "It still holds, for old people who cannot fast",
-        "It was replaced by the next verse",
-        "It is about travellers only",
-        "It is about the punishment for eating"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "Salama said that the next verse replaced it. Ibn 'Abbas said: \"It is not abrogated.\"",
-      "ref": {
-        "block": 24,
-        "source": 1,
-        "find": "It is the old man and the old woman"
-      }
-    },
-    {
-      "id": "late-days",
-      "prompt": "Someone delays his missed days until the next Ramadan. Which school's book asks for no feeding at all?",
-      "options": [
-        "Hanafi",
-        "Shafi'i",
-        "Hanbali",
-        "Ja'fari"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "Al-Hidaya says that making up has no deadline. The other books ask for food for each day if he was careless.",
-      "ref": {
-        "block": 27,
-        "position": 0,
-        "source": 0,
-        "find": "he fasts the second"
+        "find": "against Malik in denying"
       }
     }
   ]
