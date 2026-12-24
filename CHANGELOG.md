@@ -18,6 +18,9 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- Belief and sects lessons, second reading: quotes run on to each school's own exceptions and harder lines
+  (Ash'ari "speech in the self", the Zaydi groups on Abu Bakr and later Zaydis against it, al-Mufid on the Throne,
+  al-Nawawi on children who die young, the Ibadis against the Khawarij, al-Qushayri's complaint about his time).
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
