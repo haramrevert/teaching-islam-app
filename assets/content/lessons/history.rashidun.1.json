@@ -4,16 +4,578 @@
   "section": "history",
   "module": "rashidun",
   "order": 1,
-  "stage": "sources",
+  "stage": "foundations",
   "title": "The Rashidun caliphs",
-  "summary": "Part of “The first caliphs” in History.",
+  "summary": "The first four caliphs one after the other: how each came to power, what happened under him and how he died, from al-Bukhari and the early histories, and how Sunnis, Twelvers, Zaydis and Ibadis judge them.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "When Muhammad died, his followers had no agreed way of choosing who would lead them. In the next thirty years or so four men held that office, armies went out from Medina and conquered from Egypt to Iran, and three of the four leaders were killed. How they came to power and how they ruled helped to divide Muslims later into Sunni, Shia and Ibadi, so it helps to know the events first.\n\nThe main sources here are the hadith collection of al-Bukhari (d. 256 AH) and three early histories, by Ibn Sa'd (d. 230 AH), al-Baladhuri (d. 279 AH) and al-Tabari (d. 310 AH). They often give several reports of one event, and the reports do not always agree. At the end, each tradition gives its own judgement from its own books."
+    },
+    {
+      "type": "text",
+      "markdown": "**The office.** The leader was called **khalifa**, in English *caliph*: the one who comes after, the successor. He led the community as its ruler. Nobody in these reports claims that he was a new prophet."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خَلِيفَة",
+        "transliteration": "khalīfa",
+        "translation": "successor, caliph"
+      },
+      "terms": [
+        "khalifa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Sunnis call the first four, Abu Bakr, 'Umar, 'Uthman and 'Ali, the **Rashidun**, the rightly guided ones. The name comes from a saying of Muhammad in a Sunni collection. Another report there has Safina, a servant he had freed, counting the four together, against people of his time who left 'Ali out:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "4607",
+          "url": "https://shamela.ws/book/1726/6330",
+          "quote": "فإنه من يعش منكم بعدي فسيرى اختلافا كثيرا، فعليكم بسنتي وسنة الخلفاء المهديين الراشدين",
+          "quoteTranslation": "\"Whoever of you lives on after me will see much disagreement. So hold to my example and the example of the guided, rightly guided caliphs.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "4646",
+          "url": "https://shamela.ws/book/1726/6372",
+          "quote": "خلافة النبوة ثلاثون سنة، ثم يؤتي الله الملك أو ملكه من يشاء» قال سعيد قال لي سفينة: «أمسك عليك أبا بكر سنتين، وعمر عشرا، وعثمان اثنتي عشرة، وعلي كذا» قال سعيد، قلت: لسفينة إن هؤلاء يزعمون أن عليا عليه السلام لم يكن بخليفة قال: «كذبت أستاه بني الزرقاء يعني بني مروان",
+          "quoteTranslation": "\"The caliphate of prophethood will last thirty years; then God will give the kingship, or His kingship, to whom He wills.\" Sa'id said: Safina told me: \"Count: Abu Bakr two years, 'Umar ten, 'Uthman twelve, and 'Ali so many.\" Sa'id said: I said to Safina: \"These people claim that 'Ali was not a caliph.\" He said: \"The backsides of the sons of the blue-eyed woman lie,\" meaning the sons of Marwan [the ruling Umayyads]."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْخُلَفَاءُ ٱلرَّاشِدُون",
+        "transliteration": "al-khulafāʾ al-rāshidūn",
+        "translation": "the rightly guided caliphs"
+      },
+      "terms": [
+        "khulafa-rashidun"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Abu Bakr: the meeting in the portico.** Abu Bakr was one of the first Muslims and the father of Muhammad's wife 'A'isha. On the day Muhammad died, the **Ansar** (the Muslims of Medina who had taken him in) met in a portico, a roofed gathering place, to choose a leader. Abu Bakr and 'Umar went there. Years later, as caliph, 'Umar told the story himself from the pulpit. Abu Bakr's argument, in his telling, was that the Arabs would only accept a leader from Muhammad's own tribe, Quraysh. Sa'd ibn 'Ubada was the man the Ansar had gathered around:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6830",
+          "url": "https://shamela.ws/book/1681/10202",
+          "quote": "قد كان من خبرنا حين توفى الله نبيه صلى الله عليه وسلم إلا أن الأنصار خالفونا، واجتمعوا بأسرهم في سقيفة بني ساعدة، وخالف عنا علي والزبير ومن معهما، واجتمع المهاجرون إلى أبي بكر ... ما ذكرتم فيكم من خير فأنتم له أهل، ولن يعرف هذا الأمر إلا لهذا الحي من قريش، هم أوسط العرب نسبا ودارا، وقد رضيت لكم أحد هذين الرجلين، فبايعوا أيهما شئتم ... منا أمير، ومنكم أمير، يا معشر قريش. فكثر اللغط، وارتفعت الأصوات، حتى فرقت من الاختلاف، فقلت: ابسط يدك يا أبا بكر، فبسط يده فبايعته، وبايعه المهاجرون ثم بايعته الأنصار. ونزونا على سعد بن عبادة، فقال قائل منهم: قتلتم سعد بن عبادة، فقلت: قتل الله سعد بن عبادة",
+          "quoteTranslation": "This is what happened with us when God took His Prophet: the Ansar opposed us and gathered, all of them, in the portico of Banu Sa'ida; 'Ali, al-Zubayr and those with them stayed away from us; and the Emigrants [the Muslims from Mecca] gathered around Abu Bakr ... [Abu Bakr said to the Ansar:] \"The good you have mentioned about yourselves, you deserve. But this matter will never be recognised except for this clan of Quraysh. They are the best of the Arabs in descent and home. I am content for you with either of these two men ['Umar and Abu 'Ubayda], so pledge allegiance to whichever of them you wish\" ... [One of the Ansar said:] \"A commander from us and a commander from you, Quraysh!\" The clamour grew and voices were raised, until I feared a split. So I said: \"Stretch out your hand, Abu Bakr.\" He stretched out his hand and I pledged allegiance to him, and the Emigrants pledged allegiance to him, and then the Ansar pledged allegiance to him. We trampled over Sa'd ibn 'Ubada, and one of them said: \"You have killed Sa'd ibn 'Ubada.\" I said: \"God killed Sa'd ibn 'Ubada.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بَيْعَة",
+        "transliteration": "bayʿa",
+        "translation": "a pledge of allegiance, given by hand"
+      },
+      "terms": [
+        "baya"
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "When Muhammad died, all his Companions agreed on Abu Bakr at once.",
+      "markdown": "The report about the meeting comes from 'Umar, who was there. He says that the Ansar wanted a leader of their own and that 'Ali, Muhammad's cousin, was not with them. He also says how sudden the choice was, and he warns people not to do the same again, because nobody else stands where Abu Bakr stood. He explains the haste as well: they feared that the Ansar would choose one of their own as soon as they left.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6830",
+          "url": "https://shamela.ws/book/1681/10202",
+          "quote": "إنما كانت بيعة أبي بكر فلتة وتمت، ألا وإنها قد كانت كذلك، ولكن الله وقى شرها، وليس منكم من تقطع الأعناق إليه مثل أبي بكر، من بايع رجلا عن غير مشورة من المسلمين فلا يبايع هو ولا الذي بايعه، تغرة أن يقتلا ... وإنا والله ما وجدنا فيما حضرنا من أمر أقوى من مبايعة أبي بكر، خشينا إن فارقنا القوم ولم تكن بيعة: أن يبايعوا رجلا منهم بعدنا",
+          "quoteTranslation": "\"The pledge to Abu Bakr was a sudden thing (falta), and it was carried through.\" It was indeed so, but God guarded against the harm in it, and there is none among you to whom people would strain their necks as they did to Abu Bakr. If anyone pledges allegiance to a man without consulting the Muslims, allegiance is not to be given to him or to the man he pledged to, for fear that both be killed ... \"By God, in the matter before us we found nothing stronger than pledging allegiance to Abu Bakr. We feared that if we left those people and there was no pledge, they would pledge allegiance to one of their own after we had gone.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Fatima and the land of Fadak.** Soon afterwards Muhammad's daughter Fatima, the wife of 'Ali, asked Abu Bakr for her inheritance, including the estate of **Fadak**. 'A'isha, his own daughter, tells what came of it:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4240",
+          "url": "https://shamela.ws/book/1681/6258",
+          "quote": "أرسلت إلى أبي بكر تسأله ميراثها من رسول الله صلى الله عليه وسلم، مما أفاء الله عليه بالمدينة وفدك، وما بقي من خمس خيبر ... فقال أبو بكر: إن رسول الله صلى الله عليه وسلم قال: لا نورث، ما تركنا صدقة، إنما يأكل آل محمد صلى الله عليه وسلم في هذا المال. وإني والله لا أغير شيئا من صدقة رسول الله صلى الله عليه وسلم عن حالها التي كان عليها في عهد رسول الله صلى الله عليه، ولأعملن فيها بما عمل به رسول الله صلى الله عليه وسلم ... فأبى أبو بكر أن يدفع إلى فاطمة منها شيئا، فوجدت فاطمة على أبي بكر في ذلك، فهجرته فلم تكلمه حتى توفيت، وعاشت بعد النبي صلى الله عليه وسلم ستة أشهر، فلما توفيت دفنها زوجها علي ليلا، ولم يؤذن بها أبا بكر وصلى عليها",
+          "quoteTranslation": "She sent to Abu Bakr asking him for her inheritance from the Messenger of God, out of what God had given him in Medina and Fadak and what was left of the fifth of Khaybar ... Abu Bakr said: \"The Messenger of God said: 'We leave no inheritance; what we leave is charity.' The family of Muhammad only eat from this wealth. By God, I will change nothing in the charity of the Messenger of God from the state it was in during his time, and I will deal with it as he dealt with it.\" ... So Abu Bakr refused to hand any of it over to Fatima. Fatima was angry with Abu Bakr over this, shunned him and did not speak to him until she died. She lived six months after the Prophet. When she died, her husband 'Ali buried her by night, did not inform Abu Bakr of it, and prayed over her."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Twelver books say that Fadak was a gift, and that it was taken away from her. In al-Kafi, the main Twelver hadith collection, their seventh imam, Musa ibn Ja'far, says that Muhammad had given her Fadak in his lifetime. The narrator says that he had the report from \"one of our companions, I think al-Sayyari\". Al-Majlisi (d. 1111 AH), a Twelver who wrote a commentary on al-Kafi, grades it *majhul*, \"unknown\", the term for a chain with a man in it about whom too little is known. Al-Tusi (d. 460 AH), another leading Twelver, says in his commentary on the Quran that she asked for an inheritance only after her claim to the gift had been refused, and that this was refused as well. He holds that prophets do leave inheritance, and he sets aside the saying quoted by Abu Bakr, which he says he has also explained in case it is accepted:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "543",
+          "url": "https://thaqalayn.com/hadith/1/4/130/5",
+          "quote": "فلم يزل وكلاؤها فيها حياة رسول الله صلى الله عليه فلما ولي أبو بكر أخرج عنها وكلاء ها، فأتته فسألته أن يردها عليها، فقال لها: ائتيني بأسود أو أحمر يشهد لك بذلك، فجاءت بأمير المؤمنين عليه السلام وأم أيمن فشهدا لها فكتب لها بترك التعرض ... فانتزعه من يدها ونظر فيه، ثم تفل فيه ومحاه و خرقه",
+          "quoteTranslation": "Her agents remained there during the life of the Messenger of God. When Abu Bakr came to power he drove her agents out of it. She came to him and asked him to return it to her. He said to her: \"Bring me anyone, black or red, to testify to that for you.\" She brought the Commander of the Faithful ['Ali] and Umm Ayman [a woman of Muhammad's household], and they testified for her, so he wrote for her that she was not to be interfered with ... ['Umar met her and] tore it from her hand, looked at it, then spat on it, wiped it out and ripped it."
+        },
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "6",
+          "page": "469",
+          "quote": "فلما لم يقبل بينتها، ولا قبل دعواها طالبت بالميراث ... فقال لها: سمعت رسول الله صلى الله عليه وسلم يقول (نحن معاشر الأنبياء لا نورث ما تركناه صدقة) فمنعها الميراث أيضا",
+          "quoteTranslation": "When he did not accept her proof and did not accept her claim, she asked for the inheritance ... He said to her: \"I heard the Messenger of God say: 'We, the company of the prophets, leave no inheritance. What we leave is charity.'\" So he refused her the inheritance as well."
+        },
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "3",
+          "page": "121–122",
+          "quote": "وفي الآية أيضا دلالة على أن الأنبياء يورثون، لأنه تعالى عم الميراث للرجال والنساء، ولم يخص ... والخبر الذي يروون أنه قال: نحن معاشر الأنبياء لا نورث، ما تركناه صدقة، خبر واحد، وقد بينا ما فيه، في غير موضع، وتأولناه، بعد تسليمه",
+          "quoteTranslation": "In this verse [on men and women inheriting, 4:7] there is also proof that prophets leave inheritance, because He, exalted is He, made inheritance general for men and women and did not single out [a prophet] ... The report that they pass on, that he said: 'We, the company of the prophets, leave no inheritance. What we leave is charity,' is the report of one man only, and we have explained what is to be said about it in more than one place, and have interpreted it, supposing that it is granted."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Ali's late pledge.** The same report of 'A'isha says that 'Ali had not pledged allegiance in those months. After Fatima's death he sent for Abu Bakr and told him what he held against him. Abu Bakr wept and defended what he had done with the property. The same day 'Ali gave his pledge in public. He said that neither envy nor denial of Abu Bakr's merit had held him back:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4240",
+          "url": "https://shamela.ws/book/1681/6258",
+          "quote": "فلما توفيت استنكر علي وجوه الناس، فالتمس مصالحة أبي بكر ومبايعته، ولم يكن يبايع تلك الأشهر ... إنا قد عرفنا فضلك وما أعطاك الله، ولم ننفس عليك خيرا ساقه الله إليك، ولكنك استبددت علينا بالأمر، وكنا نرى لقرابتنا من رسول الله صلى الله عليه وسلم نصيبا ... وأما الذي شجر بيني وبينكم من هذه الأموال، فلم آل فيها عن الخير، ولم أترك أمرا رأيت رسول الله صلى الله عليه وسلم يصنعه فيها إلا صنعته",
+          "quoteTranslation": "When she died, 'Ali found that people's faces had turned away from him, so he sought to make peace with Abu Bakr and pledge allegiance to him; he had not pledged in those months ... [He said:] \"We know your merit and what God has given you, and we do not begrudge you any good that God has sent you. But you kept the matter to yourself, over our heads, and we used to think that we had a share in it because of our kinship to the Messenger of God\" ... [Abu Bakr said:] \"As for the dispute between me and you over this property, I did not fall short of what is good in it, and I left out nothing that I saw the Messenger of God do with it.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What happened at the door?** Al-Bukhari does not say how the pledge was demanded. Other books do, and they differ in how far it went. In reports of Ibn Abi Shayba (d. 235 AH), al-Tabari and al-Baladhuri 'Umar threatens to burn the house. In the first of them Fatima tells 'Ali and al-Zubayr that he will do what he has sworn, and they go and pledge. In the last, 'Ali comes out to pledge. Al-Hadi ila al-Haqq (d. 298 AH), the founder of the Zaydi state in Yemen, tells of force used against Fatima herself. The Twelver al-Kafi has a short saying that calls her a martyr, and does not say there how she died:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "musannaf-ibn-abi-shayba",
+          "volume": "7",
+          "page": "432",
+          "url": "https://shamela.ws/book/9944/41850",
+          "quote": "يا بنت رسول الله صلى الله عليه وسلم , والله ما من أحد أحب إلينا من أبيك , وما من أحد أحب إلينا بعد أبيك منك , وايم الله ما ذاك بمانعي إن اجتمع هؤلاء النفر عندك ; أن أمرتهم أن يحرق عليهم البيت ... فلم يرجعوا إليها حتى بايعوا لأبي بكر",
+          "quoteTranslation": "['Umar said:] \"Daughter of the Messenger of God, by God, no one is dearer to us than your father, and after your father no one is dearer to us than you. But by God, that would not stop me, if those people gather at your house, from ordering that the house be burned down on them.\" ... They did not return to her until they had pledged allegiance to Abu Bakr."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "3",
+          "page": "202",
+          "url": "https://shamela.ws/book/9783/1476",
+          "quote": "أتى عمر بن الخطاب منزل علي وفيه طلحة والزبير ورجال من المهاجرين، فقال: والله لأحرقن عليكم أو لتخرجن إلى البيعة فخرج عليه الزبير مصلتا بالسيف، فعثر فسقط السيف من يده، فوثبوا عليه فاخذوه",
+          "quoteTranslation": "'Umar ibn al-Khattab came to 'Ali's house, where Talha, al-Zubayr and some men of the Emigrants were. He said: \"By God, I will burn it down on you, or you will come out to pledge allegiance!\" Al-Zubayr came out against him with his sword drawn; he stumbled, the sword fell from his hand, and they jumped on him and seized him."
+        },
+        {
+          "kind": "book",
+          "book": "ansab-al-ashraf",
+          "volume": "2",
+          "page": "268",
+          "url": "https://shamela.ws/book/9773/743",
+          "quote": "فجاء عمر، ومعه قبس فتلقته فاطمة على الباب، فقالت فاطمة: يا بن الخطاب، أتراك محرقا علي بابي؟ قال: نعم، وذلك أقوى فيما جاء به أبوك. وجاء علي، فبايع وقال: كنت عزمت أن لا أخرج من منزلي حتى أجمع القرآن",
+          "quoteTranslation": "'Umar came with a burning brand. Fatima met him at the door and said: \"Son of al-Khattab, do I see you burning my door down on me?\" He said: \"Yes, and that is a stronger support for what your father brought.\" Then 'Ali came and pledged allegiance, and said: \"I had resolved not to leave my house until I had collected the Quran.\""
+        },
+        {
+          "kind": "book",
+          "book": "tathbit-al-imama",
+          "page": "16–17",
+          "quote": "فقال أبو بكر لعمر: انهض في جماعة واكسر باب هذا الرجل، وجئنا به يدخل في ما دخل فيه الناس!! فنهض عمر ومن معه إلى باب علي عليه السلام. فدقوا الباب، فدافعته فاطمة صلوات الله عليها فدفعها، وطرحها ... فوثب إليها خالد بن الوليد، وضربها بالسوط على عضدها، حتى كان أثره في عضدها مثل الدملج",
+          "quoteTranslation": "Abu Bakr said to 'Umar: \"Get up with a group, break down this man's door and bring him to us, so that he enters into what the people have entered into!\" So 'Umar and those with him went to 'Ali's door. They knocked on the door; Fatima pushed back against him, and he pushed her and threw her down! ... Khalid ibn al-Walid sprang at her and struck her with a whip on her upper arm, until its mark on her arm was like an armband."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "458",
+          "url": "https://thaqalayn.com/hadith/1/4/114/2",
+          "quote": "إن فاطمة عليها السلام صديقة شهيدة",
+          "quoteTranslation": "[Abu al-Hasan, the imam Musa ibn Ja'far, said:] \"Fatima, peace be upon her, was truthful and a martyr.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Look at who tells each story and how it ends. Ibn Abi Shayba's report names who told whom, back to Aslam, a freed slave of 'Umar. Al-Tabari's report goes back to a man named Ziyad ibn Kulayb. Al-Baladhuri's goes back, through the historian al-Mada'ini, to Sulayman al-Taymi and Ibn 'Awn. None of these three says here who told him. Al-Hadi gives no chain. Al-Bukhari's report is told by 'A'isha. In it 'Ali does not pledge until after Fatima's death, and nothing is said of a threat."
+    },
+    {
+      "type": "text",
+      "markdown": "**The ridda wars.** Many Arab tribes broke away after Muhammad's death. Some followed new prophets. Others kept their prayers but would not send the alms tax (zakat) to Medina, and it was about them that 'Umar questioned Abu Bakr:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1400",
+          "url": "https://shamela.ws/book/1681/2252",
+          "quote": "فقال: والله لأقاتلن من فرق بين الصلاة والزكاة، فإن الزكاة حق المال، والله لو منعوني عناقا كانوا يؤدونها إلى رسول الله صلى الله عليه وسلم لقاتلتهم على منعها",
+          "quoteTranslation": "[Abu Bakr] said: \"By God, I will fight anyone who separates prayer and zakat, for zakat is what is due on wealth. By God, if they withheld from me a young goat that they used to hand over to the Messenger of God, I would fight them for withholding it.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رِدَّة",
+        "transliteration": "ridda",
+        "translation": "turning back (from Islam)"
+      },
+      "terms": [
+        "ridda"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Abu Bakr's armies won back Arabia. One killing in that war was disputed at once. A tribal chief, Malik ibn Nuwayra, was put to death as a prisoner of the general Khalid ibn al-Walid, though a Companion in Khalid's own army testified that Malik's people had prayed. Others in the army said that they had not. Khalid then married Malik's widow. Al-Tabari has more than one version. In one, which he has from the collector of reports Sayf ibn 'Umar, the guards misunderstood an order to keep the prisoners warm, and Abu Bakr put it down to a mistake and paid blood money, the payment owed for a killing. He did rebuke Khalid for the marriage. In another, from the early biographer Ibn Ishaq, Khalid has Malik beheaded. He said in his defence that Malik had spoken of Muhammad as \"your companion\", as if he were not his own. 'Umar did not accept it, and Abu Bakr did:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "3",
+          "page": "278–279",
+          "url": "https://shamela.ws/book/9783/1551",
+          "quote": "فأمر خالد مناديا فنادى: ادفئوا اسراكم، وكانت في لغة كنانه إذا قالوا: دثروا الرجل فأدفئوه، دفئه قتله وفي لغة غيرهم: أدفه فاقتله، فظن القوم- وهي في لغتهم القتل- أنه أراد القتل، فقتلوهم، فقتل ضرار بن الأزور مالكا ... هيه يا عمر! تأول فأخطأ، فارفع لسانك عن خالد وودي مالكا ... وكتب إلى خالد أن يقدم عليه، ففعل، فأخبره خبره ... فعذره وقبل منه، وعنفه في التزويج الذي كانت تعيب عليه العرب من ذلك",
+          "quoteTranslation": "Khalid ordered a crier to call out: \"Warm your prisoners!\" In the speech of the Kinana tribe, if they said \"wrap the man up and warm him\", warming him meant killing him. In the speech of others the word also meant \"kill him\". So the people thought that he wanted them killed, for that is what it meant in their speech, and they killed them. Dirar ibn al-Azwar killed Malik ... [Abu Bakr said:] \"Enough, 'Umar! He interpreted and made a mistake, so hold your tongue about Khalid.\" And he paid the blood money for Malik ... He wrote to Khalid to come to him. He did, and told him his account ... [Abu Bakr] excused him and accepted it from him, but he rebuked him over the marriage, for which the Arabs used to find fault with him."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "3",
+          "page": "280",
+          "url": "https://shamela.ws/book/9783/1553",
+          "quote": "وكان خالد يعتذر في قتله أنه قال له وهو يراجعه: ما أخال صاحبكم إلا وقد كان يقول كذا وكذا قال: او ما تعده لك صاحبا! ثم قدمه فضرب عنقه وأعناق أصحابه ... قتلت امرأ مسلما، ثم نزوت على امرأته! والله لأرجمنك بأحجارك ... واعتذر إليه فعذره أبو بكر، وتجاوز عنه ما كان في حربه تلك",
+          "quoteTranslation": "Khalid used to excuse his killing by saying that [Malik] had said to him, when answering him back: \"I only think that your companion used to say such and such.\" [Khalid] said: \"And do you not count him as your companion?\" Then he had him brought forward and beheaded him and his companions ... ['Umar said:] \"You killed a Muslim man and then jumped on his wife! By God, I will stone you with your own stones!\" ... [Khalid] made his excuses to him, and Abu Bakr accepted them and passed over what he had done in that war."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Umar: chosen by Abu Bakr.** Abu Bakr died of an illness in 13 AH, after a little more than two years. The first caliph had been chosen at a meeting. The second was named by the first:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "3",
+          "page": "428",
+          "url": "https://shamela.ws/book/9783/1701",
+          "quote": "أترضون بمن أستخلف عليكم؟ فإني والله ما آلوت من جهد الرأي، ولا وليت ذا قرابة، وإني قد استخلفت عمر بن الخطاب، فاسمعوا له وأطيعوا، فقالوا: سمعنا وأطعنا",
+          "quoteTranslation": "[Abu Bakr said to the people:] \"Do you accept the one I appoint as my successor over you? By God, I have not spared any effort in thinking it over, and I have not given the office to a relative. I have appointed 'Umar ibn al-Khattab as my successor, so listen to him and obey.\" They said: \"We hear and we obey.\""
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "3",
+          "page": "151",
+          "url": "https://shamela.ws/book/1686/829",
+          "quote": "وتوفي أبو بكر. رحمه الله. مساء ليلة الثلاثاء لثماني ليال بقين من جمادى الآخرة سنة ثلاث عشرة من مهاجر النبي -صلى الله عليه وسلم- فكانت خلافته سنتين وثلاثة أشهر وعشر ليال",
+          "quoteTranslation": "Abu Bakr died on the evening before Tuesday, eight nights before the end of Jumada al-Akhira in the year thirteen after the Prophet's emigration. His caliphate had lasted two years, three months and ten nights."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The conquests.** 'Umar ruled for ten years, and in that time a state of Arab tribes became an empire. Ibn Sa'd lists what was taken from the Byzantine and Persian empires, and the tax that went with it. **Jizya** was a yearly tax on each man of the conquered peoples who kept his own religion:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "3",
+          "page": "213–214",
+          "url": "https://shamela.ws/book/1686/891",
+          "quote": "وهو أول من فتح الفتوح وهي الأرضون والكور التي فيها الخراج والفيء. فتح العراق كله. السواد والجبال. وأذربيجان وكور البصرة وأرضها وكور الأهواز وفارس وكور الشام ما خلا أجنادين فإنها فتحت في خلافة أبي بكر الصديق. رحمه الله. وفتح عمر كور الجزيرة والموصل ومصر والإسكندرية ... ووضع الخراج على الأرضين والجزية على جماجم أهل الذمة فيما فتح من البلدان. فوضع على الغني ثمانية وأربعين درهما وعلى الوسط أربعة وعشرين درهما وعلى الفقير اثني عشر درهما",
+          "quoteTranslation": "He was the first to make the great conquests, that is, the lands and districts that yield land tax and revenue. He conquered all of Iraq, its farmland and its mountains, Azerbaijan, the districts and land of Basra, the districts of Ahwaz, Fars, and the districts of Syria except Ajnadayn, which was conquered in the caliphate of Abu Bakr. And 'Umar conquered the districts of the Jazira, Mosul, Egypt and Alexandria ... He put the land tax on the lands and the jizya on the heads of the protected people in the countries that were conquered. He set it at forty-eight dirhams for the rich man, twenty-four for the middling and twelve for the poor."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How the money was shared out.** 'Umar had everyone who was entitled to a share written into a register, the **diwan**. Shares went by rank and by how early someone had become a Muslim. Ibn Sa'd also records that he moved whole communities:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "3",
+          "page": "214",
+          "url": "https://shamela.ws/book/1686/892",
+          "quote": "وهو أول من دون الديوان وكتب الناس على قبائلهم وفرض لهم الأعطية من الفيء وقسم القسوم في الناس. وفرض لأهل بدر وفضلهم على غيرهم. وفرض للمسلمين على أقدارهم وتقدمهم في الإسلام ... وهو أخرج اليهود من الحجاز وأجلاهم من جزيرة العرب إلى الشام. وأخرج أهل نجران وأنزلهم ناحية الكوفة",
+          "quoteTranslation": "He was the first to set up the register (diwan). He wrote people down by their tribes and assigned them stipends from the revenue, and made shares of it among the people. He assigned shares to the men of Badr and put them above the others, and he assigned shares to the Muslims according to their rank and how early they had come to Islam ... And he drove the Jews out of the Hijaz and expelled them from the Arabian Peninsula to Syria, and he drove out the people of Najran and settled them in the area of Kufa."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**His death.** In 23 AH a slave stabbed 'Umar while he was leading the dawn prayer in Medina. When he heard who it was, he said, in the report of 'Amr ibn Maymun, who was standing behind him:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3700",
+          "url": "https://shamela.ws/book/1681/5628",
+          "quote": "فقال: غلام المغيرة، قال: الصنع؟ قال: نعم، قال: قاتله الله، لقد أمرت به معروفا، الحمد لله الذي لم يجعل ميتتي بيد رجل يدعي الإسلام، قد كنت أنت وأبوك تحبان أن تكثر العلوج بالمدينة، وكان أكثرهم رقيقا، فقال: إن شئت فعلت، أي: إن شئت قتلنا؟ قال: كذبت، بعدما تكلموا بلسانكم، وصلوا قبلتكم، وحجوا حجكم",
+          "quoteTranslation": "[Ibn 'Abbas] said: \"Al-Mughira's slave.\" He said: \"The craftsman?\" He said: \"Yes.\" He said: \"God fight him! I had ordered that he be treated well. Praise be to God, who did not let me die at the hand of a man who professes Islam. You and your father liked there to be many non-Arab infidels ('uluj) in Medina.\" [Al-'Abbas, the father,] had more slaves than any of them. [Ibn 'Abbas] said: \"If you wish, I will do it,\" meaning: if you wish, we will kill them. He said: \"You are wrong, after they have spoken your language, prayed towards your qibla and made your hajj.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Uthman: chosen by a council.** As he lay dying, 'Umar named six men who were to choose one of themselves. Such a consultation is a **shura**. The six left the choice to one of them, 'Abd al-Rahman ibn 'Awf, and in the end it lay between 'Uthman and 'Ali, both married to daughters of Muhammad. 'Abd al-Rahman gave his hand to 'Uthman. The same report describes both steps:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3700",
+          "url": "https://shamela.ws/book/1681/5628",
+          "quote": "ما أجد أحق بهذا الأمر من هؤلاء النفر، أو الرهط، الذين توفي رسول الله صلى الله عليه وسلم وهو عنهم راض، فسمى عليا وعثمان والزبير وطلحة وسعدا وعبد الرحمن ... ارفع يدك يا عثمان، فبايعه، فبايع له علي، وولج أهل الدار فبايعوه",
+          "quoteTranslation": "\"I find no one with more right to this office than this group, with whom the Messenger of God was pleased when he died.\" And he named 'Ali, 'Uthman, al-Zubayr, Talha, Sa'd and 'Abd al-Rahman ... ['Abd al-Rahman said:] \"Raise your hand, 'Uthman,\" and pledged allegiance to him. 'Ali pledged allegiance to him too, and the people of the house came in and pledged allegiance to him."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "شُورَى",
+        "transliteration": "shūrā",
+        "translation": "consultation, a council"
+      },
+      "terms": [
+        "shura"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tabari has another version of 'Umar's orders, with threats of death. It stands in a report that joins several chains, one of them through the Kufan collector Abu Mikhnaf. The orders are given to Suhayb, whom 'Umar told to lead the prayers for three days and to stand over the six. The Zaydi al-Hadi, who knew such a report, turns it against 'Umar:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "4",
+          "page": "229",
+          "url": "https://shamela.ws/book/9783/2120",
+          "quote": "فإن اجتمع خمسة ورضوا رجلا وأبى واحد فاشدخ رأسه- أو اضرب رأسه بالسيف- وإن اتفق أربعة فرضوا رجلا منهم وأبى اثنان، فاضرب رءوسهما ... فإن لم يرضوا بحكم عبد الله بن عمر فكونوا مع الذين فيهم عبد الرحمن بن عوف، واقتلوا الباقين إن رغبوا عما اجتمع عليه الناس",
+          "quoteTranslation": "\"If five agree and accept a man and one refuses, smash his head (or: strike his head with the sword). If four agree and accept a man from among them and two refuse, strike off the heads of the two ... [If they are three against three] and do not accept the judgement of 'Abd Allah ibn 'Umar, then be with those among whom is 'Abd al-Rahman ibn 'Awf, and kill the rest if they turn away from what the people have agreed on.\""
+        },
+        {
+          "kind": "book",
+          "book": "tathbit-al-imama",
+          "page": "43",
+          "quote": "فبأي حجة أو بأي معنى أو خطيئة أراد عمر قتل هؤلاء الستة",
+          "quoteTranslation": "By what argument, or for what reason or offence, did 'Umar want to kill these six?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Uthman's twelve years.** 'Uthman belonged to the Umayyads, a powerful clan of Mecca. Under him the conquests went on, and he had one written text of the Quran made and the others burned, which has a lesson of its own (**Compilation under Abu Bakr and Uthman**). In the second half of his rule complaints grew. Ibn Sa'd passes on the summary of the early scholar al-Zuhri, which reached him through al-Waqidi, a teller whom the Sunni critic al-Dhahabi calls weak (see the next lesson):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "3",
+          "page": "47",
+          "url": "https://shamela.ws/book/1686/731",
+          "quote": "يعمل ست سنين لا ينقم الناس عليه شيئا. وإنه لأحب إلى قريش من عمر بن الخطاب لأن عمر كان شديدا عليهم. فلما وليهم عثمان لأن لهم ووصلهم. ثم توانى في أمرهم واستعمل أقرباءه وأهل بيته في الست الأواخر. وكتب لمروان بخمس مصر. وأعطى أقرباءه المال. وتأول في ذلك الصلة التي أمر الله بها. واتخذ الأموال. واستسلف من بيت المال وقال: إن أبا بكر وعمر تركا من ذلك ما هو لهما وإني أخذته فقسمته في أقربائي. فأنكر الناس عليه ذلك",
+          "quoteTranslation": "He governed for six years without people holding anything against him. Quraysh liked him better than 'Umar ibn al-Khattab, because 'Umar was hard on them. When 'Uthman came to govern them he was gentle with them and kept up ties with them. Then he grew slack in their affairs, and in the last six years he appointed his relatives and the people of his house to office. He signed over the fifth of [the revenue of] Egypt to Marwan, and gave his relatives money, interpreting this as the keeping of family ties that God has commanded. He took wealth for himself and borrowed from the treasury, and said: \"Abu Bakr and 'Umar left what was theirs of it; I took it and divided it among my relatives.\" People condemned him for this."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In 35 AH men from Egypt, Kufa and Basra besieged his house in Medina and killed him. The next lesson tells how."
+    },
+    {
+      "type": "text",
+      "markdown": "**'Ali: chosen after a killing.** The day after, people in Medina pledged allegiance to 'Ali, Muhammad's cousin and the husband of Fatima. It was contested from the start by **Talha** and **al-Zubayr**, two early Companions who had sat with him in the council of six. Ibn Sa'd says that all the Companions in Medina pledged, Talha and al-Zubayr among the first. Then he adds that these two had pledged against their will:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "3",
+          "page": "22–23",
+          "url": "https://shamela.ws/book/1686/706",
+          "quote": "وبويع لعلي بن أبي طالب. رحمه الله. بالمدينة. الغد من يوم قتل عثمان. بالخلافة بايعه طلحة. والزبير. وسعد بن أبي وقاص ... وجميع من كان بالمدينة من أصحاب رسول الله -صلى الله عليه وسلم- وغيرهم. ثم ذكر طلحة والزبير أنهما بايعا كارهين غير طائعين",
+          "quoteTranslation": "Allegiance was pledged to 'Ali ibn Abi Talib as caliph in Medina, the day after 'Uthman was killed. Talha pledged allegiance to him, and al-Zubayr, and Sa'd ibn Abi Waqqas ... and all the Companions of the Messenger of God and others who were in Medina. Then Talha and al-Zubayr said that they had pledged under compulsion and not willingly."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "His rule was one long civil war, the subject of the next lesson. In 40 AH he was killed too:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "3",
+          "page": "27",
+          "url": "https://shamela.ws/book/1686/711",
+          "quote": "وكانت خلافة علي أربع سنين وتسعة أشهر",
+          "quoteTranslation": "The caliphate of 'Ali lasted four years and nine months."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How do the traditions judge the first caliphs?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "al-Tahawi's creed",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "All four were rightful caliphs, in the order in which they ruled, and Abu Bakr stands above the whole community.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "81",
+              "url": "https://shamela.ws/book/9568/111",
+              "quote": "ونثبت الخلافة بعد رسول الله صلى الله عليه وسلم أولا لأبي بكر الصديق رضي الله عنه تفضيلا له وتقديما على جميع الأمة ثم لعمر بن الخطاب رضي الله عنه ثم لعثمان رضي الله عنه ثم لعلي بن أبي طالب رضي الله عنه وهم الخلفاء الراشدون والأئمة المهديون",
+              "quoteTranslation": "We affirm the caliphate after the Messenger of God first for Abu Bakr al-Siddiq, preferring him and placing him ahead of the whole community, then for 'Umar ibn al-Khattab, then for 'Uthman, then for 'Ali ibn Abi Talib. They are the rightly guided caliphs and the guided imams."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "al-Shaykh al-Mufid",
+              "tradition": "twelver"
+            }
+          ],
+          "position": "The office was 'Ali's from the day Muhammad died. Those who took it before him were sinful wrongdoers and stay in the Fire.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "9",
+              "quote": "فكانت إمامة أمير المؤمنين عليه السلام بعد النبي صلى الله عليه وآله ثلاثين سنة، منها أربع وعشرون سنة وأشهر ممنوعا من التصرف على أحكامها، مستعملا للتقية والمداراة",
+              "quoteTranslation": "The imamate of the Commander of the Faithful ['Ali] after the Prophet lasted thirty years. For twenty-four years and some months of these he was kept from exercising its rulings, and he practised caution (taqiyya) and got along with people."
+            },
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "41–42",
+              "quote": "واتفقت الإمامية وكثير من الزيدية على أن المتقدمين على أمير المؤمنين - عليه السلام - ضلال فاسقون، وأنهم بتأخيرهم أمير المؤمنين - عليه السلام - عن مقام رسول الله - صلوات الله عليه وآله - عصاة ظالمون، وفي النار بظلمهم مخلدون",
+              "quoteTranslation": "The Imamis [Twelvers] and many of the Zaydis agree that those who went ahead of the Commander of the Faithful were astray and sinful, that by holding him back from the place of the Messenger of God they were disobedient wrongdoers, and that for their wrongdoing they stay in the Fire forever."
+            }
+          ],
+          "reasoning": "Al-Mufid (d. 413 AH) argues in al-Irshad that Muhammad named 'Ali as his successor, among other times at Ghadir Khumm, when he said: \"Whoever has me as his master (mawla), 'Ali is his master.\""
+        },
+        {
+          "heldBy": [
+            {
+              "label": "al-Hadi ila al-Haqq",
+              "tradition": "zaydi"
+            }
+          ],
+          "position": "Accepting 'Ali's authority is a duty for every Muslim, and nobody is saved or fully a believer without it. Whoever denies that 'Ali had the first right to Muhammad's place is a sinner, and an unbeliever in the eyes of all Muslims. The claim that all agreed on Abu Bakr is false.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-ahkam-al-hadi",
+              "volume": "1",
+              "page": "36–37",
+              "url": "https://ketabonline.com/ar/books/102157/read?part=1&page=8",
+              "quote": "أن ولاية أمير المؤمنين وإمام المتقين علي بن أبي طالب رحمة الله عليه واجبة على جميع المسلمين فرض من الله رب العالمين، ولا ينجو أحد من عذاب الرحمن، ولا يتم له اسم الايمان، حتى يعتقد ذلك بأيقن الايقان",
+              "quoteTranslation": "...that the authority (walaya) of the Commander of the Faithful and imam of the God-fearing, 'Ali ibn Abi Talib, is binding on all Muslims, an obligation from God, the Lord of the worlds, and no one is saved from the punishment of the Merciful, nor is the name of faith complete for him, until he believes this with the most certain certainty."
+            },
+            {
+              "kind": "book",
+              "book": "al-ahkam-al-hadi",
+              "volume": "1",
+              "page": "38",
+              "url": "https://ketabonline.com/ar/books/102157/read?part=1&page=10",
+              "quote": "فمن أنكر أن يكون علي أولى الناس بمقام الرسول صلى الله عليه وآله فقد رد كتاب الله ... فلابد أن يكون من كذب بهذين المعنيين في دين الله فاجرا، وعند جميع المسلمين كافرا",
+              "quoteTranslation": "Whoever denies that 'Ali was the one with the most right to the place of the Messenger has rejected the Book of God ... Whoever denies these two points in God's religion must be a sinner, and in the eyes of all Muslims an unbeliever."
+            },
+            {
+              "kind": "book",
+              "book": "tathbit-al-imama",
+              "page": "12",
+              "quote": "وأين الاجماع؟ وسعد بن عبادة وابنه وعصابة معهم أنكروا البيعة، وسعد يصيح بأعلى صوته عند البيعة: يا معاشر الأنصار، املكوا أيديكم قليلا",
+              "quoteTranslation": "Where is the consensus, when Sa'd ibn 'Ubada, his son and a band with them rejected the pledge, and Sa'd was shouting at the top of his voice during the pledge: \"Ansar, hold back your hands a little!\""
+            }
+          ],
+          "reasoning": "Al-Mufid reports that the Zaydis were divided about Abu Bakr and 'Umar. This is the view of one of their founding imams."
+        },
+        {
+          "heldBy": [
+            {
+              "label": "al-Warjalani",
+              "tradition": "ibadi"
+            }
+          ],
+          "position": "Abu Bakr and 'Umar were in the right. 'Uthman left their path. Asked to step down, he refused, and killing him was lawful.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-dalil-wa-al-burhan",
+              "volume": "1",
+              "page": "22",
+              "quote": "فأما زلة عالم فمثل زلة عثمان حين زل عن طريقة صاحبيه بعد ما وقع الإجماع عليها، وزل في أربعة أمور أولها: استعمال الخونة ولم يكن على قفائهم، والثاني: حين صرف مال الفيء إلى من اشتهى من أقاربه دون مستحقه من أهله",
+              "quoteTranslation": "As for the slip of a learned man, it is like the slip of 'Uthman, when he slipped from the way of his two companions after consensus had been reached on it. He slipped in four matters. The first: appointing traitors to office without following up on them. The second: when he turned the money of the revenue over to those of his relatives he liked, and not to those among its people who were entitled to it."
+            },
+            {
+              "kind": "book",
+              "book": "al-dalil-wa-al-burhan",
+              "volume": "1",
+              "page": "22",
+              "quote": "فلو كلفنا الإصلاح بينهما لقلنا لعثمان أعدل وللمحاصرين كفوا، وأئمتهم علي وطلحة والزبير وعمار، فإن عدل عثمان أمرنا المحاصرين بالكف فإن أبوا قاتلناهم، وإن أمرنا عثمان بالعدل فلم يعدل فإن أبى قاتلناه",
+              "quoteTranslation": "If we had been charged with making peace between them, we would have said to 'Uthman: Act justly, and to the besiegers: Hold back. Their leaders were 'Ali, Talha, al-Zubayr and 'Ammar. If 'Uthman acted justly, we would order the besiegers to hold back, and if they refused, we would fight them. If we ordered 'Uthman to act justly and he did not, and he refused, we would fight him."
+            },
+            {
+              "kind": "book",
+              "book": "al-dalil-wa-al-burhan",
+              "volume": "1",
+              "page": "22",
+              "quote": "فطلبوه أن ينخلع عن أمورهم فإبى وقد اتهموه على دينهم ... والطاعن في دين المسلمين حلال قتله",
+              "quoteTranslation": "They asked him to give up their affairs and he refused, and they held him suspect in their religion ... Whoever attacks the religion of the Muslims, it is lawful to kill him."
+            }
+          ],
+          "reasoning": "In the second passage al-Warjalani (d. 570 AH) writes what he would have done if it had been left to him: tell 'Uthman to act justly and the besiegers to hold back. If 'Uthman had acted justly and they had not held back, he would have fought them. If 'Uthman had refused, he would have fought 'Uthman."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Four men came to power in four ways: a sudden pledge in a meeting, an appointment by the previous caliph, a council of six, and a pledge after a killing. In these thirty years the Muslims conquered an empire, and three caliphs were killed. Sunnis look back on all four as rightly guided. The Twelver al-Mufid holds that those who went ahead of 'Ali were astray, sinful wrongdoers, and in the Fire forever. The Zaydi al-Hadi makes 'Ali's authority a condition of salvation and rejects the claim that all agreed on Abu Bakr. The Ibadi al-Warjalani accepts the first two and holds that the third was lawfully killed."
     }
   ],
+  "terms": [
+    "khalifa",
+    "khulafa-rashidun",
+    "baya",
+    "ridda",
+    "shura"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The opening overview, the short introductions of persons (Abu Bakr, 'Uthman, 'Ali, al-Hadi, and that 'Uthman and 'Ali had married daughters of Muhammad), the remark that some tribes followed new prophets, and the sentence on the siege of 35 AH (quoted in the next lesson) have no quote of their own here.",
+      "Al-Tabari has the version in which Malik's guards misunderstood the order from Sayf ibn 'Umar. What the critic al-Dhahabi says about Sayf is quoted in the next lesson.",
+      "Al-Tabari gives the report on the orders to the council under several merged chains, one of them through Abu Mikhnaf.",
+      "Al-Zuhri's summary of 'Uthman's rule reached Ibn Sa'd through al-Waqidi. The next lesson quotes what the critic al-Dhahabi says about him.",
+      "Aslam is described as a freed slave of 'Umar without a quote. Ibn Abi Shayba's chain runs from Muhammad ibn Bishr through 'Ubayd Allah ibn 'Umar and Zayd ibn Aslam to Aslam. No grading of it has been checked.",
+      "Al-Irshad, Awa'il al-Maqalat, Tathbit al-Imama, al-Tibyan and al-Dalil wa-l-Burhan were checked in the OpenITI copies only and have no page link. Both quotes from al-Kafi were cut from the OpenITI copy and are linked to thaqalayn.com, which shows no printed pages.",
+      "The first quote from al-Ahkam runs over two pages. Its link opens printed page 1/36. The last words are on the next page of the site (1/37) and were read there.",
+      "Al-Majlisi's grading of the Fadak report (Mir'at al-'Uqul 6/267) was read on the website Thaqalayn, on the page linked for al-Kafi. His book itself was not opened. The explanation of the word majhul is not quoted."
+    ]
   }
 }
