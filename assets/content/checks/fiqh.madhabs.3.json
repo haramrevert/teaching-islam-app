@@ -72,7 +72,7 @@
         1
       ],
       "multiple": true,
-      "explain": "Both are reported. A pupil of al-Shafi'i tells of the prayer, and the Maliki Ibn 'Abd al-Barr tells of the shared study.",
+      "explain": "Both are reported. A pupil of al-Shafi'i tells of the prayer, and Ibn 'Abd al-Barr, himself a Maliki, tells of the shared study.",
       "ref": {
         "block": 7,
         "source": 1,
@@ -148,7 +148,7 @@
       "answers": [
         0
       ],
-      "explain": "Al-Nawawi reports al-Shafi'i's words, but sets a hard condition. Al-Shafi'i may have known the hadith and had a reason not to act on it.",
+      "explain": "Al-Nawawi reports al-Shafi'i's words, but sets a hard condition. Al-Shafi'i may have known the hadith and had a reason not to act on it. The student may still act on the hadith in some cases, but not call it the Shafi'i ruling.",
       "ref": {
         "block": 14,
         "source": 1,
@@ -157,7 +157,7 @@
     },
     {
       "id": "old-new-case",
-      "prompt": "A Shafi'i teacher cannot derive rulings himself. On one question he finds an old view and a new view that contradict each other. Which one must he teach as the ruling, according to al-Nawawi?",
+      "prompt": "A Shafi'i teacher cannot derive rulings himself. On one question he finds an old view and a new view that contradict each other, and no sound hadith backs the old one. Which one must he teach as the ruling, according to al-Nawawi?",
       "options": [
         "The new view",
         "The old view",
@@ -167,7 +167,7 @@
       "answers": [
         0
       ],
-      "explain": "For someone who is not qualified to derive rulings in the school, the new view holds \"without exception\".",
+      "explain": "For someone who is not qualified to derive rulings in the school, the new view holds \"without exception\". It would be different if a sound hadith clearly backed the old view.",
       "ref": {
         "block": 16,
         "source": 2,

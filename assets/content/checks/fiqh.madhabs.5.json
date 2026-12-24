@@ -22,7 +22,7 @@
     },
     {
       "id": "answers",
-      "prompt": "Must someone who is not a mujtahid keep to one established school? What do Ibn al-Qayyim and Ibn Rajab answer?",
+      "prompt": "Must someone who is not a mujtahid stay within the four schools? What do Ibn al-Qayyim and Ibn Rajab answer?",
       "options": [
         "Ibn al-Qayyim: no. Ibn Rajab: yes.",
         "Ibn al-Qayyim: yes. Ibn Rajab: no.",
@@ -34,7 +34,7 @@
       ],
       "explain": "Both are Hanbalis of the 1300s. Ibn al-Qayyim argues from obligation (only God and the Prophet make something binding); Ibn Rajab argues from the common good.",
       "ref": {
-        "block": 12,
+        "block": 13,
         "position": 1,
         "source": 0,
         "find": "لا يسعه"
@@ -185,9 +185,47 @@
       ],
       "explain": "Ibn Rajab allows it for those whose claim is evidently true. So the lesson notes that neither he nor Ibn al-Qayyim denies that a real mujtahid may reason for himself.",
       "ref": {
-        "block": 11,
+        "block": 12,
         "source": 0,
         "find": "the truth of their claim is evident"
+      }
+    },
+    {
+      "id": "which-mufti",
+      "prompt": "Two muftis live in a town. A shopkeeper has heard that one of them is more learned and more pious. He wants to ask the other, who always gives the easier answer. What does Ibn al-Qayyim say?",
+      "options": [
+        "He must look for the more learned and pious mufti",
+        "He may choose the easier one, since no school binds him",
+        "He may ask neither, since taqlid is always forbidden",
+        "He must first join one of the four schools"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "No school binds him, but he must do his best to find the most learned and most pious mufti, and he may not hunt for easy rulings.",
+      "ref": {
+        "block": 7,
+        "source": 3,
+        "find": "The sound one is that he must"
+      }
+    },
+    {
+      "id": "other-imam",
+      "prompt": "Why does Ibn Rajab keep ordinary people from following a great imam outside the four?",
+      "options": [
+        "His school was not fixed, so words may be wrongly ascribed to him",
+        "He was not from Medina",
+        "He never memorised the Quran",
+        "He wrote his books in Persian"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The other schools did not become well known or get fixed and defended as the four did. If one had been preserved just as well, he would treat it differently, but he knows of none.",
+      "ref": {
+        "block": 11,
+        "source": 1,
+        "find": "something is ascribed to them that they did not say"
       }
     }
   ]
