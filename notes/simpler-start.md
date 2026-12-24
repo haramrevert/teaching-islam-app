@@ -13,7 +13,10 @@
 - Tracing a letter asks for its dots only once its body is drawn, so no longer for a half-drawn alif.
 - After flash cards, before the first lesson, My path shows your week and no longer "Level 1, 0 XP". "How you earn XP"
   also names the XP for knowing a whole sura.
-- "Start over" names everything that it clears.
+- "Start over" names everything that it clears, and its question scrolls on a small phone with large text.
+- A dash in the hajj table no longer speaks of wudu, and long verdicts there wrap.
+- "What does this mean?" no longer gives the answer away by its length.
+- Settings: "Sounds and pictures" is now "Stricter choices", so it is not mixed up with "Sounds and vibrations".
 
 ### Build
 - Every night the oldest signed version still on offer is updated to the newest on the emulator, to see that choices and

@@ -49,7 +49,14 @@ void main() {
           seen++;
           expect(q.options, hasLength(4), reason: q.id);
           expect(q.options.toSet(), hasLength(4), reason: q.id);
-          expect(q.options[q.answers.single], q.phrase!['translation']);
+          final right = q.options[q.answers.single];
+          expect(right, q.phrase!['translation']);
+          // Its length alone does not give the answer away.
+          expect(
+            q.options.where((o) => QuestionBank.similarLength(right, o)),
+            hasLength(greaterThan(1)),
+            reason: q.id,
+          );
         }
       }
     }

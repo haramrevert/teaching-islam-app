@@ -253,12 +253,14 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                 children: [
                   _Mark(verdict: cell.verdict, color: widget.section.color),
                   const SizedBox(width: 8),
-                  Text(
-                    widget.grid.label(cell.verdict),
-                    style: TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w600,
-                      color: AppColors.of(context).ink,
+                  Expanded(
+                    child: Text(
+                      widget.grid.label(cell.verdict),
+                      style: TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w600,
+                        color: AppColors.of(context).ink,
+                      ),
                     ),
                   ),
                 ],
@@ -281,8 +283,8 @@ class _RulingsGridViewState extends State<RulingsGridView> {
               if (cell.verdict == 'none') ...[
                 const SizedBox(height: 8),
                 Text(
-                  'The manual quoted in this lesson does not list it. That does not by itself '
-                  'mean the school holds that it does not break wudu.',
+                  'The text quoted in this lesson does not say. That is not the same as '
+                  'the school saying no.',
                   style: TextStyle(
                     fontSize: 13,
                     color: AppColors.of(context).muted,

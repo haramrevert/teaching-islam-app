@@ -177,7 +177,7 @@ void main() {
       ]) {
         await open('Connections of ${key.$2}', WebScreen(start: key));
       }
-      await open('Sounds and pictures', const PresentationScreen());
+      await open('Stricter choices', const PresentationScreen());
       await open('Glossary', const GlossaryScreen());
       final wudu = content.lessonNow('fiqh.purity.1');
       await open(

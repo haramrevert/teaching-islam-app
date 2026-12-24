@@ -9,7 +9,6 @@ import '../practice/question.dart' show arabicSection;
 import '../skills/skill_store.dart';
 import '../skills/skills_screen.dart';
 import '../tajweed/tajweed_xp.dart';
-import '../../widgets/whole_words.dart';
 import '../progress/progress_screen.dart';
 import 'emblem.dart';
 import 'game_store.dart';
@@ -122,7 +121,9 @@ class _ProfileRow extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    WholeWords(
+                    // A long name goes on to the next line, even inside a word: that is
+                    // easier to read than tiny letters.
+                    Text(
                       look.name ?? look.title.name,
                       style: TextStyle(
                         fontSize: 18,

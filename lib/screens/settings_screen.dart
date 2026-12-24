@@ -87,8 +87,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
           if (PresentationPrefs.anyInUse)
             ListTile(
               leading: const Icon(Icons.music_off_outlined),
-              title: const Text('Sounds and pictures'),
-              subtitle: Text('Choices about ${PresentationPrefs.topics}'),
+              title: const Text('Stricter choices'),
+              subtitle: Text(
+                'About ${PresentationPrefs.topics}, for those who avoid them',
+              ),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(
@@ -132,6 +134,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 context: context,
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
+                  scrollable: true,
                   content: const Text(
                     'Your choices, the lessons you marked as done, your reviews and flash cards, your XP, '
                     'weekly goal and profile, your Arabic levels, and what you practised in tajweed, with '

@@ -136,6 +136,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
       case _Step.needsPermission:
         return AlertDialog(
           title: const Text('Allow updates once'),
+          scrollable: true,
           content: const Text(
             'Android asks once before this app may install its own updates.\n\n'
             '1. Tap "Open settings".\n'
@@ -154,6 +155,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
       case _Step.ready:
         return AlertDialog(
           title: const Text('Installing'),
+          scrollable: true,
           content: const Text(
             'Android shows its installer: tap "Update" (or "Install"). '
             'The app closes and the new version opens from your home screen.',

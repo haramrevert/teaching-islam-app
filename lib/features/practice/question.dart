@@ -456,23 +456,35 @@ class QuestionBank {
     );
     final random = Random(seed);
     final out = <String>[];
-    for (final tier in [
+    final near = [
       read,
       module.lessonIds,
       section.modules.expand((m) => m.lessonIds),
-      _translations.keys,
+    ];
+    // First those of a similar length: one sentence among three single words would give
+    // itself away.
+    for (final (tiers, anyLength) in [
+      (near, false),
+      ([...near, _translations.keys], true),
     ]) {
-      final pool = {for (final id in tier) ...?_translations[id]}.toList()
-        ..sort()
-        ..shuffle(random);
-      for (final t in pool) {
-        if (out.length == 3) return out;
-        // Two lessons may translate one phrase in two ways, and both would be right.
-        if (![right, ...out].any((o) => _alike(o, t))) out.add(t);
+      for (final tier in tiers) {
+        final pool = {for (final id in tier) ...?_translations[id]}.toList()
+          ..sort()
+          ..shuffle(random);
+        for (final t in pool) {
+          if (out.length == 3) return out;
+          if (!anyLength && !similarLength(right, t)) continue;
+          // Two lessons may translate one phrase in two ways, and both would be right.
+          if (![right, ...out].any((o) => _alike(o, t))) out.add(t);
+        }
       }
     }
     return out;
   }
+
+  /// Whether neither text stands out as much longer than the other.
+  static bool similarLength(String a, String b) =>
+      max(a.length, b.length) <= 2 * min(a.length, b.length) + 6;
 
   static final _word = RegExp(r"[\p{L}']{4,}", unicode: true);
 

@@ -1,3 +1,4 @@
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
@@ -24,21 +25,19 @@ void main() {
     final grids = GridBank();
     await tester.runAsync(grids.load);
     final content = ContentScope.of(tester.element(find.byType(AppShell)));
+    addTearDown(tester.platformDispatcher.clearAllTestValues);
     Future<void> show(double scale) async {
+      tester.platformDispatcher.textScaleFactorTestValue = scale;
       Navigator.of(tester.element(find.byType(AppShell))).push(
         MaterialPageRoute<void>(
-          builder: (context) => MediaQuery(
-            data: MediaQuery.of(context)
-                .copyWith(textScaler: TextScaler.linear(scale)),
-            child: Scaffold(
-              body: SingleChildScrollView(
-                child: RulingsGridView(
-                  grid: grids.before('fiqh.purity.1', 3)!,
-                  lesson: content.lessonNow('fiqh.purity.1'),
-                  section: content.section('fiqh'),
-                  track: app.track,
-                  content: content,
-                ),
+          builder: (context) => Scaffold(
+            body: SingleChildScrollView(
+              child: RulingsGridView(
+                grid: grids.before('fiqh.purity.1', 3)!,
+                lesson: content.lessonNow('fiqh.purity.1'),
+                section: content.section('fiqh'),
+                track: app.track,
+                content: content,
               ),
             ),
           ),
@@ -58,7 +57,14 @@ void main() {
           reason: '$name at $scale',
         );
       }
+      // The longest verdict fits in the sheet too.
+      await tapAndWait(
+        tester,
+        find.bySemanticsLabel(RegExp('^Hanafi, Sleep.*under conditions')),
+      );
       expect(tester.takeException(), isNull);
+      Navigator.of(tester.element(find.byType(BottomSheet))).pop();
+      await tester.pumpAndSettle();
       Navigator.of(tester.element(find.byType(RulingsGridView))).pop();
       await tester.pumpAndSettle();
     }
@@ -74,6 +80,51 @@ void main() {
     expect(find.text('Continue with'), findsOneWidget);
     expect(app.track.muslim, 'skip');
     expect(app.track.family, isNull);
+  });
+
+  testWidgets('"Start over" can be read to its end on a small phone', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(320, 640);
+    await startApp(
+      tester,
+      profile: (t) => t..muslim = 'no',
+      reading: (r) => r.textScale = 1.5,
+    );
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    await tester.scrollUntilVisible(
+      find.text('Start over'),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
+    await tapAndWait(tester, find.text('Start over'));
+    final box = find.byType(AlertDialog);
+    final text = find.descendant(
+      of: box,
+      matching: find.textContaining('verses you memorized stay.'),
+    );
+    final scroll = find.descendant(of: box, matching: find.byType(Scrollable));
+    final position = tester.state<ScrollableState>(scroll.first).position;
+    position.jumpTo(position.maxScrollExtent);
+    await tester.pumpAndSettle();
+    final cancel = find.descendant(of: box, matching: find.text('Cancel'));
+    expect(
+      tester.getRect(text).bottom,
+      lessThanOrEqualTo(tester.getRect(cancel).top),
+    );
+    // The whole text takes the room it needs, so nothing of it is left out.
+    final paragraph = tester.renderObject<RenderParagraph>(
+      find.descendant(of: text, matching: find.byType(RichText)),
+    );
+    expect(
+      paragraph.size.height,
+      greaterThanOrEqualTo(
+        paragraph.getMaxIntrinsicHeight(paragraph.size.width) - 1,
+      ),
+    );
   });
 
   testWidgets('the welcome shows only with the first question', (tester) async {
@@ -162,11 +213,15 @@ void main() {
         ..done.add('foundations.core-beliefs.1'),
       reading: (r) => r.textScale = 1.5,
     );
-    const name = 'Maryam Test Verylongname';
-    await tester.runAsync(() => app.game.setLook('name', name));
-    await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('Level 1'));
-    final title = tester.getRect(find.text('Newcomer')).height;
-    expect(tester.getRect(find.text(name)).height, greaterThan(2 * title));
+    for (final name in [
+      'Maryam Test Verylongname',
+      'Abdurrahmanabdulmuhaymin',
+    ]) {
+      await tester.runAsync(() => app.game.setLook('name', name));
+      await tester.pumpAndSettle();
+      final title = tester.getRect(find.text('Newcomer')).height;
+      expect(tester.getRect(find.text(name)).height, greaterThan(2 * title));
+    }
   });
 }
