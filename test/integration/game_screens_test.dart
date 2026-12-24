@@ -179,6 +179,31 @@ void main() {
     expect(find.byType(SkillsScreen), findsOneWidget);
   });
 
+  testWidgets('a spare day that filled in is mentioned the week after', (
+    tester,
+  ) async {
+    var now = DateTime(2027, 1, 4, 9); // A Monday.
+    final app = await startApp(
+      tester,
+      profile: (t) => t.muslim = 'no',
+      clock: () => now,
+    );
+    await tester.runAsync(() async {
+      await app.game.setGoal(3);
+      await app.game.awardOnce('a', xp: 10);
+      now = DateTime(2027, 1, 5, 9);
+      await app.game.awardOnce('b', xp: 10);
+    });
+    now = DateTime(2027, 1, 11, 9);
+    unawaited(
+      Navigator.of(tester.element(find.byType(Scaffold).first))
+          .push(MaterialPageRoute<void>(builder: (_) => const GameScreen())),
+    );
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Weeks kept so far: 1'), findsOne);
+    expect(find.textContaining('A spare day filled in last week'), findsOne);
+  });
+
   testWidgets('the game layer can be switched off and on again', (
     tester,
   ) async {
