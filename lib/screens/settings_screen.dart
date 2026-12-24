@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/backup/backup_screen.dart';
 import '../features/presentation/presentation_prefs.dart';
 import '../features/presentation/presentation_screen.dart';
 import '../state/choices.dart';
@@ -85,6 +86,17 @@ class SettingsScreen extends StatelessWidget {
               onChanged: game.setOn,
             ),
           AppIconSetting(branchTests: GameScope.shownOf(context)?.branchTests),
+          ListTile(
+            leading: const Icon(Icons.import_export),
+            title: const Text('Progress file'),
+            subtitle: const Text(
+              'Save your progress, or load it on a new phone',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const BackupScreen()),
+            ),
+          ),
           if (PresentationPrefs.anyInUse)
             ListTile(
               leading: const Icon(Icons.music_off_outlined),

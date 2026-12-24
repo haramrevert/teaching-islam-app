@@ -170,6 +170,10 @@ an APK on the GitHub Releases page.
   as a single-colour icon for Android's themed home screens.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are earned by
   passing chapter tests.
+- Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
+  appear once the app has chapter tests to earn them with.
+- Progress file (Settings): save all progress and settings to a file you choose, and load it on a new
+  phone. The screen lists what the file holds; a file is checked before anything changes.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.

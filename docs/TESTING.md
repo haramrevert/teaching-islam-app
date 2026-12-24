@@ -114,6 +114,9 @@ question mark and `.*` for "anything". Android joins the lines of one
 card or button into one text, and adds "Tab 2 of 2" to a tab, so end such texts with `.*`.
 When a script fails, the log lists every text that was on the screen and where.
 
+`5-progress-file.yaml` saves and opens a progress file with Android's own file screens, the only
+part of that feature the tests in `test/` cannot reach.
+
 The last script changes the app icon; `run_android.sh` then checks that the home screen offers
 the app exactly once, also after installing over it. Keep that script last.
 

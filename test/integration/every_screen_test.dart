@@ -10,6 +10,7 @@ import 'package:teaching_islam/features/experiments/experiments_screen.dart';
 import 'package:teaching_islam/features/feedback/feedback_screen.dart';
 import 'package:teaching_islam/features/feedback/feedback_store.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
+import 'package:teaching_islam/features/backup/backup_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/memorize/learn_screen.dart';
@@ -163,6 +164,7 @@ void main() {
         await open('Experiment ${e.id}', ExperimentScreen(experiment: e));
       }
       await open('App icon', const AppIconScreen(branchTests: 0));
+      await open('Progress file', const BackupScreen());
       await open('About', const AboutScreen());
       await open('Report a problem', const ReportScreen());
       await open('Your reading', const ProgressScreen());

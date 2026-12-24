@@ -57,6 +57,10 @@ done
 for ((n = 1; n <= TIMES; n++)); do
   for flow in e2e/flows/*.yaml; do
     name=$(basename "$flow" .yaml)-run$n
+    # A progress file from an earlier run would be found instead of the new one.
+    adb shell content delete --uri content://media/external/file \
+      --where "\"_display_name LIKE 'learn-islam-progress%'\"" > /dev/null 2>&1
+    adb shell rm -f '/sdcard/Download/learn-islam-progress*'
     maestro test --test-output-dir "$OUT/$name" "$flow" && continue
     STATUS=1
     echo "::error::End-to-end script failed: $flow (run $n)"
