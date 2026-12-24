@@ -59,6 +59,18 @@ void main() {
     }
   });
 
+  test('a book recorded twice is never offered twice', () {
+    // Two lessons can each bring their own record of the same book, in another edition.
+    for (var seed = 0; seed < 60; seed++) {
+      for (final q in after(
+        everyLesson,
+        seed,
+      ).round(SourceSkill.readReference)) {
+        expect(q.options.toSet().length, q.options.length, reason: q.id);
+      }
+    }
+  });
+
   test('schools: the answers are what the table says', () {
     for (final q in many(SourceSkill.compareSchools)) {
       final [_, _, lesson, label, asked] = q.id.split(':');
