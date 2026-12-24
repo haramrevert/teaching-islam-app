@@ -66,7 +66,15 @@ void main() {
       }
       final sarakhsi = t.where((e) => e.author == 'al-Sarakhsi').toList();
       expect(sarakhsi, hasLength(1));
-      expect(sarakhsi.single.books.length, 2); // al-Mabsut and Usul al-Sarakhsi
+      // Named, not counted, so that a new book of his does not break the test.
+      expect(
+        sarakhsi.single.books.map((b) => b.id),
+        containsAll([
+          'al-mabsut',
+          'usul-al-sarakhsi',
+          'sharh-al-siyar-al-kabir',
+        ]),
+      );
       expect(sarakhsi.single.sectionQuotes.keys, contains('fiqh'));
     },
   );

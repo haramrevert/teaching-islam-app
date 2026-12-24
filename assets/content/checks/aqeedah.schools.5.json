@@ -58,6 +58,140 @@
         "source": 1,
         "find": "مخلوق"
       }
+    },
+    {
+      "id": "who-shares",
+      "prompt": "Al-Mufid says God is living, powerful and knowing by himself. Who, according to him, shares this view?",
+      "options": [
+        "All the Imamiyya",
+        "The Mu'tazila, apart from one of them",
+        "Most of the Zaydiyya",
+        "The \"people of the attributes\"",
+        "Abu Hashim al-Jubba'i"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Mufid sets this view against two others: the \"people of the attributes\" and the \"states\" of Abu Hashim al-Jubba'i, the one he leaves out of the Mu'tazila.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "This is the view of all the Imamiyya"
+      }
+    },
+    {
+      "id": "states",
+      "prompt": "How does al-Mufid judge Abu Hashim al-Jubba'i's teaching of \"states\" (ahwal)?",
+      "options": [
+        "As worse than what the people of the attributes say",
+        "As the same view that the Imamiyya hold",
+        "As a harmless difference in wording",
+        "As the teaching of most of the Mu'tazila"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Mufid says Abu Hashim invented this view and parted with all who hold God's unity.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "أبو هاشم الجبائي"
+      }
+    },
+    {
+      "id": "parallels",
+      "prompt": "Some reports seem to liken God to his creation. How does al-Saduq say they are to be read?",
+      "options": [
+        "In line with their parallels in the Quran",
+        "As they stand, \"without how\"",
+        "As weak reports that must be dropped",
+        "In line with the rulings of the jurists"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saduq says it is the ignorant who take these reports as likening God to creation. His example is God's \"face\" in 28:88.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "in line with their parallels in the Quran"
+      }
+    },
+    {
+      "id": "face-reason",
+      "prompt": "Al-Saduq says God's \"face\" means religion. What reason does he give?",
+      "options": [
+        "Through religion one comes to God and turns to him",
+        "Religion is the first thing that God created",
+        "People pray towards the Kaaba with their faces",
+        "Religion is the only thing that has no beginning"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saduq ties the word \"face\" to turning towards someone. Religion is the face through which one comes to God.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "religion is the face through which"
+      }
+    },
+    {
+      "id": "compare-ahmad",
+      "prompt": "How do al-Saduq and Ahmad ibn Hanbal, as the lesson presents them, deal with reports that seem to describe God bodily?",
+      "options": [
+        "Al-Saduq explains what they mean. Ahmad accepts them without explaining them.",
+        "Al-Saduq accepts them without explaining them. Ahmad explains what they mean.",
+        "Both explain what the reports mean",
+        "Both reject the reports"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saduq reads such texts through other Quran passages, so that \"face\" means religion. Ahmad's formula in the Athari lesson is \"without how\"."
+    },
+    {
+      "id": "originator",
+      "prompt": "Which of these does al-Saduq's creed say about God and the Quran?",
+      "options": [
+        "God is its originator and its guardian",
+        "God is not its originator, since it is eternal",
+        "God made it, but it is not his speech",
+        "God left its wording to the angels"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saduq calls the Quran God's speech, revelation and book, and calls God its originator (muhdith), its guardian and its Lord. The Ash'ari al-Insaf says that God's speech is not originated.",
+      "ref": {
+        "block": 6,
+        "position": 0,
+        "source": 0,
+        "find": "God is its originator"
+      }
+    },
+    {
+      "id": "part-ways",
+      "prompt": "The Twelver al-Mufid and the Mu'tazili commentary both say the Quran is originated. On what do they differ?",
+      "options": [
+        "The commentary calls it \"created\". Al-Mufid refuses that word without qualification.",
+        "Al-Mufid calls it \"created\". The commentary refuses that word without qualification.",
+        "The commentary calls it God's speech. Al-Mufid says it is not God's speech.",
+        "Al-Mufid calls it revelation. The commentary says it is not revelation."
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both books call the Quran God's speech and revelation, and both call it originated. Al-Mufid says that most of the Baghdadi Mu'tazila share his view.",
+      "ref": {
+        "block": 6,
+        "position": 4,
+        "source": 0,
+        "find": "مخلوق محدث"
+      }
     }
   ]
 }

@@ -47,6 +47,17 @@ an APK on the GitHub Releases page.
 - Belief and sects lessons, second reading: quotes run on to each school's own exceptions and harder lines
   (Ash'ari "speech in the self", the Zaydi groups on Abu Bakr and later Zaydis against it, al-Mufid on the Throne,
   al-Nawawi on children who die young, the Ibadis against the Khawarij, al-Qushayri's complaint about his time).
+- New lesson "Akhlaq and adab" (Fiqh, ethics): what character and manners mean, whether character can be
+  changed, virtue as a middle between two vices, and the rules for greeting, including greeting Jews and
+  Christians, from al-Ghazali, Miskawayh, the four Sunni schools and al-Kafi, with 14 knowledge-check questions.
+- New lesson "Death, the funeral prayer and burial" (Fiqh, worship): prompting the dying, washing and
+  shrouding, four takbirs or five, martyrs, weeping and wailing, who is not prayed over, and what a Muslim
+  does when a non-Muslim relative dies, from the five schools' manuals, with 17 knowledge-check questions.
+  It joins My path after the prayer lessons.
+- After a second reading, the akhlaq and funerals lessons quote further, to each book's conditions and
+  exceptions: the Twelver greeting rule allows greeting a non-Muslim when there is need; al-Bukhari's own
+  chapter title reconciles the weeping reports; the Hanbali refusal to pray over someone who killed himself is
+  given beside the other schools' rules; and the martyr rules name their exceptions.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
