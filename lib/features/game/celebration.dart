@@ -35,7 +35,7 @@ class CelebratedEmblem extends StatelessWidget {
       duration: still ? Duration.zero : duration,
       curve: Curves.easeOutCubic,
       builder: (context, t, emblem) => CustomPaint(
-        foregroundPainter: _RingPainter(t, c.readable(gameAccent, gameTint)),
+        foregroundPainter: _RingPainter(t, c.gameInk),
         child: Padding(
           padding: const EdgeInsets.all(6),
           child: Opacity(

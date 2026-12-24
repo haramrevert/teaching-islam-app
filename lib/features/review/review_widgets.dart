@@ -11,9 +11,7 @@ import '../practice/question.dart';
 import '../skills/skill_store.dart';
 import 'review_store.dart';
 import '../../theme/app_colors.dart';
-
-const _accent = Color(0xFF7E22CE);
-const _tint = Color(0xFFF3E8FD);
+import '../../theme/app_look.dart';
 
 /// Keeps the review store in step with the lessons marked as done: every question of a
 /// finished lesson becomes a review card, and from the next day so does each person it
@@ -80,7 +78,7 @@ Future<void> openReview(BuildContext context, {int? atMost}) {
         subtitle: questions.length < due.length
             ? '${questions.length} of ${due.length} due today'
             : '${due.length} due today',
-        color: _accent,
+        color: AppColors.of(context).solid(AppColors.of(context).accent),
         questions: questions,
         retryWrong: true,
       ),
@@ -114,24 +112,19 @@ class ReviewEntryCard extends StatelessWidget {
       child: Material(
         color: due > 0
             ? AppColors.of(context).card
-            : AppColors.of(context).tint(_accent, _tint),
+            : AppColors.of(context).accentPanel,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-          side: BorderSide(
-            color: AppColors.of(context).tint(_accent, const Color(0xFFE9D5FF)),
-          ),
+          borderRadius: AppLook.of(context).round(16),
+          side: BorderSide(color: AppColors.of(context).accentBorder),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: AppLook.of(context).round(16),
           onTap: due > 0 ? () => openReview(context) : null,
           child: Padding(
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
             child: Row(
               children: [
-                Icon(
-                  Icons.replay,
-                  color: AppColors.of(context).readable(_accent, _tint),
-                ),
+                Icon(Icons.replay, color: AppColors.of(context).accentInk),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(
@@ -173,7 +166,7 @@ class ReviewEntryCard extends StatelessWidget {
                 if (due > 0)
                   Icon(
                     Icons.arrow_forward,
-                    color: AppColors.of(context).readable(_accent, _tint),
+                    color: AppColors.of(context).accentInk,
                   ),
               ],
             ),
@@ -212,11 +205,11 @@ class CheckYourselfCard extends StatelessWidget {
       child: Material(
         color: AppColors.of(context).card,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: AppLook.of(context).round(14),
           side: BorderSide(color: color.withValues(alpha: 0.4)),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: AppLook.of(context).round(14),
           onTap: () => openTopicCheck(context, lessonId),
           child: Padding(
             padding: const EdgeInsets.all(16),

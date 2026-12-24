@@ -163,9 +163,9 @@ class _DeckScreenState extends State<DeckScreen> {
   Widget build(BuildContext context) {
     final section = widget.section;
     return Scaffold(
-      backgroundColor: section.tintIn(context),
+      backgroundColor: section.pageIn(context),
       appBar: AppBar(
-        backgroundColor: section.color,
+        backgroundColor: section.barIn(context),
         foregroundColor: Colors.white,
         leading: const CloseButton(),
         // Two lines at a steady size: one line would shrink a long title too far.

@@ -127,7 +127,7 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
                     style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w700,
-                      color: colors.readable(_indigo),
+                      color: colors.readable(_indigo, const Color(0xFFE8EDFF)),
                     ),
                   ),
                 ),
