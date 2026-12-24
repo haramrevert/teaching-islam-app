@@ -1,4 +1,4 @@
-# Batch 18: the second reader's re-check points
+### Lessons
 
 - aqeedah.iman.3: 'Abd al-Latif's row now says, as his letter does, that supporting God's enemies is the greatest sin and the one that most contradicts the root of Islam. The lesson's order is back to 3, now that aqeedah.iman.2 is on main.
 - aqeedah.prophethood.3: al-Razi's Tafsir on 22:52 (Mafatih al-Ghayb 23/237-239) is quoted beside his 'Ismat al-Anbiya', where it calls the story fabricated; the sentence on al-Razi's report about the Shia now speaks of sins; al-Razi's answer to the "loose use" reply on Adam is quoted.
