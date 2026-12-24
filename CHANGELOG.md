@@ -15,6 +15,10 @@ an APK on the GitHub Releases page.
   shrouding, four takbirs or five, martyrs, weeping and wailing, who is not prayed over, and what a Muslim
   does when a non-Muslim relative dies, from the five schools' manuals, with 17 knowledge-check questions.
   It joins My path after the prayer lessons.
+- After a second reading, the akhlaq and funerals lessons quote further, to each book's conditions and
+  exceptions: the Twelver greeting rule allows greeting a non-Muslim when there is need; al-Bukhari's own
+  chapter title reconciles the weeping reports; the Hanbali refusal to pray over someone who killed himself is
+  given beside the other schools' rules; and the martyr rules name their exceptions.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
