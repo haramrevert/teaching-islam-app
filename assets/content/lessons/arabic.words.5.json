@@ -1,0 +1,160 @@
+{
+  "kind": "lesson",
+  "id": "arabic.words.5",
+  "section": "arabic",
+  "module": "words",
+  "order": 5,
+  "stage": "sources",
+  "title": "Five ways to say no",
+  "summary": "Arabic has a different \"not\" for the past, the future and the present.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Miss a \"not\" and you read the opposite. Arabic has five that you need, and each tells you something about time."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "لَا",
+          "transliteration": "lā",
+          "translation": "no, not; do not",
+          "ref": "2:2"
+        },
+        {
+          "arabic": "مَا",
+          "transliteration": "mā",
+          "translation": "not",
+          "note": "the same word also means \"what\"",
+          "ref": "93:3"
+        },
+        {
+          "arabic": "لَمْ",
+          "transliteration": "lam",
+          "translation": "did not",
+          "ref": "2:6"
+        },
+        {
+          "arabic": "لَنْ",
+          "transliteration": "lan",
+          "translation": "will not",
+          "ref": "2:55"
+        },
+        {
+          "arabic": "لَيْسَ",
+          "transliteration": "laysa",
+          "translation": "is not",
+          "ref": "2:177"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## lā: no, not, do not\n\nThe most frequent. It denies the present (\"they do not know\"), it forbids (\"do not say\"), and before a noun it denies the whole kind: \"there is no ... at all\"."
+    },
+    {
+      "type": "words",
+      "title": "Three uses of lā",
+      "words": [
+        {
+          "arabic": "لَا يَعْلَمُونَ",
+          "transliteration": "lā yaʿlamūna",
+          "translation": "they do not know",
+          "ref": "2:13"
+        },
+        {
+          "arabic": "وَلَا تَقُولُوا",
+          "transliteration": "wa-lā taqūlū",
+          "translation": "and do not say",
+          "ref": "4:171"
+        },
+        {
+          "arabic": "لَا إِلَهَ",
+          "transliteration": "lā ilāha",
+          "translation": "there is no god",
+          "note": "the ā of ilāha is said but not written",
+          "ref": "2:255"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum on the third use:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "21",
+          "url": "https://shamela.ws/book/11371/26",
+          "quote": "نحو: \"لا رجلَ في الدار\"",
+          "quoteTransliteration": "lā rajula fī l-dār",
+          "quoteTranslation": "For example: \"There is no man in the house.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## lam: did not. lan: will not\n\nBoth stand before a verb. *lam* throws it into the past, *lan* into the future. Grammarians disagree whether *lan* by itself means \"never\". The question matters in theology too, so this app translates it \"will not\"."
+    },
+    {
+      "type": "words",
+      "title": "Past and future",
+      "words": [
+        {
+          "arabic": "لَمْ يَلِدْ",
+          "transliteration": "lam yalid",
+          "translation": "he did not beget",
+          "ref": "112:3"
+        },
+        {
+          "arabic": "لَنْ تَنَالُوا",
+          "transliteration": "lan tanālū",
+          "translation": "you will not reach",
+          "ref": "3:92"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## laysa: is not\n\n*laysa* denies a sentence that has no verb: \"X is not Y\"."
+    },
+    {
+      "type": "words",
+      "title": "In use",
+      "words": [
+        {
+          "label": "literally \"is not like-his-like a thing\"",
+          "arabic": "لَيْسَ كَمِثْلِهِ شَيْءٌ",
+          "transliteration": "laysa ka-mithlihi shayʾun",
+          "translation": "there is nothing like him",
+          "ref": "42:11"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## mā: not\n\n*mā* often denies something in the past, and it also denies a sentence without a verb, as below. Because the same word also means \"what\", look at the sentence. When *illā* (\"except\") follows, the two together mean \"only\":"
+    },
+    {
+      "type": "words",
+      "title": "mā ... illā",
+      "words": [
+        {
+          "label": "literally \"and not Muhammad except a messenger\"",
+          "arabic": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+          "transliteration": "wa-mā muḥammadun illā rasūlun",
+          "translation": "and Muhammad is only a messenger",
+          "ref": "3:144"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Only the most common uses are given. The grammars list more kinds of lā and mā.",
+      "The grammarians' dispute about lan (whether it means 'never') is mentioned without quotes from either side; they are still to be added."
+    ]
+  }
+}

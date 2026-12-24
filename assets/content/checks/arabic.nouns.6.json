@@ -1,0 +1,242 @@
+{
+  "lesson": "arabic.nouns.6",
+  "questions": [
+    {
+      "id": "two",
+      "prompt": "How many forms do duals and tidy plurals have?",
+      "options": [
+        "Two",
+        "Three",
+        "One",
+        "Four"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One for the job of -u, one for the other two."
+    },
+    {
+      "id": "una",
+      "prompt": "Which job can this word have?",
+      "arabic": "الْمُؤْمِنُونَ",
+      "options": [
+        "The one who does it",
+        "The one it is done to",
+        "After a preposition"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ūna is the \"raised\" form.",
+      "reveal": {
+        "arabic": "الْمُؤْمِنُونَ",
+        "transliteration": "al-muʾminūna",
+        "translation": "the believers"
+      }
+    },
+    {
+      "id": "ina",
+      "prompt": "Which jobs can this word have?",
+      "arabic": "الْمُؤْمِنِينَ",
+      "options": [
+        "The one it is done to",
+        "After a preposition",
+        "The one who does it"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "-īna serves for both.",
+      "reveal": {
+        "arabic": "الْمُؤْمِنِينَ",
+        "transliteration": "al-muʾminīna",
+        "translation": "the believers"
+      }
+    },
+    {
+      "id": "v2",
+      "prompt": "Who speaks here?",
+      "arabic": "قَالَ رَجُلَانِ",
+      "options": [
+        "Two men",
+        "One man",
+        "A man speaks to two men",
+        "Several women"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "rajulāni: two, and they do it.",
+      "reveal": {
+        "arabic": "قَالَ رَجُلَانِ",
+        "transliteration": "qāla rajulāni",
+        "translation": "two men said"
+      }
+    },
+    {
+      "id": "v3",
+      "prompt": "Why is it al-baḥrayni and not al-baḥrāni?",
+      "arabic": "مَرَجَ الْبَحْرَيْنِ",
+      "options": [
+        "The action is done to the two seas",
+        "They do the action",
+        "It is a plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ayni for the jobs of -a and -i.",
+      "reveal": {
+        "arabic": "مَرَجَ الْبَحْرَيْنِ",
+        "transliteration": "maraja l-baḥrayni",
+        "translation": "He let the two seas loose"
+      }
+    },
+    {
+      "id": "sam",
+      "prompt": "What is the job of al-samāwāti here?",
+      "arabic": "الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+      "options": [
+        "It is what was created",
+        "It created something",
+        "It stands after a preposition"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The plural in -āt shows the job of -a with -i.",
+      "reveal": {
+        "arabic": "الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+        "transliteration": "alladhī khalaqa l-samāwāti wa-l-arḍa",
+        "translation": "who created the heavens and the earth"
+      }
+    },
+    {
+      "id": "dual",
+      "prompt": "With which letter is the dual raised?",
+      "options": [
+        "alif",
+        "wāw",
+        "yāʾ",
+        "nūn"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-āni.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "it is raised with alif"
+      }
+    },
+    {
+      "id": "pl",
+      "prompt": "With which letter is the sound masculine plural raised?",
+      "options": [
+        "wāw",
+        "alif",
+        "yāʾ",
+        "tāʾ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ūna.",
+      "ref": {
+        "block": 2,
+        "source": 1,
+        "find": "it is raised with wāw"
+      }
+    },
+    {
+      "id": "fill",
+      "prompt": "\"From two men\": which form comes after min?",
+      "arabicOptions": true,
+      "options": [
+        "رَجُلَيْنِ",
+        "رَجُلَانِ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After a preposition: -ayni.",
+      "reveal": {
+        "arabic": "رَجُلَيْنِ",
+        "transliteration": "rajulayni",
+        "translation": "two men"
+      }
+    },
+    {
+      "id": "broken",
+      "prompt": "How do most broken plurals, such as rusul, show their job?",
+      "options": [
+        "With -u, -a, -i, like a singular",
+        "With -ūna and -īna",
+        "Not at all"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al-rusulu, al-rusula, al-rusuli."
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Put in order: \"the believers have succeeded\".",
+      "tiles": [
+        "قَدْ",
+        "أَفْلَحَ",
+        "الْمُؤْمِنُونَ"
+      ],
+      "extra": [
+        "الْمُؤْمِنِينَ"
+      ],
+      "joiner": " ",
+      "explain": "the believers have succeeded",
+      "reveal": {
+        "arabic": "قَدْ أَفْلَحَ الْمُؤْمِنُونَ",
+        "transliteration": "qad aflaḥa l-muʾminūna",
+        "translation": "the believers have succeeded"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match the ending with what it says.",
+      "pairs": [
+        [
+          "رَجُلَانِ",
+          "two, they do it"
+        ],
+        [
+          "رَجُلَيْنِ",
+          "two, it is done to them"
+        ],
+        [
+          "الْمُؤْمِنُونَ",
+          "a group, they do it"
+        ],
+        [
+          "الْمُؤْمِنِينَ",
+          "a group, it is done to them"
+        ]
+      ],
+      "explain": "-āni, -ayni, -ūna, -īna."
+    },
+    {
+      "id": "type-rajulan",
+      "kind": "type",
+      "prompt": "Type rajulāni, \"two men\".",
+      "answer": "رجلان",
+      "explain": "r, j, l and the ending -āni.",
+      "reveal": {
+        "arabic": "رَجُلَانِ",
+        "transliteration": "rajulāni",
+        "translation": "two men"
+      }
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "lesson": "arabic.words.1",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each small word with its meaning.",
+      "pairs": [
+        [
+          "مِنْ",
+          "from"
+        ],
+        [
+          "إِلَى",
+          "to"
+        ],
+        [
+          "فِي",
+          "in"
+        ],
+        [
+          "عَلَى",
+          "on"
+        ],
+        [
+          "مَعَ",
+          "with"
+        ]
+      ],
+      "explain": "min, ilā, fī, ʿalā, maʿa."
+    },
+    {
+      "id": "an",
+      "prompt": "What does this word mean?",
+      "arabic": "عَنْ",
+      "options": [
+        "away from, about",
+        "on",
+        "with",
+        "like"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ʿan. Do not confuse it with ʿalā, \"on\".",
+      "reveal": {
+        "arabic": "عَنْ",
+        "transliteration": "ʿan",
+        "translation": "away from, about"
+      }
+    },
+    {
+      "id": "bi",
+      "prompt": "Which part of this word means \"with\"?",
+      "arabic": "بِالْحَقِّ",
+      "options": [
+        "The first letter, b",
+        "The l",
+        "The last letter",
+        "No part; it is one word"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "bi- + al-ḥaqqi: with the truth.",
+      "reveal": {
+        "arabic": "بِالْحَقِّ",
+        "transliteration": "bi-l-ḥaqqi",
+        "translation": "with the truth"
+      }
+    },
+    {
+      "id": "ka",
+      "prompt": "What does the ka- in this word mean?",
+      "arabic": "كَمِشْكَاةٍ",
+      "options": [
+        "like",
+        "from",
+        "and",
+        "so"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ka-mishkātin: like a niche.",
+      "reveal": {
+        "arabic": "كَمِشْكَاةٍ",
+        "transliteration": "ka-mishkātin",
+        "translation": "like a niche"
+      }
+    },
+    {
+      "id": "li",
+      "prompt": "What does this word mean?",
+      "arabic": "لِلَّهِ",
+      "options": [
+        "for God, belonging to God",
+        "from God",
+        "with God",
+        "like God"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "li- + the name of God.",
+      "reveal": {
+        "arabic": "لِلَّهِ",
+        "transliteration": "li-llāhi",
+        "translation": "for God, belonging to God"
+      }
+    },
+    {
+      "id": "wa",
+      "prompt": "What does wa- mean?",
+      "arabic": "وَالْأَرْضِ",
+      "options": [
+        "and",
+        "so",
+        "or",
+        "not"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "wa-l-arḍi: and the earth.",
+      "reveal": {
+        "arabic": "وَالْأَرْضِ",
+        "transliteration": "wa-l-arḍi",
+        "translation": "and the earth"
+      }
+    },
+    {
+      "id": "fa",
+      "prompt": "Which one says that the second thing follows from the first?",
+      "options": [
+        "fa-",
+        "wa-",
+        "ka-",
+        "bi-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fa- is \"so\" or \"and then\"; wa- only adds."
+    },
+    {
+      "id": "stick",
+      "prompt": "Which of these are never written alone?",
+      "options": [
+        "bi-",
+        "li-",
+        "wa-",
+        "min",
+        "ilā"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Particles with one letter are joined to the next word."
+    },
+    {
+      "id": "list",
+      "prompt": "Which ending does a noun usually have after one of these particles?",
+      "options": [
+        "-i or -in",
+        "-u or -un",
+        "-a or -an",
+        "None"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Ajurrum calls them \"particles of lowering\"; the i-vowel is the low one.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "particles of lowering"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build \"to the light\".",
+      "tiles": [
+        "إِلَى",
+        "النُّورِ"
+      ],
+      "extra": [
+        "مِنْ"
+      ],
+      "joiner": " ",
+      "explain": "to the light",
+      "reveal": {
+        "arabic": "إِلَى النُّورِ",
+        "transliteration": "ilā l-nūri",
+        "translation": "to the light"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Build \"out of the darknesses, to the light\".",
+      "tiles": [
+        "مِنَ",
+        "الظُّلُمَاتِ",
+        "إِلَى",
+        "النُّورِ"
+      ],
+      "joiner": " ",
+      "explain": "out of the darknesses, to the light",
+      "reveal": {
+        "arabic": "مِنَ الظُّلُمَاتِ إِلَى النُّورِ",
+        "transliteration": "mina l-ẓulumāti ilā l-nūri",
+        "translation": "out of the darknesses, to the light"
+      }
+    },
+    {
+      "id": "fill",
+      "prompt": "Which word is missing? \"... the earth\": in the earth.",
+      "arabicOptions": true,
+      "options": [
+        "فِي",
+        "عَنْ",
+        "إِلَى",
+        "مِنْ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fī l-arḍi: in the earth, on earth."
+    },
+    {
+      "id": "type-ila",
+      "kind": "type",
+      "prompt": "Type ilā, \"to, towards\".",
+      "answer": "إلى",
+      "explain": "The long ā at the end has the shape of yāʾ without dots, and the word begins with a hamza under its alif.",
+      "reveal": {
+        "arabic": "إِلَى",
+        "transliteration": "ilā",
+        "translation": "to, towards"
+      }
+    },
+    {
+      "id": "type-lillah",
+      "kind": "type",
+      "prompt": "Type li-llāhi, \"for God\".",
+      "answer": "لله",
+      "explain": "Two lāms and a hāʾ: the alif of al- drops out after li-.",
+      "reveal": {
+        "arabic": "لِلَّهِ",
+        "transliteration": "li-llāhi",
+        "translation": "for God, belonging to God"
+      }
+    }
+  ]
+}

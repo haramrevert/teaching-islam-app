@@ -1,0 +1,209 @@
+{
+  "lesson": "arabic.sentences.2",
+  "questions": [
+    {
+      "id": "order",
+      "prompt": "What is the usual order?",
+      "options": [
+        "Verb, doer, done-to",
+        "Doer, done-to, verb",
+        "Done-to, doer, verb"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "khalaqa llāhu l-samāwāti."
+    },
+    {
+      "id": "doer",
+      "prompt": "How does Ibn Ajurrum recognise the doer?",
+      "options": [
+        "It is raised, and its verb stands before it",
+        "It is the first word",
+        "It ends in -a"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-u, after the verb.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "The doer is the raised noun"
+      }
+    },
+    {
+      "id": "goliath",
+      "prompt": "Who killed whom?",
+      "arabic": "وَقَتَلَ دَاوُودُ جَالُوتَ",
+      "options": [
+        "David killed Goliath",
+        "Goliath killed David",
+        "Both were killed"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "dāwūdu has -u, jālūta has -a.",
+      "reveal": {
+        "arabic": "وَقَتَلَ دَاوُودُ جَالُوتَ",
+        "transliteration": "wa-qatala dāwūdu jālūta",
+        "translation": "and David killed Goliath"
+      }
+    },
+    {
+      "id": "fear",
+      "prompt": "Who fears whom in this verse?",
+      "arabic": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ",
+      "options": [
+        "Those who know fear God",
+        "God fears those who know",
+        "Those who know fear each other"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Allāha has -a, al-ʿulamāʾu has -u.",
+      "reveal": {
+        "arabic": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ",
+        "transliteration": "innamā yakhshā llāha min ʿibādihi l-ʿulamāʾu",
+        "translation": "of his servants only those who know fear God"
+      }
+    },
+    {
+      "id": "test",
+      "prompt": "Who tests whom?",
+      "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ",
+      "options": [
+        "His lord tests Abraham",
+        "Abraham tests his lord",
+        "It cannot be known"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ibrāhīma has -a, rabbuhu has -u.",
+      "reveal": {
+        "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ",
+        "transliteration": "wa-idhi btalā ibrāhīma rabbuhu bi-kalimātin",
+        "translation": "and when his lord tested Abraham with words"
+      }
+    },
+    {
+      "id": "sing",
+      "prompt": "\"The believers\" are many. Why is the verb singular?",
+      "arabic": "قَدْ أَفْلَحَ الْمُؤْمِنُونَ",
+      "options": [
+        "A verb that comes first stays singular (it still shows he or she)",
+        "Only one believer is meant",
+        "It is a mistake"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "aflaḥa l-muʾminūna.",
+      "reveal": {
+        "arabic": "قَدْ أَفْلَحَ الْمُؤْمِنُونَ",
+        "transliteration": "qad aflaḥa l-muʾminūna",
+        "translation": "the believers have succeeded"
+      }
+    },
+    {
+      "id": "obj",
+      "prompt": "Which ending has the noun the action falls on?",
+      "options": [
+        "-a",
+        "-u",
+        "-i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Or what stands for it, such as -īna.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "the action falls on"
+      }
+    },
+    {
+      "id": "front",
+      "prompt": "What happens to a word that is moved to the front, as in sura 1:5?",
+      "arabic": "إِيَّاكَ نَعْبُدُ",
+      "options": [
+        "It is stressed: you alone",
+        "It becomes the doer",
+        "It becomes a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "iyyāka naʿbudu.",
+      "reveal": {
+        "arabic": "إِيَّاكَ نَعْبُدُ",
+        "transliteration": "iyyāka naʿbudu",
+        "translation": "you alone we worship"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"God created the heavens and the earth.\"",
+      "tiles": [
+        "خَلَقَ",
+        "اللَّهُ",
+        "السَّمَاوَاتِ",
+        "وَالْأَرْضَ"
+      ],
+      "joiner": " ",
+      "explain": "God created the heavens and the earth",
+      "reveal": {
+        "arabic": "خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ",
+        "transliteration": "khalaqa llāhu l-samāwāti wa-l-arḍa",
+        "translation": "God created the heavens and the earth"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"and David killed Goliath\".",
+      "tiles": [
+        "وَقَتَلَ",
+        "دَاوُودُ",
+        "جَالُوتَ"
+      ],
+      "joiner": " ",
+      "explain": "and David killed Goliath",
+      "reveal": {
+        "arabic": "وَقَتَلَ دَاوُودُ جَالُوتَ",
+        "transliteration": "wa-qatala dāwūdu jālūta",
+        "translation": "and David killed Goliath"
+      }
+    },
+    {
+      "id": "tip",
+      "prompt": "What should you look for right after finding the verb?",
+      "options": [
+        "A noun in -u",
+        "A noun with al-",
+        "The last word"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "That is the doer."
+    },
+    {
+      "id": "type-qatala",
+      "kind": "type",
+      "prompt": "Type qatala dāwūdu, \"David killed\", with wa- in front.",
+      "answer": "وقتل داوود",
+      "explain": "wa- is written onto the verb. The verb comes first, then the doer.",
+      "reveal": {
+        "arabic": "وَقَتَلَ دَاوُودُ",
+        "transliteration": "wa-qatala dāwūdu",
+        "translation": "and David killed"
+      }
+    }
+  ]
+}

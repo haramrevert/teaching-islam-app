@@ -1,0 +1,228 @@
+{
+  "lesson": "arabic.verbs.3",
+  "questions": [
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each command with its meaning.",
+      "pairs": [
+        [
+          "اقْرَأْ",
+          "read!"
+        ],
+        [
+          "قُلْ",
+          "say!"
+        ],
+        [
+          "كُلُوا",
+          "eat!"
+        ],
+        [
+          "ادْخُلُوا",
+          "enter!"
+        ],
+        [
+          "اسْجُدُوا",
+          "bow down!"
+        ]
+      ],
+      "explain": "iqraʾ, qul, kulū, udkhulū, usjudū."
+    },
+    {
+      "id": "how",
+      "prompt": "From which form is the command made?",
+      "options": [
+        "From the \"you\" form of the present",
+        "From the past",
+        "From the noun",
+        "From the \"we\" form"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Cut off t- and the last vowel."
+    },
+    {
+      "id": "group",
+      "prompt": "Which ending shows that a group is told to do it?",
+      "arabic": "اسْجُدُوا",
+      "options": [
+        "-ū",
+        "-tu",
+        "-nā",
+        "-at"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "usjudū, udkhulū.",
+      "reveal": {
+        "arabic": "اسْجُدُوا",
+        "transliteration": "usjudū",
+        "translation": "bow down! (to a group)"
+      }
+    },
+    {
+      "id": "wasl",
+      "prompt": "Why does iqraʾ begin with a joining vowel?",
+      "options": [
+        "A word cannot begin with two consonants",
+        "It means \"I\"",
+        "It makes a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is silent after another word."
+    },
+    {
+      "id": "ask",
+      "prompt": "Who can be addressed with this form?",
+      "arabic": "اهْدِنَا",
+      "options": [
+        "Anyone, also God in a prayer",
+        "Only servants",
+        "Only groups"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"That by which one asks for something\".",
+      "reveal": {
+        "arabic": "اهْدِنَا",
+        "transliteration": "ihdinā",
+        "translation": "guide us!"
+      },
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "by which one asks"
+      }
+    },
+    {
+      "id": "tahzan",
+      "prompt": "What does this mean?",
+      "arabic": "لَا تَحْزَنْ",
+      "options": [
+        "do not grieve!",
+        "you do not grieve",
+        "he did not grieve",
+        "grieve!"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lā with a shortened ending forbids.",
+      "reveal": {
+        "arabic": "لَا تَحْزَنْ",
+        "transliteration": "lā taḥzan",
+        "translation": "do not grieve"
+      }
+    },
+    {
+      "id": "diff",
+      "prompt": "Which one forbids?",
+      "arabicOptions": true,
+      "options": [
+        "وَلَا تَقُولُوا عَلَى اللَّهِ",
+        "لَا تَعْلَمُونَ",
+        "لَا أَعْبُدُ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ū instead of -ūna: do not say!",
+      "reveal": {
+        "arabic": "وَلَا تَقُولُوا عَلَى اللَّهِ",
+        "transliteration": "wa-lā taqūlū ʿalā llāhi",
+        "translation": "and do not say about God"
+      }
+    },
+    {
+      "id": "two",
+      "prompt": "To how many people is this said?",
+      "arabic": "وَلَا تَقْرَبَا",
+      "options": [
+        "Two",
+        "One",
+        "A group"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ā: Adam and his wife.",
+      "reveal": {
+        "arabic": "وَلَا تَقْرَبَا",
+        "transliteration": "wa-lā taqrabā",
+        "translation": "and do not go near (to two)"
+      }
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build uʿbudū, \"worship!\" (to a group).",
+      "tiles": [
+        "ا",
+        "عْ",
+        "بُ",
+        "دُ",
+        "و",
+        "ا"
+      ],
+      "extra": [
+        "نَ"
+      ],
+      "explain": "Joining vowel, ʿ-b-d, -ū.",
+      "reveal": {
+        "arabic": "اعْبُدُوا",
+        "transliteration": "uʿbudū",
+        "translation": "worship! (to a group)"
+      }
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"Read in the name of your Lord who created\".",
+      "tiles": [
+        "اقْرَأْ",
+        "بِاسْمِ",
+        "رَبِّكَ",
+        "الَّذِي",
+        "خَلَقَ"
+      ],
+      "joiner": " ",
+      "explain": "Read in the name of your Lord who created",
+      "reveal": {
+        "arabic": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+        "transliteration": "iqraʾ bi-smi rabbika lladhī khalaqa",
+        "translation": "Read in the name of your Lord who created"
+      }
+    },
+    {
+      "id": "law",
+      "prompt": "Does the grammar alone tell you whether a command is a legal duty?",
+      "options": [
+        "No, the jurists discuss that",
+        "Yes, every command is a duty",
+        "Yes, no command is a duty"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "That belongs to legal theory."
+    },
+    {
+      "id": "type-qul",
+      "kind": "type",
+      "prompt": "Type qul, \"say!\".",
+      "answer": "قل",
+      "explain": "q and l: the shortest command you know.",
+      "reveal": {
+        "arabic": "قُلْ",
+        "transliteration": "qul",
+        "translation": "say!"
+      }
+    }
+  ]
+}
