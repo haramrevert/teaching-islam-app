@@ -1,0 +1,720 @@
+{
+  "kind": "lesson",
+  "id": "quran.stories.11",
+  "section": "quran",
+  "module": "stories",
+  "order": 11,
+  "stage": "sources",
+  "title": "The cow, the apes and Qarun",
+  "summary": "Three stories from the time of Moses and after: what the Quran says, which details came from hadith and which from Jewish tradition, and what scholars drew from them.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "A cow that solves a murder. A fishing village turned into apes. A rich man swallowed by the earth with his house. These three stories from the time of Moses and after him are short in the Quran and long in the commentaries.\n\nThe lesson *Moses after the sea* told the first two in outline. This one asks what scholars did with them. Which details come from the Quran, which from Muhammad, and which from Jewish tradition? What rules were drawn from them? And do the apes of today come from those people?"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "69-71",
+      "comment": "Question after question. God has told the Children of Israel through Moses to slaughter a cow. They ask what kind, then what colour, then again what kind. At the end only one sort of cow is left, \"and they almost did not do it\"."
+    },
+    {
+      "type": "text",
+      "markdown": "**Any cow would have done.** That is how Ibn 'Abbas, a cousin of Muhammad, explains the scene. The same thought is told as a saying of Muhammad himself. Al-Tabari (d. 310 AH), a Sunni commentator, has it from Qatada, a scholar of the generation after the Companions, who does not say from whom he had it. Ibn Kathir (d. 774 AH), a later Sunni commentator, knows a version with a full chain of narrators. He thinks that it is at best a saying of the Companion Abu Hurayra:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "2",
+          "page": "204",
+          "url": "https://shamela.ws/book/43/766",
+          "quote": "لو أخذوا أدنى بقرة اكتفوا بها، لكنهم شددوا فشدد الله عليهم",
+          "quoteTranslation": "[Ibn 'Abbas:] If they had taken the most ordinary cow, it would have been enough for them. But they made it hard, so God made it hard for them."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "2",
+          "page": "206",
+          "url": "https://shamela.ws/book/43/768",
+          "quote": "ذكر لنا أن نبي الله صلى الله عليه وسلم كان يقول:إنما أمر القوم بأدنى بقرة، ولكنهم لما شددوا على أنفسهم شدد عليهم. والذي نفس محمد بيده، لو لم يستثنوا لما بينت لهم آخر الأبد",
+          "quoteTranslation": "[Qatada:] It was mentioned to us that God's Prophet, may God bless him and grant him peace, used to say: \"The people were only ordered to take the most ordinary cow. But when they made it hard for themselves, it was made hard for them. By the One in whose hand is Muhammad's soul, if they had not said 'God willing', it would never have been made clear to them, to the end of time.\""
+        },
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "1",
+          "page": "195",
+          "url": "https://shamela.ws/book/23604/192",
+          "quote": "لولا أن بني إسرائيل قالوا {وإنا إن شاء الله لمهتدون} ما أعطوا أبدا، ولو أنهم اعترضوا بقرة من البقر فذبحوها لأجزأت عنهم، ولكن شددوا، فشدد الله عليهم» وهذا حديث غريب من هذا الوجه، وأحسن أحواله أن يكون من كلام أبي هريرة كما تقدم مثله على السدي، والله أعلم",
+          "quoteTranslation": "[Muhammad, in this report:] \"If the Children of Israel had not said: 'and God willing we shall be guided', they would never have been given it. If they had taken any cow at all and slaughtered it, it would have been enough for them. But they made it hard, so God made it hard for them.\" [Ibn Kathir:] This is a strange hadith by this route. The best that can be said of it is that it is from the words of Abu Hurayra, as the like of it came before from al-Suddi. God knows best."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Were they wrong to ask which cow?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Tabari (d. 310 AH), with the early scholars he quotes"
+            }
+          ],
+          "position": "Yes. The order was general, so any cow would have fulfilled it. Al-Tabari turns this into a rule for reading the whole Quran: a general command holds as it stands, until God or His messenger narrows it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "jami-al-bayan",
+              "volume": "2",
+              "page": "207–208",
+              "url": "https://shamela.ws/book/43/769",
+              "quote": "من أوضح الدلالة على أن القوم كانوا يرون أن حكم الله، فيما أمر ونهى في كتابه وعلى لسان رسوله صلى الله عليه وسلم، على العموم الظاهر، دون الخصوص الباطن، إلا أن يخص، بعض ما عمه ظاهر التنزيل، كتاب من الله أو رسول الله ... وذلك أن جميع من ذكرنا قوله آنفا - ممن عاب على بني إسرائيل مسألتهم نبيهم صلى الله عليه وسلم عن صفة البقرة التي أمروا بذبحها وسنها وحليتها - رأوا أنهم كانوا في مسألتهم رسول الله صلى الله عليه وسلم موسى ذلك مخطئين، وأنهم لو كانوا استعرضوا أدنى بقرة من البقر - إذ أمروا بذبحها بقوله: (إن الله يأمركم أن تذبحوا بقرة)، فذبحوها - كانوا للواجب عليهم من أمر الله في ذلك مؤدين، وللحق مطيعين",
+              "quoteTranslation": "[Al-Tabari, on the sayings that they made it hard for themselves:] ... are among the clearest proofs that these people held that God's ruling, in what He commands and forbids in His book and by the tongue of His messenger, may God bless him and grant him peace, is to be taken in its general, apparent sense and not in a particular, hidden one, unless a book from God or a messenger of God makes an exception to part of what the apparent sense of the revelation covers ... For all those whose words we have just quoted, who blamed the Children of Israel for asking their prophet, may God bless him and grant him peace, about the description, age and look of the cow they were ordered to slaughter, held that they were wrong in asking this of God's messenger Moses, may God bless him and grant him peace. They held that if they had picked out the most ordinary cow, when they were ordered to slaughter one by His word \"God orders you to slaughter a cow\", and had slaughtered it, they would have done their duty under God's command and obeyed the truth."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Tusi (d. 460 AH), a leading scholar of the Twelver Shia, who follow twelve imams from Muhammad's family"
+            }
+          ],
+          "position": "No. God meant this one cow from the start and explained it step by step. Nobody blames them for asking. Only at the end, when everything was clear, did they come close to failing. Al-Tusi too finds a rule here: God may give a command first and explain it later, when it has to be carried out.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "1",
+              "page": "302–303",
+              "quote": "قد استدل أصحابنا بهذه الآيات على جواز تأخير البيان عن وقت الخطاب إلى وقت الحاجة ... ما عنفوا بتأخير امتثال الأمر الأول: وليس في الظاهر ما يدل عليه بل كان البيان يأتي شيئا بعد شئ كما طلبوه من غير تعنيف فلا قول يدل على أنهم بذلك عصاة. فاما قوله: في اخر القصة: فذبحوها وما كادوا يفعلون. فإنما يدل على أنهم كادوا يفرطون في اخر القصة، وعند تكامل البيان. ولا يدل على أنهم فرطوا في أول القصة",
+              "quoteTranslation": "[Al-Tusi:] Our fellow scholars have used these verses as proof that an explanation may be delayed from the time of the address to the time when it is needed ... They were not rebuked for being slow to carry out the first command. Nothing in the apparent sense points to that. Rather, the explanation came bit by bit, as they asked for it, without rebuke. So there is no statement which shows that they were disobedient in this. As for His words at the end of the story, \"So they slaughtered it, and they almost did not do it\", they only show that they came close to falling short at the end of the story, when the explanation was complete. They do not show that they fell short at its beginning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The price of the cow.** Many reports say that the owner asked for its hide full of gold. Ibn Kathir remarks that the high price is known only from what the Children of Israel handed down. 'Ikrima, a pupil of Ibn 'Abbas, speaks of three gold coins. Ibn Kathir calls the chain to him good. But he thinks that 'Ikrima too had this from the People of the Book, that is, from Jews or Christians. Such reports are called *Isra'iliyyat*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "1",
+          "page": "195",
+          "url": "https://shamela.ws/book/23604/192",
+          "quote": "لأن كثرة الثمن لم يثبت إلا من نقل بني إسرائيل كما تقدم من حكاية أبي العالية والسدي، ورواه العوفي عن ابن عباس",
+          "quoteTranslation": "[Ibn Kathir, on the view that they almost did not slaughter it because it cost so much:] For the high price is established only through what the Children of Israel transmitted, as came before in the account of Abu al-'Aliya and al-Suddi. Al-'Awfi transmitted it from Ibn 'Abbas."
+        },
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "1",
+          "page": "196",
+          "url": "https://shamela.ws/book/23604/193",
+          "quote": "ما كان ثمنها إلا ثلاثة دنانير، وهذا إسناد جيد عن عكرمة والظاهر أنه نقله عن أهل الكتاب أيضا",
+          "quoteTranslation": "['Ikrima:] \"Its price was only three dinars.\" [Ibn Kathir:] This is a good chain back to 'Ikrima. It seems that he too transmitted it from the People of the Book."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The son who let his father sleep.** The Twelver commentator al-Qummi, who wrote around 300 AH, explains why it had to be this very cow. His report goes back to the sixth imam, Ja'far al-Sadiq. One narrator in the chain is not named. In other versions the killer wants his uncle's money. Here he is a rejected suitor:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-al-qummi",
+          "volume": "1",
+          "page": "49–50",
+          "quote": "إن رجلا من خيار بني إسرائيل وعلمائهم خطب امرأة منهم فأنعمت له وخطبها ابن عم لذلك الرجل وكان فاسقا رديا فلم ينعموا له فحسد ابن عمه الذي أنعموا له فقعد له فقتله غيلة ... وكان في بني إسرائيل رجل له بقرة وكان له ابن بار وكان عند ابنه سلعة فجاء قوم يطلبون سلعته وكان مفتاح بيته تحت رأس أبيه وكان نائما وكره ابنه ان ينبهه وينغض عليه نومه فانصرف القوم ولم يشتروا سلعته فلما انتبه أبوه قال له يا بني ماذا صنعت في سلعتك؟ قال هي قائمة لم أبعها لان المفتاح كان تحت رأسك فكرهت ان أنبهك وأنغص عليك نومك قال له أبوه قد جعلت هذه البقرة لك عوضا عما فاتك من ربح سلعتك وشكر الله لابنه ما فعل بأبيه وامر بني إسرائيل ان يذبحوا تلك البقرة بعينها ... فذهبوا ليشتروها فقال لا أبيعها الا بملء ء جلدها ذهبا فرجعوا إلى موسى فأخبروه فقال لهم موسى لابد لكم من ذبحها بعينها بملء ء جلدها ذهبا فذبحوها ثم قالوا ما تأمرنا يا نبي الله فأوحى الله تعالى إليه قل لهم اضربوه ببعضها وقولوا من قتلك؟ فاخذوا الذنب فضربوه به وقالوا من قتلك يا فلان فقال فلان بن فلان ابن عمي الذي جاء به",
+          "quoteTranslation": "[Al-Sadiq:] One of the best and most learned men of the Children of Israel asked for the hand of a woman among them, and she was promised to him. A cousin of this man, who was wicked and bad, had also asked for her hand, and they had not promised her to him. He envied his cousin to whom they had promised her, lay in wait for him and murdered him by stealth ... There was a man among the Children of Israel who had a cow. He had a dutiful son, and the son had some goods. Some people came to buy his goods. The key of his house was under his father's head, and his father was asleep. The son did not like to wake him and spoil his sleep. So the people went away and did not buy his goods. When his father woke up, he said to him: \"My son, what did you do with your goods?\" He said: \"They are still there. I did not sell them, because the key was under your head and I did not like to wake you and spoil your sleep.\" His father said to him: \"I give you this cow to make up for the profit on your goods that you missed.\" God thanked his son for what he had done for his father, and ordered the Children of Israel to slaughter that very cow ... They went to buy it. He said: \"I will not sell it except for its hide full of gold.\" They went back to Moses and told him. Moses said to them: \"You must slaughter this very cow, for its hide full of gold.\" So they slaughtered it and then said: \"What do you order us to do, prophet of God?\" God Most High revealed to him: \"Tell them: strike him with a part of it and say: Who killed you?\" So they took the tail, struck him with it and said: \"Who killed you, so-and-so?\" He said: \"So-and-so, son of so-and-so, my cousin, who brought him.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which part of the cow?** The Quran only says \"strike him with a part of it\" (2:73). Al-Qummi says the tail. Others say the thigh, a bone, or the flesh between the shoulders. Al-Tabari and Ibn Kathir both stop here: we do not know, and we lose nothing by it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "2",
+          "page": "231",
+          "url": "https://shamela.ws/book/43/793",
+          "quote": "ولا دلالة في الآية، ولا [في] خبر تقوم به حجة، على أي أبعاضها التي أمر القوم أن يضربوا القتيل به. وجائز أن يكون الذي أمروا أن يضربوه به هو الفخذ، وجائز أن يكون ذلك الذنب وغضروف الكتف، وغير ذلك من أبعاضها. ولا يضر الجهل بأي ذلك ضربوا القتيل، ولا ينفع العلم به، مع الإقرار بأن القوم قد ضربوا القتيل ببعض البقرة بعد ذبحها فأحياه الله",
+          "quoteTranslation": "[Al-Tabari:] There is no indication in the verse, nor in any report that can serve as proof, as to which of its parts the people were ordered to strike the dead man with. It may be that what they were ordered to strike him with was the thigh. It may be that it was the tail, or the gristle of the shoulder, or some other of its parts. It does no harm not to know with which of them they struck the dead man, and it is no use to know it, as long as one affirms that the people struck the dead man with a part of the cow after it was slaughtered, and God brought him to life."
+        },
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "1",
+          "page": "197",
+          "url": "https://shamela.ws/book/23604/194",
+          "quote": "فلو كان في تعيينه لنا فائدة تعود علينا في أمر الدين أو الدنيا لبينه الله تعالى لنا، ولكنه أبهمه ولم يجئ من طريق صحيح عن معصوم بيانه، فنحن نبهمه كما أبهمه الله",
+          "quoteTranslation": "[Ibn Kathir:] If there had been any use for us in naming it, for our religion or our worldly life, God Most High would have made it clear to us. But He left it unnamed, and no explanation of it has come by a sound route from one protected from error. So we leave it unnamed, as God left it unnamed."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Can a dying man's word help to convict his killer?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Malik (d. 179 AH), founder of the Maliki school, as al-Qurtubi reports him",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, together with the oath procedure called qasama, in which the accusers swear in a murder case. The dead man of this story named his killer. Ibn al-'Arabi, a later Maliki judge, defends this: only the return to life was a miracle. After that the man spoke like any other person.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "1",
+              "page": "457",
+              "url": "https://shamela.ws/book/20855/463",
+              "quote": "استدل مالك رحمه الله في رواية ابن وهب وابن القاسم على صحة القول بالقسامة بقول المقتول: دمي عند فلان، أو فلان قتلني ... قال ابن العربي: المعجزة كانت في إحيائه، فلما صار حيا كان كلامه كسائر كلام الناس كلهم في القبول والرد. وهذا فن دقيق من العلم لم يتفطن له إلا مالك، وليس في القرآن أنه إذا أخبر وجب صدقه، فلعله أمرهم بالقسامة معه ... فقالت طائفة: يبدأ فيها المدعون بالأيمان فإن حلفوا استحقوا، وإن نكلوا حلف المدعى عليهم خمسين يمينا وبرءوا",
+              "quoteTranslation": "[Al-Qurtubi:] Malik, may God have mercy on him, in what Ibn Wahb and Ibn al-Qasim transmit from him, used this as proof that the qasama is valid on the word of the slain man: \"My blood is on so-and-so\" or \"So-and-so killed me\" ... Ibn al-'Arabi said: The miracle was in bringing him to life. Once he was alive, his speech was like the speech of all other people as regards accepting and rejecting it. This is a fine point of learning that nobody but Malik noticed. It is not in the Quran that when he spoke, he had to be believed. Perhaps He ordered them to hold the qasama along with it ... [On how the qasama is carried out:] One group said: The accusers begin with the oaths. If they swear, they have their right. If they refuse, the accused swear fifty oaths and are cleared."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Shafi'i (d. 204 AH), founder of the Shafi'i school, and most scholars, as al-Qurtubi reports them",
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. A dying man can lie or be mistaken, and nobody may be put to death on a mere possibility. In the story God Himself had announced the answer. If such a man's word is not enough to win a silver coin, how can it be enough for a life?",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "1",
+              "page": "457",
+              "url": "https://shamela.ws/book/20855/463",
+              "quote": "ومنعه الشافعي وجمهور العلماء، قالوا: وهو الصحيح، لأن قول المقتول: دمي عند فلان، أو فلان قتلني، خبر يحتمل الصدق والكذب. ولا خلاف أن دم المدعى عليه معصوم ممنوع إباحته إلا بيقين، ولا يقين مع الاحتمال، فبطل اعتبار قول المقتول دمي عند فلان. وأما قتيل بني إسرائيل فكانت معجزة وأخبر تعالى أنه يحييه، وذلك يتضمن الإخبار بقاتله خبرا جزما لا يدخله احتمال، فافترقا ... واستبعد ذلك البخاري والشافعي وجماعة من العلماء فقالوا: كيف يقبل قوله في الدم وهؤلاء لا يقبل قوله في درهم",
+              "quoteTranslation": "[Al-Qurtubi:] Al-Shafi'i and the great majority of scholars did not allow it. They said: This is what is correct. For the slain man's words \"My blood is on so-and-so\" or \"So-and-so killed me\" are a report that may be true or false. There is no disagreement that the blood of the accused is protected and may not be made lawful except with certainty, and there is no certainty where there is another possibility. So it is void to rely on the slain man's words \"My blood is on so-and-so\". As for the slain man of the Children of Israel, that was a miracle. God Most High announced that He would bring him to life, and this includes a definite report about his killer that no other possibility enters. So the two cases differ ... Al-Bukhari, al-Shafi'i and a number of scholars found this far-fetched and said: How can his word be accepted about blood, when the word of such people is not accepted about a dirham?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 7,
+      "ayah": "163-165",
+      "comment": "The town by the sea. God forbade its people to fish on the Sabbath, and only on that day did the fish come. Three groups appear: those who break the ban, those who warn them, and those who ask the warners why they bother. The next verse says: \"Be apes, despised!\""
+    },
+    {
+      "type": "text",
+      "markdown": "**In body, or only in the heart?** Mujahid, a pupil of Ibn 'Abbas, held that only their hearts were changed. Al-Tabari answered that this goes against the wording of the Quran and against everyone else. *Moses after the sea* gives the debate in full. Al-Tabarsi (d. 548 AH), a Twelver commentator, sides with al-Tabari here:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "2",
+          "page": "173",
+          "url": "https://shamela.ws/book/43/735",
+          "quote": "مسخت قلوبهم، ولم يمسخوا قردة، وإنما هو مثل ضربه الله لهم، كمثل الحمار يحمل أسفارا ... وهذا القول الذي قاله مجاهد، قول لظاهر ما دل عليه كتاب الله مخالف ... هذا مع خلاف قول مجاهد قول جميع الحجة التي لا يجوز عليها الخطأ والكذب فيما نقلته مجمعة عليه. وكفى دليلا على فساد قول، إجماعها على تخطئته",
+          "quoteTranslation": "[Mujahid:] \"Their hearts were transformed. They were not transformed into apes. It is only a likeness that God struck for them, like the likeness of the donkey that carries books.\" ... [Al-Tabari:] This view that Mujahid stated is contrary to the apparent sense of what the Book of God indicates ... Besides, Mujahid's view is against the view of all the authorities, for whom error and falsehood are not possible in what they transmit in agreement. It is proof enough that a view is unsound that they agree in calling it wrong."
+        },
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "1",
+          "page": "248",
+          "quote": "وقال مجاهد: لم يمسخوا قردة، وإنما هو مثل ضربه الله كما قال: (كمثل الحمار يحمل أسفارا) وحكي عنه أيضا أنه مسخت قلوبهم، فجعلت كقلوب القردة، لا تقبل وعظا، ولا تتقي زجرا. وهذان القولان يخالفان الظاهر الذي أكثر المفسرين عليه من غير ضرورة تدعو إليه",
+          "quoteTranslation": "[Al-Tabarsi:] Mujahid said: \"They were not transformed into apes. It is only a likeness that God struck, as He said: like the likeness of the donkey that carries books.\" It is also told of him that their hearts were transformed and made like the hearts of apes, which accept no admonition and heed no rebuke. Both these views are contrary to the apparent sense, which most commentators follow, without any need that calls for it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn 'Abbas weeps.** 'Ikrima once found his teacher in tears over this passage. The apes were not what troubled him most. He was thinking of the third group, those who kept silent, and of himself. This version has an unnamed man between 'Ikrima and the later narrator:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "3",
+          "page": "446",
+          "url": "https://shamela.ws/book/23604/1447",
+          "quote": "جئت ابن عباس يوما وهو يبكي وإذا المصحف في حجره فأعظمت أن أدنو منه ثم لم أزل على ذلك حتى تقدمت فجلست فقلت: ما يبكيك يا ابن عباس جعلني الله فداك؟ قال فقال هؤلاء الورقات قال وإذا هو في سورة الأعراف ... فعرفت القرود أنسابها من الإنس ولا تعرف الإنس أنسابها من القردة فجعلت القرود يأتيها نسيبها من الإنس فتشم ثيابه وتبكي فيقول: ألم ننهكم عن كذا فتقول برأسها: أي نعم ... ثم قرأ ابن عباس {فلما نسوا ما ذكروا به أنجينا الذين ينهون عن السوء وأخذنا الذين ظلموا بعذاب بئيس} قال: فأرى الذين نهوا قد نجوا ولا أرى الآخرين ذكروا ونحن نرى أشياء ننكرها ولا نقول فيها، قال: قلت جعلني الله فداك ألا ترى أنهم قد كرهوا ما هم عليه وخالفوهم؟ وقالوا {لم تعظون قوما الله مهلكهم} قال: فأمر لي فكسيت ثوبين غليظين",
+          "quoteTranslation": "['Ikrima:] I came to Ibn 'Abbas one day while he was weeping, and the Quran codex was in his lap. I did not dare to go near him. I stayed like that until I went forward, sat down and said: \"What makes you weep, Ibn 'Abbas? May God make me your ransom.\" He said: \"These pages\", and he was at the surah al-A'raf ... [Ibn 'Abbas, on the morning after:] The apes knew their relatives among the humans, but the humans did not know their relatives among the apes. An ape would come to its relative among the humans, sniff at his clothes and weep. He would say: \"Did we not forbid you this?\" And it would say with its head: yes ... Then Ibn 'Abbas recited: \"When they forgot what they had been reminded of, We saved those who forbade evil, and We seized those who did wrong with a terrible punishment.\" He said: \"So I see that those who forbade it were saved, and I do not see the others mentioned. And we see things that we disapprove of, and we say nothing about them.\" I said: \"May God make me your ransom, do you not see that they disliked what those were doing and opposed them, and said: Why do you admonish a people whom God is going to destroy?\" So he gave an order for me, and I was dressed in two thick garments."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What became of those who kept silent?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Kathir (d. 774 AH), following 'Ikrima"
+            }
+          ],
+          "position": "They were saved. Ibn Kathir first notes that the Quran is silent about them, just as they were silent. In the end he prefers 'Ikrima's view, because Ibn 'Abbas himself came round to it. The verse says that those who did wrong were seized, so the rest escaped.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "3",
+              "page": "445",
+              "url": "https://shamela.ws/book/23604/1446",
+              "quote": "فنص على نجاة الناهين وهلاك الظالمين وسكت عن الساكتين لأن الجزاء من جنس العمل فهم لا يستحقون مدحا فيمدحوا ولا ارتكبوا عظيما فيذموا ومع هذا فقد اختلف الأئمة فيهم هل كانوا من الهالكين أو من الناجين على قولين",
+              "quoteTranslation": "[Ibn Kathir:] So He stated that those who forbade it were saved and that the wrongdoers were destroyed, and He was silent about those who were silent. For the reward is of the same kind as the deed. They do not deserve praise, so as to be praised, and they did not commit anything grave, so as to be blamed. Even so, the leading scholars disagreed about them, whether they were among the destroyed or the saved. There are two views."
+            },
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "3",
+              "page": "447–448",
+              "url": "https://shamela.ws/book/23604/1448",
+              "quote": "وهذا إسناد جيد عن ابن عباس ولكن رجوعه إلى قول عكرمة في نجاة الساكتين أولى من القول بهذا لأنه تبين حالهم بعد ذلك والله أعلم ... فيه دلالة بالمفهوم على أن الذين بقوا نجوا",
+              "quoteTranslation": "[Ibn Kathir, on the report from Ibn 'Abbas that they perished:] This is a good chain from Ibn 'Abbas. But that he went back to 'Ikrima's view, that the silent were saved, is to be preferred to holding this one, because their case became clear to him after that. God knows best ... [\"We seized those who did wrong\":] this contains an indication, by implication, that those who remained were saved."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Ja'far al-Sadiq, the sixth imam, in a report of al-Tabarsi"
+            }
+          ],
+          "position": "They perished. Only those who spoke up were saved. The same view is reported from Ibn 'Abbas and from the Sunni commentator Ibn Zayd.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "4",
+              "page": "383",
+              "quote": "ولم يذكر حال الفرقة الثالثة، هل كانت من الناجية، أم من الهالكة. وروي عن ابن عباس فيهم ثلاثة أقوال أحدها أنه نجت الفرقتان، وهلكت الثالثة، وبه قال السدي. والثاني: إنه هلكت الفرقتان، ونجت الفرقة الناهية، وبه قال ابن زيد، وروي ذلك عن أبي عبد الله",
+              "quoteTranslation": "[Al-Tabarsi:] He did not mention what became of the third group, whether it was among the saved or the destroyed. Three views about them are transmitted from Ibn 'Abbas. The first is that the two groups were saved and the third was destroyed. Al-Suddi said this. The second is that the two groups were destroyed and the group that forbade was saved. Ibn Zayd said this, and it is transmitted from Abu 'Abd Allah [al-Sadiq]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "other",
+              "label": "Al-Jubba'i (d. 303 AH), a Mu'tazili theologian, as al-Tabarsi reports him"
+            }
+          ],
+          "position": "We cannot know. He chooses what Ibn 'Abbas said while he was weeping. Al-Tabarsi himself passes on these views without choosing one.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "4",
+              "page": "383",
+              "quote": "والثالث: التوقيف فيه روي عن عكرمة، قال: دخلت على ابن عباس وبين يديه المصحف، وهو يبكي ويقرأ هذه الآية، ثم قال: قد علمت أن الله تعالى، أهلك الذين اخذوا الحيتان، وأنجى الذين نهوهم، ولا أدري ما صنع بالذين لم ينهوهم، ولم يواقعوا المعصية، وهذه حالنا، واختاره الجبائي",
+              "quoteTranslation": "[Al-Tabarsi:] The third is to leave it undecided. It is transmitted from 'Ikrima. He said: I came in to Ibn 'Abbas. The Quran codex was before him, and he was weeping and reciting this verse. Then he said: \"I know that God Most High destroyed those who took the fish and saved those who forbade them. But I do not know what was done with those who did not forbid them and did not commit the sin. And this is our own state.\" Al-Jubba'i chose this."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"I know their relatives in this community.\"** Al-Qummi has a harder ending. His report comes from the fifth imam, al-Baqir, who says that he found it in \"the book of 'Ali\", a book which the imams of the Twelvers say they inherited from 'Ali, the first of them. There the town belongs to Thamud, the people of the prophet Salih. At the end 'Ali turns to the Muslims of his own day:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-al-qummi",
+          "volume": "1",
+          "page": "244–245",
+          "quote": "وجدنا في كتاب علي عليه السلام ان قوما من أهل ايكة من قوم ثمود وان الحيتان كانت سبقت إليهم يوم السبت ليختبر الله طاعتهم في ذلك ... فقال القوم للقردة ألم ننهكم فقال علي عليه السلام والذي فلق الحبة وبرأ النسمة اني لأعرف أنسابها من هذه الأمة لا ينكرون ولا يغيرون بل تركوا ما أمروا به فتفرقوا وقد قال الله عز وجل (فبعدا للقوم الظالمين",
+          "quoteTranslation": "[Al-Baqir:] We found in the book of 'Ali, peace be upon him, that some people of Ayka, of the people of Thamud, ... and that the fish had come to them on the Sabbath, so that God might test their obedience in this ... The people said to the apes: \"Did we not forbid you?\" 'Ali, peace be upon him, said: \"By the One who split the seed and created the living soul, I know their relatives in this community. They do not disapprove and do not change anything. No, they left what they were ordered to do and split apart. And God, mighty and glorious, has said: Away with the people who do wrong!\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**No tricks.** In the reports the villagers kept to the letter of the ban. They trapped the fish on the Sabbath and took them out on Sunday. Ibn Kathir reads the story as a warning against legal tricks, and he quotes a hadith that says so:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "3",
+          "page": "444",
+          "url": "https://shamela.ws/book/23604/1445",
+          "quote": "وهؤلاء قوم احتالوا على انتهاك محارم الله بما تعاطوا من الأسباب الظاهرة التي معناها في الباطن تعاطي الحرام وقد قال الفقيه الإمام أبو عبد الله بن بطة رحمه الله: حدثنا أحمد بن محمد بن مسلم حدثنا الحسن بن محمد بن الصباح الزعفراني حدثنا يزيد بن هارون حدثنا محمد بن عمرو عن أبي سلمة عن أبي هريرة أن رسول الله صلى الله عليه وسلم قال «لا ترتكبوا ما ارتكبت اليهود فتستحلوا محارم الله بأدنى الحيل» وهذا إسناد جيد",
+          "quoteTranslation": "[Ibn Kathir:] These were people who used tricks to violate what God had made sacred. They took up means that were outwardly [harmless], but whose inner meaning was to do what is forbidden. The jurist and imam Abu 'Abd Allah ibn Batta, may God have mercy on him, said: ... from Abu Hurayra, that God's Messenger, may God bless him and grant him peace, said: \"Do not commit what the Jews committed, so that you make lawful what God has forbidden by the meanest of tricks.\" This is a good chain."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Do they have descendants?** In one hadith Muhammad is asked about apes and swine and gives a clear answer: no. In two others he wonders aloud. A Bedouin asks about eating lizards, and Muhammad suspects that they may be people who were changed. Another time he thinks of rats:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2663",
+          "url": "https://shamela.ws/book/1727/6705",
+          "quote": "وذكرت عنده القردة. قال مسعر: وأراه قال والخنازير من مسخ. فقال إن الله لم يجعل لمسخ نسلا ولا عقبا. وقد كانت القردة والخنازير قبل ذلك",
+          "quoteTranslation": "['Abd Allah ibn Mas'ud:] Apes were mentioned in his presence, (one narrator said: I think he also said: and swine), as coming from a transformation. He said: \"God has not given any transformed people offspring or descendants. Apes and swine existed before that.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1951",
+          "url": "https://shamela.ws/book/1727/4978",
+          "quote": "إن الله لعن أو غضب على سبط من بني إسرائيل. فمسخهم دواب يدبون في الأرض. فلا أدري لعل هذا منها. فلست آكلها ولا أنهى عنها",
+          "quoteTranslation": "[Muhammad, to a Bedouin who lived in a land full of lizards:] \"God cursed a tribe of the Children of Israel, or was angry with it, and transformed them into animals that creep on the earth. I do not know, perhaps these are some of them. So I do not eat them, and I do not forbid them.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3305",
+          "url": "https://shamela.ws/book/1681/5155",
+          "quote": "فقدت أمة من بني إسرائيل لا يدرى ما فعلت وإني لا أراها إلا الفار إذا وضع لها ألبان الإبل لم تشرب وإذا وضع لها ألبان الشاء شربت فحدثت كعبا فقال: أنت سمعت النبي صلى الله عليه وسلم يقوله؟ قلت: نعم قال لي مرارا فقلت: أفأقرأ التوراة",
+          "quoteTranslation": "[Muhammad:] \"A community of the Children of Israel was lost, and it is not known what became of it. I think it can only be the rats. When camel's milk is put before them, they do not drink, and when sheep's milk is put before them, they drink.\" [Abu Hurayra:] I told this to Ka'b [al-Ahbar, who had been a learned Jew]. He said: \"Did you hear the Prophet, may God bless him and grant him peace, say it?\" I said: \"Yes.\" He asked me several times. I said: \"Do I read the Torah, then?\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Could apes of today descend from those people?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Most scholars, and al-Qurtubi (d. 671 AH) with them"
+            },
+            {
+              "tradition": "twelver",
+              "label": "Al-Tusi (d. 460 AH) and al-Tabarsi (d. 548 AH)"
+            }
+          ],
+          "position": "No. Most say that the changed people died within three days. Al-Qurtubi explains the other two hadiths: Muhammad was guessing, before God revealed to him that such people leave no offspring. Al-Tusi adds that apes are known not to be children of Adam.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "1",
+              "page": "440–442",
+              "url": "https://shamela.ws/book/20855/446",
+              "quote": "وقال الجمهور: الممسوخ لا ينسل وإن القردة والخنازير وغيرهما كانت قبل ذلك، والذين مسخهم الله قد هلكوا ولم يبق لهم نسل، لأنه قد أصابهم السخط والعذاب، فلم يكن لهم قرار في الدنيا بعد ثلاثة أيام. قال ابن عباس: لم يعش مسخ قط فوق ثلاثة أيام، ولم يأكل ولم يشرب ولم ينسل ... قلت: هذا هو الصحيح من القولين ... فإنما كان ظنا وخوفا لأن يكون الضب والفأر وغيرهما مما مسخ، وكان هذا حدسا منه صلى الله عليه وسلم قبل أن يوحى إليه أن الله لم يجعل للمسخ نسلا، فلما أوحي إليه بذلك زال عنه ذلك التخوف، وعلم أن الضب والفأر ليسا مما مسخ",
+              "quoteTranslation": "[Al-Qurtubi:] The great majority said: The transformed do not have offspring, and apes, swine and others existed before that. Those whom God transformed perished and no offspring of theirs remained, because God's anger and punishment had struck them, and they had no abiding in this world after three days. Ibn 'Abbas said: \"No transformed creature ever lived more than three days. It did not eat or drink or have offspring.\" ... I say: This is the correct one of the two views ... [On the hadiths of the rats and the lizard:] It was only a guess and a fear that the lizard, the rat and others might be from what was transformed. This was a surmise of his, may God bless him and grant him peace, before it was revealed to him that God has given no offspring to the transformed. When this was revealed to him, that fear left him, and he knew that the lizard and the rat are not from what was transformed."
+            },
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "5",
+              "page": "17",
+              "quote": "وقال: إن أهل المسخ يتناسلون. وقال ابن عباس: لا يتناسلون، وأجاز الزجاج كلا الامرين ... وقول ابن عباس أصح، لان المعلوم أن القردة ليست من ولد آدم كما أن الكلاب ليست من ولد آدم",
+              "quoteTranslation": "[Al-Tusi:] [Al-Hasan] said: The transformed people have offspring. Ibn 'Abbas said: They do not have offspring. Al-Zajjaj held both to be possible ... Ibn 'Abbas's view is sounder, because it is known that apes are not children of Adam, just as dogs are not children of Adam."
+            },
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "4",
+              "page": "384",
+              "quote": "وقيل: إنهم توالدوا عن الحسن. وليس بالوجه، لأن من المعلوم أن القردة ليست من أولاد آدم، كما أن الكلاب ليست منهم، ووردت الرواية عن ابن مسعود قال: قال رسول الله صلى الله عليه وآله وسلم: (إن الله تعالى لم يمسخ شيئا فجعل له نسلا وعقبا",
+              "quoteTranslation": "[Al-Tabarsi:] It is said that they had offspring, from al-Hasan. This is not the right view, because it is known that apes are not children of Adam, just as dogs are not. A report has come from Ibn Mas'ud, who said: God's Messenger, may God bless him and his family and grant them peace, said: \"God Most High has not transformed anything and given it offspring and descendants.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn al-'Arabi (d. 543 AH), a Maliki judge, as al-Qurtubi reports him",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, it is possible. He relies on the hadiths of the rats and the lizard and on a story in some copies of al-Bukhari's hadith collection: apes stoned a female ape for unlawful sex. That, he says, was the law of the Torah, still alive among the changed people.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "1",
+              "page": "440–441",
+              "url": "https://shamela.ws/book/20855/446",
+              "quote": "قال الزجاج: قال قوم يجوز أن تكون هذه القردة منهم. واختاره القاضي أبو بكر بن العربي ... وفي البخاري عن عمرو بن ميمون أنه قال: رأيت في الجاهلية قردة قد زنت فرجموها فرجمتها معهم. ثبت في بعض نسخ البخاري وسقط في بعضها، وثبت في نص الحديث قد زنت وسقط هذا اللفظ عند بعضهم. قال ابن العربي: فإن قيل: وكأن البهائم بقيت فيهم معارف الشرائع حتى ورثوها خلفا عن سلف إلى زمان عمرو؟ قلنا: نعم كذلك كان، لأن اليهود غيروا الرجم فأراد الله أن يقيمه في مسوخهم حتى يكون أبلغ في الحجة على ما أنكروه من ذلك وغيروه، حتى تشهد عليهم كتبهم وأحجارهم ومسوخهم، حتى يعلموا أن الله يعلم ما يسرون وما يعلنون ... قلت: هذا كلامه في الأحكام، ولا حجة في شي منه",
+              "quoteTranslation": "[Al-Qurtubi:] Al-Zajjaj said: Some said that these apes may come from them. The judge Abu Bakr ibn al-'Arabi chose this ... [Ibn al-'Arabi:] In al-Bukhari it says from 'Amr ibn Maymun that he said: \"In the time before Islam I saw a female ape that had committed unlawful sex. They stoned her, and I stoned her with them.\" This stands in some copies of al-Bukhari and is missing in others. The text of the hadith has \"that had committed unlawful sex\", and in some this wording is missing. If someone says: \"It is as if the knowledge of the laws had remained among the animals, so that they inherited it from generation to generation until the time of 'Amr\", we say: Yes, so it was. For the Jews had altered stoning, and God wanted to uphold it among their transformed ones, so that it would be a stronger proof against what they denied and altered of it, until their books, their stones and their transformed ones bore witness against them, so that they would know that God knows what they keep secret and what they make public ... [Al-Qurtubi:] I say: These are his words in *al-Ahkam*. There is no proof in any of it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The ape in al-Bukhari.** The story is there, in a sentence. The narrator, 'Amr ibn Maymun, was not a Companion, and he tells what he saw before Islam. Al-Humaydi, a hadith scholar, found the story only in some copies of al-Bukhari and suspected that it was added later. Ibn 'Abd al-Barr (d. 463 AH), a Maliki scholar, says that its narrators are unknown and that a longer version rests on two men whose reports do not count as proof:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3849",
+          "url": "https://shamela.ws/book/1681/5824",
+          "quote": "رأيت في الجاهلية قردة اجتمع عليها قردة، قد زنت، فرجموها، فرجمتها معهم",
+          "quoteTranslation": "['Amr ibn Maymun:] In the time before Islam I saw a female ape around which apes had gathered. She had committed unlawful sex. They stoned her, and I stoned her with them."
+        },
+        {
+          "kind": "book",
+          "book": "al-jami-li-ahkam-al-quran",
+          "volume": "1",
+          "page": "442",
+          "url": "https://shamela.ws/book/20855/448",
+          "quote": "وليس في رواية النعيمي عن الفربري أصلا شي من هذا الخبر في القردة، ولعلها من المقحمات في كتاب البخاري",
+          "quoteTranslation": "[Al-Humaydi, in al-Qurtubi:] In al-Nu'aymi's transmission from al-Firabri there is nothing at all of this report about the apes. Perhaps it is one of the things inserted into al-Bukhari's book."
+        },
+        {
+          "kind": "book",
+          "book": "al-jami-li-ahkam-al-quran",
+          "volume": "1",
+          "page": "442",
+          "url": "https://shamela.ws/book/20855/448",
+          "quote": "وهو الذي رأى الرجم في الجاهلية من القردة إن صح ذلك، لأن رواته مجهولون ... وأما القصة بطولها فإنها تدور على عبد الملك بن مسلم عن عيسى بن حطان، وليسا ممن يحتج بهما. وهذا عند جماعة أهل العلم منكر إضافة الزنى إلى غير مكلف، وإقامة الحدود في البهائم. ولو صح لكانوا من الجن، لأن العبادات في الإنس والجن دون غيرهما",
+          "quoteTranslation": "[Ibn 'Abd al-Barr, in al-Qurtubi:] He is the one who saw the stoning by the apes in the time before Islam, if that is sound, for its narrators are unknown ... As for the story at full length, it goes back to 'Abd al-Malik ibn Muslim from 'Isa ibn Hittan, and neither is one of those who are relied on as proof. With all people of learning it is objectionable to ascribe unlawful sex to one who is not under the law, and to carry out the fixed punishments among animals. If it were sound, they would have been jinn, because acts of worship are for humans and jinn and nobody else."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 28,
+      "ayah": "76-78",
+      "comment": "A man with too many keys. Qarun, the Korah of the Bible, was \"of the people of Moses\", but he oppressed them. His people advise him: do not gloat, seek the next world with what God has given you, do not forget your share of this one, and do good. He answers: \"I was only given it because of a knowledge I have.\""
+    },
+    {
+      "type": "text",
+      "markdown": "**Who was he?** Most early reports make him a cousin of Moses. By Qatada's account he recited the Torah so beautifully that people called him \"the radiant\", but he was a hypocrite. For the keys, Khaythama, a scholar of the generation after the Companions, has exact figures. In one version he names his source, and it is not the Quran:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "19",
+          "page": "616",
+          "url": "https://shamela.ws/book/43/11357",
+          "quote": "كنا نحدث أنه كان ابن عمه أخي أبيه، وكان يسمى المنور من حسن صوته بالتوراة، ولكن عدو الله نافق، كما نافق السامري، فأهلكه البغي",
+          "quoteTranslation": "[Qatada:] We used to be told that he was the son of his father's brother. He was called al-Munawwar, the radiant, because of his beautiful voice with the Torah. But the enemy of God was a hypocrite, as the Samiri was a hypocrite, and his oppression destroyed him."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "19",
+          "page": "617",
+          "url": "https://shamela.ws/book/43/11358",
+          "quote": "نجد مكتوبا في الإنجيل مفاتح قارون وقر ستين بغلا غرا محجلة، ما يزيد كل مفتاح منها على أصبع، لكل مفتاح منها كنز",
+          "quoteTranslation": "[Khaythama:] We find it written in the Gospel that Qarun's keys were a load for sixty mules with blazes and white feet. No key among them was larger than a finger, and for every key there was a treasure."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What was the \"knowledge\" Qarun boasted of?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Kathir (d. 774 AH)"
+            }
+          ],
+          "position": "He meant that God knew him to be worthy of it. Ibn Kathir rejects the explanation that Qarun could make gold. No human being can turn one thing into another by a craft. God can do it as a miracle for a holy person, but that is something else.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "6",
+              "page": "228–229",
+              "url": "https://shamela.ws/book/23604/2676",
+              "quote": "أي لا أفتقر إلى ما تقولون، فإن الله تعالى إنما أعطاني هذا المال لعلمه بأني أستحقه ولمحبته لي، فتقديره إنما أعطيته لعلم الله في أني أهل له ... أي أنه كان يعاني علم الكيمياء، وهذا القول ضعيف، لأن علم الكيمياء في نفسه علم باطل، لأن قلب الأعيان لا يقدر أحد عليها إلا الله عز وجل ... فأما ما يجريه الله سبحانه من خرق العوائد على يدي بعض الأولياء من قلب بعض الأعيان ذهبا أو فضة أو نحو ذلك، فهذا أمر لا ينكره مسلم، ولا يرده مؤمن، ولكن هذا ليس من قبيل الصناعات، وإنما هذا عن مشيئة رب الأرض والسموات واختياره وفعله",
+              "quoteTranslation": "[Ibn Kathir:] That is: I have no need of what you say, for God Most High only gave me this wealth because He knows that I deserve it and because He loves me. So the sense is: I was only given it because of God's knowledge that I am worthy of it ... [Some said that] he practised the knowledge of alchemy. This view is weak, because the knowledge of alchemy is in itself a false knowledge. For nobody has the power to turn one thing into another except God, mighty and glorious ... As for the breaks in the usual order that God, praised be He, brings about at the hands of some of the holy ones, turning some things into gold or silver or the like, this is something that no Muslim denies and no believer rejects. But this is not of the kind of the crafts. It is only from the will of the Lord of the earth and the heavens, His choice and His act."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Qummi (writing around 300 AH)"
+            }
+          ],
+          "position": "Alchemy. Qarun made gold. Al-Tabarsi lists this as one view among several. He also passes on a story, without naming a source, that Moses himself had taught Qarun a third of the art, and that Qarun tricked two others out of the rest.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tafsir-al-qummi",
+              "volume": "2",
+              "page": "144",
+              "quote": "فقال قارون كما حكى الله (إنما أوتيته على علم عندي) يعني ماله وكان يعمل الكيميا",
+              "quoteTranslation": "[Al-Qummi:] Qarun said, as God tells: \"I was only given it because of a knowledge I have.\" He means his wealth. He used to practise alchemy."
+            },
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "7",
+              "page": "460",
+              "quote": "وقيل: على علم عندي بصنعة الذهب، وهو علم الكيمياء، عن الكلبي. وحكي أن موسى عليه السلام علم قارون الثلث من صنعة الكيمياء، وعلم يوشع الثلث منها، وعلم ابن هارون الثلث منها، فخدعهما قارون حتى علم ما عندهما، وعمل بالكيمياء، فكثرت أمواله",
+              "quoteTranslation": "[Al-Tabarsi:] It is said: because of a knowledge I have of making gold, that is, the knowledge of alchemy. This is from al-Kalbi. It is told that Moses, peace be upon him, taught Qarun a third of the art of alchemy, taught Joshua a third of it and taught the son of Aaron a third of it. Qarun tricked the two of them until he learned what they had. He worked at alchemy, and his wealth grew."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 28,
+      "ayah": "79-82",
+      "comment": "The parade and the fall. He comes out to his people in all his finery. Some wish they were in his place. \"So We made the earth swallow him and his house.\" The next day those who had envied him are glad that they are not him."
+    },
+    {
+      "type": "text",
+      "markdown": "**The plot against Moses.** The Quran does not say what brought on the punishment at that moment. The best-known story goes back to Ibn 'Abbas. Qarun bribes a woman to accuse Moses. The end is grim, and God's last word goes to Moses:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "19",
+          "page": "631",
+          "url": "https://shamela.ws/book/43/11373",
+          "quote": "كان ابن عمه، وكان موسى يقضي في ناحية بني إسرائيل، وقارون في ناحية، قال: فدعا بغية كانت في بني إسرائيل، فجعل لها جعلا على أن ترمي موسى بنفسها، فتركته إذا كان يوم تجتمع فيه بنو إسرائيل إلى موسى، أتاه قارون فقال: يا موسى ما حد من سرق؟ قال: أن تنقطع يده، قال: وإن كنت أنت؟ قال: نعم ; قال. فما حد من زنى؟ قال: أن يرجم، قال: وإن كنت أنت؟ قال: نعم; قال: فإنك قد فعلت، قال: ويلك بمن؟ قال: بفلانة، فدعاها موسى، فقال: أنشدك بالذي أنزل التوراة، أصدق قارون؟ قالت: اللهم إذ نشدتني، فإني أشهد أنك برئ، وانك رسول الله، وأن عدو الله قارون جعل لي جعلا على أن أرميك بنفسي; قال: فوثب موسى، فخر ساجدا لله، فأوحى الله إليه أن ارفع رأسك، فقد أمرت الأرض أن تطيعك، فقال موسى: يا أرض خذيهم، فأخذتهم حتى بلغوا الحقو، قال: يا موسى; قال: خذيهم، فأخذتهم حتى بلغوا الصدور، قال: يا موسى، قال: خذيهم، قال: فذهبوا. قال: فأوحى الله إليه يا موسى: استغاث بك فلم تغثه، أما لو استغاث بي لأجبته ولأغثته",
+          "quoteTranslation": "[Ibn 'Abbas:] He was his cousin. Moses judged in one part of the Children of Israel and Qarun in another. He called a prostitute who lived among the Children of Israel and offered her payment to accuse Moses of having been with her. He left her until it was a day on which the Children of Israel gathered around Moses. Then Qarun came to him and said: \"Moses, what is the punishment for one who steals?\" He said: \"That his hand is cut off.\" He said: \"Even if it were you?\" He said: \"Yes.\" He said: \"And what is the punishment for one who has unlawful sex?\" He said: \"That he is stoned.\" He said: \"Even if it were you?\" He said: \"Yes.\" He said: \"Then you have done it.\" He said: \"Woe to you, with whom?\" He said: \"With so-and-so.\" So Moses called her and said: \"I adjure you by the One who sent down the Torah, has Qarun told the truth?\" She said: \"O God, since you have adjured me: I bear witness that you are innocent, that you are God's messenger, and that God's enemy Qarun offered me payment to accuse you of having been with me.\" Moses leapt up and fell down before God in prostration. God revealed to him: \"Raise your head. I have ordered the earth to obey you.\" Moses said: \"Earth, take them!\" It took them until it reached the waist. He said: \"Moses!\" He said: \"Take them!\" It took them until it reached the chest. He said: \"Moses!\" He said: \"Take them!\" And they were gone. Then God revealed to him: \"Moses, he called to you for help and you did not help him. If he had called to Me for help, I would have answered him and helped him.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ashes and water.** Al-Qummi tells it differently, and he does not name anyone as his source. The people are wandering in the desert and doing penance. Moses is fond of Qarun and asks him to join them. Qarun has him doused with ashes and water. Here too God reproaches Moses in the end:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-al-qummi",
+          "volume": "2",
+          "page": "145",
+          "quote": "وكان موسى يحبه فدخل عليه موسى، فقال يا قارون قومك في التوبة وأنت قاعد هاهنا ادخل معهم وإلا نزل بك العذاب، فاستهان به واستهزأ بقوله فخرج موسى من عنده مغتما فجلس في فناء قصره وعليه جبة شعر ونعلان من جلد حمار شراكهما من خيوط شعر بيده العصا، فامر قارون ان يصب عليه رمادا قد خلط بالماء، فصب عليه فغضب موسى غضبا شديدا ... فقال: يا موسى أسألك بالرحم الذي بيني وبينك، فقال له موسى يا بن لاوي لا تزدني من كلامك! يا ارض خذيه، فدخل القصر بما فيه في الأرض ودخل قارون في الأرض إلى ركبتيه، فبكى وحلفه بالرحم، فقال له موسى يا بن لاوي لا تزدني من كلامك، يا ارض خذيه وابتلعيه بقصره وخزائنه ... فقال الله يا موسى وعزتي وجلالي وجودي ومجدي وعلو مكاني لو أن قارون كما دعاك دعاني لأجبته ولكنه لما دعاك وكلته إليك",
+          "quoteTranslation": "[Al-Qummi:] Moses loved him. He went in to him and said: \"Qarun, your people are in repentance and you are sitting here. Join them, or the punishment will come down on you.\" But he scorned him and mocked his words. Moses left him in grief and sat down in the courtyard of his palace. He wore a tunic of hair and sandals of donkey skin with laces of hair thread, and the staff was in his hand. Qarun ordered ashes mixed with water to be poured over him. They were poured over him, and Moses became very angry ... He said: \"Moses, I ask you by the kinship that is between me and you!\" Moses said to him: \"Son of Levi, no more of your talk! Earth, take him!\" The palace and what was in it sank into the earth, and Qarun sank into the earth up to his knees. He wept and implored him by their kinship. Moses said to him: \"Son of Levi, no more of your talk! Earth, take him and swallow him with his palace and his treasures!\" ... God said: \"Moses, by My might, My majesty, My generosity, My glory and My exalted place, if Qarun had called to Me as he called to you, I would have answered him. But when he called to you, I left him to you.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How much weight do such stories have?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Kathir (d. 774 AH)"
+            }
+          ],
+          "position": "He retells the story of the bribed woman in a shorter form and leaves out what he calls strange Isra'iliyyat.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "6",
+              "page": "231",
+              "url": "https://shamela.ws/book/23604/2679",
+              "quote": "وقد ذكر أن هلاك قارون كان من دعوة موسى نبي الله عليه السلام، واختلف في سببه فعن ابن عباس والسدي أن قارون أعطى امرأة بغيا مالا على أن تبهت موسى بحضرة الملأ من بني إسرائيل ... وقد ذكر هاهنا إسرائيليات غريبة أضربنا عنها صفحا",
+              "quoteTranslation": "[Ibn Kathir:] It has been mentioned that the destruction of Qarun came from the prayer of Moses, God's prophet, peace be upon him. There is disagreement about its cause. From Ibn 'Abbas and al-Suddi: Qarun gave a prostitute money to slander Moses in front of the assembly of the Children of Israel ... Strange Isra'iliyyat have been mentioned here, which we have passed over."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Fakhr al-Din al-Razi (d. 606 AH), a Sunni theologian"
+            }
+          ],
+          "position": "Little. They rest on single narrators, they contradict each other, and nothing one has to do depends on them. One should drop them and keep to the Quran. He says the same of the parade, where one report counts four thousand riders and another ninety thousand.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mafatih-al-ghayb",
+              "volume": "25",
+              "page": "17",
+              "url": "https://shamela.ws/book/23635/4422",
+              "quote": "والذي عندي في أمثال هذه الحكايات أنها قليلة الفائدة لأنها من باب أخبار الآحاد فلا تفيد اليقين، وليست المسألة مسألة عملية حتى يكتفى فيها بالظن، ثم إنها في أكثر الأمر متعارضة مضطربة فالأولى طرحها والاكتفاء بما دل عليه نص القرآن وتفويض سائر التفاصيل إلى عالم الغيب",
+              "quoteTranslation": "[Al-Razi:] My own view of stories like these is that they are of little use. For they belong to the reports of single narrators and so do not give certainty, and the question is not one of practice, in which it would be enough to go by what is likely. Besides, in most cases they contradict each other and are confused. So it is better to drop them, to be content with what the text of the Quran indicates and to leave all the other details to the One who knows the unseen."
+            },
+            {
+              "kind": "book",
+              "book": "mafatih-al-ghayb",
+              "volume": "25",
+              "page": "16",
+              "url": "https://shamela.ws/book/23635/4421",
+              "quote": "وليس في القرآن إلا هذا القدر، إلا أن الناس ذكروا وجوها مختلفة في كيفية تلك الزينة، قال مقاتل خرج على بغلة شهباء عليها سرج من ذهب ومعه أربعة آلاف فارس على الخيول وعليها الثياب الأرجوانية ومعه ثلاثمائة جارية بيض عليهن الحلي والثياب الحمر على البغال الشهب، وقال بعضهم: بل خرج في تسعين ألفا هكذا، وقال آخرون بل على ثلاثمائة. والأولى ترك هذه التقريرات لأنها متعارضة",
+              "quoteTranslation": "[Al-Razi, on Qarun's parade:] In the Quran there is only this much. But people have mentioned different forms of what this finery was like. Muqatil said: He came out on a grey mule with a golden saddle, and with him were four thousand riders on horses dressed in purple, and three hundred white slave girls with jewellery and red clothes on grey mules. Some said: No, he came out with ninety thousand like this. Others said: No, with three hundred. It is better to leave these statements, because they contradict each other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why did the house sink too?** Muqatil, an early commentator, has an answer that touches Moses' good name. Al-Qurtubi quotes him, and al-Tabarsi has the same report:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jami-li-ahkam-al-quran",
+          "volume": "13",
+          "page": "317–318",
+          "url": "https://shamela.ws/book/20855/5131",
+          "quote": "قال مقاتل: لما أمر موسى الأرض فابتلعته قالت بنو إسرائيل: إنما أهلكه ليرث ماله، لأنه كان ابن عمه، أخي أبيه، فخسف الله تعالى به وبداره الأرض وبجميع أمواله بعد ثلاثة أيام",
+          "quoteTranslation": "[Muqatil:] When Moses gave the earth the order and it swallowed him, the Children of Israel said: \"He only destroyed him to inherit his wealth\", because he was his cousin, the son of his father's brother. So after three days God Most High made the earth swallow him, his house and all his wealth."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Still sinking.** Some reports say that Qarun sinks a man's height every day until the end of the world. A hadith that Ibn Kathir quotes from al-Bukhari says something similar of a vain man, without giving his name. In al-Qummi's commentary 'Ali, the first imam, tells how Qarun, deep in the earth, hears Jonah praying inside the fish:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "6",
+          "page": "230",
+          "url": "https://shamela.ws/book/23604/2678",
+          "quote": "بينما رجل يجر إزاره إذ خسف به، فهو يتجلجل في الأرض إلى يوم القيامة",
+          "quoteTranslation": "[Muhammad:] \"While a man was dragging his garment, he was swallowed up. He goes on sinking into the earth until the Day of Resurrection.\""
+        },
+        {
+          "kind": "book",
+          "book": "tafsir-al-qummi",
+          "volume": "1",
+          "page": "318–319",
+          "quote": "وكان قارون هلك في أيام موسى ووكل الله به ملكا يدخله في الأرض كل يوم قامة رجل وكان يونس في بطن الحوت يسبح الله ويستغفره فسمع قارون صوته فقال للملك الموكل به انظرني فاني اسمع كلام آدمي فأوحى الله إلى الملك الموكل به انظره فانظره ثم قال قارون من أنت؟ قال يونس انا المذنب الخاطئ يونس بن متى قال فما فعل الشديد الغضب لله موسى بن عمران قال هيهات هلك، قال فما فعل الرؤف الرحيم على قومه هارون بن عمران، قال هلك قال فما فعلت كلثم بنت عمران التي كانت سميت لي؟ قال هيهات ما بقي من آل عمران أحد، فقال قارون وا أسفا على آل عمران! فشكر الله له ذلك فامر الله الملك الموكل به ان يرفع عنه العذاب أيام الدنيا، فرفع عنه",
+          "quoteTranslation": "['Ali:] Qarun had perished in the days of Moses, and God had put an angel in charge of him who drove him into the earth a man's height every day. Jonah was in the belly of the fish, praising God and asking Him for forgiveness. Qarun heard his voice and said to the angel in charge of him: \"Give me a moment, for I hear a human voice.\" God revealed to the angel in charge of him: \"Give him a moment.\" He gave him a moment. Then Qarun said: \"Who are you?\" Jonah said: \"I am the sinner, the one at fault, Jonah son of Matthew.\" He said: \"What became of the one who was so angry for God's sake, Moses son of Amram?\" He said: \"Alas, he has perished.\" He said: \"And what became of the one who was gentle and merciful to his people, Aaron son of Amram?\" He said: \"He has perished.\" He said: \"And what became of Kaltham daughter of Amram, who was to be my wife?\" He said: \"Alas, nobody is left of the family of Amram.\" Qarun said: \"What sorrow for the family of Amram!\" God thanked him for that, and God ordered the angel in charge of him to lift the punishment from him for the days of this world. So it was lifted from him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The Quran gives the outline: questions about a cow, a village turned into apes, a rich man swallowed by the earth. The hide full of gold, the bribed woman and the sixty mules come from reports. Ibn Kathir and al-Razi sorted them out in different ways, and the Twelver commentators have versions of their own.\n\nThe stories were also put to work: for how to read a command, whether a dying man's word counts, and whether silence about a wrong is itself a wrong."
+    }
+  ],
+  "terms": [
+    "israiliyyat",
+    "tafsir",
+    "hadith",
+    "jinn",
+    "mutazili"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Ibn al-'Arabi's words on the stoned ape and on the dying man, and Ibn 'Abd al-Barr's words on the ape, are quoted from al-Qurtubi. They were not compared with their own books.",
+      "Al-Qummi's account of Qarun and Moses is told in the digital copy without a named speaker.",
+      "In al-Qummi's report from the book of 'Ali the first sentence is incomplete in the digital copy. The translation marks the gap with dots.",
+      "The parts of the cow named in the text beside the tail (thigh, bone, the flesh between the shoulders) and the reports that the villagers trapped the fish on the Sabbath are told without a quote. Al-Tabari has them on 2:73 and 2:65.",
+      "In Ibn al-'Arabi's words on the ape the web edition of al-Qurtubi has \"their stones\". The Arabic for \"their learned men\" differs from it by one letter dot, and the printed Ahkam al-Quran was not checked.",
+      "That the book of 'Ali was inherited by the imams is told without a quote.",
+      "The quotes from al-Qummi, al-Tusi and al-Tabarsi were checked in the OpenITI digital copies, not in scans of the printed books."
+    ]
+  }
+}
