@@ -12,8 +12,18 @@ import '../support/screen_checker.dart';
 void main() {
   setUpAll(loadRealFonts);
 
-  for (final (name, mode, black) in screenModes) {
-    testWidgets('every question fits and is readable, $name mode', (
+  // In light mode every question is opened, thousands of them, in parts that each stay far
+  // from the time limit of a test. Together the parts leave none out.
+  const parts = 4;
+  for (final (name, mode, black, part) in [
+    for (final (name, mode, black) in screenModes)
+      if (mode == ThemeMode.dark)
+        (name, mode, black, null)
+      else
+        for (var i = 0; i < parts; i++) (name, mode, black, i),
+  ]) {
+    final which = part == null ? '' : ', part ${part + 1} of $parts';
+    testWidgets('every question fits and is readable, $name mode$which', (
       tester,
     ) async {
       final checker = await ScreenChecker.start(
@@ -23,6 +33,17 @@ void main() {
       );
       final ScreenChecker(:navigator, :problems, :open) = checker;
       final content = ContentScope.of(navigator.context);
+      // Without My path behind the questions, which would be built anew after every answer.
+      navigator.pushAndRemoveUntil(
+        PageRouteBuilder<void>(
+          pageBuilder: (_, _, _) => const Scaffold(
+            backgroundColor: Colors.black,
+            body: SizedBox.shrink(),
+          ),
+        ),
+        (_) => false,
+      );
+      await tester.pumpAndSettle();
       final bank = BankScope.of(navigator.context);
       final questions = [
         for (final s in content.sections)
@@ -37,7 +58,8 @@ void main() {
       // the subject, the kind of question and whether the answer is marked right or wrong,
       // so there one of each is enough.
       final shown = <String>{};
-      for (final question in questions) {
+      for (final (i, question) in questions.indexed) {
+        if (part != null && i % parts != part) continue;
         final section = content.sectionOfLesson(question.lessonId).id;
         final look =
             '$section ${question.kind} ${question.phrase != null} '
