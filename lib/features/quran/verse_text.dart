@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../../widgets/whole_words.dart';
 import '../memorize/mushaf.dart';
 import '../memorize/verse_view.dart';
 
@@ -65,7 +66,7 @@ class _VerseTextState extends State<VerseText> {
           if (verses.length > 1) _small(context, 'Verse ${v.number}'),
           QuranText(v.arabic, fontSize: 24),
           const SizedBox(height: 6),
-          Text(v.transliteration, style: spokenStyle(context)),
+          WholeWords(v.transliteration, style: spokenStyle(context)),
           const SizedBox(height: 6),
           Text(v.english, style: englishStyle(context)),
           const SizedBox(height: 14),

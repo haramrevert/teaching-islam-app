@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/whole_words.dart';
 import '../leagues/league_panel.dart';
 import '../practice/question.dart' show arabicSection;
 import '../skills/skill_store.dart';
@@ -103,6 +104,11 @@ class _ProfileRow extends StatelessWidget {
     final game = GameScope.maybeOf(context)!;
     final look = Look(game, ContentScope.of(context));
     final c = AppColors.of(context);
+    final nameStyle = TextStyle(
+      fontSize: 18,
+      fontWeight: FontWeight.w700,
+      color: c.ink,
+    );
     return Semantics(
       button: true,
       container: true,
@@ -122,15 +128,11 @@ class _ProfileRow extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     // A long name goes on to the next line, even inside a word: that is
-                    // easier to read than tiny letters.
-                    Text(
-                      look.name ?? look.title.name,
-                      style: TextStyle(
-                        fontSize: 18,
-                        fontWeight: FontWeight.w700,
-                        color: c.ink,
-                      ),
-                    ),
+                    // easier to read than tiny letters. A title keeps its words whole.
+                    if (look.name case final name?)
+                      Text(name, style: nameStyle)
+                    else
+                      WholeWords(look.title.name, style: nameStyle),
                     Text(
                       look.name == null
                           ? 'Choose a name, title and emblem'
