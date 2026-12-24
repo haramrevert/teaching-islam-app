@@ -19,7 +19,7 @@ class FlashPile {
     DateTime Function()? clock,
   }) : _clock = clock ?? DateTime.now,
        store = store ?? ReviewStore(key: 'flashcards.v1') {
-    track.addListener(sync);
+    track.addListener(_changed);
   }
 
   final Track track;
@@ -57,11 +57,14 @@ class FlashPile {
   }
 
   /// Adds the cards of every finished lesson. Cards already there are kept as they are.
-  Future<void> sync() => store.enroll([
+  /// With [tomorrow] new ones wait until the next day, as for a lesson just finished.
+  Future<void> sync({bool tomorrow = false}) => store.enroll([
     for (final id in track.done.toList()..sort())
       if (content.hasLesson(id))
         for (final f in flashesOf(content.lessonNow(id), content.terms)) f.id,
-  ]);
+  ], tomorrow: tomorrow);
+
+  Future<void> _changed() => sync(tomorrow: true);
 
   /// The cards to look at now: those due again first, then what is left of today's new
   /// ones. Views the learner has chosen not to see stay away.
@@ -112,7 +115,7 @@ class FlashPile {
     await store.reset();
   }
 
-  void dispose() => track.removeListener(sync);
+  void dispose() => track.removeListener(_changed);
 }
 
 /// Makes the learner's flash cards available to every screen.

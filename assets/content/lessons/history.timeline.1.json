@@ -1,0 +1,450 @@
+{
+  "kind": "lesson",
+  "id": "history.timeline.1",
+  "section": "history",
+  "module": "timeline",
+  "order": 1,
+  "stage": "foundations",
+  "title": "Islamic history on one page",
+  "summary": "The main turning points from the hijra to 1924 on one line: how the years are counted, who ruled, and where the law schools, the hadith books and the split between Sunnis and Shia belong.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Islamic history covers about fourteen hundred years and a great many names. This lesson is a map. It puts the main turning points on one line, so that you know where you are when a later lesson speaks of the Umayyads, of al-Bukhari or of the year 656.\n\nYou need not learn the dates by heart. The list near the end has them all together, and you can come back to it."
+    },
+    {
+      "type": "text",
+      "markdown": "**Counting from a journey.** Muslims count their years from the **hijra**, Muhammad's move from Mecca to Medina, which was in 622 CE. They could have begun with his birth, or with the first words of the Quran that came to him. Sahl ibn Sa'd, a Companion (someone who had known Muhammad) from Medina, reports what they did:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3934",
+          "url": "https://shamela.ws/book/1681/5929",
+          "quote": "ما عدوا من مبعث النبي صلى الله عليه وسلم، ولا من وفاته، ما عدوا إلا من مقدمه المدينة",
+          "quoteTranslation": "They did not count from the time when the Prophet was sent, nor from his death. They counted only from his arrival in Medina."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "هِجْرَة",
+        "transliteration": "hijra",
+        "translation": "emigration: the move from Mecca to Medina, the start of the Muslim calendar"
+      },
+      "terms": [
+        "hijra"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who chose it?** The historian al-Tabari (d. 310 AH) collected several reports. One says that Muhammad himself ordered dating when he came to Medina. Several others give the decision to **'Umar**, the second leader after him, who asked the people around him for advice. In one of them it began with a note for a payment that named a month but no year:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "2",
+          "page": "388–389",
+          "url": "https://shamela.ws/book/9783/1013",
+          "quote": "رفع إلى عمر صك محله في شعبان، فقال عمر: أي شعبان؟ الذي هو آت، أو الذي نحن فيه؟ قال: ثم قال لأصحاب رسول الله صلى الله عليه وسلم: ضعوا للناس شيئا يعرفونه، فقال: بعضهم: اكتبوا على تأريخ الروم، فقيل: إنهم يكتبون من عهد ذي القرنين، فهذا يطول وقال بعضهم: اكتبوا على تأريخ الفرس، فقيل: إن الفرس كلما قام ملك طرح من كان قبله، فاجتمع رأيهم على أن ينظروا: كم اقام رسول الله ص بالمدينة؟ فوجدوه عشر سنين، فكتب التأريخ من هجره رسول الله",
+          "quoteTranslation": "[From the scholar Maymun ibn Mihran:] A note of payment that fell due in [the month of] Sha'ban was brought to 'Umar. 'Umar said: \"Which Sha'ban? The one that is coming, or the one we are in?\" Then he said to the Companions of the Messenger of God: \"Set down something for the people that they can know.\" Some of them said: \"Write by the dating of the Romans.\" It was said: \"They write from the time of Dhu al-Qarnayn [here: Alexander], and that is long.\" Some said: \"Write by the dating of the Persians.\" It was said: \"Whenever a king comes to power among the Persians, he throws out whoever was before him.\" So they agreed to look at how long the Messenger of God had stayed in Medina. They found that it was ten years, and the date was written from the hijra of the Messenger of God."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "2",
+          "page": "388",
+          "url": "https://shamela.ws/book/9783/1013",
+          "quote": "ان النبي ص لما قدم المدينة- وقدمها في شهر ربيع الأول- أمر بالتأريخ",
+          "quoteTranslation": "[From the scholar Ibn Shihab al-Zuhri:] When the Prophet came to Medina, and he came to it in the month of Rabi' al-Awwal, he ordered dating."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The year does not start on the day of the journey. In another report 'Umar's advisers first agreed on the year of the hijra and then asked which month should open it. Al-Suyuti (d. 911 AH), who wrote a history of the caliphs, adds the date of the decision from an early scholar of Medina:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-tabari",
+          "volume": "2",
+          "page": "389",
+          "url": "https://shamela.ws/book/9783/1014",
+          "quote": "ثم أجمعوا على الهجرة، ثم قالوا: فأي الشهور نبدأ؟ فقالوا: رمضان، ثم قالوا: المحرم، فهو منصرف الناس من حجهم، وهو شهر حرام، فأجمعوا على المحرم",
+          "quoteTranslation": "[From the scholar Ibn Sirin:] Then they agreed on the hijra. Then they said: \"With which of the months should we begin?\" They said: \"Ramadan.\" Then they said: \"Al-Muharram, for that is when people come back from their hajj, and it is a sacred month.\" So they agreed on al-Muharram."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "167–168",
+          "url": "https://shamela.ws/book/11997/159",
+          "quote": "اول من كتب التاريخ عمر بن الخطاب لسنتين ونصف من خلافته، فكتب لست عشرة من الهجرة بمشورة علي",
+          "quoteTranslation": "[From Ibn al-Musayyab:] The first to write the date was 'Umar ibn al-Khattab, two and a half years into his caliphate. He wrote it in the year sixteen of the hijra, on the advice of 'Ali."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A year of the moon.** The Muslim year has twelve months of the moon and is about eleven days shorter than a year of the sun. So Ramadan moves through the seasons, and the two calendars drift apart. The commentator Ibn Kathir (d. 774 AH) uses this to explain a verse about sleepers in a cave, who slept 300 years \"and add nine\". Some earlier commentators took the number as the words of other people, which God then corrects. Ibn Kathir rejects that and reads it as God's own statement:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "5",
+          "page": "136",
+          "url": "https://shamela.ws/book/23604/2149",
+          "quote": "وأنه كان مقداره ثلاثمائة سنة تزيد تسع سنين بالهلالية، وهي الثلثمائة سنة بالشمسية، فإن تفاوت ما بين كل مائة سنة بالقمرية إلى الشمسية ثلاث سنين، فلهذا قال: بعد الثلاثمائة وازدادوا تسعا",
+          "quoteTranslation": "Its length was three hundred years, with nine years added in years of the moon, and these are the three hundred years of the sun. For the difference between every hundred years of the moon and those of the sun is three years. That is why, after \"three hundred\", He said \"and add nine\"."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**How to convert roughly.** Take 3 percent off the hijri year and add 622. For the year 656: 3 percent is about 20, 656 minus 20 is 636, and 636 plus 622 is 1258. The result can be a year off. *AH* means a year of the hijra, *CE* a year of the common calendar. For events before the year 1 people say \"before the hijra\"."
+    },
+    {
+      "type": "text",
+      "markdown": "**610 to 632 CE: the Prophet.** Ibn 'Abbas, a cousin of Muhammad, gives his life in four numbers. Counted from the hijra in 622, they put the first revelation at about 610 and his death in the year 11 AH, which is 632 CE:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3902",
+          "url": "https://shamela.ws/book/1681/5896",
+          "quote": "بعث رسول الله صلى الله عليه وسلم لأربعين سنة، فمكث بمكة ثلاث عشرة سنة يوحى إليه، ثم أمر بالهجرة، فهاجر عشر سنين، ومات وهو ابن ثلاث وستين",
+          "quoteTranslation": "The Messenger of God was sent at the age of forty. He stayed in Mecca for thirteen years while revelation came to him. Then he was ordered to emigrate, and he was an emigrant for ten years. He died when he was sixty-three."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**11 to 40 AH (632 to 661 CE): four caliphs.** A leader of the community after Muhammad was called a **caliph**, successor. The first four were Abu Bakr, 'Umar, 'Uthman and 'Ali, and under them Muslim armies conquered lands from Egypt to Iran. Safina, a man whom Muhammad had freed from slavery, counted their time and set it apart from what came next. He is answering a question about the **Umayyads**, the family that ruled after them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-tirmidhi",
+          "volume": "4",
+          "page": "82",
+          "url": "https://shamela.ws/book/7895/3919",
+          "quote": "الخلافة في أمتي ثلاثون سنة، ثم ملك بعد ذلك ثم قال لي سفينة: أمسك خلافة أبي بكر وخلافة عمر وخلافة عثمان، ثم قال لي: أمسك خلافة علي قال: فوجدناها ثلاثين سنة، قال سعيد: فقلت له: إن بني أمية يزعمون أن الخلافة فيهم، قال: كذبوا بنو الزرقاء، بل هم ملوك من شر الملوك",
+          "quoteTranslation": "[The Prophet said:] \"The caliphate in my community is thirty years. Then there is kingship after that.\" Then Safina said to me [the narrator Sa'id]: \"Count the caliphate of Abu Bakr, the caliphate of 'Umar and the caliphate of 'Uthman.\" Then he said to me: \"Count the caliphate of 'Ali.\" He said: We found that they were thirty years. Sa'id said: I said to him: \"The Umayyads claim that the caliphate is among them.\" He said: \"The sons of the blue-eyed woman [a woman from whom they descended] lie. They are kings, of the worst of kings.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where the Sunni and Shia split falls.** It goes back to a question asked in the year 11 AH: who should lead now? The two sides look at the same thirty years and see different things. **Twelvers**, the largest Shia group, follow twelve imams, leaders from Muhammad's family. The first is 'Ali. In the text below al-Mufid counts from the death of Muhammad, not from the day when 'Ali came to power:"
+    },
+    {
+      "type": "positions",
+      "question": "Who led the community after Muhammad?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Four rightful caliphs, one after the other: Abu Bakr, 'Umar, 'Uthman, 'Ali.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "81",
+              "url": "https://shamela.ws/book/9568/111",
+              "quote": "ونثبت الخلافة بعد رسول الله صلى الله عليه وسلم أولا لأبي بكر الصديق رضي الله عنه تفضيلا له وتقديما على جميع الأمة ثم لعمر بن الخطاب رضي الله عنه ثم لعثمان رضي الله عنه ثم لعلي بن أبي طالب رضي الله عنه وهم الخلفاء الراشدون والأئمة المهديون",
+              "quoteTranslation": "We affirm the caliphate after the Messenger of God first for Abu Bakr al-Siddiq, preferring him and placing him ahead of the whole community, then for 'Umar ibn al-Khattab, then for 'Uthman, then for 'Ali ibn Abi Talib. They are the rightly guided caliphs and the guided imams."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "'Ali, from the first day, although others held the power for more than twenty-four of the thirty years.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "9",
+              "quote": "فكانت إمامة أمير المؤمنين عليه السلام بعد النبي صلى الله عليه وآله ثلاثين سنة، منها أربع وعشرون سنة وأشهر ممنوعا من التصرف على أحكامها، مستعملا للتقية والمداراة. ومنها خمس سنين وأشهر ممتحنا بجهاد المنافقين من الناكثين والقاسطين والمارقين، مضطهدا بفتن الضالين",
+              "quoteTranslation": "The imamate of the Commander of the Faithful ['Ali] after the Prophet lasted thirty years. For twenty-four years and some months of these he was kept from exercising its rulings, and he practised caution (taqiyya) and got along with people. For five years and some months he was tried by the struggle against the hypocrites, those who broke their pledge, those who acted unjustly and those who left the religion, and he was oppressed by the troubles of those who had gone astray."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**41 to 132 AH (661 to 750 CE): the Umayyads.** 'Ali's rule was a time of civil war, and he was killed in 40 AH. The governor of Syria, Mu'awiya, had fought him. 'Ali's son al-Hasan then left the rule to him, and one family, the Umayyads, ruled from Damascus. The first quote is from al-Suyuti.\n\nIn 61 AH (680 CE) al-Husayn, Hasan's brother and Muhammad's grandson, was killed at Karbala in Iraq by the troops of Mu'awiya's son. Al-Suyuti, a Sunni, curses the man who killed him, the governor who sent the troops, and Mu'awiya's son as well. For the Shia the day became the centre of their year. The second quote is from the Twelver scholar **al-Mufid** (d. 413 AH):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "231",
+          "url": "https://shamela.ws/book/11997/223",
+          "quote": "خرج معاوية على علي، كما تقدم، وتسمى بالخلافة، ثم خرج على الحسن، فنزل له الحسن عن الخلافة، فاستقر فيها من ربيع الآخر أو جمادى الأولى سنة إحدى وأربعين؛ فسمي هذا العام عام الجماعة؛ لاجتماع الأمة فيه على خليفة واحد",
+          "quoteTranslation": "Mu'awiya rose against 'Ali, as told above, and took the name of caliph. Then he rose against al-Hasan, and al-Hasan stepped down from the caliphate for him, and he was settled in it from Rabi' al-Akhir or Jumada al-Ula of the year forty-one. This year was called the Year of Unity, because the community had come together in it under one caliph."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "133",
+          "quote": "ومضى الحسين عليه السلام في يوم السبت العاشر من المحرم سنة إحدى وستين من الهجرة بعد صلاة الظهر منه قتيلا مظلوما ظمآن صابرا محتسبا - على ما شرحناه",
+          "quoteTranslation": "Al-Husayn, peace be upon him, passed away on Saturday the tenth of al-Muharram in the year sixty-one of the hijra, after the noon prayer, killed, wronged and thirsty, patient and hoping for God's reward, as we have explained."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**132 to 656 AH (750 to 1258 CE): the Abbasids.** A rising in the east overthrew the Umayyads and killed many of them. It took place in the year 132, which ran from summer 749 to summer 750, so books give either year. The new family descended from Muhammad's uncle al-'Abbas. The second of their caliphs built Baghdad. Al-Suyuti dates the change, and then copies a remark of the historian al-Dhahabi (d. 748 AH). By al-Dhahabi's account, whole countries no longer obeyed the caliph from then on:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "305",
+          "url": "https://shamela.ws/book/11997/297",
+          "quote": "وبويع بالخلافة بالكوفة في ثالث ربيع الأول سنة اثنتين وثلاثين ومائة، وصلى بالناس الجمعة",
+          "quoteTranslation": "He [al-Saffah, the first Abbasid] was pledged allegiance as caliph in Kufa on the third of Rabi' al-Awwal in the year one hundred and thirty-two, and he led the people in the Friday prayer."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "305",
+          "url": "https://shamela.ws/book/11997/297",
+          "quote": "وقتل في مبايعة السفاح من بني أمية وجندهم ما لا يحصى من الخلائق، وتوطدت له الممالك إلى أقصى المغرب",
+          "quoteTranslation": "In [the war over] the pledge to al-Saffah, a number of the Umayyads and their soldiers beyond counting were killed, and the kingdoms were brought under him as far as the farthest west."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "306",
+          "url": "https://shamela.ws/book/11997/298",
+          "quote": "بدولته تفرقت الجماعة، وخرج عن الطاعة ما بين تاهرت وطبنة إلى بلاد السودان وجميع مملكة الأندلس",
+          "quoteTranslation": "[Al-Dhahabi said:] With his state the community broke apart. The lands from Tahart and Tubna [in today's Algeria] to the lands of the Sudan [Africa south of the Sahara] went out of obedience, and so did the whole kingdom of al-Andalus [Muslim Spain]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The books and the schools.** Most Sunnis follow one of four schools of law, named after four scholars. The hadith collections that Sunnis use most, books of reports about what Muhammad said and did, were written soon after. Ibn al-Salah (d. 643 AH) has both sets of dates side by side. He also lists a fifth founder, whose school later died out, and three more authors of hadith books. The men quoted here all died under the Abbasids, the first of them in 150 AH, about 140 years after Muhammad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "384–385",
+          "url": "https://shamela.ws/book/22870/381",
+          "quote": "ومالك بن أنس - رضي الله عنه - توفي بالمدينة سنة تسع وسبعين ومائة قبل الثمانين بسنة ... وأبو حنيفة رحمه الله: مات سنة خمسين ومائة ببغداذ، وهو ابن سبعين سنة ... والشافعي رحمه الله: مات في آخر رجب سنة أربع ومائتين بمصر ... وأحمد بن محمد بن حنبل: مات ببغداد في شهر ربيع الآخر سنة إحدى وأربعين ومائتين",
+          "quoteTranslation": "Malik ibn Anas died in Medina in the year one hundred and seventy-nine, one year before the eighties ... Abu Hanifa died in the year one hundred and fifty in Baghdad, when he was seventy years old ... Al-Shafi'i died at the end of Rajab in the year two hundred and four in Egypt ... Ahmad ibn Muhammad ibn Hanbal died in Baghdad in the month of Rabi' al-Akhir in the year two hundred and forty-one."
+        },
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "385",
+          "url": "https://shamela.ws/book/22870/382",
+          "quote": "ومات بخرتنك قريبا من سمرقند ليلة عيد الفطر سنة ست وخمسين ومائتين ... ومسلم بن الحجاج النيسابوري: مات بها لخمس بقين من رجب سنة إحدى وستين ومائتين",
+          "quoteTranslation": "[Al-Bukhari] died in Khartank near Samarkand on the night of the feast after Ramadan in the year two hundred and fifty-six ... Muslim ibn al-Hajjaj of Nishapur died there when five nights were left of Rajab in the year two hundred and sixty-one."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**260 and 329 AH (874 and 941 CE): two dates of the Twelvers.** The eleventh imam died in 260 AH. Al-Mufid writes that he left a son, whose birth he had kept hidden because the ruler was searching for him, and that most people did not know of the son after the father's death either. The dead imam's own brother, he adds, spoke against those who believed in the son. Twelvers hold that this son is the twelfth imam, that he is alive and hidden, and that he will return. For a time, they report, envoys carried messages between him and his followers. When the last envoy died in 329 AH, the longer **occultation** began, which by their belief goes on today.\n\nAl-Kulayni, who made the best known Twelver hadith collection, died in the same year:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "336",
+          "quote": "ومات في يوم الجمعة لثمان ليال خلون من هذا الشهر في السنة المذكورة، وله يوم وفاته ثمان وعشرون سنة، ودفن في البيت الذي دفن فيه أبوه من دارهما بسر من رأى ... وخلف ابنه المنتظر لدولة الحق. وكان قد أخفى مولده وستر أمره، لصعوبة الوقت، وشدة طلب سلطان الزمان له، واجتهاده في البحث عن أمره، ولما شاع من مذهب الشيعة الإمامية فيه، وعرف من انتظارهم له، فلم يظهر ولده عليه السلام في حياته، ولا عرفه الجمهور بعد وفاته",
+          "quoteTranslation": "He [the eleventh imam] died on Friday, when eight nights of this month [Rabi' al-Awwal] of the said year [260] had passed. On the day of his death he was twenty-eight years old, and he was buried in the room in which his father had been buried, in their house in Samarra ... He left behind his son, who is awaited for the rule of the truth. He had hidden his birth and covered his affair, because the time was hard, the ruler of the age was searching for him intensely and doing his utmost to find out about him, and because it had become widely known what the Imami Shia hold about him and that they were waiting for him. So his son did not appear in his lifetime, and most people did not know him after his death."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "340",
+          "quote": "وله قبل قيامه غيبتان، إحداهما أطول من الأخرى، كما جاءت بذلك الأخبار، فأما القصرى منهما فمنذ وقت مولده إلى انقطاع السفارة بينه وبين شيعته وعدم السفراء بالوفاة. وأما الطولى فهي بعد الأولى وفي آخرها يقوم بالسيف",
+          "quoteTranslation": "Before he rises he has two occultations, one of them longer than the other, as the reports have brought it. The shorter one is from the time of his birth until the embassy between him and his Shia was cut off and there were no more envoys, because they had died. The longer one comes after the first, and at its end he will rise with the sword."
+        },
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "377–378",
+          "quote": "ومات أبو جعفر الكليني رحمه الله ببغداد، سنة تسع وعشرين وثلاثمائة، سنة تناثر النجوم",
+          "quoteTranslation": "Abu Ja'far al-Kulayni, God have mercy on him, died in Baghdad in the year three hundred and twenty-nine, the year in which the stars were scattered."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "غَيْبَة",
+        "transliteration": "ghayba",
+        "translation": "absence, occultation: the hidden life of the twelfth imam"
+      },
+      "terms": [
+        "ghayba"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three caliphs at once.** By the 320s AH (the 930s CE) the caliph in Baghdad had lost most of his power to soldiers and governors. Two other rulers now used his title: the **Fatimids**, a Shia family in North Africa who later ruled from Cairo, and the Umayyad lord of Cordoba in Spain. Al-Suyuti, a Sunni, tells it with an open preference for the ruler in Spain. The Mahdi he names is the Fatimid, whose first capital was near Kairouan:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "463",
+          "url": "https://shamela.ws/book/11997/455",
+          "quote": "ولما ضعف أمر الخلافة في هذه الأزمان ووهت أركان الدولة العباسية، وتغلبت القرامطة والمبتدعة على الأقاليم، قويت همة صاحب الأندلس الأمير عبد الرحمن بن محمد الأموي المرواني وقال: أنا أولى الناس بالخلافة، وتسمى بأمير المؤمنين الناصر لدين الله، واستولى على أكثر الأندلس، وكانت له الهيبة الزائدة والجهاد والغزو والسيرة المحمودة، استأصل المتغلبين، وفتح سبعين حصنا، فصار المسمون بأمير المؤمنين في الدنيا ثلاثة: العباسي ببغداد، وهذا بالأندلس، والمهدي بالقيروان",
+          "quoteTranslation": "When the caliphate had grown weak in these times, the pillars of the Abbasid state had become feeble, and the Qarmatians [a militant Shia movement] and the people of innovation had taken over the provinces, the lord of al-Andalus, the emir 'Abd al-Rahman ibn Muhammad, the Umayyad of Marwan's line, grew ambitious and said: \"I have more right than anyone to the caliphate.\" He called himself Commander of the Faithful, al-Nasir li-Din Allah, and took control of most of al-Andalus. He was greatly feared, and there were his jihad, his raids and his praiseworthy conduct. He rooted out those who had seized power and conquered seventy fortresses. So those who were called Commander of the Faithful in the world were three: the Abbasid in Baghdad, this one in al-Andalus and the Mahdi in Kairouan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**656 AH (1258 CE): the Mongols in Baghdad.** An army from beyond Central Asia took the city and killed the caliph. In Egypt the **Mamluks**, soldiers who had been bought as slaves, had seized power a few years earlier. They stopped the Mongols, and in 659 AH they set up a member of the Abbasid family as caliph in Cairo, beside a sultan who ruled. Al-Suyuti, who lived in Cairo under the Mamluks, marks the gap:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "559",
+          "url": "https://shamela.ws/book/11997/551",
+          "quote": "ثم دخلت سنة سبع وخمسين والدنيا بلا خليفة",
+          "quoteTranslation": "Then the year [six hundred and] fifty-seven began, and the world was without a caliph."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "560",
+          "url": "https://shamela.ws/book/11997/552",
+          "quote": "ثم دخلت سنة تسع وخمسين، والوقت أيضا بلا خليفة إلى رجب، فأقيمت بمصر الخلافة، وبويع المستنصر كما سنذكره، وكان مدة انقطاع الخلافة ثلاث سنين ونصفا",
+          "quoteTranslation": "Then the year [six hundred and] fifty-nine began, and that time too was without a caliph until Rajab. Then the caliphate was set up in Egypt, and al-Mustansir was pledged allegiance, as we will tell. The caliphate had been interrupted for three and a half years."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Around 900 AH (1500 CE): three empires.** The **Ottomans** came from what is now Turkey. In 857 AH (1453 CE) they took Constantinople, today Istanbul. The **Safavids** made Iran Twelver. In 932 AH (1526 CE) the **Mughals** won the sultanate of Delhi in northern India. The Egyptian historian Muhammad Farid Bey (d. 1338 AH) writes about the Ottomans and Safavids, the Indian scholar 'Abd al-Hayy al-Hasani (d. 1341 AH) about India:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-dawla-al-aliyya",
+          "page": "164",
+          "url": "https://shamela.ws/book/6638/125",
+          "quote": "نبه السلطان على جيوشه بالاستعداد للهجوم في يوم 20 جماد اول سنة 857 29 مايو سنة 1453 ووعد الجيوش بمكافأتهم عند تمام النصر",
+          "quoteTranslation": "The sultan told his armies to be ready for the assault on the 20th of Jumada al-Ula of the year 857, the 29th of May of the year 1453, and promised them that they would be rewarded when victory was complete."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-dawla-al-aliyya",
+          "page": "188–189",
+          "url": "https://shamela.ws/book/6638/147",
+          "quote": "التي كانت اخذت في النمو والارتقاء في عصر ملكها شاه اسماعيل الشيعي فانه فتح ولاية شيروان وجعل مركزه مدينة تبريز سنة 1501 وبعدها فتح العراق العربي",
+          "quoteTranslation": "[Persia,] which had begun to grow and rise in the age of its king Shah Isma'il the Shi'i. He conquered the province of Shirvan and made the city of Tabriz his centre in the year 1501. After that he conquered Arab Iraq."
+        },
+        {
+          "kind": "book",
+          "book": "nuzhat-al-khawatir",
+          "volume": "4",
+          "page": "297",
+          "url": "https://shamela.ws/book/1584/243",
+          "quote": "وقع اللقاء بينه وبين إبراهيم، وإبراهيم ركب في مأة ألف من الفرسان وألف من الفيلة، وكان في عساكر بابر شاه خمسة عشر ألف راجل وفارس، فقاتله بابر شاه أشد قتال، وفر اصحب إبراهيم فلم يبق معه أحد، فقتل، وقتل معه خمس آلاف أو ستة آلاف من أصحابه، وكان ذلك سنة اثنتين وثلاثين وتسع مائة",
+          "quoteTranslation": "The meeting took place between him [Babur, the first Mughal] and Ibrahim [the sultan of Delhi]. Ibrahim rode with a hundred thousand horsemen and a thousand elephants, and in the army of Babur Shah there were fifteen thousand men on foot and on horse. Babur Shah fought him very hard. Ibrahim's companions fled and no one was left with him. He was killed, and five or six thousand of his companions were killed with him. That was in the year nine hundred and thirty-two."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In 923 AH (1517 CE) the Ottomans took Egypt from the Mamluks. Farid Bey writes that the caliphate passed to them in that year. **1213 AH (1798 CE)** opens another age: a French army landed in Egypt, and in the following century Europeans came to rule most Muslim lands. Al-Jabarti (d. 1237 AH), a scholar in Cairo, lived through the landing:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-dawla-al-aliyya",
+          "page": "25",
+          "url": "https://shamela.ws/book/6638/1",
+          "quote": "انتقلت الخلافة إلى بني عثمان سنة 923 هجرية حين فتح السلطان سليم الاول العثماني مصر",
+          "quoteTranslation": "The caliphate passed to the Ottomans in the year 923 of the hijra, when Sultan Selim the First, the Ottoman, conquered Egypt."
+        },
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "179",
+          "url": "https://shamela.ws/book/11998/882",
+          "quote": "سنة ثلاث عشرة ومائتين وألف. وهي أول سني الملاحم العظيمة والحوادث الجسيمة والوقائع النازلة والنوازل الهائلة وتضاعف الشرور وترادف الأمور وتوالي المحن واختلال الزمن وانعكاس المطبوع وانقلاب الموضوع",
+          "quoteTranslation": "The year one thousand two hundred and thirteen. It is the first of the years of great battles, weighty events, calamities coming down and terrifying disasters, of evils multiplying and things following one on another, of trials without a break, of time out of order, of what is natural reversed and what is established overturned ..."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**1342 AH (1924 CE): no caliph.** After the First World War the new government of Turkey first left the caliph his title without any power, and then abolished the office. Scholars of al-Azhar, the great mosque and university of Cairo, called both steps innovations. They added that the pledge to this last caliph had not been valid anyway. They called for a congress to discuss who should be caliph next. Their statement carries both dates, as papers in Muslim countries often do. The lands of the old empires became the separate states of today:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "25",
+          "page": "367",
+          "url": "https://shamela.ws/book/6947/3471",
+          "quote": "وقد أحدث الأتراك بعملهم هذا بدعة ما كان يعرفها المسلمون من قبل , ثم أضافوا إليها بدعة أخرى وهي إلغاء مقام الخلافة",
+          "quoteTranslation": "By this act [leaving the caliph without power] the Turks brought in an innovation that the Muslims had not known before. Then they added another innovation to it, which is the abolition of the office of the caliphate."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "25",
+          "page": "367",
+          "url": "https://shamela.ws/book/6947/3471",
+          "quote": "ليكون الجميع على بينة من الأمر. القاهرة في 19 شعبان سنة 1342 و (25 مارس سنة 1924). (ويلي ذلك الإمضاءات",
+          "quoteTranslation": "... so that all may be clear about the matter. Cairo, 19 Sha'ban of the year 1342 and (25 March of the year 1924). (The signatures follow.)"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "From Muhammad's death until 1924 all Muslims lived under one caliph.",
+      "markdown": "Al-Suyuti, himself a Sunni who honoured the office, counts three caliphs at the same time in the fourth century AH and none for three and a half years after 656. Al-Dhahabi says that from the first Abbasid on whole countries no longer obeyed the caliph. And for Twelvers the rightful leader was the imam, not the caliph.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "463",
+          "url": "https://shamela.ws/book/11997/455",
+          "quote": "فصار المسمون بأمير المؤمنين في الدنيا ثلاثة: العباسي ببغداد، وهذا بالأندلس، والمهدي بالقيروان",
+          "quoteTranslation": "So those who were called Commander of the Faithful in the world were three: the Abbasid in Baghdad, this one in al-Andalus and the Mahdi in Kairouan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The whole line on one page.**\n\n- **1 AH / 622 CE:** the hijra\n- **11 / 632:** Muhammad dies, the first caliph follows\n- **41 / 661:** the Umayyads rule from Damascus\n- **61 / 680:** al-Husayn is killed at Karbala\n- **132 / 749 to 750:** the Abbasids take over\n- **150 to 241 / 767 to 855:** the four founders of the Sunni law schools die\n- **256 / 870:** al-Bukhari dies\n- **260 / 874:** the eleventh imam of the Twelvers dies\n- **656 / 1258:** the Mongols take Baghdad\n- **857 / 1453:** the Ottomans take Constantinople\n- **1213 / 1798:** the French land in Egypt\n- **1342 / 1924:** the caliphate is abolished\n\nThis line follows rulers. Farmers, women, slaves, and Jews and Christians under Muslim rule hardly appear on it, and they have lessons of their own. So do the Zaydis and the Ibadis, two smaller groups with states of their own, and the ways in which Islam came to India, West Africa and the islands."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The years are counted from the hijra in 622 CE, and every hundred of them are about 97 years of the sun. The line runs from Muhammad to four caliphs, two families of caliphs, a time of many rulers, three empires, European rule and modern states. The four law schools and the best known hadith books belong to the second and third centuries AH. Sunnis and Twelvers use the same calendar, and they read the first thirty years of it differently."
+    }
+  ],
+  "terms": [
+    "hijra",
+    "khalifa",
+    "ghayba"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The years in the common calendar are converted here. Only the sources for 1453, 1501 and 1924 give them themselves. The first Abbasid caliph was proclaimed in October 749 by this reckoning, and the usual date for the end of the Umayyads is 750.",
+      "Given without their own quote: that the moon year is about eleven days shorter, that the hijra was in 622 CE, that most Sunnis follow one of the four schools, that the first caliphs' armies went from Egypt to Iran, that Baghdad was built by the second Abbasid caliph, that the fifth law school died out, that the day of Karbala is the centre of the Shia year, that the first Fatimid capital was near Kairouan, that the Safavids made Iran Twelver (the source only calls Shah Isma'il a Shi'i), that the French landed in Egypt in 1798, that the Mamluks stopped the Mongols, that Europeans came to rule most Muslim lands, and that the new Turkey rose after the First World War. Later history lessons quote sources for the building of the empires and the wars.",
+      "The date 329 AH for the last envoy of the twelfth imam is that of al-Tusi's book on the occultation. It is not quoted here.",
+      "The Twelver texts were read in the OpenITI copies, not on a page that can be linked."
+    ]
+  }
+}
