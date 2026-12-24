@@ -310,7 +310,20 @@ void main() {
     final app = await startApp(tester, profile: (t) => t.muslim = 'no');
     await tapAndWait(tester, find.textContaining('Level 1'));
     await tapAndWait(tester, find.text('Choose a name, title and emblem'));
-    await tester.enterText(find.byType(TextField), 'Noor');
+    // Letter by letter, as on a phone: the keyboard stays open from the first one on.
+    await tester.showKeyboard(find.byType(TextField));
+    for (final typed in ['N', 'No', '', 'N', 'Noo', 'Noor']) {
+      tester.testTextInput.enterText(typed);
+      await tester.pumpAndSettle();
+      expect(tester.testTextInput.isVisible, isTrue, reason: typed);
+      expect(app.game.look('name') ?? '', typed);
+    }
+    tester.testTextInput.closeConnection();
+    await tester.scrollUntilVisible(
+      find.bySemanticsLabel('Octagon'),
+      100,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tapAndWait(tester, find.bySemanticsLabel('Octagon'));
     expect(app.game.look('pattern'), 'octagon');
     // What is not earned says what earns it and is not chosen.
@@ -319,6 +332,11 @@ void main() {
       find.bySemanticsLabel(RegExp('^Ten-pointed star. Locked')),
     );
     expect(find.text('Ten-pointed star: Reach level 3.'), findsOne);
+    await tester.scrollUntilVisible(
+      find.text('Each colour is a subject. Yours: Foundations.'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(app.game.look('pattern'), 'octagon');
     await tester.pageBack();
     await tester.pumpAndSettle();
