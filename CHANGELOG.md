@@ -18,6 +18,11 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- "The story" on My path is written: nine lessons instead of four empty ones. New: "Arabia before Islam", a second
+  Mecca lesson (opposition, exile, the night journey), two more on Medina (the Jewish tribes; from Hudaybiyya to
+  the Prophet's death) and "Karbala". Filled in: early life and first revelation, the hijra and Medina, the four first
+  caliphs, the first civil war. From Ibn Hisham, al-Tabari, Ibn Sa'd, al-Waqidi, al-Bukhari and Muslim, and from
+  al-Mufid and al-Kafi for the Twelver side; hard episodes are told whole. Twelve or more quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
