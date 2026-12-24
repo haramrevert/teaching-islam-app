@@ -6,6 +6,7 @@ import '../../main.dart';
 import '../../models/content.dart';
 import '../../theme/app_colors.dart';
 import '../leagues/league_panel.dart';
+import '../../widgets/one_line.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
@@ -100,7 +101,7 @@ class _ProfileRow extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    OneLine(
                       look.name ?? look.title.name,
                       style: TextStyle(
                         fontSize: 18,
@@ -348,7 +349,7 @@ class _XpTable extends StatelessWidget {
       ('Remember a question after 1 to 6 days', '${Xp.recalled(1)}'),
       ('After 7 to 29 days', '${Xp.recalled(7)}'),
       ('After 30 days or more', '${Xp.recalled(30)}'),
-      ('Still know a topic days later', '${Xp.rooted}'),
+      ('Remember a topic on a later day', '${Xp.rooted}'),
       ('Pass a chapter test', '${Xp.branchTest}'),
       ('Try a due question and miss it', '${Xp.tried}'),
     ];
