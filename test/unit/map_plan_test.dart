@@ -7,6 +7,7 @@ import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/game/skill_tree_view.dart';
 import 'package:teaching_islam/features/map/map_moment.dart';
 import 'package:teaching_islam/features/map/map_plan.dart';
+import 'package:teaching_islam/features/memorize/memorize_progress.dart';
 
 /// The real subjects, with nothing passed yet.
 Future<List<(TreeDef, List<BranchLook>)>> _subjects() async {
@@ -360,6 +361,38 @@ void main() {
           ]),
         );
       }
+    }
+  });
+
+  test('the whole map holds every topic, also of a wide subject', () {
+    final suras = memorizeTree();
+    final plan = MainPlan([
+      MapSubject(
+        id: suras.id,
+        title: suras.title,
+        short: suras.title,
+        color: suras.color,
+        progress: 0,
+        branches: [
+          for (final b in suras.branches)
+            BranchLook(
+              title: b.title,
+              topics: [
+                for (final t in b.topics)
+                  TopicLook(id: t.id, title: t.title, state: TopicState.open),
+              ],
+              test: null,
+              topicsLeft: b.topics.length,
+            ),
+        ],
+      ),
+    ]);
+    final all = [for (final l in plan.nodes.values) ...l];
+    expect(all, hasLength(114));
+    expect(all.any((n) => n.at.distance > 750), isTrue);
+    for (final n in all) {
+      final room = Rect.fromCircle(center: n.at, radius: n.radius + 10);
+      expect(plan.bounds.expandToInclude(room), plan.bounds, reason: n.id);
     }
   });
 

@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/game/game_store.dart';
 import '../features/game/game_widgets.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/today/today_box.dart';
@@ -95,15 +96,19 @@ class PathProgress extends StatelessWidget {
               ),
             ),
           ),
-          Flexible(
-            child: TextButton.icon(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+          // With XP on, it is on the progress page behind the level card.
+          if (GameScope.shownOf(context) == null)
+            Flexible(
+              child: TextButton.icon(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ProgressScreen(),
+                  ),
+                ),
+                icon: const Icon(Icons.grid_view_rounded, size: 18),
+                label: const Text('Your reading'),
               ),
-              icon: const Icon(Icons.grid_view_rounded, size: 18),
-              label: const Text('Your reading'),
             ),
-          ),
         ],
       ),
       const SizedBox(height: 6),

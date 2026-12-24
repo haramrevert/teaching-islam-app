@@ -87,6 +87,28 @@ void main() {
     });
   });
 
+  testWidgets('dots are asked for only once the body is drawn', (tester) async {
+    await tester.runAsync(() async {
+      for (final letter in ['ا', 'ب']) {
+        final target = await TraceTarget.of(letter);
+        final body = target.parts.reduce((a, b) => a.length > b.length ? a : b);
+        final some = body.take(body.length ~/ 5).toSet();
+        final result = target.check([
+          for (final i in some)
+            [
+              Offset(
+                (i % target.size + 0.5) / target.size,
+                (i ~/ target.size + 0.5) / target.size,
+              ),
+            ],
+        ]);
+        expect(result.partMissing, isFalse, reason: letter);
+        expect(result.right, isFalse, reason: letter);
+        expect(target.check(const []).right, isFalse, reason: letter);
+      }
+    });
+  });
+
   testWidgets('tracing a letter in all its shapes counts for writing', (
     tester,
   ) async {

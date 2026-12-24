@@ -131,27 +131,30 @@ class GameRow extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Wrap(
-                        spacing: 8,
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        children: [
-                          Text(
-                            'Level ${game.level}',
-                            style: TextStyle(
-                              fontSize: 15,
-                              fontWeight: FontWeight.w700,
-                              color: c.ink,
+                      // Without XP yet, as after a round of flash cards, only the week counts.
+                      if (game.xp > 0) ...[
+                        Wrap(
+                          spacing: 8,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          children: [
+                            Text(
+                              'Level ${game.level}',
+                              style: TextStyle(
+                                fontSize: 15,
+                                fontWeight: FontWeight.w700,
+                                color: c.ink,
+                              ),
                             ),
-                          ),
-                          Text(
-                            '${game.xp} XP',
-                            style: TextStyle(fontSize: 13, color: c.muted),
-                          ),
-                        ],
-                      ),
-                      const SizedBox(height: 6),
-                      LevelBar(game: game, height: 6),
-                      const SizedBox(height: 8),
+                            Text(
+                              '${game.xp} XP',
+                              style: TextStyle(fontSize: 13, color: c.muted),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 6),
+                        LevelBar(game: game, height: 6),
+                        const SizedBox(height: 8),
+                      ],
                       Wrap(
                         spacing: 6,
                         runSpacing: 4,
