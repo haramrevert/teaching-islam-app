@@ -81,6 +81,8 @@
         { "lesson": "quran.themes.1" },
         { "lesson": "quran.prophets.1" },
         { "lesson": "quran.translations.1" },
+        { "lesson": "quran.surahs.1" },
+        { "lesson": "quran.surahs.2" },
         { "lesson": "hadith-collections.basics.1" },
         { "lesson": "hadith-collections.sunni.1", "when": { "family": "sunni" } },
         { "lesson": "hadith-collections.shia.1", "when": { "family": "shia" } },
@@ -146,7 +148,7 @@
     {
       "id": "worship",
       "title": "Worship in your school",
-      "summary": "Purity, prayer, fasting, zakat and hajj, as your school rules on them.",
+      "summary": "Purity, prayer, funerals, fasting, zakat and hajj, as your school rules on them.",
       "steps": [
         { "lesson": "fiqh.purity.1" },
         { "lesson": "fiqh.purity.2" },
@@ -155,6 +157,7 @@
         { "lesson": "fiqh.prayer.3" },
         { "lesson": "fiqh.prayer.2" },
         { "lesson": "fiqh.prayer.4" },
+        { "lesson": "fiqh.funerals.1" },
         { "lesson": "fiqh.dress.1" },
         { "lesson": "fiqh.fasting.1" },
         { "lesson": "fiqh.fasting.2" },
@@ -193,12 +196,20 @@
         { "lesson": "hadith-sciences.grading.3" },
         { "lesson": "hadith-sciences.rijal.1" },
         { "lesson": "hadith-sciences.criteria.1" },
+        { "lesson": "hadith-sciences.conflict.1" },
+        { "lesson": "hadith-sciences.tracing.1" },
         { "lesson": "library.hadith-scholars.1" },
         { "lesson": "hadith-sciences.quran-only.1" },
         { "lesson": "hadith-collections.genres.1", "when": { "family": "sunni" } },
         { "lesson": "sira.sources.1" },
+        { "lesson": "sira.marriages.1" },
+        { "lesson": "sira.marriages.2" },
+        { "lesson": "sira.battles.1" },
+        { "lesson": "sira.battles.2" },
         { "lesson": "fiqh.music.1" },
         { "lesson": "quranic-sciences.compilation.1" },
+        { "lesson": "quranic-sciences.compilation.2" },
+        { "lesson": "quranic-sciences.chronology.1" },
         { "lesson": "quranic-sciences.qiraat.1" },
         { "lesson": "quranic-sciences.asbab.1" },
         { "lesson": "quranic-sciences.naskh.1" },
@@ -209,7 +220,9 @@
         { "lesson": "quranic-sciences.ijaz.1" },
         { "lesson": "arabic.reading.1" },
         { "lesson": "tafsir.comparing.1" },
-        { "lesson": "tafsir.comparing.2" }
+        { "lesson": "tafsir.comparing.2" },
+        { "lesson": "tafsir.comparing.4" },
+        { "lesson": "tafsir.comparing.5" }
       ]
     },
     {
@@ -249,6 +262,8 @@
       "summary": "The later caliphates and empires, the createdness trial, colonial rule, reform and modern movements.",
       "steps": [
         { "lesson": "history.empires.1" },
+        { "lesson": "history.andalus.1" },
+        { "lesson": "history.learning.1" },
         { "lesson": "history.empires.2" },
         { "lesson": "history.empires.3" },
         { "lesson": "aqeedah.quran-created.1" },
