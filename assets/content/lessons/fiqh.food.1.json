@@ -10,7 +10,7 @@
   "blocks": [
     {
       "type": "text",
-      "markdown": "Every school agrees that some food is lawful (**halal**) and some forbidden (**haram**), and that the meat of a land animal is lawful only when the animal is itself lawful and has been slaughtered in the right way (**dhakat**); fish and locusts are the usual exceptions. The schools differ on who may slaughter, on what happens when God's name is not said, and on which animals may be eaten at all. This lesson takes four questions and gives each school's answer from its own manual."
+      "markdown": "Every school agrees that some food is lawful (**halal**) and some forbidden (**haram**), and that the meat of a land animal is lawful only when the animal is itself lawful and has been slaughtered in the right way (**dhakat**); fish and locusts are the usual exceptions, with conditions in some schools. The schools differ on who may slaughter, on what happens when God's name is not said, and on which animals may be eaten at all. This lesson takes four questions and gives each school's answer from its own manual."
     },
     {
       "type": "arabic",
@@ -60,7 +60,7 @@
       "type": "quran",
       "surah": 5,
       "ayah": "5",
-      "comment": "The verse that makes \"the food of those who were given the Book\" lawful. The Hanafi, Maliki, Shafi'i and Hanbali manuals below read it as covering the animals Jews and Christians slaughter; the Ja'fari manual does not allow their slaughter."
+      "comment": "The verse that makes \"the food of those who were given the Book\" lawful. The Hanafi, Maliki, Shafi'i and Hanbali manuals below allow the animals Jews and Christians slaughter, and al-Hidaya cites this verse for it; the Ja'fari manual does not allow their slaughter."
     },
     {
       "type": "positions",
@@ -340,7 +340,7 @@
               "madhab": "hanafi"
             }
           ],
-          "position": "Only fish. Al-Marghinani notes that Malik and others allowed everything in the sea.",
+          "position": "Only fish, and not a fish that died by itself and floats: the base text calls eating it disliked, and al-Marghinani explains that a fish that dies without an outside cause is not lawful. He notes that Malik and others allowed everything in the sea.",
           "evidence": [
             {
               "kind": "book",
@@ -350,6 +350,24 @@
               "url": "https://shamela.ws/book/11820/1009",
               "quote": "ولا يؤكل من حيوان الماء إلا السمك وقال مالك وجماعة من أهل العلم بإطلاق جميع ما في البحر",
               "quoteTranslation": "[The base text:] \"Of the animals of the water, only fish is eaten.\" [Al-Marghinani:] Malik and a group of scholars held that everything in the sea is permitted."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "353",
+              "url": "https://shamela.ws/book/11820/1009",
+              "quote": "ويكره أكل الطافي منه وقال مالك والشافعي رحمهما الله لا بأس به",
+              "quoteTranslation": "[The base text:] \"Eating those of them that float dead is disliked.\" [Al-Marghinani:] Malik and al-Shafi'i said there is no harm in it."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "354",
+              "url": "https://shamela.ws/book/11820/1010",
+              "quote": "ثم الأصل في السمك عندنا أنه إذا مات بآفة يحل كالمأخوذ، وإذا مات حتف أنفه من غير آفة لا يحل كالطافي",
+              "quoteTranslation": "The rule on fish in our school is that if it dies from an outside cause it is lawful, like one that is caught; if it dies by itself without such a cause it is not lawful, like the floating one."
             }
           ]
         },
@@ -413,7 +431,7 @@
               "madhab": "jafari"
             }
           ],
-          "position": "Fish with scales. Of the scaleless fish, the better-known report forbids some, such as the jirri, and only dislikes others, such as the marmahi; shrimp is eaten. The turtle, the frog, the crab and other sea animals are not eaten.",
+          "position": "Fish with scales. Of the scaleless fish, the better-known report forbids some, such as the jirri, and only dislikes others, such as the marmahi; shrimp is eaten. The turtle, the frog, the crab and other sea animals are not eaten. Fish that dies in the water is not eaten, whatever the cause, even in the fisherman's net.",
           "evidence": [
             {
               "kind": "book",
@@ -421,8 +439,8 @@
               "volume": "5",
               "page": "91",
               "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2090",
-              "quote": "ولا يؤكل منه ، إلا ما كان سمكا له فلس ، سواء بقي عليه كالشبوط والبياح ، أو لم يبق كالكنعت . أما ما ليس له فلس في الأصل كالجري ، ففيه روايتان ، أشهرهما التحريم . وكذا الزمار والمارماهي والزهو ، لكن أشهر الروايتين هنا الكراهية ... ويؤكل الربيثا والإربيان ... ولا يؤكل : السلحفاة ، ولا الضفادع ، ولا السرطان ، ولا شيء من حيوان البحر ككلبه وخنزيره",
-              "quoteTranslation": "Of sea animals, only fish with scales is eaten, whether the scales stay on it, like the shabbut and the bayyah, or do not, like the kan'at. As for fish that has no scales at all, like the jirri, there are two reports, the better known of which forbids it. The same holds for the zimmar, the marmahi and the zahw, but here the better known of the two reports is dislike. ... The rubaytha and shrimp (irbiyan) are eaten. ... The turtle, the frog and the crab are not eaten, nor any [other] sea animal, such as its dog and its pig."
+              "quote": "ولا يؤكل منه، إلا ما كان سمكا له فلس، سواء بقي عليه كالشبوط والبياح، أو لم يبق كالكنعت. أما ما ليس له فلس في الأصل كالجري، ففيه روايتان، أشهرهما التحريم. وكذا الزمار والمارماهي والزهو، لكن أشهر الروايتين هنا الكراهية ... ويؤكل الربيثا والإربيان ... ولا يؤكل: السلحفاة، ولا الضفادع، ولا السرطان، ولا شيء من حيوان البحر ككلبه وخنزيره ... ولا يؤكل الطافي: وهو ما يموت في الماء، سواء مات بسبب ... أو بغير سبب، وكذا ما يموت في شبكة الصائد في الماء",
+              "quoteTranslation": "Of sea animals, only fish with scales is eaten, whether the scales stay on it, like the shabbut and the bayyah, or do not, like the kan'at. As for fish that has no scales at all, like the jirri, there are two reports, the better known of which forbids it. The same holds for the zimmar, the marmahi and the zahw, but here the better known of the two reports is dislike. ... The rubaytha and shrimp (irbiyan) are eaten. ... The turtle, the frog and the crab are not eaten, nor any [other] sea animal, such as its dog and its pig. ... The floating fish is not eaten, which is one that dies in the water, whether from a cause ... or without one; and so too one that dies in the fisherman's net in the water."
             }
           ]
         }
@@ -623,7 +641,7 @@
       "type": "note",
       "kind": "myth",
       "claim": "All seafood is halal.",
-      "markdown": "That is close to the Maliki view, which allows all sea animals even when found dead. The Hanafi manual allows only fish, the Ja'fari manual mainly fish with scales (and shrimp), the Shafi'i manual excludes the frog, the crab and the snake, and the Hanbali manual the snake, the frog and the crocodile.",
+      "markdown": "That is close to the Maliki view, which allows all sea animals even when found dead. The Hanafi manual allows only fish, and not one that died by itself; the Ja'fari manual allows mainly fish with scales (and shrimp), and not one that died in the water; the Shafi'i manual excludes the frog, the crab and the snake, and the Hanbali manual the snake, the frog and the crocodile.",
       "sources": [
         {
           "kind": "book",
@@ -684,7 +702,7 @@
   ],
   "review": {
     "status": "sourced",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "openIssues": [
       "Ibn Hazm (Zahiri) is not quoted yet.",
       "Which sea creatures count as \"fish\" in the Hanafi school (for example shrimp) is not covered.",

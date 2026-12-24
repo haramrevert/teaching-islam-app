@@ -5,15 +5,382 @@
   "module": "empires",
   "order": 2,
   "stage": "specialist",
-  "title": "Later empires",
-  "summary": "Part of “Empires” in History.",
+  "title": "Fatimids and Mamluks",
+  "summary": "Two states in Cairo: a Shia caliphate with a ruler who kept changing his mind, a famine, Jerusalem lost and won back, and slave soldiers who became sultans, stopped the Mongols and gave the four Sunni schools their judges.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The lesson before this one ended with a dead caliph in Baghdad. Other Muslim rulers had long stopped waiting for Baghdad. This lesson visits two states that ruled from Cairo for more than five hundred years: the **Fatimids**, who were Shia, and the **Mamluks**, who were Sunnis and had once been slaves.\n\nThey explain why Cairo has the al-Azhar mosque, who stopped the Mongols, and how all four Sunni schools of law came to sit side by side as judges. You will read what these rulers said about themselves, what others said, and what they did to people who had no power.\n\n**Whose account?** Mostly the Sunni historian **al-Maqrizi** (d. 845 AH) of Cairo, who wrote long after the Fatimids but copied older books and documents. He warns that the ugliest stories about the Fatimids, above all that they had left Islam, are found almost only in books from the East, and hardly at all in Egyptian ones. For the Fatimids one of their own scholars speaks too. The other names to keep are the caliph **al-Hakim** and the sultan **Saladin**."
+    },
+    {
+      "type": "text",
+      "markdown": "**Do dynasties grow old?** Ibn Khaldun (d. 808 AH) was a judge and historian from Tunis who later lived in Cairo. He thought that ruling families have a natural life span, as people do, because power and comfort change them. What carries the first generation he calls **'asabiyya**, group feeling. The second, he adds, still keeps much of the old spirit. After the third, a dynasty may live on if nobody happens to attack it. His outline:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "213",
+          "url": "https://shamela.ws/book/12320/211",
+          "quote": "الدولة في الغالب لا تعدو أعمار ثلاثة أجيال والجيل هو عمر شخص واحد من العمر الوسط فيكون أربعين",
+          "quoteTranslation": "A dynasty for the most part does not live beyond the span of three generations. A generation is the span of one person of middling length of life, and so it is forty [years]."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "214",
+          "url": "https://shamela.ws/book/12320/212",
+          "quote": "الجيل الأول لم يزالوا على خلق البداوة وخشونتها وتوحشها من شظف العيش والبسالة والافتراس والاشتراك في المجد فلا تزال بذلك سورة العصبية محفوظة فيهم فحدهم مرهف وجانبهم مرهوب والناس لهم مغلوبون ... والجيل الثاني تحول حالهم بالملك والترفه من البداوة إلى الحضارة ومن الشظف إلى الترف والخصب ومن الاشتراك في المجد إلى انفراد الواحد به وكسل الباقين عن السعي فيه ومن عز الاستطالة إلى ذل الاستكانة ... وأما الجيل الثالث فينسون عهد البداوة والخشونة كأن لم تكن ... وتسقط العصبية بالجملة وينسون الحماية والمدافعة والمطالبة",
+          "quoteTranslation": "The first generation still have the character of the desert life, its roughness and wildness, with its hardship, courage, fierceness and sharing in glory. So the force of group feeling stays alive among them. Their edge is sharp, their side is feared and people are overcome by them ... In the second generation their condition changes, through kingship and comfort, from desert life to settled life, from hardship to luxury and plenty, from sharing in glory to one man keeping it for himself while the others are too lazy to strive for it, and from the pride of being on top to the humiliation of submission ... The third generation forget the time of desert life and roughness, as if it had never been ... Group feeling falls away altogether, and they forget how to protect, to defend and to claim what is theirs."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَصَبِيَّة",
+        "transliteration": "ʿaṣabiyya",
+        "translation": "group feeling, solidarity"
+      },
+      "terms": [
+        "asabiyya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Fatimids: a Shia caliphate.** In 297 AH a family that traced itself to Muhammad's daughter Fatima took power in North Africa and claimed the caliphate. They were Ismailis, a branch of the Shia. To their followers the caliph was more than a ruler. He was the living imam. Al-Qadi al-Nu'man (d. 363 AH), their leading judge, opens his law book with a saying of the fifth imam, al-Baqir. The other six pillars on the list are purity, prayer, alms, fasting, the pilgrimage and jihad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "daaim-al-islam",
+          "volume": "1",
+          "page": "2",
+          "quote": "بنى الاسلام على سبع دعائم: الولاية وهي أفضلها وبها وبالولي يوصل إلى معرفتها",
+          "quoteTranslation": "\"Islam is built on seven pillars: walaya [loyalty to the imam], which is the best of them, and through it and through the wali [the imam] one arrives at knowledge of them ...\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Egypt, 358 AH.** The Fatimid general Jawhar took Egypt and founded the city of Cairo. Its first great mosque became known as al-Azhar. Most Egyptians were Sunnis, and he gave them a written promise. The Egyptian historian al-Maqrizi (d. 845 AH) copied it out:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ittiaz-al-hunafa",
+          "volume": "1",
+          "page": "105",
+          "url": "https://shamela.ws/book/176/149",
+          "quote": "وهى إقامتكم على مذهبكم، وأن تتركوا [على] ما كنتم عليه من أداء الفروض فى العلم، والاجتماع عليه فى جوامعكم ومساجدكم ... واجراء أهل الذمة على ما كانوا عليه",
+          "quoteTranslation": "\"... that is, that you remain in your school, and that you are left to what you used to do in carrying out the duties of learning and in gathering for it in your mosques and places of prayer ... and that the protected people [Jews and Christians] are treated as they were before.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Hakim, a ruler who changed his mind.** The third Fatimid caliph in Egypt became ruler as a boy of eleven. In 395 AH he had curses on the first Muslims, whom Sunnis honour, written up all over the city:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ittiaz-al-hunafa",
+          "volume": "2",
+          "page": "54",
+          "url": "https://shamela.ws/book/176/422",
+          "quote": "بسب السلف ولعنهم، ونقش ذلك ولون بالأصباغ والذهب؛ وعمل كذلك على أبواب القياسر وأبواب الدور، وأكره على عمل ذلك",
+          "quoteTranslation": "[On the mosques, shops and graves were written] insults and curses against the early Muslims. It was carved and coloured with paints and gold. The same was done on the gates of the markets and the doors of the houses, and people were forced to do it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In 398 AH he turned on the Christians, who were many in Egypt and Syria. The greatest church of Jerusalem, built where they believe that Jesus was buried, was destroyed on his order. As al-Maqrizi tells it, al-Hakim had been told of its riches, and of a hidden device by which a fire was lit there at Easter that onlookers took for fire from heaven. Al-Maqrizi uses the insulting name that Muslim writers gave it, Qumama, \"rubbish heap\". The last sentence of the quote does not mean that the churches were safe from then on. Under the next year al-Maqrizi records churches in Cairo pulled down and plundered:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ittiaz-al-hunafa",
+          "volume": "2",
+          "page": "75",
+          "url": "https://shamela.ws/book/176/443",
+          "quote": "أن يقصد القدس ويهدم قمامة وينهبها الناس حتى يعفى أثرها. ففعل ذلك. ثم أمر بهدم ما فى أعمال مملكته من البيع والكنائس، فخوف أن تهدم النصارى ما فى بلادها من مساجد المسلمين فأمسك عن ذلك",
+          "quoteTranslation": "[He had a letter written to a missionary] to go to Jerusalem and destroy Qumama, and that the people should plunder it until every trace of it was gone. He did so. Then al-Hakim ordered the destruction of the churches in the districts of his kingdom. He was warned that the Christians would destroy the mosques of the Muslims in their lands, and he held back from it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In Ramadan 399 AH the same caliph had a decree read out that left each side its own practice. It expressly allowed the **tarawih**, the extra night prayers of the Sunnis in Ramadan. Still under the same year al-Maqrizi records a man killed for having prayed them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ittiaz-al-hunafa",
+          "volume": "2",
+          "page": "78",
+          "url": "https://shamela.ws/book/176/446",
+          "quote": "وصلاة الضحى وصلاة التراويح لا مانع لهم منها ولا هم عنها يدفعون ... يؤذن بحى على خير العمل المؤذنون، ولا يؤذى من بها لا يؤذنون؛ لا يسب أحد من السلف؛ ولا يحتسب على الواصف فيهم بما يصف ... لكل مسلم مجتهد فى دينه اجتهاد",
+          "quoteTranslation": "\"As for the forenoon prayer and the tarawih prayer, nothing prevents them from it and they are not to be driven away from it ... Those who call to prayer with 'Come to the best of works' [the Shia form] may do so, and those who do not call with it are not to be harmed. None of the early Muslims is to be insulted, and no one is to be called to account for how he describes them ... Every Muslim has his own effort to make in his religion.\""
+        },
+        {
+          "kind": "book",
+          "book": "ittiaz-al-hunafa",
+          "volume": "2",
+          "page": "80",
+          "url": "https://shamela.ws/book/176/448",
+          "quote": "وقتل رجاء بن أبى الحسين من أجل أنه صلى صلاة التراويح فى شهر رمضان",
+          "quoteTranslation": "Raja' ibn Abi l-Husayn was killed because he had prayed the tarawih prayer in the month of Ramadan."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The great famine.** In 461 AH, under the caliph al-Mustansir, food ran out in Egypt while soldiers fought each other and the roads were unsafe. Al-Maqrizi collected what was told about it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ittiaz-al-hunafa",
+          "volume": "2",
+          "page": "297",
+          "url": "https://shamela.ws/book/176/665",
+          "quote": "وأكلت الكلاب والقطط، فبيع كلب ليؤكل بخمسة دنانير ... ثم تزايد الحال حتى أكل الناس بعضهم بعضا. وكان بمصر طوائف من أهل الفساد قد سكنوا بيوتا قصيرة السقوف قريبة ممن يسعى فى الطرقات، فأعدوا سلبا وخطاطيف؛ فإذا مر بهم أحد شالوه فى أقرب وقت، ثم ضربوه بالأخشاب وشرحوا لحمه وأكلوه",
+          "quoteTranslation": "Dogs and cats were eaten, and a dog was sold as food for five dinars ... Then things grew worse until people ate one another. In Misr [Old Cairo] there were bands of evildoers who lived in houses with low roofs, close to the people walking in the streets. They got ropes and hooks ready. When someone passed by, they pulled him up in no time, beat him with clubs, cut up his flesh and ate it."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Did the Fatimids really descend from Muhammad's daughter Fatima?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Ibn Khaldun",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Yes. The stories against their descent were made up to please their rivals. He does not defend their religion: he calls it unbelief.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tarikh-ibn-khaldun",
+              "volume": "1",
+              "page": "27–28",
+              "url": "https://shamela.ws/book/12320/25",
+              "quote": "ومن الأخبار الواهية ما يذهب إليه الكثير من المؤرخين والأثبات في العبيديين خلفاء الشيعة بالقيروان والقاهرة من نفيهم عن أهل البيت صلوات الله عليهم والطعن في نسبهم إلى إسماعيل الإمام ابن جعفر الصادق يعتمدون في ذلك على أحاديث لفقت للمستضعفين من خلفاء بني العباس تزلفا إليهم بالقدح فيمن ناصبهم وتفننا في الشمات بعدوهم",
+              "quoteTranslation": "Among the baseless reports is what many historians and authorities hold about the 'Ubaydis, the Shia caliphs in Kairouan and Cairo: that they deny them a place in the people of the house [Muhammad's family] and attack their descent from the imam Isma'il, son of Ja'far al-Sadiq. In this they rely on stories fabricated for the weakened Abbasid caliphs, to win their favour by slandering those who opposed them and by finding ever new ways of gloating over their enemy."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "al-Suyuti",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "No. For this and other reasons he leaves them out of his history of the caliphs.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tarikh-al-khulafa",
+              "page": "16–18",
+              "url": "https://shamela.ws/book/11997/9",
+              "quote": "ولم أورد أحدا من الخلفاء العبيديين لأن إمامتهم غير صحيحة لأمور: منها: أنهم غير قرشيين، وإنما يسميهم بالفاطميين جهلة العوام، وإلا فجدهم مجوسي ... ومنها: أن أكثرهم زنادقة خارجون عن الإسلام، فمنهم من أظهر سب الأنبياء، ومنهم من أباح الخمر، ومنهم من أمر بالسجود له، والخير منهم رافضي خبيث لئيم يأمر بسب الصحابة رضي الله عنهم؛ ومثل هؤلاء لا تنعقد لهم بيعة، ولا تصح لهم إمامة ... ومنها: أن مبايعتهم صدرت والإمام العباسي قائم موجود سابق البيعة",
+              "quoteTranslation": "I have not included any of the 'Ubaydi caliphs, because their imamate is not valid, for several reasons. One is that they are not of Quraysh. Only the ignorant among the common people called them Fatimids. In fact their ancestor was a Magian [a Zoroastrian] ... Another is that most of them were heretics who had left Islam. One of them insulted the prophets openly, one allowed wine, and one ordered people to bow down to him. The best of them is a wicked, base Rafidi who orders the Companions to be insulted. No pledge to people like these is binding, and no imamate of theirs is valid ... Another is that the pledge to them was given while the Abbasid imam was in office and had been pledged allegiance before them."
+            }
+          ],
+          "reasoning": "Al-Suyuti calls on earlier Sunni scholars such as al-Baqillani and al-Dhahabi for this. Ibn Khaldun knew that most historians were against him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Jerusalem, taken twice.** While the Fatimids still ruled in Cairo, armies from western Europe came to conquer Jerusalem for Christianity. Muslims called them the Franks. Today these wars are known as the **Crusades**. In 492 AH (1099 CE) the Franks took the city from its Fatimid governor. Ibn al-Athir (d. 630 AH) writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kamil-fi-al-tarikh",
+          "volume": "8",
+          "page": "425",
+          "url": "https://shamela.ws/book/21712/4949",
+          "quote": "وركب الناس السيف، ولبث الفرنج في البلدة أسبوعا يقتلون فيه المسلمين، واحتمى جماعة من المسلمين بمحراب داود، فاعتصموا به، وقاتلوا فيه ثلاثة أيام، فبذل لهم الفرنج الأمان، فسلموه إليهم، ووفى لهم الفرنج، وخرجوا ليلا إلى عسقلان فأقاموا بها. وقتل الفرنج، بالمسجد الأقصى، ما يزيد على سبعين ألفا، منهم جماعة كثيرة من أئمة المسلمين، وعلمائهم، وعبادهم، وزهادهم",
+          "quoteTranslation": "The people were put to the sword, and the Franks stayed in the town for a week, killing the Muslims in it. A group of Muslims shut themselves up in the Prayer Niche of David, held out there and fought for three days. The Franks offered them safe-conduct, and they surrendered it to them. The Franks kept their word to them, and they went out by night to Ascalon and stayed there. In the Aqsa Mosque the Franks killed more than seventy thousand people, among them a large number of the imams of the Muslims, their scholars, worshippers and ascetics."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The end of the Fatimids.** In 567 AH the vizier Saladin, a Sunni in the service of the ruler of Syria, had the Friday sermon in Egypt read for the Abbasid caliph. The last Fatimid caliph, al-'Adid, lay ill and died that month. His son asked Saladin to pledge him allegiance. Saladin refused: he had been the father's deputy, he answered, and the father had not named the son as his heir. Al-Maqrizi tells what happened to the family:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ittiaz-al-hunafa",
+          "volume": "3",
+          "page": "347",
+          "url": "https://shamela.ws/book/176/1036",
+          "quote": "وقبض عليه وعلى بقية أولاد العاضد وأقاربه فى سادس شعبان سنة تسع وستين وخمسمائة ... ووكل عليهم وعلى جميع ذخائر القصر، وفرق بين الرجال والنساء حتى لا يحصل منهم نسل ... وهم ثلاثة وستون نفرا، فى يوم الخميس ثانى عشرى رمضان سنة ثمان وستمائة، فمات منهم إلى ربيع الأول سنة أربع وعشرين وستمائة ثلاثة وعشرون ... وتولى وضع القيود فى أرجلهم الأمير فخر الدين الطبنا",
+          "quoteTranslation": "[Saladin] arrested him [the son] and the rest of al-'Adid's children and relatives on the sixth of Sha'ban in the year five hundred and sixty-nine ... He set guards over them and over all the treasures of the palace, and separated the men from the women so that they would have no offspring ... [Later they were moved to the Citadel.] They were sixty-three persons, on Thursday the twenty-second of Ramadan in the year six hundred and eight. Of these, twenty-three had died by Rabi' al-Awwal of the year six hundred and twenty-four ... The commander Fakhr al-Din Altunba saw to it that chains were put on their feet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In 583 AH (1187 CE) Saladin, now sultan himself, stood before Jerusalem. He first refused the Franks any terms. They then threatened to kill their own families and five thousand Muslim prisoners and to destroy the holy places, and he let them buy their freedom. One of their lords paid thirty thousand dinars for eighteen thousand of the poor. Ibn al-Athir tells both the ransom and what happened to those who could not pay:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kamil-fi-al-tarikh",
+          "volume": "10",
+          "page": "35–36",
+          "url": "https://shamela.ws/book/21712/5745",
+          "quote": "لا أفعل بكم إلا كما فعلتم بأهله حين ملكتموه سنة إحدى وتسعين وأربعمائة، من القتل والسبي وجزاء السيئة بمثلها ... فاستقر أن يزن الرجل عشرة دنانير يستوي فيه الغني والفقير، ويزن الطفل من الذكور والبنات دينارين، وتزن المرأة خمسة دنانير، فمن أدى ذلك إلى أربعين يوما فقد نجا، ومن انقضت الأربعون يوما عنه ولم يؤد ما عليه فقد صار مملوكا ... وأخذ أسيرا ستة عشر ألف آدمي ما بين رجل وامرأة وصبي، هذا بالضبط واليقين",
+          "quoteTranslation": "[Saladin said:] \"I will do to you only as you did to its people when you took it in the year four hundred and ninety-one: killing, taking captives, and repaying evil with its like\" ... It was settled that a man should pay ten dinars, rich and poor alike, a child, boy or girl, two dinars, and a woman five dinars. Whoever paid this within forty days was saved. Whoever had not paid what he owed when the forty days were over became a slave ... Sixteen thousand human beings were taken captive, men, women and children. This number is exact and certain."
+        },
+        {
+          "kind": "book",
+          "book": "al-kamil-fi-al-tarikh",
+          "volume": "10",
+          "page": "37",
+          "url": "https://shamela.ws/book/21712/5747",
+          "quote": "فقيل له ليأخذ ما معه يقوي به المسلمين، فقال: لا أغدر به، ولم يأخذ منه غير عشرة دنانير، وسير الجميع ومعهم من يحميهم إلى مدينة صور",
+          "quoteTranslation": "[The patriarch of the Franks left with the treasures of the churches.] [Saladin] was told to take what the man had with him and to strengthen the Muslims with it. He said: \"I will not betray him.\" He took no more than ten dinars from him and sent them all off, with men to protect them, to the city of Tyre."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Mamluks: slaves who became sultans.** Saladin's successors bought young Turks, trained them as soldiers and freed them. In 648 AH these soldiers took power in Egypt, and they ruled until 923 AH. A **mamluk** is someone who is owned. Ibn Khaldun lived under Mamluk sultans and was one of their judges. He saw God's hand in this slave trade, because it had brought Islam new defenders when it needed them. What the enslaved boys said about it, he does not report:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "5",
+          "page": "428",
+          "url": "https://shamela.ws/book/12320/3228",
+          "quote": "بأن بعث لهم من هذه الطائفة التركية وقبائلها الغزيرة المتوافرة أمراء حامية وأنصارا متوافية يجلبون من دار الحرب إلى دار الإسلام في مقادة الرق الذي كمن اللطف في طيه ... ثم يخرج بهم التجار إلى مصر أرسالا كالقطا نحو الموارد فيستعرضهم أهل الملك منهم ويتنافسون في أثمانهم بما يخرج عن القيمة لا لقصد الاستعباد إنما هو إكثاف للعصبية وتغليظ للشوكة",
+          "quoteTranslation": "[God was kind to the Muslims] in that He sent them, from this Turkish people and its many large tribes, commanders to protect them and helpers in plenty, who are brought from the land of war to the land of Islam under the lead of slavery, which hides kindness within its folds ... Then the traders take them out to Egypt in droves, like sandgrouse going to the water. The men of the kingdom look them over and outbid each other for them at prices beyond their value, and not in order to enslave them. It is only to thicken the group feeling and to strengthen the fighting force."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَمْلُوك",
+        "transliteration": "mamlūk",
+        "translation": "owned; a slave soldier"
+      },
+      "terms": [
+        "mamluk"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A woman on the throne.** The first ruler of the new state was a woman who had been bought as a slave. **Shajar al-Durr** was the widow of the last strong sultan of Saladin's family. In 648 AH the Mamluk commanders killed his son and gave the rule to her. Al-Maqrizi tells how it began and how it ended:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "1",
+          "page": "459",
+          "url": "https://shamela.ws/book/6667/358",
+          "quote": "شجر الدر كانت تركية الجنس وقيل بل أرمنية اشتراها الملك الصالح نجم الدين أيوب وحطت عنده بحيث كان لا يفارقها سفرا ولا حضرا ... واتفقوا على إقامة شجر الدر أم خليل زوجة الملك الصالح نجم الدين أيوب في مملكة مصر ... وخطب لها على منابر مصر والقاهرة ونقش اسمها على السكة ومثاله المستعصمة الصالحية ملكة المسلمين",
+          "quoteTranslation": "Shajar al-Durr was of Turkish origin, and some say Armenian. Al-Malik al-Salih Najm al-Din Ayyub bought her, and she stood so high with him that he did not part from her, whether travelling or at home ... They agreed to install Shajar al-Durr, the mother of Khalil and wife of al-Malik al-Salih Najm al-Din Ayyub, in the kingship of Egypt ... The Friday sermon was read in her name from the pulpits of Misr and Cairo, and her name was engraved on the coins. It read: al-Musta'simiyya al-Salihiyya, queen of the Muslims."
+        },
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "1",
+          "page": "463–464",
+          "url": "https://shamela.ws/book/6667/362",
+          "quote": "وخلعت شجر الدر نفسها من مملكة مصر ونزلت له عن الملك فكانت مدة دولتها ثمانين يوما ... فبعث الخليفة المستعصم بالله من بغداد كتابا إلى مصر وهو ينكر على الأمراء ويقول لهم: إن كانت الرجال قد عدمت عندكم فأعلمونا حتى نسير إليكم رجلا",
+          "quoteTranslation": "Shajar al-Durr took herself off the throne of Egypt and gave up the rule to him [the commander Aybak, whom she had married]. Her reign had lasted eighty days ... The caliph al-Musta'sim bi-llah sent a letter from Baghdad to Egypt in which he reproached the commanders and said to them: \"If you have run out of men over there, let us know, so that we may send you a man.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Ayn Jalut, 658 AH (1260 CE).** Two years after Baghdad the Mongols had taken Damascus as well. The Mamluk sultan Qutuz met them at 'Ayn Jalut in Palestine. When one wing of his army gave way, al-Maqrizi writes, he acted himself.\n\nWhen the news reached Damascus, Muslims there plundered the houses of Christians, burnt two churches and killed some of the Christians. Al-Maqrizi gives as the reason that the Christians had moved against them under the Mongols: they had wrecked mosques beside their churches, and drunk wine in the streets and sprinkled it about. The next day the Jews of the city were plundered as well. The battle itself he describes like this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "1",
+          "page": "516",
+          "url": "https://shamela.ws/book/6667/415",
+          "quote": "فألقى الملك المظفر عند ذلك خوذته على رأسه إلى الأرض وصرخ بأعلى صوته: وا إسلاماه وحمل بنفسه وبمن معه حملة صادقة فأيده الله بنصره وقتل كتبغا مقدم التتر",
+          "quoteTranslation": "Then al-Malik al-Muzaffar [Qutuz] threw his helmet from his head to the ground, cried out at the top of his voice: \"O for Islam!\", and charged himself, with those who were with him, a true charge. God helped him with His victory, and Kitbugha, the commander of the Tatars [Mongols], was killed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"I killed him.\"** On the way home Qutuz was murdered by his own commanders. One of them was **Baybars**. He had asked to be made governor of Aleppo and had been refused, and since then each had been on his guard against the other. Al-Maqrizi tells how the next sultan was chosen:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "1",
+          "page": "520",
+          "url": "https://shamela.ws/book/6667/419",
+          "quote": "فلما قتل قطز سار الأمراء الذين قتلوه إلى الدهليز السلطاني بالصالحية واتفقوا على سلطنة الأمير بيبرس. فقام الأمير أقطاي المستعرب الأتابك - وكان بالدهليز - وقال للأمراء عند حضورهم: من قتله منكم. فقال الأمير بيبرس: أنا قتلته. فقال الأمير أقطاي: يا خوندا اجلس في مرتبة السلطنة مكانه",
+          "quoteTranslation": "When Qutuz had been killed, the commanders who had killed him went to the sultan's tent at al-Salihiyya and agreed to make the commander Baybars sultan. The commander Aqtay al-Musta'rib, the head of the army, was in the tent. He stood up and said to the commanders when they came: \"Which of you killed him?\" The commander Baybars said: \"I killed him.\" The commander Aqtay said: \"My lord, sit down on the seat of the sultanate in his place.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A caliph for the sultan.** An Abbasid who had been a prisoner in Baghdad and escaped came to him in Cairo. From then on, apart from short gaps, there was an Abbasid caliph in Cairo and a sultan who ruled:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-al-khulafa",
+          "page": "562",
+          "url": "https://shamela.ws/book/11997/554",
+          "quote": "ثم أثبت نسبه على يد قاضي القضاة تاج الدين ابن بنت الأعز ... ثم بويع له بالخلافة، فأول من بايعه السلطان، ثم قاضي القضاة تاج الدين",
+          "quoteTranslation": "Then his descent was confirmed before the chief judge Taj al-Din, the son of al-A'azz's daughter ... Then he was pledged allegiance as caliph. The first to pledge was the sultan, then the chief judge Taj al-Din."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Four schools, four chief judges.** Until 663 AH there was one chief judge in Egypt, and he belonged to the Shafi'i school. He would not hear a commander's testimony and would not hand over money as the sultan had ordered. Another commander then made a proposal, and Baybars took it up. All four Sunni schools of law now had their own chief judge, first in Cairo and a year later in Damascus:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "2",
+          "page": "27–28",
+          "url": "https://shamela.ws/book/6667/486",
+          "quote": "يا قاضي مذهب الشافعي لك ونولي من كل مذهب قاضيا",
+          "quoteTranslation": "\"Judge, keep the school of al-Shafi'i for yourself, and we will appoint a judge from every school.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "2",
+          "page": "28",
+          "url": "https://shamela.ws/book/6667/487",
+          "quote": "فصار بديار مصر قضاة القضاة من حينئذ أربعة يحكم كل منهم بمذهبه",
+          "quoteTranslation": "From that time on there were four chief judges in Egypt, each of whom judged by his own school."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The Fatimids ruled in the name of a Shia imam over a country that was mostly Sunni, sometimes with promises and sometimes with force. Saladin ended their caliphate and kept their family locked up. The Mamluks had been bought as slaves, took the throne by killing their sultan, stopped the Mongols and gave each Sunni school its own chief judge. The next lesson follows the empires that came after them: the Ottomans, the Safavids and the Mughals."
     }
   ],
+  "terms": [
+    "walaya",
+    "asabiyya",
+    "mamluk"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The introductions, the link sentences and several facts in them have no quote of their own: the year 297 AH, the founding of Cairo and the later name of al-Azhar, al-Hakim's age when he became caliph, the meaning of the name Qumama, the illness of the last Fatimid caliph, the training and freeing of the Mamluks and the end of their rule in 923 AH.",
+      "The CE years 1099, 1187 and 1260 are conversions and do not stand in the sources.",
+      "The numbers of the dead and of the captives in Jerusalem are Ibn al-Athir's. No Frankish source was opened. In Saladin's speech he gives the year 491 AH, while he tells the conquest itself under 492 AH.",
+      "Da'a'im al-Islam was checked in the OpenITI copy only."
+    ]
   }
 }

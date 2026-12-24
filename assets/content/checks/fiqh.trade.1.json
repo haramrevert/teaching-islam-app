@@ -1,0 +1,246 @@
+{
+  "lesson": "fiqh.trade.1",
+  "questions": [
+    {
+      "id": "five-conditions",
+      "prompt": "Which of these are among al-Nawawi's five conditions for the thing sold?",
+      "options": [
+        "It can be handed over",
+        "It is known",
+        "It is useful",
+        "It was made by a Muslim"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "He lists purity, usefulness, that it can be handed over, that it belongs to the one for whom the contract is made, and that it is known. The maker's religion is not on the list.",
+      "ref": {
+        "block": 2,
+        "source": 1,
+        "find": "The second: usefulness"
+      }
+    },
+    {
+      "id": "silent-sale",
+      "prompt": "Goods and money change hands without a word. Which of these texts say that no sale was made this way?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Maliki Mukhtasar Khalil",
+        "The Hanbali Zad al-Mustaqni'",
+        "The Ja'fari Shara'i' al-Islam of al-Hilli"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Hilli says that handing over without words is not enough, for trifling or weighty things. The other three texts accept it.",
+      "ref": {
+        "block": 5,
+        "position": 4,
+        "source": 0,
+        "find": "Taking possession on both sides without words"
+      }
+    },
+    {
+      "id": "gharar-cases",
+      "prompt": "Why does al-Hidaya reject the sale of milk that is still in the udder?",
+      "options": [
+        "Because of uncertainty: it may be only a swelling",
+        "Because milk is impure",
+        "Because milk is one of the six goods",
+        "Because it belongs to the unborn calf"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The reason given is gharar, uncertainty. The buyer cannot know what is there.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "it may be only a swelling"
+      }
+    },
+    {
+      "id": "jahiliyya-riba",
+      "prompt": "In the report al-Tabari quotes from Qatada, how did the riba of the jahiliyya work?",
+      "options": [
+        "A debt fell due, the debtor could not pay, and it was raised for more time",
+        "A trader sold dates for better dates",
+        "A buyer took goods without speaking",
+        "A thrown pebble decided what was bought"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "More time was bought with a larger debt. The other report quoted there tells how a hundred could become two hundred and then four hundred.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "he adds to it and gives him more time"
+      }
+    },
+    {
+      "id": "sharers-in-riba",
+      "prompt": "Whom does the hadith from Jabir curse along with the one who consumes riba?",
+      "options": [
+        "The one who gives it",
+        "The one who writes it down",
+        "The two who witness it",
+        "The one who gives back a loan early"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The hadith ends: \"They are the same.\"",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "the two who witness it"
+      }
+    },
+    {
+      "id": "different-kinds",
+      "prompt": "What does the hadith of the six goods allow when the kinds differ, such as gold for silver?",
+      "options": [
+        "Any amounts, as long as it is hand to hand",
+        "Only equal weights",
+        "Any amounts, also on credit",
+        "Nothing: it is always riba"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Equality is asked for within one kind. When the kinds differ, only the second condition stays: hand to hand.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "But if these kinds differ"
+      }
+    },
+    {
+      "id": "bilal-dates",
+      "prompt": "Bilal traded two measures of poor dates for one of good dates. What was he told to do instead?",
+      "options": [
+        "Sell his dates in a separate sale, then buy the good ones with what he got",
+        "Give three measures instead of two",
+        "Take the good dates on credit",
+        "Mix the two kinds"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The direct swap was called \"riba itself\", because the amounts were unequal within one kind.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "Oh! Riba itself!"
+      }
+    },
+    {
+      "id": "ibn-abbas",
+      "prompt": "What did Ibn 'Abbas answer when Abu Sa'id asked for the source of his view?",
+      "options": [
+        "Usama ibn Zayd told him that the Prophet said riba is in delay",
+        "He had found it in the Quran",
+        "He had heard it from the Prophet himself",
+        "It was the practice of Mecca"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He said that he had neither heard it from the Prophet nor found it in the Quran, and named Usama.",
+      "ref": {
+        "block": 21,
+        "source": 0,
+        "find": "Riba is in delay"
+      }
+    },
+    {
+      "id": "only-six",
+      "prompt": "Who holds that riba in a sale occurs in the six named goods only?",
+      "options": [
+        "Ibn Hazm (Zahiri)",
+        "Al-Marghinani (Hanafi)",
+        "Al-Nawawi (Shafi'i)",
+        "Al-Hilli (Ja'fari)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Hazm says that whatever has not been set out in detail as forbidden is lawful. The others extend the list by a shared cause. For loans Ibn Hazm says riba occurs in everything.",
+      "ref": {
+        "block": 22,
+        "position": 0,
+        "source": 0,
+        "find": "riba occurs in six things only"
+      }
+    },
+    {
+      "id": "iron-for-iron",
+      "prompt": "Iron is traded for a greater weight of iron. What does al-Hidaya say?",
+      "options": [
+        "It is not allowed for the Hanafis, and is allowed for al-Shafi'i",
+        "It is allowed for everyone",
+        "It is forbidden for everyone",
+        "It is allowed only between relatives"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For the Hanafis the cause is weight together with kind, so iron counts. For al-Shafi'i, as al-Hidaya reports him, it is neither food nor money.",
+      "ref": {
+        "block": 22,
+        "position": 1,
+        "source": 1,
+        "find": "such as gypsum or iron"
+      }
+    },
+    {
+      "id": "buy-back",
+      "prompt": "A seller buys his goods back for less cash before the credit price is paid. Which quoted texts allow this if it was not stipulated, or as a new sale?",
+      "options": [
+        "Al-Shafi'i in al-Umm",
+        "The Ja'fari al-Hilli",
+        "The Hanafi al-Hidaya",
+        "The Maliki al-Risala"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Shafi'i sees no harm in it. Al-Hilli allows it if it was not stipulated in the first sale. Al-Hidaya and al-Risala forbid it.",
+      "ref": {
+        "block": 26,
+        "position": 2,
+        "source": 2,
+        "find": "there is no harm in [the seller] buying them"
+      }
+    },
+    {
+      "id": "enemy-territory",
+      "prompt": "What does al-Hidaya say about riba between a Muslim and an unbeliever of enemy territory, in that territory?",
+      "options": [
+        "There is no riba between them, though Abu Yusuf and al-Shafi'i disagree",
+        "It is forbidden without exception",
+        "It is allowed only in food",
+        "It is allowed only if both write it down"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Its reason is that their property may be taken there in any way without treachery. The Hanbali Zad al-Mustaqni' forbids riba with them as well.",
+      "ref": {
+        "block": 28,
+        "position": 0,
+        "source": 0,
+        "find": "as long as there is no treachery in it"
+      }
+    }
+  ]
+}

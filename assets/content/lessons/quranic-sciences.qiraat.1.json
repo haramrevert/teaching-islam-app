@@ -6,14 +6,549 @@
   "order": 1,
   "stage": "specialist",
   "title": "What the qira'at are",
-  "summary": "Part of “The readings (qira'at)” in Quranic sciences.",
+  "summary": "Why printed Qurans can differ in a vowel or a letter: the hadith of the seven \"letters\", the seven and the ten readers, three differences between 'Asim and Nafi', the conditions for a sound reading, and the Twelver reports of a single letter.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Open a copy of the Quran printed in Egypt and one printed in Morocco, and here and there you will find a different vowel, or a letter more or less. Neither is a misprint. Each follows a different **reading** that was handed down from a named reciter.\n\nThis lesson explains where these readings come from, how scholars decided which ones count, what the differences look like, and why the Twelver sources tell the story differently."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قِرَاءَات",
+        "transliteration": "qirāʾāt",
+        "translation": "readings: the transmitted ways of reciting the Quran"
+      },
+      "terms": [
+        "qiraat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The hadith behind it.** 'Umar, later the second caliph, once heard another man recite Surat al-Furqan in a way he did not know. He almost attacked him while the man was still praying, and then dragged him to Muhammad by his cloak:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4992",
+          "url": "https://shamela.ws/book/1681/7441",
+          "quote": "سمعت هشام بن حكيم يقرأ سورة الفرقان في حياة رسول الله صلى الله عليه وسلم، فاستمعت لقراءته، فإذا هو يقرأ على حروف كثيرة لم يقرئنيها رسول الله صلى الله عليه وسلم، فكدت أساوره في الصلاة، فتصبرت حتى سلم، فلببته بردائه ... فقال رسول الله صلى الله عليه وسلم: أرسله، اقرأ يا هشام، فقرأ عليه القراءة التي سمعته يقرأ، فقال رسول الله صلى الله عليه وسلم: كذلك أنزلت، ثم قال: اقرأ يا عمر، فقرأت القراءة التي أقرأني، فقال رسول الله صلى الله عليه وسلم: كذلك أنزلت، إن هذا القرآن أنزل على سبعة أحرف، فاقرؤوا ما تيسر منه",
+          "quoteTranslation": "['Umar said:] I heard Hisham ibn Hakim reciting Surat al-Furqan during the lifetime of the Messenger of God. I listened to his recitation, and he was reciting it with many letters that the Messenger of God had not taught me. I almost leapt on him during the prayer, but I held back until he had finished. Then I seized him by his cloak ... The Messenger of God said: \"Let him go. Recite, Hisham.\" He recited to him the recitation I had heard from him. The Messenger of God said: \"Thus it was sent down.\" Then he said: \"Recite, 'Umar.\" I recited the recitation he had taught me. The Messenger of God said: \"Thus it was sent down. This Quran was sent down in seven letters, so recite of it what is easy.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَحْرُف",
+        "transliteration": "aḥruf",
+        "translation": "\"letters\": the seven ways named in the hadith (singular: ḥarf)"
+      },
+      "terms": [
+        "ahruf"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What are the seven?** The hadith does not say. Al-Suyuti (d. 911 AH) collected the answers in his handbook on the Quranic sciences:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "164",
+          "url": "https://shamela.ws/book/11728/157",
+          "quote": "اختلف في معنى هذا الحديث على نحو أربعين قولا",
+          "quoteTranslation": "There is disagreement about the meaning of this hadith, with some forty opinions."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What are the seven \"letters\"? Five of the answers al-Suyuti lists",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Ibn Sa'dan, the grammarian"
+            }
+          ],
+          "position": "We cannot know.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "164",
+              "url": "https://shamela.ws/book/11728/157",
+              "quote": "أنه من المشكل الذي لا يدرى معناه لأن الحرف يصدق لغة على حرف الهجاء وعلى الكلمة وعلى المعنى وعلى الجهة قاله ابن سعدان النحوي",
+              "quoteTranslation": "It belongs to the difficult [reports] whose meaning is not known, because in the language \"harf\" [the singular of ahruf] can stand for a letter of the alphabet, a word, a meaning or a direction. Ibn Sa'dan the grammarian said this."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "'Iyad and those who followed him"
+            }
+          ],
+          "position": "Seven is not an exact number. It stands for ease and breadth.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "164",
+              "url": "https://shamela.ws/book/11728/157",
+              "quote": "أنه ليس المراد بالسبعة حقيقة العدد بل المراد التيسير والتسهيل والسعة ولفظ [السبعة] يطلق على إرادة الكثرة في الآحاد كما يطلق السبعون في العشرات والسبعمائة في المئين ولا يراد العدد المعين. وإلى هذا جنح عياض ومن تبعه",
+              "quoteTranslation": "What is meant by the seven is not the actual number. What is meant is making things easy, simple and wide. The word \"seven\" is used to mean many among the units, as \"seventy\" is among the tens and \"seven hundred\" among the hundreds, and no specific number is meant. 'Iyad and those who followed him inclined to this."
+            }
+          ],
+          "reasoning": "Al-Suyuti objects that other versions of the hadith count upwards to seven, one by one."
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Ibn Qutayba"
+            }
+          ],
+          "position": "Seven kinds of difference, such as a changed vowel or a changed word order.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "165",
+              "url": "https://shamela.ws/book/11728/158",
+              "quote": "أن المراد بها الأوجه التي يقع فيها التغاير ذكره ابن قتيبة قال: فأولها ما يتغير حركته ولا يزول معناه وصورته مثل: {ولا يضار كاتب} بالفتح والرفع",
+              "quoteTranslation": "What is meant is the ways in which variation occurs. Ibn Qutayba mentioned it. He said: the first of them is what changes in its vowel while its meaning and its written form stay the same, like \"and let no scribe be harmed\" [2:282], with *a* and with *u*."
+            }
+          ],
+          "reasoning": "Al-Suyuti then lists the other kinds, among them a changed verb form, a changed dot and a changed word order."
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Sufyan ibn 'Uyayna, Ibn Jarir al-Tabari and others"
+            }
+          ],
+          "position": "Different words with the same meaning.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "167",
+              "url": "https://shamela.ws/book/11728/160",
+              "quote": "أن المراد سبعة أوجه من المعاني المتفقة بألفاظ مختلفة نحو أقبل وتعال وهلم وعجل وأسرع وإلى هذا ذهب سفيان بن عيينة وابن جرير وابن وهب وخلائق. ونسبه ابن عبد البر لأكثر العلماء",
+              "quoteTranslation": "What is meant is seven ways of agreeing meanings in different words, like \"come here\", \"come\", \"come on\", \"hurry\" and \"be quick\". Sufyan ibn 'Uyayna, Ibn Jarir, Ibn Wahb and many people held this, and Ibn 'Abd al-Barr ascribed it to most scholars."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Abu 'Ubayd, Tha'lab, al-Azhari and others"
+            }
+          ],
+          "position": "Seven dialects of the Arabs.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "169",
+              "url": "https://shamela.ws/book/11728/162",
+              "quote": "أن المراد سبع لغات وإلى هذا ذهب أبو عبيد وثعلب والأزهري وآخرون واختاره ابن عطية وصححه البيهقي في الشعب",
+              "quoteTranslation": "What is meant is seven dialects. Abu 'Ubayd, Tha'lab, al-Azhari and others held this, Ibn 'Atiyya chose it, and al-Bayhaqi declared it sound in the Shu'ab."
+            }
+          ],
+          "reasoning": "One objection al-Suyuti reports: 'Umar and Hisham were both from Quraysh, one tribe with one dialect, and still recited differently."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Did 'Uthman's codices keep all seven?** The lesson on the compilation of the Quran told how 'Uthman, the third caliph, had one text copied and sent out. That text had no dots or vowel signs, so one written word could often be read in more than one way. According to al-Suyuti, groups of jurists, reciters and theologians held that the codices contain all seven letters. Most scholars, he says, disagreed. In his report of their view, \"the last review\" is the last time Muhammad recited the Quran to the angel Gabriel to have it checked:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "176–177",
+          "url": "https://shamela.ws/book/11728/169",
+          "quote": "وذهب جماهير العلماء من السلف والخلف وأئمة المسلمين إلى أنها مشتملة على ما يحتمل رسمها من الأحرف السبعة فقط جامعة للعرضة الأخيرة التي عرضها النبي صلى الله عليه وسلم على جبريل متضمنة لها لم تترك حرفا منها",
+          "quoteTranslation": "The great majority of scholars, early and late, and the leaders of the Muslims held that they contain only as much of the seven letters as their script allows, and that they bring together the last review, which the Prophet recited to Gabriel, and include it without leaving out a single letter of it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**From letters to readers.** Later generations gathered around well-known teachers of recitation in the cities. Ibn Mujahid (d. 324 AH) of Baghdad chose seven of them for his *Kitab al-Sab'a*, the \"Book of the Seven\". They are Nafi', Ibn Kathir, Abu 'Amr, Ibn 'Amir, 'Asim, Hamza and al-Kisa'i. He says why he took these men. The limit to seven began with him, as Ibn al-Jazari (d. 833 AH) notes, the author of a well-known work on ten readings:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-saba-ibn-mujahid",
+          "page": "87",
+          "url": "https://shamela.ws/book/5530/43",
+          "quote": "فهؤلاء سبعة نفر من أهل الحجاز والعراق والشام خلفوا في القراءة التابعين وأجمعت على قراءتهم العوام من أهل كل مصر من هذه الأمصار",
+          "quoteTranslation": "These are seven men from the people of the Hijaz, Iraq and Syria. They succeeded the Followers [the generation after the Companions] in recitation, and the people at large in every one of these cities agreed on their reading."
+        },
+        {
+          "kind": "book",
+          "book": "al-nashr",
+          "volume": "1",
+          "page": "34",
+          "url": "https://shamela.ws/book/22642/42",
+          "quote": "أبو بكر أحمد بن موسى بن العباس بن مجاهد أول من اقتصر على قراءات هؤلاء السبعة فقط",
+          "quoteTranslation": "Abu Bakr Ahmad ibn Musa ibn al-'Abbas ibn Mujahid was the first to limit himself to the readings of these seven only."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "The seven readings are the seven \"letters\" of the hadith.",
+      "markdown": "The seven readers were picked out by Ibn Mujahid, about three centuries after Muhammad. Abu Shama, a specialist in the readings whom al-Suyuti quotes, rejects the mix-up sharply.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "274",
+          "url": "https://shamela.ws/book/11728/267",
+          "quote": "قال أبو شامة: ظن قوم أن القراءات السبع الموجودة الآن هي التي أريدت في الحديث وهو خلاف إجماع أهل العلم قاطبة وإنما يظن ذلك بعض أهل الجهل",
+          "quoteTranslation": "Abu Shama said: some people thought that the seven readings that exist now are what was meant in the hadith. That goes against the consensus of the people of knowledge altogether, and only some of the ignorant think it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Readers and their transmitters.** Each reading is known through people who passed it on, often the reader's own pupils. Such a line is called a **riwaya**. That is why a Quran may say on its last pages that it follows \"Hafs from 'Asim\" or \"Warsh from Nafi'\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "253",
+          "url": "https://shamela.ws/book/11728/246",
+          "quote": "فعن نافع: قالون وورش عنه",
+          "quoteTranslation": "From Nafi': Qalun and Warsh, from him."
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "253",
+          "url": "https://shamela.ws/book/11728/246",
+          "quote": "وعن عاصم: أبو بكر بن عياش وحفص عنه",
+          "quoteTranslation": "From 'Asim: Abu Bakr ibn 'Ayyash and Hafs, from him."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رِوَايَة",
+        "transliteration": "riwāya",
+        "translation": "transmission: the form in which one person passed on a reader's recitation"
+      },
+      "terms": [
+        "riwaya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Arabic text in this app follows Hafs from 'Asim. Here are three places where Nafi', the teacher of Warsh, read differently.\n\n**First difference: 1:4.** 'Asim reads the word with a long *a*, \"owner\". Nafi' reads it without, \"king\"."
+    },
+    {
+      "type": "quran",
+      "surah": 1,
+      "ayah": "4"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَالِكِ يَوْمِ الدِّينِ",
+        "transliteration": "māliki yawmi l-dīn",
+        "translation": "Owner of the Day of Judgement ('Asim)"
+      }
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَلِكِ يَوْمِ الدِّينِ",
+        "transliteration": "maliki yawmi l-dīn",
+        "translation": "King of the Day of Judgement (Nafi')"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Mujahid records who read which:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-saba-ibn-mujahid",
+          "page": "104",
+          "url": "https://shamela.ws/book/5530/59",
+          "quote": "فقرأ عاصم والكسائي {مالك يوم الدين} بألف وقرأ الباقون {ملك} بغير ألف",
+          "quoteTranslation": "'Asim and al-Kisa'i read \"māliki yawmi l-dīn\" with an alif, and the others read \"maliki\" without an alif."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "125",
+      "comment": "The second difference. One vowel decides whether the sentence is an order or a report about the past. The verse speaks of the place near the Kaaba where Abraham stood."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وَاتَّخِذُوا",
+        "transliteration": "wa-ttakhidhū",
+        "translation": "\"and take ...\", a command ('Asim)"
+      }
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وَاتَّخَذُوا",
+        "transliteration": "wa-ttakhadhū",
+        "translation": "\"and they took ...\", a statement (Nafi')"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tabari (d. 310 AH), the author of a large early commentary, explains the two, and then says which one is right in his view:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "2",
+          "page": "30",
+          "url": "https://shamela.ws/book/43/1161",
+          "quote": "فقرأه بعضهم: واتخذوا من مقام إبراهيم مصلى بكسر الخاء، على وجه الأمر باتخاذه مصلى",
+          "quoteTranslation": "Some of them read \"take the place where Abraham stood as a place of prayer\" with an *i* under the [letter] kha', as a command to take it as a place of prayer."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "2",
+          "page": "32",
+          "url": "https://shamela.ws/book/43/1163",
+          "quote": "وقرأه بعض قرأة أهل المدينة والشام: (واتخذوا) بفتح الخاء على وجه الخبر",
+          "quoteTranslation": "Some of the reciters of Medina and Syria read \"and they took\", with an *a* on the kha', as a statement."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "2",
+          "page": "32–33",
+          "url": "https://shamela.ws/book/43/1163",
+          "quote": "والصواب من القول والقراءة في ذلك عندنا: واتخذوا بكسر الخاء، على تأويل الأمر باتخاذ مقام إبراهيم مصلى",
+          "quoteTranslation": "What is right in our view, in opinion and in reading, is \"take\", with an *i* under the kha', understood as the command to take the place where Abraham stood as a place of prayer ..."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "184",
+      "comment": "The third difference. A verse on fasting names what is given for missed days: \"the food of a poor person\" or \"of poor people\"."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "فِدْيَةٌ طَعَامُ مِسْكِينٍ",
+        "transliteration": "fidyatun ṭaʿāmu miskīn",
+        "translation": "a ransom: the food of one poor person ('Asim)"
+      }
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "فِدْيَةُ طَعَامِ مَسَاكِينَ",
+        "transliteration": "fidyatu ṭaʿāmi masākīn",
+        "translation": "the ransom of the food of poor people (Nafi')"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "The two can be read as saying the same thing. According to al-Tabari, the singular counts one poor person for each day, and the plural counts them for the whole month. He himself prefers the singular, because it shows what a single missed day costs:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "3",
+          "page": "439–440",
+          "url": "https://shamela.ws/book/43/1575",
+          "quote": "فقرأه بعضهم بتوحيد المسكين، بمعنى: وعلى الذين يطيقونه فدية طعام مسكين واحد لكل يوم أفطره",
+          "quoteTranslation": "Some of them read it with \"poor person\" in the singular, in the meaning: and upon those who are able to do it is a ransom, the food of one poor person for each day he did not fast."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "3",
+          "page": "440",
+          "url": "https://shamela.ws/book/43/1576",
+          "quote": "وقرأه آخرون بجمع المساكين، فدية طعام مساكين بمعنى: وعلى الذين يطيقونه فدية طعام مساكين عن الشهر، إذا أفطر الشهر كله",
+          "quoteTranslation": "Others read it with \"poor people\" in the plural, \"a ransom, the food of poor people\", in the meaning: and upon those who are able to do it is a ransom, the food of poor people for the month, if he did not fast the whole month."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When does a reading count?** Ibn al-Jazari gives three conditions. The reading must be correct Arabic, it must fit the script of one of 'Uthman's codices, and its chain of transmitters must be sound:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nashr",
+          "volume": "1",
+          "page": "9",
+          "url": "https://shamela.ws/book/22642/17",
+          "quote": "كل قراءة وافقت العربية ولو بوجه، ووافقت أحد المصاحف العثمانية ولو احتمالا وصح سندها، فهي القراءة الصحيحة التي لا يجوز ردها ولا يحل إنكارها، بل هي من الأحرف السبعة التي نزل بها القرآن ووجب على الناس قبولها، سواء كانت عن الأئمة السبعة، أم عن العشرة، أم عن غيرهم من الأئمة المقبولين، ومتى اختل ركن من هذه الأركان الثلاثة أطلق عليها ضعيفة أو شاذة أو باطلة",
+          "quoteTranslation": "Every reading that agrees with Arabic, even in one way, agrees with one of the 'Uthmanic codices, even if only as a possible way of reading it, and has a sound chain, is the sound reading that may not be rejected and that it is not lawful to deny. Rather, it is one of the seven letters in which the Quran was sent down, and people must accept it, whether it comes from the seven leading readers, from the ten, or from other accepted leaders. When one of these three pillars is missing, it is called weak, irregular or false."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "شَاذّ",
+        "transliteration": "shādhdh",
+        "translation": "irregular: of a reading that does not meet the conditions"
+      },
+      "terms": [
+        "shadhdh-qiraa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Seven or ten?** Ibn al-Jazari's book adds three more readers: Abu Ja'far, Ya'qub and Khalaf. He prints a legal opinion by the Shafi'i scholar Taj al-Din al-Subki, which puts all ten on the same level. \"Mass-transmitted\" in it means handed down by so many people in every generation that an invention is ruled out:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nashr",
+          "volume": "1",
+          "page": "46",
+          "url": "https://shamela.ws/book/22642/54",
+          "quote": "القراءات السبع التي اقتصر عليها الشاطبي والثلاث التي هي قراءة أبي جعفر وقراءة يعقوب وقراءة خلف متواترة معلومة من الدين بالضرورة وكل حرف انفرد به واحد من العشرة معلوم من الدين بالضرورة أنه منزل على رسول الله - صلى الله عليه وسلم - لا يكابر في شيء من ذلك إلا جاهل",
+          "quoteTranslation": "The seven readings to which al-Shatibi limited himself, and the three, which are the reading of Abu Ja'far, the reading of Ya'qub and the reading of Khalaf, are mass-transmitted, known of necessity as part of the religion. Every wording that only one of the ten reads is also known of necessity, as part of the religion, to have been sent down to the Messenger of God. Only an ignorant person contends against any of this."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Must every reading be mass-transmitted?** On this Ibn al-Jazari himself says no. He writes that he once leaned to this view and then found it wrong. For him a sound chain is enough, if the reading is also well known among the experts. Otherwise, he says, many differences that are established from the seven readers themselves would fall away:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nashr",
+          "volume": "1",
+          "page": "13",
+          "url": "https://shamela.ws/book/22642/21",
+          "quote": "وتكون مع ذلك مشهورة عند أئمة هذا الشأن الضابطين له غير معدودة عندهم من الغلط أو مما شذ بها بعضهم ... وقد شرط بعض المتأخرين التواتر في هذا الركن ولم يكتف فيه بصحة السند، وزعم أن القرآن لا يثبت إلا بالتواتر، وإن ما جاء مجيء الآحاد لا يثبت به قرآن، وهذا ما لا يخفى ما فيه ... وإذا اشترطنا التواتر في كل حرف من حروف الخلاف انتفى كثير من أحرف الخلاف الثابت عن هؤلاء الأئمة السبعة وغيرهم وقد كنت قبل أجنح إلى هذا القول، ثم ظهر فساده وموافقة أئمة السلف والخلف",
+          "quoteTranslation": "[By a sound chain he means that reliable people transmit the reading, each from another,] and that it is, besides, well known among the leading experts in this field, and not counted by them as a mistake or as something in which one of them stands alone ... Some later scholars made mass transmission a condition in this pillar and were not content with a sound chain. They claimed that the Quran is established only by mass transmission, and that no Quran is established by what has come through solitary reports. What is wrong with this is not hidden ... If we made mass transmission a condition for every one of the differing readings, many of the differing readings that are established from these seven leading readers and others would fall away. I used to lean to this view. Then its falsity became clear, and that the leading scholars, early and late, agree [with the other view]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver sources: one letter.** The widespread Twelver Shia reports reject the seven letters. Al-Kulayni (d. 329 AH) passes on two of them in al-Kafi, the first from Muhammad al-Baqir, the fifth Imam, the second from Ja'far al-Sadiq, the sixth:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "630",
+          "url": "https://thaqalayn.com/hadith/2/3/14/12",
+          "quote": "إن القرآن واحد نزل من عند واحد ولكن الاختلاف يجيئ من قبل الرواة",
+          "quoteTranslation": "The Quran is one, sent down from One. But the differences come from the transmitters."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "630",
+          "url": "https://thaqalayn.com/hadith/2/3/14/13",
+          "quote": "إن الناس يقولون: إن القرآن نزل على سبعة أحرف، فقال: كذبوا أعداء الله ولكنه نزل على حرف واحد من عند الواحد",
+          "quoteTranslation": "[Al-Fudayl ibn Yasar said to him:] \"People say that the Quran was sent down in seven letters.\" He said: \"They lie, the enemies of God. It was sent down in one letter, from the One.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Twelver reports of seven letters.** There are also reports on the other side. Al-Saduq (d. 381 AH) wrote *al-Khisal*, a hadith collection arranged by numbers. Its part on the number seven has a heading, \"The Quran was sent down in seven letters\", with two reports. In the first, a pupil tells Ja'far al-Sadiq that the hadiths coming from the Imams differ. In the second, Muhammad speaks. Al-Saduq adds no comment of his own. In his book on Twelver beliefs he passes on a saying of al-Sadiq that agrees with al-Kafi, the third quote here:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-khisal-saduq",
+          "page": "358",
+          "quote": "إن القرآن نزل على سبعة أحرف وأدنى ما للامام أن يفتي على سبعة وجوه، ثم قال: هذا عطاؤنا فامنن أو أمسك بغير حساب",
+          "quoteTranslation": "The Quran was sent down in seven letters, and the least that the Imam may do is to answer in seven ways. Then he said: \"This is Our gift, so give or withhold without account\" [38:39]."
+        },
+        {
+          "kind": "book",
+          "book": "al-khisal-saduq",
+          "page": "358",
+          "quote": "أتاني آت من الله فقال: إن الله عز وجل يأمرك أن تقرأ القرآن على حرف واحد، فقلت: يا رب وسع على أمتي ... فقال: إن الله يأمرك أن تقرأ القرآن على سبعة أحرف",
+          "quoteTranslation": "Someone came to me from God and said: \"God commands you to recite the Quran in one letter.\" I said: \"My Lord, make it wide for my community!\" ... [This is repeated.] He said: \"God commands you to recite the Quran in seven letters.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "86",
+          "quote": "القرآن واحد، نزل من عند واحد على واحد، وإنما الاختلاف من جهة الرواة",
+          "quoteTranslation": "The Quran is one, sent down from One to one. The differences come only from the transmitters."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**And yet the readings are allowed.** The reports of one letter did not lead Twelver scholars to forbid the readings. Al-Tusi (d. 460 AH) holds both together at the start of his commentary. Two pages later he comes back to the hadith of the seven letters, which he has quoted from \"those who oppose us\". It is a solitary report, he says, passed on by too few people to bind anyone. The best explanation of it is that the seven are seven kinds of difference between readings:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "7",
+          "quote": "ان العرف من مذهب أصحابنا والشائع من اخبارهم ورواياتهم ان القرآن نزل بحرف واحد، على نبي واحد، غير أنهم اجمعوا على جواز القراءة بما يتداوله الفراء وأن الانسان مخير باي قراءة شاء قرا، وكرهوا تجويد قراءة بعينها بل أجازوا القراءة بالمجاز الذي يجوز بين القراء ولم يبلغوا بذلك حد التحريم والحظر",
+          "quoteTranslation": "The known doctrine of our companions, and what is widespread in their reports and transmissions, is that the Quran was sent down in one letter, to one prophet. But they agreed that it is permitted to recite with what is in circulation among the reciters, and that a person may choose whichever reading he wishes. They disliked holding on to one particular reading, and allowed reciting in the way that is permitted among the reciters, but they did not take this to the point of prohibition and ban."
+        },
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "9",
+          "quote": "وهذا الخبر عندنا وإن كان خبرا واحدا لا يجب العمل به فالوجه الأخير أصلح الوجوه على ما روي عنهم عليه السلام من جواز القراءة بما اختلف القراء فيه",
+          "quoteTranslation": "As for this report: with us, even though it is a solitary report on which one is not obliged to act, the last explanation is the best of them, in view of what is transmitted from them [the Imams], that it is permitted to recite with that in which the reciters differ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** A reading is a way of reciting the Quran that goes back to a named reciter through named transmitters. Most differences are small, and some change the sense of a sentence, as in 2:125. The seven letters of the hadith and the seven readers of Ibn Mujahid are two separate things. Sunni scholars disagree about what the seven letters were, and the widespread Twelver reports speak of one letter. Scholars of both sides still allow reciting with the known readings."
     }
   ],
+  "terms": [
+    "qiraat",
+    "ahruf",
+    "riwaya",
+    "shadhdh-qiraa",
+    "mushaf",
+    "mutawatir"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "That Qurans printed in Egypt and Morocco follow different readings, that a printed Quran names its reading on its last pages, that the app's Arabic text follows Hafs from 'Asim, and that 'Uthman's codices had no dots or vowel signs are stated without a quote.",
+      "The vowels of the readings of Nafi' were set from Ibn Mujahid's description (al-Sab'a, pp. 104, 170, 176) and not copied from a printed Warsh Quran.",
+      "The last clause of the al-Tusi quote is hard to read in the OpenITI copy (\"tajwid\" where the parallel in al-Tabarsi's Majma' al-Bayan has \"tajrid\", holding on to one reading alone). The translation follows \"tajrid\". The copy also has \"al-farra'\" where the sense needs \"al-qurra'\", the reciters. The quote keeps the odd word, and the translation says \"reciters\".",
+      "The passages from al-Tibyan, al-Khisal and al-I'tiqadat were checked in the OpenITI copies of the printed editions only, so they have no page links. How sound the two reports in al-Khisal are was not checked.",
+      "thaqalayn.com lists al-Majlisi's gradings as weak for the first al-Kafi report and good for the second. The gradings were not checked in Mir'at al-'Uqul and are left out of the lesson."
+    ]
   }
 }

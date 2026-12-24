@@ -1,0 +1,240 @@
+{
+  "lesson": "quranic-sciences.qiraat.1",
+  "questions": [
+    {
+      "id": "umar-hisham",
+      "prompt": "'Umar and Hisham recited the same surah differently. What did Muhammad say, according to al-Bukhari?",
+      "options": [
+        "Only 'Umar's recitation was right",
+        "Only Hisham's recitation was right",
+        "Both were sent down that way",
+        "Both had made a mistake"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He listened to each of them and said \"Thus it was sent down\" both times.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "Thus it was sent down. This Quran"
+      }
+    },
+    {
+      "id": "forty",
+      "prompt": "How far did scholars agree on what the seven \"letters\" are?",
+      "options": [
+        "They all took them as seven dialects",
+        "Al-Suyuti counts some forty opinions",
+        "Muhammad had explained them in detail",
+        "They all took them as the seven readers whom Ibn Mujahid chose"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The hadith itself does not explain the word.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "some forty opinions"
+      }
+    },
+    {
+      "id": "iyad",
+      "prompt": "How does 'Iyad understand the number seven in the hadith?",
+      "options": [
+        "As seven dialects",
+        "As seven surahs",
+        "As seven teachers",
+        "As a word for many, not an exact number"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Suyuti objects that other versions of the hadith count up to seven one by one.",
+      "ref": {
+        "block": 5,
+        "position": 1,
+        "source": 0,
+        "find": "is not the actual number"
+      }
+    },
+    {
+      "id": "codices",
+      "prompt": "What did most scholars hold about 'Uthman's codices, according to al-Suyuti?",
+      "options": [
+        "They contain all seven letters in full",
+        "They contain as much of the seven letters as the script allows",
+        "They contain nothing of the seven letters",
+        "They mark each of the seven letters with dots and signs of its own"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "They added that the codices keep all of the last review with Gabriel. Other groups held that the codices contain all seven letters.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "as their script allows"
+      }
+    },
+    {
+      "id": "ibn-mujahid",
+      "prompt": "Who was the first to limit himself to exactly these seven readers?",
+      "options": [
+        "'Uthman",
+        "Hafs",
+        "Al-Suyuti",
+        "Ibn Mujahid"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Ibn al-Jazari says this. Ibn Mujahid chose them from the cities of the Hijaz, Iraq and Syria.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "the first to limit himself"
+      }
+    },
+    {
+      "id": "not-the-same",
+      "prompt": "What does Abu Shama say about the idea that the seven readings are the seven \"letters\" of the hadith?",
+      "options": [
+        "It goes against the consensus of the people of knowledge",
+        "It is the view of most scholars, early and late, and the safer one",
+        "It cannot be decided",
+        "It was taught by Muhammad himself"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Only some of the ignorant think it, he says.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "goes against the consensus"
+      }
+    },
+    {
+      "id": "malik-maliki",
+      "prompt": "How do 'Asim and Nafi' differ in 1:4?",
+      "options": [
+        "'Asim reads \"Lord\", Nafi' reads \"God\"",
+        "'Asim reads a command, Nafi' a statement",
+        "'Asim reads \"owner\" with a long a, Nafi' reads \"king\"",
+        "Nafi' leaves the verse out"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Mujahid records that 'Asim and al-Kisa'i read it with an alif and the others without.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "with an alif"
+      }
+    },
+    {
+      "id": "ittakhadhu",
+      "prompt": "What does the vowel change in 2:125? Choose two.",
+      "options": [
+        "With an \"i\" the word is a command: \"take\"",
+        "With an \"i\" the word is a question",
+        "With an \"a\" it is a statement: \"they took\"",
+        "With an \"a\" the word has no meaning"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Tabari explains both and then says that the command is right in his view.",
+      "ref": {
+        "block": 19,
+        "source": 1,
+        "find": "as a statement"
+      }
+    },
+    {
+      "id": "fidya",
+      "prompt": "How does al-Tabari explain the singular \"poor person\" in 2:184?",
+      "options": [
+        "One poor person is fed for the whole month",
+        "One poor person is fed for each day not fasted",
+        "Only one person in each town has to give the food for all",
+        "The poor person has to fast instead"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The plural, \"poor people\", counts them for the whole month.",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "for each day he did not fast"
+      }
+    },
+    {
+      "id": "conditions",
+      "prompt": "Which of these are among Ibn al-Jazari's three conditions for a sound reading? Choose three.",
+      "options": [
+        "It agrees with Arabic",
+        "It comes from one of the seven readers",
+        "It fits one of 'Uthman's codices",
+        "Its chain is sound",
+        "It was recited in Mecca"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "He says that it does not matter whether the reading comes from the seven, the ten or other accepted readers.",
+      "ref": {
+        "block": 24,
+        "source": 0,
+        "find": "has a sound chain"
+      }
+    },
+    {
+      "id": "one-letter",
+      "prompt": "What does Ja'far al-Sadiq say about the seven letters in the report in al-Kafi?",
+      "options": [
+        "The Quran was sent down in seven dialects",
+        "Only the Imams know what the seven are",
+        "The Quran was sent down in one letter, from the One",
+        "The seven letters are the seven readers"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The report calls those who speak of seven letters liars and enemies of God. Al-Saduq's al-Khisal also holds two Twelver reports that do speak of seven.",
+      "ref": {
+        "block": 28,
+        "source": 1,
+        "find": "They lie, the enemies of God"
+      }
+    },
+    {
+      "id": "tusi-readings",
+      "prompt": "What does al-Tusi say his fellow Twelvers agreed on?",
+      "options": [
+        "Only the reading of 'Asim may be recited",
+        "Reciting with the readings in circulation is permitted",
+        "The readings may be studied but not recited",
+        "Every reading in circulation goes back to a revelation of its own"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He reports this side by side with the doctrine that the Quran came down in one letter.",
+      "ref": {
+        "block": 30,
+        "source": 0,
+        "find": "permitted to recite"
+      }
+    }
+  ]
+}
