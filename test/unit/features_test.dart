@@ -205,6 +205,9 @@ void main() {
             expect(['yes', 'if', 'no', 'none'], contains(e.value.verdict));
             if (e.value.verdict == 'none') {
               expect(e.value.source, isNull, reason: '${row.label}/${e.key}');
+            } else if (e.value.note == 'This passage is being checked.') {
+              // A hidden passage (docs/TESTING.md): its cell says so and shows no quote.
+              expect(e.value.source, isNull, reason: '${row.label}/${e.key}');
             } else {
               final c = grid.citation(lesson, e.key, e.value);
               expect(
