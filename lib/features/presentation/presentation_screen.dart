@@ -11,10 +11,13 @@ String muslimPresetNotice() {
     if (PresentationPrefs.musicInUse) 'music',
     if (PresentationPrefs.imagesInUse) 'pictures of living beings',
   ];
-  final reason = avoided.isEmpty
-      ? 'Celebrations are quiet at first. '
-      : 'Some Muslims avoid ${avoided.join(' and ')}, so the app leaves that out. ';
-  return '${reason}You can change this in Settings > Sounds and pictures.';
+  return [
+    if (avoided.isNotEmpty)
+      'Some Muslims avoid ${avoided.join(' and ')}, so the app leaves that out.',
+    if (PresentationPrefs.celebrationsInUse)
+      'Celebrations are quiet: nothing moves.',
+    'You can change this in Settings > Sounds and pictures.',
+  ].join(' ');
 }
 
 /// Settings for sounds, pictures and celebrations.
