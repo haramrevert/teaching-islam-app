@@ -78,8 +78,8 @@ made from the lessons a learner finished, and from data that is checked already:
 - A round has up to eight questions and is passed with three out of four right. It gives XP once a
   day for each skill, and its questions do not go into the daily review, because they are made anew.
 - To get more questions, add a table of rulings to a lesson, or complete a book's record.
-- Judging a whole chain needs written exercises with sources of their own. It waits for the lessons on
-  grading and narrators.
+- *Judge a chain* is written by hand, in `assets/content/chains.json`: the narrators are imagined, and each
+  answer rests on a rule quoted in a lesson (`ref`). Name whose rule it is in the question.
 
 ## To add a kind of card
 

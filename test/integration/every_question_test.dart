@@ -30,6 +30,7 @@ void main() {
             ...bank.forLesson(id).where((q) => q.id.startsWith('q:')),
             ...bank.peopleOf(id),
           ],
+        ...bank.chains,
       ];
       expect(questions.length, greaterThan(50));
       // Every question in light mode. The dark modes change only colours, and those hang on

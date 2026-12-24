@@ -87,7 +87,7 @@ class _FeedbackScreenState extends State<FeedbackScreen> {
               padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
               child: Text(
                 'Sounds like a musical instrument are left out. You can change '
-                'that in Settings > Sounds and pictures.',
+                'that in Settings > Stricter choices.',
                 style: note,
               ),
             ),

@@ -220,6 +220,7 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
       context: context,
       builder: (c) => AlertDialog(
         title: const Text('Send your answer?'),
+        scrollable: true,
         content: const Text('You changed it but have not sent it yet.'),
         actions: [
           TextButton(
