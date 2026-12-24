@@ -102,6 +102,15 @@ Newest first. The owner can reverse any of these.
   `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
 - Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
 
+### Lessons on tajweed
+- Owner asked for a tajweed trainer. These six lessons give the rules behind it, in a new module of Quranic sciences.
+- Judgment calls: whether tajweed is a duty is shown as six attributed views (Ibn al-Jazari, two groups reported by
+  al-Shirazi, the editor of the poem, Ibn Taymiyya, al-Yazdi), none called right. Lengths are given as the range in al-Dabba's notes, plus
+  al-Marsafi's figure for Hafs. Hafs is compared with Warsh only, from al-Dani. Example words in Warsh's reading were
+  spelled from al-Dani's rules, which the lesson says. The halves of a poem's line are parted by a stroke, because
+  three dots would look like something left out.
+- The lessons are not on My path yet: the path thread decides where they fit. They are open in Explore.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
@@ -1001,3 +1010,24 @@ Each entry names the audit item it closes.
   - Twelver books without a page-by-page site are quoted from digital copies, without a link, and each lesson says so.
   - The fasting lesson was split because it was long: "What breaks the fast" and "Who is excused from fasting, and what
     they owe". That makes six lessons. Each has its own opening, summary and 12 questions.
+## Lessons batch 12: the calendar (2026-12-24, night)
+
+- **What:** new lesson foundations.calendar.1 (new module "The Islamic calendar" in Foundations, on My
+  path after foundations.vocabulary.1, built on foundations.core-beliefs.2), from the textbook
+  report's ranking.
+- **Judgment calls:**
+  - *Starting out, but with the schools:* the textbooks teach the calendar early, so it sits in the first
+    stage. The fiqh questions (the day of doubt, far-away sightings) are kept as short position tables
+    rather than left for later, because they explain why Muslims start Ramadan on different days.
+  - *General facts listed as open:* the month names, the year of about 354 days and the list of main dates
+    are not quoted from a book; they are listed in openIssues instead of being given false sources.
+  - *'Ashura from both sides:* the Sunni manuals' fast and the Ja'fari manual's fast "in the manner of
+    grief" are shown side by side; the reason for the grief is not given, because the passage does not
+    give it.
+  - *New terms:* hilal, ashhur-hurum, nasi, yawm-al-shakk, ashura (root decisions asked of the Arabic
+    path thread).
+- **Independent review:** a reviewer agent found 12 points, none severe; all were checked and applied:
+  the summary no longer says all manuals agree on thirty days (one report from Ahmad differs), the bans
+  on fasting the Eids are credited to the two manuals quoted, al-Hidaya's ruling on intending Ramadan on
+  the day of doubt is added, the Hanbali 'Ashura passage is added, and the 'Ashura report now names the
+  Jews of Medina (al-Bukhari 2004).
