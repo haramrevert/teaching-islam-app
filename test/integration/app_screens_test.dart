@@ -253,6 +253,8 @@ void main() {
           child: const MaterialApp(home: SettingsScreen()),
         ),
       );
+      await tester.ensureVisible(find.text('About this app'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('About this app'));
       await tester.pumpAndSettle();
       expect(find.textContaining('does not assume'), findsOneWidget);

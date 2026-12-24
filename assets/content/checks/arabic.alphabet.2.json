@@ -1,0 +1,219 @@
+{
+  "lesson": "arabic.alphabet.2",
+  "questions": [
+    {
+      "id": "macron",
+      "prompt": "What does the line in ā, ī and ū mean?",
+      "options": [
+        "The vowel is long",
+        "The vowel is stressed",
+        "The vowel is silent",
+        "The word is a name"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A long vowel is held about twice as long as a short one."
+    },
+    {
+      "id": "dh",
+      "prompt": "How is dh said?",
+      "options": [
+        "As the th in \"this\"",
+        "As d followed by h",
+        "As the th in \"think\"",
+        "As a heavy d"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "dh stands for one letter, dhāl."
+    },
+    {
+      "id": "th",
+      "prompt": "How is th said in this system?",
+      "options": [
+        "As in \"think\"",
+        "As in \"this\"",
+        "As t followed by h"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The sound in \"this\" is written dh."
+    },
+    {
+      "id": "heavy",
+      "prompt": "Which of these stand for heavy letters?",
+      "options": [
+        "ṣ",
+        "ṭ",
+        "ḥ",
+        "sh"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The heavy letters are ṣ, ḍ, ṭ and ẓ. The dot under ḥ marks a throat sound, not a heavy one."
+    },
+    {
+      "id": "ayn",
+      "prompt": "Which sign stands for the letter ʿayn?",
+      "options": [
+        "ʿ",
+        "ʾ",
+        "ḥ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The sign ʿ opens to the right. The sign ʾ is the hamza."
+    },
+    {
+      "id": "hamza",
+      "prompt": "The catch between the two halves of \"uh-oh\" is like which sound?",
+      "options": [
+        "The hamza (ʾ)",
+        "The ʿayn (ʿ)",
+        "The qāf (q)",
+        "The ḥāʾ (ḥ)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hamza is a short stop of the breath in the throat."
+    },
+    {
+      "id": "throat",
+      "prompt": "Where does Ibn al-Hajib place the ʿayn and the ḥāʾ?",
+      "options": [
+        "In the middle of the throat",
+        "At the far end of the throat",
+        "At the lips",
+        "At the tip of the tongue"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He gives the hamza, hāʾ and alif the far end, ʿayn and ḥāʾ the middle, ghayn and khāʾ the near end.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "its middle"
+      }
+    },
+    {
+      "id": "al",
+      "prompt": "What does al- mean?",
+      "options": [
+        "the",
+        "and",
+        "to",
+        "of"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is written onto the word it belongs to."
+    },
+    {
+      "id": "wal",
+      "prompt": "How does this app write \"and the book\"?",
+      "options": [
+        "wa-l-kitāb",
+        "wa-al-kitāb",
+        "wa kitāb",
+        "wal kitab"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After a vowel the a of al- is not said, so it is not written."
+    },
+    {
+      "id": "wa",
+      "prompt": "What does wa- mean?",
+      "options": [
+        "and",
+        "the",
+        "for",
+        "with"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is always joined to the word that follows."
+    },
+    {
+      "id": "digraph",
+      "kind": "match",
+      "prompt": "Match each letter with how it is written in Latin letters.",
+      "pairs": [
+        [
+          "ث",
+          "th"
+        ],
+        [
+          "ذ",
+          "dh"
+        ],
+        [
+          "خ",
+          "kh"
+        ],
+        [
+          "غ",
+          "gh"
+        ],
+        [
+          "ش",
+          "sh"
+        ]
+      ],
+      "explain": "Each pair of Latin letters stands for one Arabic letter."
+    },
+    {
+      "id": "dotted",
+      "kind": "match",
+      "prompt": "Match each letter with how it is written in Latin letters.",
+      "pairs": [
+        [
+          "ص",
+          "ṣ"
+        ],
+        [
+          "ض",
+          "ḍ"
+        ],
+        [
+          "ط",
+          "ṭ"
+        ],
+        [
+          "ظ",
+          "ẓ"
+        ],
+        [
+          "ح",
+          "ḥ"
+        ]
+      ],
+      "explain": "The dot below marks the four heavy letters, and the ḥ of the throat."
+    },
+    {
+      "id": "pause",
+      "prompt": "What happens to a last short vowel when the reader stops?",
+      "options": [
+        "It is dropped",
+        "It becomes long",
+        "It is said louder"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al-kitābu becomes al-kitāb at a stop."
+    }
+  ]
+}
