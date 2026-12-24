@@ -28,6 +28,9 @@ an APK on the GitHub Releases page.
   Two new lessons check chains step by step: "Checking the chain of a famous story" ("the greater jihad", "seek
   knowledge even in China") and "The same test on an uncomfortable story" (the "satanic verses" report), with every
   critic named, also those who disagree. Twelve quiz questions each.
+- Five lessons on how the Quran is studied: occasions of revelation, abrogation (its three kinds and the
+  "verse of the sword"), the readings (qira'at), tafsir by transmission and by opinion, and legal, linguistic,
+  Sufi and Shia tafsir shown on one and the same verse. Twelve quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
