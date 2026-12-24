@@ -102,6 +102,15 @@ Newest first. The owner can reverse any of these.
   `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
 - Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
 
+### Lessons on tajweed
+- Owner asked for a tajweed trainer. These six lessons give the rules behind it, in a new module of Quranic sciences.
+- Judgment calls: whether tajweed is a duty is shown as six attributed views (Ibn al-Jazari, two groups reported by
+  al-Shirazi, the editor of the poem, Ibn Taymiyya, al-Yazdi), none called right. Lengths are given as the range in al-Dabba's notes, plus
+  al-Marsafi's figure for Hafs. Hafs is compared with Warsh only, from al-Dani. Example words in Warsh's reading were
+  spelled from al-Dani's rules, which the lesson says. The halves of a poem's line are parted by a stroke, because
+  three dots would look like something left out.
+- The lessons are not on My path yet: the path thread decides where they fit. They are open in Explore.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.
@@ -968,15 +977,6 @@ Each entry names the audit item it closes.
   - The lesson title test dragged past the end of a short lesson, where Android stretches the whole
     screen for a moment. It now scrolls exactly to the end and checks the title at every step on the way.
 
-## Law lessons: quotes that stopped before an exception (2026-12-24, law lessons thread, owner's 48-hour hand-over)
-- **Why:** a second reading of the law lessons found quotes that were word for word right but ended just before an
-  exception, a condition or a harsher sentence. The page was opened again for every point before changing it.
-- **Judgment calls:**
-  - Lesson text says in plain words what the added part changes; the quote is lengthened or a new one follows it.
-    New sources go at the end of a list, so the quiz questions keep pointing at the right quote.
-  - The two passages hidden as severe (al-Sistani on acts without taqlid, Khalil on touching and wudu) are not here:
-    their full wording comes in its own pull request and needs the owner's yes.
-  - fiqh.madhabs.2, .3, .5, .7 and .8 wait until PR 113, which edits the same lessons, is merged.
 ## Seven finished features in one pull request, and fewer conflicts (2026-12-24, queue thread, owner's 48-hour hand-over)
 - **Why:** each of them conflicted with the next in `lib/main.dart`, so every merge cost the others a full
   round of checks.
@@ -998,3 +998,24 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
+## Lessons batch 12: the calendar (2026-12-24, night)
+
+- **What:** new lesson foundations.calendar.1 (new module "The Islamic calendar" in Foundations, on My
+  path after foundations.vocabulary.1, built on foundations.core-beliefs.2), from the textbook
+  report's ranking.
+- **Judgment calls:**
+  - *Starting out, but with the schools:* the textbooks teach the calendar early, so it sits in the first
+    stage. The fiqh questions (the day of doubt, far-away sightings) are kept as short position tables
+    rather than left for later, because they explain why Muslims start Ramadan on different days.
+  - *General facts listed as open:* the month names, the year of about 354 days and the list of main dates
+    are not quoted from a book; they are listed in openIssues instead of being given false sources.
+  - *'Ashura from both sides:* the Sunni manuals' fast and the Ja'fari manual's fast "in the manner of
+    grief" are shown side by side; the reason for the grief is not given, because the passage does not
+    give it.
+  - *New terms:* hilal, ashhur-hurum, nasi, yawm-al-shakk, ashura (root decisions asked of the Arabic
+    path thread).
+- **Independent review:** a reviewer agent found 12 points, none severe; all were checked and applied:
+  the summary no longer says all manuals agree on thirty days (one report from Ahmad differs), the bans
+  on fasting the Eids are credited to the two manuals quoted, al-Hidaya's ruling on intending Ramadan on
+  the day of doubt is added, the Hanbali 'Ashura passage is added, and the 'Ashura report now names the
+  Jews of Medina (al-Bukhari 2004).
