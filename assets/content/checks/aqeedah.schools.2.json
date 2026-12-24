@@ -54,6 +54,140 @@
         "source": 1,
         "find": "Imru' al-Qays"
       }
+    },
+    {
+      "id": "own-book",
+      "prompt": "Which book on creed did al-Maturidi himself write?",
+      "options": [
+        "Kitab al-Tawhid",
+        "Lum'at al-I'tiqad",
+        "al-Insaf",
+        "al-I'tiqadat"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson takes the Maturidi answer from Kitab al-Tawhid, al-Maturidi's own book. The other three are quoted for the Athari, Ash'ari and Twelver answers."
+    },
+    {
+      "id": "not-other",
+      "prompt": "Al-Maturidi argues that God's speech is not something other than God. What would follow, he says, if it were?",
+      "options": [
+        "God would need something else, a mark of being originated",
+        "God would have had no way to speak to Moses at all",
+        "The Quran would have no fixed letters or words",
+        "People would not be allowed to recite the Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Maturidi calls this \"the mark of need and the sign of being originated\". So he concludes that God's speech is not other than God, and therefore not created.",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 0,
+        "find": "the mark of need"
+      }
+    },
+    {
+      "id": "recited",
+      "prompt": "According to Kitab al-Tawhid, may what we hear people recite be called \"God's speech\"?",
+      "options": [
+        "Yes, although what is heard is created",
+        "Yes, because what is heard is uncreated",
+        "No, because what is heard is created",
+        "No, only what Moses heard may be called that"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Maturidi allows the name, as people also use it for letters, poems and sayings. He adds that what is heard is one of the created things.",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 1,
+        "find": "It is permissible to call"
+      }
+    },
+    {
+      "id": "letters-athari",
+      "prompt": "What do the Maturidi Kitab al-Tawhid and the Athari Lum'at al-I'tiqad say about the letters of the Quran?",
+      "options": [
+        "Maturidi: the letters we hear are created. Athari: the letters belong to the uncreated Quran.",
+        "Maturidi: the letters belong to the uncreated Quran. Athari: the letters we hear are created.",
+        "Both: the letters we hear are created",
+        "Both: the letters belong to the uncreated Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both books say that God's speech is not created. They part over the letters: the Athari book says the uncreated Quran is suras, verses, letters and words.",
+      "ref": {
+        "block": 4,
+        "position": 2,
+        "source": 1,
+        "find": "letters and words"
+      }
+    },
+    {
+      "id": "beside",
+      "prompt": "Al-Saffarini counts the Maturidiyya among the groups of ahl al-sunna wa-l-jama'a. Which others does he list?",
+      "options": [
+        "The Athariyya",
+        "The Ash'ariyya",
+        "The Mu'tazila",
+        "The Zaydiyya"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Saffarini lists three groups: the Athariyya, the Ash'ariyya and the Maturidiyya. The Mu'tazila and the Zaydiyya are not on his list.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "whose imam is Abu Mansur al-Maturidi"
+      }
+    },
+    {
+      "id": "by-himself",
+      "prompt": "According to Kitab al-Tawhid, how is God speaking, powerful and knowing?",
+      "options": [
+        "By himself",
+        "Through something other than himself",
+        "Through letters and sounds",
+        "Only since he created the world"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Maturidi reaches this by ruling out the alternative, that God's speech is something other than God. That would show need in God.",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 0,
+        "find": "powerful and knowing by himself"
+      }
+    },
+    {
+      "id": "sorting",
+      "prompt": "How does the Ash'ari author al-Shahrastani bring order to the many disagreements between the schools?",
+      "options": [
+        "He sorts them under four great principles",
+        "He sorts them by the city of each founder",
+        "He sorts them by the school of law",
+        "He sorts them under the five pillars"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "His four principles start with God's attributes, then predestination and justice, then the promise and the threat, and lastly topics such as messengership and the imamate.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "أربع قواعد"
+      }
     }
   ]
 }
