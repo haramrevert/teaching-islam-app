@@ -81,6 +81,50 @@
           "image": "assets/looks/desert.webp"
         }
       ]
+    },
+    {
+      "id": "map-moments",
+      "version": 1,
+      "title": "What should happen on the map when you pass a topic?",
+      "intro": "Press each one a few times. A good one is still pleasant the tenth time. If your phone is set to reduce movement, the map only changes, without the light.",
+      "scale": ["Not at all", "Very much"],
+      "preview": "map-moment",
+      "variants": [
+        {
+          "id": "light",
+          "title": "Line of light",
+          "description": "The topic fills, then light runs along the lines to what it opens. This is what the app does now."
+        },
+        {
+          "id": "ring",
+          "title": "Widening ring",
+          "description": "The topic fills and one wide ring spreads from it."
+        },
+        {
+          "id": "path",
+          "title": "Whole path",
+          "description": "Light runs along the path that led to the topic, and then it fills."
+        }
+      ]
+    },
+    {
+      "id": "map-start",
+      "version": 1,
+      "title": "What should the Map tab open on?",
+      "intro": "Think of coming back to the app after a day or two. The other one is always a tap away.",
+      "scale": ["Not at all", "Very well"],
+      "variants": [
+        {
+          "id": "whole",
+          "title": "The whole map",
+          "description": "Every subject at once. This is what the app does now."
+        },
+        {
+          "id": "current",
+          "title": "The subject you are working on",
+          "description": "Straight to your next topic, with the whole map one tap away."
+        }
+      ]
     }
   ]
 }
