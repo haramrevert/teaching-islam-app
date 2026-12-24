@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/memorize/memorize_progress.dart';
 import '../features/backup/backup_screen.dart';
 import '../features/presentation/presentation_prefs.dart';
 import '../features/presentation/presentation_screen.dart';
@@ -159,7 +160,9 @@ class SettingsScreen extends StatelessWidget {
                   await PeopleScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
-                  await GameScope.maybeOf(context)?.reset();
+                  // The memorized verses stay, so their suras stay on the map.
+                  await GameScope.maybeOf(context)
+                      ?.reset(keep: '$memorizeTreeId:');
                 }
                 if (context.mounted) {
                   await FlashPileScope.maybeOf(context)?.reset();

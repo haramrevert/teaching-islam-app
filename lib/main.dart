@@ -87,6 +87,7 @@ Future<void> main() async {
   await sync.sync();
   SkillReviewLink(skills: skills, bank: bank, store: review);
   await GameSync(track: track, bank: bank, review: review, game: game).sync();
+  await syncSuras(game, memorize, studied: false);
   runApp(
     TeachingIslamApp(
       content: content,

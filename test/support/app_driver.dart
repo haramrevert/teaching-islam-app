@@ -9,6 +9,7 @@ import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
+import 'package:teaching_islam/features/memorize/memorize_progress.dart';
 import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
@@ -68,6 +69,7 @@ Future<RunningApp> startApp(
     link = SkillReviewLink(skills: skills, bank: bank, store: review);
     gameSync = GameSync(track: track, bank: bank, review: review, game: game);
     await gameSync.sync();
+    await syncSuras(game, memorize!, studied: false);
     flashes = FlashPile(track: track, content: content);
     await flashes.sync();
   });

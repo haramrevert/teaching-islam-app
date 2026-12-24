@@ -44,17 +44,22 @@ TreeDef memorizeTree() {
 }
 
 /// Brings the map up to date after a session: a sura is passed when every verse was said
-/// from memory, and remembered when all of them have settled into old revision.
-Future<void> syncSuras(GameStore game, MemorizeStore store) async {
+/// from memory, and remembered when all of them have settled into old revision. [studied]
+/// is false for what was memorized before the map existed.
+Future<void> syncSuras(
+  GameStore game,
+  MemorizeStore store, {
+  bool studied = true,
+}) async {
   for (var s = 1; s <= 114; s++) {
     final state = store.stateOf(s);
     if (state == SuraState.unfinished) continue;
     final id = _topicOf(s);
     if (!game.passed.contains(id)) {
-      await game.passTopic(id, section: memorizeTreeId);
+      await game.passTopic(id, section: memorizeTreeId, studied: studied);
     }
     if (state == SuraState.settled && !game.rooted.contains(id)) {
-      await game.rootTopic(id, section: memorizeTreeId);
+      await game.rootTopic(id, section: memorizeTreeId, studied: studied);
     }
   }
 }
