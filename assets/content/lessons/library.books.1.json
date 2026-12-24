@@ -1,0 +1,513 @@
+{
+  "kind": "lesson",
+  "id": "library.books.1",
+  "section": "library",
+  "module": "books",
+  "order": 1,
+  "stage": "sources",
+  "title": "How books were made and lost",
+  "summary": "Dictated from a palm tree, copied, compared, looted, washed and typed: how a book travelled from its author to your screen, and how far you can trust the story of the library of Alexandria.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "This app shows you words from books that are hundreds of years old, some of them more than a thousand. Between the author's hand and your screen stand people who listened, copied, compared, sold, stole, burned and typed. Most of them left no name. If you know what they did, you can see what a quote rests on, why two printings of one book can differ, and why some books are only a title today.\n\nThree names to keep: **Ibn al-Nadim**, a bookseller, **al-Khatib al-Baghdadi**, a hadith scholar, and **Harun**, a modern editor."
+    },
+    {
+      "type": "text",
+      "markdown": "**A book that began as a voice.** Many teachers did not hand out a book. They spoke, and the class wrote. If the class was big, a man with a strong voice repeated each sentence. Al-Dhahabi (d. 748 AH) of Damascus tells of the hadith teacher 'Asim ibn 'Ali in Baghdad, under the caliph al-Mu'tasim. The number is an estimate, and it was made by men used to counting sheep:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "9",
+          "page": "263",
+          "url": "https://shamela.ws/book/10906/5929",
+          "quote": "قال عمر بن حفص السدوسي: سمعنا من عاصم بن علي، فوجه المعتصم من يحزر مجلسه في رحبة النخل التي في جامع الرصافة، وكان يجلس على سطح، وينتشر الناس، حتى إني سمعته يوما يقول: حدثنا الليث بن سعد، ويستعاد. فأعاد أربع عشرة مرة، والناس لا يسمعون، وكان هارون المستملي يركب نخلة معوجة يستملي عليها، فبلغ المعتصم كثرة الخلق، فأمر بحزرهم، فوجه بقطاعي الغنم، فحزروا المجلس عشرين ومائة ألف",
+          "quoteTranslation": "'Umar ibn Hafs al-Sadusi said: We heard hadith from 'Asim ibn 'Ali. Al-Mu'tasim sent someone to estimate the size of his class, on the open ground with the palm trees at the mosque of al-Rusafa. He used to sit on a roof, and the people spread out. One day I even heard him say: \"Al-Layth ibn Sa'd told us\", and he was asked to repeat it. He repeated it fourteen times, and the people could not hear. Harun, who called out the dictation, used to climb a bent palm tree and call it out from there. Word of the great crowd reached al-Mu'tasim, and he gave orders to estimate them. He sent the men who count sheep, and they put the class at a hundred and twenty thousand."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**One lecture, two books.** Al-Farra' was a grammarian of Kufa who dictated from memory. 'Abd al-Salam **Harun** (d. 1408 AH), the Egyptian editor you will meet again at the end, passes on a report from him by way of al-Khatib al-Baghdadi. A student explains why two copies of the same work did not agree:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahqiq-al-nusus-harun",
+          "page": "32",
+          "url": "https://shamela.ws/book/7300/31",
+          "quote": "كان الفراء يخرج إلينا وقد لبس ثيابه في المسجد الذي في خندق عبوية، وعلى رأسه قلنسوة كبيرة، فيجلس فيقرأ أبو طلحة الناقظ عشرا من القرآن، ثم يقول له: أمسك. فيملي من حفظه المجلس، ثم يجيء سلمة بعد أن ننصرف نحن، فيأخذ كتاب بعضنا فيقرأ عليه، ويزيد وينقص، فمن هنا وقع الاختلاف بين النسختين",
+          "quoteTranslation": "[Muhammad ibn al-Jahm:] Al-Farra' used to come out to us, dressed, in the mosque in the trench of 'Abbuya, with a big cap on his head. He sat down, and Abu Talha al-Naqit [this copy has al-Naqiz] recited ten verses of the Quran. Then he said to him: \"Stop\", and he dictated the class from memory. Then Salama used to come after we had left. He took the notebook of one of us, read it to him, and he added and took away. From this came the difference between the two copies."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Written is not enough.** A fresh copy had to be read against the book it came from. Al-Qadi 'Iyad (d. 544 AH), a Maliki judge of the Muslim West, calls this a duty that cannot be skipped. A man should not even trust what his own hand has copied. The father in the second quote is 'Urwa, a scholar of Medina and a nephew of the Prophet's wife 'A'isha:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilma-iyad",
+          "page": "160",
+          "url": "https://shamela.ws/book/6030/158",
+          "quote": "نسخ نفسه بيده ما لم يقابل ويصحح فإن الفكر يذهب والقلب يسهو والنظر يزيغ والقلم يطغى",
+          "quoteTranslation": "[Nor may he rely on] what he copied himself with his own hand, as long as he has not compared and corrected it. For the mind wanders, the heart forgets, the eye strays, and the pen oversteps."
+        },
+        {
+          "kind": "book",
+          "book": "al-ilma-iyad",
+          "page": "160",
+          "url": "https://shamela.ws/book/6030/158",
+          "quote": "عن هشام بن عروة قال قال لي أبي أكتبت قلت نعم قال قابلت قلت لا قال لم تكتب يا بني",
+          "quoteTranslation": "From Hisham ibn 'Urwa, who said: My father said to me: \"Have you written it?\" I said: \"Yes.\" He said: \"Have you compared it?\" I said: \"No.\" He said: \"Then you have not written, my son.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِجَازَة",
+        "transliteration": "ijāza",
+        "translation": "permission to pass on a book or a hadith"
+      },
+      "terms": [
+        "ijaza"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The right to pass a book on.** A book was meant to have a line of people behind it, back to the author. The best link was to hear it from a teacher or read it to him. An **ijaza** is a permission that could take the place of this. In 'Iyad's book a man brings Malik (d. 179 AH) a copy of Malik's own law book, the *Muwatta'*. Notice that he says he has compared it. How far an ijaza went was disputed, and the lesson *How knowledge was organised* tells of one for a baby:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilma-iyad",
+          "page": "90",
+          "url": "https://shamela.ws/book/6030/88",
+          "quote": "كنت عند مالك بن أنس فجاءه رجل يحمل الموطأ في كسائه فقال له يا أبا عبد الله هذا موطؤك قد كتبته وقابلته فأجزه لي قال قد فعلت قال فكيف أقول حدثنا مالك أو أخبرنا مالك قال قل أيهما شئت",
+          "quoteTranslation": "[Ibn Wahb, a student of Malik:] I was with Malik ibn Anas when a man came to him carrying the Muwatta' in his cloak. He said to him: \"Abu 'Abd Allah, this is your Muwatta'. I have written it and compared it, so give me permission for it.\" He said: \"I have done so.\" He said: \"Then how shall I say it: 'Malik narrated to us' or 'Malik informed us'?\" He said: \"Say whichever of the two you like.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**From skin to paper.** **Ibn al-Nadim** (d. about 380 AH) lists what people wrote on: clay, copper, silk, papyrus, animal skins, shoulder bones of camels, palm stalks. On the paper of Khurasan, in the east, he has only conflicting reports. He also tells of a time when Baghdad was so short of parchment that old sheets were wiped and used again. The verb for the wiping, *maha*, will come back in this lesson:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-fihrist-ibn-al-nadim",
+          "page": "36",
+          "url": "https://shamela.ws/book/7642/30",
+          "quote": "فأما الورق الخراساني فيعمل من الكتان ويقال أنه حدث في أيام بني أمية وقيل في الدولة العباسية وقيل إنه قديم العمل وقيل إنه حديث وقيل أن صناعا من الصين عملوه بخراسان على مثال الورق الصيني ... أقام الناس ببغداد سنين لا يكتبون إلا في الطروس لأن الدواوين نهبت في أيام محمد بن زبيدة وكانت في جلود فكانت تمحا ويكتب فيها",
+          "quoteTranslation": "As for the paper of Khurasan, it is made from flax. It is said that it came up in the days of the Umayyads, and it is said under the Abbasids. It is said that it was made of old, and it is said that it is new. And it is said that craftsmen from China made it in Khurasan after the model of Chinese paper ... For years the people of Baghdad wrote only on wiped sheets, because the archives had been looted in the days of Muhammad ibn Zubayda [the caliph al-Amin]. They were on skins, and these were wiped and written on."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وَرَّاق",
+        "transliteration": "warrāq",
+        "translation": "a copyist who also sold books"
+      },
+      "terms": [
+        "warraq"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A trade grows up.** Ibn Khaldun (d. 808 AH), the historian from Tunis, gives a chapter to the men who lived from books. He ties the trade to big cities and rich states, and the paper to an official of the early Abbasids:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "532",
+          "url": "https://shamela.ws/book/12320/530",
+          "quote": "وجاءت صناعة الوراقين المعانين للانتساخ والتصحيح والتجليد وسائر الأمور الكتبية والدواوين واختصت بالأمصار العظيمة العمران ... ثم طما بحر التآليف والتدوين وكثر ترسيل السلطان وصكوكه وضاق الرق عن ذلك. فأشار الفضل بن يحيى بصناعة الكاغد وصنعه وكتب فيه رسائل السلطان وصكوكه",
+          "quoteTranslation": "Then came the craft of the copyists, who worked at copying, correcting, binding and everything else to do with books and records. It belonged to the great and populous cities ... Then the sea of writings and records swelled. The letters and deeds of the ruler became many, and parchment no longer sufficed for them. So al-Fadl ibn Yahya advised that paper be made. He had it made, and the letters and deeds of the ruler were written on it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The bookseller's catalogue.** Ibn al-Nadim lived among such men in Baghdad, and books passed through his hands. Again and again he writes in his *Fihrist* that he saw a work, or saw it in a certain man's handwriting. His preface says what he wanted. For many of the books he lists, his entry may be all you will find:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-fihrist-ibn-al-nadim",
+          "page": "7",
+          "url": "https://shamela.ws/book/7642/3",
+          "quote": "هذا فهرست كتب جميع الأمم، من العرب والعجم، الموجود منها بلغة العرب وقلمها، في أصناف العلوم وأخبار مصنفيها، وطبقات مؤلفيها، وأنسابهم وتاريخ مواليدهم، ومبلغ أعمارهم وأوقات وفاتهم، وأماكن بلدانهم ومناقبهم ومثالبهم، منذ ابتداء كل علم اخترع إلى عصرنا هذا، وهو سنة سبع وسبعين وثلاثمائة للهجرة",
+          "quoteTranslation": "This is a catalogue of the books of all nations, Arab and non-Arab, that exist in the language and script of the Arabs, on the different branches of knowledge, with reports about those who composed them and the classes of their authors, their family lines, the dates of their births, the length of their lives, the times of their deaths, where their towns lay, their merits and their faults, from the beginning of each science that was invented until this age of ours, which is the year three hundred and seventy-seven of the Hijra."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How mistakes grow.** Al-Jahiz (d. 255 AH), a writer of Basra, lets two sides argue about books translated from other languages. One side says that copyists ruin them step by step. The other answers that enough is left:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hayawan",
+          "volume": "1",
+          "page": "55",
+          "url": "https://shamela.ws/book/23775/52",
+          "quote": "وذلك أن نسخته لا يعدمها الخطأ، ثم ينسخ له من تلك النسخة من يزيده من الخطأ الذي يجده في النسخة. ثم لا ينقص منه ... ثم يصير هذا الكتاب بعد ذلك نسخة لإنسان آخر، فيسير فيه الوراق الثاني سيرة الوراق الأول؛ ولا يزال الكتاب تتداوله الأيدي الجانية، والأعراض المفسدة، حتى يصير غلطا صرفا، وكذبا مصمتا",
+          "quoteTranslation": "[The one side:] His copy is never free of mistakes. Then someone copies from that copy for him who adds to the mistakes he finds in it, and does not take any away ... After that this book becomes the master copy for another man, and the second copyist does with it what the first copyist did. The book goes on being handed from one guilty hand to the next, and through one damaging accident after another, until it turns into sheer error and solid falsehood."
+        },
+        {
+          "kind": "book",
+          "book": "al-hayawan",
+          "volume": "1",
+          "page": "56",
+          "url": "https://shamela.ws/book/23775/53",
+          "quote": "وكتب كثيرة لا تحصى فيها بلاغ للناس، وإن كانت مختلفة ومنقوصة مظلومة ومغيرة، فالباقي كاف شاف",
+          "quoteTranslation": "[The other side:] ... and many books, more than can be counted, in which there is enough for people. Even if they are uneven, cut short, wronged and changed, what remains is enough and cures."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Dots in the wrong place.** In Arabic several letters have the same shape and differ only in their dots. Take these two words:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رَيْب",
+        "transliteration": "rayb",
+        "translation": "doubt"
+      }
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "زَيْت",
+        "transliteration": "zayt",
+        "translation": "oil"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "Harun tells a story, without a chain, about Hamza al-Zayyat, one of the famous reciters of the Quran. Surah 2 opens by saying that there is no **doubt** in the Book. His family name means \"the oil man\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahqiq-al-nusus-harun",
+          "page": "64",
+          "url": "https://shamela.ws/book/7300/70",
+          "quote": "وكان حمزة الزيات القارئ يتلو القرآن من المصاحف، فقرأ يوما وأبوه يسمع: ألم. ذلك الكتاب لا زيت فيه، فقال أبوه: دع المصحف وتلقن من أفواه الرجال",
+          "quoteTranslation": "Hamza al-Zayyat, the reciter, used to recite the Quran from written copies. One day he read, while his father was listening: \"Alif Lam Mim. That is the Book, no oil in it.\" His father said: \"Leave the written copy, and learn from the mouths of men!\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A house for comparing books.** The lesson on Muslim Spain tells of al-Hakam II (d. 366 AH), caliph in Cordoba, and his four hundred thousand volumes. 'Iyad adds a detail that a collector had told him. The palace had its own staff for copying, and a house style:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilma-iyad",
+          "page": "165",
+          "url": "https://shamela.ws/book/6030/163",
+          "quote": "وقد حدثني بعض من لقيته ممن يعتني بهذا الشأن أن كتب الحكم المستنصر بالله خرجت إلى أهل بيت المقابلة والنسخ بقصره برسوم منها بعض ما ذكرناه",
+          "quoteTranslation": "Someone I met who cares about this field told me that the books of al-Hakam al-Mustansir bi-llah went out to the people of the house of comparing and copying in his palace with rules, among them some of what we have mentioned."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The palace library of Cairo.** The Fatimids, Ismaili Shia caliphs, had one of the greatest. Al-Maqrizi (d. 845 AH), a Sunni historian of Cairo, copies older writers on it. When a famous dictionary was mentioned to the caliph al-'Aziz, his librarians brought out more than thirty copies. On the size of the whole his sources are far apart. He himself finds a very large number likely. When Saladin took the palace, he says, the books were sold off over years, and one official alone put a hundred thousand of them into the college he founded:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "2",
+          "page": "290",
+          "url": "https://shamela.ws/book/11566/748",
+          "quote": "وذكر عند العزيز بالله، كتاب العين للخليل بن أحمد، فأمر خزان دفاتره، فأخرجوا من خزانته نيفا وثلاثين نسخة من كتاب العين، منها نسخة بخط الخليل بن أحمد، وحمل إليه رجل نسخة من كتاب تاريخ الطبري: اشتراها بمائة دينار، فأمر العزيز الخزان، فأخرجوا من الخزانة ما ينيف عن عشرين نسخة من تاريخ الطبري، منها نسخة بخطه ... أربعون خزانة، خزانة من جملتها ثمانية عشر ألف كتاب من العلوم القديمة",
+          "quoteTranslation": "[From al-Musabbihi:] The Kitab al-'Ayn of al-Khalil ibn Ahmad was mentioned in the presence of al-'Aziz bi-llah. He gave an order to the keepers of his books, and they brought out of his store more than thirty copies of the Kitab al-'Ayn, one of them in the hand of al-Khalil ibn Ahmad. A man brought him a copy of al-Tabari's History that he had bought for a hundred dinars. Al-'Aziz gave an order to the keepers, and they brought out of the store more than twenty copies of al-Tabari's History, one of them in his own hand ... [From the book al-Dhakha'ir:] Forty stores, and one store among them held eighteen thousand books of the ancient sciences."
+        },
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "2",
+          "page": "292",
+          "url": "https://shamela.ws/book/11566/750",
+          "quote": "ويقال: إنها كانت تشتمل على ألف وستمائة ألف كتاب ... أن خزانة الكتب كانت تزيد على مائة وعشرين ألف مجلد",
+          "quoteTranslation": "[Ibn Abi Tayy:] It is said that it held one million six hundred thousand books ... [Ibn Abi Wasil:] The library had more than a hundred and twenty thousand volumes."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The hills of books.** In 461 AH the state could not pay its Turkish soldiers and officials. They took their wages in books, counted at a part of their value. The author of *al-Dhakha'ir*, who was in Egypt that year, saw twenty-five camels loaded with books on the way to a vizier's house. Other loads fell to the Lawata, a Berber people, on the way to Alexandria. He tells what slaves did with some of these books. Whom he means by \"the easterners\" he does not say here:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "2",
+          "page": "291",
+          "url": "https://shamela.ws/book/11566/749",
+          "quote": "التي أخذ جلودها عبيدهم، وإماؤهم برسم عمل ما يلبسونه في أرجلهم، وأحرق ورقها تأولا منهم أنها خرجت من قصر السلطان أعز الله أنصاره، وإن فيها كلام المشارقة الذي يخالف مذهبهم سوى ما غرق، وتلف، وحمل إلى سائر الأقطار، وبقي منها ما لم يحرق، وسفت عليه الرياح التراب، فصار تلالا باقية إلى اليوم في نواحي آثار تعرف: بتلال الكتب",
+          "quoteTranslation": "... whose bindings their slaves and slave women took to make what they wear on their feet. The leaves they burned, on the reasoning that they had come out of the palace of the sultan, God give strength to his helpers, and that they held the words of the easterners, which go against their school. This is apart from what sank, was ruined, or was carried to other lands. What was left of them unburned the winds covered with dust, and it became hills that remain to this day, in the area of ruins known as the Hills of the Books."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Scholars who destroyed their own books.** Not every loss came from outside. **Al-Khatib al-Baghdadi** (d. 463 AH), the hadith scholar of Baghdad, collected cases. He first gives the reason. 'Abida was a scholar of Kufa in the generation after the Prophet's companions, Shu'ba (d. 160 AH) a leading hadith scholar of Basra. 'Abida wipes his books, and here is the verb *maha* again:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "taqyid-al-ilm",
+          "page": "61",
+          "url": "https://shamela.ws/book/13089/109",
+          "quote": "وكان غير واحد من المتقدمين إذا حضرته الوفاة أتلف كتبه أو أوصى بإتلافها خوفا من أن تصير إلى من ليس من أهل العلم فلا يعرف أحكامها ويحمل جميع ما فيها على ظاهره , وربما زاد فيها ونقص فيكون ذلك منسوبا إلى كاتبها في الأصل",
+          "quoteTranslation": "More than one of the early scholars, when death came to him, destroyed his books or left instructions to destroy them. He feared that they would come to someone who is not one of the people of knowledge, who does not know their rulings and takes everything in them at face value, and who perhaps adds to them and takes away, so that this is then ascribed to the one who first wrote them."
+        },
+        {
+          "kind": "book",
+          "book": "taqyid-al-ilm",
+          "page": "61",
+          "url": "https://shamela.ws/book/13089/112",
+          "quote": "دعا عبيدة بكتبه عند موته فمحاها وقال: «أخشى أن يليها أحد بعدي فيضعوها في غير مواضعها",
+          "quoteTranslation": "'Abida called for his books when he was dying and wiped them out. He said: \"I fear that someone will get hold of them after me and that they will put them where they do not belong.\""
+        },
+        {
+          "kind": "book",
+          "book": "taqyid-al-ilm",
+          "page": "62",
+          "url": "https://shamela.ws/book/13089/114",
+          "quote": "قال: قال لي أبي: يا بني إذا أنا مت، فاغسل كتبي وادفنها , فلما مات غسلت كتبه ودفنتها",
+          "quoteTranslation": "[Sa'd, the son of Shu'ba:] My father said to me: \"My son, when I die, wash my books and bury them.\" When he died, I washed his books and buried them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"I know no sense in it.\"** Washing works because the ink came off and the sheet could be used again. Not everyone agreed with the custom. Al-Khatib also quotes Ahmad ibn Hanbal (d. 241 AH), after whom the Hanbali school is named, and answers him. Three centuries later al-Dhahabi adds a second reason, on the hadith scholar Abu Kurayb of Kufa:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "taqyid-al-ilm",
+          "page": "63",
+          "url": "https://shamela.ws/book/13089/119",
+          "quote": "سمعت أحمد بن حنبل، يقول: لا أعلم لدفن الكتب معنى , قلت لا معنى فيه إلا ما ذكرته والله أعلم",
+          "quoteTranslation": "[Al-Marwazi, his student:] I heard Ahmad ibn Hanbal say: \"I know no sense in burying books.\" I [al-Khatib] say: There is no sense in it except what I have mentioned, and God knows best."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "11",
+          "page": "396",
+          "url": "https://shamela.ws/book/10906/7335",
+          "quote": "أوصى أبو كريب بكتبه أن تدفن، فدفنت. قلت: فعل هذا بكتبه من الدفن والغسل والإحراق عدة من الحفاظ خوفا من أن يظفر بها محدث قليل الدين، فيغير فيها، ويزيد فيها، فينسب ذلك إلى الحافظ، أو أن أصوله كان فيها مقاطيع وواهيات ما حدث بها أبدا، وإنما انتخب من أصوله ما رواه وما بقي، فرغب عنه، وما وجدوا لذلك سوى الإعدام",
+          "quoteTranslation": "[Mutayyan:] Abu Kurayb left instructions that his books be buried, and they were buried. I [al-Dhahabi] say: A number of the masters did this with their books, by burying, washing and burning. They feared that a hadith teacher of little religion would get hold of them, change things in them and add to them, and that this would be ascribed to the master. Or his notebooks had in them broken chains and very weak hadiths that he never taught. He had only picked out of his notebooks what he narrated. What was left over he did not want, and they found nothing for it but to destroy it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A bitter end.** Abu Hayyan al-Tawhidi, an essayist of the fourth century AH, had other reasons. A judge wrote to tell him how ugly his deed was. Yaqut (d. 626 AH) tells of it in his dictionary of men of letters and copies the long answer. In it Abu Hayyan says that he had lost his son and his friends and had known hunger and begging. He also names older scholars who had buried, burned or torn up their books:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mujam-al-udaba",
+          "volume": "5",
+          "page": "1929",
+          "url": "https://shamela.ws/book/9788/1927",
+          "quote": "وكان أبو حيان قد أحرق كتبه في آخر عمره لقلة جدواها وضنا بها على من لا يعرف قدرها بعد موته",
+          "quoteTranslation": "[Yaqut:] Abu Hayyan had burned his books at the end of his life, because they had brought him so little, and because he begrudged them to those who would not know their worth after his death."
+        },
+        {
+          "kind": "book",
+          "book": "mujam-al-udaba",
+          "volume": "5",
+          "page": "1930",
+          "url": "https://shamela.ws/book/9788/1928",
+          "quote": "فشق علي أن أدعها لقوم يتلاعبون بها ويدنسون عرضي إذا نظروا فيها، ويشمتون بسهوي وغلطي إذا تصفحوها، ويتراءون نقصي وعيبي من أجلها",
+          "quoteTranslation": "[Abu Hayyan:] It was hard for me to leave them to people who would play with them and stain my honour when they looked into them, who would gloat over my slips and my errors when they leafed through them, and who would see my failings and my faults because of them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Burned by order.** Rulers burned books too, and these lessons show it with the sources:\n\n* the books of al-Ghazali, by order of the ruler of the Maghrib (*Al-Ghazali and Ibn Taymiyya*)\n* books of Ibn Hazm in Seville (*Ibn Hazm and Ibn Khaldun*)\n* Maliki law books under the Almohads, and al-Hakam's books of philosophy (*Muslim Spain in its own words*)\n* a scholar's books on philosophy and the stars in a square in Baghdad (*Science and medicine in Muslim lands*)\n\nThe books of the Twelver scholar al-Shaykh al-Tusi were burned in Baghdad as well. You read about him in the lesson on the Shia scholars."
+    },
+    {
+      "type": "text",
+      "markdown": "**The library of Alexandria: a short remark.** A well-known story says that the Muslims who took Egypt burned the great library there. It stands in Muslim books. 'Abd al-Latif al-Baghdadi (d. 629 AH), a physician, visited Alexandria and saw a very tall column. He gives no source for what he adds. In the digital copy the name of the commander 'Amr ibn al-'As stands as \"'Umar\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ifada-wa-al-itibar",
+          "page": "28",
+          "url": "https://shamela.ws/book/37031/23",
+          "quote": "وأرى أنه الرواق الذي كان يدرس فيه أرسوطاليس وشيعته من بعده، وأنه دار العلم التي بناها الإسكندر، حين بنى مدينته وفيها كانت خزانة الكتب التي أحرقها عمر بن العاص بإذن عمر رضي الله عنه",
+          "quoteTranslation": "I think that it is the portico in which Aristotle taught, and his followers after him, and that it is the house of learning that Alexander built when he built his city. In it was the store of books that 'Umar [read: 'Amr] ibn al-'As burned with the permission of 'Umar, God be pleased with him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The long version.** Al-Qifti (d. 646 AH), a vizier in Syria, tells it in his lives of the philosophers. John the Grammarian (Yahya al-Nahwi) had been a bishop in Alexandria and had lost his rank because he gave up the belief in the Trinity. 'Amr admires him. John asks for the royal books and tells how an old king had collected them. 'Amr says that he can do nothing without the caliph, and writes to 'Umar. Al-Qifti names no source either, and ends with an exclamation:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ikhbar-al-ulama-al-qifti",
+          "page": "265–266",
+          "url": "https://shamela.ws/book/26336/260",
+          "quote": "كتب الحكمة في الخزائن الملوكية وقد أوقعت الحوطة عليها ونحن محتاجون إليها ولا نفع لكم بها ... وأما الكتب التي ذكرتها فإن كان فيها ما يوافق كتاب الله ففي كتاب الله عنه غني وإن كان فيها ما يخالف كتاب الله فلا حاجة إليها فقدم بإعدامها فشرع عمرو بن العاص في تفرقتها على حمامات الإسكندرية وأحرقها في مواقدها وكرت عدة الحمامات يومئذ وأنسيتها وذكروا أنها استنفدت في مدة ستة أشهر فاسمع ما جرى واعجب",
+          "quoteTranslation": "[John:] \"The books of wisdom in the royal stores. You have put them under guard. We need them, and they are of no use to you\" ... [The caliph's letter:] \"As for the books that you mentioned: if there is in them what agrees with the Book of God, then with the Book of God one can do without it. If there is in them what goes against the Book of God, there is no need of them. So go ahead and destroy them.\" 'Amr ibn al-'As set about giving them out to the bathhouses of Alexandria, and burned them in their furnaces. The number of the bathhouses at that time was mentioned [so it seems, the copy has a slip here], and I have forgotten it. They say that they were used up in six months. Hear what happened, and marvel."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Almost the same letter, about Persia.** Ibn Khaldun has a reply of 'Umar with the same reasoning, but in another country and to another commander, Sa'd ibn Abi Waqqas. He gives no chain for it on this page:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "631",
+          "url": "https://shamela.ws/book/12320/629",
+          "quote": "ولما فتحت أرض فارس ووجدوا فيها كتبا كثيرة كتب سعد بن أبي وقاص إلى عمر بن الخطاب ليستأذنه في شأنها وتنقيلها للمسلمين. فكتب إليه عمر أن اطرحوها في الماء. فإن يكن ما فيها هدى فقد هدانا الله بأهدى منه وإن يكن ضلالا فقد كفانا الله. فطرحوها في الماء أو في النار وذهبت علوم الفرس فيها عن أن تصل إلينا",
+          "quoteTranslation": "When the land of Persia was conquered and they found many books in it, Sa'd ibn Abi Waqqas wrote to 'Umar ibn al-Khattab to ask his permission about them and about passing them on to the Muslims. 'Umar wrote to him: \"Throw them into the water. If what is in them is guidance, God has guided us with something that guides better than it. If it is error, God has spared us it.\" So they threw them into the water, or into the fire, and the sciences of the Persians were lost with them and did not reach us."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What the older books have.** 'Abd al-Latif and al-Qifti wrote some six hundred years after the conquest. For this lesson a computer searched the digital copies of four older histories for words such as books, library and burning near the name of Alexandria: Ibn 'Abd al-Hakam on Egypt, al-Baladhuri, al-Ya'qubi and al-Tabari. The story did not turn up. That is a word search and not a reading of the four books, and other old books were not searched. Silence would not prove that nothing happened either. What you can see is that these two authors wrote late and do not say from whom they have it. Ibn 'Abd al-Hakam (d. 257 AH), himself an Egyptian, does have a letter of 'Amr that counts what he found. Bathhouses are in it, a library is not:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "futuh-misr",
+          "page": "106",
+          "url": "https://shamela.ws/book/11404/101",
+          "quote": "فإنى فتحت مدينة لا أصف ما فيها، غير أنى أصبت فيها أربعة آلاف منية بأربعة آلاف حمام، وأربعين ألف يهودى عليهم الجزية، وأربعمائة ملهى للملوك",
+          "quoteTranslation": "I have conquered a city that I will not describe, except that I found in it four thousand villas with four thousand baths, forty thousand Jews who owe the jizya, and four hundred places of entertainment for the kings."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Baghdad, 656 AH.** The lesson on the Mongols tells of the fall of the city. Ibn Khaldun, who lived more than a century later, writes about its books. The last words give a reason, and he marks it as the Mongols' own claim:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "3",
+          "page": "663",
+          "url": "https://shamela.ws/book/12320/2108",
+          "quote": "وألقيت كتب العلم التي كانت بخزائنهم جميعها في دجلة، وكانت شيئا لا يعبر عنه مقابلة في زعمهم بما فعله المسلمون لأول الفتح في كتب الفرس وعلومهم",
+          "quoteTranslation": "The books of learning that were in their [the caliphs'] stores were all thrown into the Tigris. They were something that cannot be put into words. It was, so they claimed, in return for what the Muslims had done at the first conquest with the books and the sciences of the Persians."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"All\" is a big word.** Nasir al-Din al-Tusi, an astronomer and Twelver scholar who served the Mongol ruler Hulagu, built an observatory at Maragha in Iran. He is not the al-Tusi whose books were burned. Al-Safadi (d. 764 AH), a Sunni writer of biographies, says where its library came from:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wafi-bi-al-wafayat",
+          "volume": "1",
+          "page": "147",
+          "url": "https://shamela.ws/book/6677/119",
+          "quote": "فابتنى بمدينة مراغة قبة ورصدا عظيما واتخذ في ذلك خزانة عظيمة فسيحة الأرجاء وملأها من الكتب التي نهبت من بغداد والشام والجزيرة حتى تجمع فيها زيادة على أربع مائة ألف مجلد",
+          "quoteTranslation": "In the city of Maragha he built a dome and a great observatory. For it he set up a great and spacious library and filled it with the books that had been looted from Baghdad, Syria and the Jazira [northern Iraq], until more than four hundred thousand volumes were gathered in it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How a book is edited today.** Old books are now printed from manuscripts. The editor looks for the author's own copy or, if it is lost, the oldest and best copies. He compares them and notes the differences at the foot of the page. Two editors who work from different copies can print different texts. Harun published a guide to this work. His main rule is to change nothing. Even an author's own mistake stays in the text. Verses of the Quran are his exception: there he corrects the text itself:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahqiq-al-nusus-harun",
+          "page": "44",
+          "url": "https://shamela.ws/book/7300/49",
+          "quote": "ومعناه أن يؤدي الكتاب أداء صادقا كما وضعه مؤلفه كما وكيفا بقدر الإمكان، فليس معنى تحقيق الكتاب أن نلتمس للأسلوب النازل أسلوبا هو أعلى منه، أو نحل كلمة صحيحة محل أخرى صحيحة بدعوى أن أولاهما أولى بمكانها، أو أجمل، أو أوفق",
+          "quoteTranslation": "It means that the book is given faithfully as its author set it down, in quantity and in quality, as far as possible. Editing a book does not mean that we look for a higher style in place of a low style, or put one correct word in the place of another correct word because we claim that the one fits its place better, or is more beautiful, or more suitable."
+        },
+        {
+          "kind": "book",
+          "book": "tahqiq-al-nusus-harun",
+          "page": "45",
+          "url": "https://shamela.ws/book/7300/50",
+          "quote": "فالجواب أن المحقق إن فطن إلى شيء من ذلك الخطأ نبه عليه في الحاشية أو في آخر الكتاب وبين وجه الصواب فيه",
+          "quoteTranslation": "[What to do with a mistake?] The answer is that the editor, if he notices any such mistake, points it out in the margin or at the end of the book and makes clear what is correct."
+        },
+        {
+          "kind": "book",
+          "book": "tahqiq-al-nusus-harun",
+          "page": "59",
+          "url": "https://shamela.ws/book/7300/65",
+          "quote": "فوضعت لنفسي منهجا بعد قراءتي للكتاب سبع مرات، منها ست مرات اقتضاها معارضتي لكل مخطوط على حدة",
+          "quoteTranslation": "[On al-Jahiz's al-Hayawan:] I set myself a method after reading the book seven times. Six of these were needed for comparing each manuscript separately."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two books, two letters.** Al-Suyuti (d. 911 AH) of Cairo wrote about himself that his \"tools\" were now complete. His rival al-Sakhawi copied the sentence. In the digital copy of al-Suyuti's own book the tools are for *jihad*, for fighting. Three other digital copies have the same word. In al-Sakhawi's book they are for *ijtihad*, for working out rulings. In Arabic script the second word has two letters more. The passage speaks of the sciences he has mastered, so the second fits:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "husn-al-muhadara",
+          "volume": "1",
+          "page": "339",
+          "url": "https://shamela.ws/book/3283/344",
+          "quote": "وقد كملت عندي الآن آلات الجهاد بحمد الله تعالى؛ أقول ذلك تحدثا بنعمة الله تعالى لا فخرا",
+          "quoteTranslation": "The tools of jihad are now complete in me, praise be to God Most High. I say this to speak of the blessing of God Most High, not out of pride."
+        },
+        {
+          "kind": "book",
+          "book": "al-daw-al-lami",
+          "volume": "4",
+          "page": "67",
+          "url": "https://shamela.ws/book/6675/1096",
+          "quote": "وقد كملت عندي آلات الاجتهاد بحمد الله",
+          "quoteTranslation": "[Al-Sakhawi, quoting him:] \"The tools of ijtihad are complete in me, praise be to God.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The newest copyists.** Digital libraries like Shamela, to which most quotes in this app lead, put thousands of books in your pocket. Somebody typed or scanned them. A slip may be new, or it may come from the printed book. Without the printed page you cannot tell, and for the slips in this lesson the printed pages were not seen. You saw \"'Umar\" for \"'Amr\". Here is the digital copy of al-Qifti just before the caliph's letter. Read it aloud and you will hear a whole line come twice:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ikhbar-al-ulama-al-qifti",
+          "page": "266",
+          "url": "https://shamela.ws/book/26336/261",
+          "quote": "وكتب إلى عمر وعرفه قول يحيى الذي ذكرناه واستأذنه ما الذي يصنع فيها فورد عليه كتاب عمر يقول فيه وأما الكتب التي ذكرناه واستأذنه ما الذي يصنع فيها فورد عليه كتاب عمر يقول فيه وأما الكتب التي ذكرتها",
+          "quoteTranslation": "He wrote to 'Umar and told him what John had said, which we have mentioned, and asked him what he should do with them. Then the letter of 'Umar came to him, saying in it: \"As for the books that we have mentioned, and asked him what he should do with them. Then the letter of 'Umar came to him, saying in it: \"As for the books that you mentioned ...\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** For centuries a book lived by being heard, copied and compared, and careful people distrusted even their own hand. Books were lost to soldiers, rulers, water and fire, and some to their own authors. When you read that a library was burned, ask who says so, how long after, and from whom he has it. When a quote sounds strange, open a second printing before you build on it."
+    }
+  ],
+  "terms": [
+    "ijaza",
+    "warraq"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Stated without a quote: who the persons are in a few words (al-Farra' as a grammarian of Kufa, Shu'ba as a hadith scholar of Basra, al-Qifti as a vizier in Syria, Ibn Wahb as a student of Malik, Hamza as one of the famous reciters, Abu Kurayb of Kufa), that al-Fadl ibn Yahya was an official of the early Abbasids, that Muhammad ibn Zubayda is al-Amin, that Nasir al-Din al-Tusi was a Twelver, that the Lawata were Berbers, that the Jazira is northern Iraq, that al-Hakam II died in 366 AH, that 'Urwa was a nephew of 'A'isha, that 'Abida was a scholar of Kufa, and what the pointers to other lessons say.",
+      "Stated without a quote: that Ibn al-Nadim was a bookseller (the Shamela record calls him al-Warraq) and that he often writes that he saw a work or a handwriting (seen in the Fihrist, for example pp. 21, 46, 287, 299).",
+      "The sentence about the four older histories rests on a computer's word search in their digital texts (books, their books, library, stores, notebooks, burning, philosophers, wise men, the Grammarian, within 1200 letters of the name Alexandria), done twice with different word lists, not on a reading. Al-Mas'udi, Ibn al-Athir and the Christian historians of Egypt were not searched.",
+      "The story of the two copies of al-Farra' and the story of Hamza are taken from Harun's modern book, not from the older books he cites. Two digital copies of al-Khatib's Tarikh Baghdad have al-Naqit, not al-Naqiz, and the same 'Abbuya.",
+      "\"'Umar\" for \"'Amr\" in 'Abd al-Latif stands in the one digital copy that was read. The doubled line in al-Qifti stands in two digital copies, and \"jihad\" for \"ijtihad\" in al-Suyuti in four. The printed pages were not seen, so it is open whether the slips are in the printed books.",
+      "In Harun's book the reading of al-Hayawan is his own report. The edition of al-Hayawan quoted here is another one (Dar al-Kutub al-'Ilmiyya)."
+    ]
+  }
+}

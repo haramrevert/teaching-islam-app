@@ -271,7 +271,10 @@ writer, not a correctness problem.
 and Shifa' al-Ghalil aren't quoted yet. The charge is already reported as his claim and listed in
 openIssues. The writer will add the note once those passages are cut and checked.
 
-### F24. Four prerequisite links to add or reorder (writer, P3)
+### F24. Four prerequisite links to add or reorder (writer, P3) [1 and 4 done; 2 and 3 not needed]
+Checked again on 24 Dec. 2: My path has since moved the theological schools before the early sects. 3: both
+lessons are written, and the one on grades explains what it needs of the narrators itself.
+
 `assets/content/prerequisites.json` passes its own checks (every id exists, no loops, My path never puts
 a lesson before one it builds on; `tool/check_content.py` 0 errors, 0 warnings). Read for sense against
 each lesson's text, the order holds up, with four suggestions. Each one keeps the stage rule, so the
