@@ -18,8 +18,7 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- Three new law lessons, with 12 "Check yourself" questions each: "Husband and wife: duties, disobedience and Quran
-  4:34", "Dhimma and the status of non-Muslims" (until now empty) and "Slavery in the law books". Five schools, each from its own books.
+- Three new law lessons, with 12 "Check yourself" questions each: "Husband and wife, and Quran 4:34", "Dhimma and the status of non-Muslims" (until now empty) and "Slavery in the law books". Five schools, each from its own books.
 - Six law topics that were still empty are written as seven lessons, with 12 "Check yourself" questions each: "Riba and
   contracts" (the six goods, credit, the sale and buy-back), "Hudud: the fixed punishments", "Retaliation, blood money
   and ta'zir", "Apostasy and blasphemy in the fiqh books" (with the early reports that say otherwise), "Caliphate and
