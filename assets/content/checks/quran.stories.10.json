@@ -1,0 +1,239 @@
+{
+  "lesson": "quran.stories.10",
+  "questions": [
+    {
+      "id": "arabi_job",
+      "prompt": "What does Ibn al-'Arabi do with the stories about Job's illness that are not in the Quran?",
+      "options": [
+        "He collects them all in a book of his own",
+        "He rejects them, except for one hadith about golden locusts",
+        "He says that Job wrote them himself",
+        "He accepts those that mention worms"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He tells his readers to turn their eyes away from the Isra'iliyyat.",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 0,
+        "find": "The Isra'iliyyat are rejected outright"
+      }
+    },
+    {
+      "id": "murtada_job",
+      "prompt": "Which illnesses does al-Murtada rule out for Job?",
+      "options": [
+        "Every kind of pain",
+        "Those that last longer than a day",
+        "Those that would drive people away from him",
+        "Those that a doctor can heal"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He grants that Job's pain was very great. He only denies what would have repelled people.",
+      "ref": {
+        "block": 4,
+        "position": 2,
+        "source": 0,
+        "find": "We only deny what would have repelled people"
+      }
+    },
+    {
+      "id": "satan",
+      "prompt": "What can Satan do to people, by the second view in al-Razi?",
+      "options": [
+        "Only whisper to them",
+        "Make them ill",
+        "Take away their children",
+        "Nothing until they are old"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Quran quotes Satan as saying that he had no authority except to call people.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "except to cast whispers"
+      }
+    },
+    {
+      "id": "locusts",
+      "prompt": "What does Job answer when God asks why he gathers the golden locusts?",
+      "options": [
+        "He wants to pay his doctor",
+        "He took them for real food",
+        "He will give them back the next day",
+        "He cannot do without God's blessing"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The hadith is in al-Bukhari's collection. It says nothing about his illness.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "I cannot do without Your blessing"
+      }
+    },
+    {
+      "id": "bundle",
+      "prompt": "According to Ibn Kathir, how did Job keep his oath?",
+      "options": [
+        "He fasted for a hundred days",
+        "He struck his wife once with a stalk of a hundred twigs",
+        "He freed a hundred slaves",
+        "He asked his wife to strike him"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "After her long service, he says, it would have been no fit reward to meet her with blows.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "a palm stalk with a hundred twigs"
+      }
+    },
+    {
+      "id": "oath_others",
+      "prompt": "What does Ibn Qudama say about Job's way of keeping an oath?",
+      "options": [
+        "It is a duty for every husband",
+        "It holds only for prophets' wives",
+        "It was a special favour to Job and does not hold for everyone",
+        "It was never carried out"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Shafi'i and al-Tusi do let others use it, on the condition that all the lashes touch the body.",
+      "ref": {
+        "block": 8,
+        "position": 0,
+        "source": 1,
+        "find": "So this is special to him"
+      }
+    },
+    {
+      "id": "hiyal",
+      "prompt": "What does al-Sarakhsi use the verse about the bundle to defend?",
+      "options": [
+        "The sale of palm trees",
+        "Fasting during illness",
+        "Swearing by the name of a prophet",
+        "Legal devices that offer a way out"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He speaks harshly of the scholars who disliked such devices.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "For devices in legal rulings"
+      }
+    },
+    {
+      "id": "anger_murtada",
+      "prompt": "With whom was Jonah angry, according to al-Murtada?",
+      "options": [
+        "With his people, who kept calling him a liar",
+        "With the sailors",
+        "With his Lord",
+        "With the fish"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Tabari thinks that he was angry with his Lord. Al-Murtada calls that a slander of the prophets.",
+      "ref": {
+        "block": 13,
+        "position": 2,
+        "source": 0,
+        "find": "because they went on calling him a liar"
+      }
+    },
+    {
+      "id": "no_power",
+      "prompt": "How does al-Tabari explain the words \"he thought that We had no power over him\"?",
+      "options": [
+        "Jonah thought that God was too weak",
+        "Jonah thought that the ship could not sink",
+        "Jonah thought that God would not confine and straiten him",
+        "Jonah thought that nobody had seen him"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "To think that God is powerless would be unbelief, he says, and that may not be ascribed to a prophet.",
+      "ref": {
+        "block": 14,
+        "position": 0,
+        "source": 0,
+        "find": "We would not confine him and straiten him"
+      }
+    },
+    {
+      "id": "lots_sea",
+      "prompt": "What does Ibn al-'Arabi say about people on a sinking ship who want to cast lots over whom to throw out?",
+      "options": [
+        "It is allowed if everyone agrees",
+        "It is not allowed, and only goods may be thrown out",
+        "It is a duty for the captain",
+        "It is allowed if the ship is far from land"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "What happened to Jonah belongs to Jonah and his time, he says.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "Casting lots over throwing a human being into the sea is not allowed"
+      }
+    },
+    {
+      "id": "inherit",
+      "prompt": "What does al-Tusi conclude from Zechariah's prayer for an heir?",
+      "options": [
+        "Prophets have no children",
+        "Only daughters can inherit",
+        "Prophethood passes from father to son",
+        "Prophets leave property to their heirs"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Ibn Kathir and al-Qurtubi understand it as prophethood and knowledge, because of the hadith that prophets are not inherited from.",
+      "ref": {
+        "block": 21,
+        "position": 2,
+        "source": 0,
+        "find": "a proof that the prophets leave wealth to heirs"
+      }
+    },
+    {
+      "id": "saw",
+      "prompt": "What does Ibn Kathir say about the tale of Zechariah sawn in two inside a tree?",
+      "options": [
+        "It is strange, and tracing it to Muhammad is to be rejected",
+        "It is the best known of all hadiths",
+        "It stands in the Quran",
+        "It is really a story about Jonah"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Ishaq had even heard that Zechariah died a natural death.",
+      "ref": {
+        "block": 25,
+        "source": 0,
+        "find": "Tracing it to the Prophet is to be rejected"
+      }
+    }
+  ]
+}

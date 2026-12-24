@@ -1,0 +1,558 @@
+{
+  "kind": "lesson",
+  "id": "hadith-collections.sunni.3",
+  "section": "hadith-collections",
+  "module": "sunni",
+  "order": 3,
+  "stage": "sources",
+  "title": "The four Sunan, one by one",
+  "summary": "What Abu Dawud, al-Tirmidhi, al-Nasa'i and Ibn Majah each set out to do, how they marked hadith they did not trust, how al-Nasa'i died, and how to read a note such as \"Abu Dawud 1234\".",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "\"Reported by Abu Dawud.\" \"Reported by Ibn Majah.\" Notes like these stand under thousands of hadith, and they are easily read as a stamp of approval. The four men behind the four *Sunan* books did not mean them that way. Each had his own aim, and three of them left remarks on hadith they did not trust. This lesson takes the four one by one, and then shows how to read a note such as \"Abu Dawud 1234\"."
+    },
+    {
+      "type": "text",
+      "markdown": "**One hadith in all four books.** Anas ibn Malik, a Companion who served the Prophet, is quoted on a small habit. Watch what each author writes after the words. (The four copies are cut here without the full chains.)",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "19",
+          "url": "https://shamela.ws/book/1726/30",
+          "quote": "كان النبي صلى الله عليه وسلم إذا دخل الخلاء وضع خاتمه»، قال أبو داود: هذا حديث منكر وإنما يعرف، عن ابن جريج، عن زياد بن سعد، عن الزهري، عن أنس، «أن النبي صلى الله عليه وسلم اتخذ خاتما من ورق، ثم ألقاه» والوهم فيه من همام، ولم يروه إلا همام",
+          "quoteTranslation": "\"When the Prophet (God bless him and grant him peace) entered the privy, he put his ring aside.\" Abu Dawud said: This is a rejected (*munkar*) hadith. What is known is only: from Ibn Jurayj, from Ziyad ibn Sa'd, from al-Zuhri, from Anas, \"that the Prophet (God bless him and grant him peace) had a ring of silver made, and then threw it away\". The mistake in it is Hammam's, and nobody narrated it except Hammam."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-al-tirmidhi",
+          "number": "1746",
+          "url": "https://shamela.ws/book/1435/3030",
+          "quote": "كان رسول الله صلى الله عليه وسلم إذا دخل الخلاء نزع خاتمه»: هذا حديث حسن صحيح غريب",
+          "quoteTranslation": "\"When the Messenger of God (God bless him and grant him peace) entered the privy, he took off his ring.\" This is a fair, sound, solitary (*hasan sahih gharib*) hadith."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-al-nasai",
+          "number": "5213",
+          "url": "https://shamela.ws/book/829/7538",
+          "quote": "عن أنس أن رسول الله صلى الله عليه وسلم «كان إذا دخل الخلاء نزع خاتمه",
+          "quoteTranslation": "From Anas, that the Messenger of God (God bless him and grant him peace), when he entered the privy, used to take off his ring."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "303",
+          "url": "https://shamela.ws/book/1198/365",
+          "quote": "عن أنس بن مالك، أن النبي صلى الله عليه وسلم: «كان إذا دخل الخلاء وضع خاتمه",
+          "quoteTranslation": "From Anas ibn Malik, that the Prophet (God bless him and grant him peace), when he entered the privy, used to put his ring aside."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Abu Dawud rejects it and names the narrator he blames. Al-Tirmidhi calls it sound. Al-Nasa'i and Ibn Majah write nothing here. But al-Nasa'i's silence is misleading, because he also compiled a larger *Sunan*, and there he does speak:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "al-sunan-al-kubra-nasai",
+          "number": "9470",
+          "url": "https://shamela.ws/book/8361/13115",
+          "quote": "أن النبي صلى الله عليه وسلم كان إذا دخل الخلاء نزع خاتمه»، قال أبو عبد الرحمن: وهذا الحديث غير محفوظ، والله أعلم",
+          "quoteTranslation": "\"... that the Prophet (God bless him and grant him peace), when he entered the privy, used to take off his ring.\" Abu 'Abd al-Rahman [al-Nasa'i] said: This hadith is not preserved, and God knows best."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "*Not preserved* means that he thinks the correct report is a different one. The argument went on for centuries. **Ibn Hajar** (d. 852 AH), a later critic you will meet several times in this lesson, sums it up. The suspected flaw, he goes on, is that Ibn Jurayj is said not to have heard this from al-Zuhri himself:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-talkhis-al-habir",
+          "volume": "1",
+          "page": "314",
+          "url": "https://shamela.ws/book/1581/338",
+          "quote": "قال النسائي: هذا حديث غير محفوظ. وقال أبو داود: منكر وذكر الدارقطني الاختلاف فيه وأشار إلى شذوذه وصححه الترمذي ... وقال النووي: هذا مردود عليه قاله في الخلاصة. وقال المنذري: الصواب عندي تصحيحه فإن رواته ثقات أثبات",
+          "quoteTranslation": "Al-Nasa'i said: \"This is a hadith that is not preserved.\" Abu Dawud said: \"Rejected.\" Al-Daraqutni mentioned the disagreement about it and hinted that it is irregular. Al-Tirmidhi declared it sound ... Al-Nawawi said: \"In this he is to be contradicted\". He said this in the *Khulasa*. Al-Mundhiri said: \"In my view the right thing is to declare it sound, for its narrators are reliable and firm.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُنْكَر",
+        "transliteration": "munkar",
+        "translation": "rejected; a report that a critic turns down"
+      },
+      "terms": [
+        "munkar"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Abu Dawud (d. 275 AH): the hadith that lawyers use.** People in Mecca asked him about his book, and his answer survives as a letter. The first lesson on the Six Books quotes it for his main rule: he points out what is very weak, and what he passes over in silence is \"usable\". The letter says more. He took nothing from a narrator whom the critics had abandoned, and he promised to label what is rejected:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "25",
+          "url": "https://shamela.ws/book/6013/5",
+          "quote": "وليس في كتاب السنن الذي صنفته عن رجل متروك الحديث شيء ... وإذا كان فيه حديث منكر بينت أنه منكر وليس على نحوه في الباب غيره",
+          "quoteTranslation": "In the *Sunan* that I compiled there is nothing from a man whose hadith are abandoned ... If there is a rejected (*munkar*) hadith in it, I have made clear that it is rejected, and there is nothing else like it in the chapter."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He thought highly of his collection. He also set a wide claim on it: a practice of the Prophet that is missing from it is probably badly reported.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "26",
+          "url": "https://shamela.ws/book/6013/6",
+          "quote": "فإن ذكر لك عن النبي صلى الله عليه وسلم سنه ليس مما خرجته فاعلم أنه حديث واه إلا أن يكون في كتابي من طريق آخر فإني لم أخرج الطرق لأنه يكبر على المتعلم",
+          "quoteTranslation": "If a practice of the Prophet (God bless him and grant him peace) is mentioned to you that is not among those I have recorded, know that it is a feeble hadith, unless it is in my book by another route. For I did not record all the routes, because that would be too much for the learner."
+        },
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "28",
+          "url": "https://shamela.ws/book/6013/8",
+          "quote": "ولا أعلم شيئا بعد القرآن ألزم للناس أن يتعلموه من هذا الكتاب ولا يضر رجلا أن لا يكتب من العلم بعد ما يكتب هذه الكتب شيئا وإذا نظر فيه وتدبره وتفهمه حينئذ يعلم مقداره",
+          "quoteTranslation": "I know of nothing, after the Quran, that people need to learn more than this book. It does a man no harm if, after writing down these books, he writes down no more knowledge. When he looks into it, thinks it over and understands it, then he will know its worth."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What he kept to himself.** One passage in the letter is quoted less often. Sometimes, he says, he knew of a problem in a hadith and did not write it down:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "risalat-abi-dawud",
+          "page": "31–32",
+          "url": "https://shamela.ws/book/6013/11",
+          "quote": "وربما كتبته وبينته وربما لم أقف عليه وربما أتوقف عن مثل هذه لأنه ضرر على العامة أن يكشف لهم كل ما كان من هذا الباب فيما مضى من عيوب الحديث لأن علم العامة يقصر عن مثل هذا",
+          "quoteTranslation": "Sometimes I wrote it down and explained it. Sometimes I did not notice it. And sometimes I hold back from such things, because it harms the common people if everything of this kind, the defects of hadith mentioned before, is uncovered to them. For the knowledge of the common people falls short of such matters."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**So what does his silence mean?** The historian and critic **al-Dhahabi** (d. 748 AH) compared the promise with the book. He says that Abu Dawud kept his word as he judged best. He also says that about half of the book is also found in both al-Bukhari and Muslim, and warns against reading too much into silence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "13",
+          "page": "214–215",
+          "url": "https://shamela.ws/book/10906/8333",
+          "quote": "فقد وفى -رحمه الله- بذلك بحسب اجتهاده، وبين ما ضعفه شديد، ووهنه غير محتمل، وكاسر عن ما ضعفه خفيف محتمل، فلا يلزم من سكوته - والحالة هذه - عن الحديث أن يكون حسنا عنده ... فكتاب أبي داود أعلى ما فيه من الثابت ما أخرجه الشيخان، وذلك نحو من شطر الكتاب ... ثم يليه ما كان بين الضعف من جهة راويه، فهذا لا يسكت عنه، بل يوهنه غالبا، وقد يسكت عنه بحسب شهرته ونكارته",
+          "quoteTranslation": "He, God have mercy on him, did fulfil that, as far as his own judgement went. He pointed out what is severely weak, where the feebleness cannot be tolerated, and he closed his eyes to what is slightly weak and can be tolerated. So his silence about a hadith, this being so, does not mean that it is fair (*hasan*) in his view ... The highest part of Abu Dawud's book is the established material that both shaykhs [al-Bukhari and Muslim] recorded, and that is about half of the book ... Then comes what is plainly weak because of its narrator. About this he does not keep silent; mostly he calls it feeble. But he may keep silent about it, depending on how well known and how rejected it is."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Tirmidhi (d. 279 AH): the hadith with a verdict.** His collection does something the others do less. After a hadith he often writes a grade, and then which jurists followed it. In the afterword, called *al-'Ilal* (\"the defects\"), he tells how this came about:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilal-al-saghir",
+          "page": "738",
+          "url": "https://shamela.ws/book/5897/3",
+          "quote": "وإنما حملنا على ما بينا في هذا الكتاب من قول الفقهاء وعلل الحديث لأنا سئلنا عن هذا فلم نفعله زمانا ثم فعلناه لما رجونا فيه من منفعة الناس",
+          "quoteTranslation": "What led us to explain in this book the views of the jurists and the defects of the hadith is only that we were asked about this. For a time we did not do it. Then we did it, because we hoped that people would benefit from it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "On the defects, he says there, he learned most from talks with al-Bukhari. He also explains two of his labels. For him **hasan** (fair) is a hadith without a suspected liar in the chain, not irregular, and known by more than one route. A **gharib** (solitary) hadith can be known by one route only. Ibn Hajar adds that the definition of fair holds only where that word stands alone:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilal-al-saghir",
+          "page": "758",
+          "url": "https://shamela.ws/book/5897/13",
+          "quote": "وما ذكرنا في هذا الكتاب حديث حسن فإنما أردنا به حسن إسناده عندنا كل حديث يروى لا يكون في إسناده من يتهم بالكذب ولا يكون الحديث شاذا ويروى من غير وجه نحو ذاك فهو عندنا حديث حسن ... وما ذكرنا في هذا الكتاب حديث غريب فإن أهل الحديث يستغربون الحديث لمعان رب حديث يكون غريبا لا يروى إلا من وجه واحد",
+          "quoteTranslation": "Where we have written in this book \"a fair (*hasan*) hadith\", we meant only that its chain is fair in our view. Every hadith that is narrated without anyone in its chain who is suspected of lying, that is not irregular, and that is narrated in like form by more than one route, is in our view a fair hadith ... And where we have written in this book \"a solitary (*gharib*) hadith\": the hadith people call a hadith solitary for several reasons. Many a hadith is solitary because it is narrated by one route only."
+        },
+        {
+          "kind": "book",
+          "book": "nuzhat-al-nazar",
+          "page": "68",
+          "url": "https://shamela.ws/book/1565/64",
+          "quote": "فعرف بهذا أنه إنما عرف الذي يقول فيه: حسن فقط، أما ما يقول فيه حسن صحيح، أو حسن غريب، أو حسن صحيح غريب، فلم يعرج على تعريفه",
+          "quoteTranslation": "[Ibn Hajar:] From this it is known that he defined only the hadith of which he says \"fair\" and nothing else. As for that of which he says \"fair, sound\", or \"fair, solitary\", or \"fair, sound, solitary\", he did not turn to defining it."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "غَرِيب",
+        "transliteration": "gharīb",
+        "translation": "solitary, literally \"strange\"; a report known by one route only, or with something no other route has"
+      },
+      "terms": [
+        "gharib"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The puzzle of \"hasan sahih\".** Under the ring hadith he wrote *hasan sahih*, \"fair, sound\". He uses this pair often. But fair is a step below sound, so how can one hadith be both? He left no explanation, and later scholars worked one out:"
+    },
+    {
+      "type": "positions",
+      "question": "What does al-Tirmidhi mean by \"hasan sahih\"?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn al-Salah"
+            }
+          ],
+          "position": "The hadith has two chains, one fair and one sound. Some who use the phrase may also mean \"hasan\" in its everyday sense, a hadith that pleases.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "39",
+              "url": "https://shamela.ws/book/22870/36",
+              "quote": "فإذا روي الحديث الواحد بإسنادين: أحدهما إسناد حسن، والآخر إسناد صحيح استقام أن يقال فيه: إنه حديث حسن صحيح، أي إنه حسن بالنسبة إلى إسناد، صحيح بالنسبة إلى إسناد آخر ... على أنه غير مستنكر أن يكون بعض من قال ذلك أراد بالحسن معناه اللغوي، وهو: ما تميل إليه النفس ولا يأباه القلب",
+              "quoteTranslation": "If one hadith is narrated with two chains, one a fair chain and the other a sound chain, it is right to say of it that it is a fair, sound hadith: fair with regard to one chain, sound with regard to another ... Still, it is not far-fetched that some of those who said this meant *hasan* in its ordinary sense, that is: what the soul inclines to and the heart does not refuse."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Hajar"
+            }
+          ],
+          "position": "It depends. With one chain, it shows doubt: \"fair or sound\", and that is less than plain \"sound\". With more than one chain, it means one of each, and that is more than a single sound chain.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "nuzhat-al-nazar",
+              "page": "66",
+              "url": "https://shamela.ws/book/1565/62",
+              "quote": "ومحصل الجواب: أن تردد أئمة الحديث في حال ناقله اقتضى للمجتهد ألا يصفه بأحد الوصفين، فيقال فيه: حسن باعتبار وصفه عند قوم صحيح باعتبار وصفه عند قوم، وغاية ما فيه أنه حذف منه حرف التردد لأن حقه أن يقول: حسن أو صحيح",
+              "quoteTranslation": "The gist of the answer: the hesitation of the hadith masters about the state of its narrator leads the scholar not to describe it with one of the two terms. So it is called fair because some describe it so, and sound because others do. The most one can say is that he dropped the word that marks the doubt, for he should have said: \"fair or sound\"."
+            },
+            {
+              "kind": "book",
+              "book": "nuzhat-al-nazar",
+              "page": "67",
+              "url": "https://shamela.ws/book/1565/63",
+              "quote": "وعلى هذا فما قيل فيه: حسن صحيح دون ما قيل فيه: صحيح، لأن الجزم أقوى من التردد، وهذا حيث التفرد، وإلا إذا لم يحصل التفرد فإطلاق الوصفين معا على الحديث يكون باعتبار إسنادين أحدهما صحيح والآخر حسن، وعلى هذا فما قيل فيه: حسن صحيح فوق ما قيل فيه صحيح فقط إذا كان فردا، لأن كثرة الطرق تقوي",
+              "quoteTranslation": "So what is called \"fair, sound\" ranks below what is called \"sound\", because certainty is stronger than hesitation. This is so where there is a single chain. Otherwise, if it is not single, using both terms for the hadith refers to two chains, one of them sound and the other fair. Then what is called \"fair, sound\" ranks above what is called only \"sound\", if that is single, because many routes strengthen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How far to trust his grades?** Al-Dhahabi praises the book as one of the foundations of Islam, and then names two reservations. The first is about what it contains, the second about how it grades:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "13",
+          "page": "274",
+          "url": "https://shamela.ws/book/10906/8393",
+          "quote": "في (الجامع) علم نافع، وفوائد غزيرة، ورؤوس المسائل، وهو أحد أصول الإسلام، لولا ما كدره بأحاديث واهية، بعضها موضوع، وكثير منها في الفضائل",
+          "quoteTranslation": "In the *Jami'* there is useful knowledge, plentiful benefit and the main points of the legal questions. It is one of the foundations of Islam, had he not clouded it with feeble hadith, some of them fabricated, many of them about virtues."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "13",
+          "page": "276",
+          "url": "https://shamela.ws/book/10906/8395",
+          "quote": "جامعه قاض له بإمامته وحفظه وفقهه، ولكن يترخص في قبول الأحاديث، ولا يشدد، ونفسه في التضعيف رخو",
+          "quoteTranslation": "His *Jami'* proves his leading rank, his memory and his grasp of law. But he is lenient in accepting hadith and not strict, and he is soft when it comes to calling them weak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Nasa'i (d. 303 AH): hard on narrators.** The first lesson on the Six Books quotes a report that he took hadith from anyone whom the critics had not all agreed to abandon. That sounds generous. Ibn Hajar says it is misunderstood, and points to what al-Nasa'i did:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "482",
+          "url": "https://shamela.ws/book/8316/456",
+          "quote": "وإذا تقرر ذلك ظهر أن الذي يتبادر إلى الذهن من أن مذهب النسائي في الرجال مذهب متسع ليس كذلك، فكم من رجل أخرج له أبو داود والترمذي تجنب النسائي إخراج حديثه",
+          "quoteTranslation": "Once this is settled, it is clear that the first impression, that al-Nasa'i's way with narrators is a wide one, is not right. How many a man is there whose hadith Abu Dawud and al-Tirmidhi recorded and al-Nasa'i avoided!"
+        },
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "483",
+          "url": "https://shamela.ws/book/8316/457",
+          "quote": "بل تجنب النسائي إخراج حديث جماعة من رجال الصحيحين. وحكى أبو الفضل بن طاهر قال: سألت سعد بن علي الزنجاني عن رجل فوثقه فقلت له: إن النسائي لم يحتج به فقال: يا بني! إن لأبي عبد الرحمن شرط في الرجال شرط أشد من شرط البخاري ومسلم",
+          "quoteTranslation": "Al-Nasa'i even avoided recording the hadith of a number of the men of the two *Sahihs*. Abu l-Fadl ibn Tahir related: I asked Sa'd ibn 'Ali al-Zanjani about a man, and he called him reliable. I said to him: \"Al-Nasa'i did not use him as proof.\" He said: \"My son, Abu 'Abd al-Rahman [al-Nasa'i] has a condition for narrators that is stricter than the condition of al-Bukhari and Muslim.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two books, one name.** \"Al-Nasa'i\" in a note can mean the large *Sunan* or the smaller *Sunan*, also called *al-Mujtaba*, \"the selection\". Who made the selection is disputed. In one story he picked the sound hadith for a governor. Al-Dhahabi rejects this and credits a pupil, Ibn al-Sunni:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "14",
+          "page": "131",
+          "url": "https://shamela.ws/book/10906/8836",
+          "quote": "وسأل أمير أبا عبد الرحمن عن (سننه):أصحيح كله؟ قال: لا. قال: فاكتب لنا منه الصحيح. فجرد المجتنى. قلت: هذا لم يصح، بل المجتنى اختيار ابن السني",
+          "quoteTranslation": "A governor asked Abu 'Abd al-Rahman [al-Nasa'i] about his *Sunan*: \"Is all of it sound?\" He said: \"No.\" He said: \"Then write out for us what is sound in it.\" So he extracted the *Mujtana* [another name of the selection]. I [al-Dhahabi] say: This is not authentic. Rather, the *Mujtana* is the choice of Ibn al-Sunni."
+        },
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "484",
+          "url": "https://shamela.ws/book/8316/458",
+          "quote": "كتاب السنن كله صحيح وبعضه معلول إلا أنه لم يبين علته والمنتخب منه المسمى بالمجتبى صحيح",
+          "quoteTranslation": "[One who transmitted from al-Nasa'i gives his words in this sense:] \"The *Sunan* is all sound, and some of it has a defect\", only that he did not explain its defect, \"and the selection from it, called *al-Mujtaba*, is sound\" [all of it]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How he died.** He lived in Egypt and went to Damascus, once the capital of Mu'awiya, who had fought 'Ali, the Prophet's cousin and the fourth caliph. Al-Nasa'i had written a book on 'Ali's merits. A companion of his, al-Ma'muni, says that people blamed him for it, because he had written none on the first three caliphs, and passes on his answer:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahdhib-al-kamal",
+          "volume": "1",
+          "page": "338",
+          "url": "https://shamela.ws/book/3722/297",
+          "quote": "فقال: دخلنا إلى دمشق والمنحرف عن علي بها كثير، فصنفت كتاب الخصائص رجاء أن يهديهم الله. ثم صنف بعد ذلك فضائل أصحاب رسول الله صلى الله عليه وسلم، وقرأها على الناس، وقيل له وأنا حاضر: ألا تخرج فضائل معاوية؟ فقال: أي شيء أخرج؟ ! اللهم لا تشبع بطنه! وسكت وسكت السائل",
+          "quoteTranslation": "He said: \"We entered Damascus, and there were many there who had turned away from 'Ali. So I compiled the book *al-Khasa'is*, hoping that God would guide them.\" After that he compiled the merits of the Companions of the Messenger of God (God bless him and grant him peace) and read it to the people. He was asked, while I was present: \"Will you not publish the merits of Mu'awiya?\" He said: \"What should I publish? 'O God, do not fill his belly'?\" He fell silent, and the questioner fell silent."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He was quoting a hadith that stands in *Sahih Muslim* (no. 2604), where the Prophet says this of Mu'awiya. (The lesson on the Prophet as a person quotes it.) Al-Dhahabi remarks that it may count as a merit after all, since the Prophet also asked God to turn his curses into mercy. In Damascus the question came up again. The historian al-Hakim has this from a man who heard it from his teachers in Egypt:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahdhib-al-kamal",
+          "volume": "1",
+          "page": "339",
+          "url": "https://shamela.ws/book/3722/298",
+          "quote": "سمعت مشايخنا بمصر يذكرون أن أبا عبد الرحمن فارق مصر في آخر عمره، وخرج إلى دمشق، فسئل بها عن معاوية بن أبي سفيان وما روي من فضائله، فقال: ألا يرضى معاوية رأسا برأس حتى يفضل؟ ! فما زالوا يدفعون في حضنيه حتى أخرج من المسجد ثم حمل إلى مكة ومات بها سنة ثلاث وثلاث مئة وهو مدفون بمكة",
+          "quoteTranslation": "I heard our teachers in Egypt mention that Abu 'Abd al-Rahman left Egypt at the end of his life and went to Damascus. There he was asked about Mu'awiya ibn Abi Sufyan and what is narrated of his merits. He said: \"Is Mu'awiya not content to come out even, that he should be preferred?\" They kept shoving him in his sides until he was thrown out of the mosque. Then he was carried to Mecca and died there in the year 303, and he is buried in Mecca."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "14",
+          "page": "130",
+          "url": "https://shamela.ws/book/10906/8835",
+          "quote": "لعل أن يقال هذه منقبة لمعاوية لقوله - صلى الله عليه وسلم -: (اللهم من لعنته أو سببته فاجعل ذلك له زكاة ورحمة",
+          "quoteTranslation": "[Al-Dhahabi, on \"do not fill his belly\":] Perhaps one may say that this is a merit of Mu'awiya's, because he said (God bless him and grant him peace): \"O God, whomever I have cursed or insulted, make that a purification and a mercy for him.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Other reports differ on the place. Al-Daraqutni, a critic of the next generations, puts the beating in al-Ramla in Palestine and the death in Mecca. Ibn Yunus, a historian who had been al-Nasa'i's pupil, says that he died in Palestine, and mentions no beating here. Al-Dhahabi prefers this last report on the place and date.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahdhib-al-kamal",
+          "volume": "1",
+          "page": "338–339",
+          "url": "https://shamela.ws/book/3722/297",
+          "quote": "فلما بلغ هذا المبلغ حسدوه فخرج إلى الرملة، فسئل عن فضائل معاوية، فأمسك عنه، فضربوه في الجامع. فقال: أخرجوني إلى مكة، فأخرجوه إلى مكة وهو عليل، وتوفي بها مقتولا شهيدا",
+          "quoteTranslation": "[Al-Daraqutni:] When he had reached this rank, they envied him, so he went out to al-Ramla. He was asked about the merits of Mu'awiya and held back. They beat him in the congregational mosque. He said: \"Take me out to Mecca.\" They took him out to Mecca while he was ill, and he died there, killed, a martyr."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "14",
+          "page": "133",
+          "url": "https://shamela.ws/book/10906/8838",
+          "quote": "وتوفي بفلسطين في يوم الاثنين لثلاث عشرة خلت من صفر، سنة ثلاث. قلت: هذا أصح، فإن ابن يونس حافظ يقظ وقد أخذ عن النسائي، وهو به عارف",
+          "quoteTranslation": "[Ibn Yunus:] He died in Palestine on Monday, the thirteenth of Safar, in the year three [303]. I [al-Dhahabi] say: This is more correct, for Ibn Yunus is an alert hadith master who had learned from al-Nasa'i and knew him."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What does the story say about al-Nasa'i's view of Mu'awiya?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn 'Asakir, the historian of Damascus"
+            }
+          ],
+          "position": "It shows no bad belief about him, only that al-Nasa'i would not speak of him. He adds a report in which al-Nasa'i defends the Companions, Mu'awiya among them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tahdhib-al-kamal",
+              "volume": "1",
+              "page": "339",
+              "url": "https://shamela.ws/book/3722/298",
+              "quote": "وهذه الحكاية لاتدل على سوء اعتقاد أبي عبد الرحمن في معاوية بن أبي سفيان، وإنما تدل على الكف في ذكره بكل حال",
+              "quoteTranslation": "This story does not point to a bad belief of Abu 'Abd al-Rahman about Mu'awiya ibn Abi Sufyan. It only points to holding back from mentioning him in any way."
+            },
+            {
+              "kind": "book",
+              "book": "tahdhib-al-kamal",
+              "volume": "1",
+              "page": "339–340",
+              "url": "https://shamela.ws/book/3722/298",
+              "quote": "إنما الإسلام كدار لها باب، فباب الإسلام الصحابة، فمن آذى الصحابة إنما أراد الإسلام، كمن نقر الباب إنما يريد دخول الدار، قال: فمن أراد معاوية فإنما أراد الصحابة",
+              "quoteTranslation": "[Al-Nasa'i, when asked about Mu'awiya:] \"Islam is like a house with a door, and the door of Islam is the Companions. Whoever harms the Companions is aiming at Islam, just as someone who knocks at the door wants to enter the house. So whoever aims at Mu'awiya is aiming at the Companions.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Dhahabi"
+            }
+          ],
+          "position": "There was a slight leaning to 'Ali's party (tashayyu') in him, and a turning away from 'Ali's opponents. In the same passage he calls him the best hadith expert of his time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "siyar-alam-al-nubala",
+              "volume": "14",
+              "page": "133",
+              "url": "https://shamela.ws/book/10906/8838",
+              "quote": "ولم يكن أحد في رأس الثلاث مائة أحفظ من النسائي، هو أحذق بالحديث وعلله ورجاله من مسلم، ومن أبي داود، ومن أبي عيسى، وهو جار في مضمار البخاري، وأبي زرعة إلا أن فيه قليل تشيع وانحراف عن خصوم الإمام علي، كمعاوية وعمرو، والله يسامحه",
+              "quoteTranslation": "Around the year 300 nobody was a greater hadith master than al-Nasa'i. He is more skilled in hadith, its defects and its men than Muslim, than Abu Dawud and than Abu 'Isa [al-Tirmidhi], and he runs in the same field as al-Bukhari and Abu Zur'a. Only, there is a little *tashayyu'* in him, and a turning away from the opponents of the imam 'Ali, such as Mu'awiya and 'Amr. May God forgive him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn Majah (d. 273 AH): the last to join the six.** The sources used for this lesson give no statement by him about his aims, and under the ring hadith he left no warning. What is told is how he showed the book to Abu Zur'a, a leading critic. Al-Dhahabi passes this on and answers it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "13",
+          "page": "278–279",
+          "url": "https://shamela.ws/book/10906/8397",
+          "quote": "وعن ابن ماجه، قال: عرضت هذه (السنن) على أبي زرعة الرازي، فنظر فيه، وقال: أظن إن وقع هذا في أيدي الناس تعطلت هذه الجوامع، أو أكثرها. ثم قال: لعل لا يكون فيه تمام ثلاثين حديثا، مما في إسناده ضعف، أو نحو ذا ... قد كان ابن ماجه حافظا ناقدا صادقا، واسع العلم، وإنما غض من رتبة (سننه) ما في الكتاب من المناكير، وقليل من الموضوعات، وقول أبي زرعة - إن صح - فإنما عنى بثلاثين حديثا؛ الأحاديث المطرحة الساقطة، وأما الأحاديث التي لا تقوم بها حجة فكثيرة، لعلها نحو الألف",
+          "quoteTranslation": "Ibn Majah is reported to have said: I showed this *Sunan* to Abu Zur'a al-Razi. He looked into it and said: \"I think, if this gets into people's hands, these collections, or most of them, will fall out of use.\" Then he said: \"Perhaps there are not even thirty hadith in it with a weakness in the chain\", or something like that ... I [al-Dhahabi] say: Ibn Majah was a hadith master, a critic, truthful and widely learned. What lowered the rank of his *Sunan* is only the rejected hadith in the book and a few fabricated ones. As for Abu Zur'a's words, if they are authentic, by thirty hadith he meant only the discarded, worthless ones. The hadith that cannot stand as proof are many, perhaps about a thousand."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Hajar says that the story about Abu Zur'a is not authentic, because its chain is broken. He adds that Abu Zur'a himself called many hadith in this book false or rejected. His own judgement of the four books puts al-Nasa'i at one end and Ibn Majah at the other:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "484–485",
+          "url": "https://shamela.ws/book/8316/458",
+          "quote": "وفي الجملة فكتاب النسائي أقل الكتب بعد الصحيحين حديثا ضعيفا ورجلا مجروحا، ويقاربه كتاب أبي داود وكتاب الترمذي ويقابله في الطرف الآخر كتاب ابن ماجه فإنه تفرد فيه بإخراج أحاديث عن رجال متهمين بالكذب وسرقة الأحاديث وبعض تلك الأحاديث لا تعرف إلا من جهتهم",
+          "quoteTranslation": "On the whole, al-Nasa'i's book has, after the two *Sahihs*, the fewest weak hadith and the fewest criticised men. The books of Abu Dawud and al-Tirmidhi come close to it. Facing it at the other end is the book of Ibn Majah. For he alone records in it hadith from men who are suspected of lying and of stealing hadith, and some of those hadith are known only through them."
+        },
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "486",
+          "url": "https://shamela.ws/book/8316/460",
+          "quote": "فهي حكاية لا تصح لانقطاع إسنادها ... وقد حكم أبو زرعة على أحاديث كثيرة منه بكونها باطلة أو ساقطة أو منكرة",
+          "quoteTranslation": "[On the story:] It is an account that is not authentic, because its chain is broken ... Abu Zur'a judged many hadith in it to be false, worthless or rejected."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why is it one of the six, then?** For what it adds. The first lesson on the Six Books tells how the sixth place was disputed between Ibn Majah, Malik's *Muwatta'* and others. Ibn Hajar explains why Ibn Tahir, a scholar of a later time, and those after him chose this book:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "487",
+          "url": "https://shamela.ws/book/8316/461",
+          "quote": "وإنما عدل ابن طاهر ومن تبعه عن عد الموطأ إلى عد ابن ماجه لكون زيادات الموطأ على الكتب الخمسة من الأحاديث المرفوعة يسيرة جدا بخلاف ابن ماجه، فإن زياداته أضعاف زيادات الموطأ فأرادوا بضم كتاب ابن ماجه الخمسة تكثير الأحاديث المرفوعة والله أعلم",
+          "quoteTranslation": "Ibn Tahir and those who followed him turned from counting the *Muwatta'* to counting Ibn Majah only because the *Muwatta'* adds very few hadith from the Prophet to the five books. It is different with Ibn Majah, whose additions are many times those of the *Muwatta'*. So by joining Ibn Majah's book to the five they wanted to increase the number of hadith from the Prophet, and God knows best."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Reading \"Abu Dawud 1234\".** The name is the book, and the number is the hadith's place in a printed edition. In the edition this app uses, 1234 is this report about 'Ali. It stands in a chapter called \"When does the traveller pray in full?\"",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "1234",
+          "url": "https://shamela.ws/book/1726/1665",
+          "quote": "أن عليا رضي الله عنه كان إذا سافر سار بعد ما تغرب الشمس حتى تكاد أن تظلم، ثم ينزل فيصلي المغرب، ثم يدعوا بعشائه فيتعشى، ثم يصلي العشاء، ثم يرتحل، ويقول: «هكذا كان رسول الله صلى الله عليه وسلم يصنع",
+          "quoteTranslation": "... that 'Ali (God be pleased with him), when he travelled, used to go on after the sun had set until it was almost dark. Then he would dismount and pray the sunset prayer. Then he would call for his supper and eat. Then he would pray the night prayer and set off. And he would say: \"This is what the Messenger of God (God bless him and grant him peace) used to do.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "With such a note in hand, ask five things:\n\n1. **Which book?** \"Al-Nasa'i\" can be the small or the large *Sunan*. The ring hadith is no. 5213 in one and 9470 in the other.\n2. **Which edition?** Numbers can differ, so the chapter title helps you find the place.\n3. **Whose words are they?** The Prophet's, or a Companion's about him, as here.\n4. **What did the author write below it?** Look for remarks such as \"rejected\", \"solitary\" or \"not preserved\".\n5. **Who else judged it?** Write down the name with the grade."
+    },
+    {
+      "type": "text",
+      "markdown": "**The usual trap.** Step four is often skipped. Ibn Hajar already complained about it. He writes here about compilers of law handbooks who name the book and leave out the verdict:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "487–488",
+          "url": "https://shamela.ws/book/8316/461",
+          "quote": "وأعجب من ذلك أن الحديث يكون في الترمذي وقد ذكر علته فيخرجونه منه مقتصرين على قولهم رواه الترمذي، معرضين عما ذكر من علته",
+          "quoteTranslation": "Stranger than that: a hadith is in al-Tirmidhi, and he has mentioned its defect. Then they take it from him and write no more than \"narrated by al-Tirmidhi\", passing over the defect that he mentioned."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Abu Dawud collected hadith for legal questions and marked the very weak ones, though not every time. Al-Tirmidhi wrote grades under his. Al-Nasa'i was strict about narrators, and Ibn Majah's book joined the six last and drew the most criticism. When you read \"Abu Dawud 1234\", look up what stands under the number."
+    }
+  ],
+  "terms": [
+    "munkar",
+    "gharib",
+    "hasan",
+    "sunan"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The numbers of the hadith come from the modern printed editions named in the citations. That other editions count differently is stated from general knowledge.",
+      "That no statement by Ibn Majah about his own aims survives was not established. None was found in the books used here.",
+      "Who fought whom between 'Ali and Mu'awiya is told in the history lessons and is not sourced again here."
+    ]
+  }
+}

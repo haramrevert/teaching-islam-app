@@ -1,0 +1,241 @@
+{
+  "lesson": "hadith-collections.early.1",
+  "questions": [
+    {
+      "id": "muwatta-mix",
+      "prompt": "What does Malik say his Muwatta' contains?",
+      "options": [
+        "Hadith of the Prophet",
+        "Sayings of Companions and Successors",
+        "His own legal opinion",
+        "Letters of foreign kings"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "He names all three, and adds that he did not leave the body of scholars in his city.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "my own opinion"
+      }
+    },
+    {
+      "id": "with-us",
+      "prompt": "What does Malik mean by \"the matter with us\"?",
+      "options": [
+        "What his own family used to do",
+        "What people in Medina acted upon and judges ruled by",
+        "What the caliph had ordered by letter",
+        "What all Muslims everywhere had agreed on"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He adds that the ignorant and the learned there both knew it.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "by which judgements have been given"
+      }
+    },
+    {
+      "id": "shrinking",
+      "prompt": "According to two reports, what did Malik do with the Muwatta' year after year?",
+      "options": [
+        "He added new chapters to it",
+        "He translated parts of it",
+        "He sifted it and took hadith out",
+        "He kept it hidden from his students"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The reports give different numbers for the first version: about ten thousand, or four thousand or more.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "dropping some"
+      }
+    },
+    {
+      "id": "versions",
+      "prompt": "How do the versions of the Muwatta' differ, according to al-'Ala'i?",
+      "options": [
+        "In order, and in what is added or missing",
+        "Only in the handwriting",
+        "Each is by a different author",
+        "They are in different languages"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Qadi 'Iyad counted about twenty well-known copies, and others thirty.",
+      "ref": {
+        "block": 4,
+        "source": 1,
+        "find": "things put earlier or later"
+      }
+    },
+    {
+      "id": "caliph",
+      "prompt": "Why does Malik ask the caliph al-Mansur not to impose his book?",
+      "options": [
+        "Because he had lost the only copy",
+        "Because it was not yet finished",
+        "Because he wanted to be paid first",
+        "Because people elsewhere already followed what had reached them from the Companions"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says: leave the people with what those of each land have chosen for themselves.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "each group has taken what reached it first"
+      }
+    },
+    {
+      "id": "shafii-critic",
+      "prompt": "What does al-Shafi'i say about \"the matter agreed upon\" in the Muwatta'?",
+      "options": [
+        "That most of what is called so is disputed",
+        "That it is binding on every Muslim",
+        "That Malik never used the phrase",
+        "That it refers to the Quran only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He praised the book highly and still denied its claims of consensus. His example is the places for bowing down in the Quran.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "is disputed"
+      }
+    },
+    {
+      "id": "musannaf-content",
+      "prompt": "What did Ibn Abi Shayba gather in his Musannaf, according to al-Kattani?",
+      "options": [
+        "Hadith with their chains",
+        "Opinions of the Successors",
+        "Sayings of the Companions",
+        "Poems from before Islam"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "All of it is arranged in the order of law.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "the legal opinions of the Successors"
+      }
+    },
+    {
+      "id": "foul-word",
+      "prompt": "In 'Abd al-Razzaq's chapter on washing after bad speech, what does al-Zuhri answer when asked if words require washing?",
+      "options": [
+        "Yes, always",
+        "No",
+        "Only in Ramadan",
+        "Only for the prayer leader"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The entries in the chapter do not agree, and none of them quotes the Prophet.",
+      "ref": {
+        "block": 12,
+        "source": 1,
+        "find": "Do you know of any washing on account of something said"
+      }
+    },
+    {
+      "id": "abu-hanifa",
+      "prompt": "What is the section against Abu Hanifa in Ibn Abi Shayba's Musannaf about?",
+      "options": [
+        "Mistakes in his Arabic spelling",
+        "The story of his life in Kufa",
+        "Cases where he is said to have gone against a report from the Prophet",
+        "Hadith that he taught to his students"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The first case is the stoning of two Jews. A Hanafi book answers that this was the ruling of the Torah, later abrogated.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "where Abu Hanifa went against the report"
+      }
+    },
+    {
+      "id": "ahmad-aim",
+      "prompt": "What did Ahmad tell his son he had aimed at in the Musnad?",
+      "options": [
+        "What is well known",
+        "Only what is sound in his view",
+        "Only what is short",
+        "What nobody had heard before"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that a book of what he held sound would have contained only a little of it.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "I aimed at what is well known"
+      }
+    },
+    {
+      "id": "doors",
+      "prompt": "How does Ibn Hajar answer Ibn al-Jawzi's verdict on the hadith of 'Ali's door?",
+      "options": [
+        "He agrees that it is fabricated",
+        "He says it is not in the Musnad at all",
+        "He says it is about a different mosque",
+        "He says it has many routes and does not conflict with the hadith in the two Sahihs"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Ibn al-Jawzi had called all of these reports fabricated.",
+      "ref": {
+        "block": 21,
+        "position": 1,
+        "source": 0,
+        "find": "There is no conflict between them"
+      }
+    },
+    {
+      "id": "sulaym",
+      "prompt": "What does al-Mufid say about the book of Sulaym ibn Qays?",
+      "options": [
+        "That it is the most reliable book after the Quran",
+        "That it is not trustworthy as a whole, because confusion has got into it",
+        "That it was written by al-Kulayni",
+        "That no copy of it ever existed"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Nu'mani had called it one of the greatest of the early sources. Both are Twelver scholars.",
+      "ref": {
+        "block": 28,
+        "position": 1,
+        "source": 0,
+        "find": "this book is not trustworthy"
+      }
+    }
+  ]
+}
