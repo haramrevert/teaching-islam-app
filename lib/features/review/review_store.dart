@@ -115,6 +115,8 @@ class ReviewStore extends ChangeNotifier {
     );
   }
 
+  Iterable<String> get ids => _cards.keys;
+
   bool has(String id) => _cards.containsKey(id);
 
   int get total => _cards.length;
@@ -124,13 +126,18 @@ class ReviewStore extends ChangeNotifier {
       .where((e) => e.value >= 2 && (where == null || where(e.key)))
       .length;
 
-  /// Adds cards the learner has met (for example by finishing a lesson). They are due now.
-  Future<void> enroll(Iterable<String> ids) async {
+  /// Adds cards the learner has met (for example by finishing a lesson). They are due
+  /// now, or with [tomorrow] from the next day on.
+  Future<void> enroll(Iterable<String> ids, {bool tomorrow = false}) async {
     var added = false;
     final now = _clock();
+    final day = now.toLocal();
+    final due = tomorrow
+        ? DateTime(day.year, day.month, day.day + 1).toUtc()
+        : now;
     for (final id in ids) {
       if (_cards.containsKey(id)) continue;
-      _cards[id] = fsrs.Card(cardId: _nextCardId++, due: now);
+      _cards[id] = fsrs.Card(cardId: _nextCardId++, due: due);
       added = true;
     }
     if (added) {

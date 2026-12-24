@@ -1,11 +1,18 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/theme/app_colors.dart';
+import 'package:teaching_islam/features/feedback/feedback_store.dart';
+import 'package:teaching_islam/features/feedback/moments.dart';
+import 'package:teaching_islam/features/game/celebration.dart';
 import 'package:teaching_islam/features/game/checks.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/game_widgets.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
+import 'package:teaching_islam/features/presentation/presentation_prefs.dart';
 import 'package:teaching_islam/features/practice/question_view.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/data/content_repository.dart';
@@ -248,6 +255,20 @@ void main() {
       }
     });
     await tester.pumpAndSettle();
+    final played = <String>[];
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('org.teachingislam/feedback'),
+      (call) async {
+        final args = call.arguments as Map;
+        played.add('${args['sound']} after ${args['delay']}');
+        return null;
+      },
+    );
+    await tester.runAsync(
+      () =>
+          FeedbackScope.read(tester.element(find.byType(Scaffold).first))!
+              .setSoundOn(true),
+    );
     final before = app.game.xp;
     await tapAndWait(tester, find.text('Map'));
     await tester.scrollUntilVisible(
@@ -265,6 +286,9 @@ void main() {
     await tapAndWait(tester, find.text('Chapter test').first);
     expect(find.textContaining('of $branchTestLength'), findsOne);
     await answerAll(tester, right: true);
+    expect(find.textContaining('Tested in Fiqh'), findsOne);
+    expect(find.byType(CelebratedEmblem), findsOne);
+    expect(played, [contains('level_gained')], reason: 'only the biggest');
     await scrollAndTap(tester, find.text('Done'));
     expect(app.game.branchTests, 1);
     expect(app.game.passedBranch('fiqh/schools'), isTrue);
@@ -280,6 +304,80 @@ void main() {
     );
     await tapAndWait(tester, find.text('Just 5'));
     expect(find.textContaining(RegExp('^5 of \\d+ due today')), findsOne);
+  });
+
+  testWidgets('a name, a title and an emblem can be chosen', (tester) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.textContaining('Level 1'));
+    await tapAndWait(tester, find.text('Choose a name, title and emblem'));
+    await tester.enterText(find.byType(TextField), 'Noor');
+    await tapAndWait(tester, find.bySemanticsLabel('Octagon'));
+    expect(app.game.look('pattern'), 'octagon');
+    // What is not earned says what earns it and is not chosen.
+    await tapAndWait(
+      tester,
+      find.bySemanticsLabel(RegExp('^Ten-pointed star. Locked')),
+    );
+    expect(find.text('Ten-pointed star: Reach level 3.'), findsOne);
+    expect(app.game.look('pattern'), 'octagon');
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('Noor'), findsOne);
+    expect(find.text('Newcomer'), findsOne);
+  });
+
+  testWidgets('a celebration ends by itself, and stands still when asked to', (
+    tester,
+  ) async {
+    Future<void> show({required bool still}) => tester.pumpWidget(
+      MaterialApp(
+        theme: appTheme(AppColors.light),
+        home: MediaQuery(
+          data: MediaQueryData(disableAnimations: still),
+          child: CelebratedEmblem(
+            key: ValueKey(still),
+            child: const Text('emblem'),
+          ),
+        ),
+      ),
+    );
+    double opacity() => tester
+        .widget<Opacity>(
+          find.descendant(
+            of: find.byType(CelebratedEmblem),
+            matching: find.byType(Opacity),
+          ),
+        )
+        .opacity;
+    await show(still: false);
+    expect(opacity(), 0);
+    await tester.pumpAndSettle();
+    expect(opacity(), 1);
+    await show(still: true);
+    expect(opacity(), 1);
+    expect(tester.hasRunningAnimations, isFalse);
+
+    SharedPreferences.setMockInitialValues({});
+    final prefs = PresentationPrefs();
+    await tester.runAsync(() => prefs.set(quiet: true));
+    await tester.pumpWidget(
+      PresentationScope(
+        prefs: prefs,
+        child: MaterialApp(
+          theme: appTheme(AppColors.light),
+          home: const CelebratedEmblem(child: Text('emblem')),
+        ),
+      ),
+    );
+    expect(opacity(), 1, reason: 'quiet celebrations');
+    expect(tester.hasRunningAnimations, isFalse);
+  });
+
+  test('every moment of the game layer has a sound', () {
+    expect(
+      {for (final k in MomentKind.values) k.name},
+      {for (final m in Moment.values) m.name},
+    );
   });
 
   testWidgets('without the game layer there is no Knowledge map', (
@@ -301,6 +399,17 @@ void main() {
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.textContaining('Level 1'));
+    await tapAndWait(tester, find.text('Choose a name, title and emblem'));
+    for (var i = 0; i < 6; i++) {
+      await tester.drag(find.byType(ListView).last, const Offset(0, -400));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+    }
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.pageBack();
+    await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('Map'));
     await tapAndWait(tester, find.text('Foundations'));
     await tester.drag(find.byType(ListView).last, const Offset(0, -300));

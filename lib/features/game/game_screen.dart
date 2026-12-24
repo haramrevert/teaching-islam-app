@@ -5,8 +5,11 @@ import 'package:material_ui/material_ui.dart';
 import '../../main.dart';
 import '../../models/content.dart';
 import '../../theme/app_colors.dart';
+import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
+import 'profile_screen.dart';
+import 'rewards.dart';
 
 /// The learner's own page: level, week, and XP by subject.
 class GameScreen extends StatelessWidget {
@@ -28,6 +31,8 @@ class GameScreen extends StatelessWidget {
         children: [
           _Panel(
             children: [
+              const _ProfileRow(),
+              const SizedBox(height: 14),
               Text(
                 'Level ${game.level}',
                 style: TextStyle(
@@ -61,6 +66,59 @@ class GameScreen extends StatelessWidget {
             ),
           const _Panel(title: 'How you earn XP', children: [_XpTable()]),
         ],
+      ),
+    );
+  }
+}
+
+/// The emblem, name and title. Opens the page where they are chosen.
+class _ProfileRow extends StatelessWidget {
+  const _ProfileRow();
+
+  @override
+  Widget build(BuildContext context) {
+    final game = GameScope.maybeOf(context)!;
+    final look = Look(game, ContentScope.of(context));
+    final c = AppColors.of(context);
+    return Semantics(
+      button: true,
+      container: true,
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const ProfileScreen()),
+          ),
+          child: Row(
+            children: [
+              Emblem.own(context, game, size: 64),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      look.name ?? look.title.name,
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.w700,
+                        color: c.ink,
+                      ),
+                    ),
+                    Text(
+                      look.name == null
+                          ? 'Choose a name, title and emblem'
+                          : look.title.name,
+                      style: TextStyle(fontSize: 14, color: c.muted),
+                    ),
+                  ],
+                ),
+              ),
+              Icon(Icons.chevron_right, color: c.muted),
+            ],
+          ),
+        ),
       ),
     );
   }

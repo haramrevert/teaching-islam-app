@@ -4,6 +4,7 @@ import '../../state/track.dart';
 import '../practice/question.dart';
 import '../review/review_store.dart';
 import 'game_store.dart';
+import 'rewards.dart';
 
 /// The share of questions that counts as knowing a topic, in a check and in review.
 const passShare = 0.8;
@@ -60,6 +61,8 @@ class GameSync {
         await _rootIfKnown(id, studied: false);
       }
     }
+    // What was earned until now is there without an announcement.
+    if (game.rewardsUntold) takeNewRewards(game, bank.content);
   }
 
   Future<void> _answered(ReviewAnswer a) async {

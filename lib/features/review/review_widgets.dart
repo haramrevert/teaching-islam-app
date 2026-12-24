@@ -16,7 +16,8 @@ const _accent = Color(0xFF7E22CE);
 const _tint = Color(0xFFF3E8FD);
 
 /// Keeps the review store in step with the lessons marked as done: every question of a
-/// finished lesson becomes a review card. Safe to run again; cards already there are kept.
+/// finished lesson becomes a review card, and from the next day so does each person it
+/// introduces. Safe to run again; cards already there are kept.
 class ReviewSync {
   ReviewSync({required this.track, required this.bank, required this.store}) {
     track.addListener(sync);
@@ -26,10 +27,19 @@ class ReviewSync {
   final QuestionBank bank;
   final ReviewStore store;
 
-  Future<void> sync() => store.enroll([
-    for (final id in track.done.toList()..sort())
-      ...bank.questionsIfAny(id).map((q) => q.id),
-  ]);
+  Future<void> sync() async {
+    final done = track.done.toList()..sort();
+    await store.enroll([
+      for (final id in done) ...bank.questionsIfAny(id).map((q) => q.id),
+    ]);
+    // Several lessons can turn on the same person; one card for each person is enough.
+    final asked = {for (final id in store.ids) ?bank.byId(id)?.personId};
+    await store.enroll([
+      for (final id in done)
+        for (final q in bank.peopleOf(id))
+          if (asked.add(q.personId!)) q.id,
+    ], tomorrow: true);
+  }
 
   void dispose() => track.removeListener(sync);
 }

@@ -13,8 +13,10 @@ import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/quran/quran_data.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
+import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/features/search/search_index.dart';
 import 'package:teaching_islam/features/typing/arabic_keyboard.dart';
+import 'package:teaching_islam/state/track.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -189,6 +191,61 @@ void main() {
         expect(again.due().toSet(), {'a', 'b'});
       },
     );
+
+    test(
+      'people of a finished lesson come back from the next day, once each',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        final content = ContentRepository();
+        await content.load();
+        final bank = QuestionBank(content);
+        await bank.load();
+        var now = DateTime(2027, 1, 1, 9).toUtc();
+        final store = ReviewStore(clock: () => now);
+        final track = Track();
+        final sync = ReviewSync(track: track, bank: bank, store: store);
+        addTearDown(sync.dispose);
+
+        // Two lessons that share a person.
+        final lessons = content.people.lessonPeople;
+        final (a, b) = [
+          for (final x in lessons.keys)
+            for (final y in lessons.keys)
+              if (x != y && lessons[x]!.any(lessons[y]!.contains)) (x, y),
+        ].first;
+        List<String> names() => [
+          for (final id in store.ids)
+            if (id.startsWith('w:') && !store.nextDue(id)!.isAfter(now)) id,
+        ];
+
+        track.done.add(a);
+        await sync.sync();
+        expect(names(), isEmpty, reason: 'not on the day of the lesson');
+        track.done.add(b);
+        await sync.sync();
+        now = DateTime(2027, 1, 2, 7).toUtc();
+        final people = [for (final id in names()) bank.byId(id)!.personId!];
+        expect(people, hasLength(people.toSet().length));
+        expect(people.toSet(), {...lessons[a]!, ...lessons[b]!});
+      },
+    );
+
+    test('"Who is this?" offers the right name among four', () async {
+      final content = ContentRepository();
+      await content.load();
+      final lessons = content.people.lessonPeople;
+      for (final lesson in lessons.keys) {
+        final questions = QuestionBank(content).peopleOf(lesson);
+        expect(questions, hasLength(lessons[lesson]!.length), reason: lesson);
+        for (final q in questions) {
+          final name = content.people.byId[q.personId]!.name;
+          expect(q.options[q.answers.single], name);
+          expect(q.options.toSet(), hasLength(4), reason: q.id);
+          // A saved card is found again after a restart, before its lesson is opened.
+          expect(QuestionBank(content).byId(q.id)?.options, q.options);
+        }
+      }
+    });
 
     test('new cards are capped per session', () async {
       SharedPreferences.setMockInitialValues({});

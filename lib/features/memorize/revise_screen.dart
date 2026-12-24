@@ -65,6 +65,7 @@ class _ReviseScreenState extends State<ReviseScreen> {
     final done = _at >= _stretches.length;
     return Scaffold(
       appBar: sessionBar(
+        context,
         title: widget.title,
         subtitle: done
             ? 'Finished'

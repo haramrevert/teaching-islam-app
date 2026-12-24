@@ -111,6 +111,10 @@ void main() {
       expect(h.plan, 'After breakfast');
       expect(h.goalChosen, isTrue);
       expect(h.on, isFalse);
+      // This week: read, passed and still known. Not the credit for earlier work.
+      expect(h.xpInWeekOf(DateTime(2026, 12, 27)), 10 + 20 + 25);
+      expect(h.recallXpInWeekOf(DateTime(2026, 12, 21)), 25);
+      expect(h.xpInWeekOf(DateTime(2026, 12, 28)), 0);
       expect(h.migrated, isTrue);
       expect(await h.awardOnce('read:fiqh.purity.1', xp: 10), isFalse);
     });
