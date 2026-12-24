@@ -230,9 +230,14 @@ class _WeekPanel extends StatelessWidget {
         if (game.goalChosen) ...[
           const SizedBox(height: 10),
           Text(
+            '${switch (week.filledIn) {
+              0 => '',
+              1 => 'A spare day filled in last week, so the week counts as kept. ',
+              _ => 'Two spare days filled in last week, so the week counts as kept. ',
+            }}'
             'Spare days: ${week.spares}. A spare day fills in when a week falls '
-            'short. You get one for each week you reach your goal, and can hold two. '
-            'The weeks you kept are never taken away.',
+            'short. You start with one, get one more for each week you reach your '
+            'goal, and can hold two. The weeks you kept are never taken away.',
             style: note,
           ),
           const SizedBox(height: 12),

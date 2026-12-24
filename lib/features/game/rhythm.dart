@@ -9,6 +9,7 @@ class Rhythm {
     required this.weeksKept,
     required this.spares,
     required this.keptThisWeek,
+    this.filledIn = 0,
   });
 
   /// [studied] and the keys of [goals] are days written by [dayKey]; [goals] holds the goal
@@ -27,6 +28,8 @@ class Rhythm {
     var kept = 0;
     var spares = 1;
     var keptThisWeek = false;
+    var filledIn = 0;
+    final lastMonday = addDays(thisMonday, -7);
     // A goal chosen before the first study day still counts.
     var goal = defaultGoal;
     final earlier = [
@@ -51,6 +54,7 @@ class Rhythm {
       } else if (monday != thisMonday && days.isNotEmpty && short <= spares) {
         kept++;
         spares -= short;
+        if (monday == lastMonday) filledIn = short;
       }
     }
     return Rhythm(
@@ -61,6 +65,7 @@ class Rhythm {
       weeksKept: kept,
       spares: spares,
       keptThisWeek: keptThisWeek,
+      filledIn: filledIn,
     );
   }
 
@@ -75,6 +80,9 @@ class Rhythm {
   final int weeksKept;
   final int spares;
   final bool keptThisWeek;
+
+  /// Spare days that filled in for days missing last week.
+  final int filledIn;
 
   int get daysThisWeek => weekDays.where((d) => d).length;
 

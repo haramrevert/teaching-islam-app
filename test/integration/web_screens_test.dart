@@ -68,6 +68,15 @@ void main() {
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('See connections'));
     expect(find.text('About this book'), findsOne);
+
+    openWeb(context, WebKind.word, 'al-jabr-algebra');
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.text('1 connection'),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
+    expect(find.text('1 connection'), findsOne);
   });
 
   testWidgets('connections: the name in the middle is never cut', (
