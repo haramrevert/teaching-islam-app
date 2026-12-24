@@ -94,7 +94,8 @@ class _QuestionViewState extends State<QuestionView> {
   }
 
   void _answered(bool right) {
-    if (questionSection(widget.content, q).id == arabicSection) {
+    if (!q.aboutSources &&
+        questionSection(widget.content, q).id == arabicSection) {
       SkillScope.maybeOf(context)?.record(q, right: right);
     }
     widget.onAnswered(right);
