@@ -165,7 +165,9 @@ class _WebScreenState extends State<WebScreen> {
                     child: Semantics(
                       header: true,
                       child: Text(
-                        'All ${item.links.length} connections',
+                        item.links.length == 1
+                            ? '1 connection'
+                            : 'All ${item.links.length} connections',
                         style: TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.w600,
