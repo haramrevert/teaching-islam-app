@@ -5,15 +5,877 @@
   "module": "prophethood",
   "order": 1,
   "stage": "specialist",
-  "title": "Prophets and their protection from sin",
-  "summary": "Part of “Prophethood” in Aqeedah and kalam.",
+  "title": "Prophets and messengers",
+  "summary": "What the creeds mean by a prophet and a messenger, how a miracle proves a prophet, the schools' views on whether prophets can sin or forget, and the seal of the prophets, each school from its own books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "**Why this matters.** The lesson **The six articles of faith** showed that Sunni creeds list belief in God's messengers among the six articles, and that Twelver theology counts prophethood (nubuwwa) among its five roots of religion. This lesson asks what the creeds mean by a prophet: how a prophet differs from a messenger, how one is recognised, whether a prophet can sin, and who was the last of them.\n\nAl-Tahawi's short Sunni creed (al-Tahawi, d. 321 AH, was a Hanafi scholar) states belief in the prophets twice:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "56",
+          "url": "https://shamela.ws/book/9568/59",
+          "quote": "ونؤمن بالملائكة والنبيين والكتب المنزلة على المرسلين ونشهد أنهم كانوا على الحق المبين",
+          "quoteTranslation": "We believe in the angels, the prophets and the books sent down to the messengers, and we testify that they were on the clear truth."
+        },
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "64",
+          "url": "https://shamela.ws/book/9568/76",
+          "quote": "ونحن مؤمنون بذلك كله لا نفرق بين أحد من رسله ونصدقهم كلهم على ما جاؤوا به",
+          "quoteTranslation": "We believe in all of that. We make no distinction between any of His messengers, and we hold all of them truthful in what they brought."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Twelver hadith scholar al-Saduq (d. 381 AH) has a chapter in his creed *al-I'tiqadat* on the number of the prophets and of their heirs (wasi: the person a prophet appoints to follow him). In it he ties obedience to them, prophets and heirs alike, to obedience to God:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "92",
+          "url": "https://lib.eshia.ir/71470/1/92",
+          "quote": "ونعتقد فيهم أنهم جاءوا بالحق من عند الحق، وأن قولهم قول الله تعالى، وأمرهم أمر الله تعالى، وطاعتهم طاعة الله تعالى، ومعصيتهم معصية الله تعالى ... وأنهم - عليه السلام - لم ينطقوا إلا عن الله تعالى وعن وحيه",
+          "quoteTranslation": "We believe about them [the prophets and their heirs] that they brought the truth from the Truth [God], that their word is the word of God Most High, their command the command of God Most High, obedience to them obedience to God Most High, and disobedience to them disobedience to God Most High ... and that they spoke only from God Most High and from His revelation."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نَبِيّ / رَسُول",
+        "transliteration": "nabiyy / rasūl",
+        "translation": "prophet / messenger"
+      },
+      "terms": [
+        "nabi",
+        "rasul"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Prophet and messenger.** The Quran uses two words: **nabi** (prophet) and **rasul** (messenger, one who is sent). Are they two ranks or one? The Hanbali theologian Ibn Taymiyya (d. 728 AH) gives a short answer, and the later Hanbali creed commentary of al-Saffarini (d. 1188 AH) a sharper definition:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "10",
+          "page": "290",
+          "url": "https://shamela.ws/book/7289/4870",
+          "quote": "فإن النبي هو المنبأ عن الله و الرسول هو الذي أرسله الله تعالى وكل رسول نبي وليس كل نبي رسولا",
+          "quoteTranslation": "For the \"prophet\" (nabi) is the one who is informed by God, and the \"messenger\" (rasul) is the one whom God Most High has sent. Every messenger is a prophet, but not every prophet is a messenger."
+        },
+        {
+          "kind": "book",
+          "book": "lawami-al-anwar",
+          "volume": "2",
+          "page": "258",
+          "url": "https://shamela.ws/book/8353/709",
+          "quote": "والرسول إنسان أوحي إليه بشرع وأمر بتبليغه، فإن لم يؤمر بتبليغه فنبي فقط",
+          "quoteTranslation": "The messenger is a human being to whom a law was revealed and who was commanded to convey it. If he was not commanded to convey it, then he is only a prophet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A Twelver report in al-Kulayni's hadith collection *al-Kafi* draws the line differently: by how revelation comes. The chapter is called \"The difference between the messenger, the prophet and the muhaddath\" (one who is spoken to by an angel without seeing it). The words the imam recites at the end are verse 22:52 with an extra phrase, \"nor a muhaddath\", which is not in the standard text of the Quran. In another report of the same chapter the questioner says of this wording: \"this is not our reading\". Al-Majlisi (d. 1110 AH) grades this first report sahih (sound) in *Mir'at al-'Uqul* 2/287; al-Behbudi did not include it in his *Sahih al-Kafi*. Both gradings are shown on the linked page.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "176",
+          "url": "https://thaqalayn.com/hadith/1/4/3/1",
+          "quote": "سألت أبا جعفر عليه السلام عن قول الله عز وجل: وكان رسولا نبيا ما الرسول وما النبي؟ قال: النبي الذي يرى في منامه ويسمع الصوت ولا يعاين الملك، والرسول الذي يسمع الصوت ويرى في المنام ويعاين الملك، قلت: الامام ما منزلته؟ قال: يسمع الصوت ولا يرى ولا يعاين الملك، ثم تلا هذه الآية: وما أرسلنا من قبلك من رسول ولا نبي ولا محدث",
+          "quoteTranslation": "I asked Abu Ja'far [the imam Muhammad al-Baqir], peace be upon him, about the words of God, mighty and majestic: \"and he was a messenger, a prophet\" [Quran 19:51, 19:54]. What is the messenger, and what is the prophet? He said: \"The prophet is the one who sees in his sleep and hears the voice but does not see the angel face to face. The messenger is the one who hears the voice, sees in sleep and sees the angel face to face.\" I said: \"And the imam, what is his rank?\" He said: \"He hears the voice but does not see and does not see the angel face to face.\" Then he recited this verse: \"We sent no messenger before you, nor a prophet, nor a muhaddath [one who is spoken to].\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "177",
+          "url": "https://thaqalayn.com/hadith/1/4/3/4",
+          "quote": "عن أبي جعفر وأبي عبد الله عليهما السلام في قوله عز وجل: وما أرسلنا من قبلك من رسول ولا نبي (ولا محدث) قلت: جعلت فداك ليست هذه قراءتنا",
+          "quoteTranslation": "[Burayd reports] from Abu Ja'far and Abu 'Abd Allah [the imams al-Baqir and al-Sadiq], peace be upon them both, about the words of God, mighty and majestic: \"We sent no messenger before you, nor a prophet (nor a muhaddath)\". I said: \"May I be your ransom, this is not our reading.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Mu'tazili commentary *Sharh al-Usul al-Khamsa*, on the teaching of the judge 'Abd al-Jabbar, says the two words mean the same. It takes up the verse that names both:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "383",
+          "quote": "فاعلم أنه لا فرق في الاصطلاح بين الرسول والنبي، وقد خالف في ذلك بعضهم، واستدل بقوله تعالى: ( وما أرسلنا من قبلك من رسول ولا نبي ) [الحج: 52] قالوا: فصل القديم تعالى بين الرسول والنبي، فيجب أن يكون أحدهما غير الآخر، والذي يدل على اتفاق الكلمتين في المعنى هو أنهما يثبتان معا ويزولان معا في الاستعمال، حتى لو أثبت أحدهما ونفى الآخر لتناقض الكلام، وهذا هو أمارة إثبات كلتي اللفظين المتفقتين في الفائدة، وأما قوله تعالى: ( وما أرسلنا من قبلك من رسول ولا نبي ) فإنه لا يدل على ما ذكروه، لأن مجرد الفعل لا يدل على اختلاف الجنسين، ألا ترى أنه تعالى فصل بين نبينا وغيره من الأنبياء ثم لا يدل على أن نبينا ليس من الأنبياء، وكذلك فإنه تعالى فصل بين الفاكهة وبين النخل والرمان، ولم يدل على أن النخل والرمان ليسا من الفاكهة، كذلك هاهنا",
+          "quoteTranslation": "Know that in the technical usage there is no difference between the messenger and the prophet. Some disagreed about this, and argued from His words, exalted is He: \"We sent no messenger before you, nor a prophet\" [22:52]. They said: the Eternal, exalted is He, separated the messenger from the prophet, so one must be other than the other. What shows that the two words agree in meaning is that in usage they are affirmed together and denied together, so that if one affirmed one of them and denied the other, the speech would contradict itself; and this is the sign of two words that agree in what they convey. As for His words \"We sent no messenger before you, nor a prophet\", they do not show what they claimed, because merely separating [two words] does not show that they are two kinds. Do you not see that He, exalted is He, separated our Prophet from the other prophets, and that does not show that our Prophet is not one of the prophets? In the same way He separated fruit from palms and pomegranates [55:68], and that does not show that palms and pomegranates are not fruit. So it is here."
+        },
+        {
+          "kind": "quran",
+          "surah": 22,
+          "ayah": "52"
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is every prophet a messenger?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari"
+            }
+          ],
+          "position": "No. Every messenger is a prophet, but not every prophet is a messenger. The messenger is one who was given a law and commanded to convey it; a prophet who was not commanded to convey it is only a prophet.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "10",
+              "page": "290",
+              "url": "https://shamela.ws/book/7289/4870",
+              "quote": "فإن النبي هو المنبأ عن الله و الرسول هو الذي أرسله الله تعالى وكل رسول نبي وليس كل نبي رسولا",
+              "quoteTranslation": "For the \"prophet\" (nabi) is the one who is informed by God, and the \"messenger\" (rasul) is the one whom God Most High has sent. Every messenger is a prophet, but not every prophet is a messenger."
+            },
+            {
+              "kind": "book",
+              "book": "lawami-al-anwar",
+              "volume": "2",
+              "page": "258",
+              "url": "https://shamela.ws/book/8353/709",
+              "quote": "والرسول إنسان أوحي إليه بشرع وأمر بتبليغه، فإن لم يؤمر بتبليغه فنبي فقط",
+              "quoteTranslation": "The messenger is a human being to whom a law was revealed and who was commanded to convey it. If he was not commanded to convey it, then he is only a prophet."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi (Twelver)"
+            }
+          ],
+          "position": "They differ in how revelation reaches them. The prophet sees in sleep and hears the voice. The messenger also sees the angel face to face. Both ranks can be joined in one person. The imam hears the voice but does not see the angel.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "1",
+              "page": "176",
+              "url": "https://thaqalayn.com/hadith/1/4/3/1",
+              "quote": "سألت أبا جعفر عليه السلام عن قول الله عز وجل: وكان رسولا نبيا ما الرسول وما النبي؟ قال: النبي الذي يرى في منامه ويسمع الصوت ولا يعاين الملك، والرسول الذي يسمع الصوت ويرى في المنام ويعاين الملك، قلت: الامام ما منزلته؟ قال: يسمع الصوت ولا يرى ولا يعاين الملك، ثم تلا هذه الآية: وما أرسلنا من قبلك من رسول ولا نبي ولا محدث",
+              "quoteTranslation": "I asked Abu Ja'far [the imam Muhammad al-Baqir], peace be upon him, about the words of God, mighty and majestic: \"and he was a messenger, a prophet\" [Quran 19:51, 19:54]. What is the messenger, and what is the prophet? He said: \"The prophet is the one who sees in his sleep and hears the voice but does not see the angel face to face. The messenger is the one who hears the voice, sees in sleep and sees the angel face to face.\" I said: \"And the imam, what is his rank?\" He said: \"He hears the voice but does not see and does not see the angel face to face.\" Then he recited this verse: \"We sent no messenger before you, nor a prophet, nor a muhaddath [one who is spoken to].\""
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "1",
+              "page": "177",
+              "url": "https://thaqalayn.com/hadith/1/4/3/4",
+              "quote": "الرسول الذي يظهر له الملك فيكلمه والنبي هو الذي يرى في منامه وربما اجتمعت النبوة والرسالة لواحد",
+              "quoteTranslation": "The messenger is the one to whom the angel appears and speaks, and the prophet is the one who sees in his sleep; and sometimes prophethood and messengership are joined in one person."
+            }
+          ],
+          "reasoning": "The imam is described on the same scale as the prophet and the messenger: by how revelation reaches him."
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili"
+            }
+          ],
+          "position": "In the technical usage there is no difference: the two words agree in meaning.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "383",
+              "quote": "فاعلم أنه لا فرق في الاصطلاح بين الرسول والنبي، وقد خالف في ذلك بعضهم، واستدل بقوله تعالى: ( وما أرسلنا من قبلك من رسول ولا نبي ) [الحج: 52] قالوا: فصل القديم تعالى بين الرسول والنبي، فيجب أن يكون أحدهما غير الآخر، والذي يدل على اتفاق الكلمتين في المعنى هو أنهما يثبتان معا ويزولان معا في الاستعمال، حتى لو أثبت أحدهما ونفى الآخر لتناقض الكلام، وهذا هو أمارة إثبات كلتي اللفظين المتفقتين في الفائدة، وأما قوله تعالى: ( وما أرسلنا من قبلك من رسول ولا نبي ) فإنه لا يدل على ما ذكروه، لأن مجرد الفعل لا يدل على اختلاف الجنسين، ألا ترى أنه تعالى فصل بين نبينا وغيره من الأنبياء ثم لا يدل على أن نبينا ليس من الأنبياء، وكذلك فإنه تعالى فصل بين الفاكهة وبين النخل والرمان، ولم يدل على أن النخل والرمان ليسا من الفاكهة، كذلك هاهنا",
+              "quoteTranslation": "Know that in the technical usage there is no difference between the messenger and the prophet. Some disagreed about this, and argued from His words, exalted is He: \"We sent no messenger before you, nor a prophet\" [22:52]. They said: the Eternal, exalted is He, separated the messenger from the prophet, so one must be other than the other. What shows that the two words agree in meaning is that in usage they are affirmed together and denied together, so that if one affirmed one of them and denied the other, the speech would contradict itself; and this is the sign of two words that agree in what they convey. As for His words \"We sent no messenger before you, nor a prophet\", they do not show what they claimed, because merely separating [two words] does not show that they are two kinds. Do you not see that He, exalted is He, separated our Prophet from the other prophets, and that does not show that our Prophet is not one of the prophets? In the same way He separated fruit from palms and pomegranates [55:68], and that does not show that palms and pomegranates are not fruit. So it is here."
+            }
+          ],
+          "reasoning": "Naming two things side by side does not make them two kinds: the Quran names Muhammad apart from the other prophets, and palms and pomegranates apart from fruit."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How many prophets?** The Quran says that God told Muhammad about some messengers and not about others. Al-Saffarini quotes a hadith with numbers from the collection of Ibn Hibban, and then advises against fixing any number:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lawami-al-anwar",
+          "volume": "2",
+          "page": "258",
+          "url": "https://shamela.ws/book/8353/709",
+          "quote": "وسئل نبينا محمد - صلى الله عليه وسلم - كما في صحيح ابن حبان عن عدد الأنبياء فقال: مائة ألف وأربعة وعشرون ألفا، الرسل منهم ثلاثمائة وثلاثة عشر. وفي رواية: أربعة عشر». والأولى عدم حصرهم في عدد معين؛ لأن الحديث ضعيف، وربما خالف قوله تعالى {منهم من قصصنا عليك ومنهم من لم نقصص عليك} [غافر: 78] فلا يؤمن من دخول من ليس منهم فيهم، وخروج بعضهم عنهم",
+          "quoteTranslation": "Our Prophet Muhammad, God bless him and grant him peace, was asked, as in the Sahih of Ibn Hibban, about the number of the prophets. He said: \"A hundred and twenty-four thousand; the messengers among them three hundred and thirteen\", and in another version \"fourteen\". It is better not to limit them to a fixed number, because the hadith is weak, and it may go against His words, exalted is He, \"Of them are some We have told you about, and of them are some We have not told you about\" [40:78]. So one cannot be safe from counting among them someone who is not one of them, or leaving out some who are."
+        },
+        {
+          "kind": "quran",
+          "surah": 40,
+          "ayah": "78"
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 40,
+      "ayah": "78",
+      "comment": "\"Of them are some We have told you about, and of them are some We have not told you about.\""
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Saduq states the same count of prophets as Twelver belief, adds a matching number of heirs (awsiya', plural of wasi), and names five as the chief prophets. He gives no chain of transmission in this chapter. The same words about the five appear with a chain in *al-Kafi*, in a report from Ja'far al-Sadiq through Ibn Abi Ya'fur. Al-Majlisi grades it muwaththaq (reliable) in *Mir'at al-'Uqul* 2/286, and al-Behbudi includes it in his *Sahih al-Kafi* (1/24); both gradings are shown on the linked page:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "92",
+          "url": "https://lib.eshia.ir/71470/1/92",
+          "quote": "اعتقادنا في عددهم أنهم مائة ألف نبي وأربعة وعشرون ألف نبي، ومائة ألف وصي وأربعة وعشرون ألف وصي، لكل نبي منهم وصي أوصى إليه بأمر الله تعالى ... وأن سادة الأنبياء خمسة الذين عليهم دارت الرحى وهم أصحاب الشرايع، وهم أولو العزم: نوح، إبراهيم، وموسى، وعيسى، ومحمد صلوات الله عليهم أجمعين",
+          "quoteTranslation": "Our belief about their number is that they are a hundred and twenty-four thousand prophets, and a hundred and twenty-four thousand heirs (wasi). Every prophet among them had an heir, to whom he made his bequest by the command of God Most High. ... The chiefs of the prophets are five, around whom the mill turned. They are the bringers of the laws, and they are the possessors of resolve (ulu al-'azm): Noah, Abraham, Moses, Jesus and Muhammad, God's blessings on all of them."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "175",
+          "url": "https://thaqalayn.com/hadith/1/4/2/3",
+          "quote": "عن ابن أبي يعفور قال: سمعت أبا عبد الله عليه السلام يقول: سادة النبيين والمرسلين خمسة وهم أولو العزم من الرسل وعليهم دارت الرحى: نوح وإبراهيم وموسى وعيسى ومحمد صلى الله عليه وآله وعلى جميع الأنبياء",
+          "quoteTranslation": "[Ibn Abi Ya'fur said:] I heard Abu 'Abd Allah [Ja'far al-Sadiq], peace be upon him, say: \"The chiefs of the prophets and the messengers are five. They are the possessors of resolve among the messengers, and around them the mill turned: Noah, Abraham, Moses, Jesus and Muhammad, God bless him and his family, and all the prophets.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُعْجِزَة",
+        "transliteration": "muʿjiza",
+        "translation": "a miracle: what leaves others unable (to produce its like)"
+      },
+      "terms": [
+        "mujiza"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How a prophet is known: the miracle.** The creed manuals answer: by a **mu'jiza**, an event that breaks the ordinary course of things and confirms the claim. The Ash'ari theologian al-Juwayni (d. 478 AH) defines it and compares it to a king who confirms his messenger. The Hanbali definition that al-Saffarini quotes from the Hanbali Ibn Hamdan adds that no one can match it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "luma-al-adilla",
+          "page": "124–125",
+          "url": "https://shamela.ws/book/6398/40",
+          "quote": "إنما يثبت صدق مدعي النبوة بالمعجزات وهي أفعال الله تعالى الخارقة للعادة ... المستمرة وظاهرها على حسب دعوى النبوة هو تحديه ويعجز عن الإتيان بأمثالها الذين يتحداهم النبي ووجه دلالتها على صدق النبي أنها تنزل منزلة التصديق بالقول ونظيرها في الشاهد أن يتصدى ملك للناس ويأذن لهم بالولوج عليه فلما احتفوا به وأخذ كل مجلسه قام لأهل الجمع قائم وقال يا أيها الملأ إني رسول الله إليكم وقد ادعيت الرسالة بمرأى منه ومسمع وآية الرسالة أن الملك يخالف عادته ويقوم ويقعد إذا استدعيته ثم يقول يا أيها الملك صدقني وقم واقعد فإذا فعل الملك ما استدعاه منه كان ذلك تصديقا نازلا منزلة قوله صدقت",
+          "quoteTranslation": "The truthfulness of one who claims prophethood is established only by miracles (mu'jizat). They are acts of God Most High that break the custom ... that continues; they appear in line with the claim of prophethood, which is his challenge; and those whom the prophet challenges are unable to produce their like. The way they show the prophet's truthfulness is that they stand in the place of a confirmation in words. Its parallel in what we can see is a king who sits before the people and gives them leave to come in to him. When they have gathered around him and each has taken his seat, someone stands up before the assembly and says: \"People, I am God's messenger to you\" [so the printed text; the comparison requires 'the king's messenger'], having claimed the message in the king's sight and hearing, \"and the sign of my message is that the king will break his custom and stand and sit when I call on him.\" Then he says: \"King, confirm me, and stand and sit.\" If the king does what he asked of him, that is a confirmation that stands in the place of his saying: \"You have spoken the truth.\""
+        },
+        {
+          "kind": "book",
+          "book": "lawami-al-anwar",
+          "volume": "2",
+          "page": "290",
+          "url": "https://shamela.ws/book/8353/741",
+          "quote": "وقال ابن حمدان في نهاية المبتدئين: المعجزة هي ما خرق العادة من قول أو فعل إذا وافق دعوى الرسالة وقارنها وطابقها على جهة التحدي ابتداء بحيث لا يقدر أحد عليها ولا على مثلها، ولا على ما يقاربها",
+          "quoteTranslation": "Ibn Hamdan said in Nihayat al-Mubtadi'in: the miracle is what breaks custom, in word or deed, when it agrees with the claim to be a messenger, accompanies it and matches it, by way of a challenge from the outset, in such a way that no one is able to do it, or its like, or anything near it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Mu'tazili commentary gives four conditions: the act comes from God, or counts as coming from Him, follows right after the claim, matches the claim, and breaks the custom of the people among whom it appears. A miracle that only repeats the usual course proves nothing:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "384–385",
+          "quote": "وأما في المصطلح عليه، فهو الفعل الذي يدل على صدق المدعي للنبوة، وشبهه بأصل اللغة، هو أن البشر يعجزون عن الإتيان بما هذا سبيله فصار كأنه أعجزهم ... ألا ترى أن أحدنا إذا ادعى النبوة، وجعل معجزته طلوع الشمس من مشرقها وغروبها في مغربها لم تصح له دعواه، ولم يدل ذلك على صدقه، وبالعكس من ذلك فلو ادعى النبوة وجعل معجزته طلوع الشمس من المغرب وغروبها في المشرق، فإنه يدل على صدقه لما انتقض في أحدهما ولم ينتقض في الآخر",
+          "quoteTranslation": "In the technical usage it is the act that shows the truthfulness of one who claims prophethood. Its link to the root meaning of the word is that human beings are unable to bring anything like it, so it is as though it had made them unable. ... Do you not see that if one of us claimed prophethood and made his miracle the sun rising in the east and setting in the west, his claim would not hold and this would not show him truthful? And on the contrary, if he claimed prophethood and made his miracle the sun rising in the west and setting in the east, it would show his truthfulness, because [custom] is broken in the one case and not in the other."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "386",
+          "quote": "فلو جوزنا أن يكون هذا المعجز من جهة من يصدق الكاذب لا يمكننا أن نعلم صدق من ظهر عليه. ولهذا قلنا: إن هؤلاء المجبرة لا يمكنهم أن يعرفوا النبوات لتجويزهم القبائح على الله تعالى",
+          "quoteTranslation": "If we allowed that this miracle could come from one who confirms a liar, we could not know the truthfulness of the one at whose hand it appears. That is why we say: these Mujbira [his hostile name for the Ash'aris and others who hold that God creates human acts] cannot know prophethood, because they allow that God Most High may do ugly acts."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Maturidi (d. 333 AH), the Hanafi theologian of Samarqand after whom the Maturidi school is named, sets the signs of the messengers apart from sorcery. He lists further differences after these two:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kitab-al-tawhid",
+          "page": "189",
+          "url": "https://shamela.ws/book/6365/187",
+          "quote": "مع ما كان معهم معان يعلم بها أنهم مبعوثون أحدها أنها تخرج حقيقة تبقى ببقاء الخلقة والسحر هو شيء يأخذ البصر ثم يضمحل والثاني أن آية الرسل تمنع أن يدعيها من ليس برسول",
+          "quoteTranslation": "Besides, they had features by which it is known that they were sent. One is that [their signs] produce a reality that lasts as long as creation lasts, while sorcery is something that seizes the sight and then fades. The second is that the sign of the messengers prevents anyone who is not a messenger from claiming it."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "23",
+      "comment": "The challenge: produce one sura like it."
+    },
+    {
+      "type": "positions",
+      "question": "What makes the Quran a miracle?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari"
+            }
+          ],
+          "position": "Its eloquence and arrangement, unlike any form of Arab speech, which the Arabs failed to match for more than twenty years; also its stories of the ancients told by a man who could not read, and its forecasts that came true.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "luma-al-adilla",
+              "page": "125–126",
+              "url": "https://shamela.ws/book/6398/41",
+              "quote": "ومن آياته القرآن وفيه وجوه من الإعجاز منها ما اختص به من الجزالة والنظم الخارج عن جميع أساليب أوزان كلام العرب وتحدى العرب بأن يعارضوا سورة منه وذكر أنهم لو عارضوها لبطلت دعواه وانكف عن التعرض لهم فحاولوا معارضته وهم اللد البلغاء واللسن الفصحاء في نيف وعشرين سنة فلم يتأت لهم معارضة من وجوه الإعجاز إشتمال القرآن على قصص الأولين مع القطع بأن النبي عليه السلام كان أميا لا يقرأ ولا يكتب ولم يعهد في جميع زمانه متعاطيا لدراسة كتب الأولين وتعملها ولم يسبق له نهضة يتوقع في مثلها دراسة الكتب ثم اشتمل القرآن على غيوب متعلقة بالمستقبل كما اتفق إنباء القرآن عنها",
+              "quoteTranslation": "Among his signs is the Quran, and in it are several aspects of inimitability. Among them is the eloquence and arrangement peculiar to it, which lie outside all the forms and metres of the speech of the Arabs. He challenged the Arabs to match one sura of it, and said that if they matched it his claim would fall and he would stop confronting them. They tried to match it, and they were the most stubborn of disputants, eloquent and fluent, for more than twenty years, and they could not match it. Among the aspects of inimitability is that the Quran contains the stories of the ancients, while it is certain that the Prophet, peace be upon him, was unlettered, did not read or write, and was never known in all his time to study the books of the ancients or to work at them, and he had made no earlier venture in which such study might be expected. Then the Quran contains hidden things concerning the future, which came about as the Quran had foretold."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili"
+            }
+          ],
+          "position": "Its eloquence at the highest level, matched to an age when eloquence was what people prided themselves on, just as Moses' sign answered an age of sorcery and Jesus' an age of medicine.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "386",
+              "quote": "فقد جعل الله سبحانه وتعالى معجزة كل نبي مما يتعاطاه أهل زمانه، حتى جعل معجزة موسى عليه السلام قلب العصا حية، لما كان الغالب على أهل ذلك الزمان السحر، وجعل معجزة عيسى عليه السلام إبراء الأكمه والأبرص، لما كان الغالب على أهل زمانه الطب، وجعل معجزة نبينا محمد صلى الله عليه وسلم القرآن وجعله في أعلى طبقات الفصاحة، لما كان الغلبة للفصاحة والفصحاء في ذلك الزمان، وبها كان يفاخر أهله ويتباهى",
+              "quoteTranslation": "God, glorified and exalted is He, made the miracle of every prophet from what the people of his time practised. He made Moses' miracle the turning of the staff into a serpent, since sorcery prevailed among the people of that time. He made Jesus' miracle the healing of the blind and the leper, since medicine prevailed among the people of his time. And He made the miracle of our Prophet Muhammad, God bless him and grant him peace, the Quran, and set it in the highest rank of eloquence, since eloquence and the eloquent prevailed in that time, and it was by this that its people boasted and vied with one another."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid (Twelver)"
+            }
+          ],
+          "position": "God turned the eloquent away from matching it (sarfa), though matching it was within their power; their failure is the proof.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "63",
+              "url": "https://lib.eshia.ir/15133/1/63",
+              "quote": "إن جهة ذلك هو الصرف من الله تعالى لأهل الفصاحة واللسان عن المعارضة للنبي (ص) بمثله في النظام عند تحديه لهم، وجعل انصرافهم عن الإتيان بمثله وإن كان في مقدورهم دليلا على نبوته (ص)، واللطف من الله تعالى مستمر في الصرف عنه إلى آخر الزمان، وهذا من أوضح برهان في الاعجاز وأعجب بيان وهو مذهب النظام وخالف فيه جمهور أهل الاعتزال",
+              "quoteTranslation": "I say: the way of it is that God Most High turned the people of eloquence and language away from matching the Prophet with its like in arrangement when he challenged them, and made their turning away from producing its like, even though it was within their power, a proof of his prophethood. God's grace continues in turning [people] away from it to the end of time. This is among the clearest proofs of inimitability and the most wondrous of explanations. It is the school of al-Nazzam, and most of the Mu'tazila opposed it."
+            }
+          ],
+          "reasoning": "Al-Mufid notes that this view goes back to the Mu'tazili al-Nazzam and that most Mu'tazila reject it."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِصْمَة",
+        "transliteration": "ʿiṣma",
+        "translation": "protection from sin and error"
+      },
+      "terms": [
+        "isma"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Protection from sin ('isma).** Can a prophet sin? This is where the schools differ most. The Ash'ari manual *al-Mawaqif* of al-Iji (d. 756 AH) starts from what all agree on, and notes a dispute among Ash'aris at once. Al-Ash'ari himself uses the prophets' protection as an argument: Moses could not have asked God for something impossible.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawaqif",
+          "volume": "3",
+          "page": "415",
+          "quote": "أجمع أهل الملل والشرائع على عصمتهم عن تعمد الكذب فيما دل المعجز على صدقهم فيه كدعوى الرسالة وما يبلغونه عن الله وفي جواز صدوره عنهم على سبيل السهو والنسيان خلاف فمنعه الأستاذ وكثير من الأئمة لدلالة المعجزة على صدقهم وجوزه القاضي مصيرا منه إلى عدم دخوله في التصديق المقصود بالمعجزة",
+          "quoteTranslation": "The people of all religions and laws agree that they are protected from deliberately lying in what the miracle proved them truthful in, such as the claim to be a messenger and what they convey from God. Whether it can come from them by inadvertence and forgetting is disputed. The Master [named in the commentary printed with it as Abu Ishaq] and many of the leading scholars ruled it out, because the miracle proves them truthful. The Judge [named there as the judge Abu Bakr] allowed it, holding that it does not fall under the confirmation that the miracle is meant to give."
+        },
+        {
+          "kind": "book",
+          "book": "al-ibana",
+          "page": "41",
+          "url": "https://shamela.ws/book/8178/34",
+          "quote": "ولا يجوز أن يكون موسى صلوات الله عليه وسلامه - وقد ألبسه الله جلباب النبيين، وعصمه بما عصم به المرسلين - قد سأل ربه ما يستحيل عليه",
+          "quoteTranslation": "It is not possible that Moses, God's blessings and peace on him, whom God had clothed in the garment of the prophets and protected with what He protected the messengers, asked his Lord for what is impossible for Him."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "كَبِيرَة / صَغِيرَة",
+        "transliteration": "kabīra / ṣaghīra",
+        "translation": "major sin / minor sin"
+      },
+      "terms": [
+        "kabira",
+        "saghira"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Iji then lays out the whole map: unbelief, major and minor sins, deliberate or by inadvertence (**sahw**), and before or after the revelation. He states his own view in the middle (\"that is what we hold\"). He also reports, as an opponent, two views of the Shia: that prophets may show unbelief out of taqiyya (in the passage below), and, right after it and under the hostile name al-Rawafid, that no minor or major sin is possible for them at all. The Twelver authors' own words are in the table that follows.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawaqif",
+          "volume": "3",
+          "page": "415–416",
+          "quote": "أما الكفر فأجمعت الأمة على عصمتهم منه غير أن الأزارقة من الخوارج جوزوا عليهم الذنب وكل ذنب عندهم كفر وجوز الشيعة إظهاره تقية وذلك يفضي إلى إخفاء الدعوة إذ أولى الأوقات بالتقية وقت الدعوة للضعف وكثرة المخالفين وأما غير الكفر فإما كبائر أو صغائر كل منهما إما عمدا وإما سهوا أما الكبائر عمدا فمنعه الجمهور والأكثر على امتناعه سمعا وقالت المعتزلة بناء على أصولهم يمتنع ذلك عقلا وأما سهوا فجوزه الأكثرون وأما الصغائر عمدا فجوزه الجمهور إلا الجبائي وأما سهوا فهو جائز اتفاقا إلا الصغائر الخسية كسرقة حبة أو لقمة وقال الجاحظ بشرط أن ينبهوا عليه فينتهوا عنه وقد تبعه فيه كثير من المتأخرين وبه نقول هذا كله بعد الوحي وأما قبله فقال الجمهور لا يمتنع أن يصدر عنهم كبيرة إذ لا دلالة للمعجزة عليه ولا حكم للعقل وقال أكثر المعتزلة تمتنع الكبيرة وإن تاب منها لأنه يوجب النفرة وهي تمنع عن أتباعه فتفوت مصلحة البعثة",
+          "quoteTranslation": "As for unbelief, the community agrees that they are protected from it, except that the Azariqa among the Kharijites allowed sin for them, and for them every sin is unbelief. The Shia allowed them to show it out of taqiyya [concealment for safety]; that would lead to hiding the call, since the time most fitting for taqiyya is the time of the call, because of weakness and the many opponents. Sins other than unbelief are either major or minor, and each is either deliberate or by inadvertence. Major sins done deliberately: the majority rule them out, and most hold that this is known from revelation; the Mu'tazila, on their own principles, say reason rules it out. By inadvertence: most allow it. Minor sins done deliberately: the majority allow them, except al-Jubba'i. By inadvertence: allowed by agreement, except the vile minor sins, such as stealing a grain or a morsel. Al-Jahiz said: on condition that they are alerted to it and stop, and many of the later scholars followed him in that, and that is what we hold. All this is after the revelation. Before it, the majority said: it is not ruled out that a major sin came from them, since the miracle says nothing about it and reason has no ruling on it. Most of the Mu'tazila said a major sin is ruled out even if he repented of it, because it causes aversion, which keeps people from following him, and so the benefit of sending him is lost."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "From which sins are prophets protected?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "al-Iji (Ash'ari)"
+            }
+          ],
+          "position": "After the revelation: never unbelief, never a deliberate lie in the message, and, for the majority, no deliberate major sin, which most of them say revelation rules out. Most allow a major sin by inadvertence. The majority allow deliberate minor sins; minor sins by inadvertence are allowed, except vile ones, on condition that the prophet is alerted and stops. Before the revelation, the majority do not rule out even a major sin.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mawaqif",
+              "volume": "3",
+              "page": "415",
+              "quote": "أجمع أهل الملل والشرائع على عصمتهم عن تعمد الكذب فيما دل المعجز على صدقهم فيه كدعوى الرسالة وما يبلغونه عن الله وفي جواز صدوره عنهم على سبيل السهو والنسيان خلاف فمنعه الأستاذ وكثير من الأئمة لدلالة المعجزة على صدقهم وجوزه القاضي مصيرا منه إلى عدم دخوله في التصديق المقصود بالمعجزة",
+              "quoteTranslation": "The people of all religions and laws agree that they are protected from deliberately lying in what the miracle proved them truthful in, such as the claim to be a messenger and what they convey from God. Whether it can come from them by inadvertence and forgetting is disputed. The Master [named in the commentary printed with it as Abu Ishaq] and many of the leading scholars ruled it out, because the miracle proves them truthful. The Judge [named there as the judge Abu Bakr] allowed it, holding that it does not fall under the confirmation that the miracle is meant to give."
+            },
+            {
+              "kind": "book",
+              "book": "al-mawaqif",
+              "volume": "3",
+              "page": "415–416",
+              "quote": "أما الكفر فأجمعت الأمة على عصمتهم منه غير أن الأزارقة من الخوارج جوزوا عليهم الذنب وكل ذنب عندهم كفر وجوز الشيعة إظهاره تقية وذلك يفضي إلى إخفاء الدعوة إذ أولى الأوقات بالتقية وقت الدعوة للضعف وكثرة المخالفين وأما غير الكفر فإما كبائر أو صغائر كل منهما إما عمدا وإما سهوا أما الكبائر عمدا فمنعه الجمهور والأكثر على امتناعه سمعا وقالت المعتزلة بناء على أصولهم يمتنع ذلك عقلا وأما سهوا فجوزه الأكثرون وأما الصغائر عمدا فجوزه الجمهور إلا الجبائي وأما سهوا فهو جائز اتفاقا إلا الصغائر الخسية كسرقة حبة أو لقمة وقال الجاحظ بشرط أن ينبهوا عليه فينتهوا عنه وقد تبعه فيه كثير من المتأخرين وبه نقول هذا كله بعد الوحي وأما قبله فقال الجمهور لا يمتنع أن يصدر عنهم كبيرة إذ لا دلالة للمعجزة عليه ولا حكم للعقل وقال أكثر المعتزلة تمتنع الكبيرة وإن تاب منها لأنه يوجب النفرة وهي تمنع عن أتباعه فتفوت مصلحة البعثة",
+              "quoteTranslation": "As for unbelief, the community agrees that they are protected from it, except that the Azariqa among the Kharijites allowed sin for them, and for them every sin is unbelief. The Shia allowed them to show it out of taqiyya [concealment for safety]; that would lead to hiding the call, since the time most fitting for taqiyya is the time of the call, because of weakness and the many opponents. Sins other than unbelief are either major or minor, and each is either deliberate or by inadvertence. Major sins done deliberately: the majority rule them out, and most hold that this is known from revelation; the Mu'tazila, on their own principles, say reason rules it out. By inadvertence: most allow it. Minor sins done deliberately: the majority allow them, except al-Jubba'i. By inadvertence: allowed by agreement, except the vile minor sins, such as stealing a grain or a morsel. Al-Jahiz said: on condition that they are alerted to it and stop, and many of the later scholars followed him in that, and that is what we hold. All this is after the revelation. Before it, the majority said: it is not ruled out that a major sin came from them, since the miracle says nothing about it and reason has no ruling on it. Most of the Mu'tazila said a major sin is ruled out even if he repented of it, because it causes aversion, which keeps people from following him, and so the benefit of sending him is lost."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi",
+              "label": "al-Fiqh al-Akbar (attributed to Abu Hanifa)"
+            }
+          ],
+          "position": "All prophets are free of minor and major sins, unbelief and ugly deeds, yet slips and faults did come from them. Muhammad never committed a minor or a major sin.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-fiqh-al-akbar",
+              "page": "37",
+              "url": "https://shamela.ws/book/6388/18",
+              "quote": "والأنبياء عليهم الصلاة والسلام كلهم منزهون عن الصغائر والكبائر والكفر والقبائح وقد كانت منهم زلات وخطايا",
+              "quoteTranslation": "The prophets, blessings and peace be upon them, are all free of minor sins, major sins, unbelief and ugly deeds. Yet slips and faults (khataya) did come from them."
+            },
+            {
+              "kind": "book",
+              "book": "al-fiqh-al-akbar",
+              "page": "39",
+              "url": "https://shamela.ws/book/6388/19",
+              "quote": "ومحمد عليه الصلاة والسلام حبيبه وعبده ورسوله ونبيه وصفيه ونقيه ولم يعبد الصنم ولم يشرك بالله تعالى طرفة عين قط ولم يرتكب صغيرة ولا كبيرة قط",
+              "quoteTranslation": "Muhammad, blessings and peace be upon him, is His beloved, His servant, His messenger, His prophet, His chosen and His pure one. He never worshipped an idol, never associated anything with God Most High for the blink of an eye, and never committed a minor or a major sin."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Taymiyya (Hanbali, Athari)"
+            }
+          ],
+          "position": "Protected from error in what they convey, and from being left in any sin. Protection from major sins but not minor ones is, he says, the view of most scholars; a sin that is corrected and repented of does no harm.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "4",
+              "page": "319",
+              "url": "https://shamela.ws/book/7289/1641",
+              "quote": "فإن القول بأن الأنبياء معصومون عن الكبائر دون الصغائر هو قول أكثر علماء الإسلام وجميع الطوائف حتى إنه قول أكثر أهل الكلام كما ذكر أبو الحسن الآمدي أن هذا قول أكثر الأشعرية وهو أيضا قول أكثر أهل التفسير والحديث والفقهاء",
+              "quoteTranslation": "The view that the prophets are protected from major sins but not from minor ones is the view of most scholars of Islam and of all the groups. It is even the view of most of the theologians: Abu al-Hasan al-Amidi reports that it is the view of most of the Ash'aris. It is also the view of most of the scholars of tafsir, hadith and law."
+            },
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "10",
+              "page": "293",
+              "url": "https://shamela.ws/book/7289/4873",
+              "quote": "والقول الذي عليه جمهور الناس وهو الموافق للآثار المنقولة عن السلف إثبات العصمة من الإقرار على الذنوب مطلقا والرد على من يقول إنه يجوز إقرارهم عليها ... فهذا إنما يكون مع البقاء على ذلك وعدم الرجوع وإلا فالتوبة النصوح التي يقبلها الله يرفع بها صاحبها إلى أعظم مما كان عليه",
+              "quoteTranslation": "The view held by most people, which agrees with the reports handed down from the early generations (salaf), is to affirm protection from being left in sins at all, and to reject the view of whoever says they may be left in them. ... [The arguments from reason against any sin] hold only where one remains in it and does not turn back. Otherwise, sincere repentance, which God accepts, raises its owner to something greater than what he had before."
+            },
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "4",
+              "page": "320",
+              "url": "https://shamela.ws/book/7289/1642",
+              "quote": "وأول من نقل عنهم من طوائف الأمة القول بالعصمة مطلقا وأعظمهم قولا لذلك: الرافضة فإنهم يقولون بالعصمة حتى ما يقع على سبيل النسيان والسهو والتأويل",
+              "quoteTranslation": "The first of the groups of the community from whom absolute protection was reported, and the strongest of them in holding it, are the Rafida [his hostile name for Shia who reject the first caliphs; on the same page he lists the Rafida and the Twelvers side by side], for they hold protection even from what happens by forgetting, inadvertence and mistaken interpretation."
+            },
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "10",
+              "page": "290",
+              "url": "https://shamela.ws/book/7289/4870",
+              "quote": "والعصمة فيما يبلغونه عن الله ثابتة فلا يستقر في ذلك خطأ باتفاق المسلمين",
+              "quoteTranslation": "Protection in what they convey from God is established, so no error remains in it, by the agreement of the Muslims."
+            }
+          ],
+          "reasoning": "Following the prophets applies only to what they were left in, as obeying a command applies only to what was not abrogated. He says the first to hold protection from everything, even forgetting, were the Rafida, his hostile name for Shia who reject the first caliphs, and goes on to say that whoever calls others unbelievers for allowing minor sins to prophets resembles the Isma'ilis and the Twelvers."
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili"
+            }
+          ],
+          "position": "No major sin, before or after being sent, and nothing that causes aversion, such as lying, stealing or an ugly look (what causes aversion, it adds, can change with the times and their customs). Minor sins that only lessen the reward are possible.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "387–388",
+              "quote": "فقد ثبت أنه لا يجوز على الأنبياء الكبيرة لا قبل البعثة ولا بعدها، خلافا لما يقوله أهل الحشو ويجري في كلام أبي علي في مواضع، فإن كلامه في مواضع يقتضي أنه يجوز على الأنبياء الكبيرة قبل البعثة، وإن كان لا يجوز بعدها ... فأما الصغائر التي لاحظ لها إلا في تقليل الثواب دون التنفير، فإنها مجوزة على الأنبياء، ولا مانع يمنع منه، لأن قلة الثواب مما لا يقدح في صدق الرسل ولا في القبول منهم",
+              "quoteTranslation": "So it is established that a major sin is not possible for the prophets, neither before they are sent nor after, against what the Hashwiyya say [his hostile name for some traditionists], and what occurs in places in the words of Abu 'Ali [al-Jubba'i, a Mu'tazili master], for his words in places imply that a major sin is possible for the prophets before they are sent, even if not after. ... As for minor sins whose only effect is to lessen the reward, without causing aversion, they are possible for the prophets, and nothing rules them out, because a smaller reward does not harm the truthfulness of the messengers or the acceptance of what they say."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "388",
+              "quote": "وكما لا يصح عليهم الكبيرة فكذلك لا يصح عليهم شيء في المنفرات على ما سبق، نحو الكذب والسرقة ونحو دمامة الخلقة وقبح المنظر، بحيث ينفر، وليس يمتنع فيما ينفر في زمان ألا ينفر في زمان آخر، فإن للأزمنة والعادات تأثير في ذلك",
+              "quoteTranslation": "Just as a major sin is not possible for them, so nothing that causes aversion is possible for them, as said before, such as lying and stealing, or an ugly build and a repulsive look, to the point that it repels. What repels in one time may not repel in another, for times and customs have an effect on this."
+            }
+          ],
+          "reasoning": "The mission exists for people's benefit, so the messenger must be kept from whatever would make people turn away from him."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Saduq and al-Hilli (Twelver)"
+            }
+          ],
+          "position": "No sin at all, minor or major, from the beginning of life to its end. Al-Miqdad says the Imamiyya hold this for every sin, deliberate or by inadvertence. (Al-Saduq still holds that God made the Prophet forget in prayer: see the next table.)",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itiqadat",
+              "page": "96",
+              "url": "https://lib.eshia.ir/71470/1/96",
+              "quote": "اعتقادنا في الأنبياء والرسل والأئمة والملائكة صلوات الله عليهم أنهم معصومون مطهرون من كل دنس، وأنهم لا يذنبون ذنبا، لا صغيرا ولا كبيرا، ولا يعصون الله ما أمرهم، ويفعلون ما يؤمرون. ومن نفي عنهم العصمة في شئ من أحوالهم فقد جهلهم ... واعتقادنا فيهم أنهم موصوفون بالكمال والتمام والعلم من أوائل أمورهم إلى أواخرها، لا يوصفون في شئ من أحوالهم بنقص ولا عصيان ولا جهل",
+              "quoteTranslation": "Our belief about the prophets, the messengers, the imams and the angels is that they are protected (ma'sumun) and purified from every stain. They commit no sin, small or great; they do not disobey God in what He commands them, and they do what they are commanded. Whoever denies them protection in any of their states has not known them. ... Our belief about them is that they are described by perfection, completeness and knowledge from the first of their affairs to the last; in none of their states are they described by any deficiency, disobedience or ignorance."
+            },
+            {
+              "kind": "book",
+              "book": "al-nafi-yawm-al-hashr",
+              "volume": "1",
+              "page": "37–38",
+              "quote": "والإمامية أوجبوا العصمة مطلقا عن كل معصية عمدا وسهوا وهو الحق ... قال: الثالث، فى أنه معصوم من أول عمره إلى آخره لعدم انقياد القلوب إلى طاعة من عهد منه فى سالف عمره أنواع المعاصى والكبائر وما تنفر النفس عنه ... وقال اصحابنا بوجوب العصمة مطلقا قبل الوحى وبعده إلى آخر العمر",
+              "quoteTranslation": "[Al-Miqdad:] The Imamiyya hold that protection is required without qualification, from every sin, deliberate or by inadvertence, and that is the truth. ... [Al-Hilli] said: \"Third: that he is protected from the beginning of his life to its end, because hearts do not submit to obeying someone who was known in his past life for kinds of sins and major sins and what the soul shrinks from.\" ... [Al-Miqdad comments:] Our companions [the Twelvers] hold that protection is required without qualification, before the revelation and after it, to the end of life."
+            }
+          ],
+          "reasoning": "People do not submit to someone known in his past life for sins."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid (Twelver)"
+            }
+          ],
+          "position": "No major sin before or after prophethood, and no contemptible minor sin. Before prophethood a minor sin that brings no contempt may happen unintentionally; after it, never. Muhammad never sinned, deliberately or by forgetting.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "62",
+              "url": "https://lib.eshia.ir/15133/1/62",
+              "quote": "إن جميع أنبياء الله - صلوات الله عليهم - معصومون من الكبائر قبل النبوة وبعدها وما يستخف فاعله من الصغائر كلها، وأما ما كان من صغير لا يستخف فاعله فجائز وقوعه منهم قبل النبوة وعلى غير تعمد وممتنع منهم بعدها على كل حال، وهذا مذهب جمهور الإمامية، والمعتزلة بأسرها تخالف فيه ... إن نبينا محمدا - صلى الله عليه وآله وسلم - ممن لم يعص الله - عز وجل - منذ خلقه الله - عز وجل - إلى أن قبضه ولا تعمد له خلافا ولا أذنب ذنبا على التعمد ولا النسيان",
+              "quoteTranslation": "I say: all of God's prophets are protected from major sins, before prophethood and after it, and from every minor sin that brings contempt on the one who does it. As for a minor sin that does not bring contempt on the one who does it, it is possible for it to come from them before prophethood and without intent, and it is impossible for them after it in every case. This is the school of most of the Imamiyya, and the Mu'tazila all oppose it. ... I say: our Prophet Muhammad, God bless him and his family, is one who never disobeyed God, mighty and majestic, from the time God created him until He took him. He never intended any disobedience to Him and never committed a sin, deliberately or by forgetting."
+            }
+          ],
+          "reasoning": "Al-Mufid calls this the view of most of the Imamiyya, and says all the Mu'tazila oppose it."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Could the Prophet forget in prayer?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Saduq (Twelver)"
+            }
+          ],
+          "position": "Yes. God made him forget, so that he would not be taken for a lord and so that people would learn the rule for forgetting. Forgetting in prayer is not forgetting in the message. Denying it is the first degree of extremism, as his teacher Ibn al-Walid said.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "man-la-yahduruhu-al-faqih",
+              "volume": "1",
+              "page": "358–360",
+              "quote": "إن الله تبارك وتعالى أنام رسوله صلى الله عليه وآله عن صلاة الفجر حتى طلعت الشمس، ثم قام فبدأ فصلى الركعتين اللتين قبل الفجر، ثم صلى الفجر، وأسهاه في صلاته فسلم في ركعتين ثم وصف ما قاله ذو الشمالين. وإنما فعل ذلك به رحمة لهذه الأمة لئلا يعير الرجل المسلم إذا هو نام عن صلاته أو سها فيها فيقال: قد أصاب ذلك رسول الله صلى الله عليه وآله ... إن الغلاة والمفوضة لعنهم الله ينكرون سهو النبي صلى الله عليه وآله ويقولون: لو جاز أن يسهو عليه السلام في الصلاة لجاز أن يسهو في التبليغ لان الصلاة عليه فريضة كما أن التبليغ عليه فريضة ... وليس سهو النبي صلى الله عليه وآله كسهونا لان سهوه من الله عز وجل وإنما أسهاه ليعلم أنه بشر مخلوق فلا يتخذ ربا معبودا دونه، وليعلم الناس بسهوه حكم السهو متى سهوا، وسهونا من الشيطان ... وكان شيخنا محمد بن الحسن بن أحمد بن الوليد رحمه الله يقول: أول درجة في الغلو نفي السهو عن النبي صلى الله عليه وآله، ولو جاز أن ترد الأخبار الواردة في هذا المعنى لجاز أن ترد جميع الأخبار وفي ردها إبطال الدين والشريعة. وأنا أحتسب الاجر في تصنيف كتاب منفرد في إثبات سهو النبي صلى الله عليه وآله والرد على منكريه",
+              "quoteTranslation": "[Sa'id al-A'raj reports that he heard Abu 'Abd Allah, Ja'far al-Sadiq, say:] \"God, blessed and exalted is He, made His Messenger, God bless him and his family, sleep through the dawn prayer until the sun rose. Then he got up, began with the two rak'as before dawn, and then prayed the dawn prayer. And He made him forget in his prayer, so that he gave the closing greeting after two rak'as; then he described what Dhu al-Shimalayn said. He did that to him only as a mercy for this community, so that a Muslim man would not be shamed if he slept through his prayer or forgot in it, and it would be said: That happened to the Messenger of God.\" ... [Al-Saduq:] The extremists (ghulat) and the Mufawwida [a group of extremists], God curse them, deny the Prophet's forgetting (sahw), God bless him and his family. They say: if he could forget in prayer, he could forget in conveying the message, because prayer is a duty on him just as conveying is a duty on him. ... The Prophet's forgetting is not like our forgetting, because his forgetting is from God, mighty and majestic. He made him forget only so that it would be known that he is a created human being, and not be taken as a lord worshipped besides Him, and so that people would know from his forgetting the rule for forgetting when they forget. Our forgetting is from Satan. ... Our teacher Muhammad ibn al-Hasan ibn Ahmad ibn al-Walid used to say: \"The first degree of extremism is denying the forgetting of the Prophet, God bless him and his family. If the reports on this matter could be rejected, all reports could be rejected, and rejecting them would be the undoing of the religion and the law.\" I hope for the reward of writing a separate book proving the forgetting of the Prophet, God bless him and his family, and refuting those who deny it."
+            }
+          ],
+          "reasoning": "Al-Saduq separates acts that the Prophet shares with everyone, such as prayer, from the one act that belongs to prophethood, conveying the message. He reports a hadith from Ja'far al-Sadiq that God made the Prophet sleep through the dawn prayer and forget in a prayer."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid (Twelver)"
+            }
+          ],
+          "position": "No, by implication. Al-Saduq had said that calling the scholars of Qum \"falling short\" is a mark of extremism. Al-Mufid replies that some of them did fall short, and gives Ibn al-Walid's saying as an example: if it is truly his, then Ibn al-Walid falls short (muqassir), that is, he holds too low a view of the Prophet and the imams.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tashih-al-itiqadat",
+              "page": "135",
+              "quote": "فأما نص أبي جعفر - رحمه الله - بالغلو على من نسب مشايخ القميين وعلمائهم إلى التقصير، فليس نسبة هؤلاء القوم إلى التقصير علامة على غلو الناس، إذ في جملة المشار إليهم بالشيخوخة والعلم من كان مقصرا، وإنما يجب الحكم بالغلو على من نسب المحقين إلى التقصير، سواء كانوا من أهل قم أم غيرها من البلاد وسائر الناس. وقد سمعنا حكاية ظاهرة عن أبي جعفر محمد بن الحسن بن الوليد - رحمه الله - لم نجد لها دافعا في التقصير، وهي ما حكي عنه أنه قال: أول درجة في الغلو نفي السهو عن النبي صلى الله عليه وآله وسلم والإمام - عليه السلام - فإن صحت هذه الحكاية عنه فهو مقصر مع أنه من علماء القميين ومشيختهم",
+              "quoteTranslation": "As for Abu Ja'far [al-Saduq], God have mercy on him, declaring it extremism to ascribe falling short to the teachers and scholars of Qum: ascribing falling short to these people is not a sign of extremism, for among those spoken of as teachers and scholars there were some who fell short. Extremism is to be judged only of whoever ascribes falling short to those who are in the right, whether they are from Qum or from other lands, or anyone else. We have heard a well-known account of Abu Ja'far Muhammad ibn al-Hasan ibn al-Walid, God have mercy on him, which we have found nothing to refute, about falling short: it is reported that he said: \"The first degree of extremism is denying forgetting to the Prophet, God bless him and his family, and to the imam, peace be upon him.\" If this account of him is true, then he falls short (muqassir), even though he is one of the scholars and teachers of Qum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Verses that seem to show prophets sinning.** The Quran says that Adam \"disobeyed his Lord\" (20:121), and tells Muhammad that God forgives him \"what came before of your sin and what came after\" (48:2). Al-Iji gives the Ash'ari rule for such texts. Twelver authors read them as **tark al-awla**, leaving the better course; al-Miqdad, the commentator on al-Hilli, says so:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawaqif",
+          "volume": "3",
+          "page": "418",
+          "quote": "والجواب إجمالا إن ما كان منها منقولا بالآحاد وجب ردها لأن نسبة الخطأ إلى الرواة أهون من نسبة المعاصي إلى الأنبياء وما ثبت منها تواترا فما دام له محمل آخر حملناه عليه ونصرفه عن ظاهره لدلائل العصمة وما لم نجد له محيصا حملناه على أنه كان قبل البعثة أو من قبيل ترك الأولى أو صغائر صدرت عنهم سهوا ولا ينفيه تسميته ذنبا ولا الاستغفار منه ولا الاعتراف بكونه ظلما منهم إذ لعل ذلك لعظمه عندهم أو إن قصدوا به هضما من أنفسهم ومن جوز الصغائر عمدا فله زيادة فسحة",
+          "quoteTranslation": "The answer, in general, is this. Whatever of them is transmitted by single reports (ahad) must be rejected, because ascribing error to the narrators is easier than ascribing sins to the prophets. Whatever of them is established by mass transmission (tawatur): as long as it has another possible meaning, we read it that way and turn it from its apparent sense because of the proofs of protection. Where we find no way out, we read it as having been before the mission, or as leaving the better course, or as minor sins that came from them by inadvertence. Calling it a sin, asking forgiveness for it and confessing it as wrongdoing on their part do not rule this out, since perhaps that was because it seemed great to them, or because they meant to humble themselves. Whoever allows deliberate minor sins has more room."
+        },
+        {
+          "kind": "quran",
+          "surah": 20,
+          "ayah": "121"
+        },
+        {
+          "kind": "quran",
+          "surah": 48,
+          "ayah": "2"
+        },
+        {
+          "kind": "book",
+          "book": "al-nafi-yawm-al-hashr",
+          "volume": "1",
+          "page": "38",
+          "quote": "واما ما ورد فى الكتاب العزيز والأخبار مما يتوهم صدور الذنب عنهم فمحمول على ترك الأولى جمعا بين ما دل العقل عليه وبين صحة النقل",
+          "quoteTranslation": "As for what appears in the Mighty Book and the reports that suggests that sin came from them, it is read as leaving the better course (tark al-awla), so as to join what reason shows with the soundness of the transmitted texts."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "After listing the arguments for protection, al-Iji weighs them. On the two points in dispute, major sins by inadvertence and deliberate minor sins, he finds them not strong. Later he adds that the question has no decisive proof either way:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawaqif",
+          "volume": "3",
+          "page": "418–425",
+          "quote": "فهذه حجج العصمة وأنت تعلم أن دلالتها في محل النزاع وهي عصمتهم عن الكبيرة سهوا وعن الصغيرة عمدا ليست بالقوية ... واعلم أنا إنما طولنا في مثل هذا ليعلم أن مسألة نسيان الأنبياء وتعمدهم الصغائر لا قاطع فيه نفيا أو إثباتا مع قيام الاحتمال العقلي إذ لو فرض نقيضه لم يلزم منه محال لذاته وظهور المعجزة على يده لا دليل فيه على ذلك",
+          "quoteTranslation": "These are the arguments for protection. And you know that what they prove on the point in dispute, which is protection from major sins by inadvertence and from minor sins done deliberately, is not strong. ... Know that we have gone at length on this only so that it is known that the question of the prophets' forgetting and their deliberately doing minor sins has no decisive proof, for or against, while it remains possible to reason, since if its opposite were supposed, nothing impossible in itself would follow; and the appearance of the miracle at his hand is no proof of it."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Did Satan cast words into the Prophet's recitation (Quran 22:52)?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "al-Iji (Ash'ari)"
+            }
+          ],
+          "position": "The report of the \"cranes\" is one of the stories that opponents of protection cite. Al-Iji gives four answers: it was Satan's casting, since otherwise it would have been unbelief; or it was Quran referring to the angels, whose recitation was abrogated because it could mislead; or the \"wish\" in 22:52 is what he wished through Satan's whispering; or it is a question that denies.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mawaqif",
+              "volume": "3",
+              "page": "422–423",
+              "quote": "الثاني ما روي أنه قرأ بعد قوله أفرأيتم اللات والعزى ومناة الثالثة الأخرى تلك الغرانيق العلى منها الشفاعة ترتجى فأتاه جبريل وقال تلوت على الناس ما لم أتله عليك فنزل وما أرسلنا من قبلك من رسول ولا نبي إلا إذا تمنى ألقى الشيطان في أمنيته... الخ الجواب إنه من إلقاء الشيطان وإلا كان ذلك كفرا وأيضا ربما كان قرآنا وتكون الإشارة إلى الملائكة فنسخ تلاوته للإيهام أو المراد ما يتمناه بوسوسة الشيطان أو هو استفهام إنكار",
+              "quoteTranslation": "Second: what is reported, that after His words \"Have you considered al-Lat and al-'Uzza, and Manat, the third, the other\" [53:19-20] he recited: \"Those are the high cranes (gharaniq), whose intercession is hoped for.\" Then Gabriel came to him and said: \"You recited to the people what I did not recite to you\", and there came down: \"We sent no messenger before you, nor a prophet, but that when he wished, Satan cast into his wish ...\" [22:52], and so on. The answer: it was Satan's casting, otherwise it would have been unbelief. Also, it may have been Quran, referring to the angels, whose recitation was then abrogated because it could mislead. Or what is meant is what he wished through Satan's whispering. Or it is a question that denies."
+            }
+          ],
+          "reasoning": "His general rule (above) is that single reports that ascribe sins to prophets are rejected."
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Taymiyya (Hanbali, Athari)"
+            }
+          ],
+          "position": "There are two views. Later scholars who rule it out say the report is not established, or that Satan cast it into the hearers' ears and the Prophet did not utter it. Ibn Taymiyya replies that the question still arises on that reading. Those who follow the early generations say the report is firmly transmitted and that verse 22:52 points to it: something was cast, and God abrogated it. Ibn Taymiyya says the early generations' view agrees with the Quran, and argues that God's abrogating what Satan cast shows the Messenger's truthfulness more clearly.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "10",
+              "page": "291",
+              "url": "https://shamela.ws/book/7289/4871",
+              "quote": "ولكن هل يصدر ما يستدركه الله فينسخ ما يلقي الشيطان ويحكم الله آياته؟ هذا فيه قولان. والمأثور عن السلف يوافق القرآن بذلك. والذين منعوا ذلك من المتأخرين طعنوا فيما ينقل من الزيادة في سورة النجم بقوله: تلك الغرانيق العلى وإن شفاعتهن لترتجى وقالوا: إن هذا لم يثبت ومن علم أنه ثبت: قال هذا ألقاه الشيطان في مسامعهم ولم يلفظ به الرسول صلى الله عليه وسلم ولكن السؤال وارد على هذا التقدير أيضا. وقالوا في قوله: {إلا إذا تمنى ألقى الشيطان في أمنيته} هو حديث النفس. وأما الذين قرروا ما نقل عن السلف فقالوا هذا منقول نقلا ثابتا لا يمكن القدح فيه والقرآن يدل عليه بقوله ... فقالوا الآثار في تفسير هذه الآية معروفة ثابتة في كتب التفسير والحديث والقرآن يوافق ذلك",
+              "quoteTranslation": "But can something come [from them] that God then corrects, so that He abrogates what Satan casts and makes His verses firm? On this there are two views. What is handed down from the early generations agrees with the Quran on this. Those of the later scholars who ruled it out attacked what is reported as an addition in Surat al-Najm, his words \"Those are the high cranes, and their intercession is hoped for\". They said it is not established; and whoever knew that it is established said: Satan cast this into their hearing, and the Messenger, God bless him and grant him peace, did not utter it. But the question still arises on this supposition. And they said of His words \"but that when he wished, Satan cast into his wish\" that it means the talk of the soul. Those who affirmed what is reported from the early generations said: this is reported by firm transmission that cannot be faulted, and the Quran points to it, in His words ... [22:52-54]. They said: the reports explaining this verse are well known and firm in the books of tafsir and hadith, and the Quran agrees with that."
+            },
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "10",
+              "page": "292",
+              "url": "https://shamela.ws/book/7289/4872",
+              "quote": "والفتنة التي تحصل بهذا النوع من النسخ من جنس الفتنة التي تحصل بالنوع الآخر من النسخ. وهذا النوع أدل على صدق الرسول صلى الله عليه وسلم وبعده عن الهوى من ذلك النوع ... فبيان الرسول صلى الله عليه وسلم أن الله أحكم آياته ونسخ ما ألقاه الشيطان هو أدل على تحريه للصدق وبراءته من الكذب",
+              "quoteTranslation": "The trial that comes about through this kind of abrogation is of the same sort as the trial that comes about through the other kind of abrogation [of one command by another]. This kind is a clearer sign of the Messenger's truthfulness, God bless him and grant him peace, and of his distance from whim, than that kind. ... The Messenger's making clear, God bless him and grant him peace, that God made His verses firm and abrogated what Satan had cast is a clearer sign of his striving for the truth and of his freedom from lying."
+            }
+          ],
+          "reasoning": "He says that what is handed down from the early generations agrees with the Quran on this."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خَاتَمُ ٱلنَّبِيِّين",
+        "transliteration": "khātam al-nabiyyīn",
+        "translation": "the seal of the prophets"
+      },
+      "terms": [
+        "khatam-al-nabiyyin"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 33,
+      "ayah": "40",
+      "comment": "\"The Messenger of God and the seal of the prophets.\""
+    },
+    {
+      "type": "text",
+      "markdown": "**The seal of the prophets.** Each text quoted in this section calls Muhammad the last prophet. Al-Tahawi calls him the seal and rejects any later claim. Ibn Qudama (d. 620 AH), the Hanbali jurist, makes belief in his message a condition of faith. The last report in the *al-Kafi* chapter above ends with the seal (al-Majlisi grades it weak in *Mir'at al-'Uqul* 2/292, and al-Behbudi did not include it). The Mu'tazili commentary says this is known by necessity from his religion:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "38",
+          "url": "https://shamela.ws/book/9568/31",
+          "quote": "وأنه خاتم الأنبياء وإمام الأتقياء وسيد المرسلين",
+          "quoteTranslation": "And that he is the seal of the prophets, the leader of the God-fearing and the master of the messengers."
+        },
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "39",
+          "url": "https://shamela.ws/book/9568/33",
+          "quote": "وكل دعوى النبوة بعده فغي وهوى",
+          "quoteTranslation": "Every claim to prophethood after him is error and whim."
+        },
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "page": "35",
+          "url": "https://shamela.ws/book/30855/31",
+          "quote": "ومحمد رسول الله صلى الله عليه وسلم خاتم النبيين وسيد المرسلين، لا يصح إيمان عبد حتى يؤمن برسالته ويشهد بنبوته",
+          "quoteTranslation": "Muhammad, the Messenger of God, God bless him and grant him peace, is the seal of the prophets and the master of the messengers. No servant's faith is sound until he believes in his message and testifies to his prophethood."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "177",
+          "url": "https://thaqalayn.com/hadith/1/4/3/4",
+          "quote": "لقد ختم الله بكتابكم الكتب وختم بنبيكم الأنبياء",
+          "quoteTranslation": "God has sealed the books with your Book, and sealed the prophets with your Prophet."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "392",
+          "quote": "فإنا نعلم من دينه ضرورة أنه آخر الرسل وخاتم الأنبياء، ولهذا شاركتمونا في العلم بذلك مع إنكاركم نبوته، وشككم في صدقه",
+          "quoteTranslation": "We know from his religion by necessity that he is the last of the messengers and the seal of the prophets. That is why you [the opponents he is answering, who hold that the law of Moses is not abrogated] share this knowledge with us, even though you deny his prophethood and doubt his truthfulness."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** All the schools quoted here believe in prophets sent by God, recognised by miracles, the last of them Muhammad. They differ on whether \"prophet\" and \"messenger\" are two ranks, on what makes the Quran a miracle, and above all on protection from sin. Al-Saduq and al-Hilli rule out every sin for the whole of life. Al-Mufid rules out every sin after prophethood, but allows that a minor sin that brings no contempt could happen unintentionally before it. The Twelver authors also disagree among themselves about forgetting. The Sunni and Mu'tazili manuals allow some minor sins or slips and differ on the time before the mission."
     }
   ],
+  "terms": [
+    "nabi",
+    "rasul",
+    "nubuwwa",
+    "mujiza",
+    "isma",
+    "kabira",
+    "saghira",
+    "sahw",
+    "tark-al-awla",
+    "khatam-al-nabiyyin"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "Al-I'tiqadat pp. 92 and 96, Awa'il al-Maqalat pp. 62-63, Tashih I'tiqadat al-Imamiyya and Man La Yahduruhu al-Faqih 1/359-360 were checked in the OpenITI copies only; lib.eshia.ir could not be reached, so the eshia page links are built from the page numbers.",
+      "Sharh al-Usul al-Khamsa, al-Mawaqif and al-Nafi' Yawm al-Hashr are cut from OpenITI copies and have no page link. The OpenITI copy of al-Mawaqif follows the base text with a section headed \"al-Sharh\"; the quotes here come from the base text before it.",
+      "Bracketed names inside translations (Abu 'Ali as al-Jubba'i, the Hashwiyya, the Mujbira, the Rafida, the Mufawwida) are the writer's glosses, not yet backed by a quote; the Master and the Judge in al-Mawaqif are named in the commentary printed in the same copy (vol. 3, pp. 424-425).",
+      "In al-Juwayni's definition of the miracle the first ellipsis stands only for a manuscript folio mark in the printed text.",
+      "Al-Fiqh al-Akbar is attributed to Abu Hanifa; the attribution is disputed and is not discussed here. It is listed as a Hanafi text, not as al-Maturidi's own; no 'isma text from al-Maturidi himself is quoted yet.",
+      "The hadith in Ibn Hibban's Sahih on the number of prophets is quoted only as al-Saffarini reports it, with his grading; Ibn Hibban's own text and the gradings of other critics are not yet quoted.",
+      "Al-Saduq's count of prophets has a footnote in the printed edition that was not checked.",
+      "The opening summary of the earlier lesson rests on the quotes in The six articles of faith. No Twelver creed is quoted on the seal apart from the al-Kafi report.",
+      "In al-Juwayni's comparison of the king (al-Luma' p. 124, Shamela page 40) the printed text reads \"I am God's messenger to you\" where the comparison requires \"the king's messenger\". It is translated as printed, with a note; another edition has not been checked.",
+      "The al-Kafi report on the five chief prophets (1/175, from Ibn Abi Ya'fur) is cut from the OpenITI copy; the thaqalayn page was used for its link and gradings."
+    ]
   }
 }
