@@ -198,8 +198,8 @@ class SearchIndex {
         .where((w) => w.length > 1 || _isArabic(w))
         .toList();
     if (words.isEmpty) return const [];
-    final found = <(int, _Doc)>[];
-    for (final d in _docs) {
+    final found = <(int, int, _Doc)>[];
+    for (final (i, d) in _docs.indexed) {
       var score = 0;
       var all = true;
       for (final w in words) {
@@ -217,12 +217,13 @@ class SearchIndex {
           d.title.split(' ').contains(words.join(' '))) {
         score += 20;
       }
-      found.add((score, d));
+      found.add((score, i, d));
     }
-    found.sort((a, b) => b.$1.compareTo(a.$1));
+    // Equal ones keep the order of the sections.
+    found.sort((a, b) => a.$1 == b.$1 ? a.$2 - b.$2 : b.$1 - a.$1);
     // Only what is shown needs its few words of text, which take longest to find.
     return [
-      for (final (score, d) in found.take(limit))
+      for (final (score, _, d) in found.take(limit))
         SearchHit(
           kind: d.kind,
           id: d.id,

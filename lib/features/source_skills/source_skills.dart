@@ -185,7 +185,7 @@ class SourceSkills {
     String name(Book b) => '${b.title}, by ${b.author}';
     for (final MapEntry(key: book, value: lesson) in _books.entries) {
       final school = lawSchool(book);
-      // Two records of one book, for two editions, are offered only once.
+      // The same book can have a record for each edition. By its name, it is offered once.
       final others = [
         ...{
           for (final b in books)
