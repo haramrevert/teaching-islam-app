@@ -15,6 +15,13 @@ an APK on the GitHub Releases page.
 - Two passages are hidden while they are checked, because their quotes stopped before an exception and so gave a
   wrong ruling: al-Sistani on acts done without following a scholar, in
   "Taqlid and the marja' in Twelver Shia law", and the Maliki rule on touching and kissing in "Wudu: what breaks it".
+- Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
+  halfway through a list and so said something wrong. They show "This passage is being checked":
+  al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
+  touching and kissing and al-Mabsut on touching (wudu, and how this app works), how far the feet are wiped in the
+  Ja'fari manual (Sunni and Shia side by side), al-Hadi's list of what makes an imam (Zaydi theology), al-Warjalani on
+  grave sinners and the Fire (the early sects), and how al-Saffarini links creed with the schools of law. Three quiz
+  questions built on them are out too.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
@@ -107,6 +114,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
+  (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
+  number; they are back in place. Word pages in about a dozen more verses coloured the word next to the
+  right one (for example 2:148, 3:75, 57:4); every coloured word is now the word from the root.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The

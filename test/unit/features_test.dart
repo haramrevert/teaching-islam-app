@@ -186,6 +186,9 @@ void main() {
             expect(['yes', 'if', 'no', 'none'], contains(e.value.verdict));
             if (e.value.verdict == 'none') {
               expect(e.value.source, isNull, reason: '${row.label}/${e.key}');
+            } else if (e.value.note == 'This passage is being checked.') {
+              // A hidden passage (docs/TESTING.md): its cell says so and shows no quote.
+              expect(e.value.source, isNull, reason: '${row.label}/${e.key}');
             } else {
               final c = grid.citation(lesson, e.key, e.value);
               expect(
@@ -266,6 +269,59 @@ void main() {
       expect(await data.verse('114:6'), isNotNull);
       final lines = File('assets/quran/verses.tsv').readAsLinesSync();
       expect(lines.where((l) => l.isNotEmpty).length, 6236);
+    });
+
+    test('no verse loses a word that MASAQ files under the next one', () async {
+      final data = QuranData(bundle: bundle);
+      // Checked against the Tanzil text: MASAQ puts these words under the wrong number.
+      // Each verse now has as many words as Tanzil gives it, and the lost one is back.
+      for (final (ref, n, word) in [
+        ('40:38', 8, 'يَاقَوْمِ'),
+        ('37:102', 26, 'يَاأَبَتِ'),
+        ('20:94', 18, 'لَا'),
+      ]) {
+        final words = (await data.verse(ref))!.split(' ');
+        expect(words.length, n, reason: ref);
+        expect(words, contains(word), reason: ref);
+      }
+    });
+
+    test('every occurrence points at a word with the root\'s letters', () {
+      // A word page colours the word at this place; one word off colours the wrong one.
+      final verses = {
+        for (final l in File('assets/quran/verses.tsv').readAsLinesSync())
+          if (l.split('\t') case [final s, final a, final text])
+            '$s:$a': text.split(' '),
+      };
+      final roots =
+          (jsonDecode(File('assets/quran/roots.json').readAsStringSync())
+                  as Map<String, dynamic>)['roots']
+              as Map<String, dynamic>;
+      const weak = 'اويءأإآؤئى';
+      final marks = RegExp('[\u064b-\u0652\u0670]');
+      var checked = 0;
+      for (final MapEntry(key: root, :value) in roots.entries) {
+        final letters = [
+          for (var i = 0; i < root.length; i++)
+            if (!weak.contains(root[i]) && (i == 0 || root[i] != root[i - 1]))
+              root[i],
+        ];
+        final occ = (value as Map)['occ'] as String;
+        for (final o in occ.isEmpty ? const <String>[] : occ.split(' ')) {
+          final [s, a, w] = o.split(':');
+          final words = verses['$s:$a']!;
+          expect(int.parse(w), inInclusiveRange(1, words.length), reason: o);
+          final word = words[int.parse(w) - 1].replaceAll(marks, '');
+          var at = 0;
+          for (final c in letters) {
+            at = word.indexOf(c, at);
+            expect(at, isNot(-1), reason: '$root at $o is $word');
+            at++;
+          }
+          checked++;
+        }
+      }
+      expect(checked, greaterThan(10000));
     });
 
     test('hand-checked roots have the expected counts', () async {
