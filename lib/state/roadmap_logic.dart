@@ -72,3 +72,20 @@ RoadmapStep? nextStep(
   }
   return null;
 }
+
+/// When only optional stages are left, the first optional step still to do, so that My path
+/// offers something rather than nothing.
+RoadmapStep? optionalStep(
+  List<StageView> views,
+  Track t, {
+  bool Function(String lessonId)? ready,
+}) => nextStep(views, t, ready: ready) != null
+    ? null
+    : views
+          .where((v) => v.status == StageStatus.optional)
+          .expand((v) => v.steps)
+          .where((s) => !stepDone(s, t))
+          .where(
+            (s) => s.lessonId == null || ready == null || ready(s.lessonId!),
+          )
+          .firstOrNull;

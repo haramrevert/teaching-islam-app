@@ -62,6 +62,35 @@ void main() {
           .state,
       TopicState.open,
     );
+
+    // It keeps agreeing after the learner has done lessons while the map is open.
+    String? onPath() => tester
+        .widget<NextCard>(find.byType(NextCard, skipOffstage: false))
+        .step
+        .lessonId;
+    var compared = 0;
+    for (var i = 0; i < 6; i++) {
+      app.track.done.add(onPath()!);
+      await tester.runAsync(app.track.save);
+      await tester.pumpAndSettle();
+      final now = tester.widget<SubjectMap>(find.byType(SubjectMap));
+      final topic = now.branches
+          .expand((b) => b.topics)
+          .where((t) => t.id == onPath())
+          .firstOrNull;
+      if (topic == null) continue; // My path goes on in another subject.
+      expect(now.nextId, onPath());
+      expect(topic.state, TopicState.open);
+      compared++;
+    }
+    expect(compared, greaterThan(1));
+
+    // "Whole map" shows every subject, not My path again.
+    await tapAndWait(tester, find.text('Whole map'));
+    expect(find.byType(TreesScreen), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.byType(NextCard), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 

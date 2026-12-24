@@ -80,10 +80,10 @@ class MapWindow extends StatelessWidget {
     );
   }
 
-  void _open(BuildContext context, TreeDef tree) => unawaited(
+  static void _open(BuildContext context, TreeDef tree) => unawaited(
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => TreeScreen(treeId: tree.id, onPath: lessonId),
+        builder: (_) => TreeScreen(treeId: tree.id, fromPath: true),
       ),
     ),
   );

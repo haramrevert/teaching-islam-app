@@ -149,6 +149,28 @@ class TreesScreen extends StatelessWidget {
   );
 }
 
+/// The map of every subject as a page of its own, for a learner who came from My path.
+class _WholeMapPage extends StatelessWidget {
+  const _WholeMapPage();
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const OneLine('Map')),
+    body: const TreesScreen(),
+  );
+}
+
+/// The lesson that My path offers now, or null at a choice and at the end of the path.
+String? _nextOnPath(BuildContext context) {
+  final content = ContentScope.of(context);
+  final track = TrackScope.of(context);
+  final views = buildRoadmap(content.roadmap, track);
+  bool ready(String id) => !content.lessonNow(id).isPlaceholder;
+  return (nextStep(views, track, ready: ready) ??
+          optionalStep(views, track, ready: ready))
+      ?.lessonId;
+}
+
 void _openTree(BuildContext context, String id) => unawaited(
   Navigator.of(context)
       .push(MaterialPageRoute<void>(builder: (_) => TreeScreen(treeId: id))),
@@ -171,6 +193,7 @@ class MapBar extends StatelessWidget {
     required this.asList,
     required this.onChoose,
     this.current,
+    this.fromPath = false,
   });
 
   final bool asList;
@@ -178,6 +201,9 @@ class MapBar extends StatelessWidget {
 
   /// The subject on show. Null on the main map.
   final String? current;
+
+  /// Whether My path lies under this map, and not the map of all subjects.
+  final bool fromPath;
 
   @override
   Widget build(BuildContext context) {
@@ -214,7 +240,15 @@ class MapBar extends StatelessWidget {
                 child: Center(
                   child: ActionChip(
                     label: const Text('Whole map'),
-                    onPressed: () => Navigator.of(context).pop(),
+                    onPressed: () => fromPath
+                        ? unawaited(
+                            Navigator.of(context).pushReplacement(
+                              MaterialPageRoute<void>(
+                                builder: (_) => const _WholeMapPage(),
+                              ),
+                            ),
+                          )
+                        : Navigator.of(context).pop(),
                   ),
                 ),
               ),
@@ -237,7 +271,10 @@ class MapBar extends StatelessWidget {
                           : unawaited(
                               Navigator.of(context).pushReplacement(
                                 MaterialPageRoute<void>(
-                                  builder: (_) => TreeScreen(treeId: t.id),
+                                  builder: (_) => TreeScreen(
+                                    treeId: t.id,
+                                    fromPath: fromPath,
+                                  ),
                                 ),
                               ),
                             ),
@@ -432,17 +469,22 @@ class _TreeCard extends StatelessWidget {
 /// One tree: its branches from the bottom of the subject to the top, and what each topic
 /// needs.
 class TreeScreen extends StatelessWidget {
-  const TreeScreen({super.key, required this.treeId, this.onPath});
+  const TreeScreen({super.key, required this.treeId, this.fromPath = false});
 
   final String treeId;
 
-  /// See [TreeProgress.onPath].
-  final String? onPath;
+  /// Whether My path opened the map. Then both name the same next lesson, also after the
+  /// learner has done one from here.
+  final bool fromPath;
 
   @override
   Widget build(BuildContext context) {
     final tree = TreesScope.maybeOf(context)!.byId(treeId)!;
-    final p = TreeProgress(context, tree, onPath: onPath);
+    final p = TreeProgress(
+      context,
+      tree,
+      onPath: fromPath ? _nextOnPath(context) : null,
+    );
     final c = AppColors.of(context);
     final next = p.next;
     void onTopic(String id) {
@@ -483,7 +525,12 @@ class TreeScreen extends StatelessWidget {
         builder: (context, asList, choose) => Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            MapBar(asList: asList, onChoose: choose, current: tree.id),
+            MapBar(
+              asList: asList,
+              onChoose: choose,
+              current: tree.id,
+              fromPath: fromPath,
+            ),
             Expanded(
               child: asList
                   ? ListView(
