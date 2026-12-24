@@ -15,6 +15,7 @@ import 'features/grid/rulings_grid.dart';
 import 'features/leagues/league_store.dart';
 import 'features/people/people_store.dart';
 import 'features/practice/practice_screen.dart';
+import 'features/memorize/memorize_progress.dart';
 import 'features/memorize/memorize_store.dart';
 import 'features/memorize/mushaf.dart';
 import 'features/quran/quran_data.dart';
@@ -168,6 +169,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   @override
   void initState() {
     super.initState();
+    registerTree(memorizeTree());
     unawaited(_reading.refreshScreenList());
   }
 

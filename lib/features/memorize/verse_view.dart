@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../game/game_widgets.dart';
+import '../voice/voice_practice.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
 import '../reading/reading_prefs.dart';
@@ -269,11 +271,33 @@ class BigButton extends StatelessWidget {
 }
 
 /// The end of a session.
+/// Offers to record a recital from memory, to listen to it while comparing. Give it a new
+/// [Key] for each recital, so that the recording is deleted when the learner goes on.
+class RecitalRecorder extends StatelessWidget {
+  const RecitalRecorder({super.key, required this.hidden});
+
+  /// Whether the verses are still covered.
+  final bool hidden;
+
+  @override
+  Widget build(BuildContext context) => MemorizeScope.of(context).offerRecording
+      ? VoicePractice(mayRecord: hidden, longest: const Duration(minutes: 5))
+      : const SizedBox.shrink();
+}
+
 class SessionEnd extends StatelessWidget {
-  const SessionEnd({super.key, required this.title, required this.text});
+  const SessionEnd({
+    super.key,
+    required this.title,
+    required this.text,
+    this.xp = 0,
+  });
 
   final String title;
   final String text;
+
+  /// XP earned in the session.
+  final int xp;
 
   @override
   Widget build(BuildContext context) => ListView(
@@ -304,6 +328,7 @@ class SessionEnd extends StatelessWidget {
           color: AppColors.of(context).muted,
         ),
       ),
+      XpEarnedCard(xp: xp),
       const SizedBox(height: 24),
       BigButton('Done', onPressed: () => Navigator.of(context).pop()),
     ],

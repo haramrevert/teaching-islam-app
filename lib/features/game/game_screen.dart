@@ -3,13 +3,13 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
-import '../../models/content.dart';
 import '../../theme/app_colors.dart';
 import '../leagues/league_panel.dart';
 import '../../widgets/one_line.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
+import 'skill_tree.dart';
 import 'profile_screen.dart';
 import 'rewards.dart';
 
@@ -20,11 +20,11 @@ class GameScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final game = GameScope.maybeOf(context)!;
-    final content = ContentScope.of(context);
     final c = AppColors.of(context);
+    // Also what is not made of lessons, such as memorizing.
     final subjects = [
-      for (final s in content.sections)
-        if (game.xpIn(s.id) > 0) s,
+      for (final t in TreesScope.maybeOf(context)?.all ?? const <TreeDef>[])
+        if (game.xpIn(t.id) > 0) t,
     ]..sort((a, b) => game.xpIn(b.id).compareTo(game.xpIn(a.id)));
     return Scaffold(
       appBar: AppBar(title: const Text('Your progress')),
@@ -61,7 +61,7 @@ class GameScreen extends StatelessWidget {
               children: [
                 for (final s in subjects)
                   _SubjectBar(
-                    section: s,
+                    subject: s,
                     xp: game.xpIn(s.id),
                     most: game.xpIn(subjects.first.id),
                   ),
@@ -291,12 +291,12 @@ class _PlanDialogState extends State<_PlanDialog> {
 
 class _SubjectBar extends StatelessWidget {
   const _SubjectBar({
-    required this.section,
+    required this.subject,
     required this.xp,
     required this.most,
   });
 
-  final Section section;
+  final TreeDef subject;
   final int xp;
   final int most;
 
@@ -312,7 +312,7 @@ class _SubjectBar extends StatelessWidget {
             children: [
               Expanded(
                 child: Text(
-                  section.title,
+                  subject.title,
                   style: TextStyle(fontSize: 14, color: c.ink),
                 ),
               ),
@@ -326,7 +326,7 @@ class _SubjectBar extends StatelessWidget {
               child: LinearProgressIndicator(
                 value: xp / most,
                 minHeight: 6,
-                color: c.readable(section.color),
+                color: c.readable(subject.color),
                 backgroundColor: c.subtle,
               ),
             ),
@@ -351,6 +351,11 @@ class _XpTable extends StatelessWidget {
       ('After 30 days or more', '${Xp.recalled(30)}'),
       ('Remember a topic on a later day', '${Xp.rooted}'),
       ('Pass a chapter test', '${Xp.branchTest}'),
+      ('Learn a Quran verse by heart', '${Xp.verse}'),
+      (
+        'Recite a passage on a later day',
+        '${Xp.recalled(1)} to ${Xp.recalled(30)}',
+      ),
       ('Try a due question and miss it', '${Xp.tried}'),
     ];
     return Column(
