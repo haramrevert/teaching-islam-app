@@ -636,6 +636,8 @@ class _QuranRef extends StatelessWidget {
               const Color(0xFFE6F4EF),
             ),
           ),
+          const SizedBox(height: 12),
+          VerseText(surah: block['surah'] as int, ayah: '${block['ayah']}'),
           if (comment != null) ...[
             const SizedBox(height: 10),
             Text(
@@ -647,8 +649,6 @@ class _QuranRef extends StatelessWidget {
               ),
             ),
           ],
-          const SizedBox(height: 12),
-          VerseText(surah: block['surah'] as int, ayah: '${block['ayah']}'),
         ],
       ),
     );
