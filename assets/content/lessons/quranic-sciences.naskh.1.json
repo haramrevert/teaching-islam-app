@@ -6,14 +6,580 @@
   "order": 1,
   "stage": "specialist",
   "title": "Naskh: what abrogation means",
-  "summary": "Part of “Abrogation” in Quranic sciences.",
+  "summary": "How a later text can end an earlier ruling: the verses behind the idea, its three kinds, the widow's waiting period, the dispute over the \"verse of the sword\", whether hadith can abrogate the Quran, and a commentator who denied abrogation altogether.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The Quran came down bit by bit, over many years. Now and then a later verse says something different from an earlier one on the same subject. A widow is told to wait one year, and elsewhere four months and ten days. Which of the two should she follow?\n\nMost Muslim scholars answer such questions with the idea of **naskh**, abrogation: a later text ended the ruling of an earlier one. This lesson shows what they meant by it, which verses they counted, and how much they disagreed."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نَسْخ",
+        "transliteration": "naskh",
+        "translation": "abrogation: ending an earlier ruling by a later text"
+      },
+      "terms": [
+        "naskh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نَاسِخ",
+        "transliteration": "nāsikh",
+        "translation": "abrogating: the later text, which ends a ruling"
+      },
+      "terms": [
+        "nasikh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَنْسُوخ",
+        "transliteration": "mansūkh",
+        "translation": "abrogated: the earlier text, whose ruling has ended"
+      },
+      "terms": [
+        "mansukh"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "106",
+      "comment": "Two verses are quoted again and again as the basis for abrogation. This is the first, and the next one below is the second."
+    },
+    {
+      "type": "quran",
+      "surah": 16,
+      "ayah": "101"
+    },
+    {
+      "type": "text",
+      "markdown": "**A definition.** Al-Suyuti (d. 911 AH), whose *al-Itqan* is a large handbook on the sciences of the Quran, puts it in one line. The line closes an argument about verses that he does not count as abrogated:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "69",
+          "url": "https://shamela.ws/book/11728/833",
+          "quote": "إنما النسخ الإزالة للحكم حتى لا يجوز امتثاله",
+          "quoteTranslation": "Abrogation is only the removal of a ruling, so that it is no longer permitted to act on it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Does God change His mind?** Al-Suyuti raises this objection, which he attributes to the Jews, and answers it. For him the ruling had an end date from the start, and the later text makes it known:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "67",
+          "url": "https://shamela.ws/book/11728/831",
+          "quote": "وقد أجمع المسلمون على جوازه وأنكره اليهود ظنا منهم أنه بداء كالذي يرى الرأي ثم يبدو له وهو باطل لأنه بيان مدة الحكم كالإحياء بعد الإماتة وعكسه والمرض بعد الصحة وعكسه والفقر بعد الغنى وعكسه وذلك لا يكون بداء",
+          "quoteTranslation": "The Muslims have agreed that it is possible, and the Jews denied it, thinking that it is bada' [a change of mind], like someone who holds one opinion and then another occurs to him. That is false, because it is an explanation of how long the ruling lasts, like giving life after causing death and the reverse, sickness after health and the reverse, and poverty after wealth and the reverse, and that is not bada'."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What can be abrogated.** Only commands and prohibitions. A statement about what happened, or a promise, cannot be cancelled in this way:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "68",
+          "url": "https://shamela.ws/book/11728/832",
+          "quote": "لا يقع النسخ إلا في الأمر والنهي ولو بلفظ الخبر أما الخبر الذي ليس بمعنى الطلب فلا يدخله النسخ ومنه الوعد والوعيد",
+          "quoteTranslation": "Abrogation occurs only in command and prohibition, even when these are worded as a statement. As for a statement that does not have the meaning of a demand, abrogation does not enter it, and this includes promise and threat."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three kinds.** A verse has a ruling and it has words that are recited. Al-Suyuti, like many others, sorts abrogation by which of the two is lifted: the ruling only, the words only, or both.\n\n**Kind 1: the ruling ends, the words stay.** This is the kind that the books on abrogation are about. The standard example is the waiting period of a widow. The verse that stands later in the surah speaks of a year:"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "240"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "234",
+      "comment": "This verse stands earlier in the surah, but the scholars who speak of abrogation here hold that it came down later."
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn al-Jawzi (d. 597 AH), a Hanbali scholar who wrote a whole book on abrogated verses, first mentions the year of waiting kept before Islam, and continues:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nawasikh-al-quran",
+          "volume": "1",
+          "page": "294",
+          "url": "https://shamela.ws/book/2176/265",
+          "quote": "ثم جاء الإسلام فأقرهم على ماكانوا عليه من مكث الحول بهذه الآية ثم نسخ ذلك بالآية المتقدمة في نظم القرآن على هذه الآية. وهي قوله تعالى: {والذين يتوفون منكم ويذرون أزواجا يتربصن بأنفسهن أربعة أشهر وعشرا",
+          "quoteTranslation": "Then Islam came and left them, by this verse [2:240], with the year's stay that they had been keeping. Then that was abrogated by the verse that stands before it in the arrangement of the Quran: \"Those of you who die and leave wives behind, they shall wait by themselves four months and ten days.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Why, then, is the older verse still in the Quran? 'Abd Allah ibn al-Zubayr, a younger Companion of Muhammad, asked the caliph 'Uthman, under whom the codices of the Quran were made, exactly that:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4530",
+          "url": "https://shamela.ws/book/1681/6611",
+          "quote": "قلت لعثمان بن عفان: {والذين يتوفون منكم ويذرون أزواجا} قال: قد نسختها الآية الأخرى، فلم تكتبها؟ أو: تدعها؟ قال: يا ابن أخي، لا أغير شيئا منه من مكانه",
+          "quoteTranslation": "[Ibn al-Zubayr said:] I said to 'Uthman ibn 'Affan: \"'Those of you who die and leave wives behind': the other verse has abrogated it, so why do you write it?\" or: \"why do you leave it?\" He said: \"Son of my brother, I will not change any of it from its place.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "An abrogated verse is a verse that was taken out of the Quran.",
+      "markdown": "For the kind of abrogation that the books are about, the opposite holds. The words stay in the Quran and are recited; it is the ruling that has ended.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "71",
+          "url": "https://shamela.ws/book/11728/835",
+          "quote": "الضرب الثاني: ما نسخ حكمه دون تلاوته وهذا الضرب هو الذي فيه الكتب المؤلفة",
+          "quoteTranslation": "The second kind [in his order]: that of which the ruling has been abrogated but not the recitation. This is the kind about which the books are written."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Not even this example went undisputed. In the very next report al-Bukhari passes on the view of Mujahid, an early commentator: the four months and ten days are the duty, and the rest of the year is a right the widow may use or leave. Read that way, both verses still apply:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4531",
+          "url": "https://shamela.ws/book/1681/6612",
+          "quote": "جعل الله لها تمام السنة سبعة أشهر وعشرين ليلة وصية، إن شاءت سكنت في وصيتها، وإن شاءت خرجت، وهو قول الله تعالى: {غير إخراج فإن خرجن فلا جناح عليكم} فالعدة كما هي واجب عليها",
+          "quoteTranslation": "[Mujahid said:] God gave her the rest of the year, seven months and twenty nights, as a bequest. If she wishes, she stays in what was bequeathed to her, and if she wishes, she leaves. That is the word of God Most High: \"without putting them out, but if they leave, there is no blame on you\". So the waiting period remains a duty for her as it is."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 58,
+      "ayah": "12-13",
+      "comment": "A second example. Whoever wanted to speak with Muhammad in private had to give something to the poor first. The very next verse relaxes this."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Suyuti counts it among the verses whose abrogation he accepts, and the Twelver scholar al-Tusi (d. 460 AH) names it as well, in his commentary *al-Tibyan*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "76",
+          "url": "https://shamela.ws/book/11728/840",
+          "quote": "إذا ناجيتم الرسول فقدموا} الآية منسوخة بالآية بعدها",
+          "quoteTranslation": "\"When you speak privately with the Messenger, give ...\", the verse, is abrogated by the verse after it."
+        },
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "13",
+          "quote": "نسخ حكمه دون لفظه - كآية العدة في المتوفى عنها زوجها المتضمنة للسنة فان الحكم منسوخ والتلاوة باقية وكآية النجوى",
+          "quoteTranslation": "... the abrogation of its ruling without its wording, like the verse on the waiting period of the woman whose husband has died, which contains the year, for the ruling is abrogated and the recitation remains; and like the verse of the private talk [58:12]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kind 2: the words are lifted, the ruling stays.** Here scholars speak of verses that were once recited and are not in the Quran now. The best-known example concerns stoning for adultery. 'Umar, the second caliph, said in a sermon:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6830",
+          "url": "https://shamela.ws/book/1681/10202",
+          "quote": "إن الله بعث محمدا صلى الله عليه وسلم بالحق، وأنزل عليه الكتاب، فكان مما أنزل الله آية الرجم، فقرأناها وعقلناها ووعيناها، رجم رسول الله صلى الله عليه وسلم ورجمنا بعده، فأخشى إن طال بالناس زمان أن يقول قائل: والله ما نجد آية الرجم في كتاب الله، فيضلوا بترك فريضة أنزلها الله، والرجم في كتاب الله حق على من زنى إذا أحصن من الرجال والنساء، إذا قامت البينة أو كان الحبل أو الاعتراف",
+          "quoteTranslation": "God sent Muhammad with the truth and sent the Book down to him. Among what God sent down was the verse of stoning. We recited it, understood it and kept it in mind. The Messenger of God stoned, and we stoned after him. I fear that when a long time has passed over the people, someone will say: \"By God, we do not find the verse of stoning in the Book of God\", and they will go astray by abandoning a duty that God sent down. Stoning in the Book of God is due on whoever commits adultery after having been married, men and women, when there is proof, or pregnancy, or confession."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kind 3: both are lifted.** 'A'isha, Muhammad's wife, spoke about how many times a child must be suckled by a woman before she counts as its foster mother. Her last words were hard to explain, since the five are not in the Quran either. Al-Suyuti gives the answers that had been proposed:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1452",
+          "url": "https://shamela.ws/book/1727/3524",
+          "quote": "كان فيما أنزل من القرآن: عشر رضعات معلومات يحرمن. ثم نسخن: بخمس معلومات. فتوفي رسول الله صلى الله عليه وسلم وهن فيما يقرأ من القرآن",
+          "quoteTranslation": "Among what was sent down of the Quran was: \"ten known sucklings make [marriage] forbidden\". Then these were abrogated by five known ones. The Messenger of God died while they were among what was being recited of the Quran."
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "70",
+          "url": "https://shamela.ws/book/11728/834",
+          "quote": "وأجيب بأن المراد: قارب الوفاة أو أن التلاوة نسخت أيضا ولم يبلغ ذلك كل الناس إلا بعد وفاة رسول الله صلى الله عليه وسلم فتوفي وبعض الناس يقرؤها",
+          "quoteTranslation": "It was answered that what is meant is that he was close to death, or that the recitation was abrogated too, and this did not reach everyone until after the death of the Messenger of God, so that he died while some people were still reciting it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Doubts about lifted words.** Some scholars rejected the second kind, where the words are gone and the ruling stays, because of the reports it rests on. These are **solitary reports**, passed on by too few people to give certainty. Al-Suyuti passes on their objection from the theologian al-Baqillani:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "85",
+          "url": "https://shamela.ws/book/11728/849",
+          "quote": "حكى القاضي أبو بكر في الانتصار عن قوم: إنكار هذا الضرب لأن الأخبار فيه أخبار آحاد ولا يجوز القطع على إنزال قرآن ونسخه بأخار آحاد لا حجة فيها",
+          "quoteTranslation": "The judge Abu Bakr [al-Baqillani] relates in *al-Intisar* from some people the rejection of this kind, because the reports on it are solitary reports, and it is not permitted to be certain that a Quran was sent down and abrogated on the basis of solitary reports, which are no proof here."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Twelver al-Tusi** counts the same three kinds. The verse of stoning is his example of the second, and he quotes its words. For the third he points to the report from 'A'isha, but as something that \"the opponents\" pass on. Elsewhere in the same book he says it is only possible, not certain. Of the verse of stoning he first says there that \"it is said\" to have been sent down. A little further on he counts it among many reports, which support one another, of things in the Quran whose recitation was abrogated, and he calls it well known:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "13",
+          "quote": "والثاني - ما نسخ لفظه دون حكمة، كآية الرجم فان وجوب الرجم على المحصنة لا خلاف فيه، والآية التي كانت متضمنة له منسوخة بلا خلاف وهي قوله: (والشيخ والشيخة إذا زنيا فارجموهما البتة، فإنهما قضيا الشهوة جزاء بما كسبا نكالا من الله والله عزيز حكيم) الثالث - ما نسخ لفظه وحكمه، وذلك نحو ما رواه المخالفون من عائشة",
+          "quoteTranslation": "The second is that whose wording has been abrogated without its ruling, like the verse of stoning. For there is no disagreement that stoning is obligatory for the married woman [who commits adultery], and the verse that contained it is abrogated without disagreement. It is His words: \"The old man and the old woman, if they commit adultery, stone them outright, for they have satisfied their desire, as a recompense for what they earned, a deterrent from God. God is mighty and wise.\" The third is that whose wording and ruling have both been abrogated. That is like what the opponents [the Sunnis] transmitted from 'A'isha ..."
+        },
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "393",
+          "quote": "والثاني - كآية الرجم. قيل إنها كانت منزلة فرفع لفظها وبقي حكمها. والثالث - هو مجوز وان لم يقطع بأنه كان",
+          "quoteTranslation": "The second is like the verse of stoning. It is said that it had been sent down, and that its wording was lifted while its ruling remained. The third is held to be possible, even if it is not certain that it happened."
+        },
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "394",
+          "quote": "وقد جاءت اخبار متظافرة بأنه كانت أشياء في القرآن نسخت تلاوتها ... ومنها الشيخ والشيخة - وهي مشهورة",
+          "quoteTranslation": "Reports that support one another have come, that there were things in the Quran whose recitation was abrogated ... Among them is \"the old man and the old woman\", and it is well known."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A later Twelver view: no words were lifted.** Twelver scholars do not all agree with al-Tusi. The commentator al-Tabataba'i (d. 1402 AH) wrote *al-Mizan*, a commentary in twenty volumes. He argues that the Quran describes itself as a book that falsehood cannot reach, and that this leaves no room for verses that were once recited and then dropped. So he rejects the reports about them. He puts them beside other reports, found among both Sunnis and Twelvers, which say that the Quran was altered, and rejects those too. He grants that the reports on how the Quran was collected cannot rule out with certainty that something was left out. For that he relies on what the Quran says of itself:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mizan-tabatabai",
+          "volume": "12",
+          "page": "117",
+          "quote": "فالحق أن روايات التحريف المروية من طرق الفريقين وكذا الروايات المروية في نسخ تلاوة بعض الآيات القرآنية مخالفة للكتاب مخالفة قطعية",
+          "quoteTranslation": "The truth is that the reports of alteration transmitted through the lines of both parties [Sunnis and Twelvers], and likewise the reports transmitted about the abrogation of the recitation of some verses of the Quran, definitely contradict the Book."
+        },
+        {
+          "kind": "book",
+          "book": "al-mizan-tabatabai",
+          "volume": "12",
+          "page": "125",
+          "quote": "وأما النقص فإنها لا تفي بنفيه نفيا قطعيا كما روي بعدة طرق أن عمر كان يذكر كثيرا آية الرجم ولم تكتب عنه وأما حملهم الرواية وسائر ما ورد في التحريف وقد ذكر الآلوسي في تفسيره أنها فوق حد الإحصاء على منسوخ التلاوة فقد عرفت فساده وتحققت أن إثبات منسوخ التلاوة أشنع من إثبات أصل التحريف",
+          "quoteTranslation": "As for omission, [these reports] are not enough to deny it with certainty, as it is transmitted through several lines that 'Umar often mentioned the verse of stoning, and it was not written down from him. As for their taking this report, and the rest of what has come about alteration (al-Alusi mentioned in his commentary that it is beyond counting), to be about [verses] whose recitation was abrogated, you have learned that this is wrong, and have established that to affirm [verses] whose recitation was abrogated is more repugnant than to affirm alteration itself."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The verse of the sword.** One of the sharpest disputes is over 9:5. The verse speaks of the idol worshippers of Arabia after the sacred months have ended. Many other verses tell Muhammad to be patient with unbelievers, to pardon them or to turn away from them. Some writers held that this single verse, which they called the **verse of the sword**, cancelled all of those. Others objected."
+    },
+    {
+      "type": "quran",
+      "surah": 9,
+      "ayah": "5"
+    },
+    {
+      "type": "positions",
+      "question": "What did 9:5 do to the verses of patience and pardon?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Hibat Allah ibn Salama (Sunni)"
+            }
+          ],
+          "position": "It abrogated 124 verses of the Quran, and then its own ending abrogated its beginning.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-nasikh-ibn-salama",
+              "page": "99",
+              "url": "https://shamela.ws/book/5515/83",
+              "quote": "وهي آية السيف نسخت من القرآن مائة وأربعا وعشرين آية ثم صار آخرها ناسخا لأولها وهو قوله تعالى {فإن تابوا وأقاموا الصلاة وآتوا الزكاة فخلوا سبيلهم",
+              "quoteTranslation": "It is the verse of the sword. It abrogated one hundred and twenty-four verses of the Quran. Then its end became an abrogator of its beginning, namely His words, \"but if they repent, perform the prayer and give the zakat, let them go their way\"."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "Abu Bakr ibn al-'Arabi, as al-Suyuti quotes him"
+            }
+          ],
+          "position": "It abrogated everything in the Quran about pardoning unbelievers and leaving them alone.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "3",
+              "page": "78",
+              "url": "https://shamela.ws/book/11728/842",
+              "quote": "كل ما في القرآن من الصفح عن الكفار والتولي والإعراض والكف عنهم فهو منسوخ بآية السيف وهي: {فإذا انسلخ الأشهر الحرم فاقتلوا المشركين} الآية نسخت مائة وأربعا وعشرين آية ثم نسخ آخرها أولها",
+              "quoteTranslation": "Everything in the Quran about pardoning the unbelievers, turning from them, leaving them and holding back from them is abrogated by the verse of the sword, which is: \"When the sacred months have passed, kill the idolaters\", the verse. It abrogated one hundred and twenty-four verses, and then its end abrogated its beginning."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali",
+              "label": "Ibn al-Jawzi"
+            }
+          ],
+          "position": "He says that whoever reports both claims has no understanding. What he argues against is the second one, that the verse's end abrogated its beginning. That is a misunderstanding: the end completes the beginning and does not cancel it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "nawasikh-al-quran",
+              "volume": "2",
+              "page": "465",
+              "url": "https://shamela.ws/book/2176/430",
+              "quote": "وقد ذكر بعض من لا فهم له من ناقلي التفسير أن هذه الآية وهي آية السيف نسخت من القرآن مائة وأربعا وعشرين آية ثم صار آخرها ناسخا لأولها، وهو قوله: (فإن تابوا وأقاموا الصلاة، وآتوا الزكاة فخلوا سبيلهم). وهذا سوء فهم. لأن المعنى: اقتلوهم وأسروهم إلا أن يتوبوا من شركهم، ويقروا بالصلاة والزكاة فخلوا سبيلهم ولا تقتلوهم",
+              "quoteTranslation": "One of those transmitters of commentary who have no understanding has mentioned that this verse, the verse of the sword, abrogated one hundred and twenty-four verses of the Quran, and that then its end became an abrogator of its beginning, namely His words, \"but if they repent, perform the prayer and give the zakat, let them go their way\". This is a misunderstanding, because the meaning is: kill them and capture them, unless they repent of their idolatry and affirm the prayer and the zakat; then let them go their way and do not kill them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Suyuti, repeating al-Zarkashi"
+            }
+          ],
+          "position": "It is not abrogation. The order to fight was held back until the Muslims were strong. Each command applies in the situation it was given for: patience in weakness, fighting in strength. The argument, almost word for word, is that of al-Zarkashi (d. 794 AH), the author of an earlier handbook, whom he does not name here.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "3",
+              "page": "68–69",
+              "url": "https://shamela.ws/book/11728/832",
+              "quote": "ما أمر به لسبب ثم يزول السبب كالأمر حين الضعف والقلة بالصبر والصفح ثم نسخ بإيجاب القتال وهذا في الحقيقة ليس نسخا بل هو من قسم المنسإ كما قال تعالى: {أو ننسها} فالمنسأ هو الأمر بالقتال إلى أن يقوى المسلمون وفي حال الضعف يكون الحكم وجوب الصبر على الأذى وبهذا يضعف ما لهج به كثيرون من أن الآية في ذلك منسوخة بآية السيف وليس كذلك بل هي من المنسإ بمعنى أن كل أمر ورد يجب امتثاله في وقت ما لعلة يقتضي ذلك الحكم ثم ينتقل بانتقال تلك العلة إلى حكم آخر وليس بنسخ",
+              "quoteTranslation": "... that which was commanded for a reason, and then the reason goes away, like the command to be patient and to pardon at the time of weakness and small numbers, which was then abrogated by making fighting obligatory. In reality this is not abrogation but belongs to what is postponed, as God Most High said: \"or cause to be forgotten\" [he takes the word to mean 'postpone']. What is postponed is the command to fight, until the Muslims are strong. In the state of weakness the ruling is that it is obligatory to be patient under harm. This weakens what many have been fond of saying, that the verse on this is abrogated by the verse of the sword. It is not so. Rather it belongs to what is postponed, meaning that every command that has come must be obeyed at some time because of a cause that requires that ruling; then, when that cause shifts, it shifts to another ruling, and that is not abrogation."
+            },
+            {
+              "kind": "book",
+              "book": "al-burhan-al-zarkashi",
+              "volume": "2",
+              "page": "42",
+              "url": "https://shamela.ws/book/11436/551",
+              "quote": "وهذا ليس بنسخ في الحقيقة وإنما هو نسء كما قال تعالى: {أو ننسئها} فالمنسأ هو الأمر بالقتال إلى أن يقوى المسلمون وفي حال الضعف يكون الحكم وجوب الصبر على الأذى",
+              "quoteTranslation": "[Al-Zarkashi:] In reality this is not abrogation but only postponement, as God Most High said: \"or postpone it\". What is postponed is the command to fight, until the Muslims are strong. In the state of weakness the ruling is that it is obligatory to be patient under harm."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Tusi"
+            }
+          ],
+          "position": "He decides verse by verse. On 7:199, \"take what is freely given ... and turn away from the ignorant\", he says that it is not abrogated and that each has its own place. On 4:90, about people who keep away from fighting and offer peace, he says that 9:5 did abrogate it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "4",
+              "page": "340",
+              "quote": "وقال قوم ليس واحد منهما منسوخا بل لكل منهما موضع والسيف له موضع. وهو الأقوى، لان النسخ يحتاج إلى دليل",
+              "quoteTranslation": "Some people said: neither of the two [parts of 7:199] is abrogated; rather, each of them has a place and the sword has a place. This is the stronger view, because abrogation needs a proof."
+            },
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "3",
+              "page": "286",
+              "quote": "لعمري إنها منسوخة لكن لا خلاف أنها نسخت بقوله في سورة براءة اقتلوا المشركين حيث وجدتموهم",
+              "quoteTranslation": "By my life, it [4:90] is abrogated. But there is no disagreement that it was abrogated by His words in Surat Bara'a [Surah 9]: \"Kill the idolaters wherever you find them\"."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How many verses in all?** Al-Suyuti went through the long lists and struck out most of the entries. Some, he says, are statements and not commands, and some are general rules with an exception. This is what he was left with:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "71",
+          "url": "https://shamela.ws/book/11728/835",
+          "quote": "وهو على الحقيقة قليل جدا وإن أكثر الناس من تعداد الآيات فيه",
+          "quoteTranslation": "In reality it is very little, even if people have listed many verses in it."
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "3",
+          "page": "76–77",
+          "url": "https://shamela.ws/book/11728/840",
+          "quote": "فهذه إحدى وعشرون آية منسوخة على خلاف في بعضها لا يصح دعوى النسخ في غيرها والأصح في آية الاستئذان والقسمة الإحكام فصارت تسعة عشر ويضم إليها قوله تعالى: {فأينما تولوا فثم وجه الله} على رأي ابن عباس أنها منسوخة بقوله: {فول وجهك شطر المسجد الحرام} الآية فتمت عشرون",
+          "quoteTranslation": "These are twenty-one abrogated verses, with disagreement about some of them; for others the claim of abrogation is not sound. The sounder view on the verse of asking permission and the verse of the division [of inheritance] is that they are not abrogated, so they become nineteen. To them is added His words, \"wherever you turn, there is the face of God\", according to the view of Ibn 'Abbas that it is abrogated by His words, \"turn your face towards the Sacred Mosque\", the verse. So they come to twenty in full."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Can a hadith abrogate the Quran?** The sunna is Muhammad's own practice and words, known through hadith. Legal theorists asked whether it could end a ruling of the Quran. Much depends on how a hadith was passed on. It is **mass-transmitted** when so many people handed it down in every generation that an invention is ruled out. A solitary report falls short of that."
+    },
+    {
+      "type": "positions",
+      "question": "Can the sunna abrogate the Quran?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Shafi'i"
+            }
+          ],
+          "position": "No. Only the Quran abrogates the Quran. The sunna follows it and explains it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala-al-shafii",
+              "page": "106",
+              "url": "https://shamela.ws/book/8180/198",
+              "quote": "وأبان الله لهم أنه إنما نسخ ما نسخ من الكتاب بالكتاب وأن السنة لا ناسخة للكتاب وإنما هي تبع للكتاب يمثل ما نزل نصا ومفسرة معنى ما أنزل الله منه جملا",
+              "quoteTranslation": "God made clear to them that He abrogated what He abrogated of the Book only by the Book, and that the sunna does not abrogate the Book but only follows the Book, in the same way as what came down as an explicit text, and explains the meaning of what God sent down in general terms."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi",
+              "label": "al-Sarakhsi"
+            }
+          ],
+          "position": "Yes, if the hadith is mass-transmitted or widely known.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "2",
+              "page": "67",
+              "url": "https://shamela.ws/book/6301/438",
+              "quote": "فعندنا يجوز نسخ الكتاب بالسنة المتواترة أو المشهورة على ما ذكره الكرخي عن أبي يوسف أنه يجوز نسخ الكتاب بمثل خبر المسح على الخفين وهو مشهور",
+              "quoteTranslation": "With us it is permitted for the Book to be abrogated by the mass-transmitted or the well-known sunna, according to what al-Karkhi mentioned from Abu Yusuf, that it is permitted for the Book to be abrogated by something like the report of wiping over the leather socks, which is a well-known report."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Tusi's report on his own teachers"
+            }
+          ],
+          "position": "Divided. Al-Murtada allowed it when the hadith is certain, and al-Mufid did not. Al-Tusi leaves the question open for himself. A solitary report cannot do it, on which he says there is no disagreement.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-udda",
+              "volume": "2",
+              "page": "543–544",
+              "quote": "واليه ذهب سيدنا المرتضى (رحمه الله). وذهب الشافعي وطائفة من الفقهاء إلى أن ذلك لا يجوز، وهو الذي اختاره شيخنا أبو عبد الله (رحمه الله). ولا خلاف بين أهل العلم ان القرآن لا ينسخ باخبار الآحاد ... ولي في هذه المسألة نظر",
+              "quoteTranslation": "[That abrogating the Quran by a certain sunna is allowed] is the view our master al-Murtada took. Al-Shafi'i and a group of jurists held that it is not allowed, and this is what our shaykh Abu 'Abd Allah [al-Mufid] chose. There is no disagreement among the people of knowledge that the Quran is not abrogated by solitary reports ... On this question I have a reservation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The man who said there is none.** The commentator Abu Muslim al-Isfahani, whose own commentary is known through later authors who quote it, denied that any verse of the Quran was abrogated. The commentator and theologian Fakhr al-Din al-Razi (d. 606 AH) sets out his view and argues against it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mafatih-al-ghayb",
+          "volume": "3",
+          "page": "639",
+          "url": "https://shamela.ws/book/23635/614",
+          "quote": "اتفقوا على وقوع النسخ في القرآن، وقال أبو مسلم بن بحر: إنه لم يقع، واحتج الجمهور على وقوعه في القرآن بوجوه. أحدها: هذه الآية وهي قوله تعالى: ما ننسخ من آية أو ننسها نأت بخير منها أو مثلها، أجاب أبو مسلم عنه بوجوه. الأول: أن المراد من الآيات المنسوخة هي الشرائع التي في الكتب القديمة من التوراة والإنجيل، كالسبت والصلاة إلى المشرق والمغرب مما وضعه الله تعالى عنا وتعبدنا بغيره",
+          "quoteTranslation": "They agreed that abrogation occurred in the Quran, and Abu Muslim ibn Bahr said that it did not occur. The majority argued for its occurrence in the Quran in several ways. One is this verse, His words Most High: \"Whatever verse We abrogate or cause to be forgotten, We bring one better than it or like it.\" Abu Muslim answered it in several ways. The first: what is meant by the abrogated verses is the laws in the ancient books, the Torah and the Gospel, such as the Sabbath and prayer towards the east and the west, which God has lifted from us, giving us other duties instead."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He had an answer for the single cases too. The alms before a private talk with Muhammad, for example, ended because their purpose had been reached. Al-Razi replies that in that case everyone who gave no alms would have been a hypocrite, and that this is false, since according to a report only 'Ali gave them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mafatih-al-ghayb",
+          "volume": "3",
+          "page": "639",
+          "url": "https://shamela.ws/book/23635/614",
+          "quote": "قال أبو مسلم: إنما زال ذلك لزوال سببه لأن سبب التعبد بها أن يمتاز المنافقون من حيث لا يتصدقون عن المؤمنين، فلما حصل هذا الغرض سقط التعبد",
+          "quoteTranslation": "Abu Muslim said: that ceased only because its reason ceased. For the reason for imposing it was that the hypocrites, by not giving alms, should be told apart from the believers. When this aim was achieved, the duty fell away."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Abrogation means that a later text ended an earlier ruling, and in the usual kind the earlier words stay in the Quran. When someone tells you that a verse is abrogated, that is a scholar's judgement about two texts, and scholars reached very different lists. Ask who says so, which text is supposed to have replaced it, and whether others read the two verses side by side."
     }
   ],
+  "terms": [
+    "naskh",
+    "nasikh",
+    "mansukh",
+    "ahad"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "That the Quran came down over many years, that Ibn Salama and Ibn al-'Arabi belong to a wider group of writers who read 9:5 this way, and that Abu Muslim's commentary is known only through later quotations are stated without a quote.",
+      "Abu Muslim al-Isfahani's view is given only as al-Razi reports it; his own book was not available. Abu Bakr ibn al-'Arabi's view is quoted from al-Itqan and not from his own book.",
+      "Al-Murtada's and al-Mufid's views are given as al-Tusi reports them. The passages from al-Tibyan, al-'Udda and al-Mizan were checked in the OpenITI copies of the printed editions only, so they have no page links.",
+      "The later Twelver scholar al-Khu'i also discusses abrogation in his book al-Bayan. No copy of it could be opened, so his view is not given.",
+      "In the quote from al-Itqan about solitary reports, the Shamela text has a misprint in the word for \"reports\" (\"bi-akhar\" for \"bi-akhbar\"). The quote keeps it, and the translation follows the usual word."
+    ]
   }
 }

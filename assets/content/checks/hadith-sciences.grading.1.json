@@ -1,0 +1,239 @@
+{
+  "lesson": "hadith-sciences.grading.1",
+  "questions": [
+    {
+      "id": "five-conditions",
+      "prompt": "Which of these are among Ibn Hajar's conditions for a sound hadith?",
+      "options": [
+        "A connected chain",
+        "Upright and accurate narrators",
+        "No hidden flaw",
+        "At least four narrators at every stage"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "His definition names an upright narrator of complete accuracy, a connected chain, no hidden flaw and no anomaly. It sets no number of narrators.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "هو الصحيح لذاته"
+      }
+    },
+    {
+      "id": "anomalous",
+      "prompt": "What makes a report anomalous (shadhdh) in Ibn Hajar's explanation?",
+      "options": [
+        "Its chain has a gap",
+        "It is about a rare subject",
+        "Its narrator goes against someone who outweighs him",
+        "It is found in only one book"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Anomalous means that the narrator goes against someone more reliable. A gap in the chain breaks a different condition.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "من هو أرجح منه"
+      }
+    },
+    {
+      "id": "hasan-diff",
+      "prompt": "Which condition is lighter in a hasan hadith than in a sahih one, according to Ibn Hajar?",
+      "options": [
+        "The narrator's accuracy",
+        "The narrator's uprightness",
+        "The absence of a hidden flaw",
+        "The connected chain"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If the accuracy is lighter while the other conditions are met, the hadith is hasan in itself. It still counts as proof.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "خف الضبط"
+      }
+    },
+    {
+      "id": "siwak-raised",
+      "prompt": "Why does Ibn al-Salah raise the tooth-stick hadith from hasan to sahih?",
+      "options": [
+        "Everyone agreed that Muhammad ibn 'Amr had a perfect memory",
+        "It has only one chain, so nothing contradicts it",
+        "It is about cleanliness and not about law",
+        "It is also narrated by other routes"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Some critics feared Muhammad ibn 'Amr's poor memory. The other routes remove that fear and make good the small shortfall.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "روي من أوجه أخر"
+      }
+    },
+    {
+      "id": "forty",
+      "prompt": "What grade does al-Nawawi report for the promise about preserving forty hadith?",
+      "options": [
+        "Sahih",
+        "Weak",
+        "Hasan",
+        "Fabricated"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says the hadith masters agree that it is weak, although its routes are many.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "حديث ضعيف"
+      }
+    },
+    {
+      "id": "not-sound",
+      "prompt": "What does it mean, for Ibn al-Salah, when scholars say a hadith is not sound?",
+      "options": [
+        "It is certainly a lie",
+        "The Prophet certainly never said it",
+        "Its chain does not meet the condition",
+        "The reader may not quote it at all"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He says this is not a certain ruling that it is a lie. It may be true in reality; only its chain is not sound by the condition.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "فليس ذلك قطعا بأنه كذب"
+      }
+    },
+    {
+      "id": "mawdu-rule",
+      "prompt": "When may someone who knows that a hadith is fabricated pass it on, according to Ibn al-Salah?",
+      "options": [
+        "Only together with a statement that it is fabricated",
+        "Whenever it encourages good deeds",
+        "Whenever it is short and easy to remember",
+        "Only if he leaves its chain out"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says it is not lawful to narrate it, in any sense whatever, except joined with a statement that it is fabricated.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "مقرونا ببيان وضعه"
+      }
+    },
+    {
+      "id": "forger",
+      "prompt": "Why did Nuh ibn Abi Maryam say he made up hadith about the suras of the Quran?",
+      "options": [
+        "To make money",
+        "To make the law of Abu Hanifa better known",
+        "To please a caliph who liked to play with pigeons",
+        "To bring people back to the Quran, hoping for God's reward"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He saw people busy with Abu Hanifa's law and Ibn Ishaq's campaigns, and made up the reports hoping for God's reward. The pigeon story is about Ghiyath ibn Ibrahim.",
+      "ref": {
+        "block": 21,
+        "source": 0,
+        "find": "فوضعت هذه الأحاديث حسبة"
+      }
+    },
+    {
+      "id": "text-signs",
+      "prompt": "Which of these does Ibn Hajar name as signs, in the text itself, that a report is made up?",
+      "options": [
+        "It contradicts the wording of the Quran",
+        "It contradicts plain reason",
+        "It is narrated by more than one route",
+        "It praises a good deed"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "He adds the mass-transmitted sunna and definite consensus, and one condition: the contradiction must not allow another interpretation.",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "مناقضا لنص القرآن"
+      }
+    },
+    {
+      "id": "jawzi-too-far",
+      "prompt": "What does al-Suyuti object to in Ibn al-Jawzi's book of fabricated hadith?",
+      "options": [
+        "It was written to defend forgers",
+        "Some of the reports in it are only weak, and some are fair or even sound",
+        "It gives no examples",
+        "It calls fabricated reports merely weak"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Suyuti says it lists many reports for whose fabrication there is no evidence.",
+      "ref": {
+        "block": 24,
+        "source": 0,
+        "find": "بل وفيه الحسن"
+      }
+    },
+    {
+      "id": "ibn-al-arabi",
+      "prompt": "Who is reported to have said that a weak hadith may not be acted on at all?",
+      "options": [
+        "Al-Shahid al-Thani",
+        "Ahmad ibn Hanbal",
+        "Abu Bakr ibn al-'Arabi",
+        "Al-Nawawi"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Suyuti reports this from Abu Bakr ibn al-'Arabi. Al-Nawawi allows it for virtues, and al-Shahid al-Thani for stories, sermons and virtues.",
+      "ref": {
+        "block": 25,
+        "position": 2,
+        "source": 0,
+        "find": "لا يجوز العمل به مطلقا"
+      }
+    },
+    {
+      "id": "twelver-sahih",
+      "prompt": "In the Twelver definition quoted here, who must pass a report on for it to be sahih?",
+      "options": [
+        "Upright Imamis (Twelvers)",
+        "Upright Muslims of any group",
+        "At least two Companions",
+        "Descendants of the Prophet only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The chain goes to the infallible one, passed on by an upright Imami from one like him. A trusted narrator who is not a Twelver makes the report muwaththaq.",
+      "ref": {
+        "block": 26,
+        "source": 0,
+        "find": "العدل الامامي"
+      }
+    }
+  ]
+}
