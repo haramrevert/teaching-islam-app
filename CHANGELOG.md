@@ -44,6 +44,9 @@ an APK on the GitHub Releases page.
   condition (al-Tahawi on the Companions, two reports in al-Kafi, al-Shahrastani on the Ibadis, al-Nawawi on the
   ijaza, Ibn Khaldun on the four schools). Several sentences are worded closer to their sources, and claims that
   have no quote yet are listed as still being checked.
+- Belief and sects lessons, second reading: quotes run on to each school's own exceptions and harder lines
+  (Ash'ari "speech in the self", the Zaydi groups on Abu Bakr and later Zaydis against it, al-Mufid on the Throne,
+  al-Nawawi on children who die young, the Ibadis against the Khawarij, al-Qushayri's complaint about his time).
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
