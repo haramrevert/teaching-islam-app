@@ -63,12 +63,16 @@ class RoadmapScreen extends StatelessWidget {
                 ),
               ),
             ),
-            TextButton.icon(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+            Flexible(
+              child: TextButton.icon(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ProgressScreen(),
+                  ),
+                ),
+                icon: const Icon(Icons.grid_view_rounded, size: 18),
+                label: const Text('Your reading'),
               ),
-              icon: const Icon(Icons.grid_view_rounded, size: 18),
-              label: const Text('Your map'),
             ),
           ],
         ),

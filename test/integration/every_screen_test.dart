@@ -1,6 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/game/game_screen.dart';
+import 'package:teaching_islam/features/game/skill_tree.dart';
+import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/glossary/glossary_screen.dart';
 import 'package:teaching_islam/features/experiments/experiment.dart';
 import 'package:teaching_islam/features/experiments/experiments_screen.dart';
@@ -142,6 +145,13 @@ void main() {
       await tester.tap(find.text('Explore'));
       await tester.pumpAndSettle();
       check('Explore');
+      await tester.tap(find.text('Map'));
+      await tester.pumpAndSettle();
+      check('Knowledge map');
+      for (final tree in TreesScope.maybeOf(navigator.context)!.all) {
+        await open('Map of ${tree.id}', TreeScreen(treeId: tree.id));
+      }
+      await open('Your progress', const GameScreen());
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
       final feedback = FeedbackScope.read(navigator.context)!;
@@ -155,7 +165,7 @@ void main() {
       await open('App icon', const AppIconScreen(branchTests: 0));
       await open('About', const AboutScreen());
       await open('Report a problem', const ReportScreen());
-      await open('Your map', const ProgressScreen());
+      await open('Your reading', const ProgressScreen());
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
       await open('Sounds and pictures', const PresentationScreen());

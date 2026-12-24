@@ -254,11 +254,7 @@ class LessonScreen extends StatelessWidget {
                 const SizedBox(height: 24),
                 if (!lesson.isPlaceholder)
                   LessonNoteCard(lessonId: lesson.id, color: section.color),
-                CheckYourselfCard(
-                  lessonId: lesson.id,
-                  title: lesson.title,
-                  color: section.color,
-                ),
+                CheckYourselfCard(lessonId: lesson.id, color: section.color),
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
                   _DoneButton(lessonId: lesson.id, color: section.color),
@@ -339,6 +335,7 @@ class _DoneButton extends StatelessWidget {
               if (!context.mounted) return;
               if (game != null) {
                 showXpEarned(context, game, game.xp - before.xp, before.level);
+                game.takeMoment();
               }
               await Navigator.of(context).maybePop();
             },

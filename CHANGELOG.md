@@ -157,11 +157,19 @@ an APK on the GitHub Releases page.
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
   number of weeks you kept never goes down.
-- Settings > "XP and levels" hides all of this.
+- A new "Map" tab, the knowledge map: every subject with its chapters and topics, what you have passed, what you still
+  remember days later, and which other subjects a topic links to. A topic opens on the map when the ones before it are
+  passed; every lesson can still be read at any time.
+- "Check yourself" after a lesson now has a pass mark of 80%. If it does not work out, try again at once, with other
+  questions as far as the lesson has them. If you already know a topic, a test lets you skip ahead.
+- Each chapter ends with an optional, harder test that mixes in older topics and earns extra XP.
+- A long daily review can be done in a short piece: "Just 5".
+- "Your map" is now called "Your reading", so it is not mixed up with the knowledge map.
+- Settings > "XP, levels and knowledge map" hides all of this.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
-- Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
-  appear once the app has chapter tests to earn them with.
+- Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are earned by
+  passing chapter tests.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.
