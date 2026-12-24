@@ -137,6 +137,11 @@ String citationLabel(Map<String, dynamic> c, ContentRepository content) {
 
 final _arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
 
+final _latin = RegExp(r'\p{Script=Latin}', unicode: true);
+
+/// Whether [text] is Arabic script, and not English with an Arabic word in it.
+bool isArabic(String text) => _arabic.hasMatch(text) && !_latin.hasMatch(text);
+
 /// A source line, then the quotation in Arabic, its transliteration if given,
 /// and its English translation, each on its own line.
 class CitationView extends StatelessWidget {
@@ -188,7 +193,7 @@ class CitationView extends StatelessWidget {
             ),
           if (quote != null) ...[
             const SizedBox(height: 8),
-            if (_arabic.hasMatch(quote))
+            if (isArabic(quote))
               ArabicText(quote, fontSize: 19, height: 1.9)
             else
               Text(
@@ -517,6 +522,9 @@ class ArabicText extends StatelessWidget {
     textAlign: textAlign,
     style: TextStyle(
       fontFamily: 'NotoNaskhArabic',
+      // Arabic letters join, so the spacing setting never applies.
+      letterSpacing: 0,
+      wordSpacing: 0,
       fontSize: arabicSize(context, fontSize),
       height: height,
       color: AppColors.of(context).ink,
