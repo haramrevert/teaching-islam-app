@@ -32,10 +32,28 @@ class MainMap extends StatefulWidget {
 }
 
 class _MainMapState extends State<MainMap> {
+  final _camera = MapCamera();
   String? _chosen;
 
   /// The dot that was tapped, once the map is large enough to tell one from another.
   String? _dot;
+
+  @override
+  void dispose() {
+    _camera.dispose();
+    super.dispose();
+  }
+
+  /// The card stands above or below the subject it is about, and never covers it.
+  (bool onTop, double height) _cardPlace(MainPlan plan) {
+    final at =
+        plan.hubs.where((h) => h.subject.id == _chosen).firstOrNull?.at ??
+        Offset.zero;
+    final all = _camera.view.height;
+    final y = _camera.toScreen(at).dy.clamp(0.0, all);
+    final onTop = y > all / 2;
+    return (onTop, math.max(all / 3, (onTop ? y : all - y) - 48));
+  }
 
   void _tap(MainPlan plan, Offset at, double zoom) {
     String? best, dot;
@@ -76,6 +94,7 @@ class _MainMapState extends State<MainMap> {
         MapView(
           bounds: plan.bounds,
           maxZoom: 1.05,
+          camera: _camera,
           // All of it, or nearer when large names would not fit.
           start: (view) => (
             Offset.zero,
@@ -110,15 +129,20 @@ class _MainMapState extends State<MainMap> {
             ),
           ),
         ),
-        if (chosen != null)
+        if ((chosen, _cardPlace(plan)) case (
+          final chosen?,
+          (final onTop, final height),
+        ))
           Positioned(
             left: 12,
             right: 12,
-            bottom: 12,
+            top: onTop ? 12 : null,
+            bottom: onTop ? null : 12,
             child: _SubjectCard(
               subject: chosen,
               plan: plan,
               dot: _dot,
+              height: height,
               onOpen: () => widget.onOpen(chosen.id),
               onClose: () => setState(() => _chosen = null),
             ),
@@ -133,6 +157,7 @@ class _SubjectCard extends StatelessWidget {
     required this.subject,
     required this.plan,
     required this.dot,
+    required this.height,
     required this.onOpen,
     required this.onClose,
   });
@@ -142,6 +167,9 @@ class _SubjectCard extends StatelessWidget {
 
   /// The topic whose dot was tapped.
   final String? dot;
+
+  /// The most it may take. What does not fit scrolls.
+  final double height;
   final VoidCallback onOpen;
   final VoidCallback onClose;
 
@@ -180,7 +208,8 @@ class _SubjectCard extends StatelessWidget {
         borderRadius: look.round(16),
         side: BorderSide(color: c.line),
       ),
-      child: Padding(
+      child: Container(
+        constraints: BoxConstraints(maxHeight: height),
         padding: const EdgeInsets.fromLTRB(16, 6, 6, 14),
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -207,19 +236,32 @@ class _SubjectCard extends StatelessWidget {
                 ),
               ],
             ),
-            if (subject.term case final term?)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: SubjectTermText(term, align: TextAlign.start),
-              ),
-            for (final line in lines)
-              Padding(
-                padding: const EdgeInsets.only(right: 10, bottom: 4),
-                child: Text(
-                  line,
-                  style: TextStyle(fontSize: 14, height: 1.4, color: c.muted),
+            Flexible(
+              child: SingleChildScrollView(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (subject.term case final term?)
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: 8),
+                        child: SubjectTermText(term, align: TextAlign.start),
+                      ),
+                    for (final line in lines)
+                      Padding(
+                        padding: const EdgeInsets.only(right: 10, bottom: 4),
+                        child: Text(
+                          line,
+                          style: TextStyle(
+                            fontSize: 14,
+                            height: 1.4,
+                            color: c.muted,
+                          ),
+                        ),
+                      ),
+                  ],
                 ),
               ),
+            ),
             const SizedBox(height: 6),
             FilledButton(onPressed: onOpen, child: const Text('Open its map')),
           ],

@@ -6,6 +6,7 @@ import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/game/skill_tree_view.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/map/main_map.dart';
+import 'package:teaching_islam/features/map/map_plan.dart';
 import 'package:teaching_islam/features/map/map_view.dart';
 import 'package:teaching_islam/features/map/subject_map.dart';
 import 'package:teaching_islam/main.dart';
@@ -177,9 +178,8 @@ void main() {
         ..family = 'shia'
         ..tradition = 'twelver',
     );
-    // Character comes before the schools on My path.
+    // The path has this one first for everybody.
     await tester.runAsync(() => app.game.passTopic('fiqh.akhlaq.1'));
-    await tester.pumpAndSettle();
     await tester.tap(find.text('Map'));
     await tester.pumpAndSettle();
     final semantics = tester.ensureSemantics();
@@ -188,6 +188,20 @@ void main() {
     await tester.pumpAndSettle();
     // Law and Sects each build on the other.
     expect(find.textContaining('Goes hand in hand with: Sects'), findsOne);
+    // The card stands clear of the circle it is about.
+    final view = tester.getTopLeft(find.byType(MapView));
+    final camera = tester.state<MapViewState>(find.byType(MapView)).camera;
+    final card = find.ancestor(
+      of: find.text('Open its map'),
+      matching: find.byType(Material),
+    );
+    final law = MainPlan(tester.widget<MainMap>(find.byType(MainMap)).subjects)
+        .hubs
+        .firstWhere((h) => h.subject.id == 'fiqh');
+    expect(
+      tester.getRect(card.at(1)).contains(view + camera.toScreen(law.at)),
+      isFalse,
+    );
     await tester.tap(find.text('Open its map'));
     await tester.pumpAndSettle();
     expect(find.textContaining("Next: The Ja'fari"), findsOne);

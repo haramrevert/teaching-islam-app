@@ -217,6 +217,62 @@ void main() {
           }
         }
       }
+      // A heading stands clear of the names too.
+      for (final c in plan.chapters) {
+        final heading = Rect.fromCenter(center: c.at, width: 270, height: 34);
+        for (final n in plan.nodes) {
+          final whole = Rect.fromLTRB(
+            n.at.dx - n.labelWidth / 2,
+            n.at.dy - n.radius,
+            n.at.dx + n.labelWidth / 2,
+            n.at.dy + n.radius + (n.isTest ? 1 : 3) * 17,
+          );
+          expect(
+            heading.overlaps(whole),
+            isFalse,
+            reason: '${c.title} covers ${n.id}',
+          );
+        }
+      }
+      // Two lines may share a piece only if they start or end at the same topic, or nobody
+      // could tell which leads where.
+      Iterable<(Offset, Offset)> pieces(MapEdge e) => [
+        for (var i = 1; i < e.points.length; i++)
+          (e.points[i - 1], e.points[i]),
+      ];
+      final lines = plan.edges.where((e) => !e.plain && e.to != null).toList();
+      for (final (i, e) in lines.indexed) {
+        for (final f in lines.skip(i + 1)) {
+          if (e.from == f.from || e.to == f.to) continue;
+          for (final (a, b) in pieces(e)) {
+            for (final (c, d) in pieces(f)) {
+              for (final level in [true, false]) {
+                double along(Offset o) => level ? o.dx : o.dy;
+                double across(Offset o) => level ? o.dy : o.dx;
+                if ((across(a) - across(b)).abs() > 0.1) continue;
+                if ((across(c) - across(d)).abs() > 0.1) continue;
+                if ((across(a) - across(c)).abs() > 4) continue;
+                final shared =
+                    math.min(
+                      math.max(along(a), along(b)),
+                      math.max(along(c), along(d)),
+                    ) -
+                    math.max(
+                      math.min(along(a), along(b)),
+                      math.min(along(c), along(d)),
+                    );
+                expect(
+                  shared,
+                  lessThan(1),
+                  reason:
+                      '${branches.first.title}: ${e.from?.id} - ${e.to?.id} and '
+                      '${f.from?.id} - ${f.to?.id}',
+                );
+              }
+            }
+          }
+        }
+      }
     }
   });
 
