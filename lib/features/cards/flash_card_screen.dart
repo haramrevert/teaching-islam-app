@@ -9,9 +9,6 @@ import 'deck_screen.dart';
 import 'flash.dart';
 import 'flash_pile.dart';
 
-const _accent = Color(0xFF7E22CE);
-const _tint = Color(0xFFF3E8FD);
-
 /// A sitting with the learner's flash cards: every card that is due, and those not known
 /// yet once more at the end.
 class FlashCardScreen extends StatefulWidget {
@@ -62,15 +59,16 @@ class _FlashCardScreenState extends State<FlashCardScreen> {
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
     final done = _at >= _queue.length;
+    final accent = c.solid(c.accent);
     final style = FilledButton.styleFrom(
-      backgroundColor: _accent,
+      backgroundColor: accent,
       foregroundColor: Colors.white,
       minimumSize: const Size(0, 52),
     );
     return Scaffold(
-      backgroundColor: c.tint(_accent, _tint),
+      backgroundColor: c.page(c.accent, c.accentPanel),
       appBar: AppBar(
-        backgroundColor: _accent,
+        backgroundColor: c.bar(accent),
         foregroundColor: Colors.white,
         leading: const CloseButton(),
         title: OneLine(
@@ -183,14 +181,14 @@ class FlashCardsEntry extends StatelessWidget {
     if (pile == null || pile.store.total == 0) return const SizedBox.shrink();
     final c = AppColors.of(context);
     final due = pile.due();
-    final ink = c.readable(_accent, _tint);
+    final ink = c.accentInk;
     return Padding(
       padding: const EdgeInsets.only(top: 12),
       child: Material(
-        color: due.isEmpty ? c.tint(_accent, _tint) : c.card,
+        color: due.isEmpty ? c.accentPanel : c.card,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(16),
-          side: BorderSide(color: c.tint(_accent, const Color(0xFFE9D5FF))),
+          side: BorderSide(color: c.accentBorder),
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(16),
