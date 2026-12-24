@@ -86,9 +86,13 @@ jobs:
           python -m pip install --quiet jsonschema
           python tool/check_content.py
           python tool/test_sync_main.py
+          python tool/test_collect_notes.py
 
       - name: Check the Quran text against its sources
         run: python tool/check_quran.py
+
+      - name: Check the tajweed marks against the Quran text
+        run: python tool/build_tajweed.py --check
 
       - name: Install packages
         run: flutter pub get
