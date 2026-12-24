@@ -18,6 +18,10 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- Lessons on Quran structure, memorizing, hadith terms and mass transmission, second reading: quotes run on to
+  the author's own answer or exception. Added: the dispute over Ibn Mas'ud's codex as al-Suyuti reports it,
+  al-Ja'bari's two ways to tell Meccan from Medinan, al-Nawawi's caution in the Rawda on forgetting the Quran,
+  and Ibn Khaldun's closing view on teaching children.
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
