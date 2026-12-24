@@ -40,6 +40,10 @@ an APK on the GitHub Releases page.
 - Three new lessons on questions learners often ask: "Quran only?" (does hadith bind, then and now), the Quran's
   inimitability with the modern "scientific miracle" claims and those who reject them, and verse 4:34 on husbands
   and wives as six commentators read it. Twelve quiz questions each.
+- Foundations lessons, second reading: quotes now run on where they had stopped before a harder line or a
+  condition (al-Tahawi on the Companions, two reports in al-Kafi, al-Shahrastani on the Ibadis, al-Nawawi on the
+  ijaza, Ibn Khaldun on the four schools). Several sentences are worded closer to their sources, and claims that
+  have no quote yet are listed as still being checked.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
