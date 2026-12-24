@@ -551,13 +551,16 @@ void main() {
       final arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
       final latin = RegExp(r'\p{Script=Latin}', unicode: true);
       var phrases = 0;
-      final queries = [
-        for (final t in content.terms.values) ...[
-          t.arabic,
-          t.transliteration,
-          ...t.translation.split(' '),
-        ],
-      ];
+      // The search folds spelling itself, so each folded query is asked once.
+      final queries = {
+        for (final t in content.terms.values)
+          for (final q in [
+            t.arabic,
+            t.transliteration,
+            ...t.translation.split(' '),
+          ])
+            fold(q),
+      };
       for (final query in queries) {
         for (final hit in index.search(query)) {
           if (hit.snippet.length > 1) phrases++;
