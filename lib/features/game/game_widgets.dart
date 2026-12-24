@@ -4,9 +4,16 @@ import '../../theme/app_colors.dart';
 import 'game_screen.dart';
 import 'game_store.dart';
 import 'rhythm.dart';
+import 'skill_tree.dart';
 
 const gameAccent = Color(0xFF0F766E);
 const gameTint = Color(0xFFD5F5EF);
+
+/// The colours of XP and levels: teal in the standard look, the accent of any other look.
+extension GameColors on AppColors {
+  Color get gameInk => plainPages ? accentInk : readable(gameAccent, gameTint);
+  Color get gamePanel => plainPages ? accentPanel : tint(gameAccent, gameTint);
+}
 
 const _dayNames = [
   'Monday',
@@ -31,8 +38,8 @@ class LevelBar extends StatelessWidget {
     child: LinearProgressIndicator(
       value: game.xpInLevel / game.xpOfLevel,
       minHeight: height,
-      color: AppColors.of(context).readable(gameAccent, gameTint),
-      backgroundColor: AppColors.of(context).tint(gameAccent, gameTint),
+      color: AppColors.of(context).gameInk,
+      backgroundColor: AppColors.of(context).gamePanel,
       semanticsLabel: 'Level ${game.level}',
     ),
   );
@@ -48,7 +55,7 @@ class WeekDots extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
-    final color = c.readable(gameAccent, gameTint);
+    final color = c.gameInk;
     final studied = [
       for (final (i, d) in rhythm.weekDays.indexed)
         if (d) _dayNames[i],
@@ -186,41 +193,77 @@ void showXpEarned(BuildContext context, GameStore game, int xp, int oldLevel) {
 }
 
 /// The XP line at the end of a set of questions.
-class XpEarnedCard extends StatelessWidget {
-  const XpEarnedCard({super.key, required this.xp, required this.oldLevel});
+class XpEarnedCard extends StatefulWidget {
+  const XpEarnedCard({super.key, required this.xp});
 
   final int xp;
-  final int oldLevel;
+
+  @override
+  State<XpEarnedCard> createState() => _XpEarnedCardState();
+}
+
+class _XpEarnedCardState extends State<XpEarnedCard> {
+  GameMoment? _moment;
+  bool _asked = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // Once per summary: asking again would find nothing.
+    if (_asked) return;
+    _asked = true;
+    _moment = GameScope.maybeOf(context)?.takeMoment();
+  }
+
+  /// What just happened, in words, or null when the XP line says enough.
+  String? _momentText(BuildContext context, GameStore game) {
+    final trees = TreesScope.maybeOf(context);
+    final tree = trees?.byId(_moment?.tree ?? '');
+    return switch (_moment?.kind) {
+      MomentKind.treeFinished =>
+        'You passed every topic in ${tree?.title ?? 'this subject'}.',
+      MomentKind.levelGained => 'You reached level ${game.level}.',
+      MomentKind.branchPassed => 'Chapter test passed.',
+      MomentKind.topicRooted =>
+        '"${tree?.topic(_moment!.topic!)?.title ?? 'A topic'}" is remembered.',
+      MomentKind.goalReached => 'You reached your goal for this week.',
+      MomentKind.topicPassed || null => null,
+    };
+  }
 
   @override
   Widget build(BuildContext context) {
     final game = GameScope.shownOf(context);
-    if (game == null || xp <= 0) return const SizedBox.shrink();
+    if (game == null || widget.xp <= 0) return const SizedBox.shrink();
+    final moment = _momentText(context, game);
     final c = AppColors.of(context);
     return Container(
       margin: const EdgeInsets.only(top: 20),
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: c.tint(gameAccent, gameTint),
+        color: c.gamePanel,
         borderRadius: BorderRadius.circular(14),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Text(
-            '+$xp XP',
+            '+${widget.xp} XP',
             style: TextStyle(
               fontSize: 20,
               fontWeight: FontWeight.w800,
-              color: c.readable(gameAccent, gameTint),
+              color: c.gameInk,
             ),
           ),
           const SizedBox(height: 2),
           Text(
-            game.level > oldLevel
-                ? 'You reached level ${game.level}.'
-                : '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
-            style: TextStyle(fontSize: 14, color: c.ink),
+            moment ??
+                '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
+            style: TextStyle(
+              fontSize: moment == null ? 14 : 16,
+              fontWeight: moment == null ? FontWeight.w400 : FontWeight.w600,
+              color: c.ink,
+            ),
           ),
         ],
       ),

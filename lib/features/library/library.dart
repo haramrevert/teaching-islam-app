@@ -7,6 +7,7 @@ import '../../screens/lesson_screen.dart';
 import '../../widgets/blocks.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
+import '../../widgets/whole_words.dart';
 
 /// The Common Era years a hijri year falls in. A hijri year is about 354 days, so it
 /// usually spans two CE years: 593 AH is "1196–97".
@@ -393,7 +394,7 @@ class _Fact extends StatelessWidget {
           label,
           style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
         ),
-        Text(
+        WholeWords(
           value,
           style: TextStyle(
             fontSize: 15,
@@ -486,7 +487,7 @@ class CompareBooksScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: AppColors.of(context).bar(color),
         foregroundColor: Colors.white,
-        title: const Text('Compare books'),
+        title: const OneLine('Compare books'),
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),
@@ -584,7 +585,7 @@ class CompareBooksScreen extends StatelessWidget {
             label,
             style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
           ),
-        Text(
+        WholeWords(
           text,
           style: TextStyle(
             fontSize: header ? 12 : 13.5,

@@ -1,0 +1,239 @@
+{
+  "lesson": "hadith-collections.sunni.1",
+  "questions": [
+    {
+      "id": "five-first",
+      "prompt": "Ibn al-Salah speaks of relied-on books of hadith. How does his list differ from today's Six Books?",
+      "options": [
+        "It has five books, without al-Nasa'i's",
+        "It has seven books, with al-Darimi's",
+        "It has five books, without Ibn Maja's",
+        "It has only the two Sahihs"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He lists al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi and al-Nasa'i. Ibn Maja's Sunan was counted as the sixth later.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "أصحاب كتب الحديث الخمسة"
+      }
+    },
+    {
+      "id": "sixth-usual",
+      "prompt": "Which book completed the Six Books on the usual list?",
+      "options": [
+        "The Sunan of Ibn Maja",
+        "The Sahih of Muslim",
+        "The Musnad of al-Darimi",
+        "The Musnad of Ahmad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Kattani says that Ibn Maja's Sunan is the book by which the six were completed. Muslim's Sahih was already among the first five.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "كملت بها الكتب الستة"
+      }
+    },
+    {
+      "id": "bukhari-left-out",
+      "prompt": "What does al-Bukhari, as Ibn al-Salah reports him, say about sound hadith that are not in his book?",
+      "options": [
+        "He judged them weak on a second look",
+        "There are none, because he included them all",
+        "He had not heard of them",
+        "He left some out because of the length"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He put in only what is sound and left out some sound hadith because the book would have become too long.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "لحال الطول"
+      }
+    },
+    {
+      "id": "large-numbers",
+      "prompt": "Al-Bukhari speaks of hundreds of thousands of hadith. Why is that not the same as that many different sayings of the Prophet?",
+      "options": [
+        "Verses of the Quran were counted too",
+        "Reports from Companions and Successors could be included",
+        "He later took the number back",
+        "One hadith with two chains could be counted as two"
+      ],
+      "answers": [
+        3,
+        1
+      ],
+      "multiple": true,
+      "explain": "Ibn al-Salah says that the expression can cover reports of Companions and Successors, and that a hadith narrated with two chains was sometimes counted as two.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "المروي بإسنادين"
+      }
+    },
+    {
+      "id": "muslim-third",
+      "prompt": "What does Muslim do with the hadith of people whom most hadith scholars hold under suspicion?",
+      "options": [
+        "He puts them at the end of each chapter with a warning",
+        "He leaves them out",
+        "He includes them if the topic is law",
+        "He mixes them in without comment"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He writes that he does not occupy himself with recording their hadith.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "فلسنا نتشاغل"
+      }
+    },
+    {
+      "id": "abu-dawud-silent",
+      "prompt": "What does Abu Dawud say about a hadith in his Sunan on which he makes no comment?",
+      "options": [
+        "It is as sound as the hadith in al-Bukhari",
+        "He did not have time to check it",
+        "It is usable",
+        "It has a severe weakness"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He says that what he is silent about is usable, and that some of it is sounder than the rest. Severe weakness is what he points out.",
+      "ref": {
+        "block": 12,
+        "source": 1,
+        "find": "فهو صالح"
+      }
+    },
+    {
+      "id": "abu-dawud-scope",
+      "prompt": "What does Abu Dawud say he put into his Sunan?",
+      "options": [
+        "Only rulings",
+        "Only hadith on belief",
+        "Every hadith he knew",
+        "Only hadith that al-Bukhari and Muslim both have"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In his letter to the people of Mecca he says that he compiled only rulings, and no books on renunciation or the merits of good deeds.",
+      "ref": {
+        "block": 13,
+        "source": 1,
+        "find": "إلا الأحكام"
+      }
+    },
+    {
+      "id": "tirmidhi-use",
+      "prompt": "What does al-Tirmidhi say about the hadith in his collection?",
+      "options": [
+        "All but two were taken from Muslim's book",
+        "All of them are of the highest grade",
+        "None of them may be used for rulings",
+        "All but two have been acted on by some scholars"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "His statement is about use: the hadith in the book are acted upon, except for two, whose defect he explains in the book.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "معمول به"
+      }
+    },
+    {
+      "id": "certainty",
+      "prompt": "Al-Suyuti reports that the majority disagreed with Ibn al-Salah about the hadith of the two Sahihs. What did they say such a hadith gives, short of mass transmission?",
+      "options": [
+        "Certainty",
+        "Probability",
+        "Nothing at all",
+        "The same certainty as the Quran"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "They said it yields probability (zann), not certainty. They still held that one must act on it.",
+      "ref": {
+        "block": 18,
+        "position": 1,
+        "source": 0,
+        "find": "يفيد الظن"
+      }
+    },
+    {
+      "id": "sixth-others",
+      "prompt": "Which other books did scholars in this lesson name as the sixth, or as a better sixth?",
+      "options": [
+        "The Tatabbu' of al-Daraqutni",
+        "The Musnad of al-Darimi",
+        "The Muwatta' of Malik",
+        "The Musnad of Ahmad"
+      ],
+      "answers": [
+        2,
+        1
+      ],
+      "multiple": true,
+      "explain": "Razin and Ibn al-Athir counted the Muwatta'. Ibn Hajar said that al-Darimi's book would have been a better choice than Ibn Maja's.",
+      "ref": {
+        "block": 21,
+        "position": 2,
+        "source": 0,
+        "find": "أمثل من ابن ماجه"
+      }
+    },
+    {
+      "id": "daraqutni",
+      "prompt": "What did the critic al-Daraqutni write about the two Sahihs?",
+      "options": [
+        "A shorter version of them without the chains",
+        "A list of the sound hadith they left out by mistake",
+        "A book on hadith in them that he considered defective",
+        "A book arguing that every hadith in them is certain"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "His book opens as a mention of defective hadith contained in al-Bukhari's and Muslim's books, or in one of them, with their defects explained.",
+      "ref": {
+        "block": 24,
+        "source": 0,
+        "find": "أحاديث معلولة"
+      }
+    },
+    {
+      "id": "criticised-number",
+      "prompt": "How many criticised hadith in al-Bukhari's book does Ibn Hajar count?",
+      "options": [
+        "110",
+        "4,000",
+        "7,275",
+        "None"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He counts 110, some of them also in Muslim's book, and adds that some of the answers given to the criticism do not hold up. The number 7,275 is the total size of al-Bukhari's Sahih.",
+      "ref": {
+        "block": 25,
+        "source": 0,
+        "find": "مائة وعشرة أحاديث"
+      }
+    }
+  ]
+}

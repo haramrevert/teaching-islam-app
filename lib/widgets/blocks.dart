@@ -426,9 +426,12 @@ Widget _pill(String text, Color color, Color tint) => Builder(
 /// Minimal markdown: paragraphs, `## ` headings, `- ` list items, **bold** and *italic*.
 /// Names that have a card (people.json) can be tapped at their first mention.
 class RichMarkdown extends StatefulWidget {
-  const RichMarkdown(this.source, {super.key});
+  const RichMarkdown(this.source, {super.key, this.scale = 1});
 
   final String source;
+
+  /// Makes the text larger than on a lesson page, for a card with little on it.
+  final double scale;
 
   static final _inline = RegExp(
     r'\*\*(.+?)\*\*|(?<![\w*])\*(?=\S)(.+?)(?<=\S)\*(?![\w*])',
@@ -469,7 +472,7 @@ class _RichMarkdownState extends State<RichMarkdown> with NameLinks {
     List<InlineSpan> spans(String text) =>
         linkNames(RichMarkdown.spans(text), seen);
     final base = TextStyle(
-      fontSize: 15,
+      fontSize: 15 * widget.scale,
       height: 1.55,
       color: AppColors.of(context).ink,
     );
@@ -490,7 +493,7 @@ class _RichMarkdownState extends State<RichMarkdown> with NameLinks {
                 ),
               ),
               style: base.copyWith(
-                fontSize: 17,
+                fontSize: 17 * widget.scale,
                 fontWeight: FontWeight.w700,
                 height: 1.35,
               ),
@@ -821,7 +824,7 @@ class _PositionsState extends State<_Positions> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Container(
-            color: section.color.withValues(alpha: 0.14),
+            color: AppColors.of(context).wash(section.color),
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
             child: Text(
               widget.block['question'] as String,

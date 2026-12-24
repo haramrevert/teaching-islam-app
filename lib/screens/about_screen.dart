@@ -143,6 +143,32 @@ class AboutScreen extends StatelessWidget {
             'in the public domain. The font is Amiri Quran (SIL Open Font License).',
           ),
           const OpenPageLink(url: tanzilUrl, label: 'Tanzil Project'),
+          heading('Tajweed marks'),
+          para(
+            'The rules of recitation were marked for this app by a script that reads the '
+            'letters and vowels of the Tanzil text, for the reading of Hafs from Asim. '
+            'The result was compared with the tajweed marks of Quran.com for the whole '
+            'Quran. Places where reciters pass down two ways are left unmarked.',
+          ),
+          heading('Letters'),
+          para(
+            'The looks under Settings > Reading use Commissioner, Libre Franklin, Lexend, '
+            'Source Serif 4, EB Garamond and Work Sans, cut down to the letters the app '
+            'needs. Arabic is in Noto Naskh Arabic. All are under the SIL Open Font '
+            'License.',
+          ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: OutlinedButton.icon(
+              onPressed: () => showLicensePage(
+                context: context,
+                applicationName: 'Learn Islam',
+                applicationVersion: appVersion,
+              ),
+              icon: const Icon(Icons.description_outlined),
+              label: const Text('Licences'),
+            ),
+          ),
           heading('Version'),
           para(appVersion),
         ],

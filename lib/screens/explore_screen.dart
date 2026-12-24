@@ -3,10 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import '../features/glossary/glossary_screen.dart';
 import '../features/memorize/memorize_screen.dart';
 import '../features/people/people_screen.dart';
+import '../features/tajweed/trainer_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'section_screen.dart';
 import '../theme/app_colors.dart';
+import '../theme/app_look.dart';
 
 /// Every section, grouped by colour family. Open to everyone, whatever their path.
 class ExploreScreen extends StatelessWidget {
@@ -47,6 +49,7 @@ class ExploreScreen extends StatelessWidget {
           const SizedBox(height: 16),
           const _PeopleTile(),
         ],
+        const TajweedEntryCard(),
         for (final family in content.families) ...[
           Padding(
             padding: const EdgeInsets.only(top: 20, bottom: 8),
@@ -116,7 +119,7 @@ class _SectionTile extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: 10),
       child: Material(
         color: AppColors.of(context).card,
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: AppLook.of(context).round(12),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: () => Navigator.of(context).push(

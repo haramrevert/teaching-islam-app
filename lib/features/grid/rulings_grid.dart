@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math' as math;
 
 import 'package:flutter/services.dart'
     show AssetBundle, AssetManifest, rootBundle;
@@ -295,6 +296,26 @@ class _RulingsGridViewState extends State<RulingsGridView> {
     );
   }
 
+  static const _rowStyle = TextStyle(fontSize: 13, height: 1.3);
+
+  /// The width of the longest word among the row names.
+  double _longestWord(BuildContext context) {
+    var width = 0.0;
+    for (final row in widget.grid.rows) {
+      final painter = TextPainter(
+        text: TextSpan(
+          text: row.label,
+          style: DefaultTextStyle.of(context).style.merge(_rowStyle),
+        ),
+        textDirection: TextDirection.ltr,
+        textScaler: MediaQuery.textScalerOf(context),
+      )..layout();
+      width = math.max(width, painter.minIntrinsicWidth);
+      painter.dispose();
+    }
+    return width.ceilToDouble();
+  }
+
   @override
   Widget build(BuildContext context) {
     final grid = widget.grid;
@@ -357,9 +378,11 @@ class _RulingsGridViewState extends State<RulingsGridView> {
           const SizedBox(height: 8),
           Table(
             columnWidths: {
-              // More room for the row names with large text; the marks shrink a little.
-              0: FlexColumnWidth(
-                MediaQuery.textScalerOf(context).scale(10) > 12 ? 3.2 : 2.4,
+              // At least as wide as the longest word in it, so that no word is split; the
+              // marks shrink a little instead.
+              0: MaxColumnWidth(
+                const FlexColumnWidth(2.4),
+                FixedColumnWidth(_longestWord(context)),
               ),
               for (var i = 1; i <= columns.length; i++)
                 i: const FlexColumnWidth(1),
@@ -407,9 +430,7 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                       padding: const EdgeInsets.symmetric(vertical: 8),
                       child: Text(
                         row.label,
-                        style: TextStyle(
-                          fontSize: 13,
-                          height: 1.3,
+                        style: _rowStyle.copyWith(
                           color: AppColors.of(context).ink,
                         ),
                       ),
@@ -519,8 +540,9 @@ class _Mark extends StatelessWidget {
           width: 1.5,
         ),
       ),
-      child: Text(
+      child: OneLine(
         text,
+        alignment: Alignment.center,
         style: TextStyle(
           fontSize: small ? 8.5 : 11,
           fontWeight: FontWeight.w700,

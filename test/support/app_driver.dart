@@ -4,8 +4,10 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
+import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/practice/question.dart';
@@ -49,18 +51,24 @@ Future<RunningApp> startApp(
   final search = SearchIndex(content);
   late final ReviewSync sync;
   late final GameSync gameSync;
+  late final SkillTrees trees;
+  late final FlashPile flashes;
   await tester.runAsync(() async {
     await content.load();
     await Future.wait([bank.load(), grids.load(), search.load()]);
+    trees = await SkillTrees.load(content);
     profile?.call(track);
     await track.save();
     sync = ReviewSync(track: track, bank: bank, store: review);
     await sync.sync();
     gameSync = GameSync(track: track, bank: bank, review: review, game: game);
     await gameSync.sync();
+    flashes = FlashPile(track: track, content: content);
+    await flashes.sync();
   });
   addTearDown(sync.dispose);
   addTearDown(gameSync.dispose);
+  addTearDown(flashes.dispose);
   await tester.pumpWidget(
     TeachingIslamApp(
       content: content,
@@ -69,9 +77,11 @@ Future<RunningApp> startApp(
       review: review,
       memorize: memorize,
       game: game,
+      trees: trees,
       bank: bank,
       grids: grids,
       search: search,
+      flashes: flashes,
     ),
   );
   await tester.pumpAndSettle();
@@ -107,4 +117,17 @@ Future<void> loadRealFonts() async {
   await (FontLoader(
     'AmiriQuran',
   )..addFont(read('assets/fonts/AmiriQuran.ttf'))).load();
+  // The typefaces of the looks: <family>-<weight>.ttf.
+  final looks = <String, FontLoader>{};
+  for (final file in Directory('assets/fonts/looks').listSync()) {
+    final name = file.uri.pathSegments.last;
+    if (!name.endsWith('.ttf')) continue;
+    final family = name.split('-').first;
+    looks
+        .putIfAbsent(family, () => FontLoader(family))
+        .addFont(read(file.path));
+  }
+  for (final loader in looks.values) {
+    await loader.load();
+  }
 }

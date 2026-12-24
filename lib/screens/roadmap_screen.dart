@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/memorize/memorize_screen.dart';
 import '../features/game/game_widgets.dart';
+import '../features/cards/flash_card_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/review/review_widgets.dart';
 import '../main.dart';
@@ -12,8 +13,7 @@ import '../state/track.dart';
 import 'choice_screen.dart';
 import 'lesson_screen.dart';
 import '../theme/app_colors.dart';
-
-const _accent = Color(0xFF7E22CE);
+import '../theme/app_look.dart';
 
 /// The learner's path: stages in order, split by the choices they make.
 class RoadmapScreen extends StatelessWidget {
@@ -63,12 +63,16 @@ class RoadmapScreen extends StatelessWidget {
                 ),
               ),
             ),
-            TextButton.icon(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+            Flexible(
+              child: TextButton.icon(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ProgressScreen(),
+                  ),
+                ),
+                icon: const Icon(Icons.grid_view_rounded, size: 18),
+                label: const Text('Your reading'),
               ),
-              icon: const Icon(Icons.grid_view_rounded, size: 18),
-              label: const Text('Your map'),
             ),
           ],
         ),
@@ -78,9 +82,8 @@ class RoadmapScreen extends StatelessWidget {
           child: LinearProgressIndicator(
             value: total == 0 ? 0 : doneCount / total,
             minHeight: 8,
-            color: _accent,
-            backgroundColor: AppColors.of(context)
-                .tint(_accent, const Color(0xFFE9D5FF)),
+            color: AppColors.of(context).accent,
+            backgroundColor: AppColors.of(context).accentBorder,
           ),
         ),
         const SizedBox(height: 16),
@@ -99,6 +102,7 @@ class RoadmapScreen extends StatelessWidget {
           ),
         const ReviewEntryCard(),
         const MemorizeEntryCard(onlyWhenStarted: true),
+        const FlashCardsEntry(),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],
@@ -133,11 +137,13 @@ class _NextCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = AppColors.of(context);
+    final look = AppLook.of(context);
     return Material(
-      color: _accent,
-      borderRadius: BorderRadius.circular(16),
+      color: c.accent,
+      borderRadius: AppLook.of(context).round(16),
       child: InkWell(
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: AppLook.of(context).round(16),
         onTap: () => openStep(context, step),
         child: Padding(
           padding: const EdgeInsets.all(18),
@@ -152,24 +158,26 @@ class _NextCard extends StatelessWidget {
                           (step.choice != null
                               ? 'Next: a choice'
                               : 'Continue with'),
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 12,
-                        color: Color(0xFFF3E8FD),
+                        color: Color.lerp(c.onAccent, c.accent, 0.1),
                       ),
                     ),
                     const SizedBox(height: 4),
                     Text(
                       stepTitle(context, step),
-                      style: const TextStyle(
-                        fontSize: 18,
-                        fontWeight: FontWeight.w700,
-                        color: Colors.white,
+                      style: look.title(
+                        TextStyle(
+                          fontSize: 18,
+                          fontWeight: FontWeight.w700,
+                          color: c.onAccent,
+                        ),
                       ),
                     ),
                   ],
                 ),
               ),
-              const Icon(Icons.arrow_forward, color: Colors.white),
+              Icon(Icons.arrow_forward, color: c.onAccent),
             ],
           ),
         ),
@@ -205,7 +213,7 @@ class _StageCard extends StatelessWidget {
       color: AppColors.of(context).card,
       margin: const EdgeInsets.only(top: 12),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: AppLook.of(context).round(14),
         side: BorderSide(color: AppColors.of(context).line),
       ),
       child: Theme(
@@ -218,13 +226,16 @@ class _StageCard extends StatelessWidget {
           leading: CircleAvatar(
             radius: 16,
             backgroundColor: view.status == StageStatus.done
-                ? _accent
+                ? AppColors.of(context).accent
                 : (locked
                       ? AppColors.of(context).subtle
-                      : AppColors.of(context)
-                            .tint(_accent, const Color(0xFFF3E8FD))),
+                      : AppColors.of(context).accentPanel),
             child: view.status == StageStatus.done
-                ? const Icon(Icons.check, size: 18, color: Colors.white)
+                ? Icon(
+                    Icons.check,
+                    size: 18,
+                    color: AppColors.of(context).onAccent,
+                  )
                 : locked
                 ? Icon(
                     Icons.lock_outline,
@@ -236,8 +247,7 @@ class _StageCard extends StatelessWidget {
                     '$number',
                     style: TextStyle(
                       fontWeight: FontWeight.w700,
-                      color: AppColors.of(context)
-                          .readable(_accent, const Color(0xFFF3E8FD)),
+                      color: AppColors.of(context).accentInk,
                     ),
                   ),
           ),
@@ -270,8 +280,7 @@ class _StageCard extends StatelessWidget {
                       fontWeight: FontWeight.w600,
                       color: locked
                           ? AppColors.of(context).muted
-                          : AppColors.of(context)
-                                .readable(_accent, const Color(0xFFF3E8FD)),
+                          : AppColors.of(context).accentInk,
                     ),
                   ),
                 ),
@@ -300,7 +309,7 @@ class _StepTile extends StatelessWidget {
     final Color color;
     final String? chosen;
     if (isChoice) {
-      color = _accent;
+      color = AppColors.of(context).accent;
       chosen = choices[step.choice]!.currentLabel(track);
     } else {
       color = ContentScope.of(context).sectionOfLesson(step.lessonId!).color;
