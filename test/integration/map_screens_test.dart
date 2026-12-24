@@ -37,6 +37,20 @@ double _zoom(WidgetTester tester) =>
     tester.state<MapViewState>(find.byType(MapView).last).camera.zoom;
 
 void main() {
+  testWidgets('on a phone lying on its side the map starts large enough', (
+    tester,
+  ) async {
+    await _openMap(tester);
+    final upright = _zoom(tester);
+    tester.view.physicalSize = const Size(800, 360);
+    await tester.pumpAndSettle();
+    expect(_zoom(tester), greaterThan(upright * 0.8));
+    // All of it is still one tap away.
+    await tester.tap(find.byTooltip('Show all of it'));
+    await tester.pumpAndSettle();
+    expect(_zoom(tester), lessThan(upright * 0.6));
+  });
+
   testWidgets('a subject on the main map says what it builds on and opens', (
     tester,
   ) async {
@@ -104,7 +118,8 @@ void main() {
     expect(_zoom(tester), greaterThan(start));
     await tester.tap(find.byTooltip('Show all of it'));
     await tester.pumpAndSettle();
-    expect(_zoom(tester), start);
+    // Back to the same zoom, give or take rounding in the last digit.
+    expect(_zoom(tester), closeTo(start, 1e-9));
 
     final middle = tester.getCenter(find.byType(MainMap));
     final a = await tester.startGesture(middle - const Offset(20, 0));
