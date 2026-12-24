@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../widgets/one_line.dart';
 import '../../theme/app_colors.dart';
 import 'drill_screen.dart';
 import 'marked_sura_screen.dart';
@@ -93,7 +94,7 @@ class _TrainerPageState extends State<TrainerPage> {
     appBar: AppBar(
       backgroundColor: tajweedColor,
       foregroundColor: Colors.white,
-      title: Text(
+      title: OneLine(
         widget.title,
         style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 18),
       ),

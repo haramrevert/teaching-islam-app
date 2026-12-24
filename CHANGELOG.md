@@ -92,6 +92,11 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### App
+- With the widest letter spacing, words in the Arabic lessons and questions no longer split over two lines. The titles
+  of "Report a problem" and the tajweed trainer shrink instead of being cut off, and a long lesson title stays whole
+  while its bar closes.
+- A progress file leaves out reports this phone still has to send, so they are not sent twice, and names flash cards,
+  memorized verses, reciting practice and known people in its list.
 - The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
 - Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
   Arabic script. Reading passages open word by word and can hide their vowels.

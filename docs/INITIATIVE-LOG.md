@@ -4,6 +4,13 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
+## 2026-12-24
+
+### Second app group, combined for one round of checks
+- Pull requests 97, 99, 108, 111, 112, 116 and 127 all touch Settings and the app's start, so they were combined.
+- Judgment calls: reports waiting to be sent stay out of the progress file, since both phones would send them; the
+  closed bar of a lesson with a long title may be a line higher; the tajweed screens joined the small-phone test.
+
 ## 2026-12-23
 
 ### Classical Arabic path, stage 1

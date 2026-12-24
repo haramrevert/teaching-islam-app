@@ -89,10 +89,6 @@ class LessonScreen extends StatelessWidget {
       titleStyle = titleStyle.copyWith(fontSize: titleStyle.fontSize! - 1);
       drawnTitle = drawnTitle.merge(titleStyle);
     }
-    final closedHeight = math.max(
-      kToolbarHeight,
-      heightOf(lesson.title, drawnTitle, titleWidth) + 20,
-    );
     final labelsHeight =
         heightOf(section.short, drawnLabel, titleWidth) +
         heightOf(label, drawnLabel, titleWidth - 22) +
@@ -105,6 +101,23 @@ class LessonScreen extends StatelessWidget {
               titleGrowth +
           28,
     );
+    // While the bar closes, the title shrinks and can need a line more than at the end.
+    // The closed bar is high enough that the title fits at every step on the way.
+    var closedHeight = math.max(
+      kToolbarHeight,
+      heightOf(lesson.title, drawnTitle, titleWidth) + 20,
+    );
+    const steps = 20;
+    for (var i = 0; i < steps && titleGrowth > 1; i++) {
+      final open = i / steps;
+      final scale = 1 + (titleGrowth - 1) * (i + 1) / steps;
+      final needed =
+          heightOf(lesson.title, drawnTitle, titleWidth / scale) * scale + 12;
+      closedHeight = math.max(
+        closedHeight,
+        (needed - open * openHeight) / (1 - open),
+      );
+    }
 
     return Scaffold(
       backgroundColor: section.pageIn(context),

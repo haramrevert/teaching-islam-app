@@ -32,6 +32,12 @@ import 'package:teaching_islam/features/saved/saved_screen.dart';
 import 'package:teaching_islam/features/saved/saved_store.dart';
 import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/search/search_screen.dart';
+import 'package:teaching_islam/features/tajweed/marked_sura_screen.dart';
+import 'package:teaching_islam/features/tajweed/rule_screen.dart';
+import 'package:teaching_islam/features/tajweed/rules.dart';
+import 'package:teaching_islam/features/tajweed/tajweed_data.dart';
+import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
+import 'package:teaching_islam/features/tajweed/trainer_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
 import 'package:teaching_islam/screens/choice_screen.dart';
@@ -212,6 +218,15 @@ void main() {
           const SearchScreen(),
           then: () => tester.enterText(find.byType(TextField), query),
         );
+      }
+      await tester.runAsync(() async {
+        await TajweedData.shared.load();
+        await TajweedStore.shared.load();
+      });
+      await open('Tajweed trainer', const TrainerScreen());
+      await open('Marked sura', const MarkedSuraScreen());
+      for (final group in RuleGroup.values) {
+        await open('Tajweed rules ${group.name}', RuleScreen(group: group));
       }
       final books = content.books.keys.toList();
       for (final id in books) {
