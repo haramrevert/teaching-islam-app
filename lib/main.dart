@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
@@ -26,6 +28,7 @@ import 'features/report/report_screen.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
+import 'theme/app_look.dart';
 import 'widgets/one_line.dart';
 import 'features/review/review_store.dart';
 import 'features/review/review_widgets.dart';
@@ -48,6 +51,14 @@ Future<void> main() async {
   final feedback = FeedbackStore();
   final game = GameStore();
   final people = PeopleStore();
+  LicenseRegistry.addLicense(() async* {
+    yield LicenseEntryWithLineBreaks(const [
+      'Commissioner, Libre Franklin, Lexend, Source Serif 4, EB Garamond, Work Sans',
+    ], await rootBundle.loadString('assets/fonts/looks/OFL.txt'));
+    yield LicenseEntryWithLineBreaks(const [
+      'Noto Naskh Arabic',
+    ], await rootBundle.loadString('assets/fonts/OFL.txt'));
+  });
   final flashes = FlashPile(track: track, content: content);
   await Future.wait([
     content.load(),
@@ -189,12 +200,14 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
         title: 'Learn Islam',
         debugShowCheckedModeBanner: false,
         theme: appTheme(
-          AppColors.light,
+          _reading.look.light,
+          look: _reading.look,
           spacing: _reading.spacing,
           calmMotion: _reading.calmMotion,
         ),
         darkTheme: appTheme(
           _reading.darkColors,
+          look: _reading.look,
           spacing: _reading.spacing,
           calmMotion: _reading.calmMotion,
         ),
@@ -289,7 +302,9 @@ class _AppShellState extends State<AppShell> {
         backgroundColor: AppColors.of(context).canvas,
         title: OneLine(
           tab.title,
-          style: const TextStyle(fontWeight: FontWeight.w700),
+          style: AppLook.of(context) == AppLook.standard
+              ? const TextStyle(fontWeight: FontWeight.w700)
+              : null,
         ),
         actions: [
           IconButton(
@@ -370,38 +385,32 @@ enum _Tab {
   String get title => this == trees ? 'Knowledge map' : label;
 }
 
-/// The app theme for light or dark mode, with the app's own colours attached.
+/// The app theme for light or dark mode, with the app's own colours and [look] attached.
 /// [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
 /// [calmMotion] makes screens change without sliding or zooming.
-ThemeData appTheme(AppColors c, {int spacing = 0, bool calmMotion = false}) {
-  final base = ThemeData(
-    colorScheme: ColorScheme.fromSeed(
-      seedColor: const Color(0xFF475569),
-      brightness: c.isDark ? Brightness.dark : Brightness.light,
-      surface: c.canvas,
-      // The tab bar, menus and dialogs. Null keeps the shades Flutter derives.
-      surfaceContainer: c.isBlack ? c.canvas : null,
-      surfaceContainerLow: c.isBlack ? c.card : null,
-      surfaceContainerHigh: c.isBlack ? c.subtle : null,
-      surfaceContainerHighest: c.isBlack ? c.subtle : null,
-    ),
-    scaffoldBackgroundColor: c.canvas,
-    cardColor: c.card,
-    dividerColor: c.line,
-    extensions: [c],
-    pageTransitionsTheme: calmMotion
-        ? PageTransitionsTheme(
-            builders: {
-              for (final p in TargetPlatform.values)
-                p: const _NoTransitionBuilder(),
-            },
-          )
-        : null,
-  );
+ThemeData appTheme(
+  AppColors c, {
+  AppLook look = AppLook.standard,
+  int spacing = 0,
+  bool calmMotion = false,
+}) {
+  var base = _lookTheme(c, look);
+  if (calmMotion) {
+    base = base.copyWith(
+      pageTransitionsTheme: PageTransitionsTheme(
+        builders: {
+          for (final p in TargetPlatform.values)
+            p: const _NoTransitionBuilder(),
+        },
+      ),
+    );
+  }
   final gap = ReadingPrefs.spacingFor(spacing);
   if (gap.letter == 0 && gap.word == 0) return base;
-  TextStyle? wide(TextStyle? s) =>
-      s?.copyWith(letterSpacing: gap.letter, wordSpacing: gap.word);
+  TextStyle? wide(TextStyle? s) => s?.copyWith(
+    letterSpacing: gap.letter * look.letterGap,
+    wordSpacing: gap.word,
+  );
   final t = base.textTheme;
   return base.copyWith(
     textTheme: t.copyWith(
@@ -436,4 +445,69 @@ class _NoTransitionBuilder extends PageTransitionsBuilder {
     Animation<double> secondaryAnimation,
     Widget child,
   ) => child;
+}
+
+ThemeData _lookTheme(AppColors c, AppLook look) {
+  final brightness = c.isDark ? Brightness.dark : Brightness.light;
+  if (look == AppLook.standard) {
+    return ThemeData(
+      colorScheme: ColorScheme.fromSeed(
+        seedColor: const Color(0xFF475569),
+        brightness: brightness,
+        surface: c.canvas,
+        // The tab bar, menus and dialogs. Null keeps the shades Flutter derives.
+        surfaceContainer: c.isBlack ? c.canvas : null,
+        surfaceContainerLow: c.isBlack ? c.card : null,
+        surfaceContainerHigh: c.isBlack ? c.subtle : null,
+        surfaceContainerHighest: c.isBlack ? c.subtle : null,
+      ),
+      scaffoldBackgroundColor: c.canvas,
+      cardColor: c.card,
+      dividerColor: c.line,
+      extensions: [c, look],
+    );
+  }
+  final button = ButtonStyle(
+    shape: WidgetStatePropertyAll(
+      RoundedRectangleBorder(borderRadius: look.round(0)),
+    ),
+  );
+  return ThemeData(
+    colorScheme: ColorScheme.fromSeed(
+      seedColor: c.accent,
+      brightness: brightness,
+      primary: c.accent,
+      onPrimary: c.onAccent,
+      secondaryContainer: c.accentPanel,
+      onSecondaryContainer: c.ink,
+      surface: c.canvas,
+      onSurface: c.ink,
+      onSurfaceVariant: c.muted,
+      outline: c.muted,
+      outlineVariant: c.line,
+      surfaceContainer: c.canvas,
+      surfaceContainerLow: c.card,
+      surfaceContainerHigh: c.card,
+      surfaceContainerHighest: c.subtle,
+      surfaceTint: Colors.transparent,
+    ),
+    fontFamily: look.bodyFont,
+    scaffoldBackgroundColor: c.canvas,
+    cardColor: c.card,
+    dividerColor: c.line,
+    // The bars' titles. Without a colour, so that each bar sets one that shows on it.
+    textTheme: TextTheme(titleLarge: look.title(const TextStyle(fontSize: 20))),
+    cardTheme: CardThemeData(
+      shape: RoundedRectangleBorder(
+        borderRadius: look.round(0),
+        side: BorderSide(color: c.line),
+      ),
+    ),
+    chipTheme: ChipThemeData(
+      shape: RoundedRectangleBorder(borderRadius: look.round(0)),
+    ),
+    filledButtonTheme: FilledButtonThemeData(style: button),
+    outlinedButtonTheme: OutlinedButtonThemeData(style: button),
+    extensions: [c, look],
+  );
 }
