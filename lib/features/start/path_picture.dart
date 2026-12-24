@@ -280,10 +280,12 @@ class _MedallionPainter extends _PicturePainter {
     for (final part in done) {
       final line = stroke(part == 1 ? gold : c.muted, 1.6);
       if (part > 0) {
-        // A petal fills from the ring outwards.
+        // A petal fills from the ring outwards. It is widest in the middle, so the first
+        // lesson of a stage already fills the narrow part at the ring.
+        final height = part == 1 ? 42.0 : 8 + 30 * part;
         canvas
           ..save()
-          ..clipRect(Rect.fromLTRB(-12, -38 - 42 * part, 12, -36))
+          ..clipRect(Rect.fromLTRB(-12, -38 - height, 12, -36))
           ..drawPath(petal, Paint()..color = gold)
           ..restore();
       }
