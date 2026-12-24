@@ -776,30 +776,30 @@ class MainPlan {
     final hubs = <MapHub>[];
     if (around.isNotEmpty) {
       var angle = -math.pi / 2 - need(around.first) / all * math.pi;
+      // The lanes fan out from the middle, so that a subject with many topics stays within
+      // its slice and within the circle.
+      final between = math.min(50 / 452, 50 / all * 2 * math.pi);
       for (final s in around) {
         final slice = need(s) / all * 2 * math.pi;
         final turn = angle + slice / 2;
         angle += slice;
-        Offset place(double u, double v) => Offset(
-          u * math.cos(turn) - v * math.sin(turn),
-          u * math.sin(turn) + v * math.cos(turn),
-        );
+        Offset place(double far, [double aside = 0]) =>
+            Offset.fromDirection(turn + aside, far);
         final out = nodes[s.id] = <MapNode>[];
         final lines = edges[s.id] = [
-          MapEdge([place(ring, 0), place(335, 0)]),
+          MapEdge([place(ring), place(335)]),
         ];
-        hubs.add(MapHub(s, place(362, 0), turn));
+        hubs.add(MapHub(s, place(362), turn));
         final mine = lanes[s.id]!;
         for (final (i, lane) in mine.indexed) {
-          final v = (i - (mine.length - 1) / 2) * 50;
+          final aside = (i - (mine.length - 1) / 2) * between;
           MapNode? before;
           final buildsOn = {
             for (final b in s.branches)
               for (final t in b.topics) t.id: t.buildsOn,
           };
           for (final (j, make) in lane.indexed) {
-            final u = 452.0 + j * 38;
-            final n = make(place(u, v));
+            final n = make(place(452.0 + j * 38, aside));
             out.add(n);
             lines.add(
               MapEdge(
@@ -808,9 +808,9 @@ class MainPlan {
                     : [
                         // Spread out before the first topics, so that no line
                         // touches those of another lane.
-                        place(389, 0),
-                        place(398, 0),
-                        place(434, v),
+                        place(389),
+                        place(398),
+                        place(434, aside),
                         n.at,
                       ],
                 from: before,

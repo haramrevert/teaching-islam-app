@@ -543,13 +543,14 @@ void main() {
       final arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
       final latin = RegExp(r'\p{Script=Latin}', unicode: true);
       var phrases = 0;
-      final queries = [
+      // Each word once: "the" and "of" stand in hundreds of translations.
+      final queries = {
         for (final t in content.terms.values) ...[
           t.arabic,
           t.transliteration,
           ...t.translation.split(' '),
         ],
-      ];
+      };
       for (final query in queries) {
         for (final hit in index.search(query)) {
           if (hit.snippet.length > 1) phrases++;
