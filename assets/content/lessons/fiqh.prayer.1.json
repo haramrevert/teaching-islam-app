@@ -10,7 +10,7 @@
   "blocks": [
     {
       "type": "text",
-      "markdown": "Every school counts five obligatory prayers a day. The Shafi'i manual opens its prayer chapter with this, and the Ja'fari manual adds the number of rak'as:",
+      "markdown": "Every school counts five daily prayers that are obligatory in the strictest sense. (Abu Hanifa also calls the night prayer witr obligatory, but in the lower rank called wajib, so that denying it is not unbelief; his two students call it sunna.) The Shafi'i manual opens its prayer chapter with the five, and the Ja'fari manual adds the number of rak'as:",
       "sources": [
         {
           "kind": "book",
@@ -29,6 +29,15 @@
           "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=88",
           "quote": "وصلاة اليوم والليلة خمس: وهي سبع عشرة ركعة في الحضر: الصبح ركعتان، والمغرب ثلاث، وكل واحدة من البواقي أربع",
           "quoteTranslation": "The prayers of the day and night are five, seventeen rak'as when at home: Subh two, Maghrib three, and each of the others four."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "66",
+          "url": "https://shamela.ws/book/11820/84",
+          "quote": "الوتر واجب عند أبي حنيفة رحمه الله وقالا سنة لظهور آثار السنن فيه حيث لا يكفر جاحده ... وإنما لا يكفر جاحده لأن وجوبه ثبت بالسنة",
+          "quoteTranslation": "The witr is obligatory (wajib) according to Abu Hanifa. The two [Abu Yusuf and Muhammad] said it is sunna, because the marks of the sunnas are visible in it, in that one who denies it is not declared an unbeliever ... [For Abu Hanifa] the one who denies it is not declared an unbeliever only because its being obligatory was established by the Sunna."
         }
       ]
     },
@@ -221,7 +230,7 @@
               "madhab": "hanafi"
             }
           ],
-          "position": "No, at home or travelling, except for pilgrims at Arafa and Muzdalifa. Abu Hanifa's reason: keeping each prayer in its time is required by the texts, so the exception is limited to what the law itself brought.",
+          "position": "No, at home or travelling, except for pilgrims at Arafa and Muzdalifa. At Arafa, Abu Hanifa allows it only to those who pray in congregation with the imam, while his two students allow it to someone praying alone too. His reason: keeping each prayer in its time is required by the texts, so the exception is limited to what the law itself brought.",
           "evidence": [
             {
               "kind": "book",
@@ -240,6 +249,15 @@
               "url": "https://shamela.ws/book/11820/198",
               "quote": "ولأبي حنيفة رحمه الله أن المحافظة على الوقت فرض بالنصوص فلا يجوز تركه إلا فيما ورد الشرع به وهو الجمع بالجماعة مع الإمام",
               "quoteTranslation": "Abu Hanifa's argument is that keeping to the time is an obligation established by the texts, so it may not be given up except where the revealed law came with it, and that is combining in congregation with the imam [at Arafa]."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "141",
+              "url": "https://shamela.ws/book/11820/198",
+              "quote": "ومن صلى الظهر في رحله وحده صلى العصر في وقته عند أبي حنيفة رحمه الله وقالا يجمع بينهما المنفرد",
+              "quoteTranslation": "Whoever prays Zuhr alone where he is camped prays Asr in its own time, according to Abu Hanifa. The two said: someone praying alone combines them."
             }
           ]
         },
@@ -277,7 +295,7 @@
               "madhab": "shafii"
             }
           ],
-          "position": "Yes, on a long journey, in the time of either prayer (a short journey too, on one view); and because of rain, but only in the time of the first prayer.",
+          "position": "Yes, on a long journey, in the time of either prayer (a short journey too, on one view); and because of rain, but only in the time of the first prayer and, on the more evident view, only for someone who prays in congregation at a distant mosque and would be troubled by the rain on the way.",
           "evidence": [
             {
               "kind": "book",
@@ -294,8 +312,8 @@
               "volume": "1",
               "page": "46",
               "url": "https://shamela.ws/book/12096/49",
-              "quote": "ويجوز الجمع بالمطر تقديما والجديد منعه تأخيرا",
-              "quoteTranslation": "Combining because of rain is permitted by bringing the second prayer forward. The new school [al-Shafi'i's later teaching] forbids it by delaying the first."
+              "quote": "ويجوز الجمع بالمطر تقديما والجديد منعه تأخيرا ... والأظهر تخصيص الرخصة بالمصلي جماعة بمسجد بعيد يتأذى بالمطر في طريقه",
+              "quoteTranslation": "Combining because of rain is permitted by bringing the second prayer forward. The new school [al-Shafi'i's later teaching] forbids it by delaying the first. ... The more evident view is that the concession is only for someone praying in congregation at a distant mosque who is troubled by the rain on his way."
             }
           ]
         },
@@ -351,16 +369,17 @@
     {
       "type": "note",
       "kind": "tip",
-      "markdown": "Combining (jam') is not the same as shortening (qasr), which reduces the four-rak'a prayers to two on a journey. Shortening has its own lesson, **Shortening and combining prayers on a journey** (not written yet)."
+      "markdown": "Combining (jam') is not the same as shortening (qasr), which reduces the four-rak'a prayers to two on a journey. Shortening has its own lesson, **Shortening and combining prayers on a journey**."
     }
   ],
   "review": {
     "status": "sourced",
-    "updated": "2026-12-10",
+    "updated": "2026-12-24",
     "openIssues": [
       "Which Hanafi view on the end of Zuhr later Hanafi manuals give fatwa by (Abu Hanifa's or his two students') is not yet checked.",
       "Fajr, Maghrib and Isha times are quoted in passing only; the disagreement on the end of Maghrib (Hanafi and the old Shafi'i view against the new) is not yet a position block.",
-      "Maliki and Shafi'i internal disagreements on rain combining (e.g. Khalil's 'two interpretations' on the evening prayers when travelling) are not covered."
+      "Maliki and Shafi'i internal disagreements on rain combining (e.g. Khalil's 'two interpretations' on the evening prayers when travelling) are not covered.",
+      "Khalil's conditions for a traveller's combining (where he is at noon and when he means to stop) are not explained."
     ]
   },
   "terms": [

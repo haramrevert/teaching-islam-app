@@ -188,6 +188,9 @@ void main() {
       400,
       scrollable: find.byType(Scrollable).first,
     );
+    // Scrolled into view, the label can still sit at the edge, where a tap misses it.
+    await tester.ensureVisible(label);
+    await tester.pumpAndSettle();
     await tester.tap(label);
     await tester.pumpAndSettle();
     expect(find.text(lesson.openIssues.first), findsOneWidget);
@@ -265,6 +268,16 @@ void main() {
         scrollable: find.byType(Scrollable).first,
       );
       expect(find.textContaining('GPL v3'), findsOneWidget);
+      final licences = find.text('Licences');
+      await tester.scrollUntilVisible(
+        licences,
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(find.textContaining('Commissioner'), findsOneWidget);
+      await tester.tap(licences);
+      await tester.pumpAndSettle();
+      expect(find.byType(LicensePage), findsOneWidget);
     },
   );
 

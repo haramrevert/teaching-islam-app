@@ -6,14 +6,1003 @@
   "order": 1,
   "stage": "specialist",
   "title": "Riba and contracts",
-  "summary": "Part of “Trade” in Fiqh.",
+  "summary": "What makes a sale valid, what riba is and its two kinds, and how the schools read the hadith of the six goods, with uncertainty (gharar), loans and the sale and buy-back, from each school's own books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Trade is where most people meet religious law in ordinary life: buying food, changing money, lending to a friend. The law books give it long chapters. This lesson asks three questions. What makes a sale valid? What is **riba**, the gain that the Quran forbids? And how much uncertainty may a contract contain?\n\nThe answers come from the schools' own manuals. They agree on the outline and differ on a surprising number of details."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بَيْع",
+        "transliteration": "bayʿ",
+        "translation": "sale: the exchange of one property for another"
+      },
+      "terms": [
+        "bay"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An offer and an acceptance.** A sale is made by an *offer* (\"I sell you this\") and an *acceptance* (\"I buy it\"). Al-Nawawi (d. 676 AH), whose *Minhaj al-Talibin* is a standard Shafi'i manual, begins there. After that he lists five conditions for the thing sold:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "94",
+          "url": "https://shamela.ws/book/12096/113",
+          "quote": "شرطه الإيجاب كبعتك وملكتك والقبول كاشتريت وتملكت وقبلت",
+          "quoteTranslation": "Its condition is the offer, such as \"I sell to you\" and \"I make you the owner\", and the acceptance, such as \"I buy\", \"I take ownership\" and \"I accept\"."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "94–95",
+          "url": "https://shamela.ws/book/12096/113",
+          "quote": "وللمبيع شروط طهارة عينه فلا يصح بيع الكلب والخمر ... الثاني: النفع فلا يصح بيع الحشرات ... الثالث: إمكان تسليمه فلا يصح بيع الضال والآبق والمغصوب فإن باعه لقادر على انتزاعه صح على الصحيح",
+          "quoteTranslation": "The thing sold has conditions: that it is pure in itself, so selling a dog or wine is not valid ... The second: usefulness, so selling insects is not valid ... The third: that it can be handed over, so selling a stray animal, a runaway slave or a usurped thing is not valid. If he sells it to someone able to get it back, it is valid, in the correct view."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "95",
+          "url": "https://shamela.ws/book/12096/114",
+          "quote": "الرابع: الملك لمن له العقد فبيع الفضولي باطل وفي القديم موقوف إن أجاز مالكه نفذ وإلا فلا ... الخامس: العلم به فبيع أحد الثوبين باطل",
+          "quoteTranslation": "The fourth: that it belongs to the one for whom the contract is made, so a sale by an unauthorised person is void. In the old view [of al-Shafi'i] it is suspended: if the owner approves, it takes effect, and otherwise not ... The fifth: that it is known, so selling \"one of these two garments\" is void."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The buyer and seller need the right state too. The Twelver author al-Muhaqqiq al-Hilli (d. 676 AH) asks for adulthood, sanity and free choice, and applies this strictly:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "2",
+          "page": "228",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=727",
+          "quote": "فمنها: ما يتعلق بالمتعاقدين وهو: البلوغ، والعقل والاختيار. فلا يصح بيع الصبي ولا شراؤه، ولو أذن له الولي وكذا لو بلغ عشرا عاقلا، على الأظهر",
+          "quoteTranslation": "Some of [the conditions] concern the two parties to the contract, namely: adulthood, sanity and free choice. So a child's selling or buying is not valid, even if the guardian has given him permission. The same holds if he has reached ten and is of sound mind, on the more evident view."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "**Human beings as goods.** The runaway slave in al-Nawawi's list is not a slip. The manuals quoted in this lesson treat enslaved people as property that is bought and sold, and use them as everyday examples. Ibn Abi Zayd (d. 386 AH), author of the short Maliki manual *al-Risala*, explains how to return a slave who turns out to have a defect. He also forbids selling a mother apart from a child who has not yet cut new teeth.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "104",
+          "url": "https://shamela.ws/book/11373/127",
+          "quote": "ومن ابتاع عبدا فوجد به عيبا فله أن يحبسه ولا شيء له أو يرده ويأخذ ثمنه إلا أن يدخله عنده عيب مفسد فله أن يرجع بقيمة العيب القديم من الثمن أو يرده ويرد ما نقصه العيب عنده",
+          "quoteTranslation": "Whoever buys a slave and finds a defect in him may keep him, with nothing due to him, or return him and take back his price. This is so unless a damaging defect has come upon him while with the buyer: then the buyer may reclaim the value of the old defect out of the price, or return him and pay for what the new defect took off his value."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "105",
+          "url": "https://shamela.ws/book/11373/128",
+          "quote": "ولا يفرق بين الأم وولدها في البيع حتى يثغر",
+          "quoteTranslation": "A mother and her child are not to be separated in a sale until [the child] cuts new teeth."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is a sale valid when goods and money simply change hands, with no words spoken?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, for things of great and small value. What counts in these contracts is the meaning, and handing over shows that both agree.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "23",
+              "url": "https://shamela.ws/book/11820/589",
+              "quote": "والمعنى هو المعتبر في هذه العقود، ولهذا ينعقد بالتعاطي في النفيس والخسيس هو الصحيح لتحقق المراضاة",
+              "quoteTranslation": "It is the meaning that counts in these contracts. That is why it is concluded by handing over, for the precious and the ordinary, and that is the correct view, because mutual consent is present."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. Anything that shows consent concludes a sale.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "143",
+              "url": "https://shamela.ws/book/11355/186",
+              "quote": "ينعقد البيع بما يدل على الرضا وإن بمعاطاة",
+              "quoteTranslation": "A sale is concluded by whatever shows consent, even by handing over."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes. There is a form in words, and a form in action, which is handing over.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "100",
+              "url": "https://shamela.ws/book/11230/113",
+              "quote": "وينعقد بإيجاب وقبول بعده وقبله ومتراخيا عنه في مجلسه فإن اشتغلا بما يقطعه بطل وهي الصيغة القولية وبمعاطاة وهي الفعلية",
+              "quoteTranslation": "It is concluded by an offer and an acceptance after it, or before it, or delayed from it within the same session (if they occupy themselves with something that interrupts it, it is void): this is the spoken form. And [it is concluded] by handing over: this is the form in action."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Nawawi, Minhaj"
+            }
+          ],
+          "position": "The manual makes the spoken offer and acceptance the condition of a sale. Indirect wording is enough if it carries the meaning.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "94",
+              "url": "https://shamela.ws/book/12096/113",
+              "quote": "شرطه الإيجاب كبعتك وملكتك والقبول كاشتريت وتملكت وقبلت ... وينعقد بالكناية كجعلته لك بكذا في الأصح",
+              "quoteTranslation": "Its condition is the offer, such as \"I sell to you\" and \"I make you the owner\", and the acceptance, such as \"I buy\", \"I take ownership\" and \"I accept\" ... It is concluded by indirect words, such as \"I make it yours for so much\", on the soundest view."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No. Handing over is not enough without words, for small or large things. A gesture takes the place of words when there is an excuse.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "2",
+              "page": "228",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=727",
+              "quote": "ولا يكفي التقابض من غير لفظ، وإن حصل من الأمارات ما يدل على إرادة البيع، سواء كان في الحقير أو الخطير. ويقوم مقام اللفظ، الإشارة مع العذر",
+              "quoteTranslation": "Taking possession on both sides without words is not enough, even if there are signs that show a sale is intended, whether [the thing] is trifling or weighty. A gesture takes the place of the words when there is an excuse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Uncertainty (gharar).** The fifth condition, that the thing sold is known, rests on a wider rule. Abu Hurayra, a Companion of the Prophet, reports:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1513",
+          "url": "https://shamela.ws/book/1727/3739",
+          "quote": "نهى رسول الله صلى الله عليه وسلم عن بيع الحصاة وعن بيع الغرر",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, forbade the sale by pebble and the sale of uncertainty (gharar)."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "غَرَر",
+        "transliteration": "gharar",
+        "translation": "uncertainty or risk in what is sold, its price or its date"
+      },
+      "terms": [
+        "gharar"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Nawawi explains the *sale by pebble* in three ways. The seller says: \"I sell you whichever of these garments this pebble falls on.\" Or the two of them make the throw itself the sale. Or the seller gives the buyer a choice, which lasts until the pebble is thrown.\n\nIbn Abi Zayd turns the hadith into a general rule and then lists forms of cheating. The Hanafi manual *al-Hidaya*, by al-Marghinani (d. 593 AH), gives cases: an animal still in the womb, and milk still in the udder.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "104",
+          "url": "https://shamela.ws/book/11373/127",
+          "quote": "وكل عقد بيع أو إجارة أو كراء بخطر أو غرر في ثمن أو مثمون أو أجل فلا يجوز ولا يجوز بيع الغرر ولا بيع شيء مجهول ولا إلى أجل مجهول ولا يجوز في البيوع التدليس ولا الغش ولا الخلابة ولا الخديعة ولا كتمان العيوب",
+          "quoteTranslation": "Every contract of sale, hire or lease with risk or uncertainty in the price, in the thing priced, or in the term is not allowed. The sale of uncertainty is not allowed, nor selling something unknown, nor [selling] to an unknown term. In sales, passing off, cheating, beguiling, deceiving and hiding defects are not allowed."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "44",
+          "url": "https://shamela.ws/book/11820/615",
+          "quote": "ولا بيع الحمل ولا النتاج لنهي النبي عليه الصلاة والسلام عن بيع الحبل وحبل الحبلة ولأن فيه غررا. قال: ولا اللبن في الضرع للغرر فعساه انتفاخ",
+          "quoteTranslation": "\"Nor selling an unborn animal, nor its future young\", because the Prophet, peace and blessings be upon him, forbade selling the unborn and the unborn of the unborn, and because there is uncertainty (gharar) in it. He said: \"Nor milk in the udder\", because of uncertainty: it may be only a swelling."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "97",
+          "url": "https://shamela.ws/book/12096/116",
+          "quote": "وبيع الحصاة بأن يقول له بعتك من هذه الأثواب ما تقع هذه الحصاة عليه أو يجعلا الرمي بيعا أو بعتك ولك الخيار إلى رميها",
+          "quoteTranslation": "[Among the forbidden sales is] the sale by pebble: that he says to him \"I sell you, out of these garments, what this pebble falls on\", or that the two make the throwing a sale, or \"I sell to you, and you have the option until it is thrown\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What the Quran forbids.** The word *riba* means \"increase\". One verse sets it against trade and threatens those who return to it with the Fire:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رِبَا",
+        "transliteration": "ribā",
+        "translation": "\"increase\": a forbidden gain in a loan, a debt or an exchange of certain goods"
+      },
+      "terms": [
+        "riba"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "275"
+    },
+    {
+      "type": "text",
+      "markdown": "The verse does not define the word. The early commentators explained it by what Arabs did before Islam (the *jahiliyya*, \"time of ignorance\"). Al-Tabari (d. 310 AH), whose commentary collects their reports, quotes Qatada, a scholar of the generation after the Companions, and Ibn Zayd, who heard it from his father:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "6",
+          "page": "8",
+          "url": "https://shamela.ws/book/43/2909",
+          "quote": "أن ربا أهل الجاهلية: يبيع الرجل البيع إلى أجل مسمى، فإذا حل الأجل ولم يكن عند صاحبه قضاء، زاده وأخر عنه",
+          "quoteTranslation": "[Qatada said] that the riba of the people of the jahiliyya was this: a man sells something for a set term, and when the term falls due and the other has nothing to pay with, he adds to it and gives him more time."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "7",
+          "page": "205",
+          "url": "https://shamela.ws/book/43/3692",
+          "quote": "وفي العين يأتيه، فإن لم يكن عنده أضعفه في العام القابل، فإن لم يكن عنده أضعفه أيضا، فتكون مئة فيجعلها إلى قابل مئتين، فإن لم يكن عنده جعلها أربعمئة، يضعفها له كل سنة أو يقضيه",
+          "quoteTranslation": "With coin, he comes to him, and if he does not have it, he doubles it for the next year; if he does not have it, he doubles it again. So it is a hundred, and he makes it two hundred by the next year; if he does not have it, he makes it four hundred. He doubles it for him every year, or he pays him."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "278-279",
+      "comment": "The lender may take back his capital. What had been added to it is given up."
+    },
+    {
+      "type": "text",
+      "markdown": "The Companion Jabir reports two further sayings. In his sermon on the Farewell Pilgrimage the Prophet cancelled the old riba debts and began with his own family. Another report extends the guilt to those who give it, write it down or witness it:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1218",
+          "url": "https://shamela.ws/book/1727/2876",
+          "quote": "وربا الجاهلية موضوع. وأول ربا أضع ربانا. ربا عباس بن عبد المطلب. فإنه موضوع كله",
+          "quoteTranslation": "\"The riba of the jahiliyya is cancelled. The first riba I cancel is our own, the riba of 'Abbas ibn 'Abd al-Muttalib. It is all cancelled.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1598",
+          "url": "https://shamela.ws/book/1727/4027",
+          "quote": "لعن رسول الله صلى الله عليه وسلم أكل الربا، وموكله، وكاتبه، وشاهديه، وقال: هم سواء",
+          "quoteTranslation": "The Messenger of God, God bless him and grant him peace, cursed the one who consumes riba, the one who gives it, the one who writes it down and the two who witness it, and said: \"They are the same.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A second kind: the six goods.** So far riba has been about debts and time. A hadith from the Companion 'Ubada ibn al-Samit extends it to trading on the spot, and names six goods:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1587",
+          "url": "https://shamela.ws/book/1727/3997",
+          "quote": "الذهب بالذهب. والفضة بالفضة. والبر بالبر. والشعير بالشعير. والتمر بالتمر. والملح بالملح. مثلا بمثل. سواء بسواء. يدا بيد. فإذا اختلفت هذه الأصناف، فبيعوا كيف شئتم، إذا كان يدا بيد",
+          "quoteTranslation": "\"Gold for gold, silver for silver, wheat for wheat, barley for barley, dates for dates and salt for salt: like for like, equal for equal, hand to hand. But if these kinds differ, sell as you wish, as long as it is hand to hand.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The hadith asks for two things. When a good is traded for its own kind, the amounts must be equal. And the exchange must be made at once, \"hand to hand\". Breaking the first is **riba of increase**, and breaking the second is **riba of delay**. The short Hanbali manual *Zad al-Mustaqni'* of al-Hajjawi (d. 968 AH) uses both names, and Ibn Abi Zayd describes the same two sides:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "108",
+          "url": "https://shamela.ws/book/11230/124",
+          "quote": "يحرم ربا الفضل في مكيل وموزون بيع بجنسه ويجب فيه الحلول القبض",
+          "quoteTranslation": "Riba of increase (riba al-fadl) is forbidden in what is measured or weighed and sold for its own kind; and in it, immediacy and taking possession are required."
+        },
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "109",
+          "url": "https://shamela.ws/book/11230/125",
+          "quote": "ويحرم ربا النسيئة في بيع كل جنسين اتفقا في علة ربا الفضل ليس أحدهما نقدا كالمكيلين والموزونين وان تفرقا قبل القبض بطل",
+          "quoteTranslation": "Riba of delay (riba al-nasi'a) is forbidden in selling any two kinds that share the cause of riba of increase and neither of which is money, such as two measured goods or two weighed goods. If the two part before taking possession, it is void."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "102",
+          "url": "https://shamela.ws/book/11373/125",
+          "quote": "وأحل الله البيع وحرم الربا وكان ربا الجاهلية في الديون إما أن يقضيه وإما أن يربي له فيه ومن الربا في غير النسيئة بيع الفضة بالفضة يدا بيد متفاضلا وكذلك الذهب بالذهب ولا يجوز فضة بفضة ولا ذهب بذهب إلا مثلا بمثل يدا بيد والفضة بالذهب ربا إلا يدا بيد",
+          "quoteTranslation": "\"God has made the sale lawful and has forbidden riba.\" The riba of the jahiliyya was in debts: either he pays it, or he adds to it for him. Part of riba in what is not delay is selling silver for silver, hand to hand, with one side greater, and likewise gold for gold. Silver for silver and gold for gold are not allowed except like for like, hand to hand; and silver for gold is riba except hand to hand."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رِبَا ٱلْفَضْل",
+        "transliteration": "ribā al-faḍl",
+        "translation": "riba of increase: trading a good for more of the same kind"
+      },
+      "terms": [
+        "riba-al-fadl"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رِبَا ٱلنَّسِيئَة",
+        "transliteration": "ribā al-nasīʾa",
+        "translation": "riba of delay: putting off one side of an exchange that must be made on the spot, or taking more for more time"
+      },
+      "terms": [
+        "riba-al-nasia"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Why would anyone trade dates for dates? Because the quality differs. The Companion Bilal did it, and the Prophet called it \"riba itself\" and told him to go through a separate sale:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1594",
+          "url": "https://shamela.ws/book/1727/4017",
+          "quote": "جاء بلال بتمر برني. فقال له رسول الله صلى الله عليه وسلم (من أين هذا؟) فقال بلال: تمر، كان عندنا ردئ. فبعت منه صاعين بصاع. لمطعم النبي صلى الله عليه وسلم. فقال رسول الله، عند ذلك (أوه. عين الربا. لا تفعل. ولكن إذا أردت أن تشتري التمر فبعه ببيع آخر ثم اشتري به)",
+          "quoteTranslation": "Bilal came with Barni dates. The Messenger of God, God bless him and grant him peace, said to him: \"Where is this from?\" Bilal said: \"Dates we had that were poor. I sold two measures (sa') of them for one, for the Prophet's meal.\" The Messenger of God then said: \"Oh! Riba itself! Do not do that. When you want to buy dates, sell yours in another sale, and then buy with [what you get].\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A quarrel in the army.** The second kind was contested at first. After a campaign under Mu'awiya, a commander who later became caliph, silver vessels from the plunder were being sold to the men against their stipends, their army pay. 'Ubada stood up and recited the hadith, and the people gave back what they had taken. Mu'awiya objected in public:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1587",
+          "url": "https://shamela.ws/book/1727/3995",
+          "quote": "فرد الناس ما أخذوا. فبلغ ذلك معاوية فقام خطيبا فقال: ألا ما بال رجال يتحدثون عن رسول الله صلى الله عليه وسلم أحاديث. قد كنا نشهده ونصحبه فلم نسمعها منه. فقام عبادة بن الصامت فأعاد القصة. ثم قال: لنحدثن بما سمعنا من رسول الله صلى الله عليه وسلم وإن كره معاوية (أو قال: وإن رغم). ما أبالي أن لا أصحبه في جنده ليلة سوداء",
+          "quoteTranslation": "So the people gave back what they had taken. That reached Mu'awiya, and he stood up to speak and said: \"What is the matter with men who pass on hadiths from the Messenger of God, God bless him and grant him peace? We used to be present with him and keep his company, and we did not hear them from him.\" 'Ubada ibn al-Samit stood up and repeated the account. Then he said: \"We will certainly pass on what we heard from the Messenger of God, God bless him and grant him peace, even if Mu'awiya dislikes it\" (or he said: \"even if it galls him\"). \"I do not care if I do not keep him company in his army on a black night.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn 'Abbas disagreed.** The Prophet's cousin Ibn 'Abbas, one of the most quoted Companions, held that riba lies only in delay. When Abu Sa'id al-Khudri asked for his proof, he named another Companion, Usama (the first text below).\n\nHe was not quite alone. In the second text Ibn 'Umar, son of the caliph 'Umar, also saw no harm in unequal exchange at first, and later forbade it. There a man who asked Ibn 'Abbas in Mecca reports that he \"disliked it\", which suggests that he too changed his mind. The Maliki judge Ibn Rushd (d. 595 AH), who wrote a book comparing the schools, reports a consensus against unequal exchange, with Ibn 'Abbas as the exception. In his chapter on money exchange he adds the Meccans who followed him. They allowed the unequal exchange, he says, and forbade only delay:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1596",
+          "url": "https://shamela.ws/book/1727/4022",
+          "quote": "لقد لقيت ابن عباس. فقلت: أرأيت هذا الذي تقوله أشيء سمعته من رسول الله صلى الله عليه وسلم أو وجدته في كتاب الله عز وجل؟ فقال: لم أسمعه من رسول الله صلى الله عليه وسلم. ولم أجده في كتاب الله. ولكن حدثني أسامة بن زيد؛ أن النبي صلى الله عليه وسلم قال (الربا في النسيئة)",
+          "quoteTranslation": "[Abu Sa'id said:] \"I met Ibn 'Abbas and said: 'This that you say, is it something you heard from the Messenger of God, God bless him and grant him peace, or found in the Book of God, Mighty and Majestic?' He said: 'I did not hear it from the Messenger of God, and I did not find it in the Book of God. But Usama ibn Zayd told me that the Prophet said: Riba is in delay.'\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1594",
+          "url": "https://shamela.ws/book/1727/4021",
+          "quote": "سألت ابن عمر وابن عباس عن الصرف؟ فلم يريا به بأسا. فإني لقاعد عند أبي سعيد الخدري فسألته عن الصرف؟ فقال: ما زاد فهو ربا. فأنكرت ذلك، لقولهما ... فأتيت ابن عمر، بعد، فنهاني. ولم آت ابن عباس. قال: فحدثني أبو الصهباء أنه سأل ابن عباس عنه بمكة، فكرهه",
+          "quoteTranslation": "[Abu Nadra said:] I asked Ibn 'Umar and Ibn 'Abbas about exchanging money (sarf), and they saw no harm in it. I was sitting with Abu Sa'id al-Khudri and asked him about it, and he said: \"Whatever is more is riba.\" I rejected that, because of what the two had said ... Later I went to Ibn 'Umar, and he forbade me. I did not go to Ibn 'Abbas. Abu l-Sahba' told me that he asked Ibn 'Abbas about it in Mecca, and he disliked it."
+        },
+        {
+          "kind": "book",
+          "book": "bidayat-al-mujtahid",
+          "volume": "3",
+          "page": "148",
+          "url": "https://shamela.ws/book/21739/605",
+          "quote": "أجمع العلماء على أن التفاضل والنساء مما لا يجوز واحد منهما في الصنف الواحد من الأصناف التي نص عليها في حديث عبادة بن الصامت، إلا ما حكي عن ابن عباس",
+          "quoteTranslation": "The scholars agree that neither an increase nor a delay is allowed within one kind of the kinds named in the hadith of 'Ubada ibn al-Samit, except for what is told of Ibn 'Abbas."
+        },
+        {
+          "kind": "book",
+          "book": "bidayat-al-mujtahid",
+          "volume": "3",
+          "page": "211",
+          "url": "https://shamela.ws/book/21739/668",
+          "quote": "أجمع العلماء على أن بيع الذهب بالذهب والفضة بالفضة لا يجوز إلا مثلا بمثل، يدا بيد، إلا ما روي عن ابن عباس، ومن تبعه من المكيين، فإنهم أجازوا بيعه متفاضلا، ومنعوه نسيئة فقط",
+          "quoteTranslation": "The scholars agree that selling gold for gold and silver for silver is allowed only like for like, hand to hand, except for what is reported of Ibn 'Abbas and those of the Meccans who followed him. They allowed selling it with one side greater, and forbade only delay."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What do the six goods stand for?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri",
+              "label": "Ibn Hazm, al-Muhalla"
+            }
+          ],
+          "position": "Only themselves. In sales, riba exists in these six and nothing else, because God has set out in detail what He forbade. (In a loan, riba can occur in anything.) He names earlier scholars who said the same, among them Tawus and Qatada.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "7",
+              "page": "401",
+              "url": "https://shamela.ws/book/767/3014",
+              "quote": "والربا لا يجوز في البيع، والسلم إلا في ستة أشياء فقط: في التمر، والقمح، والشعير، والملح، والذهب، والفضة - وهو في القرض في كل شيء",
+              "quoteTranslation": "In a sale and an advance sale, riba occurs in six things only: dates, wheat, barley, salt, gold and silver. In a loan it occurs in everything."
+            },
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "7",
+              "page": "403",
+              "url": "https://shamela.ws/book/767/3016",
+              "quote": "فصح أن ما فصل لنا بيانه على لسان رسوله - عليه السلام - من الربا، أو من الحرام، فهو ربا وحرام، وما لم يفصل لنا تحريمه فهو حلال",
+              "quoteTranslation": "So it is established that whatever has been set out for us in detail, on the tongue of His Messenger, peace be upon him, as riba or as forbidden, is riba and forbidden; and that whatever has not been set out for us in detail as forbidden is lawful."
+            },
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "7",
+              "page": "403",
+              "url": "https://shamela.ws/book/767/3016",
+              "quote": "وممن قال: لا ربا إلا في الأصناف المذكورة: طاوس، وقتادة، وعثمان البتي، وأبو سليمان، وجميع أصحابنا",
+              "quoteTranslation": "Among those who said that there is no riba except in the kinds named: Tawus, Qatada, 'Uthman al-Batti, Abu Sulayman [Dawud, whom the school follows] and all our companions."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Everything sold by measure or by weight, traded for its own kind. Food or not makes no difference, so iron counts. An apple does not, because it is not traded by a standard measure.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "60–61",
+              "url": "https://shamela.ws/book/11820/636",
+              "quote": "الربا محرم في كل مكيل أو موزون إذا بيع بجنسه متفاضلا ... فالعلة عندنا الكيل مع الجنس والوزن مع الجنس",
+              "quoteTranslation": "\"Riba is forbidden in everything measured or weighed when it is sold for its own kind with one side greater.\" ... For us the cause is measure together with kind, and weight together with kind."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "61",
+              "url": "https://shamela.ws/book/11820/637",
+              "quote": "ولو تبايعا مكيلا أو موزونا غير مطعوم بجنسه متفاضلا كالجص والحديد لا يجوز عندنا لوجود القدر والجنس. وعنده يجوز لعدم الطعم والثمنية",
+              "quoteTranslation": "If two people exchange something measured or weighed that is not food for its own kind with one side greater, such as gypsum or iron, it is not allowed for us, because the measure and the kind are present. For him [al-Shafi'i] it is allowed, because it is neither food nor money."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "61",
+              "url": "https://shamela.ws/book/11820/637",
+              "quote": "ويجوز بيع الحفنة بالحفنتين والتفاحة بالتفاحتين لأن المساواة بالمعيار ولم يوجد فلم يتحقق الفضل",
+              "quoteTranslation": "\"It is allowed to sell a handful for two handfuls, and an apple for two apples\", because equality is by the standard measure, and that is not present here, so no increase arises."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The four foods stand for food that is stored and lives on as a staple, and gold and silver for money. Fresh fruit and vegetables may be traded unequally, hand to hand. No food at all may be sold for other food on credit.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "102",
+              "url": "https://shamela.ws/book/11373/125",
+              "quote": "والطعام من الحبوب والقطنية وشبهها مما يدخر من قوت أو إدام لا يجوز الجنس منه بجنسه إلا مثلا بمثل يدا بيد ولا يجوز فيه تأخير ولا يجوز طعام بطعام إلى أجل كان من جنسه أو من خلافه كان مما يدخر أو لا يدخر ولا بأس بالفواكه والبقول وما لا يدخر متفاضلا وإن كان من جنس واحد يدا بيد",
+              "quoteTranslation": "As for food, of grains, pulses and the like that is stored, whether a staple or eaten with bread: no kind of it may be [sold] for its own kind except like for like, hand to hand, and no delay in it is allowed. No food may be [sold] for food at a later date, whether of the same kind or a different one, whether it is stored or not. There is no harm in [exchanging] fruits, vegetables and what is not stored with one side greater, even if of one kind, hand to hand."
+            },
+            {
+              "kind": "book",
+              "book": "bidayat-al-mujtahid",
+              "volume": "3",
+              "page": "149",
+              "url": "https://shamela.ws/book/21739/606",
+              "quote": "فالذي استقر عليه حذاق المالكية أن سبب منع التفاضل. أما في الأربعة: فالصنف الواحد من المدخر المقتات، وقد قيل: الصنف الواحد المدخر، وإن لم يكن مقتاتا، ومن شرط الادخار عندهم أن يكون في الأكثر، وقال بعض أصحابه: الربا في الصنف المدخر، وإن كان نادر الادخار. وأما العلة عندهم في منع التفاضل في الذهب والفضة فهو الصنف الواحد أيضا مع كونهما رءوسا للأثمان وقيما للمتلفات",
+              "quoteTranslation": "What the expert Malikis settled on is that the cause for forbidding an increase, in the four [foods], is one kind of what is stored and eaten as a staple; some said: one kind of what is stored, even if it is not a staple. It is a condition for them that it is stored in most cases; some of [Malik's] followers said that riba is in the stored kind even if it is rarely stored. As for the cause for them in forbidding an increase in gold and silver, it is again one kind, together with their being the basis of prices and the value for things destroyed."
+            }
+          ],
+          "reasoning": "Ibn Rushd reports the school's argument: the purpose is that people do not cheat one another, so the rule belongs with what people live on."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "The four foods stand for everything people eat, whether as a staple, as a treat or as medicine. Gold and silver stand for money.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "96",
+              "url": "https://shamela.ws/book/12096/115",
+              "quote": "إذا بيع الطعام بالطعام إن كانا جنسا اشترط الحلول والمماثلة والتقابض قبل التفرق أو جنسين كحنطة وشعير جاز التفاضل واشترط الحلول والتقابض والطعام ما قصد للطعم اقتياتا أو تفكها أو تداويا",
+              "quoteTranslation": "When food is sold for food, if both are of one kind, it is a condition that it be immediate, equal and exchanged before parting. If they are of two kinds, like wheat and barley, one side may be greater, and it is a condition that it be immediate and exchanged. Food is what is meant for eating, as a staple, as a treat or as medicine."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "96",
+              "url": "https://shamela.ws/book/12096/115",
+              "quote": "والنقد بالنقد كطعام بطعام",
+              "quoteTranslation": "Money [gold and silver] for money is like food for food."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali",
+              "label": "Ibn Qudama, 'Umdat al-Fiqh, and al-Hajjawi, Zad al-Mustaqni'"
+            }
+          ],
+          "position": "The two manuals differ. After quoting the hadith, the 'Umda extends it to food that is measured or weighed. The Zad says everything measured or weighed, without mentioning food.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "54",
+              "url": "https://shamela.ws/book/11315/80",
+              "quote": "ولا يجوز بيع مطعوم مكيل أو موزون بجنسه إلا مثلا بمثل",
+              "quoteTranslation": "It is not allowed to sell food that is measured or weighed for its own kind except like for like."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "108",
+              "url": "https://shamela.ws/book/11230/124",
+              "quote": "يحرم ربا الفضل في مكيل وموزون بيع بجنسه ويجب فيه الحلول القبض",
+              "quoteTranslation": "Riba of increase (riba al-fadl) is forbidden in what is measured or weighed and sold for its own kind; and in it, immediacy and taking possession are required."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Everything measured or weighed, traded for its own kind. What is counted, such as eggs, may be traded unequally on the spot. With delay the author hesitates and finds it more cautious to forbid it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "2",
+              "page": "302",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=801",
+              "quote": "فلا ربا إلا في مكيل أو موزون. وبالمساواة فيهما يزول تحريم الربويات، فلو باع ما لا كيل فيه ولا وزن متفاضلا، جاز ولو كان معدودا، كالثوب بالثوبين وبالثياب، والبيضة بالبيضتين والبيض نقدا، وفي النسيئة تردد، والمنع أحوط",
+              "quoteTranslation": "There is no riba except in what is measured or weighed. Through equality in these two, the prohibition on riba goods falls away. So if someone sells what has neither measure nor weight with one side greater, it is allowed, even if it is counted, such as one garment for two garments or for several, or one egg for two or more eggs, on the spot. With delay there is hesitation, and forbidding it is more cautious."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What this changes in practice.** The reasoning sounds abstract, but it decides real cases. One apple for two apples is allowed in *al-Hidaya*. Al-Nawawi requires equality for all food, treats included, so by his rule the trade fails, and *al-Hidaya* reports al-Shafi'i as forbidding it. Iron for more iron is forbidden in *al-Hidaya*, which reports that al-Shafi'i allowed it.\n\nEven the list itself is read differently. The hadith names wheat and barley separately, and al-Nawawi calls them two kinds. For Ibn Abi Zayd they are \"like one kind\", and for al-Hilli they are one kind, so a bushel of wheat may not be traded for two of barley.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "61",
+          "url": "https://shamela.ws/book/11820/637",
+          "quote": "ويجوز بيع الحفنة بالحفنتين والتفاحة بالتفاحتين لأن المساواة بالمعيار ولم يوجد فلم يتحقق الفضل، ولهذا كان مضمونا بالقيمة عند الإتلاف. وعند الشافعي رحمه الله العلة هي الطعم ولا مخلص وهو المساواة فيحرم",
+          "quoteTranslation": "\"It is allowed to sell a handful for two handfuls, and an apple for two apples\", because equality is by the standard measure, and that is not present here, so no increase arises. That is why it is replaced by its value when destroyed. According to al-Shafi'i the cause is food, and the only way out is equality, [which is missing,] so it is forbidden."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "3",
+          "page": "61",
+          "url": "https://shamela.ws/book/11820/637",
+          "quote": "ولو تبايعا مكيلا أو موزونا غير مطعوم بجنسه متفاضلا كالجص والحديد لا يجوز عندنا لوجود القدر والجنس. وعنده يجوز لعدم الطعم والثمنية",
+          "quoteTranslation": "If two people exchange something measured or weighed that is not food for its own kind with one side greater, such as gypsum or iron, it is not allowed for us, because the measure and the kind are present. For him [al-Shafi'i] it is allowed, because it is neither food nor money."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "96",
+          "url": "https://shamela.ws/book/12096/115",
+          "quote": "إذا بيع الطعام بالطعام إن كانا جنسا اشترط الحلول والمماثلة والتقابض قبل التفرق أو جنسين كحنطة وشعير جاز التفاضل واشترط الحلول والتقابض والطعام ما قصد للطعم اقتياتا أو تفكها أو تداويا",
+          "quoteTranslation": "When food is sold for food, if both are of one kind, it is a condition that it be immediate, equal and exchanged before parting. If they are of two kinds, like wheat and barley, one side may be greater, and it is a condition that it be immediate and exchanged. Food is what is meant for eating, as a staple, as a treat or as medicine."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "103",
+          "url": "https://shamela.ws/book/11373/126",
+          "quote": "والقمح والشعير والسلت كجنس واحد فيما يحل منه ويحرم",
+          "quoteTranslation": "Wheat, barley and hulless barley (sult) are like one kind in what is lawful and forbidden of it."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "2",
+          "page": "300",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=799",
+          "quote": "والحنطة والشعير جنس واحد في الربا على الأظهر، لتناول اسم الطعام لهما",
+          "quoteTranslation": "Wheat and barley are one kind for riba, on the more evident view, because the name \"food\" (ta'am) covers them both."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Loans.** On loans the books quoted here agree on the rule: the lender may not stipulate a gain. Ibn Hazm (d. 456 AH), who limits riba in sales to six goods, says that only the like of what was lent may be asked back, and calls this a certain consensus. A borrower who gives back more unasked is another matter. *Al-Risala* reports that two early Malikis, Ashhab and Ibn al-Qasim, disagreed about it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "105",
+          "url": "https://shamela.ws/book/11373/128",
+          "quote": "ولا يجوز سلف يجر منفعة",
+          "quoteTranslation": "A loan that brings a benefit is not allowed."
+        },
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "7",
+          "page": "402",
+          "url": "https://shamela.ws/book/767/3015",
+          "quote": "فلا يحل إقراض شيء ليرد إليك أقل ولا أكثر، ولا من نوع آخر أصلا، لكن مثل ما أقرضت في نوعه ومقداره",
+          "quoteTranslation": "It is not lawful to lend something so that less or more is returned to you, nor at all [so that something] of another kind [is returned], but the like of what you lent, in its kind and its amount."
+        },
+        {
+          "kind": "book",
+          "book": "al-muhalla",
+          "volume": "7",
+          "page": "402",
+          "url": "https://shamela.ws/book/767/3015",
+          "quote": "وهذا إجماع مقطوع به",
+          "quoteTranslation": "This is a consensus that is certain."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "2",
+          "page": "300",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=799",
+          "quote": "وهو يثبت في البيع مع وصفين: الجنسية، والكيل أو الوزن. وفي القرض مع اشتراط النفع",
+          "quoteTranslation": "[Riba] occurs in a sale when two features are present, sameness of kind, and measure or weight; and in a loan when a benefit is stipulated."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "105–106",
+          "url": "https://shamela.ws/book/11373/128",
+          "quote": "ومن رد في القرض أكثر عددا في مجلس القضاء فقد اختلف في ذلك إذا لم يكن فيه شرط ولا وأي ولا عادة فأجازه أشهب وكرهه ابن القاسم ولم يجزه",
+          "quoteTranslation": "If someone repays a loan with a larger number at the time of settling it, there is disagreement about that when there was no condition, promise or custom: Ashhab allowed it, and Ibn al-Qasim disliked it and did not allow it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Selling it and buying it back.** Can two ordinary sales do the work of a loan with interest? You sell a man something for 800 on credit, then buy it back from him for 600 in cash. The goods are home again, he has 600 in his hand, and he owes 800. The *Mudawwana*, the large early collection of Malik's rulings, tells how the Prophet's widow 'A'isha judged exactly this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mudawwana",
+          "volume": "3",
+          "page": "161",
+          "url": "https://shamela.ws/book/587/1262",
+          "quote": "قالت لها أم محبة أم ولد لزيد بن الأرقم الأنصاري: يا أم المؤمنين أتعرفين زيد بن أرقم. فقالت: نعم قالت: فإن بعته عبدا إلى العطاء بثمانمائة فاحتاج إلى ثمنه فاشتريته منه قبل محل الأجل بستمائة فقالت بئسما شريت وبئسما اشتريت، أبلغي زيدا أنه قد أبطل جهاده مع رسول الله - صلى الله عليه وسلم - إن لم يتب قالت: فقلت: أرأيت إن تركت المائتين وأخذت ستمائة؟ قالت: فنعم من جاءه موعظة من ربه فانتهى فله ما سلف",
+          "quoteTranslation": "Umm Mahabba, who had borne a child to Zayd ibn Arqam al-Ansari as his slave (umm walad), said to her ['A'isha]: \"Mother of the Believers, do you know Zayd ibn Arqam?\" She said: \"Yes.\" She said: \"I sold him a slave for eight hundred, payable when the stipends are paid. Then he needed its price, so I bought it from him before the term fell due for six hundred.\" She said: \"How bad is what you sold and how bad is what you bought! Tell Zayd that he has made void his jihad with the Messenger of God, God bless him and grant him peace, if he does not repent.\" She said: \"I said: What if I give up the two hundred and take six hundred?\" She said: \"Yes: 'whoever has an admonition come to him from his Lord and stops, what is past is his.'\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May the seller buy the goods back for less cash than the credit price, before the debt is paid?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No. The second sale is not allowed. Al-Marghinani cites 'A'isha's words.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "47",
+              "url": "https://shamela.ws/book/11820/618",
+              "quote": "ومن اشترى جارية بألف درهم حالة أو نسيئة فقبضها ثم باعها من البائع بخمسمائة قبل أن ينقد الثمن الأول لا يجوز البيع الثاني",
+              "quoteTranslation": "\"If someone buys a slave woman for a thousand dirhams, immediate or on credit, takes possession of her, and then sells her to the seller for five hundred before he has paid the first price, the second sale is not allowed.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. He may not buy it for less in cash or at a nearer date, nor for more at a later date. For the very same date it is allowed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "108",
+              "url": "https://shamela.ws/book/11373/131",
+              "quote": "وإذا بعت سلعة بثمن مؤجل فلا تشترها بأقل منه نقدا أو إلى أجل دون الأجل الأول ولا بأكثر منه إلى أبعد من أجله وأما إلى الأجل نفسه فذلك كله جائز",
+              "quoteTranslation": "When you sell goods for a deferred price, do not buy them for less than that in cash, or to a term nearer than the first, nor for more than that to a term further than its term. As for the same term itself, all of that is allowed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Shafi'i, al-Umm"
+            }
+          ],
+          "position": "Yes. The second sale is a new sale. Al-Shafi'i answers the report in three ways: it is not established from 'A'isha; if it were, she may have objected to the vague date; and Zayd was a Companion too, with the analogy on his side.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-umm",
+              "volume": "3",
+              "page": "79",
+              "url": "https://shamela.ws/book/1655/674",
+              "quote": "قد تكون عائشة لو كان هذا ثابتا عنها عابت عليها بيعا إلى العطاء؛ لأنه أجل غير معلوم، وهذا مما لا تجيزه، لا أنها عابت عليها ما اشترت منه بنقد وقد باعته إلى أجل، ولو اختلف بعض أصحاب النبي - صلى الله عليه وسلم - في شيء فقال بعضهم فيه شيئا وقال بعضهم بخلافه كان أصل ما نذهب إليه أنا نأخذ بقول الذي معه القياس، والذي معه القياس زيد بن أرقم",
+              "quoteTranslation": "'A'isha, if this were established from her, may have blamed her for a sale until the stipend, because it is an unknown term. That is something she does not allow. It is not that she blamed her for buying from him for cash what she had sold on credit. If some of the Companions of the Prophet, God bless him and grant him peace, differed on something, one saying one thing and another the opposite, our principle would be to take the word of the one who has analogy on his side; and the one who has analogy on his side is Zayd ibn Arqam."
+            },
+            {
+              "kind": "book",
+              "book": "al-umm",
+              "volume": "3",
+              "page": "79",
+              "url": "https://shamela.ws/book/1655/674",
+              "quote": "وجملة هذا أنا لا نثبت مثله على عائشة مع أن زيد بن أرقم لا يبيع إلا ما يراه حلالا، ولا يبتاع مثله",
+              "quoteTranslation": "In sum, we do not hold such a thing to be established about 'A'isha; and besides, Zayd ibn Arqam would sell only what he considered lawful, and buy likewise."
+            },
+            {
+              "kind": "book",
+              "book": "al-umm",
+              "volume": "3",
+              "page": "79",
+              "url": "https://shamela.ws/book/1655/674",
+              "quote": "فإذا اشترى الرجل من الرجل السلعة فقبضها وكان الثمن إلى أجل فلا بأس أن يبتاعها من الذي اشتراها منه ومن غيره بنقد أقل أو أكثر مما اشتراها به أو بدين كذلك",
+              "quoteTranslation": "If a man buys goods from another and takes possession of them, and the price is due at a term, there is no harm in [the seller] buying them from the one who bought them from him, or from someone else, for cash, for less or more than what he bought them for, or likewise on credit."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No, if it is in the same kind of money and before the price has been received. If the goods have changed, or are bought from someone else, it is allowed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "103",
+              "url": "https://shamela.ws/book/11230/116",
+              "quote": "أو اشترى شيئا نقدا بدون ما باع به نسيئة لا بالعكس لم يجز وإن اشتراه بغير جنسه أو بعد قبض ثمنه أو بعد تغير صفته أو من غير مشتريه أو اشتراه أبوه أو ابنه جاز",
+              "quoteTranslation": "... or he bought something in cash for less than he had sold it for on credit (but not the reverse), it is not allowed. If he bought it for something of a different kind, or after receiving its price, or after its description had changed, or from someone other than his buyer, or if his father or his son bought it, it is allowed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, for more or for less, in cash or on credit, as long as this was not stipulated in the first sale.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "2",
+              "page": "253",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=752",
+              "quote": "وإذا اشترط تأخير الثمن إلى أجل، ثم ابتاعه البائع قبل حلول الأجل، جاز بزيادة كان أو بنقصان، حالا ومؤجلا، إذا لم يكن شرط ذلك في حال بيعه",
+              "quoteTranslation": "If he stipulated putting off the price to a term, and then the seller bought it before the term fell due, it is allowed, for more or for less, immediate or deferred, if he had not stipulated that when he sold it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Other ways round.** Al-Hilli describes openly how a person can \"free himself\" from riba by splitting one exchange into two. The Hanafi jurist Ibn Nujaym (d. 970 AH) passes on, from two books, a permission for the needy to borrow at a profit. His commentator al-Hamawi (d. 1098 AH) explains what that means:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "2",
+          "page": "312",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=811",
+          "quote": "وقد يتخلص من الربا بأن يبيع أحد المتبايعين سلعته من صاحبه بجنس غيرها، ثم يشتري الأخرى بالثمن، ويسقط اعتبار المساواة؛ وكذا لو وهبه سلعته ثم وهبه الآخر، أو أقرضه صاحبه ثم أقرضه هو، وتبارآ؛ وكذا لو تبايعا ووهبه الزيادة، كل ذلك من غير شرط",
+          "quoteTranslation": "One may free oneself from riba by having one of the two parties sell his goods to the other for a different kind, then buy the other [goods] for that price, and the requirement of equality falls away. Likewise if he gives him his goods as a gift and the other then gives him a gift, or if his fellow lends to him and then he lends to him, and they release each other. Likewise if they exchange [equal amounts] and he gives him the surplus as a gift. All of that is without a stipulation."
+        },
+        {
+          "kind": "book",
+          "book": "ashbah-ibn-nujaym",
+          "page": "79",
+          "url": "https://shamela.ws/book/1666/67",
+          "quote": "وفي القنية والبغية: يجوز للمحتاج الاستقراض بالربح",
+          "quoteTranslation": "In al-Qunya and al-Bughya: \"It is allowed for someone in need to borrow at a profit.\""
+        },
+        {
+          "kind": "book",
+          "book": "ghamz-uyun-al-basair",
+          "volume": "1",
+          "page": "294",
+          "url": "https://shamela.ws/book/21588/286",
+          "quote": "وذلك نحو أن يقترض عشرة دنانير مثلا، ويجعل لربها شيئا معلوما في كل يوم ربحا",
+          "quoteTranslation": "That is, for example, that he borrows ten dinars and assigns to their owner something known every day as profit."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does the ban on riba hold between everyone?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi",
+              "label": "al-Marghinani, al-Hidaya"
+            }
+          ],
+          "position": "Not between a Muslim and an unbeliever of enemy territory (*harbi*), while in that territory. Al-Marghinani cites a saying of the Prophet, and adds that the man's property may be taken there in any way that involves no treachery. Abu Yusuf, Abu Hanifa's student, disagreed, and so did al-Shafi'i. There is also none between a master and his slave, unless the slave is in debt. The hadith scholar al-Zayla'i, himself a Hanafi, traced the hadiths of al-Hidaya. He calls this saying *gharib* (\"strange\") and quotes al-Shafi'i, who says that it is not established.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "65–66",
+              "url": "https://shamela.ws/book/11820/641",
+              "quote": "ولا بين المسلم والحربي في دار الحرب خلافا لأبي يوسف والشافعي رحمهما الله. لهما الاعتبار بالمستأمن منهم في دارنا. ولنا قوله عليه الصلاة والسلام: لا ربا بين المسلم والحربي في دار الحرب ولأن مالهم مباح في دارهم فبأي طريق أخذه المسلم أخذ مالا مباحا إذا لم يكن فيه غدر",
+              "quoteTranslation": "\"Nor is there [riba] between the Muslim and the harbi in enemy territory.\" Abu Yusuf and al-Shafi'i disagree. They compare it with those of them who are in our territory under a guarantee of safety. We have the words of the Prophet, blessings and peace be upon him: \"There is no riba between the Muslim and the harbi in enemy territory.\" And their property may be freely taken in their territory, so in whatever way the Muslim takes it he takes property open to him, as long as there is no treachery in it."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "65",
+              "url": "https://shamela.ws/book/11820/641",
+              "quote": "ولا ربا بين المولى وعبده لأن العبد وما في يده ملك لمولاه فلا يتحقق الربا، وهذا إذا كان مأذونا له ولم يكن عليه دين، فإن كان عليه دين لا يجوز",
+              "quoteTranslation": "\"There is no riba between the master and his slave\", because the slave and what he holds are the property of his master, so riba does not arise. This is when he has permission to trade and has no debt. If he has a debt, it is not allowed."
+            },
+            {
+              "kind": "book",
+              "book": "nasb-al-raya",
+              "volume": "4",
+              "page": "44",
+              "url": "https://shamela.ws/book/11428/1558",
+              "quote": "قال عليه السلام: لا ربا بين المسلم والحربي في دار الحرب. قلت: غريب، وأسند البيهقي في المعرفة في كتاب السير عن الشافعي، قال: قال أبو يوسف: إنما قال أبو حنيفة هذا لأن بعض المشيخة حدثنا عن مكحول عن رسول الله صلى الله عليه وسلم أنه قال: لا ربا بين أهل الحرب، أظنه قال: وأهل الإسلام، قال الشافعي: وهذا ليس بثابت، ولا حجة فيه",
+              "quoteTranslation": "[The saying in al-Hidaya:] \"There is no riba between the Muslim and the harbi in enemy territory.\" I say: strange (gharib). Al-Bayhaqi, in al-Ma'rifa, in the book on campaigns, reports from al-Shafi'i with a chain that he said: Abu Yusuf said: \"Abu Hanifa said this only because one of the elders told us from Makhul, from the Messenger of God, God bless him and grant him peace, that he said: 'There is no riba between the people of war.' I think he said: 'and the people of Islam.'\" Al-Shafi'i said: \"This is not established, and there is no proof in it.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali",
+              "label": "al-Hajjawi, Zad al-Mustaqni'"
+            }
+          ],
+          "position": "Yes. It is forbidden between a Muslim and a harbi, and between Muslims, without restriction.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "109",
+              "url": "https://shamela.ws/book/11230/125",
+              "quote": "ويحرم الربا بين المسلم والحربي وبين المسلمين مطلقا",
+              "quoteTranslation": "Riba is forbidden between the Muslim and the harbi, and between Muslims, without restriction."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Not between father and child, master and slave, husband and wife, or a Muslim and the people of enemy territory. Between a Muslim and a protected non-Muslim (*dhimmi*) it does apply, on the better-known view.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "2",
+              "page": "306",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=2&page=805",
+              "quote": "لا ربا بين الوالد وولده، ويجوز لكل منهما أخذ الفضل من صاحبه ولا بين المولى ومملوكه، ولا بين الرجل وزوجته، ولا بين المسلم وأهل الحرب. ويثبت بين المسلم والذمي، على الأشهر",
+              "quoteTranslation": "There is no riba between the father and his child, and each of them may take the surplus from the other; nor between the master and his slave; nor between the man and his wife; nor between the Muslim and the people of war [enemy territory]. It is established between the Muslim and the dhimmi, on the better-known view."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** A sale needs consent, and goods that are pure, owned, useful, deliverable and known. Riba has two sides: gaining more within one kind, and gaining from time. The books quoted on loans forbid a stipulated gain, though Ibn Nujaym passes on a permission for the needy. They part ways on what the six goods stand for, on whether a sale and a buy-back is a real trade or a hidden loan, and on whether the rule holds with everyone."
     }
   ],
+  "terms": [
+    "bay",
+    "riba",
+    "riba-al-fadl",
+    "riba-al-nasia",
+    "gharar"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "The opening remark that trade is where most people meet religious law is an overview, not a quotation.",
+      "The lesson says that Ibn 'Abbas's later dislike \"suggests that he changed his mind\". This is a reading of the one report quoted; other reports on whether he withdrew his view are not covered.",
+      "The first half of the story of Mu'awiya's silver vessels is retold from the start of the same hadith (Muslim 1587); only the second half is quoted. \"Their army pay\" explains the word a'tiyat, stipends.",
+      "Ibn Hazm's sentence on loans is about any increase, asked for or not at the time of lending; his fuller treatment in his chapter on loans is not quoted.",
+      "Only one or two manuals are quoted for each school. The Hanbali Ibn Qudama and al-Hajjawi differ on the cause of riba, which shows that other views exist inside the schools.",
+      "Ibn Nujaym names al-Qunya and al-Bughya as his sources; those two books were not opened.",
+      "How later jurists applied riba to paper money, banks and insurance is left for a later lesson. So are the right to cancel a sale, the advance sale (salam), partnership and hire.",
+      "Zaydi, Isma'ili and Ibadi rulings are not covered.",
+      "Al-Zayla'i's one-word verdict on the saying about riba in enemy territory, gharib, is given literally (\"strange\"). What exactly he means by it is not explained in the passage quoted."
+    ]
   }
 }

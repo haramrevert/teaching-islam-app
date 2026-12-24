@@ -157,9 +157,9 @@ class _DeckScreenState extends State<DeckScreen> {
   Widget build(BuildContext context) {
     final section = widget.section;
     return Scaffold(
-      backgroundColor: section.tintIn(context),
+      backgroundColor: section.pageIn(context),
       appBar: AppBar(
-        backgroundColor: section.color,
+        backgroundColor: section.barIn(context),
         foregroundColor: Colors.white,
         leading: const CloseButton(),
         // Two lines at a steady size: one line would shrink a long title too far.
@@ -381,7 +381,7 @@ class _DeckScreenState extends State<DeckScreen> {
                 if (hasFlashes)
                   'The flash cards come back on My path on later days, '
                       'sooner if you did not know them yet.',
-                'Mark the lesson as done and its questions join your daily review.',
+                if (!TrackScope.of(context).done.contains(widget.lesson.id)) 'Mark the lesson as done and its questions join your daily review.',
                 if (open > 0)
                   '$open ${open == 1 ? 'point is' : 'points are'} still being '
                       'checked; the end of the full lesson lists '
