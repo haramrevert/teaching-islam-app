@@ -129,6 +129,7 @@ class _BackupScreenState extends State<BackupScreen> {
         canPop: false,
         child: AlertDialog(
           title: const Text('Progress loaded'),
+          scrollable: true,
           content: const Text(
             'Close the app and open it again to continue with this progress.',
           ),

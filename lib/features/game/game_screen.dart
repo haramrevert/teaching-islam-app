@@ -5,11 +5,11 @@ import 'package:material_ui/material_ui.dart';
 import '../../main.dart';
 import '../../theme/app_colors.dart';
 import '../leagues/league_panel.dart';
-import '../../widgets/one_line.dart';
 import '../practice/question.dart' show arabicSection;
 import '../skills/skill_store.dart';
 import '../skills/skills_screen.dart';
 import '../tajweed/tajweed_xp.dart';
+import '../progress/progress_screen.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
@@ -72,6 +72,21 @@ class GameScreen extends StatelessWidget {
               ],
             ),
           const _ArabicPanel(),
+          Card(
+            elevation: 0,
+            color: c.card,
+            margin: const EdgeInsets.only(bottom: 12),
+            clipBehavior: Clip.antiAlias,
+            child: ListTile(
+              leading: const Icon(Icons.grid_view_rounded),
+              title: const Text('Your reading'),
+              subtitle: const Text('Which lessons you read, by subject'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+              ),
+            ),
+          ),
           const _Panel(title: 'How you earn XP', children: [_XpTable()]),
         ],
       ),
@@ -106,7 +121,9 @@ class _ProfileRow extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    OneLine(
+                    // A long name goes on to the next line, even inside a word: that is
+                    // easier to read than tiny letters.
+                    Text(
                       look.name ?? look.title.name,
                       style: TextStyle(
                         fontSize: 18,
@@ -211,9 +228,14 @@ class _WeekPanel extends StatelessWidget {
         if (game.goalChosen) ...[
           const SizedBox(height: 10),
           Text(
+            '${switch (week.filledIn) {
+              0 => '',
+              1 => 'A spare day filled in last week, so the week counts as kept. ',
+              _ => 'Two spare days filled in last week, so the week counts as kept. ',
+            }}'
             'Spare days: ${week.spares}. A spare day fills in when a week falls '
-            'short. You get one for each week you reach your goal, and can hold two. '
-            'The weeks you kept are never taken away.',
+            'short. You start with one, get one more for each week you reach your '
+            'goal, and can hold two. The weeks you kept are never taken away.',
             style: note,
           ),
           const SizedBox(height: 12),
@@ -390,6 +412,7 @@ class _XpTable extends StatelessWidget {
       ('Remember a topic on a later day', '${Xp.rooted}'),
       ('Pass a chapter test', '${Xp.branchTest}'),
       ('Learn a Quran verse by heart', '${Xp.verse}'),
+      ('Know every verse of a sura by heart', '${Xp.passed}'),
       (
         'Recite a passage on a later day',
         '${Xp.recalled(1)} to ${Xp.recalled(30)}',

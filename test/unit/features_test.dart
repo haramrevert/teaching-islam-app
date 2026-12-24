@@ -543,6 +543,26 @@ void main() {
       expect(index.search('vvvxxx'), isEmpty);
     });
 
+    test('equally good hits stay in the order of the sections', () async {
+      final content = ContentRepository();
+      await content.load();
+      final index = SearchIndex(content);
+      await index.load();
+      final order = [
+        for (final s in content.sections)
+          for (final m in s.modules) ...m.lessonIds,
+      ];
+      final hits = index
+          .search('pilgrim', limit: 1000)
+          .where((h) => h.kind == HitKind.lesson)
+          .toList();
+      expect(hits.length, greaterThan(5));
+      for (final (i, h) in hits.indexed.skip(1)) {
+        if (h.score != hits[i - 1].score) continue;
+        expect(order.indexOf(h.id), greaterThan(order.indexOf(hits[i - 1].id)));
+      }
+    });
+
     test('previews keep Arabic, transliteration and English apart', () async {
       final content = ContentRepository();
       await content.load();
@@ -578,7 +598,7 @@ void main() {
       // The case that was reported: the match is in the English of a phrase.
       final hajj = index
           .search('pilgrim')
-          .firstWhere((h) => h.id.startsWith('fiqh.hajj'));
+          .firstWhere((h) => h.id == 'fiqh.hajj.1');
       expect(hajj.snippet, hasLength(3));
       expect(arabic.hasMatch(hajj.snippet[0]), isTrue);
       expect(hajj.snippet[2].toLowerCase(), contains('pilgrim'));

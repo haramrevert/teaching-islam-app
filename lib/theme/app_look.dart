@@ -2,6 +2,9 @@ import 'package:material_ui/material_ui.dart';
 
 import 'app_colors.dart';
 
+/// What My path begins with. The drawings are in `lib/features/start/`.
+enum StartPicture { none, map, columns, star, medallion, dunes }
+
 /// A look for the whole app: its colours, typefaces and corners. Everything that differs from
 /// one look to the next is in this file. Read the current one with `AppLook.of(context)`.
 ///
@@ -20,6 +23,7 @@ class AppLook extends ThemeExtension<AppLook> {
     this.headWeight = FontWeight.w700,
     this.corner,
     this.letterGap = 1,
+    this.startPicture = StartPicture.none,
   });
 
   /// The look the app starts with.
@@ -34,6 +38,7 @@ class AppLook extends ThemeExtension<AppLook> {
   static final graph = AppLook._(
     id: 'graph',
     name: 'Graph',
+    startPicture: StartPicture.map,
     bodyFont: 'Commissioner',
     corner: 6,
     light: _light(
@@ -58,6 +63,7 @@ class AppLook extends ThemeExtension<AppLook> {
   static final ledger = AppLook._(
     id: 'ledger',
     name: 'Ledger',
+    startPicture: StartPicture.columns,
     bodyFont: 'LibreFranklin',
     corner: 0,
     light: _light(
@@ -82,6 +88,7 @@ class AppLook extends ThemeExtension<AppLook> {
   static final geometric = AppLook._(
     id: 'geometric',
     name: 'Geometric',
+    startPicture: StartPicture.star,
     letterGap: 0.5,
     bodyFont: 'Lexend',
     headWeight: FontWeight.w400,
@@ -108,6 +115,7 @@ class AppLook extends ThemeExtension<AppLook> {
   static final manuscript = AppLook._(
     id: 'manuscript',
     name: 'Manuscript',
+    startPicture: StartPicture.medallion,
     bodyFont: 'SourceSerif4',
     headFont: 'EBGaramond',
     headWeight: FontWeight.w500,
@@ -134,6 +142,7 @@ class AppLook extends ThemeExtension<AppLook> {
   static final desert = AppLook._(
     id: 'desert',
     name: 'Desert',
+    startPicture: StartPicture.dunes,
     bodyFont: 'WorkSans',
     headWeight: FontWeight.w400,
     corner: 8,
@@ -184,6 +193,9 @@ class AppLook extends ThemeExtension<AppLook> {
   /// How much of the learner's extra letter spacing is added. Lexend is drawn wide and widely
   /// spaced already, for easier reading.
   final double letterGap;
+
+  /// What My path begins with.
+  final StartPicture startPicture;
 
   static AppLook of(BuildContext context) =>
       Theme.of(context).extension<AppLook>() ?? standard;

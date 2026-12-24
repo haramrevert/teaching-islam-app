@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_look.dart';
 import '../feedback/feedback_store.dart';
 import '../feedback/moments.dart';
 import 'celebration.dart';
@@ -113,11 +114,11 @@ class GameRow extends StatelessWidget {
       child: Material(
         color: c.card,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: AppLook.of(context).round(16),
           side: BorderSide(color: c.line),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: AppLook.of(context).round(16),
           onTap: () => Navigator.of(
             context,
           ).push(MaterialPageRoute<void>(builder: (_) => const GameScreen())),
@@ -131,27 +132,30 @@ class GameRow extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Wrap(
-                        spacing: 8,
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        children: [
-                          Text(
-                            'Level ${game.level}',
-                            style: TextStyle(
-                              fontSize: 15,
-                              fontWeight: FontWeight.w700,
-                              color: c.ink,
+                      // Without XP yet, as after a round of flash cards, only the week counts.
+                      if (game.xp > 0) ...[
+                        Wrap(
+                          spacing: 8,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          children: [
+                            Text(
+                              'Level ${game.level}',
+                              style: TextStyle(
+                                fontSize: 15,
+                                fontWeight: FontWeight.w700,
+                                color: c.ink,
+                              ),
                             ),
-                          ),
-                          Text(
-                            '${game.xp} XP',
-                            style: TextStyle(fontSize: 13, color: c.muted),
-                          ),
-                        ],
-                      ),
-                      const SizedBox(height: 6),
-                      LevelBar(game: game, height: 6),
-                      const SizedBox(height: 8),
+                            Text(
+                              '${game.xp} XP',
+                              style: TextStyle(fontSize: 13, color: c.muted),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 6),
+                        LevelBar(game: game, height: 6),
+                        const SizedBox(height: 8),
+                      ],
                       Wrap(
                         spacing: 6,
                         runSpacing: 4,
@@ -286,7 +290,7 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: c.gamePanel,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: AppLook.of(context).round(14),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

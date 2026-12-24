@@ -1,0 +1,242 @@
+{
+  "lesson": "fiqh.trade.4",
+  "questions": [
+    {
+      "id": "stolen-ring",
+      "prompt": "A ring worth 60 dinars is pledged for a debt of 100. It is lost while the lender holds it, through no fault of his. By the Hanafi al-Hidaya, how much may he still claim?",
+      "options": [
+        "40 dinars",
+        "100 dinars",
+        "60 dinars",
+        "Nothing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The pledge wipes out the debt up to its own value. The ring was worth less than the debt, so the lender claims the rest: 100 minus 60.",
+      "ref": {
+        "block": 3,
+        "position": 0,
+        "source": 0,
+        "find": "that much of the debt falls away"
+      }
+    },
+    {
+      "id": "maliki-hidden",
+      "prompt": "Why does the lender answer for a lost ring but not for a lost horse, as al-Dardir explains the Maliki rule?",
+      "options": [
+        "Because of suspicion: a ring can be hidden and called lost",
+        "Because gold is worth more than a horse",
+        "Because a horse may not be pledged",
+        "Because the owner must feed the horse"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He gives the reason of Ibn al-Qasim: the liability is because of suspicion. Things that cannot be put out of sight do not raise it.",
+      "ref": {
+        "block": 3,
+        "position": 1,
+        "source": 2,
+        "find": "because of suspicion"
+      }
+    },
+    {
+      "id": "forfeit-clause",
+      "prompt": "\"If I don't pay by this date, the pledge is yours.\" What does Malik say of this clause?",
+      "options": [
+        "It is void",
+        "It binds the debtor",
+        "It is valid only for gold",
+        "It doubles the debt"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Malik reads the hadith \"The pledge is not forfeited\" as a ban on this very clause. The owner can still bring what he owes after the date and take his pledge back.",
+      "ref": {
+        "block": 4,
+        "source": 1,
+        "find": "I hold this condition to be void"
+      }
+    },
+    {
+      "id": "debt-moved",
+      "prompt": "In which two texts does a guarantee free the first debtor, so that the creditor can only go to the guarantor?",
+      "options": [
+        "Shara'i' al-Islam (Ja'fari)",
+        "Ibn Hazm's al-Muhalla",
+        "Al-Hidaya (Hanafi)",
+        "Zad al-Mustaqni' (Hanbali)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "In both, the debt moves to the guarantor. The Hanafi and Hanbali manuals let the creditor choose between the two men.",
+      "ref": {
+        "block": 7,
+        "position": 4,
+        "source": 0,
+        "find": "the property moves to the liability of the guarantor"
+      }
+    },
+    {
+      "id": "person-no-show",
+      "prompt": "A man promises to bring a debtor and to do no more than that. The debtor stays away. What does the Hanafi al-Hidaya do with the guarantor?",
+      "options": [
+        "The judge may imprison him, though not the first time",
+        "He pays the debt at once",
+        "Nothing, for such a promise is void",
+        "He pays the blood money"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He owes the bringing, not the money. He is not imprisoned the first time, since perhaps he did not know why he was called.",
+      "ref": {
+        "block": 10,
+        "position": 0,
+        "source": 0,
+        "find": "he does not imprison him the first time"
+      }
+    },
+    {
+      "id": "refer-rich",
+      "prompt": "Your debtor refers you to a man who is able to pay. Which book says that you must accept?",
+      "options": [
+        "The Hanbali 'Umdat al-Fiqh",
+        "The Hanafi al-Hidaya",
+        "The Maliki manual of Khalil",
+        "The Ja'fari Shara'i' al-Islam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It takes the hadith \"let him accept it\" as an order. The other three make the creditor's consent a condition.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "must accept the transfer"
+      }
+    },
+    {
+      "id": "fruit-buyer",
+      "prompt": "A man loses the fruit he bought and sinks into debt. Alms do not cover it. What does the Prophet tell the creditors in Muslim's collection?",
+      "options": [
+        "Take what you find, and you have no more than that",
+        "Take his house as a pledge",
+        "Imprison him until he pays",
+        "Wait, and take double later"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "First he asks the people to give the man alms. When that is not enough, the creditors get what is there.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "you have no more than that"
+      }
+    },
+    {
+      "id": "abu-hanifa-debt",
+      "prompt": "A debtor has property but will not sell it. What does Abu Hanifa do in al-Hidaya?",
+      "options": [
+        "He imprisons him until he sells it himself",
+        "He sells it for him and divides the price",
+        "He cancels the debt",
+        "He gives the property to the oldest creditor"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He will not sell the man's goods for him. His two pupils let the judge sell them and divide the price.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "he keeps him imprisoned until he sells it"
+      }
+    },
+    {
+      "id": "horse-in-stable",
+      "prompt": "A buyer took a horse with the seller's leave, paid nothing and went bankrupt. The horse is still in his stable. By which book does the seller have to share it with the other creditors?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Shafi'i Minhaj",
+        "The Hanbali 'Umdat al-Fiqh",
+        "The Ja'fari Shara'i' al-Islam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There the seller is on a par with the other creditors. The other three let him take the horse back; the Hanbali text sets conditions.",
+      "ref": {
+        "block": 20,
+        "position": 0,
+        "source": 0,
+        "find": "on a par with the creditors in them"
+      }
+    },
+    {
+      "id": "squanderer",
+      "prompt": "A free, sane man of forty wastes his money. Why does Abu Hanifa refuse to bar him?",
+      "options": [
+        "It would count his humanity for nothing, a worse harm than squandering",
+        "He may squander as long as his wife agrees",
+        "Only the caliph may bar anyone",
+        "The money belongs to his creditors"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He argues that the man is sane and the law speaks to him. His two pupils disagree, and al-Haskafi says that fatwas follow them.",
+      "ref": {
+        "block": 24,
+        "position": 0,
+        "source": 0,
+        "find": "makes his humanity count for nothing"
+      }
+    },
+    {
+      "id": "maliki-third",
+      "prompt": "A wife owns 900 dinars and gives 500 to her brother without telling her husband. By Khalil's Maliki manual, what may the husband do?",
+      "options": [
+        "Cancel the whole gift",
+        "Nothing at all",
+        "Keep the 500 for himself",
+        "Take the rest of her money"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A gift of more than a third gives him that right. Until he uses it, the gift is in force.",
+      "ref": {
+        "block": 28,
+        "position": 1,
+        "source": 0,
+        "find": "He may cancel all of it if she gave away more"
+      }
+    },
+    {
+      "id": "shafii-report",
+      "prompt": "\"The woman may not give anything of her property without her husband's leave.\" What does al-Shafi'i say of this report?",
+      "options": [
+        "He has heard it, and it is not established",
+        "It is the soundest report on the subject",
+        "It was cancelled by a verse",
+        "It is about slave women"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He adds that the Quran, the Sunna, the early reports and reason point the other way. Ibn Qudama also calls the hadith of his opponents weak.",
+      "ref": {
+        "block": 27,
+        "source": 2,
+        "find": "it is not established"
+      }
+    }
+  ]
+}
