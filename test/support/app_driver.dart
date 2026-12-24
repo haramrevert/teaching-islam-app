@@ -117,4 +117,17 @@ Future<void> loadRealFonts() async {
   await (FontLoader(
     'AmiriQuran',
   )..addFont(read('assets/fonts/AmiriQuran.ttf'))).load();
+  // The typefaces of the looks: <family>-<weight>.ttf.
+  final looks = <String, FontLoader>{};
+  for (final file in Directory('assets/fonts/looks').listSync()) {
+    final name = file.uri.pathSegments.last;
+    if (!name.endsWith('.ttf')) continue;
+    final family = name.split('-').first;
+    looks
+        .putIfAbsent(family, () => FontLoader(family))
+        .addFont(read(file.path));
+  }
+  for (final loader in looks.values) {
+    await loader.load();
+  }
 }

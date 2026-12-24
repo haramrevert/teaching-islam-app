@@ -34,6 +34,9 @@ flutter:
     - assets/content/grids/
     - assets/quran/
     - assets/quran/mushaf/
+    - assets/looks/
+    - assets/fonts/OFL.txt
+    - assets/fonts/looks/OFL.txt
     - assets/sounds/pen/
     - assets/sounds/tile/
     - assets/sounds/water/
@@ -50,4 +53,37 @@ flutter:
     - family: AmiriQuran
       fonts:
         - asset: assets/fonts/AmiriQuran.ttf
-
+    - family: Commissioner
+      fonts:
+        - asset: assets/fonts/looks/Commissioner-400.ttf
+          weight: 400
+        - asset: assets/fonts/looks/Commissioner-700.ttf
+          weight: 700
+    - family: LibreFranklin
+      fonts:
+        - asset: assets/fonts/looks/LibreFranklin-400.ttf
+          weight: 400
+        - asset: assets/fonts/looks/LibreFranklin-700.ttf
+          weight: 700
+    - family: Lexend
+      fonts:
+        - asset: assets/fonts/looks/Lexend-400.ttf
+          weight: 400
+        - asset: assets/fonts/looks/Lexend-600.ttf
+          weight: 600
+    - family: SourceSerif4
+      fonts:
+        - asset: assets/fonts/looks/SourceSerif4-400.ttf
+          weight: 400
+        - asset: assets/fonts/looks/SourceSerif4-700.ttf
+          weight: 700
+    - family: EBGaramond
+      fonts:
+        - asset: assets/fonts/looks/EBGaramond-500.ttf
+          weight: 500
+    - family: WorkSans
+      fonts:
+        - asset: assets/fonts/looks/WorkSans-400.ttf
+          weight: 400
+        - asset: assets/fonts/looks/WorkSans-600.ttf
+          weight: 600
