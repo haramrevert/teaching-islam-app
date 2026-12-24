@@ -9,7 +9,7 @@ taken from Duolingo and similar apps (23 December 2026). This is how it works an
   short thing at a time, with a question after every few cards. What was missed comes once more at
   the end. Long lessons have parts, each ending at "a good place to stop", and the deck opens where
   the learner left it.
-- **Flash cards** on My path: the words of the lessons they finished, and "What do they say?" cards
+- **Flash cards** on My path: the words of finished lessons and of cards they judged in a deck, and "What do they say?" cards
   that ask how one school or scholar answers a question. The learner answers in their head, turns
   the card and says whether they knew it.
 - The lesson page stays as it is. Nobody has to use cards.

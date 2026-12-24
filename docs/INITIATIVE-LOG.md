@@ -120,6 +120,8 @@ Newest first. The owner can reverse any of these.
 - Judgment calls: cards are made from the lesson files word for word, so there is no second text that can be wrong; the
   lesson page stays the default until the owner has tried the cards; flash cards give no XP, because learners judge
   themselves; at most ten new ones a day; no card can be removed from the pile, because dropping cards hurts learning.
+- The one-time offer "Read in short steps?" is gone: a beginner's first lesson showed it right above "Learn with cards",
+  two similar choices with no hint how they differ. "Lessons in steps" stays in Settings > Reading.
 
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons

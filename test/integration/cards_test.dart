@@ -8,6 +8,8 @@ import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
+import 'package:teaching_islam/state/track.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
@@ -76,9 +78,8 @@ void main() {
     expect(app.track.done, {id});
     expect(find.byType(DeckScreen), findsNothing);
 
-    // Back on My path the lesson's other cards wait in the pile.
-    await tester.pageBack();
-    await tester.pumpAndSettle();
+    // Back on My path, where the lesson's other cards wait in the pile.
+    expect(find.byType(LessonScreen), findsNothing);
     final entry = find.textContaining('Flash cards');
     await tester.scrollUntilVisible(entry, 100);
     expect(entry, findsOneWidget);
@@ -113,6 +114,50 @@ void main() {
     expect(find.text('Once more'), findsOneWidget);
     await tapAndWait(tester, find.text('Skip'));
     expect(find.text('0 of 1 right the first time'), findsOneWidget);
+  });
+
+  testWidgets('turning a card brings the answer into view on a small phone', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(320, 640);
+    await startApp(
+      tester,
+      profile: (t) => t.muslim = 'no',
+      reading: (r) => r
+        ..textScale = 1.5
+        ..arabicScale = 1.6,
+    );
+    final context = tester.element(find.byType(AppShell));
+    final content = ContentScope.of(context);
+    final lesson = content.lessonNow('foundations.core-beliefs.1');
+    final card = buildDeck(
+      lesson: lesson,
+      content: content,
+      track: TrackScope.of(context),
+      questions: const [],
+    ).whereType<PhraseCard>().first;
+    Navigator.of(context)
+        .push(
+          MaterialPageRoute<void>(
+            builder: (_) => DeckScreen(
+              section: content.sectionOfLesson(lesson.id),
+              lesson: lesson,
+              cards: [card],
+            ),
+          ),
+        )
+        .ignore();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Show the meaning'));
+    await tester.pumpAndSettle();
+    final meaning = tester.getRect(
+      find.text(card.phrase['translation'] as String),
+    );
+    final buttons = tester.getRect(find.text('Continue'));
+    expect(meaning.top, greaterThan(kToolbarHeight));
+    expect(meaning.bottom, lessThan(buttons.top));
   });
 
   testWidgets('a sitting with flash cards', (tester) async {
@@ -177,16 +222,19 @@ void main() {
                 MaterialPageRoute<void>(
                   builder: (context) => Scaffold(
                     backgroundColor: section.tintIn(context),
-                    body: ListView(
-                      children: [
-                        for (final c in cards)
-                          StudyCardView(
-                            card: c,
-                            lesson: lesson,
-                            section: section,
-                            turned: true,
-                          ),
-                      ],
+                    body: SingleChildScrollView(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          for (final c in cards)
+                            StudyCardView(
+                              card: c,
+                              lesson: lesson,
+                              section: section,
+                              turned: true,
+                            ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
@@ -195,6 +243,9 @@ void main() {
           await tester.pumpAndSettle();
           final list = find.byType(Scrollable).last;
           final position = tester.state<ScrollableState>(list).position;
+          // The cards are turned from the start, and each has scrolled itself into view.
+          position.jumpTo(0);
+          await tester.pumpAndSettle();
           while (true) {
             final error = tester.takeException();
             if (error != null) problems.add('$id: $error'.split('\n').first);

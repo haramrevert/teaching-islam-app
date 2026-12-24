@@ -180,8 +180,6 @@ class LessonScreen extends StatelessWidget {
               lessonId: lesson.id,
               color: section.color,
               blockData: visible,
-              // Offered once to beginners; testers' answers will settle the default.
-              offerSteps: track.knowledge == 'new',
               head: [
                 if (lesson.status != 'reviewed')
                   _StatusBanner(status: lesson.status),
@@ -375,7 +373,8 @@ class LessonDoneButton extends StatelessWidget {
                 showXpEarned(context, game, game.xp - before.xp, before.level);
                 game.takeMoment();
               }
-              await Navigator.of(context).maybePop();
+              // Tells the cards, if it was tapped there, to close the lesson as well.
+              await Navigator.of(context).maybePop(true);
             },
             icon: const Icon(Icons.check),
             label: const Text('Mark as done'),

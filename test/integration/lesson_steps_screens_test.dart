@@ -114,45 +114,13 @@ void main() {
     expect(find.text('Show other views'), findsOne);
   });
 
-  testWidgets('who used the switch in Settings is not offered steps', (
-    tester,
-  ) async {
-    await startApp(
-      tester,
-      profile: (t) => t.muslim = 'no',
-      reading: (r) => r
-        ..setLessonSteps(true)
-        ..setLessonSteps(false),
-    );
-    await tapAndWait(tester, find.text('Continue with'));
-    expect(find.byType(LessonBody), findsOne);
-    expect(find.text('Read in short steps?'), findsNothing);
-  });
-
-  testWidgets('a beginner is offered steps once, and one tap turns them on', (
+  testWidgets('a beginner sees one way to read in short parts: the cards', (
     tester,
   ) async {
     await startApp(tester, profile: (t) => t.muslim = 'no');
     await tapAndWait(tester, find.text('Continue with'));
-    expect(find.text('Read in short steps?'), findsOne);
-    await tapAndWait(tester, find.text('Try steps'));
-    expect(find.textContaining(RegExp(r'^Step 1 of \d+$')), findsOne);
-    expect(find.text('Read in short steps?'), findsNothing);
-
-    // Turned off again in Settings, the offer does not come back.
-    await tapAndWait(tester, find.byTooltip('Back'));
-    await tapAndWait(tester, find.byTooltip('Settings'));
-    await tapAndWait(tester, find.text('Reading'));
-    await tester.scrollUntilVisible(
-      find.text('Lessons in steps'),
-      200,
-      scrollable: find.byType(Scrollable).first,
-    );
-    await tapAndWait(tester, find.text('Lessons in steps'));
-    await tapAndWait(tester, find.byTooltip('Back'));
-    await tapAndWait(tester, find.byTooltip('Back'));
-    await tapAndWait(tester, find.text('Continue with'));
-    expect(find.text('Read in short steps?'), findsNothing);
+    expect(find.text('Learn with cards'), findsOne);
+    expect(find.textContaining('steps'), findsNothing);
   });
 }
 
