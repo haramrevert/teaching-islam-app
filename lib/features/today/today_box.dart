@@ -5,9 +5,11 @@ import 'package:material_ui/material_ui.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_look.dart';
 import '../cards/flash_card_screen.dart';
+import '../cards/flash_pile.dart';
 import '../game/game_store.dart';
 import '../memorize/memorize_screen.dart';
 import '../memorize/memorize_store.dart';
+import '../review/review_store.dart';
 import '../review/review_widgets.dart';
 import '../source_skills/source_skills_screen.dart';
 import 'today.dart';
@@ -44,7 +46,12 @@ class _TodayEntryState extends State<TodayEntry> {
   Widget build(BuildContext context) {
     final work = TodayWork.of(context);
     final memorize = MemorizeScope.of(context);
-    final before = GameScope.maybeOf(context)?.studiedBefore ?? false;
+    // Something was learned on an earlier day and will come back. A quiz about people also
+    // counts as a day of study, but brings nothing back.
+    final before =
+        (GameScope.maybeOf(context)?.studiedBefore ?? false) &&
+        ((ReviewScope.maybeOf(context)?.total ?? 0) > 0 ||
+            (FlashPileScope.maybeOf(context)?.store.total ?? 0) > 0);
     if (work.isEmpty && !before && !memorize.started) {
       return const SizedBox.shrink();
     }

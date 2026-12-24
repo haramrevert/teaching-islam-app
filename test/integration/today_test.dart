@@ -124,6 +124,22 @@ void main() {
     semantics.dispose();
   });
 
+  testWidgets('no box for someone who has nothing that can come back', (
+    tester,
+  ) async {
+    var now = DateTime(2027, 1, 1, 9);
+    final app = await startApp(
+      tester,
+      profile: (t) => t.muslim = 'no',
+      clock: () => now,
+    );
+    await tester.runAsync(() => app.game.awardOnce('peoplequiz', xp: 0));
+    now = DateTime(2027, 1, 2, 9);
+    await leaveAndReturn(tester);
+    expect(app.game.studiedBefore, isTrue);
+    expect(find.byType(TodayBox), findsNothing);
+  });
+
   testWidgets('closing a part ends the sitting and keeps the rest due', (
     tester,
   ) async {
