@@ -1,0 +1,247 @@
+{
+  "lesson": "arabic.words.5",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "لَمْ",
+          "did not"
+        ],
+        [
+          "لَنْ",
+          "will not"
+        ],
+        [
+          "لَيْسَ",
+          "is not"
+        ],
+        [
+          "لَا",
+          "no, do not"
+        ]
+      ],
+      "explain": "lam past, lan future, laysa without a verb, lā for the rest."
+    },
+    {
+      "id": "lam",
+      "prompt": "When did this (not) happen?",
+      "arabic": "لَمْ يَلِدْ",
+      "options": [
+        "In the past",
+        "In the future",
+        "Now",
+        "Always"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lam throws the verb into the past.",
+      "reveal": {
+        "arabic": "لَمْ يَلِدْ",
+        "transliteration": "lam yalid",
+        "translation": "he did not beget"
+      }
+    },
+    {
+      "id": "lan",
+      "prompt": "Which \"not\" speaks about the future?",
+      "arabicOptions": true,
+      "options": [
+        "لَنْ",
+        "لَمْ",
+        "لَيْسَ",
+        "مَا"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lan: will not.",
+      "reveal": {
+        "arabic": "لَنْ",
+        "transliteration": "lan",
+        "translation": "will not"
+      }
+    },
+    {
+      "id": "kind",
+      "prompt": "What does lā do in this phrase?",
+      "arabic": "لَا إِلَهَ",
+      "options": [
+        "It denies the whole kind: there is none at all",
+        "It forbids something",
+        "It denies the past",
+        "It asks a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lā before a noun ending in -a.",
+      "reveal": {
+        "arabic": "لَا إِلَهَ",
+        "transliteration": "lā ilāha",
+        "translation": "there is no god"
+      },
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "no man in the house"
+      }
+    },
+    {
+      "id": "forbid",
+      "prompt": "What does this phrase do?",
+      "arabic": "وَلَا تَقُولُوا",
+      "options": [
+        "It forbids: and do not say",
+        "It reports: and they did not say",
+        "It asks: did you not say?",
+        "It promises: you will not say"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lā before a verb addressed to \"you\" can forbid.",
+      "reveal": {
+        "arabic": "وَلَا تَقُولُوا",
+        "transliteration": "wa-lā taqūlū",
+        "translation": "and do not say"
+      }
+    },
+    {
+      "id": "only",
+      "prompt": "What do mā and illā mean together?",
+      "arabic": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+      "options": [
+        "only",
+        "never",
+        "not yet",
+        "not even"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Not ... except ... = only.",
+      "reveal": {
+        "arabic": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+        "transliteration": "wa-mā muḥammadun illā rasūlun",
+        "translation": "and Muhammad is only a messenger"
+      }
+    },
+    {
+      "id": "ma2",
+      "prompt": "What else can mā mean?",
+      "options": [
+        "what",
+        "who",
+        "from",
+        "with"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The sentence shows which one it is."
+    },
+    {
+      "id": "laysa",
+      "prompt": "Which \"not\" do you need for \"X is not Y\"?",
+      "arabicOptions": true,
+      "options": [
+        "لَيْسَ",
+        "لَمْ",
+        "لَنْ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "laysa denies a sentence without a verb.",
+      "reveal": {
+        "arabic": "لَيْسَ",
+        "transliteration": "laysa",
+        "translation": "is not"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build \"they do not know\".",
+      "tiles": [
+        "لَا",
+        "يَعْلَمُونَ"
+      ],
+      "extra": [
+        "لَمْ"
+      ],
+      "joiner": " ",
+      "explain": "they do not know",
+      "reveal": {
+        "arabic": "لَا يَعْلَمُونَ",
+        "transliteration": "lā yaʿlamūna",
+        "translation": "they do not know"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Build \"and Muhammad is only a messenger\".",
+      "tiles": [
+        "وَمَا",
+        "مُحَمَّدٌ",
+        "إِلَّا",
+        "رَسُولٌ"
+      ],
+      "joiner": " ",
+      "explain": "and Muhammad is only a messenger",
+      "reveal": {
+        "arabic": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+        "transliteration": "wa-mā muḥammadun illā rasūlun",
+        "translation": "and Muhammad is only a messenger"
+      }
+    },
+    {
+      "id": "three",
+      "prompt": "Which three words begin with l and mean some kind of \"not\"?",
+      "arabicOptions": true,
+      "options": [
+        "لَمْ",
+        "لَنْ",
+        "لَا",
+        "لِلَّهِ",
+        "لَهُ"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "lillāhi and lahu begin with \"for\"."
+    },
+    {
+      "id": "type-lam",
+      "kind": "type",
+      "prompt": "Type lam, \"did not\".",
+      "answer": "لم",
+      "explain": "l and m.",
+      "reveal": {
+        "arabic": "لَمْ",
+        "transliteration": "lam",
+        "translation": "did not"
+      }
+    },
+    {
+      "id": "type-laysa",
+      "kind": "type",
+      "prompt": "Type laysa, \"is not\".",
+      "answer": "ليس",
+      "explain": "l, y, s.",
+      "reveal": {
+        "arabic": "لَيْسَ",
+        "transliteration": "laysa",
+        "translation": "is not"
+      }
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "lesson": "arabic.sentences.6",
+  "questions": [
+    {
+      "id": "names",
+      "prompt": "What are the two halves of a conditional sentence called?",
+      "options": [
+        "The condition and the answer",
+        "The topic and the news",
+        "The doer and the done-to"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "sharṭ and jawāb.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "is called the condition"
+      }
+    },
+    {
+      "id": "cut",
+      "prompt": "What happens to present-tense verbs after in, \"if\"?",
+      "arabic": "إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ",
+      "options": [
+        "Both are cut",
+        "Only the first gets -a",
+        "Nothing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "in tanṣurū ... yanṣurkum.",
+      "reveal": {
+        "arabic": "إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ",
+        "transliteration": "in tanṣurū llāha yanṣurkum",
+        "translation": "if you help God, He will help you"
+      },
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "two verbs are cut"
+      }
+    },
+    {
+      "id": "fa",
+      "prompt": "What does fa- mark here?",
+      "arabic": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+      "options": [
+        "The start of the answer",
+        "The start of the condition",
+        "A new topic"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"... then He is enough for him.\"",
+      "reveal": {
+        "arabic": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+        "transliteration": "wa-man yatawakkal ʿalā llāhi fa-huwa ḥasbuhu",
+        "translation": "and whoever relies on God, He is enough for him"
+      },
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "it is joined with"
+      }
+    },
+    {
+      "id": "law",
+      "prompt": "Does this sentence say that there are other gods?",
+      "arabic": "لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا",
+      "options": [
+        "No",
+        "Yes",
+        "It leaves the question open"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "law: \"if there were ... (but there are not)\".",
+      "reveal": {
+        "arabic": "لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا",
+        "transliteration": "law kāna fīhimā ālihatun illā llāhu la-fasadatā",
+        "translation": "if there were in them gods other than God, both would have been ruined"
+      }
+    },
+    {
+      "id": "idha",
+      "prompt": "The verb after idhā is in the past. How do you translate it here?",
+      "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ",
+      "options": [
+        "when it comes",
+        "when it came long ago",
+        "it never came"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "idhā with a past verb looks forward.",
+      "reveal": {
+        "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ",
+        "transliteration": "idhā jāʾa naṣru llāhi wa-l-fatḥu",
+        "translation": "when God's help comes, and the victory"
+      }
+    },
+    {
+      "id": "in-idha",
+      "prompt": "What is the difference between in and idhā?",
+      "options": [
+        "in: it may or may not happen; idhā: it is expected",
+        "in is past, idhā is present",
+        "There is none"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If, and when."
+    },
+    {
+      "id": "sharr",
+      "prompt": "What does this verse say?",
+      "arabic": "وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+      "options": [
+        "Whoever does an atom's weight of evil will see it",
+        "Whoever sees evil must not do it",
+        "Do not do an atom's weight of evil"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "man: whoever.",
+      "reveal": {
+        "arabic": "وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
+        "transliteration": "wa-man yaʿmal mithqāla dharratin sharran yarahu",
+        "translation": "and whoever does an atom's weight of evil will see it"
+      }
+    },
+    {
+      "id": "yarah",
+      "prompt": "What has been cut in yarah, \"he will see it\"?",
+      "options": [
+        "The long ā of yarā",
+        "The y-",
+        "The -hu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is the answer, so it is cut."
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "إِنْ",
+          "if"
+        ],
+        [
+          "لَوْ",
+          "if it were so"
+        ],
+        [
+          "إِذَا",
+          "when"
+        ],
+        [
+          "فَمَنْ",
+          "so whoever"
+        ]
+      ],
+      "explain": "in, law, idhā, fa-man."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"So whoever does an atom's weight of good will see it.\"",
+      "tiles": [
+        "فَمَنْ",
+        "يَعْمَلْ",
+        "مِثْقَالَ",
+        "ذَرَّةٍ",
+        "خَيْرًا",
+        "يَرَهُ"
+      ],
+      "joiner": " ",
+      "explain": "So whoever does an atom's weight of good will see it",
+      "reveal": {
+        "arabic": "فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+        "transliteration": "fa-man yaʿmal mithqāla dharratin khayran yarahu",
+        "translation": "So whoever does an atom's weight of good will see it"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"if you help God, He will help you\".",
+      "tiles": [
+        "إِنْ",
+        "تَنْصُرُوا",
+        "اللَّهَ",
+        "يَنْصُرْكُمْ"
+      ],
+      "joiner": " ",
+      "explain": "if you help God, He will help you",
+      "reveal": {
+        "arabic": "إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ",
+        "transliteration": "in tanṣurū llāha yanṣurkum",
+        "translation": "if you help God, He will help you"
+      }
+    },
+    {
+      "id": "type-faman",
+      "kind": "type",
+      "prompt": "Type fa-man, \"so whoever\".",
+      "answer": "فمن",
+      "explain": "fa- is written onto the word.",
+      "reveal": {
+        "arabic": "فَمَنْ",
+        "transliteration": "fa-man",
+        "translation": "so whoever"
+      }
+    }
+  ]
+}

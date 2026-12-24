@@ -1,0 +1,236 @@
+{
+  "lesson": "arabic.words.2",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each pronoun with its meaning.",
+      "pairs": [
+        [
+          "أَنَا",
+          "I"
+        ],
+        [
+          "نَحْنُ",
+          "we"
+        ],
+        [
+          "أَنْتَ",
+          "you (one man)"
+        ],
+        [
+          "هُوَ",
+          "he"
+        ],
+        [
+          "هِيَ",
+          "she"
+        ]
+      ],
+      "explain": "anā, naḥnu, anta, huwa, hiya."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "One, two or many? Match each pronoun with its meaning.",
+      "pairs": [
+        [
+          "أَنْتُمَا",
+          "you two"
+        ],
+        [
+          "أَنْتُمْ",
+          "you (a group)"
+        ],
+        [
+          "هُمَا",
+          "they two"
+        ],
+        [
+          "هُمْ",
+          "they (a group)"
+        ]
+      ],
+      "explain": "The long ā in antumā and humā is the sign of two."
+    },
+    {
+      "id": "hunna",
+      "prompt": "Whom does this word stand for?",
+      "arabic": "هُنَّ",
+      "options": [
+        "A group of women",
+        "Two people",
+        "One man",
+        "The speaker"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "hunna: they, of women.",
+      "reveal": {
+        "arabic": "هُنَّ",
+        "transliteration": "hunna",
+        "translation": "they (women)"
+      }
+    },
+    {
+      "id": "anti",
+      "prompt": "What is the only difference between \"you\" for a man and \"you\" for a woman?",
+      "options": [
+        "The last vowel: -a or -i",
+        "The first letter",
+        "The number of dots",
+        "A long vowel"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "anta to a man, anti to a woman."
+    },
+    {
+      "id": "count",
+      "prompt": "How many separate pronouns does Ibn Ajurrum list?",
+      "options": [
+        "Twelve",
+        "Six",
+        "Eight",
+        "Twenty"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Two for the speaker, five for the one spoken to, five for the one spoken about.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "I and we; you (a man)"
+      }
+    },
+    {
+      "id": "it",
+      "prompt": "How does Arabic say \"it\"?",
+      "options": [
+        "With the word for \"he\" or \"she\"",
+        "With a special word",
+        "It leaves it out always",
+        "With the word for \"this\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Every noun counts as he or she."
+    },
+    {
+      "id": "is",
+      "prompt": "What does this phrase mean?",
+      "arabic": "أَنَا يُوسُفُ",
+      "options": [
+        "I am Joseph",
+        "I and Joseph",
+        "Is it Joseph?",
+        "I saw Joseph"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Two parts side by side: no word for \"is\" is needed.",
+      "reveal": {
+        "arabic": "أَنَا يُوسُفُ",
+        "transliteration": "anā yūsufu",
+        "translation": "I am Joseph"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build \"we are people who put things right\".",
+      "tiles": [
+        "نَحْنُ",
+        "مُصْلِحُونَ"
+      ],
+      "extra": [
+        "هُمْ"
+      ],
+      "joiner": " ",
+      "explain": "we are people who put things right",
+      "reveal": {
+        "arabic": "نَحْنُ مُصْلِحُونَ",
+        "transliteration": "naḥnu muṣliḥūna",
+        "translation": "we are people who put things right"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Build \"and I am your lord\".",
+      "tiles": [
+        "وَأَنَا",
+        "رَبُّكُمْ"
+      ],
+      "joiner": " ",
+      "explain": "and I am your lord",
+      "reveal": {
+        "arabic": "وَأَنَا رَبُّكُمْ",
+        "transliteration": "wa-anā rabbukum",
+        "translation": "and I am your lord"
+      }
+    },
+    {
+      "id": "b1",
+      "kind": "build",
+      "prompt": "Build the word for \"we\".",
+      "tiles": [
+        "نَ",
+        "حْ",
+        "نُ"
+      ],
+      "extra": [
+        "هْ"
+      ],
+      "explain": "naḥnu, with the breathy ḥ.",
+      "reveal": {
+        "arabic": "نَحْنُ",
+        "transliteration": "naḥnu",
+        "translation": "we"
+      }
+    },
+    {
+      "id": "two",
+      "prompt": "What do antumā and humā have in common?",
+      "options": [
+        "They speak of exactly two",
+        "They speak of women",
+        "They speak of the past",
+        "They are questions"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Arabic has a form of its own for two."
+    },
+    {
+      "id": "type-nahnu",
+      "kind": "type",
+      "prompt": "Type naḥnu, \"we\".",
+      "answer": "نحن",
+      "explain": "n, ḥ, n.",
+      "reveal": {
+        "arabic": "نَحْنُ",
+        "transliteration": "naḥnu",
+        "translation": "we"
+      }
+    },
+    {
+      "id": "type-huwa",
+      "kind": "type",
+      "prompt": "Type huwa, \"he\".",
+      "answer": "هو",
+      "explain": "h and w.",
+      "reveal": {
+        "arabic": "هُوَ",
+        "transliteration": "huwa",
+        "translation": "he, it"
+      }
+    }
+  ]
+}

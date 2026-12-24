@@ -1,0 +1,275 @@
+{
+  "lesson": "arabic.roots.2",
+  "questions": [
+    {
+      "id": "fal",
+      "prompt": "What do the letters f, ʿ and l stand for in a pattern?",
+      "options": [
+        "The first, second and third root letter",
+        "Three letters added to every word",
+        "The three short vowels",
+        "Past, present and future"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They are stand-ins for the root letters.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "They call the first letter"
+      }
+    },
+    {
+      "id": "katib",
+      "prompt": "Which pattern does this word have?",
+      "arabic": "كَاتِبٌ",
+      "options": [
+        "fāʿil: one who does",
+        "mafʿūl: one it is done to",
+        "afʿal: more",
+        "mafʿil: the place"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fāʿil: a long ā after the first root letter and an i after the second.",
+      "reveal": {
+        "arabic": "كَاتِبٌ",
+        "transliteration": "kātibun",
+        "translation": "a scribe, one who writes"
+      }
+    },
+    {
+      "id": "mafull",
+      "prompt": "n-ṣ-r is \"to help\". What does a word on the pattern mafʿūl mean?",
+      "arabic": "مَنْصُورًا",
+      "options": [
+        "helped",
+        "helper",
+        "place of help",
+        "more helpful"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "manṣūr: one who is helped, or given victory.",
+      "reveal": {
+        "arabic": "مَنْصُورًا",
+        "transliteration": "manṣūran",
+        "translation": "helped, given victory"
+      }
+    },
+    {
+      "id": "place",
+      "prompt": "gh-r-b is used of the sun going down. What is this word?",
+      "arabic": "مَغْرِبَ",
+      "options": [
+        "the place of sunset",
+        "the one who sets",
+        "more setting",
+        "setting again and again"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "mafʿil is the pattern of place; the word also means \"the west\".",
+      "reveal": {
+        "arabic": "مَغْرِبَ",
+        "transliteration": "maghriba",
+        "translation": "the place of sunset; the west"
+      }
+    },
+    {
+      "id": "much",
+      "prompt": "Which patterns say that someone does something much?",
+      "options": [
+        "faʿūl",
+        "faʿʿāl",
+        "mafʿūl",
+        "mafʿil"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "ghafūr and ghaffār: very forgiving."
+    },
+    {
+      "id": "more",
+      "prompt": "Which word means \"greater\"?",
+      "arabicOptions": true,
+      "options": [
+        "أَكْبَرُ",
+        "كَبِيرٌ",
+        "كَاتِبٌ",
+        "مَظْلُومًا"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "afʿal compares: akbar from kabīr.",
+      "reveal": {
+        "arabic": "أَكْبَرُ",
+        "transliteration": "akbaru",
+        "translation": "greater, greatest"
+      }
+    },
+    {
+      "id": "doer-done",
+      "prompt": "What is the difference between ẓālim and maẓlūm?",
+      "options": [
+        "One does wrong, the other is wronged",
+        "One is singular, the other plural",
+        "One is past, the other present",
+        "There is none"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fāʿil is the doer, mafʿūl the one it is done to."
+    },
+    {
+      "id": "masjid",
+      "prompt": "Why does masjid mean \"mosque\"?",
+      "options": [
+        "Its pattern means \"place of\", and its root means bowing to the ground",
+        "It is the plural of a word for prayer",
+        "Its pattern means \"one who does\"",
+        "It means \"greatest building\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "m- + s-j-d on the pattern mafʿil."
+    },
+    {
+      "id": "build-maktub",
+      "kind": "build",
+      "prompt": "Build maktūban, \"written\", from the root k-t-b.",
+      "tiles": [
+        "مَ",
+        "كْ",
+        "تُ",
+        "و",
+        "بً",
+        "ا"
+      ],
+      "extra": [
+        "ي"
+      ],
+      "explain": "mafʿūl: m- in front, a long ū before the last root letter.",
+      "reveal": {
+        "arabic": "مَكْتُوبًا",
+        "transliteration": "maktūban",
+        "translation": "written"
+      }
+    },
+    {
+      "id": "build-karim",
+      "kind": "build",
+      "prompt": "Build karīmun, \"noble\", from the root k-r-m.",
+      "tiles": [
+        "كَ",
+        "رِ",
+        "ي",
+        "مٌ"
+      ],
+      "extra": [
+        "ا"
+      ],
+      "explain": "faʿīl: a long ī before the last root letter.",
+      "reveal": {
+        "arabic": "كَرِيمٌ",
+        "transliteration": "karīmun",
+        "translation": "noble, generous"
+      }
+    },
+    {
+      "id": "build-alam",
+      "kind": "build",
+      "prompt": "Build aʿlamu, \"knowing more\", from the root ʿ-l-m.",
+      "tiles": [
+        "أَ",
+        "عْ",
+        "لَ",
+        "مُ"
+      ],
+      "extra": [
+        "و"
+      ],
+      "explain": "afʿal: a- in front and no long vowel.",
+      "reveal": {
+        "arabic": "أَعْلَمُ",
+        "transliteration": "aʿlamu",
+        "translation": "knowing more, knowing best"
+      }
+    },
+    {
+      "id": "patterns",
+      "kind": "match",
+      "prompt": "Match each word with what its pattern says.",
+      "pairs": [
+        [
+          "خَالِقُ",
+          "the doer"
+        ],
+        [
+          "مَظْلُومًا",
+          "done to"
+        ],
+        [
+          "الْمَشْرِقُ",
+          "the place"
+        ],
+        [
+          "أَصْغَرُ",
+          "more, most"
+        ],
+        [
+          "صَبَّارٍ",
+          "doing it much"
+        ]
+      ],
+      "explain": "fāʿil, mafʿūl, mafʿil, afʿal and faʿʿāl."
+    },
+    {
+      "id": "caution",
+      "prompt": "May you conclude the exact meaning of a word from its root and pattern alone?",
+      "options": [
+        "No, a dictionary has to confirm it",
+        "Yes, always",
+        "Yes, if the word is in the Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Patterns are strong habits, not laws."
+    },
+    {
+      "id": "type-ghafur",
+      "kind": "type",
+      "prompt": "Type ghafūrun, \"very forgiving\", from the root gh-f-r.",
+      "answer": "غفور",
+      "explain": "faʿūl: a long ū before the last root letter.",
+      "reveal": {
+        "arabic": "غَفُورٌ",
+        "transliteration": "ghafūrun",
+        "translation": "very forgiving"
+      }
+    },
+    {
+      "id": "type-maktub",
+      "kind": "type",
+      "prompt": "Type maktūban, \"written\". It ends in an extra alif.",
+      "answer": "مكتوبا",
+      "explain": "m- in front, the long ū before the last root letter, and the alif that is written with -an.",
+      "reveal": {
+        "arabic": "مَكْتُوبًا",
+        "transliteration": "maktūban",
+        "translation": "written"
+      }
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "lesson": "arabic.verbs.5",
+  "questions": [
+    {
+      "id": "past",
+      "prompt": "Which vowels make the past passive?",
+      "options": [
+        "u, then i",
+        "a, then a",
+        "u, then a",
+        "i, then u"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "khuliqa, qutila, unzila.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "If the verb is past"
+      }
+    },
+    {
+      "id": "pres",
+      "prompt": "Which vowels make the present passive?",
+      "arabic": "يُظْلَمُونَ",
+      "options": [
+        "u at the front, a before the last letter",
+        "a at the front, i before the last letter",
+        "u, then i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yuẓlamūna.",
+      "reveal": {
+        "arabic": "يُظْلَمُونَ",
+        "transliteration": "yuẓlamūna",
+        "translation": "they are wronged"
+      },
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "If the verb is past"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each form with its meaning.",
+      "pairs": [
+        [
+          "خَلَقَ",
+          "he created"
+        ],
+        [
+          "خُلِقَ",
+          "he was created"
+        ],
+        [
+          "قَتَلَ",
+          "he killed"
+        ],
+        [
+          "قُتِلَ",
+          "he was killed"
+        ],
+        [
+          "أُنْزِلَ",
+          "it was sent down"
+        ]
+      ],
+      "explain": "a-a-a active, u-i-a passive."
+    },
+    {
+      "id": "pick",
+      "prompt": "Which one means \"they are wronged\"?",
+      "arabicOptions": true,
+      "options": [
+        "يُظْلَمُونَ",
+        "يَظْلِمُونَ",
+        "ظَلَمُوا"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yu- ... -a-: passive.",
+      "reveal": {
+        "arabic": "يُظْلَمُونَ",
+        "transliteration": "yuẓlamūna",
+        "translation": "they are wronged"
+      }
+    },
+    {
+      "id": "v1",
+      "prompt": "What does this mean?",
+      "arabic": "كُتِبَ عَلَيْكُمُ الصِّيَامُ",
+      "options": [
+        "Fasting has been prescribed for you",
+        "You have prescribed fasting",
+        "He writes about fasting for you"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kutiba: it was written, it was prescribed.",
+      "reveal": {
+        "arabic": "كُتِبَ عَلَيْكُمُ الصِّيَامُ",
+        "transliteration": "kutiba ʿalaykumu l-ṣiyāmu",
+        "translation": "fasting has been prescribed for you"
+      }
+    },
+    {
+      "id": "case",
+      "prompt": "In a passive sentence, which ending does the noun take that the action is done to?",
+      "options": [
+        "-u, the ending of the missing doer",
+        "-a, as always",
+        "-i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al-ṣiyāmu, al-insānu.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "the raised noun"
+      }
+    },
+    {
+      "id": "novowel",
+      "prompt": "In a text without vowels you read the letters kh-l-q. What could it be?",
+      "arabic": "خلق",
+      "options": [
+        "he created",
+        "he was created",
+        "he is creating"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Only the sentence tells them apart."
+    },
+    {
+      "id": "v4",
+      "prompt": "Which of the two verbs is passive?",
+      "arabic": "فَيَقْتُلُونَ وَيُقْتَلُونَ",
+      "options": [
+        "The second",
+        "The first",
+        "Both",
+        "Neither"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fa-yaqtulūna, \"they kill\"; wa-yuqtalūna, \"and are killed\".",
+      "reveal": {
+        "arabic": "فَيَقْتُلُونَ وَيُقْتَلُونَ",
+        "transliteration": "fa-yaqtulūna wa-yuqtalūna",
+        "translation": "so they kill and are killed"
+      }
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build qutila, \"he was killed\".",
+      "tiles": [
+        "قُ",
+        "تِ",
+        "لَ"
+      ],
+      "extra": [
+        "قَ"
+      ],
+      "explain": "u, i, a.",
+      "reveal": {
+        "arabic": "قُتِلَ",
+        "transliteration": "qutila",
+        "translation": "he was killed"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"Fasting has been prescribed for you\".",
+      "tiles": [
+        "كُتِبَ",
+        "عَلَيْكُمُ",
+        "الصِّيَامُ"
+      ],
+      "joiner": " ",
+      "explain": "fasting has been prescribed for you",
+      "reveal": {
+        "arabic": "كُتِبَ عَلَيْكُمُ الصِّيَامُ",
+        "transliteration": "kutiba ʿalaykumu l-ṣiyāmu",
+        "translation": "fasting has been prescribed for you"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"and man was created weak\".",
+      "tiles": [
+        "وَخُلِقَ",
+        "الْإِنْسَانُ",
+        "ضَعِيفًا"
+      ],
+      "joiner": " ",
+      "explain": "and man was created weak",
+      "reveal": {
+        "arabic": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا",
+        "transliteration": "wa-khuliqa l-insānu ḍaʿīfan",
+        "translation": "and man was created weak"
+      }
+    },
+    {
+      "id": "type-unzila",
+      "kind": "type",
+      "prompt": "Type unzila, \"it was sent down\".",
+      "answer": "أنزل",
+      "explain": "Without vowels it looks the same as anzala, \"he sent down\".",
+      "reveal": {
+        "arabic": "أُنْزِلَ",
+        "transliteration": "unzila",
+        "translation": "it was sent down"
+      }
+    }
+  ]
+}
