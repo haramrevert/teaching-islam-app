@@ -1,0 +1,249 @@
+{
+  "lesson": "arabic.nouns.9",
+  "questions": [
+    {
+      "id": "long",
+      "prompt": "How does \"father\" show its job when something is joined to it?",
+      "options": [
+        "With a long vowel: -ū, -ā, -ī",
+        "With -ūna and -īna",
+        "It does not",
+        "With al-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "abū, abā, abī.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "the five nouns"
+      }
+    },
+    {
+      "id": "abu",
+      "prompt": "What is the father's job in this form?",
+      "arabic": "أَبُوهُمْ",
+      "options": [
+        "He does it",
+        "It is done to him",
+        "He comes after a preposition"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ū is the \"raised\" form.",
+      "reveal": {
+        "arabic": "أَبُوهُمْ",
+        "transliteration": "abūhum",
+        "translation": "their father"
+      }
+    },
+    {
+      "id": "to",
+      "prompt": "Which form comes after ilā, \"to\"?",
+      "arabicOptions": true,
+      "options": [
+        "أَبِينَا",
+        "أَبُوهُمْ",
+        "أَبَاهُمْ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "abī: after a preposition.",
+      "reveal": {
+        "arabic": "إِلَى أَبِينَا",
+        "transliteration": "ilā abīnā",
+        "translation": "to our father"
+      }
+    },
+    {
+      "id": "bakr",
+      "prompt": "A book writes Abū Bakr on one line and Abī Bakr on the next. What is the difference?",
+      "options": [
+        "The same man in another job in the sentence",
+        "Father and son",
+        "Two different men",
+        "A printing error"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One name with three endings."
+    },
+    {
+      "id": "firawn",
+      "prompt": "Why does this name end in -a after ilā?",
+      "arabic": "إِلَى فِرْعَوْنَ",
+      "options": [
+        "It is one of the nouns that do not take -i",
+        "It is a verb",
+        "It is a she-word",
+        "ilā asks for -a"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Many foreign names belong here.",
+      "reveal": {
+        "arabic": "إِلَى فِرْعَوْنَ",
+        "transliteration": "ilā firʿawna",
+        "translation": "to Pharaoh"
+      },
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "a-vowel"
+      }
+    },
+    {
+      "id": "n",
+      "prompt": "What else do these nouns never take?",
+      "arabic": "إِبْرَاهِيمُ",
+      "options": [
+        "The final n",
+        "A root",
+        "The ending -u"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibrāhīmu, never Ibrāhīmun.",
+      "reveal": {
+        "arabic": "إِبْرَاهِيمُ",
+        "transliteration": "ibrāhīmu",
+        "translation": "Abraham"
+      }
+    },
+    {
+      "id": "which",
+      "prompt": "Which kinds of noun often belong to this second group?",
+      "options": [
+        "foreign names",
+        "names of women and places",
+        "nouns with al-",
+        "plurals in -ūna"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "With al- such a noun becomes regular again."
+    },
+    {
+      "id": "al",
+      "prompt": "What happens to such a noun when it gets al-?",
+      "options": [
+        "It takes -i again",
+        "It loses its case",
+        "It becomes plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "bi-afḍala, but bi-l-afḍali.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "with the best"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each word with its job.",
+      "pairs": [
+        [
+          "أَبُوهُمْ",
+          "father: he does it"
+        ],
+        [
+          "أَبَاهُمْ",
+          "father: it is done to him"
+        ],
+        [
+          "أَبِيكُمْ",
+          "father: after a preposition"
+        ]
+      ],
+      "explain": "-ū, -ā, -ī."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "قَالَ أَبُوهُمْ",
+          "their father said"
+        ],
+        [
+          "إِلَى أَبِينَا",
+          "to our father"
+        ],
+        [
+          "إِلَى فِرْعَوْنَ",
+          "to Pharaoh"
+        ],
+        [
+          "بِبَطْنِ مَكَّةَ",
+          "in the valley of Mecca"
+        ]
+      ],
+      "explain": "Two fathers with long vowels, two names with -a."
+    },
+    {
+      "id": "dhu",
+      "prompt": "What does this word mean?",
+      "arabic": "ذُو",
+      "options": [
+        "possessor of",
+        "this",
+        "that",
+        "brother"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "dhū is one of the five nouns.",
+      "reveal": {
+        "arabic": "ذُو",
+        "transliteration": "dhū",
+        "translation": "one who has, possessor of"
+      }
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Build \"their father said\".",
+      "tiles": [
+        "قَالَ",
+        "أَبُوهُمْ"
+      ],
+      "extra": [
+        "أَبَاهُمْ"
+      ],
+      "joiner": " ",
+      "explain": "their father said",
+      "reveal": {
+        "arabic": "قَالَ أَبُوهُمْ",
+        "transliteration": "qāla abūhum",
+        "translation": "their father said"
+      }
+    },
+    {
+      "id": "type-abu",
+      "kind": "type",
+      "prompt": "Type abūhum, \"their father\", as the one who does it.",
+      "answer": "أبوهم",
+      "explain": "The long ū is the ending.",
+      "reveal": {
+        "arabic": "أَبُوهُمْ",
+        "transliteration": "abūhum",
+        "translation": "their father"
+      }
+    }
+  ]
+}

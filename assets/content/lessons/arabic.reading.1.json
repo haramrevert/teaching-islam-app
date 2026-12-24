@@ -4,16 +4,334 @@
   "section": "arabic",
   "module": "reading",
   "order": 1,
-  "stage": "specialist",
+  "stage": "sources",
   "title": "Reading al-Fatiha word by word",
-  "summary": "Part of “Reading a verse word by word” in Arabic for learners.",
+  "summary": "The seven verses of the first sura: what each word means and how the words hold together.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "*al-Fātiḥa*, \"the opening\", is the first sura of the Quran. It is recited in the daily prayers, so for many Muslims these are the first Arabic words they learn. Here you read them one word at a time: say each word, then tap it to see its meaning."
+    },
+    {
+      "type": "text",
+      "markdown": "One thing helps with the notes: Arabic nouns change their last vowel with their job in the sentence, -u, -a or -i. The notes name the job; you do not need the rules yet."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 1",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "1"
+      },
+      "words": [
+        {
+          "arabic": "بِسْمِ",
+          "transliteration": "bi-smi",
+          "translation": "in the name of",
+          "note": "bi-, \"in, with\", is written onto the noun",
+          "ref": "1:1"
+        },
+        {
+          "arabic": "اللَّهِ",
+          "transliteration": "Allāhi",
+          "translation": "God",
+          "note": "-i, because \"name\" is joined to it: \"the name of God\"",
+          "ref": "1:1"
+        },
+        {
+          "arabic": "الرَّحْمَنِ",
+          "transliteration": "al-raḥmāni",
+          "translation": "the Merciful",
+          "ref": "1:1"
+        },
+        {
+          "arabic": "الرَّحِيمِ",
+          "transliteration": "al-raḥīmi",
+          "translation": "the Compassionate",
+          "note": "both names come from the root r-ḥ-m",
+          "ref": "1:1"
+        }
+      ],
+      "transliteration": "bi-smi llāhi l-raḥmāni l-raḥīm",
+      "translation": "In the name of God, the Merciful, the Compassionate."
+    },
+    {
+      "type": "text",
+      "markdown": "In this count the opening line is verse 1. The scholars disagree whether it belongs to the sura; that is a subject for the Quran and law lessons."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 2",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "2"
+      },
+      "words": [
+        {
+          "arabic": "الْحَمْدُ",
+          "transliteration": "al-ḥamdu",
+          "translation": "the praise",
+          "note": "-u: what the sentence is about",
+          "ref": "1:2"
+        },
+        {
+          "arabic": "لِلَّهِ",
+          "transliteration": "li-llāhi",
+          "translation": "is for God",
+          "note": "li-, \"for\"; Arabic needs no word for \"is\"",
+          "ref": "1:2"
+        },
+        {
+          "arabic": "رَبِّ",
+          "transliteration": "rabbi",
+          "translation": "the lord of",
+          "ref": "1:2"
+        },
+        {
+          "arabic": "الْعَالَمِينَ",
+          "transliteration": "al-ʿālamīna",
+          "translation": "the worlds",
+          "note": "a plural in -īna",
+          "ref": "1:2"
+        }
+      ],
+      "transliteration": "al-ḥamdu li-llāhi rabbi l-ʿālamīn",
+      "translation": "Praise is for God, the Lord of the worlds."
+    },
+    {
+      "type": "text",
+      "markdown": "Two things to notice. Arabic has no word for \"is\": \"the praise for God\" is a full sentence. And \"the lord **of** the worlds\" needs no word for \"of\": the two nouns just stand side by side."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 3",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "3"
+      },
+      "words": [
+        {
+          "arabic": "الرَّحْمَنِ",
+          "transliteration": "al-raḥmāni",
+          "translation": "the Merciful",
+          "ref": "1:3"
+        },
+        {
+          "arabic": "الرَّحِيمِ",
+          "transliteration": "al-raḥīmi",
+          "translation": "the Compassionate",
+          "ref": "1:3"
+        }
+      ],
+      "transliteration": "al-raḥmāni l-raḥīm",
+      "translation": "The Merciful, the Compassionate."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 4",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "4"
+      },
+      "words": [
+        {
+          "arabic": "مَالِكِ",
+          "transliteration": "māliki",
+          "translation": "the master of",
+          "note": "others recite maliki, with a short a: \"the king of\"",
+          "ref": "1:4"
+        },
+        {
+          "arabic": "يَوْمِ",
+          "transliteration": "yawmi",
+          "translation": "the day of",
+          "ref": "1:4"
+        },
+        {
+          "arabic": "الدِّينِ",
+          "transliteration": "al-dīni",
+          "translation": "the judgement",
+          "note": "dīn can also mean \"religion\"",
+          "ref": "1:4"
+        }
+      ],
+      "transliteration": "māliki yawmi l-dīn",
+      "translation": "Master of the Day of Judgement."
+    },
+    {
+      "type": "text",
+      "markdown": "Up to here God is spoken **about**. Now He is spoken **to**:"
+    },
+    {
+      "type": "reading",
+      "title": "Verse 5",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "5"
+      },
+      "words": [
+        {
+          "arabic": "إِيَّاكَ",
+          "transliteration": "iyyāka",
+          "translation": "you alone",
+          "note": "\"you\" as the one who is worshipped, put first",
+          "ref": "1:5"
+        },
+        {
+          "arabic": "نَعْبُدُ",
+          "transliteration": "naʿbudu",
+          "translation": "we worship",
+          "note": "na-: we",
+          "ref": "1:5"
+        },
+        {
+          "arabic": "وَإِيَّاكَ",
+          "transliteration": "wa-iyyāka",
+          "translation": "and you alone",
+          "ref": "1:5"
+        },
+        {
+          "arabic": "نَسْتَعِينُ",
+          "transliteration": "nastaʿīnu",
+          "translation": "we ask for help",
+          "note": "nasta-: we ask for",
+          "ref": "1:5"
+        }
+      ],
+      "transliteration": "iyyāka naʿbudu wa-iyyāka nastaʿīn",
+      "translation": "You alone we worship, and You alone we ask for help."
+    },
+    {
+      "type": "text",
+      "markdown": "The usual order would be \"we worship You\". Putting \"You\" first makes it \"You **alone**\"."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 6",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "6"
+      },
+      "words": [
+        {
+          "arabic": "اهْدِنَا",
+          "transliteration": "ihdinā",
+          "translation": "guide us",
+          "note": "asking one person, with -nā, \"us\"",
+          "ref": "1:6"
+        },
+        {
+          "arabic": "الصِّرَاطَ",
+          "transliteration": "al-ṣirāṭa",
+          "translation": "the path",
+          "note": "-a: what the request is about",
+          "ref": "1:6"
+        },
+        {
+          "arabic": "الْمُسْتَقِيمَ",
+          "transliteration": "al-mustaqīma",
+          "translation": "the straight",
+          "note": "copies \"the path\": al- and -a",
+          "ref": "1:6"
+        }
+      ],
+      "transliteration": "ihdinā l-ṣirāṭa l-mustaqīm",
+      "translation": "Guide us on the straight path."
+    },
+    {
+      "type": "reading",
+      "title": "Verse 7",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "7"
+      },
+      "words": [
+        {
+          "arabic": "صِرَاطَ",
+          "transliteration": "ṣirāṭa",
+          "translation": "the path of",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "translation": "those whom",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "أَنْعَمْتَ",
+          "transliteration": "anʿamta",
+          "translation": "you have blessed",
+          "note": "-ta: you",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "translation": "(upon them)",
+          "note": "\"those whom You blessed\": Arabic adds \"upon them\"",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "غَيْرِ",
+          "transliteration": "ghayri",
+          "translation": "not of",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "الْمَغْضُوبِ",
+          "transliteration": "al-maghḍūbi",
+          "translation": "those against whom there is anger",
+          "note": "the verse does not say whose anger",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "translation": "(against them)",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "وَلَا",
+          "transliteration": "wa-lā",
+          "translation": "and not of",
+          "note": "wa- + lā",
+          "ref": "1:7"
+        },
+        {
+          "arabic": "الضَّالِّينَ",
+          "transliteration": "al-ḍāllīna",
+          "translation": "those who go astray",
+          "note": "a plural in -īna",
+          "ref": "1:7"
+        }
+      ],
+      "transliteration": "ṣirāṭa lladhīna anʿamta ʿalayhim, ghayri l-maghḍūbi ʿalayhim wa-lā l-ḍāllīn",
+      "translation": "The path of those whom You have blessed, not of those against whom there is anger, nor of those who go astray."
+    },
+    {
+      "type": "text",
+      "markdown": "Who is meant by the last two groups, the verse itself does not say. The commentators give answers; you can compare them in the tafsir section."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Read the sura again with \"Hide the vowels\" on. Then listen for it: you now know what every word of it means."
     }
   ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The commentators' answers on the groups in verse 7, and the dispute about counting the opening line, are only mentioned; both need their quotes in the tafsir and law lessons.",
+      "Verse 4: the reading maliki is mentioned without a book on the readings; al-Jalalayn on this verse knows both."
+    ]
   }
 }

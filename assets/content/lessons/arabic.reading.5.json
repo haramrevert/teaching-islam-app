@@ -1,0 +1,151 @@
+{
+  "kind": "lesson",
+  "id": "arabic.reading.5",
+  "section": "arabic",
+  "module": "reading",
+  "order": 5,
+  "stage": "sources",
+  "title": "A line of law, without vowels",
+  "summary": "How a law book opens its first chapter, and what one vowel can change.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Law books are written for people who already know the words: short sentences, few explanations, no vowels. Here are the first two sentences on purity from *ʿUmdat al-Fiqh* by the Hanbali jurist Ibn Qudama (d. 620 AH)."
+    },
+    {
+      "type": "text",
+      "markdown": "The book prints no vowels at all here:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "13",
+          "url": "https://shamela.ws/book/11315/2",
+          "quote": "خلق الماء طهورا يطهر من الأحداث والنجاسات فلا تحصل الطهارة بمائع غيره",
+          "quoteTranslation": "Water was created pure and purifying: it purifies from states of impurity and from impure substances. So purity does not come about by any liquid other than it."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "The first sentence of the chapter on purity",
+      "source": {
+        "kind": "book",
+        "book": "umdat-al-fiqh",
+        "page": "13",
+        "url": "https://shamela.ws/book/11315/2"
+      },
+      "words": [
+        {
+          "arabic": "خُلِقَ",
+          "transliteration": "khuliqa",
+          "translation": "was created",
+          "note": "u-i-a: done to"
+        },
+        {
+          "arabic": "الْمَاءُ",
+          "transliteration": "al-māʾu",
+          "translation": "water",
+          "note": "-u: it takes the place of the doer"
+        },
+        {
+          "arabic": "طَهُورًا",
+          "transliteration": "ṭahūran",
+          "translation": "pure and purifying",
+          "note": "-an: in which state?"
+        },
+        {
+          "arabic": "يُطَهِّرُ",
+          "transliteration": "yuṭahhiru",
+          "translation": "it purifies",
+          "note": "pattern II"
+        },
+        {
+          "arabic": "مِنَ",
+          "transliteration": "mina",
+          "translation": "from"
+        },
+        {
+          "arabic": "الْأَحْدَاثِ",
+          "transliteration": "al-aḥdāthi",
+          "translation": "the states of impurity",
+          "note": "plural of ḥadath: the state after, for example, using the toilet"
+        },
+        {
+          "arabic": "وَالنَّجَاسَاتِ",
+          "transliteration": "wa-l-najāsāti",
+          "translation": "and the impure substances",
+          "note": "plural in -āt, with -i"
+        }
+      ],
+      "transliteration": "khuliqa l-māʾu ṭahūran, yuṭahhiru mina l-aḥdāthi wa-l-najāsāt",
+      "translation": "Water was created pure and purifying: it purifies from states of impurity and from impure substances."
+    },
+    {
+      "type": "text",
+      "markdown": "## Created, or creating?\n\nThe first word has three letters: kh-l-q. It could be *khalaqa*, \"he created\", or *khuliqa*, \"was created\". \"[He] created water\", *khalaqa l-māʾa*, would be possible, with God understood as the doer. But the text names no doer, and *khuliqa l-māʾu*, \"water was created\", needs none. That is the usual reading, and so *al-māʾ* gets -u."
+    },
+    {
+      "type": "text",
+      "markdown": "*yuṭahhiru* could also be *yuṭahharu*, \"is purified\". But then the water itself would be cleaned of them, and the chapter is about what water cleans."
+    },
+    {
+      "type": "reading",
+      "title": "The second sentence",
+      "source": {
+        "kind": "book",
+        "book": "umdat-al-fiqh",
+        "page": "13",
+        "url": "https://shamela.ws/book/11315/2"
+      },
+      "words": [
+        {
+          "arabic": "فَلَا",
+          "transliteration": "fa-lā",
+          "translation": "so ... not"
+        },
+        {
+          "arabic": "تَحْصُلُ",
+          "transliteration": "taḥṣulu",
+          "translation": "comes about",
+          "note": "t-: she; al-ṭahāra is a she-word"
+        },
+        {
+          "arabic": "الطَّهَارَةُ",
+          "transliteration": "al-ṭahāratu",
+          "translation": "purity",
+          "note": "-u: the doer"
+        },
+        {
+          "arabic": "بِمَائِعٍ",
+          "transliteration": "bi-māʾiʿin",
+          "translation": "by a liquid"
+        },
+        {
+          "arabic": "غَيْرِهِ",
+          "transliteration": "ghayrihi",
+          "translation": "other than it",
+          "note": "-hi: water"
+        }
+      ],
+      "transliteration": "fa-lā taḥṣulu l-ṭahāratu bi-māʾiʿin ghayrih",
+      "translation": "So purity does not come about by any liquid other than it."
+    },
+    {
+      "type": "text",
+      "markdown": "The little *fa-*, \"so\", makes the second sentence a conclusion from the first. In law books this step from a description to a rule is what the discussion is about, and *fa-* marks it."
+    },
+    {
+      "type": "text",
+      "markdown": "This is one author of one school. What the other schools say about water and other liquids is a matter for the law lessons, each from its own books."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The vowels were added here from the rules of the lessons; the edition prints none in these sentences. No commentary on the book was compared for its vowels.",
+      "The other schools' views on liquids other than water are not covered here."
+    ]
+  }
+}

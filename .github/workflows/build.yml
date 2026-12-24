@@ -20,9 +20,12 @@ on:
 permissions:
   contents: write
 
+# A newer push to a pull request replaces its running check. On main a running build is
+# finished, because it publishes a test version; of the merges waiting behind it, the
+# newest is built next.
 concurrency:
   group: build-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:

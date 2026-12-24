@@ -1,0 +1,237 @@
+{
+  "lesson": "arabic.sentences.4",
+  "questions": [
+    {
+      "id": "hal",
+      "prompt": "Which question does the last word answer?",
+      "arabic": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا",
+      "options": [
+        "In what state?",
+        "When?",
+        "Why?",
+        "Of what?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Created weak.",
+      "reveal": {
+        "arabic": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا",
+        "transliteration": "wa-khuliqa l-insānu ḍaʿīfan",
+        "translation": "and man was created weak"
+      }
+    },
+    {
+      "id": "zaman",
+      "prompt": "Which question do the last two words answer?",
+      "arabic": "دَعَوْتُ قَوْمِي لَيْلًا وَنَهَارًا",
+      "options": [
+        "When?",
+        "How?",
+        "Why?",
+        "Who?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Night and day.",
+      "reveal": {
+        "arabic": "دَعَوْتُ قَوْمِي لَيْلًا وَنَهَارًا",
+        "transliteration": "daʿawtu qawmī laylan wa-nahāran",
+        "translation": "I called my people night and day"
+      },
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "The word of time"
+      }
+    },
+    {
+      "id": "sabab",
+      "prompt": "Which question does ḥadhara l-mawti answer?",
+      "arabic": "يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِ",
+      "options": [
+        "Why?",
+        "When?",
+        "Where?",
+        "Who?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For fear of death.",
+      "reveal": {
+        "arabic": "يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِ",
+        "transliteration": "yajʿalūna aṣābiʿahum fī ādhānihim mina l-ṣawāʿiqi ḥadhara l-mawti",
+        "translation": "they put their fingers in their ears against the thunderclaps, for fear of death"
+      },
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "the reason for which"
+      }
+    },
+    {
+      "id": "tamyiz",
+      "prompt": "Which question does kawkaban answer?",
+      "arabic": "رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا",
+      "options": [
+        "Eleven of what?",
+        "When?",
+        "Why?",
+        "In what state?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After the numbers 11 to 99 the thing counted has -an.",
+      "reveal": {
+        "arabic": "رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا",
+        "transliteration": "raʾaytu aḥada ʿashara kawkaban",
+        "translation": "I saw eleven stars"
+      }
+    },
+    {
+      "id": "mutlaq",
+      "prompt": "What does the repeated verb do in this verse?",
+      "arabic": "وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا",
+      "options": [
+        "It stresses the action",
+        "It tells you when",
+        "It is a second sentence"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Literally \"spoke a speaking\".",
+      "reveal": {
+        "arabic": "وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا",
+        "transliteration": "wa-kallama llāhu mūsā taklīman",
+        "translation": "and God spoke to Moses"
+      }
+    },
+    {
+      "id": "ending",
+      "prompt": "Which ending do the nouns of state, time, reason and \"of what?\" share?",
+      "options": [
+        "-a or -an",
+        "-u or -un",
+        "-i or -in"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They are all \"set up\"."
+    },
+    {
+      "id": "eng",
+      "prompt": "What does English usually need where Arabic just uses -an?",
+      "options": [
+        "A preposition such as in, at or for",
+        "A second verb",
+        "The word \"the\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In crowds, at night, for fear."
+    },
+    {
+      "id": "afwaj",
+      "prompt": "How do the people enter in sura 110?",
+      "arabic": "وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا",
+      "options": [
+        "In crowds",
+        "One by one",
+        "In fear",
+        "By night"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "afwājan: the state.",
+      "reveal": {
+        "arabic": "وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا",
+        "transliteration": "wa-raʾayta l-nāsa yadkhulūna fī dīni llāhi afwājan",
+        "translation": "and you see the people entering God's religion in crowds"
+      },
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "unclear about a state"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"I saw eleven stars\".",
+      "tiles": [
+        "رَأَيْتُ",
+        "أَحَدَ",
+        "عَشَرَ",
+        "كَوْكَبًا"
+      ],
+      "joiner": " ",
+      "explain": "I saw eleven stars",
+      "reveal": {
+        "arabic": "رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا",
+        "transliteration": "raʾaytu aḥada ʿashara kawkaban",
+        "translation": "I saw eleven stars"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"I called my people night and day\".",
+      "tiles": [
+        "دَعَوْتُ",
+        "قَوْمِي",
+        "لَيْلًا",
+        "وَنَهَارًا"
+      ],
+      "joiner": " ",
+      "explain": "I called my people night and day",
+      "reveal": {
+        "arabic": "دَعَوْتُ قَوْمِي لَيْلًا وَنَهَارًا",
+        "transliteration": "daʿawtu qawmī laylan wa-nahāran",
+        "translation": "I called my people night and day"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each word with the question it answers.",
+      "pairs": [
+        [
+          "ضَعِيفًا",
+          "how?"
+        ],
+        [
+          "لَيْلًا",
+          "when?"
+        ],
+        [
+          "حَذَرَ",
+          "why?"
+        ],
+        [
+          "كَوْكَبًا",
+          "of what?"
+        ]
+      ],
+      "explain": "State, time, reason, thing counted."
+    },
+    {
+      "id": "type-layl",
+      "kind": "type",
+      "prompt": "Type laylan wa-nahāran, \"night and day\".",
+      "answer": "ليلا ونهارا",
+      "explain": "The ending -an is written with an alif, both times.",
+      "reveal": {
+        "arabic": "لَيْلًا وَنَهَارًا",
+        "transliteration": "laylan wa-nahāran",
+        "translation": "night and day"
+      }
+    }
+  ]
+}

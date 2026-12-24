@@ -1,0 +1,158 @@
+{
+  "kind": "lesson",
+  "id": "arabic.nouns.8",
+  "section": "arabic",
+  "module": "nouns",
+  "order": 8,
+  "stage": "sources",
+  "title": "Describing words follow",
+  "summary": "\"The straight path\" is \"the path the straight\": the describing word comes second and copies the noun.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "In Arabic the describing word (the adjective) stands **after** its noun, and it copies three things from it: a or the, the ending, and he or she."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "قُرْآنٌ مَجِيدٌ",
+          "transliteration": "qurʾānun majīdun",
+          "translation": "a glorious recitation, a glorious Quran",
+          "ref": "85:21"
+        },
+        {
+          "arabic": "الصِّرَاطَ الْمُسْتَقِيمَ",
+          "transliteration": "al-ṣirāṭa l-mustaqīma",
+          "translation": "the straight path",
+          "ref": "1:6"
+        },
+        {
+          "arabic": "عَذَابٌ عَظِيمٌ",
+          "transliteration": "ʿadhābun ʿaẓīmun",
+          "translation": "a great punishment",
+          "ref": "2:7"
+        },
+        {
+          "arabic": "النَّبَإِ الْعَظِيمِ",
+          "transliteration": "al-nabaʾi l-ʿaẓīmi",
+          "translation": "the great news",
+          "note": "after ʿan, so both have -i",
+          "ref": "78:2"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum lists what is copied:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "14",
+          "url": "https://shamela.ws/book/11371/15",
+          "quote": "تابِعٌ للمنعوت في رَفعِهِ، ونصبِهِ، وخفضِهِ، وتعريفِهِ، وتنكيرِهِ",
+          "quoteTranslation": "[The describing word] follows the described in its -u, its -a, its -i, its being definite and its being indefinite."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So check three things:\n\n1. **a or the:** both have al-, or neither does.\n2. **ending:** the same case, -u, -a or -i.\n3. **he or she:** a she-word has a she-adjective."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "النَّفْسُ الْمُطْمَئِنَّةُ",
+          "transliteration": "al-nafsu l-muṭmaʾinnatu",
+          "translation": "the soul at rest",
+          "note": "she-word, she-ending",
+          "ref": "89:27"
+        },
+        {
+          "arabic": "نَارٌ حَامِيَةٌ",
+          "transliteration": "nārun ḥāmiyatun",
+          "translation": "a blazing fire",
+          "ref": "101:11"
+        },
+        {
+          "arabic": "الْأَيَّامِ الْخَالِيَةِ",
+          "transliteration": "al-ayyāmi l-khāliyati",
+          "translation": "the days that have passed",
+          "note": "many things count as one \"she\"",
+          "ref": "69:24"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In the last example \"days\" is a plural of things, so it is treated as one \"she\", as it usually is."
+    },
+    {
+      "type": "text",
+      "markdown": "## Phrase or sentence?\n\nIf the first word has \"the\" (or is a name) and the second has \"a\", they do **not** belong together as a phrase. Often it is a sentence with a silent \"is\". (If the second word has -an, it may tell the state instead, as in \"the sun, rising\" in lesson 1.)"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَاللَّهُ غَفُورٌ",
+          "transliteration": "wa-llāhu ghafūrun",
+          "translation": "and God is forgiving",
+          "note": "the, then a: this is a sentence",
+          "ref": "2:218"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Compare: *al-kitābu l-mubīnu* would be \"the clear book\"; *al-kitābu mubīnun* would be \"the book is clear\"."
+    },
+    {
+      "type": "text",
+      "markdown": "## Read it"
+    },
+    {
+      "type": "reading",
+      "title": "Sura 1, verse 6",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "6"
+      },
+      "words": [
+        {
+          "arabic": "اهْدِنَا",
+          "transliteration": "ihdinā",
+          "translation": "guide us",
+          "note": "ihdi + -nā",
+          "ref": "1:6"
+        },
+        {
+          "arabic": "الصِّرَاطَ",
+          "transliteration": "al-ṣirāṭa",
+          "translation": "the path",
+          "note": "-a: it is what we are guided to",
+          "ref": "1:6"
+        },
+        {
+          "arabic": "الْمُسْتَقِيمَ",
+          "transliteration": "al-mustaqīma",
+          "translation": "the straight",
+          "note": "al- and -a, copied from \"path\"",
+          "ref": "1:6"
+        }
+      ],
+      "transliteration": "ihdinā l-ṣirāṭa l-mustaqīm",
+      "translation": "Guide us on the straight path."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The two phrases with kitāb and mubīn at the end are made up to show the rule; they are not quotes."
+    ]
+  }
+}
