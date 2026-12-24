@@ -1,0 +1,966 @@
+{
+  "kind": "lesson",
+  "id": "fiqh.purity.2",
+  "section": "fiqh",
+  "module": "purity",
+  "order": 2,
+  "stage": "specialist",
+  "title": "The full bath (ghusl)",
+  "summary": "What makes the full bath required, what is closed to a person until it is done, how it is done, what each school requires for it to be valid, and whether everyone must bathe on Friday, from each school's own manual.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Wudu, the short washing before prayer, does not remove every impure state. After sex, after an emission of semen, and when a woman's period ends, the schools require something more: washing the whole body. This is **ghusl**, the full bath. Until it is done, the person may not pray.\n\nThis lesson asks what makes the bath required, what is closed to someone who has not taken it yet, how it is done, and whether everyone must bathe on Friday."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "غُسْل",
+        "transliteration": "ghusl",
+        "translation": "the full bath: washing the whole body with water"
+      },
+      "terms": [
+        "ghusl"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The law books call a state of impurity *hadath*. The minor kind ends with wudu. The major kind ends with ghusl. Someone in the major state because of sex or semen is said to be in **janaba**. The Quran mentions this state twice. One of the verses is about coming to prayer:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "جَنَابَة",
+        "transliteration": "janāba",
+        "translation": "the state of major impurity after sex or the emission of semen"
+      },
+      "terms": [
+        "janaba"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "43",
+      "comment": "The words to notice here are \"until you have washed\" (*taghtasilu*, from the same root as ghusl). The second half of the verse, on finding no water, is the subject of the next lesson."
+    },
+    {
+      "type": "text",
+      "markdown": "**What makes the bath required.** Al-Nawawi (d. 676 AH) lists the causes at the start of his chapter in *Minhaj al-Talibin*, a standard Shafi'i manual. The death on his list is the reason why a dead body is washed. The living have three main causes: menstruation, bleeding after childbirth, and janaba.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "14",
+          "url": "https://shamela.ws/book/12096/12",
+          "quote": "موجبه موت وحيض ونفاس وكذا ولادة بلا بلل في الأصح وجنابة بدخول حشفة أو قدرها فرجا وبخروج منى من طريقه المعتاد وغيره ويعرف بتدفقه أو لذة بخروجه أو ريح عجين رطبا أو بياض بيض جافا فإن فقدت الصفات فلا غسل والمرأة كرجل",
+          "quoteTranslation": "What makes it required is death, menstruation, bleeding after childbirth (nifas), and likewise, on the soundest view, giving birth without moisture; and janaba, by the entry of the glans or its equivalent into a private part, or by the emission of semen from its usual way or another. It is known by its gushing, or by pleasure when it comes out, or by the smell of dough when moist or of egg white when dry. If these signs are missing, no bath is due. And the woman is like the man."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَيْض",
+        "transliteration": "ḥayḍ",
+        "translation": "menstruation"
+      },
+      "terms": [
+        "hayd"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نِفَاس",
+        "transliteration": "nifās",
+        "translation": "bleeding after childbirth"
+      },
+      "terms": [
+        "nifas"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"And the woman is like the man.\"** A hadith on this begins with a question that was awkward to ask. Umm Sulaym, a woman of Medina, asked it. Umm Salama, a wife of the Prophet, tells the story:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "313",
+          "url": "https://shamela.ws/book/1727/657",
+          "quote": "جاءت أم سليم إلى النبي صلى الله عليه وسلم. فقالت: يا رسول الله صلى الله عليه وسلم! إن الله لا يستحي من الحق فهل على المرأة من غسل إذا احتلمت؟ فقال رسول الله صلى الله عليه وسلم نعم. إذا رأت الماء فقالت أم سلمة: يا رسول الله! وتحتلم المرأة؟ فقال تربت يداك. فبم يشبهها ولدها",
+          "quoteTranslation": "Umm Sulaym came to the Prophet, God bless him and grant him peace, and said: \"Messenger of God, God is not ashamed of the truth. Must a woman bathe if she has a [sexual] dream?\" The Messenger of God, God bless him and grant him peace, said: \"Yes, if she sees the fluid.\" Umm Salama said: \"Messenger of God, does a woman have such dreams?\" He said: \"May your hands be covered in dust! How else does her child resemble her?\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A dispute among the Companions.** Is the bath due after sex if no semen came out? The Companions, the people who had known the Prophet, disagreed. Reports in the two most respected Sunni collections point both ways. According to Bukhari, 'Uthman, who became the third caliph, answered that wudu is enough, and said he had this from the Prophet. In Muslim the Prophet himself says it in four words:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "292",
+          "url": "https://shamela.ws/book/1681/504",
+          "quote": "أنه سأل عثمان بن عفان فقال: «أرأيت إذا جامع الرجل امرأته فلم يمن؟ قال عثمان: يتوضأ كما يتوضأ للصلاة، ويغسل ذكره. قال عثمان: سمعته من رسول الله صلى الله عليه وسلم، فسألت عن ذلك علي بن أبي طالب، والزبير بن العوام، وطلحة بن عبيد الله، وأبي بن كعب، رضي الله عنهم، فأمروه بذلك",
+          "quoteTranslation": "[Zayd ibn Khalid al-Juhani reports] that he asked 'Uthman ibn 'Affan: \"What do you say if a man has sex with his wife and does not emit semen?\" 'Uthman said: \"He does wudu as he does for prayer and washes his penis.\" 'Uthman said: \"I heard it from the Messenger of God, God bless him and grant him peace.\" [Zayd said:] So I asked 'Ali ibn Abi Talib, al-Zubayr ibn al-'Awwam, Talha ibn 'Ubayd Allah and Ubayy ibn Ka'b, may God be pleased with them, about that, and they ordered him to do that."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "343",
+          "url": "https://shamela.ws/book/1727/720",
+          "quote": "فقال عتبان: يا رسول الله! أرأيت الرجل يعجل عن امرأته ولم يمن. ماذا عليه؟ قال رسول الله صلى الله عليه وسلم إنما الماء من الماء",
+          "quoteTranslation": "'Itban said: \"Messenger of God, what do you say of a man who is hurried away from his wife and has not emitted semen: what must he do?\" The Messenger of God, God bless him and grant him peace, said: \"Water is only [due] because of water.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Another Companion, Abu Musa, went to 'A'isha, a wife of the Prophet, to settle it. She answered with a different saying of the Prophet:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "349",
+          "url": "https://shamela.ws/book/1727/730",
+          "quote": "اختلف في ذلك رهط من المهاجرين والأنصار. فقال الأنصاريون: لا يجب الغسل إلا من الدفق أو من الماء. وقال المهاجرون: بل إذا خالط فقد وجب الغسل. قال: قال أبو موسى: فأنا أشفيكم من ذلك. فقمت فاستأذنت على عائشة. فأذن لي. فقلت لها: يا أماه! (أو يا أم المؤمنين!) إن أرد أن أسألك عن شيء. وإن أستحييك. فقالت: لا تستحي أن تسألني عما كنت سائلا عنه أمك التي ولدتك. فإنما أنا أمك. قلت: فما يوجب الغسل؟ قالت: على الخبير سقطت. قال رسول الله صلى الله عليه وسلم إذا جلس بين شعبها الأربع، ومس الختان الختان، فقد وجب الغسل",
+          "quoteTranslation": "A group of the Emigrants and the Helpers disagreed about that. The Helpers said: \"The bath is required only because of gushing\", or \"because of water.\" The Emigrants said: \"No, once he has joined with her the bath is required.\" Abu Musa said: \"I will satisfy you on this.\" So I got up and asked permission to enter upon 'A'isha, and she gave me permission. I said to her: \"Mother (or: Mother of the Believers), I want to ask you about something, and I am ashamed before you.\" She said: \"Do not be ashamed to ask me what you would ask your own mother who bore you, for I am your mother.\" I said: \"What makes the bath required?\" She said: \"You have come to one who knows. The Messenger of God, God bless him and grant him peace, said: 'When he sits between her four limbs and the circumcised part touches the circumcised part, the bath is required.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Bukhari reports both sides and gives his own remark. The five schools quoted in this lesson all follow the second answer. Al-Kulayni (d. 329 AH), whose *al-Kafi* is a main Shia hadith collection, passes on the same words from 'Ali al-Rida, the eighth Imam of the Twelver Shia:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "293",
+          "url": "https://shamela.ws/book/1681/505",
+          "quote": "قال أبو عبد الله: الغسل أحوط، وذاك الآخر، وإنما بينا لاختلافهم",
+          "quoteTranslation": "Abu 'Abd Allah [al-Bukhari] said: \"The bath is more cautious, and that is the last of the two. We only set it out because they differed.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "19",
+          "url": "https://shamela.ws/book/11820/17",
+          "quote": "والتقاء الختانين من غير إنزال لقوله عليه الصلاة والسلام: إذا التقى الختانان وتوارت الحشفة وجب الغسل أنزل أو لم ينزل",
+          "quoteTranslation": "\"And the meeting of the two circumcised parts without emission\", because he, peace and blessings be upon him, said: \"When the two circumcised parts meet and the glans disappears, the bath is required, whether he emitted or not.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "3",
+          "page": "46",
+          "quote": "سألت الرضا (عليه السلام) عن الرجل يجامع المرأة قريبا من الفرج فلا ينزلان متى يجب الغسل؟ فقال: إذا التقى الختانان فقد وجب الغسل، فقلت: التقاء الختانين هو غيبوبة الحشفة؟ قال: نعم",
+          "quoteTranslation": "I asked al-Rida, peace be upon him, about a man who has sex with a woman close to the private part and neither of them emits: when is the bath required? He said: \"When the two circumcised parts meet, the bath is required.\" I said: \"The meeting of the two circumcised parts is the disappearance of the glans?\" He said: \"Yes.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does every emission of semen require the bath?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Only if it comes out gushing and with desire, asleep or awake. \"Janaba\" in the Arabic language means emission with desire.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "19",
+              "url": "https://shamela.ws/book/11820/17",
+              "quote": "والمعاني الموجبة للغسل إنزال المني على وجه الدفق والشهوة من الرجل والمرأة حالة النوم واليقظة",
+              "quoteTranslation": "\"The things that make the bath required are the emission of semen, gushing and with desire, from the man and the woman, asleep or awake.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Only with the usual pleasure, or in sleep. Without pleasure, or with an unusual kind, wudu is enough.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "22",
+              "url": "https://shamela.ws/book/11355/18",
+              "quote": "يجب غسل ظاهر الجسد بمنى. وإن بنوم أو بعد ذهاب لذة بلا جماع ولم يغتسل إلا بلا لذة أو غير معتادة ويتوضأ",
+              "quoteTranslation": "Washing the outside of the body is required because of semen, even in sleep, or after the pleasure has gone, without intercourse, if he had not bathed; but not [if it comes] without pleasure or with one that is not usual, and [then] he does wudu."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, however it comes out, as long as one of its signs shows that it is semen. Pleasure is one of the signs, and it is not a condition.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "14",
+              "url": "https://shamela.ws/book/12096/12",
+              "quote": "وبخروج منى من طريقه المعتاد وغيره ويعرف بتدفقه أو لذة بخروجه أو ريح عجين رطبا أو بياض بيض جافا فإن فقدت الصفات فلا غسل",
+              "quoteTranslation": "... and by the emission of semen from its usual way or another. It is known by its gushing, or by pleasure when it comes out, or by the smell of dough when moist or of egg white when dry. If these signs are missing, no bath is due."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Only when it gushes out with pleasure, except from a sleeper, for whom this is not needed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "32",
+              "url": "https://shamela.ws/book/11230/15",
+              "quote": "وموجبه: خروج المني دفقا بلذة لا بدونهما من غير نائم",
+              "quoteTranslation": "What makes it required: the emission of semen, gushing, with pleasure; not without these two, [when it is] from one who is not asleep."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, once it is known to be semen. In doubt, gushing, desire and the slackness that follows show it. For a sick person, desire and slackness are enough.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "33",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=32",
+              "quote": "الإنزال: إذا علم أن الخارج مني، فإن حصل ما يشتبه [ به ]، وكان دافقا تقارنه الشهوة وفتور الجسد، وجب الغسل. ولو كان مريضا، كفت الشهوة وفتور الجسد في وجوبه. ولو تجرد عن الشهوة والدفق مع اشتباهه - لم يجب",
+              "quoteTranslation": "Emission, when it is known that what came out is semen. If something doubtful occurs, and it gushes, together with desire and slackness of the body, the bath is required. If he is sick, desire and slackness of the body are enough for it to be required. If it is without desire and gushing, while doubtful, it is not required."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "**Cases that introductions leave out.** The manuals also ask whether the bath is due after sex with an animal, a corpse, a boy or a small girl. The passages settle the washing only. They do not discuss here whether the act is lawful or how it is punished. In Khalil's *Mukhtasar* (Maliki) and in *Zad al-Mustaqni'* (Hanbali), an animal or a corpse makes no difference: the bath is due. *Al-Hidaya* (Hanafi) and *Shara'i' al-Islam* (Ja'fari) do not require it for an animal without emission. The Ja'fari manual does require it for sex with a dead woman. Khalil only recommends the bath to a small girl with whom an adult has had sex.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mukhtasar-khalil",
+          "page": "22",
+          "url": "https://shamela.ws/book/11355/18",
+          "quote": "وبمغيب حشفة بالغ لا مراهق أو قدرها في فرج وإن من بهيمة وميت وندب لمراهق كصغيرة وطئها بالغ",
+          "quoteTranslation": "... and because of the disappearance of the glans of an adult, not of a boy near puberty, or its equivalent, into a private part, even of an animal or a dead person. It is recommended for the boy near puberty, as it is for a small girl with whom an adult has had sex."
+        },
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "32",
+          "url": "https://shamela.ws/book/11230/15",
+          "quote": "وتغييب حشفة أصلية في فرج أصلي قبلا كان أو دبرا ولو من بهيمة أو ميت",
+          "quoteTranslation": "... and making a real glans disappear into a real private part, front or back, even of an animal or a dead person."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "20",
+          "url": "https://shamela.ws/book/11820/18",
+          "quote": "وكذا الإيلاج في الدبر لكمال السببية ويجب على المفعول به احتياطا بخلاف البهيمة وما دون الفرج لأن السببية ناقصة",
+          "quoteTranslation": "Likewise entry into the back passage, because the cause is complete; and it is required of the passive partner as a precaution. This is unlike the animal and what is outside the private part, because the cause is incomplete."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "33",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=32",
+          "quote": "والجماع: إن جامع امرأة في قبلها والتقى الختانان وجب الغسل، وإن كانت الموطوءة ميتة. وإن جامع في الدبر ولم ينزل وجب الغسل على الأصح. ولو وطئ غلاما فأوقبه ولم ينزل. قال المرتضى رحمه الله: يجب الغسل، معولا على الإجماع المركب، ولم يثبت الإجماع. ولا يجب الغسل بوطء البهيمة إذا لم ينزل",
+          "quoteTranslation": "Intercourse: if he has sex with a woman in her front passage and the two circumcised parts meet, the bath is required, even if she is dead. If he has sex in the back passage and does not emit, the bath is required, on the soundest view. If he has sex with a boy, entering him, and does not emit, al-Murtada, may God have mercy on him, said the bath is required, relying on a compound consensus; but the consensus is not established. The bath is not required for sex with an animal if he does not emit."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Before the bath, may a person in janaba enter a mosque or recite the Quran?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No to both. The rule on the mosque is general, so not even walking through is allowed. The same holds for a menstruating woman.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "33",
+              "url": "https://shamela.ws/book/11820/35",
+              "quote": "ولا تدخل المسجد وكذا الجنب لقوله عليه الصلاة والسلام فإني لا أحل المسجد لحائض ولا جنب وهو بإطلاقه حجة على الشافعي رحمه الله في إباحة الدخول على وجه العبور والمرور ... وليس للحائض والجنب والنفساء قراءة القرآن لقوله صلى الله عليه وسلم لا تقرأ الحائض والجنب شيئا من القرآن",
+              "quoteTranslation": "\"She [the menstruating woman] does not enter the mosque\", and neither does the person in janaba, because he, peace and blessings be upon him, said: \"I do not make the mosque lawful for a menstruating woman or a person in janaba.\" In its generality this is an argument against al-Shafi'i, may God have mercy on him, who permits entering in order to cross and pass through ... \"The menstruating woman, the person in janaba and the woman bleeding after childbirth may not recite the Quran\", because he, God bless him and grant him peace, said: \"The menstruating woman and the person in janaba do not recite anything of the Quran.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No to the mosque, even to cross it. No to recitation, except a verse or so to seek protection and the like.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "23",
+              "url": "https://shamela.ws/book/11355/19",
+              "quote": "وتمنع الجنابة موانع الأصغر والقراءة إلا كآية لتعوذ ونحوه ودخول مسجد ولو مجتازا: ككافر وإن أذن مسلم",
+              "quoteTranslation": "Janaba prevents what the minor [impurity] prevents, and reciting, except such as a verse to seek protection and the like, and entering a mosque, even to pass through; like an unbeliever, even if a Muslim gives permission."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Crossing the mosque is allowed, staying is not. Reciting is forbidden, but phrases from the Quran may be said as remembrance of God, without intending recitation.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "14",
+              "url": "https://shamela.ws/book/12096/12",
+              "quote": "ويحرم بها ما حرم بالحدث والمكث بالمسجد لا عبوره والقرآن وتحل أذكاره لا بقصد قرآن",
+              "quoteTranslation": "By it is forbidden what is forbidden by the [minor] hadath, and staying in the mosque, not crossing it, and the Quran. Its phrases of remembrance are allowed, without the intention of Quran."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No recitation. Crossing the mosque is allowed when there is a need. Staying is allowed only after wudu.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "32",
+              "url": "https://shamela.ws/book/11230/15",
+              "quote": "ومن لزمه الغسل حرم عليه قراءة القرآن ويعبر المسجد لحاجة ولا يلبث فيه بغير وضوء",
+              "quoteTranslation": "Whoever must bathe is forbidden to recite the Quran. He may cross the mosque for a need, and he does not stay in it without wudu."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Forbidden are the four suras that contain a required prostration ('aza'im), touching the writing of the Quran, sitting in mosques, and passing through the mosques of Mecca and Medina. Other verses may be recited. More than seven is disliked, and seventy or more is disliked more strongly.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "33–34",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=32",
+              "quote": "فيحرم عليه: قراءة كل واحدة من العزائم، وقراءة بعضها حتى البسملة، إذا نوى بها إحداها، ومس كتابة القرآن، أو شيء عليه اسم الله تعالى سبحانه، والجلوس في المساجد، ووضع شيء فيها، والجواز في المسجد الحرام، أو مسجد النبي صلى الله عليه وسلم خاصة ... ويكره له: الأكل والشرب، وتخف الكراهية بالمضمضة والاستنشاق، وقراءة ما زاد على سبع آيات من غير العزائم، وأشد من ذلك قراءة سبعين، وما زاد أغلظ كراهية، ومس المصحف، والنوم حتى يغتسل أو يتوضأ [ أو يتيمم ]، والخضاب",
+              "quoteTranslation": "Forbidden to him is reciting any one of the 'aza'im, or part of them, even the basmala if by it he intends one of them; touching the writing of the Quran, or something on which is the name of God, exalted and glorified; sitting in mosques; putting something in them; and passing through the Sacred Mosque or the mosque of the Prophet, God bless him and grant him peace, in particular ... It is disliked for him to eat and drink, and the dislike is lighter after rinsing mouth and nose; and to recite more than seven verses of what is not the 'aza'im. Worse than that is reciting seventy, and what goes beyond is disliked more heavily. [Disliked are also] touching the copy of the Quran, sleeping until he bathes or does wudu or tayammum, and dyeing [hair or skin]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**During menstruation** more is closed than during janaba. *Al-Hidaya* lists it. The days of fasting are made up later, the prayers are not. The Hanbali *'Umdat al-Fiqh* bans intercourse and allows other intimacy. The Shafi'i *Minhaj* also bans what lies between the navel and the knee, though some said that only intercourse is forbidden. The Ja'fari jurist al-Muhaqqiq al-Hilli (d. 676 AH), in *Shara'i' al-Islam*, adds a payment for a husband who breaks the ban knowingly, as the more cautious of two views.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "33",
+          "url": "https://shamela.ws/book/11820/35",
+          "quote": "والحيض يسقط عن الحائض الصلاة ويحرم عليها الصوم وتقضي الصوم ولا تقضي الصلاة لقول عائشة رضي الله عنها كانت إحدانا على عهد رسول الله عليه الصلاة والسلام إذا طهرت من حيضها تقضي الصيام ولا تقضي الصلاة ولأن في قضاء الصلاة حرجا لتضاعفها ولا حرج في قضاء الصوم ولا تدخل المسجد وكذا الجنب لقوله عليه الصلاة والسلام فإني لا أحل المسجد لحائض ولا جنب وهو بإطلاقه حجة على الشافعي رحمه الله في إباحة الدخول على وجه العبور والمرور ولا تطوف بالبيت لأن الطواف في المسجد ولا يأتيها زوجها لقوله تعالى: {ولا تقربوهن حتى يطهرن",
+          "quoteTranslation": "\"Menstruation lifts the prayer from the menstruating woman and forbids her to fast. She makes up the fast and does not make up the prayer\", because 'A'isha, may God be pleased with her, said: \"In the time of the Messenger of God, peace and blessings be upon him, when one of us became pure from her period she made up the fast and did not make up the prayer.\" Also, making up the prayer is a hardship because it multiplies, and there is no hardship in making up the fast. \"She does not enter the mosque\", and neither does the person in janaba, because he, peace and blessings be upon him, said: \"I do not make the mosque lawful for a menstruating woman or a person in janaba.\" In its generality this is an argument against al-Shafi'i, may God have mercy on him, who permits entering in order to cross and pass through. \"She does not walk around the House [the Ka'ba]\", because the walk takes place in the mosque. \"Her husband does not come to her\", because of God's word: \"and do not approach them until they are pure.\""
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "18",
+          "url": "https://shamela.ws/book/11315/14",
+          "quote": "ويجوز الاستمتاع من الحائض بما دون الفرج لقول رسول الله صلى الله عليه وسلم: اصنعوا كل شيء غير النكاح",
+          "quoteTranslation": "It is allowed to take pleasure with a menstruating woman in what is short of the private part, because the Messenger of God, God bless him and grant him peace, said: \"Do everything except intercourse.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "45",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=44",
+          "quote": "يحرم على زوجها وطؤها حتى تطهر. ويجوز له الاستمتاع بما عدا القبل. فإن وطئ عامدا عالما، وجب عليه الكفارة، وقيل: لا تجب، والأول أحوط. والكفارة في أوله دينار، وفي وسطه نصف، وفي آخره ربع",
+          "quoteTranslation": "Her husband is forbidden to have sex with her until she is pure. He may take pleasure in everything except the front passage. If he has sex deliberately and knowingly, expiation is due from him; some said it is not due, and the first is more cautious. The expiation is a dinar at the beginning of [the period], half in its middle and a quarter at its end."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "19",
+          "url": "https://shamela.ws/book/12096/19",
+          "quote": "ويحرم به ما حرم بالجنابة وعبور المسجد إن خافت تلويثه والصوم ويجب قضاؤه بخلاف الصلاة وما بين سرتها وركبتها وقيل: لا يحرم غير الوطء",
+          "quoteTranslation": "By it is forbidden what is forbidden by janaba, and crossing the mosque if she fears to soil it, and fasting, which must be made up, unlike the prayer; and what is between her navel and her knee. Some said: nothing is forbidden except intercourse."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "222",
+      "comment": "The verse uses two forms of one verb: \"until they are pure\" and \"when they have purified themselves\". The schools ask whether the end of the bleeding is enough, or whether the bath must come first."
+    },
+    {
+      "type": "positions",
+      "question": "The bleeding has stopped. May husband and wife have sex before she has bathed?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "It depends on the days. If the bleeding ended after the full ten days, the longest period this school recognises, yes, though it is better to wait. If it ended earlier, she must bathe first, or the time of a prayer in which she could have bathed must have passed. If it ended before her usual number of days, the couple waits until those days are over, even if she has bathed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "33",
+              "url": "https://shamela.ws/book/11820/35",
+              "quote": "وإذا انقطع دم الحيض لأقل من عشرة أيام لم يحل وطؤها حتى تغتسل لأن الدم يدر تارة وينقطع أخرى فلا بد من الاغتسال ليترجح جانب الانقطاع ولو لم تغتسل ومضى عليها أدنى وقت الصلاة بقدر أن تقدر على الاغتسال والتحريمة حل وطؤها لأن الصلاة صارت دينا في ذمتها فطهرت حكما ولو كان انقطع الدم دون عادتها فوق الثلاث لم يقربها حتى تمضي عادتها وإن إغتسلت لأن العود في العادة غالب فكان الاحتياط في الاجتناب وإن انقطع الدم لعشرة أيام حل وطؤها قبل الغسل لأن الحيض لا مزيد له على العشرة إلا أنه لا يستحب قبل الاغتسال للنهي في القراءة بالتشديد",
+              "quoteTranslation": "\"If the blood of menstruation stops before ten days, sex with her is not lawful until she bathes\", because the blood sometimes flows and sometimes stops, so bathing is needed to tip the balance towards its having stopped. \"If she does not bathe and the shortest time of a prayer passes over her, enough for her to bathe and say the opening takbir, sex with her is lawful\", because the prayer has become a debt that she owes, so she is judged to be pure. \"If the blood stopped short of her usual time, after more than three days, he does not approach her until her usual time has passed, even if she has bathed\", because it usually returns within the usual time, so avoiding [sex] is the cautious course. \"If the blood stops at ten days, sex with her is lawful before the bath\", because menstruation does not go beyond ten; except that it is not preferred before bathing, because of the prohibition in the reading with the doubled letter."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "Ibn Abi Zayd, al-Risala"
+            }
+          ],
+          "position": "No. She must bathe with water. If there is none, even purification with earth does not make it lawful.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "22",
+              "url": "https://shamela.ws/book/11373/22",
+              "quote": "ولا يطأ الرجل امرأته التي انقطع عنها دم حيض أو نفاس بالتطهر بالتيمم حتى يجد من الماء ما تتطهر به المرأة ثم ما يتطهران به جميعا",
+              "quoteTranslation": "The man does not have sex with his wife whose bleeding from menstruation or childbirth has stopped on the strength of purification by tayammum, until he finds enough water for the woman to purify herself with, and then enough for both of them to purify themselves with."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. Before the bath, only fasting and divorce become lawful again.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "19",
+              "url": "https://shamela.ws/book/12096/19",
+              "quote": "فإذا انقطع لم يحل قبل الغسل غير الصوم والطلاق",
+              "quoteTranslation": "When it stops, nothing becomes lawful before the bath except fasting and divorce."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No. Fasting and divorce are allowed again, and the rest only after the bath.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "18",
+              "url": "https://shamela.ws/book/11315/14",
+              "quote": "فإذا انقطع الدم أبيح فعل الصوم والطلاق ولم يبح سائرها حتى تغتسل",
+              "quoteTranslation": "When the blood stops, fasting and divorce are allowed, and the rest is not allowed until she bathes."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, though it is disliked.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "43",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=42",
+              "quote": "إذا طهرت، جاز لزوجها وطؤها، قبل الغسل على كراهية",
+              "quoteTranslation": "When she becomes pure, her husband may have sex with her before the bath, though it is disliked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How the Prophet bathed.** 'A'isha describes the bath after janaba step by step. The manuals build their recommended form on reports like this one:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "316",
+          "url": "https://shamela.ws/book/1727/663",
+          "quote": "كان رسول الله صلى الله عليه وسلم، إذا اغتسل من الجنابة، يبدأ فيغسل يديه. ثم يفرغ بيمينه على شماله. فيغسل فرجه. ثم يتوضأ وضوئه للصلاة. ثم يأخذ الماء. فيدخل أصابعه في أصول الشعر. حتى إذا رأى أن قد استبرأ، حفن على رأسه ثلاث حفنات. ثم أفاض على سائر جسده. ثم غسل رجليه",
+          "quoteTranslation": "When the Messenger of God, God bless him and grant him peace, bathed after janaba, he would begin by washing his hands. Then he poured with his right hand over his left and washed his private part. Then he did wudu as for prayer. Then he took water and put his fingers into the roots of the hair, until, when he saw that he had reached all of it, he poured three handfuls over his head. Then he poured [water] over the rest of his body. Then he washed his feet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Braided hair.** Umm Salama asked whether she had to undo her braids. She did not. The Hanafi, Maliki and Hanbali manuals say the same, as long as the water reaches the roots or the braid is pressed.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "330",
+          "url": "https://shamela.ws/book/1727/689",
+          "quote": "يا رسول الله! إني امرأة أشد ضفر رأسي. فأنقضه لغسل الجنابة؟ قال لا. إنما يكفيك أن تحثي على رأسك ثلاث حثيات. ثم تفيضين عليك الماء فتطهرين",
+          "quoteTranslation": "\"Messenger of God, I am a woman who braids the hair of her head tightly. Do I undo it for the bath after janaba?\" He said: \"No. It is enough for you to pour three handfuls over your head and then pour water over yourself, and you are pure.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "19",
+          "url": "https://shamela.ws/book/11820/17",
+          "quote": "وليس على المرأة أن تنقض ضفائرها في الغسل إذا بلغ الماء أصول الشعر",
+          "quoteTranslation": "\"The woman does not have to undo her braids in the bath if the water reaches the roots of the hair.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "19",
+          "url": "https://shamela.ws/book/11373/18",
+          "quote": "وتفعل ذلك المرأة وتضغث شعر رأسها وليس عليها حل عقاصها",
+          "quoteTranslation": "The woman does that too, and presses the hair of her head together, and does not have to undo her plaits."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "17",
+          "url": "https://shamela.ws/book/11315/11",
+          "quote": "ولا يجب نقض الشعر في غسل اإذا روى أصوله",
+          "quoteTranslation": "Undoing the hair is not required in the bath if its roots are soaked."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What is the least that makes a bath valid?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Three things: rinsing the mouth, rinsing the nose, and washing the rest of the body. Washing the hands first, wudu and pouring three times are sunna.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "19",
+              "url": "https://shamela.ws/book/11820/17",
+              "quote": "وفرض الغسل: المضمضة والاستنشاق وغسل سائر البدن ... ولنا قوله تعالى: {وإن كنتم جنبا فاطهروا} وهو أمر بتطهير جميع البدن إلا أن ما يتعذر إيصال الماء إليه خارج عن النص ... وسنته أن يبدأ المغتسل فيغسل يديه وفرجه ويزيل نجاسة إن كانت على بدنه ثم يتوضأوضوءه للصلاة إلا رجليه ثم يفيض الماء على رأسه وسائر جسده ثلاثا ثم يتنحى عن ذلك المكان فيغسل رجليه",
+              "quoteTranslation": "\"What is required in the bath is rinsing the mouth, rinsing the nose and washing the rest of the body\" ... Our argument is God's word: \"and if you are in janaba, purify yourselves\", which is a command to purify the whole body, except that what water cannot be brought to falls outside the text ... \"Its sunna is that the one who bathes begins by washing his hands and his private part and removes impurity if there is any on his body. Then he does his wudu for prayer, except for his feet. Then he pours water over his head and the rest of his body three times. Then he moves away from that place and washes his feet.\""
+            }
+          ],
+          "reasoning": "The verse says \"purify yourselves\" without naming limbs. So everything that water can reach counts, the inside of the mouth and nose included."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Intention, no long break between the parts, combing the hair through with the fingers, and **rubbing** the body, by hand or with a cloth. Rinsing the mouth and nose is only sunna.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "23",
+              "url": "https://shamela.ws/book/11355/19",
+              "quote": "وواجبه نية وموالاة كالوضوء ... وتخليل شعر وضغث مضفوره لانقضه ودلك ولو بعد الماء أو بخرقة أو استنابة وإن تعذر سقط. سننه: وسننه غسل يديه أولا وصماخ أذنيه ومضمضة واستنشاق واستنثار",
+              "quoteTranslation": "What is required in it is intention and continuity, as in wudu ... and running the fingers through the hair, and pressing braided hair together, not undoing it; and rubbing, even after the water [has run off], or with a cloth, or by having another do it; and if it is impossible it falls away. Its sunnas are washing the hands first, and the ear holes, and rinsing the mouth, and drawing water into the nose and blowing it out."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Two things: intention, and water over all the hair and skin. Rinsing the mouth and nose is not required.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "14",
+              "url": "https://shamela.ws/book/12096/12",
+              "quote": "وأقله نية رفع جنابة أو استباحة مفتقر إليه أو أداء فرض الغسل مقرونة بأول فرض وتعميم شعره وبشره ولا تجب مضمضة واستنشاق",
+              "quoteTranslation": "The least of it is the intention to remove janaba, or to make lawful something that needs [the bath], or to perform the obligation of the bath, joined to the first obligatory part; and covering all his hair and skin. Rinsing the mouth and nose is not required."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Intention, and washing the body together with rinsing the mouth and nose.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "17",
+              "url": "https://shamela.ws/book/11315/11",
+              "quote": "والواجب فيه النية وبدنه بالغسل مع المضمضة والاستنشاق",
+              "quoteTranslation": "What is required in it is the intention, and washing his whole body, with rinsing the mouth and nose."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Five things: intention, keeping it to the end, washing the skin, working water through where it does not reach by itself, and a **fixed order**: head, then right side, then left. Diving under once replaces the order. Rinsing the mouth and nose is sunna.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "35",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=34",
+              "quote": "فواجباته خمسة: النية، واستدامة حكمها إلى آخر الغسل، وغسل البشرة مما يسمى غسلا، وتخليل ما لا يصل إليه الماء إلا به، والترتيب: يبدأ بالرأس، ثم بالجانب الأيمن، ثم الأيسر، ويسقط الترتيب بارتماسة واحدة",
+              "quoteTranslation": "Its requirements are five: intention; keeping its effect to the end of the bath; washing the skin in what counts as washing; running [the fingers] through where water does not reach otherwise; and the order: he begins with the head, then the right side, then the left. The order falls away with a single immersion."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "36",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=35",
+              "quote": "وسنن الغسل: تقديم النية عند غسل اليدين، وتتضيق عند غسل الرأس، وإمرار اليد على الجسد، وتخليل ما يصل إليه الماء، استظهارا، والبول أمام الغسل، والاستبراء، وكيفيته: أن يمسح من المقعدة إلى أصل القضيب ثلاثا، ومنه إلى رأس الحشفة ثلاثا، وينتره ثلاثا، وغسل اليدين ثلاثا قبل إدخالهما الإناء، والمضمضة والاستنشاق، والغسل بصاع",
+              "quoteTranslation": "The sunnas of the bath are: putting the intention first, at the washing of the hands (its time runs out at the washing of the head); passing the hand over the body; running [the fingers] through where water does reach, to make sure; urinating before the bath; and clearing [the passage], which is done by wiping from the anus to the root of the penis three times, and from there to the head of the glans three times, and shaking it three times; washing the hands three times before putting them into the vessel; rinsing the mouth and nose; and bathing with a sa' [of water]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What this changes in practice.** Someone stands under a shower, lets the water run over the whole body and gets out. With the intention, the Shafi'i list is complete. The Hanafi and Hanbali lists still lack the mouth and nose. The Maliki list still lacks the rubbing and the fingers worked through the hair. The Ja'fari list asks for the head first, then the right side, then the left.\n\n**No wudu afterwards.** Ibn Abi Zayd (d. 386 AH), author of the short Maliki manual *al-Risala*, says the bath alone is enough, though wudu within it is better. For the bath after menstruation al-Hilli disagrees and requires wudu with it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "18–19",
+          "url": "https://shamela.ws/book/11373/17",
+          "quote": "أما الطهر فهو من الجنابة ومن الحيضة والنفاس سواء فإن اقتصر المتطهر على الغسل دون الوضوء أجزأه وأفضل له أن يتوضأ",
+          "quoteTranslation": "As for purification, it is the same after janaba, after menstruation and after childbirth. If the one who purifies himself does only the bath without wudu, it is enough for him, and it is better for him to do wudu."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "46",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=45",
+          "quote": "إذا طهرت. وجب عليها الغسل، وكيفيته: مثل غسل الجنابة، لكن لا بد من الوضوء قبله أو بعده",
+          "quoteTranslation": "When she becomes pure, the bath is required of her. Its manner is like the bath after janaba, but wudu is needed, before it or after it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Friday bath.** This bath has no impurity as its cause. Friday is the day of the weekly congregational prayer, and the Prophet's words sound like a strict order. 'A'isha tells what she saw behind it: people came in from the outlying villages, dusty and in woollen cloaks, and smelled.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "879",
+          "url": "https://shamela.ws/book/1681/1434",
+          "quote": "غسل يوم الجمعة واجب على كل محتلم",
+          "quoteTranslation": "\"The bath on Friday is required (wajib) of everyone who has reached puberty.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "847",
+          "url": "https://shamela.ws/book/1727/1888",
+          "quote": "كان الناس ينتابون الجمعة من منازلهم من العوالي. فيأتون في العباء. ويصيبهم الغبار. فتخرج منهم الريح. فأتى رسول الله صلى الله عليه وسلم إنسان منهم. وهو عندي. فقال رسول الله صلى الله عليه وسلم: لو أنكم تطهرتم ليومكم هذا",
+          "quoteTranslation": "People used to come to the Friday prayer in turns from their homes in the upper villages. They came in woollen cloaks and dust got on them, and a smell came from them. One of them came to the Messenger of God, God bless him and grant him peace, while he was with me, and the Messenger of God said: \"If only you would purify yourselves for this day of yours.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Did the Companions treat it as an obligation? One report can be read both ways. 'Umar, the second caliph, was preaching when a man came in late and without a bath. Bukhari's report leaves out his name. In Muslim's it is 'Uthman, the later caliph. 'Umar scolded him in front of everyone. The report does not say that he sent him home to bathe.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "878",
+          "url": "https://shamela.ws/book/1681/1433",
+          "quote": "أن عمر بن الخطاب بينما هو قائم في الخطبة يوم الجمعة، إذ دخل رجل من المهاجرين الأولين من أصحاب النبي صلى الله عليه وسلم، فناداه عمر: أية ساعة هذه؟ قال: إني شغلت، فلم أنقلب إلى أهلي حتى سمعت التأذين، فلم أزد أن توضأت، فقال: والوضوء أيضا،» وقد علمت أن رسول الله صلى الله عليه وسلم كان يأمر بالغسل",
+          "quoteTranslation": "While 'Umar ibn al-Khattab was standing in the sermon on Friday, a man of the first Emigrants, one of the Prophet's Companions, came in. 'Umar called out to him: \"What time is this?\" He said: \"I was busy, and I had not returned to my family when I heard the call, and I did no more than wudu.\" 'Umar said: \"And only wudu as well! When you know that the Messenger of God, God bless him and grant him peace, used to order the bath.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "845",
+          "url": "https://shamela.ws/book/1727/1886",
+          "quote": "بينما عمر بن الخطاب يخطب الناس يوم الجمعة. إذ دخل عثمان بن عفان. فعرض به عمر. فقال: ما بال رجال يتأخرون بعد النداء! فقال عثمان: يا أمير المؤمنين! ما زدت حين سمعت النداء أن توضأت. ثم أقبلت. فقال عمر: والوضوء أيضا! ألم تسمعوا رسول الله صلى الله عليه وسلم يقول: إذا جاء أحدكم إلى الجمعة فليغتسل",
+          "quoteTranslation": "While 'Umar ibn al-Khattab was preaching to the people on Friday, 'Uthman ibn 'Affan came in. 'Umar hinted at him and said: \"What is it with men who come late after the call!\" 'Uthman said: \"Commander of the Believers, when I heard the call I did no more than do wudu and then come.\" 'Umar said: \"And only wudu as well! Have you not heard the Messenger of God, God bless him and grant him peace, say: 'When one of you comes to the Friday prayer, let him bathe'?\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is the bath on Friday required?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri",
+              "label": "Ibn Hazm, al-Muhalla"
+            }
+          ],
+          "position": "Yes, of every adult, men and women. So are perfume and cleaning the teeth.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "1",
+              "page": "255",
+              "url": "https://shamela.ws/book/767/233",
+              "quote": "وغسل يوم الجمعة فرض لازم لكل بالغ من الرجال والنساء وكذلك الطيب والسواك",
+              "quoteTranslation": "The bath on Friday is a binding obligation for everyone who has reached puberty, men and women, and likewise perfume and the tooth-stick."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The two manuals use different words. Ibn Abi Zayd calls it *wajib*, required. Khalil lists it as a sunna, taken right before going to the prayer.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "47",
+              "url": "https://shamela.ws/book/11373/56",
+              "quote": "والغسل لها واجب والتهجير حسن وليس ذلك في أول النهار",
+              "quoteTranslation": "The bath for it is wajib, and going early in the heat of the day is good, but that is not at the start of the day."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "46",
+              "url": "https://shamela.ws/book/11355/62",
+              "quote": "وسن غسل متصل بالرواح ولو لم تلزمه وأعاد إن تغذى أو نام اختيارا لا لأكل خف",
+              "quoteTranslation": "A bath joined to the setting out is sunna, even if [Friday] is not required of him. He repeats it if he has a meal or sleeps by choice, not for a light bite."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, it is sunna, and some said only recommended. Malik called it required because of a hadith: \"Whoever comes to the Friday prayer, let him bathe.\" *Al-Hidaya* sets another beside it, which says that wudu is good and the bath better. So it takes Malik's hadith as a recommendation, or as replaced.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "20",
+              "url": "https://shamela.ws/book/11820/18",
+              "quote": "وسن رسول الله صلى الله عليه وسلم الغسل للجمعة والعيدين وعرفة والإحرام نص على السنية وقيل هذه الأربعة مستحبة وسمى محمد رحمه الله تعالى الغسل يوم الجمعة حسنا في الأصل وقال مالك رحمه الله هو واجب لقوله عليه الصلاة والسلام: من أتى الجمعة فليغتسل ولنا قوله عليه الصلاة والسلام: من توضأ يوم الجمعة فبها ونعمت ومن اغتسل فهو أفضل وبهذا يحمل ما رواه على الاستحباب أو على النسخ",
+              "quoteTranslation": "\"The Messenger of God, God bless him and grant him peace, made the bath a sunna for Friday, the two feasts, 'Arafa and ihram.\" He states that it is sunna. Some said these four are recommended, and Muhammad [al-Shaybani], may God, exalted is He, have mercy on him, called the bath on Friday \"good\" in the Asl. Malik, may God have mercy on him, said: it is required, because of his saying, peace and blessings be upon him: \"Whoever comes to the Friday prayer, let him bathe.\" Our argument is his saying, peace and blessings be upon him: \"Whoever does wudu on Friday, that is well and good, and whoever bathes, that is better.\" By this, what he [Malik] reported is taken to mean recommendation, or to have been abrogated."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No, it is sunna for those who attend, and some said for everyone.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "48",
+              "url": "https://shamela.ws/book/12096/52",
+              "quote": "يسن الغسل لحاضرها وقيل: لكل أحد ووقته من الفجر وتقريبه من ذهابه أفضل",
+              "quoteTranslation": "The bath is sunna for the one who attends it; some said: for everyone. Its time is from dawn, and to have it close to his setting out is better."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No, it is recommended for those who come to the prayer.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "31",
+              "url": "https://shamela.ws/book/11315/37",
+              "quote": "ويستحب لمن أتى الجمعة أن يغتسل ويلبس ثوبين نظيفين ويتطيب ويبكر إليها",
+              "quoteTranslation": "It is recommended for whoever comes to the Friday prayer to bathe, put on two clean garments, perfume himself and go to it early."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, it heads al-Hilli's list of 28 recommended baths. Whoever missed it may make it up on Saturday. A report from Muhammad al-Baqir, the fifth Imam, uses both words, \"sunna\" and \"wajib\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "70",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=69",
+              "quote": "فالمشهور منها ثمانية وعشرون غسلا: ستة عشر للوقت: وهي: غسل يوم الجمعة، ووقته ما بين طلوع الفجر إلى زوال الشمس، وكلما قرب من الزوال كان أفضل، ويجوز تعجيله يوم الخميس لمن خاف عوز الماء، وقضاؤه يوم السبت",
+              "quoteTranslation": "The well-known ones among them are twenty-eight baths, sixteen of them for a time. These are: the bath of Friday, whose time is from dawn until the sun passes the meridian, and the closer to that the better. It may be done early, on Thursday, by one who fears a lack of water, and made up on Saturday."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "3",
+              "page": "417",
+              "quote": "لا تدع الغسل يوم الجمعة فإنه سنة وشم الطيب وألبس صالح ثيابك وليكن فراغك من الغسل قبل الزوال فإذا زالت فقم وعليك السكينة والوقار، وقال: الغسل واجب يوم الجمعة",
+              "quoteTranslation": "\"Do not leave off the bath on Friday, for it is a sunna, and smell perfume and wear your good clothes; and finish the bath before the sun passes the meridian. When it passes, stand up, and be calm and dignified.\" And he said: \"The bath is wajib on Friday.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**New Muslims.** The manuals also differ about a person who enters Islam. *Zad al-Mustaqni'* counts it among the causes of the bath. Al-Nawawi lists it among the recommended baths. For al-Hilli the convert must bathe because of any janaba from before, which could not be washed off validly while an unbeliever.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "32",
+          "url": "https://shamela.ws/book/11230/15",
+          "quote": "وإسلام كافر وموت وحيض ونفاس لا ولادة عارية عن دم",
+          "quoteTranslation": "... and an unbeliever's becoming Muslim, death, menstruation and bleeding after childbirth, not a birth free of blood."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "48–49",
+          "url": "https://shamela.ws/book/12096/52",
+          "quote": "ومن المسنون غسل العيد والكسوف والاستسقاء ولغاسل الميت والمجنون والمغمى عليه إذا أفاقا والكافر إذا أسلم",
+          "quoteTranslation": "Among those that are sunna are the bath of the feast, of the eclipse and of the prayer for rain; for the one who has washed a dead person, for the insane and the unconscious when they recover, and for the unbeliever when he becomes Muslim."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "33",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=32",
+          "quote": "يجب على الكافر عند حصول سببه، لكن لا يصح منه في حال كفره. فإذا أسلم وجب [ عليه ] وصح منه",
+          "quoteTranslation": "It is required of the unbeliever when its cause occurs, but it is not valid from him while he is an unbeliever. When he becomes Muslim it is required of him and valid from him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The five schools quoted here share the main causes of the bath: sex, semen, menstruation and bleeding after childbirth. They differ on the smallest valid bath: the mouth and nose for Hanafis and Hanbalis, rubbing for Malikis, a fixed order for Ja'faris, and only intention and water everywhere for Shafi'is. The Friday bath is called \"wajib\" in the hadith, and most of the manuals quoted here still read it as a recommendation."
+    }
+  ],
+  "terms": [
+    "ghusl",
+    "janaba",
+    "hayd",
+    "nifas"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "The opening paragraph and the split of hadath into minor and major are overviews; the rules themselves are quoted further on.",
+      "That the 'aza'im are four suras containing a required prostration is explained by the lesson; al-Hilli's passage only uses the word.",
+      "Bukhari's remark after hadith 293 (\"the last of the two\") has also been read as \"the other one\"; how later scholars understood it is not covered.",
+      "The Hidaya's hadiths (on the mosque, on reciting, on wudu and the bath on Friday, and the wording \"when the two circumcised parts meet\") are quoted as the Hanafi manual cites them. Their chains were not checked.",
+      "The two texts from al-Kafi were checked in the OpenITI copy of the printed edition; the page could not be opened online, so there is no link.",
+      "Shafi'i braids: al-Nawawi's short chapter does not mention them, so the lesson names three manuals only. The Ja'fari position on braids is not quoted.",
+      "Muslim also has a report (no. 350) in which the Prophet says that he and 'A'isha bathed after sex without emission; it is not quoted in the lesson.",
+      "The lesson calls the Friday bath a recommendation in \"most of the manuals quoted\"; the Maliki discussion of what Ibn Abi Zayd meant by wajib is not covered.",
+      "The bath after touching a dead body (required in Shara'i' al-Islam), irregular bleeding, how long a period can last in each school, and how the dead are washed are left for later lessons.",
+      "Zaydi, Isma'ili and Ibadi rulings are not covered."
+    ]
+  }
+}
