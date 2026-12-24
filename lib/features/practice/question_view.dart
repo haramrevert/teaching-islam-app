@@ -3,10 +3,13 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/content_repository.dart';
 import '../../models/content.dart';
 import '../../widgets/blocks.dart';
+import '../../widgets/whole_words.dart';
+import '../skills/skill_store.dart';
+import '../typing/type_exercise.dart';
+import '../voice/voice_practice.dart';
 import 'exercises.dart';
 import 'question.dart';
 import '../../theme/app_colors.dart';
-import '../../widgets/whole_words.dart';
 
 const _rightBase = Color(0xFF047857);
 const _rightTintBase = Color(0xFFE6F4EF);
@@ -22,6 +25,7 @@ class QuestionView extends StatefulWidget {
     required this.content,
     required this.color,
     required this.onAnswered,
+    this.onPostponed,
   });
 
   final Question question;
@@ -30,6 +34,10 @@ class QuestionView extends StatefulWidget {
 
   /// Called once, when the learner checks their answer.
   final ValueChanged<bool> onAnswered;
+
+  /// Called when the learner puts a question that [Question.canWait] off for later. The
+  /// button for it shows only if this is given.
+  final VoidCallback? onPostponed;
 
   @override
   State<QuestionView> createState() => _QuestionViewState();
@@ -41,6 +49,9 @@ class _QuestionViewState extends State<QuestionView> {
 
   /// For the kinds without options: whether the answer was right, once checked.
   bool _exerciseRight = false;
+
+  /// For [QuestionKind.say]: how the learner found their reading.
+  SelfRating? _rating;
 
   Question get q => widget.question;
 
@@ -59,7 +70,7 @@ class _QuestionViewState extends State<QuestionView> {
 
   void _check() {
     setState(() => _checked = true);
-    widget.onAnswered(q.isRight(_picked));
+    _answered(q.isRight(_picked));
   }
 
   void _exerciseChecked(bool right) {
@@ -67,7 +78,31 @@ class _QuestionViewState extends State<QuestionView> {
       _checked = true;
       _exerciseRight = right;
     });
+    _answered(right);
+  }
+
+  /// Only a reading the learner calls good counts for the speaking level, but a nearly good
+  /// one does not count as a mistake.
+  void _rated(SelfRating rating) {
+    setState(() {
+      _checked = true;
+      _rating = rating;
+      _exerciseRight = rating != SelfRating.again;
+    });
+    SkillScope.maybeOf(context)?.record(q, right: rating == SelfRating.good);
+    widget.onAnswered(_exerciseRight);
+  }
+
+  void _answered(bool right) {
+    if (questionSection(widget.content, q).id == arabicSection) {
+      SkillScope.maybeOf(context)?.record(q, right: right);
+    }
     widget.onAnswered(right);
+  }
+
+  void _postpone() {
+    SkillScope.maybeOf(context)?.postpone(q);
+    widget.onPostponed!();
   }
 
   @override
@@ -109,7 +144,7 @@ class _QuestionViewState extends State<QuestionView> {
               borderRadius: BorderRadius.circular(12),
               border: Border.all(color: AppColors.of(context).line),
             ),
-            child: ArabicText(
+            child: WholeWords.arabic(
               q.arabic!,
               fontSize: 32,
               height: 1.8,
@@ -121,6 +156,10 @@ class _QuestionViewState extends State<QuestionView> {
         Text(switch (q.kind) {
           QuestionKind.build => 'Tap the tiles in order, from right to left',
           QuestionKind.match => 'Tap an Arabic item, then what it goes with',
+          QuestionKind.type =>
+            q.vowels ? 'Type it with its vowel signs' : 'Type it in Arabic',
+          QuestionKind.say =>
+            'Say it as you read it. You compare and judge it yourself.',
           QuestionKind.choose =>
             q.multiple ? 'Pick all that apply' : 'Pick one',
         }, style: TextStyle(fontSize: 13, color: AppColors.of(context).muted)),
@@ -136,6 +175,18 @@ class _QuestionViewState extends State<QuestionView> {
             question: q,
             color: widget.color,
             onChecked: _exerciseChecked,
+          ),
+        if (q.kind == QuestionKind.type)
+          TypeExercise(
+            question: q,
+            color: widget.color,
+            onChecked: _exerciseChecked,
+          ),
+        if (q.kind == QuestionKind.say && !_checked)
+          _SayExercise(
+            question: q,
+            onRated: _rated,
+            onCannotSpeak: widget.onPostponed == null ? null : _postpone,
           ),
         for (final (i, option) in q.options.indexed) ...[
           _Option(
@@ -166,6 +217,10 @@ class _QuestionViewState extends State<QuestionView> {
               child: const Text('Check'),
             ),
           ),
+        if (!_checked &&
+            q.kind == QuestionKind.type &&
+            widget.onPostponed != null)
+          TextButton(onPressed: _postpone, child: const Text('Do this later')),
         if (_checked) ...[
           const SizedBox(height: 8),
           Semantics(
@@ -182,7 +237,13 @@ class _QuestionViewState extends State<QuestionView> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
-                    right
+                    _rating != null
+                        ? switch (_rating!) {
+                            SelfRating.good => 'Well read',
+                            SelfRating.nearly => 'Nearly there',
+                            SelfRating.again => 'It will come back later',
+                          }
+                        : right
                         ? 'Right'
                         : choosing && !q.arabicOptions
                         ? 'Not quite: ${_rightAnswers()}'
@@ -199,12 +260,16 @@ class _QuestionViewState extends State<QuestionView> {
                   ),
                   if (!right && q.arabicOptions)
                     for (final i in q.answers.toList()..sort())
-                      ArabicText(q.options[i], fontSize: 24, height: 1.8),
-                  // The reveal below shows the whole word again, if there is one.
+                      WholeWords.arabic(
+                        q.options[i],
+                        fontSize: 24,
+                        height: 1.8,
+                      ),
+                  // Not when the phrase below says it again with its three lines.
                   if (!right &&
-                      q.kind == QuestionKind.build &&
-                      q.reveal?['arabic'] != q.target)
-                    ArabicText(q.target!, fontSize: 24, height: 1.8),
+                      q.target != null &&
+                      q.target != q.reveal?['arabic'])
+                    WholeWords.arabic(q.target!, fontSize: 24, height: 1.8),
                   if (q.explain != null) ...[
                     const SizedBox(height: 6),
                     WholeWords(
@@ -259,6 +324,61 @@ class _QuestionViewState extends State<QuestionView> {
           .join(q.multiple ? ' and ' : ', ');
 }
 
+/// Reading aloud, with a way to check how the text is read.
+class _SayExercise extends StatefulWidget {
+  const _SayExercise({
+    required this.question,
+    required this.onRated,
+    required this.onCannotSpeak,
+  });
+
+  final Question question;
+  final ValueChanged<SelfRating> onRated;
+  final VoidCallback? onCannotSpeak;
+
+  @override
+  State<_SayExercise> createState() => _SayExerciseState();
+}
+
+class _SayExerciseState extends State<_SayExercise> {
+  bool _shown = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppColors.of(context);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (_shown)
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 12),
+            child: Text(
+              widget.question.reveal!['transliteration'] as String,
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                fontSize: 18,
+                fontStyle: FontStyle.italic,
+                color: c.body,
+              ),
+            ),
+          )
+        else
+          TextButton(
+            onPressed: () => setState(() => _shown = true),
+            child: const Text('Show how it is read'),
+          ),
+        const SizedBox(height: 8),
+        VoicePractice(
+          key: ValueKey(widget.question.id),
+          onRated: widget.onRated,
+          onCannotSpeak: widget.onCannotSpeak,
+          question: 'Compare it with how it is read. How did it go?',
+        ),
+      ],
+    );
+  }
+}
+
 /// The Arabic and transliteration lines of a phrase, without its meaning (that is the
 /// question). Each on its own line.
 class _PhraseWithoutMeaning extends StatelessWidget {
@@ -271,7 +391,11 @@ class _PhraseWithoutMeaning extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ArabicText(phrase['arabic'] as String, fontSize: 26, height: 1.8),
+        WholeWords.arabic(
+          phrase['arabic'] as String,
+          fontSize: 26,
+          height: 1.8,
+        ),
         const SizedBox(height: 8),
         Text(
           phrase['transliteration'] as String,
@@ -362,7 +486,7 @@ class _Option extends StatelessWidget {
                 children: [
                   Expanded(
                     child: arabic
-                        ? ArabicText(text, fontSize: 24, height: 1.7)
+                        ? WholeWords.arabic(text, fontSize: 24, height: 1.7)
                         : WholeWords(
                             text,
                             style: TextStyle(

@@ -232,6 +232,29 @@
         0
       ],
       "explain": "It is missing at the head of sura 9."
+    },
+    {
+      "id": "type-1121",
+      "kind": "type",
+      "prompt": "Type the first verse of sura 112: qul huwa llāhu aḥad.",
+      "answer": "قل هو الله أحد",
+      "explain": "Four words, with a space between them. The name of God is written with two lāms, and aḥad begins with a hamza on its alif.",
+      "reveal": {
+        "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+        "transliteration": "qul huwa llāhu aḥad",
+        "translation": "Say: He is God, One."
+      }
+    },
+    {
+      "id": "say-ikhlas",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "You stop after the last word, so its ending is dropped: aḥad.",
+      "reveal": {
+        "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+        "transliteration": "qul huwa llāhu aḥad",
+        "translation": "Say: He is God, One."
+      }
     }
   ]
 }
