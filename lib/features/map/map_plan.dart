@@ -227,12 +227,12 @@ class _Routes {
               c + 24,
               c - 24,
             ],
-          for (final s in [near, -near]) ...[s * 62, s * 56, s * 68],
+          for (final s in [near, -near]) ...[s * 62, s * 54, s * 70],
         ],
         // There is always room further out.
         for (var i = 0; i < ways.length; i++) ...[
-          near * (180 + 7.0 * i),
-          -near * (180 + 7.0 * i),
+          near * (182 + 8.0 * i),
+          -near * (182 + 8.0 * i),
         ],
       ];
       w.pass = places.firstWhere(
@@ -321,7 +321,7 @@ class _Routes {
 
   int tracksAbove(int row) => _tracks[row];
 
-  double nameWidth(int column) => roomy ? (column == 0 ? 220 : 168) : 102;
+  double nameWidth(int column) => roomy ? (column == 0 ? 220 : 168) : 100;
 
   bool _isTaken(int column, int row) =>
       grid.elementAtOrNull(row)?.containsKey(column) ?? false;
@@ -800,9 +800,11 @@ class MainPlan {
                 before != null
                     ? [before.at, n.at]
                     : [
+                        // Spread out before the first topics, so that no line
+                        // touches those of another lane.
                         place(389, 0),
-                        place(math.max(389, 436 - v.abs()), 0),
-                        place(math.max(436, 389 + v.abs()), v),
+                        place(398, 0),
+                        place(434, v),
                         n.at,
                       ],
                 from: before,
