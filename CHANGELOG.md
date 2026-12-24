@@ -18,13 +18,6 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- Five new belief lessons (Aqeedah), each school quoted from its own books, with 12 quiz questions each:
-  "Predestination and human acts" (qadar, kasb, "neither compulsion nor delegation"), "Prophets and messengers"
-  (prophet and messenger, the miracle, protection from sin, the seal of the prophets), "What is faith (iman)?"
-  (assent, word and deed, increase, the grave sinner), "The imamate in Twelver belief" (grace, designation, the
-  twelve imams, the occultation, with Sunni creeds on leadership beside it) and "Is the Quran created?" (speech
-  in the self, the words and the recitation, and the test under al-Ma'mun as al-Tabari reports it). 25 new
-  glossary words.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
