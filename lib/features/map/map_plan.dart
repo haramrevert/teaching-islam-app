@@ -648,7 +648,7 @@ class SubjectLink {
 }
 
 /// The whole map: the basics in the middle, the other subjects on a circle around them, and
-/// their topics in straight lanes that run outwards.
+/// their topics in straight lanes that fan out from the middle.
 class MainPlan {
   MainPlan._(
     this.hubs,
@@ -780,9 +780,11 @@ class MainPlan {
     }
     double need(MapSubject s) => lanes[s.id]!.length * 50.0 + 74;
     final all = around.fold(0.0, (sum, s) => sum + need(s));
-    // The more lanes there are, the further out they start, so that those of two subjects
-    // keep clear of each other however many lessons are added.
-    final further = math.max(0.0, all / (2 * math.pi) - 452);
+    // The angle between two lanes. The more lanes there are, the closer they stand. Only
+    // where they would come nearer than 32 to each other do they start further out, so that
+    // the map stays as large as it can on a phone however many lessons are added.
+    final between = math.min(50 / 452, 50 / math.max(1, all) * 2 * math.pi);
+    final further = math.max(0.0, 32 / between - 452);
     final hubs = <MapHub>[];
     if (around.isNotEmpty) {
       var angle = -math.pi / 2 - need(around.first) / all * math.pi;
@@ -790,26 +792,23 @@ class MainPlan {
         final slice = need(s) / all * 2 * math.pi;
         final turn = angle + slice / 2;
         angle += slice;
-        Offset place(double u, double v) => Offset(
-          u * math.cos(turn) - v * math.sin(turn),
-          u * math.sin(turn) + v * math.cos(turn),
-        );
+        Offset place(double far, [double aside = 0]) =>
+            Offset.fromDirection(turn + aside, far);
         final out = nodes[s.id] = <MapNode>[];
         final lines = edges[s.id] = [
-          MapEdge([place(ring, 0), place(335, 0)]),
+          MapEdge([place(ring), place(335)]),
         ];
-        hubs.add(MapHub(s, place(362, 0), turn));
+        hubs.add(MapHub(s, place(362), turn));
         final mine = lanes[s.id]!;
         for (final (i, lane) in mine.indexed) {
-          final v = (i - (mine.length - 1) / 2) * 50;
+          final aside = (i - (mine.length - 1) / 2) * between;
           MapNode? before;
           final buildsOn = {
             for (final b in s.branches)
               for (final t in b.topics) t.id: t.buildsOn,
           };
           for (final (j, make) in lane.indexed) {
-            final u = 452 + further + j * 38;
-            final n = make(place(u, v));
+            final n = make(place(452 + further + j * 38, aside));
             out.add(n);
             lines.add(
               MapEdge(
@@ -818,9 +817,9 @@ class MainPlan {
                     : [
                         // Spread out before the first topics, so that no line
                         // touches those of another lane.
-                        place(389, 0),
-                        place(398 + further, 0),
-                        place(434 + further, v),
+                        place(389),
+                        place(398 + further),
+                        place(434 + further, aside),
                         n.at,
                       ],
                 from: before,
