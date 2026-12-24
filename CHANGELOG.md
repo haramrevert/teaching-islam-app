@@ -18,10 +18,6 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- "al-Tabari, Ibn Kathir and al-Qurtubi compared": Malik's view now keeps its condition, that touching breaks
-  wudu only when there is pleasure in it, and the kiss report is no longer described as resting on one chain.
-- "Wash or wipe the feet?": al-Qurtubi's final explanation of the second reading is added, with the third
-  explanation on the washing side, al-Tabarsi's answers to it, and al-Tusi's report that the Prophet himself wiped.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
