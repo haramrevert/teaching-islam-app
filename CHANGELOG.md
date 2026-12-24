@@ -35,6 +35,8 @@ an APK on the GitHub Releases page.
   Ibn Kathir compared, al-Zamakhshari, al-Razi and al-Tabarsi, the men behind the hadith books, and the law and creed
   books of each school with the order in which they are studied. Praise and criticism both name the scholar who said
   it. Twelve quiz questions each.
+- Four history lessons: the Umayyads and Abbasids, the Fatimids and Mamluks, the new "Ottomans, Safavids and Mughals",
+  and the modern era from the French in Egypt to the end of the caliphate. Twelve quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on

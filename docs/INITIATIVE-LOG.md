@@ -10,6 +10,10 @@ Newest first. The owner can reverse any of these.
 - Judgment calls: the app ranks nobody. Every strength and weakness is a named scholar's, and harsh verdicts between
   rivals or from pupils (al-Subki on al-Dhahabi) stay in. Whether Twelver books say that the Quran was altered is
   left for a lesson of its own.
+### History from the Umayyads to the modern states
+- The lesson on the later empires was too full and became two. Judgment calls: events are told from Muslim
+  chronicles. Where only one side's book could be opened (the Safavids, Akbar), the lesson says so. The attack on
+  al-Ta'if in 1217 AH is shown from three sides.
 
 ## 2026-12-23
 
