@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -7,6 +9,7 @@ import 'package:teaching_islam/features/feedback/feedback_store.dart';
 import 'package:teaching_islam/features/feedback/moments.dart';
 import 'package:teaching_islam/features/game/celebration.dart';
 import 'package:teaching_islam/features/game/checks.dart';
+import 'package:teaching_islam/features/game/game_screen.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/game_widgets.dart';
@@ -17,6 +20,8 @@ import 'package:teaching_islam/features/practice/question_view.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/skills/skill_store.dart';
+import 'package:teaching_islam/features/skills/skills_screen.dart';
 import 'package:teaching_islam/state/track.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -127,6 +132,43 @@ void main() {
     await tester.pageBack();
     await tester.pumpAndSettle();
     expect(find.text('0 of 4 days this week'), findsOne);
+  });
+
+  testWidgets('Your progress shows the Arabic skills once one is begun', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tester.runAsync(() => app.game.awardOnce('test', xp: 10));
+    unawaited(
+      Navigator.of(tester.element(find.byType(Scaffold).first))
+          .push(MaterialPageRoute<void>(builder: (_) => const GameScreen())),
+    );
+    await tester.pumpAndSettle();
+    final list = find.byType(Scrollable).last;
+    await tester.scrollUntilVisible(
+      find.text('How you earn XP'),
+      300,
+      scrollable: list,
+    );
+    expect(find.text('Your Arabic'), findsNothing);
+
+    await tester.runAsync(() async {
+      for (var i = 0; i < 5; i++) {
+        await app.skills.practised(Skill.writing, 'letter $i');
+      }
+    });
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.text('How these levels grow'),
+      -100,
+      scrollable: list,
+    );
+    expect(find.text('Your Arabic'), findsOneWidget);
+    expect(find.text('Writing: level 1'), findsOneWidget);
+    expect(find.text('Reading: not started yet'), findsOneWidget);
+
+    await tapAndWait(tester, find.text('How these levels grow'));
+    expect(find.byType(SkillsScreen), findsOneWidget);
   });
 
   testWidgets('the game layer can be switched off and on again', (
