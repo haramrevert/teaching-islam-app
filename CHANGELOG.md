@@ -19,7 +19,7 @@ an APK on the GitHub Releases page.
 
 ### Lessons
 - Six new lessons on worship, with 12 "Check yourself" questions each: "The full bath (ghusl)", "Dry ablution
-  (tayammum)", "The Friday prayer", "What breaks the fast", "Who is excused from fasting, and what they owe" and
+  (tayammum)", "The Friday prayer", "What breaks the fast", "Who is excused from fasting" and
   "Who receives zakat". Each of the four Sunni schools and the Ja'fari school is quoted from its own books. They stand
   on My path in the stage on worship.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
