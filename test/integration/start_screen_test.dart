@@ -47,7 +47,21 @@ void main() {
     app.track.done.add(before);
     await tester.runAsync(app.track.save);
     await tester.pumpAndSettle();
-    expect(tester.widget<MapWindow>(window).lessonId, isNot(before));
+    final next = tester.widget<MapWindow>(window).lessonId;
+    expect(next, isNot(before));
+
+    // The whole map agrees with My path about what is next, although the lesson before it
+    // was only read and its check not passed.
+    await tapAndWait(tester, window);
+    final map = tester.widget<SubjectMap>(find.byType(SubjectMap));
+    expect(map.nextId, next);
+    expect(
+      map.branches
+          .expand((b) => b.topics)
+          .firstWhere((t) => t.id == next)
+          .state,
+      TopicState.open,
+    );
     expect(tester.takeException(), isNull);
   });
 

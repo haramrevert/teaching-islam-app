@@ -7,7 +7,6 @@ import '../../theme/app_colors.dart';
 import '../../theme/app_look.dart';
 import '../game/game_store.dart';
 import '../game/skill_tree.dart';
-import '../game/skill_tree_view.dart';
 import '../game/trees_screen.dart';
 import '../map/subject_map.dart';
 
@@ -33,7 +32,7 @@ class MapWindow extends StatelessWidget {
   Widget build(BuildContext context) {
     final tree = treeOf(context, lessonId);
     if (tree == null) return const SizedBox.shrink();
-    final progress = TreeProgress(context, tree);
+    final progress = TreeProgress(context, tree, onPath: lessonId);
     final c = AppColors.of(context);
     // Low enough that the next lesson's button is on the first screen of a small phone.
     // Larger text needs more room below the topic for its name.
@@ -66,7 +65,7 @@ class MapWindow extends StatelessWidget {
                   // it was passed, not a second time here.
                   key: ValueKey((lessonId, progress.passed)),
                   color: tree.color,
-                  branches: _withNextOpen(progress.branches),
+                  branches: progress.branches,
                   nextId: lessonId,
                   onTopic: (_) {},
                   onBranchTest: (_) {},
@@ -81,33 +80,11 @@ class MapWindow extends StatelessWidget {
     );
   }
 
-  /// The path may lead to a lesson before the ones the map puts first are passed. A lock on
-  /// the very lesson the button below opens would say the opposite of the button.
-  List<BranchLook> _withNextOpen(List<BranchLook> branches) => [
-    for (final b in branches)
-      BranchLook(
-        title: b.title,
-        topics: [
-          for (final t in b.topics)
-            t.id == lessonId && t.state == TopicState.locked
-                ? TopicLook(
-                    id: t.id,
-                    title: t.title,
-                    state: TopicState.open,
-                    read: t.read,
-                    buildsOn: t.buildsOn,
-                    links: t.links,
-                  )
-                : t,
-        ],
-        test: b.test,
-        topicsLeft: b.topicsLeft,
-      ),
-  ];
-
-  static void _open(BuildContext context, TreeDef tree) => unawaited(
+  void _open(BuildContext context, TreeDef tree) => unawaited(
     Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => TreeScreen(treeId: tree.id)),
+      MaterialPageRoute<void>(
+        builder: (_) => TreeScreen(treeId: tree.id, onPath: lessonId),
+      ),
     ),
   );
 }

@@ -27,7 +27,7 @@ import '../map/subject_map.dart';
 
 /// Where the learner stands in one tree.
 class TreeProgress {
-  TreeProgress(BuildContext context, this.tree)
+  TreeProgress(BuildContext context, this.tree, {this.onPath})
     : _game = GameScope.maybeOf(context)!,
       _track = TrackScope.of(context),
       _content = ContentScope.of(context),
@@ -38,6 +38,11 @@ class TreeProgress {
       );
 
   final TreeDef tree;
+
+  /// The next lesson on My path, for a map opened from there. The path may lead to a lesson
+  /// before the ones that the tree puts first are passed. My path opens it, so the map does
+  /// not lock it.
+  final String? onPath;
   final GameStore _game;
   final Track _track;
   final ContentRepository _content;
@@ -58,7 +63,7 @@ class TreeProgress {
       ? TopicState.passed
       : !t.written
       ? TopicState.planned
-      : tree.before(t.id).every(met)
+      : t.id == onPath || tree.before(t.id).every(met)
       ? TopicState.open
       : TopicState.locked;
 
@@ -101,6 +106,9 @@ class TreeProgress {
       for (final t in tree.written)
         if (stateOf(t) == TopicState.open) t,
     ];
+    for (final t in open) {
+      if (t.id == onPath) return t;
+    }
     for (final stage in buildRoadmap(_content.roadmap, _track)) {
       for (final step in stage.steps) {
         final t = open.where((t) => t.id == step.lessonId).firstOrNull;
@@ -424,14 +432,17 @@ class _TreeCard extends StatelessWidget {
 /// One tree: its branches from the bottom of the subject to the top, and what each topic
 /// needs.
 class TreeScreen extends StatelessWidget {
-  const TreeScreen({super.key, required this.treeId});
+  const TreeScreen({super.key, required this.treeId, this.onPath});
 
   final String treeId;
+
+  /// See [TreeProgress.onPath].
+  final String? onPath;
 
   @override
   Widget build(BuildContext context) {
     final tree = TreesScope.maybeOf(context)!.byId(treeId)!;
-    final p = TreeProgress(context, tree);
+    final p = TreeProgress(context, tree, onPath: onPath);
     final c = AppColors.of(context);
     final next = p.next;
     void onTopic(String id) {
