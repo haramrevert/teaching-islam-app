@@ -5,15 +5,558 @@
   "module": "modern",
   "order": 1,
   "stage": "specialist",
-  "title": "The colonial era and modern states",
-  "summary": "Part of “Modern era” in History.",
+  "title": "From colonial rule to modern states",
+  "summary": "Two centuries in the words of people who lived them: the French in Egypt, the Wahhabi conquest of Mecca, the attack on the slave trade, the abolition of the caliphate in 1924, and Khomeini's claim that a jurist should govern.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Muslims in 1200 AH still lived under sultans, bought and sold slaves, and many of them called the Ottoman sultan their caliph. Some two centuries later almost all of that was gone. Many Muslim lands had been ruled by Europeans and had then become states with borders, parliaments, kings or presidents.\n\nThis lesson looks at five moments of that change through the words of people who were there: the French in Egypt, the Wahhabi conquest of Mecca, the end of slavery, the end of the caliphate, and the claim of a Shia scholar to govern.\n\n**Whose account?** Al-Jabarti, Rashid Rida and Khomeini are the three names to keep. All of them took sides. Where a movement is described by its enemies, the text says so. The ideas of the modern movements have their own lesson, **Salafi, Deobandi, Barelvi, Ahmadiyya and others**."
+    },
+    {
+      "type": "text",
+      "markdown": "**The French land in Egypt, 1213 AH (1798 CE).** 'Abd al-Rahman **al-Jabarti** (d. 1237 AH) was a scholar in Cairo who kept a chronicle of his city. He opens that year like this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "179",
+          "url": "https://shamela.ws/book/11998/882",
+          "quote": "سنة ثلاث عشرة ومائتين وألف. وهي أول سني الملاحم العظيمة والحوادث الجسيمة والوقائع النازلة والنوازل الهائلة وتضاعف الشرور وترادف الأمور وتوالي المحن واختلال الزمن وانعكاس المطبوع وانقلاب الموضوع وتتابع الاهوال واختلاف احوال وفساد التدبير وحصول التدمير وعموم الخراب وتواتر الأسباب وما كان ربك مهلك القرى بظلم وأهلها مصلحون",
+          "quoteTranslation": "The year one thousand two hundred and thirteen. It is the first of the years of great battles, weighty events, calamities coming down and terrifying disasters, of evils multiplying and things following one on another, of trials without a break, of time out of order, of what is natural reversed and what is established overturned, of one terror after the other and conditions changing, of ruined government and the arrival of destruction, of general devastation and causes following one on another. And your Lord would not destroy the towns unjustly while their people were doing right [Quran 11:117]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A general who speaks like a Muslim.** Napoleon Bonaparte had a proclamation in Arabic printed and spread before his army arrived. He said he had come to punish the Mamluk lords who ruled Egypt. Al-Jabarti copied it, with the threat near its end:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "182",
+          "url": "https://shamela.ws/book/11998/885",
+          "quote": "بسم الله الرحمن الرحيم لا اله إلا الله لا ولد له ولا شريك له في ملكه من طرف الفرنساوية المبنى على أساس الحرية والتسوية",
+          "quoteTranslation": "\"In the name of God, the Merciful, the Compassionate. There is no god but God. He has no child and no partner in His kingdom. From the French, [whose state] is built on the foundation of freedom and equality ...\""
+        },
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "183",
+          "url": "https://shamela.ws/book/11998/886",
+          "quote": "قد قيل لكم: إنني ما نزلت بهذا الطرق إلا بقصد إزالة دينكم فذلك كذب صريح فلا تصدقوه وقولوا للمفترين إنني ما قدمت إليكم إلا لأخلص حقكم من يد الظالمين ... قولوا: لأمتكم أن الفرنساوية هم أيضا مسلمون مخلصون",
+          "quoteTranslation": "\"You have been told that I came down here only in order to do away with your religion. That is a plain lie. Do not believe it, and say to the slanderers that I have come to you only to rescue your right from the hands of the oppressors ... Tell your people that the French too are sincere Muslims.\""
+        },
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "184",
+          "url": "https://shamela.ws/book/11998/887",
+          "quote": "كل قرية تقوم على العسكر الفرنساوي تحرق بالنار",
+          "quoteTranslation": "\"Second article: Every village that rises against the French army will be burnt with fire.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The French were not Muslims. In Jumada al-Ula of the same year they announced a new tax on houses and property, and Cairo rose. Al-Jabarti writes that the crowd plundered the houses of Syrian and Greek Christians, and of Muslims who lived beside them, and carried off women and girls. The French fired cannons at the city and above all at the quarter around al-Azhar, put the revolt down and rode into the al-Azhar mosque, the centre of Muslim learning in the city:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "220–221",
+          "url": "https://shamela.ws/book/11998/923",
+          "quote": "ثم دخلوا إلى الجامع الأزهر وهم راكبون الخيول وبينهم المشاة كالوعول وتفرقوا بصحته ومقصورته وربطوا خيولهم بقبلته وعاثوا بالأورقة والحارات وكسروا القناديل والسهارات وهشموا خزائن الطلبة والمجاورين والكتبة ونهبوا ما وجدوه من المتاع والأواني والقصاع والودائع والمخبآت بالدواليب والخزانات ودشتوا الكتب والمصاحف وعلى الأرض طرحوها وبأرجلهم ونعالهم داسوها وأحدثوا فيه وتغوطوا وبالوا وتمخطوا وشربوا الشراب وكسروا أوانيه وألقوها بصحنه ونواحيه وكل من صادفوه به عروه ومن ثيابه أخرجوه",
+          "quoteTranslation": "Then they entered the mosque of al-Azhar riding on horses, with foot soldiers among them like mountain goats. They spread through its courtyard and its prayer enclosure and tied up their horses at its prayer niche. They wreaked havoc in the galleries and lanes, broke the lamps and night lights, smashed the chests of the students, residents and scribes, and plundered the belongings, dishes, bowls, deposits and hidden things that they found in the cupboards and chests. They scattered the books and copies of the Quran, threw them on the ground and trod on them with their feet and shoes. They relieved themselves in it, urinated and spat. They drank wine, broke its vessels and threw them about its courtyard and its corners. Whoever they met in it they stripped and took his clothes from him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Wonder as well as anger.** The same al-Jabarti went to see the library and workshops of the French scholars. Of their studies he writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "234",
+          "url": "https://shamela.ws/book/11998/937",
+          "quote": "واجتهاد كبير في معرفة اللغة والمنطق ويدأبون في ذلك الليل والنهار",
+          "quoteTranslation": "[They have] a great zeal for the knowledge of language and logic, and work at that hard by night and by day."
+        },
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "2",
+          "page": "236",
+          "url": "https://shamela.ws/book/11998/939",
+          "quote": "وتراكيب غريبة ينتج منها نتائج لا يسعها عقول أمثالنا",
+          "quoteTranslation": "[On their experiments with electricity:] ... and strange combinations that give results which minds like ours cannot grasp."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The French left after three years. In the century that followed, France, Britain, Russia, the Netherlands and others took control of most lands with Muslim populations."
+    },
+    {
+      "type": "text",
+      "markdown": "**A movement from the Arabian desert.** In central Arabia the Hanbali preacher Muhammad ibn 'Abd al-Wahhab (d. 1206 AH) had allied himself with the local ruling family, the House of Sa'ud. Their followers held that many Muslims had slipped into **shirk**, worshipping others beside God, by calling on the dead for help. They called themselves *the people of tawhid*, of God's oneness. Others called them **Wahhabis**, after the preacher.\n\nIn 1218 AH (1803 CE) their army entered Mecca. The preacher's son 'Abd Allah was there and wrote down his side of it. He says that the people of the city had asked for safe-conduct, and that the soldiers shed no blood except that of sacrificial animals. Their commander named two points of dispute to the scholars. One was that commanding right and forbidding wrong had died out there except for the name. The other was the reason for the fighting:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-durar-al-saniyya-najd",
+          "volume": "1",
+          "page": "223",
+          "url": "https://shamela.ws/book/3055/217",
+          "quote": "وعرض الأمير - رحمه الله - على العلماء ما نطلب من الناس ونقاتلهم عليه، وهو إخلاص التوحيد لله تعالى وحده",
+          "quoteTranslation": "The commander, God have mercy on him, put before the scholars what we ask of people and fight them for. It is to devote God's oneness sincerely to God alone."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He is just as clear about where the line runs. The scholars of Mecca, he says, swore that they no longer doubted this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-durar-al-saniyya-najd",
+          "volume": "1",
+          "page": "224",
+          "url": "https://shamela.ws/book/3055/218",
+          "quote": "من قال: يا رسول الله صلى الله عليه وسلم، أو يا ابن عباس، أو يا عبد القادر، أو غيرهم من المخلوقين، طالبا بذلك دفع شر، أو جلب خير، من كل ما لا يقدر عليه إلا الله تعالى ... أنه مشرك شركا أكبر، يهدر دمه، ويبيح ماله، وإن كان يعتقد أن الفاعل المؤثر في تصريف الكون، هو الله تعالى وحده، لكنه قصد المخلوقين بالدعاء، متشفعا بهم",
+          "quoteTranslation": "Whoever says \"O Messenger of God\", or \"O Ibn 'Abbas\", or \"O 'Abd al-Qadir\", or [calls on] another created being, asking by that for an evil to be driven off or a good to be brought, in anything that only God Most High can do ... is guilty of the greater shirk. That makes it lawful to shed his blood and to take his property, even if he believes that the one who acts and brings about what happens in the world is God Most High alone, but turns to created beings with his call, seeking their intercession."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Then they pulled down the domes and tombs of Mecca. They also required everyone to follow one of the four Sunni schools:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-durar-al-saniyya-najd",
+          "volume": "1",
+          "page": "233",
+          "url": "https://shamela.ws/book/3055/227",
+          "quote": "وإنما هدمنا بيت السيدة خديجة، وقبة المولد، وبعض الزوايا المنسوبة لبعض الأولياء، حسما لتلك المادة، وتنفيرا عن الإشراك بالله ما أمكن",
+          "quoteTranslation": "We only destroyed the house of the lady Khadija [Muhammad's first wife], the dome of the birthplace [of Muhammad] and some of the lodges named after certain friends of God in order to cut that matter off, and to scare people away from giving God partners as far as possible."
+        },
+        {
+          "kind": "book",
+          "book": "al-durar-al-saniyya-najd",
+          "volume": "1",
+          "page": "227",
+          "url": "https://shamela.ws/book/3055/221",
+          "quote": "ولا نقرهم ظاهرا على شيء من مذاهبهم الفاسدة، بل نجبرهم على تقليد أحد الأئمة الأربعة",
+          "quoteTranslation": "[On Shia, Zaydis and others:] We do not let them openly keep any of their corrupt doctrines, but force them to follow one of the four imams."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Their opponents said that they called everyone outside their movement an unbeliever. 'Abd Allah lists this among the things that are told about them as lies, and gives his answer (first quote). Further on in the same letter he says whom they do call unbelievers (second quote). He then excuses the dead of earlier times as people who were mistaken:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-durar-al-saniyya-najd",
+          "volume": "1",
+          "page": "229–230",
+          "url": "https://shamela.ws/book/3055/223",
+          "quote": "وأنا نكفر الناس على الإطلاق أهل زماننا، ومن بعد الستمائة، إلا من هو على ما نحن عليه ... جوابنا في كل مسألة من ذلك: سبحانك هذا بهتان عظيم، فمن روى عنا شيئا من ذلك، أو نسبه إلينا، فقد كذب علينا وافترى",
+          "quoteTranslation": "[They say of us:] that we call people unbelievers without exception, those of our time and those after the year six hundred, except whoever holds what we hold ... Our answer to every point of this was: 'Glory be to You, this is a great slander.' Whoever passes on any of it from us, or ascribes it to us, has lied about us and made it up."
+        },
+        {
+          "kind": "book",
+          "book": "al-durar-al-saniyya-najd",
+          "volume": "1",
+          "page": "234–235",
+          "url": "https://shamela.ws/book/3055/228",
+          "quote": "ونحن نقول فيمن مات: تلك أمة قد خلت، ولا نكفر إلا من بلغته دعوتنا للحق، ووضحت له المحجة، وقامت عليه الحجة، وأصر مستكبرا معاندا، كغالب من نقاتلهم اليوم، يصرون على ذلك الإشراك، ويمتنعون من فعل الواجبات، ويتظاهرون بأفعال الكبائر والمحرمات ; وغير الغالب إنما نقاتله لمناصرته من هذه حاله، ورضاه به",
+          "quoteTranslation": "We say about those who have died: 'That is a community that has passed away' [Quran 2:134]. We call no one an unbeliever except one whom our call to the truth has reached, to whom the way has been made plain and against whom the proof has been established, and who persists in arrogance and stubbornness, like most of those whom we fight today. They insist on that giving of partners, refuse to do the duties and openly commit grave sins and forbidden things. The others, who are not the majority, we fight only because they help those who are like this and are content with it."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What happened when the same army took al-Ta'if, near Mecca, in 1217 AH?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "'Abd Allah, son of Ibn 'Abd al-Wahhab",
+              "tradition": "sunni",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "He says that his side does not kill women and children or enslave Arabs. He says that some Bedouin destroyed books there and were rebuked for it. His side destroys no books, he writes, except those that lead people into shirk or harm their beliefs.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-durar-al-saniyya-najd",
+              "volume": "1",
+              "page": "229",
+              "url": "https://shamela.ws/book/3055/223",
+              "quote": "أنا لا نرى سبي العرب، ولم نفعله، ولم نقاتل غيرهم، ولا نرى قتل النساء والصبيان",
+              "quoteTranslation": "We do not hold that Arabs may be enslaved, and we have not done it. We have not fought any others. And we do not hold that women and children may be killed."
+            },
+            {
+              "kind": "book",
+              "book": "al-durar-al-saniyya-najd",
+              "volume": "1",
+              "page": "228",
+              "url": "https://shamela.ws/book/3055/222",
+              "quote": "وما اتفق لبعض البدو، في إتلاف بعض كتب أهل الطائف، إنما صدر منه لجهله، وقد زجر هو وغيره عن مثل ذلك",
+              "quoteTranslation": "As for what happened with some Bedouin, that they destroyed some books of the people of al-Ta'if, it came from the man who did it only out of ignorance. He and others have been rebuked for such things."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Ahmad Zayni Dahlan, an opponent",
+              "tradition": "sunni",
+              "madhab": "shafii"
+            }
+          ],
+          "position": "The people of the town were killed, women and children too.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "fitnat-al-wahhabiyya",
+              "page": "11",
+              "quote": "ثم تملكوه وقتلوا أهله رجالا ونساء وأطفالا ولا نجا منهم إلا القليل ونهبوا جميع أموالهم",
+              "quoteTranslation": "Then they took it and killed its people, men, women and children. Only a few of them escaped. And they plundered all their property."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "al-Jabarti",
+              "tradition": "sunni",
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "From letters that reached Cairo: the men were killed, the women and children taken captive.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ajaib-al-athar",
+              "volume": "2",
+              "page": "554",
+              "url": "https://shamela.ws/book/11998/1261",
+              "quote": "فأخذ البلدة الوهابيون واستولوا عليها عنوة وقتلوا الرجال وأسروا النساء والاطفال وهذا دأبهم مع من يحاربهم",
+              "quoteTranslation": "So the Wahhabis took the town and seized it by force. They killed the men and took the women and children captive. This is their custom with those who fight them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Defeat and return.** (Of the two critics above, Dahlan, d. 1304 AH, was a mufti of Mecca who wrote long after the event to refute the movement. Al-Jabarti wrote at the time, but in Cairo.)\n\nThe Ottoman sultan had lost the holy cities. His governor in Egypt sent armies, and in 1233 AH they took the Saudi capital. Al-Jabarti calls its ruler 'Abd Allah ibn Mas'ud, though his family name is Sa'ud. He reports the end of the ruler and his men, and counts them among the martyrs:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "3",
+          "page": "600",
+          "url": "https://shamela.ws/book/11998/1969",
+          "quote": "أنه لما وصل إلى إسلامبول طافوا به البلدة وقتلوه عند باب همايون وقتلوا اتباعه أيضا في نواح متفرقة فذهبوا مع الشهداء",
+          "quoteTranslation": "When he reached Istanbul they led him around the city and killed him at the Humayun Gate. They killed his followers as well, in different places, and they went with the martyrs."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The House of Sa'ud built two more states. The third took Mecca in 1343 AH and became the Kingdom of Saudi Arabia, which holds to the teaching of Ibn 'Abd al-Wahhab's school."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "رِقّ",
+        "transliteration": "riqq",
+        "translation": "slavery"
+      },
+      "terms": [
+        "riqq"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Slavery comes under question.** All law books regulated slavery, and none of the old schools had abolished it. But the rules were often ignored too. In Morocco the historian al-Nasiri (d. 1315 AH) attacked the trade in black Africans with arguments from Islamic law:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-istiqsa",
+          "volume": "5",
+          "page": "131",
+          "url": "https://shamela.ws/book/6627/991",
+          "quote": "وبهذا يظهر لك شناعة ما عمت به البلوى ببلاد المغرب من لدن قديم من استرقاق أهل السودان مطلقا وجلب القطائع الكثيرة منهم في كل سنة وبيعهم في أسواق المغرب حاضرة وبادية يسمسرون بها كما تسمسر الدواب ... حتى صار كثير من العامة يفهمون أن موجب الاسترقاق شرعا هو اسوداد اللون وكونه مجلوبا من تلك الناحية وهذا لعمر الله من أفحش المناكر وأعظمها في الدين إذ أهل السودان قوم مسلمون فلهم ما لنا وعليهم ما علينا",
+          "quoteTranslation": "By this you see how repulsive is the evil that has spread over the lands of the Maghrib from of old: that the people of the Sudan [black Africa] are enslaved without distinction, that great herds of them are brought in every year and sold in the markets of the Maghrib, in town and country, where they are hawked as beasts are hawked ... until many of the common people have come to think that the reason in law for enslaving is a black colour and being brought from that region. This, by God's life, is one of the foulest and greatest wrongs in religion. For the people of the Sudan are a Muslim people. They have the rights that we have and the duties that we have."
+        },
+        {
+          "kind": "book",
+          "book": "al-istiqsa",
+          "volume": "5",
+          "page": "131",
+          "url": "https://shamela.ws/book/6627/991",
+          "quote": "والأصل في نوع الإنسان هو الحرية والخلو عن موجب الاسترقاق",
+          "quoteTranslation": "The basic state of the human race is freedom and the absence of any reason for enslavement."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He argued that buying these people was forbidden, and that the lawful cause of enslavement, captivity in jihad, no longer existed in his day (first quote). He did not say that slavery as such was forbidden. The Syrian reformer al-Kawakibi (d. 1320 AH) turned to the European powers. He gave their consuls and embassies advice on how to end the slave trade to Mecca, where the slave market was still open, and passed on the view of a scholar he does not name. Among the measures that this scholar proposed was that Europe should speak ill of the looks and character of the black slaves in the palaces of princes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-istiqsa",
+          "volume": "5",
+          "page": "133–134",
+          "url": "https://shamela.ws/book/6627/993",
+          "quote": "لم يبق لنا توقف في أن الإقدام على شراء هذا الصنف محظور في الشرع ... فإن سبب الاسترقاق الشرعي الذي كان على عهد النبي صلى الله عليه وسلم والسلف الصالح مفقود اليوم وهو السبي الناشئ عن الجهاد المقصود به إعلاء كلمة الله تعالى وسوق الناس إلى دينه",
+          "quoteTranslation": "[Since free birth is the rule and most of these people are Muslims,] we no longer have any doubt that to go and buy this kind of people is forbidden by the law ... For the lawful cause of enslavement, as it was in the time of the Prophet, God bless him and give him peace, and of the pious early generations, is missing today. That is the taking of captives that arises from a jihad whose aim is to raise the word of God Most High and to lead people to His religion."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "8",
+          "page": "841",
+          "url": "https://shamela.ws/book/6947/1715",
+          "quote": "بمنع بيع الرقيق علنا حتى في سوقه المخصوص في مكة المسمى (الدكة) كما هو الآن",
+          "quoteTranslation": "[The embassies in Istanbul should press the Ottoman government to make the government of the Hijaz] forbid the public sale of slaves, even in its special market in Mecca called al-Dakka, as it is now."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "8",
+          "page": "841",
+          "url": "https://shamela.ws/book/6947/1715",
+          "quote": "إن الدين الإسلامي جوز الرق كسائر الأديان ... أنه ضيق دائرة الرق جدا بحيث يظهر بكل وضوح أن قصد الشريعة الإسلامية إبطال الرق أساسا بالتدريج",
+          "quoteTranslation": "The religion of Islam permitted slavery, like the other religions ... It narrowed the circle of slavery very much, so that it appears with all clarity that the aim of the Islamic law is to abolish slavery at its root, step by step."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Muhammad **Rashid Rida** (d. 1354 AH), a Syrian scholar in Cairo, printed this in his journal al-Manar and added:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "8",
+          "page": "841",
+          "url": "https://shamela.ws/book/6947/1715",
+          "quote": "والإسلام لم يأمر بالرق ولا جعله فرضا ولا سنة، وإنما هو شيء كان عليه الناس من جميع الأمم فوضع له من الأحكام ما يمحوه مع الحكمة",
+          "quoteTranslation": "Islam did not command slavery and did not make it a duty or a recommended practice. It was only something that people of all nations were engaged in, and Islam laid down rules for it that wipe it out with wisdom."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "European governments pressed for abolition as well, and one state after another made slavery illegal. Saudi Arabia did so in 1962 CE. The chapters on slaves are still in the old law books."
+    },
+    {
+      "type": "text",
+      "markdown": "**The last caliph, 1342 AH (1924 CE).** After the First World War the Ottoman Empire broke up. In Turkey a national assembly took power, first left the caliph 'Abd al-Majid without any authority, and then abolished his office and expelled him. On 19 Sha'ban 1342 AH (25 March 1924) leading scholars met in Cairo under the shaykh of al-Azhar. Many Muslims were shocked at the abolition. The scholars called both steps innovations, and also ruled on the caliph himself. They did not give up the office: they called for a congress of all Muslim peoples in Cairo, to decide who should hold it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "25",
+          "page": "367",
+          "url": "https://shamela.ws/book/6947/3471",
+          "quote": "وقد أحدث الأتراك بعملهم هذا بدعة ما كان يعرفها المسلمون من قبل , ثم أضافوا إليها بدعة أخرى وهي إلغاء مقام الخلافة ... لم تكن خلافة الأمير عبد المجيد - والحالة هذه - خلافة شرعية , فإن الدين الإسلامي لا يعرف الخليفة بهذا المعنى الذي حدد له ورضيه , ولم تكن بيعة المسلمين له بيعة صحيحة شرعا",
+          "quoteTranslation": "\"By this act the Turks brought in an innovation that the Muslims had not known before. Then they added another innovation to it, which is the abolition of the office of the caliphate ... The caliphate of the prince 'Abd al-Majid, in these circumstances, was not a caliphate according to the law. The religion of Islam does not know the caliph in this sense that was set for him and that he accepted. And the pledge of the Muslims to him was not a pledge valid in law.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خِلَافَة",
+        "transliteration": "khilāfa",
+        "translation": "caliphate"
+      },
+      "terms": [
+        "khilafa"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does Islam need a caliph?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Rashid Rida",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Yes. Appointing one is a duty of the law.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-khilafa-rida",
+              "page": "18",
+              "url": "https://shamela.ws/book/9682/12",
+              "quote": "أجمع سلف الأمة، وأهل السنة، وجمهور الطوائف الأخرى على أن نصب الإمام - أي توليته على الأمة - واجب على المسلمين شرعا لا عقلا فقط كما قال بعض المعتزلة",
+              "quoteTranslation": "The early generations of the community, the Sunnis and most of the other groups agreed that setting up the imam, that is, giving him authority over the community, is a duty for the Muslims by the revealed law, and not by reason alone, as some of the Mu'tazila said."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "'Ali 'Abd al-Raziq, a judge and al-Azhar scholar",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "No. Religion leaves the form of government to reason, and Muslims have no need of a caliph.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "naqd-islam-wa-usul-al-hukm",
+              "quote": "والخلافة ليست في شيء من الخطط الدينية، كلا ولا القضاء ولا غيرها من وظائف الحكم ومراكز الدولة، وإنما تلك كلها خطط سياسية صرفة لا شأن للدين بها، فهو لم يعرفها ولم ينكرها، ولا أمر بها ولا نهى عنها، وإنما تركها لنا لنرجع فيها إلى أحكام العقل وتجارب الأمم وقواعد السياسة",
+              "quoteTranslation": "The caliphate is in no way one of the religious offices, no, and neither is the post of judge or any other of the functions of government and positions of state. All of these are purely political offices with which religion has nothing to do. It neither recognised them nor rejected them, neither commanded them nor forbade them. It only left them to us, so that we turn in them to the judgements of reason, the experiences of nations and the rules of politics."
+            },
+            {
+              "kind": "book",
+              "book": "naqd-islam-wa-usul-al-hukm",
+              "quote": "فليس بنا من حاجة إلى تلك الخلافة لأمور ديننا ولا لأمور دنيانا، ولو شئنا لقلنا أكثر من ذلك، فإنما كانت الخلافة ولم تزل نكبة على الإسلام وعلى المسلمين، وينبوع شر وفساد",
+              "quoteTranslation": "We have no need of that caliphate for the matters of our religion, nor for the matters of our worldly life. If we wished we could say more than that. For the caliphate was, and still is, only a disaster for Islam and the Muslims, and a spring of evil and corruption."
+            }
+          ],
+          "reasoning": "He wrote in 1925. His words are taken here from the refutation by al-Khidr Husayn, which quotes them passage by passage."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The book cost him his position. The highest scholars of al-Azhar tried him, and Rida, who had called on al-Azhar not to stay silent about the book, printed the sentence as a clear victory:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "26",
+          "page": "363",
+          "url": "https://shamela.ws/book/6947/3559",
+          "quote": "حكمنا نحن شيخ الجامع الأزهر بإجماع أربعة وعشرين عالما معنا من هيئة كبار العلماء بإخراج الشيخ علي عبد الرازق أحد علماء الجامع الأزهر والقاضي الشرعي بمحكمة المنصورة الابتدائية الشرعية، ومؤلف كتاب (الإسلام وأصول الحكم) من زمرة العلماء",
+          "quoteTranslation": "\"We, the shaykh of the mosque of al-Azhar, with the unanimous agreement of twenty-four scholars with us from the council of senior scholars, have sentenced shaykh 'Ali 'Abd al-Raziq, one of the scholars of the mosque of al-Azhar, judge of the law at the first-level religious court of al-Mansura and author of the book 'Islam and the Foundations of Government', to be expelled from the ranks of the scholars.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "No new caliph was agreed on. The Muslim lands became separate states, and scholars and politicians went on arguing about what makes a state Islamic. The strongest new answer from the Shia side came from Iran."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وِلَايَة ٱلْفَقِيه",
+        "transliteration": "wilāyat al-faqīh",
+        "translation": "the authority of the jurist"
+      },
+      "terms": [
+        "wilayat-al-faqih"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who rules while the imam is hidden?** Twelvers believe that the twelfth imam has been hidden since the third century AH and that he is the rightful ruler. Until he returns someone has to judge, teach and look after orphans, and Twelver books give such tasks to the jurists. Do they also have the right to govern? Ruhollah **Khomeini** (d. 1409 AH), a scholar of law who taught in Qom, said yes. By *matters of government* he means, as he writes just before the lines quoted here, such things as carrying out the fixed punishments, judging and collecting taxes."
+    },
+    {
+      "type": "positions",
+      "question": "How far does the authority of a Twelver jurist go?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Khomeini",
+              "tradition": "twelver"
+            }
+          ],
+          "position": "He takes the hidden imam's place in government, except for starting a jihad. Jurists must take this up when they have the power and need not fear unjust rulers, and otherwise as far as they can. People must help them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tahrir-al-wasila",
+              "volume": "1",
+              "page": "452",
+              "quote": "فى عصر غيبة ولى الامر وسلطان العصر عجل الله فرجه الشريف كان نوابه العامة وهم الفقهاء الجامعون لشرائط الفتوى والقضاء قائمين مقامه فى إجراء السياسات وسائر ما للامام عليه السلام إلا البدأة بالجهاد ... يجب كفاية على النواب العامة القيام بالامور المتقدمة مع بسط يدهم وعدم الخوف من حكام الجور، وبقدر الميسور مع الامكان ... يجب على الناس كفاية مساعدة الفقهاء فى إجراء السياسات وغيرها من الحسبيات التى من مختصاتهم فى عصر الغيبة مع الامكان ومع عدمه فبمقدار الميسور الممكن",
+              "quoteTranslation": "In the age in which the holder of authority and ruler of the age [the twelfth imam] is hidden, God hasten his noble relief, his general deputies stand in his place in carrying out matters of government and everything else that belongs to the imam, except for starting a jihad. They are the jurists who meet the conditions for giving legal opinions and judging ... It is a duty that must be met by enough of the general deputies to take up these matters when their hands are free and they need not fear unjust rulers, and otherwise as far as they are able ... It is a duty that must be met by enough people to help the jurists in carrying out matters of government and the other public duties that belong to the jurists alone while the imam is hidden, when it is possible, and when it is not, as far as can be managed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Murtada al-Ansari, a leading Twelver jurist a century earlier",
+              "tradition": "twelver"
+            }
+          ],
+          "position": "It cannot be proved that people must obey the jurist as they obey the imam. He gives legal opinions and judges. Matters that have to be taken to someone in charge, such as looking after the property of orphans, are taken to him, if it is settled that they must be done at all. Where that is in doubt, as with carrying out the fixed punishments without the imam, these texts do not give him the right, and he needs another proof.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-makasib-ansari",
+              "volume": "3",
+              "page": "553",
+              "quote": "لعدم سلطنة الفقيه على أموال الناس وأنفسهم إلا في موارد قليلة بالنسبة إلى موارد عدم سلطنته ... فإقامة الدليل على وجوب طاعة الفقيه كالإمام عليه السلام - إلا ما خرج بالدليل - دونه خرط القتاد",
+              "quoteTranslation": "... because the jurist has no power over the property and persons of people, except in cases that are few compared with the cases in which he has no power ... To bring proof that the jurist must be obeyed like the imam, peace be upon him, apart from what is excluded by proof, is harder than stripping a thorn bush with the bare hand!"
+            },
+            {
+              "kind": "book",
+              "book": "al-makasib-ansari",
+              "volume": "3",
+              "page": "555",
+              "quote": "وأما الحوادث الواقعة فارجعوا فيها إلى رواة حديثنا، فإنهم حجتي عليكم وأنا حجة الله. فإن المراد ب الحوادث ظاهرا: مطلق الأمور التي لا بد من الرجوع فيها عرفا أو عقلا أو شرعا إلى الرئيس، مثل النظر في أموال القاصرين لغيبة أو موت أو صغر أو سفه",
+              "quoteTranslation": "[From a letter of the hidden imam:] \"As for the events that happen, turn in them to those who pass on our hadith, for they are my proof to you and I am the proof of God.\" What is meant by \"the events\" is, on the face of it, all matters in which one has to turn to the chief, by custom, by reason or by the law, such as looking after the property of those who cannot do so themselves because they are absent, dead, under age or weak of mind."
+            },
+            {
+              "kind": "book",
+              "book": "al-makasib-ansari",
+              "volume": "3",
+              "page": "557",
+              "quote": "ما دل عليه هذه الأدلة هو ثبوت الولاية للفقيه في الأمور التي يكون مشروعية إيجادها في الخارج مفروغا عنها، بحيث لو فرض عدم الفقيه كان على الناس القيام بها كفاية. وأما ما يشك في مشروعيته كالحدود لغير الإمام، وتزويج الصغيرة لغير الأب والجد، وولاية المعاملة على مال الغائب بالعقد عليه ... فلا يثبت من تلك الأدلة مشروعيتها للفقيه، بل لا بد للفقيه من استنباط مشروعيتها من دليل آخر",
+              "quoteTranslation": "What these proofs show is that the jurist has authority in matters of which it is already settled that the law wants them done, so that if there were no jurist, enough of the people would have to see to them. As for that whose lawfulness is in doubt, such as the fixed punishments for anyone but the imam, marrying off a girl who is under age for anyone but the father and the grandfather, and trading with the property of an absent man by making a contract over it ... these proofs do not establish that it is lawful for the jurist. The jurist must derive its lawfulness from another proof."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In 1979 CE a revolution in which many groups took part brought down the shah of Iran. The Islamic Republic that followed wrote Khomeini's doctrine into its constitution and made him its highest authority. Many Twelver scholars accept the doctrine. Others keep to a narrower view like that of al-Ansari."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Within about two hundred years Muslims met European armies and machines, saw tombs in Mecca pulled down in the name of God's oneness, gave up legal slavery and lost the caliphate. At each step Muslims disagreed with other Muslims, and they did so with arguments from the same Quran, law books and history. What a state needs in order to be Islamic, and whether it must be, stayed an open dispute among them."
     }
   ],
+  "terms": [
+    "riqq",
+    "khilafa",
+    "wilayat-al-faqih"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The introductions and link paragraphs have no quote of their own: the length of the French stay in Egypt, that the old law schools regulated slavery without abolishing it, the spread of colonial rule, the fall of the Saudi capital in 1233 AH, the three Saudi states and 1343 AH, the legal end of slavery (Saudi Arabia 1962), the events in Turkey before the Cairo meeting of March 1924, and the Iranian revolution and constitution of 1979.",
+      "The caliphate and Iranian sections were not checked against a Turkish or Iranian state source. No text by the Turkish assembly could be quoted.",
+      "'Ali 'Abd al-Raziq's own book could not be opened. His words are taken from the refutation by Muhammad al-Khidr Husayn, which gives them in quotation marks with page numbers of the original.",
+      "Al-Manar does not name the scholar whom al-Kawakibi quotes on slavery. A note in the journal says that he meant \"the Teacher and Imam\", the usual title of Muhammad 'Abduh.",
+      "Tahrir al-wasila, al-Makasib, Fitnat al-Wahhabiyya and the refutation of 'Abd al-Raziq were checked in the OpenITI copies only; page links are still to be added.",
+      "That the Saudi army shed no blood in Mecca is known here only from 'Abd Allah's own account.",
+      "What happened in al-Ta'if when the third Saudi state took the region in 1343 AH is not told here, because no source on it has been opened."
+    ]
   }
 }

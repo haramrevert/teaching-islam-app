@@ -32,7 +32,7 @@
       "answers": [
         0
       ],
-      "explain": "Six months from the wedding is the shortest time. All five schools reckon with six months.",
+      "explain": "Six months from the wedding is the shortest time. All five schools reckon with about six months.",
       "ref": {
         "block": 3,
         "position": 0,
@@ -120,7 +120,7 @@
     },
     {
       "id": "zina-claim",
-      "prompt": "A man and an unmarried woman both say that he is the father of the child she has borne, from zina. What do the five manuals and commentaries quoted here answer?",
+      "prompt": "A man and an unmarried woman both say that he is the father of the child she has borne, from zina. What do the books of all five schools quoted here answer?",
       "options": [
         "The law does not count the child as his",
         "The child is his, because both agree",
@@ -152,7 +152,7 @@
       ],
       "explain": "The words leave out adoption only. The wife of a son by milk stays forbidden.",
       "ref": {
-        "block": 12,
+        "block": 13,
         "source": 2,
         "find": "drop any regard for adoption"
       }
@@ -171,14 +171,14 @@
       ],
       "explain": "It is a duty when the child would probably die. The child is free, and the public treasury pays for it.",
       "ref": {
-        "block": 13,
+        "block": 14,
         "source": 0,
         "find": "If he thinks it most likely that he would perish, it is a duty"
       }
     },
     {
       "id": "eight",
-      "prompt": "Parents separate. Their son is eight and healthy. Which two books let him choose where to live?",
+      "prompt": "Parents separate. Their son is eight and healthy. Both parents are free Muslims of good conduct, and the mother has not married again. Which two books let him choose where to live?",
       "options": [
         "The Minhaj (Shafi'i)",
         "The 'Umda (Hanbali)",
@@ -192,7 +192,7 @@
       "multiple": true,
       "explain": "The Hidaya does not ask the child. In the Risala he stays with his mother until puberty.",
       "ref": {
-        "block": 16,
+        "block": 17,
         "position": 3,
         "source": 0,
         "find": "When the boy reaches seven years, he is given the choice"
@@ -200,7 +200,7 @@
     },
     {
       "id": "remarried",
-      "prompt": "A mother lost custody because she married a stranger and lived with him. Now that marriage has ended in divorce. In which book does her right stay lost?",
+      "prompt": "A mother lost custody because she married a stranger and lived with him. The child's grandmother took over. She is alive and has no husband. Now the mother's new marriage has ended in divorce. In which book does her right stay lost?",
       "options": [
         "Khalil's Mukhtasar (Maliki)",
         "The Hidaya (Hanafi)",
@@ -210,9 +210,9 @@
       "answers": [
         0
       ],
-      "explain": "In the other three her right comes back once the obstacle is gone.",
+      "explain": "In Khalil's book it would come back if the grandmother had died or married. In the other three her right comes back once the obstacle is gone.",
       "ref": {
-        "block": 18,
+        "block": 19,
         "position": 1,
         "source": 0,
         "find": "It does not return after divorce"
@@ -220,7 +220,7 @@
     },
     {
       "id": "free-nurse",
-      "prompt": "A divorced mother asks for the usual nursing wage. The father has found a woman who would do it for nothing. Which books still put the mother first?",
+      "prompt": "A mother whose divorce is final asks for the usual nursing wage. The child would take another breast too. The father has found a woman who would do it for nothing. Which books still put the mother first?",
       "options": [
         "The Kafi (Hanbali)",
         "Al-Dardir's commentary (Maliki)",
@@ -234,7 +234,7 @@
       "multiple": true,
       "explain": "The Shara'i' and, in its more evident view, the Minhaj let the father choose the free nurse.",
       "ref": {
-        "block": 23,
+        "block": 24,
         "position": 3,
         "source": 0,
         "find": "whether the father finds a woman who will nurse it freely or not"

@@ -38,10 +38,26 @@ screen() {
     adb shell cat /sdcard/screen.xml
 }
 
-# The app must open from nothing every time, within 20 seconds.
-for start in 1 2 3 4 5; do
+# Opens the app from nothing. Now and then the emulator's Android itself stops answering
+# for a while, and "am start" says nothing at all, not even an error. Then this waits until
+# Android answers and opens the app once more. If Android did answer, nothing is repeated,
+# so an app that starts badly still fails.
+open_from_nothing() {
   adb shell pm clear "$APP" > /dev/null
   STARTED=$(adb shell am start -W -n "$APP/.MainActivity" 2>&1)
+  [ -n "${STARTED//[[:space:]]/}" ] && return
+  echo "::warning::Android did not answer when the app was opened; waiting for it and opening once more"
+  for ((w = 0; w < 30; w++)); do
+    adb shell dumpsys activity activities 2> /dev/null | grep -q ResumedActivity && break
+    sleep 2
+  done
+  adb shell pm clear "$APP" > /dev/null
+  STARTED=$(adb shell am start -W -n "$APP/.MainActivity" 2>&1)
+}
+
+# The app must open from nothing every time, within 20 seconds.
+for start in 1 2 3 4 5; do
+  open_from_nothing
   grep TotalTime <<< "$STARTED"
   for ((t = 0; t < 10; t++)); do
     screen | grep -q 'Are you Muslim' && continue 2
