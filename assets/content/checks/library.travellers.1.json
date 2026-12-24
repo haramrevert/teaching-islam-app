@@ -1,0 +1,233 @@
+{
+  "lesson": "library.travellers.1",
+  "questions": [
+    {
+      "id": "fadlan-task",
+      "prompt": "What was Ibn Fadlan appointed to do among the Bulghars?",
+      "options": [
+        "To buy furs for the caliph",
+        "To read out the letter, hand over the gifts and oversee the teachers",
+        "To lead an army against the Rus",
+        "To draw a map of the Volga"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He tells this about himself at the start of his book.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "read the letter"
+      }
+    },
+    {
+      "id": "rus-washing",
+      "prompt": "By which rules did Ibn Fadlan judge the washing of the Rus?",
+      "options": [
+        "By the rules of the Rus",
+        "By the advice of a doctor",
+        "By the rules of his own religion",
+        "By the customs of India"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He complains that they do not wash after sex, as a Muslim must.",
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "after sex"
+      }
+    },
+    {
+      "id": "rus-retort",
+      "prompt": "Why did the man of the Rus call the Arabs fools?",
+      "options": [
+        "They put the person they love into the earth, where worms eat him",
+        "They burn their dead on ships",
+        "They do not trade by the river",
+        "They wash too often"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Fadlan wrote the insult to his own people down.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "worms eat him"
+      }
+    },
+    {
+      "id": "yaqut-ice",
+      "prompt": "How did Yaqut test what Ibn Fadlan wrote about the ice?",
+      "options": [
+        "He asked the caliph in Baghdad",
+        "He looked it up in the Quran",
+        "He asked a man of the Rus",
+        "He had seen the river himself and asked the people there"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says the ice is five spans thick at the most.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "five spans"
+      }
+    },
+    {
+      "id": "customs",
+      "prompt": "What did Ibn Jubayr complain about at Alexandria?",
+      "options": [
+        "The ship was sent back to Spain",
+        "Pilgrims paid zakat and nobody asked whether a year had passed",
+        "The officers refused to write names down",
+        "Pilgrims were given too much food"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He adds that Saladin would have ended it if he had known.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "without being asked whether a year"
+      }
+    },
+    {
+      "id": "william",
+      "prompt": "What does Ibn Jubayr report about the king of Sicily?",
+      "options": [
+        "He had become a Muslim in public",
+        "He had closed all the mosques",
+        "He employed Muslims and could read and write Arabic",
+        "He refused to speak to Muslims"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He calls the king a polytheist and still reports it.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "reads and writes Arabic"
+      }
+    },
+    {
+      "id": "juzayy",
+      "prompt": "What does Ibn Juzayy say about the stories in Ibn Battuta's book?",
+      "options": [
+        "He set them down without testing whether they are true",
+        "He took out all that he doubted",
+        "He had travelled along and seen it all",
+        "He made them up for the sultan"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He adds that the traveller's own words show what is less certain.",
+      "ref": {
+        "block": 17,
+        "source": 1,
+        "find": "not gone into any search"
+      }
+    },
+    {
+      "id": "church",
+      "prompt": "What does Ibn Battuta say about the great church of Constantinople?",
+      "options": [
+        "He prayed inside it",
+        "He counted its bishops himself",
+        "He never came near the city",
+        "He describes only its outside, because he did not see the inside"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "His book says that the number of monks was told to him.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "As for its inside"
+      }
+    },
+    {
+      "id": "vizier",
+      "prompt": "What rule does Ibn Khaldun draw from the vizier's warning?",
+      "options": [
+        "Reject whatever you have not seen",
+        "Accept what is possible and reject what is not",
+        "Believe every traveller who swears",
+        "Never read about foreign kings"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The vizier had told of a boy in prison who knew only rats.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "possible from the impossible"
+      }
+    },
+    {
+      "id": "ibn-marzuq",
+      "prompt": "Who defended Ibn Battuta, according to Ibn Hajar's entry?",
+      "options": [
+        "Al-Balfiqi",
+        "Yaqut",
+        "Ibn Marzuq",
+        "Al-Birzali"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Balfiqi had accused him of lying, and Ibn Marzuq cleared him.",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "cleared him"
+      }
+    },
+    {
+      "id": "biruni-method",
+      "prompt": "How does al-Biruni say he will treat the words of the Hindus?",
+      "options": [
+        "He will report them as they are, even if Muslims find them terrible",
+        "He will leave out all that he dislikes",
+        "He will answer each one with a verse",
+        "He will report only what traders told him"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He calls it a book that only reports.",
+      "ref": {
+        "block": 27,
+        "source": 0,
+        "find": "without slandering the opponent"
+      }
+    },
+    {
+      "id": "biruni-pride",
+      "prompt": "What does al-Biruni tell about his own behaviour towards the Hindu astronomers?",
+      "options": [
+        "He hid that he was a Muslim",
+        "He refused to learn from them",
+        "He asked them to pray for him",
+        "He showed them what they were worth and held himself above them"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "They almost took him for a sorcerer.",
+      "ref": {
+        "block": 28,
+        "source": 1,
+        "find": "proudly above them"
+      }
+    }
+  ]
+}
