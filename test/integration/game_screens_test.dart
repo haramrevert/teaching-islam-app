@@ -137,7 +137,15 @@ void main() {
   testWidgets('Your progress shows the Arabic skills once one is begun', (
     tester,
   ) async {
-    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    // On a small phone with large text, where the lines need the most room.
+    addTearDown(tester.view.reset);
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(320, 640);
+    final app = await startApp(
+      tester,
+      profile: (t) => t.muslim = 'no',
+      reading: (r) => r.textScale = 1.5,
+    );
     await tester.runAsync(() => app.game.awardOnce('test', xp: 10));
     unawaited(
       Navigator.of(tester.element(find.byType(Scaffold).first))
