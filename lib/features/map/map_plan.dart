@@ -650,7 +650,14 @@ class SubjectLink {
 /// The whole map: the basics in the middle, the other subjects on a circle around them, and
 /// their topics in straight lanes that run outwards.
 class MainPlan {
-  MainPlan._(this.hubs, this.core, this.nodes, this.edges, this.links);
+  MainPlan._(
+    this.hubs,
+    this.core,
+    this.nodes,
+    this.edges,
+    this.links,
+    this.outer,
+  );
 
   factory MainPlan(List<MapSubject> subjects) {
     final core = subjects.where((s) => s.id == coreId).firstOrNull;
@@ -773,6 +780,9 @@ class MainPlan {
     }
     double need(MapSubject s) => lanes[s.id]!.length * 50.0 + 74;
     final all = around.fold(0.0, (sum, s) => sum + need(s));
+    // The more lanes there are, the further out they start, so that those of two subjects
+    // keep clear of each other however many lessons are added.
+    final further = math.max(0.0, all / (2 * math.pi) - 452);
     final hubs = <MapHub>[];
     if (around.isNotEmpty) {
       var angle = -math.pi / 2 - need(around.first) / all * math.pi;
@@ -798,7 +808,7 @@ class MainPlan {
               for (final t in b.topics) t.id: t.buildsOn,
           };
           for (final (j, make) in lane.indexed) {
-            final u = 452.0 + j * 38;
+            final u = 452 + further + j * 38;
             final n = make(place(u, v));
             out.add(n);
             lines.add(
@@ -809,8 +819,8 @@ class MainPlan {
                         // Spread out before the first topics, so that no line
                         // touches those of another lane.
                         place(389, 0),
-                        place(398, 0),
-                        place(434, v),
+                        place(398 + further, 0),
+                        place(434 + further, v),
                         n.at,
                       ],
                 from: before,
@@ -842,17 +852,26 @@ class MainPlan {
         }
       }
     }
-    return MainPlan._(hubs, core, nodes, edges, [
-      for (final MapEntry(:key, :value) in counts.entries)
-        if (hubs.any((h) => h.subject.id == key.$1))
-          SubjectLink(key.$1, key.$2, value),
-    ]);
+    return MainPlan._(
+      hubs,
+      core,
+      nodes,
+      edges,
+      [
+        for (final MapEntry(:key, :value) in counts.entries)
+          if (hubs.any((h) => h.subject.id == key.$1))
+            SubjectLink(key.$1, key.$2, value),
+      ],
+      [
+        for (final l in nodes.values)
+          for (final n in l) n.at.distance + n.radius,
+      ].fold(715.0, math.max),
+    );
   }
 
   /// The subject everything else builds on. It stands in the middle.
   static const coreId = 'foundations';
   static const ring = 290.0;
-  static const outer = 715.0;
   static const _laneLength = 7;
   static const _around = [
     'aqeedah',
@@ -878,6 +897,9 @@ class MainPlan {
   final Map<String, List<MapNode>> nodes;
   final Map<String, List<MapEdge>> edges;
   final List<SubjectLink> links;
+
+  /// How far out the topics reach. It grows with the number of lessons.
+  final double outer;
 
   List<MapSubject> get subjects => [?core, for (final h in hubs) h.subject];
 
