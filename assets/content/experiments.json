@@ -1,0 +1,34 @@
+{
+  "experiments": [
+    {
+      "id": "reward-sounds",
+      "version": 1,
+      "title": "Which sound feels like a reward?",
+      "intro": "It would play when you achieve something, such as passing a topic. Press each one a few times: a good one is still pleasant the tenth time.",
+      "scale": ["Not at all", "Very much"],
+      "preview": "sound",
+      "variants": [
+        { "id": "pen", "title": "Pen and paper" },
+        { "id": "tile", "title": "Tiles" },
+        { "id": "water", "title": "Water" },
+        { "id": "wood", "title": "Wooden bars" },
+        { "id": "string", "title": "Plucked string" },
+        { "id": "glass", "title": "Glass" }
+      ]
+    },
+    {
+      "id": "reward-vibrations",
+      "version": 1,
+      "title": "Which vibration feels like a reward?",
+      "intro": "It would come at the same moments as the sound. Hold the phone the way you normally do.",
+      "scale": ["Not at all", "Very much"],
+      "preview": "vibration",
+      "variants": [
+        { "id": "ripple", "title": "Ripple" },
+        { "id": "crisp", "title": "Crisp" },
+        { "id": "heartbeat", "title": "Heartbeat" },
+        { "id": "swell", "title": "Swell" }
+      ]
+    }
+  ]
+}

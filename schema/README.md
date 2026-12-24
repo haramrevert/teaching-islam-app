@@ -24,6 +24,7 @@ A lesson has a title, a one-line summary, the step of the learning path it belon
 | positions | A side-by-side table of views on one question: who holds each, their evidence and reasoning. The learner's own track is listed first |
 | consistencyNote | The consistency flag box: the standard, who it was applied to, where it was not applied, and the sources for each. If the scholar gave a reason for the difference, that is shown instead of a flag |
 | note | A marked aside: disputed point (`disputed`), historical context (`historical`), tip (`tip`), or a "You may have heard..." box (`myth`). A myth box has `claim`, the commonly heard statement, and `markdown`, what the sources actually say, and must cite `sources` |
+| letters, words, table, reading | Only in the Arabic lessons: letter cards, word lists, grammar tables, and passages read word by word. A word with `ref` is compared with that Quran verse. See `docs/arabic-path.md` |
 | libraryLink | A link to a scholar or book profile |
 
 Any block can carry `showFor`, so it only appears to learners on a given track (for example a Twelver-only phrase). Everything else is shown to everyone.
@@ -35,6 +36,17 @@ Every lesson also has a **review status**: placeholder, draft, sourced or review
 A **scholar** profile holds the name in Arabic, transliteration and common English form; birth and death years in both calendars (marked when disputed); tradition, madhab and aqeedah; fields; and an **importance** rating per field (foundational, major, notable, minor) with the reason, and within which tradition that holds.
 
 A **book** profile holds the author, field, genre, method and focus; a **usage** rating (standard, widely used, specialist, rarely used) with the reason; **strengths** and **weaknesses**, each credited to named scholars who made the assessment; and **comparisons** with peer books (this is where Tabari vs. Ibn Kathir vs. Qurtubi lives).
+
+## People
+
+`assets/content/people.json` holds short cards on the people the lessons name most, so a learner can tap a name and see who it is. `assets/content/lesson_people.json` lists the people each lesson turns on.
+
+- **people:** `id`, `name` (the one short name used everywhere), `arabic`, `transliteration`, `died` (AH; `diedNote` for a second date), `role` (who this is, 65 characters at most), `why` (why the learner meets them, 190 at most), `also` (other spellings the lessons use), `nameMeaning`, `notToConfuse` (someone with a similar name) and `sources`.
+- **links:** how two people are connected, stored once with a wording for each card (`fromText`, `toText`) and at least one source.
+- **circles:** groups of at most five people with a two- or three-sentence story. Every person is in exactly one.
+- Every card and every link has a source with a quote. A connection nobody's book states is left out.
+- `notWhen` lists phrases in which the name is someone else, so it is not underlined there: "al-Qadi Abu Bakr" is al-Baqillani, not the caliph.
+- Leave a name out of `also` when several people share it (plain "Muslim", "Ahmad" or "al-Hilli").
 
 ## The example
 

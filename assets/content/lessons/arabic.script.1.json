@@ -1,0 +1,179 @@
+{
+  "kind": "lesson",
+  "id": "arabic.script.1",
+  "section": "arabic",
+  "module": "script",
+  "order": 1,
+  "stage": "sources",
+  "title": "First letters: alif, b, t, th, n, y",
+  "summary": "Six letters, the three short vowels and the sign for no vowel, and your first words from the Quran.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Five of these letters are one small tooth when something follows them. Only the dots tell them apart, so read the dots first."
+    },
+    {
+      "type": "letters",
+      "letters": [
+        {
+          "letter": "ا",
+          "name": "alif",
+          "transliteration": "ā",
+          "sound": "A long ā. At the start of a word it carries another vowel.",
+          "joins": false
+        },
+        {
+          "letter": "ب",
+          "name": "bāʾ",
+          "transliteration": "b",
+          "sound": "As in \"book\"."
+        },
+        {
+          "letter": "ت",
+          "name": "tāʾ",
+          "transliteration": "t",
+          "sound": "As in \"ten\", with the tongue on the back of the upper teeth."
+        },
+        {
+          "letter": "ث",
+          "name": "thāʾ",
+          "transliteration": "th",
+          "sound": "As in \"think\", never as in \"this\"."
+        },
+        {
+          "letter": "ن",
+          "name": "nūn",
+          "transliteration": "n",
+          "sound": "As in \"noon\"."
+        },
+        {
+          "letter": "ي",
+          "name": "yāʾ",
+          "transliteration": "y or ī",
+          "sound": "As in \"yes\", or a long ī as in \"machine\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Vowel marks\n\nA letter is said first, then its vowel. A small circle above a letter means **no vowel**: go straight on to the next letter."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "label": "a: above",
+          "arabic": "بَ",
+          "transliteration": "ba"
+        },
+        {
+          "label": "i: below",
+          "arabic": "بِ",
+          "transliteration": "bi"
+        },
+        {
+          "label": "u: small wāw",
+          "arabic": "بُ",
+          "transliteration": "bu"
+        },
+        {
+          "label": "circle: none",
+          "arabic": "بَنْ",
+          "transliteration": "ban"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Long vowels\n\nA short vowel followed by its matching long letter is one long vowel. **a** and alif make **ā**; **i** and yāʾ make **ī**."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "label": "a + alif",
+          "arabic": "بَا",
+          "transliteration": "bā"
+        },
+        {
+          "label": "i + yāʾ",
+          "arabic": "بِي",
+          "transliteration": "bī"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Your first words\n\nRead each word aloud from right to left before you look at the lines below it."
+    },
+    {
+      "type": "words",
+      "title": "Words from the Quran",
+      "words": [
+        {
+          "arabic": "بِي",
+          "transliteration": "bī",
+          "translation": "in me",
+          "ref": "2:186"
+        },
+        {
+          "arabic": "بِنَا",
+          "transliteration": "binā",
+          "translation": "for us",
+          "ref": "9:52"
+        },
+        {
+          "arabic": "تَابَ",
+          "transliteration": "tāba",
+          "translation": "he repented",
+          "ref": "5:39"
+        },
+        {
+          "arabic": "بَيْنَ",
+          "transliteration": "bayna",
+          "translation": "between",
+          "ref": "2:66"
+        },
+        {
+          "arabic": "بَيْنِي",
+          "transliteration": "baynī",
+          "translation": "between me",
+          "ref": "6:19"
+        },
+        {
+          "arabic": "بَيْتِيَ",
+          "transliteration": "baytiya",
+          "translation": "my house",
+          "ref": "2:125"
+        },
+        {
+          "arabic": "تُبْتُ",
+          "transliteration": "tubtu",
+          "translation": "I have repented",
+          "ref": "4:18"
+        },
+        {
+          "arabic": "نَبَاتَ",
+          "transliteration": "nabāta",
+          "translation": "plants",
+          "ref": "6:99"
+        },
+        {
+          "arabic": "تُنْبِتُ",
+          "transliteration": "tunbitu",
+          "translation": "it grows (something)",
+          "ref": "2:61"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Write each letter by hand a few times, from right to left, and put the dots on last. Saying its sound while you write ties the shape to the sound."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}
