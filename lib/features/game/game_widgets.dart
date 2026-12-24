@@ -1,8 +1,15 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../feedback/feedback_store.dart';
+import '../feedback/moments.dart';
+import 'celebration.dart';
+import 'emblem.dart';
 import 'game_screen.dart';
 import 'game_store.dart';
+import 'profile_screen.dart';
+import 'rewards.dart';
 import 'rhythm.dart';
 import 'skill_tree.dart';
 
@@ -111,6 +118,8 @@ class GameRow extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
             child: Row(
               children: [
+                Emblem.own(context, game, size: 44),
+                const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -198,6 +207,7 @@ class XpEarnedCard extends StatefulWidget {
 
 class _XpEarnedCardState extends State<XpEarnedCard> {
   GameMoment? _moment;
+  List<Reward> _rewards = const [];
   bool _asked = false;
 
   @override
@@ -206,7 +216,30 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
     // Once per summary: asking again would find nothing.
     if (_asked) return;
     _asked = true;
-    _moment = GameScope.maybeOf(context)?.takeMoment();
+    final game = GameScope.maybeOf(context);
+    if (game == null) return;
+    _moment = game.takeMoment();
+    final content = ContentScope.of(context);
+    _rewards = takeNewRewards(game, content);
+    if (game.on && widget.xp > 0) _play();
+  }
+
+  /// The biggest moments take as long as their sound, which builds up to one last beat.
+  bool get _big =>
+      _moment?.kind == MomentKind.levelGained ||
+      _moment?.kind == MomentKind.treeFinished;
+
+  /// The sound or vibration of the moment, if the learner switched one on. Its beat falls
+  /// where the ring around the emblem closes.
+  void _play() {
+    final kind = _moment?.kind;
+    if (kind == null) return;
+    final moves =
+        kind != MomentKind.topicPassed && !CelebratedEmblem.isStill(context);
+    FeedbackScope.read(context)?.play(
+      Moment.values.byName(kind.name),
+      hitAt: moves && !_big ? const Duration(milliseconds: 750) : null,
+    );
   }
 
   /// What just happened, in words, or null when the XP line says enough.
@@ -241,24 +274,65 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            '+${widget.xp} XP',
-            style: TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w800,
-              color: c.readable(gameAccent, gameTint),
-            ),
+          Row(
+            children: [
+              if (moment != null) ...[
+                CelebratedEmblem(
+                  key: const ValueKey('celebration'),
+                  duration: _big
+                      ? Duration(milliseconds: Moment.levelGained.hitMs)
+                      : CelebratedEmblem.usual,
+                  child: Emblem.own(context, game, size: 56),
+                ),
+                const SizedBox(width: 14),
+              ],
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      '+${widget.xp} XP',
+                      style: TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w800,
+                        color: c.readable(gameAccent, gameTint),
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      moment ??
+                          '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
+                      style: TextStyle(
+                        fontSize: moment == null ? 14 : 16,
+                        fontWeight: moment == null
+                            ? FontWeight.w400
+                            : FontWeight.w600,
+                        color: c.ink,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
-          const SizedBox(height: 2),
-          Text(
-            moment ??
-                '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
-            style: TextStyle(
-              fontSize: moment == null ? 14 : 16,
-              fontWeight: moment == null ? FontWeight.w400 : FontWeight.w600,
-              color: c.ink,
+          if (_rewards.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(
+              'New for your profile: ${_rewards.map((r) => r.name).join(', ')}',
+              style: TextStyle(fontSize: 14, height: 1.4, color: c.ink),
             ),
-          ),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ProfileScreen(),
+                  ),
+                ),
+                child: const Text('Have a look'),
+              ),
+            ),
+          ],
         ],
       ),
     );

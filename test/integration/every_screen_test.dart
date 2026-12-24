@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/game/game_screen.dart';
+import 'package:teaching_islam/features/game/profile_screen.dart';
 import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/glossary/glossary_screen.dart';
@@ -173,6 +174,7 @@ void main() {
         await open('Map of ${tree.id}', TreeScreen(treeId: tree.id));
       }
       await open('Your progress', const GameScreen());
+      await open('Your profile', const ProfileScreen());
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
       final feedback = FeedbackScope.read(navigator.context)!;
