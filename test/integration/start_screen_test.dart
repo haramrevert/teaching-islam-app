@@ -1,8 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
+import 'package:teaching_islam/features/map/subject_map.dart';
 import 'package:teaching_islam/features/start/map_window.dart';
 import 'package:teaching_islam/features/start/path_picture.dart';
+import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/screens/roadmap_screen.dart';
 import 'package:teaching_islam/theme/app_look.dart';
@@ -89,6 +92,81 @@ void main() {
       semantics.dispose();
     });
   }
+
+  for (final (size, scale) in [
+    (const Size(412, 915), 1.0),
+    (const Size(320, 640), 1.0),
+    (const Size(320, 640), 1.5),
+  ]) {
+    testWidgets('the map window shows the whole name of every lesson, '
+        '${size.width.round()} wide, text $scale', (tester) async {
+      tester.view.physicalSize = size;
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await startApp(
+        tester,
+        profile: (t) => t.muslim = 'no',
+        reading: (r) => r
+          ..look = AppLook.graph
+          ..textScale = scale,
+      );
+      final navigator = tester.state<NavigatorState>(
+        find.byType(Navigator).first,
+      );
+      final sections = {
+        for (final s in ContentScope.of(navigator.context).sections) s.id,
+      };
+      final cut = <String>[];
+      for (final tree in TreesScope.maybeOf(navigator.context)!.all) {
+        // The path only leads to lessons, not to the trees of the trainers.
+        if (!sections.contains(tree.id)) continue;
+        for (final topic in tree.written) {
+          navigator.push(
+            MaterialPageRoute<void>(
+              builder: (_) => Scaffold(
+                body: ListView(
+                  padding: const EdgeInsets.all(16),
+                  children: [MapWindow(lessonId: topic.id)],
+                ),
+              ),
+            ),
+          );
+          await tester.pumpAndSettle();
+          final window = tester.getRect(find.byType(SubjectMap).last);
+          final name = tester.getRect(
+            find.descendant(
+              of: find.byType(SubjectMap).last,
+              matching: find.text(topic.title, skipOffstage: false),
+            ),
+          );
+          if (!window.contains(name.topLeft) ||
+              !window.contains(name.bottomRight)) {
+            cut.add('${topic.title}: $name in $window');
+          }
+          navigator.pop();
+          await tester.pumpAndSettle();
+        }
+      }
+      expect(cut, isEmpty, reason: cut.join('\n'));
+    });
+  }
+
+  testWidgets('without a map to show, Graph begins with the progress', (
+    tester,
+  ) async {
+    final app = await startApp(
+      tester,
+      profile: (t) => t.muslim = 'no',
+      reading: (r) => r.look = AppLook.graph,
+    );
+    await tester.runAsync(() => app.game.setOn(false));
+    await tester.pumpAndSettle();
+    expect(find.byType(MapWindow), findsNothing);
+    expect(
+      tester.getTopLeft(find.byType(PathProgress)).dy,
+      lessThan(tester.getTopLeft(find.byType(NextCard)).dy),
+    );
+  });
 
   testWidgets('the Classic look begins with the path itself', (tester) async {
     await startApp(tester, profile: (t) => t.muslim = 'no');

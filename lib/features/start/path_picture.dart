@@ -106,7 +106,8 @@ class PathPicture extends StatelessWidget {
         dimension: 112,
         child: CustomPaint(
           painter: _MedallionPainter([
-            for (final s in stages) s.isNotEmpty && s.every((x) => x.done),
+            for (final s in stages)
+              s.isEmpty ? 0 : s.where((x) => x.done).length / s.length,
           ], c),
         ),
       ),
@@ -234,15 +235,18 @@ class _StarPainter extends _PicturePainter {
     const centre = Offset(200, 200);
     Offset at(num r, int i) =>
         centre + Offset.fromDirection(i * 2 * pi / _points - pi / 2, r * 1.0);
-    final inked = ((state as double) * _rings.length * _points).round();
-    // The lines still to come first, so that the inked ones lie on top.
+    final inked = (state as double) * _rings.length * _points;
+    // The lines still to come first, so that the inked ones lie on top. The last one is
+    // inked in part: every step on the path shows.
     for (final on in [false, true]) {
       for (final (n, (r, skip)) in _rings.indexed) {
         for (var i = 0; i < _points; i++) {
-          if ((n * _points + i < inked) != on) continue;
+          final part = on ? (inked - n * _points - i).clamp(0.0, 1.0) : 1.0;
+          if (part == 0) continue;
+          final from = at(r, i);
           canvas.drawLine(
-            at(r, i),
-            at(r, i + skip),
+            from,
+            Offset.lerp(from, at(r, i + skip), part)!,
             stroke(on ? c.accent : c.line, on ? 2.6 : 1.8),
           );
         }
@@ -256,9 +260,10 @@ class _StarPainter extends _PicturePainter {
 }
 
 class _MedallionPainter extends _PicturePainter {
-  _MedallionPainter(this.done, AppColors c) : super(done.join(), c);
+  _MedallionPainter(this.done, AppColors c) : super(done.join(' '), c);
 
-  final List<bool> done;
+  /// How much of each stage is done, from 0 to 1.
+  final List<double> done;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -272,9 +277,16 @@ class _MedallionPainter extends _PicturePainter {
       ..moveTo(0, -38)
       ..cubicTo(9, -52, 8, -66, 0, -80)
       ..cubicTo(-8, -66, -9, -52, 0, -38);
-    for (final on in done) {
-      final line = stroke(on ? gold : c.muted, 1.6);
-      if (on) canvas.drawPath(petal, Paint()..color = gold);
+    for (final part in done) {
+      final line = stroke(part == 1 ? gold : c.muted, 1.6);
+      if (part > 0) {
+        // A petal fills from the ring outwards.
+        canvas
+          ..save()
+          ..clipRect(Rect.fromLTRB(-12, -38 - 42 * part, 12, -36))
+          ..drawPath(petal, Paint()..color = gold)
+          ..restore();
+      }
       canvas
         ..drawPath(petal, line)
         ..drawLine(const Offset(0, -86), const Offset(0, -96), line)
@@ -296,7 +308,7 @@ class _DunesPainter extends _PicturePainter {
       ..translate(0, size.height)
       ..scale(size.width / 400, size.height / 300)
       ..translate(0, -300);
-    final inked = ((state as double) * _lines).round();
+    final inked = (state as double) * _lines;
     double hump(double u, double at, double width) =>
         exp(-pow((u - at) / width, 2)).toDouble();
     for (var i = 0; i < _lines; i++) {
@@ -314,10 +326,17 @@ class _DunesPainter extends _PicturePainter {
       path
         ..lineTo(408, 340)
         ..close();
-      final on = _lines - i <= inked;
       canvas
         ..drawPath(path, Paint()..color = c.canvas)
-        ..drawPath(path, stroke(on ? c.accent : c.line, on ? 1.6 : 1.2));
+        ..drawPath(path, stroke(c.line, 1.2));
+      // The line the learner is at is inked from the left up to where they are.
+      final part = (inked - (_lines - 1 - i)).clamp(0.0, 1.0);
+      if (part == 0) continue;
+      canvas
+        ..save()
+        ..clipRect(Rect.fromLTRB(0, 0, 400 * part, 340))
+        ..drawPath(path, stroke(c.accent, 1.6))
+        ..restore();
     }
   }
 }

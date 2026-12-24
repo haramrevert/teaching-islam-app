@@ -64,6 +64,12 @@ class RoadmapScreen extends StatelessWidget {
         : const SizedBox.shrink();
     final nextLesson = (next ?? optionalNext)?.lessonId;
     final picture = AppLook.of(context).startPicture;
+    final drawn = picture != StartPicture.none && picture != StartPicture.map;
+    // Before a choice, and at the end of the path, there is no lesson to show on the map.
+    final hasMap =
+        picture == StartPicture.map &&
+        nextLesson != null &&
+        MapWindow.treeOf(context, nextLesson) != null;
     final here = views.indexWhere(
       (v) => v.steps.contains(next ?? optionalNext),
     );
@@ -73,15 +79,15 @@ class RoadmapScreen extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
       children: [
-        if (picture == StartPicture.map) ...[
-          if (nextLesson != null) MapWindow(lessonId: nextLesson),
+        if (hasMap) ...[
+          MapWindow(lessonId: nextLesson),
           upNext,
           const SizedBox(height: 12),
           const GameRow(),
           const TodayEntry(),
           const SizedBox(height: 12),
           progress,
-        ] else if (picture != StartPicture.none && views.isNotEmpty) ...[
+        ] else if (drawn && views.isNotEmpty) ...[
           PathPicture(
             stages: [
               for (final v in views)

@@ -19,22 +19,27 @@ class MapWindow extends StatelessWidget {
   /// The next lesson on the learner's path.
   final String lessonId;
 
-  @override
-  Widget build(BuildContext context) {
-    // Without the game layer there is no map in the app either.
-    if (GameScope.shownOf(context) == null) return const SizedBox.shrink();
+  /// The subject whose map has [lessonId], or null when there is no map to show. Without the
+  /// game layer there is none in the app either.
+  static TreeDef? treeOf(BuildContext context, String lessonId) {
+    if (GameScope.shownOf(context) == null) return null;
     final section = ContentScope.of(context).sectionOfLesson(lessonId);
-    final tree = TreesScope.maybeOf(context)?.all
+    return TreesScope.maybeOf(context)?.all
         .where((t) => t.id == section.id && t.topic(lessonId) != null)
         .firstOrNull;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final tree = treeOf(context, lessonId);
     if (tree == null) return const SizedBox.shrink();
     final progress = TreeProgress(context, tree);
     final c = AppColors.of(context);
     // Low enough that the next lesson's button is on the first screen of a small phone.
-    final height = (MediaQuery.sizeOf(context).height * 0.28).clamp(
-      160.0,
-      240.0,
-    );
+    // Larger text needs more room below the topic for its name.
+    final height =
+        (MediaQuery.sizeOf(context).height * 0.28).clamp(160.0, 240.0) *
+        (MediaQuery.textScalerOf(context).scale(10) / 10).clamp(1.0, 1.5);
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Semantics(
