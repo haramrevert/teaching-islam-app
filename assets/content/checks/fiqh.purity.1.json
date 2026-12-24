@@ -102,6 +102,113 @@
         "source": 1,
         "find": "عكس هذا القول"
       }
+    },
+    {
+      "id": "private-part",
+      "prompt": "Which schools' manuals say that touching one's own penis with the hand breaks wudu?",
+      "options": [
+        "Maliki",
+        "Shafi'i",
+        "Hanbali",
+        "Hanafi",
+        "Ja'fari"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The three manuals give their own details, such as the inner palm in the Shafi'i manual. The Hanafi al-Mabsut says such a person does not have to do wudu again, and the Ja'fari manual says this touch does not break purity.",
+      "ref": {
+        "block": 3,
+        "position": 3,
+        "source": 0,
+        "find": "touching the penis with one's hand"
+      }
+    },
+    {
+      "id": "apostasy",
+      "prompt": "Which schools' lists count apostasy among the things that break wudu?",
+      "options": [
+        "Maliki",
+        "Hanbali",
+        "Hanafi",
+        "Shafi'i",
+        "Ja'fari"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Khalil's Maliki manual and Ibn Qudama's Hanbali manual both name it. It is not on the other three lists quoted in this lesson.",
+      "ref": {
+        "block": 3,
+        "position": 1,
+        "source": 3,
+        "find": "And by apostasy"
+      }
+    },
+    {
+      "id": "vomit",
+      "prompt": "According to the Hanafi manual al-Hidaya, when does vomit break wudu?",
+      "options": [
+        "When it fills the mouth",
+        "Whenever any of it comes up",
+        "Only when it contains blood",
+        "Only when it happens in prayer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya sets this limit in its list. The Maliki and Ja'fari manuals say that vomit does not break wudu.",
+      "ref": {
+        "block": 3,
+        "position": 0,
+        "source": 0,
+        "find": "vomit that fills the mouth"
+      }
+    },
+    {
+      "id": "shafii-sleep",
+      "prompt": "Loss of reason breaks wudu in al-Nawawi's Shafi'i manual. Which sleep does he make an exception for?",
+      "options": [
+        "Sleep while seated firmly in place",
+        "Light sleep while standing",
+        "Short sleep while lying down",
+        "Sleep while bowing in prayer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Nawawi excepts \"the sleep of one whose seat is firmly settled\". The Hanbali manual words its exception differently: light sleep while sitting or standing.",
+      "ref": {
+        "block": 3,
+        "position": 2,
+        "source": 0,
+        "find": "whose seat is firmly settled"
+      }
+    },
+    {
+      "id": "tabari-kiss",
+      "prompt": "Why does al-Tabari read \"touched women\" in 4:43 as intercourse only?",
+      "options": [
+        "A sound report says Muhammad kissed a wife and prayed without new wudu",
+        "Al-Shafi'i and his followers had already settled on this same reading",
+        "Most jurists before him had agreed on this reading of the word",
+        "The verse names touching with the hand and then makes an exception"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Tabari rests his reading on the soundness of that report. Al-Qurtubi, a Maliki, prefers the view that the verse means touching short of intercourse.",
+      "ref": {
+        "block": 8,
+        "position": 0,
+        "source": 2,
+        "find": "he kissed one of his wives"
+      }
     }
   ]
 }
