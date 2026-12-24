@@ -125,8 +125,6 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
-- About 210 more questions for 30 lessons that had none or only a few. Each now has nine or ten.
-- About 180 more questions for 26 older lessons that had only two to five. Each now has nine or ten.
 - Dark mode is darker and calmer: a subject's pages are nearly black with a hint of its colour, and the bar at the
   top is a deeper shade. New switch in Settings > Reading, "True black in dark mode", for OLED and AMOLED screens.
   It is on from the start when the app recognises such a screen from the phone's model. That check stays on the phone.
