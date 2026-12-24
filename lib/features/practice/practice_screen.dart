@@ -274,7 +274,7 @@ class _SubjectLine extends StatelessWidget {
             style: TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w700,
-              color: AppColors.of(context).readable(section.color),
+              color: section.inkIn(context),
             ),
           ),
         ),

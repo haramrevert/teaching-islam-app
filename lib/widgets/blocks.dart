@@ -293,7 +293,8 @@ class OpenPageLink extends StatelessWidget {
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
-          label: Text(
+          // A long website name shrinks rather than breaking over two lines.
+          label: WholeWords(
             showHost ? '$label · ${uri.host.replaceFirst('www.', '')}' : label,
             style: const TextStyle(fontSize: 13),
           ),

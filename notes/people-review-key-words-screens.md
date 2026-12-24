@@ -5,6 +5,9 @@
 - More phones are recognised as OLED or LCD (OnePlus, Xiaomi, Redmi, Sony, Nothing). With a connection the app fetches
   the newest list of screens once a week, unless "Look for updates by itself" is off. Your phone's model is never sent.
 - True black now also covers the glossary, and the bars of Saved, the glossary and Memorizing are dimmed in dark mode.
+- Long lessons as cards are cut into shorter sittings: several big disagreements in a row, or the flash cards at the
+  end, no longer make one very long part.
+- The subject labels in Search and in the daily questions are a little darker where they were hard to read.
 
 ## Initiative
 ### People in the review, and six key words first
