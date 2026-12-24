@@ -2,6 +2,25 @@
   "lesson": "fiqh.madhabs.2",
   "questions": [
     {
+      "id": "oath-case",
+      "prompt": "A woman claims a debt of ten dinars and has one male witness. The debtor denies it. What does Malik's rule let her do?",
+      "options": [
+        "Swear an oath along with her witness and win",
+        "Nothing, because two men must always testify",
+        "Win on the witness alone, without an oath",
+        "Ask the judge to decide by lot"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Malik allows one witness together with the claimant's oath, in property only. His own pupil Yahya ibn Yahya asked for two men, or a man and two women.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "swears along with his witness"
+      }
+    },
+    {
       "id": "amal",
       "prompt": "Which source of law, according to Ibn Khaldun, did Malik add that the other imams did not?",
       "options": [
@@ -13,170 +32,204 @@
       "answers": [
         0
       ],
-      "explain": "Ibn Khaldun says Malik alone added another source of rulings: the practice ('amal) of the people of Medina.",
+      "explain": "Ibn Khaldun says that Malik alone added another source of rulings: the practice ('amal) of the people of Medina.",
       "ref": {
-        "block": 0,
+        "block": 1,
         "source": 1,
         "find": "عمل أهل المدينة"
       }
     },
     {
-      "id": "spread",
-      "prompt": "Where, in Ibn Khaldun's day, was the Maliki school followed almost exclusively?",
+      "id": "muwatta",
+      "prompt": "The caliph wanted the Muwatta' sent to every city as the only law. What did Malik answer, in al-Waqidi's report?",
       "options": [
-        "North Africa and al-Andalus",
-        "Egypt",
-        "Syria and Iraq",
-        "India and Transoxania"
+        "Leave people with what they have",
+        "Send it, but only to Iraq",
+        "Wait until the book is longer",
+        "Ask the scholars of Egypt first"
       ],
       "answers": [
         0
       ],
-      "explain": "Ibn Khaldun, himself a Maliki judge, says the people of North Africa and al-Andalus followed Malik's school almost exclusively.",
+      "explain": "Each people had already taken up teachings and hadiths that reached it, he said, and turning them away from these would be hard.",
       "ref": {
-        "block": 2,
+        "block": 4,
         "source": 0,
-        "find": "المغرب والأندلس"
+        "find": "leave people with what they have"
       }
     },
     {
-      "id": "method",
-      "prompt": "Ibn Khaldun splits early fiqh into two methods. Which one did the Maliki school grow out of?",
+      "id": "flogging",
+      "prompt": "Why was Malik flogged, in the report about the governor of Medina?",
       "options": [
-        "That of the people of hadith, in the Hijaz",
-        "That of the people of analogy, in Iraq",
-        "That of the people of opinion, in Iraq",
-        "A blend of the Hijazi and Iraqi methods"
+        "He was said to hold oaths of loyalty given under force to be worthless",
+        "He refused to become a judge",
+        "He had led a revolt",
+        "He had called the caliph an unbeliever"
       ],
       "answers": [
         0
       ],
-      "explain": "Ibn Khaldun calls the people of the Hijaz the people of hadith and names Malik as their imam. Opinion and analogy were the method of the people of Iraq.",
+      "explain": "His enemies linked the oaths to his teaching that a forced divorce is not valid. Another report blames the caliph al-Mansur. Al-Tabari notes the disagreement.",
       "ref": {
-        "block": 0,
-        "source": 0,
-        "find": "the method of the people of hadith"
+        "block": 5,
+        "source": 1,
+        "find": "oaths of allegiance"
       }
     },
     {
-      "id": "about-malik",
-      "prompt": "Which of these does Ibn Khaldun say about Malik?",
+      "id": "layth",
+      "prompt": "Which two arguments does al-Layth use in his reply to Malik?",
       "options": [
-        "He was the imam of the Hijaz",
-        "He added one more source of rulings",
-        "He was the imam of Iraq",
-        "Few people in al-Andalus followed him"
+        "Many Companions had settled in other lands and taught there",
+        "The Companions in Syria, Egypt and Iraq did not judge by one witness and an oath",
+        "The scholars of Medina deserve no respect",
+        "The Quran did not come down in Medina"
       ],
       "answers": [
         0,
         1
       ],
       "multiple": true,
-      "explain": "Ibn Khaldun calls Malik the imam of the people of the Hijaz and says he alone added the practice of Medina as a source. He says al-Andalus followed Malik's school almost exclusively.",
+      "explain": "Al-Layth honours the scholars of Medina and agrees that the Quran came down there. But the Companions elsewhere had also learned from the Prophet.",
       "ref": {
-        "block": 0,
-        "source": 1,
-        "find": "their imam was Malik"
+        "block": 8,
+        "source": 2,
+        "find": "did not judge by it in Syria"
       }
     },
     {
-      "id": "amal-term",
-      "prompt": "What does the Maliki term 'amal ahl al-Madina mean?",
+      "id": "kinds-case",
+      "prompt": "Everyone in Medina has measured grain with the same measure since the Prophet's time. A solitary hadith suggests another size. What do Malikis do, according to 'Iyad?",
       "options": [
-        "The practice of the people of Medina",
-        "The hadith collections of Medina",
-        "The founding of the city of Medina",
-        "The judges appointed in Medina"
+        "Follow the measure and leave the hadith",
+        "Follow the hadith and change the measure",
+        "Let each person choose",
+        "Ask the scholars of Kufa"
       ],
       "answers": [
         0
       ],
-      "explain": "The term refers to what the people of Medina inherited and practised. Ibn Khaldun says Malik used it as a further source of rulings.",
+      "explain": "The measure is practice handed down by all from all. 'Iyad calls that certain, so a solitary report against it is left.",
       "ref": {
-        "block": 0,
+        "block": 9,
         "source": 1,
-        "find": "the practice of the people of Medina"
+        "find": "a solitary report or analogy that goes against it is left"
       }
     },
     {
-      "id": "amal-weight",
-      "prompt": "How does the Maliki school treat the inherited practice of the people of Medina?",
+      "id": "reasoned-case",
+      "prompt": "The scholars of Medina once agreed on a ruling by their own reasoning. A solitary hadith says the opposite. Which one do most Malikis put first, according to 'Iyad?",
       "options": [
-        "As evidence in its own right",
-        "As a custom with no legal weight",
-        "As evidence only if Iraq agrees",
-        "As a source for history, not law"
+        "The hadith",
+        "The agreed ruling",
+        "Neither, as the question stays open",
+        "The opinion of the present judge"
       ],
       "answers": [
         0
       ],
-      "explain": "This is the school's best-known feature. Ibn Khaldun says the practice of Medina was a source that Malik added beyond those that others accept.",
+      "explain": "Agreement reached by reasoning is a different kind from practice handed down. Here the majority puts the report first, and some Malikis disagree.",
       "ref": {
-        "block": 0,
-        "source": 1,
-        "find": "He alone added another source"
+        "block": 9,
+        "source": 4,
+        "find": "the report is put before it according to the majority"
       }
     },
     {
-      "id": "abode",
-      "prompt": "Ibn Khaldun calls Malik \"the imam of the Abode of the Emigration\". Which city is meant?",
+      "id": "shafii",
+      "prompt": "What does al-Shafi'i hold against Malik's followers in al-Umm?",
       "options": [
-        "Medina",
-        "Mecca",
-        "Kufa",
-        "Cordoba"
+        "They claim to follow Medina's scholars and yet often go against them",
+        "They have never been to Medina",
+        "They follow Abu Hanifa in secret",
+        "They accept too many solitary hadiths"
       ],
       "answers": [
         0
       ],
-      "explain": "The Abode of the Emigration is Medina, Malik's city. Its people's practice is what Ibn Khaldun says Malik added as a source of rulings.",
+      "explain": "He adds that most of what they call agreed upon is disputed. He himself claims consensus only where nobody denies it.",
       "ref": {
-        "block": 0,
-        "source": 1,
-        "find": "the Abode of the Emigration"
+        "block": 11,
+        "source": 0,
+        "find": "goes against the people of Medina more than you"
       }
     },
     {
-      "id": "time",
-      "prompt": "Ibn Khaldun reports where the Maliki school was followed. Which period does he describe?",
+      "id": "third",
+      "prompt": "Al-Ghazali says Malik would let a third of the community be killed to save the rest. What do the Malikis al-Mazari and al-Qarafi say?",
       "options": [
-        "His own time, the late 1300s",
-        "Malik's own lifetime",
-        "The lifetime of the Prophet",
-        "The present day"
+        "Al-Mazari calls the report correct, al-Qarafi denies it",
+        "Both deny it",
+        "Both call it correct",
+        "Neither of them mentions it"
       ],
       "answers": [
         0
       ],
-      "explain": "Ibn Khaldun was a Maliki judge and historian. He describes the schools as they stood in his own day, so his account is not a map of today."
+      "explain": "Al-Hattab records both. Al-Qarafi says that nothing of the kind is found in the books of the Malikis.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "not found in the books of the Malikis"
+      }
     },
     {
-      "id": "khalil",
-      "prompt": "What kind of book is Mukhtasar Khalil?",
+      "id": "means-case",
+      "prompt": "A farmer plants grapes. Someone might make wine from them one day. How does al-Qarafi class this case?",
       "options": [
-        "A short manual of later Maliki law",
-        "A long commentary on the Quran",
-        "A history of the law schools",
-        "A collection of Medinan hadith"
+        "Allowed: everyone agrees that this road is not blocked",
+        "Forbidden by all schools",
+        "Forbidden by the Malikis alone",
+        "Allowed only outside Medina"
       ],
       "answers": [
         0
       ],
-      "explain": "Khalil ibn Ishaq's Mukhtasar is the standard short manual of later Maliki law. The Maliki Quran commentary quoted in the app is by al-Qurtubi."
+      "explain": "Growing grapes is his example of a means that is disregarded by consensus. Digging a well in a public road is blocked by consensus, and certain credit sales are disputed.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "growing grapes"
+      }
     },
     {
-      "id": "qurtubi",
-      "prompt": "What does the Maliki scholar al-Qurtubi comment on in al-Jami' li-Ahkam al-Quran?",
+      "id": "mashhur-case",
+      "prompt": "A mufti finds a weak view in a Maliki book that suits the man who asks him. May he give it as his fatwa, according to al-Dasuqi?",
       "options": [
-        "The Quran, with a focus on its legal rulings",
-        "The manual of Khalil ibn Ishaq",
-        "The rulings of Abu Hanifa",
-        "The history of North Africa"
+        "No, a fatwa needs the well-known or the preferred view",
+        "Yes, any view in the book will do",
+        "Yes, if the man insists",
+        "Yes, if he lives in Egypt"
       ],
       "answers": [
         0
       ],
-      "explain": "The book is a Maliki commentary on the Quran with a focus on its legal rulings. The other Maliki book quoted in the app, Mukhtasar Khalil, is a law manual."
+      "explain": "No fatwa and no judgment is given by a weak view. Malikis only disagree about whether one may follow such a view for oneself.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "no fatwa is given by them"
+      }
+    },
+    {
+      "id": "andalus",
+      "prompt": "How did Malik's school become the only one in al-Andalus, according to 'Iyad?",
+      "options": [
+        "The ruler Hisham bound everyone to it",
+        "Malik himself moved there",
+        "The Fatimids brought it",
+        "It had been the only one since the conquest"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Before that, people there followed al-Awza'i of Syria. 'Iyad adds that they guarded Malik's school by the sword.",
+      "ref": {
+        "block": 20,
+        "source": 1,
+        "find": "bound all the people to keep to the school of Malik"
+      }
     }
   ]
 }

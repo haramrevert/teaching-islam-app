@@ -253,12 +253,14 @@ class _RulingsGridViewState extends State<RulingsGridView> {
                 children: [
                   _Mark(verdict: cell.verdict, color: widget.section.color),
                   const SizedBox(width: 8),
-                  Text(
-                    widget.grid.label(cell.verdict),
-                    style: TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w600,
-                      color: AppColors.of(context).ink,
+                  Expanded(
+                    child: Text(
+                      widget.grid.label(cell.verdict),
+                      style: TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w600,
+                        color: AppColors.of(context).ink,
+                      ),
                     ),
                   ),
                 ],
@@ -281,8 +283,8 @@ class _RulingsGridViewState extends State<RulingsGridView> {
               if (cell.verdict == 'none') ...[
                 const SizedBox(height: 8),
                 Text(
-                  'The manual quoted in this lesson does not list it. That does not by itself '
-                  'mean the school holds that it does not break wudu.',
+                  'The text quoted in this lesson does not say. That is not the same as '
+                  'the school saying no.',
                   style: TextStyle(
                     fontSize: 13,
                     color: AppColors.of(context).muted,
@@ -298,22 +300,164 @@ class _RulingsGridViewState extends State<RulingsGridView> {
 
   static const _rowStyle = TextStyle(fontSize: 13, height: 1.3);
 
-  /// The width of the longest word among the row names.
-  double _longestWord(BuildContext context) {
-    var width = 0.0;
-    for (final row in widget.grid.rows) {
-      final painter = TextPainter(
-        text: TextSpan(
-          text: row.label,
-          style: DefaultTextStyle.of(context).style.merge(_rowStyle),
-        ),
-        textDirection: TextDirection.ltr,
-        textScaler: MediaQuery.textScalerOf(context),
-      )..layout();
-      width = math.max(width, painter.minIntrinsicWidth);
-      painter.dispose();
-    }
+  /// The width of the longest word in [text].
+  double _width(BuildContext context, String text, TextStyle style) {
+    final painter = TextPainter(
+      text: TextSpan(
+        text: text,
+        style: DefaultTextStyle.of(context).style.merge(style),
+      ),
+      textDirection: TextDirection.ltr,
+      textScaler: MediaQuery.textScalerOf(context),
+    )..layout();
+    final width = painter.minIntrinsicWidth;
+    painter.dispose();
     return width.ceilToDouble();
+  }
+
+  /// The width of the longest word among the row names.
+  double _longestWord(BuildContext context) => widget.grid.rows
+      .map((row) => _width(context, row.label, _rowStyle))
+      .fold(0.0, math.max);
+
+  String _name(String school, bool onlyMine) =>
+      (onlyMine ? schoolNames[school] : _short[school]) ?? school;
+
+  static const _headingStyle = TextStyle(
+    fontSize: 12,
+    fontWeight: FontWeight.w700,
+  );
+
+  double _widestHeading(
+    BuildContext context,
+    List<String> columns,
+    bool onlyMine,
+  ) => columns
+      .map((s) => _width(context, _name(s, onlyMine), _headingStyle) + 4)
+      .reduce(math.max);
+
+  Widget _table(List<String> columns, bool onlyMine) {
+    final grid = widget.grid;
+    return Table(
+      columnWidths: {
+        // At least as wide as the longest word in it, so that no word is split; the
+        // marks shrink a little instead.
+        0: MaxColumnWidth(
+          const FlexColumnWidth(2.4),
+          FixedColumnWidth(_longestWord(context)),
+        ),
+        for (var i = 1; i <= columns.length; i++) i: const FlexColumnWidth(1),
+      },
+      defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+      children: [
+        TableRow(
+          children: [
+            const SizedBox.shrink(),
+            for (final s in columns) _heading(s, onlyMine),
+          ],
+        ),
+        for (final row in grid.rows)
+          TableRow(
+            decoration: BoxDecoration(
+              border: Border(
+                top: BorderSide(color: AppColors.of(context).line),
+              ),
+            ),
+            children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                child: Text(
+                  row.label,
+                  style: _rowStyle.copyWith(color: AppColors.of(context).ink),
+                ),
+              ),
+              for (final s in columns) _cell(s, row),
+            ],
+          ),
+      ],
+    );
+  }
+
+  /// For large text on a small phone: each row's name stands above its marks, so that
+  /// the headings and marks have the whole width and stay readable.
+  Widget _stacked(List<String> columns, bool onlyMine) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Row(
+        children: [
+          for (final s in columns) Expanded(child: _heading(s, onlyMine)),
+        ],
+      ),
+      for (final row in widget.grid.rows) ...[
+        Divider(height: 1, color: AppColors.of(context).line),
+        Padding(
+          padding: const EdgeInsets.only(top: 8, bottom: 2),
+          child: Text(
+            row.label,
+            style: _rowStyle.copyWith(color: AppColors.of(context).ink),
+          ),
+        ),
+        Row(
+          children: [for (final s in columns) Expanded(child: _cell(s, row))],
+        ),
+      ],
+    ],
+  );
+
+  Widget _heading(String s, bool onlyMine) {
+    final color = widget.section.color;
+    final mine = widget.track.madhab;
+    return Container(
+      color: s == mine ? color.withValues(alpha: 0.10) : null,
+      padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 2),
+      child: Semantics(
+        label: schoolNames[s],
+        child: ExcludeSemantics(
+          child: OneLine(
+            _name(s, onlyMine),
+            alignment: Alignment.center,
+            style: _headingStyle.copyWith(
+              color: s == mine
+                  ? AppColors.of(context).readable(color)
+                  : AppColors.of(context).muted,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _cell(String s, GridRow row) {
+    final grid = widget.grid;
+    final color = widget.section.color;
+    final mine = widget.track.madhab;
+    return Container(
+      color: s == mine ? color.withValues(alpha: 0.10) : null,
+      child: Semantics(
+        button: true,
+        label:
+            '${schoolNames[s]}, ${row.label}: '
+            '${grid.label(row.cells[s]?.verdict ?? 'none')}',
+        child: InkWell(
+          onTap: () => _open(s, row),
+          child: ExcludeSemantics(
+            child: SizedBox(
+              height: 48,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 2),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: _Mark(
+                    verdict: row.cells[s]?.verdict ?? 'none',
+                    color: color,
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
   }
 
   @override
@@ -376,98 +520,16 @@ class _RulingsGridViewState extends State<RulingsGridView> {
             ],
           ),
           const SizedBox(height: 8),
-          Table(
-            columnWidths: {
-              // At least as wide as the longest word in it, so that no word is split; the
-              // marks shrink a little instead.
-              0: MaxColumnWidth(
-                const FlexColumnWidth(2.4),
-                FixedColumnWidth(_longestWord(context)),
-              ),
-              for (var i = 1; i <= columns.length; i++)
-                i: const FlexColumnWidth(1),
+          LayoutBuilder(
+            builder: (context, box) {
+              final lane = math.min(
+                box.maxWidth / (columns.length + 2.4),
+                (box.maxWidth - _longestWord(context)) / columns.length,
+              );
+              return lane < _widestHeading(context, columns, onlyMine)
+                  ? _stacked(columns, onlyMine)
+                  : _table(columns, onlyMine);
             },
-            defaultVerticalAlignment: TableCellVerticalAlignment.middle,
-            children: [
-              TableRow(
-                children: [
-                  const SizedBox.shrink(),
-                  for (final s in columns)
-                    Container(
-                      color: s == mine ? color.withValues(alpha: 0.10) : null,
-                      padding: const EdgeInsets.symmetric(
-                        vertical: 6,
-                        horizontal: 2,
-                      ),
-                      child: Semantics(
-                        label: schoolNames[s],
-                        child: ExcludeSemantics(
-                          child: OneLine(
-                            onlyMine ? (schoolNames[s] ?? s) : (_short[s] ?? s),
-                            alignment: Alignment.center,
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w700,
-                              color: s == mine
-                                  ? AppColors.of(context).readable(color)
-                                  : AppColors.of(context).muted,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                ],
-              ),
-              for (final row in grid.rows)
-                TableRow(
-                  decoration: BoxDecoration(
-                    border: Border(
-                      top: BorderSide(color: AppColors.of(context).line),
-                    ),
-                  ),
-                  children: [
-                    Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 8),
-                      child: Text(
-                        row.label,
-                        style: _rowStyle.copyWith(
-                          color: AppColors.of(context).ink,
-                        ),
-                      ),
-                    ),
-                    for (final s in columns)
-                      Container(
-                        color: s == mine ? color.withValues(alpha: 0.10) : null,
-                        child: Semantics(
-                          button: true,
-                          label:
-                              '${schoolNames[s]}, ${row.label}: '
-                              '${grid.label(row.cells[s]?.verdict ?? 'none')}',
-                          child: InkWell(
-                            onTap: () => _open(s, row),
-                            child: ExcludeSemantics(
-                              child: SizedBox(
-                                height: 48,
-                                child: Padding(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 2,
-                                  ),
-                                  child: FittedBox(
-                                    fit: BoxFit.scaleDown,
-                                    child: _Mark(
-                                      verdict: row.cells[s]?.verdict ?? 'none',
-                                      color: color,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                  ],
-                ),
-            ],
           ),
           if (grid.note != null) ...[
             const SizedBox(height: 8),

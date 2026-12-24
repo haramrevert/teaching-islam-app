@@ -124,7 +124,8 @@ class ContentRepository {
   /// The lessons that build on [id].
   List<String> leadsTo(String id) => [
     for (final e in prerequisites.entries)
-      if (e.value.contains(id) && _lessons.containsKey(e.key)) e.key,
+      if (e.value.contains(id) && !(_lessons[e.key]?.isPlaceholder ?? true))
+        e.key,
   ];
 
   /// Whether [id] is a lesson listed in this version of the app.

@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
-import '../../screens/lesson_screen.dart';
 import '../cards/deck_screen.dart';
 import '../feedback/feedback_screen.dart';
 import '../feedback/feedback_store.dart';
@@ -35,9 +34,9 @@ final Map<String, VariantPreview> previews = {
   'map-moment': (context, v) =>
       TryMapMoment(name: v.title, kind: MomentKind.values.byName(v.id)),
   'look': (context, v) => _TryLook(name: v.title, look: AppLook.byId(v.id)),
-  'lesson': (context, v) => _TryLesson(variant: v),
-  'lesson-steps': (context, v) =>
-      _UseSteps(steps: v.id == 'steps', name: v.title),
+  'lesson-steps': (context, v) => v.id == 'cards'
+      ? _TryCards(name: v.title)
+      : _UseSteps(steps: v.id == 'steps', name: v.title),
 };
 
 /// Changes the look of the whole app, and back again.
@@ -66,37 +65,28 @@ class _TryLook extends StatelessWidget {
   }
 }
 
-/// Opens one short lesson, as a page or as cards.
-class _TryLesson extends StatelessWidget {
-  const _TryLesson({required this.variant});
+/// Opens one short lesson as cards.
+class _TryCards extends StatelessWidget {
+  const _TryCards({required this.name});
 
   static const lessonId = 'foundations.core-beliefs.1';
 
-  final Variant variant;
+  final String name;
 
   @override
-  Widget build(BuildContext context) => Align(
-    alignment: AlignmentDirectional.centerStart,
-    child: OutlinedButton.icon(
-      onPressed: () {
-        final content = ContentScope.of(context);
-        final lesson = content.lessonNow(lessonId);
-        final section = content.sectionOfLesson(lessonId);
-        if (variant.id == 'cards') {
-          unawaited(openDeck(context, section: section, lesson: lesson));
-          return;
-        }
-        unawaited(
-          Navigator.of(context).push(
-            MaterialPageRoute<void>(
-              builder: (_) => LessonScreen(section: section, lesson: lesson),
-            ),
-          ),
-        );
-      },
-      icon: const Icon(Icons.play_arrow),
-      label: Text('Try it', semanticsLabel: 'Try it, ${variant.title}'),
-    ),
+  Widget build(BuildContext context) => OutlinedButton.icon(
+    onPressed: () {
+      final content = ContentScope.of(context);
+      unawaited(
+        openDeck(
+          context,
+          section: content.sectionOfLesson(lessonId),
+          lesson: content.lessonNow(lessonId),
+        ),
+      );
+    },
+    icon: const Icon(Icons.play_arrow),
+    label: Text('Try it', semanticsLabel: 'Try it, $name'),
   );
 }
 

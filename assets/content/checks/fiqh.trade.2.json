@@ -1,0 +1,242 @@
+{
+  "lesson": "fiqh.trade.2",
+  "questions": [
+    {
+      "id": "walked-off",
+      "prompt": "Two men agree on the sale of a cloak in a shop. One steps out for good, and an hour later he wants to undo the sale. No option was agreed and the goods have no defect. What do the five manuals quoted say?",
+      "options": [
+        "He can withdraw if he pays a fine",
+        "He can no longer withdraw",
+        "He can withdraw until sunset",
+        "He can withdraw because no document was written"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "For Hanafis and Malikis the sale was binding from the moment of agreement. For the other three it became binding when the two parted.",
+      "ref": {
+        "block": 3,
+        "position": 3,
+        "source": 0,
+        "find": "If they part and neither has given up the sale"
+      }
+    },
+    {
+      "id": "malik-comment",
+      "prompt": "What does Malik add after passing on the hadith on withdrawing until the two part?",
+      "options": [
+        "It applies only to the sale of land",
+        "He knows no fixed limit for it and no practice acted on",
+        "The limit is three days",
+        "The hadith was invented"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He passes the hadith on himself, then says that he knows no limit for it and no practice concerning it.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "no practice that is acted on concerning it"
+      }
+    },
+    {
+      "id": "hidden-defect",
+      "prompt": "A buyer finds an old defect he did not know of. The goods have not changed since he bought them. Which books quoted let him keep the goods and claim compensation?",
+      "options": [
+        "Ibn Qudama's 'Umdat al-Fiqh (Hanbali)",
+        "Al-Hilli's Shara'i' al-Islam (Twelver)",
+        "Al-Marghinani's al-Hidaya (Hanafi)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya says that he may not keep the thing and take the loss in value: he takes it at the full price or returns it.",
+      "ref": {
+        "block": 5,
+        "source": 3,
+        "find": "take compensation for the defect"
+      }
+    },
+    {
+      "id": "salam-hadith",
+      "prompt": "People in Medina paid for dates two and three years ahead. What did the Prophet ask for, according to the hadith?",
+      "options": [
+        "A known measure and weight, and a known term",
+        "That they stop paying ahead",
+        "That the price be paid at the harvest",
+        "That the seller give a pledge"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hadith keeps the practice and sets the conditions: a known measure, a known weight, a known term.",
+      "ref": {
+        "block": 9,
+        "source": 1,
+        "find": "for a known measure and a known weight, to a known term"
+      }
+    },
+    {
+      "id": "ten-coins",
+      "prompt": "You give a trader 1,000 coins as mudaraba. The terms: the first ten coins of profit go to you, and the rest is split in half. What do the books quoted say?",
+      "options": [
+        "It is valid once two witnesses sign",
+        "It is invalid: perhaps no more than ten is earned, and nothing is shared",
+        "It is valid if ten is less than a tenth of the capital",
+        "It is invalid because you may take no profit at all"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Malik rejects even a single dirham set aside for one side. Al-Hidaya gives the reason: there may be no profit beyond that sum. A share such as a half or a third is allowed.",
+      "ref": {
+        "block": 13,
+        "source": 1,
+        "find": "perhaps he will make no more profit than this amount"
+      }
+    },
+    {
+      "id": "shipwreck",
+      "prompt": "A trader works with your money as mudaraba and stays within your terms. A storm sinks the goods. Who bears the lost capital, by the agreement Ibn Rushd reports?",
+      "options": [
+        "You, the owner of the capital",
+        "The trader alone",
+        "The two of you, half each",
+        "The trader, unless he swears an oath"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Rushd reports agreement that the worker is not liable for lost capital if he does not overstep. The trader loses his work.",
+      "ref": {
+        "block": 13,
+        "source": 5,
+        "find": "the worker is not liable for what is lost of the capital"
+      }
+    },
+    {
+      "id": "two-porters",
+      "prompt": "Two porters agree to share whatever they both earn by carrying loads in the same market. Which books quoted call such a partnership void?",
+      "options": [
+        "Al-Nawawi's Minhaj (Shafi'i)",
+        "Ibn Abi Zayd's al-Risala (Maliki)",
+        "Al-Marghinani's al-Hidaya (Hanafi)",
+        "Ibn Qudama's 'Umdat al-Fiqh (Hanbali)",
+        "Al-Hilli's Shara'i' al-Islam (Twelver)"
+      ],
+      "answers": [
+        0,
+        4
+      ],
+      "multiple": true,
+      "explain": "Al-Nawawi names porters as his example and calls the kind void. Al-Hilli accepts partnership only in property. Al-Risala allows it for the same or similar work in one place.",
+      "ref": {
+        "block": 15,
+        "position": 2,
+        "source": 0,
+        "find": "like that of porters and other tradesmen"
+      }
+    },
+    {
+      "id": "quran-teacher",
+      "prompt": "A Hanafi teacher asks for a wage for teaching the Quran. What does al-Hidaya say?",
+      "options": [
+        "It is allowed only on a journey",
+        "The school's rule forbids it, but the fatwa of later masters allows it",
+        "It is allowed only for teaching one's own children",
+        "It was always allowed in the school"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The principle is that no wage may be taken for an act of obedience. Some later masters allowed it so that the memorising of the Quran is not lost, and the fatwa is on that.",
+      "ref": {
+        "block": 17,
+        "position": 0,
+        "source": 0,
+        "find": "The fatwa is on this"
+      }
+    },
+    {
+      "id": "pledged-house",
+      "prompt": "You lend a man money and he pledges his house. You make it a condition that you may live in it rent-free until he pays. What do the Maliki and Shafi'i texts say?",
+      "options": [
+        "It is allowed if you repaint the house",
+        "The condition is not allowed",
+        "It is allowed for a loan but not for a sale",
+        "It is allowed because you hold the keys"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "For Malikis it is a loan that brings a benefit. For al-Nawawi a condition that helps the lender and harms the owner is void. Khalil allows such a use when the debt comes from a sale.",
+      "ref": {
+        "block": 19,
+        "position": 1,
+        "source": 1,
+        "find": "in a loan it is a loan that brings a benefit"
+      }
+    },
+    {
+      "id": "cash-or-credit",
+      "prompt": "\"This cloak is ten in cash or twenty on credit.\" The buyer picks the credit price, and they part on that alone. What does the explanation in al-Tirmidhi say?",
+      "options": [
+        "The buyer owes thirty",
+        "It is the forbidden \"two sales in one sale\"",
+        "There is no harm in it",
+        "The buyer must pay the cash price at once"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The forbidden case is when they part without settling on one of the two sales.",
+      "ref": {
+        "block": 21,
+        "source": 1,
+        "find": "If he parts from him on one of them, there is no harm"
+      }
+    },
+    {
+      "id": "sarakhsi-line",
+      "prompt": "Which device does al-Sarakhsi himself call disliked?",
+      "options": [
+        "One that makes another man's right void",
+        "The bundle of stalks in the story of Job",
+        "One that reaches something lawful",
+        "One that frees a man from something forbidden"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He calls devices good when they lead away from the forbidden or to the lawful. What he rejects is a device against another's right, or one that disguises something false.",
+      "ref": {
+        "block": 24,
+        "source": 1,
+        "find": "he uses a device against a man's right"
+      }
+    },
+    {
+      "id": "effective-or-allowed",
+      "prompt": "How does Ibn al-Qayyim deal with the claim that founders of the schools allowed such devices?",
+      "options": [
+        "He says that al-Bukhari misquoted the Quran",
+        "He separates allowing a device from saying that it takes effect once done",
+        "He says that they invented them together",
+        "He says that every device is allowed in need"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He holds that no imam may be said to have allowed them, though by the principles of some a device takes effect once it is used. His own view is that they are forbidden and void.",
+      "ref": {
+        "block": 28,
+        "position": 0,
+        "source": 1,
+        "find": "Allowing them is one thing, and their taking effect once done is another"
+      }
+    }
+  ]
+}

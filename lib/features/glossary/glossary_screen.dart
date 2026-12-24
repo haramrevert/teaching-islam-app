@@ -5,8 +5,8 @@ import '../../models/content.dart';
 import '../../screens/word_screen.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
-import '../search/search_index.dart';
 import '../../widgets/one_line.dart';
+import '../search/search_index.dart';
 
 const _indigo = Color(0xFF4338CA);
 
