@@ -989,22 +989,3 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
-
-## Second layer of worship lessons (2026-12-24, law lessons thread, owner's 48-hour hand-over)
-- **Why:** the owner asked for more content. My path had one lesson each on purity, fasting and zakat, and none on
-  the full bath, dry ablution, the Friday prayer, who is excused from fasting or who receives zakat.
-- **Judgment calls:**
-  - Rulings that introductions leave out are quoted whole with their book: the bath after sex with a small girl, death
-    for a third deliberate break of the fast, slaves bought with zakat, and zakat for Twelvers only.
-  - Where al-Hidaya reports al-Shafi'i differently from the Shafi'i manual, both are shown side by side.
-  - The Friday prayer comes before the lesson on the imamate on My path, so it explains the hidden Imam in one sentence.
-  - Twelver books without a page-by-page site are quoted from digital copies, without a link, and each lesson says so.
-  - The fasting lesson was split because it was long: "What breaks the fast" and "Who is excused from fasting, and what
-    they owe". That makes six lessons. Each has its own opening, summary and 12 questions.
-
-## Husband and wife, non-Muslims and slavery (2026-12-24, law lessons thread, owner's 48-hour hand-over)
-- **Why:** the owner asked for more content, and learners ask about these three topics most (`docs/forum-questions-report.md`).
-- **Judgment calls:**
-  - What modern introductions soften is quoted plainly with its book, and so are the limits and the scholars who disagreed.
-  - "Slavery" is a new module in Law, after "Non-Muslims". The books' rules on it were spread over many lessons.
-  - That no quoted passage makes a slave woman's agreement a condition is stated as our observation, with an open issue.
