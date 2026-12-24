@@ -989,3 +989,12 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
+
+## 2026-12-24: Twelve more people cards
+- **Why:** the new Quran, hadith and history lessons name them, most of them in two or more lessons.
+- **Judgment calls:**
+  - One card per person who returns. People who appear in one lesson only (Abu Talib, Shah Isma'il, Khomeini) stay in the text;
+    Muhammad 'Abduh has a card because he explains who Rashid Rida learned from.
+  - Yazid's and Mu'awiya's cards quote a Sunni and a Twelver source each, by name. Al-Husayn's card names
+    both his Sunni and his Twelver standing. Masar al-Shi'a was read in the OpenITI copy and has no page link.
+  - Khadija's card gives her death relative to the move to Medina, because the calendar counts from there.

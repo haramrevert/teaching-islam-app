@@ -54,12 +54,13 @@
   {
    "id": "hadith-books",
    "title": "The men behind the hadith books",
-   "story": "Two or three centuries after Muhammad, collectors gathered reports about him into books. The first three were near contemporaries. Ibn Hajar explained the best-known book six centuries later.",
+   "story": "Two or three centuries after Muhammad, collectors gathered reports about him into books. The first three were near contemporaries. Centuries later al-Dhahabi and Ibn Hajar wrote about the men who had passed the reports on.",
    "section": "hadith-collections",
    "people": [
     "al-bukhari",
     "muslim",
     "abu-dawud",
+    "al-dhahabi",
     "ibn-hajar"
    ]
   },
@@ -117,11 +118,12 @@
   {
    "id": "tafsir",
    "title": "Explaining the Quran",
-   "story": "A book that explains the Quran is a tafsir. These four wrote well-known books on the Quran, each with a different focus.",
+   "story": "A book that explains the Quran is a tafsir. These five wrote well-known books on the Quran, each with a different focus.",
    "section": "tafsir",
    "people": [
     "al-tabari",
     "al-zamakhshari",
+    "al-razi",
     "al-qurtubi",
     "al-suyuti"
    ]
@@ -163,6 +165,40 @@
     "al-qarafi",
     "khalil",
     "ibn-khaldun"
+   ]
+  },
+  {
+   "id": "life-of-muhammad",
+   "title": "The life of Muhammad and who wrote it down",
+   "story": "Khadija lived through the beginning. Ibn Ishaq collected the stories a century later, Ibn Hisham edited his book, and al-Waqidi wrote about the campaigns.",
+   "section": "sira",
+   "people": [
+    "khadija",
+    "ibn-ishaq",
+    "al-waqidi",
+    "ibn-hisham"
+   ]
+  },
+  {
+   "id": "civil-war",
+   "title": "The fight over who should lead",
+   "story": "Mu'awiya founded the Umayyad line of caliphs and passed the rule to his son Yazid. Al-Husayn, Ali's son, did not pledge allegiance to Yazid and was killed at Karbala.",
+   "section": "history",
+   "people": [
+    "muawiya",
+    "al-husayn",
+    "yazid"
+   ]
+  },
+  {
+   "id": "modern-age",
+   "title": "Egypt meets the modern age",
+   "story": "Al-Jabarti wrote down what happened in Egypt when the French came. Decades later 'Abduh called for reform, and his pupil Rida argued for it in a magazine.",
+   "section": "history",
+   "people": [
+    "al-jabarti",
+    "abduh",
+    "rida"
    ]
   }
  ],
@@ -1846,6 +1882,453 @@
      "quoteTranslation": "The philosopher and historian, the scholar and student of society. His family came from Seville; he was born and raised in Tunis."
     }
    ]
+  },
+  {
+   "id": "khadija",
+   "name": "Khadija",
+   "arabic": "خديجة بنت خويلد",
+   "transliteration": "Khadīja bint Khuwaylid",
+   "role": "Muhammad's first wife",
+   "why": "Al-Dhahabi calls her the first to believe in him. She died about three years before the move to Medina.",
+   "also": [
+    "Khadija bint Khuwaylid"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "109",
+     "url": "https://shamela.ws/book/10906/2089",
+     "quote": "أُمُّ أَوْلاَدِ رَسُوْلِ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- وَأَوَّلُ مَنْ آمَنَ بِهِ، وَصَدَّقَهُ قَبْلَ كُلِّ أَحَدٍ",
+     "quoteTranslation": "The mother of the children of the Messenger of God (God bless him and grant him peace), and the first to believe in him and hold him truthful, before anyone else."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "110",
+     "url": "https://shamela.ws/book/10906/2090",
+     "quote": "لَمْ يَتَزَوَّجِ امْرَأَةً قَبْلَهَا",
+     "quoteTranslation": "He had not married any woman before her."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "112",
+     "url": "https://shamela.ws/book/10906/2092",
+     "quote": "قَالَ الوَاقِدِيُّ: خَرَجُوا مِنْ شِعْبِ بَنِي هَاشِمٍ قَبْلَ الهِجْرَةِ بِثَلاَثِ سِنِيْنَ، فَتُوُفِّيَ أَبُو طَالِبٍ، وَقَبْلَهُ خَدِيْجَةُ بِشَهْرٍ وَخَمْسَةِ أَيَّامٍ",
+     "quoteTranslation": "Al-Waqidi said: They left the quarter of Banu Hashim three years before the Hijra. Then Abu Talib died, and Khadija a month and five days before him."
+    }
+   ]
+  },
+  {
+   "id": "ibn-ishaq",
+   "name": "Ibn Ishaq",
+   "arabic": "محمد بن إسحاق",
+   "transliteration": "Muḥammad ibn Isḥāq",
+   "died": 151,
+   "role": "He collected the stories of Muhammad's life",
+   "why": "Many accounts of Muhammad's life go back to his book, which survives mainly in Ibn Hisham's edited version.",
+   "also": [
+    "Muhammad ibn Ishaq"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "7",
+     "page": "36",
+     "url": "https://shamela.ws/book/10906/4700",
+     "quote": "مَنْ أَرَادَ أَنْ يَتَبَحَّرَ فِي المَغَازِي، فَهُوَ عِيَالٌ عَلَى مُحَمَّدِ بنِ إِسْحَاقَ",
+     "quoteTranslation": "[Al-Shafi'i says:] Whoever wants to go deep into the accounts of the campaigns depends on Muhammad ibn Ishaq."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "28",
+     "url": "https://shamela.ws/book/12286/5041",
+     "quote": "له (السيرة النبويّة - ط) هذبها ابن هشام. ومن الأصل أجزاء مخطوطة",
+     "quoteTranslation": "He has \"The Life of the Prophet\", which Ibn Hisham edited. Of the original, some parts survive in manuscript."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "7",
+     "page": "55",
+     "url": "https://shamela.ws/book/10906/4719",
+     "quote": "مَاتَ سَنَةَ إِحْدَى وَخَمْسِيْنَ وَمائَةٍ",
+     "quoteTranslation": "[Al-Haytham ibn 'Adi, Ahmad ibn Khalid al-Wahbi and others said:] He died in the year 151."
+    }
+   ],
+   "diedNote": "or 150, 152 or 153"
+  },
+  {
+   "id": "al-waqidi",
+   "name": "al-Waqidi",
+   "arabic": "محمد بن عمر الواقدي",
+   "transliteration": "Muḥammad ibn ʿUmar al-Wāqidī",
+   "died": 207,
+   "role": "Historian of Muhammad's campaigns",
+   "why": "Hadith critics call him weak. Even so, al-Dhahabi writes that no one can do without him for the campaigns.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "9",
+     "page": "454",
+     "url": "https://shamela.ws/book/10906/6120",
+     "quote": "أَحَدُ أَوْعِيَةِ العِلْمِ عَلَى ضَعفِهِ، المُتَّفَقِ عَلَيْهِ",
+     "quoteTranslation": "One of the vessels of knowledge, in spite of his weakness, which is agreed on."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "9",
+     "page": "455",
+     "url": "https://shamela.ws/book/10906/6121",
+     "quote": "وَمَعَ هَذَا، فَلاَ يُسْتَغنَى عَنْهُ فِي المَغَازِي، وَأَيَّامِ الصَّحَابَةِ، وَأَخْبَارِهِم",
+     "quoteTranslation": "Even so, he cannot be done without for the campaigns, the days of the companions and the reports about them."
+    }
+   ]
+  },
+  {
+   "id": "ibn-hisham",
+   "name": "Ibn Hisham",
+   "arabic": "عبد الملك بن هشام",
+   "transliteration": "ʿAbd al-Malik ibn Hishām",
+   "died": 218,
+   "role": "He edited Ibn Ishaq's life of Muhammad",
+   "why": "What we have of Ibn Ishaq's book comes mainly through him. He left out part of its poems.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "10",
+     "page": "429",
+     "url": "https://shamela.ws/book/10906/6678",
+     "quote": "هَذَّبَ السِّيْرَةَ النَّبَوِيَّةَ، وَسَمِعَهَا مِنْ زِيَادٍ البَكَّائِيِّ صَاحِبِ ابْنِ إِسْحَاقَ، وَخَفَّفَ مِنْ أَشعَارِهَا",
+     "quoteTranslation": "He edited \"The Life of the Prophet\", which he heard from Ziyad al-Bakka'i, the companion of Ibn Ishaq, and he cut down its poems."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "10",
+     "page": "429",
+     "url": "https://shamela.ws/book/10906/6678",
+     "quote": "وَأَرَّخ وَفَاتَه فِي ثَالِثَ عَشَرَ رَبِيْعٍ الآخِرِ، سَنَة ثَمَانِ عَشْرَةَ وَمائَتَيْنِ",
+     "quoteTranslation": "[Ibn Yunus] dated his death to the thirteenth of Rabi' al-Akhir in the year 218."
+    }
+   ],
+   "diedNote": "or 213"
+  },
+  {
+   "id": "muawiya",
+   "name": "Mu'awiya",
+   "arabic": "معاوية بن أبي سفيان",
+   "transliteration": "Muʿāwiya ibn Abī Sufyān",
+   "died": 60,
+   "role": "The first Umayyad caliph",
+   "why": "When Ali removed him as governor of Syria, he demanded revenge for Uthman's killing and fought Ali. After Ali's death, al-Hasan handed him the caliphate. He named his son Yazid as heir.",
+   "also": [
+    "Mu'awiya ibn Abi Sufyan"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "7",
+     "page": "261",
+     "url": "https://shamela.ws/book/12286/6715",
+     "quote": "فجعله رسول الله صلّى الله عليه وسلم في كتَّابه",
+     "quoteTranslation": "The Messenger of God (God bless him and grant him peace) made him one of his scribes."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "7",
+     "page": "261",
+     "url": "https://shamela.ws/book/12286/6715",
+     "quote": "فنادى بثأر عثمان واتهم عليا بدمه. ونشبت الحروب الطاحنة بينه وبين علي",
+     "quoteTranslation": "He called for revenge for Uthman and accused Ali of his blood. Crushing wars broke out between him and Ali."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "7",
+     "page": "261",
+     "url": "https://shamela.ws/book/12286/6715",
+     "quote": "ثم قتل علي وبويع بعد ابنه الحسن، فسلم الخلافة إلى معاوية سنة ٤١",
+     "quoteTranslation": "Then Ali was killed, and after him his son al-Hasan received the pledge, and he handed the caliphate over to Mu'awiya in the year 41."
+    },
+    {
+     "kind": "book",
+     "book": "awail-al-maqalat",
+     "page": "42",
+     "quote": "واتفقت الإمامية والزيدية والخوارج على أن الناكثين والقاسطين من أهل البصرة والشام أجمعين كفار ضلال ملعونون بحربهم أمير المؤمنين",
+     "quoteTranslation": "[The Twelver al-Mufid:] The Imamis, the Zaydis and the Khawarij agree that the breakers of the pledge and the unjust, from among the people of Basra and Syria, are all of them unbelievers, astray and cursed because they made war on the Commander of the Faithful [Ali]."
+    }
+   ]
+  },
+  {
+   "id": "al-husayn",
+   "name": "al-Husayn",
+   "arabic": "الحسين بن علي",
+   "transliteration": "al-Ḥusayn ibn ʿAlī",
+   "died": 61,
+   "role": "Muhammad's grandson and the third imam of the Twelvers",
+   "why": "Son of Ali and Fatima. He was killed at Karbala, facing an army that Yazid had sent. The day is one of grief, above all for the Shia.",
+   "also": [
+    "al-Husayn ibn 'Ali",
+    "al-Husayn ibn Ali"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "3",
+     "page": "280",
+     "url": "https://shamela.ws/book/10906/2888",
+     "quote": "الحُسَيْنُ الشَّهِيْدُ أَبُو عَبْدِ اللهِ بنُ عَلِيِّ بنِ أَبِي طَالِبٍ بنِ عَبْدِ المُطَّلِبِ",
+     "quoteTranslation": "[Heading of al-Dhahabi's entry:] Al-Husayn the martyr, Abu Abd Allah, son of Ali ibn Abi Talib ibn Abd al-Muttalib."
+    },
+    {
+     "kind": "book",
+     "book": "al-itiqadat",
+     "page": "93",
+     "url": "https://lib.eshia.ir/71470/1/93",
+     "quote": "أولهم أمير المؤمنين علي بن أبي طالب، ثم الحسن، ثم الحسين",
+     "quoteTranslation": "The first of them [the twelve imams] is the Commander of the Faithful, Ali ibn Abi Talib, then al-Hasan, then al-Husayn."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "243",
+     "url": "https://shamela.ws/book/12286/1649",
+     "quote": "وقد ظل هذا اليوم يوم حزن وكآبة عند جميع المسلمين ولا سيما الشيعة",
+     "quoteTranslation": "That day has remained a day of grief and sorrow for all Muslims, above all the Shia."
+    }
+   ]
+  },
+  {
+   "id": "yazid",
+   "name": "Yazid",
+   "arabic": "يزيد بن معاوية",
+   "transliteration": "Yazīd ibn Muʿāwiya",
+   "died": 64,
+   "role": "The second Umayyad caliph",
+   "why": "An army he sent met al-Husayn at Karbala, where al-Husayn was killed. The Sunni al-Dhahabi neither curses nor loves him; the Twelver al-Mufid curses him.",
+   "also": [
+    "Yazid ibn Mu'awiya"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "243",
+     "url": "https://shamela.ws/book/12286/1649",
+     "quote": "وعلم يزيد بسفره فوجه إليه جيشا اعترضه في كربلاء",
+     "quoteTranslation": "Yazid learned of his journey and sent an army against him, which intercepted him at Karbala."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "36",
+     "url": "https://shamela.ws/book/10906/3189",
+     "quote": "وَيَزِيْدُ مِمَّنْ لاَ نَسُبُّهُ وَلاَ نُحِبُّهُ",
+     "quoteTranslation": "Yazid is one of those we neither curse nor love."
+    },
+    {
+     "kind": "book",
+     "book": "masar-al-shia",
+     "page": "50",
+     "quote": "كان هلاك الملحد الملعون يزيد بن معاوية بن أبي سفيان ضاعف الله عليه العذاب الأليم",
+     "quoteTranslation": "[The Twelver al-Mufid, on the day Yazid died:] came the destruction of the cursed heretic Yazid ibn Mu'awiya ibn Abi Sufyan, may God double the painful punishment on him."
+    }
+   ]
+  },
+  {
+   "id": "al-jabarti",
+   "name": "al-Jabarti",
+   "arabic": "عبد الرحمن الجبرتي",
+   "transliteration": "ʿAbd al-Raḥmān al-Jabartī",
+   "died": 1237,
+   "role": "The historian of Egypt in his time",
+   "why": "He studied at al-Azhar. When Napoleon held Egypt he made him a secretary of the council (diwan), so he saw the French occupation from close by.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "304",
+     "url": "https://shamela.ws/book/12286/2827",
+     "quote": "مؤرخ مصر، ومدوّن وقائعها وسير رجالها، في عصره",
+     "quoteTranslation": "The historian of Egypt, who recorded its events and the lives of its men in his time."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "304",
+     "url": "https://shamela.ws/book/12286/2827",
+     "quote": "وتعلم في الأزهر، وجعله (نابليون) حين احتلاله مصر من كتبه الديوان",
+     "quoteTranslation": "He studied at al-Azhar, and when Napoleon occupied Egypt he made him one of the secretaries of the council."
+    }
+   ]
+  },
+  {
+   "id": "abduh",
+   "name": "Muhammad 'Abduh",
+   "arabic": "محمد عبده",
+   "transliteration": "Muḥammad ʿAbduh",
+   "died": 1323,
+   "role": "Egyptian reformer and head mufti",
+   "why": "One writer sums up his work as a call to free thought from following earlier scholars unquestioned. Rida was his pupil.",
+   "also": [
+    "'Abduh"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "252",
+     "url": "https://shamela.ws/book/12286/5708",
+     "quote": "مفتي الديار المصرية، ومن كبار رجال الإصلاح والتجديد في الإسلام",
+     "quoteTranslation": "Mufti of Egypt, and one of the great men of reform and renewal in Islam."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "252",
+     "url": "https://shamela.ws/book/12286/5708",
+     "quote": "الدعوة إلى تحرير الفكر من قيد التقليد",
+     "quoteTranslation": "[One writer sums up his life's work, first:] the call to free thought from the bond of taqlid [following an earlier scholar without asking for the reasons]."
+    }
+   ]
+  },
+  {
+   "id": "rida",
+   "name": "Rashid Rida",
+   "arabic": "محمد رشيد رضا",
+   "transliteration": "Muḥammad Rashīd Riḍā",
+   "died": 1354,
+   "role": "Editor of the reform magazine al-Manar",
+   "why": "A pupil of 'Abduh. People turned to him for rulings on how the sharia fits modern conditions.",
+   "also": [
+    "Muhammad Rashid Rida",
+    "Rida"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "126",
+     "url": "https://shamela.ws/book/12286/5334",
+     "quote": "صاحب مجلة (المنار) وأحد رجال الإصلاح الإسلامي",
+     "quoteTranslation": "Owner of the magazine al-Manar and one of the men of Islamic reform."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "126",
+     "url": "https://shamela.ws/book/12286/5334",
+     "quote": "ثم أصدر مجلة (المنار) لبث آرائه في الإصلاح الديني والاجتماعي",
+     "quoteTranslation": "Then he brought out the magazine al-Manar to spread his views on religious and social reform."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "126",
+     "url": "https://shamela.ws/book/12286/5334",
+     "quote": "وأصبح مرجع الفتيا، في التأليف بين الشريعة والأوضاع العصرية الجديدة",
+     "quoteTranslation": "He became the authority for rulings on bringing the sharia together with the new conditions of the modern age."
+    }
+   ]
+  },
+  {
+   "id": "al-razi",
+   "name": "Fakhr al-Din al-Razi",
+   "arabic": "فخر الدين الرازي",
+   "transliteration": "Fakhr al-Dīn al-Rāzī",
+   "died": 606,
+   "role": "Theologian who wrote a huge commentary on the Quran",
+   "why": "Besides his commentary, Mafatih al-Ghayb, he wrote several books of theology (kalam).",
+   "nameMeaning": "\"The man from Rayy\", the town where he was born.",
+   "also": [
+    "al-Razi"
+   ],
+   "notToConfuse": "Ibn Abi Hatim al-Razi and Abu Zur'a al-Razi, hadith critics from the same town.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "313",
+     "url": "https://shamela.ws/book/12286/5889",
+     "quote": "الإمام المفسر. أوحد زمانه في المعقول والمنقول وعلوم الأوائل",
+     "quoteTranslation": "The imam, the Quran commentator. Unmatched in his time in the rational and the transmitted sciences and the sciences of the ancients."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "313",
+     "url": "https://shamela.ws/book/12286/5889",
+     "quote": "(مفاتيح الغيب - ط) ثماني مجلدات في تفسير القرآن الكريم",
+     "quoteTranslation": "\"Mafatih al-Ghayb\", eight volumes, on the interpretation of the Quran."
+    }
+   ],
+   "notWhen": [
+    "Ibn Abi Hatim al-Razi",
+    "Abu Zur'a al-Razi",
+    "Abu Hatim al-Razi",
+    "Abu Bakr al-Razi"
+   ]
+  },
+  {
+   "id": "al-dhahabi",
+   "name": "al-Dhahabi",
+   "arabic": "شمس الدين الذهبي",
+   "transliteration": "Shams al-Dīn al-Dhahabī",
+   "died": 748,
+   "role": "Historian who judged hadith transmitters",
+   "why": "Many facts on these cards come from his Siyar, a long book of lives. He also wrote Mizan al-I'tidal on criticised transmitters.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "5",
+     "page": "326",
+     "url": "https://shamela.ws/book/12286/4935",
+     "quote": "حافظ، مؤرخ، علامة محقق",
+     "quoteTranslation": "A hadith master, a historian, a scholar of great learning and precision."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "5",
+     "page": "326",
+     "url": "https://shamela.ws/book/12286/4935",
+     "quote": "ميزان الاعتدال في نقد الرجال",
+     "quoteTranslation": "\"Mizan al-I'tidal\", on the criticism of transmitters [from the list of his books]."
+    }
+   ],
+   "notWhen": [
+    "Muhammad Husayn al-Dhahabi",
+    "the Azhar scholar al-Dhahabi",
+    "commentary al-Jawahir by al-Dhahabi",
+    "al-Dhahabi from al-Maraghi's foreword"
+   ]
   }
  ],
  "links": [
@@ -2541,6 +3024,125 @@
      "url": "https://shamela.ws/book/10906/11265",
      "quote": "قِيْلَ: إِنَّهُ تَفَقَّهَ أَوَّلاً لِلشَافعِيّ، ثُمَّ أَدَّاهُ اجْتِهَاده إِلَى القَوْل بنفِي القيَاس كُلّه جَلِيِّه وَخَفِيِّه",
      "quoteTranslation": "It is said that he first studied Shafi'i law; then his own reasoning led him to reject all analogy, both the plain and the hidden."
+    }
+   ]
+  },
+  {
+   "from": "ibn-ishaq",
+   "to": "ibn-hisham",
+   "fromText": "His book was edited by Ibn Hisham",
+   "toText": "Edited the book of Ibn Ishaq",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "28",
+     "url": "https://shamela.ws/book/12286/5041",
+     "quote": "له (السيرة النبويّة - ط) هذبها ابن هشام",
+     "quoteTranslation": "He has \"The Life of the Prophet\", which Ibn Hisham edited."
+    }
+   ]
+  },
+  {
+   "from": "muawiya",
+   "to": "yazid",
+   "fromText": "Named his son Yazid as heir",
+   "toText": "Son and heir of Mu'awiya",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "36",
+     "url": "https://shamela.ws/book/10906/3189",
+     "quote": "عَقَدَ لَهُ أَبُوْهُ بِوِلاَيَةِ العَهْدِ مِنْ بَعْدِهِ",
+     "quoteTranslation": "His father made him heir after him."
+    }
+   ]
+  },
+  {
+   "from": "ali",
+   "to": "al-husayn",
+   "fromText": "Father of al-Husayn",
+   "toText": "Son of Ali",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "3",
+     "page": "280",
+     "url": "https://shamela.ws/book/10906/2888",
+     "quote": "أَبُو عَبْدِ اللهِ الحُسَيْنُ ابْنُ أَمِيْرِ المُؤْمِنِيْنَ أَبِي الحَسَنِ عَلِيِّ بنِ أَبِي طَالِبٍ",
+     "quoteTranslation": "Abu Abd Allah al-Husayn, son of the Commander of the Faithful Abu al-Hasan Ali ibn Abi Talib."
+    }
+   ]
+  },
+  {
+   "from": "al-husayn",
+   "to": "al-baqir",
+   "fromText": "Grandfather of al-Baqir",
+   "toText": "Grandson of al-Husayn",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "3",
+     "page": "280",
+     "url": "https://shamela.ws/book/10906/2888",
+     "quote": "وَحَفِيْدُهُ؛ مُحَمَّدُ بنُ عَلِيٍّ البَاقِرُ - وَلَمْ يُدْرِكْهُ",
+     "quoteTranslation": "[From the list of those who reported from him:] And his grandson Muhammad ibn Ali al-Baqir, who did not meet him."
+    }
+   ]
+  },
+  {
+   "from": "yazid",
+   "to": "al-husayn",
+   "fromText": "Al-Husayn refused to pledge allegiance to him",
+   "toText": "Refused to pledge allegiance to Yazid",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "243",
+     "url": "https://shamela.ws/book/12286/1648",
+     "quote": "وخلفه ابنه يزيد، تخلف الحسين عن مبايعته",
+     "quoteTranslation": "His son Yazid succeeded him, and al-Husayn held back from pledging allegiance to him."
+    }
+   ]
+  },
+  {
+   "from": "khadija",
+   "to": "aisha",
+   "fromText": "Aisha spoke of her jealousy of Khadija",
+   "toText": "Was more jealous of Khadija than of any other woman",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "112",
+     "url": "https://shamela.ws/book/10906/2092",
+     "quote": "مَا غِرْتُ عَلَى امْرَأَةٍ مَا غِرْتُ عَلَى خَدِيْجَةَ، مِمَّا كُنْتُ أَسْمَعُ مِنْ ذِكْرِ رَسُوْلِ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- لَهَا",
+     "quoteTranslation": "I was never as jealous of any woman as I was of Khadija, because of how I heard the Messenger of God (God bless him and grant him peace) speak of her."
+    }
+   ]
+  },
+  {
+   "from": "abduh",
+   "to": "rida",
+   "fromText": "Teacher of Rashid Rida",
+   "toText": "Pupil of Muhammad 'Abduh",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "126",
+     "url": "https://shamela.ws/book/12286/5334",
+     "quote": "فلازم الشيخ محمد عبده وتتلمذ له",
+     "quoteTranslation": "He kept close to Shaykh Muhammad 'Abduh and became his pupil."
     }
    ]
   }

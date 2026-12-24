@@ -16,6 +16,8 @@ an APK on the GitHub Releases page.
   them, and a "Who is this?" check that asks again for the names you missed.
 - New lesson "How Arabic names work" (Foundations): ibn, bint, Abu, Umm, place names and titles, and what to do with
   a name you do not know. Added to My path after the first words.
+- Twelve more people have a card, 72 in all: among them Khadija, al-Husayn, Mu'awiya, Ibn Ishaq, Ibn Hisham, al-Dhahabi,
+  Fakhr al-Din al-Razi and Rashid Rida. Three new groups in Who's who: the life of Muhammad, the first civil war and modern Egypt.
 
 ### Lessons
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
