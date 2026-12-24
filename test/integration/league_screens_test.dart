@@ -111,6 +111,63 @@ void main() {
     expect(find.text('Private group'), findsNothing);
   });
 
+  testWidgets('without internet, every button says what happened', (
+    tester,
+  ) async {
+    await open(tester);
+    const nothing =
+        'No connection, so nothing has changed. Try again when there is internet.';
+    server.down = true;
+    await tapAndWait(tester, find.text('Start a private group'));
+    expect(find.text(nothing), findsOne);
+    expect(find.text('Private group'), findsNothing);
+
+    server.down = false;
+    await tapAndWait(tester, find.text('Join the league'));
+    await tapAndWait(tester, find.text('Start a private group'));
+    expect(find.text('Private group'), findsOne);
+
+    server.down = true;
+    // Also for someone who takes part already.
+    await tapAndWait(tester, find.text('Start a private group'));
+    expect(find.text(nothing), findsOne);
+    await tapAndWait(tester, find.text('Another name'));
+    expect(find.textContaining('Others see your new name when'), findsOne);
+    await tapAndWait(tester, find.text('Leave group').first);
+    await tapAndWait(tester, find.text('Leave group').last);
+    expect(find.text(nothing), findsOne);
+    expect(find.text('Private group'), findsOne);
+    await tapAndWait(tester, find.text('Leave the league, keep my groups'));
+    expect(
+      find.textContaining('Your name disappears from the league'),
+      findsOne,
+    );
+    await tapAndWait(tester, find.text('Leave and delete my data'));
+    await tapAndWait(tester, find.text('Leave and delete'));
+    expect(
+      find.textContaining('You have left. Your data is deleted'),
+      findsOne,
+    );
+    expect(find.text('Join the league'), findsOne);
+  });
+
+  testWidgets('a group without a list yet says why', (tester) async {
+    await open(tester);
+    await tapAndWait(tester, find.text('Start a private group'));
+    leagueStore = LeagueStore(
+      url: 'https://leagues.example',
+      call: server.call,
+    );
+    server.down = true;
+    await tester.pumpWidget(const SizedBox());
+    await open(tester);
+    expect(find.text('Private group'), findsOne);
+    expect(
+      find.text('No connection. The list appears when there is internet.'),
+      findsOne,
+    );
+  });
+
   testWidgets('"Your progress" leads to the leagues', (tester) async {
     // The level shows once a lesson is done.
     await startApp(
