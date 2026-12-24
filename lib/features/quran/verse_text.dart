@@ -25,7 +25,23 @@ class VerseText extends StatefulWidget {
 }
 
 class _VerseTextState extends State<VerseText> {
-  bool _all = false;
+  late bool _all;
+
+  /// Under this name the page remembers that the passage was opened. Without it the passage
+  /// folds again when the learner scrolls far away and comes back.
+  String get _name => 'verses ${widget.surah}:${widget.ayah}';
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final kept = PageStorage.maybeOf(context);
+    _all = kept?.readState(context, identifier: _name) == true;
+  }
+
+  void _showAll() {
+    PageStorage.maybeOf(context)?.writeState(context, true, identifier: _name);
+    setState(() => _all = true);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -78,7 +94,7 @@ class _VerseTextState extends State<VerseText> {
                 minimumSize: const Size(48, 48),
                 foregroundColor: AppColors.of(context).link,
               ),
-              onPressed: () => setState(() => _all = true),
+              onPressed: _showAll,
               child: Text('Show all ${verses.length} verses'),
             ),
           ),
