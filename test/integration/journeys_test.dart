@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/people/people_store.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/state/track.dart';
@@ -167,17 +168,21 @@ void main() {
         ..done.add('fiqh.purity.1'),
     );
     expect(app.review.total, greaterThan(0));
+    final people = PeopleScope.maybeOf(tester.element(find.byType(AppShell)))!;
+    await people.setKnown('malik', true);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('Start over'));
     await tapAndWait(tester, find.text('Cancel'));
     expect(app.track.done, isNotEmpty);
+    expect(people.known, isNotEmpty);
 
     await tapAndWait(tester, find.text('Start over'));
     await tapAndWait(tester, find.widgetWithText(FilledButton, 'Start over'));
     expect(find.text('Are you Muslim?'), findsOne);
     expect(app.track.done, isEmpty);
     expect(app.review.total, 0);
+    expect(people.known, isEmpty);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getStringList('profile.v1'), contains('done='));
   });
