@@ -11,5 +11,6 @@
 - A sent answer can be changed but not emptied, because the receiver takes no empty answers.
 - *Copy my answers* stays, so that the owner can say which answers are theirs.
 - With *No music* on, the instrument-like sounds are also left out of the question about sounds.
-- A message at the bottom goes away when another screen opens. The line about the stricter choices used to
-  follow the learner into Settings for ten seconds and covered "Save my choice". Found by the end-to-end script.
+- The line about the stricter choices stands at the top of My path until the learner taps OK. As a message at the bottom
+  it followed them into Settings and covered "Save my choice". Found by the end-to-end script.
+- That line and the Settings page name only the choices that change something in the app.

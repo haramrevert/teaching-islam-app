@@ -197,7 +197,10 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
       );
       return;
     }
-    if (mounted) Navigator.of(context).pop();
+    // Unless the tester already went back while it was being sent.
+    if (mounted && (ModalRoute.of(context)?.isCurrent ?? false)) {
+      Navigator.of(context).pop();
+    }
     messenger.hideCurrentSnackBar();
     messenger.showSnackBar(
       SnackBar(
@@ -248,9 +251,10 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
           (v, w),
     ];
     return PopScope(
-      canPop: !_changed,
+      // Once Send is tapped the answer is safe on the phone; no need to wait here.
+      canPop: !_changed || _busy,
       onPopInvokedWithResult: (left, _) {
-        if (!left && !_busy) unawaited(_askBeforeLeaving());
+        if (!left) unawaited(_askBeforeLeaving());
       },
       child: Scaffold(
         appBar: AppBar(title: const OneLine('Your opinion')),
@@ -341,7 +345,7 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
               onChanged: (_) => setState(() {}),
               decoration: const InputDecoration(
                 border: OutlineInputBorder(),
-                labelText: 'Anything else? (optional)',
+                labelText: 'Comment (optional)',
                 hintText: 'What did you like or dislike? What is missing?',
               ),
             ),

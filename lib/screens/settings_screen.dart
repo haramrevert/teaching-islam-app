@@ -104,9 +104,7 @@ class SettingsScreen extends StatelessWidget {
             ListTile(
               leading: const Icon(Icons.music_off_outlined),
               title: const Text('Sounds and pictures'),
-              subtitle: const Text(
-                'Music, pictures of living beings, celebrations',
-              ),
+              subtitle: Text('Choices about ${PresentationPrefs.topics}'),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(

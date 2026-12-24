@@ -18,6 +18,7 @@ import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
 import 'features/presentation/presentation_prefs.dart';
+import 'features/presentation/presentation_screen.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/saved/saved_screen.dart';
 import 'features/saved/saved_store.dart';
@@ -153,9 +154,6 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
-  final _messenger = GlobalKey<ScaffoldMessengerState>();
-  late final _clearMessages = _ClearMessages(_messenger);
-
   @override
   void initState() {
     super.initState();
@@ -188,8 +186,6 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           if (prefs.calmMotion) data = data.copyWith(disableAnimations: true);
           return MediaQuery(data: data, child: child!);
         },
-        scaffoldMessengerKey: _messenger,
-        navigatorObservers: [_clearMessages],
         title: 'Learn Islam',
         debugShowCheckedModeBanner: false,
         theme: appTheme(
@@ -230,20 +226,6 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   }
 }
 
-/// Takes away the message at the bottom when another screen opens. It belongs to the screen
-/// it appeared on, and would cover the buttons of the new one.
-class _ClearMessages extends NavigatorObserver {
-  _ClearMessages(this.messenger);
-
-  final GlobalKey<ScaffoldMessengerState> messenger;
-
-  @override
-  void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) {
-    if (previousRoute == null || route is! PageRoute) return;
-    messenger.currentState?.clearSnackBars();
-  }
-}
-
 class ContentScope extends InheritedWidget {
   const ContentScope({super.key, required this.content, required super.child});
 
@@ -272,6 +254,9 @@ class AppShell extends StatefulWidget {
 class _AppShellState extends State<AppShell> {
   _Tab _tab = _Tab.path;
 
+  /// Whether to tell, above My path, that the stricter choices were switched on.
+  bool _presetNotice = false;
+
   @override
   void initState() {
     super.initState();
@@ -286,7 +271,12 @@ class _AppShellState extends State<AppShell> {
   Widget build(BuildContext context) {
     final track = TrackScope.of(context);
     if (!track.onboarded) {
-      return OnboardingScreen(onDone: () => setState(() => _tab = _Tab.path));
+      return OnboardingScreen(
+        onDone: ({required presetApplied}) => setState(() {
+          _tab = _Tab.path;
+          _presetNotice = presetApplied && PresentationPrefs.anyInUse;
+        }),
+      );
     }
     final tabs = [
       _Tab.path,
@@ -325,10 +315,27 @@ class _AppShellState extends State<AppShell> {
           ),
         ],
       ),
-      body: IndexedStack(
-        index: tabs.indexOf(tab),
+      body: Column(
         children: [
-          for (final t in tabs) KeyedSubtree(key: ValueKey(t), child: t.screen),
+          if (_presetNotice && tab == _Tab.path)
+            MaterialBanner(
+              content: Text(muslimPresetNotice()),
+              actions: [
+                TextButton(
+                  onPressed: () => setState(() => _presetNotice = false),
+                  child: const Text('OK'),
+                ),
+              ],
+            ),
+          Expanded(
+            child: IndexedStack(
+              index: tabs.indexOf(tab),
+              children: [
+                for (final t in tabs)
+                  KeyedSubtree(key: ValueKey(t), child: t.screen),
+              ],
+            ),
+          ),
         ],
       ),
       bottomNavigationBar: NavigationBar(
