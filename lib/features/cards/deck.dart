@@ -284,7 +284,9 @@ List<StudyCard> _arrange(
       sinceQuestion = 0;
     }
     if (!straightAway) waiting.addAll(g.asks);
-    final left = groups.skip(i + 1).fold(0, (n, g) => n + g.cards.length);
+    final left = groups
+        .skip(i + 1)
+        .fold(recall.length, (n, g) => n + g.cards.length);
     if (inPart >= _partLength && left >= _partLength / 2) {
       parts.add([]);
       inPart = 0;
