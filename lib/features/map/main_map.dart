@@ -45,7 +45,7 @@ class _MainMapState extends State<MainMap> {
       if (d < nearest) {
         nearest = d;
         best = id;
-        dot = zoom < 0.7 ? null : title;
+        dot = zoom < 0.55 ? null : title;
       }
     }
 

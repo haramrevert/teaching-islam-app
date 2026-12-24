@@ -58,7 +58,7 @@ SECTIONS = [
       ("rijal", "Narrator criticism", ["Jarh wa ta'dil"]),
       ("transmission", "Mass and solitary reports", ["Mutawatir and ahad"]),
       ("criteria", "Sunni and Shia criteria", ["How Sunni and Shia hadith criticism differ"])]),
-    ("sira", "Sira", "Life of Muhammad", "hadith", "#A16207", "#FBF3DC",
+    ("sira", "Sira", "Life of Muhammad", "hadith", "#985C06", "#FBF3DC",
      "The life of Muhammad as the tradition tells it, and how those accounts were written.",
      [("mecca", "Mecca", ["Early life and first revelation"]),
       ("medina", "Medina", ["The hijra and the community in Medina"]),

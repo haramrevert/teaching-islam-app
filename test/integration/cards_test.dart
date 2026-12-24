@@ -116,6 +116,70 @@ void main() {
     expect(find.text('0 of 1 right the first time'), findsOneWidget);
   });
 
+  testWidgets('the end asks to mark the lesson as done only if it is not', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    final context = tester.element(find.byType(AppShell));
+    final content = ContentScope.of(context);
+    for (final done in [false, true]) {
+      if (done) app.track.done.add('fiqh.purity.1');
+      Navigator.of(context)
+          .push(
+            MaterialPageRoute<void>(
+              builder: (_) => DeckScreen(
+                section: content.section('fiqh'),
+                lesson: content.lessonNow('fiqh.purity.1'),
+                cards: const [ReadCard('One card.')],
+              ),
+            ),
+          )
+          .ignore();
+      await tester.pumpAndSettle();
+      await continueOn(tester);
+      expect(find.text('End of the cards'), findsOneWidget);
+      expect(
+        find.textContaining('Mark the lesson as done and'),
+        done ? findsNothing : findsOneWidget,
+      );
+      Navigator.of(context).pop();
+      await tester.pumpAndSettle();
+    }
+  });
+
+  testWidgets('a heading that tells the meaning waits for the turn', (
+    tester,
+  ) async {
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    final context = tester.element(find.byType(AppShell));
+    final content = ContentScope.of(context);
+    final lesson = content.lessonNow('foundations.names.1');
+    final card =
+        buildDeck(
+          lesson: lesson,
+          content: content,
+          track: Track()..muslim = 'no',
+          questions: const [],
+        ).whereType<PhraseCard>().firstWhere(
+          (c) => c.lead?.contains('Son of') ?? false,
+        );
+    Navigator.of(context)
+        .push(
+          MaterialPageRoute<void>(
+            builder: (_) => DeckScreen(
+              section: content.section('foundations'),
+              lesson: lesson,
+              cards: [card],
+            ),
+          ),
+        )
+        .ignore();
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Son of'), findsNothing);
+    await tapAndWait(tester, find.text('Show the meaning'));
+    expect(find.textContaining('Son of', findRichText: true), findsOneWidget);
+  });
+
   testWidgets('turning a card brings the answer into view on a small phone', (
     tester,
   ) async {
