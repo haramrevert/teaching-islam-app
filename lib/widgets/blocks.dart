@@ -6,6 +6,7 @@ import '../features/arabic/arabic_blocks.dart';
 import '../features/library/library.dart';
 import '../features/people/name_text.dart';
 import '../features/people/person_sheet.dart';
+import '../features/quran/verse_text.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -625,12 +626,15 @@ class _QuranRef extends StatelessWidget {
     final comment = block['comment'] as String?;
     return _card(
       Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          _pill(
-            'Quran ${block['surah']}:${block['ayah']}',
-            quranColor,
-            const Color(0xFFE6F4EF),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: _pill(
+              'Quran ${block['surah']}:${block['ayah']}',
+              quranColor,
+              const Color(0xFFE6F4EF),
+            ),
           ),
           if (comment != null) ...[
             const SizedBox(height: 10),
@@ -643,11 +647,8 @@ class _QuranRef extends StatelessWidget {
               ),
             ),
           ],
-          const SizedBox(height: 8),
-          Text(
-            'The verse text and word-by-word study will appear here once the Quran data is added.',
-            style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
-          ),
+          const SizedBox(height: 12),
+          VerseText(surah: block['surah'] as int, ayah: '${block['ayah']}'),
         ],
       ),
     );
