@@ -1,0 +1,626 @@
+{
+  "kind": "lesson",
+  "id": "history.hajj.1",
+  "section": "history",
+  "module": "hajj",
+  "order": 1,
+  "stage": "specialist",
+  "title": "The road to Mecca",
+  "summary": "Wells in the desert, robbers who poison them, a judge who turns back rather than pay a toll, and a litter that led to a quarrel: how pilgrims travelled to Mecca, and what jurists said when the road was not safe.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Today a pilgrim reaches Mecca in a few hours by air. For most of Islam's history the journey took months, and many did not come back. Pilgrims died of thirst, were robbed, taxed and crushed in crowds. In some years no caravan came at all.\n\nThis lesson follows the road in the words of travellers and historians. It also asks what jurists asked again and again: if the road is not safe, is the pilgrimage still a duty?\n\n**Three names to keep:** **Ibn Jubayr** (d. 614 AH), a pilgrim from Spain who kept a diary, **Zubayda**, a caliph's wife whose wells lined the road from Iraq, and **al-Jabarti** (d. 1237 AH), who wrote the history of his own time in Cairo.\n\nThe city itself is the subject of **Mecca and the Ka'ba through history**."
+    },
+    {
+      "type": "quran",
+      "surah": 22,
+      "ayah": "27",
+      "comment": "God speaks here to Abraham. The verse already expects a hard road: camels grown lean from the journey."
+    },
+    {
+      "type": "text",
+      "markdown": "**Arrival.** Ibn Jubayr left Jeddah, the port of Mecca, on a summer evening in 579 AH. The pilgrims travelled by night. They called out the *talbiya*, the pilgrim's cry \"Here I am, O God\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "52",
+          "url": "https://shamela.ws/book/10883/49",
+          "quote": "والبدر قد القى على البسيطة شعاعه، والليل قد كشف عنا قناعه، والأصوات تصك الآذان بالتلبية من كل مكان، والألسنة تضج بالدعاء وتبتهل الى الله بالثناء، فتارة تشتد بالتلبية، وآونة تتضرع بالأدعية. فيا لها ليلة كانت في الحسن بيضة العقر، فهي عروس ليالي العمر وبكر بنيات الدهر",
+          "quoteTranslation": "The full moon had thrown its rays over the plain, and the night had lifted its veil from us. Voices struck the ears with the talbiya from every place, and tongues cried out in prayer and implored God with praise. At one time they called the talbiya aloud, at another they pleaded in supplication. What a night! In beauty it was like the cock's egg [a thing that comes only once]. It is the bride of all nights of a lifetime."
+        },
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "52",
+          "url": "https://shamela.ws/book/10883/49",
+          "quote": "فألفينا الكعبة الحرام عروسا مجلوة مزفوفة الى جنة الرضوان محفوفة بوفود الرحمن",
+          "quoteTranslation": "We found the sacred Ka'ba a bride unveiled, led in procession to the garden of [God's] pleasure, surrounded by the guests of the Merciful."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Caravans from every side.** Pilgrims travelled in large caravans from Iraq, Syria, Egypt and Yemen, most of them under an official leader. From the mountains of Yemen came tribes called the Sarw, with loads of food for Mecca. The Iraqis were known for their gifts. Ibn Battuta (d. 779 AH), a Moroccan traveller, came with them in 728 AH:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "98",
+          "url": "https://shamela.ws/book/10883/95",
+          "quote": "ويصلون في آلاف من العدد رجالا وجمالا موقرة بجميع ما ذكر. فيرغدون معايس اهل البلد والمجاورين فيه يتقوتون ويدخرون، وترخص الأسعار، وتعم المرافق. فيعد منها الناس ما يكفيهم لعامهم الى ميرة اخرى. ولولا هذه الميرة لكان أهل مكة في شظف من العيش",
+          "quoteTranslation": "They arrive by the thousand, men and camels loaded with all that has been mentioned. They make life easy for the people of the town and for those who stay there, who eat of it and store it. Prices fall and comforts spread. From it the people lay in what will last them for the year, until the next supply. Without these supplies the people of Mecca would live in hardship."
+        },
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "100",
+          "url": "https://shamela.ws/book/10883/97",
+          "quote": "فمتى رحلوا الى الزيارة هاب أعراب الطريق الممسكون للحاج مقدمهم وتجنبوا اعتراضهم وخلوا لهم عن الطريق. ويصحبهم الحجاج الزائرون فيحمدون صحبتهم",
+          "quoteTranslation": "When they set out for the visit [to Medina], the Bedouin of the road, who hold up the pilgrims, are afraid of their coming. They avoid standing in their way and leave the road to them. The pilgrims who make the visit go along with them and are glad of their company."
+        },
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-battuta",
+          "volume": "1",
+          "page": "410",
+          "url": "https://shamela.ws/book/11769/380",
+          "quote": "ولقد شاهدتهم يطوفون بالحرم ليلا فمن لقوه في الحرم من المجاورين أو المكيين أعطوه الفضة والثياب، وكذلك يعطون للمشاهدين الكعبة الشريفة، وربما وجدوا إنسانا نائما فجعلوا في فيه الذهب والفضة حتى يفيق",
+          "quoteTranslation": "I saw them going round the sanctuary by night. To every resident or Meccan whom they met in it they gave silver and clothes. They gave likewise to those who were gazing at the noble Ka'ba. Sometimes they found a person asleep and put gold and silver in his mouth until he woke up!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Zubayda's wells.** Between Baghdad and Mecca lay weeks of desert. Zubayda was the wife of the caliph Harun al-Rashid, four centuries before Ibn Jubayr. He rode home along her road in 580 AH and found her pools full of rain:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "165",
+          "url": "https://shamela.ws/book/10883/162",
+          "quote": "وهذه المصانع والبرك والآبار والمنازل التي من بغداد الى مكة هي آثار زبيدة ابنة جعفر بن أبي جعفر المنصور زوج هارون الرشيد وابنة عمه؛ انتدبت لذلك مدة حياتها، فأبقت في هذا الطريق مرافق ومنافع تعم وفد الله تعالى كل سنة من لدن وفاتها الى الآن. ولولا آثارها الكريمة في ذلك لما سلكت هذه الطريق",
+          "quoteTranslation": "These cisterns, pools, wells and halting places from Baghdad to Mecca are the works of Zubayda, daughter of Ja'far ibn Abi Ja'far al-Mansur, wife and cousin of Harun al-Rashid. She devoted herself to this all her life, and left on this road amenities and benefits that serve all the guests of God Most High every year, from her death until now. Were it not for her noble works there, this road would not be travelled."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Crushed at the water.** The same caravan had just reached a great cistern at al-Tha'labiyya. There was enough for everyone:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "164",
+          "url": "https://shamela.ws/book/10883/161",
+          "quote": "وكان فيه من ماء المطر ما عم جميع المحلة",
+          "quoteTranslation": "There was enough rainwater in it for the whole camp."
+        },
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "165",
+          "url": "https://shamela.ws/book/10883/162",
+          "quote": "شاهدنا من غلبة الناس على الماء أمرا هائلا لا يكاد يشاهد مثله في تغلب المدن والحصون بالقتال. وحسبك أن مات في ذلك الموضع ضغطا بشدة الزحام وغطا تحت الماء بالأقدام سبعة رجال بادروا لمورد الماء فحصلوا على مورد الفناء، رحمهم الله، وغفر لهم",
+          "quoteTranslation": "We saw a terrible thing in how people fought their way to the water. Its like is hardly seen when cities and fortresses are stormed. It is enough to say that seven men died there, pressed to death in the crowd and trampled under water by the feet. They had hurried to the place of water and reached the place of death. God have mercy on them and forgive them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Poisoned wells.** Robbers knew that whoever held the water held the caravan. Ibn al-Jawzi (d. 597 AH), a historian of Baghdad, tells of the return from Mecca in 403 AH. Colocynth is a bitter, poisonous fruit. The robbers were of the tribe of Khafaja:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "15",
+          "page": "90",
+          "url": "https://shamela.ws/book/12406/5117",
+          "quote": "بأن أبا فليتة ابن القوي سبق الحاج إلى واقصة في ستمائة رجل، فنزح الماء في مصانع البرمكي، والريان وغورها، وطرح في الآبار الحنظل ... وطالبهم بخمسين ألف دينار فامتنعوا من تقرير أمره على شيء، وضعفوا عن الصبر، وبلغ منهم العطش فهجم عليهم فلم يكن عندهم دفع ولا منع، فاحتوى على الجمال والأحمال والأموال فهلك من الناس الكثير، وقيل: هلك خمسة عشر ألف إنسان ولم يفلت إلا العدد اليسير",
+          "quoteTranslation": "Abu Fulayta ibn al-Qawi reached Waqisa before the pilgrims with six hundred men. He emptied the water from the cisterns of al-Barmaki and al-Rayyan and made it sink away, and threw colocynth into the wells ... He demanded fifty thousand dinars from them. They refused to settle anything with him, grew too weak to hold out, and were overcome by thirst. Then he attacked them, and they had no power to defend themselves. He took the camels, the loads and the money. Many people perished. It is said that fifteen thousand human beings perished, and only a small number escaped."
+        },
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "15",
+          "page": "90",
+          "url": "https://shamela.ws/book/12406/5117",
+          "quote": "وتركوا على دجلة حتى شاهدوا الماء حسرة وماتوا عطشا هناك",
+          "quoteTranslation": "[On some of the robbers, who were caught and brought to Baghdad:] They were left by the Tigris so that they could see the water and long for it, and they died of thirst there."
+        },
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "15",
+          "page": "91",
+          "url": "https://shamela.ws/book/12406/5118",
+          "quote": "فافلت من أسروه من الحاج، وكانوا قد جعلوهم رعاة لأغنامهم، فعادوا وقد قسمت تركاتهم وتزوجت نساؤهم",
+          "quoteTranslation": "[Years later the tribe was attacked again.] The pilgrims whom they had taken captive escaped. They had made them herd their sheep. They came home when their estates had been divided and their wives had married."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Women carried off.** In 302 AH one caravan was attacked twice, on the way and on the return. The first time an 'Alid, a descendant of 'Ali, led tribesmen of Tayyi'. Then came Bedouin:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "13",
+          "page": "151",
+          "url": "https://shamela.ws/book/12406/4384",
+          "quote": "وخرج أعراب على الحاج المنصرفين من مكة، فأخذوا ما معهم من العين والأمتعة، واستاقوا من جمالهم ما أرادوا وأخذوا من النساء مائتين وثمانين امرأة حرائر سوى المماليك",
+          "quoteTranslation": "Bedouin came out against the pilgrims returning from Mecca. They took the coin and goods they had with them, drove off as many of their camels as they wished, and took two hundred and eighty free women, not counting slaves."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ten years without a caravan.** In 317 AH the Qarmatians, a group from eastern Arabia, killed pilgrims in Mecca itself and carried off the Black Stone. The lesson on Mecca and the Ka'ba tells of it. Afterwards, writes Ibn al-Jawzi, nobody made the hajj from Iraq. In 327 AH a man whom the Qarmatians respected bought the way free. A Shafi'i judge refused to pay:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "13",
+          "page": "378",
+          "url": "https://shamela.ws/book/12406/4611",
+          "quote": "وكان الحج قد بطل من سنة سبع عشرة وثلاثمائة فلم يحج أحد من العراق، فلما جاءت سنة سبع وعشرين كاتب أبو علي عمر بن يحيى العلوي القرامطة، وكانوا يحبونه لشجاعته وكرمه، وسألهم أن يأذنوا للحجيج ليسير بهم ويعطيهم من كل جمل خمس دنانير، ومن المحمل سبعة دنانير، فأذنوا لهم، فحج الناس وهي أول سنة مكس فيها الحاج، وخرج في تلك السنة القاضي أبو علي بن أبي هريرة الشافعي، فلما طولب بالخفارة لوى راحلته ورجع، وقال: لم أرجع شحا على الدراهم، ولكن قد سقط الحج لهذا المكس",
+          "quoteTranslation": "The hajj had ceased since the year 317, and nobody made the hajj from Iraq. When the year 327 came, Abu 'Ali 'Umar ibn Yahya, the 'Alid, wrote to the Qarmatians, who loved him for his courage and generosity. He asked them to let the pilgrims go so that he could travel with them, and he would give them five dinars for every camel and seven dinars for a litter. They gave leave, and people made the hajj. This was the first year in which a toll was taken from the pilgrims. In that year the judge Abu 'Ali ibn Abi Hurayra, the Shafi'i, set out. When the protection money was demanded from him, he turned his mount and went back. He said: \"I have not turned back because I grudge the dirhams. But the hajj has lapsed because of this toll.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "More such years followed. Under the year 357 AH Ibn al-Jawzi reports that most of the pilgrims from Khurasan, in the east of Iran, died of thirst with their camels, and that nobody came from Syria. For 407, 422 and 426 AH he notes in one line that the people of Khurasan and Iraq made no hajj.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "14",
+          "page": "189",
+          "url": "https://shamela.ws/book/12406/4823",
+          "quote": "بأن أكثر أهل الخراسانية هلكوا، وهلكت جمالهم بالعطش، ومن سلم منهم وهم الأقل ولم يلحق يوم عرفة، ولم يتم لهم الحج، وإنما تم لنفر يسير من أهل بغداد، ولم يرد من مصر غير الإمام ونفرين معه، ولم يحج من أهل الشام أحد",
+          "quoteTranslation": "Most of the people of Khurasan perished, and their camels perished of thirst. Those of them who came through, and they were the fewer, did not reach the Day of 'Arafa, and their hajj was not completed. It was completed only by a few people from Baghdad. From Egypt nobody came but the imam and two persons with him, and none of the people of Syria made the hajj."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خَفَارَة",
+        "transliteration": "khafāra",
+        "translation": "money paid for protection on the road"
+      },
+      "terms": [
+        "khafara"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Is it still a duty?** The Quran makes the hajj a duty for \"whoever can find a way\" (3:97). The lesson **When hajj fails, and hajj for others** explains what being able means. In the far west of the Muslim world the danger led some Maliki jurists to say that the duty had lapsed there. Al-Hattab (d. 954 AH), a Maliki of Mecca, collected their words. Al-Turtushi was a Spanish scholar who lived in Alexandria. Abu Bakr ibn al-'Arabi, a judge of Seville, objected:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mawahib-al-jalil",
+          "volume": "2",
+          "page": "497",
+          "url": "https://shamela.ws/book/569/1047",
+          "quote": "أن الشيخ أبا الوليد أفتى بسقوط الحج عن أهل الأندلس وأن الطرطوشي بضم الطاء الأولى أفتى بأنه حرام على أهل المغرب، وأن من غر وحج سقط فرضه ولكنه آثم بما ارتكب من الغرر",
+          "quoteTranslation": "The shaykh Abu al-Walid gave the ruling that the hajj has lapsed for the people of al-Andalus. Al-Turtushi gave the ruling that it is forbidden for the people of the Maghrib. If someone takes the risk and makes the hajj, his duty is fulfilled, but he is a sinner for the danger that he took on."
+        },
+        {
+          "kind": "book",
+          "book": "mawahib-al-jalil",
+          "volume": "2",
+          "page": "497",
+          "url": "https://shamela.ws/book/569/1047",
+          "quote": "العجب ممن يقول: الحج ساقط عن أهل المغرب وهو يسافر من قطر إلى قطر ويقطع المخاوف ويخرق البحار في مقاصد دينية ودنيوية، والحال واحد في الخوف والأمن",
+          "quoteTranslation": "[Ibn al-'Arabi:] I am amazed at someone who says that the hajj has lapsed for the people of the Maghrib, while he travels from region to region, crosses fearful places and cuts through the seas for religious and worldly aims, when the state of fear and safety is the same."
+        },
+        {
+          "kind": "book",
+          "book": "mawahib-al-jalil",
+          "volume": "2",
+          "page": "497",
+          "url": "https://shamela.ws/book/569/1047",
+          "quote": "قول القائل: الحج ساقط عن أهل المغرب قلة أدب وإن كان الأمر كذلك والأولى أن يقال: الاستطاعة معدومة في المغرب ومن لا استطاعة له لا حج عليه",
+          "quoteTranslation": "[The Moroccan scholar Zarruq:] To say \"The hajj has lapsed for the people of the Maghrib\" is bad manners, even if the matter is so. It is better to say: \"The ability is missing in the Maghrib, and whoever has no ability owes no hajj.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The preacher's verse.** Al-Mazari (d. 536 AH), a jurist of al-Mahdiyya in Tunisia, was in the circle of his teacher al-Lakhmi in Sfax when the scholars argued over this. Al-Lakhmi himself was silent. Then a preacher, Abu al-Tayyib, put his head into the circle and answered with a line of verse:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mawahib-al-jalil",
+          "volume": "2",
+          "page": "497–498",
+          "url": "https://shamela.ws/book/569/1047",
+          "quote": "فأكثروا القول والتنازع فيها فمن قائل بالإسقاط ومن متوقف صامت، والشيخ - رحمه الله - لا يتكلم ... إن كان سفك دمي أقصى مرادهم... فما غلت نظرة منهم بسفك دمي فاستحسن اللخمي هذه الإشارة من جهة طرق المتصوفة لا من جهة التفقه",
+          "quoteTranslation": "They talked and disputed much about it. Some said that the duty lapses, and some held back in silence. The shaykh, God have mercy on him, did not speak ... \"If to shed my blood is the most that they desire, a single glance from them is not dear at the price of my blood.\" Al-Lakhmi liked this hint, by the way of the Sufis and not by the way of law."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The desert was never safe.** In the east the Hanafis had the same dispute. Al-Saffar held that the hajj had been no duty since the Qarmatians came out, because pilgrims could get there only by paying them. Al-Karkhi (d. 340 AH) was asked about people who stayed at home for fear of them. Ibn 'Abidin (d. 1252 AH), a Hanafi of Damascus, passes on both, with the comments of an earlier Hanafi, Ibn al-Humam (d. 861 AH):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "2",
+          "page": "463",
+          "url": "https://shamela.ws/book/21613/1119",
+          "quote": "وقول الصفار لا أرى الحج فرضا منذ عشرين سنة من حين خرجت القرامطة لأنه لا يتوصل إليه إلا بإرشادهم، فتكون الطاعة سبب المعصية فيه نظر لأن هذا لم يكن من شأنهم، إنما شأنهم استحلال قتل الأنفس وأخذ الأموال",
+          "quoteTranslation": "Al-Saffar's words: \"I have not held the hajj to be a duty for twenty years, since the Qarmatians came out, for one gets there only by bribing them, and so obedience becomes a cause of sin.\" [Ibn al-Humam answers:] This is open to question, for that was not their way. Their way was to hold it lawful to kill people and take their property."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "2",
+          "page": "463",
+          "url": "https://shamela.ws/book/21613/1119",
+          "quote": "وقد سئل الكرخي عمن لا يحج خوفا منهم فقال: ما سلمت البادية من الآفات أي لا تخلو عنها لقلة الماء وهيجان السموم، وهذا إيجاب منه",
+          "quoteTranslation": "Al-Karkhi was asked about someone who does not make the hajj out of fear of them. He said: \"The desert has never been free of harms.\" That is, it is never without them, because water is scarce and the hot wind rages. With this he affirms the duty."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Robbers or a ruler's men demand money on the road. Does the duty of hajj fall away?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, in the view that al-Haskafi and Ibn 'Abidin rely on. Whoever sets out must have the money for tolls and protection too. The duty needs a road on which people usually come through safely, even if by bribes.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "463",
+              "url": "https://shamela.ws/book/21613/1119",
+              "quote": "مع أمن الطريق) بغلبة السلامة ولو بالرشوة",
+              "quoteTranslation": "[Al-Haskafi:] with safety on the road, in that people mostly come through, even if by bribery."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "2",
+              "page": "464",
+              "url": "https://shamela.ws/book/21613/1120",
+              "quote": "من المكس والخفارة عذر قولان والمعتمد لا كما في القنية والمجتبى وعليه فيحتسب في الفاضل عما لا بد منه القدرة على المكس ونحوه",
+              "quoteTranslation": "[Al-Haskafi: is what is taken] as toll and protection money an excuse? There are two views. The one relied on is: no, as it stands in al-Qunya and al-Mujtaba. So the means to pay the toll and the like are counted in what he must have beyond his needs."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Not for a small sum taken by someone who keeps his word. If he may break it and ask again, the duty falls away. Pay for guides and guards does not lift it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mawahib-al-jalil",
+              "volume": "2",
+              "page": "496",
+              "url": "https://shamela.ws/book/569/1046",
+              "quote": "إذ لا خلاف في سقوط الحج إذا كان ينكث ولا يؤمن من غدره",
+              "quoteTranslation": "There is no dispute that the hajj lapses if he breaks his word and one is not safe from his treachery."
+            },
+            {
+              "kind": "book",
+              "book": "mawahib-al-jalil",
+              "volume": "2",
+              "page": "496",
+              "url": "https://shamela.ws/book/569/1046",
+              "quote": "وتحصل من هذا أن أجرة الدليل وما يأخذه الجند ومن يحفظ الحجاج من اللصوص لا يسقط بها الحج",
+              "quoteTranslation": "The outcome of this is that the hajj does not lapse because of the guide's pay, or because of what is taken by soldiers and those who guard the pilgrims from robbers."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, if men lie in wait at the road for money, much or little, and there is no other road. If a hired guard makes the road safe, there are two views. Al-Nawawi holds the hajj to be a duty then. To pay the robbers themselves is disliked.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-majmu",
+              "volume": "7",
+              "page": "81–82",
+              "url": "https://shamela.ws/book/2186/3529",
+              "quote": "وأما) المال فلو خاف على ماله في الطريق من عدو أو رصدي أو غيره لم ... يلزمه الحج سواء طلب الرصدي شيئا قليلا أو كثيرا إذا تعين ذلك الطريق ولم يجد غيره",
+              "quoteTranslation": "As for property: if he fears for his property on the road from an enemy, a man lying in wait or anyone else, the hajj is not a duty for him, whether the man lying in wait demands little or much, if that is the only road and he finds no other."
+            },
+            {
+              "kind": "book",
+              "book": "al-majmu",
+              "volume": "7",
+              "page": "82",
+              "url": "https://shamela.ws/book/2186/3530",
+              "quote": "فيكون الأصح على الجملة وجوب الحج إذا وجدوا من يصحبهم الطريق بخفارة",
+              "quoteTranslation": "So the sounder view on the whole is that the hajj is a duty when they find someone who accompanies them on the road for protection money."
+            },
+            {
+              "kind": "book",
+              "book": "al-majmu",
+              "volume": "7",
+              "page": "82",
+              "url": "https://shamela.ws/book/2186/3530",
+              "quote": "قال أصحابنا ويكره بذل المال للرصديين لأنهم يحرصون على التعرض للناس بسبب ذلك",
+              "quoteTranslation": "Our companions said: it is disliked to give money to the men who lie in wait, because this makes them eager to trouble people."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Two views stand side by side. Al-Qadi Abu Ya'la: the duty does not bind him, for this is a bribe, however small. Ibn Hamid: it does, if the sum does not ruin him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "3",
+              "page": "215",
+              "url": "https://shamela.ws/book/8463/1174",
+              "quote": "فإن كان في الطريق عدو يطلب خفارة، فقال القاضي: لا يلزمه السعي، وإن كانت يسيرة؛ لأنها رشوة، فلا يلزم بذلها في العبادة، كالكبيرة. وقال ابن حامد: إن كان ذلك مما لا يجحف بماله، لزمه الحج؛ لأنها غرامة يقف إمكان الحج على بذلها، فلم يمنع الوجوب مع إمكان بذلها، كثمن الماء وعلف البهائم",
+              "quoteTranslation": "If there is an enemy on the road who demands protection money, the Qadi said: he does not have to set out, even if it is little, because it is a bribe, and one does not have to give it for worship, just as with a large one. Ibn Hamid said: if it does not ruin his property, he must make the hajj, because it is an expense on which the possibility of the hajj depends. So it does not lift the duty when he is able to pay it, like the price of water and fodder for the animals."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, says al-Tusi: the way is not open. To pay all the same is good. The later handbook Shara'i' al-Islam, quoted in the lesson When hajj fails, and hajj for others, reports this view and leans towards paying what one can bear.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mabsut-tusi",
+              "volume": "1",
+              "page": "301",
+              "quote": "فإن لم يجد إلا طريقا واحدا فيه عدو أو لص لا يقدر على رفعهم سقط فرض الحج لأن التخلية لم تحصل فإن لم يندفع العدو إلا بمال يبذله أو خفارة فهو غير واجد لأن التخلية لم تحصل فإن تحمل ذلك كان حسنا",
+              "quoteTranslation": "If he finds only one road, with an enemy or a robber on it whom he cannot drive off, the duty of hajj lapses, because the way has not been cleared. If the enemy can be kept off only by money that he gives or by protection money, he does not have [the means], because the way has not been cleared. If he takes that on himself, it is good."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Robbers at the gates of Mecca.** Even the rites changed out of fear. The Banu Shu'ba, a tribe near Mecca, lived off the pilgrims. The pilgrims should sleep at Mina, a valley outside Mecca, on the night before 'Arafat. On the last days they stay there to throw pebbles at three pillars:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "91",
+          "url": "https://shamela.ws/book/10883/88",
+          "quote": "وكان من أشرف أفعاله أن جلب الماء الى عرفات وقاطع عليه العرب بني شعبة، سكان تلك النواحي المجلوب منها الماء، بوظيفة من المال كبيرة على أن لا يقطعوا الماء عن الحاج، فلما توفي الرجل، رحمة الله عليه، عادوا الى عادتهم الذميمة من قطعه",
+          "quoteTranslation": "[On a vizier of the ruler of Mosul:] One of his noblest deeds was that he brought water to 'Arafat. He agreed with the Bedouin of the Banu Shu'ba, who live in the parts from which the water is brought, on a large payment, so that they would not cut off the water from the pilgrims. When the man died, God have mercy on him, they went back to their blameworthy habit of cutting it."
+        },
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "134",
+          "url": "https://shamela.ws/book/10883/131",
+          "quote": "وكانت السنة المبيت بها، لكن ترك الناس ذلك اضطرارا بسبب خوف بني شعبة المغيرين على الحجاج في طريقهم الى عرفات",
+          "quoteTranslation": "The sunna was to spend the night there, but people gave that up by force of need, for fear of the Banu Shu'ba, who raid the pilgrims on their way to 'Arafat."
+        },
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-jubayr",
+          "page": "122",
+          "url": "https://shamela.ws/book/10883/119",
+          "quote": "إحدى وعشرون كانت ترمى في اليوم الرابع على الترتيب المذكور، وذلك لاستعجال الحاج خوفا من العرب الشعبيين إلى غير ذلك من محذورات الفتن المغيرات لآثار السنن، فمضى العمل اليوم على تسع وأربعين حصاة، وكانت في القديم سبعين",
+          "quoteTranslation": "[Left out nowadays are] twenty-one [pebbles] that used to be thrown on the fourth day in the order mentioned. That is because the pilgrims hurry away for fear of the Shu'ba Bedouin, and because of other dangers from the unrest that changes the marks of the sunna. So the practice today has come to be forty-nine pebbles. In old times it was seventy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A pilgrim may still leave Mina after the second day of throwing, and the Quran allows it (2:203). What Ibn Jubayr points out is that people left early out of fear."
+    },
+    {
+      "type": "text",
+      "markdown": "**Deaths in the crowd.** Al-Fasi (d. 832 AH), the historian of Mecca, gathered such cases. One was inside the Ka'ba, which used to be opened to the crowd. Another was at the gate through which pilgrims left to make an 'umra, the smaller pilgrimage:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shifa-al-gharam",
+          "volume": "1",
+          "page": "249",
+          "url": "https://shamela.ws/book/8362/268",
+          "quote": "وما علمت أن أحدا مات من الزحام إلا خمسة وثلاثين نفرا ماتوا دفعة واحدة سنة إحدى وثمانين وخمسمائة",
+          "quoteTranslation": "I know of no one who died of the crush [in the Ka'ba] except thirty-five persons who died all at once in the year 581."
+        },
+        {
+          "kind": "book",
+          "book": "shifa-al-gharam",
+          "volume": "2",
+          "page": "289–290",
+          "url": "https://shamela.ws/book/8362/851",
+          "quote": "ازدحم الحجاج في خروجهم إلى العمرة من باب المسجد الحرام المعروف بباب العمرة",
+          "quoteTranslation": "[In 677 AH] the pilgrims crowded together as they went out to the 'umra by the gate of the Sacred Mosque known as the Gate of the 'Umra."
+        },
+        {
+          "kind": "book",
+          "book": "shifa-al-gharam",
+          "volume": "2",
+          "page": "290",
+          "url": "https://shamela.ws/book/8362/852",
+          "quote": "فمات بالزحمة جمع كثير يبلغون ثمانين نفرا، وقال لنا مكي: عدد خمسة وأربعين ميتا",
+          "quoteTranslation": "A great number died in the crush, reaching eighty persons. Makki told us: a count of forty-five dead."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Slaves on the pilgrim road.** Caravans were also markets, and people were among the goods. Al-Maqrizi (d. 845 AH), the historian of Cairo, notes the arrival of pilgrims from West Africa, whom he calls \"Takrur\", in 819 AH (first quote) and in 835 AH (second quote):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "6",
+          "page": "419",
+          "url": "https://shamela.ws/book/6667/2674",
+          "quote": "ركب التكرور للحج ومعهم ألف وسبعمائة رأس من العبيد والإماء وشيء كثير من التبر",
+          "quoteTranslation": "The caravan of the Takrur [arrived] for the hajj, and with them one thousand seven hundred head of male and female slaves and much gold dust."
+        },
+        {
+          "kind": "book",
+          "book": "al-suluk-maqrizi",
+          "volume": "7",
+          "page": "236",
+          "url": "https://shamela.ws/book/6667/3004",
+          "quote": "وقدم ركب الحاج التكرور أيضا وفيهم بعض ملوكهم فعوملوا جميعا بأسوأ معاملة من التشدد في أخذ المكوس مما جلبوه من الخيل والرقيق والثياب وكلفوا مع ذلك حمل مال",
+          "quoteTranslation": "The caravan of the Takrur pilgrims arrived too, with some of their kings among them. They [and the Moroccan pilgrims] were all treated in the worst way, by strictness in taking the tolls on the horses, slaves and cloth that they had brought, and on top of that they were made to hand over money."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "المَحْمَل",
+        "transliteration": "al-maḥmal",
+        "translation": "the decorated litter on a camel that travelled with the official pilgrim caravan"
+      },
+      "terms": [
+        "mahmal"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The empty litter.** Rulers sent a decorated litter with their caravan. Before it left, it was led through Cairo and the town made holiday. Ibn al-Hajj (d. 737 AH), a Maliki who lived there, wrote a large book against customs that he held to be against the Sunna. He tells the scholar to keep his wife at home on that day:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-madkhal-ibn-al-hajj",
+          "volume": "1",
+          "page": "272",
+          "url": "https://shamela.ws/book/11406/267",
+          "quote": "وينبغي له أن يمنعهن من الخروج إلى شهود المحمل حين يدور ويمنعهن من الخروج في تلك الأيام التي يستعد فيها لدوران المحمل، إذ في ذلك من المفاسد وارتكاب المحرمات ومخالفة السنة أشياء عديدة فمنها تزيين الدكاكين في الأسواق وغيرها بالقماش من الحرير، والحلي وغيرهما وفي بعض ذلك من الصور المحرمة ما هو معلوم مشاهد لا ينازع فيه",
+          "quoteTranslation": "He should keep them from going out to see the mahmal when it goes round, and from going out on the days when it is prepared for. For in that there are many harms, forbidden acts and breaches of the Sunna. Among them is the decorating of the shops in the markets and elsewhere with silk cloth, jewels and other things. In some of it there are forbidden images, as is known and seen, and nobody disputes it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The caravans turned back, 1221 AH.** At the start of the thirteenth century AH the Sa'udi rulers of central Arabia took Mecca. They followed the teaching of Ibn 'Abd al-Wahhab, and their opponents called them Wahhabis. Ibn Bishr (d. 1290 AH), their own chronicler, gives a political reason why Sa'ud sent his commanders to stop the Syrian caravan:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "unwan-al-majd",
+          "page": "under the year 1221 AH",
+          "url": "https://archive.org/details/1-.-.-4",
+          "quote": "وذكر لهم أن يمنعوا الحواج التي تأتي من جهة الشام واستنبول ونواحيهما ... فأرسل إليه هؤلاء الأمراء أن لا يقدم إليهم، وأن يرجع إلى أوطانه، وذلك لأن سعودا خاف من غالب شريف مكة أن يحدث عليه حوادث بسبب دخول الحواج الشامية وأتباعهم مكة. فرجع عبد الله العظم ومن تبعه من المدينة إلى أوطانهم",
+          "quoteTranslation": "He told them to stop the pilgrims who come from the direction of Syria, Istanbul and those regions ... These commanders sent to him [the pasha of Syria, who led the caravan] that he should not come to them and should return to his homeland. That was because Sa'ud feared that Ghalib, the Sharif of Mecca, would start trouble against him by means of the entry of the Syrian pilgrims and their followers into Mecca. So 'Abd Allah al-'Azm and those who followed him went back from Medina to their homelands."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The view from Cairo.** Al-Jabarti heard another reason. He has the Syrian caravan told that it may come only without the litter, drums and weapons. When Moroccan pilgrims came home in 1222 AH, they said that Sa'ud had made the hajj with the people in safety. They also reported his talk with the leader of the Egyptian caravan:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "3",
+          "page": "188",
+          "url": "https://shamela.ws/book/11998/1550",
+          "quote": "وهو أن يأتي بدون المحمل وما يصحبهم من الطبل والزمر والأسلحة وكل ما كان مخالفا للشرع فلما سمعوا ذلك رجعوا من غير حج ولم يتركوا مناكيرهم",
+          "quoteTranslation": "[The condition was] that he come without the mahmal and without the drums, pipes and weapons that go with it, and all that is against the Law. When they heard that, they went back without a hajj and did not give up their objectionable things."
+        },
+        {
+          "kind": "book",
+          "book": "ajaib-al-athar",
+          "volume": "3",
+          "page": "189",
+          "url": "https://shamela.ws/book/11998/1551",
+          "quote": "وقال له: ما هذه العويدات والطبول التي معكم يعني بالعويدات المحمل فقال: هو اشارة وعلامة على اجتماع الناس بحسب عادتهم فقال: لا تأت بذلك بعد هذا العام وأن اتيت به احرقته",
+          "quoteTranslation": "He said to him: \"What are these little sticks and drums that you have with you?\" By \"little sticks\" he meant the mahmal. He said: \"It is a token and sign that the people gather, by their custom.\" He said: \"Do not bring that after this year. If you bring it, I will burn it.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The lesson on Mecca and the Ka'ba quotes how al-Jabarti judged the closing of the road: whoever came \"in the lawful way\" was not kept out."
+    },
+    {
+      "type": "text",
+      "markdown": "**By steam and sail.** In the same century steam changed the journey. The Indian scholar al-Qannawji (d. 1307 AH) left Bhopal in 1285 AH. He rode the railway to Bombay, which he calls \"the wheel of fire\", for a day and a night. Then his sailing ship lay still:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rihlat-al-siddiq",
+          "page": "160",
+          "url": "https://shamela.ws/book/17101/160",
+          "quote": "ثم سكن الريح، وركد المركب على ظهر البحر كالغدير الدائم لا يتحرك، كأنه الماء الراكد، ولركبه مناكد، حتى أتت ثلاثة أيام على هذا الحال، وتشتت لأهل المركب البال",
+          "quoteTranslation": "Then the wind died down, and the ship lay still on the sea like a pond that never moves, as if it were standing water, a misery to those who rode on it, until three days had passed in this state and the minds of the ship's people were distracted."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Quarantine.** Diseases such as cholera travelled with the pilgrims, and governments held them for days in quarantine stations. In Cairo the journal *al-Manar* of Rashid Rida (d. 1354 AH) reported in 1318 AH what pilgrims said (first quote). In 1327 AH it printed a letter from Singapore. Its writer sees a \"crusading\" hatred of Europe behind the rules, and Rida agrees that the pilgrims were wronged but blames love of money and power instead of Christianity (second quote, from the letter):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "3",
+          "page": "311",
+          "url": "https://shamela.ws/book/6947/671",
+          "quote": "أن حجاج بيته قد أقبلوا بغاية الصحة لا يشكون إلا من قساوة المعاملة في المحجر الصحي والمشقة في البواخر الخديوية",
+          "quoteTranslation": "The pilgrims to His House have arrived in the best of health. They complain only of the harsh treatment in the quarantine station and the hardship on the Khedive's steamers."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "12",
+          "page": "856",
+          "url": "https://shamela.ws/book/6947/2206",
+          "quote": "فلماذا لا تنظر أوربا إلى تلك الجهات وتقيم عليها الحجر (الكورنتينات)، بل تغض عنها النظر، ولكنها في مقابل ذلك تشدد على من يأتي الحجاز أو رجع منه، كأنما هو ميكروب مجتمع، سواء كانت الصحة هناك معتلة أو في أحسن حال ... إننا نسألهم لماذا يكون الإنسان حرا في سفره إلى الأقطار الأربعة، بل وإلى القطب الجنوبى أو الشمالى ومجاهل أفريقية وغيرها بلا شرط ولا قيد، حتى إذا ما قيل: إنه يريد الحج قيد بالسلاسل والأغلال، وسيق إلى المحاجر",
+          "quoteTranslation": "Why does Europe not look at those regions [India and Hong Kong, where there was plague] and set up quarantine for them? It closes its eyes to them, and in return it is strict with anyone who comes to the Hijaz or returns from it, as if he were one gathered microbe, whether health there is bad or in the best state ... We ask them why a person is free to travel to the four quarters of the earth, and even to the South Pole or the North Pole and the unknown parts of Africa and elsewhere, without condition or restriction, and then, when it is said that he wants to make the hajj, he is bound with chains and shackles and driven to the quarantine stations."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The road to Mecca could be the happiest journey of a life and the last. Jurists agreed that the hajj needs a way that a person can take, and argued about when a road is too dangerous and whether robbers may be paid. Some pilgrims paid, some turned back, and some went on at the risk of their lives."
+    }
+  ],
+  "terms": [
+    "khafara",
+    "mahmal"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The introductions, link sentences and dates of persons have no quote of their own. Among them: that caravans had official leaders, that Ibn Jubayr's journey fell in 579 and 580 AH, the years of the caravans in al-Muntazam (302, 327, 357, 403, 407, 422 and 426 AH, from its year headings; the last three are told without a quote, vol. 15, pp. 121, 220 and 246), that Zubayda lived four centuries earlier, that Ibn al-'Arabi was a judge of Seville, that al-Turtushi lived in Alexandria, al-Mazari's, al-Karkhi's and Ibn al-Humam's death years, how the litter was led through Cairo, the custom of opening the Ka'ba to the crowd, and that cholera travelled with pilgrims.",
+      "Ibrahim Rif'at Pasha's Mir'at al-Haramayn could not be downloaded (scans on archive.org), so the nineteenth century rests on al-Qannawji and the journal al-Manar.",
+      "Ibn Bishr's text was read in machine-read copies of three printings. Misread letters were corrected by hand, and the page images were not opened, so the year is named instead of a page.",
+      "Al-Hattab passes on the views of Abu al-Walid, al-Turtushi, Ibn al-'Arabi and al-Mazari from earlier collections. Their own books were not opened. Which Abu al-Walid is meant is not stated in the passage.",
+      "Al-Saffar's and al-Karkhi's words are given as Ibn 'Abidin quotes them from Ibn al-Humam.",
+      "The names of the pilgrims' robbers and the number of fifteen thousand dead come from Ibn al-Jawzi, who gives the number only as \"it is said\".",
+      "The author of the letter from Singapore is not named in the part that was read."
+    ]
+  }
+}
