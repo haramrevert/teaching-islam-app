@@ -1,0 +1,31 @@
+# In the older version: a Sunni, Hanafi learner marks the first lesson as done. Only texts
+# that every version so far has had, because this runs in old versions too.
+appId: org.teachingislam.teaching_islam
+name: Before the update
+---
+- runFlow: ../common/open-new.yaml
+- tapOn: 'Yes'
+- tapOn: 'Next'
+- tapOn: 'Sunni'
+- tapOn: 'Next'
+- tapOn: 'Maturidi.*'
+- scrollUntilVisible:
+    element: 'Next'
+- tapOn: 'Next'
+- tapOn: 'Hanafi.*'
+- scrollUntilVisible:
+    element: 'Next'
+- tapOn: 'Next'
+- tapOn: 'Little or nothing.*'
+- tapOn: 'Next'
+- tapOn: 'Only my school.*'
+- tapOn: 'Start my path'
+- tapOn: '(?s)Continue with.*'
+- scrollUntilVisible:
+    element: 'Mark as done'
+    timeout: 120000
+    speed: 80
+- scroll
+- waitForAnimationToEnd
+- tapOn: 'Mark as done'
+- assertVisible: '\d+ of \d+ steps done'

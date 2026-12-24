@@ -1,0 +1,18 @@
+# In the newer version, installed over the older one: nothing is asked again, and the
+# choices and the finished lesson are still there.
+appId: org.teachingislam.teaching_islam
+name: After the update
+---
+- retry:
+    maxRetries: 2
+    commands:
+      - launchApp:
+          clearState: false
+      - extendedWaitUntil:
+          visible: '\d+ of \d+ steps done'
+          timeout: 30000
+- assertNotVisible: '(?s)Continue with.*shahada.*'
+- tapOn: 'Settings'
+- assertVisible: '(?s).*Sunni or Shia.*Sunni.*'
+- assertVisible: '(?s).*\(aqeedah\).*Maturidi.*'
+- assertVisible: '(?s).*\(madhab\).*Hanafi.*'

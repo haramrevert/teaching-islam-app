@@ -285,15 +285,17 @@ class QuestionBank {
   final Map<String, List<Question>> _written = {};
   final Map<String, Question> _byId = {};
 
-  /// Every Arabic phrase in the app, used as wrong options for phrase questions.
-  late final List<String> _allTranslations = [
+  /// The translations of the Arabic phrases in each lesson, used as wrong options.
+  late final Map<String, List<String>> _translations = {
     for (final s in content.sections)
       for (final m in s.modules)
         for (final id in m.lessonIds)
-          for (final b in content.lessonNow(id).blocks)
-            if (b['type'] == 'arabic')
-              (b['phrase'] as Map<String, dynamic>)['translation'] as String,
-  ];
+          id: [
+            for (final b in content.lessonNow(id).blocks)
+              if (b['type'] == 'arabic')
+                (b['phrase'] as Map<String, dynamic>)['translation'] as String,
+          ],
+  };
 
   Future<void> load() async {
     final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
@@ -384,7 +386,11 @@ class QuestionBank {
       if (b['type'] != 'arabic') continue;
       final phrase = b['phrase'] as Map<String, dynamic>;
       final right = phrase['translation'] as String;
-      final wrong = _distractors(right, seed: '${lesson.id}:$i'.hashCode);
+      final wrong = _distractors(
+        lesson.id,
+        right,
+        seed: '${lesson.id}:$i'.hashCode,
+      );
       if (wrong.length < 2) continue;
       final options = [right, ...wrong];
       // Shuffle the right answer into a stable place, so it isn't always first.
@@ -407,10 +413,59 @@ class QuestionBank {
   }
 
   /// Up to three other translations, picked the same way every time for the same phrase.
-  List<String> _distractors(String right, {required int seed}) {
-    final pool = _allTranslations.where((t) => t != right).toSet().toList()
-      ..sort();
-    pool.shuffle(Random(seed));
-    return pool.take(3).toList();
+  /// They come from what the learner has most likely read: the lesson itself and those it
+  /// builds on, then its module, its section, and only then the rest of the app.
+  List<String> _distractors(
+    String lessonId,
+    String right, {
+    required int seed,
+  }) {
+    final read = {lessonId};
+    for (var more = [lessonId]; more.isNotEmpty;) {
+      more = [
+        for (final id in more)
+          for (final p in content.prerequisitesOf(id))
+            if (read.add(p)) p,
+      ];
+    }
+    final section = content.sectionOfLesson(lessonId);
+    final module = section.modules.firstWhere(
+      (m) => m.lessonIds.contains(lessonId),
+    );
+    final random = Random(seed);
+    final out = <String>[];
+    for (final tier in [
+      read,
+      module.lessonIds,
+      section.modules.expand((m) => m.lessonIds),
+      _translations.keys,
+    ]) {
+      final pool = {for (final id in tier) ...?_translations[id]}.toList()
+        ..sort()
+        ..shuffle(random);
+      for (final t in pool) {
+        if (out.length == 3) return out;
+        // Two lessons may translate one phrase in two ways, and both would be right.
+        if (![right, ...out].any((o) => _alike(o, t))) out.add(t);
+      }
+    }
+    return out;
   }
+
+  static final _word = RegExp(r"[\p{L}']{4,}", unicode: true);
+
+  /// Whether two translations share a word that carries meaning.
+  static bool _alike(String a, String b) {
+    if (a == b) return true;
+    Set<String> words(String t) => {
+      for (final m in _word.allMatches(t.toLowerCase()))
+        if (!_small.contains(m[0])) m[0]!,
+    };
+    return words(a).intersection(words(b)).isNotEmpty;
+  }
+
+  static const _small = {
+    'that', 'this', 'with', 'from', 'what', 'which', 'there', 'their', //
+    'they', 'them', 'those', 'then', 'when', 'have', 'into', 'upon', 'your',
+  };
 }

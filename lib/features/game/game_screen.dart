@@ -5,8 +5,9 @@ import 'package:material_ui/material_ui.dart';
 import '../../main.dart';
 import '../../theme/app_colors.dart';
 import '../leagues/league_panel.dart';
-import '../../widgets/one_line.dart';
 import '../tajweed/tajweed_xp.dart';
+import '../../widgets/whole_words.dart';
+import '../progress/progress_screen.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
@@ -68,6 +69,21 @@ class GameScreen extends StatelessWidget {
                   ),
               ],
             ),
+          Card(
+            elevation: 0,
+            color: c.card,
+            margin: const EdgeInsets.only(bottom: 12),
+            clipBehavior: Clip.antiAlias,
+            child: ListTile(
+              leading: const Icon(Icons.grid_view_rounded),
+              title: const Text('Your reading'),
+              subtitle: const Text('Which lessons you read, by subject'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+              ),
+            ),
+          ),
           const _Panel(title: 'How you earn XP', children: [_XpTable()]),
         ],
       ),
@@ -102,7 +118,7 @@ class _ProfileRow extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    OneLine(
+                    WholeWords(
                       look.name ?? look.title.name,
                       style: TextStyle(
                         fontSize: 18,
@@ -353,6 +369,7 @@ class _XpTable extends StatelessWidget {
       ('Remember a topic on a later day', '${Xp.rooted}'),
       ('Pass a chapter test', '${Xp.branchTest}'),
       ('Learn a Quran verse by heart', '${Xp.verse}'),
+      ('Know every verse of a sura by heart', '${Xp.passed}'),
       (
         'Recite a passage on a later day',
         '${Xp.recalled(1)} to ${Xp.recalled(30)}',

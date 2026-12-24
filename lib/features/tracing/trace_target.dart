@@ -16,7 +16,7 @@ class TraceResult {
   /// How much of the letter was drawn over, 0 to 1.
   final double covered;
 
-  /// Whether a separate part, such as a dot, was left out.
+  /// Whether the body is drawn, but a separate part, such as a dot, was left out.
   final bool partMissing;
 
   /// How much of the drawing lies beside the letter, 0 to 1.
@@ -157,17 +157,23 @@ class TraceTarget {
   TraceResult check(List<List<Offset>> strokes) {
     final points = [for (final s in strokes) ..._dense(s)];
     if (points.isEmpty) {
-      return const TraceResult(covered: 0, partMissing: true, strayed: 0);
+      return const TraceResult(covered: 0, partMissing: false, strayed: 0);
     }
     bool near(Offset a, Offset b, double d) => (a - b).distanceSquared <= d * d;
-    var all = 0, hit = 0, missing = false;
+    final body = parts.reduce((a, b) => b.length > a.length ? b : a);
+    var all = 0, hit = 0, bodyDrawn = false, partLeftOut = false;
     for (final part in parts) {
       final done = part
           .where((i) => points.any((p) => near(p, _center(i), reach)))
           .length;
       all += part.length;
       hit += done;
-      if (done < part.length / 2) missing = true;
+      final drawn = done >= part.length / 2;
+      if (identical(part, body)) {
+        bodyDrawn = drawn;
+      } else if (!drawn) {
+        partLeftOut = true;
+      }
     }
     final cells = [for (final part in parts) ...part].map(_center).toList();
     final beside = points
@@ -175,7 +181,7 @@ class TraceTarget {
         .length;
     return TraceResult(
       covered: hit / all,
-      partMissing: missing,
+      partMissing: bodyDrawn && partLeftOut,
       strayed: beside / points.length,
     );
   }
