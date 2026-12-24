@@ -10,4 +10,5 @@
 - Judgment calls: two lessons for each school instead of extra rows everywhere, so the other lessons stay uncrowded.
   On My path the Zaydi and Ismaili lessons show only to learners who chose that branch; all six are in Explore.
 - The quotes are cut from digital texts and compared with the machine-read text of a scan, not with the page images.
-  The lessons say so, and give volume and page.
+  The lessons say so, and give volume and page. Al-Hadi's Ahkam, al-Bahr al-Zakhkhar and Atfayyish's commentary link to
+  the passage itself on ketabonline.com; the other books link to the right volume of the scan.
