@@ -1,0 +1,233 @@
+{
+  "lesson": "hadith-collections.sunni.2",
+  "questions": [
+    {
+      "id": "remark",
+      "prompt": "According to the report in Ibn Hajar's introduction, what made al-Bukhari begin his book?",
+      "options": [
+        "An order from the caliph",
+        "A remark by his teacher Ishaq ibn Rahawayh",
+        "A dispute with Muslim",
+        "A request from the people of Mecca"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ishaq wished that someone would put together a short book with the sound sunna, and al-Bukhari says that this fell into his heart.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "إسحاق بن راهويه"
+      }
+    },
+    {
+      "id": "uqayli",
+      "prompt": "What does al-'Uqayli report about the critics to whom al-Bukhari showed his finished book?",
+      "options": [
+        "They refused to read it",
+        "They approved all of it without exception",
+        "They approved it, except for four hadith",
+        "They told him to make it longer"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-'Uqayli adds that in his view al-Bukhari was right on those four as well.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "إلا في أربعة أحاديث"
+      }
+    },
+    {
+      "id": "muallaq",
+      "prompt": "What is a \"hanging\" (mu'allaq) report?",
+      "options": [
+        "One whose text contradicts the Quran",
+        "One that only one Companion told",
+        "One whose chain has names missing at the author's end",
+        "One that al-Bukhari later removed"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Hajar: one or more names at the start of its chain have been left out.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "ما حذف من مبتدأ إسناده"
+      }
+    },
+    {
+      "id": "wording",
+      "prompt": "How does Ibn al-Salah judge a hanging report that al-Bukhari introduces with \"it is reported that ...\"?",
+      "options": [
+        "Al-Bukhari has not declared it sound by this wording",
+        "It is as certain as a hadith with a full chain",
+        "It must be an invented report",
+        "It is sound if it stands in a heading"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Such expressions are also used for weak hadith, he says, although its place in the Sahih suggests that it has a sound basis.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "تستعمل في الحديث الضعيف"
+      }
+    },
+    {
+      "id": "thigh",
+      "prompt": "What does al-Bukhari himself say in his heading about the thigh?",
+      "options": [
+        "Both hadith have equally good chains",
+        "Anas has the better chain, Jarhad is the more cautious",
+        "Jarhad has the better chain, Anas is the more cautious",
+        "Neither hadith should be passed on"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He hangs two reports that pull in different directions and says how he weighs them.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "وحديث أنس أسند"
+      }
+    },
+    {
+      "id": "changed",
+      "prompt": "What does Ibn al-Salah tell about his own view on certainty?",
+      "options": [
+        "He first held these hadith to be certain and later gave that up",
+        "He never made up his mind",
+        "He took his view from al-Daraqutni",
+        "He once leaned to \"only probable\", then decided for certainty"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He writes that he used to lean towards the other view and thought it strong.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "وقد كنت أميل"
+      }
+    },
+    {
+      "id": "nawawi",
+      "prompt": "What does al-Nawawi reply to the argument from the community's agreement?",
+      "options": [
+        "The community never accepted the two books",
+        "Agreeing to act on them is not agreeing that each is certainly the Prophet's speech",
+        "Only Muslim's book was accepted",
+        "The agreement of the community is no proof at all"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Both scholars tell Muslims to act on these hadith. They differ over the degree of certainty.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "ولا يلزم من إجماع الأمة"
+      }
+    },
+    {
+      "id": "zakat",
+      "prompt": "What is al-Daraqutni's objection to the hadith with Abu Bakr's document on alms?",
+      "options": [
+        "The tax rates contradict the Quran",
+        "Anas was never in Bahrain",
+        "Two men in the chain did not hear it, a paper was handed on",
+        "Abu Bakr could not write"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He quotes 'Abd Allah ibn al-Muthanna: \"Thumama handed me this document.\"",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "لم يسمعه ثمامة"
+      }
+    },
+    {
+      "id": "khattabi",
+      "prompt": "After his sharp words about Sharik's report, what does al-Khattabi add?",
+      "options": [
+        "Read from beginning to end, it was a dream",
+        "Al-Bukhari never included it",
+        "Anas invented the night journey",
+        "God does move from place to place"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He points to \"while he was asleep\" at the beginning and \"he woke up\" at the end. Ibn Hajar does not accept that it was certainly a dream.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "فإنه مصرح فيهما بأنه كان رؤيا"
+      }
+    },
+    {
+      "id": "maymuna",
+      "prompt": "In Muslim's collection, who says that the Prophet was NOT in the sacred state when he married Maymuna?",
+      "options": [
+        "Ibn 'Abbas",
+        "'A'isha",
+        "'Ikrima",
+        "Maymuna herself"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Bukhari has the opposite from Ibn 'Abbas, her nephew.",
+      "ref": {
+        "block": 20,
+        "source": 1,
+        "find": "حدثتني ميمونة"
+      }
+    },
+    {
+      "id": "abduh",
+      "prompt": "Why did Muhammad 'Abduh refuse the report that the Prophet was bewitched?",
+      "options": [
+        "He held that no hadith may be used in law",
+        "The Quran, he argued, denies that the Prophet was bewitched",
+        "The report is missing from al-Bukhari",
+        "He had found an older manuscript"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The Quran, he says, ascribes that claim to the Prophet's enemies. A solitary report is not enough for him in matters of belief.",
+      "ref": {
+        "block": 23,
+        "source": 0,
+        "find": "ليس بمسحور قطعا"
+      }
+    },
+    {
+      "id": "najmi",
+      "prompt": "How does the Twelver critic al-Najmi differ from Ibn Hajar about the two Sahihs?",
+      "options": [
+        "He counts fewer weak hadith in them",
+        "He holds that every hadith in them is invented",
+        "He says that they hold more weak hadith than Ibn Hajar counted",
+        "He accepts them because they quote Ja'far al-Sadiq"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He names unreliable narrators and the authors' partisanship among his reasons.",
+      "ref": {
+        "block": 29,
+        "source": 0,
+        "find": "فوق ماعده ابن حجر"
+      }
+    }
+  ]
+}
