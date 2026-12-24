@@ -19,6 +19,7 @@ SourceSkills? _skillsOf(BuildContext context) {
   return SourceSkills(
     content: ContentScope.of(context),
     grids: grids,
+    chains: BankScope.maybeOf(context)?.chains ?? const [],
     finished: TrackScope.of(context).done,
   );
 }
@@ -97,6 +98,7 @@ class SourceSkillsScreen extends StatelessWidget {
                         SourceSkill.compareSchools => Icons.compare_arrows,
                         SourceSkill.readReference => Icons.menu_book_outlined,
                         SourceSkill.followDates => Icons.timeline,
+                        SourceSkill.judgeChain => Icons.link,
                       },
                       title: skill.title,
                       subtitle: skill.description,

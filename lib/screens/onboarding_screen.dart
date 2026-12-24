@@ -55,7 +55,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   _Question _question(String id) => switch (id) {
     'muslim' => const _Question(
       'Are you Muslim?',
-      'This only shapes where your path starts. Your answer never leaves your phone.',
+      'It only suggests where your path starts. You can change everything later in Settings. '
+          'The makers of this app cannot see your answer.',
       [
         Option('yes', 'Yes', ''),
         Option('no', 'No', ''),
@@ -163,6 +164,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 24, 20, 32),
           children: [
+            if (_index == 0) const _Welcome(),
             Text(
               'Question ${_index + 1} of $count',
               style: TextStyle(
@@ -232,9 +234,55 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 ),
               ],
             ),
+            if (_index == 0)
+              Align(
+                alignment: Alignment.centerRight,
+                child: TextButton(
+                  onPressed: () {
+                    _answers
+                      ..clear()
+                      ..['muslim'] = 'skip';
+                    _finish();
+                  },
+                  child: const Text('Skip the questions'),
+                ),
+              ),
           ],
         ),
       ),
     );
   }
+}
+
+/// What a new learner reads first: what the app is, and that it does not preach.
+class _Welcome extends StatelessWidget {
+  const _Welcome();
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 28),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Semantics(
+          header: true,
+          child: const Text(
+            'Welcome to Learn Islam',
+            style: TextStyle(fontSize: 28, fontWeight: FontWeight.w800),
+          ),
+        ),
+        const SizedBox(height: 8),
+        Text(
+          'This app explains Islam from the very beginning. It shows what each group and '
+          'school teaches, from its own books. It describes and does not preach, whether '
+          'you believe or not.',
+          style: TextStyle(
+            fontSize: 15,
+            height: 1.5,
+            color: AppColors.of(context).body,
+          ),
+        ),
+      ],
+    ),
+  );
 }

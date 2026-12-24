@@ -902,5 +902,12 @@ class MainPlan {
 
   List<MapSubject> get subjects => [?core, for (final h in hubs) h.subject];
 
-  Rect get bounds => Rect.fromCircle(center: Offset.zero, radius: outer + 35);
+  /// The circle, and what stands out of it: a subject with many lanes, such as the suras to
+  /// memorize, is wider than a round edge allows.
+  late final Rect bounds = [for (final list in nodes.values) ...list].fold(
+    Rect.fromCircle(center: Offset.zero, radius: outer + 35),
+    (all, n) => all.expandToInclude(
+      Rect.fromCircle(center: n.at, radius: n.radius + 20),
+    ),
+  );
 }

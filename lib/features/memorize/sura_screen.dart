@@ -131,6 +131,7 @@ class _Head extends StatelessWidget {
       context: context,
       builder: (c) => AlertDialog(
         title: Text(title),
+        scrollable: true,
         content: Text(text),
         actions: [
           TextButton(

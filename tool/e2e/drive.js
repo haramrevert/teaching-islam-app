@@ -16,6 +16,9 @@
 //          --text N    the app's text size, 0.85 to 1.5 (saved, like in Settings > Reading)
 //          --arabic N  the app's Arabic size, 0.8 to 1.6 (saved)
 //          --build DIR the web build (default build/web in the current folder)
+//          --days N    move the app's clock N days ahead, to see tomorrow's review
+//          --port N    another address, for two agents at once (default 8787). The saved
+//                      profile belongs to the address: keep one port per --out folder
 // Each run opens the app anew, so a second run without --fresh is a restart.
 //
 // Steps, one per line ("#" starts a comment):
@@ -49,7 +52,9 @@ const out = path.resolve(option('--out', '/tmp/e2e'));
 const build = path.resolve(option('--build', 'build/web'));
 const [width, height] = option('--size', '412x915').split('x').map(Number);
 const profile = path.join(out, 'profile');
-const PORT = 8787; // fixed, because the browser stores the profile per address
+// The browser stores the profile per address, so a restart needs the same port.
+const PORT = Number(option('--port', '8787'));
+const DAYS = Number(option('--days', '0'));
 
 const TYPES = {
   '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json',
@@ -191,6 +196,19 @@ async function main() {
         if (value) localStorage.setItem(`flutter.reading.${key}`, value);
       }
     }, { textScale: option('--text'), arabicScale: option('--arabic') });
+    await page.addInitScript((ahead) => {
+      if (!ahead) return;
+      const Real = Date;
+      window.Date = class extends Real {
+        constructor(...parts) {
+          super(...(parts.length ? parts : [Real.now() + ahead]));
+        }
+
+        static now() {
+          return Real.now() + ahead;
+        }
+      };
+    }, DAYS * 24 * 60 * 60 * 1000);
     page.on('pageerror', (e) => {
       failed = true;
       console.log(`APP ERROR ${e.message}`);
