@@ -1,0 +1,241 @@
+{
+  "lesson": "fiqh.trade.5",
+  "questions": [
+    {
+      "id": "unknowing-taker",
+      "prompt": "A man rides off on a horse that he honestly takes for his own, and it dies. What does al-Hidaya say?",
+      "options": [
+        "He owes payment but has not sinned",
+        "He owes nothing, because he did not know",
+        "He has sinned but owes nothing",
+        "He owes payment and is whipped"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The claim is the owner's right, so it does not depend on what the taker meant. A mistake is no sin.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "does not depend on his intention"
+      }
+    },
+    {
+      "id": "year-of-riding",
+      "prompt": "Someone usurps a horse, rides it for a year and returns it unharmed. In which book does he owe no rent?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Shafi'i Minhaj",
+        "The Hanbali 'Umdat al-Fiqh",
+        "Ibn Hazm's al-Muhalla"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There he pays only for a loss caused by the use. The other three make him pay for the time or give back what the thing brought in.",
+      "ref": {
+        "block": 5,
+        "position": 0,
+        "source": 0,
+        "find": "not liable for the benefits"
+      }
+    },
+    {
+      "id": "flour",
+      "prompt": "A usurper grinds stolen wheat. Al-Hidaya makes the flour his. On what condition may he use it?",
+      "options": [
+        "He must first pay for the wheat",
+        "He must first bake it",
+        "He must give half to the poor",
+        "He must wait a year"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The grinding makes it his, but he may not make use of it until he has paid.",
+      "ref": {
+        "block": 6,
+        "position": 0,
+        "source": 0,
+        "find": "until he has paid its replacement"
+      }
+    },
+    {
+      "id": "beam",
+      "prompt": "A stolen beam is built into a house. What does al-Dardir let the owner do?",
+      "options": [
+        "Choose: tear the building down, or take the value",
+        "Take the house as his own",
+        "Only take the value",
+        "Wait until the house falls down"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The choice is the owner's, and the usurper bears the cost of tearing down. Al-Hidaya allows only the value.",
+      "ref": {
+        "block": 7,
+        "source": 3,
+        "find": "He may leave it and take its value"
+      }
+    },
+    {
+      "id": "free-craftsman",
+      "prompt": "A free craftsman is locked up and does no work. Does the captor owe him wages?",
+      "options": [
+        "Yes in the Hanbali Zad, no in al-Hilli's Shara'i'",
+        "No in the Zad, yes in Shara'i'",
+        "Yes in both",
+        "No in both"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Zad counts forced work and locking up alike. Al-Hilli asks for wages only when the captor used the man.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "he owes his wage"
+      }
+    },
+    {
+      "id": "dhimmi-wine",
+      "prompt": "Why does al-Hidaya make a Muslim pay for a dhimmi's wine that he destroyed?",
+      "options": [
+        "It has value for the dhimmi, as vinegar has for Muslims",
+        "Wine is lawful for everyone at home",
+        "The dhimmi has converted",
+        "The jar was worth more than the wine"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The book says that dhimmis are left to what they hold in their religion. In the Shafi'i Minhaj no payment is due.",
+      "ref": {
+        "block": 11,
+        "position": 0,
+        "source": 1,
+        "find": "wine is for them as vinegar is for us"
+      }
+    },
+    {
+      "id": "keeper-robbed",
+      "prompt": "You keep a neighbour's purse with your own valuables. Thieves take everything. Why do you owe nothing, in al-Hidaya?",
+      "options": [
+        "People need keepers, and would find none if keepers had to pay",
+        "Stolen money has no owner",
+        "The neighbour should have kept it himself",
+        "Thieves always give it back"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The purse was a trust with you. Without a fault of yours there is no payment.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "people would refuse to accept deposits"
+      }
+    },
+    {
+      "id": "keeper-pays",
+      "prompt": "In which cases does the keeper become liable, by 'Umdat al-Fiqh?",
+      "options": [
+        "He mixes the money with his own so that it cannot be told apart",
+        "He breaks the seal of the purse",
+        "He refuses to return it although he can",
+        "It is stolen from a safe place"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Each of the three is a fault. Theft from a fit safe place, without any fault of the keeper, is not on the list.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "breaks the seal of its purse"
+      }
+    },
+    {
+      "id": "camel-hadith",
+      "prompt": "What does the Prophet say about a stray camel in the hadith of the Bedouin?",
+      "options": [
+        "Leave it: it can find water and food by itself",
+        "Take it: it is yours, your brother's or the wolf's",
+        "Slaughter it and give the meat away",
+        "Announce it for a year and sell it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"What have you to do with them?\" he asks. The words about the wolf are about sheep.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "What have you to do with them"
+      }
+    },
+    {
+      "id": "rich-finder",
+      "prompt": "A rich man finds a hundred dinars and announces them for a year. By al-Hidaya, may he spend them on himself?",
+      "options": [
+        "No, only a poor finder may",
+        "Yes, they are his now",
+        "Yes, if he found them in Mecca",
+        "No, he must bury them again"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He gives them as alms or keeps them for the owner. The book explains Ubayy's use of his find by the ruler's leave.",
+      "ref": {
+        "block": 21,
+        "position": 0,
+        "source": 1,
+        "find": "If the finder is rich"
+      }
+    },
+    {
+      "id": "neighbour",
+      "prompt": "A house is sold to a stranger. The man next door shares no part of it. In which book may he take it over for the price?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Maliki al-Risala",
+        "The Shafi'i Minhaj",
+        "The Hanbali Zad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There the neighbour comes third, after the partner and the one who shares water or road. The other three keep the right for partners.",
+      "ref": {
+        "block": 27,
+        "position": 0,
+        "source": 0,
+        "find": "then to the neighbour"
+      }
+    },
+    {
+      "id": "late-claim",
+      "prompt": "A partner was in town, knew of the sale and speaks up only after six months. He was not at the contract. Which book still gives him his right?",
+      "options": [
+        "The Maliki al-Risala",
+        "The Hanafi al-Hidaya",
+        "The Hanbali 'Umdat al-Fiqh",
+        "The Ja'fari Shara'i' al-Islam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It sets a year for someone who is present. The other three ask him to claim at once.",
+      "ref": {
+        "block": 28,
+        "source": 4,
+        "find": "for someone who is present after a year"
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "lesson": "fiqh.food.3",
+  "questions": [
+    {
+      "id": "own-dog",
+      "prompt": "'Adi sends his trained dog and names God. When he arrives, a strange dog is standing over the game as well. What did the Prophet tell him?",
+      "options": [
+        "Do not eat",
+        "Eat, if your dog is the bigger one",
+        "Eat only half of it",
+        "Eat, if both dogs are trained"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He had named God over his own dog only. Which dog killed the game is not known.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "you only named God over your dog"
+      }
+    },
+    {
+      "id": "falcon-jafari",
+      "prompt": "A trained falcon kills a partridge before the hunter gets there. By which book quoted here may he not eat it, although he named God?",
+      "options": [
+        "The Ja'fari Shara'i'",
+        "The Hanafi al-Hidaya",
+        "The Shafi'i Rawda",
+        "The Hanbali Kashshaf"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Shara'i' only a trained dog can kill game for you. What a falcon catches must still be slaughtered.",
+      "ref": {
+        "block": 4,
+        "position": 4,
+        "source": 0,
+        "find": "belongs to the trained dog alone"
+      }
+    },
+    {
+      "id": "trained-maliki",
+      "prompt": "What makes a dog \"trained\" for Malik in the Mudawwana?",
+      "options": [
+        "It stops when checked and obeys when sent",
+        "It has left the game uneaten three times",
+        "It has a Muslim trainer",
+        "It brings the game back unhurt"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Leaving the food is no part of it for him. Other schools do ask for that.",
+      "ref": {
+        "block": 7,
+        "position": 1,
+        "source": 0,
+        "find": "when it is checked it stops, and when it is set on it obeys"
+      }
+    },
+    {
+      "id": "dog-ate",
+      "prompt": "A trained dog kills a hare and eats a leg of it. In which school may the hunter eat the rest, even if the dog has eaten most of it?",
+      "options": [
+        "The Maliki",
+        "The Hanafi",
+        "The Shafi'i, in the clearer view",
+        "The Zahiri Ibn Hazm"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Malikis have Ibn 'Umar and Sa'd ibn Abi Waqqas on their side. The others follow the hadith of 'Adi.",
+      "ref": {
+        "block": 9,
+        "position": 1,
+        "source": 0,
+        "find": "He eats it, as long as it has not been left overnight"
+      }
+    },
+    {
+      "id": "falcon-ate",
+      "prompt": "A trained falcon has eaten from its catch. What does the Hanafi al-Hidaya say?",
+      "options": [
+        "The catch may be eaten",
+        "The catch is forbidden, as with a dog",
+        "The falcon must be killed",
+        "The catch may only be sold"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For a dog the answer is no. Leaving the food belongs to the training of a dog, and not to that of a falcon.",
+      "ref": {
+        "block": 9,
+        "position": 0,
+        "source": 0,
+        "find": "If the falcon has eaten from it, it is eaten"
+      }
+    },
+    {
+      "id": "stick",
+      "prompt": "A man throws a pointed stick at a partridge. It hits with its flat side and the bird falls down dead. What does the hadith say?",
+      "options": [
+        "It was beaten to death, so do not eat",
+        "It may be eaten, since he aimed well",
+        "It may be eaten after washing",
+        "Only the wings may be eaten"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If the point had gone in, he could have eaten it. What is beaten to death is called waqidh.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "If it hits with its broad side and kills"
+      }
+    },
+    {
+      "id": "gun",
+      "prompt": "Why does the Hanafi Ibn 'Abidin say that game killed by a lead ball is not lawful?",
+      "options": [
+        "It burns and strikes with force, and has no edge",
+        "Lead is poisonous to eat",
+        "Guns were invented by non-Muslims",
+        "The noise frightens the animal"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The later Malikis were divided. Some of them said that lead goes in and through, unlike a clay pellet.",
+      "ref": {
+        "block": 15,
+        "source": 1,
+        "find": "by means of its violent thrust, since it has no edge"
+      }
+    },
+    {
+      "id": "overnight",
+      "prompt": "A hunter follows a wounded gazelle all night without a break. In the morning it lies dead, with only his arrow in it. Which books let him eat it?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Hanbali Kashshaf",
+        "The Maliki Mudawwana",
+        "The Ja'fari Shara'i'"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "For the Mudawwana one night is enough to forbid it. For the Shara'i' it is enough that the animal was out of sight while still firmly alive.",
+      "ref": {
+        "block": 16,
+        "position": 0,
+        "source": 0,
+        "find": "he keeps on seeking it until he finds it dead, it is eaten"
+      }
+    },
+    {
+      "id": "christian-hunter",
+      "prompt": "A Christian shoots a deer and it dies at once. What did Malik say in the Mudawwana about eating it?",
+      "options": [
+        "Their slaughter is eaten, but their game is not",
+        "Both their slaughter and their game are eaten",
+        "Neither of the two is eaten",
+        "Only a deer shot on a Friday is eaten"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Wahb and Sahnun disagreed with him. The Hanafis, Shafi'is and Hanbalis quoted here allow such game.",
+      "ref": {
+        "block": 19,
+        "position": 1,
+        "source": 0,
+        "find": "Their slaughtered animals are eaten. As for their game, it is not eaten"
+      }
+    },
+    {
+      "id": "zoroastrian-trainer",
+      "prompt": "A Zoroastrian trained the dog, and a Muslim sends it. Whose religion counts for the Ja'fari Shara'i'?",
+      "options": [
+        "That of the sender",
+        "That of the trainer",
+        "That of the dog's first owner",
+        "Neither of the two"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If it is the other way round, and a Zoroastrian sends a Muslim's dog, the game is not lawful.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "What counts for the game being lawful is the sender"
+      }
+    },
+    {
+      "id": "fish-hook",
+      "prompt": "A fish dies on the hook while it is still under water. In which book may it not be eaten for that reason?",
+      "options": [
+        "The Ja'fari Shara'i'",
+        "The Maliki Mudawwana",
+        "The Shafi'i Minhaj",
+        "Ibn Hazm's al-Muhalla"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There the fish must leave the water alive. That is its slaughter.",
+      "ref": {
+        "block": 23,
+        "position": 4,
+        "source": 0,
+        "find": "The slaughter of fish is taking it out of the water alive"
+      }
+    },
+    {
+      "id": "sport",
+      "prompt": "A man shoots birds and leaves them lying, just to pass the time. What does the Maliki judge 'Iyad say about hunting without the intention to slaughter the animal?",
+      "options": [
+        "It is forbidden",
+        "It is recommended",
+        "It is allowed on feast days",
+        "It is only a matter of taste"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He calls it corruption on earth and killing for nothing. If the hunter means to slaughter and use the animal, scholars disagreed.",
+      "ref": {
+        "block": 25,
+        "position": 2,
+        "source": 0,
+        "find": "it is corruption on earth and destroying a life for nothing"
+      }
+    }
+  ]
+}
