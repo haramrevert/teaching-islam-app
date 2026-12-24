@@ -206,7 +206,7 @@ void main() {
       },
     );
 
-    test('"Who is this?" offers the right name among four', () async {
+    test('"Who is this?" offers the right name among the group', () async {
       final content = ContentRepository();
       await content.load();
       final lessons = content.people.lessonPeople;
@@ -216,7 +216,15 @@ void main() {
         for (final q in questions) {
           final name = content.people.byId[q.personId]!.name;
           expect(q.options[q.answers.single], name);
-          expect(q.options.toSet(), hasLength(4), reason: q.id);
+          // Four names, or everyone in a group of three.
+          final group = content.people.circles.firstWhere(
+            (c) => c.people.contains(q.personId),
+          );
+          expect(
+            q.options.toSet(),
+            hasLength(group.people.length < 4 ? group.people.length : 4),
+            reason: q.id,
+          );
           // A saved card is found again after a restart, before its lesson is opened.
           expect(QuestionBank(content).byId(q.id)?.options, q.options);
         }
