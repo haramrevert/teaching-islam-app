@@ -1,0 +1,10 @@
+# From My path: Settings > Progress file.
+appId: org.teachingislam.teaching_islam
+---
+- tapOn: 'Settings'
+- scrollUntilVisible:
+    element: '(?s).*Progress file.*'
+    centerElement: true
+- waitForAnimationToEnd
+- tapOn: '(?s).*Progress file.*'
+- assertVisible: 'Save my progress to a file'
