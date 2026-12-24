@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -43,6 +44,18 @@ Future<List<(TreeDef, List<BranchLook>)>> _subjects() async {
       ),
   ];
 }
+
+List<MapSubject> _mapSubjects(List<(TreeDef, List<BranchLook>)> all) => [
+  for (final (tree, branches) in all)
+    MapSubject(
+      id: tree.id,
+      title: tree.title,
+      short: tree.title,
+      color: tree.color,
+      branches: branches,
+      progress: 0,
+    ),
+];
 
 SubjectPlan _plan(List<BranchLook> branches, {double lines = 3}) => SubjectPlan(
   branches,
@@ -113,19 +126,104 @@ void main() {
   );
 
   test(
+    'a line between two topics means that one builds on the other',
+    () async {
+      final subjects = await _subjects();
+      final main = MainPlan(_mapSubjects(subjects));
+      for (final (tree, branches) in subjects) {
+        final buildsOn = {
+          for (final b in branches)
+            for (final t in b.topics) t.id: t.buildsOn,
+        };
+        final plan = _plan(branches);
+        for (final e in [...plan.edges, ...main.edges[tree.id]!]) {
+          if (e.plain || e.from == null || e.to == null || e.to!.isTest) {
+            continue;
+          }
+          expect(
+            buildsOn[e.to!.id],
+            contains(e.from!.id),
+            reason: '${e.from!.id} - ${e.to!.id}',
+          );
+        }
+        // And none is missing within a chapter.
+        for (final b in branches) {
+          final here = {for (final t in b.topics) t.id};
+          for (final t in b.topics) {
+            for (final p in t.buildsOn.where(here.contains)) {
+              expect(
+                plan.edges.where((e) => e.from?.id == p && e.to?.id == t.id),
+                hasLength(1),
+                reason: '$p - ${t.id}',
+              );
+            }
+            expect(plan.edges.where((e) => e.to?.id == t.id), isNotEmpty);
+          }
+        }
+      }
+    },
+  );
+
+  test('no line runs through a name or a topic it has no part in', () async {
+    // The real subjects, and chapters as tangled as they can get.
+    final random = math.Random(7);
+    final made = [
+      for (var i = 0; i < 60; i++)
+        [
+          BranchLook(
+            title: 'Made up $i',
+            topics: [
+              for (var t = 0; t < 4 + i % 9; t++)
+                TopicLook(
+                  id: '$t',
+                  title: '$t',
+                  state: TopicState.open,
+                  buildsOn: [
+                    for (var p = 0; p < t; p++)
+                      if (random.nextInt(4) == 0) '$p',
+                  ],
+                ),
+            ],
+            test: BranchTestState.locked,
+            topicsLeft: 1,
+          ),
+        ],
+    ];
+    for (final branches in [
+      for (final (_, b) in await _subjects()) b,
+      ...made,
+    ]) {
+      final plan = _plan(branches);
+      for (final n in plan.nodes) {
+        final name = Rect.fromLTRB(
+          n.at.dx - n.labelWidth / 2,
+          n.at.dy + n.radius,
+          n.at.dx + n.labelWidth / 2,
+          n.at.dy + n.radius + (n.isTest ? 1 : 3) * 17,
+        ).deflate(1);
+        final self = Rect.fromCircle(center: n.at, radius: n.radius - 3);
+        for (final e in plan.edges) {
+          for (var i = 1; i < e.points.length; i++) {
+            final a = e.points[i - 1], b = e.points[i];
+            for (var k = 0; k <= 40; k++) {
+              final at = Offset.lerp(a, b, k / 40)!;
+              final reason =
+                  '${branches.first.title}: ${e.from?.id} - ${e.to?.id} at ${n.id}';
+              expect(name.contains(at), isFalse, reason: reason);
+              if (e.to != n) {
+                expect(self.contains(at), isFalse, reason: reason);
+              }
+            }
+          }
+        }
+      }
+    }
+  });
+
+  test(
     'the main map shows every subject and topic, and none on another',
     () async {
-      final plan = MainPlan([
-        for (final (tree, branches) in await _subjects())
-          MapSubject(
-            id: tree.id,
-            title: tree.title,
-            short: tree.title,
-            color: tree.color,
-            branches: branches,
-            progress: 0,
-          ),
-      ]);
+      final plan = MainPlan(_mapSubjects(await _subjects()));
       expect(plan.core?.id, MainPlan.coreId);
       expect(plan.subjects, hasLength(15));
       final all = [for (final l in plan.nodes.values) ...l];

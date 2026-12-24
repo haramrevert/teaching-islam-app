@@ -117,6 +117,57 @@ void main() {
     expect(find.byType(LessonScreen), findsOne);
   });
 
+  testWidgets('a dot on the enlarged main map says which topic it is', (
+    tester,
+  ) async {
+    await _openMap(tester);
+    Future<void> tapFirstBasic() async {
+      final camera = tester
+          .state<MapViewState>(find.byType(MapView).last)
+          .camera;
+      await tester.tapAt(
+        tester.getTopLeft(find.byType(MapView).last) +
+            camera.toScreen(const Offset(0, -78)),
+      );
+      await tester.pumpAndSettle();
+    }
+
+    await tester.tap(find.byTooltip('Zoom in'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Zoom in'));
+    await tester.pumpAndSettle();
+    await tapFirstBasic();
+    expect(find.text('Topic: The shahada: the declaration of faith'), findsOne);
+    expect(find.text('The other subjects build on it.'), findsOne);
+  });
+
+  testWidgets('the next topic of Law is the one of the learner\'s own school', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(390, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'yes'
+        ..family = 'shia'
+        ..tradition = 'twelver',
+    );
+    await tester.tap(find.text('Map'));
+    await tester.pumpAndSettle();
+    final semantics = tester.ensureSemantics();
+    await tester.pumpAndSettle();
+    tester.semantics.tap(find.semantics.byLabel('Law'));
+    await tester.pumpAndSettle();
+    // Law and Sects each build on the other.
+    expect(find.textContaining('Goes hand in hand with: Sects'), findsOne);
+    await tester.tap(find.text('Open its map'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining("Next: The Ja'fari"), findsOne);
+    semantics.dispose();
+  });
+
   testWidgets(
     'a passed topic plays the chosen reward once, a test a bigger one',
     (tester) async {
