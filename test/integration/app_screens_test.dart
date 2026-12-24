@@ -253,7 +253,7 @@ void main() {
           child: const MaterialApp(home: SettingsScreen()),
         ),
       );
-      await tester.ensureVisible(find.text('About this app'));
+      await tester.scrollUntilVisible(find.text('About this app'), 200);
       await tester.pumpAndSettle();
       await tester.tap(find.text('About this app'));
       await tester.pumpAndSettle();
@@ -267,6 +267,26 @@ void main() {
       expect(find.textContaining('GPL v3'), findsOneWidget);
     },
   );
+
+  testWidgets('Settings says what Android backs up and how to stop it', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
+    await tester.pumpWidget(
+      TrackScope(
+        track: Track()..muslim = 'no',
+        child: const MaterialApp(home: SettingsScreen()),
+      ),
+    );
+    final backup = find.textContaining('your own Google account');
+    await tester.scrollUntilVisible(
+      backup,
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(backup, findsOneWidget);
+    expect(find.textContaining('turn backup off'), findsOneWidget);
+  });
 
   testWidgets('a quote with a page link shows "Open page"', (tester) async {
     final content = ContentRepository();

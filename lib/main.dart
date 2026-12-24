@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
 import 'features/feedback/feedback_store.dart';
+import 'features/cards/flash_pile.dart';
 import 'features/game/game_store.dart';
 import 'features/game/game_sync.dart';
 import 'features/game/skill_tree.dart';
@@ -46,6 +47,7 @@ Future<void> main() async {
   final feedback = FeedbackStore();
   final game = GameStore();
   final people = PeopleStore();
+  final flashes = FlashPile(track: track, content: content);
   await Future.wait([
     content.load(),
     track.load(),
@@ -57,7 +59,9 @@ Future<void> main() async {
     feedback.load(),
     game.load(),
     people.load(),
+    flashes.load(),
   ]);
+  await flashes.sync();
   final bank = QuestionBank(content);
   final grids = GridBank();
   final search = SearchIndex(content);
@@ -82,6 +86,7 @@ Future<void> main() async {
       search: search,
       feedback: feedback,
       people: people,
+      flashes: flashes,
     ),
   );
 }
@@ -103,6 +108,7 @@ class TeachingIslamApp extends StatefulWidget {
     this.search,
     this.feedback,
     this.people,
+    this.flashes,
   });
 
   final ContentRepository content;
@@ -122,6 +128,7 @@ class TeachingIslamApp extends StatefulWidget {
   final SearchIndex? search;
   final FeedbackStore? feedback;
   final PeopleStore? people;
+  final FlashPile? flashes;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -142,6 +149,8 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   final Mushaf _mushaf = Mushaf();
   late final PeopleStore _people = widget.people ?? PeopleStore();
   final QuranData _quran = QuranData();
+  late final FlashPile _flashes =
+      widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
   @override
@@ -194,6 +203,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => SavedScope(store: _saved, child: child),
       (child) => FeedbackScope(store: _feedback, child: child),
       (child) => PeopleScope(store: _people, child: child),
+      (child) => FlashPileScope(pile: _flashes, child: child),
     ];
     return scopes.reversed.fold<Widget>(app, (child, scope) => scope(child));
   }

@@ -6,23 +6,6 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
-### Game layer, part 3: profile and rewards
-- Owner asked for avatars, special names and statuses, unlocks, and special rewards for the optional chapter tests; the
-  style must be grown-up.
-- Judgment calls: the avatar is a geometric emblem, never a person or an animal; no six-pointed star, which people read
-  as the Star of David; titles say how someone studies ("Regular reader", "Tested in Fiqh") and never claim religious
-  learning; rewards hang on counts that only go up, so nothing earned is taken back; a locked item says what earns it;
-  no lesson is behind a reward. Movement is kept to one short turn of the emblem at big moments, as the owner asked.
-
-### Game layer, part 2: knowledge checks and the knowledge map
-- Owner: advancing must not be too easy, quizzes and checks added, an optional mixed test at the end of each part, links
-  between subjects shown. "Tree" was only a way of describing it, and the look must be grown-up, so learners see a
-  "knowledge map" with subjects, chapters and topics, and no plants. In the code it is still called a skill tree.
-- Judgment calls: 8 questions with 80% right, first tries only (7 of 8); an immediate retry with other questions, because
-  waiting times punish; a topic opens on the map once the topics before it in the same subject are passed, while links to
-  other subjects inform and never lock; a skip test for people who already know something; the chapter test has 12
-  questions, at least 4 of them from older topics, and stands in nobody's way.
-- Every lesson stays readable at all times, also from a locked topic. "Your map" became "Your reading".
 ### Classical Arabic path, stage 1
 - Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
   short lessons, compared with Jones, Thackston, the Madinah books and al-Ajurrumiyya.

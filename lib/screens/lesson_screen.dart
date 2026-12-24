@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../features/cards/deck_screen.dart';
 import '../features/game/game_store.dart';
 import '../features/game/game_widgets.dart';
 import '../features/notes/lesson_note.dart';
@@ -41,7 +42,7 @@ class LessonScreen extends StatelessWidget {
 
     // The bar is as high as the title needs at this width and text size, so the
     // title is never cut off and never runs into the labels above it.
-    const titleStyle = TextStyle(
+    var titleStyle = const TextStyle(
       fontSize: 17,
       fontWeight: FontWeight.w700,
       color: Colors.white,
@@ -66,14 +67,28 @@ class LessonScreen extends StatelessWidget {
     }
 
     // The styles these texts are drawn in: the bar's own, then what is set here.
-    final drawnTitle = theme.primaryTextTheme.titleLarge?.merge(titleStyle);
+    var drawnTitle = theme.textTheme.titleLarge?.merge(titleStyle);
     final drawnLabel = theme.textTheme.bodyMedium?.copyWith(fontSize: 12);
     // Large text is already large: it does not grow further in the open bar.
     final titleGrowth = scaler.scale(1) > 1.15 ? 1.0 : 1.5;
-    final closedHeight = math.max(
-      kToolbarHeight,
-      heightOf(lesson.title, drawnTitle, titleWidth) + 20,
-    );
+    // A word too long for the bar makes the title smaller instead of splitting.
+    double longestWord(TextStyle style) {
+      final painter = TextPainter(
+        text: TextSpan(text: lesson.title, style: style),
+        textDirection: TextDirection.ltr,
+        textScaler: scaler,
+      )..layout();
+      final width = painter.minIntrinsicWidth;
+      painter.dispose();
+      return width;
+    }
+
+    while (drawnTitle != null &&
+        titleStyle.fontSize! > 10 &&
+        longestWord(drawnTitle) > titleWidth / titleGrowth) {
+      titleStyle = titleStyle.copyWith(fontSize: titleStyle.fontSize! - 1);
+      drawnTitle = drawnTitle.merge(titleStyle);
+    }
     final labelsHeight =
         heightOf(section.short, drawnLabel, titleWidth) +
         heightOf(label, drawnLabel, titleWidth - 22) +
@@ -86,6 +101,23 @@ class LessonScreen extends StatelessWidget {
               titleGrowth +
           28,
     );
+    // While the bar closes, the title shrinks and can need a line more than at the end.
+    // The closed bar is high enough that the title fits at every step on the way.
+    var closedHeight = math.max(
+      kToolbarHeight,
+      heightOf(lesson.title, drawnTitle, titleWidth) + 20,
+    );
+    const steps = 20;
+    for (var i = 0; i < steps && titleGrowth > 1; i++) {
+      final open = i / steps;
+      final scale = 1 + (titleGrowth - 1) * (i + 1) / steps;
+      final needed =
+          heightOf(lesson.title, drawnTitle, titleWidth / scale) * scale + 12;
+      closedHeight = math.max(
+        closedHeight,
+        (needed - open * openHeight) / (1 - open),
+      );
+    }
 
     return Scaffold(
       backgroundColor: section.pageIn(context),
@@ -148,8 +180,6 @@ class LessonScreen extends StatelessWidget {
               lessonId: lesson.id,
               color: section.color,
               blockData: visible,
-              // Offered once to beginners; testers' answers will settle the default.
-              offerSteps: track.knowledge == 'new',
               head: [
                 if (lesson.status != 'reviewed')
                   _StatusBanner(status: lesson.status),
@@ -158,6 +188,7 @@ class LessonScreen extends StatelessWidget {
                   style: const TextStyle(fontSize: 15, height: 1.5),
                 ),
                 const SizedBox(height: 16),
+                LearnWithCardsButton(section: section, lesson: lesson),
                 if (content.prerequisitesOf(lesson.id) case final before
                     when before.isNotEmpty) ...[
                   LessonLinks(
@@ -257,7 +288,7 @@ class LessonScreen extends StatelessWidget {
                 CheckYourselfCard(lessonId: lesson.id, color: section.color),
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
-                  _DoneButton(lessonId: lesson.id, color: section.color),
+                  LessonDoneButton(lessonId: lesson.id, color: section.color),
                 if (reportService.enabled && !lesson.isPlaceholder) ...[
                   const SizedBox(height: 8),
                   TextButton.icon(
@@ -304,8 +335,13 @@ class _FadesOnScroll extends StatelessWidget {
   }
 }
 
-class _DoneButton extends StatelessWidget {
-  const _DoneButton({required this.lessonId, required this.color});
+/// Marks a lesson as done, or as not done again.
+class LessonDoneButton extends StatelessWidget {
+  const LessonDoneButton({
+    super.key,
+    required this.lessonId,
+    required this.color,
+  });
 
   final String lessonId;
   final Color color;
@@ -337,7 +373,8 @@ class _DoneButton extends StatelessWidget {
                 showXpEarned(context, game, game.xp - before.xp, before.level);
                 game.takeMoment();
               }
-              await Navigator.of(context).maybePop();
+              // Tells the cards, if it was tapped there, to close the lesson as well.
+              await Navigator.of(context).maybePop(true);
             },
             icon: const Icon(Icons.check),
             label: const Text('Mark as done'),
