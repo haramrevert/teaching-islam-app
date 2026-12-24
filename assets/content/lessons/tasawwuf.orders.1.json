@@ -6,14 +6,491 @@
   "order": 1,
   "stage": "specialist",
   "title": "The major Sufi orders",
-  "summary": "Part of “Major orders” in Tasawwuf.",
+  "summary": "How a Sufi order works in Sufi books (the master and the disciple, the covenant and the cloak, the chain of masters, the dhikr), and four major orders in their own masters' books: the Qadiriyya (al-Jilani's al-Ghunya), the Shadhiliyya (Ibn 'Ata' Allah's al-Hikam), the Rifa'iyya (al-Burhan al-Mu'ayyad) and the Naqshbandiyya (Sirhindi's letters).",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "**Why it matters.** The lesson *Dhikr, nafs and tariqa* took four basic Sufi words from al-Qushayri's handbook. This lesson asks how the Sufi path is handed on: from a master to a disciple, through an oath, a chain of masters and a set form of dhikr (remembrance of God). It then turns to the major orders and lets each one speak through a book by its founder or one of its own masters."
+    },
+    {
+      "type": "text",
+      "markdown": "**A disciple needs a master.** A **murid** is a disciple, literally \"one who wants\" God. Al-Qushayri (d. 465 AH) closes his *Risala* with advice to disciples. Without a master, he says, a disciple will not succeed, and he must not oppose his master even inwardly:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-qushayriyya",
+          "volume": "2",
+          "page": "573–574",
+          "url": "https://shamela.ws/book/9953/550",
+          "quote": "ثم يجب على المريد أن يتأدب بشيخ فإن لم يكن له أستاذ لا يفلح أبدا. هذا أبو يزيد يقول: من لم يكن له أستاذ فإمامه الشيطان وسمعت الأستاذ أبا علي الدقاق يقول: الشجرة إذا نبتت بنفسها من غير غارس فإنها تورق لكن لا تثمر كذلك المريد إذا لم يكن له أستاذ يأخذ منه طريقته نفسا فنفسا فهو عابد هواه لا يجد نفاذا",
+          "quoteTranslation": "Then the disciple must be trained by a shaykh. If he has no master (ustadh), he will never succeed. Here is Abu Yazid saying: \"Whoever has no master, his imam is Satan.\" And I heard the master Abu 'Ali al-Daqqaq say: \"A tree that grows by itself, with no one planting it, puts out leaves but bears no fruit. So too the disciple: if he has no master from whom he takes his path breath by breath, he is a worshipper of his own whim and finds no way through.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-risala-al-qushayriyya",
+          "volume": "2",
+          "page": "574",
+          "url": "https://shamela.ws/book/9953/551",
+          "quote": "وأن لا يخالف شيخه في كل ما يشير عليه , لأن الخلاف للمريد في ابتداء أمره عظيم الضرر , لأن ابتداء حاله دليل على جميع عمره ومن شرطه أن لا يكون له بقلبه اعتراض على شيخه",
+          "quoteTranslation": "[He must] not go against his shaykh in anything the shaykh advises him, because opposing [him] at the start of his way does the disciple great harm, since the start of his state points to the whole of his life. And it is one of his conditions that he has no objection to his shaykh in his heart."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُرِيد",
+        "transliteration": "murīd",
+        "translation": "a disciple: one who wants God"
+      },
+      "terms": [
+        "murid"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The master is the door.** 'Abd al-Qadir al-Jilani (d. 561 AH), after whom the Qadiri order is named, says the same in his book *al-Ghunya*, and allows rare exceptions. In the same chapter he tells the disciple what to do when the master does something the Law dislikes: cover it, look for an excuse, and not believe the master to be sinless:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ghunya",
+          "volume": "2",
+          "page": "281",
+          "url": "https://shamela.ws/book/17817/611",
+          "quote": "فالمشايخ هم الطريق إلى الله عز وجل والأدلاء عليه والباب الذي يدخل منه عليه، فلابد لكل مريد لله عز وجل من شيخ على ما بينا، إلا على النذور والشذوذ، فيجوز أن يصطفى الله عبدا من عباده، فيتولى تربيته وحراسته عن الشيطان وهنات النفس والهوى، كإبراهيم النبي ونبينا محمد صلوات الله وسلامه عليهما، وأويس القرني من الأولياء وغيرهم رحمهم الله فلا ينكر، إلا أنا بينا ما هو الأغلب والأكثر والأسلم والأحسن",
+          "quoteTranslation": "The shaykhs are the way to God, the guides to Him and the door through which one enters to Him. So every disciple who wants God must have a shaykh, as we have explained, except in rare and exceptional cases: God may choose one of His servants and take charge of his training and guard him from Satan and the failings of the self and of whim, as with the prophet Abraham and our Prophet Muhammad, and Uways al-Qarani among the friends of God, and others, and this is not to be denied. But we have explained what is most usual, most common, safest and best."
+        },
+        {
+          "kind": "book",
+          "book": "al-ghunya",
+          "volume": "2",
+          "page": "279",
+          "url": "https://shamela.ws/book/17817/609",
+          "quote": "وإذا ظهر له من الشيخ ما يكره في الشرع استخير عن ذلك بضرب المثل والإشارة، ولا يصرح به لئلا ينفر به عليه، وإن رأى فيه عيبا من العيوب ستره عليه، ويعود بالتهمة على نفسه، ويتأول للشيخ في الشرع، فإن لم يجد له عذرا في الشرع استغفر للشيخ ودعا له بالتوفيق والعلم والتيقظ والعصمة والحمية، ولا يعتقد فيه العصمة، ولا يخبر أحدا به",
+          "quoteTranslation": "If something that the Law dislikes appears to him from the shaykh, he asks about it by way of a parable and a hint, and does not say it openly, lest the shaykh turn away from him. If he sees a fault in him, he covers it, turns the suspicion back on himself, and seeks an interpretation for the shaykh within the Law. If he finds no excuse for him in the Law, he asks forgiveness for the shaykh and prays for him to be granted success, knowledge, wakefulness, protection and restraint. He does not believe the shaykh to be free from sin ('isma), and he tells no one about it."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "شَيْخ",
+        "transliteration": "shaykh",
+        "translation": "a master who trains disciples"
+      },
+      "terms": [
+        "shaykh"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The covenant and the first dhikr.** In al-Qushayri the master first tests the disciple. Then he takes a covenant from him and gives him a name of God to repeat, first with the tongue and then with the heart, together with a few rules of daily life:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-qushayriyya",
+          "volume": "2",
+          "page": "575",
+          "url": "https://shamela.ws/book/9953/552",
+          "quote": "وما لم يتجرد عن كل علاقة لا يجوز لشيخه أن يلقنه شيئا من الأذكار بل يجب أن يقدم التجربة له فإذا شهد قلبه للمريد بصحة العزم فحينئذ يشترط عليه أن يرضى بما يستقبله في هذه الطريقة من فنون تصاريف القضاء فيأخذ عليه العهد بأن لا ينصرف عن هذه الطريقة بما يستقبله من الضر والذل والفقر والأسقام والآلام ... فإذا جربه شيخه فيجب عليه أن يلقنه ذكر من الأذكار على ما يراه شيخه فيأمر أن يذكر ذلك الاسم بلسانه ثم يأمره أن يسوى قلبه مع لسانه ثم يقول له اثبت على استدامة هذا الذكر كأنك مع ربك أبدا بقلبك ولا يجري على لسانك غير هذا الاسم ما أمكنك ثم يأمره أن يكون أبدا في الظاهر على الطهارة وأن لا يكون نومه إلا غلبة وأن يقلل من غذائه على التدريج شيئا بعد شيء حتى يقوي على ذلك ولا يأمره أن يترك عادته بمرة فإن في الخبر إن المنبت لا أرضا قطع ولا ظهرا أبقى ثم يأمره بإيثاره الخلوة والعزلة",
+          "quoteTranslation": "As long as he has not stripped himself of every attachment, his shaykh may not teach him any dhikr. Rather he must first test him. When his heart bears witness that the disciple's resolve is sound, he then lays down the condition that he accept whatever forms of the divine decree meet him on this path, and he takes the covenant ('ahd) from him that he will not turn away from this path because of the harm, humiliation, poverty, illnesses and pains that meet him. ... When his shaykh has tested him, he must teach him a dhikr, as his shaykh sees fit. He commands him to repeat that name with his tongue, then commands him to make his heart agree with his tongue. Then he tells him: \"Hold fast to this dhikr without stopping, as if you were with your Lord for ever in your heart, and let nothing but this name run on your tongue as far as you can.\" Then he commands him to be always in a state of ritual purity outwardly, to sleep only when sleep overcomes him, and to reduce his food step by step, little by little, until he is strong enough for it, and he does not command him to give up his habit all at once, for in the report: \"The one who rides too hard neither covers the ground nor spares his mount.\" Then he commands him to prefer seclusion and withdrawal."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The cloak and the oath of allegiance.** Al-Suhrawardi (d. 632 AH) wrote the Sufi handbook *'Awarif al-Ma'arif*. In it the master puts a cloak, the **khirqa**, on the disciple, and the cloak carries the meaning of the **bay'a**, the oath of allegiance that the Companions gave the Prophet. Al-Suhrawardi also says that the ceremony in its present form is not from the Prophet's time. As its root in the hadith he gives a report in which the Prophet puts a garment on Umm Khalid with his own hand:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "awarif-al-maarif",
+          "page": "108–116",
+          "quote": "لبس الخرقة ارتباط بين الشيخ وبين المريد، وتحكيم من المريد للشيخ في نفسه، والتحكيم سائغ في الشرع لمصالح دنيوية، فماذا ينكر المنكر للبس الخرقة على طالب صادق في طلبه، يتقصد شيخا بحسن ظن وعقيدة، يحكمه في نفسه لمصالح دينه، يرشده ويهدية، ويعرفه طريق المواجيد، ويبصره بآفات النفوس، وفساد الأعمال، ومداخل العدو ... فيكون لبس الخرقة علامة التفويض والتسليم، ودخوله في حكم الشيخ دخول في حكم الله وحكم رسوله، إحياء سنة المبايعة مع رسول الله صلى الله عليه وسلم ... ففي الخرقة معني المبايعة، والخرقة عتبة الدخول في الصحبة. والمقصود الكلي هو الصحبة، وبالصحبة يرجي للمريد كل خير ... أتي النبي عليه السلام بثياب فيها خميصة سوداء صغيرة فقال: من ترون أكس وهذه؟ فسكت القوم، فقال رسول الله صلى الله عليه وسلم ائتوني بأم خالد، قالت فأتي بي فألبسنيها بيده ... ولا خفاء أن لبس الخرقة على الهيئة التي يعتمدها الشيوخ في هذا الزمان لم يكن في زمن رسول الله صلى الله عليه وسلم. وهذه الهيئة والاجتماع لها والاعتداد بها من استحسان الشيوخ، وأصله من الحديث ما رويناه ... ويد الشيخ في لبس الخرقة تنوب عن يد رسول الله صلى الله عليه وسلم. وتسليم المريد له تسليم لله ورسوله ... وقد كان طبقة من السلف الصالحين لا يعرفون الخرقة ولا يلبسونها المريدين، فمن يلبسها فله مقصد صحيح وأصل من السنة وشاهد من الشرع، ومن لا يلبسها فله رأيه وله في ذلك مقصد صحيح",
+          "quoteTranslation": "Putting on the khirqa is a bond between the shaykh and the disciple, and the disciple's making the shaykh judge over himself. Making someone a judge is allowed in the Law for worldly interests, so what can one who rejects putting on the khirqa object to in a seeker who is sincere in his seeking, who goes to a shaykh with good opinion and belief, and makes him judge over himself for the interests of his religion, to guide him, show him the way of ecstatic experiences, and make him see the faults of the selves, the corruption of deeds and the ways in of the Enemy? ... So putting on the khirqa is a sign of handing oneself over and surrender. His entering under the shaykh's judgement is an entering under the judgement of God and of His Messenger, a reviving of the practice of pledging allegiance (mubaya'a) to the Messenger of God. ... So the khirqa carries the meaning of the pledge of allegiance. The khirqa is the threshold for entering into companionship (suhba). The whole aim is companionship, and through companionship every good is hoped for the disciple. ... [Umm Khalid said:] \"The Prophet was brought some clothes, among them a small black garment (khamisa). He said: 'Whom do you think I should clothe with this?' The people were silent. The Messenger of God said: 'Bring me Umm Khalid.' I was brought, and he put it on me with his own hand.\" ... It is no secret that putting on the khirqa in the form that the shaykhs follow in this time did not exist in the time of the Messenger of God. This form, the gathering for it and the importance given to it come from the shaykhs' judging it good (istihsan), and its root in the hadith is what we have related. ... The shaykh's hand in putting on the khirqa stands in for the hand of the Messenger of God, and the disciple's surrender to him is surrender to God and His Messenger. ... A class of the righteous early generations (salaf) did not know the khirqa and did not put it on disciples. Whoever puts it on has a sound aim, a root in the Sunna and a witness in the Law, and whoever does not put it on has his own view and a sound aim in that."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 48,
+      "ayah": "10",
+      "comment": "Al-Suhrawardi cites this verse right after saying that the master's hand stands in for the hand of the Messenger."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بَيْعَة",
+        "transliteration": "bayʿa",
+        "translation": "an oath of allegiance"
+      },
+      "terms": [
+        "bayah"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خِرْقَة",
+        "transliteration": "khirqa",
+        "translation": "the cloak a master puts on a disciple"
+      },
+      "terms": [
+        "khirqa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The chain of masters.** Each master was once a disciple of another master. The line of them back to the Prophet is a **silsila**, a chain. Ahmad Sirhindi was an Indian master of the Naqshbandi order. The modern biographical dictionary *al-A'lam* by al-Zirikli (d. 1396 AH), which this lesson uses for the founders' dates, introduces him below. In one of his letters (written in Persian, quoted here in an Arabic translation) Sirhindi counts his own chains. He holds chains in three orders at once, and he sets beside them a claim that his own bond with God has no intermediary. He then calls himself a follower who is \"not without originality\" and a sharer in \"the fortune\", and rules out a sharing that would claim equality, which he calls unbelief. Though his shaykh is 'Abd al-Baqi, he says, it is God who has taken on his training, and his chain is \"a chain of the All-Merciful\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-alam",
+          "volume": "1",
+          "page": "142–143",
+          "url": "https://shamela.ws/book/12286/364",
+          "quote": "السهرندي (971 - 1034 ه = 1563 - 1625 م) أحمد بن عبد الاحد بن زين العابدين الفاروقي السهرندي: من علماء الهند، الداعين إلى نبذ البدع، ويلقب بمجدد الألف الثاني",
+          "quoteTranslation": "Al-Sirhindi (spelled here al-Sahrandi; 971-1034 AH = 1563-1625 CE), Ahmad ibn 'Abd al-Ahad ibn Zayn al-'Abidin al-Faruqi al-Sirhindi: one of the scholars of India who called for casting off innovations. He is given the title 'Renewer of the Second Millennium' (mujaddid al-alf al-thani)."
+        },
+        {
+          "kind": "book",
+          "book": "maktubat-sirhindi",
+          "edition": "vol. 3, letter 87",
+          "volume": "3",
+          "quote": "أنا مريد الله ومراد الله أيضا وسلسلة إرادتي متصلة بالله تعالى بلا توسط ويدي نائب مناب يد الله تعالى وإرادتي متصلة بمحمد رسول الله صلى الله عليه وسلم بوسائط كثيرة فبيني وبينه في الطريقة النقشبندية إحدى وعشرون واسطة وفي الطريقة القادرية خمس وعشرون واسطة وفي الطريقة الجشتية سبع وعشرون واسطة وإرادتي بالله تعالى لا تقبل الوساطة كما مر فأنا مريد محمد رسول الله صلى الله عليه وسلم ومجتمع معه في مرشد واحد أيضا مقتف أثره صلى الله عليه وسلم وأنا وإن كنت طفيليا في خوان هذه الدولة ولكني ما جئت بلا دعوة وإني وإن كنت تابعا ولكني لست خاليا من الاصالة وإني وإن كنت أمة ولكني شريك في الدولة لا بالشركة التي يقوم عنها دعوى المساواة فإن ذلك كفر بل شركة الخادم مع المخدوم وما لم أطلب لم أحضر في سفرة هذه الدولة وما لم أدع لم أمد يدي إلى هذه الدولة وإني وإن كنت أويسيا ولكن لي مرب حاضر وناظر وإن كان شيخي في الطريقة النقشبندية عبد الباقي رضي الله تعالى عنه ولكن المتكلف بتربيتي هو الباقي جل جلاله وعم نواله وإني تربيت بالفضل وذهبت من طريق الاجتباء وسلسلتي سلسلة رحمانية وأنا عبد الرحمن فإن ربي رحمان جل شأنه وعم إحسانه ومربي أرحم الراحمين",
+          "quoteTranslation": "I am one who wants God (murid) and one wanted by God (murad) as well. The chain (silsila) of my wanting is joined to God Most High without an intermediary, and my hand stands in the place of God's hand. My wanting is joined to Muhammad the Messenger of God through many intermediaries: between me and him there are twenty-one intermediaries in the Naqshbandi path, twenty-five in the Qadiri path and twenty-seven in the Chishti path. But my wanting toward God Most High accepts no intermediary, as was said before. So I am a disciple of Muhammad the Messenger of God, and joined with him in one guide as well, following in his footsteps. Though I am an uninvited guest (tufayli) at the table of this fortune, I did not come without an invitation. Though I am a follower, I am not without originality. And though I am of the community, I am a sharer in the fortune: not with the sharing that gives rise to a claim of equality, for that is unbelief, but the sharing of the servant with the one he serves. As long as I was not sought, I did not come to the spread of this fortune, and as long as I was not invited, I did not stretch out my hand to this fortune. Though I am an Uwaysi [after Uways al-Qarani, whom al-Jilani above names among those whose training God takes charge of Himself], I have a trainer who is present and watching. Though my shaykh in the Naqshbandi path is 'Abd al-Baqi, may God Most High be pleased with him, the one who has taken on my training is al-Baqi [the Everlasting, a name of God], majestic is His majesty and all-embracing His bounty. I was trained by grace and went by the path of being chosen (ijtiba'). My chain is a chain of the All-Merciful (al-Rahman), and I am 'Abd al-Rahman [servant of the All-Merciful], for my Lord is All-Merciful, sublime is His station and all-embracing His beneficence, and my trainer is the Most Merciful of the merciful."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سِلْسِلَة",
+        "transliteration": "silsila",
+        "translation": "a chain of masters"
+      },
+      "terms": [
+        "silsila"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Qadiriyya.** On al-Jilani, *al-A'lam* says:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-alam",
+          "volume": "4",
+          "page": "47",
+          "url": "https://shamela.ws/book/12286/3108",
+          "quote": "عبد القادر الجيلاني (471 - 561 ه = 1078 - 1166 م) عبد القادر بن موسى بن عبد الله بن جنكي دوست الحسني، أبو محمد، محيي الدين الجيلاني، أو الكيلاني، أو الجيلي: مؤسس الطريقة القادرية",
+          "quoteTranslation": "'Abd al-Qadir al-Jilani (471-561 AH = 1078-1166 CE), 'Abd al-Qadir ibn Musa ibn 'Abd Allah ibn Janki Dost al-Hasani, Abu Muhammad, Muhyi al-Din al-Jilani, or al-Kilani, or al-Jili: founder of the Qadiri order (al-tariqa al-qadiriyya)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Jilani: creed and the Quran and Sunna first.** *Al-Ghunya* sets out the beginner's first duties. Before anything else comes the creed of the early generations, then the Quran and the Sunna:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ghunya",
+          "volume": "2",
+          "page": "277",
+          "url": "https://shamela.ws/book/17817/607",
+          "quote": "فالذي يجب على المريد المبتدي في هذه الطريقة: الاعتقاد الصحيح الذي هو الأساس، فيكون على عقيدة السلف الصالح أهل السنة القديمة سنة الأنبياء والمرسلين، الصحابة والتابعين، والأولياء والصديقين على ما تقدم ذكره وشرحه في أثناء الكتاب. فعليه بالتمسك بالكتاب والسنة والعمل بها أمرا ونهيا، أصلا وفرعا، فيجعلهما جناحيه يطير بهما في الطريق الواصل إلى الله عز وجل",
+          "quoteTranslation": "What is required of the beginning disciple on this path is: sound belief, which is the foundation, so that he holds the creed of the righteous early generations (salaf), the people of the ancient Sunna, the Sunna of the prophets and messengers, the Companions and the Followers, and the friends of God and the truthful, as was set out and explained earlier in the book. So he must hold fast to the Book and the Sunna and act on them, in what they command and forbid, in roots and branches, and make them his two wings with which he flies on the path that reaches God."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Jilani: wonders kept hidden.** A **karama** is a wonder that God grants to one of His friends, the saints. Al-Jilani tells the disciple not to stop at a wonder on the way. Once the disciple has arrived at God, a wonder no longer harms him, and he may then be commanded to seek wonders. Still he must keep them to himself:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ghunya",
+          "volume": "2",
+          "page": "277–278",
+          "url": "https://shamela.ws/book/17817/607",
+          "quote": "ولا يوجد كرامة فلا يقف معها ويرضى بها عن الله عز وجل عوضا، إذ هي حجابه عن ربه ما لم يصل إليه عز وجل، فإذا حصل الوصول لا تضره الكرامات، إذ هي من باب القدرة وثمراتها وعلاماتها، ووصوله إلى الحق عز وجل من القدرة، فلا ينقض الشيء نفسه، وكيف وقد يصير هو حينئذ قدوة في الأرض وخرق عادة، وكلامه حكمة بالغة من بعد جهل وعجمة وبلادة وقصور، وحركاته وسكناته وتصاريفه عبرة لمن اعتبرها، وأفعال الله تجري فيه وعليه مما يبهر العقول، ثم قد يؤمر حسنئذ بطلب الكرامة ويجبر عليه، وتحقق عنده أن دماره وهلاكه في ترك الطلب ومخالفة هذا الأمر، وثباته وبقاءه وعبادته وقربته ومرضاة ربه ودنوه منه وزيادة محبة ربه له في طلبها وامتثال أمره فيها، فكيف تضره الكرامة حينئذ غير أن يكون ذلك بينه وبين ربه عز وجل ولا يظهره لأحد من العوام إلا أن يغلب ليه ظهوره، لأن من شرط الولاية كتمان الكرامات، ومن شروط النبوة والرسالة إظهار المعجزات، ليقع بذلك الفرق بين النبوة والولاية",
+          "quoteTranslation": "If a wonder (karama) is granted him, he does not stop at it and accept it as a substitute for God, since it is a veil between him and his Lord as long as he has not arrived at Him. When the arrival has come about, wonders do not harm him, since they belong to [God's] power, its fruits and its signs, and his arrival at the Real (al-Haqq) is from [that] power, and a thing does not undo itself. How [could they harm him], when he may then become a model on earth and a breaking of the usual course of things, his speech consummate wisdom after ignorance, halting speech, dullness and shortcoming, his movements, his stillnesses and his doings a lesson for whoever takes heed, and the acts of God run in him and upon him in ways that dazzle the mind? Then he may at that point be commanded to seek the wonder and be compelled to it, and it becomes certain to him that his ruin and destruction lie in not seeking it and going against this command, and that his steadfastness, his remaining, his worship, his drawing near, his Lord's good pleasure, his closeness to Him and the increase of his Lord's love for him lie in seeking it and obeying His command in it. So how could the wonder harm him then? Except that it must stay between him and his Lord, and he shows it to none of the common people unless its appearing overcomes him. For it is a condition of being a friend of God (wilaya) to conceal wonders, and a condition of prophethood and messengership to show miracles, so that the difference between prophethood and friendship with God may be made by this."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Shadhiliyya.** *Al-A'lam* names al-Shadhili as the head of the order and the author of its litanies. Ibn 'Ata' Allah, whom *al-A'lam* calls a Shadhili Sufi, wrote *al-Hikam*, a collection of short sayings:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-alam",
+          "volume": "4",
+          "page": "305",
+          "url": "https://shamela.ws/book/12286/3879",
+          "quote": "أبو الحسن الشاذلي (591 - 656 ه = 1195 - 1258 م) علي بن عبد الله بن عبد الجبار بن يوسف ابن هرمز لشاذلي المغربي، أبو الحسن: رأس الطائفة الشاذلية، من المتصوفة، وصاحب الأوراد المسماة حزب الشاذلي",
+          "quoteTranslation": "Abu al-Hasan al-Shadhili (591-656 AH = 1195-1258 CE), 'Ali ibn 'Abd Allah ibn 'Abd al-Jabbar ibn Yusuf ibn Hurmuz al-Shadhili al-Maghribi, Abu al-Hasan: head of the Shadhili order (al-ta'ifa al-shadhiliyya), one of the Sufis, and author of the litanies (awrad) called \"Hizb al-Shadhili\"."
+        },
+        {
+          "kind": "book",
+          "book": "al-alam",
+          "volume": "1",
+          "page": "221–222",
+          "url": "https://shamela.ws/book/12286/595",
+          "quote": "ابن عطاء الله الإسكندري (000 - 709 ه = 000 - 1309 م) أحمد بن محمد بن عبد الكريم، أبو الفضل تاج الدين، ابن عطاء الله الإسكندري: متصوف شاذلي، من العلماء",
+          "quoteTranslation": "Ibn 'Ata' Allah al-Iskandari (d. 709 AH = 1309 CE), Ahmad ibn Muhammad ibn 'Abd al-Karim, Abu al-Fadl Taj al-Din, Ibn 'Ata' Allah al-Iskandari: a Shadhili Sufi, one of the scholars."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn 'Ata' Allah: stay where God has put you.** Two of the opening sayings of *al-Hikam* tell the reader to stay in the state God has put him in, whether earning a living or freed from it, and to leave the managing of his affairs to God:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hikam-al-ataiyya",
+          "page": "282",
+          "quote": "إرادتك التجريد مع إقامة الله إياك في الأسباب من الشهوة الخفية. وإرادتك الأسباب مع إقامة الله إياك في التجريد انحطاط عن الهمة العلية ... أرح نفسك من التدبير فما قام به غيرك عنك لا تقم به لنفسك",
+          "quoteTranslation": "Your wanting to strip yourself [of the means of living] while God keeps you among the means is a form of hidden desire. And your wanting the means while God keeps you stripped of them is a fall from lofty aspiration. ... Give yourself rest from managing your affairs (tadbir): what Another has taken on for you, do not take on yourself."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Rifa'iyya.** *Al-A'lam* calls Ahmad al-Rifa'i the founder of the Rifa'i order. His sermons were taken down as *al-Burhan al-Mu'ayyad* by Sharaf al-Din al-Wasiti, who calls him \"our shaykh\" and gives him the titles \"the Pole\" (qutb) and \"the Succour\" (ghawth). In his preface al-Wasiti says when and where he heard them, and counts among his master's distinctions a wonder: that God let him kiss the Prophet's hand. The preface gives this as it stands, without telling the story:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-alam",
+          "volume": "1",
+          "page": "174",
+          "url": "https://shamela.ws/book/12286/457",
+          "quote": "الرفاعي (512 - 578 ه = 1118 - 1182 م) أحمد بن علي بن يحيى الرفاعي الحسيني، أبو العباس: الإمام الزاهد، مؤسس الطريقة الرفاعية",
+          "quoteTranslation": "Al-Rifa'i (512-578 AH = 1118-1182 CE), Ahmad ibn 'Ali ibn Yahya al-Rifa'i al-Husayni, Abu al-'Abbas: the ascetic imam, founder of the Rifa'i order (al-tariqa al-rifa'iyya)."
+        },
+        {
+          "kind": "book",
+          "book": "al-burhan-al-muayyad",
+          "page": "11–12",
+          "quote": "أما بعد فيقول العبد الفقير إلى رحمة الله شرف الدين بن عبد السميع الهاشمي الواسطي كان الله له وغفر بفضله ذنبه وزلله قد تلقينا مع جم غفير من المحبين والإخوان الصالحين هذا الكتاب المبارك رواية من فم شيخنا وملجئنا بركة الإسلام وأستاذ الخواص والعوام القطب الغوث المقدم الذي امتازه الله على أوليائه بتقبيل يد النبي صاحب الأيادي الجليلة والخوارق الجزيلة حامل الخفيفة والثقيلة سيدنا الشيخ الكبير السيد أحمد ابن السيد أبي الحسن علي الرفاعي رضي الله عنه ... وذلك سنة ست وخمسين وخمسمائة السنة التي عاد بها من سفر حجه المبارك قدس الله أسراره وضاعف إرشاده وأنواره في رباطه الشريف بأم عبيده على كرسي وعظه في مجالس معدودة",
+          "quoteTranslation": "To proceed: the servant in need of God's mercy, Sharaf al-Din ibn 'Abd al-Sami' al-Hashimi al-Wasiti, may God be with him and forgive him his sins and slips in His grace, says: We, together with a great crowd of the lovers and the righteous brothers, received this blessed book as a report from the mouth of our shaykh and refuge, the blessing of Islam, the master of the elite and the common people, the Pole (qutb), the Succour (ghawth), the foremost, whom God distinguished among His friends by [letting him] kiss the hand of the Prophet, the owner of great favours and abundant wonders (khawariq), the bearer of the light and the heavy, our master the great shaykh al-Sayyid Ahmad, son of al-Sayyid Abu al-Hasan 'Ali al-Rifa'i, may God be pleased with him ... [the preface then traces his descent through Musa al-Kazim back to al-Husayn and 'Ali] ... That was in the year 556 [AH], the year in which he returned from his blessed pilgrimage journey, in his noble lodge (ribat) at Umm 'Ubayda, from the chair from which he preached, in a number of sessions."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Rifa'i: no \"science of unity\", and wonders hidden.** The *Burhan* warns its hearers away from what it calls \"the science of unity\" (wahda) and from philosophy. Like al-Jilani, it says that the friends of God hide their wonders:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-burhan-al-muayyad",
+          "page": "88",
+          "quote": "صموا أسماعكم عن علم الوحدة وعلم الفلسفة وما شاكلهما فإن هذه العلوم مزالق الأقدام إلى النار",
+          "quoteTranslation": "Stop your ears against the science of unity (wahda), the science of philosophy and what resembles them, for these sciences are places where feet slip into the Fire."
+        },
+        {
+          "kind": "book",
+          "book": "al-burhan-al-muayyad",
+          "page": "128",
+          "quote": "ولا ترغب للكرامات وخوارق العادات فإن الأولياء يستترون من الكرامات كما تستتر المرأة من الحيض",
+          "quoteTranslation": "Do not long for wonders (karamat) and the breaking of the usual course of things, for the friends of God hide themselves from wonders as a woman hides herself from menstruation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Naqshbandiyya.** Sirhindi places the Naqshbandis above all other chains, traces their way to 'Abd al-Khaliq al-Ghujduwani and calls Baha' al-Din al-Naqshband the one who completed it. He gives its mark in Naqshband's words, \"We include the end in the beginning\", and calls its line \"the golden chain\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maktubat-sirhindi",
+          "edition": "vol. 1, letter 6",
+          "volume": "1",
+          "quote": "ولكن نسبة هؤلاء الأعزة يعنى: النقشبنديين فوق جميع النسب ... فإذا تشرف واحد أو اثنان من أكابر هذه السلسلة بعد قرون كثيرة بهذه النسبة فماذا يقولون في سلاسل أخر وهذه نسبة خواجه عبد الخالق الغجدواني قدس سره ومتممها ومكملها شيخ الشيوخ، أعني: حضرة الخواجه بهاء الدين المعروف بالنقشبند",
+          "quoteTranslation": "But the relation of these dear ones, I mean the Naqshbandis, is above all relations. ... If one or two of the great ones of this chain are honoured with this relation after many centuries, what will they say of other chains? This spiritual relation (nisba) is that of Khwaja 'Abd al-Khaliq al-Ghujduwani, and the one who completed and perfected it is the shaykh of shaykhs, I mean his excellency Khwaja Baha' al-Din, known as al-Naqshband."
+        },
+        {
+          "kind": "book",
+          "book": "maktubat-sirhindi",
+          "edition": "vol. 1, letter 66",
+          "volume": "1",
+          "quote": "أن طريق حضرات خواجكان قدس الله أسرارهم مبني على اندراج النهاية قال حضرة الخواجه بهاء الدين النقشبند قدس الله سره: نحن ندرج النهاية في البداية وهذا الطريق هو طريق الأصحاب الكرام بعينه فإنه كان يتيسر لهم في أول صحبة النبي عليه الصلاة والسلام ما يتيسر لسائر أولياء الأمة نبذة منه في نهاية النهاية ... فلا جرم كانت سلسلة هؤلاء الأكابر سلسلة الذهب",
+          "quoteTranslation": "The path of their excellencies the Khwajagan [the Naqshbandi masters] is built on the inclusion of the end. His excellency Khwaja Baha' al-Din al-Naqshband said: \"We include the end in the beginning.\" This path is exactly the path of the noble Companions, for in their first companionship with the Prophet they were granted what the other friends of God of this community are granted only a little of at the very end. ... So of course the chain of these great ones is the golden chain (silsilat al-dhahab)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Silent dhikr.** In Sirhindi's letters the Naqshbandi masters make their dhikr in the heart, not aloud, and keep away from music and dance. He complains that some Naqshbandis of his own day had taken up loud dhikr. He also passes on a story from his own shaykh: Naqshband brought the scholars of Bukhara to his own master, Amir Kulal, to stop the loud dhikr in Amir Kulal's lodge. The rest of that letter, on listening and dancing, is in the card below:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maktubat-sirhindi",
+          "edition": "vol. 1, letter 168",
+          "volume": "1",
+          "quote": "ليكن معلوما لجنابه العالي أن علو هذه الطريقة العلية ورفعة الطبقة النقشبندية إنما هي بواسطة التزام السنة السنية والإجتناب عن البدعة الشنيعة ولهذا اجتنب أكابر هذه الطريقة العلية عن ذكر الجهر وأمروا بالذكر القلبي ومنعوا من السماع والرقص والوجد والتواجد وغير ذلك مما لم يكن في عصره عليه الصلاة والسلام وعصر الخلفاء الراشدين عليهم الرضوان واختاروا الخلوة في الجلوة بدل خلوة الأربعين لعدم كونها في الصدر الأول ... ولكن قد صارت هذه النسبة الشريفة في هذه الآوان كعنقاء المغرب وتوجهت نحو الإستتار تحت الحجب حتى سلك جماعة من هذه الطبقة من عدم وجدان هذه الدولة العظمى وفقدان تلك النعمة القصوى كل مسلك وفرحوا بنيل قطعات خزف بدلا من الجواهر النفيسة واطمأنت قلوبهم بالجوز والموز مثل الأطفال حتى انهم من غاية الإضطرار والتحير تركوا طريقة أكابرهم وصاروا يطلبون التسلي أحيانا بذكر الجهر وآونة يرومون الإطمئنان بالرقص والسماع والدور",
+          "quoteTranslation": "Let it be known to your high excellency that the loftiness of this exalted path and the high rank of the Naqshbandi class come only from holding to the radiant Sunna and avoiding vile innovation. That is why the great ones of this exalted path kept away from loud dhikr (dhikr al-jahr) and commanded dhikr of the heart (al-dhikr al-qalbi). They forbade listening (sama'), dancing, ecstasy and the bringing on of ecstasy, and other things that did not exist in his [the Prophet's] time, upon him be blessing and peace, or in the time of the rightly guided caliphs. And they chose 'seclusion within company' (al-khalwa fi al-jalwa) in place of the forty-day seclusion, because that did not exist in the first generation. ... But in these times this noble relation has become like the 'anqa' of the west [a fabulous bird, a thing hardly ever found] and has gone to hide under veils, so that a group of this class, not finding this great fortune and missing that utmost blessing, have taken every road, rejoiced at getting pieces of pottery in place of precious jewels, and let their hearts be content with walnuts and bananas, like children, so that in the extremity of their need and bewilderment they have left the path of their great ones, and now seek comfort at times in loud dhikr and at other times seek calm in dancing, listening and circling."
+        },
+        {
+          "kind": "book",
+          "book": "maktubat-sirhindi",
+          "edition": "vol. 1, letter 266",
+          "volume": "1",
+          "quote": "ومن ههنا لم يجوزوا الرقص والسماع ولم يقبلوا الأحوال المترتبة عليه باتفاق منهم وإجماع بل اعتقدوا ذكر الجهر بدعة ومنعوا أصحابهم عنه ... إن الخواجه النقشبند قدس سره جمع علماء بخارا وجاء بهم إلى خانقاه شيخه الأمير كلال ليمنعوهم من ذكر الجهر. فقال العلماء للأمير: إن ذكر الجهر بدعة فلا تفعلوه فقال في جوابهم: لا أفعل فإذا صدر من أكابر هذه الطريقة مثل هذه المبالغة في المنع عن ذكر الجهر فماذا نقول في السماع والرقص والوجد والتواجد والأحوال والمواجيد التي تترتب على أسباب غير مشروعة فهي من قبيل الإستدراجات عند الفقير فإن الأحوال والأذواق قد تحصل لاهل الإستدراج أيضا ويظهر لهم في مرايا صورة العالم كشف التوحيد والمكاشفة والمعاينة وفلاسفة اليونان وجوكية الهنود وبراهمتهم شركاء في تلك الامور وعلامة صدق الأحوال موافقتها للعلوم الشرعية مع الإجتناب من ارتكاب الامور المحرمة والمشتبهة",
+          "quoteTranslation": "From here they did not allow dancing and listening (sama'), and did not accept the states that follow from it, by their agreement and consensus. Rather they held loud dhikr to be an innovation (bid'a) and forbade their followers from it. ... [I heard our shaykh say:] Khwaja al-Naqshband gathered the scholars of Bukhara and brought them to the lodge (khanqah) of his shaykh, Amir Kulal, so that they would stop them from loud dhikr. The scholars said to the Amir: \"Loud dhikr is an innovation, so do not do it.\" He said in reply to them: \"I will not do it.\" So if such insistence on forbidding loud dhikr came from the great ones of this path, what are we to say of listening, dancing, ecstasy, bringing on ecstasy, and the states and ecstasies that come from causes the Law does not allow? In this poor one's view they belong to istidraj [being led on step by step to ruin]. For states and tastes come to the people of istidraj too, and the unveiling of God's oneness, unveiling and direct seeing appear to them in the mirrors of the form of the world. The philosophers of Greece and the yogis and Brahmins of India share in those things. The sign that states are true is that they agree with the sciences of the Law, together with avoiding forbidden and doubtful things."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ذِكْرُ ٱلْجَهْر",
+        "transliteration": "dhikr al-jahr",
+        "translation": "loud dhikr, said aloud"
+      },
+      "terms": [
+        "dhikr-jahr"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Listening to poetry and music (sama') and dancing: what do the orders' own books say?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Jilani, al-Ghunya (Qadiri)"
+            }
+          ],
+          "position": "He does not hold with listening, singing, the reed pipe and dancing, and calls it disliked. He gives rules for disciples at such gatherings only because people of his time are taken with them, and he does not deny that a sincere person may be among those who take part. The sincere disciple has no need of them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-ghunya",
+              "volume": "2",
+              "page": "283",
+              "url": "https://shamela.ws/book/17817/613",
+              "quote": "وقد ذكرنا هذا وإن كنا لا نرى بالسماع والقول والقصب والرقص، وقد قدمنا كراهته فيما تقدم، إلا أنا قد ذكرنا ذلك على ما قد لهج به أهل زماننا في أربطتهم ومجامعهم، ولا ينكر أن يكون فيمن يفعل ذلك صادق ... والمريد الصادق نائرته غير خامدة، وشعلته غير هامدة، ومحبوبه غير غائب، وأنيسه غير مستوحش، فهو أبدا في زيادة دنو وقرب، ولذة ونعيم، فلا يغيره ويهيجه عن حالته غير كلام مراده، وحديثه الذي هو ربه عز وجل. ففي ذلك عنده مندوحة عن الأشعار والقيانة والأصوات وصراخ المدعين شركاء الشياطين، ركاب الأهوية مطايا النفوس والطباع، أتباع كل ناعق وزاعق",
+              "quoteTranslation": "We have mentioned this, although we do not hold with listening (sama'), singing, the reed pipe and dancing, and we stated earlier that it is disliked. We have only mentioned it because of how much the people of our time are taken with it in their lodges and gatherings. And it is not to be denied that among those who do it there is someone sincere. ... The sincere disciple: his fire does not die down, his flame is not put out, his Beloved is not absent and his Companion does not leave him lonely. He is always increasing in nearness and closeness, delight and bliss. Nothing changes him or stirs him from his state except the words of the One he wants, and His speech, Who is his Lord. In that he has no need of poems, singing-girls, voices and the shouting of pretenders, partners of the devils, riders of whims, mounts of the selves and natures, followers of every croaker and screamer."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Rifa'i, al-Burhan al-Mu'ayyad (Rifa'i)"
+            }
+          ],
+          "position": "He does not dislike listening for himself, but dislikes it for disciples below that rank. If it must be, then only from a trustworthy singer who praises \"the Beloved\" and reminds of God. Swaying in dhikr was called dancing when it came from the spirit, as with the angels who dance beneath the Throne \"through God for God\", while the hearer he addresses dances \"through yourself for yourself\". He calls \"the dancers\" liars, set against \"those who make dhikr\". It is for the knowing guide to take from listening the share that is needed and pour it on the hearts of those present.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-burhan-al-muayyad",
+              "page": "67–68",
+              "quote": "لله ملائكة جرد مرد تحت العرش يرقصون ويذكرونه تعالى ويهتزون لذكره هذه أرواح رقصت بالله لله وأنت يا مسكين ترقص بنفسك لنفسك أولئك الذاكرون وأنت المغبون المفتون سمى القوم الهز بالذكر رقصا إذا كان وارد الهزة من الروح فنسبوا الرقص للروح لا للجسم وإلا فأين الراقصون وأين الذاكرون طلب هؤلاء حق وطلب هؤلاء ضلال ... الراقصون كذابون والذاكرون مذكورون بين الملعون والمحبوب بون عظيم إذا دخلتم مجالس الذكر فراقبوا المذكور واسمعوا بأذن واعية إذا ذكر الحادي أسماء الصالحين فألزموا أنفسكم اتباعهم لتكونوا معهم ( المرء مع من أحب ) أوجبوا عليكم التخلق بأخلاقهم خذوا عنهم الحال والوجد الحق الوجد الحق الوجدان الحق لا تعملوا بالهوى لا أقول لكم إني أكره السماع لتحققي في مقام سماع القول واتباع أحسنه ولكن أقول لكم إني أكره السماع للفقراء القاصرين عن هذه المرتبة لما فيه من البليات الموقعة في أشد الخطيئات وإذا كان ولا بد فمن حاد أمين مخلص يمدح الحبيب ويذكر بالله ويذكر الصالحين وهناك وقفوا ... وعلى المرشد العارف أن يأخذ من السماع الحصة اللازمة ويفيضها على قلوب أهل حضرته بإذن الله وقدرته فإن الحال يسري كسريان الرائحة في المشام ونقطة الإخلاص إكسير",
+              "quoteTranslation": "God has angels, hairless and beardless, beneath the Throne, who dance, make dhikr of Him Most High and sway at His remembrance. These are spirits that danced through God for God, while you, poor wretch, dance through yourself for yourself. They are the ones who make dhikr, and you are the cheated and the tempted one. The folk called the swaying in dhikr 'dancing' when what brought on the swaying came from the spirit, so they ascribed the dancing to the spirit, not to the body. Otherwise, where are the dancers and where are those who make dhikr? What the one group seeks is truth, and what the other seeks is error. ... The dancers are liars, and those who make dhikr are remembered [by God]. Between the one who is cursed and the one who is loved there is a great distance. When you enter the gatherings of dhikr, watch over the One who is remembered and listen with an attentive ear. When the singer (hadi) mentions the names of the righteous, bind yourselves to follow them so that you may be with them (\"a person is with those he loves\"). Make it your duty to take on their character. Take from them the true state and the true ecstasy, the true finding. Do not act by whim. I do not tell you that I dislike listening (sama'), since I have reached the station of hearing the word and following the best of it. But I tell you that I dislike listening for the poor (fuqara) who fall short of this rank, because of the trials in it that lead into the gravest sins. And if it must be, then from a trustworthy, sincere singer who praises the Beloved, reminds of God and mentions the righteous, and there they stopped. ... It is for the knowing guide (murshid) to take from listening the share that is needed and pour it out on the hearts of those present with him, by God's leave and power. For a state spreads as a scent spreads to the nose, and a drop of sincerity is an elixir."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Sirhindi, Letters (Naqshbandi)"
+            }
+          ],
+          "position": "The Naqshbandi masters did not allow dancing and listening, and held loud dhikr to be an innovation. States that come from causes the Law does not allow are, in his view, a leading on to ruin. Dancing and listening are amusement and play. He relays two earlier rulings: from al-Maturidi, that whoever says \"Well done!\" to the Quran reciters of his time becomes an unbeliever, and from al-Dabusi, citing the judge al-Khwarizmi, that whoever hears singing or sees a forbidden act and approves of it becomes an apostate at once. The practice of the Sufis, he says, is no authority on what is lawful and forbidden, and what counts is the word of Abu Hanifa, Abu Yusuf and Muhammad. He then recalls that whoever approves of a forbidden act becomes an apostate, and asks the reader to consider \"how heinous\" it is to venerate a gathering of listening and dancing, or rather to take it as worship.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maktubat-sirhindi",
+              "edition": "vol. 1, letter 266",
+              "volume": "1",
+              "quote": "ومن ههنا لم يجوزوا الرقص والسماع ولم يقبلوا الأحوال المترتبة عليه باتفاق منهم وإجماع بل اعتقدوا ذكر الجهر بدعة ومنعوا أصحابهم عنه ... إن الخواجه النقشبند قدس سره جمع علماء بخارا وجاء بهم إلى خانقاه شيخه الأمير كلال ليمنعوهم من ذكر الجهر. فقال العلماء للأمير: إن ذكر الجهر بدعة فلا تفعلوه فقال في جوابهم: لا أفعل فإذا صدر من أكابر هذه الطريقة مثل هذه المبالغة في المنع عن ذكر الجهر فماذا نقول في السماع والرقص والوجد والتواجد والأحوال والمواجيد التي تترتب على أسباب غير مشروعة فهي من قبيل الإستدراجات عند الفقير فإن الأحوال والأذواق قد تحصل لاهل الإستدراج أيضا ويظهر لهم في مرايا صورة العالم كشف التوحيد والمكاشفة والمعاينة وفلاسفة اليونان وجوكية الهنود وبراهمتهم شركاء في تلك الامور وعلامة صدق الأحوال موافقتها للعلوم الشرعية مع الإجتناب من ارتكاب الامور المحرمة والمشتبهة",
+              "quoteTranslation": "From here they did not allow dancing and listening (sama'), and did not accept the states that follow from it, by their agreement and consensus. Rather they held loud dhikr to be an innovation (bid'a) and forbade their followers from it. ... [I heard our shaykh say:] Khwaja al-Naqshband gathered the scholars of Bukhara and brought them to the lodge (khanqah) of his shaykh, Amir Kulal, so that they would stop them from loud dhikr. The scholars said to the Amir: \"Loud dhikr is an innovation, so do not do it.\" He said in reply to them: \"I will not do it.\" So if such insistence on forbidding loud dhikr came from the great ones of this path, what are we to say of listening, dancing, ecstasy, bringing on ecstasy, and the states and ecstasies that come from causes the Law does not allow? In this poor one's view they belong to istidraj [being led on step by step to ruin]. For states and tastes come to the people of istidraj too, and the unveiling of God's oneness, unveiling and direct seeing appear to them in the mirrors of the form of the world. The philosophers of Greece and the yogis and Brahmins of India share in those things. The sign that states are true is that they agree with the sciences of the Law, together with avoiding forbidden and doubtful things."
+            },
+            {
+              "kind": "book",
+              "book": "maktubat-sirhindi",
+              "edition": "vol. 1, letter 168",
+              "volume": "1",
+              "quote": "ليكن معلوما لجنابه العالي أن علو هذه الطريقة العلية ورفعة الطبقة النقشبندية إنما هي بواسطة التزام السنة السنية والإجتناب عن البدعة الشنيعة ولهذا اجتنب أكابر هذه الطريقة العلية عن ذكر الجهر وأمروا بالذكر القلبي ومنعوا من السماع والرقص والوجد والتواجد وغير ذلك مما لم يكن في عصره عليه الصلاة والسلام وعصر الخلفاء الراشدين عليهم الرضوان واختاروا الخلوة في الجلوة بدل خلوة الأربعين لعدم كونها في الصدر الأول ... ولكن قد صارت هذه النسبة الشريفة في هذه الآوان كعنقاء المغرب وتوجهت نحو الإستتار تحت الحجب حتى سلك جماعة من هذه الطبقة من عدم وجدان هذه الدولة العظمى وفقدان تلك النعمة القصوى كل مسلك وفرحوا بنيل قطعات خزف بدلا من الجواهر النفيسة واطمأنت قلوبهم بالجوز والموز مثل الأطفال حتى انهم من غاية الإضطرار والتحير تركوا طريقة أكابرهم وصاروا يطلبون التسلي أحيانا بذكر الجهر وآونة يرومون الإطمئنان بالرقص والسماع والدور",
+              "quoteTranslation": "Let it be known to your high excellency that the loftiness of this exalted path and the high rank of the Naqshbandi class come only from holding to the radiant Sunna and avoiding vile innovation. That is why the great ones of this exalted path kept away from loud dhikr (dhikr al-jahr) and commanded dhikr of the heart (al-dhikr al-qalbi). They forbade listening (sama'), dancing, ecstasy and the bringing on of ecstasy, and other things that did not exist in his [the Prophet's] time, upon him be blessing and peace, or in the time of the rightly guided caliphs. And they chose 'seclusion within company' (al-khalwa fi al-jalwa) in place of the forty-day seclusion, because that did not exist in the first generation. ... But in these times this noble relation has become like the 'anqa' of the west [a fabulous bird, a thing hardly ever found] and has gone to hide under veils, so that a group of this class, not finding this great fortune and missing that utmost blessing, have taken every road, rejoiced at getting pieces of pottery in place of precious jewels, and let their hearts be content with walnuts and bananas, like children, so that in the extremity of their need and bewilderment they have left the path of their great ones, and now seek comfort at times in loud dhikr and at other times seek calm in dancing, listening and circling."
+            },
+            {
+              "kind": "book",
+              "book": "maktubat-sirhindi",
+              "edition": "vol. 1, letter 266",
+              "volume": "1",
+              "quote": "واعلم أن الرقص والسماع داخل في الحقيقة في اللهو واللعب وقوله تعالى (ومن الناس من يشتري لهو الحديث) الآية، نازل في شأن المنع عن الغناء ... وحكي عن إمام الهدى أبي منصور الماتريدي من قال لمقرئي زماننا: أحسنت عند قراءته يكفر وبانت منه امرأته وأحبط الله كل حسناته وحكي عن أبي نصر الدبوسي عن القاضي ظهير الدين الخوارزمي: من سمع الغناء من المغني وغيره أو يري فعلا من الحرام فيحسن ذلك باعتقاد أو بغير اعتقاد يصير مرتدا في الحال بناء على أنه أبطل حكم الشريعة ومن أبطل حكم الشريعة فلا يكون مؤمنا عند كل مجتهد ولا يقبل الله طاعته وأحبط الله كل حسناته أعاذنا الله سبحانه من ذلك والآيات والأحاديث والروايات الفقهية في حرمة الغناء كثيرة جدا على حد يتعذر إحصاؤها ومع هذه كلها لو اورد شخص حديثا منسوخا أو رواية شاذة في إباحة الغناء لا ينبغي اعتباره منه فإنه لم يفت فقيه في وقت من الأوقات بإباحة الغناء ولم يجوز الرقص والضرب بالأرجل كما هو مذكور في ملتقط الإمام الهمام ضياء الدين الشامي. وعمل الصوفية ليس بسند في الحل والحرمة أما يكفيهم أن نعذرهم ولا نلومهم ونفوض أمرهم إلى الله تعالى والمعتبر هنا قول الإمام أبي حنيفة والإمام أبي يوسف والإمام محمد رحمهم الله لا عمل الشبلي وأبي الحسين النوري وقد جعلت الصوفية القاصرون اليوم السماع والرقص دينهم وملتهم مستندين إلى عمل مشائخهم واتخذوه طاعتهم وعبادتهم أولئك الذين اتخذوا دينهم لهوا ولعبا. وقد علم من الرواية السابقة أن من استحسن الفعل الحرام فقد خرج من زمرة أهل الإسلام وصار مرتدا فينبغي التأمل ماذا يكون شناعة تعظيم مجلس السماع والرقص بل اتخاذه طاعة وعبادة",
+              "quoteTranslation": "Know that dancing and listening fall in reality under amusement and play. The saying of God Most High, \"And among the people is he who buys idle talk (lahw al-hadith)\" [31:6], was revealed about forbidding singing ... It is related from the imam of guidance Abu Mansur al-Maturidi: whoever says \"Well done!\" to the Quran reciters of our time at their reciting becomes an unbeliever, his wife is separated from him, and God annuls all his good deeds. And it is related from Abu Nasr al-Dabusi, from the judge Zahir al-Din al-Khwarizmi: whoever hears singing from a singer or anyone else, or sees a forbidden act, and approves of it, with conviction or without conviction, becomes an apostate at once, because he has made void the ruling of the Law, and whoever makes void the ruling of the Law is not a believer according to every mujtahid, God does not accept his obedience, and God annuls all his good deeds. May God, glorified, protect us from that. The verses, hadiths and legal reports on the prohibition of singing are so many that they cannot be counted. With all this, if someone brings an abrogated hadith or an isolated report allowing singing, it is not to be taken into account from him, for no jurist at any time has given a fatwa allowing singing or permitted dancing and stamping the feet, as is stated in the Multaqat of the imam Diya' al-Din al-Shami. The practice of the Sufis is no authority on what is lawful and forbidden. Is it not enough for them that we excuse them, do not blame them, and leave their affair to God Most High? What counts here is the word of Imam Abu Hanifa, Imam Abu Yusuf and Imam Muhammad, may God have mercy on them, not the practice of al-Shibli and Abu al-Husayn al-Nuri. The Sufis of today who fall short have made listening and dancing their religion and their creed, relying on the practice of their shaykhs, and have taken it as their obedience and their worship: \"those who took their religion as amusement and play\" [7:51]. It is known from the report above that whoever approves of a forbidden act has left the company of the people of Islam and become an apostate. So one should consider how heinous it is to venerate a gathering of listening and dancing, or rather to take it as obedience and worship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Other orders.** Sirhindi's letter above already named the Chishti path as one of his chains. *Al-A'lam* records two more orders and their masters, the Tijaniyya in North Africa and the Mevlevis, who are named after Jalal al-Din al-Rumi. Their own books, such as *Jawahir al-Ma'ani* for the Tijaniyya and Rumi's Persian *Mathnawi*, are not quoted in this lesson:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-alam",
+          "volume": "1",
+          "page": "245",
+          "url": "https://shamela.ws/book/12286/663",
+          "quote": "التجاني (1150 - 1230 ه = 1737 - 1815 م) أحمد بن محمد بن المختار بن أحمد الشريف التجاني، أبو العباس: شيخ (الطائفة التجانية) بالمغرب ... ولبعض أصحابه كتب في سيرته منها (جواهر المعاني)",
+          "quoteTranslation": "Al-Tijani (1150-1230 AH = 1737-1815 CE), Ahmad ibn Muhammad ibn al-Mukhtar ibn Ahmad al-Sharif al-Tijani, Abu al-'Abbas: shaykh of the Tijani order (al-ta'ifa al-tijaniyya) in the Maghrib. ... Some of his companions wrote books on his life, among them Jawahir al-Ma'ani (Jewels of Meanings)."
+        },
+        {
+          "kind": "book",
+          "book": "al-alam",
+          "volume": "7",
+          "page": "30",
+          "url": "https://shamela.ws/book/12286/6032",
+          "quote": "جلال الدين الرومي (604 - 672 ه = 1207 - 1273 م) محمد بن محمد بن الحسين بن أحمد البلخي القونوي الرومي، جلال الدين: عالم بفقه الحنفية والخلاف وأنواع العلوم، ثم متصوف (ترك الدنيا والتصنيف) كما يقول مؤرخو العرب. وهو عند غيرهم صاحب (المثنوي) المشهور بالفارسية، وصاحب الطريقة (المولوية) المنسوبة إلى (مولانا) جلال الدين",
+          "quoteTranslation": "Jalal al-Din al-Rumi (604-672 AH = 1207-1273 CE), Muhammad ibn Muhammad ibn al-Husayn ibn Ahmad al-Balkhi al-Qunawi al-Rumi, Jalal al-Din: a scholar of Hanafi law, of disputation and of all kinds of sciences, then a Sufi who \"left the world and writing\", as the Arab historians say. For others he is the author of the Mathnawi, famous in Persian, and the master of the Mevlevi order (al-tariqa al-mawlawiyya), which is named after \"Mawlana\" Jalal al-Din."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**Critics of the orders.** This lesson gives the orders' own claims. Who criticised the orders and their practices, and on what grounds, is the subject of the lesson **Sufism's supporters and critics**."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** In the Sufi books quoted here, an order is a master who trains a disciple, a covenant or oath between them, a chain of masters back to the Prophet, and a set dhikr. Each order is named after a master: al-Jilani for the Qadiriyya, al-Shadhili for the Shadhiliyya, al-Rifa'i for the Rifa'iyya and Naqshband for the Naqshbandiyya. Their books differ on practice. Sirhindi's Naqshbandi masters keep the dhikr silent and refuse music and dance, al-Jilani does not hold with music and dance, and al-Rifa'i dislikes listening only for disciples who are not ready for it."
     }
   ],
+  "terms": [
+    "tariqa",
+    "dhikr",
+    "murid",
+    "shaykh",
+    "bayah",
+    "khirqa",
+    "silsila",
+    "dhikr-jahr"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "Founders' names and dates are given from the modern reference work al-A'lam (al-Zirikli), not from each order's own books. No quoted source gives a death date for Baha' al-Din al-Naqshband (al-A'lam has no entry for him), so none is given. The death dates of al-Qushayri (465), al-Jilani (561) and al-Suhrawardi (632) in the prose before the al-A'lam quotes come from the book records; al-Jilani's is the same in al-A'lam.",
+      "Whether the Qadiri, Shadhili and Rifa'i orders make their dhikr aloud or silently is not stated in the passages of their books read for this lesson; only the Naqshbandi silent dhikr is quoted. The Rifa'i Burhan speaks of gatherings of dhikr with a singer and swaying, which the lesson gives as quoted.",
+      "Miftah al-Falah, a dhikr manual often given as Ibn 'Ata' Allah's, is not used: al-A'lam says it is ascribed to him but is not his work, and the only OpenITI copy is an uncorrected OCR text. Ibn 'Ata' Allah's Lata'if al-Minan (on al-Shadhili and al-Mursi) was not used for the same reason (OCR copy only).",
+      "Al-Jilani's Futuh al-Ghayb was not used (only an uncorrected OCR copy was found). Sirr al-Asrar, also ascribed to him, was not used.",
+      "Al-Hikam, al-Burhan al-Mu'ayyad and 'Awarif al-Ma'arif are cut from OpenITI copies without page links; Sirhindi's letters are cited by volume and letter number because the OpenITI copy has no page numbers. 'Awarif al-Ma'arif's page numbers (vol 1 pp. 108-116) follow the OpenITI copy of Shamela book 33122, which is no longer online.",
+      "The Arabic al-Hikam text (Dar al-Iman printing via al-Jami' al-Kabir) has small misprints in places; the two sayings quoted were checked to read cleanly.",
+      "Chishtiyya, Tijaniyya and Mevlevi: no book of the order's own was found on Shamela or OpenITI in Arabic (Jawahir al-Ma'ani by 'Ali Harazim for the Tijaniyya is not there; Rumi's Mathnawi is in Persian). They are only named, from Sirhindi's letter and al-A'lam.",
+      "The Suhrawardiyya, named after the family of al-Suhrawardi quoted here, is not covered as an order; al-Suhrawardi is quoted only on the khirqa.",
+      "Shia Sufi orders (for example the Ni'matullahi) are not covered.",
+      "That al-Burhan al-Mu'ayyad is al-Rifa'i's sermons as taken down by Sharaf al-Din al-Wasiti rests only on the book's own preface; no other source for this was checked.",
+      "Al-Ghunya 2/277: the printing reads hasna'idh where the sense needs hina'idh (at that point); the translation follows the sense. On 2/278 it reads layhi for 'alayhi.",
+      "Maktubat 3/87: wa-in kuntu umma is translated \"though I am of the community\"; unvocalised, the word could also be read ama (a bondwoman). The Persian original was not checked.",
+      "The Arabic Maktubat (letter 266) relays the rulings from al-Maturidi and from al-Dabusi via Zahir al-Din al-Khwarizmi, and names the Multaqat of Diya' al-Din al-Shami; these were not checked in the jurists' own books."
+    ]
   }
 }
