@@ -1,5 +1,5 @@
 ### Lessons
-- Sixteen spots in Arabic quotes, where the digital copy had run two words together, have their space back.
+- Seventeen spots in Arabic quotes, where the digital copy had run two words together, have their space back.
 - Three sources read in a digital copy show its short number instead of a long file name that broke in the middle of a
   word on small phones.
 
