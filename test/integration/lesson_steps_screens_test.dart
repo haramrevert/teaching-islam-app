@@ -114,6 +114,21 @@ void main() {
     expect(find.text('Show other views'), findsOne);
   });
 
+  testWidgets('who used the switch in Settings is not offered steps', (
+    tester,
+  ) async {
+    await startApp(
+      tester,
+      profile: (t) => t.muslim = 'no',
+      reading: (r) => r
+        ..setLessonSteps(true)
+        ..setLessonSteps(false),
+    );
+    await tapAndWait(tester, find.text('Continue with'));
+    expect(find.byType(LessonBody), findsOne);
+    expect(find.text('Read in short steps?'), findsNothing);
+  });
+
   testWidgets('a beginner is offered steps once, and one tap turns them on', (
     tester,
   ) async {

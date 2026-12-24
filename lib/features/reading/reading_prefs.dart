@@ -113,11 +113,14 @@ class ReadingPrefs extends ChangeNotifier {
     await p.setBool(_offeredKey, true);
   }
 
+  /// Whoever has used the switch has decided, so the offer is not shown any more.
   Future<void> setLessonSteps(bool value) async {
     lessonSteps = value;
+    stepsOffered = true;
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setBool(_stepsKey, value);
+    await p.setBool(_offeredKey, true);
   }
 
   Future<void> setTrueBlack(bool value) async {

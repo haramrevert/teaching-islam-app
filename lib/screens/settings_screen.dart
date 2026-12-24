@@ -13,6 +13,7 @@ import '../features/cards/flash_pile.dart';
 import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
 import '../features/people/people_store.dart';
+import '../features/reading/lesson_steps.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
@@ -128,7 +129,7 @@ class SettingsScreen extends StatelessWidget {
                   title: const Text('Start over?'),
                   content: const Text(
                     'Your choices, the lessons you marked as done, your reviews and your XP will be cleared. '
-                    'The verses you memorized are kept.',
+                    'Your notes, your saved lessons and words, and the verses you memorized stay.',
                   ),
                   actions: [
                     TextButton(
@@ -145,6 +146,7 @@ class SettingsScreen extends StatelessWidget {
               if (ok == true && context.mounted) {
                 await t.reset();
                 await TajweedStore.shared.reset();
+                await LessonPlace.reset();
                 if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
                 }

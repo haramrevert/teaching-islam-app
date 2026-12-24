@@ -42,7 +42,7 @@ class LessonScreen extends StatelessWidget {
 
     // The bar is as high as the title needs at this width and text size, so the
     // title is never cut off and never runs into the labels above it.
-    const titleStyle = TextStyle(
+    var titleStyle = const TextStyle(
       fontSize: 17,
       fontWeight: FontWeight.w700,
       color: Colors.white,
@@ -67,10 +67,28 @@ class LessonScreen extends StatelessWidget {
     }
 
     // The styles these texts are drawn in: the bar's own, then what is set here.
-    final drawnTitle = theme.primaryTextTheme.titleLarge?.merge(titleStyle);
+    var drawnTitle = theme.textTheme.titleLarge?.merge(titleStyle);
     final drawnLabel = theme.textTheme.bodyMedium?.copyWith(fontSize: 12);
     // Large text is already large: it does not grow further in the open bar.
     final titleGrowth = scaler.scale(1) > 1.15 ? 1.0 : 1.5;
+    // A word too long for the bar makes the title smaller instead of splitting.
+    double longestWord(TextStyle style) {
+      final painter = TextPainter(
+        text: TextSpan(text: lesson.title, style: style),
+        textDirection: TextDirection.ltr,
+        textScaler: scaler,
+      )..layout();
+      final width = painter.minIntrinsicWidth;
+      painter.dispose();
+      return width;
+    }
+
+    while (drawnTitle != null &&
+        titleStyle.fontSize! > 10 &&
+        longestWord(drawnTitle) > titleWidth / titleGrowth) {
+      titleStyle = titleStyle.copyWith(fontSize: titleStyle.fontSize! - 1);
+      drawnTitle = drawnTitle.merge(titleStyle);
+    }
     final closedHeight = math.max(
       kToolbarHeight,
       heightOf(lesson.title, drawnTitle, titleWidth) + 20,

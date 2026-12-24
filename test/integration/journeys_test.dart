@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/features/tajweed/rules.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
+import 'package:teaching_islam/features/reading/lesson_steps.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/people/people_store.dart';
 import 'package:teaching_islam/main.dart';
@@ -169,6 +170,7 @@ void main() {
         ..muslim = 'no'
         ..done.add('fiqh.purity.1'),
     );
+    await tester.runAsync(() => LessonPlace.write('fiqh.purity.1', 2));
     expect(app.review.total, greaterThan(0));
     final people = PeopleScope.maybeOf(tester.element(find.byType(AppShell)))!;
     await people.setKnown('malik', true);
@@ -194,6 +196,7 @@ void main() {
     expect(people.known, isEmpty);
     expect(TajweedStore.shared.asked(TajweedRule.izhar), 0);
     final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getKeys().where((k) => k.startsWith('lesson.step.')), isEmpty);
     expect(prefs.getStringList('profile.v1'), contains('done='));
   });
 

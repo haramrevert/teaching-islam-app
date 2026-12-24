@@ -158,6 +158,10 @@ an APK on the GitHub Releases page.
   where you left it. The lesson page itself has not changed.
 - Flash cards on My path: the words of the lessons you finished, and how each school answers a question. They come back
   on later days, sooner when you did not know them, with at most ten new ones a day.
+- "Start over" also forgets where you stopped in lessons, and says that your notes and saved lessons stay.
+- Whoever has already used the "Lessons in steps" switch is not asked about it again.
+- With large text and the widest letter spacing, words no longer split in two in the rulings grid, on Your map and in
+  long lesson titles.
 - Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
   (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
   number; they are back in place. Word pages in about a dozen more verses coloured the word next to the
