@@ -10,6 +10,14 @@ name: Change the app icon
 - tapOn: '(?s).*App icon.*'
 - assertVisible: '(?s).*Night blue.*'
 - takeScreenshot: icons
+# Android keeps the chosen icon when the app's data is cleared, so when the scripts are
+# repeated the app starts with "Woven star". Begin with another one, so that every choice
+# below is a real change.
+- tapOn: '(?s).*Night blue.*'
+- assertVisible: '(?s).*Night blue.*In use.*'
+- extendedWaitUntil:
+    notVisible: 'Icon changed.*'
+    timeout: 15000
 # Android tidies up about a second after an icon was switched off, and used to close the app
 # then. So wait until the message at the bottom has gone (4 seconds) before looking again.
 - tapOn: '(?s).*Woven star.*'
