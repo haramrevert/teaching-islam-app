@@ -1,0 +1,234 @@
+{
+  "lesson": "hadith-sciences.tadlis.1",
+  "questions": [
+    {
+      "id": "definition",
+      "prompt": "What does a man do when he practises tadlis in the chain?",
+      "options": [
+        "He invents the whole text",
+        "He passes on what he did not hear from a man, as if he had heard it",
+        "He writes a report down twice",
+        "He translates a report wrongly"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn al-Salah adds that he avoids the words \"told us\" and uses \"said\" or \"from\".",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "making people think that he heard it from him"
+      }
+    },
+    {
+      "id": "uyayna",
+      "prompt": "Ibn 'Uyayna starts a report with \"al-Zuhri\". From whom did he really hear it?",
+      "options": [
+        "From al-Zuhri himself",
+        "From a book of al-Zuhri",
+        "From 'Abd al-Razzaq",
+        "From nobody he could name"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "When his pupils press him, he names 'Abd al-Razzaq, who had it from Ma'mar, who had it from al-Zuhri.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "'Abd al-Razzaq told me"
+      }
+    },
+    {
+      "id": "teacher",
+      "prompt": "How does tadlis of the teacher work?",
+      "options": [
+        "The teacher is given a name he is not known by",
+        "The teacher is said to have died",
+        "The teacher's report is shortened",
+        "The teacher is praised too much"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The man did hear the report, but listeners cannot tell who the teacher is.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "by which he is not known"
+      }
+    },
+    {
+      "id": "taswiya",
+      "prompt": "What is dropped when someone evens out a chain?",
+      "options": [
+        "The name of the Prophet",
+        "The text of the hadith",
+        "His own name",
+        "A weak or young man further up the chain"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "His own teacher stays in the chain, so the gap is hard to see.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "weak in transmission or young in age"
+      }
+    },
+    {
+      "id": "walid",
+      "prompt": "How did al-Walid ibn Muslim explain why he dropped weak men from al-Awza'i's chains?",
+      "options": [
+        "He had forgotten their names",
+        "He held al-Awza'i too noble to transmit from such men",
+        "Al-Awza'i had ordered it",
+        "The caliph had forbidden their names"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "His critic answered that al-Awza'i himself is then called weak, because the bad reports now seem to be his fault.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "too noble to transmit"
+      }
+    },
+    {
+      "id": "hushaym",
+      "prompt": "How did Hushaym trick the pupils who wanted no tadlis from him?",
+      "options": [
+        "He joined to his real source a man from whom he had not heard it",
+        "He read from another man's book",
+        "He spoke too fast to be written down",
+        "He told them invented stories"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He said \"Husayn and Mughira told us\", but he had heard nothing of it from Mughira.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "I did not hear one letter from Mughira"
+      }
+    },
+    {
+      "id": "shuba",
+      "prompt": "What did Shu'ba say about tadlis?",
+      "options": [
+        "That it is allowed for great scholars",
+        "That it is a harmless joke",
+        "That he would rather commit adultery than do it",
+        "That only the unlearned mind it"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn al-Salah calls this an exaggeration meant to put people off.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "I would rather commit adultery"
+      }
+    },
+    {
+      "id": "shafii",
+      "prompt": "When does al-Shafi'i accept a hadith from a man known for tadlis?",
+      "options": [
+        "Never",
+        "Always",
+        "Only if a ruler vouches for him",
+        "When he says \"he told me\" or \"I heard\""
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "For al-Shafi'i a single known case is enough for this rule to apply.",
+      "ref": {
+        "block": 16,
+        "position": 2,
+        "source": 0,
+        "find": "until he says in it"
+      }
+    },
+    {
+      "id": "mouth",
+      "prompt": "Why did Shu'ba watch Qatada's mouth?",
+      "options": [
+        "Because Qatada spoke a foreign language",
+        "To write only when Qatada said \"he told us\"",
+        "Because Shu'ba was deaf",
+        "To count his mistakes in grammar"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn Hajar concludes that Qatada's reports by way of Shu'ba were heard, even where the word is \"from\".",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "I used to watch Qatada's mouth"
+      }
+    },
+    {
+      "id": "openword",
+      "prompt": "In the chain of the siwak hadith, which word of Ibn Ishaq raises the question?",
+      "options": [
+        "He says that al-Zuhri \"mentioned\" it",
+        "He says that al-Zuhri \"told me\"",
+        "He says \"I saw al-Zuhri\"",
+        "He leaves out al-Zuhri's name"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the next hadith of the same book he says \"told me\" about another man.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "al-Zuhri mentioned"
+      }
+    },
+    {
+      "id": "khuzayma",
+      "prompt": "Why does Ibn Khuzayma have a reservation about the siwak hadith?",
+      "options": [
+        "The text is too short",
+        "'A'isha is not named in it",
+        "He fears that Ibn Ishaq did not hear it from al-Zuhri",
+        "He disliked the siwak"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Hakim disagreed and called the same hadith sound by Muslim's standard.",
+      "ref": {
+        "block": 23,
+        "source": 1,
+        "find": "I fear that Muhammad ibn Ishaq did not hear it"
+      }
+    },
+    {
+      "id": "twelver",
+      "prompt": "Which words does the Twelver scholar al-Shahid al-Thani accept from a man known for tadlis?",
+      "options": [
+        "\"From\" and \"he said\"",
+        "Any word at all",
+        "No word at all",
+        "\"He told us\" and \"he informed us\""
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Where the word may mean either, he treats the report like one with a gap in its chain.",
+      "ref": {
+        "block": 28,
+        "source": 2,
+        "find": "if he says clearly what means a direct link"
+      }
+    }
+  ]
+}
