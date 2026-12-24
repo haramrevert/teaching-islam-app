@@ -55,6 +55,10 @@ an APK on the GitHub Releases page.
 - Four Quran lessons: "God, prophets and the last day in the Quran", the new "The prophets' stories in the Quran"
   (what differs from the Bible, the son of the sacrifice, stories taken from the People of the Book), "Why
   translations differ" and "Muhkam and mutashabih" (Q 3:7 as four schools use it). Twelve quiz questions each.
+- "al-Tabari, Ibn Kathir and al-Qurtubi compared": Malik's view now keeps its condition, that touching breaks
+  wudu only when there is pleasure in it, and the kiss report is no longer described as resting on one chain.
+- "Wash or wipe the feet?": al-Qurtubi's final explanation of the second reading is added, with the third
+  explanation on the washing side, al-Tabarsi's answers to it, and al-Tusi's report that the Prophet himself wiped.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - Three page links now open the right Shamela page: al-Hidaya on music (p. 365), Lum'at al-I'tiqad on the
