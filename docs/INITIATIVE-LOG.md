@@ -6,6 +6,659 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-24
 
+### The smaller schools get their own lessons
+- The app lets a learner choose Zaydi or Ismaili, but the law lessons quoted only the four Sunni schools and the
+  Ja'fari one. Ibadi law was missing too.
+- Judgment calls: two lessons for each school instead of extra rows everywhere, so the other lessons stay uncrowded.
+  On My path the Zaydi and Ismaili lessons show only to learners who chose that branch; all six are in Explore.
+- The quotes are cut from digital texts and compared with the machine-read text of a scan, not with the page images.
+  The lessons say so, and give volume and page. Al-Hadi's Ahkam, al-Bahr al-Zakhkhar, Ibn Miftah's and Atfayyish's commentaries link to
+  the passage itself on ketabonline.com; the other books link to the right volume of the scan.
+
+### Working with sources
+- The owner asked for "more skills". Three exercises are made from data that is checked already: comparing schools,
+  finding a school's own book, and checking dates. No new claims were written. Rules: docs/cards.md, *Work with sources*.
+- Decided: a round gives XP once a day for each skill, and the entry on My path stays hidden until enough lessons are
+  finished. Judging a chain follows when the grading and narrator lessons are in.
+- The testers' page now asks whether a lesson works better as one page or as cards.
+
+### Known after two days, not two tries
+- Two right answers within minutes say little about what stays. The count under "questions you know" can grow more
+  slowly than before; nothing already counted is taken away.
+
+### Verses in lessons use the text of the memorizing mode
+- Lessons read the same three files as the memorizing mode, so there is one copy of the Quran in the app and `tool/check_quran.py` guards it.
+- The English is Pickthall (1930), because it is free to share, and its name stands under every verse. The owner's first choice, Saheeh International, needs its publisher's permission. To change it, replace the English file and the name in `lib/features/quran/verse_text.dart`.
+- Pickthall writes old-fashioned English ("Lo!", "thee"). Lessons that depend on one word of a verse explain it in their own text.
+
+### A sitting that can be finished
+- A sitting holds at most 15 questions, 15 flash cards and 20 older verses, and all verses learned in the last days.
+  After a break hundreds of things can be due; a short sitting gets started, a long one is put off. The rest stays due.
+- The box appears the day after the first lesson. On the first day there is nothing to recall yet, and it would only
+  stand beside the next lesson.
+- The kinds come one after the other rather than shuffled, because answering, judging yourself and reciting aloud
+  each need another way of working.
+
+### Testers rate whole lessons against steps
+- Lessons in steps are off by default (Settings > Reading). The one-time offer to beginners was replaced by
+  "Learn with cards" in PR 137, so the feedback page now asks testers which way is easier to follow, and the
+  default can follow their answers.
+- Each variant has a button that switches the Reading setting, so a tester reads a real lesson that way before
+  rating it; the current way says "This is how lessons are shown now".
+- The default stays as it is until enough testers answer (docs/EXPERIMENTS.md: two are not a trend).
+
+### A simpler start
+- Three agents used the whole app after a night with fourteen new features. They found nothing broken, but too much on
+  the screen at once. These changes take things away or put them together. Nothing was removed for good.
+### Wrong answers that share a word with the right one are left out
+- Two lessons may translate one phrase in two ways, and then both answers would be right.
+
+### Lessons batch 15: sects and Sufism (2026-12-24, planning thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for more content; these five placeholders were the open lessons in the planning
+  thread's areas, and sects.modern.1 builds on the Sufism debate.
+- **Judgment calls:**
+  - Written by five writer agents, then read by two independent reviewers (2 severe points, both in the modern
+    movements lesson: what al-Muhannad's question 23 asks, and a sentence the Ahmadi author quotes from another),
+    which were fixed after a check on the page.
+  - Groups known through opponents are quoted from their own texts first; a group's name for another ("Wahhabi",
+    "Qadiani") appears only as that group's word. Takfir and killing rulings are kept whole with their conditions.
+  - For the Ahmadiyya, the Druze and the Deobandis, whose texts are not on Shamela, the lessons quote their own
+    websites or an archive.org copy via WebFetch, short and exact; the open issues say so. The Barelvi side is
+    given only through the Deobandi replies, and the lesson says this plainly.
+  - Founders' dates of the Sufi orders come from al-Zirikli's al-A'lam, labelled as a modern reference.
+  - The Druze statement is cited as a page of the Mashyakhat al-'Aql's website (a Library record of its own), so
+    the source line names who wrote it rather than showing the bare web address, which was too long for a small
+    screen.
+  - After both auditors (32 points, none severe): cuts extended to their conditions (takfir conditions, al-Muhannad's
+    qualifications, Ibn 'Abd al-Wahhab's grounds beside his followers' account of his jihad), al-Baghdadi's twenty
+    Rafidi sects, and the missing side of each Sufism dispute added from that side's own book (al-Sulami on
+    al-Hallaj, al-Subki's counter-report, Ibn 'Arabi's own lines, the kinds of singing Ibn al-Jawzi allows). Where
+    no defender's text could be reached (Ibn 'Arabi), an open issue says so.
+
+### Second app group, combined for one round of checks
+- Pull requests 97, 99, 108, 111, 112, 116 and 127 all touch Settings and the app's start, so they were combined.
+- Judgment calls: reports waiting to be sent stay out of the progress file, since both phones would send them; the
+  closed bar of a lesson with a long title may be a line higher; the tajweed screens joined the small-phone test.
+
+### Update downloads reused, not repeated
+- Owner asked to check the download location before downloading, to avoid double downloads, and to give every
+  version a unique name. Updates were already named `learn-islam-buildN.apk` on GitHub and on the phone; now a
+  complete download of the same build (size and GitHub's SHA-256) is installed without downloading again, a
+  cut-off `.part` file is continued with an HTTP range request, and files of other builds go.
+- Judgment calls: the app looks only in its own update folder, not the phone's Downloads folder, which would need a
+  broad storage permission. The checksum is computed on the Android side (`MessageDigest`), so no new package.
+
+### Android's backup only when encrypted
+- Android's own backup was on by default and could copy a learner's answers (Muslim or not, tradition, madhab) to
+  their Google account without screen-lock encryption. It now needs that encryption; Settings says so.
+- Judgment call by the coordinating Claude thread, not the owner, who had asked not to be depended on: phones without
+  a screen lock, and Android 8.1 or older, get no Google backup. Copying straight to a new phone still works by rule.
+  To go back, remove the two backup attributes in `AndroidManifest.xml`.
+- `tool/e2e/backup.sh` checks both sides on the emulator in every `e2e` run.
+
+### Game layer, part 2: knowledge checks and the knowledge map
+- Owner: advancing must not be too easy, quizzes and checks added, an optional mixed test at the end of each part, links
+  between subjects shown. "Tree" was only a way of describing it, and the look must be grown-up, so learners see a
+  "knowledge map" with subjects, chapters and topics, and no plants. In the code it is still called a skill tree.
+- Judgment calls: 8 questions with 80% right, first tries only (7 of 8); an immediate retry with other questions, because
+  waiting times punish; a topic opens on the map once the topics before it in the same subject are passed, while links to
+  other subjects inform and never lock; a skip test for people who already know something; the chapter test has 12
+  questions, at least 4 of them from older topics, and stands in nobody's way.
+- Every lesson stays readable at all times, also from a locked topic. "Your map" became "Your reading".
+
+### Lessons as cards, and flash cards
+- Owner asked to make learning more card oriented, with flash cards, learning from Duolingo. Research and rules: docs/cards.md.
+- Judgment calls: cards are made from the lesson files word for word, so there is no second text that can be wrong; the
+  lesson page stays the default until the owner has tried the cards; flash cards give no XP, because learners judge
+  themselves; at most ten new ones a day; no card can be removed from the pile, because dropping cards hurts learning.
+- The one-time offer "Read in short steps?" is gone: a beginner's first lesson showed it right above "Learn with cards",
+  two similar choices with no hint how they differ. "Lessons in steps" stays in Settings > Reading.
+
+### Reading aloud in the tajweed trainer
+- Self-ratings do not count towards "known" rules, because the app cannot check them. A passage rated "Not yet"
+  comes back once in the same round. "I can't speak right now" opens the exercises by eye instead, at no cost.
+- No reciter to compare with yet: no recording was found whose licence can be relied on. The page says that a
+  teacher can hear what the app cannot.
+
+### Tajweed trainer
+- Owner asked for a tajweed trainer. It marks the reading of Hafs from Asim, because the bundled text is in that
+  reading. Where other readings differ is told in the lessons, not marked in the verses.
+- The marks come from the app's own script (`tool/build_tajweed.py`), not from a ready-made list, so every mark can be
+  traced to a rule. The whole Quran was compared with Quran.com's marks; `assets/quran/README.md` lists what differed.
+- Every verse is marked as read in one breath with a stop at its end. A letter that may be read in two ways is left
+  unmarked and never asked about.
+- Each group has its own kind of line as well as a colour, for people who don't see colours well.
+- No sound yet: no recording was found whose licence can be relied on. The app does not judge anyone's pronunciation.
+
+### Progress file for a new phone
+- **What:** Settings > Progress file: "Save my progress to a file" and "Load progress from a file".
+- **Judgment calls:**
+  - No new package: Android's own "save as" and "open" screens through a small channel in
+    MainActivity, so the app needs no storage permission and the learner picks the place.
+  - The file holds every saved value (all stores use shared preferences), so new features such as
+    levels or memorising are included without changes. Only device-only values are left out
+    (`ProgressFile.deviceOnly`; today the last update check).
+  - Loading replaces, never merges: two phones' progress cannot be combined safely. The file is
+    checked first; on any write error the phone's own progress is put back. The app then asks to
+    be closed and reopened, because every screen read its progress at start.
+  - The screen says plainly that the file shows whether the learner is Muslim and their school.
+
+### The map grows with the lessons
+- Found by the checks of new law lessons (PRs 195 and 202). A new test draws the map with two and three times as many
+  lessons as today.
+
+### Root decisions for the words of lesson batch 17
+- 20 roots were checked by hand from MASAQ's stems, tags and glosses. Totals agree with the Quranic Arabic Corpus
+  for ṭ-w-ʿ 129, ʿ-r-ḍ 79, s-ḥ-r 63 and ẓ-h-r 59.
+- MASAQ gives one stem ("ʿd") to words of ʿ-d-d (count, number, ʿidda), ʿ-d-w (transgress), w-ʿ-d (promise) and
+  ʿ-w-d (return), so they are told apart by tag and gloss. ʿ-d-d gets 48 words here and ʿ-d-w 115; the QAC
+  figures I recall (57 and 106) differ, so these two totals are not confirmed.
+- Left out: yaṣifūn (w-ṣ-f) under ṣ-f-f; khalā, nakhl, khawwala (other roots) under kh-y-l; ʿan "from" and
+  maʿīn (root disputed) under ʿ-y-n; ṭaʿn under ṭ-w-ʿ.
+- No card: six phrases (qudra ḥāditha, kharq al-ʿāda, dār al-kufr...) and khandaq (from Persian). wabāʾ, rasm,
+  naqṭ and muṣannaf have roots with no Quran word; their cards show the meaning only.
+
+### Root decisions for the words of lesson batch 16
+- 18 roots were checked by hand from MASAQ's stems, tags and glosses. Totals agree with the Quranic Arabic Corpus:
+  n-ẓ-r 129, f-ḍ-l 104, ʾ-dh-n 102, w-j-h 78, ḥ-m-l 64, w-q-ʿ 24, b-q-y 21, ḥ-j-r 21.
+- Left out because MASAQ's stems also catch other roots: nakasa "turn over" (n-k-s) under k-s-w; qāʿ "plain"
+  (q-w-ʿ) and naqʿ "dust" (n-q-ʿ) under w-q-ʿ; sabaqa (s-b-q) under b-q-y; fitna (f-t-n) under f-n-y; aṣāba
+  (ṣ-w-b) under ṣ-b-ʾ.
+- No card: four phrases (qubbat al-ṣakhra, al-maqām al-maḥmūd, ahl al-istiqāma, fanāʾ al-nār) and al-Majūs (from
+  Persian). jadhr and shaṭḥ have roots with no Quran word; their cards show the meaning only.
+
+### Root decisions for the words of lesson batch 15
+- 27 roots were checked by hand from MASAQ's stems, tags and glosses. Totals agree with the Quranic Arabic Corpus:
+  q-w-l 1721 (QAC 1722), s-m-ʿ 185, k-th-r 167, n-f-q 111, kh-l-d 87, f-r-q 72, q-d-m 48, k-r-m 47, q-s-m 33.
+- MASAQ files words of other roots under these stems, so they are left out: qāʾilūn "sleeping at noon" (7:4, q-y-l)
+  and al-qālīn (26:168, q-l-y) under q-w-l; ghayth "rain" (gh-y-th) and yughāthu (12:49) under gh-w-th; ghall
+  "defraud, shackle" (gh-l-l) under gh-l-w; marīd "rebellious" (m-r-d) and radda (r-d-d) under r-w-d.
+- No card, with the reason in tool/quran_roots_reviewed.json: 16 phrases (ahl al-qibla, khatm al-nubuwwa, ḥadīth
+  qudsī...), budd (from Persian), tadwīn (made from dīwān, from Persian) and sijjīl (origin disputed).
+- falta and tahāfut have roots with no Quran word; their cards show the meaning only.
+
+### Root decisions for the words of lessons PR 177
+- Six roots were checked by hand from MASAQ's stems, tags and glosses: k-sh-f, sh-m-l, ḥ-s-b, ẓ-l-m, d-ʿ-w, and
+  r-f-ḍ (no Quran word). Under d-ʿ-w, MASAQ also files three words of d-ʿ-ʿ ("thrust, repulse": 52:13, 107:2) and
+  33:48 "wa-daʿ" (w-d-ʿ, "leave"), so these are left out by their gloss.
+- No card, with the reason in tool/quran_roots_reviewed.json: four phrases (waḥdat al-wujūd, kufr al-niʿma, mā
+  malakat aymānukum, ziyādat al-thiqa), the loanwords baqṭ (Greek) and qahramāna (Persian), the people's names
+  Ifranj and Tatar, the school name Muṭarrifiyya, and tārīkh, whose root is disputed.
+
+### Hand-checked roots for the new glossary words
+- Every stem in MASAQ was matched to its root by hand from the stem, its grammar tag and its English gloss, and each
+  root's total was compared with what the stem lists suggest. Totals agree with the Quranic Arabic Corpus where they
+  were known: kh-l-q 261, kh-y-r 196, ṣ-d-q 155, h-d-y 316, k-s-b 67, ʿ-j-z 26, w-q-y 258.
+- MASAQ errors worked around: 4:92 "fa-diyatun" is filed as fidya, so it goes to w-d-y by its gloss; the crescent
+  and "dedicated" words (2:189, 2:173...) are filed under ahl, so h-l-l takes them by gloss; 51:29 aqbalat has a
+  cut stem.
+- Left out as disputed: wa-qarna (33:33, q-r-r or w-q-r), al-bariyya (98:6-7, b-r-ʾ or b-r-y), fiʾa ("a company"),
+  and names: Tubbaʿ, al-Naṣārā. khattār (31:32, "traitor") is kh-t-r, not kh-y-r.
+- No card, with the reason in tool/quran_roots_reviewed.json: 34 phrases (farḍ kifāya, maqāṣid al-sharīʿa, ʿilm
+  al-rijāl...), loanwords (zindīq and bīmāristān from Persian, Janissaries from Turkish, falsafa from Greek, the name al-Andalus), isrāʾīliyyāt (made from a name),
+  gharānīq (origin disputed) and taḥaddī (ḥ-d-w or ḥ-d-y).
+- Twenty-four roots have no word in the Quran (for example ṣ-ḥ-ḥ for ṣaḥīḥ, ʿ-l-l for ʿilla, h-d-n for hudna); their cards show the
+  meaning only.
+
+### Root decisions for the words of the law lessons
+- 60 roots were checked by hand from MASAQ's stems, tags and glosses. Totals agree with the Quranic Arabic Corpus
+  where known: ʾ-m-r 248, n-dh-r 130, ʾ-j-r 108, b-l-gh 77, y-m-n 71, w-k-l 70, ḍ-r-b 58, r-w-ḥ 57, ʿ-h-d 46,
+  l-ʿ-n 41.
+- MASAQ's shared stems were split by tag and gloss: ʾ-j-r from j-w-r (protect) and j-r-y (flow); w-z-r from z-w-r
+  (visit); w-h-b from habāʾ (dust); s-q-y from s-w-q (drive); q-l-l from q-w-l (say); y-m-n from ʾ-m-n; and
+  wakkala, which MASAQ files under the stem "kull".
+- No card: 21 phrases (khiyār al-majlis, mafhūm al-mukhālafa, laylat al-qadr...), zunnār (from Greek), barīd
+  (borrowed, origin disputed), al-Akdariyya (the name of one case) and ʿāriyya (root disputed). 9 roots have no
+  Quran word (such as ḥ-ḍ-n, ḍ-m-n, m-h-r, r-w-y); their cards show the meaning only.
+
+### Second reading joined with the memorizing changes already on main
+- Both this pull request and the one before it on main rewrote the same memorizing passages. The two were joined:
+  main's order of quotes and its wording were kept, and the longer quotes from here were added to them. The Rawda
+  quotes now follow the Shamela page letter for letter, without the vowel marks the earlier version had, and the
+  quote on what the author of al-'Udda added comes before the one on hesitation, as in the book.
+
+### People in the review, and six key words first
+- One "Who is this?" card per person, from the day after the lesson, so that the learner has to recall the name instead
+  of reading it off the screen. The lesson's own check is unchanged. The wrong options come from the person's own group
+  and may include people not met yet.
+- Nine lessons listed 7 to 11 Arabic words. The six shown first are the ones the lesson turns on; words taught in an
+  earlier lesson, synonyms and side terms wait behind a tap. "Twenty words every learner meets first" still shows all
+  twenty, because the list is the lesson.
+
+### An online list of phone screens
+- Owner asked to look the phone's screen up online by default when there is a connection. No free official database was
+  found, and the big ones seem copied from GSMArena without a licence for reuse. So the app fetches our own list
+  (`assets/content/screens.json` on `main`) and looks the phone up in it on the phone. That gives the same answer
+  without sending the model anywhere.
+- Judgment calls: once a week, from GitHub like the updates, and only while "Look for updates by itself" is on. The
+  list holds only screens seen in a source (named in `tool/build_screen_list.py`). Where sources disagreed (Redmi Note
+  10 and 11) the phone was left out. IMEI is not used: normal apps cannot read it since Android 10.
+
+### Namesakes in lessons
+- A test reads the lessons with namesakes and fails if one of them opens another man's card.
+
+### Twelve more people cards
+- Why: the new Quran, hadith and history lessons name them, most of them in two or more lessons.
+- One card per person who returns. People who appear in one lesson only (Abu Talib, Shah Isma'il, Khomeini) stay in the text;
+  Muhammad 'Abduh has a card because he explains who Rashid Rida learned from.
+- Yazid's and Mu'awiya's cards quote a Sunni and a Twelver source each, by name. Al-Husayn's card names
+  both his Sunni and his Twelver standing. Masar al-Shi'a was read in the OpenITI copy and has no page link.
+- Khadija's card gives her death relative to the move to Medina, because the calendar counts from there.
+- The "al-Qushayri" whom al-Qurtubi quotes may be the son of the author of the Risala, so his name opens no card there.
+
+### Start screens of the other looks
+- The drawings stand still and replace the progress bar; the list of stages under them is the same in every look.
+- The Manuscript mock-up listed the stage's lessons at the top. The stage cards already do that, so it has only the medallion.
+- Every finished step changes the drawing, if only a little: a petal or a line is inked in part.
+- Before a choice, at the end of the path, or with the game layer off there is no map: Graph then has the order of Classic.
+
+### One note per pull request
+- Every pull request added lines at the same place of `CHANGELOG.md` and `docs/INITIATIVE-LOG.md`, so each merge made
+  all other open ones conflict, and a conflicting pull request gets no checks. Now each has its own file, and a script
+  collects them. Lines in `CHANGELOG.md` still pass the check, for the pull requests that are open now.
+
+### XP for memorizing
+- A recital earns the same XP with or without a slip. The app cannot hear the learner, so paying less for a slip would
+  reward hiding it, and a hidden slip comes back too late.
+- XP is counted for each passage, not each verse, so that long revision does not dwarf everything else. A verse's 5 XP
+  are given once, also when it is removed and learned again. Suras marked "I already know this" earn nothing at first.
+- On the knowledge map no sura waits for another, because learners start at either end of the Quran. A sura only marked
+  as known counts once it was recited here.
+- Recording is offered on every recital from memory and can be hidden in Memorizing settings.
+
+### Words run together in quotes
+- Only spaces were added, and one split "من" was joined again (usul-al-fiqh.language.1); no letter was changed. The
+  pages on Shamela have the same faults, so a comparison with Shamela will show these spots.
+
+### A household, the caliphate, Arabs and non-Arabs, and books
+- Judgment calls: slaves who were sold or given away are told as fully as those who were freed. The violence in Baghdad is told
+  for both sides. 'Ali 'Abd al-Raziq is quoted through his opponents, and the lesson says so, because his own book could not be
+  opened. Some quotes come from machine-read scans and are marked as such in the lessons.
+- What each lesson could not check is in its own list of open points.
+
+### Wine, purity, dreams, animals and money
+- Judgment calls: Companions who drank before the ban are named as the Sunni books name them, with the critics' and the Twelver
+  answers. Each school's rule on the bodies of non-Muslims comes from its own books, and the dispute inside the Twelver school is
+  shown. The order to kill dogs stands beside the reports of kindness to animals.
+- What each lesson could not check is in its own list of open points.
+
+### 'Umar, three commanders, India and fatwa books
+- Judgment calls: 'Umar's decisions are told as Sunni books explain them and as Twelver books blame them. The lesson on India
+  rests on Muslim authors only, and says so. Ibn Khaldun's passages on Arabs and Black Africans are quoted whole.
+- What each lesson could not check is in its own list of open points.
+
+### Hadith about women, cures, and Christian belief
+- Judgment calls: the argued hadith about women are quoted whole, with the Companions who corrected them, the commentators and
+  the gradings, and the reports in the other direction. The lesson on cures says that it gives no medical advice. Christian
+  groups are described in the words of Muslim authors, and labelled so.
+- What each lesson could not check is in its own list of open points.
+
+### The imams, two caliphates and the lives of scholars
+- Judgment calls: "Muhammad's life on one page" is meant as the first lesson on his life and points to the longer ones. The
+  twelve imams are told from Twelver books, with what Sunni writers say of the same men. Praise and blame of the great
+  scholars stand side by side, each with its teller and the answer of their defenders.
+- What each lesson could not check is in its own list of open points.
+
+### Everyday Quran, everyday phrases and three suras
+- Judgment calls: the lessons on daily use stay with what people meet first (recitation, amulets, oaths, reading for the dead)
+  and give each school from its own book. Verses that correct Muhammad are explained by those who see a slip and by those who
+  see none. The scandal around 'A'isha is told from the Sunni reports, with the Twelver reports beside it.
+- What each lesson could not check is in its own list of open points.
+
+### Khaybar, the last months and daily life
+- Judgment calls: the reports on Kinana's torture are told with each teller and chain, and the critics' words on the chain.
+  Sunni and Twelver accounts of the last days each come from their own books. Violence in the travellers' books is told briefly
+  and without detail.
+
+### Famous sayings and the written Quran
+- Judgment calls: the famous sayings are a mix of pleasant and uncomfortable ones, rejected and accepted ones. Named critics
+  give every verdict, and where they differ both are shown. The history of printing rests on one modern book, and the lesson says so.
+
+### Ismailis, Mecca and Jerusalem
+- Judgment calls: where only opponents of a group speak, the lesson says so. The story of the assassins' garden is left out
+  because the Muslim books read here do not have it. The lesson on Jerusalem stops at the Ottoman age and leaves modern
+  politics out.
+
+### Hard verses and smaller hadith traditions
+- Judgment calls: 65:4 is told with the commentators' own words and each school's whole rule, with the early dissent and a
+  modern law beside them, in a factual tone and without a verdict. The app gives no judgement of its own on scientific
+  readings of the Quran. Zaydis and Ibadis speak first about their own collections, outside critics after them.
+
+### Succession, Ridda wars and minorities
+- Judgment calls: Sunni and Twelver accounts of the succession each come from their own books, with the Shia authors who
+  doubted the harshest reports beside those who tell them. Killings, forced conversions and protection letters are all told
+  with their tellers. *Islamic history on one page* comes before the other history lessons on My path.
+
+### Abraham, Adam and invented hadith
+- Judgment calls: reports that blame Eve stand beside the scholars who rejected them and the verses that name both.
+  The lesson on the sacrificed son gives both sides' arguments and no verdict. Critics of single hadith in al-Bukhari are
+  Sunni scholars first, then Twelver authors, each from their own books.
+
+### After Karbala, and how Islam spread
+- Judgment calls: reports about the women of Medina at al-Harra are told with their tellers, and the lesson says that no
+  witness is named. Raids, trade, preaching and marriage stand side by side as the authors tell them. The app makes no
+  claim that Muslims were first in a science.
+
+### Stories and the writing of hadith
+- Judgment calls: famous sayings that critics reject are shown with their critics and with those who accept the meaning.
+  Harsh passages about Christians stay whole and carry their author's name. The app adds no verdict.
+
+### Reform movements and modern authors
+- Judgment calls: Ibn 'Abd al-Wahhab's harsh rulings stand beside his own denials, and his opponents are named as opponents.
+  Authors who could be read only through others are marked so in the lesson.
+
+### Judging texts
+- Judgment calls: critics, defenders and those who suspend judgement each speak from their own books. Whether Ibn Taymiyya
+  wrote the treatise on the end of hell is shown as disputed. Harsh passages on both sides are quoted whole.
+
+### Turning points in Muslim history
+- Judgment calls: killings, captives and broken promises stand beside treaties and kindness, each with its book and
+  transmitter. Zaydis and Ibadis are described from their own books, and opponents are named as opponents. Where a
+  group's own books could not be read, the lesson says so.
+
+### Deeper Quran and hadith lessons
+- Judgment calls: the critics speak for themselves, also where they disagree about one man or one chain, and the lesson
+  gives no verdict. The invented reports on the rewards of suras are told with the confessions of those who made them.
+  A garbled Ibadi text about 'Ikrima was left out because it is not certain which man it means.
+
+### Lessons on Ghadir, daily life, slavery and women
+- Judgment calls: slavery and women became two lessons each. Hard passages (Ibn Khaldun on black Africans, the
+  buyers' manual, limits on women going out) are quoted whole and attributed, beside the authors who objected.
+
+### Lessons that set Sunni and Shia books side by side
+- Judgment calls: each side's argument comes from its own books and neither gets the last word from the app. The early
+  reports on Joseph and the king's wife are quoted plainly, with the scholars who reject them.
+
+### Deeper Quran lessons
+- Judgment calls: reports of lost or different verses are quoted with their gradings and with the answers of Sunni and
+  Twelver scholars, and an opponent's charge is labelled as one. The commentators on dress are quoted whole, also
+  where they set slave women apart. Outside dating of the text stays out, as the owner decided.
+
+### Deeper lessons on the Prophet's life, hadith and history
+- Owner asked for more content. Topics grow as deeper lessons instead of longer ones, so the marriages and the
+  battles became two lessons each.
+- Judgment calls: killings, captives and the age reports about 'A'isha are told from the early books with each
+  critic's verdict, limited to the chain it speaks of. Al-Andalus is told from Muslim authors on both the good and
+  the violent years; the lesson names what no Christian or Jewish author is quoted for.
+
+### Three debated questions
+- Judgment calls: the passages on striking in 4:34 are quoted whole, both the harshest and the most limiting. The
+  modern "scientific miracle" claims are described with their supporters and opponents, and the lesson takes no side.
+
+### Game layer, part 3: profile and rewards
+- Owner asked for avatars, special names and statuses, unlocks, and special rewards for the optional chapter tests; the
+  style must be grown-up.
+- Judgment calls: the avatar is a geometric emblem, never a person or an animal; no six-pointed star, which people read
+  as the Star of David; titles say how someone studies ("Regular reader", "Tested in Fiqh") and never claim religious
+  learning; rewards hang on counts that only go up, so nothing earned is taken back; a locked item says what earns it;
+  no lesson is behind a reward. Movement is kept to one short turn of the emblem at big moments, as the owner asked.
+- When several things happen at once, only the biggest gets a sound. A new level takes 2.4 seconds, as long as its sound.
+
+### Leaderboard and leagues
+- Owner asked for "a leaderboard function and different leagues". This replaces Claude's earlier choice to have no
+  leaderboards. Rules, research, privacy and the server: docs/LEAGUES.md.
+- Judgment calls: only remembering on a later day gives points; the league follows the best of the last four weeks, so
+  there is no relegation; nothing to win; joining is optional, under a made-up name from word lists; lists open on the
+  learner's neighbours; with few people the list says so and is never filled up; familiar metal names for the leagues,
+  because everyone knows their order. In test versions only, until the owner decides.
+
+### Second layer of worship lessons
+- Owner asked for more content. My path had one lesson each on purity, fasting and zakat, and none on the full bath,
+  dry ablution, the Friday prayer, who is excused from fasting or who receives zakat.
+- Judgment calls: rulings that introductions leave out are quoted whole with their book. Where al-Hidaya reports
+  al-Shafi'i differently from the Shafi'i manual, both are shown. Twelver books without a page-by-page site are quoted
+  from digital copies, without a link, and each lesson says so. The fasting lesson was split because it was long.
+
+### The rest of everyday law
+- These subjects were listed as "left for later" in the earlier law lessons.
+- Judgment calls: debts and wills were each split in two, because one lesson would have been too long. The lesson on
+  khums gives half its room to the Ja'fari school, where it is a yearly duty.
+
+### Everyday law and how a school works
+- The lessons on the four schools were the shortest on the law path, although every learner meets them.
+- Judgment calls: pictures get a lesson of their own beside the one on music, because both are disputed matters.
+  Hunting, being kept from finishing hajj, and hajj for someone else are left for later.
+
+### Law lessons: quotes that stopped before an exception
+- A second reading found quotes that were word for word right but ended just before an exception, a condition or a
+  harsher sentence. The page was opened again for every point before changing it.
+- Judgment calls: the lesson text says in plain words what the added part changes. The two passages hidden as severe
+  are not here: their full wording comes in its own pull request and needs the owner's yes. Five lessons on the
+  schools wait until the pull request that edits them now is merged.
+
+### Husband and wife, non-Muslims and slavery
+- Owner asked for more content, and learners ask about these three topics most (`docs/forum-questions-report.md`).
+- Judgment calls: what modern introductions soften is quoted plainly with its book, and so are the limits and the
+  scholars who disagreed. "Slavery" is a new module in Law, after "Non-Muslims", because the books' rules on it were
+  spread over many lessons. That no quoted passage makes a slave woman's agreement a condition is stated as our
+  observation, with an open issue.
+
+### Six empty law lessons written
+- Owner asked for more content in the lessons. The placeholders came first, because a learner on My path ran into them.
+- Judgment calls: hard rulings (stoning, amputation, killing apostates, slaves as property, women's status) are quoted
+  whole with their book, and early reports that differ stand beside the usual ruling with the books' replies.
+  The lesson on punishments was split in two because it was long; every exception stays beside its rule.
+  Twelver books that are not on a page-by-page site are quoted from digital copies, without a link, and each lesson
+  says so.
+
+### Judging a chain
+- The narrators in these thirteen exercises are imagined, so that no real person or hadith is graded by the app. The rule
+  that decides each one is quoted in a lesson and shown with the answer, and the question names whose rule it is.
+- Two questions to testers about the form of a lesson became one, `lesson-steps` version 2. Earlier answers to either
+  are not added to it.
+
+### Lessons batch 13: jihad (2026-12-24, Plan thread, owner's 48-hour hand-over)
+- **Why:** the textbook report found that school jihad material is cut down; the owner asked that
+  sugarcoating be undone step by step. The lesson quotes the manuals' own chapter on war.
+- **Judgment calls:**
+  - Hard rulings are quoted whole and attributed, each with its school's reason: enslavement of captured
+    women and children (al-Kafi's "they resemble livestock" kept with its stated reason), the Ja'fari ruling
+    on adult men captured during battle, and night raids that kill women and children.
+  - Where the schools limit or soften a rule, that is quoted too: the bans on killing women and children,
+    the call before fighting, feeding captives, truces and safe conduct.
+  - Dissent comes from al-Qurtubi's own report ('Ata', Sa'id ibn al-Musayyab, al-Thawri and Ibn 'Atiyya's
+    reading of him), not from outside historians.
+  - What happens to the enslaved, concubinage included, the jizya in detail, and the "greater jihad" report
+    are left to later lessons and listed in open issues. The law writer has the first two.
+  - An independent reviewer checked every quote; its five severe findings (a Hanafi captive rule, the
+    individual duty, base text vs commentary in al-Hidaya, the Minhaj's chapter name, the verse on release)
+    were checked against the Arabic and fixed before the pull request.
+
+### Does staying open after an icon change ever keep the app from opening?
+- Measured on the emulator with the fix in place: 294 of 294 starts from the home screen, after a force-stop, and
+  after clearing the data and waiting. Only opening the app within the same second as clearing its data sometimes
+  fails, and that also happened without the fix.
+
+### The start screen of the Graph look
+- First of the start screens drawn in the mock-up of looks. The others follow one by one.
+- The window on the map is only looked at; dragging it would get in the way of scrolling the page.
+- Passing a topic is celebrated where it was passed, not again on the start screen.
+- The next lesson is never drawn with a lock, even if the map puts another topic before it: the button below opens it.
+
+### Reading and passing stay two things
+- A lesson marked as done still does not pass its topic on the map. Passing needs the check, because advancing
+  should not be too easy. The map now names both, so that the two screens no longer seem to disagree.
+- Flash cards, cards of a lesson and the quiz about people give a study day but no XP: learners judge themselves
+  there, or can repeat it at once.
+
+### Feedback answers are sent, and "No music" works
+- Answers go out only when the tester taps *Send*. Answers saved by an earlier test version are sent once, as the page
+  had announced.
+- A sent answer can be changed but not emptied, because the receiver takes no empty answers.
+- *Copy my answers* stays, so that the owner can say which answers are theirs.
+- With *No music* on, the instrument-like sounds are also left out of the question about sounds.
+- The line about the stricter choices stands at the top of My path until the learner taps OK. As a message at the bottom
+  it followed them into Settings and covered "Save my choice". Found by the end-to-end script.
+- The line is not repeated after the app is closed; the switch itself stays in Settings.
+- That line and the Settings page name only the choices that change something in the app.
+
+### Family law, inheritance, trade and courts, second layer
+- Owner asked for more content. Inheritance and women's testimony were open gaps in `docs/forum-questions-report.md`.
+- Judgment calls: rulings that introductions leave out are told plainly with their book, such as the waiting period of
+  girls who have not yet menstruated. Divorce and family were split into four lessons, each complete in itself.
+
+### The knowledge map, drawn
+- Owner: not a real tree and not childish, but like the curriculum graph of the school 42; subjects that open into their
+  own maps, quick jumps, zoom, faded topics, lines for real links between subjects, little movement. After the mock-ups:
+  "All designs are good", with the letters of the app's looks. So the map has no look of its own: it reads `AppLook`.
+- Judgment calls: tapping a subject first names what it builds on and leads to; only passing a topic or chapter test moves
+  anything, once, when the learner is back on the map; the list stays one tap away and is where large text starts;
+  topics of one subject lock each other, lines between subjects only inform.
+- Plain English names: the short names in `sections.json` are now English everywhere, because "Ulum", "Mustalah" and
+  "Usul" say nothing to a beginner. The long titles in Explore are unchanged. Arabic words sit beside them in the same
+  file; Basics, Arabic, Sects, History and Library have none.
+- A line between two topics is drawn only where `prerequisites.json` says that one builds on the other. Schools stand side
+  by side under their chapter, never under each other. Lines of different topics may cross but never share a piece. Tests
+  check both for every subject, and for made-up chapters that are far more tangled.
+- Left for later: the web view of one topic, person or word with its neighbours.
+
+### The connections view
+- Owner: the interconnected view of the note program Obsidian "is also nice, we might use it in some capacity". A graph of
+  everything at once would hold more than a thousand items and tell a learner little, so this shows one item with at most
+  seven neighbours, two of each sort in turn. The rest is in the list.
+- Every connection comes from a content file: prerequisites, people cards, quoted books and the words of a lesson. Nothing
+  is guessed. Lessons that are not written yet are left out.
+- Judgment calls: it stands still; each kind has its own icon, and words and books their own shape, so colour is not the
+  only sign; with large text only the list is shown; a person, book or word counts as met once a topic with it is done.
+
+### Readers' points checked on the page
+- Each point from the second readers was checked on its Shamela page before it went in. The feet point was worded differently from what the page says. Al-Shirbini gives two readings joined by "or", following al-Rafi'i, not a "since". The lesson gives both readings.
+- The day-of-doubt and 'Ashura grades come from al-Haskafi's al-Durr al-Mukhtar, the base text printed in Radd al-Muhtar, so the lesson names al-Durr, not Ibn 'Abidin.
+- Al-Insaf's further reports, that fasting the day is prohibited and that all five legal rulings are found for it, were added so that the quote does not stop before them.
+- Al-Insaf names one dissenter only as "al-Shaykh Taqi al-Din". The lesson does not say who he is, and this is listed as an open issue.
+- New book records: Fath al-Qadir (Ibn al-Humam) and Mughni al-Muhtaj (al-Shirbini).
+
+### Lessons batch 16: deeper belief, Sufism and Shia lessons (2026-12-24, planning thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for more content in basic, deeper and expert layers. aqeedah.religions.1 was the last
+  open placeholder in the planning thread's areas; the four others are new second lessons in existing modules.
+- **Judgment calls:**
+  - Placed on My path where their prerequisites allow: the grave and intercession lesson after faith, the
+    occultation after the imamate (Shia learners), the vision after the createdness trial, and the stations
+    lesson after the Sufism debate.
+  - Hard rulings kept whole and attributed: eternity in the fire for grave sinners (Mu'tazili and Ibadi books),
+    the ruling that al-Hallaj could lawfully be killed and al-Ghazali's ruling on such sayings, the hadith that a
+    Jew or Christian who hears of Muhammad and dies not believing is of the people of the Fire.
+  - Texts known only in OpenITI copies (Sharh al-Usul al-Khamsa, Ibadi books, al-Ghayba) have no page link; the
+    open issues say so.
+  - After both auditors (2 severe points, both fixed before merge; about 38 fixes): the Ibadi eternity in the
+    fire now carries al-Salimi's own limit to grave sins left unrepented; the Mu'tazili handbook's verdict of
+    unbelief on those who say God is seen facing us is quoted whole; Ibn al-Qayyim's own section on the fire's
+    end and the dispute over Ibn Taymiyya's view are quoted, matching tafsir.comparing.10; the groups among the
+    eleventh imam's own followers who denied he had a son are quoted from al-Nawbakhti; al-Hallaj's own denial and
+    his defenders are added beside the verdicts against him.
+
+### Lessons batch 19: second lessons in five belief and Sufism modules (2026-12-24, planning thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for more content in deeper layers.
+- **Judgment calls:**
+  - Built on main, not on batches 17 and 18, so it can be audited and merged on its own.
+  - Two book records (Khalq Af'al al-'Ibad, al-Mujaz) are also added by batches 18 and 17; this pull request uses the
+    same records, so the merges join cleanly.
+  - My path: each lesson after the first lesson of its module; the Sufi master-and-disciple lesson after the stations
+    lesson it builds on; the imams' powers lesson only on the Shia path, like the first imamate lesson.
+
+### Lessons batch 18: third lessons in five belief and sects modules (2026-12-24, planning thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for more content in deeper layers.
+- **Judgment calls:**
+  - Built on top of batch 17, because three of these lessons come third in modules whose second lesson is in batch 17.
+  - My path: each third lesson right after the module's second lesson.
+  - Death reports that differ (Ghaylan, al-Ja'd) are given side by side; the lessons do not say the men were killed for
+    their teaching except where a source says so.
+  - Glossary: the takfir lesson's nasibi and the loyalty lesson's nasib were one word; the loyalty lesson now uses
+    nasibi. The duplicate al-Farq book record came back from an old copy and is removed again.
+
+### Lessons batch 17: deeper belief and sects lessons (2026-12-24, planning thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for more content in deeper layers; these are second lessons in five belief and sects
+  modules.
+- **Judgment calls:**
+  - My path: the takfir and magic lessons come after the apostasy lesson they build on, the miracles lesson after the
+    inimitability lesson, and "Other groups: Ibadi and beyond" now stands on the path just before the Khawarij lesson.
+  - Hard rulings kept whole with their conditions and their harsher halves: killing the magician, takfir of the named
+    person once the proof is established, the Azariqa's rulings on other Muslims.
+  - The Baghdadi heresiography had two Library records for the same edition (al-farq-bayn-al-firaq from batch 15 and
+    the older al-farq-bayna-al-firaq); the batch 15 lesson now uses the older record and the duplicate is removed.
+
+### Lessons batch 14: five belief lessons (2026-12-24, planning thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for more content in lessons. These five belief placeholders already had places on My
+  path and prerequisite lines: predestination (qadar), prophets and messengers, what faith is (iman), the imamate in
+  Twelver belief, and whether the Quran is created.
+- **Judgment calls:**
+  - Written by five writer agents in parallel, then read by two independent reviewers, who found 1 severe point
+    (the Twelver summary on 'isma, now stated author by author), 28 to fix and 28 minor ones. All were applied
+    after a check on the page, except where the page did not support the reviewer, as the open issues say.
+  - Titles follow the questions the lessons answer; core-beliefs.3 and vocabulary.1 now link the new titles.
+  - Each school is quoted from its own books. Where a school is known mostly from opponents (the Jabriyya, the
+    early Qadariyya, the Khawarij), the description is labelled as al-Shahrastani's or al-Ash'ari's.
+  - Disputed attributions (al-Ibana, al-Fiqh al-Akbar, al-Nukat al-I'tiqadiyya) are named as disputed.
+  - The mihna is told from al-Tabari alone, with his own hedges ("it was reported"), including the plea of
+    compulsion that al-Ma'mun rejected and al-Tabari's report on Ahmad ibn Nasr.
+  - foundations.core-beliefs.3 is added as a prerequisite of four of them, so learners meet the articles and roots
+    of faith first. People cards use only names already in people.json; al-Ma'mun has none yet.
+
+### Classical Arabic path, stage 6
+- Six reading lessons: al-Fatiha, two short suras, two hadith, and one line each of grammar (al-Ajurrumiyya), law and
+  Quran commentary (al-Jalalayn).
+- Judgment calls: the passages are short so that each fits one sitting; vowels that the edition does not print were
+  added from the rules of the lessons, and the lesson says so; where a passage can be read in two ways, both are named.
+
+### Classical Arabic path, stages 3 to 5
+- Nine lessons on the noun, ten on the verb and seven on the sentence, with examples from real verses.
+- Judgment calls: the three case endings come only after plurals, once learners know the words they mark; weak verbs
+  are taught through the most frequent ones ("said", "was") instead of full tables; English names for grammar come
+  first and the Arabic term follows.
+
+### Classical Arabic path, stage 2
+- Two lessons on roots and patterns and eight on the most frequent words. Eight instead of the five first planned,
+  so that each lesson keeps to one idea (the owner asked for more topics rather than denser ones).
+- Judgment calls: which words count as frequent was counted in the app's own word-by-word data; short glosses are
+  ours, not quoted from a dictionary; where commentators read a word differently (al-dīn in 107:1) the lesson names
+  both readings and leaves the discussion to tafsir.
+
+### Speaking tests in the Arabic lessons
+- Owner asked for speaking to be required in some tests without holding learners up.
+- Judgment calls: one test in each reading lesson; the learner judges the reading, "Nearly" passes the question and only
+  "Good" raises the speaking level; how it is read stays hidden until asked for, so that learners try first; "I can't
+  speak right now" saves the test for later, and a switch turns all of them off.
+
+### Tracing Arabic letters
+- Owner said yes to tracing letters with a finger. Each letter card has a button; the letter's shapes follow one
+  another.
+- Judgment calls: the app checks how much of the printed letter is drawn over, whether every separate part (such as a
+  dot) is there, and how far the finger strays. It does not judge the order or direction of strokes, and says so by
+  only advising "from right to left, dots last". A letter counts for the writing level once all its shapes are done.
+
+### Arabic keyboard, typing tests and skill levels (2026-12-23)
+
+- **What:** the owner asked for an Arabic keyboard so that learners type early, for some tests that must be
+  typed, and for levels in listening, reading, writing and speaking. Listening follows once
+  there are recordings with a licence the app can use.
+- **Judgment calls:**
+  - *A keyboard drawn by the app,* because Android lets no app switch a keyboard language on. A guide with a
+    button covers the phone's own keyboard, offered once all letters are known.
+  - *Untaught letters leave a gap* instead of closing up, so the hand learns the real places.
+  - *Vowel signs do not count* unless the question says so; a missing hamza does, because it is a letter key.
+  - *Levels count different questions answered right,* so repeating an easy one does not raise them.
+  - *A skill not started yet says so* instead of showing level 0.
+  - *Tests can be put off inside a check:* the pass mark follows the questions that are left, and a check keeps at
+    least five, so that nobody passes without answering.
+
+### Looks for the whole app
+- The owner said of the mock-ups: "All designs are good". So all five are built, in `lib/theme/app_look.dart`, and learners choose.
+- The app still starts with Classic. Testers are asked which look a new learner should get.
+- Only the colours, letters and shapes change so far, not the layout. The pictures in the question also show a new start
+  screen with a map; those screens follow one by one. The question says so.
+- Subject pages use the look's own background instead of the subject's tint; bars keep the subject's colour. XP and
+  levels use the look's accent colour.
+- Only typefaces with every transliteration letter (such as ḥ and ʿ), cut down to the letters needed, 0.7 MB together,
+  under the SIL Open Font License. Arabic keeps its own typeface in every look.
+
+### Changing the icon closed the app
+- Cause, read in Android's source: a running app remembers the icon entry it was opened with, and Android removes
+  it from the screen once that entry is switched off. The first emulator script ended before that second was over.
+- Judgment call: the app re-opens itself in place under its own name before the switch, instead of waiting until the
+  learner leaves the app. Waiting would have closed it while they were only reading a source in the browser or
+  picking a file.
+- The script "Change the app icon" now waits, and changes the icon twice.
+
 ### The Library: six lessons on scholars and books
 - Judgment calls: the app ranks nobody. Every strength and weakness is a named scholar's, and harsh verdicts between
   rivals or from pupils (al-Subki on al-Dhahabi) stay in. Whether Twelver books say that the Quran was altered is
