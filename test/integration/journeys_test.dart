@@ -182,6 +182,8 @@ void main() {
       200,
       scrollable: find.byType(Scrollable).last,
     );
+    // The row and the question it opens promise the same.
+    expect(find.textContaining('Notes, saved items and memorized'), findsOne);
     await tapAndWait(tester, find.text('Start over'));
     await tapAndWait(tester, find.text('Cancel'));
     expect(app.track.done, isNotEmpty);
