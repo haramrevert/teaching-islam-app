@@ -9,6 +9,7 @@ import '../../screens/lesson_screen.dart';
 import '../../state/track.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
+import '../game/game_store.dart';
 import '../grid/rulings_grid.dart';
 import '../practice/practice_screen.dart';
 import '../practice/question.dart';
@@ -127,6 +128,10 @@ class _DeckScreenState extends State<DeckScreen> {
     unawaited(
       DeckPlace.write(widget.lesson.id, page < widget.cards.length ? page : 0),
     );
+    // Going through a whole lesson is a day of study. XP comes from marking it as done.
+    if (_atEnd) {
+      unawaited(GameScope.maybeOf(context)?.awardOnce('cards', xp: 0));
+    }
   }
 
   void _go(int page) {

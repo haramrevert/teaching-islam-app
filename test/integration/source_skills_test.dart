@@ -11,7 +11,12 @@ import '../support/readable.dart';
 void main() {
   setUpAll(loadRealFonts);
 
-  final entry = find.text('Work with sources');
+  /// Opens the exercises from the Today box on My path.
+  Future<void> openSkills(WidgetTester tester) async {
+    await tapAndWait(tester, find.text('Only one part'));
+    await tapAndWait(tester, find.text('Work with sources'));
+  }
+
   final list = find.byType(Scrollable).last;
 
   Future<void> tapWhenSeen(WidgetTester tester, Finder f) async {
@@ -37,15 +42,27 @@ void main() {
     await tapWhenSeen(tester, next);
   }
 
-  testWidgets('hidden at first, then a round is passed and earns XP once', (
+  testWidgets('nothing to practise before a lesson with sources', (
     tester,
   ) async {
-    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
-    expect(entry, findsNothing);
+    await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.add('foundations.core-beliefs.1'),
+    );
+    await tapAndWait(tester, find.text('Only one part'));
+    expect(find.text('Work with sources'), findsNothing);
+  });
 
-    await app.track.toggleDone('fiqh.purity.1');
-    await tester.pumpAndSettle();
-    await tapWhenSeen(tester, entry);
+  testWidgets('a round is passed and earns XP once', (tester) async {
+    final app = await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.add('fiqh.purity.1'),
+    );
+    await openSkills(tester);
     expect(find.byType(SourceSkillsScreen), findsOneWidget);
 
     Future<int> play({required bool right}) async {
@@ -80,19 +97,21 @@ void main() {
         ..physicalSize = const Size(360, 640)
         ..devicePixelRatio = 1;
       addTearDown(tester.view.reset);
-      final app = await startApp(
+      await startApp(
         tester,
-        profile: (t) => t.muslim = 'no',
+        profile: (t) => t
+          ..muslim = 'no'
+          ..done.addAll([
+            'fiqh.purity.1',
+            'fiqh.hajj.1',
+            'fiqh.madhabs.1',
+            'aqeedah.schools.1',
+          ]),
         reading: (r) => r
           ..textScale = 1.5
           ..themeMode = mode,
       );
-      await app.track.toggleDone('fiqh.purity.1');
-      await app.track.toggleDone('fiqh.hajj.1');
-      await app.track.toggleDone('fiqh.madhabs.1');
-      await app.track.toggleDone('aqeedah.schools.1');
-      await tester.pumpAndSettle();
-      await tapWhenSeen(tester, entry);
+      await openSkills(tester);
       void check(String where) {
         expect(tester.takeException(), isNull, reason: where);
         expect(paleTexts(tester), isEmpty, reason: where);

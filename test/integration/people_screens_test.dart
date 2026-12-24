@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/people/people_quiz.dart';
 import 'package:teaching_islam/features/people/people_store.dart';
 import 'package:teaching_islam/features/people/people_to_know.dart';
@@ -107,8 +108,16 @@ void main() {
     final circle = content.people.circles.firstWhere(
       (c) => c.id == 'first-four',
     );
+    final game = GameStore();
     await tester.pumpWidget(
-      _app(content, store, PeopleQuizScreen(circle: circle, random: Random(1))),
+      GameScope(
+        store: game,
+        child: _app(
+          content,
+          store,
+          PeopleQuizScreen(circle: circle, random: Random(1)),
+        ),
+      ),
     );
     await tester.pumpAndSettle();
     String asked() => content.people.byId.values
@@ -129,6 +138,8 @@ void main() {
     }
     expect(find.text('You named 3 of 4 at the first try.'), findsOneWidget);
     expect(store.known, circle.people.toSet()..remove(missed));
+    expect(game.rhythm.daysThisWeek, 1, reason: 'a round is a day of study');
+    expect(game.xp, 0);
   });
 
   testWidgets("Who's who opens from Explore and shows a group", (tester) async {

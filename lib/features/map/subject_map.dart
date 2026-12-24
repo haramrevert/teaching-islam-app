@@ -309,7 +309,8 @@ class _SubjectMapState extends State<SubjectMap>
     );
   }
 
-  static const _words = {
+  /// For a chapter test, which is not a [TopicLook].
+  static const _testWords = {
     TopicState.planned: 'Not written yet',
     TopicState.locked: 'Opens later',
     TopicState.open: 'Open',
@@ -327,7 +328,7 @@ class _SubjectMapState extends State<SubjectMap>
       width: n.labelWidth,
       child: Semantics(
         button: true,
-        label: '${n.title}. ${next ? 'Next' : _words[n.state]}',
+        label: '${n.title}. ${next ? 'Next' : n.words ?? _testWords[n.state]}',
         excludeSemantics: true,
         onTap: () => _tap(n),
         child: GestureDetector(

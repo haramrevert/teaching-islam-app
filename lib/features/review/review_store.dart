@@ -10,6 +10,7 @@ class ReviewAnswer {
     required this.id,
     required this.remembered,
     required this.wasDue,
+    this.waited = false,
     this.daysSinceLast,
   });
 
@@ -18,6 +19,9 @@ class ReviewAnswer {
 
   /// Whether the question was due for review.
   final bool wasDue;
+
+  /// Whether it was waiting in the review, rather than met in a check for the first time.
+  final bool waited;
 
   /// Whole days since it was last answered, or null the first time.
   final int? daysSinceLast;
@@ -178,6 +182,7 @@ class ReviewStore extends ChangeNotifier {
 
   /// Records one answer. A card not yet in the store is added first.
   Future<void> record(String id, {required bool remembered}) async {
+    final waited = has(id);
     final card = _cards[id] ?? fsrs.Card(cardId: _nextCardId++, due: _clock());
     final now = _clock();
     final last = card.lastReview;
@@ -185,6 +190,7 @@ class ReviewStore extends ChangeNotifier {
       id: id,
       remembered: remembered,
       wasDue: !card.due.isAfter(now),
+      waited: waited,
       daysSinceLast: last == null ? null : now.difference(last).inDays,
     );
     final result = _scheduler.reviewCard(

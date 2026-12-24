@@ -97,14 +97,15 @@ class WeekDots extends StatelessWidget {
 }
 
 /// One row at the top of My path: level, progress to the next one, and this week.
-/// Nothing is shown when the learner has switched the game layer off.
+/// Nothing is shown when the learner has switched the game layer off, or before the first
+/// lesson: a new learner first needs to see where to begin, not numbers at zero.
 class GameRow extends StatelessWidget {
   const GameRow({super.key});
 
   @override
   Widget build(BuildContext context) {
     final game = GameScope.shownOf(context);
-    if (game == null) return const SizedBox.shrink();
+    if (game == null || !game.started) return const SizedBox.shrink();
     final c = AppColors.of(context);
     final week = game.rhythm;
     return Padding(
@@ -186,16 +187,26 @@ String weekText(GameStore game) {
       : '${week.daysThisWeek} of ${week.goal} days this week';
 }
 
-/// Shows XP that was just earned, and the new level if there is one.
+/// Shows XP that was just earned outside a set of questions, with the biggest thing it
+/// brought: a new level, or the goal for this week.
 void showXpEarned(BuildContext context, GameStore game, int xp, int oldLevel) {
+  // Taken even when nothing is shown, so that it does not turn up later, out of place.
+  final moment = game.takeMoment()?.kind;
   if (!game.on || xp <= 0) return;
-  final levelUp = game.level > oldLevel ? ' · Level ${game.level} reached' : '';
+  final more = game.level > oldLevel
+      ? ' · Level ${game.level} reached'
+      : moment == MomentKind.goalReached
+      ? ' · You reached your goal for this week'
+      : '';
+  if (more.isNotEmpty && moment != null) {
+    FeedbackScope.read(context)?.play(Moment.values.byName(moment.name));
+  }
   ScaffoldMessenger.of(context)
     ..hideCurrentSnackBar()
     ..showSnackBar(
       SnackBar(
-        content: Text('+$xp XP$levelUp'),
-        duration: const Duration(seconds: 2),
+        content: Text('+$xp XP$more'),
+        duration: Duration(seconds: more.isEmpty ? 2 : 4),
         behavior: SnackBarBehavior.floating,
       ),
     );

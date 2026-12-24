@@ -26,13 +26,18 @@ void main() {
   });
 
   group('XP', () {
-    ReviewAnswer answer({bool right = true, bool due = true, int? days = 3}) =>
-        ReviewAnswer(
-          id: 'q:fiqh.purity.1:a',
-          remembered: right,
-          wasDue: due,
-          daysSinceLast: days,
-        );
+    ReviewAnswer answer({
+      bool right = true,
+      bool due = true,
+      bool waited = true,
+      int? days = 3,
+    }) => ReviewAnswer(
+      id: 'q:fiqh.purity.1:a',
+      remembered: right,
+      wasDue: due,
+      waited: waited,
+      daysSinceLast: days,
+    );
 
     test('a key is worth XP once', () async {
       final g = GameStore();
@@ -52,9 +57,15 @@ void main() {
       expect(earned, [4, 4, 8, 8, 12, 12]);
     });
 
-    test('first answers and answers that were not due earn nothing', () async {
+    test('a first answer in the review counts as one day later', () async {
       final g = GameStore();
       await g.answered(answer(days: null));
+      expect(g.xp, Xp.recalled(1));
+    });
+
+    test('first answers in a check and answers not due earn nothing', () async {
+      final g = GameStore();
+      await g.answered(answer(waited: false, days: null));
       await g.answered(answer(due: false, days: 0));
       expect(g.xp, 0);
       expect(g.isRecalledLater('q:fiqh.purity.1:a'), isFalse);

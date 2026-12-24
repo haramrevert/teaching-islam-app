@@ -14,11 +14,19 @@ import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
 
-Future<RunningApp> _openMap(WidgetTester tester) async {
+Future<RunningApp> _openMap(
+  WidgetTester tester, {
+  List<String> done = const [],
+}) async {
   tester.view.physicalSize = const Size(390, 800);
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
-  final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+  final app = await startApp(
+    tester,
+    profile: (t) => t
+      ..muslim = 'no'
+      ..done.addAll(done),
+  );
   await tester.tap(find.text('Map'));
   await tester.pumpAndSettle();
   return app;
@@ -68,6 +76,24 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(TreeScreen), findsNothing);
     expect(find.byType(MainMap), findsOne);
+  });
+
+  testWidgets('a lesson that was read but not checked says so on the map', (
+    tester,
+  ) async {
+    await _openMap(
+      tester,
+      done: [
+        'foundations.core-beliefs.1',
+        'foundations.core-beliefs.2',
+      ],
+    );
+    await tester.tap(find.widgetWithText(ActionChip, 'Basics'));
+    await tester.pumpAndSettle();
+    expect(
+      find.bySemanticsLabel(RegExp('Read, not checked yet')),
+      findsWidgets,
+    );
   });
 
   testWidgets('the map zooms with buttons and fingers, and never gets lost', (

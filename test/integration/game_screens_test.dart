@@ -15,6 +15,7 @@ import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/presentation/presentation_prefs.dart';
 import 'package:teaching_islam/features/practice/question_view.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
+import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/state/track.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -55,8 +56,8 @@ Future<void> scrollAndTap(WidgetTester tester, Finder finder) async {
 void main() {
   testWidgets('finishing a lesson shows the XP it earned', (tester) async {
     final app = await startApp(tester, profile: (t) => t.muslim = 'no');
-    expect(find.text('Level 1'), findsOne);
-    expect(find.text('0 XP'), findsOne);
+    expect(find.byType(LevelBar), findsNothing, reason: 'nothing to show yet');
+    expect(find.text('Choose your week'), findsNothing);
     await tapAndWait(tester, find.text('Continue with'));
     await tester.scrollUntilVisible(
       find.text('Mark as done'),
@@ -70,6 +71,23 @@ void main() {
     await tester.drag(find.byType(ListView).first, const Offset(0, 600));
     await tester.pumpAndSettle();
     expect(find.text('10 XP'), findsOne);
+  });
+
+  testWidgets('reaching the goal of the week by reading is mentioned', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tester.runAsync(() => app.game.setGoal(1));
+    await tapAndWait(tester, find.text('Continue with'));
+    await tester.scrollUntilVisible(
+      find.text('Mark as done'),
+      400,
+      scrollable: find.byType(Scrollable).first,
+      maxScrolls: 200,
+    );
+    await tapAndWait(tester, find.text('Mark as done'));
+    expect(find.text('+10 XP · You reached your goal for this week'), findsOne);
+    expect(app.game.takeMoment(), isNull);
   });
 
   testWidgets('lessons done before the game layer existed count', (
@@ -92,7 +110,12 @@ void main() {
   testWidgets('the weekly goal and plan can be set and are kept', (
     tester,
   ) async {
-    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    final app = await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.add('fiqh.purity.1'),
+    );
     await tapAndWait(tester, find.text('Choose your week'));
     expect(find.text('Your progress'), findsOne);
     await tapAndWait(tester, find.text('4 days'));
@@ -227,6 +250,62 @@ void main() {
     expect(find.text('Opens after you pass:'), findsNothing);
   });
 
+  testWidgets('the map shows that a lesson was read but not checked', (
+    tester,
+  ) async {
+    await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.addAll([
+          'foundations.core-beliefs.1',
+          'foundations.core-beliefs.2',
+        ]),
+    );
+    await tapAndWait(tester, find.text('Map'));
+    await tapAndWait(tester, find.text('Foundations'));
+    expect(find.text('Read, not checked yet'), findsOne);
+    expect(
+      find.textContaining('Read, not checked yet. Opens later'),
+      findsOne,
+      reason: 'also for a lesson read ahead of the map',
+    );
+  });
+
+  testWidgets('"Check yourself" is the strong button until it is passed', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.text('Continue with'));
+    await tester.scrollUntilVisible(
+      find.text('Mark as done'),
+      400,
+      scrollable: find.byType(Scrollable).first,
+      maxScrolls: 200,
+    );
+    Color colorOfCheck() => tester
+        .widget<Material>(
+          find
+              .descendant(
+                of: find.byType(CheckYourselfCard),
+                matching: find.byType(Material),
+              )
+              .first,
+        )
+        .color!;
+    final strong = colorOfCheck();
+    final done = find.ancestor(
+      of: find.text('Mark as done'),
+      matching: find.bySubtype<OutlinedButton>(),
+    );
+    expect(done, findsOne);
+    await tester.runAsync(
+      () => app.game.passTopic('foundations.core-beliefs.1'),
+    );
+    await tester.pumpAndSettle();
+    expect(colorOfCheck(), isNot(strong));
+  });
+
   testWidgets('the check after a lesson marks it as read when passed', (
     tester,
   ) async {
@@ -303,12 +382,18 @@ void main() {
         ..muslim = 'no'
         ..done.addAll(['fiqh.purity.1', 'fiqh.prayer.1']),
     );
-    await tapAndWait(tester, find.text('Just 5'));
+    await tapAndWait(tester, find.text('Only one part'));
+    await tapAndWait(tester, find.text('Just 5 questions'));
     expect(find.textContaining(RegExp('^5 of \\d+ due today')), findsOne);
   });
 
   testWidgets('a name, a title and an emblem can be chosen', (tester) async {
-    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    final app = await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.add('fiqh.purity.1'),
+    );
     await tapAndWait(tester, find.textContaining('Level 1'));
     await tapAndWait(tester, find.text('Choose a name, title and emblem'));
     // Letter by letter, as on a phone: the keyboard stays open from the first one on.
@@ -417,7 +502,12 @@ void main() {
     tester.platformDispatcher.textScaleFactorTestValue = 1.5;
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
-    await startApp(tester, profile: (t) => t.muslim = 'no');
+    await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.add('fiqh.purity.1'),
+    );
     await tapAndWait(tester, find.textContaining('Level 1'));
     await tapAndWait(tester, find.text('Choose a name, title and emblem'));
     for (var i = 0; i < 6; i++) {

@@ -15,6 +15,7 @@ class MapNode {
     this.chapter = 0,
     this.isTest = false,
     this.labelWidth = 0,
+    this.words,
   });
 
   /// A topic's id. For a chapter test, `test:` and the chapter's number.
@@ -28,6 +29,9 @@ class MapNode {
 
   /// How wide the name under it may be.
   final double labelWidth;
+
+  /// A topic's state in words ([TopicLook.words]).
+  final String? words;
 
   bool get isDone => state == TopicState.passed || state == TopicState.rooted;
   bool get isFaded => state == TopicState.planned || state == TopicState.locked;
@@ -118,6 +122,7 @@ class SubjectPlan {
         radius: topicRadius,
         chapter: chapter,
         labelWidth: w,
+        words: t.words,
       );
       nodes.add(n);
       return n;
@@ -347,6 +352,7 @@ class MainPlan {
           radius: t == null ? 9 : 12.5,
           chapter: chapter,
           isTest: t == null,
+          words: t?.words,
         );
 
     if (core != null) {

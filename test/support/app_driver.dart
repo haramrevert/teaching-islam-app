@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart' show AppLifecycleState;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
@@ -34,20 +35,23 @@ class RunningApp {
 /// Starts the whole app for an integration test. [profile] answers the starting
 /// questions; without it the app opens on the first question, as on a new phone.
 /// [reading] sets text sizes and light or dark mode.
+/// [clock] is the time for everything that comes back on a later day.
 /// What the test saves goes to an in-memory store that starts empty.
 Future<RunningApp> startApp(
   WidgetTester tester, {
   void Function(Track track)? profile,
   MemorizeStore? memorize,
   void Function(ReadingPrefs reading)? reading,
+  DateTime Function()? clock,
 }) async {
   SharedPreferences.setMockInitialValues({});
   final content = ContentRepository();
   final track = Track();
-  final review = ReviewStore();
+  final utc = clock == null ? null : () => clock().toUtc();
+  final review = ReviewStore(clock: utc);
   final skills = SkillStore();
-  memorize ??= MemorizeStore();
-  final game = GameStore();
+  memorize ??= MemorizeStore(clock: clock);
+  final game = GameStore(clock: clock);
   final prefs = ReadingPrefs();
   reading?.call(prefs);
   final bank = QuestionBank(content);
@@ -70,7 +74,12 @@ Future<RunningApp> startApp(
     gameSync = GameSync(track: track, bank: bank, review: review, game: game);
     await gameSync.sync();
     await syncSuras(game, memorize!, studied: false);
-    flashes = FlashPile(track: track, content: content);
+    flashes = FlashPile(
+      track: track,
+      content: content,
+      store: ReviewStore(clock: utc, key: 'flashcards.v1'),
+      clock: clock,
+    );
     await flashes.sync();
   });
   addTearDown(sync.dispose);
@@ -105,6 +114,21 @@ Future<void> tapAndWait(WidgetTester tester, Finder finder) async {
   await tester.runAsync(
     () => Future<void>.delayed(const Duration(milliseconds: 20)),
   );
+  await tester.pumpAndSettle();
+}
+
+/// Puts the app in the background and opens it again.
+Future<void> leaveAndReturn(WidgetTester tester) async {
+  for (final state in [
+    AppLifecycleState.inactive,
+    AppLifecycleState.hidden,
+    AppLifecycleState.paused,
+    AppLifecycleState.hidden,
+    AppLifecycleState.inactive,
+    AppLifecycleState.resumed,
+  ]) {
+    tester.binding.handleAppLifecycleStateChanged(state);
+  }
   await tester.pumpAndSettle();
 }
 

@@ -25,29 +25,11 @@ SourceSkills? _skillsOf(BuildContext context) {
   );
 }
 
-/// The way in on My path. Hidden until there is something to practise.
-class SourceSkillsEntry extends StatelessWidget {
-  const SourceSkillsEntry({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final skills = _skillsOf(context);
-    if (skills == null ||
-        SourceSkill.values.every((s) => skills.round(s).isEmpty)) {
-      return const SizedBox.shrink();
-    }
-    return Padding(
-      padding: const EdgeInsets.only(top: 12),
-      child: _Tile(
-        icon: Icons.travel_explore,
-        title: 'Work with sources',
-        subtitle: 'Compare schools, find the right book, check the dates',
-        onTap: () => Navigator.of(context).push(
-          MaterialPageRoute<void>(builder: (_) => const SourceSkillsScreen()),
-        ),
-      ),
-    );
-  }
+/// Whether the lessons this learner finished give anything to practise.
+bool hasSourceSkills(BuildContext context) {
+  final skills = _skillsOf(context);
+  return skills != null &&
+      SourceSkill.values.any((s) => skills.round(s).isNotEmpty);
 }
 
 /// The skills to choose from.
