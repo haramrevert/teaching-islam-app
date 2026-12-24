@@ -65,6 +65,16 @@ void main() {
         await tester.pumpAndSettle();
         final now = await _drawing(tester);
         expect(now, isNot(before), reason: 'step $done of $total');
+        if (done == 1) {
+          var changed = 0;
+          for (var i = 0; i < now.length; i += 4) {
+            final far = [
+              for (var j = 0; j < 4; j++) (now[i + j] - before![i + j]).abs(),
+            ].any((d) => d > 60);
+            if (far) changed++;
+          }
+          expect(changed, greaterThan(15), reason: 'the first step is seen');
+        }
         before = now;
       }
     });
