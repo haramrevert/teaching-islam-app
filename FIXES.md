@@ -319,7 +319,46 @@ Each was checked against the Arabic it cites. Block numbers count from 0.
     Add al-Warjalani's two-groups quote from sects.early.1, or soften the sentence.
 11. `quranic-sciences.compilation.1` b9: "did only only" in a quoteTranslation (the second writer's area).
 
+### F26. The word pages' Quran text drops two words and marks a few wrong words (fixer, P3)
+`assets/quran/verses.tsv` comes from MASAQ. Compared with the Tanzil text, its consonants differ in 84
+verses. 82 of them are spelling differences, such as للذين for الذين. Two verses lose a word after
+the vocative يا:
+- 40:38 reads يَا اتَّبِعُونِ and is missing قَوْمِ.
+- 37:102 reads يَا افْعَلْ and is missing أَبَتِ.
+
+Root cards also mark the wrong word in a few verses where MASAQ's word numbers and the verse text
+fall out of step: 3:75 (word 21), 40:38 (word 5), 2:144, 2:148 and 5:13. Root counts are right; only
+the highlight moves. Fix in `tool/build_quran.py`: rebuild the verse text so it has one entry per
+MASAQ word number. Add a test that compares the word count of each verse with MASAQ's last word
+number. The root-cards thread is taking this.
+
 ## Open branches checked
+
+- Round of 23-24 Dec (reports in the project's audit folder). Every quote was opened on its Shamela page
+  or on thaqalayn/sunnah.com. Narrators were checked on the page where the chain is printed.
+  - PR #94 (tajweed trainer): 47 هؤلاء marks were labelled as a joined madd. The cause was the
+    "attached" test in build_tajweed.py. That was fixed, along with three rule texts. Passed at 5aaae40.
+  - PR #100 (batch 11): two suspected errors were myths that a myth box quotes so it can correct them,
+    not lesson claims. Small fixes. Passed at 1d6aa86.
+  - PRs #101, #102 and #105 (story, hadith, Quranic sciences): all 636 quotes are on their pages. Fixes
+    asked for before merge:
+    - #101: name Sayf ibn 'Umar where he narrates; the app made its own chain judgements; tell
+      al-Irshad's account beside al-Tabari's; drop value words; restore al-Mufid's wording.
+    - #102: «فيما بلغني» is Ibn Ishaq's, not Ibn Hisham's; the Layth and Yahya ibn al-'Ala' gradings;
+      al-'Awfi's chain.
+    - #105: the Twelver view of abrogation (al-Khu'i); al-Tusi's four-way division; al-Wahidi's verdict.
+    A second reader checks the Shia, Zaydi and Ibadi quotes.
+  - PR #103 (Quran themes, prophets, translations, muhkam): passed.
+  - PR #104 (six tajweed lessons): every quote matched by script, including al-Dabba's notes outside
+    the main text. Passed.
+  - PR #106 (179 quiz questions): no wrong key. Six small fixes were sent back. Nine of the ten lesson
+    sentences its writers flagged were confirmed and are fixed in #113 (passed).
+  - PR #110 (calendar): five fixes, then passed.
+  - PR #114 (root cards): w-z-n missed mawāzīn and zinū (14 of 23), and q-w-m missed 33:33 wa-aqimna.
+    Both were fixed (23 and 660). Older word-position problems: F26.
+  - Arabic stages 2 to 6 (classical Arabic path): 31 grammar errors were fixed and re-checked, among
+    them the dropped lā, 2:96, 2:17 mā and the Jalalayn reading of maliki. All quotes are word for
+    word, including al-Bugha's notes on Bukhari 12 and 13. Every quiz reference resolves.
 
 - PRs #82 and #88 (F25 items 1-10): every new sentence was checked against the quote in its block,
   including core-beliefs.3 b20 "Al-Hilli adds". Passed.
