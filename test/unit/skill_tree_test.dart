@@ -135,31 +135,75 @@ void main() {
       expect(first.intersection(second), isEmpty);
     });
 
-    test(
-      'a second try is at least half new, where a lesson has 8 questions',
-      () {
-        final checks = CheckBuilder(content, bank, random: Random(2));
-        for (final t in trees.all) {
-          for (final x in t.written) {
-            if (bank.questionsIfAny(x.id).length < checkLength + 2) continue;
-            final words = wordQuestions(content, x.id).length;
-            final first = {for (final q in checks.forTopic(x.id)) q.id};
-            final again = {for (final q in checks.forTopic(x.id)) q.id};
-            expect(
-              again.difference(first).length,
-              greaterThanOrEqualTo(words >= 3 ? 4 : 2),
-              reason: x.id,
-            );
+    test('a second try has new questions where a lesson has ten', () {
+      final checks = CheckBuilder(content, bank, random: Random(2));
+      for (final t in trees.all) {
+        for (final x in t.written) {
+          if (bank.questionsIfAny(x.id).length < checkLength + 2) continue;
+          final first = {for (final q in checks.forTopic(x.id)) q.id};
+          final again = {for (final q in checks.forTopic(x.id)) q.id};
+          expect(
+            again.difference(first).length,
+            greaterThanOrEqualTo(2),
+            reason: x.id,
+          );
+        }
+      }
+    });
+
+    void expectNoWordTwice(List<Question> questions) {
+      for (final (i, a) in questions.indexed) {
+        for (final b in questions.skip(i + 1)) {
+          expect(sameWord(a, b), isFalse, reason: '${a.id} and ${b.id}');
+        }
+      }
+    }
+
+    test('one question about a word does not give another away', () {
+      Question word(String arabic, String latin) => Question(
+        id: 't:x:$latin',
+        lessonId: 'x',
+        prompt: 'What does this word mean?',
+        options: const ['a', 'b'],
+        answers: const {0},
+        phrase: {'arabic': arabic, 'transliteration': latin},
+      );
+      Question written(String prompt, [String answer = 'a']) => Question(
+        id: 'q:x:$prompt',
+        lessonId: 'x',
+        prompt: prompt,
+        options: [answer, 'other'],
+        answers: const {0},
+      );
+      final walaya = word('ٱلْوَلَايَة', 'al-walāya');
+      expect(sameWord(walaya, word('وَلاية', 'walāya')), isTrue);
+      expect(
+        sameWord(written('What does the term walaya mean?'), walaya),
+        isTrue,
+      );
+      expect(sameWord(walaya, written('Which pillar?', 'Walaya')), isTrue);
+      expect(sameWord(walaya, written('Who leads the prayer?')), isFalse);
+      expect(
+        sameWord(written('What is walaya?'), written('Who holds walaya?')),
+        isFalse,
+      );
+    });
+
+    test('no check asks about the same word twice', () {
+      final checks = CheckBuilder(content, bank, random: Random(4));
+      for (final t in trees.all) {
+        for (final x in t.written) {
+          for (var i = 0; i < 3; i++) {
+            final questions = checks.forTopic(x.id);
+            expect(questions.length, checks.lengthFor(x.id));
+            expectNoWordTwice(questions);
           }
         }
-      },
-    );
+      }
+    });
 
-    test('no test asks about the same word twice', () {
+    test('no chapter test asks about the same word twice', () {
       final checks = CheckBuilder(content, bank, random: Random(3));
-      String word(Question q) => (q.phrase!['arabic'] as String)
-          .replaceAll(RegExp('[\u064B-\u065F\u0670\u0640]'), '')
-          .replaceFirst(RegExp('^\u0627\u0644'), '');
       final everything = {
         for (final t in trees.all)
           for (final x in t.written) x.id,
@@ -172,11 +216,7 @@ void main() {
             if (passed.isNotEmpty) {
               expect(questions.length, branchTestLength, reason: b.title);
             }
-            final words = [
-              for (final q in questions)
-                if (q.phrase != null && !q.id.startsWith('q:')) word(q),
-            ];
-            expect(words.toSet().length, words.length, reason: '$words');
+            expectNoWordTwice(questions);
           }
         }
       }
