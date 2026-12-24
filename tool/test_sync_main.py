@@ -24,7 +24,11 @@ class SyncMain(unittest.TestCase):
         for path in [*sync_main.LISTS, sync_main.PREREQUISITES]:
             with open(os.path.join(ROOT, path), encoding='utf-8') as f:
                 text = f.read()
-            self.assertEqual(sync_main.merge_text(path, text, text, text), text, path)
+            # Not assertEqual, which would print the whole file.
+            self.assertTrue(
+                sync_main.merge_text(path, text, text, text) == text,
+                f'{path} has another layout: run "python3 tool/sync_main.py --tidy" and commit the result',
+            )
 
     def test_new_records_of_both_sides_are_kept_mains_first(self):
         got = merged(books(a=1), books(a=1, mine=2), books(a=1, main=3))

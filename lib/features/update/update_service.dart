@@ -25,6 +25,7 @@ class AvailableUpdate {
     required this.apkUrl,
     required this.size,
     this.testBuild = false,
+    this.sha256,
   });
 
   final int build;
@@ -37,6 +38,12 @@ class AvailableUpdate {
 
   /// A test version: built from `main` but not yet approved for everyone.
   final bool testBuild;
+
+  /// The APK's SHA-256 as GitHub reports it (lowercase hex), or null if it did not.
+  final String? sha256;
+
+  /// The file name on the phone, the same as on GitHub: one name per build.
+  String get fileName => 'learn-islam-build$build.apk';
 }
 
 /// Picks the newest `build-N` release with an APK that is newer than [current].
@@ -70,6 +77,7 @@ AvailableUpdate? pickNewestBuild(
       final url = a['browser_download_url'];
       if (name is String && name.endsWith('.apk') && url is String) {
         final size = a['size'];
+        final digest = a['digest'];
         best = AvailableUpdate(
           build: build,
           title: r['name'] is String ? r['name'] as String : 'Build $build',
@@ -77,6 +85,9 @@ AvailableUpdate? pickNewestBuild(
           apkUrl: url,
           size: size is int ? size : 0,
           testBuild: isTest,
+          sha256: digest is String && digest.startsWith('sha256:')
+              ? digest.substring(7).toLowerCase()
+              : null,
         );
         break;
       }
@@ -160,34 +171,155 @@ class UpdateService {
     }
   }
 
-  /// Downloads the APK into the app's cache, replacing any earlier download.
-  /// [onProgress] gets a value from 0 to 1 (or null while the size is unknown).
+  /// The build number in an update file's name, or null for other files.
+  static int? buildOfFile(String name) {
+    final m = RegExp(r'^learn-islam-build(\d+)\.apk(\.part)?$')
+        .firstMatch(name);
+    return m == null ? null : int.parse(m.group(1)!);
+  }
+
+  /// Deletes downloaded updates for this build or older: they are installed, or
+  /// were overtaken. Runs at every launch on Android.
+  static Future<void> removeInstalledUpdates() async {
+    if (!supported) return;
+    try {
+      final dirPath = await _channel.invokeMethod<String>('updateDir');
+      await for (final f in Directory(dirPath!).list()) {
+        final build = buildOfFile(f.uri.pathSegments.last);
+        if (build == null || build <= currentBuild) {
+          await f.delete(recursive: true);
+        }
+      }
+    } on Object {
+      // A leftover file only costs space; never stop the app over it.
+    }
+  }
+
+  /// Whether [file] is the whole of [update]: the right size and, where GitHub
+  /// gave one, the right checksum.
+  static Future<bool> isComplete(File file, AvailableUpdate update) async {
+    if (!await file.exists()) return false;
+    if (update.size > 0 && await file.length() != update.size) return false;
+    if (update.sha256 == null) return true;
+    final String? hash;
+    try {
+      hash = await _channel.invokeMethod<String>('sha256', {'path': file.path});
+    } on PlatformException {
+      // Could not read the file to hash it: download it again.
+      return false;
+    } on MissingPluginException {
+      return true;
+    }
+    // No answer means this Android side cannot hash; the size check stands.
+    // (Android also refuses an APK that is not signed with the app's key.)
+    return hash == null || hash.toLowerCase() == update.sha256;
+  }
+
+  /// Gets the APK into the app's cache and returns its path. An earlier complete
+  /// download of the same build is used as it is; a cut-off one is continued.
+  /// Files of other builds are deleted. [onProgress] gets a value from 0 to 1
+  /// (or null while the size is unknown).
   static Future<String> download(
+    AvailableUpdate update,
+    void Function(double? progress) onProgress,
+  ) {
+    // If the learner closes the box and starts again, join the download that is
+    // still running instead of writing the same file twice.
+    final running = _running;
+    if (running != null && _runningBuild == update.build) {
+      _progressListeners.add(onProgress);
+      return running;
+    }
+    _progressListeners = [onProgress];
+    _runningBuild = update.build;
+    final job = _download(update, (p) {
+      for (final listener in List.of(_progressListeners)) {
+        listener(p);
+      }
+    });
+    _running = job;
+    return job.whenComplete(() {
+      if (identical(_running, job)) {
+        _running = null;
+        _runningBuild = null;
+      }
+    });
+  }
+
+  static Future<String>? _running;
+  static int? _runningBuild;
+  static List<void Function(double?)> _progressListeners = [];
+
+  static Future<String> _download(
     AvailableUpdate update,
     void Function(double? progress) onProgress,
   ) async {
     final dirPath = await _channel.invokeMethod<String>('updateDir');
     final dir = Directory(dirPath!);
-    await for (final old in dir.list()) {
-      await old.delete(recursive: true);
-    }
-    final target = File('${dir.path}/learn-islam-build${update.build}.apk');
+    final target = File('${dir.path}/${update.fileName}');
     final part = File('${target.path}.part');
+    await for (final f in dir.list()) {
+      if (f.path != target.path && f.path != part.path) {
+        await f.delete(recursive: true);
+      }
+    }
+    if (await target.exists()) {
+      if (await isComplete(target, update)) {
+        onProgress(1);
+        return target.path;
+      }
+      await target.delete();
+    }
+    await _fetch(update, part, onProgress);
+    if (!await isComplete(part, update)) {
+      await part.delete();
+      throw const HttpException('The download was damaged');
+    }
+    await part.rename(target.path);
+    return target.path;
+  }
+
+  /// Downloads into [part], continuing from what is already there when the
+  /// server allows it.
+  static Future<void> _fetch(
+    AvailableUpdate update,
+    File part,
+    void Function(double? progress) onProgress,
+  ) async {
+    var have = await part.exists() ? await part.length() : 0;
+    if (update.size > 0 && have >= update.size) {
+      if (have == update.size) return;
+      await part.delete();
+      have = 0;
+    }
     final client = HttpClient()
       ..connectionTimeout = const Duration(seconds: 15)
       ..userAgent = 'learn-islam-app';
     try {
       final request = await client.getUrl(Uri.parse(update.apkUrl));
+      if (have > 0) {
+        request.headers.set(HttpHeaders.rangeHeader, 'bytes=$have-');
+      }
       final response = await request.close();
-      if (response.statusCode != 200) {
+      final resumed = response.statusCode == HttpStatus.partialContent;
+      if (!resumed && response.statusCode != HttpStatus.ok) {
         await response.drain<void>();
+        if (have > 0 &&
+            response.statusCode == HttpStatus.requestedRangeNotSatisfiable) {
+          // The saved part does not fit this file: start again.
+          await part.delete();
+          return await _fetch(update, part, onProgress);
+        }
         throw HttpException('Download failed (${response.statusCode})');
       }
-      final total = response.contentLength > 0
-          ? response.contentLength
-          : update.size;
-      var received = 0;
-      final sink = part.openWrite();
+      var received = resumed ? have : 0;
+      final length = response.contentLength;
+      final total = update.size > 0
+          ? update.size
+          : (length > 0 ? received + length : 0);
+      final sink = part.openWrite(
+        mode: resumed ? FileMode.append : FileMode.write,
+      );
       try {
         await for (final chunk in response) {
           sink.add(chunk);
@@ -198,10 +330,9 @@ class UpdateService {
         await sink.close();
       }
       if (total > 0 && received != total) {
+        // Kept, so the next try continues from here.
         throw const HttpException('The download was cut off');
       }
-      await part.rename(target.path);
-      return target.path;
     } finally {
       client.close();
     }
