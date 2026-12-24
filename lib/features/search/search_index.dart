@@ -196,7 +196,7 @@ class SearchIndex {
         .where((w) => w.length > 1 || _isArabic(w))
         .toList();
     if (words.isEmpty) return const [];
-    final hits = <SearchHit>[];
+    final found = <(_Doc, int)>[];
     for (final d in _docs) {
       var score = 0;
       var all = true;
@@ -215,17 +215,19 @@ class SearchIndex {
           d.title.split(' ').contains(words.join(' '))) {
         score += 20;
       }
-      hits.add(
+      found.add((d, score));
+    }
+    found.sort((a, b) => b.$2.compareTo(a.$2));
+    // Finding the passage is the slow part, so only for the hits that are shown.
+    return [
+      for (final (d, score) in found.take(limit))
         SearchHit(
           kind: d.kind,
           id: d.id,
           score: score,
           snippet: _snippet(d.passages, query),
         ),
-      );
-    }
-    hits.sort((a, b) => b.score.compareTo(a.score));
-    return hits.take(limit).toList();
+    ];
   }
 
   static bool _isArabic(String w) => RegExp('[ء-ي]').hasMatch(w);
