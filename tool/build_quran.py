@@ -215,18 +215,77 @@ reviewed = json.load(open(os.path.join(HERE, 'quran_roots_reviewed.json'), encod
 for t, r in TERM_ROOTS.items():
     assert r in reviewed and r in MEANINGS, (t, r)
 
+# A few words sit under the wrong word number in MASAQ, so that a verse would be shown
+# with a word missing (checked against the Tanzil text). Each is moved to its own number:
+# (sura, verse, MASAQ's number, MASAQ's written word) -> the right number.
+MOVED = {
+    (20, 94, 4, 'أم'): 2,  # yabna'umma
+    (20, 94, 4, 'لا'): 3,  # la
+    (20, 94, 5, 'تأخذ'): 4,  # ta'khudh
+    (37, 102, 18, 'أبت'): 17,  # ya abati
+    (40, 38, 5, 'قوم'): 4,  # ya qawmi
+}
+# The vowelled text of those words, spelled as MASAQ spells them elsewhere.
+WORD_TEXT = {
+    (20, 94, 3): 'لَا',
+    (20, 94, 4): 'تَأْخُذْ',
+    (37, 102, 17): 'يَاأَبَتِ',
+    (40, 38, 4): 'يَاقَوْمِ',
+}
+
 words = collections.OrderedDict()
 with open(SRC, encoding='utf8') as f:
     rows = csv.reader(f, delimiter='\t')
     head = next(rows)
     assert head[:6] == ['ID', 'Sura_No', 'Verse_No', 'Word_No', 'Segment_No', 'Word'], head
     for p in rows:
-        words.setdefault((int(p[1]), int(p[2]), int(p[3])), []).append(p)
+        s, a, w = int(p[1]), int(p[2]), int(p[3])
+        w = MOVED.get((s, a, w, p[6]), w)
+        words.setdefault((s, a, w), []).append(p)
+for key, text in WORD_TEXT.items():
+    assert key in words, key
+    words[key] = [[*p[:5], text, *p[6:]] for p in words[key]]
+words = collections.OrderedDict(sorted(words.items()))
 
+
+
+def parts_of(segs):
+    """For each segment, which of the written words filed under one number it belongs to."""
+    out, n = [], -1
+    for i, p in enumerate(segs):
+        if i == 0 or p[6] != segs[i - 1][6]:
+            n += 1
+        out.append(n)
+    return out
+
+
+# Occurrences point at the word's place in the verse as shown, not at MASAQ's number:
+# MASAQ skips a number where it writes two words as one (ḥaythumā, aynamā, lawmā), and
+# gives one number to a few pairs written apart (mā dumta, lā jarama, yā Hāmān).
 verses = collections.defaultdict(list)
+place = {}
 for (s, a, w), segs in words.items():
-    verses[(s, a)].append(segs[0][5])
+    first = len(verses[(s, a)]) + 1
+    tokens = segs[0][5].split()
+    verses[(s, a)].extend(tokens)
+    parts = parts_of(segs)
+    for i, k in enumerate(parts):
+        place[(s, a, w, i)] = first + (k if len(tokens) == parts[-1] + 1 else 0)
 
+
+def skeleton(text):
+    """Letters only, without vowels or the letters MASAQ writes in more than one way."""
+    text = re.sub('[\u064b-\u0652\u0670 اأإآءؤئ]', '', text)
+    return text.replace('ى', '').replace('ة', 'ت')
+
+
+# Every word shown must hold all the words MASAQ files under it, or a verse loses a word.
+for key, segs in words.items():
+    parts = []
+    for p in segs:
+        if not parts or p[6] != parts[-1]:
+            parts.append(p[6])
+    assert skeleton(''.join(parts)) == skeleton(segs[0][5]), ('word text', key, parts)
 
 LATIN = {'W': 'و', 'B': 'ب', 'L': 'ل', 'M': 'م', 'Lا': 'لا'}
 MARKS = set('\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0670')
@@ -300,7 +359,7 @@ for root, rules in reviewed.items():
     groups = collections.OrderedDict()  # (stem, kind) -> {'n', 'bare', 'all'}
     occ = []
     for (s, a, w), segs in words.items():
-        for seg in segs:
+        for i, seg in enumerate(segs):
             if seg[9] != 'Stem':
                 continue
             hit = next((i for i, r in enumerate(rules) if rule_matches(r, seg)), None)
@@ -318,7 +377,7 @@ for root, rules in reviewed.items():
                         or x[7] in ('None', '(null)') for x in segs)
             shown = 'اللَّه' if seg[7] == 'له' else strip_clitics(segs)
             g['all'][(seg[8] == 'PV', plain and (bare or shown != segs[0][5]), shown)] += 1
-            occ.append(f'{s}:{a}:{w}')
+            occ.append(f'{s}:{a}:{place[(s, a, w, i)]}')
             break
     forms = []
     for (stem, kind, _), g in sorted(groups.items(), key=lambda kv: -kv[1]['n']):

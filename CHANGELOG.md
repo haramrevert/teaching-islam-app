@@ -158,6 +158,10 @@ an APK on the GitHub Releases page.
   where you left it. The lesson page itself has not changed.
 - Flash cards on My path: the words of the lessons you finished, and how each school answers a question. They come back
   on later days, sooner when you did not know them, with at most ten new ones a day.
+- Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
+  (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
+  number; they are back in place. Word pages in about a dozen more verses coloured the word next to the
+  right one (for example 2:148, 3:75, 57:4); every coloured word is now the word from the root.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
