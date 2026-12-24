@@ -6,10 +6,12 @@ import '../features/arabic/arabic_blocks.dart';
 import '../features/library/library.dart';
 import '../features/people/name_text.dart';
 import '../features/people/person_sheet.dart';
+import '../features/quran/verse_text.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 import '../theme/app_colors.dart';
+import 'whole_words.dart';
 
 /// Display names for tradition, madhab and aqeedah ids.
 const groupNames = {
@@ -82,7 +84,7 @@ class LessonBlock extends StatelessWidget {
         color: content.section('library').color,
         content: content,
       ),
-      'letters' => LettersBlock(block: block),
+      'letters' => LettersBlock(block: block, color: section.color),
       'words' => _withSources(WordsBlock(block: block), block, content),
       'table' => _withSources(TableBlock(block: block), block, content),
       'reading' => ReadingBlock(
@@ -142,7 +144,12 @@ String citationLabel(Map<String, dynamic> c, ContentRepository content) {
       final w = where();
       return w.isEmpty ? head : '$head, $w';
     default:
-      return c['url'] as String? ?? '';
+      // Only the website: the rest of an address is no help to a reader and can be a long
+      // row of signs. The link under the quote opens the page itself.
+      final host = Uri.tryParse(c['url'] as String? ?? '')?.host ?? '';
+      return host.isEmpty
+          ? 'Website'
+          : 'Website ${host.replaceFirst('www.', '')}';
   }
 }
 
@@ -292,7 +299,8 @@ class OpenPageLink extends StatelessWidget {
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
-          label: Text(
+          // A long website name shrinks rather than breaking over two lines.
+          label: WholeWords(
             showHost ? '$label · ${uri.host.replaceFirst('www.', '')}' : label,
             style: const TextStyle(fontSize: 13),
           ),
@@ -583,7 +591,11 @@ class ArabicTriad extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ArabicText(phrase['arabic'] as String, fontSize: 26, height: 1.8),
+        WholeWords.arabic(
+          phrase['arabic'] as String,
+          fontSize: 26,
+          height: 1.8,
+        ),
         const SizedBox(height: 8),
         Text(
           phrase['transliteration'] as String,
@@ -614,13 +626,18 @@ class _QuranRef extends StatelessWidget {
     final comment = block['comment'] as String?;
     return _card(
       Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          _pill(
-            'Quran ${block['surah']}:${block['ayah']}',
-            quranColor,
-            const Color(0xFFE6F4EF),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: _pill(
+              'Quran ${block['surah']}:${block['ayah']}',
+              quranColor,
+              const Color(0xFFE6F4EF),
+            ),
           ),
+          const SizedBox(height: 12),
+          VerseText(surah: block['surah'] as int, ayah: '${block['ayah']}'),
           if (comment != null) ...[
             const SizedBox(height: 10),
             Text(
@@ -632,11 +649,6 @@ class _QuranRef extends StatelessWidget {
               ),
             ),
           ],
-          const SizedBox(height: 8),
-          Text(
-            'The verse text and word-by-word study will appear here once the Quran data is added.',
-            style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
-          ),
         ],
       ),
     );
@@ -824,7 +836,7 @@ class _PositionsState extends State<_Positions> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Container(
-            color: section.color.withValues(alpha: 0.14),
+            color: AppColors.of(context).wash(section.color),
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
             child: Text(
               widget.block['question'] as String,

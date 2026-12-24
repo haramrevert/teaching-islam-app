@@ -5,8 +5,8 @@ import '../../models/content.dart';
 import '../../screens/word_screen.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/blocks.dart';
-import '../search/search_index.dart';
 import '../../widgets/one_line.dart';
+import '../search/search_index.dart';
 
 const _indigo = Color(0xFF4338CA);
 
@@ -65,9 +65,9 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
           );
     final groups = glossaryGroups(shown);
     return Scaffold(
-      backgroundColor: colors.tint(_indigo, const Color(0xFFE8EDFF)),
+      backgroundColor: colors.page(_indigo, const Color(0xFFE8EDFF)),
       appBar: AppBar(
-        backgroundColor: _indigo,
+        backgroundColor: colors.bar(_indigo),
         foregroundColor: Colors.white,
         title: const OneLine('Glossary'),
       ),
@@ -127,7 +127,7 @@ class _GlossaryScreenState extends State<GlossaryScreen> {
                     style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w700,
-                      color: colors.readable(_indigo),
+                      color: colors.readable(_indigo, const Color(0xFFE8EDFF)),
                     ),
                   ),
                 ),

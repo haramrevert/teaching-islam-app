@@ -1,13 +1,27 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_look.dart';
+import '../feedback/feedback_store.dart';
+import '../feedback/moments.dart';
+import 'celebration.dart';
+import 'emblem.dart';
 import 'game_screen.dart';
 import 'game_store.dart';
+import 'profile_screen.dart';
+import 'rewards.dart';
 import 'rhythm.dart';
 import 'skill_tree.dart';
 
 const gameAccent = Color(0xFF0F766E);
 const gameTint = Color(0xFFD5F5EF);
+
+/// The colours of XP and levels: teal in the standard look, the accent of any other look.
+extension GameColors on AppColors {
+  Color get gameInk => plainPages ? accentInk : readable(gameAccent, gameTint);
+  Color get gamePanel => plainPages ? accentPanel : tint(gameAccent, gameTint);
+}
 
 const _dayNames = [
   'Monday',
@@ -32,8 +46,8 @@ class LevelBar extends StatelessWidget {
     child: LinearProgressIndicator(
       value: game.xpInLevel / game.xpOfLevel,
       minHeight: height,
-      color: AppColors.of(context).readable(gameAccent, gameTint),
-      backgroundColor: AppColors.of(context).tint(gameAccent, gameTint),
+      color: AppColors.of(context).gameInk,
+      backgroundColor: AppColors.of(context).gamePanel,
       semanticsLabel: 'Level ${game.level}',
     ),
   );
@@ -49,7 +63,7 @@ class WeekDots extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
-    final color = c.readable(gameAccent, gameTint);
+    final color = c.gameInk;
     final studied = [
       for (final (i, d) in rhythm.weekDays.indexed)
         if (d) _dayNames[i],
@@ -84,14 +98,15 @@ class WeekDots extends StatelessWidget {
 }
 
 /// One row at the top of My path: level, progress to the next one, and this week.
-/// Nothing is shown when the learner has switched the game layer off.
+/// Nothing is shown when the learner has switched the game layer off, or before the first
+/// lesson: a new learner first needs to see where to begin, not numbers at zero.
 class GameRow extends StatelessWidget {
   const GameRow({super.key});
 
   @override
   Widget build(BuildContext context) {
     final game = GameScope.shownOf(context);
-    if (game == null) return const SizedBox.shrink();
+    if (game == null || !game.started) return const SizedBox.shrink();
     final c = AppColors.of(context);
     final week = game.rhythm;
     return Padding(
@@ -99,11 +114,11 @@ class GameRow extends StatelessWidget {
       child: Material(
         color: c.card,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: AppLook.of(context).round(16),
           side: BorderSide(color: c.line),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: AppLook.of(context).round(16),
           onTap: () => Navigator.of(
             context,
           ).push(MaterialPageRoute<void>(builder: (_) => const GameScreen())),
@@ -111,31 +126,36 @@ class GameRow extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
             child: Row(
               children: [
+                Emblem.own(context, game, size: 44),
+                const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Wrap(
-                        spacing: 8,
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        children: [
-                          Text(
-                            'Level ${game.level}',
-                            style: TextStyle(
-                              fontSize: 15,
-                              fontWeight: FontWeight.w700,
-                              color: c.ink,
+                      // Without XP yet, as after a round of flash cards, only the week counts.
+                      if (game.xp > 0) ...[
+                        Wrap(
+                          spacing: 8,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          children: [
+                            Text(
+                              'Level ${game.level}',
+                              style: TextStyle(
+                                fontSize: 15,
+                                fontWeight: FontWeight.w700,
+                                color: c.ink,
+                              ),
                             ),
-                          ),
-                          Text(
-                            '${game.xp} XP',
-                            style: TextStyle(fontSize: 13, color: c.muted),
-                          ),
-                        ],
-                      ),
-                      const SizedBox(height: 6),
-                      LevelBar(game: game, height: 6),
-                      const SizedBox(height: 8),
+                            Text(
+                              '${game.xp} XP',
+                              style: TextStyle(fontSize: 13, color: c.muted),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 6),
+                        LevelBar(game: game, height: 6),
+                        const SizedBox(height: 8),
+                      ],
                       Wrap(
                         spacing: 6,
                         runSpacing: 4,
@@ -171,16 +191,26 @@ String weekText(GameStore game) {
       : '${week.daysThisWeek} of ${week.goal} days this week';
 }
 
-/// Shows XP that was just earned, and the new level if there is one.
+/// Shows XP that was just earned outside a set of questions, with the biggest thing it
+/// brought: a new level, or the goal for this week.
 void showXpEarned(BuildContext context, GameStore game, int xp, int oldLevel) {
+  // Taken even when nothing is shown, so that it does not turn up later, out of place.
+  final moment = game.takeMoment()?.kind;
   if (!game.on || xp <= 0) return;
-  final levelUp = game.level > oldLevel ? ' · Level ${game.level} reached' : '';
+  final more = game.level > oldLevel
+      ? ' · Level ${game.level} reached'
+      : moment == MomentKind.goalReached
+      ? ' · You reached your goal for this week'
+      : '';
+  if (more.isNotEmpty && moment != null) {
+    FeedbackScope.read(context)?.play(Moment.values.byName(moment.name));
+  }
   ScaffoldMessenger.of(context)
     ..hideCurrentSnackBar()
     ..showSnackBar(
       SnackBar(
-        content: Text('+$xp XP$levelUp'),
-        duration: const Duration(seconds: 2),
+        content: Text('+$xp XP$more'),
+        duration: Duration(seconds: more.isEmpty ? 2 : 4),
         behavior: SnackBarBehavior.floating,
       ),
     );
@@ -198,6 +228,7 @@ class XpEarnedCard extends StatefulWidget {
 
 class _XpEarnedCardState extends State<XpEarnedCard> {
   GameMoment? _moment;
+  List<Reward> _rewards = const [];
   bool _asked = false;
 
   @override
@@ -206,7 +237,30 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
     // Once per summary: asking again would find nothing.
     if (_asked) return;
     _asked = true;
-    _moment = GameScope.maybeOf(context)?.takeMoment();
+    final game = GameScope.maybeOf(context);
+    if (game == null) return;
+    _moment = game.takeMoment();
+    final content = ContentScope.of(context);
+    _rewards = takeNewRewards(game, content);
+    if (game.on && widget.xp > 0) _play();
+  }
+
+  /// The biggest moments take as long as their sound, which builds up to one last beat.
+  bool get _big =>
+      _moment?.kind == MomentKind.levelGained ||
+      _moment?.kind == MomentKind.treeFinished;
+
+  /// The sound or vibration of the moment, if the learner switched one on. Its beat falls
+  /// where the ring around the emblem closes.
+  void _play() {
+    final kind = _moment?.kind;
+    if (kind == null) return;
+    final moves =
+        kind != MomentKind.topicPassed && !CelebratedEmblem.isStill(context);
+    FeedbackScope.read(context)?.play(
+      Moment.values.byName(kind.name),
+      hitAt: moves && !_big ? const Duration(milliseconds: 750) : null,
+    );
   }
 
   /// What just happened, in words, or null when the XP line says enough.
@@ -235,30 +289,71 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
       margin: const EdgeInsets.only(top: 20),
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: c.tint(gameAccent, gameTint),
-        borderRadius: BorderRadius.circular(14),
+        color: c.gamePanel,
+        borderRadius: AppLook.of(context).round(14),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            '+${widget.xp} XP',
-            style: TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w800,
-              color: c.readable(gameAccent, gameTint),
-            ),
+          Row(
+            children: [
+              if (moment != null) ...[
+                CelebratedEmblem(
+                  key: const ValueKey('celebration'),
+                  duration: _big
+                      ? Duration(milliseconds: Moment.levelGained.hitMs)
+                      : CelebratedEmblem.usual,
+                  child: Emblem.own(context, game, size: 56),
+                ),
+                const SizedBox(width: 14),
+              ],
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      '+${widget.xp} XP',
+                      style: TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w800,
+                        color: c.gameInk,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      moment ??
+                          '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
+                      style: TextStyle(
+                        fontSize: moment == null ? 14 : 16,
+                        fontWeight: moment == null
+                            ? FontWeight.w400
+                            : FontWeight.w600,
+                        color: c.ink,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
-          const SizedBox(height: 2),
-          Text(
-            moment ??
-                '${game.xpOfLevel - game.xpInLevel} XP to level ${game.level + 1}',
-            style: TextStyle(
-              fontSize: moment == null ? 14 : 16,
-              fontWeight: moment == null ? FontWeight.w400 : FontWeight.w600,
-              color: c.ink,
+          if (_rewards.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(
+              'New for your profile: ${_rewards.map((r) => r.name).join(', ')}',
+              style: TextStyle(fontSize: 14, height: 1.4, color: c.ink),
             ),
-          ),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ProfileScreen(),
+                  ),
+                ),
+                child: const Text('Have a look'),
+              ),
+            ),
+          ],
         ],
       ),
     );

@@ -5,9 +5,9 @@
   felt, and a kiss on the mouth counts except for farewell or compassion.
   Khalil exempts close relatives; his commentator al-Dardir says the relied-on view is the opposite, and the lesson
   says both.
-- Two more Maliki rules get their full wording. "Marriage and divorce": the school's books differ on marrying off an
+- The three Maliki rules that said "This passage is being checked" are back with their full wording. "Marriage and divorce": the school's books differ on marrying off an
   orphan girl before puberty. The lesson now gives the early books, which do not allow it, Khalil's limits, and the
   wider rule that al-Dasuqi reports as the one relied on. "Fasting in Ramadan": a fast vowed for a fixed day and
   broken by forgetting must be made up. Khalil says no, and his commentators correct him.
 - "Caliphate and imamate as law": for the Malikis, rising against an unjust ruler is forbidden, except to join a just imam
-  who rises against him. The exception had been left out.
+  who rises against him. The exception had been left out before.

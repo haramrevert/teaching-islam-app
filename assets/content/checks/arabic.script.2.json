@@ -1,5 +1,6 @@
 {
   "lesson": "arabic.script.2",
+  "keyboard": "ابتثنيجحخدذرزو",
   "questions": [
     {
       "id": "hooks",
@@ -243,6 +244,41 @@
         0
       ],
       "explain": "The hook letters join on both sides."
+    },
+    {
+      "id": "type-khayru",
+      "kind": "type",
+      "prompt": "Type khayru, \"best\".",
+      "answer": "خير",
+      "explain": "kh, y, r. The short vowels are not typed.",
+      "reveal": {
+        "arabic": "خَيْرُ",
+        "transliteration": "khayru",
+        "translation": "best"
+      }
+    },
+    {
+      "id": "type-buyuti",
+      "kind": "type",
+      "prompt": "Type buyūti, \"houses\".",
+      "answer": "بيوت",
+      "explain": "The long ū is written with wāw, the short u and i are not written.",
+      "reveal": {
+        "arabic": "بُيُوتِ",
+        "transliteration": "buyūti",
+        "translation": "houses"
+      }
+    },
+    {
+      "id": "say-wajadna",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "Stop the d without a vowel, then a long ā.",
+      "reveal": {
+        "arabic": "وَجَدْنَا",
+        "transliteration": "wajadnā",
+        "translation": "we found"
+      }
     }
   ]
 }

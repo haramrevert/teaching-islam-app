@@ -26,6 +26,19 @@ class ContentRepository {
   /// Short cards on the people the lessons name (people.json, lesson_people.json).
   PeopleIndex people = PeopleIndex.empty;
 
+  /// The words to learn first in lessons that list many (key_words.json).
+  Map<String, List<String>> _keyWords = const {};
+  Set<String> _showAllWords = const {};
+
+  static const maxKeyWords = 6;
+
+  /// The words of [lesson] to show at once, six at most. The others wait behind a tap,
+  /// except in lessons whose point is the whole list.
+  List<String> keyWordsOf(Lesson lesson) =>
+      lesson.terms.length <= maxKeyWords || _showAllWords.contains(lesson.id)
+      ? lesson.terms
+      : _keyWords[lesson.id] ?? lesson.terms.take(maxKeyWords).toList();
+
   Future<void> load() async {
     final raw = jsonDecode(
       await _bundle.loadString('assets/content/sections.json'),
@@ -82,6 +95,19 @@ class ContentRepository {
       // Without the cards the lessons still read as before; names are plain text.
       debugPrint('Could not load people: $e');
     }
+    try {
+      final raw = jsonDecode(
+        await _bundle.loadString('assets/content/key_words.json'),
+      ) as Map<String, dynamic>;
+      _keyWords = {
+        for (final e in (raw['lessons'] as Map<String, dynamic>).entries)
+          e.key: (e.value as List).cast<String>(),
+      };
+      _showAllWords = (raw['showAll'] as List).cast<String>().toSet();
+    } catch (e) {
+      // Without the file a lesson shows its first six words at once.
+      debugPrint('Could not load key words: $e');
+    }
     await Future.wait([
       for (final s in sections)
         for (final m in s.modules)
@@ -98,7 +124,8 @@ class ContentRepository {
   /// The lessons that build on [id].
   List<String> leadsTo(String id) => [
     for (final e in prerequisites.entries)
-      if (e.value.contains(id) && _lessons.containsKey(e.key)) e.key,
+      if (e.value.contains(id) && !(_lessons[e.key]?.isPlaceholder ?? true))
+        e.key,
   ];
 
   /// Whether [id] is a lesson listed in this version of the app.

@@ -20,9 +20,12 @@ on:
 permissions:
   contents: write
 
+# A newer push to a pull request replaces its running check. On main a running build is
+# finished, because it publishes a test version; of the merges waiting behind it, the
+# newest is built next.
 concurrency:
   group: build-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -158,6 +161,7 @@ jobs:
             --build-number=${{ github.run_number }} \
             --dart-define=APP_VERSION=${{ steps.version.outputs.label }} \
             --dart-define=APP_BUILD=${{ github.run_number }} \
+            --dart-define=LEAGUE_URL=https://leagues.learn-islam.workers.dev/ \
             --dart-define=REPORT_URL=https://problem-reports.learn-islam.workers.dev/
           mv build/app/outputs/flutter-apk/app-release.apk "learn-islam-${{ steps.version.outputs.label }}.apk"
 

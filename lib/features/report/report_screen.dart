@@ -1,9 +1,10 @@
-import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../screens/settings_screen.dart' show appVersion;
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
+import '../experiments/answer_store.dart';
+import 'fits_receiver.dart';
 import 'problem_report.dart';
 import 'report_service.dart';
 
@@ -23,6 +24,7 @@ Future<void> openReport(
 Future<void> syncReports(BuildContext context) async {
   final List<ReportAnswer> answers;
   try {
+    await handOverOldAnswers();
     await reportService.sendWaiting();
     answers = await reportService.newAnswers();
   } on Object {
@@ -146,6 +148,7 @@ class _ReportScreenState extends State<ReportScreen> {
       context: context,
       builder: (c) => AlertDialog(
         title: const Text('Leave without sending?'),
+        scrollable: true,
         content: const Text('What you wrote will be lost.'),
         actions: [
           TextButton(
@@ -248,7 +251,7 @@ class _ReportScreenState extends State<ReportScreen> {
           enabled: !_sending,
           minLines: 4,
           maxLines: 10,
-          inputFormatters: const [_FitsReport()],
+          inputFormatters: const [FitsReceiver(maxReportLength)],
           buildCounter: (
             _, {
             required currentLength,
@@ -327,35 +330,6 @@ class _ReportScreenState extends State<ReportScreen> {
             ),
           ),
       ],
-    );
-  }
-}
-
-/// Stops typing where the receiver would refuse the report. `TextField.maxLength` counts a
-/// letter with its vowel marks as one, but the receiver counts each mark.
-class _FitsReport extends TextInputFormatter {
-  const _FitsReport();
-
-  @override
-  TextEditingValue formatEditUpdate(
-    TextEditingValue oldValue,
-    TextEditingValue newValue,
-  ) {
-    if (newValue.text.length <= maxReportLength) return newValue;
-    if (oldValue.text.length == maxReportLength &&
-        oldValue.selection.isCollapsed) {
-      return oldValue;
-    }
-    // Cut between whole characters, never inside one.
-    var end = 0;
-    for (final character in newValue.text.characters) {
-      if (end + character.length > maxReportLength) break;
-      end += character.length;
-    }
-    final cursor = newValue.selection.end.clamp(0, end);
-    return TextEditingValue(
-      text: newValue.text.substring(0, end),
-      selection: TextSelection.collapsed(offset: cursor),
     );
   }
 }

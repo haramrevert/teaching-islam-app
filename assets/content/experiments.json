@@ -29,6 +29,134 @@
         { "id": "heartbeat", "title": "Heartbeat" },
         { "id": "swell", "title": "Swell" }
       ]
+    },
+    {
+      "id": "leagues",
+      "version": 1,
+      "title": "Whom do you want to compare your week with?",
+      "intro": "Try it first: tap your level at the top of My path, then \"Open leagues\". Rate how much each one makes you want to come back next week.",
+      "scale": ["Puts me off", "Makes me come back"],
+      "variants": [
+        { "id": "own-weeks", "title": "My own earlier weeks" },
+        { "id": "group", "title": "People I know", "description": "A private group with a code." },
+        { "id": "league", "title": "Other learners in my league", "description": "Under a made-up name." }
+      ]
+    },
+    {
+      "id": "app-looks",
+      "version": 1,
+      "title": "Which look should the app start with?",
+      "intro": "The pictures are drawings of how the start screen could look, in light and dark mode. \"Use in the app\" puts the colours, letters and shapes on the app you have now; its screens keep their present layout for now. Try a look on a lesson too. Everyone can choose their own look later, so rate how well each one suits a new learner.",
+      "scale": ["Not at all", "Very well"],
+      "preview": "look",
+      "variants": [
+        {
+          "id": "graph",
+          "title": "Graph",
+          "description": "Dark blue and cyan, with a map of branches. The closest to the map of school 42.",
+          "image": "assets/looks/graph.webp"
+        },
+        {
+          "id": "ledger",
+          "title": "Ledger",
+          "description": "Almost without colour. Your progress as large numbers and rows of small blocks.",
+          "image": "assets/looks/ledger.webp"
+        },
+        {
+          "id": "geometric",
+          "title": "Geometric",
+          "description": "Green, with round shapes and a line pattern that fills in.",
+          "image": "assets/looks/geometric.webp"
+        },
+        {
+          "id": "manuscript",
+          "title": "Manuscript",
+          "description": "Book letters, dark blue ink and gold.",
+          "image": "assets/looks/manuscript.webp"
+        },
+        {
+          "id": "desert",
+          "title": "Desert",
+          "description": "Sand and clay colours, with dunes drawn as lines.",
+          "image": "assets/looks/desert.webp"
+        }
+      ]
+    },
+    {
+      "id": "map-moments",
+      "version": 1,
+      "title": "What should happen on the map when you pass a topic?",
+      "intro": "Press each one a few times. A good one is still pleasant the tenth time. If your phone is set to reduce movement, the map only changes, without the light.",
+      "scale": ["Not at all", "Very much"],
+      "preview": "map-moment",
+      "variants": [
+        {
+          "id": "light",
+          "title": "Line of light",
+          "description": "The topic fills, then light runs along the lines to what it opens. This is what the app does now."
+        },
+        {
+          "id": "ring",
+          "title": "Widening ring",
+          "description": "The topic fills and one wide ring spreads from it."
+        },
+        {
+          "id": "path",
+          "title": "Whole path",
+          "description": "Light runs along the path that led to the topic, and then it fills."
+        }
+      ]
+    },
+    {
+      "id": "map-start",
+      "version": 1,
+      "title": "What should the Map tab open on?",
+      "intro": "Think of coming back to the app after a day or two. The other one is always a tap away.",
+      "scale": ["Not at all", "Very well"],
+      "variants": [
+        {
+          "id": "whole",
+          "title": "The whole map",
+          "description": "Every subject at once. This is what the app does now."
+        },
+        {
+          "id": "current",
+          "title": "The subject you are working on",
+          "description": "Straight to your next topic, with the whole map one tap away."
+        }
+      ]
+    },
+    {
+      "id": "connections-form",
+      "version": 1,
+      "title": "How useful are connections to you?",
+      "intro": "Open a lesson and press \"See connections\" at its end. Walk from one topic to a person, a book or a word and back. Then rate its two parts.",
+      "scale": ["Not at all", "Very"],
+      "variants": [
+        {
+          "id": "picture",
+          "title": "The picture",
+          "description": "One in the middle, with up to seven others around it."
+        },
+        {
+          "id": "list",
+          "title": "The list below it",
+          "description": "Every connection, with a few words on how the two belong together."
+        }
+      ]
+    },
+    {
+      "id": "lesson-steps",
+      "version": 2,
+      "title": "How do you like to learn a lesson?",
+      "intro": "All three hold the same lesson, word for word. Try each one, then come back and rate it. You can switch steps on or off at any time in Settings > Reading.",
+      "scale": ["Hard to follow", "Easy to follow"],
+      "preview": "lesson-steps",
+      "variants": [
+        { "id": "whole", "title": "Whole lesson", "description": "The lesson is one page you scroll." },
+        { "id": "steps", "title": "In short steps", "description": "The lesson comes a few paragraphs at a time, with Next step at the bottom." },
+        { "id": "cards", "title": "Cards", "description": "One short card at a time, with a question every few cards and flash cards at the end." }
+      ]
     }
   ]
 }

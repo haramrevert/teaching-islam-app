@@ -1,8 +1,16 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
+import '../../main.dart';
+import '../cards/deck_screen.dart';
 import '../feedback/feedback_screen.dart';
 import '../feedback/feedback_store.dart';
 import '../feedback/moments.dart';
+import '../map/map_moment.dart';
+import '../map/try_map_moment.dart';
+import '../reading/reading_prefs.dart';
+import '../../theme/app_look.dart';
 import 'experiment.dart';
 
 /// Builds what a tester presses or looks at to try a variant. Returns null when this phone
@@ -23,7 +31,101 @@ final Map<String, VariantPreview> previews = {
   },
   'vibration': (context, v) =>
       _TryMoments(name: v.title, vibration: VibrationStyle.values.byName(v.id)),
+  'map-moment': (context, v) =>
+      TryMapMoment(name: v.title, kind: MomentKind.values.byName(v.id)),
+  'look': (context, v) => _TryLook(name: v.title, look: AppLook.byId(v.id)),
+  'lesson-steps': (context, v) => v.id == 'cards'
+      ? _TryCards(name: v.title)
+      : _UseSteps(steps: v.id == 'steps', name: v.title),
 };
+
+/// Changes the look of the whole app, and back again.
+class _TryLook extends StatelessWidget {
+  const _TryLook({required this.name, required this.look});
+
+  final String name;
+  final AppLook look;
+
+  @override
+  Widget build(BuildContext context) {
+    final prefs = ReadingScope.maybeOf(context);
+    final inUse = prefs?.look == look;
+    return OutlinedButton.icon(
+      onPressed: prefs == null
+          ? null
+          : () => prefs.setLook(inUse ? AppLook.standard : look),
+      icon: Icon(inUse ? Icons.undo : Icons.palette_outlined),
+      label: Text(
+        inUse ? 'Back to Classic' : 'Use in the app',
+        semanticsLabel: inUse
+            ? '$name is in use. Back to Classic'
+            : 'Use $name in the app',
+      ),
+    );
+  }
+}
+
+/// Opens one short lesson as cards.
+class _TryCards extends StatelessWidget {
+  const _TryCards({required this.name});
+
+  static const lessonId = 'foundations.core-beliefs.1';
+
+  final String name;
+
+  @override
+  Widget build(BuildContext context) => OutlinedButton.icon(
+    onPressed: () {
+      final content = ContentScope.of(context);
+      unawaited(
+        openDeck(
+          context,
+          section: content.sectionOfLesson(lessonId),
+          lesson: content.lessonNow(lessonId),
+        ),
+      );
+    },
+    icon: const Icon(Icons.play_arrow),
+    label: Text('Try it', semanticsLabel: 'Try it, $name'),
+  );
+}
+
+/// Turns lessons in steps on or off, so the tester can read a lesson that way.
+class _UseSteps extends StatelessWidget {
+  const _UseSteps({required this.steps, required this.name});
+
+  final bool steps;
+  final String name;
+
+  @override
+  Widget build(BuildContext context) {
+    final prefs = ReadingScope.maybeOf(context);
+    if (prefs == null) return const SizedBox.shrink();
+    if (prefs.lessonSteps == steps) {
+      return const Text('This is how lessons are shown now.');
+    }
+    return OutlinedButton.icon(
+      onPressed: () async {
+        await prefs.setLessonSteps(steps);
+        if (!context.mounted) return;
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(
+            SnackBar(
+              content: Text(
+                'Lessons are now shown: $name. Open one to try it.',
+              ),
+            ),
+          );
+      },
+      icon: const Icon(Icons.chrome_reader_mode_outlined),
+      label: Text(
+        'Use this for lessons',
+        semanticsLabel: 'Use this for lessons, $name',
+      ),
+    );
+  }
+}
 
 /// Two buttons: the moment that comes most often, and a big one.
 class _TryMoments extends StatelessWidget {

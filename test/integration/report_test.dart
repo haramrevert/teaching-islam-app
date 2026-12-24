@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/models/content.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/report/problem_report.dart';
 import 'package:teaching_islam/features/report/report_screen.dart';
@@ -158,15 +159,29 @@ void main() {
   ) async {
     final content = ContentRepository();
     await tester.runAsync(content.load);
-    for (final (id, count) in [('fiqh.purity.1', 1), ('arabic.reading.1', 0)]) {
-      final lesson = content.lessonNow(id);
+    // Every lesson of the app may be written, so the unwritten one is made here.
+    final written = content.lessonNow('fiqh.purity.1');
+    final unwritten = Lesson.fromJson({
+      'id': written.id,
+      'section': written.section,
+      'module': written.module,
+      'order': written.order,
+      'stage': written.stage,
+      'title': written.title,
+      'summary': 'Test',
+      'review': {'status': 'placeholder'},
+      'blocks': [
+        {'type': 'text', 'markdown': 'This lesson has not been written yet.'},
+      ],
+    });
+    for (final (lesson, count) in [(written, 1), (unwritten, 0)]) {
       expect(lesson.isPlaceholder, count == 0);
       await open(
         tester,
         ContentScope(
           content: content,
           child: LessonScreen(
-            section: content.sectionOfLesson(id),
+            section: content.sectionOfLesson(lesson.id),
             lesson: lesson,
           ),
         ),

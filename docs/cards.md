@@ -9,7 +9,7 @@ taken from Duolingo and similar apps (23 December 2026). This is how it works an
   short thing at a time, with a question after every few cards. What was missed comes once more at
   the end. Long lessons have parts, each ending at "a good place to stop", and the deck opens where
   the learner left it.
-- **Flash cards** on My path: the words of finished lessons and of cards they judged in a deck, and "What do they say?" cards
+- **Flash cards** in the *Today* box on My path: the words of finished lessons and of cards they judged in a deck, and "What do they say?" cards
   that ask how one school or scholar answers a question. The learner answers in their head, turns
   the card and says whether they knew it.
 - The lesson page stays as it is. Nobody has to use cards.
@@ -62,6 +62,24 @@ guilt messages and mascots (see `gamification-research.md`).
 - Learners judge themselves, so flash cards give no XP and do not count as passing anything. A
   sitting does count as a day of study.
 - Kept in its own store (`flashcards.v1`), apart from the questions of the daily review.
+
+## Work with sources
+
+`lib/features/source_skills/` holds exercises that practise a skill, not one lesson's facts. They are
+made from the lessons a learner finished, and from data that is checked already:
+
+| Skill | Made from | Left out on purpose |
+|---|---|---|
+| Compare schools | the tables of rulings (`assets/content/grids/`) | manuals that are silent; "under conditions" as a wrong answer to yes or no |
+| Find the right book | `books.json`: author and school | books whose record names no plain school; names that give the answer away |
+| Check the dates | `books.json`: year of death | gaps of 31 to 149 years, where the dates alone settle nothing |
+
+- "The dates leave it open" never means that two people met; the explanation says so.
+- A round has up to eight questions and is passed with three out of four right. It gives XP once a
+  day for each skill, and its questions do not go into the daily review, because they are made anew.
+- To get more questions, add a table of rulings to a lesson, or complete a book's record.
+- *Judge a chain* is written by hand, in `assets/content/chains.json`: the narrators are imagined, and each
+  answer rests on a rule quoted in a lesson (`ref`). Name whose rule it is in the question.
 
 ## To add a kind of card
 

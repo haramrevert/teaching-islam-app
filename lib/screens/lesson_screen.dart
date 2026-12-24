@@ -18,9 +18,12 @@ import '../main.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 import '../widgets/blocks.dart';
+import '../widgets/lesson_words.dart';
 import 'explore_screen.dart';
-import 'word_screen.dart';
+import '../features/web/web_index.dart';
+import '../features/web/web_screen.dart';
 import '../theme/app_colors.dart';
+import '../theme/app_look.dart';
 
 class LessonScreen extends StatelessWidget {
   const LessonScreen({super.key, required this.section, required this.lesson});
@@ -42,10 +45,12 @@ class LessonScreen extends StatelessWidget {
 
     // The bar is as high as the title needs at this width and text size, so the
     // title is never cut off and never runs into the labels above it.
-    var titleStyle = const TextStyle(
-      fontSize: 17,
-      fontWeight: FontWeight.w700,
-      color: Colors.white,
+    var titleStyle = AppLook.of(context).title(
+      const TextStyle(
+        fontSize: 17,
+        fontWeight: FontWeight.w700,
+        color: Colors.white,
+      ),
     );
     const titleStart = 56.0;
     const edge = 16.0;
@@ -230,44 +235,7 @@ class LessonScreen extends StatelessWidget {
                   ],
               ],
               tail: [
-                if (lesson.terms.isNotEmpty) ...[
-                  Text(
-                    'Words in this lesson',
-                    style: TextStyle(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w600,
-                      color: AppColors.of(context).muted,
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final t in lesson.terms)
-                        ActionChip(
-                          label: _TermLabel(term: content.terms[t], id: t),
-                          backgroundColor: AppColors.of(context).tint(
-                            const Color(0xFF3730A3),
-                            const Color(0xFFE8EDFF),
-                          ),
-                          labelStyle: TextStyle(
-                            color: AppColors.of(context).readable(
-                              const Color(0xFF3730A3),
-                              const Color(0xFFE8EDFF),
-                            ),
-                            fontWeight: FontWeight.w600,
-                          ),
-                          side: BorderSide.none,
-                          onPressed: () => Navigator.of(context).push(
-                            MaterialPageRoute<void>(
-                              builder: (_) => WordScreen(termId: t),
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
-                ],
+                if (lesson.terms.isNotEmpty) LessonWords(lesson: lesson),
                 if (lesson.openIssues.isNotEmpty && !lesson.isPlaceholder) ...[
                   const SizedBox(height: 8),
                   _OpenIssues(issues: lesson.openIssues),
@@ -282,6 +250,8 @@ class LessonScreen extends StatelessWidget {
                     color: section.color,
                   ),
                 ],
+                const SizedBox(height: 12),
+                ConnectionsButton(kind: WebKind.topic, id: lesson.id),
                 const SizedBox(height: 24),
                 if (!lesson.isPlaceholder)
                   LessonNoteCard(lessonId: lesson.id, color: section.color),
@@ -335,7 +305,8 @@ class _FadesOnScroll extends StatelessWidget {
   }
 }
 
-/// Marks a lesson as done, or as not done again.
+/// Marks a lesson as done, or as not done again. Where the lesson has a check, this is the
+/// quieter of the two buttons.
 class LessonDoneButton extends StatelessWidget {
   const LessonDoneButton({
     super.key,
@@ -350,6 +321,18 @@ class LessonDoneButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final track = TrackScope.of(context);
     final done = track.done.contains(lessonId);
+    Future<void> markDone() async {
+      final game = GameScope.maybeOf(context);
+      final before = (xp: game?.xp ?? 0, level: game?.level ?? 0);
+      await track.toggleDone(lessonId);
+      if (!context.mounted) return;
+      if (game != null) {
+        showXpEarned(context, game, game.xp - before.xp, before.level);
+      }
+      // Tells the cards, if it was tapped there, to close the lesson as well.
+      await Navigator.of(context).maybePop(true);
+    }
+
     return done
         ? OutlinedButton.icon(
             onPressed: () => track.toggleDone(lessonId),
@@ -359,23 +342,21 @@ class LessonDoneButton extends StatelessWidget {
             ),
             label: const Text('Done. Tap to mark as not done'),
           )
+        : hasCheck(context, lessonId)
+        ? OutlinedButton.icon(
+            onPressed: markDone,
+            icon: Icon(
+              Icons.check,
+              color: AppColors.of(context).readable(color),
+            ),
+            label: const Text('Mark as done'),
+          )
         : FilledButton.icon(
             style: FilledButton.styleFrom(
               backgroundColor: color,
               foregroundColor: Colors.white,
             ),
-            onPressed: () async {
-              final game = GameScope.maybeOf(context);
-              final before = (xp: game?.xp ?? 0, level: game?.level ?? 0);
-              await track.toggleDone(lessonId);
-              if (!context.mounted) return;
-              if (game != null) {
-                showXpEarned(context, game, game.xp - before.xp, before.level);
-                game.takeMoment();
-              }
-              // Tells the cards, if it was tapped there, to close the lesson as well.
-              await Navigator.of(context).maybePop(true);
-            },
+            onPressed: markDone,
             icon: const Icon(Icons.check),
             label: const Text('Mark as done'),
           );
@@ -407,42 +388,6 @@ class _StatusBanner extends StatelessWidget {
         text,
         style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
       ),
-    );
-  }
-}
-
-/// A word chip's label: the Arabic word above its transliteration, never a bare id.
-class _TermLabel extends StatelessWidget {
-  const _TermLabel({required this.term, required this.id});
-
-  final Term? term;
-  final String id;
-
-  @override
-  Widget build(BuildContext context) {
-    final t = term;
-    if (t == null) return Text(displayName(id));
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        Text.rich(
-          TextSpan(text: t.arabic, locale: ArabicText.locale),
-          textDirection: TextDirection.rtl,
-          locale: ArabicText.locale,
-          style: const TextStyle(
-            fontFamily: 'NotoNaskhArabic',
-            // Arabic letters join, so the spacing setting never applies.
-            letterSpacing: 0,
-            wordSpacing: 0,
-            fontSize: 17,
-            height: 1.5,
-          ),
-        ),
-        Text(
-          t.transliteration,
-          style: const TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic),
-        ),
-      ],
     );
   }
 }

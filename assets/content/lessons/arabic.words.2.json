@@ -1,0 +1,173 @@
+{
+  "kind": "lesson",
+  "id": "arabic.words.2",
+  "section": "arabic",
+  "module": "words",
+  "order": 2,
+  "stage": "sources",
+  "title": "I, you, he, she",
+  "summary": "The twelve pronouns that stand on their own, and sentences that need no \"is\".",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Arabic distinguishes more people than English does. \"You\" has five forms: for one man, one woman, two people, a group, and a group of women. There is a special form for exactly **two**."
+    },
+    {
+      "type": "words",
+      "title": "The speaker",
+      "words": [
+        {
+          "arabic": "أَنَا",
+          "transliteration": "anā",
+          "translation": "I",
+          "ref": "20:14"
+        },
+        {
+          "arabic": "نَحْنُ",
+          "transliteration": "naḥnu",
+          "translation": "we",
+          "ref": "2:11"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "The one spoken to",
+      "words": [
+        {
+          "arabic": "أَنْتَ",
+          "transliteration": "anta",
+          "translation": "you (one man)",
+          "ref": "2:32"
+        },
+        {
+          "arabic": "أَنْتِ",
+          "transliteration": "anti",
+          "translation": "you (one woman)"
+        },
+        {
+          "arabic": "أَنْتُمَا",
+          "transliteration": "antumā",
+          "translation": "you two",
+          "ref": "28:35"
+        },
+        {
+          "arabic": "أَنْتُمْ",
+          "transliteration": "antum",
+          "translation": "you (three or more)",
+          "ref": "2:85"
+        },
+        {
+          "arabic": "أَنْتُنَّ",
+          "transliteration": "antunna",
+          "translation": "you (three or more women)"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "The one spoken about",
+      "words": [
+        {
+          "arabic": "هُوَ",
+          "transliteration": "huwa",
+          "translation": "he, it",
+          "ref": "2:29"
+        },
+        {
+          "arabic": "هِيَ",
+          "transliteration": "hiya",
+          "translation": "she, it",
+          "ref": "2:68"
+        },
+        {
+          "arabic": "هُمَا",
+          "transliteration": "humā",
+          "translation": "they two",
+          "ref": "9:40"
+        },
+        {
+          "arabic": "هُمْ",
+          "transliteration": "hum",
+          "translation": "they (men, or a mixed group)",
+          "ref": "2:4"
+        },
+        {
+          "arabic": "هُنَّ",
+          "transliteration": "hunna",
+          "translation": "they (women)",
+          "ref": "2:187"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum lists all twelve in one breath:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "13",
+          "url": "https://shamela.ws/book/11371/12",
+          "quote": "أنا، ونحن، وأنتَ، وأنتِ، وأنتُما، وأنتُم، وأنتُنَّ، وهو، وهي، وهما، وهم، وهُنَّ",
+          "quoteTransliteration": "anā wa-naḥnu wa-anta wa-anti wa-antumā wa-antum wa-antunna wa-huwa wa-hiya wa-humā wa-hum wa-hunna",
+          "quoteTranslation": "I and we; you (a man), you (a woman), you two, you all, you women; he, she, they two, they, and they (women)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Every noun in Arabic counts as \"he\" or \"she\"; there is no separate word for \"it\". So *huwa* and *hiya* often mean \"it\"."
+    },
+    {
+      "type": "text",
+      "markdown": "## No word for \"is\"\n\nIn the present, Arabic simply puts the two parts side by side: \"I | your lord\" means \"I am your lord\"."
+    },
+    {
+      "type": "words",
+      "title": "Sentences without \"is\"",
+      "words": [
+        {
+          "arabic": "وَأَنَا رَبُّكُمْ",
+          "transliteration": "wa-anā rabbukum",
+          "translation": "and I am your lord",
+          "ref": "21:92"
+        },
+        {
+          "arabic": "نَحْنُ مُصْلِحُونَ",
+          "transliteration": "naḥnu muṣliḥūna",
+          "translation": "we are people who put things right",
+          "ref": "2:11"
+        },
+        {
+          "arabic": "أَنَا يُوسُفُ",
+          "transliteration": "anā yūsufu",
+          "translation": "I am Joseph",
+          "ref": "12:90"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A pronoun can also be put in for weight. *innahu* already says \"indeed, he\", and *huwa* says \"he\" once more:"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
+          "transliteration": "innahu huwa l-ghafūru l-raḥīmu",
+          "translation": "it is he who is the forgiving, the compassionate",
+          "ref": "28:16"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The forms anti and antunna do not occur in the Quran text; they are taken from the list in al-Ajurrumiyya."
+    ]
+  }
+}

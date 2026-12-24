@@ -11,8 +11,58 @@ import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/state/track.dart';
 import 'package:teaching_islam/widgets/blocks.dart';
+import 'package:teaching_islam/widgets/lesson_words.dart';
+
+import '../support/app_driver.dart';
 
 void main() {
+  testWidgets('a lesson with many words shows six first, the rest on a tap', (
+    tester,
+  ) async {
+    await startApp(tester, profile: (t) => t..muslim = 'yes');
+    final content = ContentScope.of(tester.element(find.byType(AppShell)));
+    Future<void> open(String id) async {
+      tester
+          .state<NavigatorState>(find.byType(Navigator).first)
+          .push(
+            MaterialPageRoute<void>(
+              builder: (_) => LessonScreen(
+                section: content.sectionOfLesson(id),
+                lesson: content.lessonNow(id),
+              ),
+            ),
+          );
+      await tester.pumpAndSettle();
+      await tester.scrollUntilVisible(
+        find.byType(LessonWords),
+        600,
+        scrollable: find
+            .descendant(
+              of: find.byType(LessonScreen).last,
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      await tester.pumpAndSettle();
+    }
+
+    final chips = find.descendant(
+      of: find.byType(LessonWords).last,
+      matching: find.byType(ActionChip),
+    );
+    await open('fiqh.prayer.3');
+    expect(chips, findsNWidgets(6));
+    await tapAndWait(tester, find.text('5 more words'));
+    expect(chips, findsNWidgets(11));
+    await tapAndWait(tester, find.text('Show fewer words'));
+    expect(chips, findsNWidgets(6));
+
+    // Here the list is the lesson, so nothing is held back.
+    await open('foundations.vocabulary.1');
+    expect(chips, findsNWidgets(20));
+    expect(find.text('Show fewer words'), findsNothing);
+  });
+
   TestWidgetsFlutterBinding.ensureInitialized();
 
   testWidgets('first launch asks questions, then shows the path and Explore', (
@@ -136,7 +186,12 @@ void main() {
           ),
         ),
       );
-      final button = find.text('Read the texts (7)');
+      // The first view, the Hanafi one. The lesson may be given more texts later.
+      final views =
+          lesson.blocks.firstWhere((b) => b['positions'] != null)['positions']
+              as List;
+      final texts = (views.first as Map)['evidence'] as List;
+      final button = find.text('Read the texts (${texts.length})');
       await tester.scrollUntilVisible(
         button,
         300,
@@ -268,6 +323,16 @@ void main() {
         scrollable: find.byType(Scrollable).first,
       );
       expect(find.textContaining('GPL v3'), findsOneWidget);
+      final licences = find.text('Licences');
+      await tester.scrollUntilVisible(
+        licences,
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(find.textContaining('Commissioner'), findsOneWidget);
+      await tester.tap(licences);
+      await tester.pumpAndSettle();
+      expect(find.byType(LicensePage), findsOneWidget);
     },
   );
 

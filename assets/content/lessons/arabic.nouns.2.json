@@ -1,0 +1,156 @@
+{
+  "kind": "lesson",
+  "id": "arabic.nouns.2",
+  "section": "arabic",
+  "module": "nouns",
+  "order": 2,
+  "stage": "sources",
+  "title": "\"A\" and \"the\"",
+  "summary": "How to see whether a noun means any one of its kind or one that is known.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "English says \"a\" or \"the\". Arabic shows the difference with *al-* at the front or an *n* at the end."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "any one: -n",
+        "a known one: al-"
+      ],
+      "rows": [
+        {
+          "label": "book",
+          "cells": [
+            {
+              "arabic": "كِتَابٌ",
+              "transliteration": "kitābun",
+              "translation": "a book",
+              "ref": "2:89"
+            },
+            {
+              "arabic": "الْكِتَابُ",
+              "transliteration": "al-kitābu",
+              "translation": "the book",
+              "ref": "2:2"
+            }
+          ]
+        },
+        {
+          "label": "messenger",
+          "cells": [
+            {
+              "arabic": "رَسُولٌ",
+              "transliteration": "rasūlun",
+              "translation": "a messenger",
+              "ref": "2:87"
+            },
+            {
+              "arabic": "الرَّسُولُ",
+              "transliteration": "al-rasūlu",
+              "translation": "the messenger",
+              "ref": "2:143"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The two never come together: a noun has al- or the final n (tanwīn), never both. A noun with neither is also possible; you will see why."
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum (d. 723 AH) gives a simple test for the first kind:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "14",
+          "url": "https://shamela.ws/book/11371/15",
+          "quote": "كلُّ ما صَلَحَ دخولُ الألف واللام عليه، نحو: الرجُلُ والفَرَسُ",
+          "quoteTranslation": "[An indefinite noun is] everything that can take alif and lām (\"the\"), such as \"the man\" and \"the horse\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Five ways to be definite\n\nHe then counts what is \"known\", that is, definite:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "14",
+          "url": "https://shamela.ws/book/11371/15",
+          "quote": "والمَعرِفة خمسة أشياء",
+          "quoteTranslation": "And the definite is five things."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "أَنَا",
+          "transliteration": "anā",
+          "translation": "I",
+          "ref": "2:258",
+          "label": "1. a pronoun"
+        },
+        {
+          "arabic": "مُحَمَّدٌ",
+          "transliteration": "muḥammadun",
+          "translation": "Muhammad",
+          "note": "a name: definite in spite of its -un",
+          "ref": "48:29",
+          "label": "2. a name"
+        },
+        {
+          "arabic": "هَذَا",
+          "transliteration": "hādhā",
+          "translation": "this",
+          "ref": "2:25",
+          "label": "3. a pointing word"
+        },
+        {
+          "arabic": "الْكِتَابُ",
+          "transliteration": "al-kitābu",
+          "translation": "the book",
+          "ref": "2:2",
+          "label": "4. a noun with al-"
+        },
+        {
+          "arabic": "رَبُّنَا",
+          "transliteration": "rabbunā",
+          "translation": "our lord",
+          "ref": "2:139",
+          "label": "5. a noun joined to one of these"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Number five explains the noun with neither al- nor -n. In \"our lord\" or \"the messenger of God\", the word that follows already says which one is meant."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "رَسُولُ اللَّهِ",
+          "transliteration": "rasūlu llāhi",
+          "translation": "the messenger of God",
+          "note": "no al- on \"messenger\", and still \"the\"",
+          "ref": "48:29"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Watch out for names: *Muḥammadun* has a final n and is still definite, because it is a name."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

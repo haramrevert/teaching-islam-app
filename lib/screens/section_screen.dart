@@ -2,11 +2,14 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/library/library.dart';
 import '../features/library/timeline.dart';
+import '../features/practice/question.dart';
+import '../features/skills/skills_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'lesson_screen.dart';
 import '../theme/app_colors.dart';
 import '../widgets/one_line.dart';
+import '../widgets/whole_words.dart';
 
 class SectionScreen extends StatelessWidget {
   const SectionScreen({super.key, required this.section});
@@ -26,10 +29,11 @@ class SectionScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
         children: [
-          Text(
+          WholeWords(
             section.description,
             style: const TextStyle(fontSize: 14, height: 1.5),
           ),
+          if (section.id == arabicSection) SkillsCard(color: section.color),
           if (section.id == 'library') ...[
             const SizedBox(height: 16),
             Card(
@@ -102,7 +106,7 @@ class SectionScreen extends StatelessWidget {
                     color: AppColors.of(context).card,
                     margin: const EdgeInsets.only(bottom: 8),
                     child: ListTile(
-                      title: Text(lesson.title),
+                      title: WholeWords(lesson.title, style: const TextStyle()),
                       subtitle: lesson.isPlaceholder
                           ? const Text('Not written yet')
                           : null,

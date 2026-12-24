@@ -75,6 +75,123 @@
         "position": 0,
         "source": 0
       }
+    },
+    {
+      "id": "zawal",
+      "prompt": "What is zawal, the moment when the time of Zuhr begins?",
+      "options": [
+        "The sun passing its highest point",
+        "The sun touching the horizon",
+        "The first light before sunrise",
+        "The sun turning yellow"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Ja'fari manual says it is known by the shadow growing longer after it has been growing shorter. All five schools start Zuhr at zawal.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "the shadow growing longer"
+      }
+    },
+    {
+      "id": "necessity",
+      "prompt": "In the Hanbali manual, what is the time from the sun yellowing until sunset?",
+      "options": [
+        "The time of necessity for Asr",
+        "The time of choice for Asr",
+        "The time of choice for Zuhr",
+        "The first part of Maghrib"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "'Umdat al-Fiqh says the time of choice for Asr ends when the sun yellows. After that, only those with a need may pray it, until sunset.",
+      "ref": {
+        "block": 5,
+        "position": 3,
+        "source": 0,
+        "find": "the time of necessity remains until sunset"
+      }
+    },
+    {
+      "id": "maliki-rain",
+      "prompt": "Which prayers does the Maliki manual of Khalil allow people to combine because of rain?",
+      "options": [
+        "Maghrib and Isha only",
+        "Zuhr and Asr only",
+        "Zuhr and Asr, or Maghrib and Isha",
+        "Fajr and Zuhr only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Khalil allows this for the two evening prayers only, in every mosque, because of rain, or mud together with darkness. He allows Zuhr with Asr for a traveller by land.",
+      "ref": {
+        "block": 9,
+        "position": 1,
+        "source": 1,
+        "find": "combining the two evening prayers only"
+      }
+    },
+    {
+      "id": "hanbali-combine",
+      "prompt": "When does the Hanbali manual 'Umdat al-Fiqh allow combining two prayers?",
+      "options": [
+        "When a sick person finds each prayer in its time hard",
+        "When a traveller is allowed to shorten his prayers",
+        "When it rains, for Maghrib and Isha",
+        "In every situation, even at home with no need",
+        "Only for pilgrims at Arafa and Muzdalifa"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The Hanbali manual names sickness, travel and rain. Combining in every situation is the Ja'fari view in al-Khilaf, and the limit to Arafa and Muzdalifa is Hanafi.",
+      "ref": {
+        "block": 9,
+        "position": 3,
+        "source": 1,
+        "find": "Combining is permitted for a traveller"
+      }
+    },
+    {
+      "id": "jafari-reason",
+      "prompt": "Why does the Ja'fari book al-Khilaf allow combining prayers at home and in every situation?",
+      "options": [
+        "The time after noon and after sunset is shared",
+        "The prayers were first revealed as three",
+        "The traveller and the resident are both in hardship",
+        "The shadow limits are fixed for the Friday prayer only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If the time is shared, it makes no difference whether one combines in the time of the first prayer or of the second. The Hanafi manuals argue the other way: each prayer must be kept in its own time.",
+      "ref": {
+        "block": 9,
+        "position": 4,
+        "source": 0,
+        "find": "because the time is shared"
+      }
+    },
+    {
+      "id": "qasr",
+      "prompt": "What is the difference between jam' and qasr?",
+      "options": [
+        "Jam' joins two prayers in one time. Qasr cuts four rak'as to two.",
+        "Jam' cuts four rak'as to two. Qasr joins two prayers in one time.",
+        "Jam' is prayer in a mosque. Qasr is prayer alone at home.",
+        "Jam' delays a prayer to the next day. Qasr leaves a prayer out."
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Jam' is praying two prayers one after the other in the time of one of them. Qasr is shortening the four-rak'a prayers on a journey."
     }
   ]
 }

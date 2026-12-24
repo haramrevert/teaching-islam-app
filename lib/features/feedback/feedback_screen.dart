@@ -82,6 +82,15 @@ class _FeedbackScreenState extends State<FeedbackScreen> {
               if (v && mounted) await _try(sound: true);
             },
           ),
+          if (f.soundOn && f.naturalOnly)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+              child: Text(
+                'Sounds like a musical instrument are left out. You can change '
+                'that in Settings > Stricter choices.',
+                style: note,
+              ),
+            ),
           if (f.soundOn)
             for (final s in f.sounds)
               _Choice(

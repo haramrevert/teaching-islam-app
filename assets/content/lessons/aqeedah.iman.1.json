@@ -5,15 +5,1097 @@
   "module": "iman",
   "order": 1,
   "stage": "specialist",
-  "title": "What counts as faith (iman)",
-  "summary": "Part of “Faith and works” in Aqeedah and kalam.",
+  "title": "What is faith (iman)?",
+  "summary": "Islam, faith and excellence in the hadith of Jibril, and three questions the schools split on: what faith is made of, whether it increases and decreases, and what a Muslim who commits a grave sin is called.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "The Quran keeps addressing \"those who believe\". But what is it to believe? Is faith something in the heart, something said out loud, or something done? Can a person have more of it or less of it? And is a Muslim who commits a grave sin still a believer?\n\nThe schools gave different answers to these three questions, and the answers decide what a Muslim who sins is called. The lesson on the six articles of faith covered *what* a believer believes in. This lesson is about what believing itself is, each school in its own words."
+    },
+    {
+      "type": "text",
+      "markdown": "**Three words in one report.** In the hadith of Jibril (Gabriel), a stranger asks Muhammad three questions in turn: what is **islam**, what is **iman** (faith), and what is **ihsan** (excellence). The earlier lessons quoted the first two answers: islam is the five acts, and iman is believing in God, His angels, His books, His messengers, the Last Day and the decree. The third answer, and the end of the report:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "8",
+          "url": "https://shamela.ws/book/1727/62",
+          "quote": "قال: فأخبرني عن الإحسان. قال: أن تعبد الله كأنك تراه. فإن لم تكن تراه، فإنه يراك ... يا عمر! أتدري من السائل؟ قلت: الله ورسوله أعلم. قال: فإنه جبريل أتاكم يعلمكم دينكم",
+          "quoteTranslation": "He said: \"Then tell me about excellence (ihsan).\" He said: \"That you worship God as though you see Him; for if you do not see Him, He sees you.\" ... \"'Umar, do you know who the questioner was?\" I said: \"God and His messenger know best.\" He said: \"That was Jibril. He came to you to teach you your religion.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِحْسَان",
+        "transliteration": "iḥsān",
+        "translation": "excellence: worshipping God as though one sees Him"
+      },
+      "terms": [
+        "ihsan"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Are islam and faith the same thing?** The report gives them separate answers, and several schools read a Quran verse as keeping them apart. The Ash'ari theologian al-Baqillani (d. 403 AH), whose *al-Insaf* is quoted in the lesson on Ash'ari theology, explains islam as submission and calls faith one part of it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tamhid-al-awail",
+          "page": "392",
+          "url": "https://shamela.ws/book/6389/370",
+          "quote": "قيل له الإسلام هو الانقياد والاستسلام وكل طاعة انقاد العبد بها لربه تعالى واستسلم فيها لأمره فهي إسلام والإيمان خصلة من خصال الإسلام وكل إيمان إسلام وليس كل إسلام إيمانا ... فنفى عنهم الإيمان وأثبت لهم الإسلام وإنما أراد بما أثبته الانقياد والاستسلام",
+          "quoteTranslation": "The answer: Islam is compliance and submission. Every act of obedience by which the servant complies with his Lord and submits to His command is Islam. Faith is one of the qualities of Islam: all faith is Islam, but not all Islam is faith ... [In the verse \"The desert Arabs say: we believe\"] He denied them faith and granted them Islam, and by what He granted them He meant compliance and submission."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 49,
+      "ayah": "14",
+      "comment": "The verse the schools argue from: \"say: we have submitted (aslamna)\", for faith has not yet entered the heart."
+    },
+    {
+      "type": "text",
+      "markdown": "A creed attributed to al-Ash'ari himself, *al-Ibana*, says the same in a sentence. The Twelver hadith collection *al-Kafi* has a whole chapter titled \"Islam comes before faith\". Its first report, a letter from the imam Ja'far al-Sadiq, puts it like this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ibana",
+          "page": "26",
+          "url": "https://shamela.ws/book/8178/20",
+          "quote": "ونقول: إن الإسلام أوسع من الإيمان، وليس كل إسلام إيمانا",
+          "quoteTranslation": "We say: Islam is wider than faith, and not all Islam is faith."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "27",
+          "url": "https://thaqalayn.com/hadith/2/1/16/1",
+          "quote": "فقد يكون العبد مسلما قبل أن يكون مؤمنا ولا يكون مؤمنا حتى يكون مسلما، فالاسلام قبل الايمان",
+          "quoteTranslation": "A servant may be a Muslim before he is a believer, but he is not a believer until he is a Muslim. So Islam comes before faith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Mu'tazili handbook *Sharh al-Usul al-Khamsa* disagrees. In its reading, \"believer\" and \"Muslim\" became names in the revealed law for the same person, and the verse about the desert Arabs uses \"islam\" in its everyday sense:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "476–477",
+          "quote": "وكما أن قولنا مؤمن، جعل بالشرع اسما لمن يستحق التعظيم والإجلال، فكذلك قولنا مسلم، جعل بالشرع اسما لمن يستحق المدح والتعظيم حتى لا فرق بينهما إلا من جهة اللفظ ... وجوابنا عن ذلك، أكثر ما فيه أنه تعالى استعمل الإسلام في هذا الموضع على الحد الذي يستعمله أهل اللغة مجازا",
+          "quoteTranslation": "Just as \"believer\" (mu'min) was made by the revealed law a name for one who deserves esteem and honour, so \"Muslim\" was made by the revealed law a name for one who deserves praise and esteem, so that there is no difference between them except in the wording ... Our answer to that [the verse \"The desert Arabs say: we believe\"]: at most, God used \"Islam\" in this place in the way the people of the language use it, figuratively."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Are islam and faith (iman) the same?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari"
+            }
+          ],
+          "position": "No. Islam is submission and every act of obedience; faith is one part of it. All faith is Islam, but not all Islam is faith. Al-Ibana: Islam is wider than faith.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tamhid-al-awail",
+              "page": "392",
+              "url": "https://shamela.ws/book/6389/370",
+              "quote": "قيل له الإسلام هو الانقياد والاستسلام وكل طاعة انقاد العبد بها لربه تعالى واستسلم فيها لأمره فهي إسلام والإيمان خصلة من خصال الإسلام وكل إيمان إسلام وليس كل إسلام إيمانا ... فنفى عنهم الإيمان وأثبت لهم الإسلام وإنما أراد بما أثبته الانقياد والاستسلام",
+              "quoteTranslation": "The answer: Islam is compliance and submission. Every act of obedience by which the servant complies with his Lord and submits to His command is Islam. Faith is one of the qualities of Islam: all faith is Islam, but not all Islam is faith ... [In the verse \"The desert Arabs say: we believe\"] He denied them faith and granted them Islam, and by what He granted them He meant compliance and submission."
+            },
+            {
+              "kind": "book",
+              "book": "al-ibana",
+              "page": "26",
+              "url": "https://shamela.ws/book/8178/20",
+              "quote": "ونقول: إن الإسلام أوسع من الإيمان، وليس كل إسلام إيمانا",
+              "quoteTranslation": "We say: Islam is wider than faith, and not all Islam is faith."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi (Twelver)"
+            }
+          ],
+          "position": "No. A person can be a Muslim before he is a believer, but not a believer before he is a Muslim. Islam comes first.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "27",
+              "url": "https://thaqalayn.com/hadith/2/1/16/1",
+              "quote": "فقد يكون العبد مسلما قبل أن يكون مؤمنا ولا يكون مؤمنا حتى يكون مسلما، فالاسلام قبل الايمان",
+              "quoteTranslation": "A servant may be a Muslim before he is a believer, but he is not a believer until he is a Muslim. So Islam comes before faith."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa"
+            }
+          ],
+          "position": "Yes, in the revealed law. \"Believer\" and \"Muslim\" name the same person, one who deserves praise; they differ only in wording. Verse 49:14 uses \"islam\" in its everyday, figurative sense.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "476–477",
+              "quote": "وكما أن قولنا مؤمن، جعل بالشرع اسما لمن يستحق التعظيم والإجلال، فكذلك قولنا مسلم، جعل بالشرع اسما لمن يستحق المدح والتعظيم حتى لا فرق بينهما إلا من جهة اللفظ ... وجوابنا عن ذلك، أكثر ما فيه أنه تعالى استعمل الإسلام في هذا الموضع على الحد الذي يستعمله أهل اللغة مجازا",
+              "quoteTranslation": "Just as \"believer\" (mu'min) was made by the revealed law a name for one who deserves esteem and honour, so \"Muslim\" was made by the revealed law a name for one who deserves praise and esteem, so that there is no difference between them except in the wording ... Our answer to that [the verse \"The desert Arabs say: we believe\"]: at most, God used \"Islam\" in this place in the way the people of the language use it, figuratively."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "maturidi",
+              "label": "al-Maturidi, Kitab al-Tawhid"
+            }
+          ],
+          "position": "Yes, in reality. They are one in religion, though they may differ in meaning in the language. Whoever fulfils all the conditions of faith is a Muslim, and whoever fulfils those of Islam is a believer. The passage is in a section that the edition marks as added to the text in one manuscript.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "page": "394–396",
+              "url": "https://shamela.ws/book/6365/392",
+              "quote": "وأما القول عندنا في الإيمان والإسلام إنه واحد في أمر الدين في التحقيق بالمراد وإن كانا قد يختلفان في المعنى باللسان ... ثم الأصل أنه من البعيد عن العقول أن يأتى المرء بجميع شرائط الإيمان ثم لا يكون مسلما أو يأتي بجميع شرائط الإسلام ثم لا يكون مؤمنا ثبت أنهما في الحقيقة واحد",
+              "quoteTranslation": "As for what we hold about faith and Islam: they are one in the matter of religion, in the reality of what is meant, even though they may differ in meaning in the language ... Then the principle is that it is far from reason that a person should fulfil all the conditions of faith and then not be a Muslim, or fulfil all the conditions of Islam and then not be a believer. So it is established that in reality they are one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Question 1: what is faith made of?** Three things are on the table. **Tasdiq** (assent) is holding something true in the heart. **Iqrar** (affirmation) is saying it with the tongue. The third is deeds, the acts of the body, such as prayer. The schools differ on which of these belong to faith itself and which are something else, such as its evidence or its fruit."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَصْدِيق",
+        "transliteration": "taṣdīq",
+        "translation": "assent: holding something to be true"
+      },
+      "terms": [
+        "tasdiq"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِقْرَار",
+        "transliteration": "iqrār",
+        "translation": "affirmation: saying out loud that something is true"
+      },
+      "terms": [
+        "iqrar"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Hanafi creed** of al-Tahawi (d. 321 AH) names two of the three and leaves deeds out. The lesson *Khawarij, Murji'a and Mu'tazila* quotes the same line with the modern editor's note against it. **Al-Maturidi** (d. 333 AH), the founder of the Maturidi school, puts faith in the heart, and treats the spoken word as its outward evidence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "62",
+          "url": "https://shamela.ws/book/9568/70",
+          "quote": "والإيمان هو الإقرار باللسان والتصديق بالجنان",
+          "quoteTranslation": "Faith is affirmation with the tongue and assent in the heart."
+        },
+        {
+          "kind": "book",
+          "book": "kitab-al-tawhid",
+          "page": "373–375",
+          "url": "https://shamela.ws/book/6365/371",
+          "quote": "قال قوم الإيمان هو الإقرار باللسان خاصة وليس في القلب شيء قال أبو منصور رحمه الله ونحن نقول وبالله التوفيق أحق ما يكون به الإيمان القلوب بالسمع والعقل جميعا ... وقد قال الله {إلا من أكره وقلبه مطمئن بالإيمان} لم يجعل لهم كفر باللسان إذا لم يكن عبارة عن القلب ومنع ذلك بإيمان القلب فثبت أن القلب هو موضع الإيمان",
+          "quoteTranslation": "Some people said: faith is affirmation with the tongue only, and there is nothing in the heart. Abu Mansur said: We say, and success is from God, that the most fitting place of faith is the hearts, by both revelation and reason ... God has said \"except one who is compelled while his heart is at rest in faith\" [16:106]. He did not count their unbelief with the tongue [against them] when it did not express the heart, and He prevented that by the heart's faith. So it is established that the heart is the place of faith."
+        },
+        {
+          "kind": "book",
+          "book": "kitab-al-tawhid",
+          "page": "376",
+          "url": "https://shamela.ws/book/6365/374",
+          "quote": "وليس بما يقاتلون إلى أن يشهدوا باللسان دليل أن ذلك هو الإيمان أو لا إيمان بالقلوب بل ذلك منهم دليل الإيمان وعبارة عنه فيقبل قولهم في الأحكام الظاهرة",
+          "quoteTranslation": "That they are fought until they bear witness with the tongue is no proof that this is faith, or that there is no faith in the hearts. Rather, this is, on their part, evidence of faith and an expression of it, so their word is accepted for the outward rulings."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Athari creed** of the Hanbali scholar Ibn Qudama (d. 620 AH) names all three, and argues from a verse that counts prayer and zakat as part of \"the religion\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "page": "26",
+          "url": "https://shamela.ws/book/30855/22",
+          "quote": "الإيمان قول وعمل والإيمان قول باللسان وعمل بالأركان، وعقد بالجنان، يزيد بالطاعة وينقص بالعصيان، قال الله تعالى: {وما أمروا إلا ليعبدوا الله مخلصين له الدين حنفاء ويقيموا الصلاة ويؤتوا الزكاة وذلك دين القيمة} [البينة: 5] فجعل عبادة الله تعالى وإخلاص القلب وإقام الصلاة وإيتاء الزكاة كله من الدين",
+          "quoteTranslation": "Faith is word and deed. Faith is word with the tongue, deed with the limbs and conviction in the heart. It increases with obedience and decreases with disobedience. God Most High said: \"They were commanded only to worship God, devoting the religion to Him sincerely, upright, and to establish the prayer and give the zakat; that is the right religion\" [98:5]. So He made the worship of God, the sincerity of the heart, establishing the prayer and giving the zakat all part of the religion."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ash'ari books word it in two ways.** Al-Baqillani defines faith as assent in the heart, from the meaning of the word in Arabic, and excludes all other acts of obedience. *Al-Ibana*, attributed to al-Ash'ari, uses the Athari wording instead:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tamhid-al-awail",
+          "page": "389",
+          "url": "https://shamela.ws/book/6389/367",
+          "quote": "قلنا الإيمان هو التصديق بالله تعالى وهو العلم والتصديق يوجد بالقلب ... قيل له إجماع أهل اللغة قاطبة على أن الإيمان في اللغة قبل نزول القرآن وبعثة النبي صلى الله عليه وسلم هو التصديق لا يعرفون في لغتهم إيمانا غير ذلك",
+          "quoteTranslation": "We say: faith is assent to God Most High (tasdiq), which is knowledge, and assent exists in the heart. [If he asks for the proof:] The answer is the agreement of all the people of the language that faith (iman), in the language before the Quran came down and the Prophet was sent, is assent; they knew no other faith in their language."
+        },
+        {
+          "kind": "book",
+          "book": "tamhid-al-awail",
+          "page": "390",
+          "url": "https://shamela.ws/book/6389/368",
+          "quote": "فدل ما قلناه على أن الإيمان هو ما وصفناه دون ما سواه من سائر الطاعات من النوافل والمفروضات",
+          "quoteTranslation": "What we have said shows that faith is what we have described, and not any of the other acts of obedience, voluntary or obligatory."
+        },
+        {
+          "kind": "book",
+          "book": "al-ibana",
+          "page": "27",
+          "url": "https://shamela.ws/book/8178/21",
+          "quote": "وأن الإيمان قول وعمل، يزيد وينقص",
+          "quoteTranslation": "... and that faith is word and deed; it increases and decreases."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Mu'tazili handbook** goes furthest the other way: faith is the deeds themselves. It reports a dispute inside the school over whether voluntary acts count too. **In al-Kafi,** one report from the imams sets faith against islam by deeds, and the letter of Ja'far al-Sadiq names all three parts.\n\nTwelver scholars did not all define faith by deeds. The Twelver theologian al-Tusi (d. 460 AH) defines it as assent in the heart, and says that what is on the tongue does not count. He adds that some of his fellow Twelvers include the tongue and deeds, and that many reports from the imams point to their view:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "478",
+          "quote": "وجملة ذلك، أن الإيمان عند أبي علي وأبي هاشم عبارة عن أداء الطاعات، الفرائض دون النوافل واجتناب المقبحات، وعند أبي الهذيل عبارة عن أداء الطاعات، الفرائض منها والنوافل واجتناب المقبحات، وهو الصحيح من المذهب الذي اختاره قاضي القضاة",
+          "quoteTranslation": "In sum: faith, according to Abu 'Ali and Abu Hashim, means performing the acts of obedience, the obligatory ones without the voluntary ones, and avoiding evil acts. According to Abu al-Hudhayl it means performing the acts of obedience, both obligatory and voluntary, and avoiding evil acts. That is the correct view of the school, the one chosen by the Chief Judge ['Abd al-Jabbar]."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "24",
+          "url": "https://thaqalayn.com/hadith/2/1/14/2",
+          "quote": "الايمان إقرار وعمل، والاسلام إقرار بلا عمل",
+          "quoteTranslation": "Faith is affirmation and deed; Islam is affirmation without deed."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "27",
+          "url": "https://thaqalayn.com/hadith/2/1/16/1",
+          "quote": "والايمان هو الاقرار باللسان وعقد في القلب وعمل بالأركان",
+          "quoteTranslation": "Faith is affirmation with the tongue, conviction in the heart and deeds with the limbs."
+        },
+        {
+          "kind": "book",
+          "book": "al-iqtisad-tusi",
+          "page": "140–141",
+          "quote": "الإيمان هو التصديق بالقلب، ولا اعتبار بما يجري على اللسان، وكل من كان عارفا بالله وبنبيه وبكل ما أوجب الله عليه معرفته مقرا بذلك مصدقا به فهو مؤمن ... وفي أصحابنا من قال: الإيمان هو التصديق بالقلب واللسان والعمل بالجوارح، وعليه دلت كثير من الأخبار المروية عن الأئمة عليهم السلام",
+          "quoteTranslation": "Faith is assent in the heart, and what runs on the tongue does not count. Everyone who knows God, His prophet and everything God has obliged him to know, acknowledging it and assenting to it, is a believer ... And among our companions are some who said: faith is assent with the heart and the tongue and action with the limbs, and many of the reports handed down from the imams point to it."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Majlisi (d. 1110 AH), a Twelver hadith scholar, grades the report \"faith is affirmation and deed\" *hasan ka-l-sahih* (good, like sound) in *Mir'at al-'Uqul* 7/123, and al-Behbudi includes it in his *Sahih al-Kafi* (1/69). He grades the letter of Ja'far al-Sadiq *majhul* (it has an unidentified narrator) in 7/159, while al-Behbudi includes it (1/70). Both gradings are shown on the linked pages. Al-Saduq copies a longer form of the same letter, to the same follower, in his own *Kitab al-Tawhid*, a different book from al-Maturidi's; the lesson *Is the Quran created?* quotes its paragraph on the Quran.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "24",
+          "url": "https://thaqalayn.com/hadith/2/1/14/2",
+          "quote": "الايمان إقرار وعمل، والاسلام إقرار بلا عمل",
+          "quoteTranslation": "Faith is affirmation and deed; Islam is affirmation without deed."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "27",
+          "url": "https://thaqalayn.com/hadith/2/1/16/1",
+          "quote": "والايمان هو الاقرار باللسان وعقد في القلب وعمل بالأركان",
+          "quoteTranslation": "Faith is affirmation with the tongue, conviction in the heart and deeds with the limbs."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What is faith made of?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi",
+              "label": "al-Tahawi's creed (Hanafi)"
+            }
+          ],
+          "position": "Affirmation with the tongue and assent in the heart. Deeds are not part of the definition.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "62",
+              "url": "https://shamela.ws/book/9568/70",
+              "quote": "والإيمان هو الإقرار باللسان والتصديق بالجنان",
+              "quoteTranslation": "Faith is affirmation with the tongue and assent in the heart."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "maturidi",
+              "label": "al-Maturidi, Kitab al-Tawhid"
+            }
+          ],
+          "position": "The heart is the place of faith. Saying it with the tongue is evidence of faith and its expression, accepted for the outward rulings.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "page": "373–375",
+              "url": "https://shamela.ws/book/6365/371",
+              "quote": "قال قوم الإيمان هو الإقرار باللسان خاصة وليس في القلب شيء قال أبو منصور رحمه الله ونحن نقول وبالله التوفيق أحق ما يكون به الإيمان القلوب بالسمع والعقل جميعا ... وقد قال الله {إلا من أكره وقلبه مطمئن بالإيمان} لم يجعل لهم كفر باللسان إذا لم يكن عبارة عن القلب ومنع ذلك بإيمان القلب فثبت أن القلب هو موضع الإيمان",
+              "quoteTranslation": "Some people said: faith is affirmation with the tongue only, and there is nothing in the heart. Abu Mansur said: We say, and success is from God, that the most fitting place of faith is the hearts, by both revelation and reason ... God has said \"except one who is compelled while his heart is at rest in faith\" [16:106]. He did not count their unbelief with the tongue [against them] when it did not express the heart, and He prevented that by the heart's faith. So it is established that the heart is the place of faith."
+            },
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "page": "376",
+              "url": "https://shamela.ws/book/6365/374",
+              "quote": "وليس بما يقاتلون إلى أن يشهدوا باللسان دليل أن ذلك هو الإيمان أو لا إيمان بالقلوب بل ذلك منهم دليل الإيمان وعبارة عنه فيقبل قولهم في الأحكام الظاهرة",
+              "quoteTranslation": "That they are fought until they bear witness with the tongue is no proof that this is faith, or that there is no faith in the hearts. Rather, this is, on their part, evidence of faith and an expression of it, so their word is accepted for the outward rulings."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Qudama, Lum'at al-I'tiqad"
+            }
+          ],
+          "position": "Word with the tongue, deed with the limbs and conviction in the heart.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "26",
+              "url": "https://shamela.ws/book/30855/22",
+              "quote": "الإيمان قول وعمل والإيمان قول باللسان وعمل بالأركان، وعقد بالجنان، يزيد بالطاعة وينقص بالعصيان، قال الله تعالى: {وما أمروا إلا ليعبدوا الله مخلصين له الدين حنفاء ويقيموا الصلاة ويؤتوا الزكاة وذلك دين القيمة} [البينة: 5] فجعل عبادة الله تعالى وإخلاص القلب وإقام الصلاة وإيتاء الزكاة كله من الدين",
+              "quoteTranslation": "Faith is word and deed. Faith is word with the tongue, deed with the limbs and conviction in the heart. It increases with obedience and decreases with disobedience. God Most High said: \"They were commanded only to worship God, devoting the religion to Him sincerely, upright, and to establish the prayer and give the zakat; that is the right religion\" [98:5]. So He made the worship of God, the sincerity of the heart, establishing the prayer and giving the zakat all part of the religion."
+            },
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "26–27",
+              "url": "https://shamela.ws/book/30855/22",
+              "quote": "وقال رسول الله صلى الله عليه وسلم: «الإيمان بضع وسبعون شعبة، أعلاها شهادة أن لا إله إلا الله، وأدناها إماطة الأذى عن الطريق». فجعل القول والعمل من الإيمان، وقال تعالى: {فزادتهم إيمانا} [التوبة: 124] وقال: {ليزدادوا إيمانا} [الفتح: 4] وقال رسول الله صلى الله عليه وسلم: «يخرج من النار من قال لا إله إلا الله وفي قلبه مثقال برة أو خردلة أو ذرة من الإيمان» فجعله متفاضلا",
+              "quoteTranslation": "The Messenger of God said: \"Faith has seventy-odd branches; the highest is the testimony that there is no god but God, and the lowest is removing something harmful from the road.\" So he made word and deed part of faith. And God said: \"it increased them in faith\" [9:124], and: \"so that they may increase in faith\" [48:4]. And the Messenger of God said: \"Whoever said 'there is no god but God' and had in his heart the weight of a grain of wheat, or a mustard seed, or an atom of faith will come out of the Fire.\" So he made it differ in degree."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari"
+            }
+          ],
+          "position": "Al-Baqillani: assent to God in the heart, which is knowledge, and no other act of obedience. Al-Ibana, attributed to al-Ash'ari: word and deed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tamhid-al-awail",
+              "page": "389",
+              "url": "https://shamela.ws/book/6389/367",
+              "quote": "قلنا الإيمان هو التصديق بالله تعالى وهو العلم والتصديق يوجد بالقلب ... قيل له إجماع أهل اللغة قاطبة على أن الإيمان في اللغة قبل نزول القرآن وبعثة النبي صلى الله عليه وسلم هو التصديق لا يعرفون في لغتهم إيمانا غير ذلك",
+              "quoteTranslation": "We say: faith is assent to God Most High (tasdiq), which is knowledge, and assent exists in the heart. [If he asks for the proof:] The answer is the agreement of all the people of the language that faith (iman), in the language before the Quran came down and the Prophet was sent, is assent; they knew no other faith in their language."
+            },
+            {
+              "kind": "book",
+              "book": "tamhid-al-awail",
+              "page": "390",
+              "url": "https://shamela.ws/book/6389/368",
+              "quote": "فدل ما قلناه على أن الإيمان هو ما وصفناه دون ما سواه من سائر الطاعات من النوافل والمفروضات",
+              "quoteTranslation": "What we have said shows that faith is what we have described, and not any of the other acts of obedience, voluntary or obligatory."
+            },
+            {
+              "kind": "book",
+              "book": "al-ibana",
+              "page": "27",
+              "url": "https://shamela.ws/book/8178/21",
+              "quote": "وأن الإيمان قول وعمل، يزيد وينقص",
+              "quoteTranslation": "... and that faith is word and deed; it increases and decreases."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa"
+            }
+          ],
+          "position": "Performing the acts of obedience and avoiding evil acts. The school's chosen view counts voluntary acts as well as obligatory ones.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "478",
+              "quote": "وجملة ذلك، أن الإيمان عند أبي علي وأبي هاشم عبارة عن أداء الطاعات، الفرائض دون النوافل واجتناب المقبحات، وعند أبي الهذيل عبارة عن أداء الطاعات، الفرائض منها والنوافل واجتناب المقبحات، وهو الصحيح من المذهب الذي اختاره قاضي القضاة",
+              "quoteTranslation": "In sum: faith, according to Abu 'Ali and Abu Hashim, means performing the acts of obedience, the obligatory ones without the voluntary ones, and avoiding evil acts. According to Abu al-Hudhayl it means performing the acts of obedience, both obligatory and voluntary, and avoiding evil acts. That is the correct view of the school, the one chosen by the Chief Judge ['Abd al-Jabbar]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi (Twelver)"
+            }
+          ],
+          "position": "Affirmation with the tongue, conviction in the heart and deeds with the limbs. Islam is affirmation without deed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "27",
+              "url": "https://thaqalayn.com/hadith/2/1/16/1",
+              "quote": "والايمان هو الاقرار باللسان وعقد في القلب وعمل بالأركان",
+              "quoteTranslation": "Faith is affirmation with the tongue, conviction in the heart and deeds with the limbs."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "24",
+              "url": "https://thaqalayn.com/hadith/2/1/14/2",
+              "quote": "الايمان إقرار وعمل، والاسلام إقرار بلا عمل",
+              "quoteTranslation": "Faith is affirmation and deed; Islam is affirmation without deed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Tusi, al-Iqtisad (Twelver)"
+            }
+          ],
+          "position": "Assent in the heart; what runs on the tongue does not count. He reports that some Twelvers add the tongue and deeds, and that many reports from the imams point to that.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-iqtisad-tusi",
+              "page": "140–141",
+              "quote": "الإيمان هو التصديق بالقلب، ولا اعتبار بما يجري على اللسان، وكل من كان عارفا بالله وبنبيه وبكل ما أوجب الله عليه معرفته مقرا بذلك مصدقا به فهو مؤمن ... وفي أصحابنا من قال: الإيمان هو التصديق بالقلب واللسان والعمل بالجوارح، وعليه دلت كثير من الأخبار المروية عن الأئمة عليهم السلام",
+              "quoteTranslation": "Faith is assent in the heart, and what runs on the tongue does not count. Everyone who knows God, His prophet and everything God has obliged him to know, acknowledging it and assenting to it, is a believer ... And among our companions are some who said: faith is assent with the heart and the tongue and action with the limbs, and many of the reports handed down from the imams point to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Question 2: does faith grow and shrink?** Ibn Qudama answers yes, and gives his evidence from a hadith, two verses and a report about people who come out of the Fire:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "page": "26–27",
+          "url": "https://shamela.ws/book/30855/22",
+          "quote": "وقال رسول الله صلى الله عليه وسلم: «الإيمان بضع وسبعون شعبة، أعلاها شهادة أن لا إله إلا الله، وأدناها إماطة الأذى عن الطريق». فجعل القول والعمل من الإيمان، وقال تعالى: {فزادتهم إيمانا} [التوبة: 124] وقال: {ليزدادوا إيمانا} [الفتح: 4] وقال رسول الله صلى الله عليه وسلم: «يخرج من النار من قال لا إله إلا الله وفي قلبه مثقال برة أو خردلة أو ذرة من الإيمان» فجعله متفاضلا",
+          "quoteTranslation": "The Messenger of God said: \"Faith has seventy-odd branches; the highest is the testimony that there is no god but God, and the lowest is removing something harmful from the road.\" So he made word and deed part of faith. And God said: \"it increased them in faith\" [9:124], and: \"so that they may increase in faith\" [48:4]. And the Messenger of God said: \"Whoever said 'there is no god but God' and had in his heart the weight of a grain of wheat, or a mustard seed, or an atom of faith will come out of the Fire.\" So he made it differ in degree."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 48,
+      "ayah": "4",
+      "comment": "One of the two verses Ibn Qudama cites: \"so that they may increase in faith along with their faith\"."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tahawi's creed puts it differently. Faith itself is one, and believers differ by other things. Al-Ash'ari's *Letter to the People of the Frontier* reports a consensus that it does increase and decrease, and then says what the decrease is not:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "63",
+          "url": "https://shamela.ws/book/9568/73",
+          "quote": "والإيمان واحد وأهله في أصله سواء والتفاضل بينهم بالخشية والتقى ومخالفة الهوى وملازمة الأولى",
+          "quoteTranslation": "Faith is one, and its people are equal in its root. They differ in rank by fear [of God], piety, going against their desires and keeping to what is better."
+        },
+        {
+          "kind": "book",
+          "book": "risala-ahl-al-thaghr",
+          "page": "155",
+          "url": "https://shamela.ws/book/11214/148",
+          "quote": "وأجمعوا على أن الإيمان يزيد بالطاعة وينقص بالمعصية، وليس نقصانه عندنا شك فيما أمرنا بالتصديق به، ولا جهل به، لأن ذلك كفر، وإنما هو نقصان في مرتبة العلم وزيادة البيان كما يختلف وزن طاعتنا وطاعة النبي صلى الله عليه وسلم وإن كنا جميعا مؤدين للواجب علينا",
+          "quoteTranslation": "They [the Salaf] agreed that faith increases with obedience and decreases with disobedience. Its decrease, in our view, is not doubt about what we were commanded to hold true, nor ignorance of it, because that is unbelief. It is only a decrease in the rank of knowledge and in the increase of clarity, just as the weight of our obedience and the obedience of the Prophet differ, though all of us perform what is obligatory on us."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A report in *al-Kafi*, from Ja'far al-Sadiq, divides faith into seven shares given to people in different amounts. Al-Majlisi grades it *majhul* (7/272), and al-Behbudi leaves it out of his *Sahih al-Kafi*; both are shown on the linked page.\n\nThe Mu'tazili handbook meets the question through its own definition. Two Mu'tazili theologians, Abu 'Ali and Abu Hashim, object that if voluntary acts were part of faith, a person who skipped one would be \"deficient in faith\". The handbook answers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "42",
+          "url": "https://thaqalayn.com/hadith/2/1/20/1",
+          "quote": "إن الله عز وجل وضع الايمان على سبعة أسهم على البر والصدق واليقين والرضا والوفاء والعلم والحلم، ثم قسم ذلك بين الناس، فمن جعل فيه هذه السبعة الأسهم فهو كامل، محتمل، وقسم لبعض الناس السهم ولبعض السهمين ولبعض الثلاثة حتى انتهوا إلى [ال] سبعة ... لا تحملوا على صاحب السهم سهمين ولا على صاحب السهمين ثلاثة فتبهضوهم",
+          "quoteTranslation": "God placed faith on seven shares: righteousness, truthfulness, certainty, contentment, faithfulness, knowledge and forbearance. Then He divided that among people. Whoever has all seven shares placed in him is complete and can bear [much]. To some people He gave one share, to some two, to some three, up to [the] seven ... Do not load two shares on the one who has one share, nor three on the one who has two, or you will overburden them."
+        },
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "478",
+          "quote": "وقد احتج أبو علي وأبو هاشم لما ذهبا إليه بأن قالا: لو كانت النوافل من الإيمان لكان يجب إذا ترك المرء نافلة وأخل لها أن يكون تاركا لبعض الإيمان ويصير بذلك ناقص الإيمان غير كامله، وقد عرف خلافه. وجوابنا عن ذلك أن هذا لا يصح، لأنه إنما لم يجب أن يجري عليه هذا الاسم ويقال تارك للإيمان أو أنه غير تارك الإيمان أو أنه غير كامل الإيمان، لأنه يوهم الخطأ ويقتضي أن يكون مستحقا للذم، حتى أنه لو لم يقتض ذلك جاز أن يوصف به تارك النوافل، فسقط ما قالاه",
+          "quoteTranslation": "Abu 'Ali and Abu Hashim argued for their view by saying: if voluntary acts were part of faith, then a person who left a voluntary act and neglected it would have to be leaving part of faith, and would thereby become deficient in faith, not complete in it; and the opposite of that is known. Our answer to that is that this is not sound. The only reason this name must not be applied to him, so that he is called \"one who leaves faith\", or \"not one who leaves faith\" [as the text reads], or \"not complete in faith\", is that it suggests error and implies that he deserves blame. So much so that if it did not imply that, it would be permissible to describe the one who leaves voluntary acts by it. So what they said falls."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Does faith increase and decrease?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Qudama, Lum'at al-I'tiqad"
+            }
+          ],
+          "position": "Yes. It increases with obedience and decreases with disobedience, as the verses on increasing in faith and the report of the \"atom of faith\" show.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "26",
+              "url": "https://shamela.ws/book/30855/22",
+              "quote": "الإيمان قول وعمل والإيمان قول باللسان وعمل بالأركان، وعقد بالجنان، يزيد بالطاعة وينقص بالعصيان، قال الله تعالى: {وما أمروا إلا ليعبدوا الله مخلصين له الدين حنفاء ويقيموا الصلاة ويؤتوا الزكاة وذلك دين القيمة} [البينة: 5] فجعل عبادة الله تعالى وإخلاص القلب وإقام الصلاة وإيتاء الزكاة كله من الدين",
+              "quoteTranslation": "Faith is word and deed. Faith is word with the tongue, deed with the limbs and conviction in the heart. It increases with obedience and decreases with disobedience. God Most High said: \"They were commanded only to worship God, devoting the religion to Him sincerely, upright, and to establish the prayer and give the zakat; that is the right religion\" [98:5]. So He made the worship of God, the sincerity of the heart, establishing the prayer and giving the zakat all part of the religion."
+            },
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "26–27",
+              "url": "https://shamela.ws/book/30855/22",
+              "quote": "وقال رسول الله صلى الله عليه وسلم: «الإيمان بضع وسبعون شعبة، أعلاها شهادة أن لا إله إلا الله، وأدناها إماطة الأذى عن الطريق». فجعل القول والعمل من الإيمان، وقال تعالى: {فزادتهم إيمانا} [التوبة: 124] وقال: {ليزدادوا إيمانا} [الفتح: 4] وقال رسول الله صلى الله عليه وسلم: «يخرج من النار من قال لا إله إلا الله وفي قلبه مثقال برة أو خردلة أو ذرة من الإيمان» فجعله متفاضلا",
+              "quoteTranslation": "The Messenger of God said: \"Faith has seventy-odd branches; the highest is the testimony that there is no god but God, and the lowest is removing something harmful from the road.\" So he made word and deed part of faith. And God said: \"it increased them in faith\" [9:124], and: \"so that they may increase in faith\" [48:4]. And the Messenger of God said: \"Whoever said 'there is no god but God' and had in his heart the weight of a grain of wheat, or a mustard seed, or an atom of faith will come out of the Fire.\" So he made it differ in degree."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi",
+              "label": "al-Tahawi's creed (Hanafi)"
+            }
+          ],
+          "position": "Faith is one, and its people are equal in its root. They differ in rank by fear of God, piety, going against desire and keeping to what is better.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "63",
+              "url": "https://shamela.ws/book/9568/73",
+              "quote": "والإيمان واحد وأهله في أصله سواء والتفاضل بينهم بالخشية والتقى ومخالفة الهوى وملازمة الأولى",
+              "quoteTranslation": "Faith is one, and its people are equal in its root. They differ in rank by fear [of God], piety, going against their desires and keeping to what is better."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari"
+            }
+          ],
+          "position": "Yes, by a reported consensus: it increases with obedience and decreases with disobedience. The decrease is not doubt, which would be unbelief, but a lower rank of knowledge and clarity. Al-Ibana also says it increases and decreases.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "risala-ahl-al-thaghr",
+              "page": "155",
+              "url": "https://shamela.ws/book/11214/148",
+              "quote": "وأجمعوا على أن الإيمان يزيد بالطاعة وينقص بالمعصية، وليس نقصانه عندنا شك فيما أمرنا بالتصديق به، ولا جهل به، لأن ذلك كفر، وإنما هو نقصان في مرتبة العلم وزيادة البيان كما يختلف وزن طاعتنا وطاعة النبي صلى الله عليه وسلم وإن كنا جميعا مؤدين للواجب علينا",
+              "quoteTranslation": "They [the Salaf] agreed that faith increases with obedience and decreases with disobedience. Its decrease, in our view, is not doubt about what we were commanded to hold true, nor ignorance of it, because that is unbelief. It is only a decrease in the rank of knowledge and in the increase of clarity, just as the weight of our obedience and the obedience of the Prophet differ, though all of us perform what is obligatory on us."
+            },
+            {
+              "kind": "book",
+              "book": "al-ibana",
+              "page": "27",
+              "url": "https://shamela.ws/book/8178/21",
+              "quote": "وأن الإيمان قول وعمل، يزيد وينقص",
+              "quoteTranslation": "... and that faith is word and deed; it increases and decreases."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi (Twelver)"
+            }
+          ],
+          "position": "In the report of seven shares, faith is given to people in different amounts, from one share to seven.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "42",
+              "url": "https://thaqalayn.com/hadith/2/1/20/1",
+              "quote": "إن الله عز وجل وضع الايمان على سبعة أسهم على البر والصدق واليقين والرضا والوفاء والعلم والحلم، ثم قسم ذلك بين الناس، فمن جعل فيه هذه السبعة الأسهم فهو كامل، محتمل، وقسم لبعض الناس السهم ولبعض السهمين ولبعض الثلاثة حتى انتهوا إلى [ال] سبعة ... لا تحملوا على صاحب السهم سهمين ولا على صاحب السهمين ثلاثة فتبهضوهم",
+              "quoteTranslation": "God placed faith on seven shares: righteousness, truthfulness, certainty, contentment, faithfulness, knowledge and forbearance. Then He divided that among people. Whoever has all seven shares placed in him is complete and can bear [much]. To some people He gave one share, to some two, to some three, up to [the] seven ... Do not load two shares on the one who has one share, nor three on the one who has two, or you will overburden them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa"
+            }
+          ],
+          "position": "The handbook's chosen view counts voluntary acts as part of faith. One who skips a voluntary act is still not called \"not complete in faith\", because that name implies that he deserves blame.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "478",
+              "quote": "وقد احتج أبو علي وأبو هاشم لما ذهبا إليه بأن قالا: لو كانت النوافل من الإيمان لكان يجب إذا ترك المرء نافلة وأخل لها أن يكون تاركا لبعض الإيمان ويصير بذلك ناقص الإيمان غير كامله، وقد عرف خلافه. وجوابنا عن ذلك أن هذا لا يصح، لأنه إنما لم يجب أن يجري عليه هذا الاسم ويقال تارك للإيمان أو أنه غير تارك الإيمان أو أنه غير كامل الإيمان، لأنه يوهم الخطأ ويقتضي أن يكون مستحقا للذم، حتى أنه لو لم يقتض ذلك جاز أن يوصف به تارك النوافل، فسقط ما قالاه",
+              "quoteTranslation": "Abu 'Ali and Abu Hashim argued for their view by saying: if voluntary acts were part of faith, then a person who left a voluntary act and neglected it would have to be leaving part of faith, and would thereby become deficient in faith, not complete in it; and the opposite of that is known. Our answer to that is that this is not sound. The only reason this name must not be applied to him, so that he is called \"one who leaves faith\", or \"not one who leaves faith\" [as the text reads], or \"not complete in faith\", is that it suggests error and implies that he deserves blame. So much so that if it did not imply that, it would be permissible to describe the one who leaves voluntary acts by it. So what they said falls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Question 3: the believer who commits a grave sin.** A **kabira** is a grave (major) sin, such as adultery or theft. The lesson *Khawarij, Murji'a and Mu'tazila* tells how this question split the early community, and *Death, judgement, heaven and hell* covers whether the sinner stays in the Fire forever. Here the question is what he is called. Al-Ash'ari, a Sunni writing about his opponents, summarises the Khawarij at the head of the chapter in his survey of the sects. Further on he reports that the Ibadiyya, whom he counts among the Khawarij, call a grave sin the unbelief of ingratitude (kufr ni'ma) and not of idolatry, though they too hold that the grave sinner stays in the Fire forever. Of the Sufriyya and most of the Khawarij he reports that every serious sin is unbelief and every unbelief is idolatry. On the same page he passes on a report that some of the Sufriyya do not call a sinner an unbeliever until he has been brought before the ruler and punished, and until then leave him the name of faith. The Ibadis' own theologian al-Warjalani (d. 570 AH) is quoted from his book in the table below.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "1",
+          "page": "84",
+          "url": "https://shamela.ws/book/4137/94",
+          "quote": "وأجمعوا على أن كل كبيرة كفر إلا النجدات فإنها لا تقول ذلك. وأجمعوا على أن الله - سبحانه - يعذب أصحاب الكبائر عذابا دائما إلا النجدات أصحاب نجدة",
+          "quoteTranslation": "They [the Khawarij] agree that every grave sin is unbelief (kufr), except the Najdat, who do not say that. And they agree that God punishes those who commit grave sins with a lasting punishment, except the Najdat, the followers of Najda."
+        },
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "1",
+          "page": "100",
+          "url": "https://shamela.ws/book/4137/113",
+          "quote": "والإباضية يقولون: إن جميع ما افترض الله - سبحانه - على خلقه إيمان وأن كل كبيرة فهي كفر نعمة لا كفر شرك وأن مرتكبي الكبائر في النار خالدون مخلدون فيها",
+          "quoteTranslation": "The Ibadiyya say that everything God has made obligatory on His creatures is faith, that every grave sin is unbelief of ingratitude (kufr ni'ma), not unbelief of idolatry (kufr shirk), and that those who commit grave sins are in the Fire, remaining there forever."
+        },
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "1",
+          "page": "105",
+          "url": "https://shamela.ws/book/4137/118",
+          "quote": "ومن قول الصفرية وأكثر الخوارج أن كل ذنب مغلظ كفر وكل كفر شرك وكل شرك عبادة للشيطان ... وحكى اليمان بن رباب الخارجي أن قوما من الصفرية وافقوا بعض البيهسية على أن كل من واقع ذنبا عليه حرام لا يشهد عليه بأنه كفر حتى يرفع إلى السلطان ويحد عليه فإذا حد عليه فهو كافر إلا أن البيهسية لا يسمونهم مؤمنين ولا كافرين حتى يحكم عليهم وهذه الطائفة من الصفرية يثبتون لهم اسم الإيمان حتى تقام عليهم الحدود",
+          "quoteTranslation": "It is the view of the Sufriyya and most of the Khawarij that every serious sin is unbelief, every unbelief is idolatry (shirk), and every idolatry is worship of Satan. ... Al-Yaman ibn Ribab the Khariji reported that some of the Sufriyya agreed with some of the Bayhasiyya that whoever commits a sin forbidden to him is not testified to be an unbeliever until he is brought before the ruler and given the fixed punishment; once he is punished, he is an unbeliever. But the Bayhasiyya call them neither believers nor unbelievers until they are judged, while this group of the Sufriyya affirm the name of faith for them until the punishments are carried out on them."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "كُفْر",
+        "transliteration": "kufr",
+        "translation": "unbelief; also ingratitude"
+      },
+      "terms": [
+        "kufr"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Mu'tazili answer** is a name of its own: the grave sinner is a **fasiq** (transgressor), neither believer nor unbeliever. The handbook adds that he may still be called a believer with a qualification, and notes that Abu al-Qasim, another Mu'tazili, disagreed:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-usul-al-khamsa",
+          "volume": "1",
+          "page": "474",
+          "quote": "وجملة القول في ذلك أن الغرض بهذا الباب هو أن صاحب الكبيرة لا يسمى مؤمنا ولا كافرا، وإنما يسمى فاسقا ... والذي يدل على الفصل الأول، وهو الكلام في أن صاحب الكبيرة لا يسمى مؤمنا، هو ما قد ثبت أنه يستحق بارتكاب الكبيرة الذم واللعن والاستخفاف والإهانة، وثبت أن اسم المؤمن صار بالشرع اسما لمن يستحق المدح والتعظيم والموالاة، فإذا قد ثبت هذان الأصلان، فلا إشكال في أن صاحب الكبيرة لا يجوز أن يسمى مؤمنا ... ونحن وإن منعنا من إطلاق هذا الاسم على صاحب الكبيرة، فلا نمنع من إطلاقه عليه مقيدا، فيجوز وصفه بأنه مؤمن بالله ورسوله لأنه لا يمنع أن يفيد هذا الاسم بإطلاقه ما لا يفيده إذا قيد، فإنك تعلم أن الرب إذا أطلق لا ينصرف إلا إلى القديم تعالى، وإذا قيد يجوز أن يراد به غير الله تعالى، فيقال: رب الدار ورب البيت. وقد خالفنا بذلك أبو القاسم، وقال: إن هذا الاسم يفيد مقيده ما يفيد مطلقه",
+          "quoteTranslation": "In sum, the aim of this chapter is that the grave sinner is called neither a believer nor an unbeliever; he is only called a transgressor (fasiq) ... What proves the first part, that the grave sinner is not called a believer, is that it is established that by committing a grave sin he deserves blame, cursing, contempt and humiliation, and it is established that \"believer\" became, by the revealed law, a name for one who deserves praise, esteem and friendship. Once these two principles are established, there is no doubt that the grave sinner may not be called a believer. Although we forbid applying this name to the grave sinner without qualification, we do not forbid applying it to him with a qualification: he may be described as a believer in God and His messenger. For nothing prevents this name from conveying, without qualification, what it does not convey with one. You know that \"Lord\" (rabb) without qualification refers only to the Eternal Most High, while with a qualification it may mean other than God, as one says \"lord of the house\". Abu al-Qasim disagreed with us on this, and said that this name conveys with a qualification what it conveys without one."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Ash'ari books** keep him a believer. *Al-Ibana* draws the line at holding a sin lawful, and names the Khawarij as the ones it disagrees with. Al-Baqillani gives the reason from language: faith and transgression can exist in the same person, so he carries both names.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ibana",
+          "page": "26",
+          "url": "https://shamela.ws/book/8178/20",
+          "quote": "وندين بأن لا نكفر أحدا من أهل القبلة بذنب يرتكبه ما لم يستحله، كالزنا والسرقة وشرب الخمر، كما دانت بذلك الخوارج، وزعمت أنهم كافرون. ونقول: إن من عمل كبيرة من هذه الكبائر مثل الزنا والسرقة وما أشبهها مستحلا لها، غير معتقد لتحريمها كان كافرا",
+          "quoteTranslation": "We hold as our religion that we do not declare anyone of the people of the qibla an unbeliever for a sin he commits, such as adultery, theft and drinking wine, as long as he does not hold it to be lawful, unlike what the Khawarij made their religion when they claimed that such people are unbelievers. And we say: whoever commits one of these grave sins, such as adultery, theft and the like, holding it to be lawful and not believing it is forbidden, is an unbeliever."
+        },
+        {
+          "kind": "book",
+          "book": "tamhid-al-awail",
+          "page": "395–397",
+          "url": "https://shamela.ws/book/6389/373",
+          "quote": "فإن قال قائل فخبروني عن الفاسق الملي هل تسمونه مؤمنا بإيمانه الذي فيه وهل تقولون إن فسقه لا يضاد إيمانه قيل له أجل ... فلما كان الإيمان موجودا بالفاسق الذي وصفنا حاله وجب أن يسمى مؤمنا كما أنه لما لم يضاد ما فيه من الإيمان فسقه الذي ليس بكفر وجب أن يسمى به فاسقا",
+          "quoteTranslation": "If someone says: tell me about the transgressor who belongs to the community (al-fasiq al-milli). Do you call him a believer by the faith that is in him, and do you say that his transgression does not cancel his faith? The answer: Yes ... Since faith exists in the transgressor whose state we have described, he must be called a believer, just as, since his transgression, which is not unbelief, does not cancel the faith in him, he must be called a transgressor by it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**In al-Kafi** the answer is different again. The letter of Ja'far al-Sadiq goes on from its definition of faith. A sin, grave or small, takes the sinner out of faith but not out of Islam, and the letter ends with the picture of the Ka'ba inside the sacred precinct. Al-Majlisi grades this letter *majhul*, as said above.\n\nThe Twelver theologian al-Mufid (d. 413 AH) words the view of his school differently. Grave sinners are believers by their faith and transgressors by their sins, each name only with that qualification, and Muslims without any:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "27–28",
+          "url": "https://thaqalayn.com/hadith/2/1/16/1",
+          "quote": "فإذا أتى العبد كبيرة من كبائر المعاصي أو صغيرة من صغائر المعاصي التي نهى الله عز وجل عنها كان خارجا من الايمان، ساقطا عنه اسم الايمان وثابتا عليه اسم الاسلام فان تاب واستغفر عاد إلى دار الايمان ولا يخرجه إلى الكفر إلا الجحود والاستحلال أن يقول للحلال: هذا حرام وللحرام: هذا حلال ودان بذلك فعندها يكون خارجا من الاسلام والايمان، داخلا في الكفر وكان بمنزلة من دخل الحرم ثم دخل الكعبة وأحدث في الكعبة حدثا فاخرج عن الكعبة وعن الحرم فضربت عنقه وصار إلى النار",
+          "quoteTranslation": "When the servant commits a grave sin among the grave sins, or a small sin among the small sins that God has forbidden, he has gone out of faith: the name of faith falls from him and the name of Islam stays on him. If he repents and asks forgiveness, he returns to the abode of faith. Nothing takes him out to unbelief except denial and holding lawful: that he says of the lawful \"this is forbidden\" and of the forbidden \"this is lawful\", and holds that as his religion. Then he is out of both Islam and faith and has entered unbelief. He is like someone who entered the sacred precinct, then entered the Ka'ba and committed an offence in the Ka'ba: he was put out of the Ka'ba and out of the sacred precinct, his neck was struck, and he went to the Fire."
+        },
+        {
+          "kind": "book",
+          "book": "awail-al-maqalat",
+          "page": "84",
+          "quote": "إن مرتكبي الكبائر من أهل المعرفة والاقرار مؤمنون بإيمانهم بالله وبرسوله وبما جاء من عنده وفاسقون بما معهم من كبائر الآثام، ولا أطلق لهم اسم الفسق ولا اسم الإيمان بل أقيدهما جميعا في تسميتهم بكل واحد منهما، وامتنع من الوصف لهم بهما من الإطلاق وأطلق عليهم اسم الاسلام بغير تقييد وعلى كل حال، وهذا مذهب الإمامية إلا بني نوبخت فإنهم خالفوا فيه وأطلقوا للفساق اسم الإيمان",
+          "quoteTranslation": "Those who commit grave sins, among the people of knowledge and affirmation, are believers by their faith in God, in His messenger and in what came from Him, and transgressors by the grave sins they have with them. I do not apply to them the name of transgression or the name of faith without qualification: I qualify both when I call them by either, and refrain from describing them by either without qualification. And I apply to them the name of Islam without qualification and in every case. This is the view of the Imamiyya, except the Banu Nawbakht, who differed on it and applied the name of faith to transgressors without qualification."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What is a Muslim who commits a grave sin?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "other",
+              "label": "Khawarij, as al-Ash'ari describes them"
+            }
+          ],
+          "position": "In his summary, every grave sin is unbelief, and God punishes those who commit them with a lasting punishment, except in the view of the Najdat. Of the Ibadiyya he reports that they call a grave sin unbelief of ingratitude, not idolatry, and that grave sinners stay in the Fire forever. Of the Sufriyya and most of the Khawarij, that every serious sin is unbelief and every unbelief is idolatry, though some of the Sufriyya are reported to leave the sinner the name of faith until he has been punished.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "84",
+              "url": "https://shamela.ws/book/4137/94",
+              "quote": "وأجمعوا على أن كل كبيرة كفر إلا النجدات فإنها لا تقول ذلك. وأجمعوا على أن الله - سبحانه - يعذب أصحاب الكبائر عذابا دائما إلا النجدات أصحاب نجدة",
+              "quoteTranslation": "They [the Khawarij] agree that every grave sin is unbelief (kufr), except the Najdat, who do not say that. And they agree that God punishes those who commit grave sins with a lasting punishment, except the Najdat, the followers of Najda."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "100",
+              "url": "https://shamela.ws/book/4137/113",
+              "quote": "والإباضية يقولون: إن جميع ما افترض الله - سبحانه - على خلقه إيمان وأن كل كبيرة فهي كفر نعمة لا كفر شرك وأن مرتكبي الكبائر في النار خالدون مخلدون فيها",
+              "quoteTranslation": "The Ibadiyya say that everything God has made obligatory on His creatures is faith, that every grave sin is unbelief of ingratitude (kufr ni'ma), not unbelief of idolatry (kufr shirk), and that those who commit grave sins are in the Fire, remaining there forever."
+            },
+            {
+              "kind": "book",
+              "book": "maqalat-al-islamiyyin",
+              "volume": "1",
+              "page": "105",
+              "url": "https://shamela.ws/book/4137/118",
+              "quote": "ومن قول الصفرية وأكثر الخوارج أن كل ذنب مغلظ كفر وكل كفر شرك وكل شرك عبادة للشيطان ... وحكى اليمان بن رباب الخارجي أن قوما من الصفرية وافقوا بعض البيهسية على أن كل من واقع ذنبا عليه حرام لا يشهد عليه بأنه كفر حتى يرفع إلى السلطان ويحد عليه فإذا حد عليه فهو كافر إلا أن البيهسية لا يسمونهم مؤمنين ولا كافرين حتى يحكم عليهم وهذه الطائفة من الصفرية يثبتون لهم اسم الإيمان حتى تقام عليهم الحدود",
+              "quoteTranslation": "It is the view of the Sufriyya and most of the Khawarij that every serious sin is unbelief, every unbelief is idolatry (shirk), and every idolatry is worship of Satan. ... Al-Yaman ibn Ribab the Khariji reported that some of the Sufriyya agreed with some of the Bayhasiyya that whoever commits a sin forbidden to him is not testified to be an unbeliever until he is brought before the ruler and given the fixed punishment; once he is punished, he is an unbeliever. But the Bayhasiyya call them neither believers nor unbelievers until they are judged, while this group of the Sufriyya affirm the name of faith for them until the punishments are carried out on them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "Sharh al-Usul al-Khamsa"
+            }
+          ],
+          "position": "Neither a believer nor an unbeliever, but a transgressor (fasiq). He may not be called \"believer\" without qualification, but may be called \"a believer in God and His messenger\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-al-usul-al-khamsa",
+              "volume": "1",
+              "page": "474",
+              "quote": "وجملة القول في ذلك أن الغرض بهذا الباب هو أن صاحب الكبيرة لا يسمى مؤمنا ولا كافرا، وإنما يسمى فاسقا ... والذي يدل على الفصل الأول، وهو الكلام في أن صاحب الكبيرة لا يسمى مؤمنا، هو ما قد ثبت أنه يستحق بارتكاب الكبيرة الذم واللعن والاستخفاف والإهانة، وثبت أن اسم المؤمن صار بالشرع اسما لمن يستحق المدح والتعظيم والموالاة، فإذا قد ثبت هذان الأصلان، فلا إشكال في أن صاحب الكبيرة لا يجوز أن يسمى مؤمنا ... ونحن وإن منعنا من إطلاق هذا الاسم على صاحب الكبيرة، فلا نمنع من إطلاقه عليه مقيدا، فيجوز وصفه بأنه مؤمن بالله ورسوله لأنه لا يمنع أن يفيد هذا الاسم بإطلاقه ما لا يفيده إذا قيد، فإنك تعلم أن الرب إذا أطلق لا ينصرف إلا إلى القديم تعالى، وإذا قيد يجوز أن يراد به غير الله تعالى، فيقال: رب الدار ورب البيت. وقد خالفنا بذلك أبو القاسم، وقال: إن هذا الاسم يفيد مقيده ما يفيد مطلقه",
+              "quoteTranslation": "In sum, the aim of this chapter is that the grave sinner is called neither a believer nor an unbeliever; he is only called a transgressor (fasiq) ... What proves the first part, that the grave sinner is not called a believer, is that it is established that by committing a grave sin he deserves blame, cursing, contempt and humiliation, and it is established that \"believer\" became, by the revealed law, a name for one who deserves praise, esteem and friendship. Once these two principles are established, there is no doubt that the grave sinner may not be called a believer. Although we forbid applying this name to the grave sinner without qualification, we do not forbid applying it to him with a qualification: he may be described as a believer in God and His messenger. For nothing prevents this name from conveying, without qualification, what it does not convey with one. You know that \"Lord\" (rabb) without qualification refers only to the Eternal Most High, while with a qualification it may mean other than God, as one says \"lord of the house\". Abu al-Qasim disagreed with us on this, and said that this name conveys with a qualification what it conveys without one."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari"
+            }
+          ],
+          "position": "Still a believer by his faith, and a transgressor by his sin. Only unbelief cancels faith. Al-Ibana: whoever commits a grave sin holding it lawful is an unbeliever.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tamhid-al-awail",
+              "page": "395–397",
+              "url": "https://shamela.ws/book/6389/373",
+              "quote": "فإن قال قائل فخبروني عن الفاسق الملي هل تسمونه مؤمنا بإيمانه الذي فيه وهل تقولون إن فسقه لا يضاد إيمانه قيل له أجل ... فلما كان الإيمان موجودا بالفاسق الذي وصفنا حاله وجب أن يسمى مؤمنا كما أنه لما لم يضاد ما فيه من الإيمان فسقه الذي ليس بكفر وجب أن يسمى به فاسقا",
+              "quoteTranslation": "If someone says: tell me about the transgressor who belongs to the community (al-fasiq al-milli). Do you call him a believer by the faith that is in him, and do you say that his transgression does not cancel his faith? The answer: Yes ... Since faith exists in the transgressor whose state we have described, he must be called a believer, just as, since his transgression, which is not unbelief, does not cancel the faith in him, he must be called a transgressor by it."
+            },
+            {
+              "kind": "book",
+              "book": "risala-ahl-al-thaghr",
+              "page": "156",
+              "url": "https://shamela.ws/book/11214/149",
+              "quote": "وأجمعوا على أن المؤمن بالله تعالى وسائر ما دعاه النبي صلى الله عليه وسلم إلى الإيمان به لا يخرجه عنه شيء من المعاصي، ولا يحبط إيمانه إلا الكفر، وأن العصاة من أهل القبلة مأمورون بسائر الشرائع غير خارجين عن الإيمان بمعاصيهم",
+              "quoteTranslation": "They agreed that the one who believes in God Most High and in everything else the Prophet called him to believe in is not taken out of it by any sin, and nothing cancels his faith except unbelief; and that the sinners of the people of the qibla are commanded to keep all the laws, and are not taken out of faith by their sins."
+            },
+            {
+              "kind": "book",
+              "book": "al-ibana",
+              "page": "26",
+              "url": "https://shamela.ws/book/8178/20",
+              "quote": "وندين بأن لا نكفر أحدا من أهل القبلة بذنب يرتكبه ما لم يستحله، كالزنا والسرقة وشرب الخمر، كما دانت بذلك الخوارج، وزعمت أنهم كافرون. ونقول: إن من عمل كبيرة من هذه الكبائر مثل الزنا والسرقة وما أشبهها مستحلا لها، غير معتقد لتحريمها كان كافرا",
+              "quoteTranslation": "We hold as our religion that we do not declare anyone of the people of the qibla an unbeliever for a sin he commits, such as adultery, theft and drinking wine, as long as he does not hold it to be lawful, unlike what the Khawarij made their religion when they claimed that such people are unbelievers. And we say: whoever commits one of these grave sins, such as adultery, theft and the like, holding it to be lawful and not believing it is forbidden, is an unbeliever."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Qudama, Lum'at al-I'tiqad"
+            }
+          ],
+          "position": "No one of the people of the qibla is declared an unbeliever for a sin or taken out of Islam for a deed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "38",
+              "url": "https://shamela.ws/book/30855/34",
+              "quote": "ولا نكفر أحدا من أهل القبلة بذنب، ولا نخرجه عن الإسلام بعمل",
+              "quoteTranslation": "We do not declare anyone of the people of the qibla an unbeliever for a sin, and we do not take him out of Islam for a deed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi",
+              "label": "al-Tahawi's creed (Hanafi)"
+            }
+          ],
+          "position": "He does not leave faith except by denying what brought him into it, and is not declared an unbeliever for a sin unless he holds it lawful. The creed also does not say that a sin does no harm where there is faith.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "61",
+              "url": "https://shamela.ws/book/9568/69",
+              "quote": "ولا يخرج العبد من الإيمان إلا بجحود ما أدخله فيه",
+              "quoteTranslation": "A servant does not leave faith except by denying what brought him into it."
+            },
+            {
+              "kind": "book",
+              "book": "al-aqida-al-tahawiyya",
+              "page": "60",
+              "url": "https://shamela.ws/book/9568/64",
+              "quote": "ولا نكفر أحدا من أهل القبلة بذنب ما لم يستحله ... ولا نقول لا يضر مع الإيمان ذنب لمن عمله",
+              "quoteTranslation": "We do not declare anyone of the people of the qibla an unbeliever for a sin, as long as he does not hold it to be lawful ... Nor do we say that no sin harms the one who commits it where there is faith."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "maturidi",
+              "label": "al-Maturidi, Kitab al-Tawhid"
+            }
+          ],
+          "position": "The name of faith does not go away with every sin. Al-Maturidi presents this against both the Mu'tazila and the Khawarij.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "kitab-al-tawhid",
+              "page": "326",
+              "url": "https://shamela.ws/book/6365/324",
+              "quote": "فيثبت بهذا أن لا يزول اسم الإيمان لكل ذنب ... وفي ذلك نقض على المعتزلة في إزالتهم اسم الإيمان بكل ذنب ليس بمغفور لصاحبه حتى يستغفر ونقض على الخوارج بما ذكرنا",
+              "quoteTranslation": "By this it is established that the name of faith does not go away with every sin ... In that is a refutation of the Mu'tazila, in their removing the name of faith for every sin that is not forgiven its doer until he asks forgiveness, and a refutation of the Khawarij by what we have mentioned."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi (Twelver)"
+            }
+          ],
+          "position": "Any sin, grave or small, takes him out of faith while the name of Islam stays on him. Repentance returns him to faith. Only denial and holding the forbidden lawful take him into unbelief.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "27–28",
+              "url": "https://thaqalayn.com/hadith/2/1/16/1",
+              "quote": "فإذا أتى العبد كبيرة من كبائر المعاصي أو صغيرة من صغائر المعاصي التي نهى الله عز وجل عنها كان خارجا من الايمان، ساقطا عنه اسم الايمان وثابتا عليه اسم الاسلام فان تاب واستغفر عاد إلى دار الايمان ولا يخرجه إلى الكفر إلا الجحود والاستحلال أن يقول للحلال: هذا حرام وللحرام: هذا حلال ودان بذلك فعندها يكون خارجا من الاسلام والايمان، داخلا في الكفر وكان بمنزلة من دخل الحرم ثم دخل الكعبة وأحدث في الكعبة حدثا فاخرج عن الكعبة وعن الحرم فضربت عنقه وصار إلى النار",
+              "quoteTranslation": "When the servant commits a grave sin among the grave sins, or a small sin among the small sins that God has forbidden, he has gone out of faith: the name of faith falls from him and the name of Islam stays on him. If he repents and asks forgiveness, he returns to the abode of faith. Nothing takes him out to unbelief except denial and holding lawful: that he says of the lawful \"this is forbidden\" and of the forbidden \"this is lawful\", and holds that as his religion. Then he is out of both Islam and faith and has entered unbelief. He is like someone who entered the sacred precinct, then entered the Ka'ba and committed an offence in the Ka'ba: he was put out of the Ka'ba and out of the sacred precinct, his neck was struck, and he went to the Fire."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid, Awa'il al-Maqalat (Twelver)"
+            }
+          ],
+          "position": "A believer by his faith in God and His messenger, and a transgressor by his grave sins, each name only with that qualification. He is called a Muslim without qualification. Al-Mufid calls this the view of the Imamis, except the Banu Nawbakht.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "awail-al-maqalat",
+              "page": "84",
+              "quote": "إن مرتكبي الكبائر من أهل المعرفة والاقرار مؤمنون بإيمانهم بالله وبرسوله وبما جاء من عنده وفاسقون بما معهم من كبائر الآثام، ولا أطلق لهم اسم الفسق ولا اسم الإيمان بل أقيدهما جميعا في تسميتهم بكل واحد منهما، وامتنع من الوصف لهم بهما من الإطلاق وأطلق عليهم اسم الاسلام بغير تقييد وعلى كل حال، وهذا مذهب الإمامية إلا بني نوبخت فإنهم خالفوا فيه وأطلقوا للفساق اسم الإيمان",
+              "quoteTranslation": "Those who commit grave sins, among the people of knowledge and affirmation, are believers by their faith in God, in His messenger and in what came from Him, and transgressors by the grave sins they have with them. I do not apply to them the name of transgression or the name of faith without qualification: I qualify both when I call them by either, and refrain from describing them by either without qualification. And I apply to them the name of Islam without qualification and in every case. This is the view of the Imamiyya, except the Banu Nawbakht, who differed on it and applied the name of faith to transgressors without qualification."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "ibadi",
+              "aqeedah": "ibadi",
+              "label": "al-Warjalani, al-Dalil wa-l-Burhan (Ibadi)"
+            }
+          ],
+          "position": "An unbeliever (kafir), with hypocrite added, but not an associator (mushrik) as the Khawarij call him. Al-Warjalani calls this the unbelief of deeds, which the Ibadis and the Khawarij affirm and the Sunnis and the Mu'tazila deny. He gives the name to those who sin openly in his time, and explains that in the Prophet's time grave sins were hidden, repented of or punished.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-dalil-wa-al-burhan",
+              "volume": "2",
+              "page": "33",
+              "quote": "اعلم أن الشرك قد أجتمع الناس عليه أنه كفر. واختلفوا في كفر الأفعال فأثبته بعض وأبطله آخرون فمن أبطله السنية والمعتزلة، ومن أثبته الأباضية والخوارج",
+              "quoteTranslation": "Know that people agree that shirk [associating others with God] is unbelief (kufr). They differ over the unbelief of deeds: some affirm it and others deny it. Those who deny it are the Sunnis and the Mu'tazila, and those who affirm it are the Ibadis and the Khawarij."
+            },
+            {
+              "kind": "book",
+              "book": "al-dalil-wa-al-burhan",
+              "volume": "2",
+              "page": "38",
+              "quote": "فإن قال قائل: فلم أطلقتم عليهم اسم كافر حين أتوا شيئا من الكبائر، وقد كانوا على عهد رسول الله ( صلى الله عليه وسلم ) يأتون الكبائر ولا يسمون بهذا الاسم، فما عبتم على الخوارج الذين يسمون أهل المعاصي باسم الشرك. قلنا: لما كانت الكبائر على عهد رسول الله ( صلى الله عليه وسلم ) مستخفى بها من منافق أو مؤمن فلتة، أو عن عمد فتاب، أو ذات حد فأقيم الحد عليه فصار مغفورا له، فلما كان في هذا الزمان الذي ظهرت فيه المعاصي والكبائر وطاعة الجبابرة معلنين يتبجحون بها على رؤوس العالمين، فطاعة الجبابرة عندهم لآثر من طاعة الرحمن، ومعصية الرحمن أوهن عندهم من معصية الجبابرة، ففاقت المعاصي المعهودة الخفية، وأربت على المعاصي ذوات الحدود المغفورة، سميناهم كفرة، ولم تبلغ بهم تسمية الخوارج المارقة، باستعمالهم السبي والغنيمة في إخوانهم الموحدين، وأطلقنا عليهم اسم الكفر وأردفناه بالنفاق",
+              "quoteTranslation": "If someone says: \"Why did you apply to them the name of unbeliever when they committed one of the grave sins? In the time of the Messenger of God people committed grave sins and were not called by this name. And what, then, do you fault in the Khawarij, who call the people of sins by the name of shirk?\" We say: In the time of the Messenger of God, grave sins were committed in hiding, by a hypocrite, or by a believer as a slip, or deliberately and then he repented, or they carried a fixed punishment that was carried out on him, so that he was forgiven. But in this time, when sins, grave sins and obedience to the tyrants have come into the open, and people proclaim them and boast of them before everyone, obedience to the tyrants weighs more with them than obedience to the Merciful, and disobeying the Merciful is lighter to them than disobeying the tyrants. So these sins have gone beyond the familiar hidden sins and exceeded the sins with fixed punishments, which are forgiven. We called them unbelievers. Our naming did not go as far as that of the Khawarij who left the religion (al-mariqa), with their taking of captives and booty from their brothers who affirm God's oneness. We applied to them the name of unbelief and added hypocrisy to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What else Twelver faith includes.** In *al-Kafi* faith is more than islam in one further way. A report in the chapter on islam and faith says that a person who affirms the pillars but does not know \"this matter\" is a Muslim but astray. Al-Majlisi grades it *majhul* (7/125), and al-Behbudi leaves it out. The Twelver creed of al-Saduq (d. 381 AH), in its chapter on \"the wrongdoers\", states what denying the imams amounts to:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "24–25",
+          "url": "https://thaqalayn.com/hadith/2/1/14/4",
+          "quote": "الاسلام هو الظاهر الذي (عليه الناس): شهادة أن لا إله إلا الله وحده لا شريك له وأن محمدا عبده ورسوله وإقام الصلاة وإيتاء الزكاة وحج البيت وصيام شهر رمضان فهذا الاسلام، وقال: الايمان معرفة هذا الامر مع هذا فان أقر بها ولم يعرف هذا الامر كان مسلما وكان ضالا",
+          "quoteTranslation": "Islam is the outward thing that the people hold to: testifying that there is no god but God alone, with no partner, and that Muhammad is His servant and messenger, performing the prayer, giving zakat, the pilgrimage to the House and fasting the month of Ramadan. This is Islam. And he said: Faith is knowing this matter together with this. If he affirms these but does not know this matter, he is a Muslim and he is astray."
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "104",
+          "quote": "واعتقدنا فيمن جحد إمامة أمير المؤمنين علي بن أبي طالب والأئمة من بعده - عليهم السلام - أنه بمنزلة من جحد نبوة جميع الأنبياء. واعتقادنا فيمن أقر بأمير المؤمنين وأنكر واحدا من بعده من الأئمة أنه بمنزلة من أقر بجميع الأنبياء وأنكر نبوة محمد صلى الله عليه وآله وسلم ... من شك في كفر أعدائنا الظالمين لنا فهو كافر",
+          "quoteTranslation": "Our belief about one who denies the imamate of the Commander of the Faithful, 'Ali ibn Abi Talib, and of the imams after him is that he is in the position of one who denies the prophethood of all the prophets. And our belief about one who affirms the Commander of the Faithful but denies one of the imams after him is that he is in the position of one who affirms all the prophets and denies the prophethood of Muhammad ... [Al-Sadiq said:] \"Whoever doubts the unbelief of our enemies who wronged us is an unbeliever.\"",
+          "url": "https://lib.eshia.ir/71470/1/104"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The hadith of Jibril gives islam, faith and excellence separate answers. Al-Baqillani, *al-Ibana* and *al-Kafi* keep islam and faith apart, while the Mu'tazili handbook, and al-Maturidi in a section that one manuscript adds to his book, treat them as one. On what faith is made of, al-Maturidi, al-Baqillani and al-Tusi place it in the heart and al-Tahawi adds the tongue, while Ibn Qudama, *al-Ibana*, the Mu'tazili handbook and the reports in *al-Kafi* count deeds as part of it. Those answers shape the third question: whether a sinner stays a believer, becomes a transgressor with a name of his own, is a Muslim who has left faith, as in the letter in *al-Kafi*, or is an unbeliever, as the Khawarij hold in al-Ash'ari's account and as al-Warjalani's Ibadi book holds in a sense short of idolatry."
     }
   ],
+  "terms": [
+    "iman",
+    "islam",
+    "ihsan",
+    "tasdiq",
+    "iqrar",
+    "kufr",
+    "kabira",
+    "fasiq"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "Sharh al-Usul al-Khamsa is quoted from a digital copy of the 1422 AH printing; there is no page link.",
+      "al-I'tiqadat (p. 104) was checked in the OpenITI copy only; the lib.eshia.ir page was not opened.",
+      "al-Kafi reports were checked in the OpenITI copy; the thaqalayn.com pages were opened for the links and gradings. Volume and page numbers come from the OpenITI copy and need checking against the printed Ghaffari edition.",
+      "Kitab al-Tawhid's Shamela text is hard to read in places; the passages used were cut where the sense is clear.",
+      "The report in al-Kafi does not say what \"this matter\" is. Twelver commentators read it as the imamate; that reading is not yet quoted.",
+      "Al-Ibana's place in the Ash'ari school is debated, as noted in the Ash'ari theology lesson; why its wording on faith differs from al-Baqillani's is not yet sourced.",
+      "No Maturidi text on whether faith increases and decreases is quoted yet. A search of Kitab al-Tawhid (Shamela pp. 357-372 and 377-411) by the PR 156 auditor found none.",
+      "In Sharh al-Usul al-Khamsa 1/478 the list reads \"one who leaves faith, or not one who leaves faith, or not complete in faith\"; the middle item looks like a slip in the digital copy and is translated as it stands.",
+      "Al-Saduq's Kitab al-Tawhid gives the letter of Ja'far al-Sadiq through a chain that differs from al-Kafi's above al-'Abbas ibn Ma'ruf; it was read in the OpenITI copy only, and its grading is not quoted.",
+      "al-Iqtisad (al-Tusi) and Awa'il al-Maqalat (al-Mufid) were checked in the OpenITI copies only; page numbers come from the copies' page markers and have no page link.",
+      "al-Dalil wa-l-Burhan is quoted from the OpenITI copy of the Ibadi Shamela collection; its printed edition is not identified, so volume and page numbers are those of the digital copy.",
+      "Zaydi and Isma'ili views on faith are not yet quoted from their own books. Whether one may say \"I am a believer, if God wills\" is not covered."
+    ]
   }
 }

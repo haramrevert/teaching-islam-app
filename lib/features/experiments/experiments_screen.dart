@@ -6,7 +6,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
-import 'answer_store.dart';
+import '../report/feedback_answer.dart';
+import '../report/fits_receiver.dart';
+import '../report/report_service.dart';
 import 'experiment.dart';
 import 'previews.dart';
 
@@ -36,7 +38,7 @@ class ExperimentsScreen extends StatefulWidget {
 
 class _ExperimentsScreenState extends State<ExperimentsScreen> {
   List<Experiment>? _experiments;
-  Map<String, ExperimentAnswer> _answers = {};
+  Map<String, FeedbackAnswer> _answers = {};
 
   @override
   void initState() {
@@ -46,7 +48,7 @@ class _ExperimentsScreenState extends State<ExperimentsScreen> {
 
   Future<void> _load() async {
     final experiments = _experiments ?? await loadExperiments();
-    final answers = await AnswerStore.load();
+    final answers = await reportService.savedFeedback();
     if (!mounted) return;
     setState(() {
       _experiments = experiments;
@@ -124,7 +126,7 @@ class _ExperimentsScreenState extends State<ExperimentsScreen> {
 /// The answers as plain text, to paste somewhere.
 String answersAsText(
   List<Experiment> experiments,
-  Map<String, ExperimentAnswer> answers,
+  Map<String, FeedbackAnswer> answers,
 ) {
   final out = StringBuffer();
   for (final e in experiments) {
@@ -132,7 +134,7 @@ String answersAsText(
     if (a == null) continue;
     out.writeln('${e.title} (1 = ${e.low}, 5 = ${e.high})');
     for (final v in e.variants) {
-      if (a.ratings[v.id] case final r?) out.writeln('- ${v.title}: $r');
+      if (a.answers[v.id] case final r?) out.writeln('- ${v.title}: $r');
     }
     if (a.comment.isNotEmpty) out.writeln('Comment: ${a.comment}');
     out.writeln();
@@ -145,23 +147,24 @@ class ExperimentScreen extends StatefulWidget {
   const ExperimentScreen({super.key, required this.experiment, this.earlier});
 
   final Experiment experiment;
-  final ExperimentAnswer? earlier;
+  final FeedbackAnswer? earlier;
 
   @override
   State<ExperimentScreen> createState() => _ExperimentScreenState();
 }
 
 class _ExperimentScreenState extends State<ExperimentScreen> {
-  late final Map<String, int> _ratings = {...?widget.earlier?.ratings};
+  late final Map<String, String> _ratings = {...?widget.earlier?.answers};
   late final _comment = TextEditingController(text: widget.earlier?.comment);
   bool _busy = false;
 
   bool get _empty => _ratings.isEmpty && _comment.text.trim().isEmpty;
 
-  /// Whether anything differs from what was saved before.
+  /// Whether there is something to send that differs from the earlier answer.
   bool get _changed =>
-      !mapEquals(_ratings, widget.earlier?.ratings ?? const {}) ||
-      _comment.text.trim() != (widget.earlier?.comment ?? '');
+      !_empty &&
+      (!mapEquals(_ratings, widget.earlier?.answers ?? const {}) ||
+          _comment.text.trim() != (widget.earlier?.comment ?? ''));
 
   Experiment get e => widget.experiment;
 
@@ -171,44 +174,68 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
     super.dispose();
   }
 
-  Future<void> _save() async {
+  Future<void> _send() async {
     setState(() => _busy = true);
     final messenger = ScaffoldMessenger.of(context);
-    await AnswerStore.save(
-      ExperimentAnswer(
-        experiment: e.id,
-        version: e.version,
-        ratings: _ratings,
-        comment: _comment.text.trim(),
-      ),
-    );
-    if (!mounted) return;
-    Navigator.of(context).pop();
+    final SendResult result;
+    try {
+      result = await reportService.sendFeedback(
+        FeedbackAnswer(
+          question: e.id,
+          version: e.version,
+          answers: {..._ratings},
+          comment: _comment.text,
+        ),
+      );
+    } on Object {
+      // The phone could not save it. Keep the page open, so nothing is lost.
+      if (mounted) setState(() => _busy = false);
+      messenger.showSnackBar(
+        const SnackBar(
+          content: Text('That did not work. Your answer is still here.'),
+        ),
+      );
+      return;
+    }
+    // Unless the tester already went back while it was being sent.
+    if (mounted && (ModalRoute.of(context)?.isCurrent ?? false)) {
+      Navigator.of(context).pop();
+    }
+    messenger.hideCurrentSnackBar();
     messenger.showSnackBar(
-      SnackBar(content: Text(_empty ? 'Answer removed.' : 'Saved. Thank you!')),
+      SnackBar(
+        content: Text(switch (result) {
+          SendResult.sent => 'Sent. Thank you!',
+          SendResult.waiting =>
+            'Saved. It goes out by itself when you next open the app with '
+                'internet.',
+          _ => 'This version of the app is too old to send it. Please update.',
+        }),
+      ),
     );
   }
 
   Future<void> _askBeforeLeaving() async {
-    final save = await showDialog<bool>(
+    final send = await showDialog<bool>(
       context: context,
       builder: (c) => AlertDialog(
-        title: const Text('Save your answer?'),
-        content: const Text('You changed it but have not saved it yet.'),
+        title: const Text('Send your answer?'),
+        scrollable: true,
+        content: const Text('You changed it but have not sent it yet.'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(c, false),
-            child: const Text("Don't save"),
+            child: const Text("Don't send"),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(c, true),
-            child: const Text('Save'),
+            child: const Text('Send'),
           ),
         ],
       ),
     );
-    if (save == null || !mounted) return;
-    if (save) return _save();
+    if (send == null || !mounted) return;
+    if (send) return _send();
     Navigator.of(context).pop();
   }
 
@@ -225,9 +252,10 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
           (v, w),
     ];
     return PopScope(
-      canPop: !_changed,
+      // Once Send is tapped the answer is safe on the phone; no need to wait here.
+      canPop: !_changed || _busy,
       onPopInvokedWithResult: (left, _) {
-        if (!left && !_busy) unawaited(_askBeforeLeaving());
+        if (!left) unawaited(_askBeforeLeaving());
       },
       child: Scaffold(
         appBar: AppBar(title: const OneLine('Your opinion')),
@@ -290,10 +318,10 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
                               '$r',
                               semanticsLabel: '$r of 5 for ${v.title}',
                             ),
-                            selected: _ratings[v.id] == r,
+                            selected: _ratings[v.id] == '$r',
                             onSelected: (on) => setState(
                               () => on
-                                  ? _ratings[v.id] = r
+                                  ? _ratings[v.id] = '$r'
                                   : _ratings.remove(v.id),
                             ),
                           ),
@@ -305,23 +333,29 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
             const SizedBox(height: 4),
             TextField(
               controller: _comment,
-              maxLength: maxCommentLength,
+              inputFormatters: const [FitsReceiver(maxFeedbackComment)],
+              buildCounter: (
+                _, {
+                required currentLength,
+                required isFocused,
+                maxLength,
+              }) => Text('${_comment.text.length}/$maxFeedbackComment'),
               minLines: 2,
               maxLines: 6,
               textCapitalization: TextCapitalization.sentences,
               onChanged: (_) => setState(() {}),
               decoration: const InputDecoration(
                 border: OutlineInputBorder(),
-                labelText: 'Anything else? (optional)',
+                labelText: 'Comment (optional)',
                 hintText: 'What did you like or dislike? What is missing?',
               ),
             ),
             const SizedBox(height: 8),
             Text(
-              'Your answers stay on this phone for now. A later version will send '
-              'the makers of the app your ratings, your comment, the app version '
-              "and the phone's Android version. Not who you are, what you believe "
-              'or your progress.',
+              'Send gives the makers of the app your ratings, your comment, the app '
+              "version, the phone's Android version and a random number, so that a "
+              'changed answer replaces the earlier one. Not who you are, what you '
+              'believe or your progress.',
               style: note,
             ),
             const SizedBox(height: 12),
@@ -329,10 +363,8 @@ class _ExperimentScreenState extends State<ExperimentScreen> {
               style: FilledButton.styleFrom(
                 minimumSize: const Size.fromHeight(48),
               ),
-              onPressed: _busy || (_empty && widget.earlier == null)
-                  ? null
-                  : _save,
-              child: const Text('Save'),
+              onPressed: _busy || !_changed ? null : _send,
+              child: Text(_busy ? 'Sending...' : 'Send'),
             ),
           ],
         ),
