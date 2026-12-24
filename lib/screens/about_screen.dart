@@ -1,14 +1,28 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/report/report_screen.dart';
+import '../features/report/report_service.dart';
 import '../widgets/blocks.dart' show OpenPageLink;
 import 'settings_screen.dart' show appVersion;
 
-/// Explains plainly how the lessons are written, so a learner knows what kind
-/// of app this is before trusting it.
-/// Where corrections and the source code live.
-const repoUrl = 'https://github.com/haramrevert/teaching-islam-app';
+const _repoUrl = 'https://github.com/haramrevert/teaching-islam-app';
+const tanzilUrl = 'https://tanzil.net';
 const masaqUrl = 'https://data.mendeley.com/datasets/9yvrzxktmr/5';
 
+/// The source code of the app with this [version] (see [appVersion]) as a zip file.
+/// The GPL asks for the source of the very version someone has, so this is a direct
+/// download of that version, not a link to the project's page.
+String sourceCodeUrl(String version) {
+  final commit = RegExp(r'-dev\.([0-9a-f]{7,40})$').firstMatch(version);
+  if (commit != null) return '$_repoUrl/archive/${commit.group(1)}.zip';
+  if (RegExp(r'^\d+\.\d+\.\d+$').hasMatch(version)) {
+    return '$_repoUrl/archive/refs/tags/v$version.zip';
+  }
+  return '$_repoUrl/archive/refs/heads/main.zip';
+}
+
+/// Explains plainly how the lessons are written, so a learner knows what kind
+/// of app this is before trusting it.
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
@@ -81,17 +95,34 @@ class AboutScreen extends StatelessWidget {
             'Anything not yet checked against its source is listed in the lesson\'s open issues.',
           ),
           heading('Corrections'),
-          para(
-            'The content is open for correction. If a quote, page link, translation or summary '
-            'is wrong, please report it on the project\'s GitHub page so it can be checked '
-            'against the source and fixed:',
-          ),
-          const OpenPageLink(url: repoUrl, label: 'Report a correction'),
-          const SelectableText(repoUrl),
+          if (reportService.enabled) ...[
+            para(
+              'The content is open for correction. If a quote, page link, translation or '
+              'summary is wrong, please report it so it can be checked against the source '
+              'and fixed.',
+            ),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: OutlinedButton.icon(
+                onPressed: () => openReport(context),
+                icon: const Icon(Icons.flag_outlined),
+                label: const Text('Report a problem'),
+              ),
+            ),
+          ] else
+            para(
+              'The content is open for correction. A way to report a mistake from inside '
+              'the app is being prepared.',
+            ),
           heading('Licence'),
           para(
             'The app\'s code is free software under the GNU General Public License, version 3 '
             '(GPL v3). You may use, study, share and change it under that licence.',
+          ),
+          OpenPageLink(
+            url: sourceCodeUrl(appVersion),
+            label: 'Download the source code',
+            showHost: false,
           ),
           heading('Quran word data'),
           para(
@@ -103,6 +134,15 @@ class AboutScreen extends StatelessWidget {
             'to its word stems by hand for this app, and the data was reshaped.',
           ),
           const OpenPageLink(url: masaqUrl, label: 'MASAQ dataset'),
+          heading('Quran text for memorizing'),
+          para(
+            'The Arabic text is the Uthmani text, version 1.1, of the Tanzil Project '
+            '(CC BY 3.0), unchanged. It was compared word by word with the text the King '
+            'Fahd Complex publishes for its Medina printing. The transliteration was made '
+            'for this app. The English is Marmaduke Pickthall\'s translation of 1930, now '
+            'in the public domain. The font is Amiri Quran (SIL Open Font License).',
+          ),
+          const OpenPageLink(url: tanzilUrl, label: 'Tanzil Project'),
           heading('Version'),
           para(appVersion),
         ],

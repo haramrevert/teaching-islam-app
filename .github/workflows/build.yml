@@ -85,6 +85,10 @@ jobs:
         run: |
           python -m pip install --quiet jsonschema
           python tool/check_content.py
+          python tool/test_sync_main.py
+
+      - name: Check the Quran text against its sources
+        run: python tool/check_quran.py
 
       - name: Install packages
         run: flutter pub get
@@ -149,7 +153,8 @@ jobs:
           flutter build apk --release \
             --build-number=${{ github.run_number }} \
             --dart-define=APP_VERSION=${{ steps.version.outputs.label }} \
-            --dart-define=APP_BUILD=${{ github.run_number }}
+            --dart-define=APP_BUILD=${{ github.run_number }} \
+            --dart-define=REPORT_URL=https://problem-reports.learn-islam.workers.dev/
           mv build/app/outputs/flutter-apk/app-release.apk "learn-islam-${{ steps.version.outputs.label }}.apk"
 
       - name: Upload APK
