@@ -1,8 +1,12 @@
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/people/person_sheet.dart';
+import 'package:teaching_islam/features/web/web_index.dart';
+import 'package:teaching_islam/features/web/web_layout.dart';
 import 'package:teaching_islam/features/web/web_screen.dart';
+import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 
 import '../support/app_driver.dart';
@@ -31,13 +35,13 @@ void main() {
     expect(find.text(start), findsNWidgets(2));
     expect(find.text('Builds on this topic'), findsWidgets);
     await tapAndWait(tester, find.text(pillars).first);
-    expect(find.text('This topic builds on it'), findsOne);
+    expect(find.text('Comes before this topic'), findsOne);
 
     // The phone's own back button goes back one step, and then out.
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
     expect(find.byType(WebScreen), findsOne);
-    expect(find.text('This topic builds on it'), findsNothing);
+    expect(find.text('Comes before this topic'), findsNothing);
     await tapAndWait(tester, find.text('Open the lesson'));
     expect(find.byType(LessonScreen), findsOne);
     await tester.pageBack();
@@ -64,6 +68,41 @@ void main() {
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('See connections'));
     expect(find.text('About this book'), findsOne);
+  });
+
+  testWidgets('connections: the name in the middle is never cut', (
+    tester,
+  ) async {
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    addTearDown(tester.platformDispatcher.clearAllTestValues);
+    await loadRealFonts();
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    final context = tester.element(find.byType(Scaffold).first);
+    final web = WebIndex.of(ContentScope.of(context));
+    // The longest names, on the narrowest screens that still get the picture.
+    final long = web.items.values.where((i) => i.kind == WebKind.topic).toList()
+      ..sort((a, b) => b.title.length.compareTo(a.title.length));
+    for (final (width, text) in [(320.0, 1.0), (400.0, 1.25)]) {
+      tester.view.physicalSize = Size(width, 900);
+      tester.platformDispatcher.textScaleFactorTestValue = text;
+      for (final item in long.take(12)) {
+        openWeb(context, item.kind, item.id);
+        await tester.pumpAndSettle();
+        final name = tester.renderObject<RenderParagraph>(
+          find
+              .descendant(
+                of: find.text(item.title).first,
+                matching: find.byType(RichText),
+              )
+              .first,
+        );
+        expect(name.maxLines, WebLayout.middleLines);
+        expect(name.didExceedMaxLines, isFalse, reason: item.title);
+        await tester.pageBack();
+        await tester.pumpAndSettle();
+      }
+    }
   });
 
   testWidgets('connections: large text gets the list without the picture', (

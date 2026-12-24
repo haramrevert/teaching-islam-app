@@ -49,6 +49,18 @@ void main() {
         reason: item.id,
       );
     }
+    // The words stand under the listed one's name, so they speak about that one.
+    String under(WebKey listed, WebKey middle) =>
+        web[middle]!.links.singleWhere((l) => l.to == listed).words;
+    for (final l in content.people.links) {
+      final (a, b) = ((WebKind.person, l.from), (WebKind.person, l.to));
+      expect(under(a, b), l.fromText);
+      expect(under(b, a), l.toText);
+    }
+    const first = (WebKind.topic, 'foundations.core-beliefs.1');
+    const next = (WebKind.topic, 'foundations.core-beliefs.2');
+    expect(under(first, next), 'Comes before this topic');
+    expect(under(next, first), 'Builds on this topic');
     // The few that are drawn show more than one kind.
     final shahada = web[(WebKind.topic, 'foundations.core-beliefs.1')]!;
     expect(
@@ -58,32 +70,56 @@ void main() {
   });
 
   test('names around the middle never cover each other', () {
-    for (final width in [320.0, 360.0, 412.0, 800.0]) {
+    for (final (width, text) in [
+      (320.0, 1.0),
+      (360.0, 1.0),
+      (400.0, 1.25),
+      (412.0, 1.0),
+      (800.0, 1.0),
+      (800.0, 1.25),
+    ]) {
+      expect(WebLayout.fits(width, text), isTrue);
       for (var n = 1; n <= WebLayout.most; n++) {
-        final layout = WebLayout(Size(width, 430), n);
-        Rect box(Offset at, double r, double w, double line) => Rect.fromLTRB(
-          at.dx - w / 2,
-          at.dy - r,
-          at.dx + w / 2,
-          at.dy + r + 4 + WebLayout.nameLines * line,
-        );
+        final layout = WebLayout(width, n, textScale: text);
+        Rect box(Offset at, double r, double w, double line, int lines) =>
+            Rect.fromLTRB(
+              at.dx - w / 2,
+              at.dy - r,
+              at.dx + w / 2,
+              at.dy + r + 4 + lines * line * text,
+            );
         final boxes = [
           box(
             layout.middle,
             WebLayout.middleRadius,
             layout.widthOf(main: true),
             17.1,
+            WebLayout.middleLines,
           ),
           for (final at in layout.around)
-            box(at, WebLayout.radius, layout.nameWidth, 15.3),
+            box(
+              at,
+              WebLayout.radius,
+              layout.nameWidth,
+              15.3,
+              WebLayout.nameLines,
+            ),
         ];
         for (final (i, a) in boxes.indexed) {
           expect(a.left, greaterThanOrEqualTo(0));
           expect(a.right, lessThanOrEqualTo(width));
           expect(a.top, greaterThanOrEqualTo(0));
-          expect(a.bottom, lessThanOrEqualTo(430), reason: '$width $n');
+          expect(
+            a.bottom,
+            lessThanOrEqualTo(layout.size.height),
+            reason: '$width $text $n',
+          );
           for (final b in boxes.skip(i + 1)) {
-            expect(a.overlaps(b), isFalse, reason: '$width wide, $n around');
+            expect(
+              a.overlaps(b),
+              isFalse,
+              reason: '$width wide, text $text, $n around',
+            );
           }
         }
       }

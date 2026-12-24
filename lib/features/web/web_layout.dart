@@ -1,15 +1,16 @@
 import 'dart:math' as math;
 import 'dart:ui';
 
-/// Where the neighbours stand around the one in the middle, for a picture of [size].
+/// Where the neighbours stand around the one in the middle, for a picture of [width].
 class WebLayout {
-  WebLayout(Size size, int count)
-    : nameWidth = (size.width * 0.27).clamp(0.0, 112.0),
-      middle = Offset(size.width / 2, size.height / 2 - 14) {
-    final rx = size.width / 2 - nameWidth / 2 - 6;
-    final ry = size.height / 2 - 48;
-    // An even number leaves the top free, so that nobody stands right under the middle's name.
-    final turn = count.isEven ? 0.5 : 0.0;
+  WebLayout(double width, int count, {double textScale = 1})
+    : size = Size(width, 460 * textScale),
+      nameWidth = (width * 0.27).clamp(0.0, 112.0),
+      middle = Offset(width / 2, 230 * textScale - 14) {
+    final rx = width / 2 - nameWidth / 2 - 6;
+    final ry = size.height / 2 - 11 - 46 * textScale;
+    // Turned so that nobody comes near the middle's name, which hangs below it.
+    final turn = count == 2 || count == 6 ? 0.5 : 0.0;
     around = [
       for (var i = 0; i < count; i++)
         middle +
@@ -28,6 +29,14 @@ class WebLayout {
   /// The most lines a name on the picture may take. The list below has it in full.
   static const nameLines = 3;
 
+  /// The middle has nothing right below it, so its name may take more.
+  static const middleLines = 5;
+
+  /// Whether the names have room beside each other. If not, the list says it all.
+  static bool fits(double width, double textScale) =>
+      textScale <= 1.25 && width / textScale >= 320;
+
+  final Size size;
   final double nameWidth;
 
   /// The one in the middle has a little more room for its name.

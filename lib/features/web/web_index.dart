@@ -21,7 +21,7 @@ class WebLink {
 
   final WebKey to;
 
-  /// How the two belong together, said from this side.
+  /// What [to] is for the one it is listed at. It stands under the name of [to].
   final String words;
 }
 
@@ -99,8 +99,9 @@ class WebIndex {
       join(
         (WebKind.person, l.from),
         (WebKind.person, l.to),
-        l.fromText,
+        // Each text speaks about its own person, so it stands under that one's name.
         l.toText,
+        l.fromText,
         groupA: 0,
         groupB: 0,
       );
@@ -123,7 +124,7 @@ class WebIndex {
         join(
           me,
           (WebKind.topic, id),
-          'This topic builds on it',
+          'Comes before this topic',
           'Builds on this topic',
           groupA: 0,
           groupB: 1,

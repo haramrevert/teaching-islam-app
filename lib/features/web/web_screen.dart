@@ -115,8 +115,10 @@ class _WebScreenState extends State<WebScreen> {
     final web = WebIndex.of(content);
     final item = web[_trail.last];
     final c = AppColors.of(context);
-    // Large names have no room around the middle; the list below says the same.
-    final drawn = MediaQuery.textScalerOf(context).scale(10) <= 12.5;
+    final drawn = WebLayout.fits(
+      MediaQuery.sizeOf(context).width,
+      MediaQuery.textScalerOf(context).scale(10) / 10,
+    );
     return PopScope(
       canPop: _trail.length == 1,
       onPopInvokedWithResult: (popped, _) {
@@ -235,8 +237,11 @@ class _Picture extends StatelessWidget {
     final here = _isMet(item, track);
     return LayoutBuilder(
       builder: (context, box) {
-        final size = Size(box.maxWidth, 430);
-        final layout = WebLayout(size, near.length);
+        final layout = WebLayout(
+          box.maxWidth,
+          near.length,
+          textScale: MediaQuery.textScalerOf(context).scale(10) / 10,
+        );
         // Lines stop short of the names. The name's place is measured as it will be drawn.
         Rect nameBox(WebItem i, Offset at, {bool main = false}) {
           final painter = TextPainter(
@@ -248,7 +253,7 @@ class _Picture extends StatelessWidget {
             textAlign: TextAlign.center,
             textDirection: TextDirection.ltr,
             textScaler: MediaQuery.textScalerOf(context),
-            maxLines: WebLayout.nameLines,
+            maxLines: main ? WebLayout.middleLines : WebLayout.nameLines,
           )..layout(maxWidth: layout.widthOf(main: main));
           final r = main ? WebLayout.middleRadius : WebLayout.radius;
           final box = Rect.fromLTWH(
@@ -308,7 +313,9 @@ class _Picture extends StatelessWidget {
                     Text(
                       _shortTitle(i),
                       textAlign: TextAlign.center,
-                      maxLines: WebLayout.nameLines,
+                      maxLines: main
+                          ? WebLayout.middleLines
+                          : WebLayout.nameLines,
                       overflow: TextOverflow.ellipsis,
                       style: _nameStyle(style, met: met, main: main),
                     ),
@@ -320,7 +327,7 @@ class _Picture extends StatelessWidget {
         }
 
         return SizedBox.fromSize(
-          size: size,
+          size: layout.size,
           child: Stack(
             children: [
               const Positioned.fill(child: MapBackdrop()),
