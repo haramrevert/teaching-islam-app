@@ -168,6 +168,22 @@ void main() {
 
   group('review', () {
     test(
+      'a question counts as known after right answers on two days',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        var now = DateTime.utc(2027, 1, 1, 9);
+        final store = ReviewStore(clock: () => now);
+        for (var i = 0; i < 3; i++) {
+          await store.record('a', remembered: true);
+        }
+        expect(store.knownCount(), 0);
+        now = now.add(const Duration(days: 1));
+        await store.record('a', remembered: true);
+        expect(store.knownCount(), 1);
+      },
+    );
+
+    test(
       'a remembered card comes back days later, a forgotten one sooner',
       () async {
         SharedPreferences.setMockInitialValues({});
@@ -541,6 +557,47 @@ void main() {
       }
       // Doubled letters fold together, so this must not fold into part of a real word.
       expect(index.search('vvvxxx'), isEmpty);
+    });
+
+    test('the search is prepared once, in small pieces', () async {
+      final content = ContentRepository();
+      await content.load();
+      final index = SearchIndex(content);
+      expect(index.search('prayer'), isEmpty);
+      var pieces = 0;
+      final done = Future.wait([index.load(), index.load()]);
+      while (!index.ready) {
+        await Future<void>.delayed(Duration.zero);
+        pieces++;
+      }
+      await done;
+      // The app can draw and answer in between.
+      expect(pieces, greaterThan(10));
+      final ids = [for (final h in index.search('prayer')) h.id];
+      expect(ids, isNotEmpty);
+      expect(ids.toSet(), hasLength(ids.length));
+    });
+
+    test('a name with "al-" is searched by the name itself', () async {
+      final content = ContentRepository();
+      await content.load();
+      final index = SearchIndex(content);
+      await index.load();
+      for (final name in ['al-Kafi', 'al-Bukhari', 'al-Shafi\'i']) {
+        final word = fold(name).split(' ').last;
+        final hits = index.search(name).where((h) => h.kind == HitKind.lesson);
+        expect(hits, isNotEmpty);
+        for (final h in hits.where((h) => h.snippet.isNotEmpty)) {
+          expect(fold(h.snippet.join(' ')), contains(word), reason: h.id);
+        }
+      }
+      // Lessons that keep naming the book come before one that names it in passing.
+      final kafi = index
+          .search('al-Kafi')
+          .firstWhere((h) => h.kind == HitKind.lesson);
+      final text = jsonEncode(content.lessonNow(kafi.id).blocks);
+      expect('Kafi'.allMatches(text).length, greaterThan(2));
+      expect(index.search('al'), isNotEmpty);
     });
 
     test('equally good hits stay in the order of the sections', () async {

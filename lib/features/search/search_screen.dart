@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
@@ -32,6 +34,18 @@ class SearchScreen extends StatefulWidget {
 class _SearchScreenState extends State<SearchScreen> {
   final _controller = TextEditingController();
   String _query = '';
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final index = SearchScope.maybeOf(context);
+    if (index == null || index.ready) return;
+    unawaited(
+      index.load().then((_) {
+        if (mounted) setState(() {});
+      }),
+    );
+  }
 
   @override
   void dispose() {
@@ -92,7 +106,9 @@ class _SearchScreenState extends State<SearchScreen> {
             Padding(
               padding: EdgeInsets.only(top: 24),
               child: Text(
-                'Nothing found.',
+                index?.ready ?? true
+                    ? 'Nothing found.'
+                    : 'Getting the search ready…',
                 style: TextStyle(
                   fontSize: 15,
                   color: AppColors.of(context).muted,
