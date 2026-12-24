@@ -104,6 +104,8 @@ an APK on the GitHub Releases page.
   Arabic script. Reading passages open word by word and can hide their vowels.
 
 ### Build
+- `tool/check_quran.py` now also compares every verse on the word pages with the Tanzil text, letter by
+  letter, so a verse that loses a word fails the build check.
 - `python3 tool/sync_main.py` merges `main` into a branch and joins the shared lists by itself.
 - A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
   dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
