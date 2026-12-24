@@ -1,0 +1,20 @@
+# A newcomer studies the first lesson as cards, leaves, and finds the same card again.
+appId: org.teachingislam.teaching_islam
+name: Lesson as cards
+---
+- runFlow: ../common/start-as-newcomer.yaml
+- tapOn: 'Continue with.*'
+- scrollUntilVisible:
+    element: 'Learn with cards'
+- tapOn: 'Learn with cards'
+- waitForAnimationToEnd
+- takeScreenshot: reading-card
+- tapOn: 'Continue'
+- waitForAnimationToEnd
+- tapOn: 'Show the meaning'
+- assertVisible: 'Continue'
+- takeScreenshot: turned-card
+- tapOn: 'Close'
+- tapOn: 'Learn with cards'
+- waitForAnimationToEnd
+- assertVisible: 'Show the meaning'

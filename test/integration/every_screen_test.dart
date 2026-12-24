@@ -1,12 +1,16 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/game/game_screen.dart';
+import 'package:teaching_islam/features/game/skill_tree.dart';
+import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/glossary/glossary_screen.dart';
 import 'package:teaching_islam/features/experiments/experiment.dart';
 import 'package:teaching_islam/features/experiments/experiments_screen.dart';
 import 'package:teaching_islam/features/feedback/feedback_screen.dart';
 import 'package:teaching_islam/features/feedback/feedback_store.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
+import 'package:teaching_islam/features/backup/backup_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
 import 'package:teaching_islam/features/memorize/learn_screen.dart';
@@ -28,6 +32,12 @@ import 'package:teaching_islam/features/saved/saved_screen.dart';
 import 'package:teaching_islam/features/saved/saved_store.dart';
 import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/search/search_screen.dart';
+import 'package:teaching_islam/features/tajweed/marked_sura_screen.dart';
+import 'package:teaching_islam/features/tajweed/rule_screen.dart';
+import 'package:teaching_islam/features/tajweed/rules.dart';
+import 'package:teaching_islam/features/tajweed/tajweed_data.dart';
+import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
+import 'package:teaching_islam/features/tajweed/trainer_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
 import 'package:teaching_islam/screens/choice_screen.dart';
@@ -71,6 +81,7 @@ void main() {
           ..done.add('fiqh.purity.1'),
         reading: (r) => r
           ..textScale = 1.5
+          ..spacing = 2
           ..arabicScale = 1.6
           ..themeMode = mode
           ..oledScreen = black,
@@ -144,6 +155,13 @@ void main() {
       await tester.tap(find.text('Explore'));
       await tester.pumpAndSettle();
       check('Explore');
+      await tester.tap(find.text('Map'));
+      await tester.pumpAndSettle();
+      check('Knowledge map');
+      for (final tree in TreesScope.maybeOf(navigator.context)!.all) {
+        await open('Map of ${tree.id}', TreeScreen(treeId: tree.id));
+      }
+      await open('Your progress', const GameScreen());
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
       final feedback = FeedbackScope.read(navigator.context)!;
@@ -155,9 +173,10 @@ void main() {
         await open('Experiment ${e.id}', ExperimentScreen(experiment: e));
       }
       await open('App icon', const AppIconScreen(branchTests: 0));
+      await open('Progress file', const BackupScreen());
       await open('About', const AboutScreen());
       await open('Report a problem', const ReportScreen());
-      await open('Your map', const ProgressScreen());
+      await open('Your reading', const ProgressScreen());
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
       await open('Sounds and pictures', const PresentationScreen());
@@ -201,6 +220,15 @@ void main() {
           const SearchScreen(),
           then: () => tester.enterText(find.byType(TextField), query),
         );
+      }
+      await tester.runAsync(() async {
+        await TajweedData.shared.load();
+        await TajweedStore.shared.load();
+      });
+      await open('Tajweed trainer', const TrainerScreen());
+      await open('Marked sura', const MarkedSuraScreen());
+      for (final group in RuleGroup.values) {
+        await open('Tajweed rules ${group.name}', RuleScreen(group: group));
       }
       final books = content.books.keys.toList();
       for (final id in books) {
