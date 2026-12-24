@@ -864,3 +864,13 @@ Each entry names the audit item it closes.
   - CHANGELOG.md and this file keep both sides when branches are merged (`.gitattributes`).
   - The lesson title test dragged past the end of a short lesson, where Android stretches the whole
     screen for a moment. It now scrolls exactly to the end and checks the title at every step on the way.
+
+## Law lessons: quotes that stopped before an exception (2026-12-24, law lessons thread, owner's 48-hour hand-over)
+- **Why:** a second reading of the law lessons found quotes that were word for word right but ended just before an
+  exception, a condition or a harsher sentence. The page was opened again for every point before changing it.
+- **Judgment calls:**
+  - Lesson text says in plain words what the added part changes; the quote is lengthened or a new one follows it.
+    New sources go at the end of a list, so the quiz questions keep pointing at the right quote.
+  - The two passages hidden as severe (al-Sistani on acts without taqlid, Khalil on touching and wudu) are not here:
+    their full wording comes in its own pull request and needs the owner's yes.
+  - fiqh.madhabs.2, .3, .5, .7 and .8 wait until PR 113, which edits the same lessons, is merged.

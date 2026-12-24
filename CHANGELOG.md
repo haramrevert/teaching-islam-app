@@ -8,6 +8,12 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Sixteen law lessons corrected after a second reading that looked past the end of every quote. Where a quote had
+  stopped just before an exception, a condition or a harsher sentence, the lesson now gives it. Among them: a
+  Hanafi girl needs a judge to annul her marriage; the Hanbali manual says divorcing three times at once is not
+  lawful; what the manuals do when a guardian refuses; 'Umar's words to a slave woman who covered her head; a fish
+  that floats dead; coin and jewellery in zakat; combining prayers for rain; al-Khatib's harsh words on Abu Hanifa;
+  al-Shawkani's own rejection of consensus; and what Twelvers mean by "ijtihad".
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
