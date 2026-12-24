@@ -109,6 +109,23 @@ def check_prose(lid, where, text):
         warnings[lid].append(f"{where}: em dash")
 
 
+# The app shows these fields as they stand, so *italics* and **bold** would appear as asterisks.
+# Lesson text ("markdown"), quoteTranslation and the text of a consistency note may use them.
+MARKS = re.compile(r"\*\*(?=\S).+?\*\*|(?<![\w*])\*(?=\S).+?(?<=\S)\*(?![\w*])")
+MARKED_UP = {"markdown", "quoteTranslation", "text"}
+
+
+def check_marks(lid, value, where="", key=""):
+    if isinstance(value, dict):
+        for k, v in value.items():
+            check_marks(lid, v, f"{where}.{k}" if where else k, k)
+    elif isinstance(value, list):
+        for i, v in enumerate(value):
+            check_marks(lid, v, f"{where}[{i}]", key)
+    elif isinstance(value, str) and key not in MARKED_UP and MARKS.search(value):
+        errors[lid].append(f'{where}: the app would show the asterisks in "{MARKS.search(value)[0][:40]}"; take them out')
+
+
 def load_verses():
     path = os.path.join(ROOT, "assets", "quran", "verses.tsv")
     with open(path, encoding="utf-8") as f:
@@ -289,8 +306,11 @@ def main():
         if status == "placeholder":
             continue
         # A check asks 8 questions, and a second try should have others to ask.
+        check_marks(lid, d)
         try:
-            questions = len(load(f"checks/{lid}.json")["questions"])
+            quiz = load(f"checks/{lid}.json")
+            check_marks(lid, quiz, "checks")
+            questions = len(quiz["questions"])
         except FileNotFoundError:
             questions = 0
         if questions < 8:
