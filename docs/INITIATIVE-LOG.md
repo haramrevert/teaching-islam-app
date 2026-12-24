@@ -1008,3 +1008,10 @@ Each entry names the audit item it closes.
   - Twelver books without a page-by-page site are quoted from digital copies, without a link, and each lesson says so.
   - The fasting lesson was split because it was long: "What breaks the fast" and "Who is excused from fasting, and what
     they owe". That makes six lessons. Each has its own opening, summary and 12 questions.
+
+## Husband and wife, non-Muslims and slavery (2026-12-24, law lessons thread, owner's 48-hour hand-over)
+- **Why:** the owner asked for more content, and learners ask about these three topics most (`docs/forum-questions-report.md`).
+- **Judgment calls:**
+  - What modern introductions soften is quoted plainly with its book, and so are the limits and the scholars who disagreed.
+  - "Slavery" is a new module in Law, after "Non-Muslims". The books' rules on it were spread over many lessons.
+  - That no quoted passage makes a slave woman's agreement a condition is stated as our observation, with an open issue.
