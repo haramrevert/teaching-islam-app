@@ -18,11 +18,6 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- Six law topics that were still empty are written as seven lessons, with 12 "Check yourself" questions each: "Riba and
-  contracts" (the six goods, credit, the sale and buy-back), "Hudud: the fixed punishments", "Retaliation, blood money
-  and ta'zir", "Apostasy and blasphemy in the fiqh books" (with the early reports that say otherwise), "Caliphate and
-  imamate as law" (Quraysh, seizing power, rebels, and how Twelver law differs), "The five major legal maxims" and
-  "Maqasid al-sharia: the aims of the law". Each school is quoted from its own books.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
