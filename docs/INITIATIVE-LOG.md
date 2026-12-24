@@ -1006,3 +1006,5 @@ Each entry names the audit item it closes.
   - Where al-Hidaya reports al-Shafi'i differently from the Shafi'i manual, both are shown side by side.
   - The Friday prayer comes before the lesson on the imamate on My path, so it explains the hidden Imam in one sentence.
   - Twelver books without a page-by-page site are quoted from digital copies, without a link, and each lesson says so.
+  - The fasting lesson was split because it was long: "What breaks the fast" and "Who is excused from fasting, and what
+    they owe". That makes six lessons. Each has its own opening, summary and 12 questions.
