@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/content_repository.dart';
 import '../../models/content.dart';
 import '../../widgets/blocks.dart';
+import 'exercises.dart';
 import 'question.dart';
 import '../../theme/app_colors.dart';
 
@@ -37,6 +38,9 @@ class _QuestionViewState extends State<QuestionView> {
   final Set<int> _picked = {};
   bool _checked = false;
 
+  /// For the kinds without options: whether the answer was right, once checked.
+  bool _exerciseRight = false;
+
   Question get q => widget.question;
 
   void _tap(int i) {
@@ -57,9 +61,18 @@ class _QuestionViewState extends State<QuestionView> {
     widget.onAnswered(q.isRight(_picked));
   }
 
+  void _exerciseChecked(bool right) {
+    setState(() {
+      _checked = true;
+      _exerciseRight = right;
+    });
+    widget.onAnswered(right);
+  }
+
   @override
   Widget build(BuildContext context) {
-    final right = q.isRight(_picked);
+    final choosing = q.kind == QuestionKind.choose;
+    final right = choosing ? q.isRight(_picked) : _exerciseRight;
     final lesson = widget.content.lessonNow(q.lessonId);
     final citation = q.ref?.citationIn(lesson);
     return Column(
@@ -86,15 +99,47 @@ class _QuestionViewState extends State<QuestionView> {
             child: _PhraseWithoutMeaning(phrase: q.phrase!),
           ),
         ],
+        if (q.arabic != null) ...[
+          const SizedBox(height: 12),
+          Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: AppColors.of(context).card,
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: AppColors.of(context).line),
+            ),
+            child: ArabicText(
+              q.arabic!,
+              fontSize: 32,
+              height: 1.8,
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ],
         const SizedBox(height: 6),
-        Text(
-          q.multiple ? 'Pick all that apply' : 'Pick one',
-          style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
-        ),
+        Text(switch (q.kind) {
+          QuestionKind.build => 'Tap the tiles in order, from right to left',
+          QuestionKind.match => 'Tap an Arabic item, then what it goes with',
+          QuestionKind.choose =>
+            q.multiple ? 'Pick all that apply' : 'Pick one',
+        }, style: TextStyle(fontSize: 13, color: AppColors.of(context).muted)),
         const SizedBox(height: 10),
+        if (q.kind == QuestionKind.build)
+          BuildExercise(
+            question: q,
+            color: widget.color,
+            onChecked: _exerciseChecked,
+          ),
+        if (q.kind == QuestionKind.match)
+          MatchExercise(
+            question: q,
+            color: widget.color,
+            onChecked: _exerciseChecked,
+          ),
         for (final (i, option) in q.options.indexed) ...[
           _Option(
             text: option,
+            arabic: q.arabicOptions,
             selected: _picked.contains(i),
             multiple: q.multiple,
             state: !_checked
@@ -107,7 +152,7 @@ class _QuestionViewState extends State<QuestionView> {
           ),
           const SizedBox(height: 8),
         ],
-        if (!_checked)
+        if (!_checked && choosing)
           Padding(
             padding: const EdgeInsets.only(top: 8),
             child: FilledButton(
@@ -136,7 +181,11 @@ class _QuestionViewState extends State<QuestionView> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
-                    right ? 'Right' : 'Not quite: ${_rightAnswers()}',
+                    right
+                        ? 'Right'
+                        : choosing && !q.arabicOptions
+                        ? 'Not quite: ${_rightAnswers()}'
+                        : 'Not quite',
                     style: TextStyle(
                       fontWeight: FontWeight.w700,
                       fontSize: 15,
@@ -147,6 +196,11 @@ class _QuestionViewState extends State<QuestionView> {
                                 .readable(_wrongBase, _wrongTintBase),
                     ),
                   ),
+                  if (!right && q.arabicOptions)
+                    for (final i in q.answers.toList()..sort())
+                      ArabicText(q.options[i], fontSize: 24, height: 1.8),
+                  if (!right && q.kind == QuestionKind.build)
+                    ArabicText(q.target!, fontSize: 24, height: 1.8),
                   if (q.explain != null) ...[
                     const SizedBox(height: 6),
                     Text(
@@ -157,6 +211,10 @@ class _QuestionViewState extends State<QuestionView> {
                         color: AppColors.of(context).ink,
                       ),
                     ),
+                  ],
+                  if (q.reveal != null) ...[
+                    const SizedBox(height: 10),
+                    ArabicTriad(phrase: q.reveal!),
                   ],
                   if (q.phrase != null) ...[
                     const SizedBox(height: 6),
@@ -227,6 +285,7 @@ class _PhraseWithoutMeaning extends StatelessWidget {
 class _Option extends StatelessWidget {
   const _Option({
     required this.text,
+    required this.arabic,
     required this.selected,
     required this.multiple,
     required this.state,
@@ -235,6 +294,7 @@ class _Option extends StatelessWidget {
   });
 
   final String text;
+  final bool arabic;
   final bool selected;
   final bool multiple;
 
@@ -297,14 +357,16 @@ class _Option extends StatelessWidget {
               child: Row(
                 children: [
                   Expanded(
-                    child: Text(
-                      text,
-                      style: TextStyle(
-                        fontSize: 15,
-                        height: 1.35,
-                        color: AppColors.of(context).ink,
-                      ),
-                    ),
+                    child: arabic
+                        ? ArabicText(text, fontSize: 24, height: 1.7)
+                        : Text(
+                            text,
+                            style: TextStyle(
+                              fontSize: 15,
+                              height: 1.35,
+                              color: AppColors.of(context).ink,
+                            ),
+                          ),
                   ),
                   const SizedBox(width: 10),
                   Icon(icon, color: iconColor, size: 22),

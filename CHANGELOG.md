@@ -7,21 +7,60 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### People
+- Names in lesson text can be tapped: a short card says who the person is, why they matter and whom they are
+  connected to. The name's parts, the books and the quoted sources stay behind one more tap. 60 people have a card.
+- Each written lesson opens with the one to three people worth knowing, and says that no other name needs remembering.
+- "Start over" in Settings also clears the names you ticked. Book titles in translated quotes show in italics, without stray asterisks.
+- New "Who's who" on Explore: the same people in 13 groups of at most five, each with a short story, the ties between
+  them, and a "Who is this?" check that asks again for the names you missed.
+- New lesson "How Arabic names work" (Foundations): ibn, bint, Abu, Umm, place names and titles, and what to do with
+  a name you do not know. Added to My path after the first words.
+
 ### Lessons
 - "al-Tabari, Ibn Kathir and al-Qurtubi compared": Malik's view now keeps its condition, that touching breaks
   wudu only when there is pleasure in it, and the kiss report is no longer described as resting on one chain.
 - "Wash or wipe the feet?": al-Qurtubi's final explanation of the second reading is added, with the third
   explanation on the washing side, al-Tabarsi's answers to it, and al-Tusi's report that the Prophet himself wiped.
+- Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
+  halfway through a list and so said something wrong. They show "This passage is being checked":
+  al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
+  touching and kissing and al-Mabsut on touching (wudu, and how this app works), how far the feet are wiped in the
+  Ja'fari manual (Sunni and Shia side by side), al-Hadi's list of what makes an imam (Zaydi theology), al-Warjalani on
+  grave sinners and the Fire (the early sects), and how al-Saffarini links creed with the schools of law. Three quiz
+  questions built on them are out too.
+- Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
+  sura"), with letter cards, real words from the Quran and 100 practice questions.
+- "How Muslims memorize the Quran" and "Memorizing that lasts": more context for five passages: al-Suyuti's exception
+  for the Companions, what Ibn Khaldun adds about al-Andalus and the East and about the early critic, and what
+  al-Nawawi's own Rawda says about forgetting the Quran.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
+- Three page links now open the right Shamela page: al-Hidaya on music (p. 365), Lum'at al-I'tiqad on the
+  attributes (pp. 5-6), and al-Milal on the Shia branches (pp. 146-147).
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
+- New lesson "The Islamic calendar" (Foundations, on My path in "Starting out"): the lunar months and the four
+  sacred months, why Ramadan moves through the seasons, counting the years from the hijra, how a month begins,
+  the day of doubt and far-away sightings in the five schools, and 'Ashura, with 15 knowledge-check questions.
+- Eleven sentences from the audit now say only what their quotes say: wudu (the head is wiped, and the feet are
+  wiped in Ja'fari law), what breaks wudu (the Maliki rule on doubt after known purity), the Shafi'i school
+  (Ibn Khaldun's words on al-Nawawi now quoted), following no madhab ("a scholar he knows to be qualified"),
+  Zaydi and Ismaili fiqh (the Book only; the menstruation argument credited to al-Kafi), the Maturidi, Mu'tazili
+  and Ismaili creeds (no poet named, no unsourced claim on later theology, al-Musta'li marked as not yet
+  quoted), the Shia definition ("a designation", not "an explicit" one) and the Maliki commentary.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
   vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
   schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
   four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
+- Six new lessons on reciting aloud (Quranic sciences, new module "Reciting aloud (tajweed)"): what tajweed is and
+  whether it is a duty (Ibn al-Jazari, the views al-Shirazi reports, a modern editor, Ibn Taymiyya, al-Yazdi); the rules for n; the
+  rules for m, doubled letters and letters that merge; bouncing, heavy and thin letters; long vowels and their
+  lengths; and Hafs and Warsh compared. Quotes from Tuhfat al-Atfal with al-Dabba's notes, al-Muqaddima
+  al-Jazariyya, al-Nashr, al-Dani's al-Taysir and Hidayat al-Qari, each rule shown in a real verse, with 69 check
+  questions.
 - New lesson "Marriage and divorce" (Law): the guardian, witnesses, a father marrying off a daughter
   without her consent (including minors), temporary marriage and the triple divorce, in five schools, with
   two "You may have heard..." boxes and 14 check questions.
@@ -83,7 +122,13 @@ an APK on the GitHub Releases page.
   al-Qarafi, and the Twelver al-Tusi and Ibn Idris; three new book records.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
+### App
+- The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
+- Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
+  Arabic script. Reading passages open word by word and can hide their vowels.
+
 ### Build
+- `python3 tool/sync_main.py` merges `main` into a branch and joins the shared lists by itself.
 - A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
   dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
 - A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
@@ -104,6 +149,31 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Dark mode is darker and calmer: a subject's pages are nearly black with a hint of its colour, and the bar at the
+  top is a deeper shade. New switch in Settings > Reading, "True black in dark mode", for OLED and AMOLED screens.
+  It is on from the start when the app recognises such a screen from the phone's model. That check stays on the phone.
+- Problem reports are deleted for good 90 days after they were solved.
+- Groundwork for giving feedback on experimental options in test versions: answers wait on the phone and are sent in the
+  background, separate from problem reports (docs/REPORTS.md).
+- "Report a problem" in Settings, on the About page and at the end of every written lesson: the whole form is in the app, shows
+  exactly what is sent, and keeps the report on the phone when there is no internet.
+- When a problem you reported is solved, the app tells you the next time it opens, without an account or email address.
+- The About page offers the source code of your version as a direct download, and screens no longer name the site the
+  app is built on.
+- New: "Memorize the Quran" in Explore, and on My path once you start. Each day has three parts: recent revision, old
+  revision and a new portion. A new verse is read aloud, said with some words covered, then from memory, and joined to
+  the verses before. You mark your own slips, and those verses come back sooner. Includes tips, all 114 suras to read,
+  "I already know this sura", and settings for the size of a portion, the order, and the lines under the Arabic.
+- The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
+  how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
+- Test versions only: "Feedback on new options" in Settings, where you try things that are not decided yet and rate
+  them. The first two questions are about reward sounds and vibrations.
+- Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you
+  achieve something. Both are off until you switch them on, and both follow your phone's silent mode.
+
+- Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
+  recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
+  "Record yourself", and never judges the voice. The exercises that use it follow.
 - Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
   (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
   number; they are back in place. Word pages in about a dozen more verses coloured the word next to the

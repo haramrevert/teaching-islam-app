@@ -47,6 +47,15 @@ class LessonPlace {
   static Future<int> read(String lessonId) async =>
       (await SharedPreferences.getInstance()).getInt(_key(lessonId)) ?? 0;
 
+  /// Forgets the place in every lesson.
+  static Future<void> reset() async {
+    final p = await SharedPreferences.getInstance();
+    for (final key
+        in p.getKeys().where((k) => k.startsWith(_key(''))).toList()) {
+      await p.remove(key);
+    }
+  }
+
   static Future<void> write(String lessonId, int step) async {
     final p = await SharedPreferences.getInstance();
     if (step <= 0) {
@@ -65,7 +74,6 @@ class LessonBody extends StatefulWidget {
     required this.lessonId,
     required this.color,
     required this.blockData,
-    this.offerSteps = false,
     required this.head,
     required this.blocks,
     required this.tail,
@@ -73,10 +81,6 @@ class LessonBody extends StatefulWidget {
 
   final String lessonId;
   final Color color;
-
-  /// Offer "Lessons in steps" once, at the top: for a beginner who has not been
-  /// asked yet. The lesson screen decides who counts as a beginner.
-  final bool offerSteps;
 
   /// The visible blocks, parallel to [blocks].
   final List<Map<String, dynamic>> blockData;
@@ -122,14 +126,8 @@ class _LessonBodyState extends State<LessonBody> {
     final inSteps = prefs?.lessonSteps ?? false;
     final steps = lessonSteps(widget.blockData);
     if (!inSteps || steps.length < 2) {
-      final offer =
-          widget.offerSteps &&
-          prefs != null &&
-          !prefs.stepsOffered &&
-          steps.length >= 2;
       return SliverList.list(
         children: [
-          if (offer) _StepsOffer(prefs: prefs, color: widget.color),
           ...widget.head,
           for (final b in widget.blocks) ...b,
           ...widget.tail,
@@ -188,67 +186,6 @@ class _LessonBodyState extends State<LessonBody> {
           ...widget.tail,
         ],
       ],
-    );
-  }
-}
-
-/// A one-time card: try this lesson in short steps, or keep the whole page.
-class _StepsOffer extends StatelessWidget {
-  const _StepsOffer({required this.prefs, required this.color});
-
-  final ReadingPrefs prefs;
-  final Color color;
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = AppColors.of(context);
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: Material(
-        color: colors.card,
-        borderRadius: BorderRadius.circular(12),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                'Read in short steps?',
-                style: TextStyle(
-                  fontSize: 15,
-                  fontWeight: FontWeight.w700,
-                  color: colors.readable(color),
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                'Lessons can come in short parts with Next and Back, and open '
-                'again where you left off. You can change this later in '
-                'Settings > Reading.',
-                style: TextStyle(fontSize: 14, height: 1.4, color: colors.body),
-              ),
-              Wrap(
-                spacing: 8,
-                children: [
-                  TextButton(
-                    onPressed: () async {
-                      // Start at the top, where the first step begins.
-                      Scrollable.maybeOf(context)?.position.jumpTo(0);
-                      await prefs.setLessonSteps(true);
-                      await prefs.markStepsOffered();
-                    },
-                    child: const Text('Try steps'),
-                  ),
-                  TextButton(
-                    onPressed: prefs.markStepsOffered,
-                    child: const Text('Keep the whole page'),
-                  ),
-                ],
-              ),
-            ],
-          ),
-        ),
-      ),
     );
   }
 }

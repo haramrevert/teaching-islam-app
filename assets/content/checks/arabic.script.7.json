@@ -1,0 +1,237 @@
+{
+  "lesson": "arabic.script.7",
+  "questions": [
+    {
+      "id": "stop",
+      "prompt": "How is this word said when you stop on it?",
+      "arabic": "أَحَدٌ",
+      "options": [
+        "aḥad",
+        "aḥadu",
+        "aḥadun",
+        "aḥada"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "At a stop the last short vowel and the tanwin are dropped.",
+      "reveal": {
+        "arabic": "أَحَدٌ",
+        "transliteration": "aḥadun",
+        "translation": "one"
+      }
+    },
+    {
+      "id": "rahman",
+      "prompt": "How is this word said on its own?",
+      "arabic": "الرَّحْمَنِ",
+      "options": [
+        "ar-raḥmān",
+        "al-raḥman",
+        "ar-raḥman"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Rāʾ is a sun letter, and the long ā before the n is not written.",
+      "reveal": {
+        "arabic": "الرَّحْمَنِ",
+        "transliteration": "al-raḥmāni",
+        "translation": "the Merciful"
+      }
+    },
+    {
+      "id": "basmala",
+      "kind": "match",
+      "prompt": "Match each word of the basmala with its meaning.",
+      "pairs": [
+        [
+          "بِسْمِ",
+          "in the name"
+        ],
+        [
+          "اللَّهِ",
+          "of God"
+        ],
+        [
+          "الرَّحْمَنِ",
+          "the Merciful"
+        ],
+        [
+          "الرَّحِيمِ",
+          "the Compassionate"
+        ]
+      ],
+      "explain": "In the name of God, the Merciful, the Compassionate."
+    },
+    {
+      "id": "order-basmala",
+      "kind": "build",
+      "prompt": "Put the basmala in order.",
+      "tiles": [
+        "بِسْمِ",
+        "اللَّهِ",
+        "الرَّحْمَنِ",
+        "الرَّحِيمِ"
+      ],
+      "joiner": " ",
+      "explain": "In the name of God, the Merciful, the Compassionate.",
+      "reveal": {
+        "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "transliteration": "bi-smi llāhi l-raḥmāni l-raḥīm",
+        "translation": "In the name of God, the Merciful, the Compassionate."
+      }
+    },
+    {
+      "id": "order-1121",
+      "kind": "build",
+      "prompt": "Put the first verse of sura 112 in order.",
+      "tiles": [
+        "قُلْ",
+        "هُوَ",
+        "اللَّهُ",
+        "أَحَدٌ"
+      ],
+      "joiner": " ",
+      "explain": "Say: He is God, One.",
+      "reveal": {
+        "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+        "transliteration": "qul huwa llāhu aḥad",
+        "translation": "Say: He is God, One."
+      }
+    },
+    {
+      "id": "order-1123",
+      "kind": "build",
+      "prompt": "Put the third verse of sura 112 in order.",
+      "tiles": [
+        "لَمْ",
+        "يَلِدْ",
+        "وَلَمْ",
+        "يُولَدْ"
+      ],
+      "extra": [
+        "لَهُ"
+      ],
+      "joiner": " ",
+      "explain": "He did not beget, and He was not begotten.",
+      "reveal": {
+        "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+        "transliteration": "lam yalid wa-lam yūlad",
+        "translation": "He did not beget, and He was not begotten."
+      }
+    },
+    {
+      "id": "novowels",
+      "prompt": "The same word without its vowel marks. Which one is it?",
+      "arabic": "الله",
+      "options": [
+        "Allāhu, God",
+        "lahu, to him",
+        "al-ṣamadu, the one all turn to",
+        "huwa, he"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "You know the word by its shape: alif, two lāms, hāʾ."
+    },
+    {
+      "id": "novowels2",
+      "prompt": "A word from sura 112 without vowel marks. What does it mean?",
+      "arabic": "قل",
+      "options": [
+        "say!",
+        "one",
+        "he",
+        "to him"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "qul, the word that opens the sura."
+    },
+    {
+      "id": "lam",
+      "prompt": "What does this word do in verse 3?",
+      "arabic": "لَمْ",
+      "options": [
+        "It says that something did not happen",
+        "It asks a question",
+        "It means \"to him\"",
+        "It means \"and\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lam yalid: he did not beget.",
+      "reveal": {
+        "arabic": "لَمْ",
+        "transliteration": "lam",
+        "translation": "did not"
+      }
+    },
+    {
+      "id": "ikhlas",
+      "kind": "match",
+      "prompt": "Match each word of sura 112 with its meaning.",
+      "pairs": [
+        [
+          "قُلْ",
+          "say!"
+        ],
+        [
+          "هُوَ",
+          "he, it is"
+        ],
+        [
+          "أَحَدٌ",
+          "one"
+        ],
+        [
+          "لَهُ",
+          "to him"
+        ],
+        [
+          "كُفُوًا",
+          "equal, comparable"
+        ]
+      ],
+      "explain": "Say; he; one; to him; comparable."
+    },
+    {
+      "id": "read-yulad",
+      "prompt": "How is this word read?",
+      "arabic": "يُولَدْ",
+      "options": [
+        "yūlad",
+        "yalid",
+        "yūlid",
+        "yawlad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "u with wāw is a long ū.",
+      "reveal": {
+        "arabic": "يُولَدْ",
+        "transliteration": "yūlad",
+        "translation": "was he begotten"
+      }
+    },
+    {
+      "id": "how-many",
+      "prompt": "Before how many of the 114 suras does the basmala stand?",
+      "options": [
+        "113",
+        "All 114",
+        "Only the first",
+        "29"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is missing at the head of sura 9."
+    }
+  ]
+}

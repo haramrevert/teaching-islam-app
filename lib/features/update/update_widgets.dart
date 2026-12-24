@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../screens/settings_screen.dart' show appVersion;
+import '../experiments/experiments_screen.dart';
 import 'update_service.dart';
 
 /// Shows the update offer, then downloads the APK and opens Android's installer.
@@ -16,6 +17,7 @@ Future<void> showUpdateDialog(BuildContext context, AvailableUpdate update) =>
 /// Checks at launch (at most every 4 hours) and, when a newer build exists, offers it in a
 /// message at the bottom of the screen.
 Future<void> offerUpdateIfAny(BuildContext context) async {
+  await UpdateService.removeInstalledUpdates();
   final update = await UpdateService.autoCheck();
   if (update == null || !context.mounted) return;
   ScaffoldMessenger.of(context).showSnackBar(
@@ -58,13 +60,13 @@ class _UpdateDialogState extends State<UpdateDialog> {
       });
       _path = path;
       await _install();
-    } on Object catch (e) {
+    } on Object {
       if (!mounted) return;
       setState(() {
         _step = _Step.failed;
         _error =
             'The download did not finish. Check your internet connection '
-            'and try again.\n\n($e)';
+            'and try again.';
       });
     }
   }
@@ -220,7 +222,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
       messenger.showSnackBar(
         const SnackBar(
           content: Text(
-            'Could not reach GitHub. Check your internet connection.',
+            'Could not look for updates. Check your internet connection.',
           ),
         ),
       );
@@ -235,9 +237,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
       return const ListTile(
         leading: Icon(Icons.system_update_outlined),
         title: Text('Updates'),
-        subtitle: Text(
-          'Only builds downloaded from GitHub can update themselves.',
-        ),
+        subtitle: Text('This copy of the app cannot update itself.'),
       );
     }
     return Column(
@@ -283,6 +283,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
                   unawaited(UpdateService.setTestBuilds(v));
                 },
         ),
+        if (_test ?? false) const ExperimentsTile(),
       ],
     );
   }
