@@ -178,6 +178,9 @@ class SearchIndex {
       }
       phrase(b['phrase']);
       phrase(b['text']);
+      for (final w in (b['words'] as List?) ?? const []) {
+        phrase(w);
+      }
       for (final p in (b['positions'] as List?) ?? const []) {
         final m = p as Map<String, dynamic>;
         add([m['position']]);

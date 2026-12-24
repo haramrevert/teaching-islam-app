@@ -1,0 +1,276 @@
+{
+  "kind": "lesson",
+  "id": "arabic.script.6",
+  "section": "arabic",
+  "module": "script",
+  "order": 6,
+  "stage": "sources",
+  "title": "\"The\" and the joining hamza",
+  "summary": "How al- changes its sound before half the letters, and why some first letters vanish when you read on.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "**al-** (\"the\") is always written the same way, but it is said in two ways."
+    },
+    {
+      "type": "text",
+      "markdown": "## Moon letters: the l is heard\n\nBefore fourteen letters the l is said as written. They are called moon letters, after the word for moon."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "الْقَمَرُ",
+          "transliteration": "al-qamaru",
+          "translation": "the moon",
+          "ref": "54:1"
+        },
+        {
+          "arabic": "الْكِتَابُ",
+          "transliteration": "al-kitābu",
+          "translation": "the book",
+          "ref": "2:2"
+        },
+        {
+          "arabic": "الْفَلَقِ",
+          "transliteration": "al-falaqi",
+          "translation": "the daybreak",
+          "ref": "113:1"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Sun letters: the l disappears\n\nBefore the other fourteen the l is not said. The letter after it is doubled instead, and carries a shadda. They are called sun letters, after the word for sun. This app keeps writing al-, so that you can see the word; you say what the shadda tells you."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "الشَّمْسُ",
+          "transliteration": "al-shamsu",
+          "translation": "the sun",
+          "note": "said ash-shamsu",
+          "ref": "55:5"
+        },
+        {
+          "arabic": "السَّاعَةُ",
+          "transliteration": "al-sāʿatu",
+          "translation": "the hour",
+          "note": "said as-sāʿatu",
+          "ref": "54:1"
+        },
+        {
+          "arabic": "النَّاسِ",
+          "transliteration": "al-nāsi",
+          "translation": "people, mankind",
+          "note": "said an-nāsi",
+          "ref": "114:2"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Hamalawi (d. 1351 AH) states the rule in his handbook on word forms:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "146",
+          "url": "https://shamela.ws/book/11243/162",
+          "quote": "فالوجوب فى لام التعريف مع أحد الحروف الشمسية",
+          "quoteTranslation": "[Merging one letter into the next] is obligatory for the lām of \"the\" with one of the sun letters."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "These are the fourteen sun letters. Say them one after another: you make each of them with the front of the tongue, as you do the l."
+    },
+    {
+      "type": "letters",
+      "grid": true,
+      "letters": [
+        {
+          "letter": "ت",
+          "name": "tāʾ",
+          "transliteration": "t",
+          "sound": "As in \"ten\", with the tongue on the back of the upper teeth."
+        },
+        {
+          "letter": "ث",
+          "name": "thāʾ",
+          "transliteration": "th",
+          "sound": "As in \"think\", never as in \"this\"."
+        },
+        {
+          "letter": "د",
+          "name": "dāl",
+          "transliteration": "d",
+          "sound": "As in \"day\", with the tongue on the back of the upper teeth.",
+          "joins": false
+        },
+        {
+          "letter": "ذ",
+          "name": "dhāl",
+          "transliteration": "dh",
+          "sound": "As the th in \"this\".",
+          "joins": false
+        },
+        {
+          "letter": "ر",
+          "name": "rāʾ",
+          "transliteration": "r",
+          "sound": "A tapped or rolled r, as in Spanish or Italian.",
+          "joins": false
+        },
+        {
+          "letter": "ز",
+          "name": "zāy",
+          "transliteration": "z",
+          "sound": "As in \"zoo\".",
+          "joins": false
+        },
+        {
+          "letter": "س",
+          "name": "sīn",
+          "transliteration": "s",
+          "sound": "As in \"sun\"."
+        },
+        {
+          "letter": "ش",
+          "name": "shīn",
+          "transliteration": "sh",
+          "sound": "As in \"ship\"."
+        },
+        {
+          "letter": "ص",
+          "name": "ṣād",
+          "transliteration": "ṣ",
+          "sound": "A heavy s: say s with the back of the tongue raised."
+        },
+        {
+          "letter": "ض",
+          "name": "ḍād",
+          "transliteration": "ḍ",
+          "sound": "A heavy d: say d with the back of the tongue raised."
+        },
+        {
+          "letter": "ط",
+          "name": "ṭāʾ",
+          "transliteration": "ṭ",
+          "sound": "A heavy t: say t with the back of the tongue raised."
+        },
+        {
+          "letter": "ظ",
+          "name": "ẓāʾ",
+          "transliteration": "ẓ",
+          "sound": "A heavy dh: say the th of \"this\" with the back of the tongue raised."
+        },
+        {
+          "letter": "ل",
+          "name": "lām",
+          "transliteration": "l",
+          "sound": "As in \"leaf\"."
+        },
+        {
+          "letter": "ن",
+          "name": "nūn",
+          "transliteration": "n",
+          "sound": "As in \"noon\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The joining hamza\n\nThe alif of al- only helps you to start. After a vowel it is written but not said. The same goes for the first alif of *ibn* (son), *ism* (name) and many verbs. A hamza sign on the alif means the opposite: that one is always said."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَالشَّمْسِ",
+          "transliteration": "wa-l-shamsi",
+          "translation": "by the sun",
+          "note": "wa- + al-: the alif is silent",
+          "ref": "91:1"
+        },
+        {
+          "arabic": "وَانْشَقَّ",
+          "transliteration": "wa-nshaqqa",
+          "translation": "and it split",
+          "note": "wa- + inshaqqa",
+          "ref": "54:1"
+        },
+        {
+          "arabic": "اقْتَرَبَتِ",
+          "transliteration": "iqtarabati",
+          "translation": "it has drawn near",
+          "note": "at the start the i is said",
+          "ref": "54:1"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The same author defines it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "120",
+          "url": "https://shamela.ws/book/11243/127",
+          "quote": "هي التى يُتوصل بها إلى النطق بالساكن، وتسقط عند وصل الكلمة بما قبلها",
+          "quoteTranslation": "It is the one by which one gets to say a letter without a vowel, and it drops when the word is joined to what is before it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## A long ā that is not written\n\nA few very common words have a long ā that ordinary spelling leaves out. Copies of the Quran often show it with a tiny upright alif above the letter. Learn these by heart."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "ذَلِكَ",
+          "transliteration": "dhālika",
+          "translation": "that",
+          "ref": "2:2"
+        },
+        {
+          "arabic": "هَذَا",
+          "transliteration": "hādhā",
+          "translation": "this",
+          "ref": "2:25"
+        },
+        {
+          "arabic": "الرَّحْمَنِ",
+          "transliteration": "al-raḥmāni",
+          "translation": "the Merciful",
+          "ref": "1:1"
+        },
+        {
+          "arabic": "وَإِلَهُكُمْ",
+          "transliteration": "wa-ilāhukum",
+          "translation": "and your god",
+          "ref": "2:163"
+        },
+        {
+          "arabic": "أُولَئِكَ",
+          "transliteration": "ulāʾika",
+          "translation": "those",
+          "note": "the wāw is written but not said",
+          "ref": "2:5"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The Arabic text of the Quran in the app uses ordinary modern spelling. Printed copies of the Quran use an older spelling with extra signs, which this lesson only mentions."
+    ]
+  }
+}
