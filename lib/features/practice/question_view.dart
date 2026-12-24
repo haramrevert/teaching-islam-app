@@ -199,7 +199,10 @@ class _QuestionViewState extends State<QuestionView> {
                   if (!right && q.arabicOptions)
                     for (final i in q.answers.toList()..sort())
                       ArabicText(q.options[i], fontSize: 24, height: 1.8),
-                  if (!right && q.kind == QuestionKind.build)
+                  // The reveal below shows the whole word again, if there is one.
+                  if (!right &&
+                      q.kind == QuestionKind.build &&
+                      q.reveal?['arabic'] != q.target)
                     ArabicText(q.target!, fontSize: 24, height: 1.8),
                   if (q.explain != null) ...[
                     const SizedBox(height: 6),

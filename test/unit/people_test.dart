@@ -38,6 +38,7 @@ void main() {
   test('a different person with a similar name is not marked', () {
     for (final text in [
       'Umar ibn Abd al-Aziz',
+      'Ibn Kathir of Mecca, one of the seven readers',
       'Abu Bakr al-Jassas',
       "Abu Musa al-Ash'ari",
       'Nasir al-Din al-Tusi',

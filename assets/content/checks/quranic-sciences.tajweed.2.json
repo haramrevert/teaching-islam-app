@@ -1,0 +1,214 @@
+{
+  "lesson": "quranic-sciences.tajweed.2",
+  "questions": [
+    {
+      "id": "how-many",
+      "prompt": "How many rulings does the poem give for n without a vowel and tanwin?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Six"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Clear, merged, turned and hidden.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "four rulings"
+      }
+    },
+    {
+      "id": "throat",
+      "prompt": "Before which letters is the n said clearly?",
+      "options": [
+        "The six letters of the throat",
+        "The letters of the lips",
+        "All letters with dots",
+        "Only before n"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The poem names hamza, h, 'ayn, ha', ghayn and kha'.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "letters of the throat"
+      }
+    },
+    {
+      "id": "yarmalun",
+      "prompt": "Into how many letters is the n merged?",
+      "options": [
+        "One",
+        "Six",
+        "Ten",
+        "Fifteen"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The poem collects the six in the word \"yarmalun\".",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "merging into six"
+      }
+    },
+    {
+      "id": "yanmu",
+      "prompt": "Which letters take the n in WITH a sound held in the nose?",
+      "options": [
+        "y, n, m and w",
+        "l and r",
+        "b only",
+        "The throat letters"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They are the letters of the word \"yanmu\".",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "yanmu"
+      }
+    },
+    {
+      "id": "l-and-r",
+      "prompt": "What happens to n before l or r?",
+      "options": [
+        "It is merged, without the sound in the nose",
+        "It is said clearly",
+        "It becomes m",
+        "It is hidden"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This is the second kind of merging in the poem.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "into l and r"
+      }
+    },
+    {
+      "id": "one-doubled",
+      "prompt": "How does al-Dabba' describe the result of merging?",
+      "options": [
+        "Two letters become like one doubled letter",
+        "The first letter gets a vowel",
+        "Both letters disappear",
+        "The second letter becomes silent"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The letter without a vowel and the one with a vowel are said as one doubled letter.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "one doubled letter"
+      }
+    },
+    {
+      "id": "dunya",
+      "prompt": "Why is the n of \"dunya\" not merged into the y?",
+      "options": [
+        "Because both stand in one word",
+        "Because y is a throat letter",
+        "Because the n has a vowel",
+        "Because it is a name"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The poem names \"dunya\" and \"sinwan\" as its examples.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "in one word"
+      }
+    },
+    {
+      "id": "before-b",
+      "prompt": "What does n become before b?",
+      "options": [
+        "m",
+        "l",
+        "w",
+        "It disappears"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The poem calls it turning, with the sound in the nose.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "before b, into m"
+      }
+    },
+    {
+      "id": "ikhfa",
+      "prompt": "What is hiding (ikhfa)?",
+      "options": [
+        "A state between clear and merged",
+        "Not saying the letter at all",
+        "Whispering the whole word",
+        "Doubling the next letter"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Dabba' adds that the sound in the nose remains and that nothing is doubled.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "between clear and merged"
+      }
+    },
+    {
+      "id": "fifteen",
+      "prompt": "Before how many letters is the n hidden?",
+      "options": [
+        "Four",
+        "Six",
+        "Ten",
+        "Fifteen"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The poem says \"five after ten\" and puts them into one line.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "five after ten"
+      }
+    },
+    {
+      "id": "khalaf",
+      "prompt": "In al-Dani's comparison, at which letters did the readers disagree?",
+      "options": [
+        "y and w",
+        "l and r",
+        "m and n",
+        "The throat letters"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Khalaf merges into those two without the sound in the nose. The others keep it.",
+      "ref": {
+        "block": 26,
+        "source": 0,
+        "find": "disagreed at y and w"
+      }
+    }
+  ]
+}
