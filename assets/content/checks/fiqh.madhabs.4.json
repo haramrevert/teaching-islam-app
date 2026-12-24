@@ -2,41 +2,233 @@
   "lesson": "fiqh.madhabs.4",
   "questions": [
     {
-      "id": "few",
-      "prompt": "Why, according to Ibn Khaldun, did the Hanbali school have few followers in his day?",
+      "id": "two-jugs",
+      "prompt": "A traveller cannot tell which of his two jugs is clean. A Hanbali book says he must pour both away before using dust, and also says he need not. Where do the two answers come from?",
       "options": [
-        "It stays far from independent reasoning and rests on supporting one report with another",
-        "Its books were lost",
-        "Rulers banned it everywhere",
-        "It accepted only the practice of Medina"
+        "Both are reports from Ahmad ibn Hanbal",
+        "One is from Ahmad, the other from Malik",
+        "The book was copied wrongly",
+        "One is for summer, one for winter"
       ],
       "answers": [
         0
       ],
-      "explain": "This is Ibn Khaldun's description of his own time and region, not a ranking. He says most Hanbalis were in Syria and Iraq.",
-      "ref": {
-        "block": 0,
-        "source": 1,
-        "find": "فمقلده قليل"
-      }
-    },
-    {
-      "id": "ahmad",
-      "prompt": "What was Ahmad ibn Hanbal best known as?",
-      "options": [
-        "A hadith scholar",
-        "A judge of the Fatimid state",
-        "A philosopher",
-        "A Quran reciter of Kufa"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "Ibn Khaldun calls him one of the foremost hadith scholars.",
+      "explain": "Hanbali books call this \"two reports\": two answers passed on from Ahmad to the same question.",
       "ref": {
         "block": 0,
         "source": 0,
-        "find": "المحدثين"
+        "find": "There are two reports on this"
+      }
+    },
+    {
+      "id": "not-ranking",
+      "prompt": "Ibn Khaldun writes that Ahmad's followers are few. What does this sentence describe?",
+      "options": [
+        "The number of Hanbalis he saw in his own time and region",
+        "The number of Hanbalis in the world today",
+        "Which of the four schools is the best",
+        "A complaint made by Ahmad himself"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He wrote in the late 1300s and adds where most of them lived: Syria and Iraq. It is a remark about numbers, not a judgement on the school's worth.",
+      "ref": {
+        "block": 1,
+        "source": 1,
+        "find": "his followers are few"
+      }
+    },
+    {
+      "id": "reports-analogy",
+      "prompt": "What does Ibn Khaldun say Hanbalis lean on when they derive a ruling?",
+      "options": [
+        "The Sunna and hadith, rather than analogy, as far as possible",
+        "Analogy, rather than hadith, as far as possible",
+        "The practice of Medina alone",
+        "The orders of the caliph"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that they incline to hadith \"rather than to analogy, as far as possible\". \"As far as possible\" leaves room for analogy.",
+      "ref": {
+        "block": 1,
+        "source": 1,
+        "find": "rather than to analogy, as far as possible"
+      }
+    },
+    {
+      "id": "forced",
+      "prompt": "Yahya ibn Ma'in said he had been forced to give in to the caliph's men. Why did Ahmad not accept this?",
+      "options": [
+        "Yahya had been threatened, not beaten",
+        "Yahya had never been questioned",
+        "Yahya had left Islam for good",
+        "Yahya had written a law book"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Yahya pointed to the Companion 'Ammar. Ahmad answered that 'Ammar was beaten, while these men were only told that they would be.",
+      "ref": {
+        "block": 4,
+        "source": 1,
+        "find": "we want to beat you"
+      }
+    },
+    {
+      "id": "taken-back",
+      "prompt": "What did Ahmad say when he heard that al-Kawsaj was passing on his answers in Khurasan?",
+      "options": [
+        "\"I have taken all of that back\"",
+        "\"Make as many copies as you can\"",
+        "\"Send them to al-Shafi'i\"",
+        "\"Sell them only to judges\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ahmad did not like to see his opinions written down. By another report al-Kawsaj then walked to Baghdad with them, and Ahmad confirmed them again.",
+      "ref": {
+        "block": 5,
+        "source": 1,
+        "find": "I have taken all of that back"
+      }
+    },
+    {
+      "id": "khallal",
+      "prompt": "What did Abu Bakr al-Khallal do for the Hanbali school?",
+      "options": [
+        "He travelled to collect Ahmad's answers and put them in order",
+        "He taught Ahmad hadith in Medina",
+        "He burned the books of the school",
+        "He led the caliph's questioning of scholars"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Dhahabi says that Ahmad had no independent school before him.",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "Before him the imam had no independent school"
+      }
+    },
+    {
+      "id": "analogy-case",
+      "prompt": "A judge has a clear hadith on a case, but his analogy points the other way. What does Abu Ya'la take Ahmad to say?",
+      "options": [
+        "Analogy may not be used against the Sunna",
+        "Analogy always wins",
+        "The judge must never use analogy at all",
+        "The judge should ask for a new hadith"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ahmad also said that nobody can do without analogy. So Abu Ya'la reads the warning as aimed at analogy that opposes the Sunna.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "in opposition to the Sunna"
+      }
+    },
+    {
+      "id": "tabari",
+      "prompt": "Why did al-Tabari leave Ahmad out of his book on the disagreements of the jurists?",
+      "options": [
+        "He said Ahmad was a hadith scholar, not a jurist",
+        "He had never heard of Ahmad",
+        "The caliph had forbidden the name",
+        "Ahmad had asked him to"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This angered the Hanbalis of Baghdad. Later the Hanbali Ibn 'Aqil called the claim \"the height of ignorance\" and gave examples of Ahmad's rulings.",
+      "ref": {
+        "block": 9,
+        "source": 1,
+        "find": "He was only a hadith scholar"
+      }
+    },
+    {
+      "id": "which-book",
+      "prompt": "You read in Ibn Qudama's al-Muqni' that a question is disputed in the school, and he does not say which view is correct. Which later book was written to answer exactly this?",
+      "options": [
+        "al-Insaf by al-Mardawi",
+        "al-Risala by al-Shafi'i",
+        "The Muqaddima by Ibn Khaldun",
+        "The Musnad by Ahmad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Mardawi writes that readers of al-Muqni' could not tell the weak from the sound, and that he wants to show what is correct in the school.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "cannot tell the weak from the sound"
+      }
+    },
+    {
+      "id": "follower-case",
+      "prompt": "A Hanbali scholar who can derive rulings himself chooses the less common of two reports from Ahmad, because he finds its evidence better. Is he still a Hanbali, according to Ibn al-Jawzi?",
+      "options": [
+        "Yes, because he agrees with most of what Ahmad said",
+        "No, he must follow the first report",
+        "No, he has founded a new school",
+        "Only if the caliph approves"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn al-Jawzi says such a scholar follows the proof. Sometimes he even chooses something that is not in the school at all.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "he inclines to most of what he said"
+      }
+    },
+    {
+      "id": "ibn-taymiyya",
+      "prompt": "What does the Hanbali Ibn Rajab report about Ibn Taymiyya?",
+      "options": [
+        "Many scholars disliked it when he stood alone with some views",
+        "Some Hanbali judges barred him from giving fatwas on some questions",
+        "He became chief judge of Baghdad",
+        "He gave up all of his views before the sultan"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Ibn Rajab admires him and still reports both. Ibn Taymiyya went on giving fatwas by word of mouth and died in the citadel of Damascus.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "some of the just judges"
+      }
+    },
+    {
+      "id": "decree",
+      "prompt": "The caliph al-Radi's decree says the Hanbalis picture God in human shape. How should you read this sentence?",
+      "options": [
+        "As an accusation by an opponent in power",
+        "As a quote from Ahmad ibn Hanbal",
+        "As the Hanbalis' own creed",
+        "As a ruling of Ibn Qudama"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The decree threatens them with sword and fire. It shows what they were accused of, not how they explained their belief.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "in the likeness of the Lord"
       }
     }
   ]

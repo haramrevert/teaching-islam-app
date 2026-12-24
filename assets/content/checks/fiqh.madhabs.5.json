@@ -22,7 +22,7 @@
     },
     {
       "id": "answers",
-      "prompt": "Must someone who is not a mujtahid keep to one established school? What do Ibn al-Qayyim and Ibn Rajab answer?",
+      "prompt": "Must someone who is not a mujtahid stay within the four schools? What do Ibn al-Qayyim and Ibn Rajab answer?",
       "options": [
         "Ibn al-Qayyim: no. Ibn Rajab: yes.",
         "Ibn al-Qayyim: yes. Ibn Rajab: no.",
@@ -34,7 +34,7 @@
       ],
       "explain": "Both are Hanbalis of the 1300s. Ibn al-Qayyim argues from obligation (only God and the Prophet make something binding); Ibn Rajab argues from the common good.",
       "ref": {
-        "block": 11,
+        "block": 13,
         "position": 1,
         "source": 0,
         "find": "لا يسعه"
@@ -54,9 +54,178 @@
       ],
       "explain": "He says the Companions gathered people on one harf of the Quran and stopped the others, for the common good; law, he argues, is the same.",
       "ref": {
-        "block": 9,
+        "block": 10,
         "source": 0,
         "find": "حرف واحد"
+      }
+    },
+    {
+      "id": "taqlid-term",
+      "prompt": "What does taqlid mean in this debate?",
+      "options": [
+        "Following a scholar's ruling without knowing his evidence",
+        "Working out a ruling oneself from the Quran and hadith",
+        "Collecting the evidence of all four schools on a question",
+        "Rejecting every ruling that comes from a later scholar"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Taqlid is relying on a scholar whose evidence you do not know. Working out rulings for oneself is the task of a mujtahid."
+    },
+    {
+      "id": "tamadhhub-term",
+      "prompt": "What does tamadhhub mean?",
+      "options": [
+        "Adopting one school and keeping to it",
+        "Taking a ruling from any school",
+        "Founding a new school of law",
+        "Reaching the rank of ijtihad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The question in the debate is whether a layperson must do this. Ibn al-Qayyim says he need not.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "adopt one of the known schools"
+      }
+    },
+    {
+      "id": "forbidden-kinds",
+      "prompt": "Which of these does Ibn al-Qayyim count as forbidden taqlid?",
+      "options": [
+        "Following one's forefathers and ignoring revelation",
+        "Following someone not known to be qualified",
+        "Following a view after the evidence is clear against it",
+        "Following someone more learned after doing one's utmost"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Ibn al-Qayyim lists three forbidden kinds. Following a more learned person after doing one's utmost is, for him, praiseworthy.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "The first: turning away from what God revealed"
+      }
+    },
+    {
+      "id": "utmost",
+      "prompt": "Someone does his utmost to follow revelation, but part of it stays hidden from him. He follows a more learned person in that part. What does Ibn al-Qayyim say of him?",
+      "options": [
+        "He is praiseworthy and rewarded",
+        "He is blameworthy and sinful",
+        "He is excused but not rewarded",
+        "He has reached the rank of ijtihad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn al-Qayyim does not ban taqlid outright. He calls this case \"praiseworthy, not blameworthy; rewarded, not sinful\".",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "praiseworthy, not blameworthy"
+      }
+    },
+    {
+      "id": "layperson",
+      "prompt": "Why does Ibn al-Qayyim say that a layperson has no school, even if he adopts one?",
+      "options": [
+        "A school belongs only to those who can reason from evidence or have studied its books",
+        "A school belongs only to the students of its founder",
+        "A layperson may not follow any scholar at all",
+        "A layperson must first study all four schools"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn al-Qayyim says a school needs some capacity for reasoning from evidence, or at least having read a book of its rulings and knowing its imam's fatwas. Calling oneself \"a Shafi'i\" is not enough.",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "The layperson has no school"
+      }
+    },
+    {
+      "id": "preserved",
+      "prompt": "How did God preserve the religion, according to Ibn Rajab?",
+      "options": [
+        "By setting up imams whose knowledge was agreed upon",
+        "By making every believer able to work out rulings",
+        "By leaving each city to follow its own practice",
+        "By sending down a written code of all rulings"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Rajab says people came to rely on these imams for fatwas and rulings. He concludes that whoever has not reached ijtihad has no option but to follow them.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "setting up for people imams"
+      }
+    },
+    {
+      "id": "claimants",
+      "prompt": "What does Ibn Rajab say about people who claim to have reached the rank of ijtihad?",
+      "options": [
+        "Some claims are evidently true, others are rejected",
+        "All such claims are rejected as false",
+        "All such claims must be accepted",
+        "Only the Companions could make such a claim"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Rajab allows it for those whose claim is evidently true. So the lesson notes that neither he nor Ibn al-Qayyim denies that a real mujtahid may reason for himself.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "the truth of their claim is evident"
+      }
+    },
+    {
+      "id": "which-mufti",
+      "prompt": "Two muftis live in a town. A shopkeeper has heard that one of them is more learned and more pious. He wants to ask the other, who always gives the easier answer. What does Ibn al-Qayyim say?",
+      "options": [
+        "He must look for the more learned and pious mufti",
+        "He may choose the easier one, since no school binds him",
+        "He may ask neither, since taqlid is always forbidden",
+        "He must first join one of the four schools"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "No school binds him, but he must do his best to find the most learned and most pious mufti, and he may not hunt for easy rulings.",
+      "ref": {
+        "block": 7,
+        "source": 3,
+        "find": "The sound one is that he must"
+      }
+    },
+    {
+      "id": "other-imam",
+      "prompt": "Why does Ibn Rajab keep ordinary people from following a great imam outside the four?",
+      "options": [
+        "His school was not fixed, so words may be wrongly ascribed to him",
+        "He was not from Medina",
+        "He never memorised the Quran",
+        "He wrote his books in Persian"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The other schools did not become well known or get fixed and defended as the four did. If one had been preserved just as well, he would treat it differently, but he knows of none.",
+      "ref": {
+        "block": 11,
+        "source": 1,
+        "find": "something is ascribed to them that they did not say"
       }
     }
   ]

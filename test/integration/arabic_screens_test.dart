@@ -85,6 +85,25 @@ void main() {
     expect(arabic('بِنَا'), findsOneWidget);
   });
 
+  testWidgets('the right word stands there once when its meaning follows', (
+    tester,
+  ) async {
+    await show(tester, {
+      ...build,
+      'reveal': {
+        'arabic': 'بِنَا',
+        'transliteration': 'binā',
+        'translation': 'with us',
+      },
+    });
+    await tester.tap(arabic('تَ'));
+    await tester.pump();
+    await tester.tap(find.text('Check'));
+    await tester.pump();
+    expect(arabic('بِنَا'), findsOneWidget);
+    expect(find.text('with us'), findsOneWidget);
+  });
+
   group('matching', () {
     const match = {
       'kind': 'match',

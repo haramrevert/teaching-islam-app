@@ -59,6 +59,89 @@
         "source": 0,
         "find": "رواة حديثنا"
       }
+    },
+    {
+      "id": "ghayba",
+      "prompt": "Why can Twelver Shia Muslims not put their questions to an imam directly, according to Twelver law?",
+      "options": [
+        "The twelfth imam is in occultation",
+        "The twelfth imam forbade all questions",
+        "The caliph's judges took the imam's place",
+        "The imams left no teaching on law"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Arabic term for occultation is ghayba. The school's answer is to ask the scholars who know the imams' teaching."
+    },
+    {
+      "id": "arbiter",
+      "prompt": "In al-Kafi, Ja'far al-Sadiq describes whom his followers should accept as arbiter. What must he have done?",
+      "options": [
+        "Narrated the imams' hadith",
+        "Studied what they hold lawful and forbidden",
+        "Come to know their rulings",
+        "Been appointed judge by the caliph"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Ja'far tells his followers not to take disputes to the caliph's judges. They should go to someone of their own who knows the imams' rulings.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "whoever among you has narrated our hadith"
+      }
+    },
+    {
+      "id": "marja-term",
+      "prompt": "What is a marja' al-taqlid?",
+      "options": [
+        "The mujtahid whom a believer follows",
+        "The handbook that a believer owns",
+        "The judge whom a caliph appoints",
+        "The letter of the twelfth imam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The term means \"source of emulation\". A mujtahid is a scholar qualified to derive rulings from the sources."
+    },
+    {
+      "id": "risala",
+      "prompt": "What is a risala 'amaliyya?",
+      "options": [
+        "A mujtahid's handbook of rulings",
+        "A letter from the twelfth imam",
+        "A collection of early hadith",
+        "A licence to act as a judge"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Modern Twelver mujtahids each publish one for their followers. The lesson quotes al-Sistani's Minhaj al-Salihin, which opens with the rule on taqlid."
+    },
+    {
+      "id": "older-reports",
+      "prompt": "What does the lesson note about the two older reports, from al-Kafi and Kamal al-Din?",
+      "options": [
+        "Neither names one mujtahid to follow in everything",
+        "Both name one mujtahid to follow in everything",
+        "Both tell people to go to the caliph's judges",
+        "Neither mentions the narrators of hadith"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The reports speak of judging disputes and of \"events that occur\". The lesson says it does not yet cover how the later rule was built on them.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "refer in them to the narrators of our hadith"
+      }
     }
   ]
 }

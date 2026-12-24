@@ -15,9 +15,68 @@
       ],
       "explain": "Ibn Khaldun names Abu Hanifa as the imam of the people of Iraq, in whom their teachings settled.",
       "ref": {
-        "block": 0,
+        "block": 1,
         "source": 0,
         "find": "أهل الرأي والقياس"
+      }
+    },
+    {
+      "id": "judge",
+      "prompt": "Ibn Hubayra wanted Abu Hanifa as judge of Kufa and had him whipped. What did Abu Hanifa do?",
+      "options": [
+        "He kept refusing the post",
+        "He took the post after the first ten lashes",
+        "He named his pupil Abu Yusuf instead",
+        "He left Iraq for Medina"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "By the report in al-Khatib's history he was given ten lashes a day, a hundred and ten in all, while he kept refusing.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "while he kept refusing"
+      }
+    },
+    {
+      "id": "dhahabi",
+      "prompt": "How does al-Dhahabi explain Abu Hanifa's mistakes in hadith?",
+      "options": [
+        "His energy went to the Quran and the law, not to fixing wordings and chains",
+        "He invented hadiths to win arguments",
+        "He never heard a hadith from anyone",
+        "His pupils changed his words after his death"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Dhahabi says that whoever gives himself to one field falls short in another, and that Abu Hanifa was too noble to lie.",
+      "ref": {
+        "block": 10,
+        "source": 1,
+        "find": "His energy went to the Quran and the law"
+      }
+    },
+    {
+      "id": "maliki-verdict",
+      "prompt": "Which two things does the Maliki Ibn 'Abd al-Barr say about the quarrel?",
+      "options": [
+        "The people of hadith went too far in blaming Abu Hanifa",
+        "Abu Hanifa and his companions went too far in answering imagined cases by opinion",
+        "Abu Hanifa never set a hadith aside",
+        "No scholar but Abu Hanifa ever read a text differently"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "He faults both sides. He adds that every scholar has set some text aside, but that Abu Hanifa did much of it and others a little.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "went too far in setting up imagined cases"
       }
     },
     {
@@ -32,11 +91,125 @@
       "answers": [
         0
       ],
-      "explain": "Hanafi books report the views of all three founders; later scholars say which is followed.",
+      "explain": "Hanafi books report the views of all three founders. Here two of them leave the analogy, and Muhammad keeps to it.",
       "ref": {
-        "block": 1,
+        "block": 13,
         "source": 0,
         "find": "استحسانا"
+      }
+    },
+    {
+      "id": "waqf-case",
+      "prompt": "A man gives his house as an endowment for the poor, not in a will. No judge has ruled on it. A year later he wants it back. What follows from Abu Hanifa's view?",
+      "options": [
+        "He may take it back, as with something he lent out",
+        "The house belongs to the poor for ever",
+        "The judge must sell the house",
+        "He may take it back only if the poor agree"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Abu Hanifa compares it to a loan for use: allowed, but not binding. Abu Yusuf and Muhammad hold that an endowment is binding, and later Hanafis give their fatwas by that view.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "a loan for use is allowed but not binding"
+      }
+    },
+    {
+      "id": "istihsan",
+      "prompt": "A Hanafi jurist sees an obvious analogy. On a closer look he finds a stronger proof against it and follows that. What is this step called?",
+      "options": [
+        "Istihsan",
+        "Waqf",
+        "The manifest transmission",
+        "The practice of Medina"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Sarakhsi defines istihsan as the proof that stands against the obvious analogy and turns out, on closer study, to be the stronger one.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "the proof that stands against the obvious analogy"
+      }
+    },
+    {
+      "id": "solitary-case",
+      "prompt": "One person alone reports a hadith on something that every Muslim has to do and know. How does al-Sarakhsi's rule treat it?",
+      "options": [
+        "As a slip or as abrogated",
+        "As binding, because it is a hadith",
+        "As stronger than the Quran",
+        "As a rule for scholars only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If everyone needed it, he says, it would have been passed on widely. His example is Busra's hadith on wudu from touching the private parts.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "we know that it is a slip or abrogated"
+      }
+    },
+    {
+      "id": "layer-case",
+      "prompt": "You find a ruling in Muhammad's small Jami'. To which layer of Hanafi teachings does it belong?",
+      "options": [
+        "The manifest transmission",
+        "The rare reports",
+        "The new cases answered by later jurists",
+        "None, as it is not a law book"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The rhyme that Ibn 'Abidin quotes lists the small Jami' among the six books of the manifest transmission.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "The small Jami' and the large"
+      }
+    },
+    {
+      "id": "order-case",
+      "prompt": "A judge who cannot weigh the evidence himself finds nothing from Abu Hanifa on a case, and no later scholar has settled it. Abu Yusuf and Muhammad disagree. Whose view does al-Durr al-Mukhtar tell him to take?",
+      "options": [
+        "Abu Yusuf's",
+        "Muhammad's",
+        "Whichever he likes better",
+        "Zufar's"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The order is Abu Hanifa, Abu Yusuf, Muhammad, then Zufar and al-Hasan ibn Ziyad. Only a mujtahid may choose.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "then the view of Abu Yusuf"
+      }
+    },
+    {
+      "id": "forced-case",
+      "prompt": "A man is threatened until he says to his wife: you are divorced. What does al-Hidaya say?",
+      "options": [
+        "The divorce counts",
+        "The divorce does not count",
+        "It counts only if he repeats it before a judge",
+        "It counts only if she agrees"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya: the divorce of a man who was forced takes effect. It notes that al-Shafi'i held otherwise.",
+      "ref": {
+        "block": 24,
+        "source": 0,
+        "find": "who was forced takes effect"
       }
     },
     {
@@ -56,7 +229,7 @@
       "multiple": true,
       "explain": "Ibn Khaldun lists Iraq, the Muslims of India, China and Transoxania, and the Persian lands. North Africa and al-Andalus followed Malik.",
       "ref": {
-        "block": 2,
+        "block": 22,
         "source": 0,
         "find": "الهند"
       }

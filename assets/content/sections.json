@@ -188,6 +188,13 @@
           ]
         },
         {
+          "id": "prophets",
+          "title": "The prophets",
+          "lessons": [
+            "quran.prophets.1"
+          ]
+        },
+        {
           "id": "translations",
           "title": "English translations",
           "lessons": [
@@ -260,6 +267,13 @@
             "quranic-sciences.tajweed.5",
             "quranic-sciences.tajweed.6"
           ]
+        },
+        {
+          "id": "ijaz",
+          "title": "Inimitability",
+          "lessons": [
+            "quranic-sciences.ijaz.1"
+          ]
         }
       ]
     },
@@ -286,7 +300,8 @@
           "title": "Comparing tafsirs",
           "lessons": [
             "tafsir.comparing.1",
-            "tafsir.comparing.2"
+            "tafsir.comparing.2",
+            "tafsir.comparing.3"
           ]
         }
       ]
@@ -352,7 +367,9 @@
           "id": "grading",
           "title": "Grading",
           "lessons": [
-            "hadith-sciences.grading.1"
+            "hadith-sciences.grading.1",
+            "hadith-sciences.grading.2",
+            "hadith-sciences.grading.3"
           ]
         },
         {
@@ -375,6 +392,13 @@
           "lessons": [
             "hadith-sciences.criteria.1"
           ]
+        },
+        {
+          "id": "quran-only",
+          "title": "Quran only?",
+          "lessons": [
+            "hadith-sciences.quran-only.1"
+          ]
         }
       ]
     },
@@ -384,7 +408,7 @@
       "title": "Sira",
       "short": "Sira",
       "family": "hadith",
-      "color": "#A16207",
+      "color": "#985C06",
       "tint": "#FBF3DC",
       "description": "The life of Muhammad as the tradition tells it, and how those accounts were written.",
       "modules": [
@@ -392,14 +416,17 @@
           "id": "mecca",
           "title": "Mecca",
           "lessons": [
-            "sira.mecca.1"
+            "sira.mecca.1",
+            "sira.mecca.2"
           ]
         },
         {
           "id": "medina",
           "title": "Medina",
           "lessons": [
-            "sira.medina.1"
+            "sira.medina.1",
+            "sira.medina.2",
+            "sira.medina.3"
           ]
         },
         {
@@ -440,7 +467,10 @@
           "id": "purity",
           "title": "Purity",
           "lessons": [
-            "fiqh.purity.1"
+            "fiqh.purity.1",
+            "fiqh.purity.2",
+            "fiqh.purity.3",
+            "fiqh.purity.4"
           ]
         },
         {
@@ -449,28 +479,33 @@
           "lessons": [
             "fiqh.prayer.1",
             "fiqh.prayer.2",
-            "fiqh.prayer.3"
+            "fiqh.prayer.3",
+            "fiqh.prayer.4"
           ]
         },
         {
           "id": "fasting",
           "title": "Fasting",
           "lessons": [
-            "fiqh.fasting.1"
+            "fiqh.fasting.1",
+            "fiqh.fasting.2",
+            "fiqh.fasting.3"
           ]
         },
         {
           "id": "zakat",
           "title": "Zakat",
           "lessons": [
-            "fiqh.zakat.1"
+            "fiqh.zakat.1",
+            "fiqh.zakat.2"
           ]
         },
         {
           "id": "hajj",
           "title": "Hajj",
           "lessons": [
-            "fiqh.hajj.1"
+            "fiqh.hajj.1",
+            "fiqh.hajj.2"
           ]
         },
         {
@@ -488,31 +523,61 @@
           ]
         },
         {
+          "id": "images",
+          "title": "Images",
+          "lessons": [
+            "fiqh.images.1"
+          ]
+        },
+        {
           "id": "food",
           "title": "Food and drink",
           "lessons": [
-            "fiqh.food.1"
+            "fiqh.food.1",
+            "fiqh.food.2"
+          ]
+        },
+        {
+          "id": "oaths",
+          "title": "Oaths and vows",
+          "lessons": [
+            "fiqh.oaths.1"
           ]
         },
         {
           "id": "family",
           "title": "Family",
           "lessons": [
-            "fiqh.family.1"
+            "fiqh.family.1",
+            "fiqh.family.2",
+            "fiqh.family.3",
+            "fiqh.family.4",
+            "fiqh.family.5",
+            "fiqh.family.6"
+          ]
+        },
+        {
+          "id": "inheritance",
+          "title": "Inheritance",
+          "lessons": [
+            "fiqh.inheritance.1"
           ]
         },
         {
           "id": "trade",
           "title": "Trade",
           "lessons": [
-            "fiqh.trade.1"
+            "fiqh.trade.1",
+            "fiqh.trade.2"
           ]
         },
         {
           "id": "crime",
           "title": "Crime and punishment",
           "lessons": [
-            "fiqh.crime.1"
+            "fiqh.crime.1",
+            "fiqh.crime.2",
+            "fiqh.crime.3"
           ]
         },
         {
@@ -530,6 +595,13 @@
           ]
         },
         {
+          "id": "slavery",
+          "title": "Slavery",
+          "lessons": [
+            "fiqh.slavery.1"
+          ]
+        },
+        {
           "id": "apostasy",
           "title": "Apostasy and blasphemy",
           "lessons": [
@@ -544,10 +616,41 @@
           ]
         },
         {
+          "id": "courts",
+          "title": "Courts and witnesses",
+          "lessons": [
+            "fiqh.courts.1"
+          ]
+        },
+        {
           "id": "akhlaq",
           "title": "Ethics and manners",
           "lessons": [
             "fiqh.akhlaq.1"
+          ]
+        },
+        {
+          "id": "zaydi",
+          "title": "Zaydi law",
+          "lessons": [
+            "fiqh.zaydi.1",
+            "fiqh.zaydi.2"
+          ]
+        },
+        {
+          "id": "ismaili",
+          "title": "Ismaili law",
+          "lessons": [
+            "fiqh.ismaili.1",
+            "fiqh.ismaili.2"
+          ]
+        },
+        {
+          "id": "ibadi",
+          "title": "Ibadi law",
+          "lessons": [
+            "fiqh.ibadi.1",
+            "fiqh.ibadi.2"
           ]
         }
       ]
@@ -583,6 +686,20 @@
           "lessons": [
             "usul-al-fiqh.methods.1",
             "usul-al-fiqh.methods.2"
+          ]
+        },
+        {
+          "id": "language",
+          "title": "Reading the texts",
+          "lessons": [
+            "usul-al-fiqh.language.1"
+          ]
+        },
+        {
+          "id": "ijtihad",
+          "title": "Ijtihad and fatwa",
+          "lessons": [
+            "usul-al-fiqh.ijtihad.1"
           ]
         },
         {
@@ -766,6 +883,13 @@
       "description": "From the first caliphs to modern states.",
       "modules": [
         {
+          "id": "arabia",
+          "title": "Arabia before Islam",
+          "lessons": [
+            "history.arabia.1"
+          ]
+        },
+        {
           "id": "rashidun",
           "title": "The first caliphs",
           "lessons": [
@@ -776,7 +900,8 @@
           "id": "fitna",
           "title": "The first civil war",
           "lessons": [
-            "history.fitna.1"
+            "history.fitna.1",
+            "history.fitna.2"
           ]
         },
         {
@@ -784,7 +909,8 @@
           "title": "Empires",
           "lessons": [
             "history.empires.1",
-            "history.empires.2"
+            "history.empires.2",
+            "history.empires.3"
           ]
         },
         {
@@ -811,6 +937,35 @@
           "title": "Using the Library",
           "lessons": [
             "library.how-to.1"
+          ]
+        },
+        {
+          "id": "commentators",
+          "title": "Quran commentators",
+          "lessons": [
+            "library.commentators.1",
+            "library.commentators.2"
+          ]
+        },
+        {
+          "id": "hadith-scholars",
+          "title": "Hadith scholars and their books",
+          "lessons": [
+            "library.hadith-scholars.1"
+          ]
+        },
+        {
+          "id": "law-books",
+          "title": "Law books",
+          "lessons": [
+            "library.law-books.1"
+          ]
+        },
+        {
+          "id": "creed-books",
+          "title": "Creed books",
+          "lessons": [
+            "library.creed-books.1"
           ]
         }
       ]

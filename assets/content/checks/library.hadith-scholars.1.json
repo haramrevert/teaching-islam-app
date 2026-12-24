@@ -1,0 +1,236 @@
+{
+  "lesson": "library.hadith-scholars.1",
+  "questions": [
+    {
+      "id": "welcome",
+      "prompt": "What did al-Dhuhli first tell people when al-Bukhari came to Nishapur?",
+      "options": [
+        "To write to the ruler about him",
+        "To keep away from him",
+        "To go and listen to him",
+        "To test him with a hundred hadith"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "According to the report collected by al-Hakim, he called him \"this righteous man\". The verdict against him came later.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "Go to this righteous man"
+      }
+    },
+    {
+      "id": "dhuhli-reason",
+      "prompt": "What reason did al-Dhuhli himself give for banning people from al-Bukhari's circle?",
+      "options": [
+        "Al-Bukhari had spoken about the utterance of the Quran and did not stop when told to",
+        "Al-Bukhari had forged hadith",
+        "The governor of Bukhara had asked him to",
+        "Al-Bukhari had refused to teach his children"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He said that people had written to him from Baghdad about it. Another report, by a man who heard him, puts the break down to envy.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "We told him to stop, and he did not stop"
+      }
+    },
+    {
+      "id": "answer",
+      "prompt": "In the report of the crowd, which statements does al-Bukhari make?",
+      "options": [
+        "The acts of people are created",
+        "The Quran is God's uncreated word",
+        "Al-Dhuhli is an unbeliever",
+        "The Quran is created"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "He said both, and added that putting people to the test is an innovation.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "The acts of people are created"
+      }
+    },
+    {
+      "id": "muslim-account",
+      "prompt": "In Muslim's account, what happened after al-Bukhari answered?",
+      "options": [
+        "He asked al-Dhuhli to answer instead",
+        "He was arrested on the spot",
+        "The hearers disagreed about what he had said, and were put out of the house",
+        "Everyone accepted the answer"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Some said that he had called his utterance of the Quran created. Others said that he had not.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "He did not say it"
+      }
+    },
+    {
+      "id": "denial",
+      "prompt": "What did al-Bukhari say about the sentence \"my utterance of the Quran is created\"?",
+      "options": [
+        "That he had said it and regretted it",
+        "That he had never said it",
+        "That he had said it and would repeat it",
+        "That Muslim had taught it to him"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He called whoever ascribed it to him a liar. What he did say was that the acts of people are created.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "for I did not say it"
+      }
+    },
+    {
+      "id": "rayy",
+      "prompt": "What did Abu Hatim and Abu Zur'a do after al-Dhuhli's letter?",
+      "options": [
+        "They burned the letter",
+        "They declared al-Dhuhli unreliable",
+        "They gave up al-Bukhari's hadith",
+        "They travelled to Nishapur to defend him"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Abu Hatim's son records this in his own book of criticism.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "Then they gave up his hadith"
+      }
+    },
+    {
+      "id": "hidden-name",
+      "prompt": "How did al-Bukhari cite al-Dhuhli in his narrations, according to al-Dhahabi?",
+      "options": [
+        "He always gave the full name",
+        "He added a warning to each report",
+        "He never narrated from him",
+        "He obscured the name"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He used only \"Muhammad\", or a name that traces him to his grandfather, because of what had happened between them.",
+      "ref": {
+        "block": 11,
+        "source": 2,
+        "find": "obscures his name"
+      }
+    },
+    {
+      "id": "subki-rule",
+      "prompt": "By al-Subki's rule, when is criticism of an established scholar set aside?",
+      "options": [
+        "When it was not written in Arabic",
+        "When there is a sign that partisanship or the like is behind it",
+        "When the critic is no longer alive",
+        "When the critic is younger than he is"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The scholar's standing must be established, his critics few, and there must be a sign that explains why he was criticised.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "partisanship for a school"
+      }
+    },
+    {
+      "id": "subki-dhahabi",
+      "prompt": "What did al-Subki say about his teacher al-Dhahabi?",
+      "options": [
+        "He was the best judge of the Ash'aris",
+        "He had invented hadith",
+        "He had knowledge and religion, but bore down too hard on the people of the Sunna",
+        "He should be followed in everything"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Subki was an Ash'ari. He concluded that it is not permitted to rely on his teacher.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "bears down on the people of the Sunna"
+      }
+    },
+    {
+      "id": "commentary-choice",
+      "prompt": "When Ibn Hajar reports the rulings scholars drew from a hadith, what does he say he keeps to?",
+      "options": [
+        "Every opinion ever given",
+        "Only what al-Bukhari said himself",
+        "The Shafi'i opinions only",
+        "What is preferable"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "So his commentary also contains a choice, made by one scholar.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "keeping to what is preferable of it"
+      }
+    },
+    {
+      "id": "saduq-letter",
+      "prompt": "Why did al-Saduq not give rulings by one hadith in al-Kulayni's book?",
+      "options": [
+        "He had never seen the book",
+        "He had a letter in the handwriting of al-Hasan ibn 'Ali that said otherwise",
+        "He thought al-Kulayni was a liar",
+        "The hadith had no meaning"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He wrote that he gives rulings by what he has in that handwriting.",
+      "ref": {
+        "block": 26,
+        "source": 0,
+        "find": "in the handwriting of al-Hasan ibn 'Ali"
+      }
+    },
+    {
+      "id": "khoei",
+      "prompt": "What does al-Khoei conclude from al-Saduq's words?",
+      "options": [
+        "That al-Kafi was written after al-Saduq",
+        "That al-Kafi has no unsound report",
+        "That al-Saduq had not read al-Kafi",
+        "That al-Saduq saw both sound and unsound reports in al-Kafi"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He argues against the claim that all its narrations certainly came from the imams.",
+      "ref": {
+        "block": 28,
+        "position": 1,
+        "source": 1,
+        "find": "contained both the sound and the unsound"
+      }
+    }
+  ]
+}
