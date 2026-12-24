@@ -142,7 +142,9 @@ void main() {
         ).isOled(list);
     expect(oled('Google', 'Pixel 8a'), isTrue);
     expect(oled('Google', 'Pixel 4a (5G)'), isTrue);
+    expect(oled('Google', 'Pixel'), isTrue);
     expect(oled('Google', 'Pixel Tablet'), isFalse);
+    expect(oled('Google', 'Pixelbook Go'), isFalse);
     expect(oled('Google', 'Pixel C'), isFalse);
     expect(oled('samsung', 'SM-S918B'), isTrue);
     expect(oled('samsung', 'SM-F741B'), isTrue);

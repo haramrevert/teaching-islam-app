@@ -30,8 +30,8 @@ OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 
 # Codes written by hand; "*" at the end means "starts with".
 OLED_CODES = {
-    # Every Pixel phone so far; the tablets are in LCD_CODES, which is checked first.
-    "google": ["Pixel*"],
+    # Every Pixel phone so far, but not the Pixelbook laptops; the tablets are in LCD_CODES, which is checked first.
+    "google": ["Pixel", "Pixel *"],
     # All folding phones, then Galaxy S8 to S26 and Note8 to Note20 by code. By name, some
     # of these would also match older phones.
     "samsung": ["SM-F7*", "SM-F9*"] + [f"SM-{c}*" for c in (
