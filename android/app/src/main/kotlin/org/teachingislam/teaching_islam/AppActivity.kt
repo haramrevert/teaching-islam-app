@@ -244,7 +244,8 @@ class AppActivity : FlutterActivity() {
      * Android remembers which icon entry the running app was opened with, and closes the app
      * about a second after that entry is switched off (RecentTasks.cleanupDisabledPackageTasksLocked).
      * Opening the screen that is already open, by its own name, replaces what Android remembers
-     * and changes nothing the learner sees (launchMode is singleTop). Before Android 10 this
+     * and changes nothing the learner sees. It needs launchMode singleTop and
+     * relinquishTaskIdentity in AndroidManifest.xml. Before Android 10 this
      * would open a second copy of the app instead, so there the app does close; the icon
      * page says so.
      */
