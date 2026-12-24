@@ -1,0 +1,234 @@
+{
+  "lesson": "arabic.sentences.7",
+  "questions": [
+    {
+      "id": "ya",
+      "prompt": "What does yā do?",
+      "arabic": "يَاآدَمُ اسْكُنْ",
+      "options": [
+        "It calls someone",
+        "It denies",
+        "It swears"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "O Adam!",
+      "reveal": {
+        "arabic": "يَاآدَمُ اسْكُنْ",
+        "transliteration": "yā ādamu skun",
+        "translation": "O Adam, live"
+      }
+    },
+    {
+      "id": "ayyuha",
+      "prompt": "When does Arabic say yā ayyuhā instead of yā?",
+      "arabic": "يَاأَيُّهَا النَّاسُ اعْبُدُوا",
+      "options": [
+        "Before a noun with al-",
+        "Before a name",
+        "Before a verb"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yā ayyuhā l-nāsu.",
+      "reveal": {
+        "arabic": "يَاأَيُّهَا النَّاسُ اعْبُدُوا",
+        "transliteration": "yā ayyuhā l-nāsu ʿbudū",
+        "translation": "O people, worship"
+      }
+    },
+    {
+      "id": "u",
+      "prompt": "Which ending does a single name have after yā?",
+      "options": [
+        "-u, without a final n",
+        "-a",
+        "-in"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yā Ādamu.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "without tanwīn"
+      }
+    },
+    {
+      "id": "ahl",
+      "prompt": "Why does ahla, \"people of\", have -a here?",
+      "arabic": "يَاأَهْلَ الْكِتَابِ",
+      "options": [
+        "It is joined to another noun",
+        "It is a single name",
+        "It is the doer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One of the \"three other kinds\".",
+      "reveal": {
+        "arabic": "يَاأَهْلَ الْكِتَابِ",
+        "transliteration": "yā ahla l-kitābi",
+        "translation": "O people of the Book"
+      },
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "the three other kinds"
+      }
+    },
+    {
+      "id": "illa",
+      "prompt": "Which ending does the excepted noun have after a complete, affirmative statement?",
+      "arabic": "فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِنْهُمْ",
+      "options": [
+        "-a",
+        "-u",
+        "-i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "illā qalīlan.",
+      "reveal": {
+        "arabic": "فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِنْهُمْ",
+        "transliteration": "fa-sharibū minhu illā qalīlan minhum",
+        "translation": "so they drank from it, except a few of them"
+      },
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "complete and affirmative"
+      }
+    },
+    {
+      "id": "only",
+      "prompt": "What do \"not\" and illā say together here?",
+      "arabic": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+      "options": [
+        "only",
+        "never",
+        "perhaps"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Muhammad is only a messenger.",
+      "reveal": {
+        "arabic": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+        "transliteration": "wa-mā muḥammadun illā rasūlun",
+        "translation": "and Muhammad is only a messenger"
+      }
+    },
+    {
+      "id": "oath",
+      "prompt": "What does wa- mean at the start of sura 91?",
+      "arabic": "وَالشَّمْسِ وَضُحَاهَا",
+      "options": [
+        "by",
+        "and",
+        "with"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "An oath: the noun has -i.",
+      "reveal": {
+        "arabic": "وَالشَّمْسِ وَضُحَاهَا",
+        "transliteration": "wa-l-shamsi wa-ḍuḥāhā",
+        "translation": "by the sun and its morning light"
+      },
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "particles of the oath"
+      }
+    },
+    {
+      "id": "how",
+      "prompt": "How can you recognise the wa- of an oath?",
+      "options": [
+        "It opens the text and the noun after it has -i",
+        "It has a long vowel",
+        "It is followed by a verb"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "wa-l-shamsi, wa-l-tīni."
+    },
+    {
+      "id": "three",
+      "prompt": "Which three particles introduce an oath?",
+      "options": [
+        "wa-, bi- and ta-",
+        "yā, illā and lā",
+        "fa-, ka- and li-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Ajurrum lists them on his first page.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "particles of the oath"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"so they drank from it, except a few of them\".",
+      "tiles": [
+        "فَشَرِبُوا",
+        "مِنْهُ",
+        "إِلَّا",
+        "قَلِيلًا",
+        "مِنْهُمْ"
+      ],
+      "joiner": " ",
+      "explain": "so they drank from it, except a few of them",
+      "reveal": {
+        "arabic": "فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِنْهُمْ",
+        "transliteration": "fa-sharibū minhu illā qalīlan minhum",
+        "translation": "so they drank from it, except a few of them"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"O people, worship your lord who created you\".",
+      "tiles": [
+        "يَاأَيُّهَا",
+        "النَّاسُ",
+        "اعْبُدُوا",
+        "رَبَّكُمُ",
+        "الَّذِي",
+        "خَلَقَكُمْ"
+      ],
+      "joiner": " ",
+      "explain": "O people, worship your lord who created you",
+      "reveal": {
+        "arabic": "يَاأَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ",
+        "transliteration": "yā ayyuhā l-nāsu ʿbudū rabbakumu lladhī khalaqakum",
+        "translation": "O people, worship your lord who created you"
+      }
+    },
+    {
+      "id": "type-ahl",
+      "kind": "type",
+      "prompt": "Type ahla l-kitābi, \"people of the Book\", with yā in front.",
+      "answer": "ياأهل الكتاب",
+      "explain": "In the spelling used here, yā is written onto the next word. In most printed books it is a word of its own.",
+      "reveal": {
+        "arabic": "يَاأَهْلَ الْكِتَابِ",
+        "transliteration": "yā ahla l-kitābi",
+        "translation": "O people of the Book"
+      }
+    }
+  ]
+}

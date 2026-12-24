@@ -1,0 +1,237 @@
+{
+  "lesson": "arabic.verbs.2",
+  "questions": [
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each form with its meaning.",
+      "pairs": [
+        [
+          "أَعْلَمُ",
+          "I know"
+        ],
+        [
+          "نَعْلَمُ",
+          "we know"
+        ],
+        [
+          "يَعْلَمُ",
+          "he knows"
+        ],
+        [
+          "يَعْلَمُونَ",
+          "they know"
+        ],
+        [
+          "تَعْلَمُونَ",
+          "you know (a group)"
+        ]
+      ],
+      "explain": "ʾ-, n-, y-, y-...-ūna, t-...-ūna."
+    },
+    {
+      "id": "front",
+      "prompt": "Where does the present tense show the person?",
+      "options": [
+        "At the front",
+        "Only at the end",
+        "In the middle",
+        "Nowhere"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "a-, n-, y- or t-; groups also have an ending."
+    },
+    {
+      "id": "n",
+      "prompt": "What does n- at the front mean?",
+      "arabic": "نَعْبُدُ",
+      "options": [
+        "we",
+        "I",
+        "they",
+        "not"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "naʿbudu: we worship.",
+      "reveal": {
+        "arabic": "نَعْبُدُ",
+        "transliteration": "naʿbudu",
+        "translation": "we worship"
+      },
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "for him together with others"
+      }
+    },
+    {
+      "id": "t",
+      "prompt": "Which two persons can this form mean?",
+      "arabic": "تَعْلَمُ",
+      "options": [
+        "you, one man",
+        "she",
+        "they",
+        "I"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "taʿlamu: you know, or she knows.",
+      "reveal": {
+        "arabic": "تَعْلَمُ",
+        "transliteration": "taʿlamu",
+        "translation": "you know; also: she knows"
+      }
+    },
+    {
+      "id": "time",
+      "prompt": "Which times can this form express?",
+      "options": [
+        "Now and later",
+        "Only the past",
+        "Only the future"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "At the time of speaking or after it.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "at the time of speaking or after it"
+      }
+    },
+    {
+      "id": "fut",
+      "prompt": "What makes it clearly the future?",
+      "arabic": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ",
+      "options": [
+        "sa- or sawfa in front",
+        "lam in front",
+        "The ending -tu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "sawfa yuʿṭīka: he will give you.",
+      "reveal": {
+        "arabic": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ",
+        "transliteration": "wa-la-sawfa yuʿṭīka rabbuka",
+        "translation": "and your lord will surely give you"
+      }
+    },
+    {
+      "id": "pastpres",
+      "prompt": "kataba is \"he wrote\". Which one is \"they write\"?",
+      "arabicOptions": true,
+      "options": [
+        "يَكْتُبُونَ",
+        "كَتَبْنَا",
+        "كَتَبَتْ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "y- at the front and -ūna at the end: they, now.",
+      "reveal": {
+        "arabic": "يَكْتُبُونَ",
+        "transliteration": "yaktubūna",
+        "translation": "they write"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"You alone we worship, and You alone we ask for help.\"",
+      "tiles": [
+        "إِيَّاكَ",
+        "نَعْبُدُ",
+        "وَإِيَّاكَ",
+        "نَسْتَعِينُ"
+      ],
+      "joiner": " ",
+      "explain": "You alone we worship, and You alone we ask for help.",
+      "reveal": {
+        "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+        "transliteration": "iyyāka naʿbudu wa-iyyāka nastaʿīnu",
+        "translation": "You alone we worship, and You alone we ask for help."
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"I do not worship what you worship.\"",
+      "tiles": [
+        "لَا",
+        "أَعْبُدُ",
+        "مَا",
+        "تَعْبُدُونَ"
+      ],
+      "joiner": " ",
+      "explain": "I do not worship what you worship.",
+      "reveal": {
+        "arabic": "لَا أَعْبُدُ مَا تَعْبُدُونَ",
+        "transliteration": "lā aʿbudu mā taʿbudūna",
+        "translation": "I do not worship what you worship."
+      }
+    },
+    {
+      "id": "v2",
+      "prompt": "What does this mean?",
+      "arabic": "إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ",
+      "options": [
+        "I know what you do not know",
+        "You know what I do not know",
+        "They know what we do not know"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "aʿlamu with a-: I. taʿlamūna with t- and -ūna: you, a group.",
+      "reveal": {
+        "arabic": "إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ",
+        "transliteration": "innī aʿlamu mā lā taʿlamūna",
+        "translation": "I know what you do not know"
+      }
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build naʿlamu, \"we know\".",
+      "tiles": [
+        "نَ",
+        "عْ",
+        "لَ",
+        "مُ"
+      ],
+      "extra": [
+        "يَ"
+      ],
+      "explain": "n- at the front.",
+      "reveal": {
+        "arabic": "نَعْلَمُ",
+        "transliteration": "naʿlamu",
+        "translation": "we know"
+      }
+    },
+    {
+      "id": "type-naalamu",
+      "kind": "type",
+      "prompt": "Type naʿlamu, \"we know\".",
+      "answer": "نعلم",
+      "explain": "n- in front.",
+      "reveal": {
+        "arabic": "نَعْلَمُ",
+        "transliteration": "naʿlamu",
+        "translation": "we know"
+      }
+    }
+  ]
+}

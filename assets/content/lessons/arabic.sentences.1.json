@@ -1,0 +1,164 @@
+{
+  "kind": "lesson",
+  "id": "arabic.sentences.1",
+  "section": "arabic",
+  "module": "sentences",
+  "order": 1,
+  "stage": "sources",
+  "title": "Sentences that begin with a noun",
+  "summary": "What is it about, and what is said about it? The two halves of a sentence without a verb.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "You have read many sentences without \"is\". Now look at how they are built. They have two halves: **the topic**, what the sentence is about, and **the news**, what is said about it."
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum (d. 723 AH) gives both halves the ending -u:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "12",
+          "url": "https://shamela.ws/book/11371/11",
+          "quote": "المبتدأ: هو الاسم المرفوعُ العاري عن العوامل اللفظية",
+          "quoteTranslation": "The beginning (*mubtadaʾ*, the topic) is the raised noun that is free of any spoken word acting on it."
+        },
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "12",
+          "url": "https://shamela.ws/book/11371/11",
+          "quote": "والخبر: هو الاسم المرفوع المُسنَدُ إليه",
+          "quoteTranslation": "And the news (*khabar*) is the raised noun that is leaned on it."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+          "transliteration": "Allāhu nūru l-samāwāti wa-l-arḍi",
+          "translation": "God is the light of the heavens and the earth",
+          "ref": "24:35"
+        },
+        {
+          "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+          "transliteration": "muḥammadun rasūlu llāhi",
+          "translation": "Muhammad is the messenger of God",
+          "ref": "48:29"
+        },
+        {
+          "arabic": "وَاللَّهُ غَفُورٌ رَحِيمٌ",
+          "transliteration": "wa-llāhu ghafūrun raḥīmun",
+          "translation": "and God is forgiving, compassionate",
+          "note": "two pieces of news",
+          "ref": "2:218"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The topic is usually definite, the news usually indefinite. That is how you see where one half ends and the other begins."
+    },
+    {
+      "type": "text",
+      "markdown": "## The news can be a phrase or a whole sentence\n\nHe lists four other kinds of news: a phrase with a preposition, a word of place or time, a verb with its doer, and a small sentence of its own.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "13",
+          "url": "https://shamela.ws/book/11371/12",
+          "quote": "الجارُّ والمجرور، والظَّرف، والفِعل مع فاعله، والمبتدأ مع خبره",
+          "quoteTranslation": "The preposition with its noun, the word of place or time, the verb with its doer, and a topic with its news."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ",
+          "transliteration": "al-ḥamdu li-llāhi",
+          "translation": "the praise is for God",
+          "note": "the news is a phrase with li-",
+          "ref": "1:2"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The news can come first\n\nIf the topic is indefinite (\"**a** sickness\"), Arabic usually puts the phrase first. English says \"there is\" or \"they have\":"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "فِي قُلُوبِهِمْ مَرَضٌ",
+          "transliteration": "fī qulūbihim maraḍun",
+          "translation": "in their hearts is a sickness",
+          "note": "the news comes first",
+          "ref": "2:10"
+        },
+        {
+          "arabic": "وَلَهُمْ عَذَابٌ أَلِيمٌ",
+          "transliteration": "wa-lahum ʿadhābun alīmun",
+          "translation": "and for them is a painful punishment",
+          "note": "\"they have ...\"",
+          "ref": "2:10"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Read it"
+    },
+    {
+      "type": "reading",
+      "title": "Sura 1, verse 2",
+      "source": {
+        "kind": "quran",
+        "surah": 1,
+        "ayah": "2"
+      },
+      "words": [
+        {
+          "arabic": "الْحَمْدُ",
+          "transliteration": "al-ḥamdu",
+          "translation": "the praise",
+          "note": "the topic: -u",
+          "ref": "1:2"
+        },
+        {
+          "arabic": "لِلَّهِ",
+          "transliteration": "li-llāhi",
+          "translation": "is for God",
+          "note": "the news: li- and its noun",
+          "ref": "1:2"
+        },
+        {
+          "arabic": "رَبِّ",
+          "transliteration": "rabbi",
+          "translation": "the lord of",
+          "note": "-i: it describes \"God\" and copies his ending",
+          "ref": "1:2"
+        },
+        {
+          "arabic": "الْعَالَمِينَ",
+          "transliteration": "al-ʿālamīna",
+          "translation": "the worlds",
+          "note": "-īna: the \"of\" word",
+          "ref": "1:2"
+        }
+      ],
+      "transliteration": "al-ḥamdu li-llāhi rabbi l-ʿālamīn",
+      "translation": "Praise is for God, the Lord of the worlds."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

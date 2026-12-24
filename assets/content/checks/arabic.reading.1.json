@@ -1,0 +1,230 @@
+{
+  "lesson": "arabic.reading.1",
+  "questions": [
+    {
+      "id": "hamd",
+      "prompt": "What does this word mean?",
+      "arabic": "الْحَمْدُ",
+      "options": [
+        "the praise",
+        "the mercy",
+        "the path",
+        "the day"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al-ḥamdu.",
+      "reveal": {
+        "arabic": "الْحَمْدُ",
+        "transliteration": "al-ḥamdu",
+        "translation": "the praise"
+      }
+    },
+    {
+      "id": "is",
+      "prompt": "Where is the word \"is\" in \"Praise is for God\"?",
+      "options": [
+        "Arabic leaves it out",
+        "It is al-",
+        "It is li-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"The praise for God\" is a full sentence in Arabic."
+    },
+    {
+      "id": "rabb",
+      "prompt": "What does this mean?",
+      "arabic": "رَبِّ الْعَالَمِينَ",
+      "options": [
+        "the lord of the worlds",
+        "the lord and the worlds",
+        "the worlds of the lord"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Two nouns side by side: the first \"of\" the second.",
+      "reveal": {
+        "arabic": "رَبِّ الْعَالَمِينَ",
+        "transliteration": "rabbi l-ʿālamīna",
+        "translation": "the lord of the worlds"
+      }
+    },
+    {
+      "id": "iyyaka",
+      "prompt": "What is stressed by the order of these words?",
+      "arabic": "إِيَّاكَ نَعْبُدُ",
+      "options": [
+        "You alone",
+        "we alone",
+        "worship, not ask"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The object stands before the verb.",
+      "reveal": {
+        "arabic": "إِيَّاكَ نَعْبُدُ",
+        "transliteration": "iyyāka naʿbudu",
+        "translation": "you alone we worship"
+      }
+    },
+    {
+      "id": "na",
+      "prompt": "Who acts in naʿbudu and nastaʿīnu?",
+      "arabic": "نَعْبُدُ",
+      "options": [
+        "we",
+        "he",
+        "you",
+        "they"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "n- at the front: we.",
+      "reveal": {
+        "arabic": "نَعْبُدُ",
+        "transliteration": "naʿbudu",
+        "translation": "we worship"
+      }
+    },
+    {
+      "id": "ihdina",
+      "prompt": "What kind of word is this?",
+      "arabic": "اهْدِنَا",
+      "options": [
+        "A request: guide us",
+        "A story: he guided us",
+        "A name: the guided"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ihdi- and -nā, \"us\".",
+      "reveal": {
+        "arabic": "اهْدِنَا",
+        "transliteration": "ihdinā",
+        "translation": "guide us"
+      }
+    },
+    {
+      "id": "ta",
+      "prompt": "Who has blessed, in this word?",
+      "arabic": "أَنْعَمْتَ",
+      "options": [
+        "You",
+        "I",
+        "He",
+        "They"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ta at the end: you.",
+      "reveal": {
+        "arabic": "أَنْعَمْتَ",
+        "transliteration": "anʿamta",
+        "translation": "you have blessed"
+      }
+    },
+    {
+      "id": "turn",
+      "prompt": "Where does the sura change from speaking about God to speaking to Him?",
+      "options": [
+        "At \"You alone we worship\"",
+        "At \"the Lord of the worlds\"",
+        "At \"the path of those\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "From verse 5 on it says \"You\"."
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "يَوْمِ الدِّينِ",
+          "the day of judgement"
+        ],
+        [
+          "الصِّرَاطَ الْمُسْتَقِيمَ",
+          "the straight path"
+        ],
+        [
+          "رَبِّ الْعَالَمِينَ",
+          "the lord of the worlds"
+        ],
+        [
+          "إِيَّاكَ نَعْبُدُ",
+          "you alone we worship"
+        ]
+      ],
+      "explain": "yawmi l-dīni, al-ṣirāṭa l-mustaqīma, rabbi l-ʿālamīna, iyyāka naʿbudu."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put verse 2 in order.",
+      "tiles": [
+        "الْحَمْدُ",
+        "لِلَّهِ",
+        "رَبِّ",
+        "الْعَالَمِينَ"
+      ],
+      "joiner": " ",
+      "explain": "Praise is for God, the Lord of the worlds.",
+      "reveal": {
+        "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "transliteration": "al-ḥamdu li-llāhi rabbi l-ʿālamīn",
+        "translation": "Praise is for God, the Lord of the worlds."
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put verse 6 in order.",
+      "tiles": [
+        "اهْدِنَا",
+        "الصِّرَاطَ",
+        "الْمُسْتَقِيمَ"
+      ],
+      "joiner": " ",
+      "explain": "Guide us on the straight path.",
+      "reveal": {
+        "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+        "transliteration": "ihdinā l-ṣirāṭa l-mustaqīm",
+        "translation": "Guide us on the straight path."
+      }
+    },
+    {
+      "id": "type-hamd",
+      "kind": "type",
+      "prompt": "Type al-ḥamdu, \"the praise\".",
+      "answer": "الحمد",
+      "explain": "al- is written onto the word.",
+      "reveal": {
+        "arabic": "الْحَمْدُ",
+        "transliteration": "al-ḥamdu",
+        "translation": "the praise"
+      }
+    },
+    {
+      "id": "say-5",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "You stop after the last word: nastaʿīn.",
+      "reveal": {
+        "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+        "transliteration": "iyyāka naʿbudu wa-iyyāka nastaʿīn",
+        "translation": "You alone we worship, and You alone we ask for help."
+      }
+    }
+  ]
+}
