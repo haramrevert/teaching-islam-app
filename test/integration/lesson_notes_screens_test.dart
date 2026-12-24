@@ -1,5 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/theme/app_colors.dart';
 import 'package:teaching_islam/features/notes/lesson_note.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 
@@ -61,6 +64,12 @@ void main() {
     await tapAndWait(tester, find.text('Save note'));
     expect(find.text('Note removed.'), findsOne);
     expect(find.text('Add a note'), findsOne);
+
+    // Saving an empty note where there was none says nothing.
+    await tester.pumpAndSettle(const Duration(seconds: 5));
+    await tapAndWait(tester, find.text('Add a note'));
+    await tapAndWait(tester, find.text('Save note'));
+    expect(find.text('Note removed.'), findsNothing);
   });
 
   testWidgets('a note being written is kept when the learner leaves', (
@@ -90,5 +99,28 @@ void main() {
       await tester.runAsync(() => LessonNotes.read(lesson.id)),
       'half a thought',
     );
+  });
+
+  testWidgets('the note card does not move what is below it when it loads', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: appTheme(AppColors.light),
+        home: const Scaffold(
+          body: Column(
+            children: [
+              LessonNoteCard(lessonId: 'a.b.1', color: Colors.teal),
+              Text('Below'),
+            ],
+          ),
+        ),
+      ),
+    );
+    final before = tester.getTopLeft(find.text('Below'));
+    await tester.pumpAndSettle();
+    expect(find.text('Add a note'), findsOne);
+    expect(tester.getTopLeft(find.text('Below')), before);
   });
 }

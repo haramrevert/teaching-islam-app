@@ -1,0 +1,2552 @@
+{
+ "note": "Short cards on the people the lessons name most. Every card and every connection carries a quote cut from the named edition. See schema/README.md, People.",
+ "circles": [
+  {
+   "id": "first-four",
+   "title": "The first four leaders",
+   "story": "When Muhammad died, his community had to choose who would lead it. These four led it one after another. Sunnis honour all four as rightful; Twelver Shia hold that Ali should have come first.",
+   "section": "history",
+   "people": [
+    "abu-bakr",
+    "umar",
+    "uthman",
+    "ali"
+   ]
+  },
+  {
+   "id": "companions",
+   "title": "Those who passed on what they saw",
+   "story": "People who had known Muhammad are called his companions. Later books keep going back to what these four reported.",
+   "section": "hadith-collections",
+   "people": [
+    "aisha",
+    "ibn-abbas",
+    "ibn-masud",
+    "abu-hurayra"
+   ]
+  },
+  {
+   "id": "four-schools",
+   "title": "The men behind the four Sunni schools",
+   "story": "Four of these gave their names to the four Sunni law schools. The fifth, al-Shaybani, links them: he learned from one founder and taught another.",
+   "section": "fiqh",
+   "people": [
+    "abu-hanifa",
+    "al-shaybani",
+    "malik",
+    "al-shafii",
+    "ahmad-ibn-hanbal"
+   ]
+  },
+  {
+   "id": "shia-first",
+   "title": "Ali's family and the Shia branches",
+   "story": "The Shia branches follow leaders (imams) from Ali's family. Two brothers, al-Baqir and Zayd, stand where the paths of the Twelvers and the Zaydis part. The last two men wrote law for the Zaydis and the Isma'ilis.",
+   "section": "sects",
+   "people": [
+    "al-baqir",
+    "jafar-al-sadiq",
+    "zayd-ibn-ali",
+    "al-hadi-ila-al-haqq",
+    "al-qadi-al-numan"
+   ]
+  },
+  {
+   "id": "hadith-books",
+   "title": "The men behind the hadith books",
+   "story": "Two or three centuries after Muhammad, collectors gathered reports about him into books. The first three were near contemporaries. Ibn Hajar explained the best-known book six centuries later.",
+   "section": "hadith-collections",
+   "people": [
+    "al-bukhari",
+    "muslim",
+    "abu-dawud",
+    "ibn-hajar"
+   ]
+  },
+  {
+   "id": "belief",
+   "title": "How the schools of belief began",
+   "story": "A pupil was sent away from his teacher's circle, and the Mu'tazila began. Much later one of their own followers turned against them, and the Ash'ari school carries his name.",
+   "section": "aqeedah",
+   "people": [
+    "al-hasan-al-basri",
+    "wasil-ibn-ata",
+    "al-ashari",
+    "al-maturidi",
+    "abd-al-jabbar"
+   ]
+  },
+  {
+   "id": "ashari-line",
+   "title": "Writers of the Ash'ari school",
+   "story": "These writers took al-Ash'ari's theology further. The best known, al-Ghazali, was a pupil of al-Juwayni.",
+   "section": "aqeedah",
+   "people": [
+    "al-baqillani",
+    "al-juwayni",
+    "al-ghazali",
+    "al-qushayri",
+    "al-shahrastani"
+   ]
+  },
+  {
+   "id": "twelver-first",
+   "title": "The first Twelver scholars",
+   "story": "They wrote the books that Twelver law and belief still rest on. Al-Tusi learned from al-Mufid.",
+   "section": "hadith-collections",
+   "people": [
+    "al-kulayni",
+    "al-saduq",
+    "al-mufid",
+    "al-murtada",
+    "al-tusi"
+   ]
+  },
+  {
+   "id": "twelver-later",
+   "title": "Later Twelver scholars",
+   "story": "Two of these come from the same town, al-Hilla in Iraq, so both are called al-Hilli. Their title tells them apart.",
+   "section": "fiqh",
+   "people": [
+    "al-tabarsi",
+    "al-muhaqqiq-al-hilli",
+    "al-allama-al-hilli",
+    "al-shahid-al-thani"
+   ]
+  },
+  {
+   "id": "tafsir",
+   "title": "Explaining the Quran",
+   "story": "A book that explains the Quran is a tafsir. These four wrote well-known books on the Quran, each with a different focus.",
+   "section": "tafsir",
+   "people": [
+    "al-tabari",
+    "al-zamakhshari",
+    "al-qurtubi",
+    "al-suyuti"
+   ]
+  },
+  {
+   "id": "damascus",
+   "title": "The scholars of Damascus",
+   "story": "All five lived and taught in Damascus within about 150 years. The last two learned from Ibn Taymiyya.",
+   "section": "fiqh",
+   "people": [
+    "ibn-qudama",
+    "al-nawawi",
+    "ibn-taymiyya",
+    "ibn-qayyim-al-jawziyya",
+    "ibn-kathir"
+   ]
+  },
+  {
+   "id": "hanafi-books",
+   "title": "Writers of the Hanafi school",
+   "story": "Abu Hanifa taught; his pupils and later followers wrote the school down.",
+   "section": "fiqh",
+   "people": [
+    "abu-yusuf",
+    "al-tahawi",
+    "al-sarakhsi",
+    "al-kasani",
+    "al-marghinani"
+   ]
+  },
+  {
+   "id": "west",
+   "title": "North Africa, Egypt and Spain",
+   "story": "In the Muslim west most people followed the school of Malik. Ibn Hazm of Cordoba went his own way.",
+   "section": "fiqh",
+   "people": [
+    "ibn-abi-zayd",
+    "ibn-hazm",
+    "al-qarafi",
+    "khalil",
+    "ibn-khaldun"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "abu-bakr",
+   "name": "Abu Bakr",
+   "arabic": "أبو بكر الصديق",
+   "transliteration": "Abū Bakr al-Ṣiddīq",
+   "died": 13,
+   "role": "The first caliph",
+   "why": "Led the Muslim community first after Muhammad's death. He was also the father of Muhammad's wife Aisha.",
+   "also": [
+    "Abu Bakr al-Siddiq"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "page": "67",
+     "volume": "al-Rashidun",
+     "url": "https://shamela.ws/book/10906/1215",
+     "quote": "وفيها توفي خليفة رسول الله صلى الله عليه وسلم أبو بكر الصديق لثمان بقين من جمادى الآخرة، وعهد بالأمر بعده إلى عمر",
+     "quoteTranslation": "In this year the successor of the Messenger of God (God bless him and grant him peace), Abu Bakr al-Siddiq, died, with eight days left of Jumada al-Akhira, and he entrusted the command after him to Umar."
+    }
+   ],
+   "notWhen": [
+    "al-Qadi Abu Bakr",
+    "Abu Bakr, al-Khallal"
+   ]
+  },
+  {
+   "id": "umar",
+   "name": "Umar",
+   "arabic": "عمر بن الخطاب",
+   "transliteration": "ʿUmar ibn al-Khaṭṭāb",
+   "died": 23,
+   "role": "The second caliph",
+   "why": "Led the community for about ten years, after Abu Bakr.",
+   "also": [
+    "Umar ibn al-Khattab",
+    "'Umar",
+    "'Umar ibn al-Khattab"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "5",
+     "page": "45",
+     "url": "https://shamela.ws/book/12286/4094",
+     "quote": "ثاني الخلفاء الراشدين، وأول من لقب بأمير المؤمنين",
+     "quoteTranslation": "The second of the rightly guided caliphs, and the first to be given the title Commander of the Faithful."
+    }
+   ]
+  },
+  {
+   "id": "uthman",
+   "name": "Uthman",
+   "arabic": "عثمان بن عفان",
+   "transliteration": "ʿUthmān ibn ʿAffān",
+   "died": 35,
+   "role": "The third caliph",
+   "why": "Sunni sources credit him with having the Quran copied out from one master text.",
+   "also": [
+    "Uthman ibn Affan",
+    "'Uthman",
+    "'Uthman ibn 'Affan"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "4",
+     "page": "210",
+     "url": "https://shamela.ws/book/12286/3595",
+     "quote": "فلما ولي عثمان طلب مصحف أبي بكر فأمر بالنسخ عنه",
+     "quoteTranslation": "When Uthman took office he asked for Abu Bakr's copy of the Quran and ordered copies to be made from it."
+    }
+   ]
+  },
+  {
+   "id": "ali",
+   "name": "Ali",
+   "arabic": "علي بن أبي طالب",
+   "transliteration": "ʿAlī ibn Abī Ṭālib",
+   "died": 40,
+   "role": "The fourth caliph, and the first imam of the Shia",
+   "why": "Muhammad's cousin and son-in-law. Whether he should have led from the start is the oldest question between Sunnis and Shia.",
+   "also": [
+    "Ali ibn Abi Talib",
+    "'Ali",
+    "'Ali ibn Abi Talib"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "4",
+     "page": "295",
+     "url": "https://shamela.ws/book/12286/3850",
+     "quote": "وأحد العشرة المبشرين، وابن عم النبي وصهره",
+     "quoteTranslation": "One of the ten who were promised [Paradise], and the Prophet's cousin and son-in-law."
+    },
+    {
+     "kind": "book",
+     "book": "awail-al-maqalat",
+     "page": "35",
+     "url": "https://lib.eshia.ir/15133/1/35",
+     "quote": "فأما إذا أدخل فيه علامة التعريف فهو على التخصيص لا محالة لا تباع أمير المؤمنين صلوات الله عليه على سبيل الولاء والاعتقاد لإمامته بعد الرسول صلوات الله عليه وآله بلا فصل ونفي الإمامة عمن تقدمه في مقام الخلافة",
+     "quoteTranslation": "But when the definite article is added to it [al-Shi'a], it refers without doubt specifically to the followers of the Commander of the Faithful [Ali]: by allegiance to him, belief in his imamate directly after the Messenger with no one in between, and denial of the imamate of those who came before him in the office of caliph."
+    }
+   ]
+  },
+  {
+   "id": "aisha",
+   "name": "Aisha",
+   "arabic": "عائشة بنت أبي بكر",
+   "transliteration": "ʿĀʾisha bint Abī Bakr",
+   "died": 57,
+   "role": "Muhammad's wife and a source of many reports",
+   "why": "Lived in Muhammad's house and outlived him by decades. Sunni books draw on what she reported.",
+   "also": [
+    "'A'isha",
+    "'Aisha",
+    "A'isha"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "135",
+     "url": "https://shamela.ws/book/10906/2115",
+     "quote": "أَفْقَهُ نِسَاءِ الأُمَّةِ عَلَى الإِطْلاَقِ",
+     "quoteTranslation": "The most learned in law of all the women of the community, without exception."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "192",
+     "url": "https://shamela.ws/book/10906/2172",
+     "quote": "تُوُفِّيَتْ سَنَةَ سَبْعٍ وَخَمْسِيْنَ",
+     "quoteTranslation": "She died in the year 57."
+    }
+   ],
+   "diedNote": "or 58"
+  },
+  {
+   "id": "ibn-abbas",
+   "name": "Ibn 'Abbas",
+   "arabic": "عبد الله بن عباس",
+   "transliteration": "ʿAbd Allāh ibn ʿAbbās",
+   "died": 68,
+   "role": "The companion most quoted on what the Quran means",
+   "why": "Books that explain the Quran often begin with what he is reported to have said.",
+   "nameMeaning": "\"Son of 'Abbas\". His own first name was Abd Allah; he is known by his father's name.",
+   "also": [
+    "Ibn Abbas",
+    "'Abd Allah ibn 'Abbas"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "3",
+     "page": "331",
+     "url": "https://shamela.ws/book/10906/2939",
+     "quote": "حَبْرُ الأُمَّةِ، وَفَقِيْهُ العَصْرِ، وَإِمَامُ التَّفْسِيْرِ",
+     "quoteTranslation": "The learned man of the community, the jurist of his age and the leader in explaining the Quran."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "3",
+     "page": "359",
+     "url": "https://shamela.ws/book/10906/2967",
+     "quote": "تُوُفِّيَ ابْنُ عَبَّاسٍ سَنَةَ ثَمَانٍ، أَوْ سَبْعٍ وَسِتِّيْنَ",
+     "quoteTranslation": "Ibn 'Abbas died in the year 68, or 67."
+    }
+   ],
+   "diedNote": "or 67"
+  },
+  {
+   "id": "ibn-masud",
+   "name": "Ibn Mas'ud",
+   "arabic": "عبد الله بن مسعود",
+   "transliteration": "ʿAbd Allāh ibn Masʿūd",
+   "died": 32,
+   "role": "One of the first Muslims, known for his learning",
+   "why": "Later writers quote him on the Quran and on law.",
+   "nameMeaning": "\"Son of Mas'ud\".",
+   "also": [
+    "'Abd Allah ibn Mas'ud",
+    "Ibn Masud"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "1",
+     "page": "461",
+     "url": "https://shamela.ws/book/10906/1887",
+     "quote": "كَانَ مِنَ السَّابِقِيْنَ الأَوَّلِيْنَ، وَمِنَ النُّجَبَاءِ العَالِمِيْنَ، شَهِدَ بَدْراً",
+     "quoteTranslation": "He was one of the first and earliest [Muslims] and one of the outstanding scholars. He was present at Badr."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "1",
+     "page": "462",
+     "url": "https://shamela.ws/book/10906/1888",
+     "quote": "عَامَ تُوُفِّيَ، سَنَةَ اثْنَتَيْنِ وَثَلاَثِيْنَ",
+     "quoteTranslation": "The year he died, the year 32."
+    }
+   ]
+  },
+  {
+   "id": "abu-hurayra",
+   "name": "Abu Hurayra",
+   "arabic": "أبو هريرة",
+   "transliteration": "Abū Hurayra",
+   "died": 59,
+   "role": "The companion who reported the most sayings of Muhammad",
+   "why": "A great many reports in the Sunni hadith books come through him.",
+   "nameMeaning": "\"Father of the kitten\". By his own account he got the name from the kittens of a wild cat.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "598",
+     "url": "https://shamela.ws/book/10906/2578",
+     "quote": "لَمْ يَكُنْ أَحَدٌ مِنْ أَصْحَابِ رَسُوْلِ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- أَكْثَرَ حَدِيْثاً مِنْ أَبِي هُرَيْرَةَ",
+     "quoteTranslation": "[Sa'id ibn Abi al-Hasan said:] None of the companions of the Messenger of God (God bless him and grant him peace) had more reports than Abu Hurayra."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "626",
+     "url": "https://shamela.ws/book/10906/2606",
+     "quote": "وَمَاتَ سَنَةَ تِسْعٍ وَخَمْسِيْنَ",
+     "quoteTranslation": "He died in the year 59. [Other reports in the same place say 57.]"
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "579",
+     "url": "https://shamela.ws/book/10906/2559",
+     "quote": "وَالمَشْهُوْرُ عَنْهُ: أَنَّهُ كُنِيَ بِأَوْلاَدِ هِرَّةٍ بَرِّيَّةٍ",
+     "quoteTranslation": "What is well known from him is that he was given this name because of the kittens of a wild cat."
+    }
+   ],
+   "diedNote": "or 57"
+  },
+  {
+   "id": "abu-hanifa",
+   "name": "Abu Hanifa",
+   "arabic": "أبو حنيفة النعمان بن ثابت",
+   "transliteration": "Abū Ḥanīfa al-Nuʿmān ibn Thābit",
+   "died": 150,
+   "role": "Founder of the Hanafi law school",
+   "why": "Worked in Kufa, Iraq. He is known for careful legal reasoning, and his pupils spread his method.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "6",
+     "page": "392",
+     "url": "https://shamela.ws/book/10906/4642",
+     "quote": "وَأَمَّا الفِقْهُ وَالتَّدْقِيْقُ فِي الرَّأْيِ وَغوَامِضِهِ، فَإِلَيْهِ المُنْتَهَى، وَالنَّاسُ عَلَيْهِ عِيَالٌ فِي ذَلِكَ",
+     "quoteTranslation": "As for law and fine reasoning about its hidden points, he is the furthest point one can reach, and people depend on him in this."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "6",
+     "page": "403",
+     "url": "https://shamela.ws/book/10906/4653",
+     "quote": "تُوُفِّيَ: شَهِيْداً، مَسْقِيّاً، فِي سَنَةِ خَمْسِيْنَ وَمائَةٍ",
+     "quoteTranslation": "He died a martyr, given poison, in the year 150."
+    }
+   ]
+  },
+  {
+   "id": "al-shaybani",
+   "name": "al-Shaybani",
+   "arabic": "محمد بن الحسن الشيباني",
+   "transliteration": "Muḥammad ibn al-Ḥasan al-Shaybānī",
+   "died": 189,
+   "role": "The pupil who carried Abu Hanifa's law further",
+   "why": "He learned from Abu Hanifa and later taught al-Shafi'i, so he joins two schools.",
+   "also": [
+    "Muhammad ibn al-Hasan al-Shaybani",
+    "Muhammad al-Shaybani"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "9",
+     "page": "134",
+     "url": "https://shamela.ws/book/10906/5800",
+     "quote": "وَأَخَذَ عَنْ أَبِي حَنِيْفَةَ بَعْضَ الفِقْهِ، وَتَمَّمَ الفِقْهَ عَلَى القَاضِي أَبِي يُوْسُفَ",
+     "quoteTranslation": "He took some of his law from Abu Hanifa and completed it with the judge Abu Yusuf."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "9",
+     "page": "136",
+     "url": "https://shamela.ws/book/10906/5802",
+     "quote": "تُوُفِّيَ إِلَى رَحْمَةِ اللهِ سَنَةَ تِسْعٍ وَثَمَانِيْنَ وَمائَةٍ",
+     "quoteTranslation": "He went to God's mercy in the year 189."
+    }
+   ]
+  },
+  {
+   "id": "malik",
+   "name": "Malik",
+   "arabic": "مالك بن أنس",
+   "transliteration": "Mālik ibn Anas",
+   "died": 179,
+   "role": "Founder of the Maliki law school",
+   "why": "Taught in Medina, the city where Muhammad had lived, and wrote the Muwatta, an early book of hadith and law.",
+   "also": [
+    "Malik ibn Anas"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "8",
+     "page": "48",
+     "url": "https://shamela.ws/book/10906/5174",
+     "quote": "إِمَامُ دَارِ الهِجْرَةِ، أَبُو عَبْدِ اللهِ مَالِكُ بنُ أَنَسِ",
+     "quoteTranslation": "The imam of the city of the Hijra [Medina], Abu Abd Allah Malik ibn Anas."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "8",
+     "page": "130",
+     "url": "https://shamela.ws/book/10906/5256",
+     "quote": "مَاتَ سَنَةَ تِسْعٍ وَسَبْعِيْنَ وَمائَةٍ",
+     "quoteTranslation": "He died in the year 179."
+    }
+   ]
+  },
+  {
+   "id": "al-shafii",
+   "name": "al-Shafi'i",
+   "arabic": "محمد بن إدريس الشافعي",
+   "transliteration": "Muḥammad ibn Idrīs al-Shāfiʿī",
+   "died": 204,
+   "role": "Founder of the Shafi'i law school",
+   "why": "Studied in Medina with Malik and in Baghdad with al-Shaybani, so he knew both methods. His Risala explains how law is drawn from its sources.",
+   "nameMeaning": "Named after his ancestor Shafi'.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "10",
+     "page": "7",
+     "url": "https://shamela.ws/book/10906/6256",
+     "quote": "وَصَنَّفَ التَّصَانِيْفَ، وَدَوَّنَ العِلْمَ",
+     "quoteTranslation": "He wrote books and set the knowledge down in writing."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "10",
+     "page": "5",
+     "url": "https://shamela.ws/book/10906/6254",
+     "quote": "مُحَمَّدُ بنُ إِدْرِيْسَ بنِ العَبَّاسِ بنِ عُثْمَانَ بنِ شَافِعِ بنِ السَّائِبِ",
+     "quoteTranslation": "Muhammad ibn Idris ibn al-'Abbas ibn 'Uthman ibn Shafi' ibn al-Sa'ib [his ancestor Shafi' gives him the name al-Shafi'i]."
+    }
+   ]
+  },
+  {
+   "id": "ahmad-ibn-hanbal",
+   "name": "Ahmad ibn Hanbal",
+   "arabic": "أحمد بن حنبل",
+   "transliteration": "Aḥmad ibn Ḥanbal",
+   "died": 241,
+   "role": "Founder of the Hanbali law school",
+   "why": "A hadith scholar of Baghdad who is known for leaning on reports first. The Hanbali school is named after Hanbal, his grandfather.",
+   "also": [
+    "Ahmad b. Hanbal"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "11",
+     "page": "178",
+     "url": "https://shamela.ws/book/10906/7117",
+     "quote": "الذُّهْلِيُّ، الشَّيْبَانِيُّ، المَرْوَزِيُّ، ثُمَّ البَغْدَادِيُّ، أَحَدُ الأَئِمَّةِ الأَعْلاَمِ",
+     "quoteTranslation": "Of Dhuhl, of Shayban, from Marw and then of Baghdad, one of the most eminent imams."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "11",
+     "page": "334",
+     "url": "https://shamela.ws/book/10906/7273",
+     "quote": "لَمَّا كَانَ أَوّلُ رَبِيْعٍ الأَوَّلِ مَنْ سَنَةِ إِحْدَى وَأَرْبَعِيْنَ وَمائَتَيْنِ",
+     "quoteTranslation": "When it was the beginning of Rabi' al-Awwal of the year 241 [his son Salih is describing his father's last illness]."
+    }
+   ]
+  },
+  {
+   "id": "al-baqir",
+   "name": "al-Baqir",
+   "arabic": "محمد بن علي الباقر",
+   "transliteration": "Muḥammad ibn ʿAlī al-Bāqir",
+   "died": 114,
+   "role": "Fifth imam of the Twelvers",
+   "why": "Great-grandson of Ali. His son Ja'far gave the Ja'fari law school its name.",
+   "nameMeaning": "\"The one who splits open\", short for splitting knowledge open.",
+   "also": [
+    "Muhammad al-Baqir"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "401",
+     "url": "https://shamela.ws/book/10906/3554",
+     "quote": "أَبُو جَعْفَرٍ مُحَمَّدُ بنُ عَلِيِّ بنِ الحُسَيْنِ بنِ عَلِيٍّ العَلَوِيُّ، الفَاطِمِيُّ، المَدَنِيُّ، وَلَدُ زَيْنِ العَابِدِيْنَ",
+     "quoteTranslation": "Abu Ja'far Muhammad ibn Ali ibn al-Husayn ibn Ali, of the line of Ali and Fatima, of Medina, the son of Zayn al-'Abidin."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "402",
+     "url": "https://shamela.ws/book/10906/3555",
+     "quote": "وَشُهِرَ أَبُو جَعْفَرٍ: بِالبَاقِرِ، مِنْ: بَقَرَ العِلْمَ، أَيْ: شَقَّهُ، فَعَرَفَ أَصْلَهُ وَخَفِيَّهُ",
+     "quoteTranslation": "Abu Ja'far became known as al-Baqir, from \"he split knowledge open\", that is, he cut it open and knew its root and its hidden parts."
+    },
+    {
+     "kind": "book",
+     "book": "al-kafi",
+     "volume": "1",
+     "page": "469",
+     "url": "https://lib.eshia.ir/11005/1/469",
+     "quote": "وَ قُبِضَ ع سَنَةَ أَرْبَعَ عَشْرَةَ وَ مِائَةٍ",
+     "quoteTranslation": "He was taken [by death], peace be upon him, in the year 114.",
+     "edition": "as paged on lib.eshia.ir"
+    }
+   ]
+  },
+  {
+   "id": "jafar-al-sadiq",
+   "name": "Ja'far al-Sadiq",
+   "arabic": "جعفر بن محمد الصادق",
+   "transliteration": "Jaʿfar ibn Muḥammad al-Ṣādiq",
+   "died": 148,
+   "role": "Sixth imam of the Twelvers; Twelver law carries his name",
+   "why": "Many Twelver reports go back to him. Sunni scholars also passed on hadith from him.",
+   "nameMeaning": "al-Sadiq means \"the truthful\".",
+   "also": [
+    "al-Sadiq",
+    "Ja'far ibn Muhammad"
+   ],
+   "notToConfuse": "al-Saduq, a Twelver writer who died in 381 AH.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "6",
+     "page": "256",
+     "url": "https://shamela.ws/book/10906/4506",
+     "quote": "حَدَّثَ عَنْهُ: ابْنُهُ؛ مُوْسَى الكَاظِمُ، وَيَحْيَى بنُ سَعِيْدٍ الأَنْصَارِيُّ، وَيَزِيْدُ بنُ عَبْدِ اللهِ بنِ الهَادِ - وَهُمَا أَكْبَرُ مِنْهُ - وَأَبُو حَنِيْفَةَ",
+     "quoteTranslation": "Among those who passed on hadith from him: his son Musa al-Kazim, Yahya ibn Sa'id al-Ansari, Yazid ibn Abd Allah ibn al-Had (both older than he was) and Abu Hanifa."
+    },
+    {
+     "kind": "book",
+     "book": "al-kafi",
+     "volume": "1",
+     "page": "472",
+     "url": "https://lib.eshia.ir/11005/1/472",
+     "quote": "وَ مَضَى فِي شَوَّالٍ مِنْ سَنَةِ ثَمَانٍ وَ أَرْبَعِينَ وَ مِائَةٍ",
+     "quoteTranslation": "He passed away in Shawwal of the year 148.",
+     "edition": "as paged on lib.eshia.ir"
+    }
+   ]
+  },
+  {
+   "id": "zayd-ibn-ali",
+   "name": "Zayd ibn Ali",
+   "arabic": "زيد بن علي",
+   "transliteration": "Zayd ibn ʿAlī",
+   "died": 122,
+   "role": "The man one Shia branch is named after",
+   "why": "He rose against the caliph of his day and was killed. Those who stood by him became the Zaydis.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "5",
+     "page": "390",
+     "url": "https://shamela.ws/book/10906/4162",
+     "quote": "وَأَمَّا الزَّيْدِيَّةُ، فَقَالُوا بِقَوْلِه، وَحَارَبُوا مَعَهُ",
+     "quoteTranslation": "As for the Zaydis, they held his view and fought alongside him."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "5",
+     "page": "390",
+     "url": "https://shamela.ws/book/10906/4162",
+     "quote": "وَقُتِلَ يَوْمَ ثَانِي صَفَرٍ، سَنَةَ اثْنَتَيْنِ وَعِشْرِيْنَ وَمائَةٍ",
+     "quoteTranslation": "He was killed on the second of Safar in the year 122."
+    }
+   ]
+  },
+  {
+   "id": "al-hadi-ila-al-haqq",
+   "name": "al-Hadi ila al-Haqq",
+   "arabic": "الهادي إلى الحق يحيى بن الحسين",
+   "transliteration": "al-Hādī ilā l-Ḥaqq Yaḥyā ibn al-Ḥusayn",
+   "died": 298,
+   "role": "Founder of Zaydi rule in Yemen, and a Zaydi jurist",
+   "why": "He brought the Zaydi school to Yemen. The lessons quote his writings for Zaydi views.",
+   "nameMeaning": "\"The guide to the truth\", the title he ruled under.",
+   "also": [
+    "al-Hadi ila al-Haqq Yahya ibn al-Husayn"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "8",
+     "page": "141",
+     "url": "https://shamela.ws/book/12286/7401",
+     "quote": "وأكثر من ملك اليمن بعده من أئمة الزيدية هم من ذريته",
+     "quoteTranslation": "Most of the Zaydi imams who ruled Yemen after him are his descendants."
+    }
+   ]
+  },
+  {
+   "id": "al-qadi-al-numan",
+   "name": "al-Qadi al-Nu'man",
+   "arabic": "القاضي النعمان بن محمد",
+   "transliteration": "al-Qāḍī al-Nuʿmān ibn Muḥammad",
+   "died": 363,
+   "role": "The jurist who set out the law of the Isma'ilis",
+   "why": "Chief judge of the Fatimid caliphs, who were Isma'ili Shia. His Da'a'im al-Islam sets out Isma'ili law.",
+   "nameMeaning": "\"The judge al-Nu'man\".",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "8",
+     "page": "41",
+     "url": "https://shamela.ws/book/12286/7103",
+     "quote": "ويقال له القاضي النعمان: من أركان الدعوة للفاطميين ومذهبهم بمصر",
+     "quoteTranslation": "He is called the judge al-Nu'man: one of the pillars of the Fatimids' mission and of their school in Egypt."
+    }
+   ]
+  },
+  {
+   "id": "al-bukhari",
+   "name": "al-Bukhari",
+   "arabic": "محمد بن إسماعيل البخاري",
+   "transliteration": "Muḥammad ibn Ismāʿīl al-Bukhārī",
+   "died": 256,
+   "role": "Collector of the hadith book Sunnis rank first",
+   "why": "His Sahih heads the six hadith books that Sunnis rely on. The lessons quote it often.",
+   "nameMeaning": "\"The man from Bukhara\", a city in Central Asia.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "34",
+     "url": "https://shamela.ws/book/12286/5059",
+     "quote": "وكتابه في الحديث أوثق الكتب الستة المعول عليها",
+     "quoteTranslation": "His book on hadith is the most reliable of the six relied-upon books."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "12",
+     "page": "468",
+     "url": "https://shamela.ws/book/10906/7957",
+     "quote": "تُوُفِّيَ البُخَارِيُّ لَيْلَةَ السَّبْتِ، لَيْلَةَ الفِطْرِ، عِنْدَ صَلاَةِ العشَاءِ، وَدُفِنَ يَوْمَ الفِطْرِ بَعْدَ صَلاَةِ الظُّهْرِ، سَنَةَ سِتٍّ وَخَمْسِيْنَ وَمائَتَيْنِ",
+     "quoteTranslation": "Al-Bukhari died on Saturday night, the night of the end of the fast, at the evening prayer, and was buried on the day of the feast after the noon prayer, in the year 256."
+    }
+   ]
+  },
+  {
+   "id": "muslim",
+   "name": "Muslim ibn al-Hajjaj",
+   "arabic": "مسلم بن الحجاج",
+   "transliteration": "Muslim ibn al-Ḥajjāj",
+   "died": 261,
+   "role": "Collector of the second of the two Sahihs",
+   "why": "His collection stands beside al-Bukhari's; Sunnis call the two together \"the two Sahihs\".",
+   "nameMeaning": "Here Muslim is simply his first name.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "7",
+     "page": "221",
+     "url": "https://shamela.ws/book/12286/6597",
+     "quote": "وهو أحد الصحيحين المعول عليهما عند أهل السنة، في الحديث",
+     "quoteTranslation": "It is one of the two Sahihs that the Sunnis rely on in hadith."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "12",
+     "page": "565",
+     "url": "https://shamela.ws/book/10906/8054",
+     "quote": "صنَّفْتُ هَذَا (المُسْنَد الصَّحِيْح) مِنْ ثَلاَث مائَة أَلْف حَدِيْث مَسْمُوْعَة",
+     "quoteTranslation": "I compiled this Sahih from three hundred thousand hadith that I had heard."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "12",
+     "page": "580",
+     "url": "https://shamela.ws/book/10906/8069",
+     "quote": "تُوُفِّيَ مُسْلِم: فِي شَهْر رَجَب، سَنَة إِحْدَى وَسِتِّيْنَ وَمائَتَيْنِ",
+     "quoteTranslation": "Muslim died in the month of Rajab of the year 261."
+    }
+   ]
+  },
+  {
+   "id": "abu-dawud",
+   "name": "Abu Dawud al-Sijistani",
+   "arabic": "أبو داود السجستاني",
+   "transliteration": "Abū Dāwūd al-Sijistānī",
+   "died": 275,
+   "role": "Collector of one of the six main Sunni hadith books",
+   "why": "His Sunan gathers the reports that jurists use for rulings.",
+   "nameMeaning": "\"Father of Dawud\", from Sijistan.",
+   "also": [
+    "Abu Dawud"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "122",
+     "url": "https://shamela.ws/book/12286/2288",
+     "quote": "وهو أحد الكتب الستة، جمع فيه ٤٨٠٠ حديث",
+     "quoteTranslation": "It [the Sunan] is one of the six books; he gathered 4,800 hadith in it."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "13",
+     "page": "203",
+     "url": "https://shamela.ws/book/10906/8322",
+     "quote": "شَيْخُ السُّنَّةِ، مُقَدَّمُ الحُفَّاظِ، أَبُو دَاوُدَ الأَزْدِيُّ، السِّجِسْتَانِيُّ، مُحَدِّثُ البَصْرَةِ",
+     "quoteTranslation": "The master of the Sunna, foremost of the hadith masters, Abu Dawud al-Azdi al-Sijistani, the hadith scholar of Basra."
+    }
+   ]
+  },
+  {
+   "id": "ibn-hajar",
+   "name": "Ibn Hajar al-'Asqalani",
+   "arabic": "ابن حجر العسقلاني",
+   "transliteration": "Ibn Ḥajar al-ʿAsqalānī",
+   "died": 852,
+   "role": "He explained al-Bukhari's collection line by line",
+   "why": "His Fath al-Bari is a commentary on Sahih al-Bukhari. He also judged how reliable hadith transmitters were.",
+   "nameMeaning": "Al-'Asqalani means that his family came from Ascalon in Palestine.",
+   "also": [
+    "Ibn Hajar"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "1",
+     "page": "178",
+     "url": "https://shamela.ws/book/12286/470",
+     "quote": "من أئمة العلم والتاريخ. أصله من عسقلان (بفلسطين) ومولده ووفاته بالقاهرة",
+     "quoteTranslation": "One of the leading men of learning and history. His family came from Ascalon (in Palestine), and he was born and died in Cairo."
+    }
+   ]
+  },
+  {
+   "id": "al-hasan-al-basri",
+   "name": "al-Hasan al-Basri",
+   "arabic": "الحسن البصري",
+   "transliteration": "al-Ḥasan al-Baṣrī",
+   "died": 110,
+   "role": "The leading teacher of early Basra",
+   "why": "Many later groups trace a line to his circle, among them the Mu'tazila, who broke away from it.",
+   "nameMeaning": "\"Al-Hasan from Basra\", a city in Iraq.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "565",
+     "url": "https://shamela.ws/book/10906/3718",
+     "quote": "وَكَانَ سَيِّدَ أَهْلِ زَمَانِهِ عِلْماً وَعَمَلاً",
+     "quoteTranslation": "He was the leading man of his time in knowledge and in practice."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "587",
+     "url": "https://shamela.ws/book/10906/3740",
+     "quote": "مَاتَ الحَسَنُ فِي رَجَبٍ، سَنَةَ عَشْرٍ وَمائَةٍ",
+     "quoteTranslation": "Al-Hasan died in Rajab of the year 110."
+    }
+   ]
+  },
+  {
+   "id": "wasil-ibn-ata",
+   "name": "Wasil ibn 'Ata'",
+   "arabic": "واصل بن عطاء",
+   "transliteration": "Wāṣil ibn ʿAṭāʾ",
+   "died": 131,
+   "role": "The man the Mu'tazila began with",
+   "why": "He said that a Muslim who commits a grave sin is neither believer nor unbeliever, and his teacher sent him away from his circle over it.",
+   "also": [
+    "Wasil ibn 'Ata",
+    "Wasil ibn Ata"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "5",
+     "page": "464",
+     "url": "https://shamela.ws/book/10906/4236",
+     "quote": "وَهُوَ وَعَمْرُو بنُ عُبَيْدٍ رَأْسَا الاعْتِزَالِ، طَرَدَهُ الحَسَنُ عَنْ مَجْلِسِهِ لَمَّا قَالَ: الفَاسِقُ لاَ مُؤْمِنٌ وَلاَ كَافِرٌ",
+     "quoteTranslation": "He and 'Amr ibn 'Ubayd are the two heads of the Mu'tazili movement. Al-Hasan drove him from his circle when he said: the grave sinner is neither a believer nor an unbeliever."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "5",
+     "page": "465",
+     "url": "https://shamela.ws/book/10906/4237",
+     "quote": "قِيْلَ: مَاتَ سَنَةَ إِحْدَى وَثَلاَثِيْنَ وَمائَةٍ",
+     "quoteTranslation": "It is said that he died in the year 131."
+    }
+   ]
+  },
+  {
+   "id": "al-ashari",
+   "name": "Abu al-Hasan al-Ash'ari",
+   "arabic": "أبو الحسن الأشعري",
+   "transliteration": "Abū l-Ḥasan al-Ashʿarī",
+   "died": 324,
+   "role": "He left the Mu'tazila and founded a Sunni school of belief",
+   "why": "He was a Mu'tazili first, then left them and used their own tool, argument, to defend Sunni belief as he understood it.",
+   "also": [
+    "al-Ash'ari"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "15",
+     "page": "86",
+     "url": "https://shamela.ws/book/10906/9357",
+     "quote": "وَلَمَّا بَرَعَ فِي مَعْرِفَةِ الاعتزَال، كرِهه وَتبرَّأَ مِنْهُ، وَصَعِدَ لِلنَّاسِ، فتَابَ إِلَى اللهِ تَعَالَى مِنْهُ، ثُمَّ أَخذ يُردُّ عَلَى المُعْتَزِلَة",
+     "quoteTranslation": "When he had mastered the Mu'tazili teaching he came to dislike it and disowned it; he went up before the people and turned in repentance to God from it, and then began to refute the Mu'tazila."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "15",
+     "page": "86",
+     "url": "https://shamela.ws/book/10906/9357",
+     "quote": "مَاتَ بِبَغْدَادَ سَنَةَ أَرْبَعٍ وَعِشْرِيْنَ وَثَلاَثِ مائَةٍ",
+     "quoteTranslation": "He died in Baghdad in the year 324."
+    }
+   ]
+  },
+  {
+   "id": "al-maturidi",
+   "name": "Abu Mansur al-Maturidi",
+   "arabic": "أبو منصور الماتريدي",
+   "transliteration": "Abū Manṣūr al-Māturīdī",
+   "died": 333,
+   "role": "Theologian of Samarqand with a school of belief named after him",
+   "why": "Samarqand is in Central Asia. His school of belief is common among Hanafis.",
+   "nameMeaning": "\"The man from Maturid\", a quarter of Samarqand.",
+   "also": [
+    "al-Maturidi"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "7",
+     "page": "19",
+     "url": "https://shamela.ws/book/12286/6001",
+     "quote": "من أئمة علماء الكلام. نسبته إلى ما تريد (محلة بسمرقند)",
+     "quoteTranslation": "One of the leading scholars of theology. His name comes from Maturid, a quarter of Samarqand."
+    }
+   ]
+  },
+  {
+   "id": "abd-al-jabbar",
+   "name": "'Abd al-Jabbar",
+   "arabic": "القاضي عبد الجبار",
+   "transliteration": "al-Qāḍī ʿAbd al-Jabbār",
+   "died": 415,
+   "role": "A later leader of the Mu'tazila",
+   "why": "Much of what the Mu'tazila taught is known from books by him and his pupils.",
+   "also": [
+    "al-Qadi 'Abd al-Jabbar",
+    "Abd al-Jabbar"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "17",
+     "page": "244",
+     "url": "https://shamela.ws/book/10906/10655",
+     "quote": "شَيْخُ المُعْتَزِلَة، أَبُو الحَسَنِ الهَمَذَانِيّ",
+     "quoteTranslation": "The master of the Mu'tazila, Abu al-Hasan al-Hamadhani."
+    }
+   ]
+  },
+  {
+   "id": "al-baqillani",
+   "name": "al-Baqillani",
+   "arabic": "أبو بكر الباقلاني",
+   "transliteration": "Abū Bakr al-Bāqillānī",
+   "died": 403,
+   "role": "He defended and spread al-Ash'ari's theology",
+   "why": "Two generations after al-Ash'ari he gave the school many of its arguments.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "17",
+     "page": "190",
+     "url": "https://shamela.ws/book/10906/10601",
+     "quote": "وَكَانَ ثِقَةً إِمَاماً بَارِعاً، صَنَّفَ فِي الرَّدِّ عَلَى الرَّافِضَةِ، وَالمُعْتَزِلَةِ، وَالخَوَارِجِ وَالجَهْمِيَّة وَالكَرَّامِيَّة، وَانْتَصَرَ لِطَرِيْقَةِ أَبِي الحَسَنِ الأَشْعَرِيّ",
+     "quoteTranslation": "He was reliable, an outstanding imam. He wrote refutations of the Rafida, the Mu'tazila, the Khawarij, the Jahmiyya and the Karramiyya, and defended the way of Abu al-Hasan al-Ash'ari."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "17",
+     "page": "193",
+     "url": "https://shamela.ws/book/10906/10604",
+     "quote": "مَاتَ فِي ذِي القَعْدَةِ، سَنَةَ ثَلاَثٍ وَأَرْبَع مائَة",
+     "quoteTranslation": "He died in Dhu al-Qa'da of the year 403."
+    }
+   ]
+  },
+  {
+   "id": "al-juwayni",
+   "name": "al-Juwayni",
+   "arabic": "إمام الحرمين الجويني",
+   "transliteration": "Imām al-Ḥaramayn al-Juwaynī",
+   "died": 478,
+   "role": "Teacher of al-Ghazali",
+   "why": "Leading Shafi'i jurist and Ash'ari theologian of Nishapur in Iran.",
+   "nameMeaning": "His title, Imam al-Haramayn, means \"imam of the two sanctuaries\", Mecca and Medina.",
+   "also": [
+    "Imam al-Haramayn"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "468",
+     "url": "https://shamela.ws/book/10906/11547",
+     "quote": "شَيْخُ الشَّافِعِيَّةِ، إِمَامُ الحَرَمَيْنِ، أَبُو المَعَالِي",
+     "quoteTranslation": "The master of the Shafi'is, the imam of the two sanctuaries, Abu al-Ma'ali."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "476",
+     "url": "https://shamela.ws/book/10906/11555",
+     "quote": "تُوُفِّيَ: فِي الخَامِس وَالعِشْرِيْنَ مِنْ ربيع الآخر سَنَة ثَمَانٍ وَسَبْعِيْنَ وَأَرْبَعِ مائَة",
+     "quoteTranslation": "He died on the twenty-fifth of Rabi' al-Akhir of the year 478."
+    }
+   ],
+   "notWhen": [
+    "the earlier scholar al-Juwayni"
+   ]
+  },
+  {
+   "id": "al-ghazali",
+   "name": "al-Ghazali",
+   "arabic": "أبو حامد الغزالي",
+   "transliteration": "Abū Ḥāmid al-Ghazālī",
+   "died": 505,
+   "role": "He joined law, theology and the inner life",
+   "why": "His Ihya' joins law and Sufi practice. In law he was Shafi'i, in theology Ash'ari.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "19",
+     "page": "323",
+     "url": "https://shamela.ws/book/10906/12019",
+     "quote": "صَاحِبُ التَّصَانِيْفِ، وَالذَّكَاءِ المُفرِط",
+     "quoteTranslation": "Author of many works, a man of exceptional intelligence."
+    }
+   ]
+  },
+  {
+   "id": "al-qushayri",
+   "name": "al-Qushayri",
+   "arabic": "أبو القاسم القشيري",
+   "transliteration": "Abū l-Qāsim al-Qushayrī",
+   "died": 465,
+   "role": "He wrote a classic handbook of Sufism",
+   "why": "His Risala explains Sufi words and tells of Sufi masters.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "228",
+     "url": "https://shamela.ws/book/10906/11307",
+     "quote": "وَصَنَّفَ (الرِّسَالَة) فِي رِجَال الطّرِيقَة",
+     "quoteTranslation": "He wrote the Risala on the men of the [Sufi] path."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "232",
+     "url": "https://shamela.ws/book/10906/11311",
+     "quote": "تُوُفِّيَ الأُسْتَاذ أَبُو القَاسِمِ صَبِيْحَةَ يَوْمِ الأَحَد السَّادِس وَالعِشْرِيْنَ مِنْ ربيعٍ الآخر، سَنَة خَمْسٍ وَسِتِّيْنَ وَأَرْبَعِ مائَة",
+     "quoteTranslation": "The master Abu al-Qasim died on the morning of Sunday the twenty-sixth of Rabi' al-Akhir of the year 465."
+    }
+   ]
+  },
+  {
+   "id": "al-shahrastani",
+   "name": "al-Shahrastani",
+   "arabic": "محمد بن عبد الكريم الشهرستاني",
+   "transliteration": "Muḥammad ibn ʿAbd al-Karīm al-Shahrastānī",
+   "died": 548,
+   "role": "He described the religions and sects of his world",
+   "why": "His al-Milal wa-l-Nihal is often quoted for who believed what. He writes as an outsider to most groups he describes.",
+   "nameMeaning": "\"The man from Shahrastan\", a town in Khurasan.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "215",
+     "url": "https://shamela.ws/book/12286/5597",
+     "quote": "كان إماما في علم الكلام وأديان الأمم ومذاهب الفلاسفة",
+     "quoteTranslation": "He was a leading authority in theology, the religions of the nations and the schools of the philosophers."
+    }
+   ]
+  },
+  {
+   "id": "al-kulayni",
+   "name": "al-Kulayni",
+   "arabic": "محمد بن يعقوب الكليني",
+   "transliteration": "Muḥammad ibn Yaʿqūb al-Kulaynī",
+   "died": 329,
+   "role": "Collector of al-Kafi, the best-known Twelver hadith book",
+   "why": "His al-Kafi is one of the Four Books of the Twelvers. Many of its reports go back to Ja'far al-Sadiq.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "377",
+     "url": "https://lib.eshia.ir/14028/1/377",
+     "quote": "شيخ أصحابنا في وقته بالري ووجههم ، وكان أوثق الناس في الحديث ، وأثبتهم",
+     "quoteTranslation": "The master of our companions in Rayy in his time and their foremost man; he was the most reliable and most exact of people in hadith."
+    },
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "377",
+     "url": "https://lib.eshia.ir/14028/1/377",
+     "quote": "ومات أبو جعفر الكليني رحمه الله ببغداد ، سنة تسع وعشرين وثلاثمائة",
+     "quoteTranslation": "Abu Ja'far al-Kulayni, God have mercy on him, died in Baghdad in the year 329."
+    }
+   ]
+  },
+  {
+   "id": "al-saduq",
+   "name": "al-Saduq",
+   "arabic": "الشيخ الصدوق ابن بابويه",
+   "transliteration": "al-Shaykh al-Ṣadūq Ibn Bābawayh",
+   "died": 381,
+   "role": "Twelver hadith collector and writer on belief",
+   "why": "One of his books is among the Four Books; another sets out Twelver belief point by point.",
+   "nameMeaning": "al-Saduq means \"the very truthful\".",
+   "also": [
+    "al-Shaykh al-Saduq",
+    "Ibn Babawayh"
+   ],
+   "notToConfuse": "Ja'far al-Sadiq, the sixth imam, who lived two centuries earlier.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "389",
+     "url": "https://lib.eshia.ir/14028/1/389",
+     "quote": "شيخنا وفقيهنا ووجه الطائفة بخراسان",
+     "quoteTranslation": "Our master and our jurist, and the foremost man of the community in Khurasan."
+    },
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "392",
+     "url": "https://lib.eshia.ir/14028/1/392",
+     "quote": "بالري سنة إحدى وثمانين وثلاثمائة",
+     "quoteTranslation": "[He died] in Rayy in the year 381."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "274",
+     "url": "https://shamela.ws/book/12286/5772",
+     "quote": "ويعرف بالشيخ الصدوق: محدث إمامي كبير، لم ير في القميين مثله",
+     "quoteTranslation": "He is known as al-Shaykh al-Saduq: a great Imami hadith scholar; none like him was seen among the people of Qumm."
+    }
+   ]
+  },
+  {
+   "id": "al-mufid",
+   "name": "al-Shaykh al-Mufid",
+   "arabic": "الشيخ المفيد",
+   "transliteration": "al-Shaykh al-Mufīd",
+   "died": 413,
+   "role": "Leader of the Twelvers in Baghdad",
+   "why": "He argued for Twelver belief by reasoning, not only by reports, and taught al-Tusi.",
+   "nameMeaning": "\"The one who benefits others\".",
+   "also": [
+    "al-Mufid"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "399",
+     "url": "https://lib.eshia.ir/14028/1/399",
+     "quote": "فضله أشهر من أن يوصف في الفقه والكلام والرواية والثقة والعلم",
+     "quoteTranslation": "His merit in law, theology, transmission, reliability and knowledge is too well known to need describing."
+    },
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "402",
+     "url": "https://lib.eshia.ir/14028/1/402",
+     "quote": "لثلاث [ ليال ] خلون من شهر رمضان سنة ثلاث عشره وأربع مائة",
+     "quoteTranslation": "[He died] when three nights of the month of Ramadan of the year 413 had passed."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "7",
+     "page": "21",
+     "url": "https://shamela.ws/book/12286/6006",
+     "quote": "محقق إمامي، انتهت إليه رئاسة الشيعة في وقته، كثير التصانيف في الأصول والكلام والفقه",
+     "quoteTranslation": "An exacting Imami scholar. The leadership of the Shia in his time came to him, and he wrote much on principles, theology and law."
+    }
+   ]
+  },
+  {
+   "id": "al-murtada",
+   "name": "al-Murtada",
+   "arabic": "الشريف المرتضى",
+   "transliteration": "al-Sharīf al-Murtaḍā",
+   "died": 436,
+   "role": "Twelver theologian of Baghdad",
+   "why": "The lessons quote him on which reports can be trusted.",
+   "also": [
+    "al-Sharif al-Murtada"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "270",
+     "url": "https://lib.eshia.ir/14028/1/270",
+     "quote": "حاز من العلوم ما لم يدانه فيه أحد في زمانه ، وسمع من الحديث فأكثر ، وكان متكلما شاعرا أديبا",
+     "quoteTranslation": "He gained learning in which no one of his time came near him. He heard a great deal of hadith, and he was a theologian, a poet and a man of letters."
+    },
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "271",
+     "url": "https://lib.eshia.ir/14028/1/271",
+     "quote": "لخمس بقين من شهر ربيع الاول سنة ست وثلاثين وأربع مائة",
+     "quoteTranslation": "[He died] with five days left of the month of Rabi' al-Awwal of the year 436."
+    }
+   ]
+  },
+  {
+   "id": "al-tusi",
+   "name": "al-Shaykh al-Tusi",
+   "arabic": "الشيخ الطوسي",
+   "transliteration": "al-Shaykh al-Ṭūsī",
+   "died": 460,
+   "role": "He wrote two of the Four Books of the Twelvers",
+   "why": "He also wrote on law, legal theory and the Quran, and compared Twelver law with the Sunni schools.",
+   "nameMeaning": "\"The master from Tus\", a city in Iran.",
+   "also": [
+    "al-Tusi"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "84",
+     "url": "https://shamela.ws/book/12286/5209",
+     "quote": "انتقل من خراسان إلى بغداد سنة ٤٠٨ هـ وأقام أربعين سنة",
+     "quoteTranslation": "He moved from Khurasan to Baghdad in the year 408 and stayed for forty years."
+    }
+   ]
+  },
+  {
+   "id": "al-tabarsi",
+   "name": "al-Tabarsi",
+   "arabic": "الفضل بن الحسن الطبرسي",
+   "transliteration": "al-Faḍl ibn al-Ḥasan al-Ṭabrisī",
+   "died": 548,
+   "role": "The Twelver Quran commentator the lessons quote most",
+   "why": "His Majma' al-Bayan often gives Sunni and Shia explanations side by side.",
+   "nameMeaning": "Al-Zirikli derives the name from Tabaristan, on the Caspian coast.",
+   "notToConfuse": "al-Tabari, the Sunni commentator who died in 310 AH.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "5",
+     "page": "148",
+     "url": "https://shamela.ws/book/12286/4402",
+     "quote": "مفسر محقق لغويّ. من أجلاء الإمامية. نسبته إلى طبرستان",
+     "quoteTranslation": "A Quran commentator, an exacting scholar and an expert in language, one of the great Imamis. His name comes from Tabaristan."
+    }
+   ]
+  },
+  {
+   "id": "al-muhaqqiq-al-hilli",
+   "name": "al-Muhaqqiq al-Hilli",
+   "arabic": "المحقق الحلي",
+   "transliteration": "al-Muḥaqqiq al-Ḥillī",
+   "died": 676,
+   "role": "He wrote a standard manual of Twelver law",
+   "why": "His Shara'i' al-Islam sets out Twelver law in order, and the lessons quote it for Twelver rulings.",
+   "nameMeaning": "\"The exacting scholar from al-Hilla\", a town in Iraq.",
+   "notToConfuse": "al-'Allama al-Hilli, who came from the same town and died fifty years later.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "123",
+     "url": "https://shamela.ws/book/12286/1294",
+     "quote": "فقيه إمامي مقدم، من أهل الحلة (في العراق) كان مرجع الشيعة الإمامية في عصره",
+     "quoteTranslation": "A leading Imami jurist from al-Hilla in Iraq, the authority of the Imami Shia in his age."
+    },
+    {
+     "kind": "book",
+     "book": "amal-al-amil",
+     "volume": "2",
+     "page": "49",
+     "url": "https://lib.eshia.ir/14013/2/49",
+     "quote": "توفي سنة 676",
+     "quoteTranslation": "He died in the year 676."
+    }
+   ]
+  },
+  {
+   "id": "al-allama-al-hilli",
+   "name": "al-'Allama al-Hilli",
+   "arabic": "العلامة الحلي",
+   "transliteration": "al-ʿAllāma al-Ḥillī",
+   "died": 726,
+   "role": "Twelver writer on law, legal theory and belief",
+   "why": "His short creed, al-Bab al-Hadi 'Ashar, lists what a Twelver believes.",
+   "nameMeaning": "\"The very learned man from al-Hilla\", a town in Iraq.",
+   "notToConfuse": "al-Muhaqqiq al-Hilli, who came from the same town and died in 676 AH.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "227",
+     "url": "https://shamela.ws/book/12286/1601",
+     "quote": "ويعرف بالعلامة: من أئمة الشيعة، وأحد كبار العلماء. نسبته إلى الحلة (في العراق)",
+     "quoteTranslation": "He is known as al-'Allama: one of the imams of the Shia and one of the great scholars. His name comes from al-Hilla (in Iraq)."
+    },
+    {
+     "kind": "book",
+     "book": "amal-al-amil",
+     "volume": "2",
+     "page": "82",
+     "url": "https://lib.eshia.ir/14013/2/82",
+     "quote": "ومماته ليلة السبت حادي عشر المحرم سنة 726",
+     "quoteTranslation": "He died on the night of Saturday the eleventh of Muharram of the year 726."
+    }
+   ]
+  },
+  {
+   "id": "al-shahid-al-thani",
+   "name": "al-Shahid al-Thani",
+   "arabic": "الشهيد الثاني زين الدين العاملي",
+   "transliteration": "al-Shahīd al-Thānī",
+   "died": 965,
+   "role": "Twelver scholar of law and hadith from Lebanon",
+   "why": "A later Twelver writer calls him the first of them to write a book on the science of hadith.",
+   "nameMeaning": "\"The second martyr\". Another Twelver scholar was called \"the first martyr\".",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "amal-al-amil",
+     "volume": "1",
+     "page": "86",
+     "url": "https://lib.eshia.ir/14013/1/86",
+     "quote": "وهو أول من صنف من الامامية في دراية الحديث",
+     "quoteTranslation": "He was the first of the Imamis to write a book on the science of hadith."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "64",
+     "url": "https://shamela.ws/book/12286/2117",
+     "quote": "عالم بالحديث، بحاث، إمامي. ولد في جبع (بلبنان)",
+     "quoteTranslation": "A scholar of hadith, a researcher, an Imami. He was born in Jubba' (in Lebanon)."
+    }
+   ],
+   "diedNote": "or 966"
+  },
+  {
+   "id": "al-tabari",
+   "name": "al-Tabari",
+   "arabic": "محمد بن جرير الطبري",
+   "transliteration": "Muḥammad ibn Jarīr al-Ṭabarī",
+   "died": 310,
+   "role": "Author of a long, early commentary on the Quran",
+   "why": "He collects what early Muslims said about each verse, with the names of who passed it on, and then gives his own choice.",
+   "nameMeaning": "\"The man from Tabaristan\", on the Caspian coast.",
+   "also": [
+    "Ibn Jarir al-Tabari"
+   ],
+   "notToConfuse": "al-Tabarsi, the Twelver commentator who died in 548 AH.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "14",
+     "page": "270",
+     "url": "https://shamela.ws/book/10906/8975",
+     "quote": "وَلَهُ كِتَاب (التَّفْسِيْر) لَمْ يصَنّف مثلُه",
+     "quoteTranslation": "[Al-Khatib al-Baghdadi says:] He has the book \"The Commentary\"; nothing like it has been composed."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "14",
+     "page": "267",
+     "url": "https://shamela.ws/book/10906/8972",
+     "quote": "أَبُو جَعْفَرٍ الطَّبَرِيّ، صَاحِبُ التَّصَانِيْفِ البَدِيْعَة",
+     "quoteTranslation": "Abu Ja'far al-Tabari, author of outstanding works."
+    }
+   ]
+  },
+  {
+   "id": "al-zamakhshari",
+   "name": "al-Zamakhshari",
+   "arabic": "محمود بن عمر الزمخشري",
+   "transliteration": "Maḥmūd ibn ʿUmar al-Zamakhsharī",
+   "died": 538,
+   "role": "He explained the Quran through its language",
+   "why": "His al-Kashshaf works through the wording of the Quran. In belief he was a Mu'tazili.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "20",
+     "page": "156",
+     "url": "https://shamela.ws/book/10906/12484",
+     "quote": "وَكَانَ دَاعِيَةً إِلَى الاعتزَالِ",
+     "quoteTranslation": "He called people to the teaching of the Mu'tazila."
+    }
+   ]
+  },
+  {
+   "id": "al-qurtubi",
+   "name": "al-Qurtubi",
+   "arabic": "محمد بن أحمد القرطبي",
+   "transliteration": "Muḥammad ibn Aḥmad al-Qurṭubī",
+   "died": 671,
+   "role": "He explained the Quran with an eye on law",
+   "why": "His commentary asks what each verse means for law, and gives the views of several schools.",
+   "nameMeaning": "\"The man from Cordoba\", in Spain.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "5",
+     "page": "322",
+     "url": "https://shamela.ws/book/12286/4923",
+     "quote": "من كبار المفسرين. صالح متعبد. من أهل قرطبة",
+     "quoteTranslation": "One of the great Quran commentators, a righteous man given to worship, from Cordoba."
+    }
+   ]
+  },
+  {
+   "id": "al-suyuti",
+   "name": "al-Suyuti",
+   "arabic": "جلال الدين السيوطي",
+   "transliteration": "Jalāl al-Dīn al-Suyūṭī",
+   "died": 911,
+   "role": "He gathered earlier learning into handbooks",
+   "why": "His al-Itqan is a guide to the sciences of the Quran. He wrote hundreds of works, large and small.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "301",
+     "url": "https://shamela.ws/book/12286/2818",
+     "quote": "له نحو ٦٠٠ مصنف، منها الكتاب الكبير، والرسالة الصغيرة",
+     "quoteTranslation": "He has about 600 works, among them the large book and the small treatise."
+    }
+   ]
+  },
+  {
+   "id": "ibn-qudama",
+   "name": "Ibn Qudama",
+   "arabic": "ابن قدامة المقدسي",
+   "transliteration": "Ibn Qudāma al-Maqdisī",
+   "died": 620,
+   "role": "Main writer of Hanbali law manuals",
+   "why": "He wrote law books for every level, from the short 'Umda to the huge al-Mughni.",
+   "nameMeaning": "\"Descendant of Qudama\", an ancestor.",
+   "also": [
+    "Ibn Qudama al-Maqdisi"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "22",
+     "page": "168",
+     "url": "https://shamela.ws/book/10906/13600",
+     "quote": "صَنَّفَ (المغنِي) عشرَ مُجَلَّدَاتٍ، وَ (الكَافِي) أَرْبَعَةً، وَ (الْمقنع) مُجَلَّداً، وَ (العُمدَة) مُجيليداً",
+     "quoteTranslation": "He wrote al-Mughni in ten volumes, al-Kafi in four, al-Muqni' in one, and al-'Umda in one small volume."
+    }
+   ]
+  },
+  {
+   "id": "al-nawawi",
+   "name": "al-Nawawi",
+   "arabic": "محيي الدين النووي",
+   "transliteration": "Muḥyī al-Dīn al-Nawawī",
+   "died": 676,
+   "role": "Leading voice of the later Shafi'i school",
+   "why": "His Minhaj al-Talibin is a standard Shafi'i manual. He also wrote on hadith.",
+   "nameMeaning": "\"The man from Nawa\", a village in Syria.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "8",
+     "page": "149",
+     "url": "https://shamela.ws/book/12286/7424",
+     "quote": "علامة بالفقه والحديث. مولده ووفاته في نوا (من قرى حوران، بسورية) واليها نسبته",
+     "quoteTranslation": "Most learned in law and hadith. He was born and died in Nawa (one of the villages of Hawran, in Syria), and takes his name from it."
+    }
+   ]
+  },
+  {
+   "id": "ibn-taymiyya",
+   "name": "Ibn Taymiyya",
+   "arabic": "تقي الدين ابن تيمية",
+   "transliteration": "Taqī al-Dīn Ibn Taymiyya",
+   "died": 728,
+   "role": "Hanbali scholar of Damascus who was jailed several times",
+   "why": "A legal opinion led to his arrest in Egypt, and he died in prison in Damascus. Athari and Salafi writers quote him often.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "1",
+     "page": "144",
+     "url": "https://shamela.ws/book/12286/368",
+     "quote": "وطلب إلى مصر من أجل فتوى أفتى بها، فقصدها، فتعصب عليه جماعة من أهلها فسجن مدة، ونقل إلى الإسكندرية. ثم أطلق فسافر إلى دمشق سنة ٧١٢ هـ واعتقل بها سنة ٧٢٠ وأطلق، ثم أعيد، ومات معتقلا بقلعة دمشق، فخرجت دمشق كلها في جنازته",
+     "quoteTranslation": "He was summoned to Egypt because of a fatwa he had given and went there. A group of its people turned against him, and he was jailed for a time and moved to Alexandria. Then he was freed and travelled to Damascus in the year 712. He was held there in the year 720 and freed, then held again, and died a prisoner in the citadel of Damascus, and the whole of Damascus came out for his funeral."
+    }
+   ]
+  },
+  {
+   "id": "ibn-qayyim-al-jawziyya",
+   "name": "Ibn Qayyim al-Jawziyya",
+   "arabic": "ابن قيم الجوزية",
+   "transliteration": "Ibn Qayyim al-Jawziyya",
+   "died": 751,
+   "role": "Pupil who spread Ibn Taymiyya's teaching",
+   "why": "He put his teacher's books in order and defended his views. The lessons quote him on how rulings are reached.",
+   "nameMeaning": "\"Son of the superintendent of the Jawziyya\", a school in Damascus.",
+   "also": [
+    "Ibn al-Qayyim"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "56",
+     "url": "https://shamela.ws/book/12286/5123",
+     "quote": "وهو الّذي هذب كتبه ونشر علمه، وسجن معه في قلعة دمشق",
+     "quoteTranslation": "It was he who put his [Ibn Taymiyya's] books in order and spread his knowledge, and he was imprisoned with him in the citadel of Damascus."
+    }
+   ]
+  },
+  {
+   "id": "ibn-kathir",
+   "name": "Ibn Kathir",
+   "arabic": "إسماعيل بن عمر ابن كثير",
+   "transliteration": "Ismāʿīl ibn ʿUmar Ibn Kathīr",
+   "died": 774,
+   "role": "Author of a widely read Quran commentary",
+   "why": "He explains the Quran by other verses and by hadith. He also wrote a large history.",
+   "nameMeaning": "\"Descendant of Kathir\".",
+   "notWhen": [
+    "Ibn Kathir of Mecca",
+    "Ibn Kathir, Qalun"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "1",
+     "page": "320",
+     "url": "https://shamela.ws/book/12286/888",
+     "quote": "حافظ مؤرخ فقيه",
+     "quoteTranslation": "A hadith master, historian and jurist."
+    }
+   ]
+  },
+  {
+   "id": "abu-yusuf",
+   "name": "Abu Yusuf",
+   "arabic": "أبو يوسف يعقوب بن إبراهيم",
+   "transliteration": "Abū Yūsuf Yaʿqūb ibn Ibrāhīm",
+   "died": 182,
+   "role": "Abu Hanifa's pupil who became chief judge",
+   "why": "Hanafi books give his view next to Abu Hanifa's, and the two often differ.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "8",
+     "page": "535",
+     "url": "https://shamela.ws/book/10906/5661",
+     "quote": "قَاضِي القُضَاةِ، أَبُو يُوْسُفَ يَعْقُوْبُ بنُ إِبْرَاهِيْمَ",
+     "quoteTranslation": "The chief judge, Abu Yusuf Ya'qub ibn Ibrahim."
+    },
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "8",
+     "page": "538",
+     "url": "https://shamela.ws/book/10906/5664",
+     "quote": "تُوُفِّيَ أَبُو يُوْسُفَ يَوْمَ الخَمِيْسِ، خَامِسَ رَبِيْعٍ الأَوَّلِ، سَنَةَ اثْنَتَيْنِ وَثَمَانِيْنَ وَمائَةٍ",
+     "quoteTranslation": "Abu Yusuf died on Thursday the fifth of Rabi' al-Awwal of the year 182."
+    }
+   ]
+  },
+  {
+   "id": "al-tahawi",
+   "name": "al-Tahawi",
+   "arabic": "أبو جعفر الطحاوي",
+   "transliteration": "Abū Jaʿfar al-Ṭaḥāwī",
+   "died": 321,
+   "role": "Author of a short creed that many Sunnis still read",
+   "why": "Leader of the Hanafis in Egypt. He began as a Shafi'i and changed school.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "15",
+     "page": "29",
+     "url": "https://shamela.ws/book/10906/9300",
+     "quote": "وَأَخذتُ بِقَول الشَّافِعِيّ، فَلَمَّا كَانَ بَعْد سِنِيْنَ، قَدِمَ أَحْمَدُ بنُ أَبِي عِمْرَانَ قَاضِياً عَلَى مِصْرَ، فصحِبْتُه، وَأَخذتُ بِقَولِه",
+     "quoteTranslation": "[Al-Tahawi says:] I took up the view of al-Shafi'i. Then after some years Ahmad ibn Abi 'Imran came to Egypt as judge; I kept his company and took up his view."
+    }
+   ]
+  },
+  {
+   "id": "al-sarakhsi",
+   "name": "al-Sarakhsi",
+   "arabic": "شمس الأئمة السرخسي",
+   "transliteration": "Shams al-Aʾimma al-Sarakhsī",
+   "died": 483,
+   "role": "Author of the large Hanafi law book al-Mabsut",
+   "why": "He is reported to have dictated al-Mabsut from prison.",
+   "nameMeaning": "\"The man from Sarakhs\", in Khurasan.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "5",
+     "page": "315",
+     "url": "https://shamela.ws/book/12286/4903",
+     "quote": "أشهر كتبه \" المبسوط - ط \" في الفقه والتشريع، ثلاثون جزءا، أملاه وهو سجين بالجب في أوزجند (بفرغانة)",
+     "quoteTranslation": "His best-known book is al-Mabsut on law, thirty parts; he dictated it while imprisoned in the pit in Uzjand (in Farghana)."
+    }
+   ]
+  },
+  {
+   "id": "al-kasani",
+   "name": "al-Kasani",
+   "arabic": "علاء الدين الكاساني",
+   "transliteration": "ʿAlāʾ al-Dīn al-Kāsānī",
+   "died": 587,
+   "role": "Hanafi jurist of Aleppo",
+   "why": "His Bada'i' al-Sana'i' is known for setting out Hanafi law in a clear order.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "70",
+     "url": "https://shamela.ws/book/12286/1136",
+     "quote": "فقيه حنفي، من أهل حلب",
+     "quoteTranslation": "A Hanafi jurist, of the people of Aleppo."
+    }
+   ]
+  },
+  {
+   "id": "al-marghinani",
+   "name": "al-Marghinani",
+   "arabic": "برهان الدين المرغيناني",
+   "transliteration": "Burhān al-Dīn al-Marghīnānī",
+   "died": 593,
+   "role": "Author of al-Hidaya, the Hanafi manual quoted most here",
+   "why": "He wrote a short law text and then explained it himself; that explanation is al-Hidaya.",
+   "nameMeaning": "\"The man from Marghinan\", in the Farghana valley of Central Asia.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "4",
+     "page": "266",
+     "url": "https://shamela.ws/book/12286/3764",
+     "quote": "من أكابر فقهاء الحنفية نسبته إلى مرغينان (من نواحي فرغانة)",
+     "quoteTranslation": "One of the greatest Hanafi jurists. His name comes from Marghinan (in the region of Farghana)."
+    },
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "4",
+     "page": "266",
+     "url": "https://shamela.ws/book/12286/3764",
+     "quote": "من تصانيفه \" بداية المبتدي - ط \" فقه، وشرحه \" الهداية في شرح البداية - ط \"",
+     "quoteTranslation": "Among his works are \"Bidayat al-Mubtadi\" on law, and his commentary on it, \"al-Hidaya fi Sharh al-Bidaya\"."
+    }
+   ]
+  },
+  {
+   "id": "ibn-abi-zayd",
+   "name": "Ibn Abi Zayd al-Qayrawani",
+   "arabic": "ابن أبي زيد القيرواني",
+   "transliteration": "Ibn Abī Zayd al-Qayrawānī",
+   "died": 386,
+   "role": "Author of the Risala, a first book of Maliki law",
+   "why": "People called him \"Little Malik\". A later Maliki judge, 'Iyad, says that he summed up the school.",
+   "nameMeaning": "From Qayrawan, in today's Tunisia.",
+   "also": [
+    "Ibn Abi Zayd"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "17",
+     "page": "10",
+     "url": "https://shamela.ws/book/10906/10421",
+     "quote": "وَهُوَ الَّذِي لَخَّصَ المَذْهَب، وَمَلأَ البِلاَدَ مِنْ تَوَالِيفِهِ",
+     "quoteTranslation": "[The judge 'Iyad says:] It is he who summed up the school and filled the lands with his writings."
+    }
+   ]
+  },
+  {
+   "id": "ibn-hazm",
+   "name": "Ibn Hazm",
+   "arabic": "علي بن أحمد ابن حزم",
+   "transliteration": "ʿAlī ibn Aḥmad Ibn Ḥazm",
+   "died": 456,
+   "role": "The best-known writer of the Zahiri (literalist) view",
+   "why": "He rejected analogy altogether and argued with all four schools.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "186",
+     "url": "https://shamela.ws/book/10906/11265",
+     "quote": "قِيْلَ: إِنَّهُ تَفَقَّهَ أَوَّلاً لِلشَافعِيّ، ثُمَّ أَدَّاهُ اجْتِهَاده إِلَى القَوْل بنفِي القيَاس كُلّه جَلِيِّه وَخَفِيِّه",
+     "quoteTranslation": "It is said that he first studied Shafi'i law; then his own reasoning led him to reject all analogy, both the plain and the hidden."
+    }
+   ]
+  },
+  {
+   "id": "al-qarafi",
+   "name": "al-Qarafi",
+   "arabic": "شهاب الدين القرافي",
+   "transliteration": "Shihāb al-Dīn al-Qarāfī",
+   "died": 684,
+   "role": "Maliki writer on how law is reasoned",
+   "why": "He worked in Cairo. The lessons quote him for Maliki legal theory.",
+   "nameMeaning": "Named after the Qarafa, the quarter by the grave of al-Shafi'i in Cairo.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "1",
+     "page": "95",
+     "url": "https://shamela.ws/book/12286/224",
+     "quote": "نسبته إلى قبيلة صنهاجة (من برابرة المغرب) وإلى القرافة (المحلة المجاورة لقبر الإمام الشافعيّ) بالقاهرة. وهو مصري المولد والمنشأ والوفاة. له مصنفات جليلة في الفقه والأصول",
+     "quoteTranslation": "His name comes from the tribe of Sanhaja (among the Berbers of the Maghrib) and from al-Qarafa (the quarter next to the grave of the imam al-Shafi'i) in Cairo. He was Egyptian by birth, upbringing and death. He has important works on law and legal theory."
+    }
+   ]
+  },
+  {
+   "id": "khalil",
+   "name": "Khalil ibn Ishaq al-Jundi",
+   "arabic": "خليل بن إسحاق الجندي",
+   "transliteration": "Khalīl ibn Isḥāq al-Jundī",
+   "died": 776,
+   "role": "Author of the standard short manual of Maliki law",
+   "why": "His Mukhtasar is so short that generations of scholars wrote commentaries to explain it.",
+   "nameMeaning": "al-Jundi means \"the soldier\"; he used to wear soldiers' dress.",
+   "also": [
+    "Khalil ibn Ishaq"
+   ],
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "315",
+     "url": "https://shamela.ws/book/12286/1860",
+     "quote": "فقيه مالكي، من أهل مصر. كان يلبس زيّ الجند. تعلم في القاهرة، وولي الإفتاء على مذهب مالك",
+     "quoteTranslation": "A Maliki jurist from Egypt. He used to wear soldiers' dress. He studied in Cairo and was put in charge of giving fatwas according to the school of Malik."
+    }
+   ]
+  },
+  {
+   "id": "ibn-khaldun",
+   "name": "Ibn Khaldun",
+   "arabic": "عبد الرحمن ابن خلدون",
+   "transliteration": "ʿAbd al-Raḥmān Ibn Khaldūn",
+   "died": 808,
+   "role": "Historian who explained how the sciences grew",
+   "why": "His Muqaddima describes where law schools, theology and other fields came from. The lessons use it for overviews.",
+   "nameMeaning": "\"Descendant of Khaldun\".",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "330",
+     "url": "https://shamela.ws/book/12286/2903",
+     "quote": "الفيلسوف المؤرخ، العالم الاجتماعي البحاثة. أصله من إشبيلية، ومولده ومنشأه بتونس",
+     "quoteTranslation": "The philosopher and historian, the scholar and student of society. His family came from Seville; he was born and raised in Tunis."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "abu-bakr",
+   "to": "umar",
+   "fromText": "Named Umar as the next leader",
+   "toText": "Was named leader by Abu Bakr",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "page": "67",
+     "volume": "al-Rashidun",
+     "url": "https://shamela.ws/book/10906/1215",
+     "quote": "وعهد بالأمر بعده إلى عمر",
+     "quoteTranslation": "He entrusted the command after him to Umar."
+    }
+   ]
+  },
+  {
+   "from": "umar",
+   "to": "uthman",
+   "fromText": "Uthman became caliph after him",
+   "toText": "Became caliph after Umar",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "4",
+     "page": "210",
+     "url": "https://shamela.ws/book/12286/3595",
+     "quote": "وصارت إليه الخلافة بعد وفاة عمر بن الخطاب سنة ٢٣ هـ",
+     "quoteTranslation": "The caliphate came to him after the death of Umar ibn al-Khattab in the year 23 AH."
+    }
+   ]
+  },
+  {
+   "from": "uthman",
+   "to": "ali",
+   "fromText": "Ali became caliph after him",
+   "toText": "Became caliph after Uthman",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "4",
+     "page": "295",
+     "url": "https://shamela.ws/book/12286/3851",
+     "quote": "وولي الخلافة بعد مقتل عثمان ابن عفان",
+     "quoteTranslation": "He took up the caliphate after the killing of Uthman ibn Affan."
+    }
+   ]
+  },
+  {
+   "from": "abu-bakr",
+   "to": "aisha",
+   "fromText": "Father of Aisha",
+   "toText": "Daughter of Abu Bakr",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "135",
+     "url": "https://shamela.ws/book/10906/2115",
+     "quote": "عَائِشَةُ بِنْتُ الصِّدِّيْقِ أَبِي بَكْرٍ التَّيْمِيَّةُ أُمُّ المُؤْمِنِيْنَ",
+     "quoteTranslation": "Aisha, daughter of al-Siddiq Abu Bakr, of the clan of Taym, mother of the believers."
+    }
+   ]
+  },
+  {
+   "from": "abu-hanifa",
+   "to": "al-shaybani",
+   "fromText": "Taught al-Shaybani",
+   "toText": "Learned from Abu Hanifa",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "9",
+     "page": "134",
+     "url": "https://shamela.ws/book/10906/5800",
+     "quote": "وَأَخَذَ عَنْ أَبِي حَنِيْفَةَ بَعْضَ الفِقْهِ",
+     "quoteTranslation": "He took some of his law from Abu Hanifa."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "al-shafii",
+   "fromText": "Taught al-Shafi'i",
+   "toText": "Learned from Malik",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "10",
+     "page": "7",
+     "url": "https://shamela.ws/book/10906/6256",
+     "quote": "فَحَمَلَ عَنْ مَالِكِ بنِ أَنَسٍ (المُوَطَّأَ)",
+     "quoteTranslation": "He took the Muwatta from Malik ibn Anas."
+    }
+   ]
+  },
+  {
+   "from": "al-shaybani",
+   "to": "al-shafii",
+   "fromText": "Taught al-Shafi'i",
+   "toText": "Learned from al-Shaybani",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "10",
+     "page": "7",
+     "url": "https://shamela.ws/book/10906/6256",
+     "quote": "وَبِبَغْدَادَ عَنْ: مُحَمَّدِ بنِ الحَسَنِ؛ فَقِيْهِ العِرَاقِ، وَلاَزَمَهُ، وَحَمَلَ عَنْهُ وِقْرَ بَعِيْرٍ",
+     "quoteTranslation": "And in Baghdad [he took] from Muhammad ibn al-Hasan, the jurist of Iraq; he stayed close to him and took from him a camel-load [of notes]."
+    }
+   ]
+  },
+  {
+   "from": "al-shafii",
+   "to": "ahmad-ibn-hanbal",
+   "fromText": "Passed hadith to Ahmad ibn Hanbal",
+   "toText": "Took hadith from al-Shafi'i",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "11",
+     "page": "181",
+     "url": "https://shamela.ws/book/10906/7120",
+     "quote": "وَمُحَمَّدِ بنِ إِدْرِيْسَ الشَّافِعِيِّ",
+     "quoteTranslation": "[In the list of those from whom Ahmad heard hadith:] and Muhammad ibn Idris al-Shafi'i."
+    }
+   ]
+  },
+  {
+   "from": "ali",
+   "to": "al-baqir",
+   "fromText": "Great-grandfather of al-Baqir",
+   "toText": "Great-grandson of Ali",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "401",
+     "url": "https://shamela.ws/book/10906/3554",
+     "quote": "أَبُو جَعْفَرٍ مُحَمَّدُ بنُ عَلِيِّ بنِ الحُسَيْنِ بنِ عَلِيٍّ العَلَوِيُّ، الفَاطِمِيُّ، المَدَنِيُّ",
+     "quoteTranslation": "Abu Ja'far Muhammad ibn Ali ibn al-Husayn ibn Ali, of the line of Ali and Fatima, of Medina."
+    }
+   ]
+  },
+  {
+   "from": "al-baqir",
+   "to": "jafar-al-sadiq",
+   "fromText": "Father of Ja'far al-Sadiq",
+   "toText": "Son of al-Baqir",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "406",
+     "url": "https://shamela.ws/book/10906/3559",
+     "quote": "هِيَ صَاحِبَةُ أَبِي جَعْفَرٍ البَاقِرِ، وَأُمُّ وَلَدِهِ جَعْفَرٍ الصَّادِقِ",
+     "quoteTranslation": "She [Umm Farwa] was the wife of Abu Ja'far al-Baqir and the mother of his son Ja'far al-Sadiq."
+    }
+   ]
+  },
+  {
+   "from": "al-baqir",
+   "to": "zayd-ibn-ali",
+   "fromText": "Brother of Zayd ibn Ali",
+   "toText": "Brother of al-Baqir",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "5",
+     "page": "389",
+     "url": "https://shamela.ws/book/10906/4161",
+     "quote": "أَخُو: أَبِي جَعْفَرٍ البَاقِرِ",
+     "quoteTranslation": "Brother of Abu Ja'far al-Baqir."
+    }
+   ]
+  },
+  {
+   "from": "zayd-ibn-ali",
+   "to": "al-hadi-ila-al-haqq",
+   "fromText": "Al-Hadi later brought the Zaydi branch to Yemen",
+   "toText": "Brought the Zaydi school to Yemen",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "8",
+     "page": "141",
+     "url": "https://shamela.ws/book/12286/7401",
+     "quote": "هو أول من دعا باليمن إلى مذهب الزيدية",
+     "quoteTranslation": "He was the first to call people in Yemen to the Zaydi school [a note giving the view of the book al-Hur al-'In]."
+    }
+   ]
+  },
+  {
+   "from": "jafar-al-sadiq",
+   "to": "abu-hanifa",
+   "fromText": "Abu Hanifa passed on hadith from him",
+   "toText": "Passed on hadith from Ja'far al-Sadiq",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "6",
+     "page": "256",
+     "url": "https://shamela.ws/book/10906/4506",
+     "quote": "حَدَّثَ عَنْهُ: ابْنُهُ؛ مُوْسَى الكَاظِمُ، وَيَحْيَى بنُ سَعِيْدٍ الأَنْصَارِيُّ، وَيَزِيْدُ بنُ عَبْدِ اللهِ بنِ الهَادِ - وَهُمَا أَكْبَرُ مِنْهُ - وَأَبُو حَنِيْفَةَ",
+     "quoteTranslation": "Among those who passed on hadith from him: his son Musa al-Kazim, Yahya ibn Sa'id al-Ansari, Yazid ibn Abd Allah ibn al-Had (both older than he was) and Abu Hanifa."
+    }
+   ]
+  },
+  {
+   "from": "ahmad-ibn-hanbal",
+   "to": "al-bukhari",
+   "fromText": "Al-Bukhari sat with him in Baghdad",
+   "toText": "Sat with Ahmad ibn Hanbal in Baghdad",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "12",
+     "page": "403",
+     "url": "https://shamela.ws/book/10906/7892",
+     "quote": "دَخَلْتُ بَغْدَادَ آخِرَ ثَمَانِ مَرَّاتٍ، فِي كُلِّ ذَلِكَ أُجَالِسُ أَحْمَدَ بنَ حَنْبَلٍ",
+     "quoteTranslation": "I came to Baghdad for the last of eight times, and each time I sat with Ahmad ibn Hanbal."
+    }
+   ]
+  },
+  {
+   "from": "al-bukhari",
+   "to": "muslim",
+   "fromText": "Muslim ibn al-Hajjaj learned from him",
+   "toText": "Learned from al-Bukhari",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "12",
+     "page": "572",
+     "url": "https://shamela.ws/book/10906/8061",
+     "quote": "فَلَمَّا اسْتوطن البُخَارِيّ نَيْسَابُوْر أَكْثَر مُسْلِم الاخْتِلاَف إِلَيْهِ",
+     "quoteTranslation": "When al-Bukhari settled in Nishapur, Muslim went to him often."
+    }
+   ]
+  },
+  {
+   "from": "ahmad-ibn-hanbal",
+   "to": "abu-dawud",
+   "fromText": "Abu Dawud is said to have shown him his book",
+   "toText": "Is said to have shown his book to Ahmad ibn Hanbal",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "13",
+     "page": "209",
+     "url": "https://shamela.ws/book/10906/8328",
+     "quote": "يُقَالُ: إِنَّهُ صَنَّفَ كِتَابَهُ (السُّنَنَ) قَدِيْماً، وَعَرَضَهُ عَلَى أَحْمَدَ بنِ حَنْبَلٍ، فَاسْتَجَادَهُ، وَاسْتَحْسَنَهُ",
+     "quoteTranslation": "It is said that he composed his book, the Sunan, early on and showed it to Ahmad ibn Hanbal, who approved of it and thought it good."
+    }
+   ]
+  },
+  {
+   "from": "al-bukhari",
+   "to": "ibn-hajar",
+   "fromText": "Ibn Hajar wrote a commentary on his book",
+   "toText": "Wrote a commentary on al-Bukhari's book",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "1",
+     "page": "178",
+     "url": "https://shamela.ws/book/12286/471",
+     "quote": "(فتح الباري في شرح صحيح البخاري - ط)",
+     "quoteTranslation": "Fath al-Bari, a commentary on Sahih al-Bukhari [from the list of his books]."
+    }
+   ]
+  },
+  {
+   "from": "al-hasan-al-basri",
+   "to": "wasil-ibn-ata",
+   "fromText": "Taught Wasil ibn 'Ata', then sent him away",
+   "toText": "Learned from al-Hasan al-Basri, who then sent him away",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "5",
+     "page": "464",
+     "url": "https://shamela.ws/book/10906/4236",
+     "quote": "طَرَدَهُ الحَسَنُ عَنْ مَجْلِسِهِ لَمَّا قَالَ: الفَاسِقُ لاَ مُؤْمِنٌ وَلاَ كَافِرٌ",
+     "quoteTranslation": "Al-Hasan drove him from his circle when he said: the grave sinner is neither a believer nor an unbeliever."
+    }
+   ]
+  },
+  {
+   "from": "wasil-ibn-ata",
+   "to": "al-ashari",
+   "fromText": "Al-Ash'ari followed the group he began, the Mu'tazila, then left it",
+   "toText": "Left the Mu'tazila, the group Wasil began",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "15",
+     "page": "86",
+     "url": "https://shamela.ws/book/10906/9357",
+     "quote": "وَلَمَّا بَرَعَ فِي مَعْرِفَةِ الاعتزَال، كرِهه وَتبرَّأَ مِنْهُ، وَصَعِدَ لِلنَّاسِ، فتَابَ إِلَى اللهِ تَعَالَى مِنْهُ، ثُمَّ أَخذ يُردُّ عَلَى المُعْتَزِلَة",
+     "quoteTranslation": "When he had mastered the Mu'tazili teaching he came to dislike it and disowned it; he went up before the people and turned in repentance to God from it, and then began to refute the Mu'tazila."
+    }
+   ]
+  },
+  {
+   "from": "wasil-ibn-ata",
+   "to": "abd-al-jabbar",
+   "fromText": "'Abd al-Jabbar later led the group he began",
+   "toText": "Later master of the Mu'tazila, the group Wasil began",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "17",
+     "page": "244",
+     "url": "https://shamela.ws/book/10906/10655",
+     "quote": "شَيْخُ المُعْتَزِلَة، أَبُو الحَسَنِ الهَمَذَانِيّ",
+     "quoteTranslation": "The master of the Mu'tazila, Abu al-Hasan al-Hamadhani."
+    }
+   ]
+  },
+  {
+   "from": "al-ashari",
+   "to": "al-baqillani",
+   "fromText": "Al-Baqillani defended his theology",
+   "toText": "Defended al-Ash'ari's theology",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "17",
+     "page": "190",
+     "url": "https://shamela.ws/book/10906/10601",
+     "quote": "وَانْتَصَرَ لِطَرِيْقَةِ أَبِي الحَسَنِ الأَشْعَرِيّ",
+     "quoteTranslation": "He defended the way of Abu al-Hasan al-Ash'ari."
+    }
+   ]
+  },
+  {
+   "from": "al-ashari",
+   "to": "al-qushayri",
+   "fromText": "Al-Qushayri followed his theology",
+   "toText": "Followed al-Ash'ari's theology",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "230",
+     "url": "https://shamela.ws/book/10906/11309",
+     "quote": "يَعرِف الأُصُوْلَ عَلَى مَذْهَب الأَشْعَرِيّ، وَالفروعَ عَلَى مَذْهَب الشَّافِعِيّ",
+     "quoteTranslation": "He knew theology according to the school of al-Ash'ari, and law according to the school of al-Shafi'i."
+    }
+   ]
+  },
+  {
+   "from": "al-juwayni",
+   "to": "al-ghazali",
+   "fromText": "Taught al-Ghazali",
+   "toText": "Learned from al-Juwayni",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "19",
+     "page": "323",
+     "url": "https://shamela.ws/book/10906/12019",
+     "quote": "ثُمَّ تَحَوَّل إِلَى نَيْسَابُوْرَ فِي مُرَافقَة جَمَاعَة مِنَ الطَّلبَة، فَلاَزمَ إِمَامَ الحَرَمَيْنِ، فَبَرع فِي الفِقْه فِي مُدَّة قَرِيْبَة",
+     "quoteTranslation": "Then he moved to Nishapur with a group of students and stayed close to the imam of the two sanctuaries [al-Juwayni], and in a short time he excelled in law."
+    }
+   ]
+  },
+  {
+   "from": "al-mufid",
+   "to": "al-tusi",
+   "fromText": "Taught al-Tusi",
+   "toText": "Learned from al-Mufid",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "rijal-al-najashi",
+     "page": "403",
+     "url": "https://lib.eshia.ir/14028/1/403",
+     "quote": "جليل في أصحابنا ، ثقة ، عين ، من تلامذة شيخنا أبي عبد الله",
+     "quoteTranslation": "Eminent among our companions, reliable, a leading man, one of the pupils of our master Abu Abd Allah [al-Mufid]."
+    }
+   ]
+  },
+  {
+   "from": "al-nawawi",
+   "to": "al-suyuti",
+   "fromText": "Al-Suyuti wrote a commentary on his hadith handbook",
+   "toText": "Wrote a commentary on al-Nawawi's hadith handbook",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "301",
+     "url": "https://shamela.ws/book/12286/2819",
+     "quote": "(تدريب الراويّ - ط) في شرح تقريب النواوي",
+     "quoteTranslation": "Tadrib al-Rawi, a commentary on al-Nawawi's Taqrib [from the list of his books]."
+    }
+   ]
+  },
+  {
+   "from": "ahmad-ibn-hanbal",
+   "to": "ibn-qudama",
+   "fromText": "Ibn Qudama wrote manuals for his school",
+   "toText": "Wrote law books for the school of Ahmad ibn Hanbal",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "22",
+     "page": "166",
+     "url": "https://shamela.ws/book/10906/13598",
+     "quote": "ثُمَّ الدِّمَشْقِيُّ، الصَّالِحيُّ، الحَنْبَلِيُّ، صَاحِبُ (المُغْنِي)",
+     "quoteTranslation": "Then of Damascus, of al-Salihiyya, the Hanbali, author of al-Mughni."
+    }
+   ]
+  },
+  {
+   "from": "al-shafii",
+   "to": "al-nawawi",
+   "fromText": "Al-Nawawi wrote for his school",
+   "toText": "Wrote law books for the school of al-Shafi'i",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "8",
+     "page": "149",
+     "url": "https://shamela.ws/book/12286/7424",
+     "quote": "الشافعيّ، أبو زكريا، محيي الدين: علامة بالفقه والحديث",
+     "quoteTranslation": "The Shafi'i, Abu Zakariyya, Muhyi al-Din: most learned in law and hadith."
+    }
+   ]
+  },
+  {
+   "from": "ibn-taymiyya",
+   "to": "ibn-qayyim-al-jawziyya",
+   "fromText": "Taught Ibn Qayyim al-Jawziyya",
+   "toText": "Learned from Ibn Taymiyya",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "6",
+     "page": "56",
+     "url": "https://shamela.ws/book/12286/5123",
+     "quote": "تتلمذ لشيخ الإسلام ابن تيمية حتى كان لا يخرج عن شئ من أقواله",
+     "quoteTranslation": "He was a pupil of Ibn Taymiyya, to the point that he did not depart from any of his views."
+    }
+   ]
+  },
+  {
+   "from": "ibn-taymiyya",
+   "to": "ibn-kathir",
+   "fromText": "Taught Ibn Kathir",
+   "toText": "Learned from Ibn Taymiyya",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-durar-al-kamina",
+     "volume": "1",
+     "page": "445",
+     "url": "https://shamela.ws/book/6674/444",
+     "quote": "وأخذ عن ابن تيمية ففتن بحبه وامتحن لسببه",
+     "quoteTranslation": "He learned from Ibn Taymiyya, was captivated by love for him, and was put to trial because of him."
+    }
+   ]
+  },
+  {
+   "from": "abu-hanifa",
+   "to": "abu-yusuf",
+   "fromText": "Taught Abu Yusuf",
+   "toText": "Learned from Abu Hanifa",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "8",
+     "page": "537",
+     "url": "https://shamela.ws/book/10906/5663",
+     "quote": "صَحِبتُ أَبَا حَنِيْفَةَ سَبْعَ عَشْرَةَ سَنَةً",
+     "quoteTranslation": "I kept Abu Hanifa's company for seventeen years."
+    }
+   ]
+  },
+  {
+   "from": "abu-yusuf",
+   "to": "al-shaybani",
+   "fromText": "Taught al-Shaybani",
+   "toText": "Finished his studies with Abu Yusuf",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "9",
+     "page": "134",
+     "url": "https://shamela.ws/book/10906/5800",
+     "quote": "وَتَمَّمَ الفِقْهَ عَلَى القَاضِي أَبِي يُوْسُفَ",
+     "quoteTranslation": "He completed his law with the judge Abu Yusuf."
+    }
+   ]
+  },
+  {
+   "from": "abu-hanifa",
+   "to": "al-tahawi",
+   "fromText": "Al-Tahawi later led his school in Egypt",
+   "toText": "Led the school of Abu Hanifa in Egypt",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "15",
+     "page": "29",
+     "url": "https://shamela.ws/book/10906/9300",
+     "quote": "وَأَبُو جَعْفَرٍ الطَّحَاوِيُّ انتهتْ إِلَيْهِ رِئاسَةُ أَصْحَابِ أَبِي حَنِيْفَةَ بِمِصْرَ",
+     "quoteTranslation": "Abu Ja'far al-Tahawi: the leadership of the followers of Abu Hanifa in Egypt came to him."
+    }
+   ]
+  },
+  {
+   "from": "al-shaybani",
+   "to": "al-sarakhsi",
+   "fromText": "Al-Sarakhsi wrote commentaries on his books",
+   "toText": "Wrote commentaries on al-Shaybani's books",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "5",
+     "page": "315",
+     "url": "https://shamela.ws/book/12286/4903",
+     "quote": "وله \" شرح الجامع الكبير للإمام محمد \"",
+     "quoteTranslation": "And he has a commentary on \"al-Jami' al-Kabir\" of the imam Muhammad [al-Shaybani]."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "ibn-abi-zayd",
+   "fromText": "Ibn Abi Zayd was called \"Little Malik\"",
+   "toText": "Was called \"Little Malik\"",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "17",
+     "page": "10",
+     "url": "https://shamela.ws/book/10906/10421",
+     "quote": "وَيُقَالُ لَهُ: مَالِكٌ الصَّغِيْرُ",
+     "quoteTranslation": "He was called Little Malik."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "khalil",
+   "fromText": "Khalil summed up his school",
+   "toText": "Wrote a manual for the school of Malik",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "2",
+     "page": "315",
+     "url": "https://shamela.ws/book/12286/1860",
+     "quote": "وولي الإفتاء على مذهب مالك",
+     "quoteTranslation": "He was put in charge of giving fatwas according to the school of Malik."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "al-qarafi",
+   "fromText": "Al-Qarafi wrote on his school's legal theory",
+   "toText": "A scholar of the school of Malik",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "1",
+     "page": "95",
+     "url": "https://shamela.ws/book/12286/224",
+     "quote": "من علماء المالكية",
+     "quoteTranslation": "One of the scholars of the Malikis."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "ibn-khaldun",
+   "fromText": "Ibn Khaldun was a judge of his school",
+   "toText": "Judge of the school of Malik in Egypt",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "3",
+     "page": "330",
+     "url": "https://shamela.ws/book/12286/2903",
+     "quote": "وولي فيها قضاء المالكية",
+     "quoteTranslation": "He held the post of Maliki judge there [in Egypt]."
+    }
+   ]
+  },
+  {
+   "from": "al-saduq",
+   "to": "al-mufid",
+   "fromText": "Al-Mufid passed on his books",
+   "toText": "Passed on the books of al-Saduq",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-fihrist-tusi",
+     "page": "157",
+     "url": "https://lib.eshia.ir/86948/1/157",
+     "quote": "أخبرنا بجميع كتبه و رواياته جماعة من أصحابنا منهم الشيخ المفيد",
+     "quoteTranslation": "All his books and reports were passed on to us by a group of our companions, among them al-Shaykh al-Mufid."
+    }
+   ]
+  },
+  {
+   "from": "al-murtada",
+   "to": "al-tusi",
+   "fromText": "Al-Tusi passed on reports from him",
+   "toText": "Passed on reports from al-Murtada",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "335",
+     "url": "https://shamela.ws/book/10906/11414",
+     "quote": "وَرَوَى عَنْ: هِلاَل الحَفَّار، وَالحُسَيْنِ بن عُبَيْد اللهِ الفَحَّام، وَالشَّرِيْف المرتضَى",
+     "quoteTranslation": "He transmitted from Hilal al-Haffar, al-Husayn ibn Ubayd Allah al-Fahham and al-Sharif al-Murtada."
+    }
+   ]
+  },
+  {
+   "from": "al-muhaqqiq-al-hilli",
+   "to": "al-allama-al-hilli",
+   "fromText": "Taught his nephew al-'Allama al-Hilli",
+   "toText": "Learned from his uncle al-Muhaqqiq al-Hilli",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "ayan-al-shia",
+     "volume": "5",
+     "page": "402",
+     "url": "https://lib.eshia.ir/71735/5/402",
+     "quote": "وكان خاله المحقق له بمنزلة الأب الشفيق وكان تتلمذ عليه أكثر من سواه",
+     "quoteTranslation": "His mother's brother al-Muhaqqiq was like a caring father to him, and he studied under him more than under anyone else."
+    }
+   ]
+  },
+  {
+   "from": "al-shafii",
+   "to": "ibn-hazm",
+   "fromText": "Ibn Hazm is said to have first studied his school's law",
+   "toText": "Is said to have studied al-Shafi'i's school first, then left it",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "18",
+     "page": "186",
+     "url": "https://shamela.ws/book/10906/11265",
+     "quote": "قِيْلَ: إِنَّهُ تَفَقَّهَ أَوَّلاً لِلشَافعِيّ، ثُمَّ أَدَّاهُ اجْتِهَاده إِلَى القَوْل بنفِي القيَاس كُلّه جَلِيِّه وَخَفِيِّه",
+     "quoteTranslation": "It is said that he first studied Shafi'i law; then his own reasoning led him to reject all analogy, both the plain and the hidden."
+    }
+   ]
+  }
+ ]
+}

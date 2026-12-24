@@ -45,14 +45,19 @@ ones marked ✓; run it locally before pushing.
 - **Commit messages** on the branch: a short subject in the same style as the
   title, then a blank line and the reason if it is not obvious. Claude ends each
   commit with its `Co-Authored-By` and `Claude-Session` lines.
-- ✓ **CHANGELOG.md**: any change to the app, lessons or tests (`lib/`, `assets/`,
-  `test/`, `android/`, `pubspec.yaml`) adds a line under `## [Unreleased]`, in
-  the right group (*Lessons*, *App*, *Build*), written for the learner.
-- **docs/INITIATIVE-LOG.md**: changes Claude made without the owner asking, and
-  the judgment calls behind them, newest first.
-- **Conflicts** usually hit `CHANGELOG.md`, `docs/INITIATIVE-LOG.md` and
-  `assets/content/terms.json`. Keep both sides' lines; for `terms.json`, take
-  `main`'s file and append only your new ids (repeated ids fail the content check).
+- ✓ **A note**: any change to the app, lessons or tests (`lib/`, `assets/`,
+  `test/`, `android/`, `pubspec.yaml`) adds a file `notes/<topic>.md`: what changes,
+  written for the learner, and what Claude decided without the owner asking. The
+  layout is in `notes/README.md`. Don't edit `CHANGELOG.md` or
+  `docs/INITIATIVE-LOG.md`: every pull request would conflict with every other.
+  `python3 tool/collect_notes.py` moves the notes there.
+- **Conflicts** in the shared lists (`CHANGELOG.md`, `docs/INITIATIVE-LOG.md`,
+  `books.json`, `terms.json`, `prerequisites.json`) are solved by a script. Commit,
+  then run `python3 tool/sync_main.py`: it merges `main` and keeps both sides'
+  records. It leaves other conflicts, and records that both sides changed, to you.
+  Merge `main` when GitHub reports a conflict, not after every merge: a pull
+  request that conflicts gets no checks at all. `--tidy` only corrects the lists'
+  layout, which the checks ask for.
 - ✓ **Never commit** build output, APKs, signing keys, `key.properties`,
   `local.properties`, `.env` files or `.claude/settings.local.json`.
 - ✓ Text files use LF line endings (`.gitattributes` enforces it, also on Windows),
@@ -82,7 +87,7 @@ ones marked ✓; run it locally before pushing.
 |---|---|---|
 | **build** | lesson content check, `flutter analyze`, `dart format` of all Dart files, unit tests, integration tests, APK | yes |
 | **e2e** | the APK on an Android emulator, tapped through by the scripts in `e2e/flows/`; starts after **build** passed, skipped when only lessons or documents changed | not yet |
-| **conventions** | `tool/check_conventions.py`: branch, title, description, CHANGELOG, forbidden files | yes |
+| **conventions** | `tool/check_conventions.py`: branch, title, description, note, forbidden files | yes |
 
 Before pushing, run locally:
 
@@ -102,7 +107,7 @@ dart format lib test
     for local builds.
 - While in development the version stays at `0.x`: raise `Y` for new features or
   lesson batches, `Z` for fixes only.
-- Every merged pull request adds a line under **Unreleased** in `CHANGELOG.md`.
+- Every merged pull request adds a note in `notes/`.
 
 Every push to `main` that is signed with the app's key is published as a
 pre-release **Build N** (tag `build-N`, one APK): a **test version**. Only phones
@@ -116,7 +121,7 @@ turns test versions off keeps theirs until a newer one is approved.
 
 To publish a named release:
 
-1. In a pull request, raise the version in `pubspec.yaml` and move the
+1. In a pull request, run `python3 tool/collect_notes.py`, raise the version in `pubspec.yaml` and move the
    **Unreleased** notes in `CHANGELOG.md` under the new version number. Merge it.
 2. On GitHub, open **Releases > Draft a new release**, create the tag `vX.Y.Z`
    (matching `pubspec.yaml`) on `main`, and publish.
@@ -154,6 +159,22 @@ lessons it directly builds on (not everything before it). The app shows them as
 "Builds on" and "Leads to" links; they never lock a lesson. The content check
 fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
 it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
+
+### Names of people
+
+Too many names lose the learner, so:
+
+- At most three people to remember per lesson, listed in
+  `assets/content/lesson_people.json`. The content check enforces the limit.
+- Say who someone is at the first mention, in a few words ("the Maliki jurist
+  al-Qarafi"), not only the name and a date.
+- One short name per person, spelled as in `people.json` and `books.json`.
+- If a name does no work in the sentence, leave it to the source line.
+- When a short name means another person than its card (an "Abu Bakr" who is
+  not the caliph), write the fuller name, or add the phrase to `notWhen` in
+  `people.json`. The app underlines every name it knows.
+- Someone who comes back in several lessons gets a card in `people.json`
+  (format: `schema/README.md`, *People*).
 
 ### What lessons never do
 

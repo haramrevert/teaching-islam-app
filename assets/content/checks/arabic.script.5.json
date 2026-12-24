@@ -1,0 +1,227 @@
+{
+  "lesson": "arabic.script.5",
+  "questions": [
+    {
+      "id": "hamza",
+      "prompt": "How does this app write the hamza inside a word?",
+      "arabic": "ء",
+      "options": [
+        "ʾ",
+        "ʿ",
+        "h",
+        "a"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hamza is a catch in the throat. The sign ʿ is the ʿayn."
+    },
+    {
+      "id": "seat",
+      "prompt": "Which letters can carry a hamza?",
+      "options": [
+        "alif",
+        "wāw",
+        "yāʾ without dots",
+        "lām"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The seat itself is not said."
+    },
+    {
+      "id": "madda",
+      "prompt": "What does this letter stand for?",
+      "arabic": "آ",
+      "options": [
+        "A hamza and a long ā",
+        "Two short vowels",
+        "A doubled a",
+        "A silent alif"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The wavy line stands for a second alif.",
+      "reveal": {
+        "arabic": "آمَنُوا",
+        "transliteration": "āmanū",
+        "translation": "they believed"
+      }
+    },
+    {
+      "id": "marbuta",
+      "prompt": "What does this ending usually show?",
+      "arabic": "لَيْلَةُ",
+      "options": [
+        "The noun is feminine",
+        "The noun is plural",
+        "The word is a verb",
+        "The word is a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Most nouns with this ending are feminine. It is said t before a vowel.",
+      "reveal": {
+        "arabic": "لَيْلَةُ",
+        "transliteration": "laylatu",
+        "translation": "night"
+      }
+    },
+    {
+      "id": "pause-t",
+      "prompt": "When you stop on a word with this ending, how does it end?",
+      "arabic": "ة",
+      "options": [
+        "-a",
+        "-t",
+        "-un",
+        "-ha"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "laylatu becomes layla at a stop."
+    },
+    {
+      "id": "read-ala",
+      "prompt": "How is this word read?",
+      "arabic": "عَلَى",
+      "options": [
+        "ʿalā",
+        "ʿalī",
+        "ʿalay",
+        "ʿala"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The last letter has the shape of yāʾ but no dots: it is a long ā.",
+      "reveal": {
+        "arabic": "عَلَى",
+        "transliteration": "ʿalā",
+        "translation": "on, upon"
+      }
+    },
+    {
+      "id": "tanwin",
+      "kind": "match",
+      "prompt": "Match each ending with how it is said.",
+      "pairs": [
+        [
+          "بٌ",
+          "bun"
+        ],
+        [
+          "بٍ",
+          "bin"
+        ],
+        [
+          "بًا",
+          "ban"
+        ]
+      ],
+      "explain": "The doubled mark adds an n."
+    },
+    {
+      "id": "tanwin-mean",
+      "prompt": "What does tanwin often tell you about a noun?",
+      "options": [
+        "It has no \"the\"",
+        "It is feminine",
+        "It is plural",
+        "It belongs to someone"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A noun has al- or tanwin, never both."
+    },
+    {
+      "id": "read-rizqan",
+      "prompt": "How is this word read?",
+      "arabic": "رِزْقًا",
+      "options": [
+        "rizqan",
+        "rizqā",
+        "rizqun",
+        "rizqin"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The extra alif after -an is not said.",
+      "reveal": {
+        "arabic": "رِزْقًا",
+        "transliteration": "rizqan",
+        "translation": "a provision"
+      }
+    },
+    {
+      "id": "sign",
+      "prompt": "Which signs of a noun does Ibn Ajurrum list?",
+      "options": [
+        "tanwin",
+        "alif and lām (\"the\")",
+        "a doubled letter",
+        "a long vowel"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "He names four: the genitive, tanwin, taking alif and lām, and the particles that put a noun in the genitive.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "by tanwīn"
+      }
+    },
+    {
+      "id": "build-khayrun",
+      "kind": "build",
+      "prompt": "Build the word khayrun, \"better\".",
+      "tiles": [
+        "خَ",
+        "يْ",
+        "رٌ"
+      ],
+      "extra": [
+        "رٍ",
+        "حَ"
+      ],
+      "explain": "The two u marks at the end are said -un.",
+      "reveal": {
+        "arabic": "خَيْرٌ",
+        "transliteration": "khayrun",
+        "translation": "better"
+      }
+    },
+    {
+      "id": "find-baytin",
+      "prompt": "Which word reads baytin?",
+      "arabicOptions": true,
+      "options": [
+        "بَيْتٍ",
+        "شَيْءٍ",
+        "خَيْرٌ",
+        "لَيْلَةُ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Two strokes below are said -in.",
+      "reveal": {
+        "arabic": "بَيْتٍ",
+        "transliteration": "baytin",
+        "translation": "a house"
+      }
+    }
+  ]
+}

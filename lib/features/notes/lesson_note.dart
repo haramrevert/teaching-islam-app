@@ -81,12 +81,14 @@ class _LessonNoteCardState extends State<LessonNoteCard> {
 
   Future<void> _save() async {
     final text = _controller.text.trim();
+    final nothing = text.isEmpty && _note.isEmpty;
     await LessonNotes.write(widget.lessonId, text);
     if (!mounted) return;
     setState(() {
       _note = text;
       _editing = false;
     });
+    if (nothing) return;
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(
@@ -96,7 +98,6 @@ class _LessonNoteCardState extends State<LessonNoteCard> {
 
   @override
   Widget build(BuildContext context) {
-    if (!_loaded) return const SizedBox.shrink();
     final colors = AppColors.of(context);
     final accent = colors.readable(widget.color);
     return Padding(
@@ -165,7 +166,9 @@ class _LessonNoteCardState extends State<LessonNoteCard> {
                 Align(
                   alignment: Alignment.centerLeft,
                   child: TextButton.icon(
-                    onPressed: _edit,
+                    // Until the note is read, the card already takes its place, so
+                    // nothing below it moves just as the learner taps.
+                    onPressed: _loaded ? _edit : null,
                     icon: const Icon(Icons.add),
                     label: const Text('Add a note'),
                   ),

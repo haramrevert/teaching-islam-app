@@ -1,0 +1,239 @@
+{
+  "lesson": "arabic.script.4",
+  "questions": [
+    {
+      "id": "sounds1",
+      "kind": "match",
+      "prompt": "Match each letter with its sound.",
+      "pairs": [
+        [
+          "ع",
+          "ʿ (ʿayn)"
+        ],
+        [
+          "غ",
+          "gh"
+        ],
+        [
+          "ف",
+          "f"
+        ],
+        [
+          "ق",
+          "q"
+        ]
+      ],
+      "explain": "ʿayn has no dot and ghayn one. Fāʾ has one dot, qāf two."
+    },
+    {
+      "id": "sounds2",
+      "kind": "match",
+      "prompt": "Match each letter with its sound.",
+      "pairs": [
+        [
+          "ك",
+          "k"
+        ],
+        [
+          "ل",
+          "l"
+        ],
+        [
+          "م",
+          "m"
+        ],
+        [
+          "ه",
+          "h"
+        ]
+      ],
+      "explain": "These four sound as in English."
+    },
+    {
+      "id": "middle-ayn",
+      "prompt": "Which letter is this, in the middle of a word?",
+      "arabic": "‍ع‍",
+      "options": [
+        "ʿayn",
+        "ghayn",
+        "fāʾ",
+        "mīm"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Closed in the middle, and without a dot."
+    },
+    {
+      "id": "middle-ha",
+      "prompt": "Which letter is this, in the middle of a word?",
+      "arabic": "‍ه‍",
+      "options": [
+        "hāʾ",
+        "mīm",
+        "ʿayn",
+        "kāf"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the middle the hāʾ often has a loop above and a loop below the line."
+    },
+    {
+      "id": "fq",
+      "prompt": "Two dots above a round head: which letter?",
+      "arabic": "ق‍",
+      "options": [
+        "qāf",
+        "fāʾ",
+        "ghayn",
+        "tāʾ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Fāʾ has one dot, qāf two."
+    },
+    {
+      "id": "lamalif",
+      "prompt": "Which two letters are these?",
+      "arabic": "لا",
+      "options": [
+        "lām and alif",
+        "kāf and alif",
+        "lām and bāʾ",
+        "alif and dāl"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Lām followed by alif is always written as one figure."
+    },
+    {
+      "id": "words",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "هُوَ",
+          "he"
+        ],
+        [
+          "هُمْ",
+          "they"
+        ],
+        [
+          "مَنْ",
+          "who"
+        ],
+        [
+          "قَالَ",
+          "he said"
+        ],
+        [
+          "كَانَ",
+          "he was"
+        ]
+      ],
+      "explain": "These five are among the most common words of the Quran."
+    },
+    {
+      "id": "read-yalamu",
+      "prompt": "How is this word read?",
+      "arabic": "يَعْلَمُ",
+      "options": [
+        "yaʿlamu",
+        "yaghlamu",
+        "yaʿmalu",
+        "yafʿalu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ʿayn without a vowel, then lām, then mīm.",
+      "reveal": {
+        "arabic": "يَعْلَمُ",
+        "transliteration": "yaʿlamu",
+        "translation": "he knows"
+      }
+    },
+    {
+      "id": "read-fihi",
+      "prompt": "How is this word read?",
+      "arabic": "فِيهِ",
+      "options": [
+        "fīhi",
+        "qīhi",
+        "fīha",
+        "fihu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One dot is f; i with yāʾ is a long ī.",
+      "reveal": {
+        "arabic": "فِيهِ",
+        "transliteration": "fīhi",
+        "translation": "in it"
+      }
+    },
+    {
+      "id": "find-kulli",
+      "prompt": "Which word reads kulli?",
+      "arabicOptions": true,
+      "options": [
+        "كُلِّ",
+        "قُلْ",
+        "قَالَ",
+        "كَانَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kāf with u, then a doubled l with i.",
+      "reveal": {
+        "arabic": "كُلِّ",
+        "transliteration": "kulli",
+        "translation": "every"
+      }
+    },
+    {
+      "id": "build-maliki",
+      "kind": "build",
+      "prompt": "Build the word maliki, \"king\".",
+      "tiles": [
+        "مَ",
+        "لِ",
+        "كِ"
+      ],
+      "extra": [
+        "قِ"
+      ],
+      "explain": "All three letters join.",
+      "reveal": {
+        "arabic": "مَلِكِ",
+        "transliteration": "maliki",
+        "translation": "king"
+      }
+    },
+    {
+      "id": "build-badi",
+      "kind": "build",
+      "prompt": "Build the word baʿdi, \"after\".",
+      "tiles": [
+        "بَ",
+        "عْ",
+        "دِ"
+      ],
+      "extra": [
+        "غْ"
+      ],
+      "explain": "The ʿayn is closed in the middle of the word.",
+      "reveal": {
+        "arabic": "بَعْدِ",
+        "transliteration": "baʿdi",
+        "translation": "after"
+      }
+    }
+  ]
+}
