@@ -23,6 +23,13 @@ an APK on the GitHub Releases page.
   and ta'zir", "Apostasy and blasphemy in the fiqh books" (with the early reports that say otherwise), "Caliphate and
   imamate as law" (Quraysh, seizing power, rebels, and how Twelver law differs), "The five major legal maxims" and
   "Maqasid al-sharia: the aims of the law". Each school is quoted from its own books.
+- Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
+  halfway through a list and so said something wrong. They show "This passage is being checked":
+  al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
+  touching and kissing and al-Mabsut on touching (wudu, and how this app works), how far the feet are wiped in the
+  Ja'fari manual (Sunni and Shia side by side), al-Hadi's list of what makes an imam (Zaydi theology), al-Warjalani on
+  grave sinners and the Fire (the early sects), and how al-Saffarini links creed with the schools of law. Three quiz
+  questions built on them are out too.
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
