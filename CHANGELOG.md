@@ -18,6 +18,10 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- Foundations lessons, second reading: quotes now run on where they had stopped before a harder line or a
+  condition (al-Tahawi on the Companions, two reports in al-Kafi, al-Shahrastani on the Ibadis, al-Nawawi on the
+  ijaza, Ibn Khaldun on the four schools). Several sentences are worded closer to their sources, and claims that
+  have no quote yet are listed as still being checked.
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
