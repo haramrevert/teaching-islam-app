@@ -98,7 +98,7 @@ Android. `startApp` in `test/support/app_driver.dart` starts the whole app;
 `journeys_test.dart` shows how to use it.
 
 `every_screen_test.dart` opens every lesson, word, book, question and screen on a small phone
-with the largest text, in light and dark mode, and lists each text that does not fit, is cut off,
+with the largest text and the widest spacing, in light and dark mode, and lists each text that does not fit, is cut off,
 splits a word in two, is too pale or has Arabic and English on one line. New lessons are included by themselves; add a new kind of screen to it.
 It uses the look the app starts with. After changing `lib/theme/app_look.dart`, run it by hand for each look, with
 `--dart-define=LOOK=desert` and so on.
@@ -116,6 +116,9 @@ question mark and `.*` for "anything". Android joins the lines of one
 card or button into one text, and adds "Tab 2 of 2" to a tab, so end such texts with `.*`.
 When a script fails, the log lists every text that was on the screen and where.
 
+`5-progress-file.yaml` saves and opens a progress file with Android's own file screens, the only
+part of that feature the tests in `test/` cannot reach.
+
 The last script changes the app icon; `run_android.sh` then checks that the home screen offers
 the app exactly once, also after installing over it. Keep that script last.
 
@@ -126,6 +129,9 @@ flutter test test/unit
 flutter test test/integration
 flutter build web --release --no-web-resources-cdn   # then see tool/e2e/drive.js
 ```
+
+The job ends with `tool/e2e/backup.sh`: progress must come back after a reinstall from an encrypted Android backup,
+and must not be copied without encryption.
 
 To run the emulator job by hand: GitHub > Actions > Build app > Run workflow.
 

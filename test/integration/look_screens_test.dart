@@ -1,11 +1,14 @@
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/features/game/game_screen.dart';
+import 'package:teaching_islam/features/glossary/glossary_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/screens/section_screen.dart';
+import 'package:teaching_islam/theme/app_colors.dart';
 import 'package:teaching_islam/theme/app_look.dart';
 
 import '../support/app_driver.dart';
@@ -85,6 +88,12 @@ void main() {
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull);
         expect([...paleTexts(tester), ...brokenTexts(tester)], isEmpty);
+        if (screen is GlossaryScreen) {
+          expect(
+            tester.widget<Scaffold>(find.byType(Scaffold).last).backgroundColor,
+            AppColors.of(tester.element(find.byType(GlossaryScreen))).canvas,
+          );
+        }
         if (screen is SectionScreen) {
           final title = tester.renderObject<RenderParagraph>(
             find.descendant(
@@ -121,6 +130,8 @@ void main() {
           expect(tester.takeException(), isNull);
           await visit(SectionScreen(section: section));
           await visit(const ReadingScreen());
+          await visit(const GlossaryScreen());
+          await visit(const GameScreen());
           await visit(LessonScreen(section: section, lesson: lesson));
         }
       }

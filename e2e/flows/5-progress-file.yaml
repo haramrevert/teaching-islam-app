@@ -1,0 +1,63 @@
+# Moving to a new phone: save the progress to a file, start with an empty app, load the
+# file, and go on where the learner was. Android's own file screens are used for real.
+appId: org.teachingislam.teaching_islam
+name: Progress file
+---
+- runFlow: ../common/start-as-newcomer.yaml
+- runFlow: ../common/finish-first-lesson.yaml
+- runFlow: ../common/open-progress-file.yaml
+- assertVisible: '(?s).*Lessons marked as done: 1.*'
+- tapOn: 'Save my progress to a file'
+# Android's screen for saving a file. It opens in Downloads.
+- extendedWaitUntil:
+    visible: '(?i)save'
+    timeout: 30000
+- takeScreenshot: android-save
+- tapOn: '(?i)save'
+- extendedWaitUntil:
+    visible: 'Progress saved to learn-islam-progress-.*'
+    timeout: 15000
+
+# The new phone: nothing saved yet, so the app asks its first question.
+- runFlow: ../common/start-as-newcomer.yaml
+- runFlow: ../common/open-progress-file.yaml
+- assertVisible: '(?s).*Lessons marked as done: 0.*'
+
+# Going back without choosing a file changes nothing, and the button works again.
+- tapOn: 'Load progress from a file'
+- extendedWaitUntil:
+    notVisible: 'Load progress from a file'
+    timeout: 30000
+- back
+- extendedWaitUntil:
+    visible: 'Load progress from a file'
+    timeout: 15000
+
+- tapOn: 'Load progress from a file'
+- extendedWaitUntil:
+    visible: 'learn-islam-progress-.*'
+    timeout: 30000
+- takeScreenshot: android-open
+- tapOn: 'learn-islam-progress-.*'
+- extendedWaitUntil:
+    visible: 'Load this progress\?'
+    timeout: 15000
+- assertVisible: '(?s).*Lessons marked as done: 1.*'
+- tapOn: 'Load it'
+- assertVisible: 'Progress loaded'
+- tapOn: 'Close the app'
+- extendedWaitUntil:
+    notVisible: 'Progress loaded'
+    timeout: 15000
+
+# Opened from the home screen without being stopped first, as a learner does.
+# Tried again for the reason given in ../common/open-new.yaml.
+- retry:
+    maxRetries: 2
+    commands:
+      - launchApp:
+          stopApp: false
+      - extendedWaitUntil:
+          visible: '1 of \d+ steps done'
+          timeout: 30000
+- takeScreenshot: progress-loaded

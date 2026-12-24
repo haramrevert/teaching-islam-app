@@ -56,7 +56,7 @@ class _SearchScreenState extends State<SearchScreen> {
           textInputAction: TextInputAction.search,
           style: const TextStyle(fontSize: 17),
           decoration: InputDecoration(
-            hintText: 'Lessons, words',
+            hintText: 'Search',
             border: InputBorder.none,
             suffixIcon: _query.isEmpty
                 ? null

@@ -18,6 +18,13 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
+  halfway through a list and so said something wrong. They show "This passage is being checked":
+  al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
+  touching and kissing and al-Mabsut on touching (wudu, and how this app works), how far the feet are wiped in the
+  Ja'fari manual (Sunni and Shia side by side), al-Hadi's list of what makes an imam (Zaydi theology), al-Warjalani on
+  grave sinners and the Fire (the early sects), and how al-Saffarini links creed with the schools of law. Three quiz
+  questions built on them are out too.
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
@@ -135,11 +142,6 @@ an APK on the GitHub Releases page.
   "I already know this sura", and settings for the size of a portion, the order, and the lines under the Arabic.
 - The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
   how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
-- Testers can try five looks for the whole app (Graph, Ledger, Geometric, Manuscript, Desert) under Settings >
-  Feedback on new options, put one on the app with a tap, rate them, and go back. Everyone else keeps the usual look.
-- Six looks for the whole app under Settings > Reading: Classic (as before), Graph, Ledger, Geometric, Manuscript and
-  Desert, each in light, dark and true black. Testers rate under "Feedback on new options" which one the app should
-  start with; until then it is Classic.
 - Test versions only: "Feedback on new options" in Settings, where you try things that are not decided yet and rate
   them. The first two questions are about reward sounds and vibrations.
 - Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you

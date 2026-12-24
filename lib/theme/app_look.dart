@@ -19,6 +19,7 @@ class AppLook extends ThemeExtension<AppLook> {
     this.headFont,
     this.headWeight = FontWeight.w700,
     this.corner,
+    this.letterGap = 1,
   });
 
   /// The look the app starts with.
@@ -81,6 +82,7 @@ class AppLook extends ThemeExtension<AppLook> {
   static final geometric = AppLook._(
     id: 'geometric',
     name: 'Geometric',
+    letterGap: 0.5,
     bodyFont: 'Lexend',
     headWeight: FontWeight.w400,
     corner: 24,
@@ -178,6 +180,10 @@ class AppLook extends ThemeExtension<AppLook> {
 
   /// How round buttons, cards and chips are. Null keeps Flutter's own shapes.
   final double? corner;
+
+  /// How much of the learner's extra letter spacing is added. Lexend is drawn wide and widely
+  /// spaced already, for easier reading.
+  final double letterGap;
 
   static AppLook of(BuildContext context) =>
       Theme.of(context).extension<AppLook>() ?? standard;

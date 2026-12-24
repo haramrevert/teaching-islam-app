@@ -989,15 +989,3 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
-
-## Looks for the whole app (2026-12-23)
-
-- **What:** six looks to choose from under Settings > Reading. All colours, typefaces and corners of a look are in
-  `lib/theme/app_look.dart`. The owner said of the mock-ups: "All designs are good".
-- **Judgment calls:**
-  - *The app still starts with Classic*, the look it had. Testers are asked which one a new learner should get.
-  - *Only the clothes change so far, not the layout.* The pictures in the question also show a new start screen with
-    a map; those screens follow one by one. The question says so.
-  - *Subject pages* use the look's own background instead of the subject's tint; bars keep the subject's colour.
-  - *Typefaces:* only ones that have every transliteration letter (such as ḥ and ʿ), cut down to the letters needed,
-    0.7 MB together, under the SIL Open Font License. Arabic keeps its own typeface in every look.
