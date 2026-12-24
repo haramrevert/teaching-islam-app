@@ -46,6 +46,8 @@ import 'package:teaching_islam/features/tajweed/rules.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_data.dart';
 import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
 import 'package:teaching_islam/features/tajweed/trainer_screen.dart';
+import 'package:teaching_islam/features/web/web_index.dart';
+import 'package:teaching_islam/features/web/web_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
 import 'package:teaching_islam/screens/choice_screen.dart';
@@ -167,6 +169,14 @@ void main() {
       );
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
+      for (final key in const [
+        (WebKind.topic, 'foundations.core-beliefs.1'),
+        (WebKind.person, 'umar'),
+        (WebKind.book, 'al-hidaya'),
+        (WebKind.word, 'adl'),
+      ]) {
+        await open('Connections of ${key.$2}', WebScreen(start: key));
+      }
       await open('Sounds and pictures', const PresentationScreen());
       await open('Glossary', const GlossaryScreen());
       final wudu = content.lessonNow('fiqh.purity.1');

@@ -18,6 +18,8 @@ import 'game_store.dart';
 import 'skill_tree.dart';
 import 'skill_tree_view.dart';
 import 'progress_ring.dart';
+import '../web/web_index.dart';
+import '../web/web_screen.dart';
 import '../map/main_map.dart';
 import '../map/map_or_list.dart';
 import '../map/map_plan.dart';
@@ -144,6 +146,16 @@ void _openTree(BuildContext context, String id) => unawaited(
       .push(MaterialPageRoute<void>(builder: (_) => TreeScreen(treeId: id))),
 );
 
+/// The web around the topic done last, or around the first one of the app.
+void _openLastTopic(BuildContext context) {
+  final web = WebIndex.of(ContentScope.of(context));
+  final id = [
+    'foundations.core-beliefs.1',
+    ...TrackScope.of(context).done,
+  ].lastWhere((id) => web[(WebKind.topic, id)] != null);
+  openWeb(context, WebKind.topic, id);
+}
+
 /// The row above a map: jump straight to a subject, and change between map and list.
 class MapBar extends StatelessWidget {
   const MapBar({
@@ -173,9 +185,20 @@ class MapBar extends StatelessWidget {
             child: IconButton.outlined(
               tooltip: asList ? 'Show as a map' : 'Show as a list',
               onPressed: () => onChoose(!asList),
-              icon: Icon(asList ? Icons.hub_outlined : Icons.list),
+              icon: Icon(asList ? Icons.map_outlined : Icons.list),
             ),
           ),
+          if (current == null)
+            Padding(
+              padding: const EdgeInsets.only(left: 8),
+              child: Center(
+                child: IconButton.outlined(
+                  tooltip: 'Connections',
+                  onPressed: () => _openLastTopic(context),
+                  icon: const Icon(Icons.device_hub),
+                ),
+              ),
+            ),
           if (!asList) ...[
             if (current != null)
               Padding(
