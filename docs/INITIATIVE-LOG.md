@@ -6,10 +6,6 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
-### Quranic sciences and tafsir lessons
-- Judgment calls: the lesson on kinds of tafsir uses one verse (2:115) for all five commentators, so the difference
-  in method is what the learner sees. Hard content on abrogation (the sword verse, stoning) stays whole. Al-Majlisi's
-  gradings of two al-Kafi reports could not be checked and are left out.
 ### Classical Arabic path, stage 1
 - Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
   short lessons, compared with Jones, Thackston, the Madinah books and al-Ajurrumiyya.
