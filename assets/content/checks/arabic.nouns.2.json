@@ -1,0 +1,234 @@
+{
+  "lesson": "arabic.nouns.2",
+  "questions": [
+    {
+      "id": "kitab",
+      "prompt": "What does this word mean?",
+      "arabic": "كِتَابٌ",
+      "options": [
+        "a book",
+        "the book",
+        "my book",
+        "books"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-un at the end and no al-: any book.",
+      "reveal": {
+        "arabic": "كِتَابٌ",
+        "transliteration": "kitābun",
+        "translation": "a book"
+      }
+    },
+    {
+      "id": "alrasul",
+      "prompt": "What does this word mean?",
+      "arabic": "الرَّسُولُ",
+      "options": [
+        "the messenger",
+        "a messenger",
+        "our messenger",
+        "messengers"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al- makes it definite.",
+      "reveal": {
+        "arabic": "الرَّسُولُ",
+        "transliteration": "al-rasūlu",
+        "translation": "the messenger"
+      }
+    },
+    {
+      "id": "both",
+      "prompt": "Can a noun have al- and the final n together?",
+      "options": [
+        "No, never",
+        "Yes, always",
+        "Yes, if it is a name"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One or the other, or neither."
+    },
+    {
+      "id": "five",
+      "prompt": "How many kinds of definite word does Ibn Ajurrum count?",
+      "options": [
+        "Five",
+        "Two",
+        "Three",
+        "Ten"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Pronoun, name, pointing word, word with al-, and what is joined to one of these.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "the definite is five"
+      }
+    },
+    {
+      "id": "test",
+      "prompt": "How does Ibn Ajurrum recognise an indefinite noun?",
+      "options": [
+        "It can take al-",
+        "It ends in -a",
+        "It is a name",
+        "It stands alone"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Like \"man\" and \"horse\".",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "can take alif and lām"
+      }
+    },
+    {
+      "id": "neither",
+      "prompt": "Why has \"messenger\" neither al- nor -n in this phrase?",
+      "arabic": "رَسُولُ اللَّهِ",
+      "options": [
+        "The next word already says whose messenger",
+        "It is a mistake",
+        "It is a verb",
+        "It is plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Joined to a definite word, it becomes definite.",
+      "reveal": {
+        "arabic": "رَسُولُ اللَّهِ",
+        "transliteration": "rasūlu llāhi",
+        "translation": "the messenger of God"
+      }
+    },
+    {
+      "id": "muhammad",
+      "prompt": "This word ends in -un. Is it definite?",
+      "arabic": "مُحَمَّدٌ",
+      "options": [
+        "Yes, because it is a name",
+        "No, because of -un",
+        "No, because it has no al-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Names are the second kind of definite word.",
+      "reveal": {
+        "arabic": "مُحَمَّدٌ",
+        "transliteration": "muḥammadun",
+        "translation": "Muhammad"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "Which of these are definite?",
+      "arabicOptions": true,
+      "options": [
+        "رَبُّنَا",
+        "هَذَا",
+        "نَفْسٌ",
+        "يَوْمٌ"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "A noun with \"our\", and a pointing word."
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "كِتَابٌ",
+          "a book"
+        ],
+        [
+          "الْكِتَابُ",
+          "the book"
+        ],
+        [
+          "رَسُولٌ",
+          "a messenger"
+        ],
+        [
+          "الرَّسُولُ",
+          "the messenger"
+        ],
+        [
+          "رَبُّنَا",
+          "our lord"
+        ]
+      ],
+      "explain": "-un for \"a\", al- for \"the\"."
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build al-kitābu, \"the book\".",
+      "tiles": [
+        "ا",
+        "لْ",
+        "كِ",
+        "تَ",
+        "ا",
+        "بُ"
+      ],
+      "extra": [
+        "بٌ"
+      ],
+      "explain": "al- in front, so no n at the end.",
+      "reveal": {
+        "arabic": "الْكِتَابُ",
+        "transliteration": "al-kitābu",
+        "translation": "the book"
+      }
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Build \"Muhammad is the messenger of God\".",
+      "tiles": [
+        "مُحَمَّدٌ",
+        "رَسُولُ",
+        "اللَّهِ"
+      ],
+      "extra": [
+        "الرَّسُولُ"
+      ],
+      "joiner": " ",
+      "explain": "Muhammad is the messenger of God",
+      "reveal": {
+        "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+        "transliteration": "muḥammadun rasūlu llāhi",
+        "translation": "Muhammad is the messenger of God"
+      }
+    },
+    {
+      "id": "type-alkitab",
+      "kind": "type",
+      "prompt": "Type al-kitābu, \"the book\".",
+      "answer": "الكتاب",
+      "explain": "al- is written onto the word.",
+      "reveal": {
+        "arabic": "الْكِتَابُ",
+        "transliteration": "al-kitābu",
+        "translation": "the book"
+      }
+    }
+  ]
+}

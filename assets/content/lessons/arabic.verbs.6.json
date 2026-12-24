@@ -1,0 +1,182 @@
+{
+  "kind": "lesson",
+  "id": "arabic.verbs.6",
+  "section": "arabic",
+  "module": "verbs",
+  "order": 6,
+  "stage": "sources",
+  "title": "Verbs with a weak middle: said and was",
+  "summary": "Why \"he said\" is qāla, \"I said\" is qultu, and both have the root q-w-l.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "In some roots one of the three letters is w or y. These letters are weak: between vowels they melt into a long vowel. Two of the most frequent verbs of all are of this kind: *qāla* (he said, root q-w-l) and *kāna* (he was, root k-w-n)."
+    },
+    {
+      "type": "text",
+      "markdown": "The grammarians call them hollow, and al-Hamalawi explains the name:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "20",
+          "url": "https://shamela.ws/book/11243/17",
+          "quote": "والأجوف: ما اعتلت عينه، نحو قال وباع. وسمى بذلك لخلوّ جوفه، أى وسطه، من الحرف الصحيح",
+          "quoteTranslation": "The hollow [verb] is one whose middle letter is weak, such as *qāla* (he said) and *bāʿa* (he sold). It is called so because its hollow, that is, its middle, is empty of a sound letter."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Three shapes, one verb\n\nFor verbs like *qāla*:\n\n- **ā** in the past when a vowel follows: *qāla, qālū*\n- **short u** in the past before a consonant: *qultu, qulnā*\n- **ū** in the present: *yaqūlu*"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "q-w-l: say",
+        "k-w-n: be"
+      ],
+      "rows": [
+        {
+          "label": "he",
+          "cells": [
+            {
+              "arabic": "قَالَ",
+              "transliteration": "qāla",
+              "translation": "he said",
+              "ref": "2:30"
+            },
+            {
+              "arabic": "كَانَ",
+              "transliteration": "kāna",
+              "translation": "he was",
+              "ref": "2:75"
+            }
+          ]
+        },
+        {
+          "label": "she",
+          "cells": [
+            {
+              "arabic": "قَالَتْ",
+              "transliteration": "qālat",
+              "translation": "she said",
+              "ref": "3:36"
+            },
+            {
+              "arabic": "كَانَتْ",
+              "transliteration": "kānat",
+              "translation": "she was",
+              "ref": "2:94"
+            }
+          ]
+        },
+        {
+          "label": "they",
+          "cells": [
+            {
+              "arabic": "قَالُوا",
+              "transliteration": "qālū",
+              "translation": "they said",
+              "ref": "2:11"
+            },
+            {
+              "arabic": "كَانُوا",
+              "transliteration": "kānū",
+              "translation": "they were",
+              "ref": "2:10"
+            }
+          ]
+        },
+        {
+          "label": "we",
+          "cells": [
+            {
+              "arabic": "قُلْنَا",
+              "transliteration": "qulnā",
+              "translation": "we said",
+              "ref": "2:34"
+            },
+            {
+              "arabic": "كُنَّا",
+              "transliteration": "kunnā",
+              "translation": "we were",
+              "ref": "4:97"
+            }
+          ]
+        },
+        {
+          "label": "present",
+          "cells": [
+            {
+              "arabic": "يَقُولُ",
+              "transliteration": "yaqūlu",
+              "translation": "he says",
+              "ref": "2:8"
+            },
+            {
+              "arabic": "يَكُونُ",
+              "transliteration": "yakūnu",
+              "translation": "he is, he will be",
+              "ref": "2:247"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The middle vowel becomes short whenever the next letter has no vowel: a syllable does not carry both. This is why the command is *qul!* and why sura 112 says *lam yakun*."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "قُلْ",
+          "transliteration": "qul",
+          "translation": "say!",
+          "ref": "2:80"
+        },
+        {
+          "arabic": "وَلَمْ يَكُنْ",
+          "transliteration": "wa-lam yakun",
+          "translation": "and there was not",
+          "note": "after lam: the long ū is shortened",
+          "ref": "112:4"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "*kāna* is the word for \"was\". Before a verb in the present it means \"used to\": *kānū yaʿmalūna*, \"they used to do\". When it speaks of God it is usually translated \"is\": *kāna llāhu ghafūran*."
+    },
+    {
+      "type": "words",
+      "title": "In verses",
+      "words": [
+        {
+          "arabic": "كَانُوا يَعْمَلُونَ",
+          "transliteration": "kānū yaʿmalūna",
+          "translation": "they used to do",
+          "ref": "2:134"
+        },
+        {
+          "arabic": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ",
+          "transliteration": "wa-idh qāla rabbuka li-l-malāʾikati",
+          "translation": "and when your lord said to the angels",
+          "ref": "2:30"
+        },
+        {
+          "arabic": "قَالُوا كُنَّا مُسْتَضْعَفِينَ فِي الْأَرْضِ",
+          "transliteration": "qālū kunnā mustaḍʿafīna fī l-arḍi",
+          "translation": "they said: we were oppressed on the earth",
+          "ref": "4:97"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

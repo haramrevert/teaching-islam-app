@@ -1,0 +1,155 @@
+{
+  "kind": "lesson",
+  "id": "arabic.verbs.4",
+  "section": "arabic",
+  "module": "verbs",
+  "order": 4,
+  "stage": "sources",
+  "title": "Did not, will not, so that",
+  "summary": "Little words that change the end of the present-tense verb.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "You know that nouns change their last vowel. The present-tense verb does it too. It has three states:"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "يَعْلَمُ",
+          "transliteration": "yaʿlamu",
+          "translation": "he knows",
+          "note": "plain: -u",
+          "ref": "2:77",
+          "label": "raised: -u"
+        },
+        {
+          "arabic": "يَعْلَمَ",
+          "transliteration": "yaʿlama",
+          "translation": "(so that) he may know",
+          "note": "after li-, an, lan: -a",
+          "ref": "57:29",
+          "label": "set up: -a"
+        },
+        {
+          "arabic": "يَعْلَمْ",
+          "transliteration": "yaʿlam",
+          "translation": "(did he not) know",
+          "note": "after lam: no vowel",
+          "ref": "96:14",
+          "label": "cut: no vowel"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "What decides is the word in front. Ibn Ajurrum: the verb is always raised, \"until a word enters upon it that sets it up or cuts it\".",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "10",
+          "url": "https://shamela.ws/book/11371/7",
+          "quote": "وهو مرفوعٌ أبدا، حتى يدخُلَ عليه ناصِبٌ أو جازِم",
+          "quoteTranslation": "And it is always raised, until something enters upon it that sets it up or cuts it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Words that give -a\n\n*an* (that, to), *lan* (will not), *li-* and *kay* (so that), *ḥattā* (until). Ibn Ajurrum counts ten; the list begins:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "10",
+          "url": "https://shamela.ws/book/11371/7",
+          "quote": "أَنْ، ولَنْ، وإذنْ، وكَيْ، ولام كي",
+          "quoteTranslation": "an, and lan, and idhan, and kay, and the li- that means kay (\"so that\") ..."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Words that cut the vowel\n\n*lam* (did not), the forbidding *lā*, *li-* in a command to a third person (\"let him ...\"), and *in* (if). Ibn Ajurrum counts eighteen, most of them words for \"if\", \"whoever\", \"whenever\" and the like; the list begins:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "10",
+          "url": "https://shamela.ws/book/11371/7",
+          "quote": "لَمْ، لَمَّا، ألَمْ، ألَمَّا، ولام الأمر والدعاء، و\"لا\" في النَّهيِ والدعاء، واِنْ",
+          "quoteTranslation": "lam, lammā, a-lam, a-lammā, the li- of command and of prayer, lā in forbidding and in prayer, and in (\"if\") ..."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Groups lose their n\n\nForms in *-ūna* cannot drop a vowel, so they drop the *-na* in both cases: *yaʿlamūna*, but *lam yaʿlamū* and *lan yaʿlamū*."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "يَعْلَمُونَ",
+          "transliteration": "yaʿlamūna",
+          "translation": "they know",
+          "note": "plain: -ūna",
+          "ref": "2:13"
+        },
+        {
+          "arabic": "أَلَمْ يَعْلَمُوا",
+          "transliteration": "a-lam yaʿlamū",
+          "translation": "do they not know",
+          "note": "after lam: -ū",
+          "ref": "9:63"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## In verses"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا",
+          "transliteration": "fa-in lam tafʿalū wa-lan tafʿalū",
+          "translation": "and if you do not do it, and you will not do it",
+          "note": "fa-in lam ... wa-lan ...",
+          "ref": "2:24"
+        },
+        {
+          "arabic": "يُرِيدُ اللَّهُ أَنْ يُخَفِّفَ عَنْكُمْ",
+          "transliteration": "yurīdu llāhu an yukhaffifa ʿankum",
+          "translation": "God wants to make it lighter for you",
+          "note": "an + -a: \"to\"",
+          "ref": "4:28"
+        },
+        {
+          "arabic": "وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ",
+          "transliteration": "wa-mā umirū illā li-yaʿbudū llāha",
+          "translation": "and they were only commanded to worship God",
+          "note": "li- + -ū: \"so that they\"",
+          "ref": "98:5"
+        },
+        {
+          "arabic": "أَنْ يَغْفِرَ لَنَا رَبُّنَا",
+          "transliteration": "an yaghfira lanā rabbunā",
+          "translation": "that our lord will forgive us",
+          "note": "after an: -a",
+          "ref": "26:51"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The first example has both kinds in one line: *lam* and *lan* both cost the verb its *-na*."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

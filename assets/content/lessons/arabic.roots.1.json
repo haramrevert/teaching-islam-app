@@ -6,14 +6,201 @@
   "order": 1,
   "stage": "specialist",
   "title": "Three-letter roots",
-  "summary": "Part of “Roots and patterns” in Arabic for learners.",
+  "summary": "Most Arabic words grow out of three consonants. Learn to see them and one word gives you a whole family.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Look at these five words. They look different, but the same three consonants come back in the same order: **k, t, b**. All five have to do with writing."
+    },
+    {
+      "type": "words",
+      "title": "The family k-t-b",
+      "words": [
+        {
+          "arabic": "كَتَبَ",
+          "transliteration": "kataba",
+          "translation": "he prescribed; literally: he wrote",
+          "ref": "2:187"
+        },
+        {
+          "arabic": "يَكْتُبُونَ",
+          "transliteration": "yaktubūna",
+          "translation": "they write",
+          "ref": "2:79"
+        },
+        {
+          "arabic": "كِتَابٌ",
+          "transliteration": "kitābun",
+          "translation": "a book",
+          "ref": "2:89"
+        },
+        {
+          "arabic": "كَاتِبٌ",
+          "transliteration": "kātibun",
+          "translation": "a scribe, one who writes",
+          "ref": "2:282"
+        },
+        {
+          "arabic": "مَكْتُوبًا",
+          "transliteration": "maktūban",
+          "translation": "written",
+          "ref": "7:157"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "These three consonants are the **root**. The root carries the general idea; the vowels and the added letters around it make the exact word. Arabic scholars of word forms start from this. Al-Hamalawi (d. 1351 AH) opens his chapter on it so:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "14",
+          "url": "https://shamela.ws/book/11243/11",
+          "quote": "لما كان أكثرُ كلماتِ اللغة العربية ثُلاثيًّا، اعتبر علماءُ الصرفِ أنَّ أصولَ الكلماتِ ثلاثةُ أحرف",
+          "quoteTranslation": "Since most words of the Arabic language have three letters, the scholars of word forms take it that the roots of words are three letters."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A smaller number of words have four root letters, such as zalzala, \"to shake\"."
+    },
+    {
+      "type": "text",
+      "markdown": "## Three more families"
+    },
+    {
+      "type": "words",
+      "title": "The family ʿ-l-m: knowing",
+      "words": [
+        {
+          "arabic": "عَلِمَ",
+          "transliteration": "ʿalima",
+          "translation": "he knew",
+          "ref": "2:60"
+        },
+        {
+          "arabic": "يَعْلَمُ",
+          "transliteration": "yaʿlamu",
+          "translation": "he knows",
+          "ref": "2:77"
+        },
+        {
+          "arabic": "عِلْمٍ",
+          "transliteration": "ʿilmin",
+          "translation": "knowledge",
+          "ref": "4:157"
+        },
+        {
+          "arabic": "عَلِيمٌ",
+          "transliteration": "ʿalīmun",
+          "translation": "knowing",
+          "ref": "2:29"
+        },
+        {
+          "arabic": "مَعْلُومٌ",
+          "transliteration": "maʿlūmun",
+          "translation": "known",
+          "ref": "15:4"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "The family s-j-d: bowing to the ground",
+      "words": [
+        {
+          "arabic": "يَسْجُدُ",
+          "transliteration": "yasjudu",
+          "translation": "he bows to the ground",
+          "ref": "13:15"
+        },
+        {
+          "arabic": "السُّجُودِ",
+          "transliteration": "al-sujūdi",
+          "translation": "the bowing to the ground",
+          "note": "said as-sujūdi",
+          "ref": "48:29"
+        },
+        {
+          "arabic": "سَاجِدِينَ",
+          "transliteration": "sājidīna",
+          "translation": "people bowing to the ground",
+          "ref": "7:120"
+        },
+        {
+          "arabic": "مَسْجِدًا",
+          "transliteration": "masjidan",
+          "translation": "a mosque; literally a place of bowing to the ground",
+          "ref": "9:107"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "The family ẓ-l-m: doing wrong",
+      "words": [
+        {
+          "arabic": "ظَلَمُوا",
+          "transliteration": "ẓalamū",
+          "translation": "they did wrong",
+          "ref": "2:59"
+        },
+        {
+          "arabic": "ظُلْمًا",
+          "transliteration": "ẓulman",
+          "translation": "wrong, injustice",
+          "ref": "3:108"
+        },
+        {
+          "arabic": "الظَّالِمِينَ",
+          "transliteration": "al-ẓālimīna",
+          "translation": "the wrongdoers",
+          "note": "said aẓ-ẓālimīna",
+          "ref": "2:35"
+        },
+        {
+          "arabic": "مَظْلُومًا",
+          "transliteration": "maẓlūman",
+          "translation": "wronged",
+          "ref": "17:33"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## How to find the root\n\nPeel the word from the outside in:\n\n1. Take off what is attached in front: *al-* (the), *wa-* (and), *bi-* (with), *li-* (for).\n2. Take off the ending: *-hum* (their), *-ūna* or *-īna* (plural), *-un, -an, -in* (case).\n3. Take off the long vowels and the added letters, such as the m- of maktūb. Three consonants remain.\n\nCareful: a long vowel can also stand for a root letter w or y, and a long ā for a hamza with its vowel. *qāla*, \"he said\", has the root q-w-l, and *āmanū*, \"they believed\", has ʾ-m-n. In such words you find only two consonants, and a dictionary shows the third. You will meet them again with the verbs."
+    },
+    {
+      "type": "text",
+      "markdown": "Not every letter can be an added letter. The grammarians count ten, and pack them into one word so that they are easy to remember:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "115",
+          "url": "https://shamela.ws/book/11243/122",
+          "quote": "هذا لا يكون إلا من الحروف العشرة، المجموعة فى قولك: سألتمونيها",
+          "quoteTranslation": "This only happens with the ten letters that are gathered in the phrase *saʾaltumūnīhā* (\"you asked me it\")."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So these ten are the letters to be suspicious of: hamza, alif, s, l, t, m, w, n, y and h. Any other letter in a word belongs to the root (unless it is a doubled root letter). The ten can also be root letters themselves: the l and m of ʿ-l-m are."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "A shared root is a hint about the meaning, not a definition. Some roots carry more than one idea, and only a dictionary tells you what a word means in use."
     }
   ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The meanings of the example words are short glosses made for this lesson; they are not quoted from a dictionary."
+    ]
   }
 }

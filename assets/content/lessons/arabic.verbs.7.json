@@ -1,0 +1,174 @@
+{
+  "kind": "lesson",
+  "id": "arabic.verbs.7",
+  "section": "arabic",
+  "module": "verbs",
+  "order": 7,
+  "stage": "sources",
+  "title": "Verbs weak at the end or the front",
+  "summary": "Why \"guide us\" has lost its long vowel, and where the w of \"he promised\" goes.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "The weak letter can also be the last of the root, or the first."
+    },
+    {
+      "type": "text",
+      "markdown": "## Weak at the end\n\nThe last letter melts into a long vowel: *hadā* (he guided, h-d-y), *daʿā* (he called, d-ʿ-w). In the present: *yahdī*, *yadʿū*.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "20",
+          "url": "https://shamela.ws/book/11243/17",
+          "quote": "والناقص: ما اعتلّت لامه، نحو غزا ورمى، وسُمِّي بذلك لنقصانه، بحذف آخره فى بعض التصاريف",
+          "quoteTranslation": "The defective [verb] is one whose last letter is weak, such as *ghazā* (he raided) and *ramā* (he threw). It is called so because it falls short: its end is dropped in some of its forms."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "h-d-y: guide",
+        "d-ʿ-w: call"
+      ],
+      "rows": [
+        {
+          "label": "he did",
+          "cells": [
+            {
+              "arabic": "هَدَى",
+              "transliteration": "hadā",
+              "translation": "he guided",
+              "ref": "2:143"
+            },
+            {
+              "arabic": "دَعَا",
+              "transliteration": "daʿā",
+              "translation": "he called",
+              "ref": "3:38"
+            }
+          ]
+        },
+        {
+          "label": "he does",
+          "cells": [
+            {
+              "arabic": "يَهْدِي",
+              "transliteration": "yahdī",
+              "translation": "he guides",
+              "ref": "2:142"
+            },
+            {
+              "arabic": "يَدْعُو",
+              "transliteration": "yadʿū",
+              "translation": "he calls",
+              "ref": "2:221"
+            }
+          ]
+        },
+        {
+          "label": "do!",
+          "cells": [
+            {
+              "arabic": "اهْدِنَا",
+              "transliteration": "ihdinā",
+              "translation": "guide us!",
+              "note": "the long ī is cut in a command",
+              "ref": "1:6"
+            },
+            {
+              "arabic": "ادْعُ",
+              "transliteration": "udʿu",
+              "translation": "call!",
+              "note": "the long ū is cut",
+              "ref": "2:68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Where another verb loses its last vowel, these lose their long one. Ibn Ajurrum calls this dropping:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "8",
+          "url": "https://shamela.ws/book/11371/5",
+          "quote": "وأما الحذف فيكون علامة للجزم في الفعل المضارع المُعتَلِّ الآخِر",
+          "quoteTranslation": "As for dropping, it is the sign of cutting in the present-tense verb with a weak end."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Weak at the front\n\nA w at the front is there in the past and usually gone in the present: *waʿada* (he promised), *yaʿidu* (he promises)."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَعَدَ",
+          "transliteration": "waʿada",
+          "translation": "he promised",
+          "ref": "4:95"
+        },
+        {
+          "arabic": "يَعِدُ",
+          "transliteration": "yaʿidu",
+          "translation": "he promises",
+          "note": "the w is gone",
+          "ref": "35:40"
+        },
+        {
+          "arabic": "وَجَدَ",
+          "transliteration": "wajada",
+          "translation": "he found",
+          "ref": "3:37"
+        },
+        {
+          "arabic": "أَلَمْ يَجِدْكَ",
+          "transliteration": "a-lam yajidka",
+          "translation": "did he not find you",
+          "note": "the w is gone",
+          "ref": "93:6"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The practical side\n\nIf you see only two consonants, look for the missing third: a w at the front, a w or y in the middle, or one at the end. Dictionaries list words under their three root letters."
+    },
+    {
+      "type": "words",
+      "title": "In verses",
+      "words": [
+        {
+          "arabic": "وَوَجَدَكَ ضَالًّا فَهَدَى",
+          "transliteration": "wa-wajadaka ḍāllan fa-hadā",
+          "translation": "and he found you astray, so he guided",
+          "note": "the commentators explain ḍāllan, \"astray\", in this verse in different ways",
+          "ref": "93:7"
+        },
+        {
+          "arabic": "وَاللَّهُ يَدْعُو إِلَى دَارِ السَّلَامِ",
+          "transliteration": "wa-llāhu yadʿū ilā dāri l-salāmi",
+          "translation": "and God calls to the house of peace",
+          "ref": "10:25"
+        },
+        {
+          "arabic": "إِنَّكَ لَا تَهْدِي",
+          "transliteration": "innaka lā tahdī",
+          "translation": "indeed you do not guide",
+          "ref": "28:56"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

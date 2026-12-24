@@ -1,0 +1,123 @@
+{
+  "kind": "lesson",
+  "id": "arabic.sentences.3",
+  "section": "arabic",
+  "module": "sentences",
+  "order": 3,
+  "stage": "sources",
+  "title": "Was and indeed: two words that change the endings",
+  "summary": "After kāna the news gets -a; after inna the topic does.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Take a plain sentence: \"God is forgiving.\" Both halves have -u. Now put *kāna* (was) or *inna* (indeed) in front, and one of the endings changes. (*kāna* is \"was\", but where the Quran says it of God, translators usually write \"is\".)"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَاللَّهُ غَفُورٌ",
+          "transliteration": "wa-llāhu ghafūrun",
+          "translation": "and God is forgiving",
+          "note": "plain: -u and -u",
+          "ref": "2:218",
+          "label": "plain"
+        },
+        {
+          "arabic": "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
+          "transliteration": "wa-kāna llāhu ghafūran raḥīman",
+          "translation": "and God is forgiving, compassionate",
+          "note": "after kāna: -u and -a",
+          "ref": "4:96",
+          "label": "with kāna"
+        },
+        {
+          "arabic": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+          "transliteration": "inna llāha ghafūrun raḥīmun",
+          "translation": "indeed, God is forgiving, compassionate",
+          "note": "after inna: -a and -u",
+          "ref": "2:173",
+          "label": "with inna"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Compare the endings of the name *Allāh* and of *ghafūr*:\n\n- plain: *Allāh**u** ghafūr**un***\n- kāna: *Allāh**u** ghafūr**an***\n- inna: *Allāh**a** ghafūr**un***"
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum's two rules mirror each other:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "13",
+          "url": "https://shamela.ws/book/11371/13",
+          "quote": "فأما كان وأخواتها , فإنها ترفَعُ الاسمَ, وتَنصِبُ الخَبَرَ",
+          "quoteTranslation": "As for *kāna* and its sisters: they raise the noun and set up the news."
+        },
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "14",
+          "url": "https://shamela.ws/book/11371/14",
+          "quote": "وأما إنَّ وأخواتُها فإنها تَنصِبُ الاسمَ وتَرفَعُ الخَبَرَ",
+          "quoteTranslation": "And as for *inna* and its sisters: they set up the noun and raise the news."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The sisters\n\nWords that work like *kāna*: *laysa* (is not), *aṣbaḥa* (became), *mā zāla* (is still).\n\nWords that work like *inna*: *anna* (that), *lākinna* (but), *kaʾanna* (as if), *layta* (if only), *laʿalla* (perhaps)."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَلَكِنَّ اللَّهَ يَهْدِي",
+          "transliteration": "wa-lākinna llāha yahdī",
+          "translation": "but God guides",
+          "ref": "28:56"
+        },
+        {
+          "arabic": "أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى",
+          "transliteration": "a-lam yaʿlam bi-anna llāha yarā",
+          "translation": "does he not know that God sees?",
+          "ref": "96:14"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "*inna* sometimes has a helper, *la-*, on the news. Together they say \"truly\":"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+          "transliteration": "inna l-insāna la-fī khusrin",
+          "translation": "the human being is surely in loss",
+          "ref": "103:2"
+        },
+        {
+          "arabic": "إِنَّ أَبَانَا لَفِي ضَلَالٍ مُبِينٍ",
+          "transliteration": "inna abānā la-fī ḍalālin mubīnin",
+          "translation": "indeed, our father is in clear error",
+          "note": "abānā with -ā",
+          "ref": "12:8"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "inna explains many a noun in -a that is not the object of anything. If you see an unexpected -a near the start of a sentence, look for inna."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

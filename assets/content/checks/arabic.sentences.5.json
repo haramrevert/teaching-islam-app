@@ -1,0 +1,217 @@
+{
+  "lesson": "arabic.sentences.5",
+  "questions": [
+    {
+      "id": "alladhi",
+      "prompt": "What does the sentence after alladhī do?",
+      "arabic": "هُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+      "options": [
+        "It says something about the noun before it",
+        "It asks a question",
+        "It gives a command"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"He who created ...\"",
+      "reveal": {
+        "arabic": "هُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+        "transliteration": "huwa lladhī khalaqa l-samāwāti wa-l-arḍa",
+        "translation": "it is he who created the heavens and the earth"
+      }
+    },
+    {
+      "id": "return",
+      "prompt": "What is the \"returning\" pronoun?",
+      "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "options": [
+        "A pronoun in the inner sentence that points back",
+        "The word alladhī",
+        "A pronoun at the start of the verse"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"those whom you blessed, upon them\".",
+      "reveal": {
+        "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+        "transliteration": "ṣirāṭa lladhīna anʿamta ʿalayhim",
+        "translation": "the path of those whom you have blessed"
+      },
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "called the one that returns"
+      }
+    },
+    {
+      "id": "left",
+      "prompt": "Must the returning pronoun always be there?",
+      "options": [
+        "No, it may be left out",
+        "Yes, always",
+        "Only after mā"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Hisham says so.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "may be left out"
+      }
+    },
+    {
+      "id": "rajul",
+      "prompt": "What does this phrase mean?",
+      "arabic": "رَجُلٌ يَسْعَى",
+      "options": [
+        "a man who came running",
+        "the man, who ran",
+        "a running of men"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After an indefinite noun there is no alladhī.",
+      "reveal": {
+        "arabic": "رَجُلٌ يَسْعَى",
+        "transliteration": "rajulun yasʿā",
+        "translation": "a man who came running"
+      }
+    },
+    {
+      "id": "indef",
+      "prompt": "When is alladhī left out?",
+      "options": [
+        "After an indefinite noun",
+        "After a she-word",
+        "In questions"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"A man, he runs\": a man who runs."
+    },
+    {
+      "id": "ma",
+      "prompt": "What does this mean?",
+      "arabic": "وَآمِنُوا بِمَا أَنْزَلْتُ",
+      "options": [
+        "and believe in what I have sent down",
+        "and they believed in the sending down",
+        "and what did I send down?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "mā: what, that which.",
+      "reveal": {
+        "arabic": "وَآمِنُوا بِمَا أَنْزَلْتُ",
+        "transliteration": "wa-āminū bi-mā anzaltu",
+        "translation": "and believe in what I have sent down"
+      }
+    },
+    {
+      "id": "an",
+      "prompt": "What follows an, and what follows anna?",
+      "options": [
+        "an a verb, anna a noun",
+        "an a noun, anna a verb",
+        "Both a verb"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "an yukhaffifa; anna llāha."
+    },
+    {
+      "id": "anna",
+      "prompt": "Which ending does the name have after anna, and why?",
+      "arabic": "أَلَمْ تَعْلَمْ أَنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "options": [
+        "-a, because anna works like inna",
+        "-u, because it is the topic",
+        "-i, because of a preposition"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "anna llāha.",
+      "reveal": {
+        "arabic": "أَلَمْ تَعْلَمْ أَنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+        "transliteration": "a-lam taʿlam anna llāha ʿalā kulli shayʾin qadīrun",
+        "translation": "do you not know that God has power over everything?"
+      }
+    },
+    {
+      "id": "mathal",
+      "prompt": "To whom are they compared?",
+      "arabic": "مَثَلُهُمْ كَمَثَلِ الَّذِي اسْتَوْقَدَ نَارًا",
+      "options": [
+        "To one who lit a fire",
+        "To the fire",
+        "To the one who put a fire out"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ka-mathali lladhī stawqada nāran.",
+      "reveal": {
+        "arabic": "مَثَلُهُمْ كَمَثَلِ الَّذِي اسْتَوْقَدَ نَارًا",
+        "transliteration": "mathaluhum ka-mathali lladhī stawqada nāran",
+        "translation": "their likeness is as the likeness of one who lit a fire"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"It is He who created the heavens and the earth.\"",
+      "tiles": [
+        "هُوَ",
+        "الَّذِي",
+        "خَلَقَ",
+        "السَّمَاوَاتِ",
+        "وَالْأَرْضَ"
+      ],
+      "joiner": " ",
+      "explain": "It is he who created the heavens and the earth",
+      "reveal": {
+        "arabic": "هُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+        "transliteration": "huwa lladhī khalaqa l-samāwāti wa-l-arḍa",
+        "translation": "It is he who created the heavens and the earth"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"the path of those whom You have blessed\".",
+      "tiles": [
+        "صِرَاطَ",
+        "الَّذِينَ",
+        "أَنْعَمْتَ",
+        "عَلَيْهِمْ"
+      ],
+      "joiner": " ",
+      "explain": "the path of those whom you have blessed",
+      "reveal": {
+        "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+        "transliteration": "ṣirāṭa lladhīna anʿamta ʿalayhim",
+        "translation": "the path of those whom you have blessed"
+      }
+    },
+    {
+      "id": "type-bima",
+      "kind": "type",
+      "prompt": "Type bi-mā, \"in what\".",
+      "answer": "بما",
+      "explain": "bi- is written onto the word.",
+      "reveal": {
+        "arabic": "بِمَا",
+        "transliteration": "bi-mā",
+        "translation": "in what"
+      }
+    }
+  ]
+}
