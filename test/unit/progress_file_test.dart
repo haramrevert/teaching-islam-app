@@ -14,6 +14,7 @@ void main() {
     'icons.branchTests': ['quran'],
     'memorize.v1': '{}',
     'updates.lastCheck': 'yesterday',
+    'leagues.v1': '{"secret":"only this phone"}',
     'tajweed.answers': '{}',
     'people.known': ['malik'],
     'reports.waiting': ['a report this phone still has to send'],
@@ -28,6 +29,7 @@ void main() {
       final text = (await ProgressFile.fromPhone()).encode();
       expect(text, isNot(contains('lastCheck')));
       expect(text, isNot(contains('still has to send')));
+      expect(text, isNot(contains('only this phone')));
 
       // A new phone with its own, different state.
       SharedPreferences.setMockInitialValues({

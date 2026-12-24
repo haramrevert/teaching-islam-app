@@ -7,7 +7,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from curriculum import FAMILIES, SECTIONS  # noqa: E402
+from curriculum import FAMILIES, SECTIONS, SUBJECT_TERMS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "assets", "content")
@@ -55,8 +55,9 @@ def main():
                     f.write("\n")
                 created += 1
             mods.append({"id": mid, "title": mtitle, "lessons": ids})
+        arabic = dict(zip(("arabic", "transliteration"), SUBJECT_TERMS.get(sid, ())))
         sections.append({
-            "id": sid, "order": order, "title": title, "short": short, "family": family,
+            "id": sid, "order": order, "title": title, "short": short, **arabic, "family": family,
             "color": color, "tint": tint, "description": desc, "modules": mods,
         })
     with open(os.path.join(CONTENT, "sections.json"), "w", encoding="utf-8") as f:

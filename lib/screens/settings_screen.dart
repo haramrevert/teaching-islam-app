@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/memorize/memorize_progress.dart';
 import '../features/backup/backup_screen.dart';
 import '../features/presentation/presentation_prefs.dart';
 import '../features/presentation/presentation_screen.dart';
@@ -18,6 +19,7 @@ import '../features/reading/reading_screen.dart';
 import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
 import '../features/review/review_store.dart';
+import '../features/skills/skill_store.dart';
 import '../features/update/update_service.dart' show currentBuild;
 import '../features/tajweed/tajweed_store.dart';
 import '../features/update/update_widgets.dart';
@@ -104,9 +106,7 @@ class SettingsScreen extends StatelessWidget {
             ListTile(
               leading: const Icon(Icons.music_off_outlined),
               title: const Text('Sounds and pictures'),
-              subtitle: const Text(
-                'Music, pictures of living beings, celebrations',
-              ),
+              subtitle: Text('Choices about ${PresentationPrefs.topics}'),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(
@@ -128,7 +128,8 @@ class SettingsScreen extends StatelessWidget {
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
                   content: const Text(
-                    'Your choices, the lessons you marked as done, your reviews and your XP will be cleared. '
+                    'Your choices, the lessons you marked as done, your reviews, your XP, your profile and '
+                    'your Arabic levels will be cleared. '
                     'Your notes, your saved lessons and words, and the verses you memorized stay.',
                   ),
                   actions: [
@@ -151,10 +152,15 @@ class SettingsScreen extends StatelessWidget {
                   await ReviewScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
+                  await SkillScope.maybeOf(context)?.reset();
+                }
+                if (context.mounted) {
                   await PeopleScope.maybeOf(context)?.reset();
                 }
                 if (context.mounted) {
-                  await GameScope.maybeOf(context)?.reset();
+                  // The memorized verses stay, so their suras stay on the map.
+                  await GameScope.maybeOf(context)
+                      ?.reset(keep: '$memorizeTreeId:');
                 }
                 if (context.mounted) {
                   await FlashPileScope.maybeOf(context)?.reset();

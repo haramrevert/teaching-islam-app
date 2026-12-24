@@ -26,13 +26,19 @@ enum _Step { start, recording, recorded, withoutRecording, refused, blocked }
 class VoicePractice extends StatefulWidget {
   const VoicePractice({
     super.key,
-    required this.onRated,
+    this.onRated,
+    this.mayRecord = true,
     this.onCannotSpeak,
     this.question = 'How did it go?',
     this.longest = const Duration(minutes: 1),
   });
 
-  final ValueChanged<SelfRating> onRated;
+  /// Null where recording is only an offer and the page asks its own question. Nothing is
+  /// shown then on devices that cannot record.
+  final ValueChanged<SelfRating>? onRated;
+
+  /// False once the text can be seen, when only listening makes sense.
+  final bool mayRecord;
 
   /// Shows "I can't speak right now". The page decides what comes instead; it should not
   /// count as a mistake.
@@ -180,25 +186,35 @@ class _VoicePracticeState extends State<VoicePractice> {
             child: Semantics(liveRegion: true, child: Text(_problem!)),
           ),
         ...switch (_step) {
+          _Step.start when !widget.mayRecord => const <Widget>[],
           _Step.start => [
-            FilledButton.icon(
-              onPressed: _busy ? null : _record,
-              icon: const Icon(Icons.mic),
-              label: const Text('Record yourself'),
-            ),
+            if (widget.onRated == null)
+              OutlinedButton.icon(
+                onPressed: _busy ? null : _record,
+                icon: const Icon(Icons.mic),
+                label: const Text('Record yourself'),
+              )
+            else
+              FilledButton.icon(
+                onPressed: _busy ? null : _record,
+                icon: const Icon(Icons.mic),
+                label: const Text('Record yourself'),
+              ),
             const SizedBox(height: 8),
             Text(
               'Your recording stays on this phone and is deleted when you go on.',
               style: small,
               textAlign: TextAlign.center,
             ),
-            _withoutRecording(),
+            if (widget.onRated != null) _withoutRecording(),
           ],
           _Step.recording => [
             Semantics(
               liveRegion: true,
               child: Text(
-                'Recording. Read aloud now.',
+                widget.onRated == null
+                    ? 'Recording. Say it aloud now.'
+                    : 'Recording. Read aloud now.',
                 style: theme.textTheme.titleMedium,
                 textAlign: TextAlign.center,
               ),
@@ -235,16 +251,18 @@ class _VoicePracticeState extends State<VoicePractice> {
                   icon: Icon(_playing ? Icons.stop : Icons.play_arrow),
                   label: Text(_playing ? 'Stop' : 'Listen'),
                 ),
-                OutlinedButton.icon(
-                  onPressed: _busy ? null : _record,
-                  icon: const Icon(Icons.mic),
-                  label: const Text('Record again'),
-                ),
+                if (widget.mayRecord)
+                  OutlinedButton.icon(
+                    onPressed: _busy ? null : _record,
+                    icon: const Icon(Icons.mic),
+                    label: const Text('Record again'),
+                  ),
               ],
             ),
-            ..._ratings(theme),
+            if (widget.onRated != null) ..._ratings(theme),
           ],
-          _Step.withoutRecording => _ratings(theme),
+          _Step.withoutRecording =>
+            widget.onRated == null ? const <Widget>[] : _ratings(theme),
           _Step.refused || _Step.blocked => [
             Text(
               _step == _Step.blocked
@@ -305,7 +323,7 @@ class _VoicePracticeState extends State<VoicePractice> {
       children: [
         for (final r in SelfRating.values)
           OutlinedButton(
-            onPressed: _busy ? null : () => widget.onRated(r),
+            onPressed: _busy ? null : () => widget.onRated!(r),
             child: Text(r.label),
           ),
       ],

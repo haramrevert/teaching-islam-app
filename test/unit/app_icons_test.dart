@@ -69,6 +69,16 @@ void main() {
     );
   });
 
+  test('the app may forget the icon it was opened with', () {
+    // Without these two, Android closes the app a second after its icon changes.
+    final activity = RegExp('<activity\\s(.*?)>', dotAll: true)
+        .allMatches(manifest)
+        .map((m) => m[1]!)
+        .singleWhere((a) => a.contains('android:name=".AppActivity"'));
+    expect(activity, contains('android:relinquishTaskIdentity="true"'));
+    expect(activity, contains('android:launchMode="singleTop"'));
+  });
+
   test('every icon has all its pictures', () {
     for (final i in appIcons) {
       for (final path in [

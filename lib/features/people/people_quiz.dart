@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../main.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
+import '../game/game_store.dart';
 import 'people.dart';
 import 'people_store.dart';
 
@@ -47,12 +48,18 @@ class _PeopleQuizScreenState extends State<PeopleQuizScreen> {
     }
   }
 
-  void _next() => setState(() {
-    final id = _queue.removeAt(0);
-    if (_picked != id) _queue.add(id);
-    _picked = null;
-    if (_queue.isNotEmpty) _options = _optionsFor(_queue.first);
-  });
+  void _next() {
+    setState(() {
+      final id = _queue.removeAt(0);
+      if (_picked != id) _queue.add(id);
+      _picked = null;
+      if (_queue.isNotEmpty) _options = _optionsFor(_queue.first);
+    });
+    // A finished round is a day of study. XP for people comes from the daily review.
+    if (_queue.isEmpty) {
+      unawaited(GameScope.maybeOf(context)?.awardOnce('peoplequiz', xp: 0));
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
