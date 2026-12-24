@@ -1,5 +1,4 @@
 ### Lessons
-### Lessons
 - Six deeper lessons: Quran readings that change the meaning or a ruling, sura Ya-Sin and the reports about its
   rewards, hidden defects in hadith chains, one narrator with many verdicts ('Ikrima and Jabir), "friends or allies"
   in 5:51, 3:28 and 60:8, and what commentators say on the crucifixion in 4:157. Twelve quiz questions each.

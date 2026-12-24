@@ -29,6 +29,46 @@
         { "id": "heartbeat", "title": "Heartbeat" },
         { "id": "swell", "title": "Swell" }
       ]
+    },
+    {
+      "id": "app-looks",
+      "version": 1,
+      "title": "Which look should the app start with?",
+      "intro": "The pictures are drawings of how the start screen could look, in light and dark mode. \"Use in the app\" puts the colours, letters and shapes on the app you have now; its screens keep their present layout for now. Try a look on a lesson too. Everyone can choose their own look later, so rate how well each one suits a new learner.",
+      "scale": ["Not at all", "Very well"],
+      "preview": "look",
+      "variants": [
+        {
+          "id": "graph",
+          "title": "Graph",
+          "description": "Dark blue and cyan, with a map of branches. The closest to the map of school 42.",
+          "image": "assets/looks/graph.webp"
+        },
+        {
+          "id": "ledger",
+          "title": "Ledger",
+          "description": "Almost without colour. Your progress as large numbers and rows of small blocks.",
+          "image": "assets/looks/ledger.webp"
+        },
+        {
+          "id": "geometric",
+          "title": "Geometric",
+          "description": "Green, with round shapes and a line pattern that fills in.",
+          "image": "assets/looks/geometric.webp"
+        },
+        {
+          "id": "manuscript",
+          "title": "Manuscript",
+          "description": "Book letters, dark blue ink and gold.",
+          "image": "assets/looks/manuscript.webp"
+        },
+        {
+          "id": "desert",
+          "title": "Desert",
+          "description": "Sand and clay colours, with dunes drawn as lines.",
+          "image": "assets/looks/desert.webp"
+        }
+      ]
     }
   ]
 }

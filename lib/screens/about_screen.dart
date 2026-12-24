@@ -150,6 +150,25 @@ class AboutScreen extends StatelessWidget {
             'The result was compared with the tajweed marks of Quran.com for the whole '
             'Quran. Places where reciters pass down two ways are left unmarked.',
           ),
+          heading('Letters'),
+          para(
+            'The looks under Settings > Reading use Commissioner, Libre Franklin, Lexend, '
+            'Source Serif 4, EB Garamond and Work Sans, cut down to the letters the app '
+            'needs. Arabic is in Noto Naskh Arabic. All are under the SIL Open Font '
+            'License.',
+          ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: OutlinedButton.icon(
+              onPressed: () => showLicensePage(
+                context: context,
+                applicationName: 'Learn Islam',
+                applicationVersion: appVersion,
+              ),
+              icon: const Icon(Icons.description_outlined),
+              label: const Text('Licences'),
+            ),
+          ),
           heading('Version'),
           para(appVersion),
         ],
