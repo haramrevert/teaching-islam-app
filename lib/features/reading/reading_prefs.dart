@@ -105,7 +105,6 @@ class ReadingPrefs extends ChangeNotifier {
     notifyListeners();
     final p = await SharedPreferences.getInstance();
     await p.setBool(_stepsKey, value);
-    await p.setBool(_offeredKey, true);
   }
 
   Future<void> setTrueBlack(bool value) async {
