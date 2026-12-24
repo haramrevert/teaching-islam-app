@@ -10,7 +10,6 @@ import '../voice/voice_practice.dart';
 import 'exercises.dart';
 import 'question.dart';
 import '../../theme/app_colors.dart';
-import '../../widgets/whole_words.dart';
 
 const _rightBase = Color(0xFF047857);
 const _rightTintBase = Color(0xFFE6F4EF);
