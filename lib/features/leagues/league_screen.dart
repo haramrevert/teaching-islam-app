@@ -19,6 +19,8 @@ class LeagueScreen extends StatefulWidget {
   State<LeagueScreen> createState() => _LeagueScreenState();
 }
 
+const _listLater = 'No connection. The list appears when there is internet.';
+
 class _LeagueScreenState extends State<LeagueScreen> {
   bool _started = false;
   bool _busy = false;
@@ -32,18 +34,20 @@ class _LeagueScreenState extends State<LeagueScreen> {
     unawaited(leagueStore.sync(game));
   }
 
-  /// Runs [work] with the buttons off, then says what went wrong, if anything.
-  Future<void> _run(Future<LeagueResult> Function() work) async {
+  /// Runs [work] with the buttons off, then says what went wrong, if anything. [later] is
+  /// what to say when it holds on this phone but the server does not know yet.
+  Future<void> _run(
+    Future<LeagueResult> Function() work, {
+    String later = _listLater,
+  }) async {
     setState(() => _busy = true);
     final result = await work();
     if (!mounted) return;
     setState(() => _busy = false);
     final problem = switch (result) {
       LeagueResult.done => null,
-      LeagueResult.noConnection =>
-        leagueStore.joined
-            ? 'No connection. The list appears when there is internet.'
-            : 'No connection. Try again when there is internet.',
+      LeagueResult.later => later,
+      LeagueResult.noConnection => 'No connection, so nothing has changed. Try again when there is internet.',
       LeagueResult.unknownCode => 'There is no group with this code.',
       LeagueResult.full => 'That did not work: a group holds 30 people, and you can be in 5 groups.',
       LeagueResult.failed => 'That did not work. Try again later.',
@@ -72,11 +76,7 @@ class _LeagueScreenState extends State<LeagueScreen> {
     )) {
       return;
     }
-    await _run(
-      () async => await leagueStore.leaveGroup(code, game)
-          ? LeagueResult.done
-          : LeagueResult.failed,
-    );
+    await _run(() => leagueStore.leaveGroup(code, game));
   }
 
   Future<void> _leaveAll() async {
@@ -88,10 +88,12 @@ class _LeagueScreenState extends State<LeagueScreen> {
     )) {
       return;
     }
-    await _run(() async {
-      await leagueStore.leaveAll();
-      return LeagueResult.done;
-    });
+    await _run(
+      leagueStore.leaveAll,
+      later:
+          'You have left. Your data is deleted from the server as soon as the app '
+          'reaches it.',
+    );
   }
 
   Future<bool> _confirm(String title, String text, String action) async =>
@@ -139,7 +141,7 @@ class _LeagueScreenState extends State<LeagueScreen> {
                 children: [
                   LeagueSteps(league: league),
                   const SizedBox(height: 10),
-                  Text(nextLeagueText(weeks), style: note),
+                  Text(nextLeagueText(weeks, league), style: note),
                 ],
               ),
               LeagueCard(
@@ -153,9 +155,7 @@ class _LeagueScreenState extends State<LeagueScreen> {
                     children: [
                       if (standings == null || standings.board.isEmpty)
                         Text(
-                          store.offline
-                              ? 'No connection. The list appears when there is internet.'
-                              : 'Fetching the list.',
+                          store.offline ? _listLater : 'Fetching the list.',
                           style: note,
                         )
                       else ...[
@@ -192,10 +192,13 @@ class _LeagueScreenState extends State<LeagueScreen> {
                         style: note,
                       ),
                       const SizedBox(height: 8),
-                      _Board(
-                        key: ValueKey(code),
-                        rows: standings?.groups[code] ?? const [],
-                      ),
+                      if (standings?.groups[code] case final rows?)
+                        _Board(key: ValueKey(code), rows: rows)
+                      else
+                        Text(
+                          store.offline ? _listLater : 'Fetching the list.',
+                          style: note,
+                        ),
                       Align(
                         alignment: AlignmentDirectional.centerStart,
                         child: TextButton(
@@ -219,7 +222,14 @@ class _LeagueScreenState extends State<LeagueScreen> {
                       ),
                       const SizedBox(height: 10),
                       OutlinedButton(
-                        onPressed: press(() => store.rename(game)),
+                        onPressed: press(
+                          () => _run(
+                            () => store.rename(game),
+                            later:
+                                'No connection. Others see your new name when there '
+                                'is internet.',
+                          ),
+                        ),
                         child: const Text('Another name'),
                       ),
                     ],
@@ -259,7 +269,14 @@ class _LeagueScreenState extends State<LeagueScreen> {
                     ),
                     if (store.open && store.groups.isNotEmpty)
                       TextButton(
-                        onPressed: press(() => store.leaveLeague(game)),
+                        onPressed: press(
+                          () => _run(
+                            () => store.leaveLeague(game),
+                            later:
+                                'You have left. Your name disappears from the league '
+                                'when there is internet.',
+                          ),
+                        ),
                         child: const Text('Leave the league, keep my groups'),
                       ),
                     if (store.joined)
