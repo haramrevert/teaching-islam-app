@@ -4,8 +4,11 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
 import 'features/feedback/feedback_store.dart';
+import 'features/cards/flash_pile.dart';
 import 'features/game/game_store.dart';
 import 'features/game/game_sync.dart';
+import 'features/game/skill_tree.dart';
+import 'features/game/trees_screen.dart';
 import 'features/grid/rulings_grid.dart';
 import 'features/people/people_store.dart';
 import 'features/practice/practice_screen.dart';
@@ -22,6 +25,7 @@ import 'features/report/report_screen.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
+import 'widgets/one_line.dart';
 import 'features/review/review_store.dart';
 import 'features/review/review_widgets.dart';
 import 'features/update/update_widgets.dart';
@@ -43,6 +47,7 @@ Future<void> main() async {
   final feedback = FeedbackStore();
   final game = GameStore();
   final people = PeopleStore();
+  final flashes = FlashPile(track: track, content: content);
   await Future.wait([
     content.load(),
     track.load(),
@@ -54,11 +59,14 @@ Future<void> main() async {
     feedback.load(),
     game.load(),
     people.load(),
+    flashes.load(),
   ]);
+  await flashes.sync();
   final bank = QuestionBank(content);
   final grids = GridBank();
   final search = SearchIndex(content);
   await Future.wait([bank.load(), grids.load(), search.load()]);
+  final trees = await SkillTrees.load(content);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
   await GameSync(track: track, bank: bank, review: review, game: game).sync();
@@ -72,11 +80,13 @@ Future<void> main() async {
       saved: saved,
       memorize: memorize,
       game: game,
+      trees: trees,
       bank: bank,
       grids: grids,
       search: search,
       feedback: feedback,
       people: people,
+      flashes: flashes,
     ),
   );
 }
@@ -92,11 +102,13 @@ class TeachingIslamApp extends StatefulWidget {
     this.saved,
     this.memorize,
     this.game,
+    this.trees,
     this.bank,
     this.grids,
     this.search,
     this.feedback,
     this.people,
+    this.flashes,
   });
 
   final ContentRepository content;
@@ -110,11 +122,13 @@ class TeachingIslamApp extends StatefulWidget {
   final SavedStore? saved;
   final MemorizeStore? memorize;
   final GameStore? game;
+  final SkillTrees? trees;
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
   final FeedbackStore? feedback;
   final PeopleStore? people;
+  final FlashPile? flashes;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -127,6 +141,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final ReviewStore _review = widget.review ?? ReviewStore();
   late final SavedStore _saved = widget.saved ?? SavedStore();
   late final GameStore _game = widget.game ?? GameStore();
+  late final SkillTrees _trees = widget.trees ?? SkillTrees.of(widget.content);
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
   late final FeedbackStore _feedback = widget.feedback ?? FeedbackStore();
   late final GridBank _grids = widget.grids ?? GridBank();
@@ -134,6 +149,8 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   final Mushaf _mushaf = Mushaf();
   late final PeopleStore _people = widget.people ?? PeopleStore();
   final QuranData _quran = QuranData();
+  late final FlashPile _flashes =
+      widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
   @override
@@ -176,6 +193,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => PresentationScope(prefs: _presentation, child: child),
       (child) => ReviewScope(store: _review, child: child),
       (child) => GameScope(store: _game, child: child),
+      (child) => TreesScope(trees: _trees, child: child),
       (child) => BankScope(bank: _bank, child: child),
       (child) => GridScope(bank: _grids, child: child),
       (child) => QuranScope(data: _quran, child: child),
@@ -185,6 +203,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => SavedScope(store: _saved, child: child),
       (child) => FeedbackScope(store: _feedback, child: child),
       (child) => PeopleScope(store: _people, child: child),
+      (child) => FlashPileScope(pile: _flashes, child: child),
     ];
     return scopes.reversed.fold<Widget>(app, (child, scope) => scope(child));
   }
@@ -206,7 +225,8 @@ class ContentScope extends InheritedWidget {
       content != oldWidget.content;
 }
 
-/// Two tabs: the learner's path, and everything else. Shows the starting questions first.
+/// The tabs: the learner's path, the skill trees (when the game layer is on), and
+/// everything else. Shows the starting questions first.
 class AppShell extends StatefulWidget {
   const AppShell({super.key});
 
@@ -215,7 +235,7 @@ class AppShell extends StatefulWidget {
 }
 
 class _AppShellState extends State<AppShell> {
-  int _tab = 0;
+  _Tab _tab = _Tab.path;
 
   @override
   void initState() {
@@ -231,13 +251,19 @@ class _AppShellState extends State<AppShell> {
   Widget build(BuildContext context) {
     final track = TrackScope.of(context);
     if (!track.onboarded) {
-      return OnboardingScreen(onDone: () => setState(() => _tab = 0));
+      return OnboardingScreen(onDone: () => setState(() => _tab = _Tab.path));
     }
+    final tabs = [
+      _Tab.path,
+      if (GameScope.shownOf(context) != null) _Tab.trees,
+      _Tab.explore,
+    ];
+    final tab = tabs.contains(_tab) ? _tab : _Tab.path;
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppColors.of(context).canvas,
-        title: Text(
-          _tab == 0 ? 'My path' : 'Explore',
+        title: OneLine(
+          tab.title,
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         actions: [
@@ -265,27 +291,41 @@ class _AppShellState extends State<AppShell> {
         ],
       ),
       body: IndexedStack(
-        index: _tab,
-        children: const [RoadmapScreen(), ExploreScreen()],
+        index: tabs.indexOf(tab),
+        children: [
+          for (final t in tabs) KeyedSubtree(key: ValueKey(t), child: t.screen),
+        ],
       ),
       bottomNavigationBar: NavigationBar(
-        selectedIndex: _tab,
-        onDestinationSelected: (i) => setState(() => _tab = i),
-        destinations: const [
-          NavigationDestination(
-            icon: Icon(Icons.route_outlined),
-            selectedIcon: Icon(Icons.route),
-            label: 'My path',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.explore_outlined),
-            selectedIcon: Icon(Icons.explore),
-            label: 'Explore',
-          ),
+        selectedIndex: tabs.indexOf(tab),
+        onDestinationSelected: (i) => setState(() => _tab = tabs[i]),
+        destinations: [
+          for (final t in tabs)
+            NavigationDestination(
+              icon: Icon(t.icon),
+              selectedIcon: Icon(t.selectedIcon),
+              label: t.label,
+            ),
         ],
       ),
     );
   }
+}
+
+enum _Tab {
+  path('My path', Icons.route_outlined, Icons.route, RoadmapScreen()),
+  trees('Map', Icons.hub_outlined, Icons.hub, TreesScreen()),
+  explore('Explore', Icons.explore_outlined, Icons.explore, ExploreScreen());
+
+  const _Tab(this.label, this.icon, this.selectedIcon, this.screen);
+
+  /// The short name on the tab bar.
+  final String label;
+  final IconData icon;
+  final IconData selectedIcon;
+  final Widget screen;
+
+  String get title => this == trees ? 'Knowledge map' : label;
 }
 
 /// The app theme for light or dark mode, with the app's own colours attached.

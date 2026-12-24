@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../screens/settings_screen.dart' show appVersion;
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import 'problem_report.dart';
 import 'report_service.dart';
 
@@ -168,7 +169,7 @@ class _ReportScreenState extends State<ReportScreen> {
       if (!didPop && !_sending) _confirmLeave();
     },
     child: Scaffold(
-      appBar: AppBar(title: const Text('Report a problem')),
+      appBar: AppBar(title: const OneLine('Report a problem')),
       body: _done == null ? _form(context) : _thanks(context, _done!),
     ),
   );
