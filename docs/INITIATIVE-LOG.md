@@ -85,6 +85,44 @@ Newest first. The owner can reverse any of these.
   can't speak right now", are always offered. Written for Android directly, without adding a package.
 - New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
 
+### Update downloads reused, not repeated
+- Owner asked to check the download location before downloading, to avoid double downloads, and to give every
+  version a unique name. Updates were already named `learn-islam-buildN.apk` on GitHub and on the phone; now a
+  complete download of the same build (size and GitHub's SHA-256) is installed without downloading again, a
+  cut-off `.part` file is continued with an HTTP range request, and files of other builds go.
+- Judgment calls: the app looks only in its own update folder, not the phone's Downloads folder, which would need a
+  broad storage permission. The checksum is computed on the Android side (`MessageDigest`), so no new package.
+### Android's backup only when encrypted
+- Android's own backup was on by default and could copy a learner's answers (Muslim or not, tradition, madhab) to
+  their Google account without screen-lock encryption. It now needs that encryption; Settings says so.
+- Judgment call by the coordinating Claude thread, not the owner, who had asked not to be depended on: phones without
+  a screen lock, and Android 8.1 or older, get no Google backup. Copying straight to a new phone still works by rule.
+  To go back, remove the two backup attributes in `AndroidManifest.xml`.
+- `tool/e2e/backup.sh` checks both sides on the emulator in every `e2e` run.
+### Game layer, part 2: knowledge checks and the knowledge map
+- Owner: advancing must not be too easy, quizzes and checks added, an optional mixed test at the end of each part, links
+  between subjects shown. "Tree" was only a way of describing it, and the look must be grown-up, so learners see a
+  "knowledge map" with subjects, chapters and topics, and no plants. In the code it is still called a skill tree.
+- Judgment calls: 8 questions with 80% right, first tries only (7 of 8); an immediate retry with other questions, because
+  waiting times punish; a topic opens on the map once the topics before it in the same subject are passed, while links to
+  other subjects inform and never lock; a skip test for people who already know something; the chapter test has 12
+  questions, at least 4 of them from older topics, and stands in nobody's way.
+- Every lesson stays readable at all times, also from a locked topic. "Your map" became "Your reading".
+### Working with sources
+- The owner asked for "more skills". Three exercises are made from data that is checked already: comparing schools,
+  finding a school's own book, and checking dates. No new claims were written. Rules: docs/cards.md, *Work with sources*.
+- Decided: a round gives XP once a day for each skill, and the entry on My path stays hidden until enough lessons are
+  finished. Judging a chain follows when the grading and narrator lessons are in.
+- The testers' page now asks whether a lesson works better as one page or as cards.
+
+### Lessons as cards, and flash cards
+- Owner asked to make learning more card oriented, with flash cards, learning from Duolingo. Research and rules: docs/cards.md.
+- Judgment calls: cards are made from the lesson files word for word, so there is no second text that can be wrong; the
+  lesson page stays the default until the owner has tried the cards; flash cards give no XP, because learners judge
+  themselves; at most ten new ones a day; no card can be removed from the pile, because dropping cards hurts learning.
+- The one-time offer "Read in short steps?" is gone: a beginner's first lesson showed it right above "Learn with cards",
+  two similar choices with no hint how they differ. "Lessons in steps" stays in Settings > Reading.
+
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.

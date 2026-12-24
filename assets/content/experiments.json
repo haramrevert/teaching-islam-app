@@ -29,6 +29,18 @@
         { "id": "heartbeat", "title": "Heartbeat" },
         { "id": "swell", "title": "Swell" }
       ]
+    },
+    {
+      "id": "lesson-form",
+      "version": 1,
+      "title": "How do you like to learn a lesson?",
+      "intro": "Both hold the same lesson, word for word. Open each one, go through a part of it, and come back. Which one would you still open on a tired evening?",
+      "scale": ["Not for me", "Exactly right"],
+      "preview": "lesson",
+      "variants": [
+        { "id": "page", "title": "One page", "description": "The whole lesson under each other, with the questions at the end." },
+        { "id": "cards", "title": "Cards", "description": "One short card at a time, with a question every few cards and flash cards at the end." }
+      ]
     }
   ]
 }

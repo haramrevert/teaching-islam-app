@@ -63,6 +63,24 @@ guilt messages and mascots (see `gamification-research.md`).
   sitting does count as a day of study.
 - Kept in its own store (`flashcards.v1`), apart from the questions of the daily review.
 
+## Work with sources
+
+`lib/features/source_skills/` holds exercises that practise a skill, not one lesson's facts. They are
+made from the lessons a learner finished, and from data that is checked already:
+
+| Skill | Made from | Left out on purpose |
+|---|---|---|
+| Compare schools | the tables of rulings (`assets/content/grids/`) | manuals that are silent; "under conditions" as a wrong answer to yes or no |
+| Find the right book | `books.json`: author and school | books whose record names no plain school; names that give the answer away |
+| Check the dates | `books.json`: year of death | gaps of 31 to 149 years, where the dates alone settle nothing |
+
+- "The dates leave it open" never means that two people met; the explanation says so.
+- A round has up to eight questions and is passed with three out of four right. It gives XP once a
+  day for each skill, and its questions do not go into the daily review, because they are made anew.
+- To get more questions, add a table of rulings to a lesson, or complete a book's record.
+- Judging a whole chain needs written exercises with sources of their own. It waits for the lessons on
+  grading and narrators.
+
 ## To add a kind of card
 
 Add a class to `deck.dart` (or to `flash.dart` for something to recall), draw it in

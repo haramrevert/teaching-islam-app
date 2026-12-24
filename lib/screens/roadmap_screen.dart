@@ -5,6 +5,7 @@ import '../features/game/game_widgets.dart';
 import '../features/cards/flash_card_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/review/review_widgets.dart';
+import '../features/source_skills/source_skills_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/choices.dart';
@@ -105,6 +106,7 @@ class RoadmapScreen extends StatelessWidget {
         const ReviewEntryCard(),
         const MemorizeEntryCard(onlyWhenStarted: true),
         const FlashCardsEntry(),
+        const SourceSkillsEntry(),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],

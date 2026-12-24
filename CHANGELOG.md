@@ -150,6 +150,24 @@ an APK on the GitHub Releases page.
 - Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
   recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
   "Record yourself", and never judges the voice. The exercises that use it follow.
+- Updates are never downloaded twice: a finished download of the same version is installed as it is (after
+  checking its size and checksum), a cut-off one carries on where it stopped, and each version's file has its own
+  name with the build number. Downloads of older versions are deleted once a newer one is installed.
+- Backup: Android's own backup now copies your choices and progress to your Google account only when they are
+  encrypted with your phone's screen lock. Settings > Backup says what is saved, where, and how to turn it off.
+- Work with sources, on My path: practise comparing schools, finding the book that speaks for a school, and checking
+  from the dates whether one scholar can have heard another. It opens as you finish lessons, and every round is new.
+- Test versions: "Feedback on new options" asks whether you prefer a lesson as one page or as cards.
+- Lessons as cards and flash cards follow true black in dark mode.
+- Learn with cards: every written lesson can be studied as cards, one short thing at a time, with a question after every
+  few and what you missed once more at the end. Nothing is shortened, sources stay one tap away, and the deck opens
+  where you left it. The lesson page itself has not changed.
+- Flash cards on My path: the words of the lessons you finished, and how each school answers a question. They come back
+  on later days, sooner when you did not know them, with at most ten new ones a day.
+- "Start over" also forgets where you stopped in lessons, and says that your notes and saved lessons stay.
+- Whoever has already used the "Lessons in steps" switch is not asked about it again.
+- With large text and the widest letter spacing, words no longer split in two in the rulings grid, on Your map and in
+  long lesson titles.
 - Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
   (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
   number; they are back in place. Word pages in about a dozen more verses coloured the word next to the

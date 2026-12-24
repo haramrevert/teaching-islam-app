@@ -1,5 +1,10 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
+import '../../main.dart';
+import '../../screens/lesson_screen.dart';
+import '../cards/deck_screen.dart';
 import '../feedback/feedback_screen.dart';
 import '../feedback/feedback_store.dart';
 import '../feedback/moments.dart';
@@ -23,7 +28,42 @@ final Map<String, VariantPreview> previews = {
   },
   'vibration': (context, v) =>
       _TryMoments(name: v.title, vibration: VibrationStyle.values.byName(v.id)),
+  'lesson': (context, v) => _TryLesson(variant: v),
 };
+
+/// Opens one short lesson, as a page or as cards.
+class _TryLesson extends StatelessWidget {
+  const _TryLesson({required this.variant});
+
+  static const lessonId = 'foundations.core-beliefs.1';
+
+  final Variant variant;
+
+  @override
+  Widget build(BuildContext context) => Align(
+    alignment: AlignmentDirectional.centerStart,
+    child: OutlinedButton.icon(
+      onPressed: () {
+        final content = ContentScope.of(context);
+        final lesson = content.lessonNow(lessonId);
+        final section = content.sectionOfLesson(lessonId);
+        if (variant.id == 'cards') {
+          unawaited(openDeck(context, section: section, lesson: lesson));
+          return;
+        }
+        unawaited(
+          Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => LessonScreen(section: section, lesson: lesson),
+            ),
+          ),
+        );
+      },
+      icon: const Icon(Icons.play_arrow),
+      label: Text('Try it', semanticsLabel: 'Try it, ${variant.title}'),
+    ),
+  );
+}
 
 /// Two buttons: the moment that comes most often, and a big one.
 class _TryMoments extends StatelessWidget {
