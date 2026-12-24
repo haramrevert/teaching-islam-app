@@ -70,7 +70,7 @@ void main() {
     expect(lines, contains('Points, levels and the topics you passed'));
     expect(lines, contains('App icons you earned'));
     expect(lines, contains('The verses you memorized'));
-    expect(lines, contains('Your practice in reciting aloud'));
+    expect(lines, contains('Your tajweed practice'));
     expect(lines, contains('The scholars and people you know'));
     expect(
       lines,
