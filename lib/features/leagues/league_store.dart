@@ -23,8 +23,9 @@ typedef LeagueCall = Future<({int status, Object? body})> Function(
   Object? json,
 );
 
-/// What came of something that needs the server.
-enum LeagueResult { done, noConnection, unknownCode, full, failed }
+/// What came of something that needs the server. After [later] it holds on this phone, and
+/// the server hears of it as soon as it can be reached. After the ones below, nothing changed.
+enum LeagueResult { done, later, noConnection, unknownCode, full, failed }
 
 /// Whether and as whom the learner takes part, and the latest lists.
 ///
@@ -145,15 +146,17 @@ class LeagueStore extends ChangeNotifier {
   });
 
   /// Leaves the league. Private groups stay.
-  Future<void> leaveLeague(GameStore game) => _inTurn(() async {
+  Future<LeagueResult> leaveLeague(GameStore game) => _inTurn(() async {
     _open = false;
-    await (_groups.isEmpty ? _forgetMe() : _update(game));
+    return _groups.isEmpty ? _forgetMe() : _update(game);
   });
 
   /// Another made-up name.
-  Future<void> rename(GameStore game) => _inTurn(() async {
+  Future<LeagueResult> rename(GameStore game) => _inTurn(() async {
     _name = Nickname.random();
-    await (joined ? _update(game) : _save());
+    if (joined) return _update(game);
+    await _save();
+    return LeagueResult.done;
   });
 
   Future<LeagueResult> createGroup(GameStore game) =>
@@ -185,19 +188,21 @@ class LeagueStore extends ChangeNotifier {
     return _update(game);
   }
 
-  /// Leaves a group. Returns false without internet: the learner is then still in it.
-  Future<bool> leaveGroup(String code, GameStore game) => _inTurn(() async {
-    final reply = await _ask('DELETE', '/groups/$code');
-    if (reply?.status != 204) return false;
-    _groups.remove(code);
-    await (joined ? _update(game) : _forgetMe());
-    return true;
-  });
+  /// Leaves a group. Without internet the learner is still in it.
+  Future<LeagueResult> leaveGroup(String code, GameStore game) =>
+      _inTurn(() async {
+        final reply = await _ask('DELETE', '/groups/$code');
+        if (reply == null) return LeagueResult.noConnection;
+        if (reply.status != 204) return LeagueResult.failed;
+        _groups.remove(code);
+        await (joined ? _update(game) : _forgetMe());
+        return LeagueResult.done;
+      });
 
   /// Leaves everything and deletes what the server knows, now or when there is internet.
-  Future<void> leaveAll() => _inTurn(_forgetMe);
+  Future<LeagueResult> leaveAll() => _inTurn(_forgetMe);
 
-  Future<void> _forgetMe() async {
+  Future<LeagueResult> _forgetMe() async {
     if (_secret case final secret?) _leaving.add(secret);
     _secret = null;
     _open = false;
@@ -208,6 +213,7 @@ class LeagueStore extends ChangeNotifier {
     _name = Nickname.random();
     await _save();
     await _finishLeaving();
+    return _leaving.isEmpty ? LeagueResult.done : LeagueResult.later;
   }
 
   Future<void> _finishLeaving() async {
@@ -247,7 +253,7 @@ class LeagueStore extends ChangeNotifier {
       }
     }
     notifyListeners();
-    return reply == null ? LeagueResult.noConnection : LeagueResult.failed;
+    return reply == null ? LeagueResult.later : LeagueResult.failed;
   }
 
   /// Null when the server was not reached.
