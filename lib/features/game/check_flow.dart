@@ -4,6 +4,7 @@ import '../../main.dart';
 import '../../state/track.dart';
 import '../practice/practice_screen.dart';
 import '../practice/question.dart';
+import '../skills/skill_store.dart';
 import 'checks.dart';
 import 'game_store.dart';
 import 'game_sync.dart';
@@ -16,7 +17,11 @@ const _comesBack =
 /// Opens the check of one lesson. Passing it also marks the lesson as read.
 Future<void> openTopicCheck(BuildContext context, String lessonId) {
   final content = ContentScope.of(context);
-  final builder = CheckBuilder(content, BankScope.of(context));
+  final builder = CheckBuilder(
+    content,
+    BankScope.of(context),
+    skip: SkillScope.maybeOf(context)?.leavesOut,
+  );
   final game = GameScope.maybeOf(context);
   final track = TrackScope.of(context);
   final tree = TreesScope.maybeOf(context)?.byId(lessonId.split('.').first);
@@ -43,7 +48,11 @@ Future<void> openSkipTest(
   required TreeTopic target,
   required List<String> missing,
 }) {
-  final builder = CheckBuilder(ContentScope.of(context), BankScope.of(context));
+  final builder = CheckBuilder(
+    ContentScope.of(context),
+    BankScope.of(context),
+    skip: SkillScope.maybeOf(context)?.leavesOut,
+  );
   final game = GameScope.maybeOf(context);
   return _open(
     context,
@@ -68,7 +77,11 @@ Future<void> openBranchTest(
   required TreeDef tree,
   required TreeBranch branch,
 }) {
-  final builder = CheckBuilder(ContentScope.of(context), BankScope.of(context));
+  final builder = CheckBuilder(
+    ContentScope.of(context),
+    BankScope.of(context),
+    skip: SkillScope.maybeOf(context)?.leavesOut,
+  );
   final game = GameScope.maybeOf(context);
   return _open(
     context,

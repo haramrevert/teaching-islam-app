@@ -1,5 +1,6 @@
 {
   "lesson": "arabic.script.3",
+  "keyboard": "ابتثنيجحخدذرزوسشصضطظ",
   "questions": [
     {
       "id": "light-heavy",
@@ -223,6 +224,41 @@
         "arabic": "يُسَبِّحُ",
         "transliteration": "yusabbiḥu",
         "translation": "he glorifies"
+      }
+    },
+    {
+      "id": "type-daraba",
+      "kind": "type",
+      "prompt": "Type ḍaraba, \"he struck\".",
+      "answer": "ضرب",
+      "explain": "The dot under the ḍ in the Latin spelling marks the heavy letter ḍād.",
+      "reveal": {
+        "arabic": "ضَرَبَ",
+        "transliteration": "ḍaraba",
+        "translation": "he struck; he set out (an example)"
+      }
+    },
+    {
+      "id": "type-rabbi",
+      "kind": "type",
+      "prompt": "Type rabbi, \"lord\".",
+      "answer": "رب",
+      "explain": "A doubled letter is typed once. The doubling sign is a mark, like the vowels.",
+      "reveal": {
+        "arabic": "رَبِّ",
+        "transliteration": "rabbi",
+        "translation": "lord"
+      }
+    },
+    {
+      "id": "say-subhana",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "The ḥ is breathed from the throat. The ā after it is long; the last a is short.",
+      "reveal": {
+        "arabic": "سُبْحَانَ",
+        "transliteration": "subḥāna",
+        "translation": "glory be to"
       }
     }
   ]

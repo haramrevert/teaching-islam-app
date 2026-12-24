@@ -104,7 +104,8 @@ class _AppIconScreenState extends State<AppIconScreen> {
           Text(
             'Tap a picture to use it on your home screen. Some phones take the app off '
             'the home screen when its icon changes. It is still in your list of apps, '
-            'and you can drag it back from there.',
+            'and you can drag it back from there. On Android 9 and older the app also '
+            'closes; open it again with its new icon.',
             style: TextStyle(color: colors.body, height: 1.4),
           ),
           for (final group in IconGroup.values) ...[

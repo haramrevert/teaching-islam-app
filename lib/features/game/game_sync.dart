@@ -4,6 +4,7 @@ import '../../state/track.dart';
 import '../practice/question.dart';
 import '../review/review_store.dart';
 import 'game_store.dart';
+import 'rewards.dart';
 
 /// The share of questions that counts as knowing a topic, in a check and in review.
 const passShare = 0.8;
@@ -60,6 +61,8 @@ class GameSync {
         await _rootIfKnown(id, studied: false);
       }
     }
+    // What was earned until now is there without an announcement.
+    if (game.rewardsUntold) takeNewRewards(game, bank.content);
   }
 
   Future<void> _answered(ReviewAnswer a) async {
@@ -77,7 +80,11 @@ class GameSync {
 
   /// Whether enough of a lesson's questions satisfy [test]. False without questions.
   bool _share(String lessonId, bool Function(String questionId) test) {
-    final questions = bank.questionsIfAny(lessonId);
+    // Tests that never come up in the review must not keep a topic from being remembered.
+    final questions = [
+      for (final q in bank.questionsIfAny(lessonId))
+        if (!review.skips(q.id)) q,
+    ];
     return questions.isNotEmpty &&
         questions.where((q) => test(q.id)).length >=
             neededToPass(questions.length);

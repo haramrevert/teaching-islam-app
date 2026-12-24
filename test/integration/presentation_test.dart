@@ -14,7 +14,7 @@ void main() {
     PresentationPrefs.celebrationsInUse = true;
   });
   tearDown(() {
-    PresentationPrefs.musicInUse = false;
+    PresentationPrefs.musicInUse = true;
     PresentationPrefs.imagesInUse = false;
     PresentationPrefs.celebrationsInUse = false;
   });
@@ -37,7 +37,13 @@ void main() {
     await tapAndWait(tester, find.text('Little or nothing'));
     await tapAndWait(tester, find.text('Start my path'));
 
-    expect(find.text(muslimPresetNotice), findsOne);
+    expect(find.text(muslimPresetNotice()), findsOne);
+    // It belongs to My path, and never covers the buttons of another screen.
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    expect(find.text(muslimPresetNotice()), findsNothing);
+    await tapAndWait(tester, find.byTooltip('Back'));
+    await tapAndWait(tester, find.text('OK'));
+    expect(find.text(muslimPresetNotice()), findsNothing);
     final prefs = prefsOf(tester);
     expect(
       prefs.noMusic && prefs.noLivingImages && prefs.quietCelebrations,
@@ -67,8 +73,22 @@ void main() {
     await answer(tester, 'No');
     await tapAndWait(tester, find.text('Little or nothing'));
     await tapAndWait(tester, find.text('Start my path'));
-    expect(find.text(muslimPresetNotice), findsNothing);
+    expect(find.text(muslimPresetNotice()), findsNothing);
     expect(prefsOf(tester).anyOn, isFalse);
+  });
+
+  test('the texts name only the choices that exist', () {
+    PresentationPrefs.imagesInUse = false;
+    PresentationPrefs.celebrationsInUse = false;
+    expect(PresentationPrefs.topics, 'music');
+    expect(muslimPresetNotice(), contains('avoid music, so'));
+    expect(muslimPresetNotice(), isNot(contains('living beings')));
+    PresentationPrefs.imagesInUse = true;
+    expect(PresentationPrefs.topics, 'music and pictures of living beings');
+    expect(
+      muslimPresetNotice(),
+      contains('avoid music and pictures of living beings, so'),
+    );
   });
 
   test('the preset never overrides a choice already made', () async {
@@ -85,6 +105,15 @@ void main() {
     expect(await fresh.applyMuslimPreset(), isFalse, reason: 'only once');
   });
 
+  testWidgets('the line names only what is in the app', (tester) async {
+    PresentationPrefs.musicInUse = false;
+    PresentationPrefs.imagesInUse = false;
+    expect(muslimPresetNotice(), startsWith('Celebrations are quiet'));
+    PresentationPrefs.celebrationsInUse = false;
+    PresentationPrefs.musicInUse = true;
+    expect(muslimPresetNotice(), isNot(contains('Celebrations')));
+  });
+
   testWidgets('while no feature uses them, nothing about them shows', (
     tester,
   ) async {
@@ -96,7 +125,7 @@ void main() {
     await answer(tester, 'Another group, or none in particular');
     await tapAndWait(tester, find.text('Little or nothing'));
     await tapAndWait(tester, find.text('Start my path'));
-    expect(find.text(muslimPresetNotice), findsNothing);
+    expect(find.text(muslimPresetNotice()), findsNothing);
     expect(prefsOf(tester).noMusic, isTrue, reason: 'still kept for later');
     await tapAndWait(tester, find.byTooltip('Settings'));
     expect(find.text('Sounds and pictures'), findsNothing);

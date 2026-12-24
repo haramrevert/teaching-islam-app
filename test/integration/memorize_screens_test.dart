@@ -1,12 +1,16 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/memorize/memorize_screen.dart';
 import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/memorize/mushaf.dart';
 import 'package:teaching_islam/features/memorize/verse_view.dart';
+import 'package:teaching_islam/screens/lesson_screen.dart';
+import 'package:teaching_islam/features/today/today_box.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
+import '../support/fake_phone.dart';
 
 void main() {
   /// Opens memorizing from Explore, with the Quran text loaded.
@@ -66,6 +70,8 @@ void main() {
     );
     await learnAll(tester);
     expect(app.memorize.total, 3);
+    expect(app.game.xpIn('hafiz'), 15);
+    expect(find.text('+15 XP'), findsOne);
     await tapAndWait(tester, find.text('Done'));
     await tester.scrollUntilVisible(
       find.text('3 verses memorized'),
@@ -116,9 +122,7 @@ void main() {
     await tester.runAsync(() => store.choose(sura: 112));
     await tester.pumpAndSettle();
     expect(find.text('3 verses to revise today'), findsOne);
-    final mushaf = MushafScope.of(
-      tester.element(find.byType(MemorizeEntryCard).first),
-    );
+    final mushaf = MushafScope.of(tester.element(find.byType(TodayEntry)));
     await tester.runAsync(mushaf.load);
     await tapAndWait(tester, find.text('Memorize the Quran'));
     await press(tester, 'Recent revision');
@@ -130,6 +134,103 @@ void main() {
     expect(find.text('2 of 3 without a slip'), findsOne);
     expect(find.textContaining('112:2'), findsOne);
     expect(store.recentDue(), isEmpty);
+    expect(
+      app.game.xpIn('hafiz'),
+      4,
+      reason:
+          'a passage recalled a day later, whether or not a slip was marked',
+    );
+    expect(find.text('+4 XP'), findsOne);
+  });
+
+  testWidgets('learning the same verse again gives no more XP', (tester) async {
+    final app = await openFromExplore(tester);
+    await press(tester, 'New portion');
+    await learnAll(tester);
+    await tapAndWait(tester, find.text('Done'));
+    await tester.runAsync(() => app.memorize.forget(['1:1', '1:2', '1:3']));
+    await tester.pumpAndSettle();
+    await press(tester, 'New portion');
+    await learnAll(tester);
+    expect(app.game.xpIn('hafiz'), 15);
+    expect(find.textContaining('+'), findsNothing);
+  });
+
+  testWidgets(
+    'a sura memorized before is on the map, also after starting over',
+    (tester) async {
+      final store = MemorizeStore();
+      await tester.runAsync(() => store.learned(['108:1', '108:2', '108:3']));
+      final app = await startApp(
+        tester,
+        profile: (t) => t.muslim = 'no',
+        memorize: store,
+      );
+      expect(app.game.passed, contains('hafiz:108'));
+      await tester.tap(find.byTooltip('Settings'));
+      await tester.pumpAndSettle();
+      await press(tester, 'Start over');
+      await tapAndWait(tester, find.widgetWithText(FilledButton, 'Start over'));
+      expect(app.memorize.total, 3);
+      expect(app.game.passed, {'hafiz:108'});
+      expect(app.game.xp, 0);
+    },
+  );
+
+  testWidgets('the tips lead to the lessons on memorizing', (tester) async {
+    await openFromExplore(tester);
+    await press(tester, 'Tips for memorizing');
+    await press(tester, 'How Muslims memorize the Quran');
+    expect(find.byType(LessonScreen), findsOne);
+  });
+
+  testWidgets('a recital from memory is recorded, then compared', (
+    tester,
+  ) async {
+    final phone = FakePhone();
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('org.teachingislam/voice'),
+      phone.handle,
+    );
+    await openFromExplore(tester);
+    await press(tester, 'New portion');
+    while (find.text('From memory').evaluate().isEmpty) {
+      final read = find.textContaining('I read it aloud');
+      await tapAndWait(
+        tester,
+        read.evaluate().isNotEmpty ? read : find.text('I said it'),
+      );
+    }
+    await tapAndWait(tester, find.text('Record yourself'));
+    expect(find.text('Recording. Say it aloud now.'), findsOne);
+    await tapAndWait(tester, find.text('Stop'));
+    expect(find.text('Record again'), findsOne);
+    expect(
+      find.text('How did it go?'),
+      findsNothing,
+      reason: 'memorizing asks its own question after showing the verse',
+    );
+    phone.calls.clear();
+    await tapAndWait(tester, find.text('Show the verse'));
+    expect(phone.calls, isEmpty, reason: 'the recording is kept to compare');
+    expect(find.text('Record again'), findsNothing);
+    await tester.tap(find.text('Listen'));
+    await tester.pump();
+    expect(phone.calls, ['play']);
+    await tapAndWait(tester, find.text('Stop'));
+    await press(tester, 'Every word was right');
+    expect(phone.calls, contains('clear'));
+  });
+
+  testWidgets('recording can be switched off', (tester) async {
+    final app = await openFromExplore(tester);
+    await tester.tap(find.byTooltip('Memorizing settings'));
+    await tester.pumpAndSettle();
+    await press(tester, 'Offer to record me');
+    expect(app.memorize.offerRecording, isFalse);
+    final reloaded = MemorizeStore();
+    await tester.runAsync(reloaded.load);
+    expect(reloaded.offerRecording, isFalse);
   });
 
   testWidgets('a sura already known goes to old revision', (tester) async {
@@ -196,7 +297,7 @@ void main() {
     await tester.tap(find.byTooltip('Memorizing settings'));
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('1 verse'));
-    await tapAndWait(tester, find.byType(Switch).last);
+    await tapAndWait(tester, find.widgetWithText(SwitchListTile, 'English'));
     expect(app.memorize.newPerDay, 1);
     expect(app.memorize.showEnglish, isFalse);
   });

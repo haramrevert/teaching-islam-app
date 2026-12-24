@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_look.dart';
 import 'phone_screen.dart';
+import 'screen_list.dart';
 
 /// How the learner likes to read: Arabic size and overall text size. Saved on the device.
 class ReadingPrefs extends ChangeNotifier {
@@ -81,8 +82,24 @@ class ReadingPrefs extends ChangeNotifier {
     lessonSteps = p.getBool(_stepsKey) ?? false;
     _blackChoice = p.getBool(_blackKey);
     look = AppLook.byId(p.getString(_lookKey));
-    oledScreen = (await PhoneScreen.detect()).isOled;
+    await _detectScreen();
     notifyListeners();
+  }
+
+  Future<void> _detectScreen() async {
+    final phone = await PhoneScreen.detect();
+    oledScreen = phone.isOled(await ScreenList.load());
+  }
+
+  /// Fetches the newest list of screens if it is time to, and looks this phone up again.
+  Future<void> refreshScreenList({Future<String> Function()? fetch}) async {
+    final fetched = fetch == null
+        ? await ScreenList.mayFetch() && await ScreenList.refresh()
+        : await ScreenList.refresh(fetch: fetch);
+    if (!fetched) return;
+    final before = oledScreen;
+    await _detectScreen();
+    if (oledScreen != before) notifyListeners();
   }
 
   Future<void> setThemeMode(ThemeMode mode) async {
