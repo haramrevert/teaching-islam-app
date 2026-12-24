@@ -268,6 +268,59 @@ void main() {
       expect(lines.where((l) => l.isNotEmpty).length, 6236);
     });
 
+    test('no verse loses a word that MASAQ files under the next one', () async {
+      final data = QuranData(bundle: bundle);
+      // Checked against the Tanzil text: MASAQ puts these words under the wrong number.
+      // Each verse now has as many words as Tanzil gives it, and the lost one is back.
+      for (final (ref, n, word) in [
+        ('40:38', 8, 'يَاقَوْمِ'),
+        ('37:102', 26, 'يَاأَبَتِ'),
+        ('20:94', 18, 'لَا'),
+      ]) {
+        final words = (await data.verse(ref))!.split(' ');
+        expect(words.length, n, reason: ref);
+        expect(words, contains(word), reason: ref);
+      }
+    });
+
+    test('every occurrence points at a word with the root\'s letters', () {
+      // A word page colours the word at this place; one word off colours the wrong one.
+      final verses = {
+        for (final l in File('assets/quran/verses.tsv').readAsLinesSync())
+          if (l.split('\t') case [final s, final a, final text])
+            '$s:$a': text.split(' '),
+      };
+      final roots =
+          (jsonDecode(File('assets/quran/roots.json').readAsStringSync())
+                  as Map<String, dynamic>)['roots']
+              as Map<String, dynamic>;
+      const weak = 'اويءأإآؤئى';
+      final marks = RegExp('[\u064b-\u0652\u0670]');
+      var checked = 0;
+      for (final MapEntry(key: root, :value) in roots.entries) {
+        final letters = [
+          for (var i = 0; i < root.length; i++)
+            if (!weak.contains(root[i]) && (i == 0 || root[i] != root[i - 1]))
+              root[i],
+        ];
+        final occ = (value as Map)['occ'] as String;
+        for (final o in occ.isEmpty ? const <String>[] : occ.split(' ')) {
+          final [s, a, w] = o.split(':');
+          final words = verses['$s:$a']!;
+          expect(int.parse(w), inInclusiveRange(1, words.length), reason: o);
+          final word = words[int.parse(w) - 1].replaceAll(marks, '');
+          var at = 0;
+          for (final c in letters) {
+            at = word.indexOf(c, at);
+            expect(at, isNot(-1), reason: '$root at $o is $word');
+            at++;
+          }
+          checked++;
+        }
+      }
+      expect(checked, greaterThan(10000));
+    });
+
     test('hand-checked roots have the expected counts', () async {
       final data = QuranData(bundle: bundle);
       expect(data.source, isEmpty);
@@ -342,6 +395,44 @@ void main() {
         expect(ids, contains('fiqh.purity.1'), reason: q);
       }
       expect(index.search('zzzqqq'), isEmpty);
+    });
+
+    test('previews keep Arabic, transliteration and English apart', () async {
+      final content = ContentRepository();
+      await content.load();
+      final index = SearchIndex(content);
+      await index.load();
+      final arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
+      final latin = RegExp(r'\p{Script=Latin}', unicode: true);
+      var phrases = 0;
+      final queries = [
+        for (final t in content.terms.values) ...[
+          t.arabic,
+          t.transliteration,
+          ...t.translation.split(' '),
+        ],
+      ];
+      for (final query in queries) {
+        for (final hit in index.search(query)) {
+          if (hit.snippet.length > 1) phrases++;
+          for (final line in hit.snippet) {
+            expect(
+              arabic.hasMatch(line) && latin.hasMatch(line),
+              isFalse,
+              reason: '$query in ${hit.id}: $line',
+            );
+          }
+        }
+      }
+      expect(phrases, greaterThan(20));
+
+      // The case that was reported: the match is in the English of a phrase.
+      final hajj = index
+          .search('pilgrim')
+          .firstWhere((h) => h.id.startsWith('fiqh.hajj'));
+      expect(hajj.snippet, hasLength(3));
+      expect(arabic.hasMatch(hajj.snippet[0]), isTrue);
+      expect(hajj.snippet[2].toLowerCase(), contains('pilgrim'));
     });
   });
 

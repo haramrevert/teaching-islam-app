@@ -1,0 +1,200 @@
+{
+  "lesson": "tafsir.comparing.2",
+  "questions": [
+    {
+      "id": "accusative",
+      "prompt": "Al-Tabari describes those who read \"your feet\" in Quran 5:6 in the accusative (wa-arjulakum). How do they take the verse?",
+      "options": [
+        "The feet are joined to the hands, so they are washed",
+        "The feet are joined to the head, so they are wiped",
+        "The feet start a new command, so either is allowed",
+        "The feet are joined to the face, so they are wiped"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In this reading \"your feet\" is an object of \"wash\", like the hands. Those who read the genitive (wa-arjulikum) joined the feet to the head and took the verse to command wiping.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "عطفا على الأيدي"
+      }
+    },
+    {
+      "id": "tabari-ruling",
+      "prompt": "What does al-Tabari himself conclude that the verse commands for the feet?",
+      "options": [
+        "Wiping only the top of each foot",
+        "Washing each foot and never wiping it",
+        "Wiping the whole of both feet with water",
+        "Wiping both feet with earth"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "For al-Tabari, passing a wet hand over the whole foot counts as both wiping and washing. He compares it to tayammum, where the whole face is wiped with earth.",
+      "ref": {
+        "block": 21,
+        "position": 1,
+        "source": 0,
+        "find": "بعموم مسح الرجلين بالماء"
+      }
+    },
+    {
+      "id": "tabari-reading",
+      "prompt": "Al-Tabari accepts both readings. Which one does he prefer to read, and what is one of his reasons?",
+      "options": [
+        "The accusative, because the hands are washed too",
+        "The genitive, because it stands next to \"your heads\"",
+        "The accusative, because the readers of Medina used it",
+        "The genitive, because no reader used the accusative"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He finds it better to join \"the feet\" to the nearby \"heads\" than to \"the hands\", which are further away. He also says \"wiping\" combines the meanings of wiping and washing.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "فأعجب القراءتين إلي"
+      }
+    },
+    {
+      "id": "qurtubi-mash",
+      "prompt": "The genitive reading joins \"your feet\" to the wiped head. How does al-Qurtubi still take it to mean washing?",
+      "options": [
+        "He says that the genitive reading is a mistake",
+        "He says that wiping was allowed only for the sick",
+        "He says that the verse was cancelled by a later one",
+        "He says that the word mash can also mean washing"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Qurtubi says Arabs used mash for wiping and for washing. He then prefers washing here because of the accusative reading and the many hadith on washing the feet.",
+      "ref": {
+        "block": 13,
+        "source": 1,
+        "find": "فإن لفظ المسح مشترك"
+      }
+    },
+    {
+      "id": "qurtubi-decisive",
+      "prompt": "Which hadith does al-Qurtubi say settles the question in favour of washing?",
+      "options": [
+        "\"Woe to the heels and the soles of the feet from the Fire\"",
+        "\"Wudu is two washings and two wipings\"",
+        "\"The Quran came down with wiping, and the sunna with washing\"",
+        "\"It is what Gabriel brought down\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He argues that those who wipe do so only on the tops of the feet, so the soles could be reached only by washing. The other three are reports cited on the wiping side, from Ibn 'Abbas, Anas and the fifth imam.",
+      "ref": {
+        "block": 15,
+        "source": 1,
+        "find": "والقاطع في الباب"
+      }
+    },
+    {
+      "id": "nahhas",
+      "prompt": "What does al-Nahhas say about the two readings, as al-Qurtubi quotes him?",
+      "options": [
+        "Only the accusative counts, so the feet are washed",
+        "Only the genitive counts, so the feet are wiped",
+        "They stand as two verses, so both acts are obligatory",
+        "They cancel each other, so neither act is obligatory"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "For al-Nahhas the genitive reading makes wiping obligatory and the accusative reading makes washing obligatory. Al-Tabarsi reports that a Zaydi imam, al-Nasir li-l-Haqq, also required both.",
+      "ref": {
+        "block": 21,
+        "position": 2,
+        "source": 0,
+        "find": "بمنزلة آيتين"
+      }
+    },
+    {
+      "id": "proximity",
+      "prompt": "Some scholars said \"your feet\" is in the genitive only because it stands near \"your heads\". How do al-Nahhas and al-Tabarsi respond?",
+      "options": [
+        "Both of them accept this explanation",
+        "Both of them reject this explanation",
+        "Al-Nahhas accepts it, al-Tabarsi rejects it",
+        "Al-Tabarsi accepts it, al-Nahhas rejects it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "This is called genitive by proximity (jiwar). Al-Nahhas called it \"a great error\", and al-Tabarsi cites grammarians who did not allow it in the Quran or in Arabic speech.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "هذا القول غلط عظيم"
+      }
+    },
+    {
+      "id": "tabarsi-readings",
+      "prompt": "How does the Twelver commentator al-Tabarsi present the two readings?",
+      "options": [
+        "The accusative means washing, the genitive means wiping",
+        "Both of them mean washing",
+        "The genitive is a mistake of the reciters",
+        "Both of them mean wiping"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says both can be taken at face value: the genitive is joined to \"the heads\", and the accusative to the grammatical position of \"your heads\" as object of \"wipe\". Al-Qurtubi takes both readings to mean washing.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "على ظاهره، من غير تعسف"
+      }
+    },
+    {
+      "id": "tabarsi-hadith",
+      "prompt": "How does al-Tabarsi answer the hadith that Sunnis quote for washing? Pick all that apply.",
+      "options": [
+        "Such reports give only probability and cannot override the plain Quran",
+        "The Prophet's companions agreed that these reports were invented",
+        "Sunni books also have reports that the Prophet wiped",
+        "The warning about the heels was about urine left on the feet"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "He gives these three answers. He does not claim that the Companions agreed the reports were invented.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "لا يجوز أن يرجع عن ظاهر القرآن"
+      }
+    },
+    {
+      "id": "tusi",
+      "prompt": "How does al-Tusi argue in al-Khilaf that the verse requires wiping the feet?",
+      "options": [
+        "The feet are joined to the hands and take their ruling",
+        "The feet are not mentioned in the verse at all",
+        "The feet are joined to the head and take its ruling",
+        "The feet were added to the verse by a hadith"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Tusi says the hands must be washed because they are joined to the face. In the same way, the feet must be wiped because they are joined to the head. He adds reports from the imams.",
+      "ref": {
+        "block": 20,
+        "source": 1,
+        "find": "ثم عطف الرجلين عليه"
+      }
+    }
+  ]
+}
