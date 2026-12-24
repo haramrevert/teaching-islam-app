@@ -250,6 +250,14 @@ void main() {
         );
         await tester.pumpAndSettle();
         expect(find.textContaining('وهو ركن فيه'), findsOneWidget);
+        Navigator.of(tester.element(find.byType(BottomSheet))).pop();
+        await tester.pumpAndSettle();
+        // A dash is explained without the subject of another table.
+        await tester.tap(
+          find.bySemanticsLabel(RegExp(r"^Hanafi, Standing at 'Arafa")),
+        );
+        await tester.pumpAndSettle();
+        expect(find.textContaining('wudu'), findsNothing);
       },
     );
   });
@@ -323,7 +331,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.text('1'), findsOneWidget);
-      expect(find.text('lessons read'), findsOneWidget);
+      expect(find.text('lesson read'), findsOneWidget);
       final wudu = find.bySemanticsLabel('Wudu: what breaks it, read');
       await tester.scrollUntilVisible(wudu, 300);
       expect(wudu, findsOneWidget);

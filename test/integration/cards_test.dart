@@ -6,6 +6,7 @@ import 'package:teaching_islam/features/cards/deck_screen.dart';
 import 'package:teaching_islam/features/cards/flash_card_screen.dart';
 import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
+import 'package:teaching_islam/features/memorize/mushaf.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/today/today_box.dart';
 import 'package:teaching_islam/main.dart';
@@ -276,6 +277,7 @@ void main() {
       final bank = BankScope.of(context);
       final grids = GridScope.maybeOf(context);
       final navigator = Navigator.of(context);
+      await tester.runAsync(MushafScope.of(context).load);
       final problems = <String>{};
       var seen = 0;
       for (final section in content.sections) {
@@ -294,7 +296,7 @@ void main() {
               .push(
                 MaterialPageRoute<void>(
                   builder: (context) => Scaffold(
-                    backgroundColor: section.tintIn(context),
+                    backgroundColor: section.pageIn(context),
                     body: SingleChildScrollView(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,

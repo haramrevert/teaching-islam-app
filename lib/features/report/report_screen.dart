@@ -148,6 +148,7 @@ class _ReportScreenState extends State<ReportScreen> {
       context: context,
       builder: (c) => AlertDialog(
         title: const Text('Leave without sending?'),
+        scrollable: true,
         content: const Text('What you wrote will be lost.'),
         actions: [
           TextButton(

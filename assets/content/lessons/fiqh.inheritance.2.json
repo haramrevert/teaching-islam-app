@@ -1,0 +1,1742 @@
+{
+  "kind": "lesson",
+  "id": "fiqh.inheritance.2",
+  "section": "fiqh",
+  "module": "inheritance",
+  "order": 2,
+  "stage": "specialist",
+  "title": "Wills and gifts in the last illness",
+  "summary": "What a person may leave by will, to whom, and what happens when the third is not enough. Then the rules for gifts, freed slaves and divorce when someone is dying.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "A man is ill and thinks he will die. When his debts are paid, 180 dinars will be left. He wants to leave a third of it to a friend and a sixth to a neighbour. He would also like to free a slave and give his sister a present while he still can. How much of this will stand once he is dead?\n\nThe lesson *Who inherits, and how much* gave the frame. Debts come first, then bequests up to a third, and the heirs take the rest. A bequest is something you leave to take effect at your death. This lesson looks at how wills work inside that frame, and at what a sick person may still give away."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "وَصِيَّة",
+        "transliteration": "waṣiyya",
+        "translation": "a bequest: something left to take effect at death"
+      },
+      "terms": [
+        "wasiyya"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "180",
+      "comment": "The verse prescribes a bequest for parents and near relatives. Many jurists hold that the later verses on fixed shares replaced it, at least for those who inherit."
+    },
+    {
+      "type": "text",
+      "markdown": "**A written will.** In a hadith from Ibn 'Umar, a Companion, the Prophet says that a Muslim with something to bequeath should not let two nights pass without having it in writing.\n\nDid he leave a will himself? Al-Bukhari's collection has two answers. Ibn Abi Awfa, another Companion, says no, except that he bequeathed the Book of God. Some people told 'A'isha, the Prophet's wife, that he had made his cousin 'Ali his executor. She denied it: he died leaning on her, so when would he have done that? The Twelver Shia do hold that he appointed 'Ali.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2738",
+          "url": "https://shamela.ws/book/1681/4334",
+          "quote": "ما حق امريء مسلم له شيء يوصي فيه يبيت ليلتين إلا ووصيته مكتوبة عنده",
+          "quoteTranslation": "\"It is not right for a Muslim man who has something to bequeath to spend two nights without his bequest being written down with him.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2740",
+          "url": "https://shamela.ws/book/1681/4336",
+          "quote": "هل كان النبي صلى الله عليه وسلم أوصى فقال: لا فقلت: كيف كتب على الناس الوصية أو أمروا بالوصية قال: أوصى بكتاب الله",
+          "quoteTranslation": "[I asked Ibn Abi Awfa:] \"Did the Prophet, God bless him and grant him peace, make a bequest?\" He said: \"No.\" I said: \"How then were people prescribed the bequest, or commanded to make a bequest?\" He said: \"He bequeathed the Book of God.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2741",
+          "url": "https://shamela.ws/book/1681/4337",
+          "quote": "ذكروا عند عائشة: أن عليا رضي الله عنهما كان وصيا فقالت: متى أوصى إليه وقد كنت مسندته إلى صدري أو قالت: حجري فدعا بالطست فلقد انخنث في حجري فما شعرت أنه قد مات فمتى أوصى إليه",
+          "quoteTranslation": "They mentioned in the presence of 'A'isha that 'Ali, God be pleased with them both, was the executor. She said: \"When did he make him his executor, when I was supporting him against my chest?\" or she said: \"my lap\". \"He called for the basin, and he went limp in my lap, and I did not notice that he had died. So when did he make him his executor?\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Must everyone who leaves property make a bequest?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, it is recommended. The later manual al-Durr al-Mukhtar makes an exception for someone who still owes God something: zakat, an expiation, or payment for fasts and prayers he neglected. He must leave it by will.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "513",
+              "url": "https://shamela.ws/book/11820/1200",
+              "quote": "الوصية غير واجبة وهي مستحبة",
+              "quoteTranslation": "A bequest is not obligatory, and it is recommended."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "648",
+              "url": "https://shamela.ws/book/21613/4090",
+              "quote": "(واجبة بالزكاة) والكفارة (و) فدية (الصيام والصلاة التي فرط فيها) ومباحة لغني ومكروهة لأهل فسوق (وإلا فمستحبة)",
+              "quoteTranslation": "It is obligatory for zakat, expiation, and the payment for fasting and prayer that he neglected; it is permitted for a rich person and disliked for sinful people. Otherwise it is recommended."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "The Risala says it is due from anyone who has something to bequeath. The Hanbali Mughni counts Malik among those who do not hold a gift out of one's property to be obligatory.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "113",
+              "url": "https://shamela.ws/book/11373/136",
+              "quote": "ويحق على من له ما يوصي فيه أن يعد وصيته",
+              "quoteTranslation": "It is due from one who has something to bequeath that he prepare his bequest."
+            },
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "137",
+              "url": "https://shamela.ws/book/8463/2459",
+              "quote": "فأما الوصية بجزء من ماله، فليست بواجبة على أحد، في قول الجمهور. وبذلك قال الشعبي، والنخعي، والثوري، ومالك، والشافعي، وأصحاب الرأي، وغيرهم",
+              "quoteTranslation": "As for a bequest of a part of his property, it is not obligatory on anyone, in the view of the great majority. That is what al-Sha'bi, al-Nakha'i, al-Thawri, Malik, al-Shafi'i, the people of opinion [the Hanafis] and others said."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Only to settle what he owes: zakat or a pilgrimage left undone, or something held for others that nobody could prove. Leaving a third or less to people who do not inherit is recommended.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "4",
+              "page": "66–67",
+              "url": "https://shamela.ws/book/11444/1727",
+              "quote": "ثم نسخ وجوبها بآيات المواريث، وبقي استحبابها في الثلث فأقل لغير الوارث وإن قل المال وكثر العيال ... وهي واجبة على من عليه حق لله تعالى: كزكاة وحج أو حق لآدميين: كوديعة ومغصوب إذا لم يعلم بذلك من يثبت بقوله بخلاف ما إذا كان به من يثبت بقوله",
+              "quoteTranslation": "Then its being obligatory was abrogated by the verses of inheritance. What stayed is that it is recommended, for a third or less, for one who does not inherit, even if the property is little and the dependents many ... It is obligatory on one who owes something to God, exalted is He, such as zakat and hajj, or something to people, such as a deposit or something taken by force, when nobody knows of it whose word would establish it, unlike when there is someone whose word would establish it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Only for someone with a debt, a deposit or another duty to settle. Abu Bakr 'Abd al-'Aziz, an early Hanbali, held that a bequest to near relatives who do not inherit is obligatory.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "137",
+              "url": "https://shamela.ws/book/8463/2459",
+              "quote": "ولا تجب الوصية إلا على من عليه دين، أو عنده وديعة، أو عليه واجب يوصي بالخروج منه، فإن الله تعالى فرض أداء الأمانات، وطريقه في هذا الباب الوصية، فتكون مفروضة عليه، فأما الوصية بجزء من ماله، فليست بواجبة على أحد، في قول الجمهور ... وقال أبو بكر عبد العزيز: هي واجبة للأقربين الذين لا يرثون. وهو قول داود",
+              "quoteTranslation": "A bequest is not obligatory except on one who has a debt, or has a deposit with him, or owes a duty that he should direct to be discharged. For God, exalted is He, made it a duty to hand over what is entrusted, and the way to do it here is the bequest, so it is a duty for him. As for a bequest of a part of his property, it is not obligatory on anyone, in the view of the great majority ... Abu Bakr 'Abd al-'Aziz said: It is obligatory for the near relatives who do not inherit. That is the view of Dawud."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The Shara'i' recommends leaving something to relatives, whether they inherit or not.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "246",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1245",
+              "quote": "وتستحب الوصية لذوي القرابة وارثا كان أو غيره",
+              "quoteTranslation": "A bequest to relatives is recommended, whether [the relative] is an heir or not."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri",
+              "label": "Ibn Hazm"
+            }
+          ],
+          "position": "Yes, for everyone who leaves property. He must also leave something to relatives who do not inherit, for example because they are slaves or unbelievers. If he did not, they are given something from the estate all the same.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "8",
+              "page": "349",
+              "url": "https://shamela.ws/book/767/3558",
+              "quote": "مسألة الوصية فرض على كل من ترك مالا، لما روينا من طريق مالك عن نافع عن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم - «ما حق امرئ مسلم له شيء يوصي فيه يبيت ليلتين إلا ووصيته عنده مكتوبة",
+              "quoteTranslation": "Question: A bequest is a duty on everyone who leaves property, because of what we transmitted by way of Malik, from Nafi', from Ibn 'Umar, who said: The Messenger of God, God bless him and grant him peace, said: \"It is not right for a Muslim man who has something to bequeath to spend two nights without his bequest being written down with him.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "8",
+              "page": "353",
+              "url": "https://shamela.ws/book/767/3562",
+              "quote": "وفرض على كل مسلم أن يوصي لقرابته الذين لا يرثون، إما لرق، وإما لكفر، وإما لأن هنالك من يحجبهم عن الميراث أو لأنهم لا يرثون فيوصي لهم بما طابت به نفسه، لا حد في ذلك، فإن لم يفعل أعطوا ولا بد ما رآه الورثة، أو الوصي",
+              "quoteTranslation": "It is a duty on every Muslim to make a bequest to those of his relatives who do not inherit, whether because of slavery, or because of unbelief, or because there is someone who keeps them from the inheritance, or because they do not inherit [at all]. He bequeaths to them what he is content with; there is no set amount in it. If he does not do so, they are given, without fail, what the heirs or the executor see fit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When it is better to leave no will.** Several of these books tell a person with little property and needy heirs to leave it all to the heirs. The *Mughni* quotes 'Ali telling a man that he had only a trifle to leave. 'A'isha answered a man with three thousand dirhams and four children in one short sentence.\n\nThe Hanafi *Hidaya* agrees if the heirs are poor. If they are rich, or their shares are enough for them, a bequest to someone else is better in its first view. It also reports a view that he may then choose. Ibn 'Abidin, a later Hanafi, limits this difference between poor and rich to grown-up heirs. For young children, he says, it is better to leave them the property, even if they are rich.\n\nThe Ibadi books go another way: whoever leaves property owes something to a near relative who does not inherit (*Ibadi family law and inheritance*).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "6",
+          "page": "138",
+          "url": "https://shamela.ws/book/8463/2460",
+          "quote": "وقال علي - رضي الله عنه - لرجل أراد أن يوصي: إنك لن تدع طائلا، إنما تركت شيئا يسيرا، فدعه لورثتك ... وروي عن عائشة - رضي الله عنها - أن رجلا قال لها: لي ثلاثة آلاف درهم، وأربعة أولاد، أفأوصي؟ فقالت: اجعل الثلاثة للأربعة",
+          "quoteTranslation": "'Ali, God be pleased with him, said to a man who wanted to make a bequest: \"You will not be leaving anything great. You have only left something small, so leave it to your heirs\" ... It is reported from 'A'isha, God be pleased with her, that a man said to her: \"I have three thousand dirhams and four children. Shall I make a bequest?\" She said: \"Put the three to the four.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "515",
+          "url": "https://shamela.ws/book/11820/1202",
+          "quote": "ثم الوصية بأقل من الثلث أولى أم تركها؟ قالوا: إن كانت الورثة فقراء ولا يستغنون بما يرثون فالترك أولى لما فيه من الصدقة على القريب. وقد قال عليه الصلاة والسلام: أفضل الصدقة على ذي الرحم الكاشح ولأن فيه رعاية حق الفقراء والقرابة جميعا، وإن كانوا أغنياء أو يستغنون بنصيبهم فالوصية أولى لأنه يكون صدقة على الأجنبي، والترك هبة من القريب والأولى أولى لأنه يبتغي بها وجه الله تعالى. وقيل في هذا الوجه يخير لاشتمال كل منهما على فضيلة وهو الصدقة والصلة فيخير بين الخيرين",
+          "quoteTranslation": "Then, is a bequest of less than a third better, or leaving it out? They said: If the heirs are poor and what they inherit is not enough for them, leaving it out is better, because of the charity to the relative that is in it. He, blessing and peace be upon him, said: \"The best charity is to a relative who bears you a grudge.\" And because it respects the right of the poor and of kinship together. If they are rich, or their portion is enough for them, the bequest is better, because it is charity to an outsider, while leaving it out is a gift to a relative; and the first is better, because by it the face of God, exalted is He, is sought. It is said: in this case he is given the choice, since each of the two contains a virtue, charity and family ties, so he may choose between two good things."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "6",
+          "page": "652",
+          "url": "https://shamela.ws/book/21613/4094",
+          "quote": "فالتفصيل إنما هو في الكبار أما الصغار فترك المال لهم أفضل ولو كانوا أغنياء",
+          "quoteTranslation": "[After citing another book on children who are still young:] So the distinction [between rich and poor heirs] is only about grown-ups. As for the young, leaving the property to them is better, even if they are rich."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Up to a third, but how much?** Many of the books advise staying below the limit. Ibn 'Abbas, the Prophet's cousin, wished that people would go down to a quarter, because the Prophet had said \"a third is much\". The Hanbali *'Umda* recommends a fifth.\n\nIn *al-Kafi*, the Twelver hadith collection, 'Ali prefers a fifth to a quarter and a quarter to a third. Ja'far al-Sadiq, the sixth imam, says that someone who bequeaths a third has harmed the heirs. The *Shara'i'*, the Ja'fari manual, gives the same order.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2743",
+          "url": "https://shamela.ws/book/1681/4341",
+          "quote": "لو غض الناس إلى الربع لأن رسول الله صلى الله عليه وسلم قال: الثلث والثلث كثير أو كبير",
+          "quoteTranslation": "\"If only people would go down to the quarter, because the Messenger of God, God bless him and grant him peace, said: 'A third, and a third is much', or 'large'.\""
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "73",
+          "url": "https://shamela.ws/book/11315/114",
+          "quote": "ويستحب لمن ترك خيرا الوصية بخمس ماله",
+          "quoteTranslation": "It is recommended for one who leaves wealth to bequeath a fifth of his property."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "515",
+          "url": "https://shamela.ws/book/11820/1202",
+          "quote": "ويستحب أن يوصي الإنسان بدون الثلث سواء كانت الورثة أغنياء أو فقراء",
+          "quoteTranslation": "It is recommended that a person bequeath less than a third, whether the heirs are rich or poor."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "7",
+          "page": "11",
+          "quote": "لئن أوصى بخمس مالي أحب إلي من أن أوصى بالربع ولئن أوصى بالربع أحب إلي من أن أوصى بالثلث ومن أوصى بالثلث فلم يترك فقد بالغ",
+          "quoteTranslation": "\"That I bequeath a fifth of my property is dearer to me than that I bequeath a quarter; and that I bequeath a quarter is dearer to me than that I bequeath a third. Whoever bequeaths a third and leaves nothing [of it] has gone to the limit.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "7",
+          "page": "11",
+          "quote": "من أوصى بالثلث فقد أضر بالورثة والوصية بالخمس والربع أفضل من الوصية بالثلث ومن أوصى بالثلث فلم يترك",
+          "quoteTranslation": "\"Whoever bequeaths a third has harmed the heirs. A bequest of a fifth or a quarter is better than a bequest of a third. Whoever bequeaths a third has left nothing [of what is his].\""
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "216",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1215",
+          "quote": "والوصية بما دون الثلث أفضل، حتى أنها بالربع أفضل من الثلث، وبالخمس أفضل من الربع",
+          "quoteTranslation": "A bequest of less than a third is better, so that a quarter is better than a third, and a fifth is better than a quarter."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "A man has no heirs at all. May he leave everything to a friend?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. The property is his, and the limit of a third is only there for the heirs. If there are none, he can give it to whom he likes.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mabsut",
+              "volume": "8",
+              "page": "82",
+              "url": "https://shamela.ws/book/5423/1696",
+              "quote": "من أوصى بجميع ماله فيمن لا وارث له عندنا يكون للموصى له جميع المال وعنده يكون له الثلث؛ لأن من أصله أن ما زاد على الثلث حق بيت المال عند عدم الورثة العصبة، فلا يملك إبطال ذلك الحق بعقده بطريق الوصية أو الموالاة وعندنا المال ملكه وحقه، وإنما يمتنع تصرفه فيما زاد على الثلث لتعلق حق الورثة والصرف إلى بيت المال عند عدم الوارث؛ لأنه لا مستحق له لا لأنه مستحق لبيت المال. فإذا انعدم الوارث كان له أن يوجبه بعقده لمن شاء بطريق الوصية أو الموالاة",
+              "quoteTranslation": "If someone who has no heir bequeaths all his property, then in our view the one to whom he bequeathed it has all the property, and in his [al-Shafi'i's] view he has the third. For it is part of his principle that what goes beyond the third is the right of the treasury when there are no residuary heirs. So he cannot cancel that right by his contract, by way of a bequest or a pact of patronage. In our view the property is his possession and his right. He is only kept from dealing with what goes beyond the third because the right of the heirs attaches to it. It is turned over to the treasury when there is no heir because nobody has a claim to it, not because it is owed to the treasury. So if there is no heir, he may assign it by his contract to whom he wishes, by way of a bequest or a pact of patronage."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. The friend gets a third, and the rest goes to the public treasury. Al-Dasuqi, writing on Khalil's manual, quotes an earlier commentator who calls this the position of Malik and of most scholars.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "427",
+              "url": "https://shamela.ws/book/21604/2059",
+              "quote": "فإذا أوصى لأجنبي بنصف ماله أو بقدر معين يبلغ نصف ماله نفذت الوصية بالثلث ورد ما زاد عليه ولم يكن له وارث لحق بيت المال وهذا هو مذهب مالك والجمهور وذهب أبو حنيفة وأحمد في أحد قوليه إلى صحتها بجميع ماله إذا كان الموصى له أجنبيا ولا وارث للموصي",
+              "quoteTranslation": "[Al-Dasuqi, quoting al-Badr:] So if he bequeaths to an outsider half his property, or a fixed amount that reaches half his property, the bequest is carried out for a third, and what is beyond it is sent back. If he has no heir, it joins the public treasury. This is the position of Malik and of the great majority. Abu Hanifa, and Ahmad in one of his two views, held that it is valid for all his property, if the one to whom it is bequeathed is an outsider and the one who made the bequest has no heir."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. What goes beyond the third belongs to the Muslims, and there is nobody who could give permission for it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "4",
+              "page": "78",
+              "url": "https://shamela.ws/book/11444/1739",
+              "quote": "أما إذا لم يكن له وارث خاص فالوصية بالزائد لغو لأنه حق المسلمين فلا مجيز",
+              "quoteTranslation": "But if he has no particular heir, the bequest of what is beyond [the third] is void, because it is the right of the Muslims, so there is nobody who could allow it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, in the Zad and in the text of al-Khiraqi that the Mughni explains and defends. A second report from Ahmad ibn Hanbal allows only a third.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "145",
+              "url": "https://shamela.ws/book/11230/177",
+              "quote": "وتجوز بالكل لمن لا وارث له",
+              "quoteTranslation": "It is allowed for the whole, for one who has no heir."
+            },
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "220",
+              "url": "https://shamela.ws/book/8463/2542",
+              "quote": "ومن أوصى بكل ماله، ولا عصبة له، ولا مولى له، فجائز. وقد روي عن أبي عبد الله رحمه الله رواية أخرى: لا يجوز إلا الثلث",
+              "quoteTranslation": "\"If someone bequeaths all his property and has no residuary heir and no patron, it is allowed. Another report has been transmitted from Abu 'Abd Allah [Ahmad], God have mercy on him: only the third is allowed.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri",
+              "label": "Ibn Hazm"
+            }
+          ],
+          "position": "No, never more than a third, with heirs or without, and even if the heirs agree.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "8",
+              "page": "356",
+              "url": "https://shamela.ws/book/767/3565",
+              "quote": "ولا تجوز الوصية بأكثر من الثلث - كان له وارث أو لم يكن له وارث، أجاز الورثة، أو لم يجيزوا",
+              "quoteTranslation": "A bequest of more than a third is not allowed, whether he has an heir or does not have an heir, and whether the heirs allow it or do not allow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "The heirs agree to a larger bequest while he is still alive. Can they change their minds after his death?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. Before he dies they have no right yet that they could give up. Once they agree after the death, they cannot take it back.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "514",
+              "url": "https://shamela.ws/book/11820/1201",
+              "quote": "ولا معتبر بإجازتهم في حال حياته لأنها قبل ثبوت الحق إذ الحق يثبت عند الموت فكان لهم أن يردوه بعد وفاته، بخلاف ما بعد الموت لأنه بعد ثبوت الحق فليس لهم أن يرجعوا عنه، لأن الساقط متلاش",
+              "quoteTranslation": "Their permission during his life does not count, because it comes before the right is established, since the right is established at the death. So they may reject it after his death. This is unlike [permission] after the death, because that comes after the right is established, so they may not go back on it, because what has been dropped is gone."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No, if they agreed during a dangerous illness from which he did not recover. They are not bound if they depended on him for their keep, owed him money or feared his power, or if someone who may well not know the law swears that he did not know he could refuse.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "437",
+              "url": "https://shamela.ws/book/21604/2069",
+              "quote": "أن الوارث إذا أجاز وصية مورثه قبل موته فيما له رده بعده كما لو كانت لوارث أو أكثر من الثلث فتلزمه الإجازة ليس له رجوع بعد ذلك فيما أجازه ... وإنما تلزمه الإجازة بشروط أولها كون الإجازة (بمرض) للموصي أي فيه سواء كانت الوصية فيه أو في الصحة ولا بد من كون المرض مخوفا ... فإن أجازه في صحته أو في مرض صح منه صحة بينة ثم مرض ومات لم يلزم الوارث ما أجازه ... إلا لتبين عذر) للوارث في الإجازة (بكونه) أي الوارث (في نفقته) أي الموصي فأجاز مخافة قطعها عنه (أو) لأجل (دينه) الذي له عليه (أو) لخوف (سلطانه) أي الموصي فأجاز مخافة سطوته عليه ... الشرط الرابع أن لا يكون المجيز ممن يجهل أن له الرد والإجازة ... فإن حلف لم تلزمه الإجازة وله الرد",
+              "quoteTranslation": "[Al-Dardir, explaining Khalil:] ... that when the heir allows the bequest of the one he inherits from before his death, in what he could have rejected after it, as when it was to an heir or for more than the third, the permission binds him. He may not go back afterwards on what he allowed ... The permission binds him only on conditions. The first is that the permission is given \"in an illness\" of the one who made the bequest, that is, during it, whether the bequest was made in it or in health. The illness must be a dangerous one ... So if he allowed it while the man was healthy, or in an illness from which he clearly recovered, and he then fell ill and died, the heir is not bound by what he allowed ... \"unless an excuse becomes clear\" for the heir in giving permission, \"in his being\", that is, the heir, \"in the keep\" of the one who made the bequest, so that he allowed it for fear that it would be cut off; \"or\" because of \"his debt\" that he owes him; \"or\" for fear of \"his power\", that is, of the one who made the bequest, so that he allowed it for fear that he would attack him ... The fourth condition is that the one who allows is not someone who does not know that he may reject or allow ... If he swears [that he did not know it], the permission does not bind him, and he may reject it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes. Neither their permission nor their refusal counts while he is alive.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "189",
+              "url": "https://shamela.ws/book/12096/216",
+              "quote": "ولا عبرة بردهم وإجازتهم في حياة الموصي",
+              "quoteTranslation": "Their refusal and their permission during the life of the one who makes the bequest do not count."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes. The Zad asks for permission after the death.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "145",
+              "url": "https://shamela.ws/book/11230/177",
+              "quote": "ولا تجوز بأكثر من الثلث لأجنبي ولا لوارث بشيء إلا بإجازة الورثة لهما بعد الموت فتصح تنفيذا",
+              "quoteTranslation": "It is not allowed for more than a third to someone who is not an heir, nor for anything to an heir, except with the heirs' permission for both after the death. Then it is valid, as a carrying out [of the bequest]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "No, in the better known of two reports. In al-Kafi Ja'far al-Sadiq holds the heirs to what they accepted during his life.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "199",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1198",
+              "quote": "وإجازة الوارث تعتبر بعد الوفاة، وهل تصح قبل الوفاة ؟ فيه روايتان، أشهرهما أنه يلزم الوارث",
+              "quoteTranslation": "The heir's permission counts after the death. Is it valid before the death? There are two reports on this, and the better known is that it binds the heir."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "7",
+              "page": "12",
+              "quote": "في رجل أوصى بوصية وورثته شهود فأجازوا ذلك فلما مات الرجل نقضوا الوصية هل لهم أن يردوا ما أقروا به؟ قال: ليس لهم ذلك، الوصية جائزة عليهم إذا أقروا بها في حياته",
+              "quoteTranslation": "About a man who made a bequest while his heirs were present, and they allowed it. When the man died, they broke the bequest. May they reject what they had accepted? He said: \"They may not do that. The bequest stands against them, if they accepted it during his life.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**More bequests than the third can carry.** Go back to the man with 180 dinars. His bequests may take up to 60 of them. He left a third to his friend, which is 60, and a sixth to his neighbour, which is 30. That makes 90, and his children refuse to give up anything from their part.\n\nThe books solve this in two ways. One shrinks both bequests in the same proportion. The other pays them in the order in which he made them until the third is used up."
+    },
+    {
+      "type": "positions",
+      "question": "180 dinars, a third to the friend, then a sixth to the neighbour. The heirs refuse the excess. Who gets what?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            },
+            {
+              "madhab": "maliki"
+            },
+            {
+              "madhab": "shafii"
+            },
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "The 60 are split two to one. The friend gets 40 and the neighbour 20. The Hidaya compares this with creditors who share what a debtor has left. The Shafi'i commentator al-Shirbini adds a limit: if the will itself sets an order, such as \"give Zayd a hundred, then 'Amr a hundred\", that order is followed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "518",
+              "url": "https://shamela.ws/book/11820/1206",
+              "quote": "وإن أوصى لأحدهما بالثلث وللآخر بالسدس فالثلث بينهما أثلاثا لأن كل واحد منها يدلي بسبب صحيح وضاق الثلث عن حقيهما فيقتسمانه على قدر حقيهما كما في أصحاب الديون فيجعل الأقل سهما والأكثر سهمين فصار ثلاثة أسهم: سهم لصاحب الأقل وسهمان لصاحب الأكثر",
+              "quoteTranslation": "If he bequeathed to one of them the third and to the other the sixth, the third is between them in three parts, because each of them puts forward a valid cause and the third is too small for the claims of both. So they divide it in the measure of their claims, as with creditors. The smaller is made one share and the larger two shares, so there are three shares: one share for the one with the smaller and two shares for the one with the larger."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "113",
+              "url": "https://shamela.ws/book/11373/136",
+              "quote": "وإذا ضاق الثلث تحاص أهل الوصايا التي لا تبدئة فيها",
+              "quoteTranslation": "If the third is too small, those with bequests share it in proportion, for those bequests in which none is put first."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "190",
+              "url": "https://shamela.ws/book/12096/217",
+              "quote": "وإذا اجتمع تبرعات متعلقة بالموت وعجز الثلث فإن تمحض العتق أقرع أو غيره قسط الثلث",
+              "quoteTranslation": "If several gifts that depend on the death come together and the third does not suffice, then if they are all the freeing of slaves, lots are drawn; if they are something else, the third is divided in proportion."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "145",
+              "url": "https://shamela.ws/book/11230/177",
+              "quote": "وان لم يف الثلث بالوصايا فالنقص بالقسط",
+              "quoteTranslation": "If the third does not cover the bequests, the shortfall is [shared] in proportion."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "4",
+              "page": "80",
+              "url": "https://shamela.ws/book/11444/1741",
+              "quote": "هذا عند الإطلاق، فلو رتب كأن قال: اعطوا زيدا مائة ثم عمرا مائة جرى عليه حكم ترتيبه",
+              "quoteTranslation": "[On sharing the third in proportion:] This is when he leaves it open. If he set an order, for instance by saying, \"Give Zayd a hundred, then 'Amr a hundred\", the rule of his order applies to it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The friend was named first and his bequest uses up the third, so he gets all 60. The neighbour gets nothing.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "202",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1201",
+              "quote": "ولو كان الكل غير واجب بدئ بالأول فالأول، حتى يستوفى الثلث",
+              "quoteTranslation": "If none of it is obligatory, one begins with the first, then the next, until the third is used up."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "203",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1202",
+              "quote": "ولو أوصى لشخص بثلث، ولآخر بربع ولآخر بسدس ولم يجز الورثة، أعطي الأول، وبطلت الوصية لمن عداه",
+              "quoteTranslation": "If he bequeathed a third to one person, a quarter to another and a sixth to another, and the heirs did not allow it, the first is given his, and the bequest is void for the others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A third to one, then a third to another.** He says \"a third of my property for Zayd\", and later \"a third of my property for Bakr\". The *Hidaya* divides the 60 dinars equally, 30 each. The *Shara'i'* reads the second sentence as a change of mind, so Bakr gets 60 and Zayd nothing. If nobody knows which came first, it draws lots.\n\nWhat if he left everything to one and a third to the other? Abu Hanifa splits the third in half, 30 each, because nobody can claim more than a third. His two students, Abu Yusuf and Muhammad, divide it in four parts, 45 and 15. The Hanbali *'Umda* does the same.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "518",
+          "url": "https://shamela.ws/book/11820/1206",
+          "quote": "ومن أوصى لرجل بثلث ماله ولآخر بثلث ماله ولم تجز الورثة فالثلث بينهما ... وإن أوصى لأحدهما بجميع ماله وللآخر بثلث ماله ولم تجز الورثة، فالثلث بينهما على أربعة أسهم عندهما. وقال أبو حنيفة: الثلث بينهما نصفان",
+          "quoteTranslation": "If someone bequeaths to a man a third of his property and to another a third of his property, and the heirs do not allow it, the third is between the two of them ... If he bequeathed to one of them all his property and to the other a third of his property, and the heirs did not allow it, the third is between them in four shares, in the view of the two [Abu Yusuf and Muhammad]. Abu Hanifa said: the third is between them in halves."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "74",
+          "url": "https://shamela.ws/book/11315/115",
+          "quote": "وإن زادت الوصايا على المال كرجل وصى بثلث ماله لرجل ولآخر بجميعه ضممت الثلث إلى المال فصار أربعة أثلاث وقسمت التركة بينهما على أربعة إن أجيزت لهما والثلث على أربعة إن رد عليهما",
+          "quoteTranslation": "If the bequests are more than the property, such as a man who bequeathed a third of his property to one man and all of it to another, you add the third to the property, so that it becomes four thirds. The estate is divided between them by four if it is allowed to them, and the third [is divided] by four if it is rejected for them."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "203",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1202",
+          "quote": "ولو أوصى بثلثه لواحد، وبثلثه لآخر، كان ذلك رجوعا عن الأول إلى الثاني، ولو اشتبه الأول، استخرج بالقرعة",
+          "quoteTranslation": "If he bequeathed his third to one and his third to another, that is going back on the first in favour of the second. If it is unclear which was first, it is found out by drawing lots."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A bequest to a son and a friend together.** The earlier lesson showed that the Sunni books need the other heirs' agreement for a bequest to an heir. Suppose he leaves 60 dinars to his son and his friend jointly, and the other children refuse. In the *Hidaya* the friend keeps his half, 30, and the son's half is void. The *'Umda* has the same result: the friend gets a sixth of the estate.\n\nThe *Shara'i'* accepts a bequest to an heir as it does one to anybody else. By that rule the son keeps his 30 as well.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "522",
+          "url": "https://shamela.ws/book/11820/1210",
+          "quote": "ومن أوصى لأجنبي ولوارثه فللأجنبي نصف الوصية وتبطل وصية الوارث",
+          "quoteTranslation": "If someone makes a bequest to an outsider and to his heir, the outsider has half the bequest, and the heir's bequest is void."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "74",
+          "url": "https://shamela.ws/book/11315/116",
+          "quote": "ولو وصى لوارثه ولأجنبي بثلث ماله فللأجنبي السدس",
+          "quoteTranslation": "If he bequeaths a third of his property to his heir and to an outsider, the outsider has the sixth."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "234",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1233",
+          "quote": "وتصح الوصية للأجنبي والوارث",
+          "quoteTranslation": "A bequest is valid to someone who is not an heir and to an heir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**He may change his mind.** Until he dies the bequest is not final, and he can take it back in health or in illness. He does not have to say so. In the *Hidaya* and the *Shara'i'* an act can be enough, such as selling the thing he had bequeathed.\n\nWhat if he had promised never to take it back? The Maliki commentary by al-Dardir knows a view that this promise binds him. The view the school relies on, he says, is that he may still take it back.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "516–517",
+          "url": "https://shamela.ws/book/11820/1203",
+          "quote": "ويجوز للموصي الرجوع عن الوصية لأنه تبرع لم يتم فجاز الرجوع عنه كالهبة ... وإذا صرح بالرجوع أو فعل ما يدل على الرجوع كان رجوعا",
+          "quoteTranslation": "The one who makes a bequest may go back on it, because it is a gift that is not complete, so going back on it is allowed, as with a gift ... If he goes back on it in plain words or does something that points to going back, that is going back on it."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "113",
+          "url": "https://shamela.ws/book/11373/136",
+          "quote": "وللرجل الرجوع عن وصيته من عتق وغيره",
+          "quoteTranslation": "A man may go back on his bequest, whether it is the freeing of a slave or something else."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "4",
+          "page": "428",
+          "url": "https://shamela.ws/book/21604/2060",
+          "quote": "فيجوز له الرجوع فيها ما دام حيا (وإن) كان رجوعه (بمرض) أي فيه وظاهره ولو التزم عدم الرجوع وهو الذي به العمل وقيل إن التزم عدم الرجوع فلا رجوع له وصحح؛ لأن المؤمن عند شرطه والمعتمد الأول",
+          "quoteTranslation": "[Al-Dardir:] So he may go back on it as long as he is alive, even if his going back is in an illness, that is, during it. The plain sense is: even if he bound himself not to go back, and that is what is practised. It is also said: if he bound himself not to go back, he may not go back, and this was declared correct, because the believer stands by his condition. The first is the view relied on."
+        },
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "145",
+          "url": "https://shamela.ws/book/11230/177",
+          "quote": "ويجوز الرجوع في الوصية",
+          "quoteTranslation": "Going back on a bequest is allowed."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "195",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1194",
+          "quote": "والوصية: عقد جائز من طرف الموصي ما دام حيا، سواء كانت بمال أو ولاية، ويتحقق الرجوع بالتصريح، أو بفعل ما ينافي الوصية، فلو باع ما أوصى به، أو أوصى ببيعه، أو وهبه وأقبضه، أو رهنه؛ كان رجوعا",
+          "quoteTranslation": "A bequest is a contract that is not binding on the side of the one who makes it, as long as he is alive, whether it concerns property or guardianship. Going back on it takes place by saying so plainly, or by doing what conflicts with the bequest. If he sold what he had bequeathed, or directed that it be sold, or gave it away and handed it over, or pledged it, that is going back on it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Cutting off a child.** Can a father write in his will that one of his children gets nothing? The *Shara'i'* answers that such a direction is not valid. Its author, al-Muhaqqiq al-Hilli, also weighs another reading: treat it as if he had left everything to the others. The child would then lose something from the third but keep his share in the rest. He prefers the first answer. He adds that there is a report that says something else, which has been abandoned.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "214",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1213",
+          "quote": "ولو أوصى بإخراج بعض ولده من تركته لم يصح، وهل يلغو اللفظ ؟ فيه تردد بين البطلان، و [ بين ] إجرائه مجرى من أوصى بجميع ماله لمن عدا الولد، فتمضي في الثلث، ويكون للمخرج نصيبه من الباقي، بموجب الفريضة، والوجه الأول، وفيه رواية بوجه آخر مهجورة",
+          "quoteTranslation": "If he directed that one of his children be shut out of his estate, it is not valid. Is the wording empty? There is hesitation about this, between its being void and treating it like the case of one who bequeathed all his property to others than that child, so that it is carried out for the third, and the one shut out has his portion of the rest, as the fixed shares require. The [right] view is the first. There is a report on it in another sense, which has been abandoned."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May a child of ten make a will?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No. A bequest is a gift, and a child cannot make one. The Hidaya explains a report about 'Umar that seems to say otherwise: the boy was just past puberty, or the bequest was about his own burial.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "516",
+              "url": "https://shamela.ws/book/11820/1203",
+              "quote": "ولا تصح وصية الصبي وقال الشافعي: تصح إذا كان في وجوه الخير لأن عمر رضي الله عنه أجاز وصية يفاع أو يافاع وهو الذي راهق الحلم، ولأنه نظر له بصرفه إلى نفسه في نيل الزلفى ... ولنا أنه تبرع والصبي ليس من أهله، ولأن قوله غير ملزوم وفي تصحيح وصيته قول بإلزام قوله والأثر محمول على أنه كان قريب العهد بالحلم مجازا أو كانت وصيته في تجهيزه وأمر دفنه، وذلك جائز عندنا",
+              "quoteTranslation": "\"A child's bequest is not valid.\" Al-Shafi'i said: it is valid if it is for good causes, because 'Umar, God be pleased with him, allowed the bequest of a youth [the edition gives the Arabic word in two spellings], which is one who is close to puberty, and because it is of benefit to him to spend it on himself in winning closeness [to God] ... Our reason is that it is a gift, and the child is not someone who can make one; and that his word is not binding, while calling his bequest valid would mean making his word binding. The report is taken to mean that he had recently reached puberty, so that the word is used loosely, or that his bequest concerned preparing him for the grave and his burial, and that is allowed in our view."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes. The Mudawwana, the school's early law collection, accepts it from ten and a little below, if the child makes it sensibly and is not confused.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "423",
+              "url": "https://shamela.ws/book/21604/2055",
+              "quote": "في قولها وتصح وصية ابن عشر سنين فأقل مما يقاربها إذا أصاب وجه الوصية ولم يكن فيه اختلاط",
+              "quoteTranslation": "[Al-Dardir:] ... in its words [the *Mudawwana*'s]: \"The bequest of a boy of ten years is valid, and less, of what comes close to it, if he hits the right way of making a bequest and there is no confusion in it\"."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No. The Minhaj also reports a view that accepts it from a child who can tell things apart.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "189",
+              "url": "https://shamela.ws/book/12096/216",
+              "quote": "تصح وصية كل مكلف حر وإن كان كافرا وكذا محجور عليه بسفه على المذهب لا مجنون ولا مغمى عليه وصبي وفي قول تصح من صبي مميز",
+              "quoteTranslation": "The bequest of every free person who is legally responsible is valid, even if an unbeliever, and likewise [that of] one restricted for foolish spending, in the school's position; not that of an insane person, one who is unconscious, or a child. In one view it is valid from a child who can tell things apart."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, if the bequest is sound. Al-Khiraqi's text says \"passed ten years\"; Ahmad ibn Hanbal's own words, as the Mughni reports them, are \"when he reaches ten\". For ages seven to ten there are two reports. The Mughni also knows a view that he must have reached puberty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "215",
+              "url": "https://shamela.ws/book/8463/2537",
+              "quote": "ومن جاوز العشر سنين؛ فوصيته جائزة إذا وافق الحق ... وقال ابن أبي موسى: لا تصح وصية الغلام لدون العشر ولا الجارية، قولا واحدا، وما زاد على العشر فتصح، على المنصوص وفيه وجه آخر، لا تصح حتى يبلغ",
+              "quoteTranslation": "\"Whoever has passed ten years, his bequest is allowed if it agrees with what is right\" ... Ibn Abi Musa said: the bequest of a boy younger than ten is not valid, nor that of a girl, by a single view. From beyond ten it is valid, by [Ahmad's] stated position. There is another view on it: it is not valid until he reaches puberty."
+            },
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "215",
+              "url": "https://shamela.ws/book/8463/2537",
+              "quote": "هذا المنصوص عن أحمد، فإنه قال، في رواية صالح، وحنبل: تحوز وصيته إذا بلغ عشر سنين. قال أبو بكر: لا يختلف المذهب أن من له عشر سنين، تصح وصيته، ومن له دون السبع لا تصح وصيته، وما بين السبع والعشر فعلى روايتين",
+              "quoteTranslation": "This is what Ahmad stated. For he said, in the report of Salih and Hanbal: his bequest is allowed when he reaches ten years. Abu Bakr said: the school does not differ about this, that the bequest of one who is ten years old is valid and that of one under seven is not. For what is between seven and ten there are two reports."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, for good causes, to relatives and to others in the better known view, if the child has judgement. A report that puts the age at eight is called odd.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "196",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1195",
+              "quote": "فلا تصح: وصية المجنون، ولا الصبي ما لم يبلغ عشرا، فإن بلغها فوصيته جائزة في وجوه المعروف، لأقاربه وغيرهم على الأشهر، إذا كان بصيرا وقيل: تصح وإن بلغ ثمان، والرواية به شاذة",
+              "quoteTranslation": "So the bequest of an insane person is not valid, nor that of a child as long as he has not reached ten. If he has reached it, his bequest is allowed in good causes, to his relatives and to others, in the better known view, if he has judgement. Some say: it is valid if he has reached eight, and the report of it is odd."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The boy with the well.** The report about 'Umar is in Malik's *Muwatta'*. A boy from the tribe of Ghassan was dying in Medina. His heir was in Syria, and he had only a cousin with him. 'Umar, then caliph, told him to make a bequest to her. He left her a property called the Well of Jusham, which was sold for thirty thousand dirhams. In a second version he is ten or twelve years old.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "762",
+          "url": "https://shamela.ws/book/1699/2047",
+          "quote": "إن هاهنا غلاما يفاعا لم يحتلم من غسان، ووارثه بالشام، وهو ذو مال، وليس له هاهنا إلا ابنة عم له. قال عمر بن الخطاب: «فليوص لها». قال: فأوصى لها بمال يقال له بئر جشم، قال عمرو بن سليم: فبيع ذلك المال بثلاثين ألف درهم ... وكان الغلام ابن عشر سنين أو اثنتي عشرة سنة",
+          "quoteTranslation": "[Someone said to 'Umar:] \"There is a youth here, not yet at puberty, from Ghassan. His heir is in Syria. He has property, and he has nobody here except a daughter of his paternal uncle.\" 'Umar ibn al-Khattab said: \"Let him make a bequest to her.\" He [the transmitter] said: He bequeathed to her a property called the Well of Jusham. 'Amr ibn Sulaym said: That property was sold for thirty thousand dirhams ... The boy was ten years old or twelve years old."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May a Muslim leave something to a non-Muslim?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, and a non-Muslim under Muslim protection (a dhimmi) to a Muslim. The Hidaya bases this on verse 60:8, about unbelievers who have not fought the Muslims. A bequest to people of enemy land is void. If such a person is staying in Muslim land under safe conduct, a bequest to him is allowed, though the opposite is also reported from Abu Hanifa and Abu Yusuf.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "514–515",
+              "url": "https://shamela.ws/book/11820/1201",
+              "quote": "ويجوز أن يوصي المسلم للكافر والكافر للمسلم فالأولى لقوله تعالى: {لا ينهاكم الله عن الذين لم يقاتلوكم في الدين ... وفي الجامع الصغير الوصية لأهل الحرب باطلة لقوله تعالى: {إنما ينهاكم الله عن الذين قاتلوكم في الدين",
+              "quoteTranslation": "\"A Muslim may make a bequest to an unbeliever, and an unbeliever to a Muslim.\" The first is because of His word, exalted is He: \"God does not forbid you, about those who have not fought you over religion\" ... In the *Jami' al-Saghir*: \"A bequest to the people of the land of war is void\", because of His word, exalted is He: \"God only forbids you, about those who have fought you over religion\"."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "537",
+              "url": "https://shamela.ws/book/11820/1230",
+              "quote": "وكذلك لو أوصى له مسلم أو ذمي بوصية جاز لأنه ما دام في دار الإسلام فهو في المعاملات بمنزلة الذمي ... وعن أبي حنيفة وأبي يوسف أنه لا يجوز لأنه مستأمن من أهل الحرب إذ هو على قصد الرجوع ويمكن منه، ولا يمكن من زيادة المقام على السنة إلا بالجزية",
+              "quoteTranslation": "[On a man from enemy land who has entered under safe conduct:] Likewise, if a Muslim or a protected non-Muslim makes him a bequest, it is allowed, because as long as he is in the land of Islam he is in the position of a protected non-Muslim in dealings ... From Abu Hanifa and Abu Yusuf [it is reported] that it is not allowed, because he is one of the people of enemy land under safe conduct, since he intends to go back and is let do so, and he is not let stay longer than a year except by paying the *jizya* [the tax on non-Muslims]."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "A bequest to a dhimmi takes legal effect, even if he is neither a relative nor a neighbour. Whether it is allowed to make it is another question, says al-Dasuqi. Ibn al-Qasim, Malik's pupil, allows it for a tie such as kinship and otherwise dislikes it. Ashhab, another pupil, allows it in any case. The later jurist Ibn Rushd reads him more narrowly: without a tie such as kinship or being neighbours it is forbidden. A bequest to someone from enemy land is not valid, in the view the school relies on.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "426",
+              "url": "https://shamela.ws/book/21604/2058",
+              "quote": "صح الإيصاء (لذمي) وإن لم يكن قريبا ولا جارا للموصي لا لحربي",
+              "quoteTranslation": "[Al-Dardir:] A bequest to a protected non-Muslim is valid, even if he is not a relative or a neighbour of the one who makes it; not to one from enemy land."
+            },
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "426",
+              "url": "https://shamela.ws/book/21604/2058",
+              "quote": "أن كلام المصنف في الصحة وأما الجواز وعدمه فشيء آخر وحاصله أن ابن القاسم يقول بالجواز إذا كانت على وجه الصلة بأن كانت لأجل قرابة وإلا كرهت وأجازها أشهب مطلقا لكن في التوضيح ما نصه وقيد ابن رشد إطلاق قول أشهب بجوازها للذمي بكونه ذا سبب من جوار أو قرابة أو يد سبقت لهم فإن لم يكن ذا سبب فالوصية لهم محظور إذ لا يوصى للكافر من غير سبب ويترك المسلم إلا مسلم مريض الإيمان ... أي لا تصح له على ما قاله أصبغ وهو المعتمد خلافا لما يقتضيه كلام عبد الوهاب في الإشراق من الصحة",
+              "quoteTranslation": "[Al-Dasuqi:] ... that the author's words [Khalil's] are about its being valid. Whether it is allowed or not is something else. In sum, Ibn al-Qasim says that it is allowed if it is by way of keeping a tie, in that it is because of kinship; if not, it is disliked. Ashhab allowed it without limit. But in the *Tawdih* it says: Ibn Rushd limited Ashhab's general statement, that it is allowed to a protected non-Muslim, to one who has a tie, such as being a neighbour, kinship or a favour they did them before. If he has no tie, a bequest to them is forbidden, since nobody makes a bequest to an unbeliever without a tie, and leaves out the Muslim, except a Muslim who is sick in faith ... That is, it is not valid for him, by what Asbagh said, and that is the view relied on, against what the words of 'Abd al-Wahhab in the *Ishraf* imply, that it is valid."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes. In the sounder view even to someone from enemy land and to an apostate. Al-Shirbini, who comments on the Minhaj, adds that these two must be particular persons, not such people in general, and that the bequest is void if the apostate dies without returning to Islam.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "189",
+              "url": "https://shamela.ws/book/12096/216",
+              "quote": "ولذمي وكذا حربي ومرتد في الأصح",
+              "quoteTranslation": "And [a bequest is valid] to a protected non-Muslim, and likewise to one from enemy land and an apostate, in the sounder view."
+            },
+            {
+              "kind": "book",
+              "book": "mughni-al-muhtaj",
+              "volume": "4",
+              "page": "72",
+              "url": "https://shamela.ws/book/11444/1733",
+              "quote": "(وكذا حربي) معين سواء أكان بدارنا أم لا بما له تملكه لا كسيف ورمح ... (مرتد) معين لم يمت مرتدا ... فإن مات مرتدا تبين بطلان الوصية ... فتصح لأهل الذمة دون أهل الحرب والردة",
+              "quoteTranslation": "And likewise to a particular person from enemy land, whether he is in our land or not, of something he may own, not such as a sword or a spear ... a particular apostate who does not die as an apostate ... If he dies as an apostate, it turns out that the bequest was void ... So it is valid to the people of dhimma [in general], but not to the people of war and of apostasy."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, to a dhimmi, and by Ahmad ibn Hanbal's own words also to someone living in enemy land. About an apostate the Hanbalis differ. The Mughni tells of Safiyya, a wife of the Prophet from a Jewish family. She asked her brother to become a Muslim so that he could inherit. He refused, and she left him a third of the price of her room.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "217",
+              "url": "https://shamela.ws/book/8463/2539",
+              "quote": "وتصح وصية المسلم للذمي، والذمي للمسلم، والذمي للذمي. روي إجازة وصية المسلم للذمي عن شريح، والشعبي، والثوري، والشافعي، وإسحاق، وأصحاب الرأي. ولا نعلم عن غيرهم خلافهم. وقال محمد بن الحنفية، وعطاء، وقتادة، في قوله تعالى: {إلا أن تفعلوا إلى أوليائكم معروفا} هو وصية المسلم لليهودي والنصراني. وقال سعيد: حدثنا سفيان، عن أيوب، عن عكرمة، أن صفية بنت حيي باعت حجرتها من معاوية بمائة ألف، وكان لها أخ يهودي، فعرضت عليه أن يسلم فيرث، فأبى، فأوصت له بثلث المائة",
+              "quoteTranslation": "The bequest of a Muslim to a protected non-Muslim is valid, and that of a protected non-Muslim to a Muslim, and that of one protected non-Muslim to another. Allowing the bequest of a Muslim to a protected non-Muslim is reported from Shurayh, al-Sha'bi, al-Thawri, al-Shafi'i, Ishaq and the people of opinion. We know of no disagreement with them from others. Muhammad ibn al-Hanafiyya, 'Ata' and Qatada said about His word, exalted is He, \"except that you do a kindness to your close allies\" [33:6], that it is the bequest of a Muslim to a Jew or a Christian. Sa'id said: Sufyan told us, from Ayyub, from 'Ikrima, that Safiyya bint Huyayy sold her room to Mu'awiya for a hundred thousand. She had a brother who was a Jew. She proposed to him that he become a Muslim and so inherit, and he refused. So she bequeathed him a third of the hundred [thousand]."
+            },
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "218",
+              "url": "https://shamela.ws/book/8463/2540",
+              "quote": "وتصح الوصية للحربي في دار الحرب. نص عليه أحمد ... فأما المرتد، فقال أبو الخطاب: تصح الوصية له، كما تصح هبته. وقال ابن أبي موسى: لا تصح",
+              "quoteTranslation": "A bequest to one from enemy land, in enemy land, is valid. Ahmad said so in his own words ... As for the apostate, Abu al-Khattab said: a bequest to him is valid, as a gift to him is valid. Ibn Abi Musa said: it is not valid."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "To a dhimmi, yes, even if he is no relative. Some forbid it altogether and some allow it only for relatives. For someone from enemy land the Shara'i' hesitates and leans to no.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "234–235",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1233",
+              "quote": "وتصح الوصية للذمي، ولو كان أجنبيا وقيل: لا يجوز مطلقا، ومنهم من خص الجواز بذوي الأرحام، والأول أشبه. وفي الوصية للحربي تردد، أظهره المنع",
+              "quoteTranslation": "A bequest to a protected non-Muslim is valid, even if he is an outsider [not a relative]. Some say: it is not allowed at all. Some of them limit the permission to blood relatives. The first is more fitting. About a bequest to one from enemy land there is hesitation, and the more evident is that it is forbidden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A bequest for a church.** The *Minhaj*, the *Mughni* and the *Shara'i'* reject a bequest for one, because they count it as a sin. The *Mughni* applies this also when the dying person is himself a protected non-Muslim. It mentions words of Ahmad ibn Hanbal that would let such a person leave something for the service of a church, and prefers the ban.\n\nThe Hanafis disagree among themselves about a Jew or Christian who leaves his house to become a synagogue or church for people he does not name. Abu Hanifa allows it: in their belief it is a good deed, and \"we were commanded to leave them to what they hold as religion\". Abu Yusuf and Muhammad call it void, because it is in truth a sin. The later *al-Durr al-Mukhtar* limits the dispute to villages: in a town such a bequest is not allowed, and on that all three agree.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "189",
+          "url": "https://shamela.ws/book/12096/216",
+          "quote": "وإذا وصى لجهة عامة فالشرط أن لا تكون معصية كعمارة كنيسة",
+          "quoteTranslation": "If he makes a bequest to a general cause, the condition is that it is not a sin, such as building a church."
+        },
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "6",
+          "page": "218",
+          "url": "https://shamela.ws/book/8463/2540",
+          "quote": "ولا تصح الوصية بمعصية وفعل محرم، مسلما كان الموصي أو ذميا، فلو وصى ببناء كنيسة أو بيت نار، أو عمارتهما، أو الإنفاق عليهما، كان باطلا",
+          "quoteTranslation": "A bequest for a sin or a forbidden act is not valid, whether the one who makes it is a Muslim or a protected non-Muslim. If he directed that a church or a fire temple be built, or that they be kept up, or that money be spent on them, it is void."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "536",
+          "url": "https://shamela.ws/book/11820/1229",
+          "quote": "وإن أوصى بداره كنيسة لقوم غير مسمين جازت الوصية عند أبي حنيفة، وقالا: الوصية باطلة لأن هذه معصية حقيقة وإن كان في معتقدهم قربة، والوصية بالمعصية باطلة لما في تنفيذها من تقرير المعصية. ولأبي حنيفة أن هذه قربة في معتقدهم ونحن أمرنا بأن نتركهم وما يدينون فتجوز بناء على اعتقادهم",
+          "quoteTranslation": "\"If he bequeathed his house as a church to people who are not named, the bequest is allowed in the view of Abu Hanifa. The two said: the bequest is void\", because this is in truth a sin, even if in their belief it is a good deed; and a bequest for a sin is void, because carrying it out would confirm the sin. Abu Hanifa's reason is that this is a good deed in their belief, and we were commanded to leave them to what they hold as religion. So it is allowed on the basis of their belief."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "194",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1193",
+          "quote": "ولا تصح الوصية في معصية فلو أوصى بمال للكنائس أو البيع، أو كتابة ما يسمى الآن توراة أو إنجيلا، أو في مساعدة ظالم بطلت الوصية",
+          "quoteTranslation": "A bequest for a sin is not valid. If he bequeathed money for churches or synagogues, or for writing what is now called Torah or Gospel, or for helping a wrongdoer, the bequest is void."
+        },
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "6",
+          "page": "219",
+          "url": "https://shamela.ws/book/8463/2541",
+          "quote": "ونقل عن أحمد كلام يدل على صحة الوصية من الذمي بخدمة الكنيسة والأول أولى وأصح",
+          "quoteTranslation": "Words are transmitted from Ahmad which point to the bequest of a protected non-Muslim for the service of a church being valid. The first has more claim and is sounder."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "6",
+          "page": "697",
+          "url": "https://shamela.ws/book/21613/4139",
+          "quote": "(بداره أن تبنى كنيسة) أو بيعة (في القرى) فلو في المصر لم يجز اتفاقا (لقوم غير مسمين صحت) عنده لا عندهما",
+          "quoteTranslation": "[If he leaves] his house to be built into a church or a synagogue in the villages (in a town it is not allowed, by agreement) for people who are not named, it is valid with him, not with the two."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A bequest to one's killer.** A man is wounded and leaves something to the one who struck him. In the *Hidaya* a killer who did it with his own hand gets no bequest, whether he struck on purpose or by mistake, unless the heirs allow it. Abu Yusuf refuses even then. The later Hanafi Ibn 'Abidin passes on one case in which Abu Hanifa and his two students agree that the bequest is void, even if the heirs allow it: the killing was done on purpose, after the bequest was made. The Shafi'i *Minhaj* allows a bequest to one's killer in the more evident view.\n\nAl-Dardir looks at what the dying man knew. If he knew who had struck him, the bequest is valid. If he did not know, the Malikis read their sources in two ways. Al-Dasuqi finds it plainer that the bequest then fails, because people do not usually reward someone who harmed them.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "514",
+          "url": "https://shamela.ws/book/11820/1201",
+          "quote": "ولا يجوز للقاتل عامدا كان أو خاطئا بعد أن كان مباشرا لقوله عليه الصلاة والسلام: لا وصية للقاتل ولأنه استعجل ما أخره الله تعالى فيحرم الوصية كما يحرم الميراث ... ولو أجازتها الورثة جاز عند أبي حنيفة ومحمد، وقال أبو يوسف: لا تجوز",
+          "quoteTranslation": "It is not allowed for the killer, whether [he killed] on purpose or by mistake, provided he did it directly, because of his word, blessing and peace be upon him: \"There is no bequest to a killer\"; and because he hastened what God, exalted is He, had put off, so he is barred from the bequest as he is barred from the inheritance ... If the heirs allow it, it is permitted in the view of Abu Hanifa and Muhammad. Abu Yusuf said: it is not permitted."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "189",
+          "url": "https://shamela.ws/book/12096/216",
+          "quote": "وقاتل في الأظهر",
+          "quoteTranslation": "And [a bequest is valid] to a killer, in the more evident view."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "4",
+          "page": "426",
+          "url": "https://shamela.ws/book/21604/2058",
+          "quote": "صح الإيصاء من مقتول إلى (قاتل) له (علم الموصي بالسبب) أي بسبب القتل أي علم بأنه هو الذي ضربه عمدا أو خطأ ... يعلم الموصي بالسبب بأن ضربه زيد ولم يعلم أنه الذي ضربه وأوصى له بشيء (فتأويلان) في صحة إيصائه له وعدمها",
+          "quoteTranslation": "[Al-Dardir:] A bequest by one who is killed to the one who killed him is valid, if the one who makes it knew the cause, that is, the cause of the killing: that is, he knew that this was the one who struck him, on purpose or by mistake ... [If] he does not know the cause, in that Zayd struck him and he did not know that he was the one who struck him, and he bequeathed him something, there are two readings, that his bequest to him is valid and that it is not."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "4",
+          "page": "426",
+          "url": "https://shamela.ws/book/21604/2058",
+          "quote": "لأن الموصي لو علم أن هذا القاتل له لم يوص له؛ لأن الشأن أن الإنسان لا يحسن لمن أساء إليه والظاهر من التأويلين الثاني وهو عدم الصحة",
+          "quoteTranslation": "[Al-Dasuqi:] ... because if the one who made the bequest had known that this was the one who killed him, he would not have made him a bequest, since people usually do not do good to one who did them harm. The plainer of the two readings is the second, that it is not valid."
+        },
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "6",
+          "page": "656",
+          "url": "https://shamela.ws/book/21613/4098",
+          "quote": "والخلاف في غير قتله عمدا بعد الوصية، فإنها تكون ملغاة بالاتفاق",
+          "quoteTranslation": "[On whether the heirs' permission helps:] The disagreement is about cases other than his killing him on purpose after the bequest. For then it is cancelled by agreement."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who carries it out?** The person who makes a will can name an executor. He pays the debts, hands out the bequests and looks after young children. A woman can be named too. The *'Umda*, the *Minhaj* and the *Shara'i'* all say so, and the *Minhaj* gives the children's mother preference over others.\n\nNaming a guardian for the children has a limit. In the *Minhaj* only someone who has guardianship over them himself can do it. In the *Shara'i'* that means only the father or the father's father. A mother cannot, and has no such guardianship herself.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "74",
+          "url": "https://shamela.ws/book/11315/117",
+          "quote": "إلى كل مسلم عاقل عدل من الذكور والإناث بما يجوز للموصي فعله من قضاء ديونه وتفريق وصيته والنظر في أمر أطفاله",
+          "quoteTranslation": "[It is allowed to appoint as executor] every sane, upright Muslim, male or female, for what the one who makes the bequest may do: paying his debts, distributing his bequest and looking after the affairs of his young children."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "194",
+          "url": "https://shamela.ws/book/12096/221",
+          "quote": "ولا تشترط الذكورة وأم الأطفال أول من غيرها",
+          "quoteTranslation": "Being male is not a condition, and the mother of the children has more claim than others."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "252",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1251",
+          "quote": "وتجوز الوصية إلى المرأة إذا جمعت الشرائط",
+          "quoteTranslation": "It is allowed to appoint a woman as executor, if she meets the conditions."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "198",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1197",
+          "quote": "ولا تصح الوصية بالولاية على الأطفال، إلا من الأب، أو الجد للأب خاصة. ولا ولاية للأم ولا تصح منها الوصية عليهم",
+          "quoteTranslation": "A bequest of guardianship over young children is not valid except from the father, or the grandfather through the father only. The mother has no guardianship, and a bequest [of guardianship] over them is not valid from her."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "194",
+          "url": "https://shamela.ws/book/12096/221",
+          "quote": "ويشترط في أمر الأطفال مع هذا ان يكون له ولاية عليهم",
+          "quoteTranslation": "For the affairs of the children it is a condition besides this that he has guardianship over them."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَرَض المَوْت",
+        "transliteration": "maraḍ al-mawt",
+        "translation": "last illness: a dangerous illness in which the person dies"
+      },
+      "terms": [
+        "marad-al-mawt"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Giving while still alive.** A healthy person can give away all he has. So why not simply hand out everything on the last day? The four Sunni schools' books quoted here close that door. A gift made in a dangerous illness counts against the third if the giver dies of it. If he recovers, it stands in full.\n\nThe *Mughni* holds that such a gift is also worth less before God than one made in health. It cites a hadith: the best charity is the one you give when you are healthy, tight-fisted, hoping for wealth and fearing poverty.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "526",
+          "url": "https://shamela.ws/book/11820/1215",
+          "quote": "ومن أعتق في مرضه عبدا أو باع وحابى أو وهب فذلك كله جائز وهو معتبر من الثلث، ويضرب به مع أصحاب الوصايا ... وكل مرض صح منه فهو كحال الصحة لأن بالبرء تبين أنه لا حق في ماله",
+          "quoteTranslation": "If someone in his illness frees a slave, or sells and gives an undue discount, or makes a gift, all that is allowed, and it is counted out of the third and shares in it with those who have bequests ... Every illness from which he recovers is like the state of health, because by the recovery it becomes clear that nobody has a right to his property."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "191",
+          "url": "https://shamela.ws/book/12096/218",
+          "quote": "إذا ظننا المرض مخوفا لم ينفذ تبرع زاد على الثلث فإن برأ نفذ",
+          "quoteTranslation": "If we think the illness is dangerous, a gift beyond the third is not carried out. If he recovers, it is carried out."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "70",
+          "url": "https://shamela.ws/book/11315/112",
+          "quote": "تبرعات المريض مرض الموت المخوف ومن هو في الخوف كالمريض وكالوقوف بين صفين عند التقاء القتال ومن قدم ليقتل وراكب البحر حال هيجانه ومن وقع الطاعون ببلده إذا اتصل بهم الموت حكمها حكم وصيته في ستة أحكام: أحدها: إنها لا تجوز لأجنبي بزيادة على الثلث ولا لوارث بشيء إلا بإجازة الورثة",
+          "quoteTranslation": "The gifts of someone ill with a dangerous last illness, and one who is in [as much] fear as the ill, such as one standing between two lines when the fighting meets, one brought forward to be killed, one at sea when it is raging, and one in whose town the plague has broken out, if death follows for them, have the rule of his bequest in six rules. One of them: they are not allowed to an outsider beyond the third, nor to an heir for anything, except with the heirs' permission."
+        },
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "6",
+          "page": "193",
+          "url": "https://shamela.ws/book/8463/2515",
+          "quote": "الثالث، أن فضيلتها ناقصة عن فضيلة الصدقة في الصحة، ولأن النبي - صلى الله عليه وسلم - سئل عن أفضل الصدقة قال: «أن تصدق وأنت صحيح شحيح، تأمل الغنى وتخشى الفقر ولا تمهل حتى إذا بلغت الحلقوم قلت لفلان كذا، ولفلان كذا، وقد كان لفلان» متفق عليه",
+          "quoteTranslation": "The third: that its merit falls short of the merit of charity given in health, and because the Prophet, God bless him and grant him peace, was asked about the best charity. He said: \"That you give when you are healthy and tight-fisted, hoping for wealth and fearing poverty. Do not put it off until, when [the soul] has reached the throat, you say: so much for this one, so much for that one, when it already belonged to another.\" Agreed upon [by al-Bukhari and Muslim]."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "117",
+          "url": "https://shamela.ws/book/11373/140",
+          "quote": "ولا تتم هبة ولا صدقة ولا حبس إلا بالحيازة فإن مات قبل أن تحاز عنه فهي ميراث إلا أن يكون ذلك في المرض فذلك نافذ من الثلث إن كان لغير وارث",
+          "quoteTranslation": "A gift, a charity or an endowment is only complete when it is taken into possession. If he dies before it is taken from him, it is inheritance, unless that is in the [last] illness. Then it is carried out from the third, if it was for someone who is not an heir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which illness counts?** Toothache does not, says the Hanbali *Zad*, even if he dies of it. The books list the dangerous ones of their time, such as pleurisy, unbroken fever and the first days of a stroke. Someone who has lived with paralysis for a long time and is not expected to die of it gives as a healthy person does, in the *Hidaya*.\n\nThe *'Umda* adds people who are not ill at all: soldiers in a battle, sailors in a storm, a town with the plague. Malik counts a pregnant woman after six months. Al-Hilli refuses to go so far. Battle, labour and rough seas are not illnesses, he writes, so the rule does not touch them. But he would find it good to count every illness that a person in fact dies of, dangerous or not.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "zad-al-mustaqni",
+          "page": "144",
+          "url": "https://shamela.ws/book/11230/176",
+          "quote": "من مرضه غير مخوف كوجع ضرس وعين وصداع فتصرفه لازم كالصحيح ولو مات منه. وإن كان مخوفا كبرسام وذات جنب ووجع قلب ودوام قيام ورعاف وأول فالج وآخر سل والحمى المطبقة والربع وما قال طبيبان مسلمان عدلان أنه مخوف ومن وقع الطاعون ببلده ومن أخذها الطلق لا يلزم تبرعه لوارث بشيء ولا بما فوق الثلث إلا بإجازة الورثة لها",
+          "quoteTranslation": "One whose illness is not dangerous, such as an aching tooth or eye or a headache, his dealings are binding like a healthy person's, even if he dies of it. If it is dangerous, such as inflammation of the chest, pleurisy, a pain in the heart, lasting diarrhoea or nosebleed, the start of a stroke, the end of consumption, unbroken fever and the four-day fever, and what two upright Muslim doctors call dangerous; and one in whose town the plague has broken out, and a woman seized by labour: his gift to an heir is not binding for anything, nor for what is above the third, except with the heirs' permission for it."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "4",
+          "page": "525",
+          "url": "https://shamela.ws/book/11820/1214",
+          "quote": "والمقعد والمفلوج والأشل والمسلول إذا تطاول ذلك ولم يخف منه الموت فهبته من جميع المال",
+          "quoteTranslation": "The crippled, the half-paralysed, the one with a withered limb and the consumptive: if that has gone on long and death is not feared from it, his gift is out of the whole property."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "764",
+          "url": "https://shamela.ws/book/1699/2051",
+          "quote": "فإذا مضت للحامل ستة أشهر من يوم حملت لم يجز لها قضاء في مالها إلا في الثلث ... إنه إذا زحف في الصف للقتال، لم يجز له أن يقضي في ماله شيئا. إلا في الثلث",
+          "quoteTranslation": "[Malik:] \"When six months have passed for the pregnant woman since the day she conceived, she may not decide anything about her property except in the third\" ... \"When he advances in the line to fight, he may not decide anything about his property except in the third.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "271",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1270",
+          "quote": "أما وقت المراماة في الحرب والطلق للمرأة وتزاحم الأمواج في البحر، فلا أرى الحكم يتعلق بها؛ لتجردها عن إطلاق اسم المرض",
+          "quoteTranslation": "As for the time of shooting in war, a woman's labour and the crowding of the waves at sea, I do not hold that the rule attaches to them, because they are not called by the name of illness."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "3",
+          "page": "271",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1270",
+          "quote": "ولو قيل: يتعلق الحكم بالمرض الذي يتفق به الموت، سواء كان مخوفا في العادة أو لم يكن، لكان حسنا",
+          "quoteTranslation": "If it were said that the rule attaches to the illness in which death happens to come, whether it is usually dangerous or not, that would be good."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "He owns 240 dinars and hands 120 to a friend in his last illness. After he dies, the heirs object. How much does the friend keep?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            },
+            {
+              "madhab": "maliki"
+            },
+            {
+              "madhab": "shafii"
+            },
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "80 dinars, a third of 240. The other 40 go back to the heirs. The Risala says it of gifts to people who do not inherit.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "526",
+              "url": "https://shamela.ws/book/11820/1215",
+              "quote": "ومن أعتق في مرضه عبدا أو باع وحابى أو وهب فذلك كله جائز وهو معتبر من الثلث",
+              "quoteTranslation": "If someone in his illness frees a slave, or sells and gives an undue discount, or makes a gift, all that is allowed, and it is counted out of the third."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "117",
+              "url": "https://shamela.ws/book/11373/140",
+              "quote": "ولا تتم هبة ولا صدقة ولا حبس إلا بالحيازة فإن مات قبل أن تحاز عنه فهي ميراث إلا أن يكون ذلك في المرض فذلك نافذ من الثلث إن كان لغير وارث",
+              "quoteTranslation": "A gift, a charity or an endowment is only complete when it is taken into possession. If he dies before it is taken from him, it is inheritance, unless that is in the [last] illness. Then it is carried out from the third, if it was for someone who is not an heir."
+            },
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "190",
+              "url": "https://shamela.ws/book/12096/217",
+              "quote": "ويعتبر من الثلث أيضا عتق علق بالموت وتبرع نجز في مرضه كوقف وهبة وعتق وإبراء",
+              "quoteTranslation": "Also counted from the third are the freeing of a slave that was made to depend on the death, and a gift that took effect in his illness, such as an endowment, a gift, the freeing of a slave and letting someone off a debt."
+            },
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "6",
+              "page": "192",
+              "url": "https://shamela.ws/book/8463/2514",
+              "quote": "وما أعطى في مرضه الذي مات فيه، فهو من الثلث",
+              "quoteTranslation": "\"What he gave in the illness in which he died is from the third.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The Shara'i' reports two views and does not choose here. By one the gift comes out of the whole property, so he keeps 120. By the other it comes out of the third, so he keeps 80. The cases that follow are worked out with the third. In al-Kafi a gift already handed over stands, and only a bequest is held to the third.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "271",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1270",
+              "quote": "أما منجزات المريض إذا كانت تبرعا، كالمحاباة في المعاوضات، والهبة والعتق والوقف، فقد قيل: إنها من أصل المال وقيل: من الثلث واتفق القائلان: على أنه لو برئ، لزمت من جهته وجهة الوارث أيضا، والخلاف فيما لو مات في ذلك المرض",
+              "quoteTranslation": "As for what the sick person does with immediate effect, if it is a gift, such as an undue discount in exchanges, a gift, the freeing of a slave or an endowment, some say: it is from the whole of the property, and some say: from the third. Those who hold the two views agree that if he recovers, it is binding on his side and on the heir's side too. The disagreement is about when he dies in that illness."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "7",
+              "page": "8",
+              "quote": "في الرجل يعطى الشئ من ماله في مرضه، فقال: إذا أبان فيه فهو جائز وإن أوصى به فهو من الثلث",
+              "quoteTranslation": "About the man who gives something of his property in his illness. He said: \"If he set it apart in it, it stands. If he bequeathed it, it is from the third.\""
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "272",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1271",
+              "quote": "إذا وهب وحابى؛ فإن وسعهما الثلث فلا كلام، وإن قصر بدأ بالأول فالأول حتى يستوفي الثلث، وكان النقص على الأخير",
+              "quoteTranslation": "If he makes a gift and gives an undue discount: if the third is enough for both, there is nothing to say. If it falls short, one begins with the first, then the next, until the third is used up, and the last one bears the loss."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri",
+              "label": "Ibn Hazm"
+            }
+          ],
+          "position": "120. A dying person's gifts stand in full, as a healthy person's do. He finds nothing in the Quran that treats the sick differently.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muhalla",
+              "volume": "8",
+              "page": "403",
+              "url": "https://shamela.ws/book/767/3612",
+              "quote": "كل من ذكرنا فكل ما أنفذوا في أموالهم من هبة أو صدقة أو محاباة في بيع أو هدية - أو إقرار: كان كل ذلك لوارث، أو لغير وارث، أو إقرار بوارث، أو عتق - أو قضاء بعض غرائمه دون بعض - كان عليهم دين أو لم يكن - فكله نافذ من رءوس أموالهم، كما قدمنا في الأصحاء الآمنين المقيمين، ولا فرق في شيء أصلا",
+              "quoteTranslation": "All those we have mentioned, everything they carried out in their property, such as a gift, a charity, an undue discount in a sale or a present, or an acknowledgement, whether all that was for an heir or for one who is not an heir, or acknowledging someone as an heir, or freeing a slave, or paying some of his creditors and not others, whether they owed a debt or not: all of it is carried out from the whole of their property, as we said before about the healthy, who are safe and at home. There is no difference in anything at all."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Six slaves and one lottery.** A man freed his six slaves when he was dying, and he owned nothing else. The Companion 'Imran ibn Husayn tells what the Prophet did. He split them into three groups, drew lots, set two free and kept four in slavery. He also had harsh words for the man.\n\nSo a third of the estate was set free, which is two slaves out of six. The jurists agreed on the third but not on the lots.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1668",
+          "url": "https://shamela.ws/book/1727/4274",
+          "quote": "أن رجلا أعتق ستة مملوكين له عند موته. لم يكن له مال غيرهم. فدعا بهم إلى رسول الله صلى الله عليه وسلم. فجزأهم أثلاثا. ثم أقرع بينهم. فأعتق اثنين وأرق أربعة. وقال له قولا شديدا",
+          "quoteTranslation": "A man freed six slaves of his at his death, and he had no other property. The Messenger of God, God bless him and grant him peace, called for them and divided them into three groups. Then he drew lots between them, set two free and kept four in slavery, and spoke severe words to him."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "The slaves are worth the same, and the heirs refuse. Who goes free?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "A third of each of them, and each works to pay off the other two thirds of his value. When does freedom begin? In Abu Hanifa's view no part of them is free until the heirs have been paid. In the view of his two students freedom comes at once. Drawing lots would shut some out completely. Al-Sarakhsi quotes Hanafis who call the hadith unsound, and gives other readings of it in case it is sound.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mabsut",
+              "volume": "7",
+              "page": "75–76",
+              "url": "https://shamela.ws/book/5423/1449",
+              "quote": "فإن المذهب عندنا أن من أعتق ستة أعبد له في مرضه، ولا مال له غيرهم، وقيمتهم سواء يعتق من كل واحد منهم ثلثه، ويسعى في ثلثي قيمته ... أن العبيد استووا في سبب الاستحقاق، وذلك موجب للمساواة في الاستحقاق فلا يجوز إعطاء البعض، وحرمان البعض ... لأن عند أبي حنيفة - رحمه الله تعالى - المستسعى مكاتب فلا يعتق شيء منهم ما لم يصل إلى الورثة السعاية. وعلى قولهما، وإن تعجل العتق للعبيد، وذلك ليس بصنع منا بل بإعتاق الموصي ... ومن أصحابنا من قال: هذا الحديث غير صحيح؛ لأن فيه أن الرجل كان له ستة أعبد قيمتهم سواء، ولم يكن له معهم شيء آخر، وهذا من أندر ما يكون",
+              "quoteTranslation": "For the position with us is that if someone frees six slaves of his in his illness, and he has no property but them, and their value is equal, a third of each one of them is free, and he works for two thirds of his value ... that the slaves are equal in the cause of the claim, and that requires equality in the claim, so it is not allowed to give to some and shut out others ... because in Abu Hanifa's view, God, exalted is He, have mercy on him, one who works off his value is a slave with a contract of freedom, so nothing of them is free as long as the earnings have not reached the heirs. And by the view of the two, even if freedom comes at once for the slaves, that is not something we did, but comes from the freeing by the one who made the bequest ... Some of our companions said: this hadith is not sound, because in it the man had six slaves of equal value and had nothing else with them, and this is about as rare as anything can be."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "By lot. Al-Dardir has each slave's name written on a slip. Whoever's slip is drawn goes free, and the drawing goes on until the third is used up. With six of equal value that makes two. Malik passes on the hadith of the six slaves himself.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "hashiyat-al-dasuqi",
+              "volume": "4",
+              "page": "378",
+              "url": "https://shamela.ws/book/21604/2010",
+              "quote": "وإن أعتق) سيد (عبيدا) أي بتل عتقهم (في مرضه) ولم يحملهم الثلث ... أقرع) في المسائل الأربع (كالقسمة ... وصفة القرعة في الأوليين أن يقوم كل واحد منهم ويكتب قيمة كل واحد مع اسمه في ورقة مفردة وتخلط الأوراق بحيث لا تميز واحدة من الباقي ثم تخرج ورقة وتفتح فمن وجد فيها اسمه عتق وينظر إلى قيمته، فإن كانت قدر ثلث الميت اقتصر عليه، وإن زادت عتق منه بقدر الثلث، وإن نقصت أخرجت أخرى وعمل فيها كما عمل في الأولى وهكذا",
+              "quoteTranslation": "[Khalil with al-Dardir:] \"If\" a master \"frees slaves\", that is, finally sets them free, \"in his illness\", and the third does not cover them ... \"lots are drawn\", in the four cases, \"as in a division [of shared property]\" ... The way of drawing lots in the first two is that each of them is valued, and the value of each is written with his name on a separate slip. The slips are mixed so that none can be told from the rest. Then a slip is taken out and opened. The one whose name is found on it is free, and his value is looked at. If it is the size of the dead man's third, one stops there. If it is more, as much of him is free as the third allows. If it is less, another is taken out and treated as the first was, and so on."
+            },
+            {
+              "kind": "book",
+              "book": "al-muwatta",
+              "volume": "2",
+              "page": "774",
+              "url": "https://shamela.ws/book/1699/2069",
+              "quote": "أعتق عبيدا له ستة عند موته فأسهم رسول الله صلى الله عليه وسلم بينهم فأعتق ثلث تلك العبيد قال مالك: وبلغني أنه لم يكن لذلك الرجل مال غيرهم",
+              "quoteTranslation": "[A man in the time of the Messenger of God] freed slaves of his, six, at his death. The Messenger of God, God bless him and grant him peace, drew lots between them and freed a third of those slaves. Malik said: It has reached me that the man had no property but them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            },
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Two of the six, chosen by lot. The other four stay slaves.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "360",
+              "url": "https://shamela.ws/book/12096/396",
+              "quote": "أعتق في مرض موته عبدا لا يملك غيره عتق ثلثه فإن كان عليه دين مستغرق لم يعتق شيء منه ولو أعتق ثلاثة لا يملك غيرهم قيمتهم سواء عتق أحدهم بقرعة ... وإن كانوا فوق ثلاثة وأمكن توزيعهم بالعدد والقيمة كستة قيمتهم سواء جعلوا اثنين اثنين",
+              "quoteTranslation": "If in his last illness he frees a slave and owns nothing else, a third of him is free. If he has a debt that takes up everything, nothing of him is free. If he frees three, owning no others, and their value is equal, one of them is free by lot ... If they are more than three and can be divided by number and by value, such as six of equal value, they are put two by two."
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "70",
+              "url": "https://shamela.ws/book/11315/112",
+              "quote": "الثاني: أن الحرية تجمع في بعض العبيد بالقرعة إذا لم يف الثلث بالجميع للخبر",
+              "quoteTranslation": "The second: that freedom is gathered in some of the slaves by lot, if the third does not cover all of them, because of the report."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "The Shara'i' treats two cases. If a man leaves the freeing of his slaves by will and owns nothing else, a third of them go free by lot. If a dying man frees his only slave on the spot, a third of him is free in the better known view, and he works to pay the heirs for the rest. In the other view he is wholly free.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "230",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1229",
+              "quote": "لو أعتق مملوكه عند الوفاة، منجزا وليس له سواه قيل: عتق كله وقيل: ينعتق ثلثه. ويسعى للورثة في باقي قيمته، وهو أشهر",
+              "quoteTranslation": "If he frees his slave at his death with immediate effect, and has none but him, some say: all of him is free. Some say: a third of him is freed, and he works for the heirs for the rest of his value, and this is better known."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "3",
+              "page": "229",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=3&page=1228",
+              "quote": "إذا أوصى بعتق عبيده، وليس له سواهم، عتق ثلثهم بالقرعة، ولو رتبهم عتق الأول فالأول حتى يستوفى الثلث. وتبطل الوصية فيمن بقي",
+              "quoteTranslation": "If he directs that his slaves be freed, and he has nothing but them, a third of them are free by lot. If he put them in an order, the first is free, then the next, until the third is used up, and the bequest is void for those who are left."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Abu Bakr takes back a gift.** The first caliph had given his daughter 'A'isha a harvest of twenty loads of dates from his land. She had not yet cut and taken them when he lay dying. Had she done so, he told her, they would be hers. \"Today it is the property of heirs\", to be divided by the Book of God.\n\nThe heirs he named were her two brothers and her two sisters. 'A'isha knew of only one sister, Asma'. The other was not yet born: his wife was pregnant, and he thought it would be a girl.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "752",
+          "url": "https://shamela.ws/book/1699/2020",
+          "quote": "إن أبا بكر الصديق كان نحلها جاد عشرين وسقا من ماله بالغابة، فلما حضرته الوفاة قال: والله يا بنية ما من الناس أحد أحب إلي غنى بعدي منك، ولا أعز علي فقرا بعدي منك، وإني كنت نحلتك جاد عشرين وسقا، فلو كنت جددتيه واحتزتيه كان لك. وإنما هو اليوم مال وارث، وإنما هما أخواك، وأختاك، فاقتسموه على كتاب الله، قالت عائشة، فقلت: يا أبت، والله لو كان كذا وكذا لتركته، إنما هي أسماء، فمن الأخرى؟ فقال أبو بكر: ذو بطن بنت خارجة، أراها جارية",
+          "quoteTranslation": "Abu Bakr al-Siddiq had given her a harvest of twenty loads from his property at al-Ghaba. When death came to him he said: \"By God, little daughter, there is nobody whom I would like better to be rich after me than you, and nobody whose poverty after me would be harder on me than yours. I had given you a harvest of twenty loads. If you had cut it and taken it into your possession, it would be yours. But today it is the property of heirs. They are only your two brothers and your two sisters, so divide it by the Book of God.\" 'A'isha said: I said: \"Father, by God, if it were such and such, I would leave it. There is only Asma', so who is the other?\" Abu Bakr said: \"The one in the belly of Bint Kharija. I think it is a girl.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "A man divorces his wife finally in his last illness, without her asking, and dies. Does she still inherit?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes, if he dies during her waiting period, because he meant to cancel her right. If it is over, no.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "2",
+              "page": "251",
+              "url": "https://shamela.ws/book/11820/336",
+              "quote": "وإذ طلق الرجل امرأته في مرض موته طلاقا بائنا فمات وهي في العدة ورثته وإن مات بعد انقضاء العدة فلا ميراث لها ... والزوج قصد إبطاله فيرد عليه قصده بتأخير عمله إلى زمان انقضاء العدة دفعا للضرر عنها",
+              "quoteTranslation": "If a man divorces his wife finally in his last illness and dies while she is in the waiting period, she inherits from him. If he dies after the waiting period has ended, she has no inheritance ... The husband meant to cancel it [the cause of her inheriting], so his intention is turned against him by delaying its effect to the time when the waiting period ends, to keep harm from her."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Yes, whenever he dies of that illness. He does not inherit from her.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "143",
+              "url": "https://shamela.ws/book/11373/169",
+              "quote": "والمطلقة ثلاثا في المرض ترث زوجها إن مات من مرضه ذلك ولا يرثها وكذلك إن كان الطلاق واحدة وقد مات من مرضه ذلك بعد العدة",
+              "quoteTranslation": "The woman divorced three times during the illness inherits from her husband if he dies of that illness of his, and he does not inherit from her. It is the same if the divorce was a single one and he died of that illness of his after the waiting period."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "No, if the divorce was final. In al-Shafi'i's old view she does.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "233",
+              "url": "https://shamela.ws/book/12096/262",
+              "quote": "ويقع في مرض موته ويتوارثان في عدة رجعي لا بائن وفي القدم ترثه",
+              "quoteTranslation": "It takes effect in his last illness. The two inherit from each other in the waiting period of a divorce he can take back, not of a final one. In the old view she inherits from him."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes, if he is suspected of wanting to shut her out. In the Zad she inherits even after the waiting period, as long as she has not remarried. The 'Umda only says that she keeps it during the waiting period. Al-Mardawi calls the rule of the Zad the sound view of the school.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "158",
+              "url": "https://shamela.ws/book/11230/200",
+              "quote": "وإن أبانها في مرض موته المخوف متهما بقصد حرمانها أو علق إبانتها في صحته على مرضه أو على فعل له ففعله في مرضه ونحوه لم يرثها وترثه في العدة وبعدها ما لم تتزوج",
+              "quoteTranslation": "If he divorces her finally in his dangerous last illness, suspected of aiming to shut her out, or in his health made her divorce depend on his illness, or on an act of his that he then did in his illness, or the like, he does not inherit from her, and she inherits from him in the waiting period and after it, as long as she does not marry."
+            },
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "83",
+              "url": "https://shamela.ws/book/11315/142",
+              "quote": "وإن طلق المريض في مرض موته المخوف امرأته طلاقا يتهم فيه لقصد حرمانها عن الميراث لم يسقط ميراثها ما دامت في عدته",
+              "quoteTranslation": "If the sick man in his dangerous last illness divorces his wife in a way in which he is suspected of aiming to shut her out of the inheritance, her inheritance does not fall away as long as she is in her waiting period from him."
+            },
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "7",
+              "page": "356",
+              "url": "https://shamela.ws/book/21609/3397",
+              "quote": "إحداهما: ترثه بعد العدة، ولو كانت غير مدخول بها، ما لم تتزوج. وهو الصحيح من المذهب",
+              "quoteTranslation": "The first of the two [reports]: she inherits from him after the waiting period, even if the marriage with her was not consummated, as long as she does not marry. And this is the sound view of the school."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Yes, if he dies within a year, has not recovered in between, and she has not remarried. If she asked for the divorce, the Shara'i' finds it more fitting that she does not inherit.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "4",
+              "page": "67",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=4&page=1566",
+              "quote": "يكره: للمريض أن يطلق، ولو طلق صح. وهو يرث زوجته، ما دامت في العدة الرجعية. ولا يرثها في البائن، ولا بعد العدة. وترثه هي، سواء كان طلاقها بائنا أو رجعيا، ما بين الطلاق وبين سنة، ما لم تتزوج أو يبرأ من مرضه الذي طلقها فيه ... وفي ثبوت الإرث مع سؤالها الطلاق تردد، أشبهه أنه لا إرث",
+              "quoteTranslation": "It is disliked for the sick man to divorce, and if he divorces, it is valid. He inherits from his wife as long as she is in the waiting period of a divorce he can take back. He does not inherit from her in a final one, nor after the waiting period. She inherits from him, whether her divorce was final or one he can take back, between the divorce and a year, as long as she does not marry or he does not recover from the illness in which he divorced her ... Whether the inheritance is established when she asked for the divorce, there is hesitation; the more fitting is that there is no inheritance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The case behind it.** 'Abd al-Rahman ibn 'Awf, a rich Companion, divorced his wife Tumadir finally while he was ill, and died. 'Uthman, the third caliph, gave her a share all the same. Malik's *Muwatta'* adds that her waiting period was already over. It also has a report, which its teller Rabi'a only says \"reached\" him, that she had asked for the divorce herself, before her husband fell ill.\n\nThe *Mughni* builds the Hanbali rule on this case and says that the Companions knew of it and nobody objected. It also names reports on the other side, from Ibn al-Zubayr's family, from 'Ali and from Ibn 'Awf himself. Its answer: for the last two no such view is established, and the first, if it is sound, came after the agreement. Al-Shafi'i's new view is on that other side.\n\nIts second argument compares him to a killer who wants his inheritance early. Both get the opposite of what they aimed at.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "6",
+          "page": "395",
+          "url": "https://shamela.ws/book/8463/2717",
+          "quote": "أن عثمان - رضي الله عنه - ورث تماضر بنت الأصبغ الكلبية من عبد الرحمن بن عوف، وكان طلقها في مرضه فبتها. واشتهر ذلك في الصحابة فلم ينكر، فكان إجماعا ولم يثبت عن علي ولا عبد الرحمن خلاف في هذا، بل قد روى عروة عن عثمان أنه قال لعبد الرحمن: لئن مت لأورثنها منك. قال: قد علمت ذلك. وما روي عن ابن الزبير إن صح، فهو مسبوق بالإجماع. ولأن هذا قصد قصدا فاسدا في الميراث، فعورض بنقيض قصده، كالقاتل القاصد استعجال الميراث يعاقب بحرمانه",
+          "quoteTranslation": "That 'Uthman, God be pleased with him, let Tumadir bint al-Asbagh of Kalb inherit from 'Abd al-Rahman ibn 'Awf, who had divorced her in his illness, finally. That became widely known among the Companions and was not objected to, so it was a consensus. No disagreement on this is established from 'Ali or 'Abd al-Rahman. Rather, 'Urwa transmitted from 'Uthman that he said to 'Abd al-Rahman: \"If you die, I will let her inherit from you.\" He said: \"I knew that.\" What is transmitted from Ibn al-Zubayr, if it is sound, was preceded by the consensus. And because this man aimed at something corrupt in the inheritance, so he was met with the opposite of what he aimed at, like the killer who aims to hasten the inheritance and is punished by being barred from it."
+        },
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "6",
+          "page": "395",
+          "url": "https://shamela.ws/book/8463/2717",
+          "quote": "وروي عن عتبة بن عبد الله بن الزبير: لا ترث مبتوتة. وروي ذلك عن علي، وعبد الرحمن بن عوف. وهو قول الشافعي الجديد؛ لأنها بائن، فلا ترث، كالبائن في الصحة",
+          "quoteTranslation": "It is transmitted from 'Utba ibn 'Abd Allah ibn al-Zubayr: a woman finally divorced does not inherit. That is transmitted from 'Ali and 'Abd al-Rahman ibn 'Awf. It is al-Shafi'i's new view, because she is finally divorced, so she does not inherit, like one finally divorced in health."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "571",
+          "url": "https://shamela.ws/book/1699/1628",
+          "quote": "طلق امرأته البتة وهو مريض، فورثها عثمان بن عفان منه بعد انقضاء عدتها",
+          "quoteTranslation": "['Abd al-Rahman ibn 'Awf] divorced his wife finally while he was ill, and 'Uthman ibn 'Affan let her inherit from him after her waiting period had ended."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "2",
+          "page": "572",
+          "url": "https://shamela.ws/book/1699/1630",
+          "quote": "بلغني أن امرأة عبد الرحمن بن عوف سألته أن يطلقها، فقال: إذا حضت ثم طهرت فآذنيني، فلم تحض حتى مرض عبد الرحمن بن عوف، فلما طهرت آذنته فطلقها البتة أو تطليقة لم يكن بقي له عليها من الطلاق غيرها، وعبد الرحمن بن عوف يومئذ مريض، فورثها عثمان بن عفان منه بعد انقضاء عدتها",
+          "quoteTranslation": "[Rabi'a:] \"It has reached me that the wife of 'Abd al-Rahman ibn 'Awf asked him to divorce her. He said: 'When you have menstruated and are then pure, let me know.' She did not menstruate until 'Abd al-Rahman ibn 'Awf fell ill. When she was pure she let him know, and he divorced her finally, or with the one divorce that was all he still had left over her. 'Abd al-Rahman ibn 'Awf was ill at that time. 'Uthman ibn 'Affan let her inherit from him after her waiting period had ended.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Marrying in the last illness.** The reverse can happen too: a dying man marries, and his other heirs lose part of their shares. Most jurists treat this marriage like any other, says the *Mughni*, and the two inherit from each other. It names Abu Hanifa and al-Shafi'i. The Maliki *Risala* disagrees: a woman he marries in this illness does not inherit from him, nor he from her. In the better known Maliki view, says al-Dardir, such a marriage is forbidden even if the heirs agree, and it is annulled unless he recovers. If he dies before that, she gets the least of three sums: the agreed dower (his wedding payment to her), the dower usual for a woman like her, or a third of his estate. By another view he may marry if he needs to.\n\nThe *Shara'i'* ties it to consummation. If he dies in that illness before it, the marriage is void, and she gets neither dower nor inheritance.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "143",
+          "url": "https://shamela.ws/book/11373/169",
+          "quote": "ومن تزوج امرأة في مرضه لم ترثه ولا يرثها",
+          "quoteTranslation": "If someone marries a woman in his illness, she does not inherit from him and he does not inherit from her."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "5",
+          "page": "324",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=5&page=2323",
+          "quote": "نكاح المريض مشروط بالدخول، فإن مات في مرضه ولم يدخل، بطل العقد ولا مهر لها ولا ميراث، وهي رواية زرارة عن أحدهما",
+          "quoteTranslation": "The marriage of a sick man is conditional on consummation. If he dies in his illness without having consummated it, the contract is void, and she has no dower and no inheritance. This is the report of Zurara from one of the two [al-Baqir or al-Sadiq]."
+        },
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "6",
+          "page": "392",
+          "url": "https://shamela.ws/book/8463/2714",
+          "quote": "حكم النكاح في المرض والصحة سواء في صحة العقد، وتوريث كل واحد منهما من صاحبه، في قول الجمهور. وبه قال أبو حنيفة، والشافعي",
+          "quoteTranslation": "Marriage in illness and in health is governed by the same rule, that the contract is valid and that each of the two inherits from the other, in the view of the great majority. That is what Abu Hanifa and al-Shafi'i said."
+        },
+        {
+          "kind": "book",
+          "book": "hashiyat-al-dasuqi",
+          "volume": "2",
+          "page": "276",
+          "url": "https://shamela.ws/book/21604/826",
+          "quote": "وهل يمنع) النكاح (مرض أحدهما) أي الزوجين (المخوف) مطلقا (وإن أذن الوارث) الرشيد أو احتاج المريض له لاحتمال موته قبل مورثه وكون الوارث غيره (أو) المنع (إن لم يحتج) المريض للنكاح فإن احتاج لم يمنع، وإن لم يأذن له الوارث (خلاف) أشهره الأول ... وعلى المريض) أي المتزوج في مرضه المخوف إذا مات قبل فسخه (من ثلثه) أي ثلث ماله (الأقل منه) أي من المسمى (ومن صداق المثل) فإن كان الثلث أقل منهما أخذته فقط فتحصل أن عليه الأقل من الثلاثة أشياء الثلث والمسمى وصداق المثل (وعجل بالفسخ) متى عثر عليه، ولو بعد البناء أو حائضا (إلا أن يصح المريض منهما) فلا يفسخ لزوال المانع",
+          "quoteTranslation": "[Khalil with al-Dardir:] \"Does\" \"the\" dangerous \"illness of one of the two\" spouses \"prevent\" marriage without limit, \"even if the heir\" who is of sound judgement \"permits it\", or the sick man needs it, because that heir may die before the one he would inherit from, so that the heir is someone else; \"or\" is it prevented \"if\" the sick man \"does not need\" to marry? If he needs to, it is not prevented, even if the heir does not permit it. \"There is disagreement\"; the better known is the first ... \"The sick man\", that is, the one who married in his dangerous illness, if he dies before it is annulled, \"owes from his third\", that is, the third of his property, \"the lesser of it\", that is, of the agreed dower, \"and of the usual dower\". If the third is less than both, she only takes that. So it comes out that he owes the least of three things: the third, the agreed dower and the usual dower. \"It is annulled at once\", whenever it is found out, even after consummation or while she menstruates, \"unless the sick one of the two recovers\". Then it is not annulled, because what prevented it is gone."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**What to take with you.** A will works inside a third of the estate, and several of the books here advise leaving less than that. When the bequests ask for more than the third, the Sunni books mostly shrink them in proportion and the *Shara'i'* pays them in order. Gifts and divorces in the last illness get special rules, because they can shut out the heirs. Ibn Hazm rejects this for gifts, and the *Shara'i'* reports two views."
+    }
+  ],
+  "terms": [
+    "wasiyya",
+    "marad-al-mawt"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "Al-Kafi is cut from the OpenITI text, with volume and page but without a link, because the online edition could not be reached.",
+      "The Ja'fari position on a bequest of the whole estate without heirs was not found in the pages read and is left out.",
+      "That the Twelver Shia hold that the Prophet appointed 'Ali is said in one sentence without a source here; the lessons on the imamate should be linked.",
+      "The Ja'fari share of the son in the joint bequest of 60 dinars is worked out from the general rule of the Shara'i', which does not give this case.",
+      "The sums (180 and 240 dinars) are the lesson's own examples, worked out from the quoted rules.",
+      "Left for later: acknowledging a debt to an heir on the deathbed, bequests of the use of a thing, bequests for a pilgrimage, and the Zaydi, Ismaili and Ibadi rules beyond what their own lessons say."
+    ]
+  }
+}

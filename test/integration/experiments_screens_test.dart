@@ -3,7 +3,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/cards/deck_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/features/presentation/presentation_prefs.dart';
 import 'package:teaching_islam/features/report/report_service.dart';
 
@@ -148,7 +147,7 @@ void main() {
     expect(find.text('Glass'), findsNothing);
   });
 
-  testWidgets('a tester opens the same lesson as a page and as cards', (
+  testWidgets('a tester switches lessons to steps, and opens one as cards', (
     tester,
   ) async {
     await startApp(tester, profile: (t) => t.muslim = 'no');
@@ -156,28 +155,7 @@ void main() {
     final entry = find.text('Feedback on new options');
     await tester.scrollUntilVisible(entry, 200);
     await tapAndWait(tester, entry);
-    await tapInList(tester, 'How do you like to learn a lesson?');
-
-    await tapAndWait(tester, find.text('Try it').first);
-    final page = tester.widget<LessonScreen>(find.byType(LessonScreen));
-    await tapAndWait(tester, find.byTooltip('Back'));
-
-    await tapAndWait(tester, find.text('Try it').last);
-    final deck = tester.widget<DeckScreen>(find.byType(DeckScreen));
-    expect(deck.lesson.id, page.lesson.id);
-    await tapAndWait(tester, find.byType(CloseButton));
-    expect(find.text('Your opinion'), findsOneWidget);
-  });
-
-  testWidgets('a tester switches lessons to steps from the question', (
-    tester,
-  ) async {
-    await startApp(tester, profile: (t) => t.muslim = 'no');
-    await tapAndWait(tester, find.byTooltip('Settings'));
-    final entry = find.text('Feedback on new options');
-    await tester.scrollUntilVisible(entry, 200);
-    await tapAndWait(tester, entry);
-    final question = find.text('Whole lesson or in short steps?');
+    final question = find.text('How do you like to learn a lesson?');
     await tester.scrollUntilVisible(question, 200);
     await tapAndWait(tester, question);
     // Lessons start whole, so only the other variant offers a switch.
@@ -192,5 +170,11 @@ void main() {
       find.textContaining('Lessons are now shown: In short steps'),
       findsOneWidget,
     );
+
+    // The third way opens one lesson as cards, and comes back here.
+    await tapInList(tester, 'Try it');
+    expect(find.byType(DeckScreen), findsOneWidget);
+    await tapAndWait(tester, find.byType(CloseButton));
+    expect(find.text('Your opinion'), findsOneWidget);
   });
 }
