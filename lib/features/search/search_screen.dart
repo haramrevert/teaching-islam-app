@@ -56,7 +56,7 @@ class _SearchScreenState extends State<SearchScreen> {
           textInputAction: TextInputAction.search,
           style: const TextStyle(fontSize: 17),
           decoration: InputDecoration(
-            hintText: 'Search lessons and words',
+            hintText: 'Lessons and words',
             border: InputBorder.none,
             suffixIcon: _query.isEmpty
                 ? null
@@ -80,7 +80,7 @@ class _SearchScreenState extends State<SearchScreen> {
               padding: EdgeInsets.only(top: 24),
               child: Text(
                 'Type a word in English, in transliteration or in Arabic. '
-                'Spelling does not have to match: wudu, wudhu and وضوء find the same lessons.',
+                'Spelling does not have to match: wudu and wudhu find the same lessons.',
                 style: TextStyle(
                   fontSize: 15,
                   height: 1.5,
@@ -162,16 +162,8 @@ class _SearchScreenState extends State<SearchScreen> {
                                   color: AppColors.of(context).muted,
                                 ),
                               )
-                            else if (h.snippet != null)
-                              Text(
-                                h.snippet!,
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                                style: TextStyle(
-                                  fontSize: 13,
-                                  color: AppColors.of(context).muted,
-                                ),
-                              ),
+                            else
+                              for (final line in h.snippet) _SnippetLine(line),
                           ],
                         ),
                       ),
@@ -182,6 +174,29 @@ class _SearchScreenState extends State<SearchScreen> {
           ],
         ],
       ),
+    );
+  }
+}
+
+/// One line of a preview. Arabic runs from right to left in the Arabic font.
+class _SnippetLine extends StatelessWidget {
+  const _SnippetLine(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    if (isArabic(text)) {
+      return SizedBox(
+        width: double.infinity,
+        child: ArabicText(text, fontSize: 16, height: 1.6),
+      );
+    }
+    return Text(
+      text,
+      maxLines: 2,
+      overflow: TextOverflow.ellipsis,
+      style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
     );
   }
 }
