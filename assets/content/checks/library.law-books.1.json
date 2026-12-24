@@ -1,0 +1,241 @@
+{
+  "lesson": "library.law-books.1",
+  "questions": [
+    {
+      "id": "four-books",
+      "prompt": "For which readers did Ibn Qudama write al-'Umda, according to Ibn Badran?",
+      "options": [
+        "Teachers of other schools",
+        "Those able to weigh all the evidence",
+        "Beginners",
+        "Judges"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The other three books are for more advanced readers, each a step higher.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "al-'Umda for beginners"
+      }
+    },
+    {
+      "id": "muqni",
+      "prompt": "What did Ibn Qudama leave out of al-Muqni'?",
+      "options": [
+        "The reports from Ahmad",
+        "His own name",
+        "Evidence and explanation",
+        "All rulings on prayer"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He left it bare of evidence and explanation, but kept the reports from Ahmad.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "bare of evidence and explanation"
+      }
+    },
+    {
+      "id": "hanafi-order",
+      "prompt": "Two Hanafi opinions are both expressly declared correct. One is in a base text, one in a fatwa collection. Which comes first?",
+      "options": [
+        "The one in the fatwa collection",
+        "The one written most recently",
+        "The longer one",
+        "The one in the base text"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The order is base texts, then commentaries, then fatwa collections.",
+      "ref": {
+        "block": 8,
+        "position": 0,
+        "source": 1,
+        "find": "What is in the base texts comes before"
+      }
+    },
+    {
+      "id": "maliki-root",
+      "prompt": "Which book does Ibn Rushd the grandfather place right after Malik's Muwatta'?",
+      "options": [
+        "The Mudawwana",
+        "Bidayat al-Mujtahid",
+        "Al-Mughni",
+        "Al-Durr al-Mukhtar"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that it comes before the other collections, after the Muwatta'.",
+      "ref": {
+        "block": 8,
+        "position": 1,
+        "source": 0,
+        "find": "after the Muwatta' of Malik"
+      }
+    },
+    {
+      "id": "shafii-two",
+      "prompt": "By al-Haytami's rule, what do Shafi'is follow if al-Rafi'i and al-Nawawi differ?",
+      "options": [
+        "Al-Nawawi",
+        "Whichever is easier",
+        "Al-Rafi'i",
+        "Neither of them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Rafi'i's preference is taken if none is found from al-Nawawi.",
+      "ref": {
+        "block": 8,
+        "position": 2,
+        "source": 0,
+        "find": "it is the author [al-Nawawi]"
+      }
+    },
+    {
+      "id": "twelver-living",
+      "prompt": "What does al-Yazdi say about following a jurist who has died?",
+      "options": [
+        "Only judges may do it",
+        "One may stay with him, but may not begin to follow him",
+        "It is always forbidden",
+        "One may begin at any time"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "That is why the view a lay Twelver relies on is tied to a living jurist.",
+      "ref": {
+        "block": 8,
+        "position": 4,
+        "source": 1,
+        "find": "to begin following one who has died"
+      }
+    },
+    {
+      "id": "hanafi-warning",
+      "prompt": "Which reasons does the Hanafi warning give for not giving fatwas from certain books?",
+      "options": [
+        "It was written by a student",
+        "The book is too short",
+        "It was printed abroad",
+        "It passes on weak opinions"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "A mufti may use such a book only if he knows the source behind the passage.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "weak opinions are transmitted in them"
+      }
+    },
+    {
+      "id": "mudawwana-start",
+      "prompt": "Why did Asad ibn al-Furat put his questions to Ibn al-Qasim and not to Malik?",
+      "options": [
+        "Ibn al-Qasim was his father",
+        "Malik refused to answer",
+        "He could not reach Medina",
+        "Malik had died"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He came to Medina to ask Malik and found that he had died.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "he found that he had died"
+      }
+    },
+    {
+      "id": "mudawwana-own",
+      "prompt": "What did Ibn al-Qasim do when nothing had reached him from Malik on a question?",
+      "options": [
+        "He said so and gave his own opinion",
+        "He wrote it in Malik's name",
+        "He left the page empty",
+        "He sent the question to Iraq"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "His words were: \"What I think about it is such and such.\"",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "What I think about it is such and such"
+      }
+    },
+    {
+      "id": "regions",
+      "prompt": "Which commentary did the scholars of Hadramawt rely on above all?",
+      "options": [
+        "Al-Ramli's Nihaya",
+        "Al-Haytami's Tuhfa",
+        "Ibn 'Abidin's Radd al-Muhtar",
+        "Al-Mardawi's Insaf"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The scholars of Egypt went for al-Ramli's Nihaya.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "above all in his Tuhfa"
+      }
+    },
+    {
+      "id": "hanbali-differ",
+      "prompt": "What does al-Mardawi allow when Hanbali scholars prefer different opinions?",
+      "options": [
+        "Only following the oldest opinion",
+        "Following none of them",
+        "Asking a jurist of another school",
+        "Following any scholar who held one of them"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says that each of them is an imam who can be followed, because the evidence on both sides is strong.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "it is permitted to follow him"
+      }
+    },
+    {
+      "id": "ibn-rushd-source",
+      "prompt": "What does Ibn Rushd say about the opinions he reports from the schools?",
+      "options": [
+        "He heard them all from the founders",
+        "He took most of them from the book al-Istidhkar",
+        "No one may change a word",
+        "Readers may correct his errors"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "This is a reason to look up a school's view in its own books.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "I have relied on the book al-Istidhkar"
+      }
+    }
+  ]
+}

@@ -6,14 +6,433 @@
   "order": 1,
   "stage": "specialist",
   "title": "Musnad, sunan and sahih",
-  "summary": "Part of “Kinds of collections” in Hadith collections.",
+  "summary": "How the kinds of hadith collection differ: by topic, by Companion, by teacher, or by the standard their authors set. With one hadith followed through several books.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "A footnote may send you to \"the *Musnad* of Ahmad\", \"the *Sunan* of Abu Dawud\" or \"the *Sahih* of Muslim\". The first word is more than a name. It usually tells you how the book is arranged and what its author was trying to collect. If you know that, you know how to find a hadith in it and what the bare mention of the book does and does not prove."
+    },
+    {
+      "type": "text",
+      "markdown": "**Two ways to arrange hadith.** Al-Khatib al-Baghdadi (d. 463 AH) wrote a handbook for students of hadith. He names two basic plans:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jami-li-akhlaq-al-rawi",
+          "volume": "2",
+          "page": "284",
+          "url": "https://shamela.ws/book/13012/2151",
+          "quote": "من العلماء من يختار تصنيف السنن وتخريجها على الأحكام وطريقة الفقه، ومنهم من يختار تخريجها على المسند وضم أحاديث كل واحد من الصحابة بعضها إلى بعض",
+          "quoteTranslation": "Some scholars choose to compile the *sunan* and to present them by rulings and in the manner of law. Others choose to present them as a *musnad*, joining the hadith of each one of the Companions together."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So one plan asks *what is this hadith about?* and the other asks *which Companion passed it on?* Watch what happens to one famous hadith, \"actions are by intentions\", in books of both kinds."
+    },
+    {
+      "type": "text",
+      "markdown": "**By topic.** Abu Dawud (d. 275 AH) places it in his book on divorce, in a chapter on expressions that may or may not mean divorce, depending on the intention:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sunan-abi-dawud",
+          "volume": "2",
+          "page": "262",
+          "url": "https://shamela.ws/book/1726/2937",
+          "quote": "باب فيما عني به الطلاق والنيات",
+          "quoteTranslation": "Chapter: on what is meant as divorce, and intentions."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "2201",
+          "url": "https://shamela.ws/book/1726/2938",
+          "quote": "سمعت عمر بن الخطاب يقول: قال رسول الله صلى الله عليه وسلم: «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى",
+          "quoteTranslation": "I heard 'Umar ibn al-Khattab say: The Messenger of God (God bless him and grant him peace) said: \"Actions are by intentions, and each person has what he intended.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**By Companion.** Ahmad ibn Hanbal (d. 241 AH) places it among the hadith that go back through 'Umar. Its neighbours have nothing to do with intention. The one just before it is about the pilgrimage:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "musnad-ahmad",
+          "volume": "1",
+          "page": "303",
+          "url": "https://shamela.ws/book/25794/279",
+          "quote": "تابعوا بين الحج والعمرة، فإن متابعة بينهما ينفيان الفقر والذنوب ... سمعت عمر يقول: سمعت رسول الله صلى الله عليه وسلم يقول: إنما الأعمال بالنية، ولكل امرئ ما نوى",
+          "quoteTranslation": "[No. 167, from 'Umar, who traces it to the Prophet:] \"Do the hajj and the 'umra [the lesser pilgrimage] one after the other, for doing one after the other drives away poverty and sins ...\" [No. 168:] I heard 'Umar say: I heard the Messenger of God (God bless him and grant him peace) say: \"Actions are by intention, and each person has what he intended.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُسْنَد",
+        "transliteration": "musnad",
+        "translation": "a collection arranged by the Companion who passed each hadith on"
+      },
+      "terms": [
+        "musnad"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Musnad.** Al-Kattani (d. 1345 AH) wrote a guide that sorts the hadith books by kind. He notes that a musnad takes in hadith of every grade:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-mustatrafa",
+          "page": "60",
+          "url": "https://shamela.ws/book/7636/65",
+          "quote": "وهي الكتب التي موضوعها جعل حديث كل صحابي على حدة صحيحا كان أو حسنا أو ضعيفا",
+          "quoteTranslation": "These are the books whose subject is to set the hadith of each Companion apart, whether they are sound, fair or weak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "For Ibn al-Salah (d. 643 AH) this is why the musnads, great as their authors were, rank below books arranged by topic:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "38",
+          "url": "https://shamela.ws/book/22870/35",
+          "quote": "فهذه عادتهم فيها أن يخرجوا في مسند كل صحابي ما رووه من حديثه، غير متقيدين بأن يكون حديثا محتجا به. فلهذا تأخرت مرتبتها - وإن جلت لجلالة مؤلفيها - عن مرتبة الكتب الخمسة وما التحق بها من الكتب المصنفة على الأبواب",
+          "quoteTranslation": "Their custom in them is to present in the *musnad* of each Companion whatever they have narrated of his hadith, without limiting themselves to hadith that can be used as proof. For this reason their rank, although they are great because of the greatness of their authors, comes after the rank of the five books and the books compiled by chapters that are joined to them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The best-known musnad** is Ahmad's. Al-Suyuti (d. 911 AH) passes on a report that Ahmad was asked about a hadith and answered:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "188",
+          "url": "https://shamela.ws/book/9329/166",
+          "quote": "فقال: انظروه فإن كان في المسند وإلا فليس بحجة",
+          "quoteTranslation": "He said: \"Look for it. If it is in the *Musnad*, [good]; and if not, it is no proof.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Some took this to mean that everything in the *Musnad* is a proof. Al-'Iraqi reads it only as saying that what is missing from it is no proof. Even so, he adds, some sound hadith of the two *Sahihs* are missing from it. The question came to a head over a harder claim: does the *Musnad* contain fabricated hadith? Two hadith scholars, al-'Iraqi and Ibn Hajar (d. 852 AH), answered differently:"
+    },
+    {
+      "type": "positions",
+      "question": "Are there fabricated hadith in Ahmad's Musnad?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-'Iraqi"
+            }
+          ],
+          "position": "Yes, some. That weak hadith are in it is certain, and there are fabricated ones too, which he gathered in a booklet. He says the same of what Ahmad's son added to the book.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "188",
+              "url": "https://shamela.ws/book/9329/166",
+              "quote": "وأما وجود الضعيف فيه فهو محقق، بل فيه أحاديث موضوعة جمعتها في جزء، ولعبد الله ابنه فيه زيادات فيها الضعيف والموضوع",
+              "quoteTranslation": "As for the presence of weak ones in it, that is established. Indeed there are fabricated hadith in it, which I have gathered in a booklet (*juz'*). And his son 'Abd Allah has additions in it, among which are weak and fabricated ones."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Hajar"
+            }
+          ],
+          "position": "He answered the charge hadith by hadith in a book of his own. In another work he allows that three or four hadith in it have no basis. He explains one of them as a hadith that Ahmad had ordered to be struck out and that was left in by oversight.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "188",
+              "url": "https://shamela.ws/book/9329/166",
+              "quote": "فقد ذكرت في هذه الأوراق ما حضرني من الكلام على الأحاديث التي زعم بعض أهل الحديث أنها موضوعة، وهي في مسند أحمد ذبا عن هذا التصنيف العظيم",
+              "quoteTranslation": "In these pages I have set down what came to my mind in discussing the hadith which some hadith scholars claimed to be fabricated while they are in Ahmad's *Musnad*, in defence of this great work."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "188–189",
+              "url": "https://shamela.ws/book/9329/166",
+              "quote": "ليس في المسند ... حديث لا أصل له إلا ثلاثة أحاديث أو أربعة، منها حديث عبد الرحمن بن عوف، أنه يدخل الجنة زحفا، قال: والاعتذار عنه أنه مما أمر أحمد بالضرب عليه فترك سهوا، أو ضرب وكتب من تحت الضرب",
+              "quoteTranslation": "There is not in the *Musnad* ... a hadith without a basis, except three or four hadith. Among them is the hadith of 'Abd al-Rahman ibn 'Awf, that he enters the Garden crawling. He said: The excuse for it is that it is among those which Ahmad ordered to be struck out, and it was left by oversight, or it was struck out and then copied from beneath the stroke."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Sunan.** These books follow the order of a law book. Al-Kattani adds a detail: they are for what goes back to the Prophet, and not for sayings that stop at a Companion. (A saying that stops at a Companion is called *mawquf*.) This matches what Abu Dawud wrote to the people of Mecca, as you saw in the lesson on the Six Books: rulings only.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-mustatrafa",
+          "page": "32",
+          "url": "https://shamela.ws/book/7636/34",
+          "quote": "وهي في اصطلاحهم الكتب المرتبة على الأبواب الفقهية من الإيمان والطهارة والصلاة والزكاة إلى آخرها وليس فيها شيء من الموقوف",
+          "quoteTranslation": "In their usage these are the books arranged by the chapters of law, from faith, purity, prayer and alms to the end, and there is nothing *mawquf* in them."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "جَامِع",
+        "transliteration": "jāmiʿ",
+        "translation": "gathering, comprehensive; a collection on all the main subjects"
+      },
+      "terms": [
+        "jami-hadith"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Jami'.** A *jami'* covers what a *sunan* leaves out. Al-Bukhari called his own book the *Jami'*. Al-Kattani lists what belongs in one:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-mustatrafa",
+          "page": "42",
+          "url": "https://shamela.ws/book/7636/45",
+          "quote": "والجامع عندهم ما يوجد فيه من الحديث جميع الأنواع المحتاج إليها من العقائد والأحكام والرقاق وآداب الأكل والشرب والسفر والمقام وما يتعلق بالتفسير والتاريخ والسير والفتن والمناقب والمثالب",
+          "quoteTranslation": "A *jami'*, for them, is one in which hadith of all the needed kinds are found: beliefs, rulings, what softens the heart, the manners of eating and drinking, of travelling and staying at home, what has to do with explaining the Quran, history and the Prophet's life, the trials [of the end times], and people's virtues and faults."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Sahih.** This word speaks about the standard, not the arrangement. Besides al-Bukhari and Muslim, others set themselves the same aim, such as Ibn Khuzayma (d. 311 AH) and Ibn Hibban (d. 354). Ibn Hibban's book shows that a *sahih* need not follow either of the two usual plans:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-mustatrafa",
+          "page": "20",
+          "url": "https://shamela.ws/book/7636/21",
+          "quote": "وترتيبه مخترع ليس على الأبواب ولا على المسانيد والكشف منه عسر جدا",
+          "quoteTranslation": "Its arrangement is his own invention, neither by chapters nor by *musnads*, and looking things up in it is very hard."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُسْتَدْرَك",
+        "transliteration": "mustadrak",
+        "translation": "something added to make good what was left out"
+      },
+      "terms": [
+        "mustadrak"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Mustadrak.** Al-Bukhari and Muslim did not claim to have collected every sound hadith. Al-Hakim (d. 405 AH) starts from that point and explains why he wrote his *Mustadrak*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustadrak",
+          "url": "https://shamela.ws/book/2266/1",
+          "quote": "ولم يحكما ولا واحد منهما أنه لم يصح من الحديث غير ما أخرجه ... وأنا أستعين الله على إخراج أحاديث رواتها ثقات، قد احتج بمثلها الشيخان رضي الله عنهما أو أحدهما",
+          "quoteTranslation": "Neither of them ruled that no hadith is sound except those he included ... I ask God's help in presenting hadith whose narrators are reliable, the like of whom the two masters (God be pleased with them), or one of them, used as proof."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Did he succeed?** Critics found him lenient. Al-Malini even claimed that not a single hadith in it meets the standard of al-Bukhari and Muslim. Al-Kattani passes on the answer of al-Dhahabi (d. 748 AH), who abridged the book, with his estimate of what is in it. Some explain the leniency by al-Hakim's old age, or by his never having finished revising the book. In its first fifth there is very little of it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-mustatrafa",
+          "page": "22",
+          "url": "https://shamela.ws/book/7636/23",
+          "quote": "وزعم أبو سعد الماليني أنه ليس فيه حديث على شرطهما ورده الذهبي: بأنه غلو وإسراف بل فيه جملة وافرة على شرطهما وأخرى كبيرة على شرط أحدهما ولعل مجموع ذلك نحو نصف الكتاب وفيه نحو الربع مما صح سنده وإن كان فيه علة وما بقي وهو نحو الربع فهو مناكير وواهيات لا تصح وفي بعض ذلك موضوعات ويقال: أن السبب في التساهل الواقع فيه أنه صنفه أواخر عمره وقد حصلت له غفلة وتغير أو أنه لم يتيسر له تحريره وتنقيحه ويدل له أن تساهله في قدر الخمس الأول منه قليل جدا بالنسبة لباقيه",
+          "quoteTranslation": "Abu Sa'd al-Malini claimed that there is no hadith in it that meets the standard of the two. Al-Dhahabi rejected this as exaggeration and excess. Rather, there is a good number in it that meets the standard of both, and another large number that meets the standard of one of them. Together that may be about half the book. About a quarter has a chain that is sound, though there is a flaw in it. What remains, about a quarter, is rejected and worthless reports that are not sound, and among some of that are fabricated ones. It is said that the reason for the leniency found in it is that he composed it at the end of his life, when some inattention and change had come over him, or that he was not able to revise and correct it. This is pointed to by the fact that his leniency in about the first fifth of it is very small compared with the rest."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "When a book says \"al-Hakim judged it sound\", this is one scholar's judgement, and others checked it again. The printed edition used here puts al-Dhahabi's notes under each hadith."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُوَطَّأ",
+        "transliteration": "muwaṭṭaʾ",
+        "translation": "made smooth, prepared; the title of Malik's book"
+      },
+      "terms": [
+        "muwatta"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Muwatta'.** Malik ibn Anas (d. 179 AH) wrote earlier than the authors of the musnads, whose first books Ibn Hajar places around the year 200. He describes the mix in Malik's book:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "page": "6",
+          "url": "https://shamela.ws/book/1673/4",
+          "quote": "فصنف الإمام مالك الموطأ وتوخى فيه القوي من حديث أهل الحجاز ومزجه بأقوال الصحابة وفتاوى التابعين ومن بعدهم",
+          "quoteTranslation": "The imam Malik compiled the *Muwatta'*. He aimed in it at the strong hadith of the people of the Hijaz [the region of Mecca and Medina], and mixed it with the sayings of the Companions and the legal opinions of the Successors and those after them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A short entry shows it. No saying of the Prophet stands in this entry: there is a Companion's ruling, and then Malik's own note:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwatta",
+          "volume": "1",
+          "page": "119",
+          "url": "https://shamela.ws/book/1699/339",
+          "quote": "أن عبد الله بن عمر كان يقول: «صلاة الليل والنهار مثنى مثنى، يسلم من كل ركعتين» قال مالك: «وهو الأمر عندنا",
+          "quoteTranslation": "['Abd Allah ibn 'Umar used to say:] \"The prayer of the night and the day is two by two; one gives the closing greeting after every two units.\" Malik said: \"That is the practice with us.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُعْجَم",
+        "transliteration": "muʿjam",
+        "translation": "a collection set out as an alphabetical list"
+      },
+      "terms": [
+        "mujam"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Mu'jam.** Here the plan is a list of names, usually in alphabetical order. Al-Tabarani (d. 360 AH) wrote three. The large one lists the Companions. The small one lists his own teachers, with one hadith from each:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mujam-al-kabir",
+          "volume": "1",
+          "page": "51",
+          "url": "https://shamela.ws/book/1733/1",
+          "quote": "هذا الكتاب ألفناه جامعا لعدد ما انتهى إلينا ممن روى عن رسول الله صلى الله عليه وسلم من الرجال والنساء، على حروف ألف ب ت ث",
+          "quoteTranslation": "We composed this book to gather the number of those men and women who have come down to us as narrating from the Messenger of God (God bless him and grant him peace), by the letters *alif, ba, ta, tha*."
+        },
+        {
+          "kind": "book",
+          "book": "al-mujam-al-saghir",
+          "volume": "1",
+          "page": "1",
+          "url": "https://shamela.ws/book/13068/1",
+          "quote": "هذا أول كتاب فوائد مشايخي الذين كتبت عنهم بالأمصار، خرجت عن كل واحد منهم حديثا واحدا وجعلت أسماءهم على حروف المعجم",
+          "quoteTranslation": "This is the beginning of the book of the choice hadith of my teachers from whom I wrote in the various cities. I have presented one hadith from each of them, and have set their names in the order of the alphabet."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "جُزْء",
+        "transliteration": "juzʾ",
+        "translation": "part; a small booklet of hadith on one narrator or one question"
+      },
+      "terms": [
+        "juz-hadith"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Juz'.** This is the small format. (The same word is used for one of the thirty parts of the Quran.) Al-Kattani lists collections of forty hadith together with these booklets:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-mustatrafa",
+          "page": "86",
+          "url": "https://shamela.ws/book/7636/96",
+          "quote": "والجزء عندهم تأليف الأحاديث المروية عن رجل واحد من الصحابة أو من بعدهم وقد يختارون من المطالب المذكورة في صفة الجامع مطلبا جزئيا يصنفون فيه مبسوطا",
+          "quoteTranslation": "A *juz'*, for them, is the gathering of the hadith that are narrated from one man, whether of the Companions or of those after them. Or they may choose, from the subjects mentioned in describing the *jami'*, one particular subject, on which they compile at length."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where a beginner meets which kind.** Many learners start with a collection of forty, and the best known is al-Nawawi's (d. 676 AH). Its first hadith is the one about intentions. Al-Nawawi says how he chose, and why you will see no chains in it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-arbaun-al-nawawiyya",
+          "page": "44–45",
+          "url": "https://shamela.ws/book/12836/10",
+          "quote": "ثم ألتزم في هذه الأربعين أن تكون صحيحة، ومعظمها في صحيحي البخاري ومسلم ... وأذكرها محذوفة الأسانيد، ليسهل حفظها، ويعم الانتفاع بها إن شاء الله تعالى",
+          "quoteTranslation": "I hold myself, in these forty, to their being sound, and most of them are in the *Sahihs* of al-Bukhari and Muslim ... I mention them with the chains left out, so that they are easy to learn by heart and the benefit from them is general, if God Most High wills."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "After that, the usual meetings look like this:\n\n- **sahih** and **jami'**: notes to almost any Sunni text\n- **sunan**: when you look up the evidence for a ruling\n- **muwatta'**: when you read about the Maliki school or early Medina\n- **musnad**, **mustadrak**, **mu'jam** and **juz'**: mostly in notes, where a scholar has gathered every place a hadith appears"
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "A title can mislead. Al-Darimi's book is often called a *Musnad*, but it is arranged by chapters. Al-'Iraqi explains that the name was used because its hadith are *musnad* in the other sense, that is, given with their chains. He adds that many in it have a broken chain all the same.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tadrib-al-rawi",
+          "volume": "1",
+          "page": "189–190",
+          "url": "https://shamela.ws/book/9329/167",
+          "quote": "ومسند الدارمي ليس بمسند بل هو مرتب على ... الأبواب ... اشتهر تسميته بالمسند كما سمى البخاري كتابه بالمسند لكون أحاديثه مسندة، قال: إلا أن فيه المرسل والمعضل والمنقطع والمقطوع كثيرا",
+          "quoteTranslation": "Al-Darimi's *Musnad* is not a *musnad*; rather it is arranged by ... chapters ... [Al-'Iraqi said:] It became well known under the name *Musnad*, just as al-Bukhari called his book a *musnad*, because its hadith are given with chains (*musnada*). He said: But there is much in it whose chain lacks a Companion, or two or more men in a row, or is broken elsewhere, or that stops at a Successor."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** *Sunan* and *jami'* are arranged by topic, a *musnad* by Companion, a *mu'jam* by a list of names. *Sahih* and *mustadrak* say something about the standard the author aimed at. \"It is in the *Musnad*\" or \"it is in a *mu'jam*\" tells you where a hadith is found, and you still have to ask how it was graded. The next step is therefore the grades themselves."
     }
   ],
+  "terms": [
+    "musnad",
+    "jami-hadith",
+    "muwatta",
+    "mujam",
+    "mustadrak",
+    "juz-hadith"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The list of where a beginner meets each kind is a teaching summary without its own quote.",
+      "Al-'Iraqi, Ibn Hajar on the Musnad, and the report about Ahmad's answer are quoted as al-Suyuti passes them on in Tadrib al-Rawi, not from their own books.",
+      "Al-Dhahabi's estimate of the Mustadrak is quoted through al-Kattani, not from al-Dhahabi's own book.",
+      "The lesson covers Sunni kinds of collection. Twelver, Zaydi and Ibadi collections that carry the title musnad are not treated yet."
+    ]
   }
 }
