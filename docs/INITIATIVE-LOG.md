@@ -10,7 +10,8 @@ Newest first. The owner can reverse any of these.
 - Owner asked for more content in the lessons. The placeholders came first, because a learner on My path ran into them.
 - Judgment calls: hard rulings (stoning, amputation, killing apostates, slaves as property, women's status) are quoted
   whole with their book, and early reports that differ stand beside the usual ruling with the books' replies.
-  "Hudud, qisas and ta'zir" has 36 blocks, more than the usual 30, because its parts depend on each other. Twelver books that are
+  The lesson on punishments was split in two because it was long; every exception stays beside its rule.
+  Twelver books that are
   not on a page-by-page site are quoted from digital copies, without a link, and each lesson says so.
 ### Classical Arabic path, stage 1
 - Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
