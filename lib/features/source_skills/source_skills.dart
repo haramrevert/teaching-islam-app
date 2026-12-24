@@ -70,7 +70,7 @@ class SourceSkills {
         _collect(n, lessonId);
       }
     } else if (node is Map) {
-      if (content.books[node['book']] case final book?) {
+      if (content.books[node['book']] case final book? when plainAuthor(book)) {
         _books.putIfAbsent(book, () => lessonId);
       }
       for (final n in node.values) {
@@ -78,6 +78,17 @@ class SourceSkills {
       }
     }
   }
+
+  /// Whether a book's record gives one writer and nothing else. Many say more, such as
+  /// "attributed to Abu Hanifa" or "Ibn Hisham, from Ibn Ishaq (d. 151 AH)". Asked as a name,
+  /// that would state as a fact what is disputed, or give one man the other's year of death.
+  static bool plainAuthor(Book book) => !_note.hasMatch(book.author);
+
+  static final _note = RegExp(
+    r'\d|\b(attributed|abridged|from|on|with|by|and|ed|eds|editor|compiler|collected|'
+    r'transmitted|printed|passed)\b',
+    caseSensitive: false,
+  );
 
   /// A round of questions for [skill], or an empty list when there are too few for one.
   List<Question> round(SourceSkill skill) {
@@ -197,11 +208,16 @@ class SourceSkills {
       }
       // Some books spell the same writer's name differently, so writers are told apart by
       // the year they died; without a year nobody can be sure, and they are not offered.
+      // Two scholars can have written books with the same title. The other one would be a
+      // right answer too, so he is not offered, even when a different book names him.
+      final wroteIt = {
+        for (final b in content.books.values)
+          if (b.title == book.title) b.died,
+      };
       final writers = [
         ...{
           for (final b in books)
-            if (b.died != null && b.died != book.died && b.title != book.title)
-              b.died: b.author,
+            if (b.died != null && !wroteIt.contains(b.died)) b.died: b.author,
         }.values,
       ]..shuffle(_random);
       if (book.died != null &&
