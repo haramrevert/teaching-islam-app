@@ -1,0 +1,796 @@
+{
+  "kind": "lesson",
+  "id": "hadith-collections.money.1",
+  "section": "hadith-collections",
+  "module": "money",
+  "order": 1,
+  "stage": "sources",
+  "title": "Work, trade and debt in the hadith",
+  "summary": "A bundle of firewood, wet grain, a dead man's three dinars and a caravan of seven hundred camels: what the hadith say about earning, cheating, debt, hoarding and wealth, and which famous lines have critics.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "A rope and a bundle of firewood, wet grain under dry grain, a dead man with three dinars of debt. The hadith collections talk about money through small scenes like these. Lawyers later built rules on them, and preachers used them to praise poverty or to defend wealth. This lesson reads the scenes, says who doubted which report, and shows where the reports pull in different directions.\n\nThree people are worth remembering. **Hakim ibn Hizam** was a Companion (someone who knew the Prophet) who stopped taking gifts. **'Abd al-Rahman ibn 'Awf** was a Companion who became very rich. **Al-Nawawi** (d. 676 AH) was a Shafi'i scholar who explained Muslim's collection."
+    },
+    {
+      "type": "text",
+      "markdown": "**Work with your hands.** Two sayings in al-Bukhari's collection set the tone. The first names David, a prophet and king. The second compares the hardest small job with begging:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2072",
+          "url": "https://shamela.ws/book/1681/3298",
+          "quote": "ما أكل أحد طعاما قط، خيرا من أن يأكل من عمل يده، وإن نبي الله داود عليه السلام كان يأكل من عمل يده",
+          "quoteTranslation": "\"No one has ever eaten food better than eating from the work of his own hand. And God's prophet David, peace be upon him, used to eat from the work of his own hand.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1471",
+          "url": "https://shamela.ws/book/1681/2369",
+          "quote": "لأن يأخذ أحدكم حبله، فيأتي بحزمة الحطب على ظهره فيبيعها، فيكف الله بها وجهه، خير له من أن يسأل الناس، أعطوه أو منعوه",
+          "quoteTranslation": "\"That one of you takes his rope, brings a bundle of firewood on his back and sells it, so that God protects his face by it, is better for him than asking people, whether they give to him or refuse him.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ",
+        "transliteration": "khayran min an yaʾkula min ʿamali yadih",
+        "translation": "better than eating from the work of his own hand"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "**The face without flesh.** Ibn 'Umar, a son of the second caliph, reports a threat to people who beg. Al-Nawawi passes on two ways to read it from al-Qadi 'Iyad, a Maliki judge (d. 544 AH), and says whom it is about:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1474",
+          "url": "https://shamela.ws/book/1681/2374",
+          "quote": "ما يزال الرجل يسأل الناس، حتى يأتي يوم القيامة ليس في وجهه مزعة لحم",
+          "quoteTranslation": "\"A man goes on asking people until he comes on the Day of Resurrection without a scrap of flesh on his face.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "7",
+          "page": "130",
+          "url": "https://shamela.ws/book/1711/1541",
+          "quote": "قيل معناه يأتي يوم القيامة ذليلا ساقطا لا وجه له عند الله وقيل هو على ظاهره فيحشر ووجهه عظم لا لحم عليه عقوبة له وعلامة له بذنبه حين طلب وسأل بوجهه كما جاءت الأحاديث الأخر بالعقوبات في الأعضاء التي كانت بها المعاصي وهذا فيمن سأل لغير ضرورة سؤالا منهيا عنه وأكثر منه كما في الرواية الأخرى من سأل تكثرا",
+          "quoteTranslation": "It is said that it means: he comes on the Day of Resurrection low and fallen, with no standing before God. It is also said that it is meant as it stands. He is raised with a face of bone without flesh, as a punishment for him and a mark of his sin, when he sought and asked with his face, as other hadiths tell of punishments in the limbs in which the sins were done. This is about one who asks without necessity, in a way that is forbidden, and does it much, as in the other version: \"whoever asks to pile up more\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"Green and sweet.\"** Hakim ibn Hizam asked the Prophet for money three times and got it three times. Then he was told something that he kept to for life. Abu Bakr and 'Umar, the first two caliphs, both offered him his share later:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1472",
+          "url": "https://shamela.ws/book/1681/2370",
+          "quote": "سألت رسول الله صلى الله عليه وسلم فأعطاني، ثم سألته فأعطاني، ثم سألته فأعطاني، ثم قال: يا حكيم، إن هذا المال خضرة حلوة، فمن أخذه بسخاوة نفس بورك له فيه، ومن أخذه بإشراف نفس لم يبارك له فيه، كالذي يأكل ولا يشبع، اليد العليا خير من اليد السفلى. قال حكيم: فقلت: يا رسول الله، والذي بعثك بالحق، لا أرزأ أحدا بعدك شيئا حتى أفارق الدنيا. فكان أبو بكر رضي الله عنه يدعو حكيما إلى العطاء فيأبى أن يقبله منه، ثم إن عمر رضي الله عنه دعاه ليعطيه فأبى أن يقبل منه شيئا، فقال عمر: إني أشهدكم يا معشر المسلمين على حكيم، أني أعرض عليه حقه من هذا الفيء، فيأبى أن يأخذه",
+          "quoteTranslation": "\"I asked the Messenger of God, God bless him and grant him peace, and he gave to me. Then I asked him and he gave to me. Then I asked him and he gave to me. Then he said: 'Hakim, this wealth is green and sweet. Whoever takes it with a generous soul is blessed in it. Whoever takes it with a greedy soul is not blessed in it, and he is like one who eats and is not filled. The upper hand is better than the lower hand.'\" Hakim said: \"I said: 'Messenger of God, by Him who sent you with the truth, I will take nothing from anyone after you until I leave this world.'\" Abu Bakr used to call Hakim to give him his payment, and he refused to accept it from him. Then 'Umar called him to give it to him, and he refused to accept anything from him. 'Umar said: \"I call you to witness, Muslims, about Hakim: I offer him his right from this public income, and he refuses to take it.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When may one ask?** Qabisa, another Companion, had promised to pay a debt so that a quarrel would end. He is promised help from the *sadaqa*, the money given for the needy. Then he hears the rule:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1044",
+          "url": "https://shamela.ws/book/1727/2338",
+          "quote": "يا قبيصة! إن المسألة لا تحل إلا لأحد ثلاثة: رجل تحمل حمالة فحلت له المسألة حتى يصيبها ثم يمسك. ورجل أصابته جائحة اجتاحت ماله فحلت له المسألة حتى يصيب قواما من عيش (أو قال سدادا من عيش). ورجل أصابته فاقة حتى يقوم ثلاثة من ذوي الحجا من قومه: لقد أصابت فلانا فاقة. فحلت له المسألة. حتى يصيب قواما من عيش (أو قال سدادا من عيش) فما سواهن من المسألة، ياقبيصة! سحتا يأكلها صاحبها سحتا",
+          "quoteTranslation": "\"Qabisa! Asking is only lawful for one of three. A man who has taken on a payment [for others]: asking is lawful for him until he has got it, and then he stops. A man who was struck by a disaster that swept away his property: asking is lawful for him until he has got enough to live on. And a man struck by need, so that three sensible people of his tribe stand up and say: 'Need has struck so-and-so.' Asking is lawful for him until he has got enough to live on. Any asking other than these, Qabisa, is ill-gotten, and the one who does it eats it as ill-gotten goods.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 83,
+      "ayah": "1",
+      "comment": "A whole chapter of the Quran is named after people who cheat with weights: \"Woe to the defrauders\". The next two verses describe them. They take full measure for themselves and give others less."
+    },
+    {
+      "type": "text",
+      "markdown": "**The wet grain.** Abu Hurayra, a Companion who passed on very many hadiths, tells of a check at a food stall. **Daily life in Medina** has the scene too. Some versions end \"is not of us\" instead of \"not of me\":",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "102",
+          "url": "https://shamela.ws/book/1727/245",
+          "quote": "مر على صبرة طعام. فأدخل يده فيها. فنالت أصابعه بللا. فقال ما هذا يا صاحب الطعام؟ قال: أصابته السماء. يا رسول الله! قال أفلا جعلته فوق الطعام كي يراه الناس؟ من غش فليس مني",
+          "quoteTranslation": "[The Messenger of God] passed a heap of food. He put his hand into it, and his fingers touched something wet. He said: \"What is this, owner of the food?\" He said: \"The sky struck it, Messenger of God [it was rained on].\" He said: \"Why did you not put it on top of the food, so that people could see it? Whoever cheats is not of me.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What does \"not of me\" mean?** In the chapter before, al-Nawawi explains the same kind of threat for one who takes up arms against Muslims. He first gives the Sunni rule: such a man is a sinner and no unbeliever, unless he holds the act to be lawful. Then come two readings of the words, and a warning by Sufyan ibn 'Uyayna (d. 198 AH), a scholar of Mecca:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "2",
+          "page": "108",
+          "url": "https://shamela.ws/book/1711/352",
+          "quote": "من حمل السلاح على المسلمين بغير حق ولا تأويل ولم يستحله فهو عاص ولا يكفر بذلك فإن استحله كفر ... فقيل هو محمول على المستحل بغير تأويل فيكفر ويخرج من الملة وقيل معناه ليس على سيرتنا الكاملة وهدينا وكان سفيان بن عيينة رحمه الله يكره قول من يفسره بليس على هدينا ويقول بئس هذا القول يعني بل يمسك عن تأويله ليكون أوقع في النفوس وأبلغ في الزجر",
+          "quoteTranslation": "Whoever takes up arms against the Muslims without right and without an interpretation [that excuses him], and does not hold it to be lawful, is a sinner and does not become an unbeliever by it. If he holds it to be lawful, he becomes an unbeliever ... It is said that it is about one who holds it to be lawful, without an interpretation [that excuses him]. He becomes an unbeliever and leaves the religion. It is also said that it means: he is not on our complete way of life and our guidance. Sufyan ibn 'Uyayna, God have mercy on him, disliked the words of those who explain it as \"he is not on our guidance\", and he would say: \"What bad words these are!\" He meant that one should hold back from interpreting it, so that it strikes the souls more deeply and deters more strongly."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Oaths and easy sellers.** A trader who swears by God sells more. Abu Hurayra reports what that costs him. Jabir, a Companion from Medina, passes on a blessing for another kind of trader:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2087",
+          "url": "https://shamela.ws/book/1681/3324",
+          "quote": "الحلف منفقة للسلعة، ممحقة للبركة",
+          "quoteTranslation": "\"Swearing sells the goods and wipes out the blessing.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2076",
+          "url": "https://shamela.ws/book/1681/3303",
+          "quote": "رحم الله رجلا، سمحا إذا باع، وإذا اشترى، وإذا اقتضى",
+          "quoteTranslation": "\"God have mercy on a man who is easy when he sells, when he buys, and when he asks for what he is owed.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The worker's pay.** In the first report God himself takes three people to court. The second is the most quoted sentence on wages. It stands in the collection of Ibn Majah:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2227",
+          "url": "https://shamela.ws/book/1681/3538",
+          "quote": "ثلاثة أنا خصمهم يوم القيامة: رجل أعطى بي ثم غدر، ورجل باع حرا فأكل ثمنه، ورجل استأجر أجيرا فاستوفى منه ولم يعط أجره",
+          "quoteTranslation": "\"There are three whose opponent I am on the Day of Resurrection: a man who gave his word in My name and then broke it, a man who sold a free person and consumed the price, and a man who hired a worker, had the full work from him and did not give him his pay.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "2443",
+          "url": "https://shamela.ws/book/1198/3307",
+          "quote": "أعطوا الأجير أجره، قبل أن يجف عرقه",
+          "quoteTranslation": "\"Give the worker his pay before his sweat dries.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How sound is the sentence about sweat?** Al-Zayla'i (d. 762 AH), a Hanafi who traced the hadiths of his school's law book, lists its chains of names one by one. He names a weak point in the one from Ibn 'Umar. He also corrects his own teacher, who thought that it was in al-Bukhari. Then he quotes Ibn Tahir (d. 507 AH), an earlier critic. After that he adds that the sense of the saying is found in al-Bukhari's report about the three opponents. Al-Busiri (d. 840 AH), who examined the hadiths that only Ibn Majah has, passes on a milder judgement by al-Mundhiri (d. 656 AH). By that judgement the chain would be good. He himself ends with \"weak\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nasb-al-raya",
+          "volume": "4",
+          "page": "129",
+          "url": "https://shamela.ws/book/11428/1661",
+          "quote": "وهو معلول بعبد الرحمن بن زيد",
+          "quoteTranslation": "It is defective because of 'Abd al-Rahman ibn Zayd."
+        },
+        {
+          "kind": "book",
+          "book": "nasb-al-raya",
+          "volume": "4",
+          "page": "130–131",
+          "url": "https://shamela.ws/book/11428/1662",
+          "quote": "ووهم شيخنا علاء الدين مقلدا لغيره، فعزاه للبخاري ... فحديث ابن عمر: رواه عبد الرحمن بن زيد بن أسلم عن أبيه عن ابن عمر، وعبد الرحمن ضعيف. وحديث أبي هريرة: له طرق، فرواه أبو إسحاق الكوري عن زيد بن أسلم عن عطاء عن أبي هريرة، والكوري هذا ضعيف، ورواه عبد الله بن جعفر المديني عن سهيل عن أبيه عن أبي هريرة، وعبد الله هذا هو والد علي بن المديني، وليس بشيء في الحديث، ورواه محمد بن عمار المؤذن عن المقبري عن أبي هريرة، والحديث يعرف بابن عمار هذا، وليس بالمحفوظ، وحديث جابر، رواه محمد بن زياد بن ريان الطائي عن شرقي بن قطامي عن أبي الزبير عن جابر، وشرقي منكر الحديث",
+          "quoteTranslation": "Our teacher 'Ala' al-Din made a mistake, following someone else, and credited it to al-Bukhari ... [Ibn Tahir:] The hadith of Ibn 'Umar was passed on by 'Abd al-Rahman ibn Zayd ibn Aslam from his father from Ibn 'Umar, and 'Abd al-Rahman is weak. The hadith of Abu Hurayra has several ways. Abu Ishaq al-Kuri passed it on from Zayd ibn Aslam, from 'Ata', from Abu Hurayra, and this al-Kuri is weak. 'Abd Allah ibn Ja'far al-Madini passed it on from Suhayl, from his father, from Abu Hurayra. This 'Abd Allah is the father of 'Ali ibn al-Madini, and he is nothing in hadith. Muhammad ibn 'Ammar the muezzin passed it on from al-Maqburi, from Abu Hurayra. The hadith is known through this Ibn 'Ammar, and it is not well preserved. The hadith of Jabir was passed on by Muhammad ibn Ziyad ibn Rayyan al-Ta'i from Sharqi ibn Qutami, from Abu al-Zubayr, from Jabir, and Sharqi's hadith is rejected."
+        },
+        {
+          "kind": "book",
+          "book": "misbah-al-zujaja",
+          "volume": "3",
+          "page": "75",
+          "url": "https://shamela.ws/book/5635/360",
+          "quote": "هذا إسناد ضعيف وهب بن سعيد هو عبد الوهاب بن سعيد وعبد الرحمن بن زيد وهما ضعيفان لكن نقل عبد العظيم المنذري الحافظ في كتاب الترغيب إن عبد الرحمن بن زيد وثق وقال قال ابن عدي أحاديثه حسان قال وهو ممن احتمله الناس وصدقه بعضهم وهو ممن يكتب حديثه قال ووهب ابن سعيد وثقه ابن حبان وغيره انتهى فعلى هذا يكون الإسناد حسنا والله أعلم وأصله في صحيح البخاري وغيره من حديث أبي هريرة لكن إسناد المصنف ضعيف",
+          "quoteTranslation": "[Al-Busiri:] This is a weak chain. Wahb ibn Sa'id is 'Abd al-Wahhab ibn Sa'id, and he and 'Abd al-Rahman ibn Zayd are both weak. But 'Abd al-'Azim al-Mundhiri, the hadith master, passed on in the book *al-Targhib* that 'Abd al-Rahman ibn Zayd has been called reliable. He said: Ibn 'Adi said: 'His hadiths are good.' He said: He is one of those whom people have put up with, and some of them held him to be truthful, and he is one of those whose hadith is written down. He said: Ibn Hibban and others called Wahb ibn Sa'id reliable. By this the chain would be good, and God knows best. Its root is in the *Sahih* of al-Bukhari and elsewhere, from the hadith of Abu Hurayra, but the chain of the author [Ibn Majah] is weak."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Debt.** Loans are allowed in the reports, and the Prophet borrowed himself. What counts is the plan to pay back. Al-Tirmidhi gives the third saying with two chains and calls the second one *hasan* (good) and sounder than the first:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2387",
+          "url": "https://shamela.ws/book/1681/3783",
+          "quote": "من أخذ أموال الناس يريد أداءها أدى الله عنه، ومن أخذ يريد إتلافها أتلفه الله",
+          "quoteTranslation": "\"Whoever takes people's property meaning to pay it back, God pays it for him. Whoever takes it meaning to destroy it, God destroys him.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1886",
+          "url": "https://shamela.ws/book/1727/4818",
+          "quote": "يغفر للشهيد كل ذنب، إلا الدين",
+          "quoteTranslation": "\"The martyr is forgiven every sin except debt.\""
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-tirmidhi",
+          "volume": "2",
+          "page": "375",
+          "url": "https://shamela.ws/book/7895/1850",
+          "quote": "نفس المؤمن معلقة بدينه حتى يقضى عنه",
+          "quoteTranslation": "\"The soul of the believer is held by his debt until it is paid for him.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The man he would not pray over.** Salama, a Companion, sits with the Prophet when three dead men are brought in, one after another. The first had no debt. The second had left enough to pay. Then comes the third:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2289",
+          "url": "https://shamela.ws/book/1681/3636",
+          "quote": "ثم أتي بالثالثة، فقالوا: صل عليها، قال: هل ترك شيئا، قالوا: لا، قال: فهل عليه دين، قالوا: ثلاثة دنانير، قال: صلوا على صاحبكم. قال أبو قتادة: صل عليه يا رسول الله وعلي دينه، فصلى عليه",
+          "quoteTranslation": "Then the third was brought. They said: \"Pray over him.\" He said: \"Did he leave anything?\" They said: \"No.\" He said: \"Does he have a debt?\" They said: \"Three dinars.\" He said: \"Pray over your companion.\" Abu Qatada said: \"Pray over him, Messenger of God, and his debt is mine.\" So he prayed over him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The change.** That practice did not last. Abu Hurayra tells what happened when the conquests brought in money. Ibn Hajar (d. 852 AH), who wrote the best-known commentary on al-Bukhari, gives the reason that scholars see behind the refusal. He also mentions a report from Ibn 'Abbas that explains the change by a word of Gabriel, and calls it weak. Al-Hazimi, an earlier critic, had found no harm in it as support for other reports:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1619",
+          "url": "https://shamela.ws/book/1727/4094",
+          "quote": "كان يؤتى بالرجل الميت، عليه الدين. فيسأل (هل ترك لدينه من قضاء؟) فإن حدث أنه ترك وفاء صلى عليه. وإلا قال (صلوا على صاحبكم). فلما فتح الله عليه الفتوح قال (أنا أولى بالمؤمنين من أنفسهم. فمن توفي وعليه دين فعلي قضاؤه. ومن ترك مالا فهو لورثته",
+          "quoteTranslation": "A dead man with a debt used to be brought to [the Messenger of God]. He would ask: \"Has he left anything to pay his debt?\" If he was told that he had left enough, he prayed over him. If not, he said: \"Pray over your companion.\" When God opened the conquests to him, he said: \"I am closer to the believers than they are to themselves. So if someone dies with a debt, paying it is up to me. Whoever leaves property, it belongs to his heirs.\""
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "4",
+          "page": "478",
+          "url": "https://shamela.ws/book/1673/2768",
+          "quote": "كأن الذي فعله صلى الله عليه وسلم من ترك الصلاة على من عليه دين ليحرض الناس على قضاء الديون في حياتهم والتوصل إلى البراءة منها، لئلا تفوتهم صلاة النبي صلى الله عليه وسلم ... جاء من حديث ابن عباس أن النبي صلى الله عليه وسلم لما امتنع من الصلاة على من عليه دين جاءه جبريل فقال: إنما الظالم في الديون التي حملت في البغي والإسراف، فأما المتعفف ذو العيال فأنا ضامن له أؤدي عنه. فصلى عليه النبي صلى الله عليه وسلم وقال بعد ذلك: من ترك ضياعا الحديث، وهو ضعيف. وقال الحازمي بعد أن أخرجه: لا بأس به في المتابعات",
+          "quoteTranslation": "The scholars said: It seems that he, God bless him and grant him peace, left out the prayer over one with a debt in order to urge people to pay their debts while they live and to get clear of them, so that they would not miss the prayer of the Prophet, God bless him and grant him peace ... It has come in a hadith of Ibn 'Abbas that when the Prophet, God bless him and grant him peace, refused to pray over one with a debt, Gabriel came to him and said: \"The wrongdoer is only the one whose debts were taken on for outrage and waste. As for the one who keeps from asking and has a family, I stand surety for him and pay for him.\" So the Prophet, God bless him and grant him peace, prayed over him, and after that he said: \"Whoever leaves dependants ...\" It is weak. After giving it with its chain, al-Hazimi said: There is no harm in it among supporting reports."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who pays now?** The scholars did not agree whether the Prophet paid from public money or from his own, and whether he had to. Al-Nawawi reports the same split for later rulers. Ibn Battal, a Maliki commentator (d. 449 AH), is firm. So is a report in *al-Kafi*, the chief collection of the Twelver Shia, who follow twelve imams from the Prophet's family. The speaker is the seventh imam, Musa al-Kazim, on a man who borrowed to feed his family. Al-Majlisi (d. 1110 AH), a Twelver commentator on this book, calls its chain weak by the well-known view. Al-Behbudi, a later Twelver critic, counts the report as sound:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "11",
+          "page": "60",
+          "url": "https://shamela.ws/book/1711/2406",
+          "quote": "واختلف أصحابنا في قضاء دين من مات وعليه دين فقيل يجب قضاؤه من بيت المال وقيل لا يجب",
+          "quoteTranslation": "Our companions disagreed about paying the debt of one who has died with a debt. It is said that it must be paid from the public treasury, and it is said that it need not be."
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "4",
+          "page": "478",
+          "url": "https://shamela.ws/book/1673/2768",
+          "quote": "وقال ابن بطال: قوله: من ترك دينا فعلي، ناسخ لترك الصلاة على من مات وعليه دين، وقوله: فعلي قضاؤه أي: مما يفيء الله عليه من الغنائم والصدقات، قال: وهكذا يلزم المتولي لأمر المسلمين أن يفعله بمن مات وعليه دين، فإن لم يفعل فالإثم عليه إن كان حق الميت في بيت المال يفي بقدر ما عليه من الدين، وإلا فبقسطه",
+          "quoteTranslation": "Ibn Battal said: His words \"whoever leaves a debt, it is up to me\" abrogate leaving out the prayer over one who has died with a debt. His words \"paying it is up to me\" mean: from the gains and alms that God grants him. He said: So the one in charge of the Muslims must do this for one who has died with a debt. If he does not, the sin is on him, if what the dead man is due from the public treasury covers the debt that he owes. If not, then in proportion."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "5",
+          "page": "93",
+          "url": "https://thaqalayn.com/chapter/5/2/19",
+          "quote": "فإن مات ولم يقضه كان على الامام قضاؤه، فإن لم يقضه كان عليه وزره",
+          "quoteTranslation": "\"If he dies and has not paid it, paying it is up to the imam. If he does not pay it, its burden is on him.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "280",
+      "comment": "The Quran asks a lender to wait when the debtor is in hardship, and calls it better still to let the debt go. The hadiths below turn this into stories."
+    },
+    {
+      "type": "text",
+      "markdown": "**Giving time.** Abu Qatada, the man who took on the dead man's debt, once looked for someone who owed him money. The man was hiding. The second report is a story about a trader. The third turns to a debtor who can pay and does not:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1563",
+          "url": "https://shamela.ws/book/1727/3933",
+          "quote": "أن أبا قتادة طلب غريما له فتوارى عنه. ثم وجده. فقال: إني معسر. فقال: آلله؟ قال: آلله. قال: فإني سمعت رسول الله صلى الله عليه وسلم يقول (من سره أن ينجيه الله من كرب يوم القيامة فلينفس عن معسر، أو يضع عنه",
+          "quoteTranslation": "Abu Qatada looked for a man who owed him, and the man hid from him. Then he found him. He said: \"I am in hardship.\" He said: \"By God?\" He said: \"By God.\" He said: \"I heard the Messenger of God, God bless him and grant him peace, say: 'Whoever is pleased that God should save him from the distresses of the Day of Resurrection, let him give relief to one in hardship, or let him off.'\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2078",
+          "url": "https://shamela.ws/book/1681/3307",
+          "quote": "كان تاجر يداين الناس، فإذا رأى معسرا قال لفتيانه: تجاوزوا عنه، لعل الله أن يتجاوز عنا، فتجاوز الله عنه",
+          "quoteTranslation": "\"There was a trader who gave people credit. When he saw one in hardship, he said to his servants: 'Let him off. Perhaps God will let us off.' So God let him off.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2287",
+          "url": "https://shamela.ws/book/1681/3632",
+          "quote": "مطل الغني ظلم",
+          "quoteTranslation": "\"Putting off payment, by one who has the means, is a wrong.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Armour for barley.** The Prophet bought food on credit too, and gave a *pledge*: an object that the lender keeps until he is paid. When he died it was still there, as **Booty, gifts and what he owned** tells. Ibn Hajar passes on why he went to a Jew and not to his rich Companions:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2068",
+          "url": "https://shamela.ws/book/1681/3293",
+          "quote": "أن النبي صلى الله عليه وسلم اشترى طعاما من يهودي إلى أجل، ورهنه درعا من حديد",
+          "quoteTranslation": "['A'isha, his wife:] The Prophet, God bless him and grant him peace, bought food from a Jew on credit and gave him a coat of iron mail as a pledge."
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "5",
+          "page": "141–142",
+          "url": "https://shamela.ws/book/1673/2923",
+          "quote": "وفي الحديث جواز معاملة الكفار فيما لم يتحقق تحريم عين المتعامل فيه وعدم الاعتبار بفساد معتقدهم ومعاملاتهم فيما بينهم ... قال العلماء: الحكمة في عدوله صلى الله عليه وسلم عن معاملة مياسير الصحابة إلى معاملة اليهود إما لبيان الجواز، أو لأنهم لم يكن عندهم إذ ذاك طعام فاضل عن حاجة غيرهم، أو خشي أنهم لا يأخذون منه ثمنا أو عوضا فلم يرد التضييق عليهم، فإنه لا يبعد أن يكون فيهم إذ ذاك من يقدر على ذلك وأكثر منه، فلعله لم يطلعهم على ذلك، وإنما أطلع عليه من لم يكن موسرا به ممن نقل ذلك",
+          "quoteTranslation": "The hadith shows that one may do business with unbelievers in what is not known for certain to be forbidden in itself, and that no account is taken of the wrongness of their belief and of their dealings among themselves ... The scholars said: The wisdom in his turning away from the well-off Companions to do business with Jews was either to show that it is allowed, or that they had at that time no food beyond what others needed, or that he feared that they would take no price or return from him, and he did not want to put pressure on them. For it is not unlikely that there were those among them at that time who were able to do that and more. So perhaps he did not let them know of it, and only those who were not well-off, among those who passed it on, came to know of it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Riba.** The word means \"increase\": a gain on a loan or an exchange that the Quran forbids. **Riba and contracts** has the verses, the rules and the disputes. Here only the tone of the reports, which is among the harshest in the collections. The first text is Sunni. The last is from *al-Kafi*, and the speaker is the sixth imam, Ja'far al-Sadiq. Al-Majlisi calls its chain sound.\n\n**What critics say of the Sunni reports.** Al-Busiri calls the chain of the first weak. He calls the chain of the next report in the book sound: it speaks of seventy-three gates of riba and has no word about the mother. Al-Hakim (d. 405 AH) has that report with the mother in it, and calls it sound by the standard of al-Bukhari and Muslim. The summary of his book by al-Dhahabi (d. 748 AH), printed under it, repeats this. Al-Bayhaqi (d. 458 AH), who passes it on from al-Hakim, answers that the chain is sound but the text, with this chain, is rejected. He can only take it for a mistake.\n\nIbn al-Jawzi (d. 597 AH), a Hanbali preacher, lists such comparisons with unlawful sex in his book of forged hadiths. After naming their chains he finds none of them sound. He also has a reason from the content: unlawful sex does more damage than a forbidden bite of food. Ibn Hajar (d. 852 AH) objects for one of them. Al-Daraqutni, an earlier critic, had held that the sounder version gives it as words of Ka'b al-Ahbar, not of the Prophet. Ibn Hajar grants that, but denies that the other version must then be forged:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "2274",
+          "url": "https://shamela.ws/book/1198/3058",
+          "quote": "الربا سبعون حوبا، أيسرها أن ينكح الرجل أمه",
+          "quoteTranslation": "\"Riba is seventy sins. The lightest of them is that a man should have sex with his mother.\""
+        },
+        {
+          "kind": "book",
+          "book": "misbah-al-zujaja",
+          "volume": "3",
+          "page": "34",
+          "url": "https://shamela.ws/book/5635/319",
+          "quote": "هذا إسناد ضعيف أبو معشر هو نجيح بن عبد الرحمن متفق على تضعيفه ... قال الربا ثلاثة وسبعون بابا هذا إسناد صحيح",
+          "quoteTranslation": "This is a weak chain. Abu Ma'shar is Najih ibn 'Abd al-Rahman, and they agree on calling him weak ... He said: \"Riba is seventy-three gates.\" This is a sound chain."
+        },
+        {
+          "kind": "book",
+          "book": "al-mustadrak",
+          "volume": "2",
+          "page": "43",
+          "url": "https://shamela.ws/book/2266/2349",
+          "quote": "الربا ثلاثة وسبعون بابا، أيسرها مثل أن ينكح الرجل أمه، وإن أربى الربا عرض الرجل المسلم» هذا حديث صحيح على شرط الشيخين ولم يخرجاه ... على شرط البخاري ومسلم",
+          "quoteTranslation": "\"Riba is seventy-three gates. The lightest of them is like a man having sex with his mother, and the worst riba is [to attack] the honour of a Muslim man.\" [Al-Hakim:] This is a sound hadith by the standard of the two masters [al-Bukhari and Muslim], and they did not include it ... [Al-Dhahabi's summary:] By the standard of al-Bukhari and Muslim."
+        },
+        {
+          "kind": "book",
+          "book": "shuab-al-iman",
+          "volume": "7",
+          "page": "364",
+          "url": "https://shamela.ws/book/10660/3665",
+          "quote": "هذا إسناد صحيح والمتن منكر بهذا الإسناد ولا أعلمه إلا وهما وكأنه دخل لبعض رواة الإسناد في إسناده",
+          "quoteTranslation": "[Al-Bayhaqi:] This is a sound chain, and the text is rejected with this chain. I know it only as a mistake. It is as if one of those who passed on the chain had [another text] slip into his chain."
+        },
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "247–248",
+          "url": "https://shamela.ws/book/882/668",
+          "quote": "ليس في هذه الاحاديث شئ صحيح ... واعلم أن مما يرد صحة هذه الأحاديث أن المعاصي إنما يعلم مقاديرها بتأثيراتها والزنا يفسد الأنساب، ويصرف الميراث إلى غير مستحقيه، ويؤثر من القبائح ما لا يوثر أكل لفمة لا تتعدي ارتكاب نهى، فلا وجه لصحة هذا",
+          "quoteTranslation": "Nothing in these hadiths is sound ... Know that one thing that refutes the soundness of these hadiths is that the measure of sins is known only by their effects. Unlawful sex corrupts lineage, turns inheritance to those who have no right to it, and leads to ugly things to which eating a morsel does not lead, which goes no further than doing what is forbidden. So there is no way for this to be sound."
+        },
+        {
+          "kind": "book",
+          "book": "al-qawl-al-musaddad",
+          "page": "41–42",
+          "url": "https://shamela.ws/book/6035/39",
+          "quote": "درهم ربا يأكله الرجل وهو يعلم أشد من ستة وثلاثين زنية ... ثم ولو كان ذلك كذلك لم يلزمه منه الحكم على حديثه بالوضع ولا سيما مع كونه لم ينفرد بل توبع ووجدت للحديث شواهد ... ولا يلزم من كونه أصح أن يكون مقابلة موضوعا",
+          "quoteTranslation": "\"One dirham of riba that a man consumes knowingly is worse than thirty-six acts of unlawful sex\" ... Even if that were so [that the narrator erred], it would not follow that his hadith is to be judged forged, above all as he does not stand alone: another passes it on too, and I have found supporting reports for the hadith ... That it is sounder does not entail that its counterpart is forged."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "5",
+          "page": "144",
+          "url": "https://thaqalayn.com/chapter/5/2/51",
+          "quote": "درهم رباء أشد من سبعين زنية كلها بذات محرم",
+          "quoteTranslation": "\"One dirham of riba is worse than seventy acts of unlawful sex, all of them with a close relative.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Hoarding.** Here two people who passed on the hadith are asked about their own habit. Sa'id ibn al-Musayyab was a scholar of Medina, a generation after the Prophet. Ma'mar was a Companion. Ibn 'Abd al-Barr (d. 463 AH), a Maliki of Cordoba, explains that it was only oil. Ibn Qudama, a Hanbali, passes on that Sa'id also stored date stones, thread and seeds:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1605",
+          "url": "https://shamela.ws/book/1727/4057",
+          "quote": "من احتكر فهو خاطئ). فقيل لسعيد: فإنك تحتكر؟ قال سعيد: إن معمرا الذي كان يحدث هذا الحديث كان يحتكر",
+          "quoteTranslation": "\"Whoever hoards is a sinner.\" Someone said to Sa'id: \"But you hoard!\" Sa'id said: \"Ma'mar, who used to tell this hadith, used to hoard.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-istidhkar",
+          "volume": "6",
+          "page": "410",
+          "url": "https://shamela.ws/book/1722/2831",
+          "quote": "إنما كان سعيد بن المسيب ومعمر يحتكران الزيت وليس عليه مخرج الحديث",
+          "quoteTranslation": "Sa'id ibn al-Musayyab and Ma'mar only hoarded oil, and that is not what the hadith is about."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Which goods may not be hoarded?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Hidaya, by al-Marghinani (d. 593 AH)",
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Hoarding food for people and animals is disliked where it harms the town. Two founders of the school differ on other goods. The later commentator Ibn 'Abidin (d. 1252 AH) passes on that rulings follow the narrow view, food for people.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "4",
+              "page": "377",
+              "url": "https://shamela.ws/book/11820/1037",
+              "quote": "ويكره الاحتكار في أقوات الآدميين والبهائم إذا كان ذلك في بلد يضر الاحتكار بأهله وكذلك التلقي. فأما إذا كان لا يضر فلا بأس به ... وتخصيص الاحتكار بالأقوات كالحنطة والشعير والتبن والقت قول أبي حنيفة رحمه الله، وقال أبو يوسف رحمه الله كل ما أضر بالعامة حبسه فهو احتكار وإن كان ذهبا أو فضة أو ثوبا",
+              "quoteTranslation": "\"Hoarding the food of people and animals is disliked, if it is in a town whose people are harmed by the hoarding. The same goes for going out to meet [the traders]. But if it does no harm, there is nothing wrong with it\" ... To limit hoarding to foodstuffs, such as wheat, barley, straw and clover, is the view of Abu Hanifa, God have mercy on him. Abu Yusuf, God have mercy on him, said: Everything that harms the public when it is held back is hoarding, even if it is gold, silver or cloth."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "6",
+              "page": "398",
+              "url": "https://shamela.ws/book/21613/3840",
+              "quote": "والتقييد بقوت البشر قول أبي حنيفة ومحمد وعليه الفتوى",
+              "quoteTranslation": "[Ibn 'Abidin:] To limit it to the food of human beings is the view of Abu Hanifa and Muhammad [al-Shaybani], and the legal opinions given follow it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Malik, in al-Mudawwana",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Everything in the market counts, if hoarding it harms the market. If it does no harm, there is nothing wrong with it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mudawwana",
+              "volume": "3",
+              "page": "313",
+              "url": "https://shamela.ws/book/587/1414",
+              "quote": "الحكرة في كل شيء في السوق من الطعام والكتاب والزيت وجميع الأشياء والصوف وكل ما يضر بالسوق، قال: والسمن والعسل والعصفر وكل شيء. قال مالك: يمنع من يحتكره كما يمنع من الحب",
+              "quoteTranslation": "Hoarding is in everything in the market: food, books [so in this printing; other copies have: linen], oil, all things, wool, and everything that harms the market. He said: And butter, honey, safflower and everything. Malik said: Whoever hoards it is stopped, as he is stopped with grain."
+            },
+            {
+              "kind": "book",
+              "book": "mawahib-al-jalil",
+              "volume": "4",
+              "page": "227",
+              "url": "https://shamela.ws/book/569/1876",
+              "quote": "والحكرة في كل شيء من طعام أو إدام أو كتان أو صوف أو عصفر أو غيره فما كان احتكاره يضر بالناس منع محتكره من الحكرة، وإن لم يضر ذلك بالناس ولا بالأسواق، فلا بأس به",
+              "quoteTranslation": "[The same passage as al-Hattab (d. 954 AH) quotes it:] Hoarding is in everything: food, side dishes, linen, wool, safflower or anything else. Where hoarding harms people, the hoarder is stopped from it. If it does not harm people or the markets, there is no harm in it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Nawawi",
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Only basic food, bought when prices are high and kept until they rise further.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-sahih-muslim-nawawi",
+              "volume": "11",
+              "page": "43",
+              "url": "https://shamela.ws/book/1711/2389",
+              "quote": "قال أصحابنا الاحتكار المحرم هو الاحتكار في الأقوات خاصة وهو أن يشتري الطعام في وقت الغلاء للتجارة ولا يبيعه في الحال بل يدخره ليغلوا ثمنه فأما إذا جاء من قريته أو اشتراه في وقت الرخص وادخره أو ابتاعه في وقت الغلاء لحاجته إلى أكله أو ابتاعه ليبيعه في وقته فليس باحتكار ولا تحريم فيه وأما غير الأقوات فلا يحرم الاحتكار فيه بكل حال هذا تفصيل مذهبنا",
+              "quoteTranslation": "Our companions said: The forbidden hoarding is hoarding in basic foods only. It is that one buys food at a time of high prices in order to trade, and does not sell it at once but stores it so that its price rises. But if it came from his village, or he bought it when it was cheap and stored it, or bought it when it was dear because he needed to eat it, or bought it to sell it at once, that is not hoarding and there is no ban on it. As for things other than basic foods, hoarding them is not forbidden in any case. This is the detail of our school."
+            }
+          ],
+          "reasoning": "He adds a duty that scholars agree on: a man who has food when people are forced to it and find no other is made to sell it."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Qudama (d. 620 AH)",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Forbidden when three things meet: the goods were bought, they are basic food, and the buying puts people in difficulty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mughni",
+              "volume": "4",
+              "page": "167",
+              "url": "https://shamela.ws/book/8463/1630",
+              "quote": "والاحتكار المحرم ما اجتمع فيه ثلاثة شروط؛ أحدها، أن يشتري، فلو جلب شيئا، أو أدخل من غلته شيئا، فادخره، لم يكن محتكرا ... الثاني، أن يكون المشترى قوتا. فأما الإدام، والحلواء، والعسل، والزيت، وأعلاف البهائم، فليس فيها احتكار محرم ... الثالث، أن يضيق على الناس بشرائه",
+              "quoteTranslation": "The forbidden hoarding is that in which three conditions meet. One is that he buys. If he brought something in, or took in something of his own harvest and stored it, he is not a hoarder ... The second is that what is bought is basic food. In side dishes, sweets, honey, oil and animal fodder there is no forbidden hoarding ... The third is that by buying he puts people in difficulty."
+            }
+          ],
+          "reasoning": "By his reading of Ahmad ibn Hanbal, in large, well supplied cities such as Baghdad, Basra and those of Egypt it is not forbidden."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Ja'far al-Sadiq, in al-Kafi"
+            }
+          ],
+          "position": "Reports name five foods. Holding food back is disliked when there is not enough for the people.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "5",
+              "page": "164–165",
+              "url": "https://thaqalayn.com/chapter/5/2/64",
+              "quote": "ليس الحكرة إلا في الحنطة والشعير والتمر والزبيب والسمن ... إنما كان ذلك رجل من قريش يقال له حكيم بن حزام وكان إذا دخل الطعام المدينة اشتراه كله فمر عليه النبي (صلى الله عليه وآله) فقال: يا حكيم بن حزام إياك أن تحتكر ... إن كان الطعام كثيرا يسع الناس فلا بأس به وإن كان الطعام قليلا لا يسع الناس فإنه يكره أن يحتكر الطعام ويترك الناس ليس لهم طعام",
+              "quoteTranslation": "\"Hoarding is only in wheat, barley, dates, raisins and butter\" ... \"That was only a man of Quraysh called Hakim ibn Hizam. When food came into Medina he used to buy all of it. The Prophet, God bless him and his family, passed by him and said: 'Hakim ibn Hizam, beware of hoarding!'\" ... \"If there is much food and enough for the people, there is no harm in it. If there is little food and not enough for the people, it is disliked that he should hoard the food and leave the people without food.\""
+            }
+          ],
+          "reasoning": "The second quote is his answer to a grain seller whom others called a hoarder. The Hakim in it is the man who was told that wealth is green and sweet. Another report allows holding back oil, if others have it. One more sets a time: beyond forty days in good years, or three days in hardship, the hoarder is cursed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"The rich have taken the ranks.\"** Poor Emigrants, Meccans who had left their property behind, complain to the Prophet. The rich pray and fast like them, and can also give and free slaves. He teaches them words of praise to say after each prayer. Then the rich start saying them too:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "595",
+          "url": "https://shamela.ws/book/1727/1288",
+          "quote": "فرجع فقراء المهاجرين إلى رسول الله صلى الله عليه وسلم. فقالوا: سمع إخواننا أهل الأموال بما فعلنا. ففعلوا مثله. فقال رسول الله صلى الله عليه وسلم ذلك فضل الله يؤتيه من يشاء",
+          "quoteTranslation": "The poor of the Emigrants came back to the Messenger of God, God bless him and grant him peace, and said: \"Our brothers, the people of wealth, have heard what we did, and they have done the same.\" The Messenger of God, God bless him and grant him peace, said: \"That is God's favour. He gives it to whom He wills.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "5",
+          "page": "92",
+          "url": "https://shamela.ws/book/1711/1035",
+          "quote": "وفي هذا الحديث دليل لمن فضل الغني الشاكر على الفقير الصابر وفي المسألة خلاف مشهور بين السلف والخلف من الطوائف",
+          "quoteTranslation": "In this hadith there is a proof for those who rank the thankful rich man above the patient poor man. On this question there is a well-known dispute among early and later scholars of [different] groups."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The poor go in first.** Other reports point the other way. Abu Hurayra gives a length of time in al-Tirmidhi's collection, who calls the report *hasan sahih*, good and sound. A second version there says forty years. Usama, whom the Prophet had raised as a grandson, tells of a view of both gates. **Hadith about women, read closely** deals with its last sentence. On this report al-Nawawi writes that it ranks poverty above wealth:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-tirmidhi",
+          "volume": "4",
+          "page": "172",
+          "url": "https://shamela.ws/book/7895/4137",
+          "quote": "يدخل الفقراء الجنة قبل الأغنياء بخمس مائة عام نصف يوم». هذا حديث حسن صحيح",
+          "quoteTranslation": "\"The poor enter the Garden five hundred years before the rich, half a day.\" [Al-Tirmidhi:] This is a good and sound hadith."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2736",
+          "url": "https://shamela.ws/book/1727/6870",
+          "quote": "قمت على باب الجنة. فإذا عامة من دخلها المساكين. وإذا أصحاب الجد محبوسون. إلا أصحاب النار. فقد أمر بهم إلى النار. وقمت على باب النار. فإذا عامة من دخلها النساء",
+          "quoteTranslation": "\"I stood at the gate of the Garden, and most of those who entered it were the poor. The people of fortune were held back, except the people of the Fire, for the order had been given to take them to the Fire. And I stood at the gate of the Fire, and most of those who entered it were women.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "17",
+          "page": "53–54",
+          "url": "https://shamela.ws/book/1711/3770",
+          "quote": "وفي هذا الحديث تفضيل الفقر على الغنى وفيه فضيلة الفقراء والضعفاء",
+          "quoteTranslation": "In this hadith poverty is ranked above wealth, and in it is the merit of the poor and the weak."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 64,
+      "ayah": "15",
+      "comment": "\"Your wealth and your children are only a temptation.\" The word fitna also means a trial, a test."
+    },
+    {
+      "type": "text",
+      "markdown": "**A curse or a gift?** Al-Tirmidhi has a saying close to that verse. Yet the Prophet once prayed for exactly these two things. Umm Sulaym, a woman of Medina, asks him to pray for her son Anas, his servant. Al-Nawawi shows how both sides of the dispute used it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-tirmidhi",
+          "volume": "4",
+          "page": "161",
+          "url": "https://shamela.ws/book/7895/4106",
+          "quote": "إن لكل أمة فتنة وفتنة أمتي المال». هذا حديث حسن صحيح غريب",
+          "quoteTranslation": "\"Every community has a trial, and the trial of my community is wealth.\" [Al-Tirmidhi:] This is a good, sound and rare hadith."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "6378",
+          "url": "https://shamela.ws/book/1681/9570",
+          "quote": "يا رسول الله، أنس خادمك ادع الله له، قال: اللهم أكثر ماله وولده، وبارك له فيما أعطيته",
+          "quoteTranslation": "\"Messenger of God, Anas is your servant. Pray to God for him.\" He said: \"God, give him much wealth and many children, and bless him in what You have given him.\""
+        },
+        {
+          "kind": "book",
+          "book": "sharh-sahih-muslim-nawawi",
+          "volume": "16",
+          "page": "39",
+          "url": "https://shamela.ws/book/1711/3531",
+          "quote": "وفيه دليل لمن يفضل الغني على الفقير ومن قال بتفضيل الفقير أجاب عن هذا بأن هذا قد دعا له النبي صلى الله عليه وسلم بأن يبارك له فيه ومتى بورك فيه لم يكن فيه فتنة ولم يحصل بسببه ضرر ولا تقصير في حق ولا غير ذلك من الآفات التي تتطرق إلى سائر الأغنياء بخلاف غيره",
+          "quoteTranslation": "In it is a proof for those who rank the rich man above the poor man. Those who hold that the poor man ranks higher answer that the Prophet, God bless him and grant him peace, prayed for this man to be blessed in it. When one is blessed in it, there is no trial in it, and no harm comes through it, no falling short in a duty, and none of the other ills that come upon the rich, unlike with others."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Crawling into the Garden.** 'Abd al-Rahman ibn 'Awf was one of ten men promised Paradise in the Sunni reports, and a rich trader. The *Musnad* of Ahmad ibn Hanbal (d. 241 AH) has this story about him. Anas tells it. **Musnad, sunan and sahih** mentions the claim that Ahmad had ordered it struck out:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "musnad-ahmad",
+          "number": "24842",
+          "url": "https://shamela.ws/book/25794/20989",
+          "quote": "بينما عائشة في بيتها إذ سمعت صوتا في المدينة، فقالت: ما هذا؟ قالوا: عير لعبد الرحمن بن عوف قدمت من الشام تحمل من كل شيء، قال: فكانت سبع مائة بعير، قال: فارتجت المدينة من الصوت، فقالت عائشة: سمعت رسول الله صلى الله عليه وسلم، يقول: قد رأيت عبد الرحمن بن عوف يدخل الجنة حبوا، فبلغ ذلك عبد الرحمن بن عوف، فقال: إن استطعت لأدخلنها قائما، فجعلها بأقتابها، وأحمالها في سبيل الله عز وجل",
+          "quoteTranslation": "While 'A'isha was in her house, she heard a noise in Medina. She said: \"What is this?\" They said: \"A caravan of 'Abd al-Rahman ibn 'Awf has come from Syria, carrying some of everything.\" He said: It was seven hundred camels, and Medina shook with the noise. 'A'isha said: \"I heard the Messenger of God, God bless him and grant him peace, say: 'I have seen 'Abd al-Rahman ibn 'Awf enter the Garden crawling.'\" That reached 'Abd al-Rahman ibn 'Awf. He said: \"If I can, I will enter it standing.\" So he gave them, with their saddles and their loads, in the way of God, mighty and glorious."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three critics.** Ibn al-Jawzi put it into his book of forged hadiths. He blames ascetics and storytellers who used it against wealth. Ahmad's verdict stands there as \"a lie and rejected\". Al-Dhahabi's book has only \"rejected\". Al-Dhahabi (d. 748 AH), a historian and hadith critic, was milder about the man in the chain, 'Umara. He holds that 'Umara alone passes it on. Ibn Hajar, who wrote a book in defence of Ahmad's collection, knows a second man with much the same words, no stronger than 'Umara. Of Ahmad's report he says that Ahmad's own verdict is enough. Then he adds a dream of the Prophet with a strong chain, in which 'Abd al-Rahman is late to rise. And he quotes al-Mundhiri on all the versions together:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "13–14",
+          "url": "https://shamela.ws/book/882/434",
+          "quote": "قال أحمد بن حنبل: هذا الحديث كذب منكر. قال وعمارة يروي أحاديث مناكير. وقال أبو حاتم الرازي: عمارة بن زاذان لا يحتج به ... وبمثل هذا الحديث الباطل تتعلق جهلة المتزهدين ويرون أن المال مانع من السبق إلى الخير ويقولون إذا كان ابن عوف يدخل الجنة زحفا لأجل ماله كفى ذلك في ذم المال، والحديث لا يصح، وحوشى عبد الرحمن المشهود له بالجنة أن يمنعه ماله من السبق لأن جمع المال مباح. وإنما المذموم كسبه من غير وجهه ومنع الحق الواجب فيه",
+          "quoteTranslation": "Ahmad ibn Hanbal said: This hadith is a lie and rejected. He said: 'Umara passes on rejected hadiths. Abu Hatim al-Razi said: 'Umara ibn Zadhan is not used as proof ... [Ibn al-Jawzi:] The ignorant among those who practise renunciation cling to a false hadith like this. They think that wealth keeps one from being first in good. They say: \"If Ibn 'Awf enters the Garden crawling because of his wealth, that is blame enough for wealth.\" The hadith is not sound. Far be it from 'Abd al-Rahman, to whom the Garden was witnessed, that his wealth should keep him from being first. For to gather wealth is allowed. What is blamed is only to earn it in a wrong way and to withhold the due that is owed on it."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "1",
+          "page": "77–78",
+          "url": "https://shamela.ws/book/10906/1503",
+          "quote": "وأما الذي قبله، فتفرد به: عمارة، وفيه لين. قال أبو حاتم: يكتب حديثه. وقال ابن معين: صالح. وقال ابن عدي: عندي لا بأس به. قلت: لم يحتج به النسائي. وبكل حال، فلو تأخر عبد الرحمن عن رفاقه للحساب ودخل الجنة حبوا على سبيل الاستعارة، وضرب المثل، فإن منزلته في الجنة ليست بدون منزلة علي والزبير",
+          "quoteTranslation": "As for the one before it, 'Umara alone passes it on, and there is softness in him. Abu Hatim said: His hadith is written down. Ibn Ma'in said: He is fit. Ibn 'Adi said: To me there is no harm in him. I say: Al-Nasa'i did not use him as proof. In any case, if 'Abd al-Rahman were to come after his companions because of the reckoning, and enter the Garden crawling, as a figure of speech and a comparison, his rank in the Garden is not below the rank of 'Ali and al-Zubayr."
+        },
+        {
+          "kind": "book",
+          "book": "al-qawl-al-musaddad",
+          "page": "24–26",
+          "url": "https://shamela.ws/book/6035/22",
+          "quote": "وأغلب شبيه بعمارة بن زاذان في الضعف لكن لم أر من اتهمه بالكذب ... والذي أراه عدم التوسع في الكلام عليه فإنه يكفينا شهادة الإمام أحمد بأنه كذب وأولى مجاملة أن نقول هو من الأحاديث التي أمر الإمام أحمد أن يضرب عليها ... ثم رأيت بعد ذلك للحديث شاهدا قوي الإسناد ... وما قام عبد الرحمن بن عوف حتى استبطأت له القيام ... من حديث جماعة من الصحابة عن النبي صلى الله عليه وسلم أن عبد الرحمن يدخل الجنة حبوا لكثرة ماله ولا يسلم أجودها من مقال ولا يبلغ شيء منها بانفراده درجة الحسن",
+          "quoteTranslation": "[Ibn Hajar:] Aghlab [the second man] is like 'Umara ibn Zadhan in weakness, but I have not seen anyone who accused him of lying ... What I hold is that one should not go far in speaking about it, for the testimony of the imam Ahmad that it is a lie is enough for us. The mildest thing to say is that it is one of the hadiths that the imam Ahmad ordered to be struck out ... Then I saw after that a supporting report for the hadith, with a strong chain ... 'And 'Abd al-Rahman ibn 'Awf did not rise until I found his rising slow' ... [Al-Mundhiri:] [It has come] in the hadith of a group of the Companions from the Prophet, God bless him and grant him peace, that 'Abd al-Rahman enters the Garden crawling because of his great wealth. The best of them is not free from criticism, and none of them reaches the grade of good by itself."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An imam in the heat.** *Al-Kafi* has a long book on earning a living. Ibn al-Munkadir, a Sunni scholar of Medina, tells there how he wanted to preach to the fifth imam, Muhammad al-Baqir, and was preached to instead:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "5",
+          "page": "73–74",
+          "url": "https://thaqalayn.com/chapter/5/2/4",
+          "quote": "خرجت إلى بعض نواحي المدينة في ساعة حارة فلقيني أبو جعفر محمد بن علي وكان رجلا بادنا ثقيلا وهو متكئ على غلامين أسودين أو موليين فقلت في نفسي: سبحان الله شيخ من أشياخ قريش في هذه الساعة على هذه الحال في طلب الدنيا أما لأعظنه فدنوت منه فسلمت عليه فرد علي السلام بنهر وهو يتصاب عرقا فقلت: أصلحك الله شيخ من أشياخ قريش في هذه الساعة على هذه الحال في طلب الدنيا أرأيت لو جاء أجلك وأنت على هذه الحال ما كنت تصنع؟ فقال: لو جاءني الموت وأنا على هذه الحال جاءني وأنا في [طاعة من] طاعة الله عز وجل، أكف بها نفسي وعيالي عنك وعن الناس وإنما كنت أخاف أن لو جاءني الموت وأنا على معصية من معاصي الله، فقلت: صدقت يرحمك الله أردت أن أعظك فوعظتني",
+          "quoteTranslation": "\"I went out to a place near Medina at a hot hour, and Abu Ja'far Muhammad ibn 'Ali met me. He was a stout, heavy man, and he was leaning on two black slaves or two clients. I said to myself: 'Glory be to God! An elder of Quraysh, at this hour, in this state, chasing this world! I will preach to him.' I went up to him and greeted him. He returned the greeting roughly [or: out of breath], and he was pouring with sweat. I said: 'God set you right! An elder of Quraysh, at this hour, in this state, chasing this world? What would you do if your end came while you were in this state?' He said: 'If death came to me while I am in this state, it would come to me while I am in an act of obedience to God, mighty and glorious, by which I keep myself and my family from needing you and other people. I would only be afraid if death came to me while I was in one of the acts of disobedience to God.' I said: 'You are right, God have mercy on you. I wanted to preach to you, and you have preached to me.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Pay, debt and profit in al-Kafi.** Several scenes from above return there. In the first text Ja'far al-Sadiq speaks of porters and hired workers. In the second he is asked about the man over whom the Prophet would not pray, here with two dinars. In the third his servant Musadif has sold goods in Egypt, where they were scarce. The traders had sworn to one another to take no less than double, and he hands over a thousand dinars of gain. Al-Majlisi calls the chain of the second text sound and that of the third unknown:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "5",
+          "page": "289",
+          "url": "https://thaqalayn.com/chapter/5/2/146",
+          "quote": "لا يجف عرقه حتى تعطيه اجره",
+          "quoteTranslation": "\"His sweat is not to dry before you give him his pay.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "5",
+          "page": "93",
+          "url": "https://thaqalayn.com/chapter/5/2/19",
+          "quote": "ذلك الحق، ثم قال: إن رسول الله (صلى الله عليه وآله) إنما فعل ذلك ليتعظوا وليرد بعضهم على بعض ولئلا يستخفوا بالدين وقد مات رسول الله (صلى الله عليه وآله) وعليه دين ومات الحسن (عليه السلام) وعليه دين وقتل الحسين (عليه السلام) وعليه دين",
+          "quoteTranslation": "\"That is true.\" Then he said: \"The Messenger of God, God bless him and his family, only did that so that they would take warning, so that they would pay one another back, and so that they would not take debt lightly. The Messenger of God died with a debt, al-Hasan died with a debt, and al-Husayn was killed with a debt.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "5",
+          "page": "161–162",
+          "url": "https://thaqalayn.com/chapter/5/2/62",
+          "quote": "سبحان الله تحلفون على قوم مسلمين ألا تبيعوهم إلا ربح الدينار دينارا، ثم أخذ الكيسين فقال: هذا رأس مالي ولا حاجة لنا في هذا الربح، ثم قال: يا مصادف مجادلة السيوف أهون من طلب الحلال",
+          "quoteTranslation": "\"Glory be to God! You swear against Muslim people that you will only sell to them at a gain of a dinar for a dinar!\" Then he took one of the two purses and said: \"This is my capital, and we have no need of this profit.\" Then he said: \"Musadif, fighting with swords is easier than seeking what is lawful.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The reports praise work and honest measure, and threaten the cheat, the needless beggar, the hoarder and the employer who keeps back pay. On debt they show a change, from a prayer refused to a debt paid from new income. On wealth itself they point both ways, and scholars argued over whether the thankful rich or the patient poor rank higher. The famous lines on sweat and on crawling into the Garden both have critics who point to men in the chain."
+    }
+  ],
+  "terms": [
+    "riba",
+    "makruh",
+    "naskh"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "In the printing of al-Mudawwana linked here, Malik's list of goods has the word for books. Another printing, read in the OpenITI digital copy, has linen, and so does al-Hattab's quotation.",
+      "The quotations from al-Kafi were checked in the OpenITI digital copy of the printed edition. The chapters on thaqalayn.com were opened for the links, not a page image.",
+      "Al-Majlisi's and al-Behbudi's gradings of reports in al-Kafi were read on thaqalayn.com, not in their own books.",
+      "The short descriptions of persons (Hakim ibn Hizam, Ma'mar, Sa'id ibn al-Musayyab, Usama, Ibn al-Munkadir, the ten men promised Paradise) still need a source."
+    ]
+  }
+}
