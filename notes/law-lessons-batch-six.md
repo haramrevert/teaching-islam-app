@@ -1,6 +1,3 @@
-# Law lessons, batch six (2026-12-24)
-
-## Changelog
 ### Lessons
 - Fourteen new law lessons, each with 12 "Check yourself" questions: hunting and fishing; hajj that fails and hajj for
   others; the fifth (khums); marriage between religions; rent, wages and farming for a share; pledges, guarantees and
