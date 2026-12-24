@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import '../../screens/settings_screen.dart' show appVersion;
-import '../experiments/experiments_screen.dart';
 import 'update_service.dart';
 
 /// Shows the update offer, then downloads the APK and opens Android's installer.
@@ -137,6 +136,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
       case _Step.needsPermission:
         return AlertDialog(
           title: const Text('Allow updates once'),
+          scrollable: true,
           content: const Text(
             'Android asks once before this app may install its own updates.\n\n'
             '1. Tap "Open settings".\n'
@@ -155,6 +155,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
       case _Step.ready:
         return AlertDialog(
           title: const Text('Installing'),
+          scrollable: true,
           content: const Text(
             'Android shows its installer: tap "Update" (or "Install"). '
             'The app closes and the new version opens from your home screen.',
@@ -179,7 +180,10 @@ class _UpdateDialogState extends State<UpdateDialog> {
 
 /// Settings rows: "Check for updates" and the automatic daily check.
 class UpdateSettings extends StatefulWidget {
-  const UpdateSettings({super.key});
+  const UpdateSettings({super.key, this.onTestVersions});
+
+  /// Told whether this phone gets test versions: once it is known, and on every change.
+  final ValueChanged<bool>? onTestVersions;
 
   @override
   State<UpdateSettings> createState() => _UpdateSettingsState();
@@ -200,7 +204,9 @@ class _UpdateSettingsState extends State<UpdateSettings> {
     );
     unawaited(
       UpdateService.testBuildsEnabled().then((v) {
-        if (mounted) setState(() => _test = v);
+        if (!mounted) return;
+        setState(() => _test = v);
+        widget.onTestVersions?.call(v);
       }),
     );
   }
@@ -283,10 +289,10 @@ class _UpdateSettingsState extends State<UpdateSettings> {
               ? null
               : (v) {
                   setState(() => _test = v);
+                  widget.onTestVersions?.call(v);
                   unawaited(UpdateService.setTestBuilds(v));
                 },
         ),
-        if (_test ?? false) const ExperimentsTile(),
       ],
     );
   }

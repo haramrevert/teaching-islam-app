@@ -1,0 +1,240 @@
+{
+  "lesson": "fiqh.courts.1",
+  "questions": [
+    {
+      "id": "three-judges",
+      "prompt": "Which judge is in the Garden, in the hadith about three judges?",
+      "options": [
+        "The one who knew what was right and judged by it",
+        "The one who knew what was right and was unjust",
+        "The one who judged in ignorance",
+        "The one who never judged at all"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The other two judges in the hadith are in the Fire.",
+      "ref": {
+        "block": 1,
+        "source": 2,
+        "find": "a man who knew what was right and judged by it"
+      }
+    },
+    {
+      "id": "woman-judge",
+      "prompt": "In which cases may a woman not judge, according to al-Hidaya?",
+      "options": [
+        "The hudud",
+        "Retaliation",
+        "Debts",
+        "Marriage"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya draws the line where it draws it for her testimony. The other four manuals want a man as judge.",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 1,
+        "find": "The judgement of a woman is allowed in everything except the hudud and retaliation"
+      }
+    },
+    {
+      "id": "hadith-queen",
+      "prompt": "How does Ibn Hazm answer the hadith about a people led by a woman?",
+      "options": [
+        "It is about the caliphate only",
+        "It is about Persia only",
+        "It was never said",
+        "It is about war only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "So in his view it does not stop a woman from being a judge.",
+      "ref": {
+        "block": 5,
+        "source": 3,
+        "find": "about the general command, which is the caliphate"
+      }
+    },
+    {
+      "id": "gift-case",
+      "prompt": "A neighbour who never gave the judge anything sends him a present after his appointment. He has a case coming up. May the judge accept it?",
+      "options": [
+        "No",
+        "Yes, if it is small",
+        "Yes, if he thanks him in public",
+        "Yes, if he gives half to the other side"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The exception is for someone who already gave such gifts before the appointment and has no case.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "a gift, except from someone who used to give him gifts before his appointment, if he has no case"
+      }
+    },
+    {
+      "id": "burden-case",
+      "prompt": "Zayd says that Bakr owes him ten coins. Bakr denies it. Whose task is it to bring witnesses?",
+      "options": [
+        "Zayd's",
+        "Bakr's",
+        "The judge's",
+        "Both men's"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Zayd is the claimant. If he has no proof, Bakr can be asked to swear.",
+      "ref": {
+        "block": 8,
+        "source": 1,
+        "find": "Proof is on the claimant and the oath is on the one who denies"
+      }
+    },
+    {
+      "id": "divorce-witness",
+      "prompt": "A man and two women testify to a divorce. Which book accepts this?",
+      "options": [
+        "Al-Hidaya (Hanafi)",
+        "The Minhaj (Shafi'i)",
+        "The 'Umda (Hanbali)",
+        "The Shara'i' (Ja'fari)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The others want two men for a divorce. Al-Hidaya accepts a man and two women for every right outside hudud and retaliation.",
+      "ref": {
+        "block": 11,
+        "position": 0,
+        "source": 0,
+        "find": "whether the right is property or not"
+      }
+    },
+    {
+      "id": "two-women-verse",
+      "prompt": "What reason does verse 2:282 itself give for two women?",
+      "options": [
+        "If one errs, the other reminds her",
+        "Women may not write",
+        "They need company on the road",
+        "They inherit half"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hadith of Abu Sa'id adds a statement about women's reason. The commentators weigh the two together in different ways.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "if there are not two men, let a man and two women testify"
+      }
+    },
+    {
+      "id": "brother",
+      "prompt": "A man testifies for his brother. Nothing else speaks against him. What do the five schools say?",
+      "options": [
+        "He is accepted",
+        "He is refused",
+        "Only in debts",
+        "Only with an oath"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Hanafi manual says that there is no suspicion between them. The Maliki one asks for an upright brother.",
+      "ref": {
+        "block": 17,
+        "position": 1,
+        "source": 0,
+        "find": "The testimony of the upright brother for his brother is allowed"
+      }
+    },
+    {
+      "id": "children-coached",
+      "prompt": "Boys saw one of them wound another. They went home, and testify only a week later. No adult heard them before that. What does Malik say?",
+      "options": [
+        "They have no testimony",
+        "They are accepted",
+        "They are accepted if they swear",
+        "Only the oldest is accepted"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He accepts them only before they split up, or if upright people heard them before that.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "If they have split up they have no testimony"
+      }
+    },
+    {
+      "id": "witness-oath",
+      "prompt": "A trader has one upright male witness to a sale and offers to swear himself. Which school refuses this?",
+      "options": [
+        "Hanafi",
+        "Maliki",
+        "Shafi'i",
+        "Hanbali"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Hanafis hold to the number in the verse. The others accept it for property.",
+      "ref": {
+        "block": 20,
+        "position": 0,
+        "source": 0,
+        "find": "a witness and an oath are not accepted for anything"
+      }
+    },
+    {
+      "id": "false-debt",
+      "prompt": "A man wins a debt in court with two false witnesses. He knows that nobody owed him anything. What does al-Dardir say?",
+      "options": [
+        "He may not keep the money",
+        "The ruling makes it his",
+        "He may keep half",
+        "He may keep it after a year"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Abu Hanifa differs only where the claim is about making or ending a contract.",
+      "ref": {
+        "block": 26,
+        "position": 1,
+        "source": 0,
+        "find": "The claimant, if he is lying, may not take possession of this debt"
+      }
+    },
+    {
+      "id": "retraction",
+      "prompt": "Witnesses take back their word about a debt after it was paid and spent. What follows in the Shara'i'?",
+      "options": [
+        "The judgement stands and the witnesses pay",
+        "The judge pays",
+        "The witnesses are put to death",
+        "Nothing happens to anyone"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If it is proved that they lied, the judgement falls and the property goes back where that is possible.",
+      "ref": {
+        "block": 29,
+        "source": 7,
+        "find": "the judgement is not overturned, and the compensation is on the witnesses"
+      }
+    }
+  ]
+}

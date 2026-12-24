@@ -196,8 +196,8 @@ class SearchIndex {
         .where((w) => w.length > 1 || _isArabic(w))
         .toList();
     if (words.isEmpty) return const [];
-    final found = <(_Doc, int)>[];
-    for (final d in _docs) {
+    final found = <(_Doc, int, int)>[];
+    for (final (place, d) in _docs.indexed) {
       var score = 0;
       var all = true;
       for (final w in words) {
@@ -215,12 +215,13 @@ class SearchIndex {
           d.title.split(' ').contains(words.join(' '))) {
         score += 20;
       }
-      found.add((d, score));
+      found.add((d, score, place));
     }
-    found.sort((a, b) => b.$2.compareTo(a.$2));
+    // Equally good hits stay in the order of the sections.
+    found.sort((a, b) => a.$2 == b.$2 ? a.$3 - b.$3 : b.$2 - a.$2);
     // Finding the passage is the slow part, so only for the hits that are shown.
     return [
-      for (final (d, score) in found.take(limit))
+      for (final (d, score, _) in found.take(limit))
         SearchHit(
           kind: d.kind,
           id: d.id,

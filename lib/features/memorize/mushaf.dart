@@ -174,8 +174,10 @@ class MushafScope extends InheritedWidget {
 
   final Mushaf mushaf;
 
-  static Mushaf of(BuildContext context) =>
-      context.dependOnInheritedWidgetOfExactType<MushafScope>()!.mushaf;
+  static Mushaf of(BuildContext context) => maybeOf(context)!;
+
+  static Mushaf? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<MushafScope>()?.mushaf;
 
   @override
   bool updateShouldNotify(MushafScope oldWidget) => mushaf != oldWidget.mushaf;

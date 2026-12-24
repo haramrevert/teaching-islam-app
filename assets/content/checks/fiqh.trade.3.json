@@ -1,0 +1,237 @@
+{
+  "lesson": "fiqh.trade.3",
+  "questions": [
+    {
+      "id": "ship",
+      "prompt": "A captain hires out his ship for \"whatever seems fair at the end\". What does Malik's rule say?",
+      "options": [
+        "The return must be something known",
+        "It is fine if both are friends",
+        "Ships may never be hired out",
+        "The captain must work for nothing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Malik says that nobody should hire out himself, his land or his ship except for something known.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "except for something known, which does not change into something else"
+      }
+    },
+    {
+      "id": "weaver",
+      "prompt": "A weaver is paid with half of the cloth he weaves. What does he get under the rule in al-Hidaya?",
+      "options": [
+        "The usual wage for such work",
+        "The yarn that is left over",
+        "All of the cloth",
+        "Nothing at all"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hire is unsound because the wage is taken out of what the work produces, like the miller's measure. So he gets the usual wage.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "has the usual wage for such work"
+      }
+    },
+    {
+      "id": "rider",
+      "prompt": "Someone rents a house for a year and dies in the third month. What does al-Risala, the Maliki manual, say?",
+      "options": [
+        "The lease goes on",
+        "His family must buy the house",
+        "The owner must pay a fine",
+        "The house goes to the ruler"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The death of the rider or the resident does not undo the hire. The house falling down would.",
+      "ref": {
+        "block": 6,
+        "position": 1,
+        "source": 0,
+        "find": "The hire is not undone by the death of the rider or the resident"
+      }
+    },
+    {
+      "id": "muadhdhin",
+      "prompt": "A Hanbali mosque wants to support its caller to prayer. What does al-Buhuti allow?",
+      "options": [
+        "A provision, as help with a good deed",
+        "A fine on those who stay away",
+        "A share of the worshippers' crops",
+        "Nothing of any kind"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Hire is not valid for the call. A provision is allowed because it is not a return for the call.",
+      "ref": {
+        "block": 8,
+        "position": 3,
+        "source": 0,
+        "find": "because it is not a return"
+      }
+    },
+    {
+      "id": "shurayh",
+      "prompt": "A bleacher's house burned down with a customer's cloth in it. What did the judge Shurayh rule?",
+      "options": [
+        "The bleacher must pay",
+        "The customer must rebuild the house",
+        "Each pays half",
+        "The case must wait a year"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The man protested that his house had burned. Shurayh asked if he would have let the customer off his wage in such a case.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "He made a bleacher whose house had burned pay"
+      }
+    },
+    {
+      "id": "dyer-proof",
+      "prompt": "A Maliki dyer has cloth in his shop. Witnesses prove that it was stolen without any neglect of his. What follows?",
+      "options": [
+        "He pays nothing, and he gets no wage",
+        "He pays for the cloth twice",
+        "He pays, and he gets his wage",
+        "He must find the thief himself"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The craftsman's liability is based on suspicion, so proof removes it. He earns the wage only by handing the cloth over.",
+      "ref": {
+        "block": 11,
+        "position": 1,
+        "source": 2,
+        "find": "a liability of suspicion, which disappears when proof is brought"
+      }
+    },
+    {
+      "id": "rabi",
+      "prompt": "What does al-Rabi' say about his teacher al-Shafi'i and the craftsmen?",
+      "options": [
+        "He did not say his view openly",
+        "He never spoke about them",
+        "He wrote to the caliph about them",
+        "He took cloth from them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Rabi' reports that al-Shafi'i held them not liable, except for what their hands did wrong, and kept quiet for fear of them.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "He did not say so openly, for fear of the craftsmen"
+      }
+    },
+    {
+      "id": "khaybar",
+      "prompt": "What did the people of Khaybar agree with the Prophet?",
+      "options": [
+        "To do the work and keep half of the fruit",
+        "To pay a fixed sum in gold",
+        "To leave within a month",
+        "To give up all of the fruit"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They stayed on those terms until 'Umar sent them away.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "they would do all its work and have half of the fruit"
+      }
+    },
+    {
+      "id": "rafi",
+      "prompt": "How does Rafi' himself explain the ban on letting land?",
+      "options": [
+        "People let it for the crop of certain spots, which might fail",
+        "The land belonged to orphans",
+        "Gold and silver were forbidden as rent",
+        "The owners had stopped praying"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "One part could perish while the other was safe. He adds that there is no harm in something known and guaranteed.",
+      "ref": {
+        "block": 19,
+        "source": 2,
+        "find": "Then this would perish and that would be safe"
+      }
+    },
+    {
+      "id": "detail",
+      "prompt": "Abu Hanifa held farming for a share to be void. Why did he still work out detailed rules for it, according to al-Sarakhsi?",
+      "options": [
+        "He knew that people would not take his view",
+        "The caliph ordered him to",
+        "He had changed his mind",
+        "He owned many fields"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He worked them out as if he considered the contract allowed. The Hanafi fatwa later followed his two pupils.",
+      "ref": {
+        "block": 21,
+        "source": 0,
+        "find": "he knew that people would not take his view on this question"
+      }
+    },
+    {
+      "id": "ten-sacks",
+      "prompt": "Two people farm a field for shares. The owner wants the first ten sacks for himself, and the rest split in half. What does al-Hidaya say?",
+      "options": [
+        "The contract is void",
+        "It is valid if the field is large",
+        "It is valid if the worker is young",
+        "The worker must give all the sacks"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The land may bring forth only those ten sacks, and then nothing would be shared.",
+      "ref": {
+        "block": 24,
+        "source": 0,
+        "find": "perhaps the land brings forth only this amount"
+      }
+    },
+    {
+      "id": "leave",
+      "prompt": "Someone brings wild land to life far from any town, without asking the ruler. Who holds that he does not own it?",
+      "options": [
+        "Abu Hanifa",
+        "Abu Yusuf",
+        "Al-Shirbini, for the Shafi'is",
+        "Ibn Hazm"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Abu Hanifa asks for the ruler's leave. Abu Yusuf answers that the Prophet's leave is valid for all time.",
+      "ref": {
+        "block": 28,
+        "position": 0,
+        "source": 0,
+        "find": "If he brings it to life without his leave, he does not own it"
+      }
+    }
+  ]
+}

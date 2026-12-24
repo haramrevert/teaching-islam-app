@@ -135,6 +135,10 @@ flutter build web --release --no-web-resources-cdn   # then see tool/e2e/drive.j
 The job ends with `tool/e2e/backup.sh`: progress must come back after a reinstall from an encrypted Android backup,
 and must not be copied without encryption.
 
+Updating over an older version has its own job, `.github/workflows/update-test.yml`: every night it installs the oldest
+signed build on the Releases page, finishes a lesson in it, installs the newest build over it and checks that choices and
+progress are still there (`e2e/update/`). By hand: GitHub > Actions > Update test > Run workflow.
+
 To run the emulator job by hand: GitHub > Actions > Build app > Run workflow.
 
 Flutter in Claude's cloud container (tests and web build work; APKs do not, because
