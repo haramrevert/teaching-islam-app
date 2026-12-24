@@ -188,6 +188,13 @@
           ]
         },
         {
+          "id": "prophets",
+          "title": "The prophets",
+          "lessons": [
+            "quran.prophets.1"
+          ]
+        },
+        {
           "id": "translations",
           "title": "English translations",
           "lessons": [
@@ -274,13 +281,6 @@
           ]
         },
         {
-          "id": "ijaz",
-          "title": "Inimitability",
-          "lessons": [
-            "quranic-sciences.ijaz.1"
-          ]
-        },
-        {
           "id": "tajweed",
           "title": "Reciting aloud (tajweed)",
           "lessons": [
@@ -290,6 +290,13 @@
             "quranic-sciences.tajweed.4",
             "quranic-sciences.tajweed.5",
             "quranic-sciences.tajweed.6"
+          ]
+        },
+        {
+          "id": "ijaz",
+          "title": "Inimitability",
+          "lessons": [
+            "quranic-sciences.ijaz.1"
           ]
         }
       ]
@@ -396,7 +403,9 @@
           "id": "grading",
           "title": "Grading",
           "lessons": [
-            "hadith-sciences.grading.1"
+            "hadith-sciences.grading.1",
+            "hadith-sciences.grading.2",
+            "hadith-sciences.grading.3"
           ]
         },
         {
@@ -435,7 +444,7 @@
       "title": "Sira",
       "short": "Sira",
       "family": "hadith",
-      "color": "#A16207",
+      "color": "#985C06",
       "tint": "#FBF3DC",
       "description": "The life of Muhammad as the tradition tells it, and how those accounts were written.",
       "modules": [
@@ -443,14 +452,17 @@
           "id": "mecca",
           "title": "Mecca",
           "lessons": [
-            "sira.mecca.1"
+            "sira.mecca.1",
+            "sira.mecca.2"
           ]
         },
         {
           "id": "medina",
           "title": "Medina",
           "lessons": [
-            "sira.medina.1"
+            "sira.medina.1",
+            "sira.medina.2",
+            "sira.medina.3"
           ]
         },
         {
@@ -491,7 +503,9 @@
           "id": "purity",
           "title": "Purity",
           "lessons": [
-            "fiqh.purity.1"
+            "fiqh.purity.1",
+            "fiqh.purity.2",
+            "fiqh.purity.3"
           ]
         },
         {
@@ -500,21 +514,25 @@
           "lessons": [
             "fiqh.prayer.1",
             "fiqh.prayer.2",
-            "fiqh.prayer.3"
+            "fiqh.prayer.3",
+            "fiqh.prayer.4"
           ]
         },
         {
           "id": "fasting",
           "title": "Fasting",
           "lessons": [
-            "fiqh.fasting.1"
+            "fiqh.fasting.1",
+            "fiqh.fasting.2",
+            "fiqh.fasting.3"
           ]
         },
         {
           "id": "zakat",
           "title": "Zakat",
           "lessons": [
-            "fiqh.zakat.1"
+            "fiqh.zakat.1",
+            "fiqh.zakat.2"
           ]
         },
         {
@@ -563,7 +581,8 @@
           "id": "crime",
           "title": "Crime and punishment",
           "lessons": [
-            "fiqh.crime.1"
+            "fiqh.crime.1",
+            "fiqh.crime.2"
           ]
         },
         {
@@ -817,6 +836,13 @@
       "description": "From the first caliphs to modern states.",
       "modules": [
         {
+          "id": "arabia",
+          "title": "Arabia before Islam",
+          "lessons": [
+            "history.arabia.1"
+          ]
+        },
+        {
           "id": "rashidun",
           "title": "The first caliphs",
           "lessons": [
@@ -827,7 +853,8 @@
           "id": "fitna",
           "title": "The first civil war",
           "lessons": [
-            "history.fitna.1"
+            "history.fitna.1",
+            "history.fitna.2"
           ]
         },
         {
@@ -835,7 +862,8 @@
           "title": "Empires",
           "lessons": [
             "history.empires.1",
-            "history.empires.2"
+            "history.empires.2",
+            "history.empires.3"
           ]
         },
         {
@@ -862,6 +890,35 @@
           "title": "Using the Library",
           "lessons": [
             "library.how-to.1"
+          ]
+        },
+        {
+          "id": "commentators",
+          "title": "Quran commentators",
+          "lessons": [
+            "library.commentators.1",
+            "library.commentators.2"
+          ]
+        },
+        {
+          "id": "hadith-scholars",
+          "title": "Hadith scholars and their books",
+          "lessons": [
+            "library.hadith-scholars.1"
+          ]
+        },
+        {
+          "id": "law-books",
+          "title": "Law books",
+          "lessons": [
+            "library.law-books.1"
+          ]
+        },
+        {
+          "id": "creed-books",
+          "title": "Creed books",
+          "lessons": [
+            "library.creed-books.1"
           ]
         }
       ]
