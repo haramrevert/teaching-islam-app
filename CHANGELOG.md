@@ -18,10 +18,6 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- The Library opens: six lessons on scholars and books. How the tradition weighs a scholar, al-Tabari, al-Qurtubi and
-  Ibn Kathir compared, al-Zamakhshari, al-Razi and al-Tabarsi, the men behind the hadith books, and the law and creed
-  books of each school with the order in which they are studied. Praise and criticism both name the scholar who said
-  it. Twelve quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
