@@ -20,6 +20,9 @@ an APK on the GitHub Releases page.
 ### Lessons
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
+- "How Muslims memorize the Quran" and "Memorizing that lasts": more context for five passages: al-Suyuti's exception
+  for the Companions, what Ibn Khaldun adds about al-Andalus and the East and about the early critic, and what
+  al-Nawawi's own Rawda says about forgetting the Quran.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
