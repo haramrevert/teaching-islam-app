@@ -18,6 +18,11 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
+- Seven hidden passages are back, each with its full quote, including the conditions that were cut: al-Mabsut's
+  exception for close contact (how this app works), the Ja'fari manual's "ka'b" as the raised top of the foot (Sunni and
+  Shia side by side), al-Sistani's exceptions to taqlid and his rule on the most scrupulous mujtahid (the lessons on
+  fatwas and on scholarly training), al-Saffarini's "what Ahmad held, all the imams held", al-Hadi's whole list of
+  what makes an imam, and al-Warjalani's conditions for eternity in the Fire. Three quiz questions return, reworded.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
