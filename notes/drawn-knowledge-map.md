@@ -22,5 +22,6 @@
   "Usul" say nothing to a beginner. The long titles in Explore are unchanged. Arabic words sit beside them in the same
   file; Basics, Arabic, Sects, History and Library have none.
 - A line between two topics is drawn only where `prerequisites.json` says that one builds on the other. Schools stand side
-  by side under their chapter, never under each other. A test checks this for every subject.
+  by side under their chapter, never under each other. Lines of different topics may cross but never share a piece. Tests
+  check both for every subject, and for made-up chapters that are far more tangled.
 - Left for later: the web view of one topic, person or word with its neighbours.
