@@ -1,0 +1,395 @@
+{
+  "kind": "lesson",
+  "id": "library.fatwas.1",
+  "section": "library",
+  "module": "fatwas",
+  "order": 1,
+  "stage": "sources",
+  "title": "What people asked: fatwa books",
+  "summary": "What a fatwa is, who may give one, how fatwas became books, and real questions from Cordoba to Russia.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "A wife wants to leave and her husband names a price. A man cannot get past the first words of his prayer. The neighbours bring bread for a feast that is not yours. People took such questions to scholars, and many of the questions were written down with their answers. In books of law you read what the rule is. In **fatwa collections** you read what someone had come to ask."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "فَتْوَى",
+        "transliteration": "fatwā",
+        "translation": "a jurist's answer to a question"
+      },
+      "terms": [
+        "fatwa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Asked, and answered.** A **mufti** is a jurist who gives fatwas. The Quran uses a verb from the same root: people ask, and an answer is given."
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "176",
+      "comment": "\"They ask thee for a pronouncement\" is in Arabic yastaftunak, from the same root as fatwa and mufti. The rest of the verse is the answer, on an inheritance."
+    },
+    {
+      "type": "text",
+      "markdown": "**A fatwa and a judge's ruling.** The Maliki jurist al-Qarafi (d. 684 AH) wrote a whole book on the difference. He compares both men to people who work for a chief judge. One is an interpreter, the other a deputy:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ihkam-qarafi",
+          "page": "43",
+          "url": "https://shamela.ws/book/14218/42",
+          "quote": "مثال قاضي القضاة يولي شخصين، أحدهما نائبه في الحكم، والآخر ترجمان بينه وبين الأعاجم. فالترجمان يجب عليه اتباع تلك الحروف والكلمات الصادرة عن الحاكم، ويخبر بمقتضاها من غير زيادة ولا نقص. فهذا هو المفتي يجب عليه اتباع الأدلة بعد استقرائها، ويخبر الخلائق بما ظهر له منها من غير زيادة ولا نقص إن كان المفتي مجتهدا، وإن كان مقلدا كما في زماننا فهو نائب عن المجتهد في نقل ما يخص إمامه لمن يستفتيه، فهو كلسان إمامه والمترجم عن جنانه",
+          "quoteTranslation": "... the example of a chief judge who appoints two persons. One is his deputy in judging, the other an interpreter between him and the non-Arabs. The interpreter must follow the letters and words that come from the judge, and report what they require, without adding or taking away. This is the mufti. He must follow the proofs after he has gone through them, and report to people what has become clear to him from them, without adding or taking away, if the mufti derives rulings himself. If he follows another, as in our time, he stands in for the one who derived the ruling, and passes on what belongs to his imam to the person who asks him. So he is like his imam's tongue and the interpreter of his mind."
+        },
+        {
+          "kind": "book",
+          "book": "al-ihkam-qarafi",
+          "page": "44",
+          "url": "https://shamela.ws/book/14218/43",
+          "quote": "ونائب الحاكم في الحكم ينشئ من إلزام الناس وإبطال الإلزام عنهم ما لم يقرره مستنيبه الذي هو القاضي الأصلي، بل فوض ذلك لنائبه",
+          "quoteTranslation": "The judge's deputy in judging himself brings about the binding of people, and the lifting of what binds them, which the one who appointed him, the original judge, had not laid down. He left that to his deputy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So a mufti tells you what the law says, and a judge decides your case and binds you. On open questions, al-Qarafi writes, what the judge has decided may not be undone:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ihkam-qarafi",
+          "page": "41–42",
+          "url": "https://shamela.ws/book/14218/40",
+          "quote": "وأما الدليل على ذلك فهو الإجماع من الأئمة قاطبة أن حكم الله تعالى ما حكم به الحاكم في مسائل الإجتهاد كما تقدم، وأن ذلك الحكم يجب اتباعه على جميع الأمة، ويحرم على كل أحد نقضه",
+          "quoteTranslation": "The proof of this is the agreement of all the imams that God's ruling is what the judge has ruled, in questions left to jurists' own judgement, as came before, and that the whole community must follow that ruling, and that everyone is forbidden to undo it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who may give one?** Al-Nawawi (d. 676 AH), a Shafi'i of Damascus, lists the conditions. A slave or a woman can be a mufti:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "adab-al-fatwa-nawawi",
+          "page": "19",
+          "url": "https://shamela.ws/book/6345/7",
+          "quote": "شرط المفتي كونه مكلفا مسلما ثقة مأمونا متنزها عن أسباب الفسق وخوارم المروءة فقيه النفس سليم الذهن رصين الفكر صحيح التصرف والاستنباط متيقظا سواء فيه الحر والعبد والمرأة والأعمى والأخرس إذا كتب أو فهمت إشارته",
+          "quoteTranslation": "The condition for the mufti is that he be of age and sound mind, a Muslim, reliable and trusted, far from what makes a person wicked and from what harms his decency, with an understanding of the law in his very nature, of sound mind, steady in thought, right in how he deals with things and derives rulings, and alert. In this the free person and the slave, the woman, the blind, and the mute, if he writes or his signs are understood, are the same."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"I don't know.\"** Al-Nawawi also collects reports of scholars who were afraid to answer. This one is about Malik, after whom the Maliki school is named. On pay he writes that it is best for a mufti to take nothing. He may be paid from the public treasury, but by the sounder view not by the very people who ask him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "adab-al-fatwa-nawawi",
+          "page": "16",
+          "url": "https://shamela.ws/book/6345/4",
+          "quote": "وعن الهيثم بن جميل شهدت مالكا سئل عن ثمان وأربعين مسألة فقال في ثنتين وثلاثين منها لا أدري وعن مالك أيضا أنه ربما كان يسأل عن خمسين مسألة فلا يجيب في واحدة منها وكان يقول من أجاب في مسألة فينبغي قبل الجواب أن يعرض نفسه على الجنة والنار وكيف خلاصه ثم يجيب وسئل عن مسألة فقال لا أدري فقيل هي مسألة خفيفة سهلة فغضب وقال ليس في العلم شيء خفيف",
+          "quoteTranslation": "From al-Haytham ibn Jamil: \"I was there when Malik was asked about forty-eight questions. On thirty-two of them he said: 'I do not know.'\" It is also reported of Malik that he was sometimes asked about fifty questions and did not answer a single one. He used to say: \"Whoever answers a question should, before answering, set himself before Paradise and the Fire and think how he will be saved, and then answer.\" He was asked about a question and said: \"I do not know.\" Someone said: \"It is a light and easy question.\" He became angry and said: \"Nothing in knowledge is light.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**From slips of paper to a book.** Al-Nawawi speaks of the slip of paper on which a question stands. The mufti should answer what is on the slip, not what he happens to know about the case. How do such slips become a book? In al-Nawawi's own case he wrote down questions as they came up, and his student Ibn al-'Attar sorted them after his death:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "adab-al-fatwa-nawawi",
+          "page": "46",
+          "url": "https://shamela.ws/book/6345/34",
+          "quote": "ليس له أن يكتب الجواب على ما علمه من صورة الواقعة إذا لم يكن في الرقعة تعرض له بل يكتب جواب ما في الرقعة فإن أراد جواب ما ليس فيها فليقل وإن كان الأمر كذا وكذا فجوابه كذا واستحب العلماء أن يزيد على ما في الرقعة ما له تعلق بها مما يحتاج إليه السائل",
+          "quoteTranslation": "He may not write the answer by what he knows of how the event was, if the slip does not touch on it. No, he writes the answer to what is on the slip. If he wants to answer what is not on it, let him say: \"And if the matter is so and so, its answer is so.\" Scholars have found it good that he add to what is on the slip things that are connected with it and that the asker needs."
+        },
+        {
+          "kind": "book",
+          "book": "fatawa-al-nawawi",
+          "page": "9",
+          "url": "https://shamela.ws/book/497/7",
+          "quote": "فقد استخرت الله تعالى في ترتيب الفتاوى التي لشيخي وقدوتي إلى الله تعالى، أبي زكريا يحيى بن شرف النووي العالم الرباني -تغمده الله تعالى برحمته، وجمع بيني وبينه في دار كرامته- على أبواب الفقه ليسهل على مطالعها كشف مسائلها، ويظهر له تحقيقها ودقائق دلائلها. والحق فيها من المسائل ما كتبته عن الشيخ رحمه الله في مجلسه، مما سئل عنه ولم يذكره فيها",
+          "quoteTranslation": "[Ibn al-'Attar:] I asked God to guide me in arranging the \"Fatwas\" of my teacher and my example to God Most High, Abu Zakariyya Yahya ibn Sharaf al-Nawawi, the godly scholar, God Most High cover him with His mercy and join me with him in the abode of His honour, by the chapters of the law. Thus the reader can easily uncover its questions, and their truth and the fine points of their proofs become clear to him. I added to them questions that I wrote down from the shaykh, God have mercy on him, in his sessions, which he was asked about and did not mention in them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What gets left out.** Al-Suyuti (d. 911 AH), a Shafi'i of Cairo, chose from his own fatwas. What he says about the choice matters for every reader, because such a book does not show the average question:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hawi-lil-fatawi",
+          "volume": "1",
+          "page": "3",
+          "url": "https://shamela.ws/book/21723/1",
+          "quote": "فقد استخرت الله تعالى في جمع نبذ من مهمات الفتاوي التي أفتيت بها على كثرتها جدا، مقتصرا على المهم والعويص، وما في تدوينه نفع وإجدا، وتركت غالب الواضحات، وما لا يخفى على ذوي الأذهان القادحات",
+          "quoteTranslation": "I asked God Most High to guide me in gathering a selection of the important fatwas I have given, though they are very many. I kept to what is important and difficult and what is useful and of benefit to write down. I left out most of what is clear, and what is not hidden from people of quick minds."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Nine cases.** The questions below come from different centuries, schools and countries. Each answer is one jurist's answer to one question. It does not tell you what his whole school holds, still less what all jurists hold."
+    },
+    {
+      "type": "text",
+      "markdown": "**1. A wife who wants to leave.** Cordoba, before 520 AH. The mufti is Ibn Rushd, a Maliki judge and the grandfather of the philosopher Averroes. The wife says that her husband has never been able to sleep with her:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "masail-ibn-rushd",
+          "volume": "1",
+          "page": "161",
+          "url": "https://shamela.ws/book/14310/38",
+          "quote": "وسئل رضي الله عنه في رجل تزوج امرأة بكرا في حجر ابيها، وله معها احد عشر شهرا، منذ ابنتى بها وهى تريد التخلى عنه ويأبى، الا ان تترك جميع مالها قبله، وهى لا تستطيع الصبر عما يلتحقها به من الضرر؛ فيما يرغب النساء من ازواجهن بين لنا، اكرامك الله ان كان ضررها يبين ام لا وان كان يجب له أن يطلقها، دون ان يؤدى مالها قبلة، مأجورا ان شاء الله",
+          "quoteTranslation": "He was asked, God be pleased with him, about a man who married a virgin who was in her father's care. She has been with him for eleven months since he brought her home, and she wants to be rid of him. He refuses, unless she gives up all that he owes her. She cannot bear the harm that reaches her from him, in what women desire of their husbands. Make clear to us, God honour you, whether her harm is established or not, and whether he must divorce her without her giving up what he owes her. You will be rewarded, if God wills."
+        },
+        {
+          "kind": "book",
+          "book": "masail-ibn-rushd",
+          "volume": "1",
+          "page": "162",
+          "url": "https://shamela.ws/book/14310/39",
+          "quote": "ان كان الضرر الذى تدعى: انه اعترض عنها، ولم يمسها منذ دخل بها، وهو منكر لذلك، فالقول قوله فيما يدعى، من اصابته لها. مع يمينه. وان اقر بالاعتراض عنها، ضرب له أجل سنة، فإن ألم بها فيها، والا فرق بينهما، ولا يلزمها ان تترك له من حقها شيئا",
+          "quoteTranslation": "If the harm she claims is that he is kept from her and has not touched her since he brought her home, and he denies that, then his word counts in what he claims, that he did sleep with her, together with his oath. If he admits that he is kept from her, he is given a term of one year. If he comes to her within it, [the marriage stands]. If not, the two are separated, and she does not have to leave him anything of what is hers by right."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**2. The man who could not begin to pray.** Damascus, before 643 AH. A prayer needs an intention, held in mind as one says \"God is greatest\". A man is stuck there. The Shafi'i hadith scholar Ibn al-Salah answers him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fatawa-ibn-al-salah",
+          "volume": "1",
+          "page": "257",
+          "url": "https://shamela.ws/book/6137/237",
+          "quote": "رجل لازمته الوسوسة في نية الصلاة إذا أراد التكبير اجتهد في إحضار النية ثم لا يتمكن من التكبير إلا بعد أن يرى أنه لم يبق ما أحضره من النية أو شك في بقائها ويتسارع الشك إليه كرفع الطرف ويصير كالآيس من التمكن من ذلك ومضت له على هذا مدة مديدة ولا يزداد إلا شدة فهل له رخصة في التكبير بعد تمام النية وما يجده من الدهشة أم لا",
+          "quoteTranslation": "A man is held fast by obsessive doubt about the intention for prayer. When he wants to say \"God is greatest\" he strives to bring the intention to mind. Then he is not able to say it until he thinks that nothing is left of the intention he had brought to mind, or he doubts whether it is still there. The doubt comes to him as fast as the blink of an eye, and he becomes like someone who has given up hope of managing it. This has gone on for a long time, and it only gets harder. Does he have a dispensation to say it after the intention is complete, with the confusion he feels, or not?"
+        },
+        {
+          "kind": "book",
+          "book": "fatawa-ibn-al-salah",
+          "volume": "1",
+          "page": "257–258",
+          "url": "https://shamela.ws/book/6137/237",
+          "quote": "بل الواجب في حقهم أصل القصد إلى الصلاة المعينة بأوصافها المذكورة المعتبر احضارها في النية بحيث لا يكون غافلا عن ذلك في حالة إرادته التكبير ... فعليه الاجتزاء بذلك والإعراض عن الوسوسة أصلا فإنه إن شاء الله تعالى سيخزى بعد ذلك شيطانه وتزايله وسوسته وتصلح في النية حالته وإن لم يفعل فإنما هو متحقق بما قاله إمام الحرمين إذ يقول الوسوسة مصدرها الجهل بمسالك الشريعة أو نقصان في غريزة العقل",
+          "quoteTranslation": "No, what is required of them [ordinary people] is just to intend the particular prayer, with those of its qualities that must be brought to mind in the intention, so that one is not heedless of it when one wants to say \"God is greatest\" ... So he must be content with that and turn away from the obsessive doubt altogether. Then, if God Most High wills, his devil will be put to shame, his doubt will leave him, and his state in the intention will be sound. If he does not do so, then what the Imam of the Two Sanctuaries [al-Juwayni] said is true of him: \"Obsessive doubt comes from ignorance of the ways of the law, or from a lack in the nature of the mind.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**3. A slave takes his own life.** Damascus or Cairo, before 728 AH. A slave had run away and come back. The Hanbali Ibn Taymiyya is asked whether the master bears guilt, and whether one may pray over the dead man:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "24",
+          "page": "289",
+          "url": "https://shamela.ws/book/7289/12358",
+          "quote": "عن رجل له مملوك هرب ثم رجع. فلما رجع أخذ سكينته وقتل نفسه فهل يأثم سيده؟ وهل تجوز عليه الصلاة",
+          "quoteTranslation": "... about a man who has a slave who ran away and then came back. When he came back he took his knife and killed himself. Is his master guilty? And is it permitted to pray over him?"
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "24",
+          "page": "289–290",
+          "url": "https://shamela.ws/book/7289/12358",
+          "quote": "لم يكن له أن يقتل نفسه. وإن كان سيده قد ظلمه واعتدى عليه بل كان عليه إذا لم يمكنه رفع الظلم عن نفسه أن يصبر إلى أن يفرج الله. فإن كان سيده ظلمه حتى فعل ذلك مثل أن يقتر عليه في النفقة أو يعتدي عليه في الاستعمال أو يضربه بغير حق أو يريد به فاحشة ونحو ذلك. فإن على سيده من الوزر بقدر ما نسب إليه من المعصية. {ولم يصل النبي صلى الله عليه وسلم على من قتل نفسه. فقال لأصحابه: صلوا عليه} فيجوز لعموم الناس أن يصلوا عليه. وأما أئمة الدين الذين يقتدى بهم، فإذا تركوا الصلاة عليه زجرا لغيره اقتداء بالنبي صلى الله عليه وسلم فهذا حق",
+          "quoteTranslation": "He had no right to kill himself, even if his master had wronged him and overstepped against him. No, if he could not ward off the wrong from himself, he had to be patient until God gave relief. If his master wronged him until he did that, for example by giving him too little to live on, or going too far in making him work, or beating him without right, or wanting to do something indecent with him, and the like, then his master bears as much of the burden as the sin is traced to him. The Prophet, God bless him and give him peace, did not pray over someone who had killed himself. He said to his companions: \"Pray over him.\" So it is permitted for people in general to pray over him. As for the leaders of religion whose example is followed: if they leave off praying over him to deter others, following the Prophet, God bless him and give him peace, then that is right."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**4. A Jewish neighbour.** *Al-Mi'yar al-mu'rib* by al-Wansharisi (d. 914 AH) gathers fatwas from the Maghrib and Muslim Spain, given by many jurists over several centuries. Here it does not repeat who gave the answer:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-miyar-al-murib",
+          "volume": "8",
+          "page": "437",
+          "quote": "عن يهودي اشترى دارا من مسلم في درب ليس فيه إلا مسلمون من أهل العافية والخير فسكن اليهودي الدار وآذى الجيران بشرب الخمر وفعل ما لا يجوز وللدرب بئر بإزاء هذه الدار فصار يملأ معهم بدلوه وحلبه وقلته فامتنع أهل الدرب من الامتلاء منها هل يجوز إبقاؤه أم تباع عليه؟ وإذا بقي هل يملأ معهم أم لا؟ فأجاب: يمنع من أذاهم بما وصف من شرب الخمر وفعل ما لا يجوز فإن انتهى وإلا أكريت عليه وأما الاستسقاء من البئر فخفيف",
+          "quoteTranslation": "... about a Jew who bought a house from a Muslim, in a lane where only Muslims live, decent and good people. The Jew moved into the house and annoyed the neighbours by drinking wine and doing what is not permitted. The lane has a well opposite this house, and he began to draw water with them, with his bucket, his rope and his jug. The people of the lane then would not draw from it. May he be left there, or is it sold over his head? And if he stays, may he draw water with them or not? He answered: He is kept from annoying them with what was described, the drinking of wine and doing what is not permitted. If he stops, [he stays]. If not, the house is let out over his head. As for drawing water from the well, that is a light matter."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**5. Bread from the neighbours' feast.** The same collection, from Granada in the last decades before it fell. Jews bake flat loaves for Passover and give some to Muslim neighbours. The judge Ibn al-Azraq is asked whether one may accept them. His own answer is \"strong dislike\". Then he cites Ibn 'Arafa of Tunis, who goes further, and ends by saying that whoever wants to keep his religion and good name clear had better follow the stricter men:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-miyar-al-murib",
+          "volume": "11",
+          "page": "111–112",
+          "quote": "قبول هدية الكافر منهي عنه على الإطلاق نهي كراهة قال ابن رشد: لأن المقصود في الهدايا التودد، لقول النبي صلى الله عليه وسلم: تهادوا تحابوا وتذهب الشحناء يريد وقد نهينا عن موالاتهم وإلقاء المودة إليهم ... وهل ينتهي النهي إلى التحريم إذا كانت مما يفعلونه في أعيادهم؟ الظاهر أنه يبلغ إلى الكراهة المغلظة ... فلا يحل على هذا قبول هدايا النصارى في أعيادهم للمسلمين، وكذلك اليهود. قال: وكثير من جهلة المسلمين، يقبل ذلك منهم في عيد الفطيرة",
+          "quoteTranslation": "Accepting an unbeliever's gift is discouraged without restriction, as something disliked. Ibn Rushd said: Because the purpose of gifts is to win affection, for the Prophet, God bless him and give him peace, said: \"Give each other gifts and you will love each other, and rancour will go.\" He means: and we have been forbidden to take them as allies and to offer them affection ... And does this reach the point of being forbidden, when it is something they make for their feasts? What appears is that it reaches the level of strong dislike ... [Ibn 'Arafa:] So by this it is not lawful to accept the gifts of the Christians to the Muslims on their feasts, and the same goes for the Jews. He said: And many ignorant Muslims accept that from them at the feast of unleavened bread."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The same matter in India.** *Al-Fatawa al-'Alamgiriyya* was written by a group of Hanafi scholars for the Mughal sultan Awrangzib 'Alamgir. It is called a book of fatwas, but it has almost no askers. The scholars copied answers out of older Hanafi books and named the book each time, here among others al-Qunya and al-Tahdhib. A **dhimmi** is a non-Muslim under Muslim rule:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-fatawa-al-alamgiriyya",
+          "volume": "1",
+          "page": "3",
+          "url": "https://shamela.ws/book/21640/2",
+          "quote": "ونقلوا كل رواية من المعتبرات بعبارتها مع انتماء الحوالة إليها ولم يغيروا العبارة إلا لداعي ضرورة",
+          "quoteTranslation": "[From the preface:] They copied every report from the books that are relied on in its own words, with the reference to them, and did not change the wording except when need called for it."
+        },
+        {
+          "kind": "book",
+          "book": "al-fatawa-al-alamgiriyya",
+          "volume": "5",
+          "page": "348",
+          "url": "https://shamela.ws/book/21640/2583",
+          "quote": "وقال مجاهد إذا كتبت إلى اليهودي أو النصراني في الحاجة فاكتب السلام على من اتبع الهدى ويلقى الكافر والمبتدع بوجه مكفهر تكره المصافحة مع الذمي وإن صافحه يغسل يده إن كان متوضئا كذا في الغرائب. ولا بأس بمصافحة المسلم جاره النصراني إذا رجع بعد الغيبة ويتأذى بترك المصافحة كذا في القنية. ولا بأس بعيادة اليهودي والنصراني وفي المجوسي اختلاف كذا في التهذيب ... وفي مجموع النوازل إذا دخل يهودي الحمام هل يباح للخادم المسلم أن يخدمه قال إن خدمه طمعا في فلوسه فلا بأس به وإن خدمه تعظيما له ينظر إن فعل ذلك ليميل قلبه إلى الإسلام فلا بأس به وإن فعل تعظيما لليهودي دون أن ينوي شيئا مما ذكرنا كره له ذلك",
+          "quoteTranslation": "Mujahid said: When you write to the Jew or the Christian about some need, write: \"Peace be upon whoever follows guidance.\" The unbeliever and the innovator are met with a grim face. It is disliked to shake hands with the dhimmi, and if he shakes hands with him he washes his hand, if he had made ablution. So it stands in al-Ghara'ib. There is no harm in the Muslim shaking hands with his Christian neighbour when he comes back after being away and would be hurt if the handshake were left out. So it stands in al-Qunya. There is no harm in visiting the sick Jew and Christian. On the Magian there is disagreement. So it stands in al-Tahdhib ... In Majmu' al-Nawazil: When a Jew enters the bathhouse, may the Muslim attendant serve him? He said: If he serves him because he hopes for his coins, there is no harm in it. If he serves him to honour him, one looks: if he does that so that his heart may incline to Islam, there is no harm in it. If he does it to honour the Jew without intending any of what we mentioned, that is disliked for him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**6. A question in verse.** Cairo, before 911 AH. A Muslim owed money to a dhimmi and gave him a pledge for it. The dhimmi's house was robbed by night and the pledge was gone. The Muslim went to court, and a Shafi'i judge made the dhimmi pay. Someone asks al-Suyuti in a poem whether that ruling is void. He answers in the same metre. After praise of God:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hawi-lil-fatawi",
+          "volume": "1",
+          "page": "126",
+          "url": "https://shamela.ws/book/21723/123",
+          "quote": "في مسلم أسلم الذمي توثقة... في الدين رهنا على حق بغير مرا فضاع ليلا من البيت الذي سرقت... حاجاته ثم شاع القول واشتهرا فخاصم المسلم الذمي مدعيا... برهنه عند قاض شافعي ذكرا فألزم الحاكم الذمي معتمدا... ما لم يقله إمام كان معتبرا هل حكمه باطل يا ذا العلوم وهل... للشافعية نقل بالذي صدرا",
+          "quoteTranslation": "About a Muslim who handed the dhimmi, as security for a debt, a pledge for a right, without dispute. It was lost by night from the house whose goods were stolen, and then the talk of it spread and became known. The Muslim took the dhimmi to court, claiming his pledge, before a judge said to be a Shafi'i. The judge made the dhimmi pay, relying on something that no imam of standing had said. Is his ruling void, O man of learning, and do the Shafi'is have a text for what was issued?"
+        },
+        {
+          "kind": "book",
+          "book": "al-hawi-lil-fatawi",
+          "volume": "1",
+          "page": "126",
+          "url": "https://shamela.ws/book/21723/123",
+          "quote": "إن يسرق الرهن من حرز يليق فلا... ضمان يلزم من ذا في يديه جرى وقوله بيمين منه نقبله... ولم يكلف بيانا فهو ما ظهرا وإن يقصر ولم يجعله في سكن... حرز يليق به يضمنه معتبرا قد خط معتمدا أحكام مذهبه... هذا جواب ابن الاسيوطي مستطرا",
+          "quoteTranslation": "If the pledge is stolen from a fitting safe place, then no liability falls on the one in whose hand it was. His word, with an oath from him, we accept, and he is not burdened with proof, for it was not something that happened in the open. If he was careless and did not put it in a dwelling that is a fitting safe place for it, he is liable for it, by its value. He has written this relying on the rulings of his school. This is the answer of Ibn al-Asyuti, set down in lines."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**7. A letter from the border.** Mayyafariqin lies in the south-east of present-day Turkey. Twelver Shia there wrote to al-Sharif al-Murtada (d. 436 AH), a leading Twelver scholar of Baghdad. They say why they need him, and one of their questions is which law book to follow. He names two and gives no reason, just as they had asked:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rasail-al-murtada",
+          "volume": "1",
+          "page": "271",
+          "quote": "في ديار متاخمة لدار الكفر، وقل ما نجد من يوثق بدينه وأمانته، في أخذ أعلام ديننا منه، وبنا أمس حاجة إلى أن يفتينا - حرس الله نعمته - في مسائل قد سطرناها، أكثرها موجود في كتب أصحابنا، ولكنا نؤثر أن نرى خطه الشريف، نعتمده ونعول عليه، وما نلتمس إلا الفتوى بغير دليل",
+          "quoteTranslation": "[We are] in lands that border on the abode of unbelief. We rarely find someone whose religion and honesty can be trusted, to take the marks of our religion from him. We have the most pressing need that he [al-Murtada], God guard his good fortune, give us fatwas on questions that we have written down. Most of them are found in the books of our companions. But we prefer to see his noble handwriting, so that we may rely and lean on it. And we ask only for the fatwa, without proof."
+        },
+        {
+          "kind": "book",
+          "book": "rasail-al-murtada",
+          "volume": "1",
+          "page": "279",
+          "quote": "ما يشكل علينا من الفقه نأخذه من رسالة علي بن موسى بن بابويه القمي، أو من كتاب الشلمغاني، أو من كتاب عبيد الله الحلبي؟ الجواب: الرجوع إلى كتاب ابن بابويه وإلى كتاب الحلبي أولى من الرجوع إلى كتاب الشلمغاني على كل حال",
+          "quoteTranslation": "\"What is unclear to us in the law, do we take it from the treatise of 'Ali ibn Musa ibn Babawayh al-Qummi, from the book of al-Shalmaghani, or from the book of 'Ubayd Allah al-Halabi?\" The answer: \"To go back to the book of Ibn Babawayh and to the book of al-Halabi is better than to go back to the book of al-Shalmaghani in every case.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Murtada gives them short answers. They had also asked whether one may pray the Friday prayer behind an opponent, that is, a Sunni:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rasail-al-murtada",
+          "volume": "1",
+          "page": "272",
+          "quote": "ولا جماعة إلا مع إمام عادل، أو من ينصبه الإمام العادل، فإذا عدم ذلك صليت الظهر أربع ركعات. ومن اضطر إلى أن يصليها مع من لا يجوز إمامته تقية، وجب عليه أن يصلي بعد ذلك ظهرا أربعا",
+          "quoteTranslation": "... and there is no congregation [for it] except with a just imam, or someone whom the just imam appoints. If that is lacking, the noon prayer is prayed with four units. Whoever is forced to pray it with someone whose leading is not permitted, out of *taqiyya* [caution in danger], must afterwards pray a noon prayer of four units."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**8. Tobacco.** A new plant brings a new question. Ibn 'Abidin (d. 1252 AH), a Hanafi of Damascus, shortened and reworked the fatwas of an earlier mufti of the city, Hamid al-'Imadi. Among them stands this answer by a Kurdish scholar, Ahmad ibn Muhyi al-Din al-Jazari. Well-known imams had declared smoking forbidden. Must one follow them? He says no, since they have named no source for it. The first quote is Ibn 'Abidin on his own work:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tanqih-al-fatawa-al-hamidiyya",
+          "volume": "1",
+          "page": "2",
+          "url": "https://shamela.ws/book/21687/2",
+          "quote": "فأردت صرف الهمة نحو اختصار أسئلته وأجوبته وحذف ما اشتهر منها ومكرراته وتلخيص أدلته",
+          "quoteTranslation": "So I wanted to turn my effort to shortening its questions and answers, leaving out what is well known in it and what is repeated, and summing up its proofs."
+        },
+        {
+          "kind": "book",
+          "book": "tanqih-al-fatawa-al-hamidiyya",
+          "volume": "2",
+          "page": "332",
+          "url": "https://shamela.ws/book/21687/683",
+          "quote": "وبالجملة إن ثبت في هذا الدخان إضرار صرف خال عن المنافع فيجوز الإفتاء بتحريمه وإن لم يثبت انتفاعه فالأصل حله مع أن في الإفتاء بحله دفع الحرج عن المسلمين فإن أكثرهم مبتلون بتناوله مع أن تحليله أيسر من تحريمه ... وأما كونه بدعة فلا ضرر فإنه بدعة في التناول لا في الدين فإثبات حرمته أمر عسير لا يكاد يوجد له نصير نعم لو أضر ببعض الطبائع فهو عليه حرام ولو نفع ببعض وقصد به التداوي فهو مرغوب",
+          "quoteTranslation": "[Al-Jazari:] In sum: if pure harm, free of uses, is established for this smoke, it is permitted to give the fatwa that it is forbidden. If its use is not established, the basic rule is that it is lawful. Besides, giving the fatwa that it is lawful takes a burden from the Muslims, for most of them are afflicted with using it, and declaring it lawful is easier than declaring it forbidden ... As for its being an innovation, that does no harm. It is an innovation in what one consumes, not in religion. To establish that it is forbidden is a hard matter, for which hardly a supporter will be found. Yes, if it harms some constitutions, it is forbidden for that person. If it helps some, and one means it as medicine, it is desirable."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**9. The Quran in a box.** In 1328 AH (1910) a reader in Russia writes to *al-Manar*, a journal in Cairo. Now the question and the answer go into print, and readers far away can follow them. Its editor Rashid Rida answers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "13",
+          "page": "906",
+          "url": "https://shamela.ws/book/6947/2355",
+          "quote": "قد انفتح البحث بطرفنا في جواز استعمال القرآن في صندوق الفونوغراف الذي حدث في هذا الزمان، وهل يعد قرآنا ... وعندنا في هذه المسألة فريقان يختصمان: فريق يحرمونه بالكلية، ويقولون: إنه استعمال للقراءة في محل اللهو واللعب، وإن الصندوق لا يستعمل للعبادة، وفريق يجوزونه",
+          "quoteTranslation": "In our parts a debate has opened on whether it is permitted to use the Quran in the box of the phonograph, which has appeared in this time, and whether it counts as Quran ... On this question there are two parties among us who quarrel. One party forbids it altogether. They say that it is using it for recitation in a place of play and amusement, and that the box is not used for worship. And one party permits it."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "13",
+          "page": "906",
+          "url": "https://shamela.ws/book/6947/2355",
+          "quote": "فالصواب أن استعمال هذه الآلة في التلاوة لا يحرم إلا إذا كان فيه إخلال بالأدب الواجب في الاستعمال والسماع، والعمدة في ذلك النية والعرف، وقد يكون مستحيا إذا كان فيه عظة أو ضبط للقراءة ... والحاصل أن الإقدام على التحريم ليس بالأمر السهل؛ لأنه تشريع جديد بخلاف القول بالحل؛ فإنه الأصل في الأشياء، والنيات في القلوب، والعرف العام ليس مما يخفى فيختلف فيه الناس، ولا أنكر أن في مصر من لا يراعي الأدب الواجب في هذا الاستعمال فالحذر الحذر",
+          "quoteTranslation": "The right view is that using this machine for recitation is not forbidden, unless it fails in the respect that is due when using it and listening to it. What counts in this is the intention and custom. It may be recommended, if there is admonition in it or it helps to recite correctly ... In short, to go ahead and forbid is no easy matter, because it is new lawgiving. That is different from saying that something is lawful, for that is the basic rule in things. Intentions are in the hearts, and general custom is not so hidden that people would differ on it. I do not deny that there are people in Egypt who do not keep the respect due in this use. So beware, beware."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** A fatwa is an answer to a question, and a judge's ruling binds. When you read one, look for four things: who asked, what stood on the slip, who answered, and by which school. The books keep the hard cases more than the easy ones, and they show what people worried about: money, marriage, prayer, neighbours, and whatever was new."
+    }
+  ],
+  "terms": [
+    "fatwa",
+    "mufti",
+    "dhimmi"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The places given for Ibn Taymiyya's answer (Damascus or Cairo), for Ibn al-Azraq (Granada, late ninth century AH) and for Mayyafariqin come from general knowledge of their lives and of the map, not from the quoted pages.",
+      "Al-Mi'yar was read in the OpenITI copy. The volume and page numbers are the printed ones that this copy marks inside the text.",
+      "That the judge Ibn Rushd (d. 520 AH) was the grandfather of the philosopher is stated without a quote.",
+      "That the wife's complaint is that her husband has not slept with her is taken from Ibn Rushd's answer. The question only hints at it.",
+      "In al-Suyuti's poem the words \"fa-huwa ma zahara\" are read as \"it was not something open\": in Shafi'i law a hidden cause of loss, such as theft, is accepted on oath.",
+      "Al-Nawawi's rules on a mufti's pay (Adab al-Fatwa, p. 39) are summed up, not quoted."
+    ]
+  }
+}
