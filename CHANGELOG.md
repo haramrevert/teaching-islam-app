@@ -8,11 +8,13 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
-- Four passages are hidden while they are checked, because their quotes stopped before an exception or halfway
-  through a list and so said something wrong: al-Sistani on acts done without following a scholar, in
-  "Taqlid and the marja' in Twelver Shia law"; the Maliki rule on touching and kissing in "Wudu: what breaks it";
-  al-Hadi's list of what makes an imam, in the Zaydi lesson (its quiz question is out too); and al-Warjalani on
-  grave sinners and the Fire, in the lesson on the early sects.
+- Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
+  halfway through a list and so said something wrong. They show "This passage is being checked":
+  al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
+  touching and kissing and al-Mabsut on touching (wudu, and how this app works), how far the feet are wiped in the
+  Ja'fari manual (Sunni and Shia side by side), al-Hadi's list of what makes an imam (Zaydi theology), al-Warjalani on
+  grave sinners and the Fire (the early sects), and how al-Saffarini links creed with the schools of law. Three quiz
+  questions built on them are out too.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
