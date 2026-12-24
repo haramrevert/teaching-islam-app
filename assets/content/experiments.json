@@ -127,27 +127,16 @@
       ]
     },
     {
-      "id": "lesson-form",
-      "version": 1,
-      "title": "How do you like to learn a lesson?",
-      "intro": "Both hold the same lesson, word for word. Open each one, go through a part of it, and come back. Which one would you still open on a tired evening?",
-      "scale": ["Not for me", "Exactly right"],
-      "preview": "lesson",
-      "variants": [
-        { "id": "page", "title": "One page", "description": "The whole lesson under each other, with the questions at the end." },
-        { "id": "cards", "title": "Cards", "description": "One short card at a time, with a question every few cards and flash cards at the end." }
-      ]
-    },
-    {
       "id": "lesson-steps",
-      "version": 1,
-      "title": "Whole lesson or in short steps?",
-      "intro": "Turn one on, read a long lesson with it, then come back and rate it. You can switch at any time in Settings > Reading.",
+      "version": 2,
+      "title": "How do you like to learn a lesson?",
+      "intro": "All three hold the same lesson, word for word. Try each one, then come back and rate it. You can switch steps on or off at any time in Settings > Reading.",
       "scale": ["Hard to follow", "Easy to follow"],
       "preview": "lesson-steps",
       "variants": [
         { "id": "whole", "title": "Whole lesson", "description": "The lesson is one page you scroll." },
-        { "id": "steps", "title": "In short steps", "description": "The lesson comes a few paragraphs at a time, with Next step at the bottom." }
+        { "id": "steps", "title": "In short steps", "description": "The lesson comes a few paragraphs at a time, with Next step at the bottom." },
+        { "id": "cards", "title": "Cards", "description": "One short card at a time, with a question every few cards and flash cards at the end." }
       ]
     }
   ]

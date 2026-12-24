@@ -254,6 +254,10 @@ class Question {
   /// For `type`: the letters the app's keyboard shows, or null for all of them.
   final String? keys;
 
+  /// Whether this is an exercise from "Work with sources". It is about books and reports,
+  /// even when it was made from a lesson of the Arabic section.
+  bool get aboutSources => id.startsWith('s:');
+
   /// The language skill this question trains, if it belongs to an Arabic lesson.
   Skill get skill => switch (kind) {
     QuestionKind.choose || QuestionKind.match => Skill.reading,
