@@ -158,6 +158,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   void initState() {
     super.initState();
     registerTree(memorizeTree());
+    unawaited(_reading.refreshScreenList());
   }
 
   @override

@@ -71,6 +71,16 @@ class GameStore extends ChangeNotifier {
   final Set<String> _recalledLater = {};
   final Set<String> _days = {};
   final Map<String, int> _goals = {};
+
+  /// XP by week, under the Monday, and the part of it that came from recalling things on a
+  /// later day. Credit for work done before the game layer is in neither.
+  final Map<String, int> _weekXp = {};
+  final Map<String, int> _weekRecallXp = {};
+  final Map<String, String> _look = {};
+
+  /// Rewards the learner has been told about. Null until the first look, so that what was
+  /// earned before rewards existed is not announced all at once.
+  Set<String>? _told;
   final List<GameMoment> _moments = [];
 
   void signal(GameMoment moment) => _moments.add(moment);
@@ -95,6 +105,13 @@ class GameStore extends ChangeNotifier {
   int get xpOfLevel => xpForLevel(level + 1) - xpForLevel(level);
   int xpIn(String section) => _bySection[section] ?? 0;
 
+  /// XP earned in the week of [day], which starts on Monday.
+  int xpInWeekOf(DateTime day) => _weekXp[dayKey(mondayOf(day))] ?? 0;
+
+  /// The part of [xpInWeekOf] for things recalled a day or more later.
+  int recallXpInWeekOf(DateTime day) =>
+      _weekRecallXp[dayKey(mondayOf(day))] ?? 0;
+
   /// Topics whose knowledge check was passed.
   Set<String> get passed => Set.of(_passed);
 
@@ -104,6 +121,8 @@ class GameStore extends ChangeNotifier {
   /// Branches whose mixed test was passed, by `TreeDef.branchKey`.
   bool passedBranch(String key) => _awarded.contains('branch:$key');
   int get branchTests => _awarded.where((k) => k.startsWith('branch:')).length;
+  int branchTestsIn(String section) =>
+      _awarded.where((k) => k.startsWith('branch:$section/')).length;
   bool isRecalledLater(String questionId) =>
       _recalledLater.contains(questionId);
 
@@ -145,24 +164,33 @@ class GameStore extends ChangeNotifier {
         // Everything is read before anything is kept, so a damaged file is all or nothing.
         final sections = Map.of(numbers('bySection'));
         final goals = Map.of(numbers('goals'));
+        final weekXp = Map.of(numbers('weekXp'));
+        final weekRecallXp = Map.of(numbers('weekRecallXp'));
         final days = strings('days')..forEach(parseDay);
         final xp = j['xp'] as int;
         final on = j['on'] as bool? ?? true;
         final migrated = j['migrated'] as bool? ?? false;
         final goalChosen = j['goalChosen'] as bool? ?? false;
         final plan = j['plan'] as String?;
+        final look = ((j['look'] as Map<String, dynamic>?) ?? const {})
+            .cast<String, String>();
+        final told = j['told'] == null ? null : strings('told');
+        _look.addAll(Map.of(look));
         _awarded.addAll(strings('awarded'));
         _passed.addAll(strings('passed'));
         _rooted.addAll(strings('rooted'));
         _recalledLater.addAll(strings('later'));
         _bySection.addAll(sections);
         _goals.addAll(goals);
+        _weekXp.addAll(weekXp);
+        _weekRecallXp.addAll(weekRecallXp);
         _days.addAll(days);
         _xp = xp;
         _on = on;
         _migrated = migrated;
         _goalChosen = goalChosen;
         _plan = plan;
+        _told = told;
       } catch (_) {
         // A damaged store must not stop the app; credit is given again from the lessons
         // and reviews, which are saved separately.
@@ -183,6 +211,10 @@ class GameStore extends ChangeNotifier {
     }
     _bySection.clear();
     _goals.clear();
+    _weekXp.clear();
+    _weekRecallXp.clear();
+    _look.clear();
+    _told = null;
     _moments.clear();
   }
 
@@ -204,13 +236,27 @@ class GameStore extends ChangeNotifier {
         'later': _recalledLater.toList(),
         'days': _days.toList(),
         'goals': _goals,
+        'weekXp': _weekXp,
+        'weekRecallXp': _weekRecallXp,
+        'look': _look,
+        'told': _told?.toList(),
       }),
     );
   }
 
-  void _add(int xp, String? section, {bool studied = true}) {
+  void _add(
+    int xp,
+    String? section, {
+    bool studied = true,
+    bool recalled = false,
+  }) {
     final before = level;
     _xp += xp;
+    if (studied) {
+      final week = dayKey(mondayOf(_clock()));
+      _weekXp[week] = (_weekXp[week] ?? 0) + xp;
+      if (recalled) _weekRecallXp[week] = (_weekRecallXp[week] ?? 0) + xp;
+    }
     if (studied && level > before) {
       signal(GameMoment(MomentKind.levelGained, tree: section));
     }
@@ -240,16 +286,19 @@ class GameStore extends ChangeNotifier {
     bool studied = true,
   }) async {
     final isNew = _awarded.add(key);
-    if (isNew) _add(xp, section, studied: studied);
+    if (isNew) {
+      _add(xp, section, studied: studied, recalled: key.startsWith('root:'));
+    }
     final newDay = studied && _touchDay();
     if (isNew || newDay) await _save();
     return isNew;
   }
 
   /// Gives [xp] for today's work without a key, for work whose own schedule already stops
-  /// it from being repeated on the same day.
-  Future<void> earn(int xp, {String? section}) async {
-    _add(xp, section);
+  /// it from being repeated on the same day. [recalled] is true for something remembered
+  /// on a later day.
+  Future<void> earn(int xp, {String? section, bool recalled = false}) async {
+    _add(xp, section, recalled: recalled);
     _touchDay();
     await _save();
   }
@@ -308,6 +357,7 @@ class GameStore extends ChangeNotifier {
       _add(
         a.remembered ? Xp.recalled(days) : Xp.tried,
         _sectionOf(lessonOfQuestionId(a.id) ?? ''),
+        recalled: a.remembered,
       );
     }
     await _save();
@@ -372,6 +422,30 @@ class GameStore extends ChangeNotifier {
     final t = text?.trim() ?? '';
     _plan = t.isEmpty ? null : t;
     return _save();
+  }
+
+  /// A choice for the learner's profile: name, title, pattern, frame or color.
+  String? look(String kind) => _look[kind];
+
+  Future<void> setLook(String kind, String value) {
+    final v = value.trim();
+    v.isEmpty ? _look.remove(kind) : _look[kind] = v;
+    return _save();
+  }
+
+  /// Whether the learner's rewards were never looked at.
+  bool get rewardsUntold => _told == null;
+
+  /// Which of the [earned] rewards the learner has not been told about yet.
+  Set<String> takeNewRewards(Set<String> earned) {
+    final told = _told;
+    final fresh = told == null ? <String>{} : earned.difference(told);
+    if (told == null || fresh.isNotEmpty) {
+      _told = {...?told, ...earned};
+      // Not while a screen is being built.
+      Future<void>.microtask(_save);
+    }
+    return fresh;
   }
 
   /// Clears all progress. The choice to see the game layer or not is kept.

@@ -85,6 +85,15 @@ void main() {
     expect(await fresh.applyMuslimPreset(), isFalse, reason: 'only once');
   });
 
+  testWidgets('the line names only what is in the app', (tester) async {
+    PresentationPrefs.musicInUse = false;
+    PresentationPrefs.imagesInUse = false;
+    expect(muslimPresetNotice, startsWith('Celebrations are quiet'));
+    PresentationPrefs.celebrationsInUse = false;
+    PresentationPrefs.musicInUse = true;
+    expect(muslimPresetNotice, isNot(contains('Celebrations')));
+  });
+
   testWidgets('while no feature uses them, nothing about them shows', (
     tester,
   ) async {

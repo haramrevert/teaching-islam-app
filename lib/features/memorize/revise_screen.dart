@@ -60,7 +60,11 @@ class _ReviseScreenState extends State<ReviseScreen> {
     // must never be the worse choice.
     if (game != null && days > 0) {
       final before = game.xp;
-      await game.earn(Xp.recalled(days), section: memorizeTreeId);
+      await game.earn(
+        Xp.recalled(days),
+        section: memorizeTreeId,
+        recalled: true,
+      );
       await syncSuras(game, store);
       _xp += game.xp - before;
     }
@@ -84,6 +88,7 @@ class _ReviseScreenState extends State<ReviseScreen> {
     final done = _at >= _stretches.length;
     return Scaffold(
       appBar: sessionBar(
+        context,
         title: widget.title,
         subtitle: done
             ? 'Finished'
