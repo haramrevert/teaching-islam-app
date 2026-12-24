@@ -27,8 +27,11 @@ class ReviewAnswer {
 /// scheduled with FSRS (the algorithm Anki uses), and the whole history stays on the
 /// device.
 class ReviewStore extends ChangeNotifier {
-  ReviewStore({DateTime Function()? clock})
+  ReviewStore({DateTime Function()? clock, this._key = 'review.v1'})
     : _clock = clock ?? (() => DateTime.now().toUtc());
+
+  /// Where the cards are saved. Each pile of cards has its own key.
+  final String _key;
 
   final DateTime Function() _clock;
 
@@ -51,7 +54,6 @@ class ReviewStore extends ChangeNotifier {
   /// How many times each card has been recalled correctly.
   final Map<String, int> _recalls = {};
 
-  static const _key = 'review.v1';
   static const maxNewPerDay = 20;
 
   int _nextCardId = 1;
@@ -126,8 +128,12 @@ class ReviewStore extends ChangeNotifier {
     }
   }
 
-  /// Ids due now, most overdue first. New cards (never reviewed) are capped per session.
-  List<String> due() {
+  /// Whether a card was never answered, or is not in the store.
+  bool isNew(String id) => _cards[id]?.lastReview == null;
+
+  /// Ids due now, most overdue first. New cards (never reviewed) are capped at [maxNew]
+  /// per session; null means all of them.
+  List<String> due({int? maxNew = maxNewPerDay}) {
     final now = _clock();
     final seen = <String>[];
     final fresh = <String>[];
@@ -137,7 +143,7 @@ class ReviewStore extends ChangeNotifier {
     }
     seen.sort((a, b) => _cards[a]!.due.compareTo(_cards[b]!.due));
     fresh.sort((a, b) => _cards[a]!.cardId.compareTo(_cards[b]!.cardId));
-    return [...seen, ...fresh.take(maxNewPerDay)];
+    return [...seen, ...fresh.take(maxNew ?? fresh.length)];
   }
 
   int get dueCount => due().length;

@@ -143,6 +143,13 @@ class AboutScreen extends StatelessWidget {
             'in the public domain. The font is Amiri Quran (SIL Open Font License).',
           ),
           const OpenPageLink(url: tanzilUrl, label: 'Tanzil Project'),
+          heading('Tajweed marks'),
+          para(
+            'The rules of recitation were marked for this app by a script that reads the '
+            'letters and vowels of the Tanzil text, for the reading of Hafs from Asim. '
+            'The result was compared with the tajweed marks of Quran.com for the whole '
+            'Quran. Places where reciters pass down two ways are left unmarked.',
+          ),
           heading('Version'),
           para(appVersion),
         ],
