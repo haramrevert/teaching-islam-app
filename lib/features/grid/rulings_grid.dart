@@ -540,8 +540,9 @@ class _Mark extends StatelessWidget {
           width: 1.5,
         ),
       ),
-      child: Text(
+      child: OneLine(
         text,
+        alignment: Alignment.center,
         style: TextStyle(
           fontSize: small ? 8.5 : 11,
           fontWeight: FontWeight.w700,

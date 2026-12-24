@@ -10,6 +10,7 @@ import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 import '../theme/app_colors.dart';
+import 'whole_words.dart';
 
 /// Display names for tradition, madhab and aqeedah ids.
 const groupNames = {
@@ -292,7 +293,8 @@ class OpenPageLink extends StatelessWidget {
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
-          label: Text(
+          // A long website name shrinks rather than breaking over two lines.
+          label: WholeWords(
             showHost ? '$label · ${uri.host.replaceFirst('www.', '')}' : label,
             style: const TextStyle(fontSize: 13),
           ),
@@ -824,7 +826,7 @@ class _PositionsState extends State<_Positions> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Container(
-            color: section.color.withValues(alpha: 0.14),
+            color: AppColors.of(context).wash(section.color),
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
             child: Text(
               widget.block['question'] as String,
