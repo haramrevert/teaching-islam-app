@@ -1,0 +1,185 @@
+{
+ "kind": "lesson",
+ "id": "foundations.names.1",
+ "section": "foundations",
+ "module": "names",
+ "order": 1,
+ "stage": "foundations",
+ "title": "How Arabic names work",
+ "summary": "Long Arabic names are built from a few parts, and each part tells you something. Learn the parts, and a name stops being a string of sounds.",
+ "terms": [
+  "kunya",
+  "nasab",
+  "nisba",
+  "laqab"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "markdown": "You will meet many names in this app. You do not have to memorise them. This lesson gives you two tools: how to read a name, and what to do with one you do not know."
+  },
+  {
+   "type": "text",
+   "markdown": "## A name is a set of answers\n\nAn Arabic name is like a filled-in form. Each part answers one question:\n\n- **What is this person called?** Muhammad, Ahmad, Zaynab.\n- **Whose child?** *ibn* means \"son of\", *bint* means \"daughter of\".\n- **Whose parent?** *Abu* means \"father of\", *Umm* means \"mother of\".\n- **From where, or from which family?** A word ending in *-i*, usually with *al-* in front.\n- **Known as what?** A title or nickname."
+  },
+  {
+   "type": "text",
+   "markdown": "## One name, taken apart\n\nThis is how a biographer begins his entry on a famous hadith collector:",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "12",
+     "page": "391",
+     "url": "https://shamela.ws/book/10906/7880",
+     "quote": "أَبُو عَبْدِ اللهِ البُخَارِيُّ مُحَمَّدُ بنُ إِسْمَاعِيْلَ بنِ إِبْرَاهِيْمَ",
+     "quoteTranslation": "Abu Abd Allah al-Bukhari, Muhammad ibn Isma'il ibn Ibrahim. [The heading of his entry.]"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "markdown": "Read it piece by piece:\n\n- **Abu Abd Allah:** father of Abd Allah.\n- **al-Bukhari:** the man from Bukhara, a city in Central Asia.\n- **Muhammad:** his own name.\n- **ibn Isma'il:** son of Isma'il.\n- **ibn Ibrahim:** whose father was Ibrahim.\n\nWriters shorten all this to one part: al-Bukhari. The app does the same. Each person gets one short name, and keeps it in every lesson."
+  },
+  {
+   "type": "text",
+   "markdown": "## Son of, daughter of"
+  },
+  {
+   "type": "arabic",
+   "phrase": {
+    "arabic": "ابْن",
+    "transliteration": "ibn",
+    "translation": "son of"
+   }
+  },
+  {
+   "type": "arabic",
+   "phrase": {
+    "arabic": "بِنْت",
+    "transliteration": "bint",
+    "translation": "daughter of"
+   }
+  },
+  {
+   "type": "text",
+   "markdown": "Aisha bint Abi Bakr is Aisha, the daughter of Abu Bakr. So her name already tells you how two people in the story are connected.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "135",
+     "url": "https://shamela.ws/book/10906/2115",
+     "quote": "عَائِشَةُ بِنْتُ الصِّدِّيْقِ أَبِي بَكْرٍ التَّيْمِيَّةُ أُمُّ المُؤْمِنِيْنَ",
+     "quoteTranslation": "Aisha, daughter of al-Siddiq Abu Bakr, of the clan of Taym, mother of the believers."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "markdown": "Some men are known only by an \"Ibn\" name. Ibn Mas'ud means \"son of Mas'ud\"; his own name was Abd Allah. The name can also point to an ancestor further back: Ibn Qudama is named after a forefather, not his father."
+  },
+  {
+   "type": "text",
+   "markdown": "## Father of, mother of"
+  },
+  {
+   "type": "arabic",
+   "phrase": {
+    "arabic": "أَبُو",
+    "transliteration": "abū",
+    "translation": "father of"
+   }
+  },
+  {
+   "type": "arabic",
+   "phrase": {
+    "arabic": "أُمّ",
+    "transliteration": "umm",
+    "translation": "mother of"
+   }
+  },
+  {
+   "type": "text",
+   "markdown": "This part is often a real child's name, but it can also be a nickname. Abu Hurayra, \"father of the kitten\", got his from a cat's kittens.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "2",
+     "page": "579",
+     "url": "https://shamela.ws/book/10906/2559",
+     "quote": "وَالمَشْهُوْرُ عَنْهُ: أَنَّهُ كُنِيَ بِأَوْلاَدِ هِرَّةٍ بَرِّيَّةٍ",
+     "quoteTranslation": "What is well known from him is that he was given this name because of the kittens of a wild cat."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "markdown": "## From where?\n\nThe ending *-i* turns a place, a family or a group into a name. Al-Nawawi comes from the village of Nawa in Syria:",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "al-alam",
+     "volume": "8",
+     "page": "149",
+     "url": "https://shamela.ws/book/12286/7424",
+     "quote": "علامة بالفقه والحديث. مولده ووفاته في نوا (من قرى حوران، بسورية) واليها نسبته",
+     "quoteTranslation": "Most learned in law and hadith. He was born and died in Nawa (one of the villages of Hawran, in Syria), and takes his name from it."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "markdown": "The same ending also marks a group. A Hanafi follows the school of Abu Hanifa. An Ash'ari follows the theology of al-Ash'ari. So one man can carry several: Ibn Qudama's entry gives his family's region (around Jerusalem), his village, the city he moved to, his quarter there and his school.",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "22",
+     "page": "166",
+     "url": "https://shamela.ws/book/10906/13598",
+     "quote": "بنِ مِقْدَامِ بنِ نَصْرٍ المَقْدِسِيُّ، الجَمَّاعِيْليُّ، ثُمَّ الدِّمَشْقِيُّ، الصَّالِحيُّ، الحَنْبَلِيُّ",
+     "quoteTranslation": "... ibn Miqdam ibn Nasr, of Jerusalem, of Jamma'il, then of Damascus, of al-Salihiyya, the Hanbali."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "markdown": "## Titles\n\nSome people are known by a title that others gave them. Al-Baqir is short for \"the one who splits knowledge open\":",
+   "sources": [
+    {
+     "kind": "book",
+     "book": "siyar-alam-al-nubala",
+     "volume": "4",
+     "page": "402",
+     "url": "https://shamela.ws/book/10906/3555",
+     "quote": "وَشُهِرَ أَبُو جَعْفَرٍ: بِالبَاقِرِ، مِنْ: بَقَرَ العِلْمَ، أَيْ: شَقَّهُ، فَعَرَفَ أَصْلَهُ وَخَفِيَّهُ",
+     "quoteTranslation": "Abu Ja'far became known as al-Baqir, from \"he split knowledge open\", that is, he cut it open and knew its root and its hidden parts."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "kind": "tip",
+   "markdown": "**Three pairs that are easy to mix up**\n\n- **al-Tabari** is a Sunni commentator on the Quran. **al-Tabarsi** is a Twelver one, about two centuries later.\n- **al-Sadiq** is the sixth imam of the Twelvers. **al-Saduq** is a Twelver writer, about two centuries later.\n- **al-Muhaqqiq al-Hilli** and **al-'Allama al-Hilli** both come from the town of al-Hilla. The first was the uncle and teacher of the second."
+  },
+  {
+   "type": "text",
+   "markdown": "## What to do with a name you do not know\n\n- **Let it pass.** Each lesson names at most three people to know, at the top. You need not remember the others.\n- **Tap it.** An underlined name opens a short card: who this is, why they matter and whom they are connected to.\n- **Tie it to one thing.** \"Al-Shafi'i, who learned from Malik\" stays longer than the bare name.\n- **Learn them in small groups.** *Who's who*, on the Explore tab, has groups of at most five, each with a short check."
+  },
+  {
+   "type": "libraryLink",
+   "ref": "scholar:al-shafii",
+   "why": "Try it: open the card on al-Shafi'i and follow one of his connections."
+  }
+ ],
+ "review": {
+  "status": "sourced",
+  "updated": "2026-12-23",
+  "openIssues": [
+   "The meanings of ibn, bint, abu, umm and the ending -i are common knowledge of the language; a classical grammar or dictionary quote for each is still to be added."
+  ]
+ }
+}

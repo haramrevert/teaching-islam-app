@@ -18,6 +18,7 @@ class AppColors extends ThemeExtension<AppColors> {
     required this.subtle,
     required this.link,
     required this.isDark,
+    this.isBlack = false,
   });
 
   static const light = AppColors(
@@ -44,6 +45,22 @@ class AppColors extends ThemeExtension<AppColors> {
     isDark: true,
   );
 
+  /// Dark mode with a true black page, for OLED and AMOLED screens, where a black pixel is
+  /// switched off. Text is a little dimmer than in [dark], because bright text on pure black
+  /// seems to glow.
+  static const black = AppColors(
+    canvas: Colors.black,
+    card: Color(0xFF111419),
+    ink: Color(0xFFD9DDE4),
+    body: Color(0xFFBFC6D2),
+    muted: Color(0xFF9AA4B4),
+    line: Color(0xFF2A303B),
+    subtle: Color(0xFF1A1E26),
+    link: Color(0xFF93B4FF),
+    isDark: true,
+    isBlack: true,
+  );
+
   /// Page background.
   final Color canvas;
 
@@ -67,6 +84,9 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color link;
   final bool isDark;
 
+  /// True black instead of the soft dark. Only ever true together with [isDark].
+  final bool isBlack;
+
   static AppColors of(BuildContext context) =>
       Theme.of(context).extension<AppColors>() ?? AppColors.light;
 
@@ -76,9 +96,29 @@ class AppColors extends ThemeExtension<AppColors> {
       ? Color.alphaBlend(accent.withValues(alpha: 0.22), card)
       : lightTint;
 
+  /// The background of a whole page about a subject. In light mode its tint. In dark mode a
+  /// hint of [accent], fainter than a [tint], so the page stays dark and cards stand out from
+  /// it. In true black mode pure black, so that most of the screen is switched off.
+  Color page(Color accent, Color lightTint) => isBlack
+      ? canvas
+      : isDark
+      ? Color.alphaBlend(accent.withValues(alpha: 0.06), canvas)
+      : lightTint;
+
+  /// The bar at the top of a subject's pages, for white text on it. A deeper shade of
+  /// [accent] in dark mode, where the full colour is a bright band in a dark room.
+  Color bar(Color accent) => isDark
+      ? Color.alphaBlend(accent.withValues(alpha: isBlack ? 0.45 : 0.6), canvas)
+      : accent;
+
   /// [accent] adjusted so text in it stays readable (4.5:1) on cards and tints.
   Color readable(Color accent, [Color? lightTint]) => isDark
-      ? _lightenOn([card, canvas, tint(accent, lightTint ?? card)], accent)
+      ? _lightenOn([
+          card,
+          canvas,
+          page(accent, lightTint ?? card),
+          tint(accent, lightTint ?? card),
+        ], accent)
       : readableOn([card, ?lightTint], accent);
 
   @override
@@ -107,8 +147,14 @@ Color _lightenOn(List<Color> backgrounds, Color color, {double ratio = 4.6}) {
 
 /// A subject's colours as they should look in the current mode.
 extension SectionColors on Section {
-  /// The subject's page and panel background.
+  /// The background of a panel in the subject's colour.
   Color tintIn(BuildContext context) => AppColors.of(context).tint(color, tint);
+
+  /// The background of the subject's pages.
+  Color pageIn(BuildContext context) => AppColors.of(context).page(color, tint);
+
+  /// The bar at the top of the subject's pages.
+  Color barIn(BuildContext context) => AppColors.of(context).bar(color);
 
   /// The subject colour for text and icons, readable on its tint and on cards.
   Color inkIn(BuildContext context) {
