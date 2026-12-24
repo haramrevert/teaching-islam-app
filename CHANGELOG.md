@@ -8,9 +8,6 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
-- Four Quran lessons: "God, prophets and the last day in the Quran", the new "The prophets' stories in the Quran"
-  (what differs from the Bible, the son of the sacrifice, stories taken from the People of the Book), "Why
-  translations differ" and "Muhkam and mutashabih" (Q 3:7 as four schools use it). Twelve quiz questions each.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
