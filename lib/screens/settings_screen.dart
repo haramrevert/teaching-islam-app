@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../features/presentation/presentation_prefs.dart';
@@ -163,6 +164,20 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
             ),
           ),
+          // What android/app/src/main/res/xml/data_extraction_rules.xml allows.
+          if (defaultTargetPlatform == TargetPlatform.android)
+            const ListTile(
+              leading: Icon(Icons.cloud_outlined),
+              title: Text('Backup'),
+              subtitle: Text(
+                'If backup is on in your phone\'s settings, Android saves your '
+                'choices (such as your tradition and madhab) and your progress in '
+                'your own Google account, so a new phone can bring them back. '
+                'This happens only when they are encrypted with your screen lock. '
+                'The makers of this app cannot see them. To stop it, turn backup '
+                'off in your phone\'s settings.',
+              ),
+            ),
           const UpdateSettings(),
           // Builds made for development are test versions too.
           if (currentBuild == 0) const ExperimentsTile(),

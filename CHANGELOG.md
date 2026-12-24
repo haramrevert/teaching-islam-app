@@ -146,6 +146,8 @@ an APK on the GitHub Releases page.
 - Updates are never downloaded twice: a finished download of the same version is installed as it is (after
   checking its size and checksum), a cut-off one carries on where it stopped, and each version's file has its own
   name with the build number. Downloads of older versions are deleted once a newer one is installed.
+- Backup: Android's own backup now copies your choices and progress to your Google account only when they are
+  encrypted with your phone's screen lock. Settings > Backup says what is saved, where, and how to turn it off.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The

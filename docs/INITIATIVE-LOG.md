@@ -92,6 +92,13 @@ Newest first. The owner can reverse any of these.
   cut-off `.part` file is continued with an HTTP range request, and files of other builds go.
 - Judgment calls: the app looks only in its own update folder, not the phone's Downloads folder, which would need a
   broad storage permission. The checksum is computed on the Android side (`MessageDigest`), so no new package.
+### Android's backup only when encrypted
+- Android's own backup was on by default and could copy a learner's answers (Muslim or not, tradition, madhab) to
+  their Google account without screen-lock encryption. It now needs that encryption; Settings says so.
+- Judgment call by the coordinating Claude thread, not the owner, who had asked not to be depended on: phones without
+  a screen lock, and Android 8.1 or older, get no Google backup. Copying straight to a new phone still works by rule.
+  To go back, remove the two backup attributes in `AndroidManifest.xml`.
+- `tool/e2e/backup.sh` checks both sides on the emulator in every `e2e` run.
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.
