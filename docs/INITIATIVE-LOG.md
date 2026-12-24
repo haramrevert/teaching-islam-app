@@ -18,6 +18,9 @@ Newest first. The owner can reverse any of these.
   reward hiding it, and a hidden slip comes back too late.
 - XP is counted for each passage, not each verse, so that long revision does not dwarf everything else. A verse's 5 XP
   are given once, also when it is removed and learned again. Suras marked "I already know this" earn nothing at first.
+- On the knowledge map no sura waits for another, because learners start at either end of the Quran. A sura only marked
+  as known counts once it was recited here.
+- Recording is offered on every recital from memory and can be hidden in Memorizing settings.
 
 ### Classical Arabic path, stage 1
 - Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40

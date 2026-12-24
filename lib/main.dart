@@ -12,6 +12,7 @@ import 'features/game/trees_screen.dart';
 import 'features/grid/rulings_grid.dart';
 import 'features/people/people_store.dart';
 import 'features/practice/practice_screen.dart';
+import 'features/memorize/memorize_progress.dart';
 import 'features/memorize/memorize_store.dart';
 import 'features/memorize/mushaf.dart';
 import 'features/quran/quran_data.dart';
@@ -152,6 +153,12 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final FlashPile _flashes =
       widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
+
+  @override
+  void initState() {
+    super.initState();
+    registerTree(memorizeTree());
+  }
 
   @override
   Widget build(BuildContext context) {

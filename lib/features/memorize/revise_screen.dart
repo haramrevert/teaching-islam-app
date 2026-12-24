@@ -7,6 +7,7 @@ import '../game/game_store.dart';
 import '../quran/quran_data.dart' show suraNames;
 import 'learn_screen.dart';
 import 'memorize_plan.dart';
+import 'memorize_progress.dart';
 import 'memorize_store.dart';
 import 'mushaf.dart';
 import 'verse_view.dart';
@@ -44,15 +45,6 @@ class _ReviseScreenState extends State<ReviseScreen> {
   int _right = 0;
   final List<String> _missed = [];
   int _xp = 0;
-  late final int _oldLevel;
-
-  @override
-  void initState() {
-    super.initState();
-    _oldLevel =
-        context.getInheritedWidgetOfExactType<GameScope>()?.notifier?.level ??
-        0;
-  }
 
   Future<void> _record() async {
     if (_saving) return;
@@ -67,9 +59,10 @@ class _ReviseScreenState extends State<ReviseScreen> {
     // A slip costs no XP: the app cannot hear the recital, so marking slips honestly
     // must never be the worse choice.
     if (game != null && days > 0) {
-      final xp = Xp.recalled(days);
-      await game.earn(xp, section: 'quran');
-      _xp += xp;
+      final before = game.xp;
+      await game.earn(Xp.recalled(days), section: memorizeTreeId);
+      await syncSuras(game, store);
+      _xp += game.xp - before;
     }
     _saving = false;
     if (!mounted) return;
@@ -106,7 +99,6 @@ class _ReviseScreenState extends State<ReviseScreen> {
                         '${_missed.length == 1 ? 'It comes' : 'They come'} back every day '
                         'for the next days, among your recent verses.',
               xp: _xp,
-              oldLevel: _oldLevel,
             )
           : SingleChildScrollView(
               // Not a lazy list: it would drop the recording of a long passage when the

@@ -69,7 +69,7 @@ void main() {
     );
     await learnAll(tester);
     expect(app.memorize.total, 3);
-    expect(app.game.xpIn('quran'), 15);
+    expect(app.game.xpIn('hafiz'), 15);
     expect(find.text('+15 XP'), findsOne);
     await tapAndWait(tester, find.text('Done'));
     await tester.scrollUntilVisible(
@@ -136,7 +136,7 @@ void main() {
     expect(find.textContaining('112:2'), findsOne);
     expect(store.recentDue(), isEmpty);
     expect(
-      app.game.xpIn('quran'),
+      app.game.xpIn('hafiz'),
       4,
       reason:
           'a passage recalled a day later, whether or not a slip was marked',
@@ -153,7 +153,7 @@ void main() {
     await tester.pumpAndSettle();
     await press(tester, 'New portion');
     await learnAll(tester);
-    expect(app.game.xpIn('quran'), 15);
+    expect(app.game.xpIn('hafiz'), 15);
     expect(find.textContaining('+'), findsNothing);
   });
 

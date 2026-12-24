@@ -290,15 +290,13 @@ class SessionEnd extends StatelessWidget {
     required this.title,
     required this.text,
     this.xp = 0,
-    this.oldLevel = 0,
   });
 
   final String title;
   final String text;
 
-  /// XP earned in the session, and the level it started at.
+  /// XP earned in the session.
   final int xp;
-  final int oldLevel;
 
   @override
   Widget build(BuildContext context) => ListView(
@@ -329,7 +327,7 @@ class SessionEnd extends StatelessWidget {
           color: AppColors.of(context).muted,
         ),
       ),
-      XpEarnedCard(xp: xp, oldLevel: oldLevel),
+      XpEarnedCard(xp: xp),
       const SizedBox(height: 24),
       BigButton('Done', onPressed: () => Navigator.of(context).pop()),
     ],

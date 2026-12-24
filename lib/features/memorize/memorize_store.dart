@@ -6,6 +6,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'mushaf.dart';
 
+/// How well a whole sura is known.
+enum SuraState { unfinished, known, settled }
+
 /// What the app remembers about one memorized verse.
 class _Memory {
   _Memory(this.card, {this.dailyUntil, this.lastDay});
@@ -194,6 +197,24 @@ class MemorizeStore extends ChangeNotifier {
       if (knows('$sura:$a')) n++;
     }
     return n;
+  }
+
+  /// A sura counts as settled when none of its verses waits less than this.
+  static const settledDays = 7;
+
+  /// Known: every verse was said from memory, not only marked as known. Settled: every
+  /// verse is also past its daily days and comes back a week or more after the last time.
+  SuraState stateOf(int sura) {
+    var settled = true;
+    for (var a = 1; a <= suraLengths[sura]; a++) {
+      final m = _verses['$sura:$a'];
+      if (m == null || m.card.lastReview == null) return SuraState.unfinished;
+      settled =
+          settled &&
+          m.dailyUntil == null &&
+          _dueDay(m) - (m.lastDay ?? today) >= settledDays;
+    }
+    return settled ? SuraState.settled : SuraState.known;
   }
 
   /// Suras of which every verse is memorized.

@@ -4,6 +4,7 @@ import '../../theme/app_colors.dart';
 import '../game/game_store.dart';
 import '../quran/quran_data.dart' show suraNames;
 import 'memorize_plan.dart';
+import 'memorize_progress.dart';
 import 'memorize_store.dart';
 import 'mushaf.dart';
 import 'verse_view.dart';
@@ -36,7 +37,6 @@ class _LearnScreenState extends State<LearnScreen> {
   bool _revealed = false;
   bool _firstWord = false;
   int _xp = 0;
-  int _oldLevel = 0;
 
   bool get _done => _at >= _steps.length;
 
@@ -57,16 +57,17 @@ class _LearnScreenState extends State<LearnScreen> {
     if (last) {
       await store.learned(_refs);
       if (game != null) {
-        _oldLevel = game.level;
+        final before = game.xp;
         // Once for each verse, also when it is forgotten and learned again.
         for (final ref in _refs) {
-          final isNew = await game.awardOnce(
+          await game.awardOnce(
             'hafiz:$ref',
             xp: Xp.verse,
-            section: 'quran',
+            section: memorizeTreeId,
           );
-          if (isNew) _xp += Xp.verse;
         }
+        await syncSuras(game, store);
+        _xp = game.xp - before;
       }
     } else {
       if (identical(_steps[_at], _plan[_planned])) _planned++;
@@ -115,7 +116,6 @@ class _LearnScreenState extends State<LearnScreen> {
                   'revision: once a day for ${MemorizeStore.recentDays} days. After that it '
                   'comes back in old revision.',
               xp: _xp,
-              oldLevel: _oldLevel,
             )
           : SingleChildScrollView(
               // Not a lazy list: it would drop the recording of a long passage when the

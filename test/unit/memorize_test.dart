@@ -1,6 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/memorize/memorize_plan.dart';
+import 'package:teaching_islam/features/memorize/memorize_progress.dart';
 import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/memorize/mushaf.dart';
 
@@ -182,6 +184,50 @@ void main() {
       final joins = steps.where((s) => s.kind == StepKind.join).toList();
       expect(joins.map((s) => s.passages.length), [2, 3, 4]);
       expect(steps.last, joins.last);
+    });
+  });
+
+  group('the knowledge map', () {
+    const kawthar = ['108:1', '108:2', '108:3'];
+    late GameStore game;
+    setUp(() => game = GameStore(clock: () => now));
+
+    test('has every sura once, each opening its own page', () {
+      final tree = memorizeTree();
+      expect(tree.written, hasLength(114));
+      expect({for (final t in tree.written) t.id}, hasLength(114));
+      expect(tree.written.first.title, 'al-Fatiha');
+      expect(tree.written.every((t) => t.open != null), isTrue);
+    });
+
+    test('a sura is passed when learned and remembered after a week', () async {
+      await store.learned(kawthar.take(2));
+      await syncSuras(game, store);
+      expect(game.passed, isEmpty);
+      await store.learned(kawthar.skip(2));
+      await syncSuras(game, store);
+      expect(game.passed, {'hafiz:108'});
+      for (var d = 1; d <= MemorizeStore.recentDays; d++) {
+        expect(game.rooted, isEmpty, reason: 'day $d');
+        days(1);
+        await store.recited({for (final v in kawthar) v: true});
+        await syncSuras(game, store);
+      }
+      expect(game.rooted, {'hafiz:108'});
+      final xp = game.xp;
+      await syncSuras(game, store);
+      expect(game.xp, xp, reason: 'counted once');
+    });
+
+    test('a sura only marked as known counts once it is recited', () async {
+      await store.alreadyKnown(kawthar);
+      await syncSuras(game, store);
+      expect(game.passed, isEmpty);
+      days(1);
+      await store.recited({for (final v in kawthar) v: true});
+      await syncSuras(game, store);
+      expect(game.passed, {'hafiz:108'});
+      expect(game.rooted, isEmpty, reason: 'recited only once');
     });
   });
 
