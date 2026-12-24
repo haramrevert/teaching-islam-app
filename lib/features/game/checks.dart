@@ -8,11 +8,18 @@ import 'skill_tree.dart';
 
 /// Questions in a check after one lesson, and in the mixed test of a branch.
 const checkLength = 8;
+
+/// A check keeps at least this many questions when tests are put off for later.
+const fewestInCheck = 5;
 const branchTestLength = 12;
 
 /// In a branch test, at least this many questions come from topics passed in other
 /// branches, when there are any; more when the branch itself has too few.
 const _olderInBranchTest = 4;
+
+/// Typing and speaking tests in the check of one topic. Without them a full check still has
+/// the five questions it needs, so each of them can be put off for later.
+const _mostToPutOff = checkLength - fewestInCheck;
 
 /// Builds the sets of questions that decide whether a step is passed.
 class CheckBuilder {
@@ -150,8 +157,10 @@ class CheckBuilder {
     final picked = <Question>[];
     final held = <Question>[];
     var generated = 0;
+    var waiting = 0;
     for (final q in pool) {
-      if (!q.id.startsWith('q:') && ++generated > 3) {
+      if (q.canWait && ++waiting > _mostToPutOff ||
+          !q.id.startsWith('q:') && ++generated > 3) {
         held.add(q);
       } else {
         picked.add(q);

@@ -85,13 +85,15 @@ void main() {
     expect(arabic('بِنَا'), findsOneWidget);
   });
 
-  testWidgets('the right word is not shown twice', (tester) async {
+  testWidgets('the right word stands there once when its meaning follows', (
+    tester,
+  ) async {
     await show(tester, {
       ...build,
       'reveal': {
         'arabic': 'بِنَا',
         'transliteration': 'binā',
-        'translation': 'for us; with us',
+        'translation': 'with us',
       },
     });
     await tester.tap(arabic('تَ'));
@@ -99,7 +101,7 @@ void main() {
     await tester.tap(find.text('Check'));
     await tester.pump();
     expect(arabic('بِنَا'), findsOneWidget);
-    expect(find.text('for us; with us'), findsOneWidget);
+    expect(find.text('with us'), findsOneWidget);
   });
 
   group('matching', () {
