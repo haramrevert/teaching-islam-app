@@ -10,6 +10,9 @@ Newest first. The owner can reverse any of these.
 - Judgment calls: reports of lost or different verses are quoted with their gradings and with the answers of Sunni and
   Twelver scholars, and an opponent's charge is labelled as one. The commentators on dress are quoted whole, also
   where they set slave women apart. Outside dating of the text stays out, as the owner decided.
+### Three debated questions
+- Judgment calls: the passages on striking in 4:34 are quoted whole, both the harshest and the most limiting. The
+  modern "scientific miracle" claims are described with their supporters and opponents, and the lesson takes no side.
 
 ## 2026-12-23
 

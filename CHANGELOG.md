@@ -21,6 +21,9 @@ an APK on the GitHub Releases page.
 - Six deeper Quran lessons: hard reports about the Quran's text and how Sunni and Twelver scholars answer them, Meccan
   and Medinan, the Fatiha verse by verse, the Throne Verse with suras 112 to 114, the verses on dress, and "no
   compulsion" beside 9:5 and 9:29 as the commentators read them. Twelve quiz questions each.
+- Three new lessons on questions learners often ask: "Quran only?" (does hadith bind, then and now), the Quran's
+  inimitability with the modern "scientific miracle" claims and those who reject them, and verse 4:34 on husbands
+  and wives as six commentators read it. Twelve quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
