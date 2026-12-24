@@ -5,4 +5,6 @@
   guardian's consent, looking at a face, insults to the Prophet by non-Muslims under Muslim rule, new churches in villages,
   washing the dead and wudu, undoing braids for the full bath, a man forced to zina, and sharing a harvest with the
   one who tends the trees.
-- Not every quote was compared: arguments and reasons were mostly left out, and so were some rulings.
+- A second round looked up the quotes the first round had not compared, and added about 80 more points. Every
+  quote from the four manuals that states a ruling has now been compared, except one report by Abu Yusuf on the length of a
+  period, for which no comment was found.
