@@ -1,0 +1,240 @@
+{
+  "lesson": "usul-al-fiqh.ijtihad.1",
+  "questions": [
+    {
+      "id": "interpreter",
+      "prompt": "Al-Qarafi compares the mufti to one of a chief judge's helpers. Which one?",
+      "options": [
+        "The interpreter",
+        "The deputy judge",
+        "The doorkeeper",
+        "The scribe who collects fines"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "An interpreter passes on what he was given and adds nothing. The deputy, who binds people by his decision, is the picture of the judge.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "The interpreter must follow those letters and words"
+      }
+    },
+    {
+      "id": "moon-case",
+      "prompt": "A Shafi'i judge has the Ramadan fast announced on the word of one witness. A Maliki in the city hears it. What does al-Qarafi say?",
+      "options": [
+        "He is not bound, since this is only a fatwa",
+        "He must fast, since a judge has spoken",
+        "He must pay the judge a fine",
+        "He must move to another city"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For al-Qarafi, worship is not open to a judge's ruling. Ibn al-Shatt doubts this and says that one could call it a binding ruling.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "this does not bind the Maliki"
+      }
+    },
+    {
+      "id": "judge-errs",
+      "prompt": "A judge does his best and still gets the ruling wrong. What does the hadith in al-Bukhari say?",
+      "options": [
+        "He has one reward",
+        "He has two rewards",
+        "He has no reward and no sin",
+        "He must leave his post"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If he strives and is right he has two.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "If he judges and strives and then is wrong, he has one reward"
+      }
+    },
+    {
+      "id": "muadh-critics",
+      "prompt": "Why does Ibn Hazm reject the report of Mu'adh?",
+      "options": [
+        "Its narrators are unknown",
+        "It is about fasting, not about judging",
+        "Mu'adh never went to Yemen",
+        "It is too long"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He names al-Harith ibn 'Amr and the unnamed men of Hims. Al-Khatib answers that scholars have accepted the report.",
+      "ref": {
+        "block": 8,
+        "position": 1,
+        "source": 0,
+        "find": "he is unknown: nobody knows who he is"
+      }
+    },
+    {
+      "id": "inheritance-only",
+      "prompt": "A woman knows the rules of inheritance very well, but not the hadiths on wine. May she answer a question on inheritance, according to al-Ghazali?",
+      "options": [
+        "Yes",
+        "No, she must first master every topic",
+        "Only if she is asked by a judge",
+        "Only if a man repeats her answer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ghazali holds that ijtihad can be divided by topic, and being a woman is no bar to being a mufti. Al-Shawkani says that ijtihad cannot be divided.",
+      "ref": {
+        "block": 12,
+        "position": 0,
+        "source": 0,
+        "find": "he has a jurist's mind and knows the principles of inheritance"
+      }
+    },
+    {
+      "id": "who-mufti",
+      "prompt": "Who can be a mufti, in the words of al-Nawawi?",
+      "options": [
+        "A free woman",
+        "A slave",
+        "A blind scholar",
+        "Someone known as a sinner"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "He must be trustworthy and free of what makes a person sinful. Being free, male or sighted is not asked for.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "The free person and the slave, the woman, the blind and the mute"
+      }
+    },
+    {
+      "id": "qibla-pair",
+      "prompt": "Two travellers each work out the direction of prayer and get different answers. What follows in the view reported from al-Shafi'i?",
+      "options": [
+        "Each prays his own way, and neither leads the other",
+        "The younger follows the older",
+        "Neither may pray that day",
+        "Both pray in both directions together"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In this view only one of them can be right, so one cannot pray behind someone he thinks is mistaken.",
+      "ref": {
+        "block": 15,
+        "position": 0,
+        "source": 1,
+        "find": "each of them turns to his own direction"
+      }
+    },
+    {
+      "id": "umar-two-rulings",
+      "prompt": "'Umar judged the same kind of inheritance case in two different ways. What happened to the first ruling?",
+      "options": [
+        "It stood",
+        "It was cancelled",
+        "It was sent to Abu Bakr",
+        "It was burnt"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"That is as we judged, and this is as we judge.\" One ijtihad does not undo another.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "That is as we judged, and this is as we judge"
+      }
+    },
+    {
+      "id": "gate",
+      "prompt": "In al-Zarkashi's sentence, what would \"close the gate of ijtihad\"?",
+      "options": [
+        "Asking a mujtahid to know every sunna",
+        "Letting a woman give fatwas",
+        "Writing hadiths down in books",
+        "The death of the four imams"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He uses the phrase to show that the demand is too high, so he does not make it.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "Otherwise the gate of ijtihad would be closed"
+      }
+    },
+    {
+      "id": "disagreement-answer",
+      "prompt": "A woman asks if she may remarry. The mufti says only: \"Scholars disagree about that.\" What does al-Nawawi say of this?",
+      "options": [
+        "It is not an answer",
+        "It is the safest answer",
+        "It is right if he says it in rhyme",
+        "It counts as a judge's ruling"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "She asked what she should do. He should give her the preferred view, or wait if he does not know it.",
+      "ref": {
+        "block": 20,
+        "source": 2,
+        "find": "This is not an answer. What the asker wants is to be told what to do"
+      }
+    },
+    {
+      "id": "stranger",
+      "prompt": "A stranger asks a mufti what his oath means. In the stranger's country the words are used differently. What should the mufti do, according to al-Qarafi?",
+      "options": [
+        "Ask how the words are used there and answer by that",
+        "Answer by the usage of his own town",
+        "Answer by the oldest book he has",
+        "Tell him to swear again"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Rulings built on custom follow the custom of the person who asks.",
+      "ref": {
+        "block": 26,
+        "source": 0,
+        "find": "Ask him about the custom of his land"
+      }
+    },
+    {
+      "id": "dead-scholar",
+      "prompt": "A Twelver never followed a mujtahid before. May he start with one who died long ago, according to al-Yazdi?",
+      "options": [
+        "No",
+        "Yes, if the man was famous",
+        "Yes, if he reads his book twice",
+        "Yes, if his father followed him"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Someone who already followed him in his lifetime may stay with him, in al-Yazdi's view. Other jurists differ about that part.",
+      "ref": {
+        "block": 30,
+        "position": 1,
+        "source": 0,
+        "find": "to start following the dead"
+      }
+    }
+  ]
+}

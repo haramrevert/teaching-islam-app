@@ -1,0 +1,240 @@
+{
+  "lesson": "fiqh.prayer.5",
+  "questions": [
+    {
+      "id": "before-call",
+      "prompt": "How did the Muslims in Medina gather for prayer at first, according to Ibn 'Umar?",
+      "options": [
+        "They estimated the time and gathered",
+        "They rang a clapper",
+        "They blew a horn",
+        "They lit a fire"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There was no call yet. In his account the clapper and the horn were only suggested, and then Bilal was told to call.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "There was no call for it"
+      }
+    },
+    {
+      "id": "dream",
+      "prompt": "What happened in 'Abd Allah ibn Zayd's dream?",
+      "options": [
+        "A man with a clapper taught him the words of the call",
+        "Bilal asked him to buy a clapper",
+        "He saw the Prophet blowing a horn"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He wanted to buy the clapper. The man offered him something better.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "Shall I not show you what is better than that?"
+      }
+    },
+    {
+      "id": "kafi-dream",
+      "prompt": "What does the imam Ja'far al-Sadiq say in al-Kafi about the claim that a companion saw the call in his sleep?",
+      "options": [
+        "It is a lie, for God's religion is too mighty for that",
+        "It is true, and 'Umar saw it too",
+        "It is true only of the dawn call"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In al-Kafi it is the angel Gabriel who brings the call to the Prophet.",
+      "ref": {
+        "block": 4,
+        "source": 2,
+        "find": "is too mighty to be seen in sleep"
+      }
+    },
+    {
+      "id": "tarji-case",
+      "prompt": "A caller says the two testimonies softly and then again loudly. Whose books call this a sunna?",
+      "options": [
+        "Maliki",
+        "Shafi'i",
+        "Hanafi",
+        "Ja'fari"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Durr al-Mukhtar (Hanafi) and al-Hilli (Ja'fari) call it disliked. Hanbalis prefer the call without it.",
+      "ref": {
+        "block": 8,
+        "position": 2,
+        "source": 0,
+        "find": "to do tarji' in it"
+      }
+    },
+    {
+      "id": "hear-line",
+      "prompt": "You hear \"Come to the best of works\" twice in a call. Whose way of calling is this?",
+      "options": [
+        "Ja'fari",
+        "Hanafi",
+        "Maliki",
+        "Hanbali"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli lists it among his eighteen phrases. Zaydis and Isma'ilis have it too.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "then \"Come to the best of works\", after it"
+      }
+    },
+    {
+      "id": "third",
+      "prompt": "What does al-Tusi say about \"I testify that 'Ali is the wali of God\" in the call?",
+      "options": [
+        "Whoever acts on those reports there is mistaken",
+        "It is a required part of the call",
+        "It replaces \"come to success\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He knew the reports and called them odd. Al-Hilli's eighteen phrases leave the line out as well.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "Whoever acts on it is mistaken"
+      }
+    },
+    {
+      "id": "town",
+      "prompt": "A whole town agrees to give up the call to prayer. Which of these say that it is to be fought?",
+      "options": [
+        "The Zad (Hanbali)",
+        "Al-Dardir (Maliki)",
+        "Al-Shaybani (Hanafi)",
+        "The first view in the Minhaj (Shafi'i)"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The Shafi'i commentary ties fighting only to the weaker view, that the call is a shared duty.",
+      "ref": {
+        "block": 12,
+        "position": 2,
+        "source": 1,
+        "find": "would be fought according to this"
+      }
+    },
+    {
+      "id": "women-iqama",
+      "prompt": "Some Shafi'i women pray together at home. What does the Minhaj recommend for them?",
+      "options": [
+        "The iqama, but not the call",
+        "The call, but not the iqama",
+        "Both, as loud as men"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A quiet call among themselves is not disliked, but it is not the recommended thing.",
+      "ref": {
+        "block": 13,
+        "position": 2,
+        "source": 0,
+        "find": "For a group of women the iqama is recommended"
+      }
+    },
+    {
+      "id": "answer",
+      "prompt": "The caller says \"Come to prayer\". What does the listener say in the hadith from 'Umar?",
+      "options": [
+        "There is no might and no power except through God",
+        "Prayer is better than sleep",
+        "The prayer has begun"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The other lines are repeated after the caller.",
+      "ref": {
+        "block": 15,
+        "source": 1,
+        "find": "There is no might and no power except through God.'\""
+      }
+    },
+    {
+      "id": "iqama-count",
+      "prompt": "A Hanbali says the iqama as the manuals prefer. How many phrases does he say?",
+      "options": [
+        "Eleven",
+        "Seventeen",
+        "Fifteen",
+        "Eighteen"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is said once, except for \"God is greatest\" and \"the prayer has begun\".",
+      "ref": {
+        "block": 18,
+        "position": 2,
+        "source": 1,
+        "find": "It is eleven [phrases]"
+      }
+    },
+    {
+      "id": "visitor",
+      "prompt": "A Christian neighbour asks to see the mosque in town, and a Muslim says yes. Whose books still keep him out?",
+      "options": [
+        "Al-Dardir (Maliki)",
+        "The Kashshaf's own ruling (Hanbali)",
+        "Al-Hidaya (Hanafi)",
+        "Ibn Hazm (Zahiri)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Both make an exception for building work. Al-Hidaya and Ibn Hazm let him in. The Kashshaf reports that other Hanbalis allow it with a Muslim's leave.",
+      "ref": {
+        "block": 23,
+        "position": 1,
+        "source": 0,
+        "find": "as long as no necessity calls for his entering"
+      }
+    },
+    {
+      "id": "qibla-journey",
+      "prompt": "On a journey a Hanbali judges the qibla as well as he can and prays. Later he learns that he was wrong. What now?",
+      "options": [
+        "He need not repeat the prayer",
+        "He repeats it whenever he learns of it",
+        "He repeats it only if his back was to the qibla"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In a town he would have to repeat it, because he could have asked.",
+      "ref": {
+        "block": 30,
+        "position": 3,
+        "source": 0,
+        "find": "he need not repeat"
+      }
+    }
+  ]
+}
