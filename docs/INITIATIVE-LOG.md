@@ -84,27 +84,6 @@ Newest first. The owner can reverse any of these.
   been shown to be reliable; the recording is deleted on leaving the page; reading aloud without recording, and "I
   can't speak right now", are always offered. Written for Android directly, without adding a package.
 - New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
-### The knowledge map, drawn
-- Owner: not a real tree and not childish, but like the curriculum graph of the school 42; subjects that open into their
-  own maps, quick jumps, zoom, faded topics, lines for real links between subjects, little movement. After the mock-ups:
-  "All designs are good", with the letters of the app's looks. So the map has no look of its own: it reads `AppLook`.
-- Judgment calls: tapping a subject first names what it builds on and leads to; only passing a topic or chapter test moves
-  anything, once, when the learner is back on the map; the list stays one tap away and is where large text starts;
-  topics of one subject lock each other, lines between subjects only inform.
-- Plain English names: the short names in `sections.json` (made from `tool/curriculum.py`) are now English everywhere,
-  because "Ulum", "Mustalah" and "Usul" say nothing to a beginner. The long titles in Explore are unchanged. Arabic
-  words sit beside them in the same file; Basics, Sects, History and Library have none.
-- Left for later: the web view of one topic, person or word with its neighbours. It needs the people cards.
-
-### Game layer, part 2: knowledge checks and the knowledge map
-- Owner: advancing must not be too easy, quizzes and checks added, an optional mixed test at the end of each part, links
-  between subjects shown. "Tree" was only a way of describing it, and the look must be grown-up, so learners see a
-  "knowledge map" with subjects, chapters and topics, and no plants. In the code it is still called a skill tree.
-- Judgment calls: 8 questions with 80% right, first tries only (7 of 8); an immediate retry with other questions, because
-  waiting times punish; a topic opens on the map once the topics before it in the same subject are passed, while links to
-  other subjects inform and never lock; a skip test for people who already know something; the chapter test has 12
-  questions, 4 of them from older topics, and stands in nobody's way.
-- Every lesson stays readable at all times, also from a locked topic. "Your map" became "Your reading".
 
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons

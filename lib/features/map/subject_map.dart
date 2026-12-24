@@ -3,6 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import '../../theme/app_colors.dart';
 import '../../theme/app_look.dart';
 import '../../widgets/blocks.dart' show ArabicText;
+import '../../widgets/whole_words.dart';
+import '../feedback/feedback_store.dart';
+import '../feedback/moments.dart';
 import '../game/skill_tree.dart';
 import '../reading/reading_prefs.dart' show arabicSize;
 import '../game/skill_tree_view.dart';
@@ -118,10 +121,14 @@ class _SubjectMapState extends State<SubjectMap>
     final node = _plan.nodes.where((n) => n.id == id).firstOrNull;
     if (node == null) return;
     _view.currentState?.goTo(node.at, _view.currentState!.camera.zoom);
-    if (MediaQuery.disableAnimationsOf(context)) return;
-    setState(
-      () => _moment = MapMoment(_plan, id, widget.moment, opened: opened),
+    final moment = MapMoment(_plan, id, widget.moment, opened: opened);
+    final still = MediaQuery.disableAnimationsOf(context);
+    FeedbackScope.read(context)?.play(
+      node.isTest ? Moment.branchPassed : Moment.topicPassed,
+      hitAt: still ? null : moment.hitAt,
     );
+    if (still) return;
+    setState(() => _moment = moment);
     _clock.forward(from: 0);
   }
 
@@ -330,7 +337,7 @@ class _SubjectMapState extends State<SubjectMap>
             mainAxisSize: MainAxisSize.min,
             children: [
               SizedBox(height: n.radius + half + SubjectPlan.labelGap),
-              Text(
+              WholeWords(
                 n.title,
                 textAlign: TextAlign.center,
                 style: _labelStyle(style, faded: n.isFaded, strong: next),

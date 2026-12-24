@@ -154,14 +154,6 @@ an APK on the GitHub Releases page.
   (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
   number; they are back in place. Word pages in about a dozen more verses coloured the word next to the
   right one (for example 2:148, 3:75, 57:4); every coloured word is now the word from the root.
-- The knowledge map is now a real map. The basics stand in the middle, the other subjects on a circle around them, and
-  lines show which subjects build on each other. Tap a subject to open its own map, with every topic by name; what
-  you have not reached yet is faded. Drag, pinch or use the buttons to zoom, and jump to any subject from the row on top.
-- Subjects have plain English names on the map and on labels, such as "Law", "Belief" and "Quran commentary". The Arabic
-  word and its transliteration stand above an opened subject, each on its own line.
-- The map follows the look you use: its colours, letters and shapes. It stands still, except for a short light when you
-  pass a topic. "Show as a list" brings back the list, and the app starts with the list when your text is large.
-- Test versions: two new questions under "Feedback on new options", about that light and about what the Map tab opens on.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The

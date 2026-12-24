@@ -50,6 +50,10 @@ class MapMoment {
 
   double get _fillAt => _wait + (kind == MomentKind.path ? 0.75 : 0);
 
+  /// When the topic is seen to fill, for the sound and the vibration.
+  Duration get hitAt =>
+      Duration(milliseconds: ((_fillAt + 0.15) * 1000).round());
+
   static double _part(double t, double from, double length) =>
       ((t - from) / length).clamp(0.0, 1.0);
 

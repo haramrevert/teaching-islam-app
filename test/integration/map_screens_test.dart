@@ -1,10 +1,16 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:teaching_islam/features/feedback/feedback_store.dart';
+import 'package:teaching_islam/features/game/skill_tree.dart';
+import 'package:teaching_islam/features/game/skill_tree_view.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/map/main_map.dart';
 import 'package:teaching_islam/features/map/map_view.dart';
 import 'package:teaching_islam/features/map/subject_map.dart';
+import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
+import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
 
@@ -110,6 +116,62 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(LessonScreen), findsOne);
   });
+
+  testWidgets(
+    'a passed topic plays the chosen reward once, a test a bigger one',
+    (tester) async {
+      const channel = MethodChannel('org.teachingislam/feedback');
+      final sounds = <Object?>[];
+      final messenger = tester.binding.defaultBinaryMessenger;
+      messenger.setMockMethodCallHandler(channel, (call) async {
+        sounds.add((call.arguments as Map)['sound']);
+        return 'played';
+      });
+      addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+      final feedback = FeedbackStore();
+      await tester.runAsync(() => feedback.setSoundOn(true));
+      addTearDown(feedback.dispose);
+
+      Widget map(TopicState topic, BranchTestState test) => FeedbackScope(
+        store: feedback,
+        child: MaterialApp(
+          theme: appTheme(AppColors.light),
+          home: Scaffold(
+            body: SubjectMap(
+              color: Colors.teal,
+              branches: [
+                BranchLook(
+                  title: 'One',
+                  topics: [
+                    TopicLook(
+                      id: 'a',
+                      title: 'A',
+                      state: topic,
+                      buildsOn: const [],
+                    ),
+                  ],
+                  test: test,
+                  topicsLeft: 0,
+                ),
+              ],
+              onTopic: (_) {},
+              onBranchTest: (_) {},
+            ),
+          ),
+        ),
+      );
+      await tester.pumpWidget(map(TopicState.open, BranchTestState.locked));
+      await tester.pumpAndSettle();
+      expect(sounds, isEmpty);
+      await tester.pumpWidget(map(TopicState.passed, BranchTestState.ready));
+      await tester.pumpAndSettle();
+      expect(sounds.single, contains('topic_passed'));
+      await tester.pumpWidget(map(TopicState.passed, BranchTestState.passed));
+      await tester.pumpAndSettle();
+      expect(sounds, hasLength(2));
+      expect(sounds.last, contains('branch_passed'));
+    },
+  );
 
   testWidgets('light runs on the map once, after the learner comes back', (
     tester,
