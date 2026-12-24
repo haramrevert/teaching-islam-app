@@ -52,7 +52,7 @@ class PathPicture extends StatelessWidget {
         _words(context),
         const SizedBox(height: 12),
         SizedBox(
-          height: min(tallest * 13.0, 150) + 8,
+          height: min(tallest * 13.0, 176) + 8,
           child: CustomPaint(painter: _ColumnsPainter(stages, current, c)),
         ),
       ],
@@ -195,7 +195,7 @@ class _ColumnsPainter extends _PicturePainter {
           x,
           size.height - 8 - (j + 1) * step,
           width,
-          max(step - 3, 1),
+          max(step - min(3, step * 0.3), 1),
         );
         if (s.done) {
           canvas.drawRect(block, Paint()..color = c.readable(s.color));
