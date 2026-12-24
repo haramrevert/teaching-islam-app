@@ -188,6 +188,9 @@ void main() {
       400,
       scrollable: find.byType(Scrollable).first,
     );
+    // Scrolled into view, the label can still sit at the edge, where a tap misses it.
+    await tester.ensureVisible(label);
+    await tester.pumpAndSettle();
     await tester.tap(label);
     await tester.pumpAndSettle();
     expect(find.text(lesson.openIssues.first), findsOneWidget);
