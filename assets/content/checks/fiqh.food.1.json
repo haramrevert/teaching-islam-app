@@ -1,0 +1,204 @@
+{
+  "lesson": "fiqh.food.1",
+  "questions": [
+    {
+      "id": "dhakat",
+      "prompt": "What does the term dhakat mean in this lesson?",
+      "options": [
+        "Saying God's name over an animal",
+        "The ritual slaughter that makes an animal lawful",
+        "An animal that died without valid slaughter",
+        "The food of Jews and Christians"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Dhakat is the slaughter itself. Saying God's name is called tasmiya, and an animal that died without valid slaughter is mayta, carrion."
+    },
+    {
+      "id": "who-slaughters",
+      "prompt": "Which school's manual does not allow meat slaughtered by Jews and Christians?",
+      "options": [
+        "The Hanafi manual",
+        "The Hanbali manual",
+        "The Shafi'i manual",
+        "The Ja'fari manual"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Hilli (Ja'fari) has two reports on the matter and follows the better-known one, which forbids it. The Hanafi, Maliki, Shafi'i and Hanbali manuals allow it.",
+      "ref": {
+        "block": 6,
+        "position": 4,
+        "source": 0,
+        "find": "أشهرهما المنع"
+      }
+    },
+    {
+      "id": "marriage-test",
+      "prompt": "What condition does al-Nawawi (Shafi'i) set for the slaughterer?",
+      "options": [
+        "Muslims may marry people of his religion",
+        "He was born to a Muslim father",
+        "He lives under Muslim rule",
+        "He has witnesses to the slaughter"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Nawawi ties slaughter to marriage: if one may marry someone of that religion, its followers may slaughter. This takes in Jews and Christians.",
+      "ref": {
+        "block": 6,
+        "position": 2,
+        "source": 0,
+        "find": "حل مناكحته"
+      }
+    },
+    {
+      "id": "name-hanafi",
+      "prompt": "In the Hanafi manual al-Hidaya, what happens when the slaughterer does not say God's name?",
+      "options": [
+        "The meat is eaten in both cases, forgotten or deliberate",
+        "The meat is eaten in neither case, forgotten or deliberate",
+        "The meat is eaten if he forgot, not if it was deliberate",
+        "The meat is eaten if he says the name before the meal"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Hidaya calls the animal carrion when the name is left out deliberately, but lets it be eaten when the slaughterer forgot. The Hanbali and Ja'fari manuals rule the same way on slaughter.",
+      "ref": {
+        "block": 8,
+        "position": 0,
+        "source": 0,
+        "find": "وإن تركها ناسيا أكل"
+      }
+    },
+    {
+      "id": "name-shafii",
+      "prompt": "How does al-Nawawi (Shafi'i) class saying \"In the name of God\" at the slaughter?",
+      "options": [
+        "As a condition for lawful meat",
+        "As a recommended act (sunna)",
+        "As a disliked addition",
+        "As a duty only in hunting"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Nawawi lists it among the recommended acts, not among the conditions. In the Hanafi, Maliki, Hanbali and Ja'fari manuals, leaving it out deliberately makes the animal unlawful.",
+      "ref": {
+        "block": 8,
+        "position": 2,
+        "source": 0,
+        "find": "وأن يقول بسم الله"
+      }
+    },
+    {
+      "id": "malik-report",
+      "prompt": "Al-Marghinani (Hanafi) reports that Malik forbade the meat even when God's name was forgotten. What do the two Maliki manuals in this lesson say?",
+      "options": [
+        "They also forbid the meat if the name was forgotten",
+        "They leave open what happens if the name was forgotten",
+        "They allow the meat even if the name was left out on purpose",
+        "They allow the meat if the name was forgotten"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Ibn Abi Zayd says such meat is eaten, and Khalil requires the name only \"if he remembers\". So al-Marghinani's report of Malik does not match these two manuals.",
+      "ref": {
+        "block": 9,
+        "source": 2,
+        "find": "ومن نسي التسمية"
+      }
+    },
+    {
+      "id": "sea-hanafi",
+      "prompt": "Which water animals may be eaten, according to the Hanafi manual al-Hidaya?",
+      "options": [
+        "Only fish",
+        "Every animal of the sea",
+        "Every animal except the frog",
+        "Only fish and crabs"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The base text of al-Hidaya allows only fish. Al-Marghinani adds that Malik and a group of scholars allowed everything in the sea.",
+      "ref": {
+        "block": 10,
+        "position": 0,
+        "source": 0,
+        "find": "إلا السمك"
+      }
+    },
+    {
+      "id": "sea-hanbali",
+      "prompt": "Which water animals does the Hanbali manual exclude from what may be eaten? Pick all that apply.",
+      "options": [
+        "The crab",
+        "The snake",
+        "The frog",
+        "Fish without scales",
+        "The crocodile"
+      ],
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "explain": "Ibn Qudama calls all sea animals lawful except the snake, the frog and the crocodile. The crab is forbidden in the Shafi'i and Ja'fari manuals, and the rule about scales is Ja'fari.",
+      "ref": {
+        "block": 10,
+        "position": 3,
+        "source": 0,
+        "find": "إلا الحية والضفدع والتمساح"
+      }
+    },
+    {
+      "id": "sea-jafari",
+      "prompt": "Which of these does al-Hilli's Ja'fari manual allow people to eat?",
+      "options": [
+        "Turtle",
+        "Crab",
+        "Shrimp",
+        "Frog"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Hilli allows fish with scales, and says that shrimp is eaten too. He says that the turtle, the frog and the crab are not eaten.",
+      "ref": {
+        "block": 10,
+        "position": 4,
+        "source": 0,
+        "find": "irbiyan"
+      }
+    },
+    {
+      "id": "horse",
+      "prompt": "Which manuals say that horse meat is lawful, without calling it disliked? Pick all that apply.",
+      "options": [
+        "Khalil's Maliki manual",
+        "Al-Nawawi's Shafi'i manual",
+        "Ibn Qudama's Hanbali manual",
+        "Al-Hilli's Ja'fari manual"
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Nawawi and Ibn Qudama both list the horse as permitted. Khalil lists it as forbidden, and al-Hilli counts it as disliked.",
+      "ref": {
+        "block": 11,
+        "position": 3,
+        "source": 1,
+        "find": "ويباح أكل الخيل"
+      }
+    }
+  ]
+}

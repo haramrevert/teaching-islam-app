@@ -33,6 +33,7 @@
         { "lesson": "sira.medina.2" },
         { "lesson": "sira.medina.3" },
         { "lesson": "history.rashidun.1" },
+        { "lesson": "history.conquests.1" },
         { "lesson": "history.fitna.1" },
         { "lesson": "history.fitna.2" }
       ]
@@ -83,9 +84,13 @@
         { "lesson": "quran.translations.1" },
         { "lesson": "quran.surahs.1" },
         { "lesson": "quran.surahs.2" },
+        { "lesson": "quran.stories.1" },
+        { "lesson": "quran.stories.2" },
         { "lesson": "hadith-collections.basics.1" },
         { "lesson": "hadith-collections.sunni.1", "when": { "family": "sunni" } },
+        { "lesson": "hadith-collections.forty.1" },
         { "lesson": "hadith-collections.shia.1", "when": { "family": "shia" } },
+        { "lesson": "hadith-collections.shia.2" },
         { "lesson": "library.how-to.1" },
         { "lesson": "arabic.roots.2" },
         { "lesson": "foundations.authority.2" },
@@ -196,21 +201,29 @@
         { "lesson": "hadith-sciences.grading.3" },
         { "lesson": "hadith-sciences.rijal.1" },
         { "lesson": "hadith-sciences.criteria.1" },
+        { "lesson": "quran.surahs.3" },
+        { "lesson": "hadith-sciences.defects.1" },
+        { "lesson": "hadith-sciences.rijal.2" },
         { "lesson": "hadith-sciences.conflict.1" },
         { "lesson": "hadith-sciences.tracing.1" },
         { "lesson": "library.hadith-scholars.1" },
         { "lesson": "hadith-sciences.quran-only.1" },
         { "lesson": "hadith-collections.genres.1", "when": { "family": "sunni" } },
         { "lesson": "sira.sources.1" },
+        { "lesson": "library.historians.1" },
         { "lesson": "sira.marriages.1" },
         { "lesson": "sira.marriages.2" },
         { "lesson": "sira.battles.1" },
         { "lesson": "sira.battles.2" },
+        { "lesson": "sira.letters.1" },
+        { "lesson": "sira.person.1" },
+        { "lesson": "sira.ghadir.1" },
         { "lesson": "fiqh.music.1" },
         { "lesson": "quranic-sciences.compilation.1" },
         { "lesson": "quranic-sciences.compilation.2" },
         { "lesson": "quranic-sciences.chronology.1" },
         { "lesson": "quranic-sciences.qiraat.1" },
+        { "lesson": "quranic-sciences.qiraat.2" },
         { "lesson": "quranic-sciences.asbab.1" },
         { "lesson": "quranic-sciences.naskh.1" },
         { "lesson": "tafsir.types.1" },
@@ -222,7 +235,10 @@
         { "lesson": "tafsir.comparing.1" },
         { "lesson": "tafsir.comparing.2" },
         { "lesson": "tafsir.comparing.4" },
-        { "lesson": "tafsir.comparing.5" }
+        { "lesson": "tafsir.comparing.5" },
+        { "lesson": "tafsir.comparing.8" },
+        { "lesson": "tafsir.comparing.9" },
+        { "lesson": "tafsir.comparing.6" }
       ]
     },
     {
@@ -236,6 +252,7 @@
         { "lesson": "fiqh.food.1" },
         { "lesson": "fiqh.family.1" },
         { "lesson": "tafsir.comparing.3" },
+        { "lesson": "tafsir.comparing.7" },
         { "lesson": "fiqh.crime.1" },
         { "lesson": "fiqh.crime.2" },
         { "lesson": "fiqh.jihad.1" },
@@ -253,7 +270,8 @@
       "summary": "The akhlaq literature, the Sufi orders and the debate over Sufism.",
       "steps": [
         { "lesson": "tasawwuf.orders.1" },
-        { "lesson": "tasawwuf.debate.1" }
+        { "lesson": "tasawwuf.debate.1" },
+        { "lesson": "library.sufi-books.1" }
       ]
     },
     {
@@ -263,8 +281,16 @@
       "steps": [
         { "lesson": "history.empires.1" },
         { "lesson": "history.andalus.1" },
+        { "lesson": "history.small-states.1" },
+        { "lesson": "history.small-states.2" },
         { "lesson": "history.learning.1" },
+        { "lesson": "history.slavery.1" },
+        { "lesson": "history.slavery.2" },
+        { "lesson": "history.women.1" },
+        { "lesson": "history.women.2" },
         { "lesson": "history.empires.2" },
+        { "lesson": "history.crusades.1" },
+        { "lesson": "history.mongols.1" },
         { "lesson": "history.empires.3" },
         { "lesson": "aqeedah.quran-created.1" },
         { "lesson": "history.modern.1" },
