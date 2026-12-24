@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Six deeper Quran lessons: hard reports about the Quran's text and how Sunni and Twelver scholars answer them, Meccan
+  and Medinan, the Fatiha verse by verse, the Throne Verse with suras 112 to 114, the verses on dress, and "no
+  compulsion" beside 9:5 and 9:29 as the commentators read them. Twelve quiz questions each.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote

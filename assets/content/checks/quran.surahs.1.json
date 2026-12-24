@@ -1,0 +1,242 @@
+{
+  "lesson": "quran.surahs.1",
+  "questions": [
+    {
+      "id": "divided",
+      "prompt": "In the hadith \"I have divided the prayer\", what does God answer when the worshipper asks to be guided on the straight path?",
+      "options": [
+        "\"My servant has praised Me.\"",
+        "\"This is for My servant, and My servant shall have what he asks for.\"",
+        "\"My servant has glorified Me.\"",
+        "God gives no answer to that verse."
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The first verses are answered as praise. The request at the end is answered with \"This is for My servant, and My servant shall have what he asks for.\"",
+      "ref": {
+        "block": 4,
+        "source": 2,
+        "find": "This is for My servant"
+      }
+    },
+    {
+      "id": "basmala-yes",
+      "prompt": "Which authorities in the lesson say plainly that the basmala is a verse of the Fatiha and must be recited in the prayer?",
+      "options": [
+        "Al-Shafi'i",
+        "Al-Qurtubi (Maliki)",
+        "Al-Tabarsi (Twelver)",
+        "Al-Jassas (Hanafi)"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Shafi'i calls it the seventh verse, and al-Tabarsi says a prayer without it is void. Al-Qurtubi says it is not a verse of the Fatiha, and al-Jassas concludes that his school did not count it.",
+      "ref": {
+        "block": 7,
+        "position": 0,
+        "source": 0,
+        "find": "الآية السابعة"
+      }
+    },
+    {
+      "id": "maliki-reason",
+      "prompt": "Why, according to the Maliki al-Qurtubi, can the basmala not be a verse of the Fatiha?",
+      "options": [
+        "Because the Prophet never said it",
+        "Because it is in another language",
+        "Because a verse must be known by certain mass transmission, and people disagree about this one",
+        "Because it speaks of mercy twice"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He says the Quran is established only by certain mass transmission, and quotes Ibn al-'Arabi: the disagreement alone shows that it is not Quran there.",
+      "ref": {
+        "block": 7,
+        "position": 1,
+        "source": 0,
+        "find": "certain mass transmission"
+      }
+    },
+    {
+      "id": "ahmad-two",
+      "prompt": "What does the Hanbali Ibn Qudama report about Ahmad ibn Hanbal and the basmala?",
+      "options": [
+        "That he never spoke about it",
+        "Two reports: that it is part of the Fatiha, and that it is not",
+        "That he counted it as a verse of every sura",
+        "That he forbade reciting it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn Qudama gives both reports and adds that the followers of the school defended the second.",
+      "ref": {
+        "block": 7,
+        "position": 3,
+        "source": 0,
+        "find": "The reports from Ahmad differ"
+      }
+    },
+    {
+      "id": "two-readings",
+      "prompt": "What are the two accepted readings of the first word of \"Master of the Day of Judgement\"?",
+      "options": [
+        "Mālik, owner, and malik, king",
+        "Raḥmān, merciful, and raḥīm, compassionate",
+        "Rabb, lord, and ilāh, god",
+        "Dīn, religion, and dayn, debt"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Mujahid lists who read it with a long a and who read it without, and says both are reported from the Prophet.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "Both of them are reported"
+      }
+    },
+    {
+      "id": "tabari-king",
+      "prompt": "Why does al-Tabari prefer the reading \"king\"?",
+      "options": [
+        "Because the other reading is found in no reader",
+        "Because a king is always an owner, while an owner may be no king",
+        "Because the word is shorter",
+        "Because kings recited it that way"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says king has something over owner, since there is no king who is not an owner, while an owner may be no king.",
+      "ref": {
+        "block": 13,
+        "source": 1,
+        "find": "while an owner may be no king"
+      }
+    },
+    {
+      "id": "object-first",
+      "prompt": "How does al-Zamakhshari explain that \"You alone we worship\" means \"You alone\"?",
+      "options": [
+        "The word \"alone\" stands in the Arabic",
+        "The object \"You\" is put before the verb",
+        "The verb is repeated three times",
+        "It follows from a hadith"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that the object is put first to express exclusiveness.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "to express exclusiveness"
+      }
+    },
+    {
+      "id": "help-two-sides",
+      "prompt": "What does the Mu'tazili 'Abd al-Jabbar conclude from people asking God for help?",
+      "options": [
+        "That people really act, since one asks for help only with an act one does",
+        "That people have no part in their acts",
+        "That asking for help is useless",
+        "That God must give everyone wealth"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that if the servant did not really act, asking for help would have no meaning. Al-Tabari draws the opposite lesson about those who leave everything to man.",
+      "ref": {
+        "block": 16,
+        "position": 1,
+        "source": 0,
+        "find": "asking for help would have no meaning"
+      }
+    },
+    {
+      "id": "path-tabarsi",
+      "prompt": "What does al-Tabarsi do with the four explanations of the straight path?",
+      "options": [
+        "He accepts only the Quran",
+        "He accepts only the Prophet and the imams",
+        "He says the verse covers all of them",
+        "He rejects them all"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He lists four, the last from his school's reports, and says it is best to take the verse in its general sense, so that all of that enters into it.",
+      "ref": {
+        "block": 18,
+        "position": 1,
+        "source": 0,
+        "find": "so that all of that enters into it"
+      }
+    },
+    {
+      "id": "tirmidhi-grade",
+      "prompt": "What does al-Tirmidhi say about the report that names the Jews and the Christians?",
+      "options": [
+        "It is forged",
+        "It is good and solitary: he knows it only through Simak ibn Harb",
+        "It is reported by dozens of Companions",
+        "He does not grade it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He calls it hasan gharib. Al-Tabari has both sayings through other lines as well, one of them from al-Sha'bi.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "hasan gharib"
+      }
+    },
+    {
+      "id": "wider-reading",
+      "prompt": "Al-Razi passes on a wider reading of the last verse. What does it say?",
+      "options": [
+        "\"Anger\" covers all who sin in their deeds, \"astray\" all who err in belief",
+        "The verse is about angels and jinn",
+        "The verse is about two tribes of Mecca",
+        "The words have no meaning people can know"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He first gives the well-known view, then this objection to it: the wording is general, and restricting it goes against the basic rule.",
+      "ref": {
+        "block": 23,
+        "position": 0,
+        "source": 0,
+        "find": "everyone who errs in outward deeds"
+      }
+    },
+    {
+      "id": "amin-tusi",
+      "prompt": "What does the Twelver al-Tusi say about saying amin at the end of the Fatiha in the prayer?",
+      "options": [
+        "It is required aloud",
+        "It is allowed only for the man leading the prayer",
+        "It breaks the prayer, aloud or quietly",
+        "It has no effect on the prayer"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He says so in al-Khilaf. He also records a contrary report from Ja'far al-Sadiq and explains why his school does not act on it. The Sunni authors in the lesson say amin, though they differ on saying it aloud.",
+      "ref": {
+        "block": 26,
+        "position": 4,
+        "source": 0,
+        "find": "breaks the prayer"
+      }
+    }
+  ]
+}

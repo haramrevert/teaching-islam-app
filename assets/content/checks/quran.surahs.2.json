@@ -1,0 +1,240 @@
+{
+  "lesson": "quran.surahs.2",
+  "questions": [
+    {
+      "id": "greatest",
+      "prompt": "Which verse did Ubayy ibn Ka'b name when the Prophet asked for the greatest verse in the Quran?",
+      "options": [
+        "The first verse of the Fatiha",
+        "The Throne Verse",
+        "The last verse of sura 114",
+        "\"God, al-Samad\""
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ubayy recited its opening words, and the Prophet wished him joy of his knowledge.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "may knowledge be a joy to you"
+      }
+    },
+    {
+      "id": "tabari-both",
+      "prompt": "How does al-Tabari deal with the meaning of the kursi?",
+      "options": [
+        "He says nobody can say anything about it",
+        "He puts a report from the Prophet about a seat first, then says the plain sense of the Quran points to knowledge",
+        "He says it is another name for paradise",
+        "He gives only one view and mentions no other"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He gives both. The second view, knowledge, is from Ibn 'Abbas.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "It is His knowledge"
+      }
+    },
+    {
+      "id": "kathir-doubt",
+      "prompt": "What does Ibn Kathir say about the report of 'Abd Allah ibn Khalifa that al-Tabari relied on?",
+      "options": [
+        "That it is in al-Bukhari",
+        "That its soundness is doubtful in his view",
+        "That it is about the angels",
+        "That all scholars accept it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He holds that the kursi is a thing smaller than the throne, but doubts this report.",
+      "ref": {
+        "block": 7,
+        "source": 2,
+        "find": "in my view its soundness is doubtful"
+      }
+    },
+    {
+      "id": "kursi-zamakhshari",
+      "prompt": "What is the first sense of the kursi that the Mu'tazili al-Zamakhshari gives?",
+      "options": [
+        "A depiction of God's greatness, with no seat and no sitting",
+        "A chair made of gold",
+        "The Ka'ba in Mecca",
+        "The heart of the believer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He writes that there is no kursi there, no sitting and no one who sits. He then lists three more senses.",
+      "ref": {
+        "block": 8,
+        "position": 2,
+        "source": 0,
+        "find": "This is only a depiction of His greatness"
+      }
+    },
+    {
+      "id": "kursi-twelver",
+      "prompt": "Which two answers about the kursi does the Twelver al-Saduq put side by side?",
+      "options": [
+        "A container of the whole creation",
+        "God's knowledge",
+        "A name for the imam",
+        "A mountain at the edge of the earth"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "He gives the first as \"our belief\", and the second as another sense, with the answer of Ja'far al-Sadiq.",
+      "ref": {
+        "block": 8,
+        "position": 3,
+        "source": 0,
+        "find": "the container of the whole creation"
+      }
+    },
+    {
+      "id": "thief",
+      "prompt": "Who taught Abu Hurayra to recite the Throne Verse at bedtime, in al-Bukhari's story?",
+      "options": [
+        "His mother",
+        "A thief, whom the Prophet then called a devil",
+        "The caliph 'Umar",
+        "A Christian monk"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The Prophet confirmed the advice: \"He told you the truth, though he is a liar.\"",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "though he is a liar"
+      }
+    },
+    {
+      "id": "suyuti-answer",
+      "prompt": "How does al-Suyuti answer Ibn al-Jawzi about reciting the Throne Verse after every prayer?",
+      "options": [
+        "He agrees that the hadith is forged",
+        "He says the doubted narrator is reliable and the hadith is sound",
+        "He says the hadith is about another verse",
+        "He says hadiths about reward need no narrator"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He also quotes Ibn Hajar, who said that Ibn al-Jawzi was careless here.",
+      "ref": {
+        "block": 10,
+        "source": 1,
+        "find": "he is strong and reliable"
+      }
+    },
+    {
+      "id": "samad-kulayni",
+      "prompt": "Why does al-Kulayni reject \"solid, without a hollow\" as the meaning of samad?",
+      "options": [
+        "Because the word is not Arabic",
+        "Because it describes bodies, and God is above that",
+        "Because al-Tabari said so",
+        "Because the sura is about the Prophet"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He takes the word to mean the lord to whom people turn. Some reports have the other meaning, and he leaves their sense to the imam who said them.",
+      "ref": {
+        "block": 15,
+        "position": 1,
+        "source": 1,
+        "find": "a description of a body"
+      }
+    },
+    {
+      "id": "third",
+      "prompt": "Why, according to al-Qurtubi, does sura 112 equal a third of the Quran?",
+      "options": [
+        "Because it has a third of the verses",
+        "Because the Quran is oneness of God, rulings and admonition, and the sura holds the whole of the first",
+        "Because it was revealed three times",
+        "Because it is recited in three prayers"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The value of a third is in al-Bukhari. The reason is al-Qurtubi's.",
+      "ref": {
+        "block": 16,
+        "source": 1,
+        "find": "the whole of the oneness of God"
+      }
+    },
+    {
+      "id": "magic-real",
+      "prompt": "Which of these authors says that magic is established and has reality?",
+      "options": [
+        "Al-Qurtubi",
+        "Al-Zamakhshari",
+        "Al-Jassas",
+        "Al-Tabarsi"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Qurtubi says so, and adds that God creates the effect when the magic is done. Al-Zamakhshari says the blowing has no effect, al-Jassas speaks of poisons and tricks, and al-Tabarsi of people who give a false impression.",
+      "ref": {
+        "block": 20,
+        "position": 0,
+        "source": 0,
+        "find": "magic is established and has reality"
+      }
+    },
+    {
+      "id": "ibn-masud",
+      "prompt": "What does Ibn Hajar say about the report that Ibn Mas'ud removed suras 113 and 114 from his copies?",
+      "options": [
+        "It is false and must be rejected",
+        "It is sound, and rejecting sound reports without support is not accepted",
+        "It is about two other suras",
+        "No book records it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He answers al-Nawawi, who had called it false. For Ibn Hajar the agreement on the two suras is valid once it had settled.",
+      "ref": {
+        "block": 25,
+        "position": 2,
+        "source": 0,
+        "find": "To attack sound transmissions without support"
+      }
+    },
+    {
+      "id": "forged-reward",
+      "prompt": "What did the old man in 'Abbadan say about the long report that gives a reward for every sura?",
+      "options": [
+        "He had heard it from Ubayy ibn Ka'b himself",
+        "He and others made it up, to turn people back to the Quran",
+        "He had found it in al-Bukhari",
+        "He had dreamed it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn al-Jawzi tells the story, and Ibn al-Salah says the commentators who used the report were wrong to do so.",
+      "ref": {
+        "block": 28,
+        "source": 0,
+        "find": "No one told me"
+      }
+    }
+  ]
+}
