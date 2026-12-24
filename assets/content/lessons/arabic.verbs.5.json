@@ -1,0 +1,186 @@
+{
+  "kind": "lesson",
+  "id": "arabic.verbs.5",
+  "section": "arabic",
+  "module": "verbs",
+  "order": 5,
+  "stage": "sources",
+  "title": "It was done: the hidden doer",
+  "summary": "Change two vowels and \"he created\" becomes \"he was created\".",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Arabic makes the passive with vowels alone. The consonants stay the same (except in some weak verbs: *qāla* becomes *qīla*), so without vowel marks the two look alike and only the sentence tells them apart."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "he does it",
+        "it is done"
+      ],
+      "rows": [
+        {
+          "label": "past",
+          "cells": [
+            {
+              "arabic": "خَلَقَ",
+              "transliteration": "khalaqa",
+              "translation": "he created",
+              "ref": "2:29"
+            },
+            {
+              "arabic": "خُلِقَ",
+              "transliteration": "khuliqa",
+              "translation": "he was created",
+              "ref": "21:37"
+            }
+          ]
+        },
+        {
+          "label": "past",
+          "cells": [
+            {
+              "arabic": "قَتَلَ",
+              "transliteration": "qatala",
+              "translation": "he killed",
+              "ref": "4:92"
+            },
+            {
+              "arabic": "قُتِلَ",
+              "transliteration": "qutila",
+              "translation": "he was killed",
+              "ref": "3:144"
+            }
+          ]
+        },
+        {
+          "label": "past",
+          "cells": [
+            {
+              "arabic": "أَنْزَلَ",
+              "transliteration": "anzala",
+              "translation": "he sent down",
+              "ref": "2:90"
+            },
+            {
+              "arabic": "أُنْزِلَ",
+              "transliteration": "unzila",
+              "translation": "it was sent down",
+              "ref": "2:4"
+            }
+          ]
+        },
+        {
+          "label": "present",
+          "cells": [
+            {
+              "arabic": "يَظْلِمُونَ",
+              "transliteration": "yaẓlimūna",
+              "translation": "they do wrong",
+              "ref": "2:57"
+            },
+            {
+              "arabic": "يُظْلَمُونَ",
+              "transliteration": "yuẓlamūna",
+              "translation": "they are wronged",
+              "ref": "2:281"
+            }
+          ]
+        },
+        {
+          "label": "present",
+          "cells": [
+            {
+              "arabic": "يَلِدْ",
+              "transliteration": "yalid",
+              "translation": "(did not) beget",
+              "ref": "112:3"
+            },
+            {
+              "arabic": "يُولَدْ",
+              "transliteration": "yūlad",
+              "translation": "(was not) begotten",
+              "ref": "112:3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum's rule fits on one line:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "12",
+          "url": "https://shamela.ws/book/11371/10",
+          "quote": "فإن كان الفعل ماضيا: ضُمَّ أوَّلُهُ وكُسِرَ ما قبل آخِرِه، واِن كان مضارعا: ضُمَّ أولُهُ وفُتِحَ ما قبل آخره",
+          "quoteTranslation": "If the verb is past, its first letter gets u and the one before its last gets i; if it is present, its first letter gets u and the one before its last gets a."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So the past is **u-i**, the present is **u-a**."
+    },
+    {
+      "type": "text",
+      "markdown": "## The one it is done to moves up\n\nWho did it is left out, and the one it was done to takes his place and his ending, *-u*. The grammarian calls it \"the object whose doer has not been named\".",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "12",
+          "url": "https://shamela.ws/book/11371/10",
+          "quote": "وهو الاسم المرفوعُ, الذي لم يُذكَر معه فاعلُهُ",
+          "quoteTranslation": "It is the raised noun together with which the doer is not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "In verses",
+      "words": [
+        {
+          "arabic": "كُتِبَ عَلَيْكُمُ الصِّيَامُ",
+          "transliteration": "kutiba ʿalaykumu l-ṣiyāmu",
+          "translation": "fasting has been prescribed for you",
+          "ref": "2:183"
+        },
+        {
+          "arabic": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا",
+          "transliteration": "wa-khuliqa l-insānu ḍaʿīfan",
+          "translation": "and man was created weak",
+          "ref": "4:28"
+        },
+        {
+          "arabic": "آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ",
+          "transliteration": "āmana l-rasūlu bi-mā unzila ilayhi",
+          "translation": "the messenger has believed in what was sent down to him",
+          "ref": "2:285"
+        },
+        {
+          "arabic": "فَيَقْتُلُونَ وَيُقْتَلُونَ",
+          "transliteration": "fa-yaqtulūna wa-yuqtalūna",
+          "translation": "so they kill and are killed",
+          "ref": "9:111"
+        },
+        {
+          "arabic": "لَا يَخْلُقُونَ شَيْئًا وَهُمْ يُخْلَقُونَ",
+          "transliteration": "lā yakhluqūna shayʾan wa-hum yukhlaqūna",
+          "translation": "they create nothing, and they are created",
+          "ref": "16:20"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Quran often leaves the doer out where, in its own frame, everyone knows who is meant: \"it was sent down\", \"it was prescribed for you\". In legal texts *kutiba ʿalaykum*, \"it has been prescribed for you\", is one of the phrases the jurists look for."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

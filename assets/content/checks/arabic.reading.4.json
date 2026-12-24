@@ -1,0 +1,235 @@
+{
+  "lesson": "arabic.reading.4",
+  "questions": [
+    {
+      "id": "two",
+      "prompt": "Which two things tell a reader the missing vowels?",
+      "options": [
+        "The pattern of the word",
+        "Its job in the sentence",
+        "The length of the word",
+        "The colour of the ink"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The pattern gives the inner vowels, the job the last one."
+    },
+    {
+      "id": "last",
+      "prompt": "Which ending does the topic of a sentence such as \"speech is ...\" get?",
+      "arabic": "الْكَلَامُ",
+      "options": [
+        "-u",
+        "-a",
+        "-i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al-kalāmu: the topic.",
+      "reveal": {
+        "arabic": "الْكَلَامُ",
+        "transliteration": "al-kalāmu",
+        "translation": "speech"
+      }
+    },
+    {
+      "id": "murakkab",
+      "prompt": "\"Put together\" is something done to the utterance. How is the word read?",
+      "arabic": "المركب",
+      "options": [
+        "al-murakkabu",
+        "al-murakkibu",
+        "al-markabu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-a- before the last letter: done to. With -i- it would be the one who puts together.",
+      "reveal": {
+        "arabic": "الْمُرَكَّبُ",
+        "transliteration": "al-murakkabu",
+        "translation": "put together"
+      }
+    },
+    {
+      "id": "mufid",
+      "prompt": "From which pattern is this word?",
+      "arabic": "الْمُفِيدُ",
+      "options": [
+        "IV: mu- and a doer",
+        "II: with a doubled letter",
+        "X: with ista-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "afāda, \"to give benefit or sense\", gives mufīd.",
+      "reveal": {
+        "arabic": "الْمُفِيدُ",
+        "transliteration": "al-mufīdu",
+        "translation": "that gives a full sense"
+      }
+    },
+    {
+      "id": "parts",
+      "prompt": "Into how many kinds does he divide words?",
+      "arabic": "وَأَقْسَامُهُ ثَلَاثَةٌ",
+      "options": [
+        "Three",
+        "Two",
+        "Five"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Noun, verb, particle.",
+      "reveal": {
+        "arabic": "وَأَقْسَامُهُ ثَلَاثَةٌ",
+        "transliteration": "wa-aqsāmuhu thalāthatun",
+        "translation": "and its parts are three"
+      }
+    },
+    {
+      "id": "harf",
+      "prompt": "What does \"that comes for a meaning\" describe?",
+      "arabic": "وَحَرْفٌ جَاءَ لِمَعْنًى",
+      "options": [
+        "The particle",
+        "The noun",
+        "Speech as a whole"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After an indefinite noun, \"that\" is left out.",
+      "reveal": {
+        "arabic": "وَحَرْفٌ جَاءَ لِمَعْنًى",
+        "transliteration": "wa-ḥarfun jāʾa li-maʿnan",
+        "translation": "and a particle that comes for a meaning"
+      }
+    },
+    {
+      "id": "signs",
+      "prompt": "Which of these are signs of a noun, he says?",
+      "options": [
+        "tanwīn",
+        "al- before it",
+        "qad before it",
+        "sa- before it"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "And the ending -i.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "The noun is known by"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each term with its meaning.",
+      "pairs": [
+        [
+          "اسْمٌ",
+          "noun"
+        ],
+        [
+          "فِعْلٌ",
+          "verb"
+        ],
+        [
+          "حَرْفٌ",
+          "particle"
+        ],
+        [
+          "الْكَلَامُ",
+          "speech"
+        ],
+        [
+          "اللَّفْظُ",
+          "utterance"
+        ]
+      ],
+      "explain": "ism, fiʿl, ḥarf, kalām, lafẓ."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"speech is the utterance\".",
+      "tiles": [
+        "الْكَلَامُ",
+        "هُوَ",
+        "اللَّفْظُ"
+      ],
+      "joiner": " ",
+      "explain": "speech is the utterance",
+      "reveal": {
+        "arabic": "الْكَلَامُ هُوَ اللَّفْظُ",
+        "transliteration": "al-kalāmu huwa l-lafẓu",
+        "translation": "speech is the utterance"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"a noun, a verb and a particle\".",
+      "tiles": [
+        "اسْمٌ",
+        "وَفِعْلٌ",
+        "وَحَرْفٌ"
+      ],
+      "joiner": " ",
+      "explain": "a noun, a verb and a particle",
+      "reveal": {
+        "arabic": "اسْمٌ وَفِعْلٌ وَحَرْفٌ",
+        "transliteration": "ismun wa-fiʿlun wa-ḥarfun",
+        "translation": "a noun, a verb and a particle"
+      }
+    },
+    {
+      "id": "print",
+      "prompt": "Which Arabic text is always printed with every vowel today?",
+      "options": [
+        "The Quran",
+        "Newspapers",
+        "Most law books"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In most other books the reader adds the vowels."
+    },
+    {
+      "id": "type-kalam",
+      "kind": "type",
+      "prompt": "Type al-kalāmu, \"speech\", without vowel signs, as books print it.",
+      "answer": "الكلام",
+      "explain": "al- and k, l, a long ā, m.",
+      "reveal": {
+        "arabic": "الْكَلَامُ",
+        "transliteration": "al-kalāmu",
+        "translation": "speech"
+      }
+    },
+    {
+      "id": "say-first",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "huwa and l-lafẓu run together.",
+      "reveal": {
+        "arabic": "الْكَلَامُ هُوَ اللَّفْظُ",
+        "transliteration": "al-kalāmu huwa l-lafẓu",
+        "translation": "speech is the utterance"
+      }
+    }
+  ]
+}

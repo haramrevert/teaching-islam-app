@@ -1,0 +1,224 @@
+{
+  "lesson": "arabic.nouns.8",
+  "questions": [
+    {
+      "id": "where",
+      "prompt": "Where does the describing word stand?",
+      "options": [
+        "After the noun",
+        "Before the noun",
+        "At the start of the sentence",
+        "Anywhere"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"The path the straight\"."
+    },
+    {
+      "id": "copy",
+      "prompt": "What does the describing word copy from its noun?",
+      "options": [
+        "a or the",
+        "the case ending",
+        "the root",
+        "the number of letters"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "And he or she as well.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "follows the described"
+      }
+    },
+    {
+      "id": "sirat",
+      "prompt": "What does this phrase mean?",
+      "arabic": "الصِّرَاطَ الْمُسْتَقِيمَ",
+      "options": [
+        "the straight path",
+        "a straight path",
+        "the path is straight",
+        "the straight paths"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both words have al-: a phrase.",
+      "reveal": {
+        "arabic": "الصِّرَاطَ الْمُسْتَقِيمَ",
+        "transliteration": "al-ṣirāṭa l-mustaqīma",
+        "translation": "the straight path"
+      }
+    },
+    {
+      "id": "gh",
+      "prompt": "Is this a phrase or a sentence?",
+      "arabic": "وَاللَّهُ غَفُورٌ",
+      "options": [
+        "A sentence: God is forgiving",
+        "A phrase: the forgiving God"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The name is definite, ghafūrun is not.",
+      "reveal": {
+        "arabic": "وَاللَّهُ غَفُورٌ",
+        "transliteration": "wa-llāhu ghafūrun",
+        "translation": "and God is forgiving"
+      }
+    },
+    {
+      "id": "fem",
+      "prompt": "Why does the second word end in tāʾ marbūṭa?",
+      "arabic": "النَّفْسُ الْمُطْمَئِنَّةُ",
+      "options": [
+        "nafs, \"soul\", is a she-word",
+        "It is a plural of men",
+        "It is a verb",
+        "It stands after a preposition"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The describing word copies he or she.",
+      "reveal": {
+        "arabic": "النَّفْسُ الْمُطْمَئِنَّةُ",
+        "transliteration": "al-nafsu l-muṭmaʾinnatu",
+        "translation": "the soul at rest"
+      }
+    },
+    {
+      "id": "days",
+      "prompt": "\"Days\" is a plural. Why is the describing word a single \"she\"?",
+      "arabic": "الْأَيَّامِ الْخَالِيَةِ",
+      "options": [
+        "A plural of things usually counts as one she-word",
+        "There is only one day",
+        "It is a mistake"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al-ayyāmi l-khāliyati.",
+      "reveal": {
+        "arabic": "الْأَيَّامِ الْخَالِيَةِ",
+        "transliteration": "al-ayyāmi l-khāliyati",
+        "translation": "the days that have passed"
+      }
+    },
+    {
+      "id": "case",
+      "prompt": "Why do both words end in -i?",
+      "arabic": "النَّبَإِ الْعَظِيمِ",
+      "options": [
+        "The noun stands after ʿan, and the other copies it",
+        "Both are plural",
+        "Both are she-words"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ʿan, \"about\", asks for -i.",
+      "reveal": {
+        "arabic": "النَّبَإِ الْعَظِيمِ",
+        "transliteration": "al-nabaʾi l-ʿaẓīmi",
+        "translation": "the great news"
+      }
+    },
+    {
+      "id": "fill",
+      "prompt": "\"A great punishment\": ʿadhābun ... Which word fits?",
+      "arabicOptions": true,
+      "options": [
+        "عَظِيمٌ",
+        "الْعَظِيمُ",
+        "الْعَظِيمِ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Neither word has al-, and both have -un.",
+      "reveal": {
+        "arabic": "عَذَابٌ عَظِيمٌ",
+        "transliteration": "ʿadhābun ʿaẓīmun",
+        "translation": "a great punishment"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build \"a glorious Quran\".",
+      "tiles": [
+        "قُرْآنٌ",
+        "مَجِيدٌ"
+      ],
+      "joiner": " ",
+      "explain": "a glorious Quran",
+      "reveal": {
+        "arabic": "قُرْآنٌ مَجِيدٌ",
+        "transliteration": "qurʾānun majīdun",
+        "translation": "a glorious Quran"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"Guide us on the straight path.\"",
+      "tiles": [
+        "اهْدِنَا",
+        "الصِّرَاطَ",
+        "الْمُسْتَقِيمَ"
+      ],
+      "joiner": " ",
+      "explain": "Guide us on the straight path.",
+      "reveal": {
+        "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+        "transliteration": "ihdinā l-ṣirāṭa l-mustaqīm",
+        "translation": "Guide us on the straight path."
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "عَذَابٌ عَظِيمٌ",
+          "a great punishment"
+        ],
+        [
+          "النَّبَإِ الْعَظِيمِ",
+          "the great news"
+        ],
+        [
+          "نَارٌ حَامِيَةٌ",
+          "a blazing fire"
+        ],
+        [
+          "الصِّرَاطَ الْمُسْتَقِيمَ",
+          "the straight path"
+        ]
+      ],
+      "explain": "Noun first, describing word second."
+    },
+    {
+      "id": "type-sirat",
+      "kind": "type",
+      "prompt": "Type al-ṣirāṭa l-mustaqīma, \"the straight path\".",
+      "answer": "الصراط المستقيم",
+      "explain": "Both words have al-.",
+      "reveal": {
+        "arabic": "الصِّرَاطَ الْمُسْتَقِيمَ",
+        "transliteration": "al-ṣirāṭa l-mustaqīma",
+        "translation": "the straight path"
+      }
+    }
+  ]
+}

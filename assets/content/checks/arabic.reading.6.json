@@ -1,0 +1,237 @@
+{
+  "lesson": "arabic.reading.6",
+  "questions": [
+    {
+      "id": "ay",
+      "prompt": "What does ay announce?",
+      "arabic": "أَيْ الْجَزَاءِ",
+      "options": [
+        "An explanation",
+        "A new verse",
+        "A question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"That is ...\"",
+      "reveal": {
+        "arabic": "أَيْ الْجَزَاءِ",
+        "transliteration": "ayi l-jazāʾi",
+        "translation": "that is, of recompense"
+      }
+    },
+    {
+      "id": "jaza",
+      "prompt": "Why does al-jazāʾi end in -i?",
+      "arabic": "الْجَزَاءِ",
+      "options": [
+        "It explains al-dīni and copies its ending",
+        "It follows a preposition",
+        "It is the news"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The explanation takes the place of the word it explains.",
+      "reveal": {
+        "arabic": "الْجَزَاءِ",
+        "transliteration": "al-jazāʾi",
+        "translation": "the recompense"
+      }
+    },
+    {
+      "id": "who",
+      "prompt": "Whose words are these?",
+      "arabic": "وَهُوَ يَوْمُ الْقِيَامَةِ",
+      "options": [
+        "The commentator's",
+        "The words of the verse",
+        "The words of a hadith"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The verse ended before ay.",
+      "reveal": {
+        "arabic": "وَهُوَ يَوْمُ الْقِيَامَةِ",
+        "transliteration": "wa-huwa yawmu l-qiyāmati",
+        "translation": "and that is the day of resurrection"
+      }
+    },
+    {
+      "id": "yawmu",
+      "prompt": "Why is it yawmu here, but yawmi in the verse?",
+      "arabic": "وَهُوَ يَوْمُ الْقِيَامَةِ",
+      "options": [
+        "Here it is the news of its own sentence",
+        "It is a different word",
+        "One of them is a mistake"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"And that is the day of resurrection.\"",
+      "reveal": {
+        "arabic": "وَهُوَ يَوْمُ الْقِيَامَةِ",
+        "transliteration": "wa-huwa yawmu l-qiyāmati",
+        "translation": "and that is the day of resurrection"
+      }
+    },
+    {
+      "id": "khus",
+      "prompt": "How is this verb to be understood?",
+      "arabic": "وَخُصَّ بِالذِّكْرِ",
+      "options": [
+        "it was singled out",
+        "he singled out",
+        "it singles out"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "khuṣṣa: done to. The command \"single out!\" is spelled the same, but a command makes no sense here.",
+      "reveal": {
+        "arabic": "وَخُصَّ بِالذِّكْرِ",
+        "transliteration": "wa-khuṣṣa bi-l-dhikri",
+        "translation": "and it was singled out for mention"
+      }
+    },
+    {
+      "id": "q",
+      "prompt": "Which unwritten question does the second sentence answer?",
+      "options": [
+        "Why does the verse name only this day?",
+        "When will this day come?",
+        "Who may explain the verse?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"It was singled out because ...\""
+    },
+    {
+      "id": "la",
+      "prompt": "What does lā with a noun in -a say?",
+      "arabic": "لَا مُلْكَ",
+      "options": [
+        "There is none of it at all",
+        "Do not!",
+        "Neither of the two"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lā mulka, like lā ilāha.",
+      "reveal": {
+        "arabic": "لَا مُلْكَ",
+        "transliteration": "lā mulka",
+        "translation": "there is no rule"
+      },
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "without tanwīn when it stands"
+      }
+    },
+    {
+      "id": "illa",
+      "prompt": "What does this mean?",
+      "arabic": "لِأَحَدٍ إِلَّا لِلَّهِ",
+      "options": [
+        "for anyone except God",
+        "for one who is God",
+        "for everyone and God"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lā ... illā: no one except.",
+      "reveal": {
+        "arabic": "لِأَحَدٍ إِلَّا لِلَّهِ",
+        "transliteration": "li-aḥadin illā li-llāhi",
+        "translation": "for anyone except God"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "يَوْمِ الدِّينِ",
+          "the day of judgement"
+        ],
+        [
+          "لَا مُلْكَ",
+          "there is no rule"
+        ],
+        [
+          "لِأَنَّهُ",
+          "because"
+        ],
+        [
+          "أَيْ الْجَزَاءِ",
+          "that is, of recompense"
+        ]
+      ],
+      "explain": "yawmi l-dīni, lā mulka, li-annahu, ayi l-jazāʾi."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"and that is the day of resurrection\".",
+      "tiles": [
+        "وَهُوَ",
+        "يَوْمُ",
+        "الْقِيَامَةِ"
+      ],
+      "joiner": " ",
+      "explain": "and that is the day of resurrection",
+      "reveal": {
+        "arabic": "وَهُوَ يَوْمُ الْقِيَامَةِ",
+        "transliteration": "wa-huwa yawmu l-qiyāmati",
+        "translation": "and that is the day of resurrection"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"for anyone except God\".",
+      "tiles": [
+        "لِأَحَدٍ",
+        "إِلَّا",
+        "لِلَّهِ"
+      ],
+      "joiner": " ",
+      "explain": "for anyone except God",
+      "reveal": {
+        "arabic": "لِأَحَدٍ إِلَّا لِلَّهِ",
+        "transliteration": "li-aḥadin illā li-llāhi",
+        "translation": "for anyone except God"
+      }
+    },
+    {
+      "id": "type-mulk",
+      "kind": "type",
+      "prompt": "Type lā mulka, \"there is no rule\".",
+      "answer": "لا ملك",
+      "explain": "Two words; the last vowel is not written.",
+      "reveal": {
+        "arabic": "لَا مُلْكَ",
+        "transliteration": "lā mulka",
+        "translation": "there is no rule"
+      }
+    },
+    {
+      "id": "say-day",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "yawmu and l-qiyāmati run together.",
+      "reveal": {
+        "arabic": "وَهُوَ يَوْمُ الْقِيَامَةِ",
+        "transliteration": "wa-huwa yawmu l-qiyāmati",
+        "translation": "and that is the day of resurrection"
+      }
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "lesson": "arabic.nouns.7",
+  "questions": [
+    {
+      "id": "of",
+      "prompt": "How does Arabic say \"of\" between two nouns?",
+      "options": [
+        "It puts them side by side, the second with -i",
+        "With the word min every time",
+        "With the word fī",
+        "With al- on the first noun"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This is iḍāfa, joining."
+    },
+    {
+      "id": "rasul",
+      "prompt": "What does this phrase mean?",
+      "arabic": "رَسُولُ اللَّهِ",
+      "options": [
+        "the messenger of God",
+        "a messenger, God",
+        "God is a messenger",
+        "the messengers of God"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Two nouns joined.",
+      "reveal": {
+        "arabic": "رَسُولُ اللَّهِ",
+        "transliteration": "rasūlu llāhi",
+        "translation": "the messenger of God"
+      }
+    },
+    {
+      "id": "first",
+      "prompt": "What can the first noun of such a pair never have?",
+      "options": [
+        "al-",
+        "the final n",
+        "a last vowel -u",
+        "a root"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The second noun already makes it definite."
+    },
+    {
+      "id": "hands",
+      "prompt": "Why is it yadā and not yadāni?",
+      "arabic": "يَدَا أَبِي لَهَبٍ",
+      "options": [
+        "The n drops when the word is joined",
+        "It is only one hand",
+        "It is a verb",
+        "It is a spelling mistake"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The two hands of Abu Lahab.",
+      "reveal": {
+        "arabic": "يَدَا أَبِي لَهَبٍ",
+        "transliteration": "yadā abī lahabin",
+        "translation": "the two hands of Abu Lahab"
+      },
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "nor with an n"
+      }
+    },
+    {
+      "id": "second",
+      "prompt": "Which ending does the second noun take?",
+      "options": [
+        "-i",
+        "-u",
+        "-a",
+        "It depends on the verb"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The \"lowered\" form, or what stands for it."
+    },
+    {
+      "id": "chain",
+      "prompt": "How many nouns are joined here?",
+      "arabic": "مَالِكِ يَوْمِ الدِّينِ",
+      "options": [
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "master, day, judgement.",
+      "reveal": {
+        "arabic": "مَالِكِ يَوْمِ الدِّينِ",
+        "transliteration": "māliki yawmi l-dīni",
+        "translation": "master of the day of judgement"
+      }
+    },
+    {
+      "id": "nur",
+      "prompt": "What does this phrase mean?",
+      "arabic": "نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+      "options": [
+        "the light of the heavens and the earth",
+        "a light in the heaven",
+        "the heavens are light"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "nūru + al-samāwāti wa-l-arḍi.",
+      "reveal": {
+        "arabic": "نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+        "transliteration": "nūru l-samāwāti wa-l-arḍi",
+        "translation": "the light of the heavens and the earth"
+      }
+    },
+    {
+      "id": "kinds",
+      "prompt": "Which two hidden words does Ibn Ajurrum name?",
+      "options": [
+        "li- and min",
+        "fī and ʿalā",
+        "wa- and fa-",
+        "lā and lam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Belonging to\", and \"made of\".",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "what is understood with"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build \"the messenger of God\".",
+      "tiles": [
+        "رَسُولُ",
+        "اللَّهِ"
+      ],
+      "extra": [
+        "الرَّسُولُ"
+      ],
+      "joiner": " ",
+      "explain": "the messenger of God",
+      "reveal": {
+        "arabic": "رَسُولُ اللَّهِ",
+        "transliteration": "rasūlu llāhi",
+        "translation": "the messenger of God"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Build \"master of the day of judgement\".",
+      "tiles": [
+        "مَالِكِ",
+        "يَوْمِ",
+        "الدِّينِ"
+      ],
+      "joiner": " ",
+      "explain": "master of the day of judgement",
+      "reveal": {
+        "arabic": "مَالِكِ يَوْمِ الدِّينِ",
+        "transliteration": "māliki yawmi l-dīni",
+        "translation": "master of the day of judgement"
+      }
+    },
+    {
+      "id": "o3",
+      "kind": "build",
+      "prompt": "Put the first verse of sura 114 in order.",
+      "tiles": [
+        "قُلْ",
+        "أَعُوذُ",
+        "بِرَبِّ",
+        "النَّاسِ"
+      ],
+      "joiner": " ",
+      "explain": "Say: I seek refuge in the Lord of the people",
+      "reveal": {
+        "arabic": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+        "transliteration": "qul aʿūdhu bi-rabbi l-nās",
+        "translation": "Say: I seek refuge in the Lord of the people"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "رَبِّ الْعَالَمِينَ",
+          "the lord of the worlds"
+        ],
+        [
+          "فِي لَيْلَةِ الْقَدْرِ",
+          "in the night of al-qadr"
+        ],
+        [
+          "بِسْمِ اللَّهِ",
+          "in the name of God"
+        ],
+        [
+          "يَابَنِي إِسْرَائِيلَ",
+          "O sons of Israel"
+        ]
+      ],
+      "explain": "Four joined pairs."
+    },
+    {
+      "id": "type-rasul",
+      "kind": "type",
+      "prompt": "Type rasūlu llāhi, \"the messenger of God\".",
+      "answer": "رسول الله",
+      "explain": "Two words, with a space. The first has no al-.",
+      "reveal": {
+        "arabic": "رَسُولُ اللَّهِ",
+        "transliteration": "rasūlu llāhi",
+        "translation": "the messenger of God"
+      }
+    }
+  ]
+}
