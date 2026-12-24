@@ -15,6 +15,7 @@ import '../features/report/report_screen.dart';
 import '../features/report/report_service.dart';
 import '../features/review/review_store.dart';
 import '../features/update/update_service.dart' show currentBuild;
+import '../features/tajweed/tajweed_store.dart';
 import '../features/update/update_widgets.dart';
 import 'about_screen.dart';
 import 'choice_screen.dart';
@@ -129,6 +130,7 @@ class SettingsScreen extends StatelessWidget {
               );
               if (ok == true && context.mounted) {
                 await t.reset();
+                await TajweedStore.shared.reset();
                 if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
                 }

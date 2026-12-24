@@ -1,0 +1,31 @@
+# The marked verses load on a real phone, and an exercise can be answered.
+appId: org.teachingislam.teaching_islam
+name: Tajweed trainer
+---
+- runFlow: ../common/start-as-newcomer.yaml
+- tapOn: 'Explore.*'
+- scrollUntilVisible:
+    element: '.*Tajweed trainer.*'
+    direction: DOWN
+    timeout: 60000
+- waitForAnimationToEnd
+- tapOn: '.*Tajweed trainer.*'
+- extendedWaitUntil:
+    visible: '.*Doubled n and m.*'
+    timeout: 30000
+- takeScreenshot: tajweed-home
+- tapOn: '.*Heavy and light.*'
+- extendedWaitUntil:
+    visible: '.*Heavy r.*'
+    timeout: 10000
+- takeScreenshot: tajweed-rules
+- scrollUntilVisible:
+    element: 'Practise'
+    direction: DOWN
+    timeout: 60000
+- waitForAnimationToEnd
+- tapOn: 'Practise'
+- extendedWaitUntil:
+    visible: '.*Question 1 of 10.*'
+    timeout: 10000
+- takeScreenshot: tajweed-question

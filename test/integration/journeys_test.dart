@@ -1,6 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/features/tajweed/rules.dart';
+import 'package:teaching_islam/features/tajweed/tajweed_store.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/people/people_store.dart';
 import 'package:teaching_islam/main.dart';
@@ -170,6 +172,7 @@ void main() {
     expect(app.review.total, greaterThan(0));
     final people = PeopleScope.maybeOf(tester.element(find.byType(AppShell)))!;
     await people.setKnown('malik', true);
+    await TajweedStore.shared.answer(TajweedRule.izhar, right: true);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('Start over'));
@@ -183,6 +186,7 @@ void main() {
     expect(app.track.done, isEmpty);
     expect(app.review.total, 0);
     expect(people.known, isEmpty);
+    expect(TajweedStore.shared.asked(TajweedRule.izhar), 0);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getStringList('profile.v1'), contains('done='));
   });
