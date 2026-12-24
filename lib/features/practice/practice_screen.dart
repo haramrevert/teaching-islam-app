@@ -1,9 +1,12 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../screens/lesson_screen.dart';
 import '../game/game_store.dart';
 import '../game/game_widgets.dart';
+import '../people/people_store.dart';
 import '../review/review_store.dart';
 import 'question.dart';
 import 'question_view.dart';
@@ -101,6 +104,9 @@ class _PracticeScreenState extends State<PracticeScreen> {
       _firstTries++;
       if (right) _right++;
       if (!right) _missed.add(q);
+      if (q.personId case final person? when right) {
+        unawaited(PeopleScope.maybeOf(context)?.setKnown(person, true));
+      }
       // Word questions only fill up a check; they are not kept for the daily review.
       if (!q.id.startsWith('t:')) {
         await ReviewScope.maybeOf(context)?.record(q.id, remembered: right);

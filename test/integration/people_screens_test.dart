@@ -9,6 +9,7 @@ import 'package:teaching_islam/features/people/people_quiz.dart';
 import 'package:teaching_islam/features/people/people_store.dart';
 import 'package:teaching_islam/features/people/people_to_know.dart';
 import 'package:teaching_islam/features/people/person_sheet.dart';
+import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/state/track.dart';
@@ -139,5 +140,38 @@ void main() {
     await tapAndWait(tester, find.text('Was named leader by Abu Bakr'));
     expect(find.byType(PersonCard), findsOneWidget);
     expect(find.text('The first caliph'), findsWidgets);
+  });
+
+  testWidgets('naming someone in the review ticks them as known', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t..muslim = 'yes');
+    final context = tester.element(find.byType(AppShell));
+    final people = PeopleScope.maybeOf(context)!;
+    final question = BankScope.of(context)
+        .peopleOf('foundations.schools-intro.1')
+        .first;
+    tester
+        .state<NavigatorState>(find.byType(Navigator).first)
+        .push(
+          MaterialPageRoute<void>(
+            builder: (_) => PracticeScreen(
+              title: 'Review',
+              subtitle: 'One name',
+              color: Colors.purple,
+              questions: [question],
+            ),
+          ),
+        );
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Who is this?'), findsOneWidget);
+    await tapAndWait(
+      tester,
+      find.text(question.options[question.answers.single]),
+    );
+    await tapAndWait(tester, find.text('Check'));
+    expect(find.text('Right'), findsOneWidget);
+    expect(people.known, {question.personId});
+    expect(app.review.has(question.id), isTrue);
   });
 }
