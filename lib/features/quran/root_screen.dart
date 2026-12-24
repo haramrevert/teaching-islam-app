@@ -193,9 +193,9 @@ class _RootScreenState extends State<RootScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.of(context).tint(_indigoBase, _tintBase),
+      backgroundColor: AppColors.of(context).page(_indigoBase, _tintBase),
       appBar: AppBar(
-        backgroundColor: _indigoBase,
+        backgroundColor: AppColors.of(context).bar(_indigoBase),
         foregroundColor: Colors.white,
         // The root itself is the first thing on the page: Arabic never shares a line
         // with English.
