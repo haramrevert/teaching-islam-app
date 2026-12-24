@@ -1,0 +1,254 @@
+{
+  "lesson": "arabic.words.4",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Near or far? Match.",
+      "pairs": [
+        [
+          "هَذَا",
+          "this (he-word)"
+        ],
+        [
+          "هَذِهِ",
+          "this (she-word)"
+        ],
+        [
+          "ذَلِكَ",
+          "that (he-word)"
+        ],
+        [
+          "تِلْكَ",
+          "that (she-word)"
+        ],
+        [
+          "أُولَئِكَ",
+          "those (mostly people)"
+        ]
+      ],
+      "explain": "hādhā, hādhihi, dhālika, tilka, ulāʾika."
+    },
+    {
+      "id": "far",
+      "prompt": "What makes a pointing word \"far\"?",
+      "options": [
+        "The ending -ka",
+        "The hā- in front",
+        "The long ā",
+        "The word al-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "dhālika, tilka, ulāʾika all end in -ka.",
+      "ref": {
+        "block": 2,
+        "source": 1,
+        "find": "the far one [is made]"
+      }
+    },
+    {
+      "id": "hadhihi",
+      "prompt": "kalima, \"word\", counts as \"she\". How do you say \"this\" for it?",
+      "arabicOptions": true,
+      "options": [
+        "هَذِهِ",
+        "هَذَا",
+        "ذَلِكَ",
+        "هَؤُلَاءِ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "hādhihi is the \"this\" for she-words.",
+      "reveal": {
+        "arabic": "هَذِهِ",
+        "transliteration": "hādhihi",
+        "translation": "this (she-words)"
+      }
+    },
+    {
+      "id": "ulaika",
+      "prompt": "How is this word said?",
+      "arabic": "أُولَئِكَ",
+      "options": [
+        "ulāʾika",
+        "ūlāʾika",
+        "awlāʾika",
+        "ūlika"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The wāw is written but not said, and the long ā is said but not written.",
+      "reveal": {
+        "arabic": "أُولَئِكَ",
+        "transliteration": "ulāʾika",
+        "translation": "those (mostly people)"
+      }
+    },
+    {
+      "id": "alladhina",
+      "prompt": "What does this word mean?",
+      "arabic": "الَّذِينَ",
+      "options": [
+        "those who",
+        "that one",
+        "the one who",
+        "these"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "alladhīna: a group of people.",
+      "reveal": {
+        "arabic": "الَّذِينَ",
+        "transliteration": "alladhīna",
+        "translation": "those who"
+      }
+    },
+    {
+      "id": "allati",
+      "prompt": "Which word opens a description of one woman or one she-word?",
+      "arabicOptions": true,
+      "options": [
+        "الَّتِي",
+        "الَّذِي",
+        "الَّذِينَ",
+        "تِلْكَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "allatī.",
+      "reveal": {
+        "arabic": "الَّتِي",
+        "transliteration": "allatī",
+        "translation": "the one who, which (she-words)"
+      }
+    },
+    {
+      "id": "manma",
+      "prompt": "What is the difference between man and mā?",
+      "options": [
+        "man is for persons, mā for things",
+        "man is singular, mā plural",
+        "man is near, mā far",
+        "There is none"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Whoever, and whatever."
+    },
+    {
+      "id": "believed",
+      "prompt": "What does this phrase mean?",
+      "arabic": "الَّذِينَ آمَنُوا",
+      "options": [
+        "those who believed",
+        "the believers' book",
+        "this believer",
+        "believe!"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "alladhīna + āmanū, \"they believed\".",
+      "reveal": {
+        "arabic": "الَّذِينَ آمَنُوا",
+        "transliteration": "alladhīna āmanū",
+        "translation": "those who believed"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build \"the one who created\".",
+      "tiles": [
+        "الَّذِي",
+        "خَلَقَ"
+      ],
+      "extra": [
+        "الَّذِينَ"
+      ],
+      "joiner": " ",
+      "explain": "the one who created",
+      "reveal": {
+        "arabic": "الَّذِي خَلَقَ",
+        "transliteration": "alladhī khalaqa",
+        "translation": "the one who created"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"That is the one who pushes the orphan away.\"",
+      "tiles": [
+        "فَذَلِكَ",
+        "الَّذِي",
+        "يَدُعُّ",
+        "الْيَتِيمَ"
+      ],
+      "joiner": " ",
+      "explain": "That is the one who pushes the orphan away.",
+      "reveal": {
+        "arabic": "فَذَلِكَ الَّذِي يَدُعُّ الْيَتِيمَ",
+        "transliteration": "fa-dhālika lladhī yaduʿʿu l-yatīma",
+        "translation": "That is the one who pushes the orphan away."
+      }
+    },
+    {
+      "id": "dhalika2",
+      "prompt": "Which translation of the opening of sura 2 is possible?",
+      "options": [
+        "Both \"This is the Book\" and \"That is the Book\"",
+        "Only \"This is the Book\"",
+        "Only \"Those are the books\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "dhālika is the far form, and it can also be used for something close at hand."
+    },
+    {
+      "id": "sura107",
+      "prompt": "Who pushes the orphan away in sura 107?",
+      "options": [
+        "The one who calls the judgement (or: the religion) a lie",
+        "The one who prays at night",
+        "A named person",
+        "The orphan's brother"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fa-dhālika lladhī: \"that is the one who\"."
+    },
+    {
+      "id": "type-hadha",
+      "kind": "type",
+      "prompt": "Type hādhā, \"this\".",
+      "answer": "هذا",
+      "explain": "Only the last long ā is written. The first is said but not written.",
+      "reveal": {
+        "arabic": "هَذَا",
+        "transliteration": "hādhā",
+        "translation": "this (he-words)"
+      }
+    },
+    {
+      "id": "type-alladhina",
+      "kind": "type",
+      "prompt": "Type alladhīna, \"those who\".",
+      "answer": "الذين",
+      "explain": "One lām, although you hear two: this word is always spelled so.",
+      "reveal": {
+        "arabic": "الَّذِينَ",
+        "transliteration": "alladhīna",
+        "translation": "those who"
+      }
+    }
+  ]
+}

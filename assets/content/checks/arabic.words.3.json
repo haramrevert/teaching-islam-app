@@ -1,0 +1,274 @@
+{
+  "lesson": "arabic.words.3",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Whose lord? Match.",
+      "pairs": [
+        [
+          "رَبِّي",
+          "my lord"
+        ],
+        [
+          "رَبُّنَا",
+          "our lord"
+        ],
+        [
+          "رَبُّكُمْ",
+          "your lord (to a group)"
+        ],
+        [
+          "رَبُّهُ",
+          "his lord"
+        ],
+        [
+          "رَبُّهُمْ",
+          "their lord"
+        ]
+      ],
+      "explain": "-ī, -nā, -kum, -hu, -hum."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "For whom? Match.",
+      "pairs": [
+        [
+          "لَنَا",
+          "for us"
+        ],
+        [
+          "لَكَ",
+          "for you (one)"
+        ],
+        [
+          "لَكُمْ",
+          "for you (a group)"
+        ],
+        [
+          "لَهُ",
+          "for him"
+        ],
+        [
+          "لَهُمْ",
+          "for them"
+        ]
+      ],
+      "explain": "The endings are the same as after a noun."
+    },
+    {
+      "id": "ha",
+      "prompt": "What does the ending of this word mean?",
+      "arabic": "رَبِّهَا",
+      "options": [
+        "her, its",
+        "his",
+        "their",
+        "our"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-hā: her.",
+      "reveal": {
+        "arabic": "رَبِّهَا",
+        "transliteration": "rabbihā",
+        "translation": "her lord, its lord"
+      }
+    },
+    {
+      "id": "kuma",
+      "prompt": "To how many people is this said?",
+      "arabic": "رَبِّكُمَا",
+      "options": [
+        "Two",
+        "One",
+        "A group",
+        "It cannot be told"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-kumā, with the long ā of \"two\".",
+      "reveal": {
+        "arabic": "رَبِّكُمَا",
+        "transliteration": "rabbikumā",
+        "translation": "your lord (to two)"
+      }
+    },
+    {
+      "id": "hi",
+      "prompt": "Why is it fīhi and not fīhu?",
+      "arabic": "فِيهِ",
+      "options": [
+        "After an i-sound -hu becomes -hi",
+        "It means \"in her\"",
+        "It is a different word",
+        "It is plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The same happens in ʿalayhim.",
+      "reveal": {
+        "arabic": "فِيهِ",
+        "transliteration": "fīhi",
+        "translation": "in him, in it"
+      }
+    },
+    {
+      "id": "nasarahu",
+      "prompt": "What does this one word say?",
+      "arabic": "نَصَرَهُ",
+      "options": [
+        "he helped him",
+        "his helper",
+        "their help",
+        "help him!"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "naṣara, \"he helped\", with -hu, \"him\".",
+      "reveal": {
+        "arabic": "نَصَرَهُ",
+        "transliteration": "naṣarahu",
+        "translation": "he helped him"
+      }
+    },
+    {
+      "id": "khalaqakum",
+      "prompt": "What does -kum mean here?",
+      "arabic": "خَلَقَكُمْ",
+      "options": [
+        "you, as the ones created",
+        "your, as owners",
+        "they",
+        "for you"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After a verb the ending says whom.",
+      "reveal": {
+        "arabic": "خَلَقَكُمْ",
+        "transliteration": "khalaqakum",
+        "translation": "he created you"
+      }
+    },
+    {
+      "id": "al",
+      "prompt": "Can a noun have both al- and an ending such as -ī?",
+      "options": [
+        "No",
+        "Yes, always",
+        "Only before a sun letter"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The ending already makes it definite."
+    },
+    {
+      "id": "minhum",
+      "prompt": "What does this word mean?",
+      "arabic": "مِنْهُمْ",
+      "options": [
+        "from them, some of them",
+        "upon them",
+        "for them",
+        "in them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "min + -hum.",
+      "reveal": {
+        "arabic": "مِنْهُمْ",
+        "transliteration": "minhum",
+        "translation": "from them, some of them"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build the first half of the verse: \"For you your religion\".",
+      "tiles": [
+        "لَكُمْ",
+        "دِينُكُمْ"
+      ],
+      "extra": [
+        "لَهُمْ"
+      ],
+      "joiner": " ",
+      "explain": "for you your religion",
+      "reveal": {
+        "arabic": "لَكُمْ دِينُكُمْ",
+        "transliteration": "lakum dīnukum",
+        "translation": "for you your religion"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put the whole verse in order.",
+      "tiles": [
+        "لَكُمْ",
+        "دِينُكُمْ",
+        "وَلِيَ",
+        "دِينِ"
+      ],
+      "joiner": " ",
+      "explain": "For you your religion, and for me my religion.",
+      "reveal": {
+        "arabic": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+        "transliteration": "lakum dīnukum wa-liya dīni",
+        "translation": "For you your religion, and for me my religion."
+      }
+    },
+    {
+      "id": "strike",
+      "prompt": "Which verb do the grammars use to show these endings?",
+      "options": [
+        "to strike",
+        "to write",
+        "to know",
+        "to help"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Ajurrum gives all twelve with it.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "struck him, her"
+      }
+    },
+    {
+      "id": "type-na",
+      "kind": "type",
+      "prompt": "Type rabbunā, \"our lord\".",
+      "answer": "ربنا",
+      "explain": "The doubled b is typed once; the ending -nā has its alif.",
+      "reveal": {
+        "arabic": "رَبُّنَا",
+        "transliteration": "rabbunā",
+        "translation": "our lord"
+      }
+    },
+    {
+      "id": "type-alayhim",
+      "kind": "type",
+      "prompt": "Type ʿalayhim, \"upon them\".",
+      "answer": "عليهم",
+      "explain": "The y shows itself again when an ending follows ʿalā.",
+      "reveal": {
+        "arabic": "عَلَيْهِمْ",
+        "transliteration": "ʿalayhim",
+        "translation": "upon them"
+      }
+    }
+  ]
+}
