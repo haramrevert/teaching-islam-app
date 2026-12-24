@@ -72,7 +72,8 @@ class QuranRootSection extends StatelessWidget {
                   const SizedBox(height: 10),
                   Text(
                     inQuran
-                        ? 'Words from this root occur ${r.occurrences.length} times in '
+                        ? 'Words from this root occur '
+                              '${r.occurrences.length == 1 ? 'once' : '${r.occurrences.length} times'} in '
                               '${r.suraCount} sura${r.suraCount == 1 ? '' : 's'}, in '
                               '${r.forms.length} form${r.forms.length == 1 ? '' : 's'}.'
                         : 'No word from this root occurs in the Quran.',

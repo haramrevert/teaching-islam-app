@@ -247,7 +247,8 @@ class _QuestionViewState extends State<QuestionView> {
                         : right
                         ? 'Right'
                         : choosing && !q.arabicOptions
-                        ? 'Not quite: ${_rightAnswers()}'
+                        ? 'Not quite. Right ${q.answers.length == 1 ? 'answer' : 'answers'}: '
+                              '${_rightAnswers()}'
                         : 'Not quite',
                     style: TextStyle(
                       fontWeight: FontWeight.w700,
