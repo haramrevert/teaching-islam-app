@@ -125,7 +125,7 @@ class ReviewStore extends ChangeNotifier {
 
   int get total => _cards.length;
 
-  /// Cards recalled correctly at least twice: what the learner can be said to know.
+  /// Cards recalled correctly on at least two days: what the learner can be said to know.
   int knownCount({bool Function(String id)? where}) => _recalls.entries
       .where((e) => e.value >= 2 && (where == null || where(e.key)))
       .length;
@@ -180,6 +180,11 @@ class ReviewStore extends ChangeNotifier {
     return last == null ? 0 : card!.due.difference(last).inDays;
   }
 
+  static bool _sameDay(DateTime a, DateTime b) {
+    final (x, y) = (a.toLocal(), b.toLocal());
+    return x.year == y.year && x.month == y.month && x.day == y.day;
+  }
+
   /// Records one answer. A card not yet in the store is added first.
   Future<void> record(String id, {required bool remembered}) async {
     final waited = has(id);
@@ -199,7 +204,10 @@ class ReviewStore extends ChangeNotifier {
       reviewDateTime: now,
     );
     _cards[id] = result.card;
-    if (remembered) _recalls[id] = (_recalls[id] ?? 0) + 1;
+    // Once a day: taking a check again at once shows no lasting knowledge.
+    if (remembered && (last == null || !_sameDay(last, now))) {
+      _recalls[id] = (_recalls[id] ?? 0) + 1;
+    }
     notifyListeners();
     await _save();
     await onAnswer?.call(answer);

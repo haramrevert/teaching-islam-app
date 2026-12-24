@@ -82,7 +82,7 @@ Future<void> main() async {
   final bank = QuestionBank(content);
   final grids = GridBank();
   final search = SearchIndex(content);
-  await Future.wait([bank.load(), grids.load(), search.load()]);
+  await Future.wait([bank.load(), grids.load()]);
   final trees = await SkillTrees.load(content);
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
@@ -109,6 +109,8 @@ Future<void> main() async {
       flashes: flashes,
     ),
   );
+  // The first screen does not wait for it.
+  unawaited(search.load());
 }
 
 class TeachingIslamApp extends StatefulWidget {
