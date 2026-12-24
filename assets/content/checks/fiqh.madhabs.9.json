@@ -2,6 +2,27 @@
   "lesson": "fiqh.madhabs.9",
   "questions": [
     {
+      "id": "invalid",
+      "prompt": "According to al-Sistani's Minhaj al-Salihin, what must a person who is not a mujtahid do?",
+      "options": [
+        "Follow a mujtahid",
+        "Act on precaution, satisfying every view",
+        "Choose any ruling he finds convincing",
+        "Follow the oldest book of the school"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Either taqlid or precaution, apart from the exceptions al-Sistani names. Acts done any other way may not be counted as done unless he learns that they match the actual ruling, or the fatwa of the mujtahid he must now follow.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "محتاطاً"
+      }
+    },
+    {
       "id": "alam",
       "prompt": "If the mujtahids differ in their fatwas, whom must the follower turn to, according to al-Sistani?",
       "options": [
