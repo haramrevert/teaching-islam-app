@@ -13,4 +13,5 @@
 - With *No music* on, the instrument-like sounds are also left out of the question about sounds.
 - The line about the stricter choices stands at the top of My path until the learner taps OK. As a message at the bottom
   it followed them into Settings and covered "Save my choice". Found by the end-to-end script.
+- The line is not repeated after the app is closed; the switch itself stays in Settings.
 - That line and the Settings page name only the choices that change something in the app.

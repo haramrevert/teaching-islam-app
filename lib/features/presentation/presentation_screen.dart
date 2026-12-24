@@ -33,8 +33,8 @@ class PresentationScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           children: [
             Text(
-              'Stricter choices about ${PresentationPrefs.topics}, because some '
-              'Muslims avoid them. They change only how the app sounds and looks; '
+              'Stricter choices about ${PresentationPrefs.topics}, which some '
+              'Muslims prefer. They change only how the app sounds and looks; '
               'the lessons are the same for everyone.',
               style: TextStyle(fontSize: 14, height: 1.4, color: colors.body),
             ),
