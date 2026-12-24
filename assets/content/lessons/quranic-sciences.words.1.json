@@ -230,7 +230,7 @@
     },
     {
       "type": "positions",
-      "question": "3. Ruh. Ibn al-Jawzi's list gives the word eight faces. One of them is the angel Gabriel, in 26:193. But what is the \"spirit\" that God \"revealed\" in 42:52?",
+      "question": "3. Ruh. Ibn al-Jawzi's list gives the word eight faces. One of them is the angel Gabriel, in 26:193. For 42:52 the list gives \"the revelation\". Others differ. What is the \"spirit\" that God \"revealed\" in 42:52?",
       "positions": [
         {
           "heldBy": [
@@ -241,6 +241,14 @@
           ],
           "position": "It is the revelation itself. Al-Tabari writes \"revelation and mercy\". He joins two early explanations: mercy, from al-Hasan of Basra, and revelation, from al-Suddi.",
           "evidence": [
+            {
+              "kind": "book",
+              "book": "nuzhat-al-ayun",
+              "page": "323",
+              "url": "https://shamela.ws/book/6334/243",
+              "quote": "والرابع: الوحي. ومنه قوله تعالى [في النحل]: {ينزل الملائكة بالروح من أمره}، وفي عسق: {وكذلك أوحينا إليك روحا من أمرنا",
+              "quoteTranslation": "[Ibn al-Jawzi's list:] The fourth: the revelation. To it belong His words, exalted is He, in the Bee: \"He sends down the angels with the spirit of His command\", and in Consultation: \"And so We revealed to you a spirit of Our command.\""
+            },
             {
               "kind": "book",
               "book": "jami-al-bayan",
@@ -397,7 +405,7 @@
     },
     {
       "type": "text",
-      "markdown": "**How strong are the signs?** Al-Raghib explains it by degrees. *Zann* is what one concludes from signs. Strong signs lead to knowledge, weak ones only to a fancy. Ibn al-Jawzi's list has five faces, with doubt in 2:78 and certainty in 2:46. Mujahid, an early commentator, is reported to have said that every *zann* in the Quran is certainty. The two statements do not fit together:",
+      "markdown": "**How strong are the signs?** Al-Raghib explains it by degrees. *Zann* is what one concludes from signs. Strong signs lead to knowledge, weak ones only to a fancy. Ibn al-Jawzi's list has five faces, with doubt in 2:78 and certainty in 2:46. Mujahid, an early commentator, is reported to have said that every *zann* in the Quran is certainty. Al-Suyuti finds that hard to accept, because many verses do not fit it. He passes on a rule of thumb from al-Zarkashi:",
       "sources": [
         {
           "kind": "book",
@@ -423,6 +431,15 @@
           "url": "https://shamela.ws/book/43/581",
           "quote": "مجاهد، قال: كل ظن في القرآن يقين",
           "quoteTranslation": "Mujahid, who said: \"Every *zann* in the Quran is certainty.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "2",
+          "page": "236",
+          "url": "https://shamela.ws/book/11728/618",
+          "quote": "وهذا مشكل بكثير من الآيات لم تستعمل فيها بمعنى اليقين ... حيث وجد الظن محمودا مثابا عليه فهو اليقين وحيث وجد مذموما متوعدا عليه بالعقاب فهو الشك",
+          "quoteTranslation": "This is a difficulty in view of many verses in which it is not used in the sense of certainty ... Where *zann* is found praised and rewarded, it is certainty, and where it is found blamed and threatened with punishment, it is doubt."
         }
       ]
     },
@@ -476,7 +493,7 @@
     },
     {
       "type": "text",
-      "markdown": "**Words the Companions had to ask about.** The Companions are the people who knew Muhammad. The lesson on hard questions about the Quran's Arabic tells how Abu Bakr and 'Umar were unsure of *abb* in 80:31, and how Ibn 'Abbas learned *fatir*. Al-Raghib later explains *abb* as pasture ready for grazing. Two more words:\n\n- *Iftah* in 7:89, from a verb that commonly means \"to open\". Ibn 'Abbas understood it when he heard a woman, the daughter of Dhu Yazan, use the verb for a dispute.\n- *Takhawwuf* in 16:47. It sounds like \"fear\". 'Umar asked those around him. One of them went out and heard a desert Arab use a similar word for making something smaller. An unnamed man in the chain tells this.",
+      "markdown": "**Words the Companions had to ask about.** The Companions are the people who knew Muhammad. The lesson on hard questions about the Quran's Arabic tells how Abu Bakr and 'Umar were unsure of *abb* in 80:31, and how Ibn 'Abbas learned *fatir*. Here are two more words:\n\n- *Iftah* in 7:89, from a verb that commonly means \"to open\". Ibn 'Abbas understood it when he heard a woman, the daughter of Dhu Yazan, use the verb for a dispute.\n- *Takhawwuf* in 16:47. It sounds like \"fear\". 'Umar asked those around him. One of them went out and heard a desert Arab use a similar word for making something smaller. Al-Tabari has this from an unnamed man, and Ibn Hajar (d. 852 AH), a critic of hadith, points that out.\n\nAl-Qurtubi (d. 671 AH), a commentator from Cordoba, tells a fuller story without giving a chain. There an old man of the tribe of Hudhayl knows the word and recites a line of poetry with it. 'Umar then sends people to the poems from before Islam, because they explain the words of the Quran:",
       "sources": [
         {
           "kind": "book",
@@ -498,17 +515,27 @@
         },
         {
           "kind": "book",
-          "book": "al-mufradat",
-          "page": "59",
-          "url": "https://shamela.ws/book/23636/41",
-          "quote": "الأب: المرعى المتهيئ للرعي والجز",
-          "quoteTranslation": "*Abb* is pasture that is ready for grazing and cutting."
+          "book": "fath-al-bari",
+          "volume": "8",
+          "page": "386",
+          "url": "https://shamela.ws/book/1673/4733",
+          "quote": "وروي بإسناد فيه مجهول عن عمر أنه سأل عن ذلك فلم يجب. فقال عمر: ما رأى إلا أنه على ما ينتقصون من معاصي الله، قال فخرج رجل فلقي أعرابيا فقال: ما فعل فلان؟ قال تخوفته - أي تنقصته - فرجع فأخبر عمر، فأعجبه",
+          "quoteTranslation": "It is reported, with a chain that has an unknown man in it, from 'Umar that he asked about this and got no answer. 'Umar said: \"I think only that it is for what they lessen by acts of disobedience to God.\" He said: A man went out and met a desert Arab and said: \"What did so-and-so do?\" He said: \"I have *takhawwaftu* him\", that is: I have made him less. He came back and told 'Umar, and it pleased him."
+        },
+        {
+          "kind": "book",
+          "book": "al-jami-li-ahkam-al-quran",
+          "volume": "10",
+          "page": "110–111",
+          "url": "https://shamela.ws/book/20855/3827",
+          "quote": "وقال سعيد بن المسيب: بينما عمر بن الخطاب رضي الله عنه على المنبر قال: يا أيها الناس، ما تقولون في قول الله عز وجل: أو يأخذهم على تخوف فسكت الناس، فقال شيخ من بني هذيل: هي لغتنا يا أمير المؤمنين، التخوف التنقص ... أتعرف العرب ذلك في أشعارهم؟ قال نعم، قال شاعرنا أبو كبير ... يا أيها الناس، عليكم بديوانكم شعر الجاهلية فإن فيه تفسير كتابكم ومعاني كلامكم",
+          "quoteTranslation": "Sa'id ibn al-Musayyab said: While 'Umar ibn al-Khattab, may God be pleased with him, was on the pulpit, he said: \"People, what do you say about the words of God, mighty and glorious: 'Or that He seizes them with *takhawwuf*'?\" The people were silent. An old man of the Banu Hudhayl said: \"It is our dialect, Commander of the Believers. *Takhawwuf* is making less.\" ... [Umar:] \"Do the Arabs know that in their poems?\" He said: \"Yes. Our poet Abu Kabir said ...\" [Umar:] \"People, hold to your collected verse, the poetry of the time before Islam, for in it is the explanation of your Book and the meanings of your speech.\""
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**Do two words ever mean the same?** Some scholars of language say no. Abu Hilal al-'Askari (d. around 395 AH) wrote a book on the small differences: whoever gave things their names was wise and did not make two names for nothing. Ibn Taymiyya (d. 728 AH), a Hanbali scholar, says it more carefully. So the explanation of a Quran word is mostly only close to it:",
+      "markdown": "**Do two words ever mean the same?** The scholars disagree, and al-Suyuti collected their arguments in a book on the Arabic language.\n\n- **No.** Abu Hilal al-'Askari (d. around 395 AH) wrote a book on the small differences. Whoever gave things their names was wise and did not make two names for nothing.\n- **Yes.** The theologian Fakhr al-Din al-Razi (d. 606 AH) points to three Arabic words for wheat. Two tribes can also have had two names for one thing.\n- **Hardly ever.** Ibn Taymiyya (d. 728 AH), a Hanbali scholar, says that such pairs are few in the language and rare or absent in the Quran. So the explanation of a Quran word is mostly only close to it.\n\nOne story has two scholars at the court of Aleppo argue about the sword:",
       "sources": [
         {
           "kind": "book",
@@ -520,17 +547,35 @@
         },
         {
           "kind": "book",
+          "book": "al-muzhir",
+          "volume": "1",
+          "page": "316–317",
+          "url": "https://shamela.ws/book/6936/310",
+          "quote": "والكلام معهم إما في الجواز ولا شك فيه أو في الوقوع إما من لغتين وهو أيضا معلوم بالضرورة أو من لغة واحدة كالحنطة والبر والقمح وتعسفات الاشتقاقيين لا يشهد لها شبهة فضلا عن حجة",
+          "quoteTranslation": "[Al-Razi, on those who deny it:] The argument with them is either about whether it is possible, and there is no doubt of that, or about whether it happens. It happens either from two dialects, and that too is known beyond question, or from one language, like *hinta*, *burr* and *qamh* [all three: wheat]. The forced explanations of those who derive every word from a root have not even the look of a proof, let alone a proof."
+        },
+        {
+          "kind": "book",
           "book": "muqaddima-usul-al-tafsir",
           "page": "17",
           "url": "https://shamela.ws/book/12081/12",
           "quote": "فإن الترادف في اللغة قليل، وأما في ألفاظ القرآن فإما نادر وإما معدوم، وقل أن يعبر عن لفظ واحد بلفظ واحد يؤدي جميع معناه، بل يكون فيه تقريب لمعناه",
           "quoteTranslation": "For two words with the same meaning are few in the language, and among the words of the Quran they are either rare or not there at all. It is seldom that one word is expressed by one other word that gives its whole meaning. Rather, there is in it something close to its meaning."
+        },
+        {
+          "kind": "book",
+          "book": "al-muzhir",
+          "volume": "1",
+          "page": "318",
+          "url": "https://shamela.ws/book/6936/312",
+          "quote": "أحفظ للسيف خمسين اسما فتبسم أبو علي وقال: ما احفظ له إلا اسما واحدا وهو السيف. قال ابن خالويه: فأين المهند والصارم وكذا وكذا فقال أبو علي: هذه صفات وكأن الشيخ لا يفرق بين الاسم والصفة",
+          "quoteTranslation": "[Ibn Khalawayh:] \"I know fifty names for the sword by heart.\" Abu 'Ali [al-Farisi] smiled and said: \"I know only one name for it, and that is 'sword'.\" Ibn Khalawayh said: \"Then where are 'the Indian blade', 'the cutter', and so on?\" Abu 'Ali said: \"Those are descriptions.\" It was as if the shaykh did not tell a name from a description."
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**Fear and fear.** Verse 13:21 says of the faithful that they *yakhshawna* their Lord and *yakhafuna* a bad reckoning. Both verbs can be translated \"they fear\". Al-Zarkashi thinks the first is stronger. He adds another account: it comes from the greatness of what is feared, while the second comes from the weakness of the one who fears. Al-'Askari draws the line elsewhere: one word is about the bad thing itself, the other about whoever can bring it. Both are sure that there is a difference, and they do not agree on what it is:",
+      "markdown": "**Fear and fear.** Verse 13:21 says of the faithful that they *yakhshawna* their Lord and *yakhafuna* a bad reckoning. Both verbs can be translated \"they fear\". Al-Zarkashi thinks the first is stronger. He adds another account: it comes from the greatness of what is feared, while the second comes from the weakness of the one who fears. Al-'Askari draws the line elsewhere. One can *yakhaf* a person or an illness, but *yakhsha* is said only of the one who can bring the bad thing. He knows a verse that does not fit, 20:94, and answers that a word is sometimes put in the place of another that is close to it. Both are sure that there is a difference, and they do not agree on what it is:",
       "sources": [
         {
           "kind": "book",
@@ -546,8 +591,8 @@
           "book": "al-furuq-al-lughawiyya",
           "page": "241",
           "url": "https://shamela.ws/book/10414/222",
-          "quote": "أن الخوف يتعلق بالمكروه ويترك المكروه تقول خفت زيدا كما قال تعالى (يخافون ربهم من فوقهم) وتقول خفت المرض كما قال سبحانه (ويخافون سوء الحساب) والخشية تتعلق بمنزل المكروه ولا يسمى الخوف من نفس المكروه خشية ولهذا قال (ويخشون ربهم ويخافون سوء الحساب",
-          "quoteTranslation": "*Khawf* is tied to the thing that is hated and to leaving it. You say: \"I feared Zayd\", as He, exalted is He, said: \"They fear their Lord above them.\" And you say: \"I feared illness\", as He, glory be to Him, said: \"And they fear a bad reckoning.\" *Khashya* is tied to the one who brings the hated thing down. Fear of the hated thing itself is not called *khashya*. That is why He said: \"They fear [*yakhshawna*] their Lord and fear [*yakhafuna*] a bad reckoning.\""
+          "quote": "أن الخوف يتعلق بالمكروه ... تقول خفت زيدا كما قال تعالى (يخافون ربهم من فوقهم) وتقول خفت المرض كما قال سبحانه (ويخافون سوء الحساب) والخشية تتعلق بمنزل المكروه ولا يسمى الخوف من نفس المكروه خشية ولهذا قال (ويخشون ربهم ويخافون سوء الحساب ... وقد يوضع الشيء مكان الشيء إذا قرب منه",
+          "quoteTranslation": "*Khawf* is tied to the thing that is hated ... You say: \"I feared Zayd\", as He, exalted is He, said: \"They fear their Lord above them.\" And you say: \"I feared illness\", as He, glory be to Him, said: \"And they fear a bad reckoning.\" *Khashya* is tied to the one who brings the hated thing down. Fear of the hated thing itself is not called *khashya*. That is why He said: \"They fear [*yakhshawna*] their Lord and fear [*yakhafuna*] a bad reckoning.\" ... A thing may be put in the place of another when it is close to it."
         }
       ]
     },
@@ -573,7 +618,9 @@
     "updated": "2026-12-23",
     "openIssues": [
       "Al-Kafi, Majma' al-bayan and Nahj al-balagha were checked in the OpenITI copies only, so these quotes have no link to a page.",
-      "Muqatil's own book on faces and look-alikes was not opened. What it says is taken from al-Zarkashi and al-Suyuti."
+      "Muqatil's own book on faces and look-alikes was not opened. What it says is taken from al-Zarkashi and al-Suyuti.",
+      "In al-'Askari's entry on the two words for fear the printings differ in three words after the first sentence (\"and he leaves what is hated\" or \"and to leaving what is hated\"). They are left out here.",
+      "'Umar's saying about the poetry from before Islam stands in al-Qurtubi without a chain. No chain for it was found."
     ]
   }
 }
