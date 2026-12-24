@@ -998,15 +998,6 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
-
-## Testers rate whole lessons against steps (2026-12-24, improvements thread, owner's 48-hour hand-over)
-- **Why:** lessons in steps are off by default (Settings > Reading). The one-time offer to
-  beginners described above was replaced by "Learn with cards" in PR 137, so the feedback page now
-  asks testers which way is easier to follow, and the default can follow their answers.
-- **Judgment calls:**
-  - Each variant has a button that switches the Reading setting, so a tester reads a real lesson
-    that way before rating it; the current way says "This is how lessons are shown now".
-  - The default stays as it is until enough testers answer (docs/EXPERIMENTS.md: two are not a trend).
 ## Lessons batch 12: the calendar (2026-12-24, night)
 
 - **What:** new lesson foundations.calendar.1 (new module "The Islamic calendar" in Foundations, on My
