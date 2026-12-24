@@ -12,6 +12,7 @@ Map<String, Object?> build(int n, {required bool test}) => {
       'name': 'learn-islam-build$n.apk',
       'browser_download_url': 'https://example.org/$n.apk',
       'size': 10,
+      'digest': 'sha256:ABC123',
     },
   ],
 };
@@ -53,5 +54,11 @@ void main() {
       pickNewestBuild(releases.sublist(2), 26, testBuilds: true)?.testBuild,
       isFalse,
     );
+  });
+
+  test('keeps the checksum from GitHub and names the file after the build', () {
+    final u = pickNewestBuild(releases, 20);
+    expect(u?.sha256, 'abc123');
+    expect(u?.fileName, 'learn-islam-build27.apk');
   });
 }
