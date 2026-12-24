@@ -87,7 +87,7 @@ class SavedScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: colors.canvas,
       appBar: AppBar(
-        backgroundColor: _accent,
+        backgroundColor: colors.bar(_accent),
         foregroundColor: Colors.white,
         title: const OneLine('Saved'),
       ),

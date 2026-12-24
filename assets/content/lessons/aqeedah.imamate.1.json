@@ -5,15 +5,697 @@
   "module": "imamate",
   "order": 1,
   "stage": "specialist",
-  "title": "The imamate in Shia theology",
-  "summary": "Part of “Imamate as doctrine” in Aqeedah and kalam.",
+  "title": "The imamate in Twelver belief",
+  "summary": "Why Twelvers hold that an imam is needed at all times, how he is designated, his protection from sin and his knowledge, the twelve imams, the occultation of the twelfth, and what is owed to the imams, from al-Kafi, al-Saduq and al-Hilli, with al-Mufid's answers to al-Saduq and the Sunni view of the caliphate beside it.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "An earlier lesson called the question of who led the community after Muhammad the clearest dividing line between Sunnis and Shia. The Twelver Shia answer is the **imamate** (imama): the belief that after Muhammad, God appointed a line of twelve leaders, the imams, to guide the community. For Twelvers this is not a question of history alone. It is one of the five **roots of religion** (usul al-din), the beliefs that the lesson on the six articles of faith listed from a commentary on al-Hilli's creed:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "miftah-al-bab",
+          "page": "71",
+          "quote": "والمراد باصول الدين هاهنا الأمور الخمسة المذكورة من التوحيد والعدل والنبوة والامامة والمعاد",
+          "quoteTranslation": "What is meant by the roots of religion here are the five matters mentioned: divine unity (tawhid), justice ('adl), prophethood, the imamate and the return."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "This lesson explains the belief from Twelver books: why an imam is needed at all times, how he is chosen, what he is believed to be, who the twelve are, why the twelfth is hidden, and what believers owe the imams. Three authors carry most of it. **Al-Kulayni** (d. 329 AH) compiled *al-Kafi*, one of the four main Twelver hadith collections; its \"Book of the Proof\" (Kitab al-Hujja) is about the imams. **Al-Saduq** (d. 381 AH) wrote a short creed, *al-I'tiqadat*, and a long book on the hidden imam, *Kamal al-Din*. **Al-Hilli** (d. 726 AH) wrote the short creed *al-Bab al-Hadi 'Ashar* (\"The Eleventh Chapter\"). At the end the lesson sets this beside what Sunni creeds hold.\n\n**Why there must be an imam: the argument from grace.** Twelver theologians argue from God's justice and wisdom. Al-Hilli first defines **grace** (lutf), then applies it to the imamate. People are nearer to doing right when someone is in charge who holds wrongdoers back. So, he argues, God's wisdom requires that there always be such a leader:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "32",
+          "quote": "فى أنه تعالى يجب عليه اللطف، وهو ما يقرب العبد إلى الطاعة ويبعده عن المعصية، ولا حظ له فى التمكين، ولا يبلغ الإلجاء",
+          "quoteTranslation": "[The fifth point:] that grace (lutf) is obligatory on God. It is what brings the servant nearer to obedience and further from sin, while having no share in enabling him [to act] and not reaching the point of compulsion."
+        },
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "39–40",
+          "quote": "الإمامة رئاسة عامة فى أمور الدنيا والدين لشخص من الأشخاص نيابة عن النبي. وهى واجبة عقلا، لأن الإمامة لطف فانا نعلم قطعا ان الناس إذا كان لهم رئيس مرشد مطاع ينتصف للمظلوم من الظالم ويردع الظالم عن ظلمه كانوا إلى الصلاح أقرب ومن الفساد ابعد. وقد تقدم أن اللطف واجب",
+          "quoteTranslation": "The imamate is a general leadership in the affairs of this world and of religion, held by one person as deputy of the Prophet. It is obligatory by reason, because the imamate is a grace (lutf). For we know for certain that when people have a guiding leader who is obeyed, who takes the wronged person's due from the wrongdoer and holds the wrongdoer back from his wrong, they are nearer to what is right and further from corruption. And it has been shown earlier that grace is obligatory."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "لُطْف",
+        "transliteration": "luṭf",
+        "translation": "grace: what brings people nearer to obedience and further from sin"
+      },
+      "terms": [
+        "lutf"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"The earth is never without a proof.\"** The same idea runs through the reports from the imams. Al-Saduq states it as a belief, and adds that the proof may be in plain view or in hiding:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "94",
+          "url": "https://lib.eshia.ir/71470/1/94",
+          "quote": "ونعتقد أن الأرض لا تخلو من حجة لله على خلقه، إما ظاهر مشهور أو خائف مغمور",
+          "quoteTranslation": "We believe that the earth is never without a proof (hujja) of God over his creation: either manifest and well known, or afraid and hidden."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "178",
+          "url": "https://thaqalayn.com/hadith/1/4/5/2",
+          "quote": "إن الأرض لا تخلو إلا وفيها إمام، كيما إن زاد المؤمنون شيئا ردهم، وإن نقصوا شيئا أتمه لهم",
+          "quoteTranslation": "The earth is never left without an imam in it, so that if the believers add something, he turns them back, and if they leave something out, he completes it for them."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "179",
+          "url": "https://thaqalayn.com/hadith/1/4/5/10",
+          "quote": "أتبقى الأرض بغير إمام؟ قال: لو بقيت الأرض بغير إمام لساخت",
+          "quoteTranslation": "[Abu Hamza said:] I said to Abu 'Abd Allah: \"Can the earth remain without an imam?\" He said: \"If the earth remained without an imam, it would sink.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حُجَّة",
+        "transliteration": "ḥujja",
+        "translation": "proof: the person through whom God's argument stands over people"
+      },
+      "terms": [
+        "hujja"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The first of these two reports in *al-Kafi* comes from Ja'far al-Sadiq, the sixth imam (\"Abu 'Abd Allah\" in the reports), through Ishaq ibn 'Ammar. Al-Majlisi (d. 1110 AH), who graded the reports of *al-Kafi* in his commentary *Mir'at al-'Uqul*, calls its chain \"good and reliable\" (hasan muwaththaq, *Mir'at al-'Uqul* 2/295), and al-Behbudi counts it sound in his *Sahih al-Kafi* (1/25). The second he grades \"unknown\" (majhul: a narrator in the chain is of unknown standing, 2/297), and al-Behbudi leaves it out.\n\n**A debate in Basra.** *Al-Kafi* also tells the argument as a story. Hisham ibn al-Hakam, a young follower of Ja'far al-Sadiq, went to the mosque of Basra, where 'Amr ibn 'Ubayd, one of the early Mu'tazila, sat teaching. Posing as a stranger, he asked 'Amr whether he had eyes, a nose, a mouth and ears, and what he did with them. Then:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "170",
+          "url": "https://thaqalayn.com/hadith/1/4/1/3",
+          "quote": "ألك قلب؟ قال: نعم، قلت: فما تصنع به؟ قال: أميز به كلما ورد على هذه الجوارح والحواس، قلت: أوليس في هذه الجوارح غنى عن القلب؟ فقال: لا، قلت: وكيف ذلك وهي صحيحة سليمة، قال: يا بني إن الجوارح إذا شكت في شئ شمته أو رأته أو ذاقته أو سمعته، ردته إلى القلب فيستيقن اليقين ويبطل الشك، قال هشام: فقلت له: فإنما أقام الله القلب لشك الجوارح؟ قال: نعم، قلت: لابد من القلب وإلا لم تستيقن الجوارح؟ قال: نعم، فقلت له: يا أبا مروان فالله تبارك وتعالى لم يترك جوارحك حتى جعل لها إماما يصحح لها الصحيح ويتيقن به ما شك فيه ويترك هذا الخلق كلهم في حيرتهم وشكهم واختلافهم، لا يقيم لهم إماما يردون إليه شكهم وحيرتهم، ويقيم لك إماما لجوارحك ترد إليه حيرتك وشكك؟! قال: فسكت ولم يقل لي شيئا",
+          "quoteTranslation": "\"Do you have a heart?\" He said: \"Yes.\" I said: \"What do you do with it?\" He said: \"With it I sort out everything that comes to these limbs and senses.\" I said: \"Are these limbs not enough without the heart?\" He said: \"No.\" I said: \"How so, when they are sound and healthy?\" He said: \"My son, when the limbs are in doubt about something they have smelled, seen, tasted or heard, they refer it to the heart, and it makes certain what is certain and removes the doubt.\" Hisham said: I said to him: \"So God set up the heart for the doubt of the limbs?\" He said: \"Yes.\" I said: \"There must be a heart, or the limbs would not be certain?\" He said: \"Yes.\" I said to him: \"Abu Marwan [that is, 'Amr], God the Blessed and Exalted did not leave your limbs without giving them an imam to confirm for them what is sound and make certain what they doubt. Would he then leave all these people in their confusion, doubt and disagreement, and not set up for them an imam to whom they can refer their doubt and confusion, while he set up for you an imam for your limbs, to whom you refer your confusion and doubt?\" He [Hisham] said: He was silent and said nothing to me."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In the report, 'Amr then asks whether he is Hisham ibn al-Hakam, and he says no, nor one of his companions. 'Amr learns that he is from Kufa, concludes that he is Hisham, draws him close, seats him in his own place, and says nothing more until he leaves. Ja'far al-Sadiq laughs when he hears it and asks who taught him this; Hisham says he took it from the imam and put it together himself, and the imam answers that it is written in the scrolls of Abraham and Moses. Al-Majlisi grades this report \"unknown\" (majhul, *Mir'at al-'Uqul* 2/265), and al-Behbudi leaves it out of his *Sahih al-Kafi*.\n\n**Protection from sin ('isma).** If the imam is there to correct others, who corrects him? Al-Hilli answers that he must be **ma'sum**, protected from sin. He gives four reasons, and the last is a verse of the Quran:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "41–42",
+          "quote": "الثاني يجب أن يكون الإمام معصوما، وإلا تسلسل، لأن الحاجة الداعية إلى الإمام هى ردع الظالم عن ظلمه والانتصاف للمظلوم منه، فلو جاز أن يكون غير معصوم لافتقر إلى إمام اخر ويتسلسل وهو محال. ولأنه لو فعل المعصية، فإن وجب الإنكار عليه سقط محله من القلوب وانتفت فائدة نصبه، وإن لم يجب سقط وجوب الأمر بالمعروف والنهى عن المنكر وهو محال، ولانه حافظ للشرع فلا بد من عصمته ليؤمن من الزيادة والنقصان. وقوله تعالى ... لا ينال عهدي الظالمين",
+          "quoteTranslation": "Second: the imam must be protected from sin (ma'sum). Otherwise there would be an endless chain: the need that calls for an imam is to hold the wrongdoer back from his wrong and to take the wronged person's due from him, so if the imam could be unprotected, he would need another imam, and so on endlessly, which is impossible. Also, if he committed a sin, then either people would be obliged to condemn him, so that he would lose his standing in their hearts and the point of appointing him would be lost; or they would not be obliged, and then the duty of commanding right and forbidding wrong would fall away, which is impossible. Also, he is the guardian of the law, so he must be protected from sin so that the law is safe from addition and loss. And [God] said ... \"My covenant does not reach the wrongdoers.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "124",
+      "comment": "God makes Abraham an imam. Twelver authors read the last words, \"my covenant does not reach the wrongdoers\", as saying that no wrongdoer can hold the imamate."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Saduq goes further than a rule against sin. He holds the imams, like the prophets and the angels, free of every fault and every lack of knowledge \"from the first of their affairs to the last\". Al-Mufid (d. 413 AH), another early Twelver theologian, answers this passage in his commentary on the creed, *Tashih I'tiqadat al-Imamiyya* (\"Correcting the Beliefs of the Imamiyya\"). He explains that protection does not take away the power to do wrong. He is certain that prophets and imams are protected from every sin while they are prophets and imams, and that the Prophet and the imams left no recommended or obligatory act undone, before their imamate or after it. On \"perfection from the first of their affairs\" he is more cautious than al-Saduq. He accepts as possible the reports that they were already perfect as children, like Jesus and John. He is certain of their perfection in the states of prophethood and imamate, suspends judgement about what came before, and is certain that protection was binding on them from the time God made their minds complete:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "96",
+          "url": "https://lib.eshia.ir/71470/1/96",
+          "quote": "اعتقادنا في الأنبياء والرسل والأئمة والملائكة صلوات الله عليهم أنهم معصومون مطهرون من كل دنس، وأنهم لا يذنبون ذنبا، لا صغيرا ولا كبيرا، ولا يعصون الله ما أمرهم، ويفعلون ما يؤمرون. ومن نفي عنهم العصمة في شئ من أحوالهم فقد جهلهم. واعتقادنا فيهم أنهم موصوفون بالكمال والتمام والعلم من أوائل أمورهم إلى أواخرها، لا يوصفون في شئ من أحوالهم بنقص ولا عصيان ولا جهل",
+          "quoteTranslation": "Our belief about the prophets, the messengers, the imams and the angels is that they are protected from sin (ma'sum) and purified from every stain. They commit no sin, small or great; they do not disobey God in what he commands them, and they do what they are commanded. Whoever denies them protection from sin in any of their states has failed to know them. Our belief about them is that they are described by perfection, completeness and knowledge from the first of their affairs to the last, and are not described in any of their states by deficiency, disobedience or ignorance."
+        },
+        {
+          "kind": "book",
+          "book": "tashih-al-itiqadat",
+          "page": "128–130",
+          "quote": "العصمة من الله تعالى لحججه هي التوفيق واللطف والاعتصام من الحجج بها عن الذنوب والغلط في دين الله تعالى، والعصمة [تفضل من الله] تعالى على من علم أنه يتمسك بعصمته، والاعتصام فعل المعتصم، وليست العصمة مانعة من القدرة على القبيح، ولا مضطرة للمعصوم إلى الحسن، ولا ملجئة له إليه، بل هي الشئ الذي يعلم الله تعالى أنه إذا فعله بعبد من عبيده لم يؤثر معه معصيته له، وليس كل الخلق يعلم هذا من حاله، بل المعلوم منهم ذلك هم الصفوة والأخيار ... والأنبياء والأئمة - عليهم السلام - من بعدهم معصومون في حال نبوتهم وإمامتهم من الكبائر كلها والصغائر، والعقل يجوز عليهم ترك مندوب إليه على غير التعمد للتقصير والعصيان، ولا يجوز عليهم ترك مفترض إلا أن نبينا صلى الله عليه وآله وسلم والأئمة - عليهم السلام - من بعده كانوا سالمين من ترك المندوب، والمفترض قبل حال إمامتهم وبعدها ... فأما الوصف لهم بالكمال في كل أحوالهم، فإن المقطوع به كمالهم في جميع أحوالهم التي كانوا فيها حججا لله تعالى على خلقه. وقد جاء الخبر بأن رسول الله صلى الله عليه وآله وسلم والأئمة - عليهم السلام - من ذريته كانوا حججا لله تعالى منذ أكمل عقولهم إلى أن قبضهم، ولم يكن لهم قبل أحوال التكليف أحوال نقص وجهل، فإنهم يجرون مجرى عيسى ويحيى - عليهما السلام - في حصول الكمال لهم مع صغر السن وقبل بلوغ الحلم. وهذا أمر تجوزه العقول ولا تنكره، وليس إلى تكذيب الأخبار سبيل، والوجه أن نقطع على كمالهم - عليهم السلام - في العلم والعصمة في أحوال النبوة والإمامة، ونتوقف فيما قبل ذلك، وهل كانت أحوال نبوة وإمامة أم لا ونقطع على أن العصمة لازمة لهم منذ أكمل الله تعالى عقولهم إلى أن قبضهم",
+          "quoteTranslation": "[Al-Mufid:] Protection ('isma) from God for his proofs is success (tawfiq), grace (lutf), and the proofs' holding fast by it against sins and against error in God's religion. Protection is [a favour from God] to one who he knows will hold fast to his protection, and holding fast is the act of the one who holds fast. Protection does not take away the power to do what is ugly. It does not force the protected person to do good, nor compel him to it. Rather, it is the thing of which God knows that, if he does it for one of his servants, that servant will not prefer disobeying him along with it. Not all creatures are known to be like this; those known to be so are the elect and the best. ... The prophets, and the imams after them, are protected, while they are prophets and imams, from all major sins and minor ones. Reason allows that they might leave a recommended act without intending to fall short or disobey, and does not allow that they leave an obligatory one. But our Prophet, God bless him and his family and grant him peace, and the imams after him were free of leaving the recommended and the obligatory, before their imamate and after it. ... As for describing them with perfection in all their states, what is certain is their perfection in all the states in which they were proofs of God over his creation. A report has come that the Messenger of God and the imams of his offspring were proofs of God from the time he completed their minds until he took them, and that before the states of responsibility they had no states of deficiency and ignorance, for they are like Jesus and John in having perfection while young in years and before puberty. This is something minds allow and do not reject, and there is no way to call the reports false. The right course is to be certain of their perfection in knowledge and protection in the states of prophethood and imamate, and to suspend judgement about what came before that, and whether those were states of prophethood and imamate or not. And we are certain that protection was binding on them from the time God completed their minds until he took them."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِصْمَة",
+        "transliteration": "ʿiṣma",
+        "translation": "protection from sin and error"
+      },
+      "terms": [
+        "isma",
+        "masum"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Knowledge.** In al-Saduq's list of what the imams are, they are the store of God's knowledge and the interpreters of his revelation. *Al-Kafi* has many chapters on what the imams know. One report, from the fifth imam Muhammad al-Baqir (\"Abu Ja'far\"), sets out two kinds of knowledge; another, from Ja'far al-Sadiq, answers whether the imam knows the unseen (the second and third passages below). Three more passages follow. Al-Saduq's creed says that God created no creature better than Muhammad and the imams. Another chapter of *al-Kafi* is headed \"that the imams know what was and what will be, and that nothing is hidden from them\"; in a report there, Ja'far al-Sadiq says that he knows what is in the heavens and the earth, and adds that he knows it from the Book of God. Al-Mufid says that the imams knew some things before they happened because God taught them, and that to say without qualification that they \"know the unseen\" is plainly wrong, since only one who knows things by himself deserves that description, and that is God alone:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "94",
+          "url": "https://lib.eshia.ir/71470/1/94",
+          "quote": "واعتقادنا فيهم: أنهم أولوا الأمر الذين أمر الله تعالى بطاعتهم. وأنهم الشهداء على الناس. وأنهم أبواب الله، والسبيل إليه، والأدلاء عليه. وأنهم عيبة علمه، وتراجمة وحيه وأركان توحيده. وأنهم معصومون من الخطأ والزلل",
+          "quoteTranslation": "Our belief about them is: that they are \"those in authority\" whom God the Exalted commanded to be obeyed; that they are the witnesses over the people; that they are the gates of God, the way to him and the guides to him; that they are the store of his knowledge, the interpreters of his revelation and the pillars of his oneness; that they are protected (ma'sum) from error and slips."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "255–256",
+          "url": "https://thaqalayn.com/hadith/1/4/44/3",
+          "quote": "إن لله عز وجل علمين: علم مبذول، وعلم مكفوف فأما المبذول فإنه ليس من شئ تعلمه الملائكة والرسل إلا نحن نعلمه، وأما المكفوف فهو الذي عند الله عز وجل في أم الكتاب إذا خرج نفذ",
+          "quoteTranslation": "God has two kinds of knowledge: knowledge that is given out and knowledge that is held back. As for what is given out, there is nothing that the angels and the messengers know that we do not know. As for what is held back, it is with God in the Mother of the Book; when it comes out, it takes effect."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "257",
+          "url": "https://thaqalayn.com/hadith/1/4/45/4",
+          "quote": "عن الامام؟ يعلم الغيب؟ فقال: لا ولكن إذا أراد أن يعلم الشئ أعلمه الله ذلك",
+          "quoteTranslation": "[I asked Abu 'Abd Allah] about the imam: does he know the unseen? He said: \"No. But when he wants to know a thing, God teaches it to him.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "93",
+          "url": "https://lib.eshia.ir/71470/1/93",
+          "quote": "ويجب أن نعتقد أن الله تعالى لم يخلق خلقا أفضل من محمد والأئمة، وأنهم أحب الخلق إلى الله، وأكرمهم عليه، وأولهم إقرارا به لما أخذ الله ميثاق النبيين ﴿وأشهدهم على أنفسهم ألست بربكم قالوا بلى﴾. وأن الله تعالى بعث نبيه محمدا صلى الله عليه وآله وسلم إلى الأنبياء في الذر. وأن الله تعالى أعطى ما أعطى كل نبي على قدر معرفته نبينا، وسبقه إلى الاقرار به. وأن الله تعالى خلق جميع ما خلق له ولأهل بيته - عليهم السلام - وأنه لولاهم لما خلق الله السماء والأرض، ولا الجنة ولا النار، ولا آدم ولا حواء، ولا الملائكة ولا شيئا مما خلق",
+          "quoteTranslation": "We must believe that God the Exalted created no creature better than Muhammad and the imams; that they are the most beloved of creatures to God and the most honoured by him, and the first to acknowledge him when God took the covenant of the prophets \"and made them testify about themselves: Am I not your Lord? They said: Yes.\" And that God the Exalted sent his Prophet Muhammad to the prophets in the [world of] particles (al-dharr); that God the Exalted gave each prophet what he gave him in proportion to his knowledge of our Prophet and how early he acknowledged him; and that God the Exalted created all that he created for him and for the people of his house, peace be upon them, and that but for them God would not have created the heaven and the earth, nor the Garden and the Fire, nor Adam and Eve, nor the angels, nor anything he created."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "261",
+          "url": "https://thaqalayn.com/hadith/1/4/48/2",
+          "quote": "إني لاعلم ما في السماوات وما في الأرض وأعلم ما في الجنة وأعلم ما في النار، وأعلم ما كان وما يكون، قال: ثم مكث هنيئة فرأى أن ذلك كبر على من سمعه منه فقال: علمت ذلك من كتاب الله عز وجل، إن الله عز وجل يقول فيه تبيان كل شئ",
+          "quoteTranslation": "[Several companions heard Abu 'Abd Allah say:] \"I know what is in the heavens and what is in the earth, I know what is in the Garden and what is in the Fire, and I know what was and what will be.\" Then he waited a moment, and saw that this weighed heavily on those who heard it from him, and said: \"I know that from the Book of God, mighty and majestic. God, mighty and majestic, says: In it is the clarification of everything.\""
+        },
+        {
+          "kind": "book",
+          "book": "awail-al-maqalat",
+          "page": "67",
+          "url": "https://lib.eshia.ir/15133/1/67",
+          "quote": "إن الأئمة من آل محمد (ص) قد كانوا يعرفون ضمائر بعض العباد ويعرفون ما يكون قبل كونه، وليس ذلك بواجب في صفاتهم ولا شرطا في إمامتهم، وإنما أكرمهم الله تعالى به وأعلمهم إياه للطف في طاعتهم و التمسك بإمامتهم، وليس ذلك بواجب عقلا ولكنه وجب لهم من جهة السماع. فأما إطلاق القول عليهم بأنهم يعلمون الغيب فهو منكر بين الفساد، لأن الوصف بذلك إنما يستحقه من علم الأشياء بنفسه لا بعلم مستفاد، وهذا لا يكون إلا الله - عز وجل -، وعلى قولي هذا جماعة أهل الإمامة إلا من شذ عنهم من المفوضة ومن انتمى إليهم من الغلاة",
+          "quoteTranslation": "[I say:] the imams of the family of Muhammad knew the inner thoughts of some servants and knew what would happen before it happened. That is not necessary among their attributes, nor a condition of their imamate. God honoured them with it and let them know it as a grace (lutf) toward obeying them and holding fast to their imamate. It is not necessary by reason, but became necessary for them by way of transmitted report. As for saying without qualification that they know the unseen, that is objectionable and clearly corrupt, because only one who knows things by himself, not by acquired knowledge, deserves that description, and that is none but God, mighty and majestic. The whole body of the Imamiyya hold this view of mine, except the delegators (mufawwida) who stray from them and the exaggerators (ghulat) who attach themselves to them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Majlisi grades the first of these *al-Kafi* reports \"unknown\" (majhul, *Mir'at al-'Uqul* 3/109), though al-Behbudi counts it sound (*Sahih al-Kafi* 1/30); the second he grades \"reliable\" (muwaththaq, 3/115: its narrators are trustworthy, though at least one was not a Twelver), and al-Behbudi leaves it out. The report that Ja'far knows \"what was and what will be\" he grades \"weak by the well-known view\" (da'if 'ala al-mashhur, 3/130), and al-Behbudi leaves it out.\n\n**What the imams are not.** Al-Saduq's creed also draws a line on the other side. He calls the **ghulat** (\"exaggerators\") and the **mufawwida** (\"delegators\") unbelievers. A report he cites explains what the delegators held, and he then adds what he holds *was* handed over (the first passage below). Next he goes through how the Prophet and each of the eleven imams died: the Prophet from poison given to him at Khaybar, Ali killed by Ibn Muljam, al-Husayn killed at Karbala, and the other nine by poison. He names those he holds responsible, several of them caliphs, and insists that the deaths were real (the second passage). Al-Mufid, commenting on this creed, disagrees about most of the list (the third passage):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "97–101",
+          "url": "https://lib.eshia.ir/71470/1/97",
+          "quote": "اعتقادنا في الغلاة والمفوضة أنهم كفار بالله تعالى، وأنهم أشر من اليهود والنصارى والمجوس والقدرية والحرورية ومن جميع أهل البدع والأهواء المضلة ... قلت: يقول: إن الله عز وجل خلق محمدا صلى الله عليه وآله وسلم وعليا - عليه السلام - ثم فوض الأمر إليهما، فخلقا، ورزقا، وأحييا، وأماتا ... كذب عدو الله ... وقد فوض الله تعالى إلى نبيه صلى الله عليه وآله وسلم أمر دينه، فقال: ﴿وما آتاكم الرسول فخذوه وما نهاكم عنه فانتهوا﴾ وقد فوض ذلك إلى الأئمة",
+          "quoteTranslation": "Our belief about the exaggerators (ghulat) and the delegators (mufawwida) is that they are unbelievers in God the Exalted, and that they are worse than the Jews, the Christians, the Magians, the Qadariyya, the Haruriyya and all the people of innovation and misleading whims ... [Zurara reported that he told al-Sadiq about a man who held delegation. Asked what that was, he said:] \"He says that God created Muhammad and Ali and then delegated the matter to them, so they created, provided, gave life and caused death.\" He said: \"The enemy of God has lied.\" ... God the Exalted did delegate to his Prophet the matter of his religion, for he said: \"Whatever the Messenger gives you, take it, and whatever he forbids you, refrain from it.\" And that was delegated to the imams."
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "99",
+          "url": "https://lib.eshia.ir/71470/1/99",
+          "quote": "واعتقادنا في ذلك أنه جرى عليهم على الحقيقة، وأنه ما شبه للناس أمرهم كما يزعمه من يتجاوز الحد فيهم، بل شاهدوا قتلهم على الحقيقة والصحة، لا على الحسبان والخيلولة، ولا على الشك والشبهة. فمن زعم أنهم شبهوا، أو واحد منهم، فليس من ديننا على شئ، ونحن منه برآء. وقد أخبر النبي صلى الله عليه وآله وسلم والأئمة - عليهم السلام - أنهم مقتولون، فمن قال إنهم لم يقتلوا فقد كذبهم، ومن كذبهم كذب الله وكفر به وخرج من الاسلام",
+          "quoteTranslation": "Our belief about that [their deaths] is that it really happened to them, and that their case was not made to appear so to people, as those who go beyond the bounds about them claim. Rather, people saw them killed, really and truly, not by supposition or imagination, and not in doubt or uncertainty. So whoever claims that they, or any one of them, only appeared [to die] has nothing to do with our religion, and we are free of him. The Prophet and the imams foretold that they would be killed. So whoever says that they were not killed has called them liars, and whoever calls them liars has called God a liar, disbelieved in him and left Islam."
+        },
+        {
+          "kind": "book",
+          "book": "tashih-al-itiqadat",
+          "page": "131–132",
+          "quote": "فأما ما ذكره أبو جعفر - رحمه الله - من مضي نبينا والأئمة - عليهم السلام - بالسم والقتل، فمنه ما ثبت، ومنه ما لم يثبت، والمقطوع به أن أمير المؤمنين والحسن والحسين - عليهم السلام - خرجوا من الدنيا بالقتل ولم يمت أحدهم حتف أنفه، وممن مضى بعدهم مسموما موسى بن جعفر - عليه السلام - ويقوى في النفس أمر الرضا - عليه السلام - وإن كان فيه شك، فلا طريق إلى الحكم فيمن عداهم بأنهم سموا أو اغتيلوا أو قتلوا صبرا، فالخبر بذلك يجري مجرى الإرجاف، وليس إلى تيقنه سبيل",
+          "quoteTranslation": "[Al-Mufid:] As for what Abu Ja'far [al-Saduq] mentioned, that our Prophet and the imams passed away by poison and killing: some of it is established and some of it is not. What is certain is that the Commander of the Faithful, al-Hasan and al-Husayn left this world by killing, and none of them died a natural death. Of those after them, Musa ibn Ja'far passed away poisoned, and the case of al-Rida weighs strongly in the mind, though there is doubt in it. There is no way to judge of the others that they were poisoned, assassinated or killed in captivity. The report of that is like rumour, and there is no way to be certain of it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "On either view, for Twelvers the imams are human beings who die; only the twelfth is held to be still alive.\n\n**Designation (nass).** How is an imam known, if no one can see inside him? Al-Hilli's answer follows from the last point. Protection from sin is hidden, so only God knows who has it. The imam must therefore be named:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "43",
+          "quote": "الثالث، الإمام يجب أن يكون منصوصا عليه، لأن العصمة من الأمور الباطنة التي لا يعلمها إلا الله تعالى، فلا بد من نص من يعلم عصمته عليه أو ظهور معجزة على يده تدل على صدقه",
+          "quoteTranslation": "Third: the imam must be designated (mansus 'alayhi), because protection from sin is one of the hidden, inward matters that only God knows. So there must be a designation of him by someone who knows that he is protected from sin, or a miracle appearing at his hand that shows he is truthful."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "278",
+          "url": "https://thaqalayn.com/hadith/1/4/60/2",
+          "quote": "أترون الموصي منا يوصي إلى من يريد؟! لا والله ولكن عهد من الله ورسوله صلى الله عليه وآله لرجل فرجل حتى ينتهي الامر إلى صاحبه",
+          "quoteTranslation": "[Ja'far al-Sadiq said:] \"Do you think that the one of us who makes the testament appoints whomever he wants? No, by God! It is a covenant from God and his Messenger, for one man after another, until the matter ends with its owner.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "نَصّ",
+        "transliteration": "naṣṣ",
+        "translation": "explicit designation of the imam"
+      },
+      "terms": [
+        "nass"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The report from Ja'far al-Sadiq in *al-Kafi* comes in a chapter titled \"The imamate is a covenant from God, entrusted from one to the next\". The linked page shows no grading by al-Majlisi for it, and al-Behbudi leaves it out of his *Sahih al-Kafi*.\n\n**The twelve.** Al-Hilli then names the imams, with the title by which Twelvers know each one, and says how each came to the office:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "44",
+          "quote": "الخامس، الإمام بعد رسول الله (ص) علي بن أبى طالب (ع) للنص المتواتر من النبي",
+          "quoteTranslation": "Fifth: the imam after the Messenger of God (God bless him and grant him peace) is Ali ibn Abi Talib (peace be upon him), because of the mass-transmitted (mutawatir) designation from the Prophet."
+        },
+        {
+          "kind": "book",
+          "book": "al-bab-al-hadi-ashar",
+          "page": "50–51",
+          "quote": "ثم من بعده ولده الحسن (ع) ثم الحسين ثم علي بن الحسين (ع) ثم محمد بن علي الباقر (ع) ثم جعفر بن محمد الصادق (ع) ثم موسى بن جعفر الكاظم (ع) ثم علي بن موسى الرضا (ع) ثم محمد بن علي الجواد (ع) ثم علي بن محمد الهادى (ع) ثم الحسن بن علي العسكرى (ع) ثم محمد بن الحسن صاحب الزمان صلوات الله عليهم بنص كل سابق منهم على لاحقه، وبالأدلة السابقة",
+          "quoteTranslation": "Then after him his son al-Hasan, then al-Husayn, then Ali ibn al-Husayn, then Muhammad ibn Ali al-Baqir, then Ja'far ibn Muhammad al-Sadiq, then Musa ibn Ja'far al-Kazim, then Ali ibn Musa al-Rida, then Muhammad ibn Ali al-Jawad, then Ali ibn Muhammad al-Hadi, then al-Hasan ibn Ali al-'Askari, then Muhammad ibn al-Hasan, the Master of the Age (God's blessings be upon them all): each by the designation of the one before him, and by the proofs given above."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The twelfth imam and the occultation (ghayba).** Twelvers hold that the twelfth imam is alive and hidden, and that he is the **Mahdi**, the rightly guided one, who will appear to fill the earth with justice. Al-Saduq:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "95",
+          "url": "https://lib.eshia.ir/71470/1/95",
+          "quote": "ونعتقد أن حجة الله في أرضه، وخليفته على عباده في زماننا هذا، هو القائم المنتظر محمد بن الحسن بن علي بن محمد بن علي بن موسى بن جعفر بن محمد بن علي بن الحسين بن علي بن أبي طالب ... وأنه هو الذي يملأ الأرض قسطا وعدلا، كما ملئت جورا وظلما ... وأنه هو المهدي الذي أخبر به النبي صلى الله عليه وآله وسلم أنه إذا خرج نزل عيسى بن مريم - عليه السلام - فصلى خلفه، ويكون المصلي إذا صلى خلفه كمن كان مصليا خلف رسول الله، لأنه خليفته ... ونعتقد أنه لا يجوز أن يكون القائم غيره، بقي في غيبته ما بقي، ولو بقي في غيبته عمر الدنيا لم يكن القائم غيره",
+          "quoteTranslation": "We believe that the proof of God on his earth, and his deputy (khalifa) over his servants in this time of ours, is the awaited one who will rise (al-Qa'im al-Muntazar), Muhammad ibn al-Hasan ibn Ali ibn Muhammad ibn Ali ibn Musa ibn Ja'far ibn Muhammad ibn Ali ibn al-Husayn ibn Ali ibn Abi Talib ... that he is the one who will fill the earth with equity and justice as it has been filled with tyranny and oppression ... that he is the Mahdi of whom the Prophet told: when he comes out, Jesus son of Mary will come down and pray behind him, and whoever prays behind him will be like one praying behind the Messenger of God, because he is his deputy ... We believe that no one but him can be the one who will rise, however long he remains in his occultation. Even if he remained in his occultation for the whole life of the world, the one who will rise would be no one but him."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْمَهْدِيّ",
+        "transliteration": "al-mahdī",
+        "translation": "the rightly guided one"
+      },
+      "terms": [
+        "mahdi",
+        "ghayba"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The end of the shorter occultation.** An earlier lesson quoted the report in *al-Kafi* that the Qa'im has two occultations, a short one and a long one. Al-Saduq reports how the first ended: with a letter, said to come from the hidden imam, that told 'Ali ibn Muhammad al-Samari of his coming death, forbade him to name anyone to take his place, and declared that the second occultation had begun. Al-Hasan ibn Ahmad al-Mukattib, who was there, tells it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kamal-al-din",
+          "volume": "2",
+          "page": "516",
+          "quote": "كنت بمدينة السلام في السنة التي توفي فيها الشيخ علي بن محمد السمري - قدس الله روحه - فحضرته قبل وفاته بأيام فأخرج إلى الناس توقيعا نسخته: بسم الله الرحمن الرحيم يا علي بن محمد السمري أعظم الله أجر إخوانك فيك فإنك ميت ما بينك وبين ستة أيام فاجمع أمرك ولا توص إلى أحد يقوم مقامك بعد وفاتك، فقد وقعت الغيبة الثانية فلا ظهور إلا بعد إذن الله عز وجل وذلك بعد طول الأمد وقسوة القلوب، وامتلاء الأرض جورا، وسيأتي شيعتي من يدعي المشاهدة، ألا فمن ادعى المشاهدة قبل خروج السفياني والصيحة فهو كاذب مفتر، ولا حول ولا قوة إلا بالله العلي العظيم. قال: فنسخنا هذا التوقيع وخرجنا من عنده، فلما كان اليوم السادس عدنا إليه وهو يجود بنفسه، فقيل له: من وصيك من بعدك؟ فقال: لله أمر هو بالغه. ومضى رضي الله عنه، فهذا آخر كلام سمع منه",
+          "quoteTranslation": "I was in the City of Peace [Baghdad] in the year in which Shaykh 'Ali ibn Muhammad al-Samari died. I visited him a few days before his death, and he brought out to the people a letter (tawqi'), which read: \"In the name of God, the Merciful, the Compassionate. 'Ali ibn Muhammad al-Samari, may God make great the reward of your brothers for [the loss of] you, for you will die within six days. So settle your affairs, and do not appoint anyone to take your place after your death, for the second occultation has come about. There will be no appearance except after God's permission, and that will be after a long time, when hearts have grown hard and the earth is filled with tyranny. Some will come to my Shia claiming to have seen me. Whoever claims to have seen me before the coming out of al-Sufyani and the Cry is a lying fabricator. There is no power and no strength except in God, the High, the Mighty.\" We copied this letter and left him. On the sixth day we went back to him as he was dying. He was asked: \"Who is your successor after you?\" He said: \"God has a matter that he will bring about.\" And he passed away. That was the last word heard from him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why hidden, and of what use?** The question follows from the argument from grace: if God must provide a leader, why is the leader out of sight? A short creed printed under al-Mufid's name, *al-Nukat al-I'tiqadiyya*, raises the objection itself and answers it. Who wrote it has not been checked for this lesson. A letter in *Kamal al-Din*, which Ishaq ibn Ya'qub says came back to him \"in the handwriting of our master, the Master of the Age\", gives the imam's own answer. The same letter, answering a question about members of his family who deny him, says that whoever denies him \"is not of me, and his way is the way of the son of Noah\". It calls the claim that al-Husayn was not killed unbelief, and tells the believers whom to turn to meanwhile:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nukat-al-itiqadiyya",
+          "page": "44–45",
+          "quote": "هو موجود من زمان أبيه الحسن العسكري عليه السلام لكنه مستتر إلى أن يأذن الله تعالى له بالخروج فيملأ الأرض قسطا وعدلا كما ملئت ظلما وجورا ... وجه استتاره لكثرة العدو وقلة الناصر. وجاز أن يكون لمصلحة خفية استأثر الله تعالى بعلمها ... فإن قيل: قد تقدم أن الإمامة لطف واللطف واجب على الله تعالى فإذا كان الإمام مستترا كان الله تعالى مخلا بالواجب - تعالى الله عن ذلك علوا كبيرا. فالجواب: اللطف الواجب على الله تعالى في الإمام هو نصبه وتكليفه بالإمامة، والله تعالى قد فعل ذلك فلم يكن مخلا بالواجب وإنما الاخلال بالواجب من قبل الرعية فإنهم يجب عليهم أن يتابعوه ويمتثلوا أوامره ونواهيه ويمكنوه من أنفسهم. فحيث لم يفعلوا ذلك كانوا مخلين بالواجب فهلاكهم من قبل أنفسهم",
+          "quoteTranslation": "[Does he exist?] He has existed since the time of his father al-Hasan al-'Askari, but he is hidden until God permits him to come out, and then he will fill the earth with equity and justice as it has been filled with oppression and tyranny ... [Why is he hidden?] The reason for his hiding is the many enemies and the few helpers. It may also be for a hidden benefit, knowledge of which God has kept to himself. If it is said: \"It was stated above that the imamate is a grace and that grace is obligatory on God; so if the imam is hidden, God would be failing in what is obligatory, far exalted is God above that\", the answer is: the grace that is obligatory on God regarding the imam is to appoint him and charge him with the imamate. God has done that, so he has not failed in what is obligatory. The failure comes from the subjects, for they are obliged to follow him, carry out his commands and prohibitions, and give him power over themselves. Since they have not done so, they have failed in what is obligatory, and their ruin comes from themselves."
+        },
+        {
+          "kind": "book",
+          "book": "kamal-al-din",
+          "volume": "2",
+          "page": "484–485",
+          "quote": "أما سألت عنه أرشدك الله وثبتك من أمر المنكرين لي من أهل بيتنا وبني عمنا، فاعلم أنه ليس بين الله عز وجل وبين أحد قرابة، ومن أنكرني فليس مني وسبيله سبيل ابن نوح عليه السلام. أما سبيل عمي جعفر وولده فسبيل إخوة يوسف عليه السلام ... وأما قول من زعم أن الحسين عليه السلام لم يقتل فكفر وتكذيب وضلال ... وأما الحوادث الواقعة فارجعوا فيها إلى رواة حديثنا فإنهم حجتي عليكم وأنا حجة الله عليهم ... وأما علة ما وقع من الغيبة فإن الله عز وجل يقول: يا أيها الذين آمنوا لا تسئلوا عن أشياء إن تبد لكم تسؤكم إنه لم يكن لأحد من آبائي عليهم السلام إلا وقد وقعت في عنقه بيعة لطاغية زمانه، وإني أخرج حين أخرج، ولا بيعة لأحد من الطواغيت في عنقي. وأما وجه الانتفاع بي في غيبتي فكالانتفاع بالشمس إذا غيبتها عن الابصار السحاب، وإني لأمان لأهل الأرض كما أن النجوم أمان لأهل السماء، فأغلقوا باب السؤال عما لا يعنيكم، ولا تتكلفوا علم ما قد كفيتم، وأكثروا الدعاء بتعجيل الفرج، فإن ذلك فرجكم",
+          "quoteTranslation": "As for what you asked about, may God guide you and make you firm, concerning those of our family and our cousins who deny me: know that there is no kinship between God, mighty and majestic, and anyone. Whoever denies me is not of me, and his way is the way of the son of Noah, peace be upon him. As for the way of my uncle Ja'far and his sons, it is the way of the brothers of Joseph, peace be upon him. ... As for the saying of whoever claims that al-Husayn, peace be upon him, was not killed, it is unbelief, giving the lie, and misguidance. As for events that come about, refer in them to the narrators of our hadith, for they are my proof over you, and I am God's proof over them. ... As for the reason for the occultation that has come about, God says: \"You who believe, do not ask about things which, if they were made plain to you, would trouble you.\" None of my forefathers was without an oath of allegiance to the tyrant of his time on his neck, but when I come out, I will come out with no oath of allegiance to any of the tyrants on my neck. As for how I am of benefit in my occultation, it is like the benefit of the sun when clouds hide it from sight. I am a safety for the people of the earth as the stars are a safety for the people of the sky. So close the door of asking about what does not concern you, do not burden yourselves with knowing what you have been spared, and pray much for the hastening of the relief (faraj), for that is your relief."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A very long life.** How can one man live for centuries? Al-Saduq answers by collecting reports of people said to have lived very long lives, and says why he put them in the book:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kamal-al-din",
+          "volume": "1",
+          "page": "126",
+          "quote": "وذكرنا في آخر الكتاب المعمرين ليخرج بذلك ما نقوله في الغيبة وطول العمر من حد الإحالة إلى حد الجواز",
+          "quoteTranslation": "At the end of the book we mentioned the long-lived (al-mu'ammarun), so as to move what we say about the occultation and long life out of the bounds of the impossible into the bounds of the possible."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What is owed to the imams.** Al-Saduq's creed lists love and obedience. *Al-Kafi* adds two reports in which Ja'far al-Sadiq is asked about the Prophet's saying on dying without an imam:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "94",
+          "url": "https://lib.eshia.ir/71470/1/94",
+          "quote": "ونعتقد فيهم أن حبهم إيمان، وبغضهم كفر. وأن أمرهم أمر الله تعالى، ونهيهم نهي الله تعالى، وطاعتهم طاعة الله تعالى، ووليهم ولي الله تعالى، وعدوهم عدو الله تعالى، ومعصيتهم معصية الله تعالى",
+          "quoteTranslation": "We believe about them that love of them is faith and hatred of them is unbelief; that their command is God's command, their prohibition is God's prohibition, obedience to them is obedience to God, their friend is God's friend, their enemy is God's enemy, and disobeying them is disobeying God."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "376",
+          "url": "https://thaqalayn.com/hadith/1/4/87/2",
+          "quote": "من مات وليس له إمام فميتته ميتة جاهلية، قال: قلت: ميتة كفر؟ قال: ميتة ضلال، قلت: فمن مات اليوم وليس له أمام، فميتته ميتة جاهلية؟ فقال: نعم",
+          "quoteTranslation": "[Ibn Abi Ya'fur asked Abu 'Abd Allah about the saying of the Messenger of God:] \"Whoever dies without an imam, his death is a death of the jahiliyya [the time of ignorance before Islam].\" I said: \"A death of unbelief?\" He said: \"A death of misguidance.\" I said: \"So whoever dies today without an imam, his death is a death of the jahiliyya?\" He said: \"Yes.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "377",
+          "url": "https://thaqalayn.com/hadith/1/4/87/3",
+          "quote": "من مات لا يعرف إمامه مات ميتة جاهلية؟ قال: نعم، قلت: جاهلية جهلاء أو جاهلية لا يعرف إمامه؟ قال جاهلية كفر ونفاق وضلال",
+          "quoteTranslation": "[Al-Harith ibn al-Mughira said: I said to Abu 'Abd Allah: The Messenger of God said:] \"Whoever dies not knowing his imam dies a death of the jahiliyya\"? He said: \"Yes.\" I said: \"A jahiliyya of utter ignorance, or a jahiliyya of not knowing his imam?\" He said: \"A jahiliyya of unbelief, hypocrisy and misguidance.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The two *al-Kafi* reports give different answers to the same question: \"misguidance\" in the first, \"unbelief, hypocrisy and misguidance\" in the second. Al-Majlisi grades the first \"weak by the well-known view\" (da'if 'ala al-mashhur) and the second \"sound\" (sahih), both in *Mir'at al-'Uqul* 4/220. Al-Behbudi includes only the second (*Sahih al-Kafi* 1/44).\n\n**Denying the imamate.** Al-Saduq's creed puts denial of the imams on the level of denying the prophets. Dissociation (**bara'a**) from the imams' enemies is part of the same belief (the first two passages below). Al-Mufid states the ruling outright, as the agreed view of the Imamiyya: whoever denies the imamate of one of the imams and rejects the duty of obedience that God laid down \"is an unbeliever, astray, deserving to remain for ever in the Fire\". He adds that the Mu'tazila were united against this: they called some of these people grave sinners and others less than that (the third passage). On a related case, those who fought Ali, he writes in another book, *al-Jamal*, that the Shia judge them unbelievers without putting them outside the rule of the community of Islam, since they kept to the law as a whole and professed the two testimonies of faith, though by their unbelief they are outside faith and deserve the curse and the Fire for ever (the fourth passage):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "104",
+          "url": "https://lib.eshia.ir/71470/1/104",
+          "quote": "واعتقدنا فيمن جحد إمامة أمير المؤمنين علي بن أبي طالب والأئمة من بعده - عليهم السلام - أنه بمنزلة من جحد نبوة جميع الأنبياء. واعتقادنا فيمن أقر بأمير المؤمنين وأنكر واحدا من بعده من الأئمة أنه بمنزلة من أقر بجميع الأنبياء وأنكر نبوة محمد ... من شك في كفر أعدائنا الظالمين لنا فهو كافر",
+          "quoteTranslation": "Our belief about whoever denies the imamate of the Commander of the Faithful, Ali ibn Abi Talib, and of the imams after him is that he is in the position of one who denies the prophethood of all the prophets. And our belief about whoever acknowledges the Commander of the Faithful but denies one of the imams after him is that he is in the position of one who acknowledges all the prophets but denies the prophethood of Muhammad ... [Al-Sadiq said:] \"Whoever doubts the unbelief of our enemies who wronged us is an unbeliever.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "105–106",
+          "url": "https://lib.eshia.ir/71470/1/105",
+          "quote": "واعتقادنا في البراءة أنها واجبة من الأوثان الأربعة ومن الأنداد الأربعة ومن جميع أشياعهم وأتباعهم، وأنهم شر خلق الله. ولا يتم الاقرار بالله وبرسوله وبالأئمة إلا بالبراءة من أعدائهم. واعتقادنا في قتلة الأنبياء وقتلة الأئمة أنهم كفار مشركون مخلدون في أسفل درك من النار. ومن اعتقد فيهم غير ما ذكرناه فليس عندنا من دين الله في شئ",
+          "quoteTranslation": "Our belief about dissociation (bara'a) is that it is obligatory: from the four idols and the four rivals, and from all their partisans and followers, and that they are the worst of God's creation. Acknowledgment of God, of his Messenger and of the imams is not complete without dissociation from their enemies. Our belief about those who killed the prophets and those who killed the imams is that they are unbelievers and associators (mushrikun), who will remain for ever in the lowest level of the Fire. Whoever believes about them other than what we have mentioned has nothing of God's religion, in our view."
+        },
+        {
+          "kind": "book",
+          "book": "awail-al-maqalat",
+          "page": "44",
+          "url": "https://lib.eshia.ir/15133/1/44",
+          "quote": "واتفقت الإمامية على أن من أنكر إمامة أحد الأئمة وجحد ما أوجبه الله تعالى من فرض الطاعة فهو كافر ضال مستحق للخلود في النار. وأجمعت المعتزلة على خلاف ذلك وأنكروا كفر من ذكرناه، وحكموا لبعضهم بالفسق خاصة ولبعضهم بما دون الفسق من العصيان",
+          "quoteTranslation": "The Imamiyya agree that whoever denies the imamate of one of the imams and rejects the duty of obedience that God the Exalted made obligatory is an unbeliever, astray, deserving to remain for ever in the Fire. The Mu'tazila were united against that: they denied the unbelief of those we have mentioned, and judged some of them guilty of grave sin (fisq) only, and others of disobedience short of grave sin."
+        },
+        {
+          "kind": "book",
+          "book": "al-jamal-mufid",
+          "page": "29–30",
+          "quote": "واجتمعت الشيعة على الحكم بكفر محاربي أمير المؤمنين ولكنهم لم يخرجوهم بذلك عن حكم ملة الإسلام إذ كان كفرهم من طريق التأويل كفر ملة ولم يكفروا كفر ردة عن الشرع مع إقامتهم على الجملة منه وإظهار الشهادتين والاعتصام بذلك عن كفر الردة المخرج عن الإسلام وإن كانوا بكفرهم خارجين عن الإيمان مستحقين اللعنة والخلود والنار حسبما قدمناه",
+          "quoteTranslation": "The Shia are united in judging that those who fought the Commander of the Faithful were unbelievers. But they did not by that put them outside the rule of the community (milla) of Islam, since their unbelief came by way of interpretation (ta'wil), a kufr milla, and they did not disbelieve with an unbelief of apostasy from the law, as they kept to it as a whole, professed the two testimonies, and held by that against the unbelief of apostasy that takes one out of Islam; even though by their unbelief they were outside faith (iman), deserving the curse and to remain for ever [in] the Fire, as we have set out before."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بَرَاءَة",
+        "transliteration": "barāʾa",
+        "translation": "dissociation, disowning"
+      },
+      "terms": [
+        "baraa"
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The second passage does not say who \"the four idols and the four rivals\" are. *Al-Kafi* also separates two levels of religion. In a report from Muhammad al-Baqir through Humran ibn A'yan, faith (iman) is what settles in the heart, while Islam is the outward religion of \"all the sects\", which protects life and allows marriage and inheritance. In the same report, believer and Muslim are treated alike in legal rulings and penalties, and the believer has more only in their deeds and in what brings them near to God. Al-Majlisi grades it \"good\" (hasan, *Mir'at al-'Uqul* 7/154); al-Behbudi leaves it out.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "26–27",
+          "url": "https://thaqalayn.com/hadith/2/1/15/5",
+          "quote": "الايمان ما استقر في القلب وأفضى به إلى الله عز وجل وصدقه العمل بالطاعة لله والتسليم لامره والاسلام ما ظهر من قول أو فعل وهو الذي عليه جماعة الناس من الفرق كلها وبه حقنت الدماء وعليه جرت المواريث وجاز النكاح واجتمعوا على الصلاة والزكاة والصوم والحج، فخرجوا بذلك من الكفر وأضيفوا إلى الايمان ... قلت: فهل للمؤمن فضل على المسلم في شئ من الفضائل والأحكام والحدود وغير ذلك؟ فقال: لا، هما يجريان في ذلك مجرى واحد ولكن للمؤمن فضل على المسلم في أعمالهما وما يتقربان به إلى الله عز وجل",
+          "quoteTranslation": "Faith (iman) is what settles in the heart and brings one to God, and is confirmed by acting in obedience to God and submitting to his command. Islam is what appears of word or deed. It is what the community of people of all the sects hold to. By it blood is protected, by it inheritance passes and marriage is allowed, and on it they have come together in prayer, zakat, fasting and pilgrimage. By that they have left unbelief and are counted toward faith. ... I said: \"Does the believer have any advantage over the Muslim in any of the merits, the rulings, the penalties or anything else?\" He said: \"No. They are treated alike in that. But the believer has an advantage over the Muslim in their deeds and in what they draw near to God by.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What Sunni creeds hold.** Sunni creeds also have a doctrine of leadership, but it is about the caliphs (khalifa: successor). Al-Tahawi (d. 321 AH), whose short creed is taught across Sunni schools, affirms the first four caliphs in the order they ruled, and attaches faith to love of the Companions much as al-Saduq attaches it to love of the imams. He also says that they love the Companions and dissociate from none of them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "81",
+          "url": "https://shamela.ws/book/9568/111",
+          "quote": "ونثبت الخلافة بعد رسول الله صلى الله عليه وسلم أولا لأبي بكر الصديق رضي الله عنه تفضيلا له وتقديما على جميع الأمة ثم لعمر بن الخطاب رضي الله عنه ثم لعثمان رضي الله عنه ثم لعلي بن أبي طالب رضي الله عنه وهم الخلفاء الراشدون والأئمة المهديون",
+          "quoteTranslation": "We affirm the caliphate after the Messenger of God first for Abu Bakr al-Siddiq, preferring him and placing him ahead of the whole community, then for Umar ibn al-Khattab, then for Uthman, then for Ali ibn Abi Talib. They are the rightly guided caliphs and the guided imams."
+        },
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "81",
+          "url": "https://shamela.ws/book/9568/109",
+          "quote": "ونحب أصحاب رسول الله صلى الله عليه وسلم ولا نفرط في حب أحد منهم ولا نتبرأ من أحد منهم ونبغض من يبغضهم وبغير الخير يذكرهم ولا نذكرهم إلا بخير وحبهم دين وإيمان وإحسان وبغضهم كفر ونفاق وطغيان",
+          "quoteTranslation": "We love the Companions of the Messenger of God. We do not go to excess in love of any of them, and we do not dissociate (natabarra') from any of them. We hate whoever hates them and speaks of them other than well, and we speak of them only well. Love of them is religion, faith and excellence, and hatred of them is unbelief, hypocrisy and tyranny."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Ash'ari theologian al-Juwayni (d. 478 AH) argues that the Prophet named no successor and that the imam is therefore chosen. The Hanbali Ibn Qudama (d. 620 AH) gives a different basis for each of the four caliphs, and says that whoever holds the caliphate must be obeyed, unless he commands disobedience to God, whether the people gathered round him and accepted him or he overcame them with his sword (the first passage below). Al-Tahawi likewise rejects rising against unjust rulers (the second). Right after his passage on obedience, Ibn Qudama says that people of innovation are to be shunned, and names the Rafida (\"rejecters\", a name their opponents use for the Imami Shia) first among them (the third):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "page": "40",
+          "url": "https://shamela.ws/book/30855/36",
+          "quote": "السمع والطاعة لأئمة المسلمين وأمراء المؤمنين - برهم وفاجرهم - ما لم يأمروا بمعصية الله، فإنه لا طاعة لأحد في معصية الله، ومن ولي الخلافة واجتمع عليه الناس ورضوا به، أو غلبهم بسيفه حتى صار الخليفة، وسمي أمير المؤمنين، وجبت طاعته وحرمت مخالفته والخروج عليه وشق عصا المسلمين",
+          "quoteTranslation": "[Part of the Sunna is] hearing and obeying the imams of the Muslims and the commanders of the believers, the good and the wicked among them, as long as they do not command disobedience to God, for no one is to be obeyed in disobedience to God. Whoever takes charge of the caliphate and the people gather around him and accept him, or who overcomes them with his sword until he becomes caliph and is called Commander of the Faithful, must be obeyed, and it is forbidden to oppose him, to rise up against him, or to split the staff of the Muslims."
+        },
+        {
+          "kind": "book",
+          "book": "al-aqida-al-tahawiyya",
+          "page": "68–69",
+          "url": "https://shamela.ws/book/9568/83",
+          "quote": "ولا نرى الخروج على أئمتنا وولاة أمورنا وإن جاروا ولا ندعوا عليهم ولا ننزع يدا من طاعتهم ونرى طاعتهم من طاعة الله عز وجل فريضة ما لم يأمروا بمعصية",
+          "quoteTranslation": "We do not hold with rising up against our imams and those in charge of our affairs, even if they are unjust. We do not pray against them, nor withdraw a hand from obeying them. We hold that obedience to them is part of obedience to God, an obligation, as long as they do not command a sin."
+        },
+        {
+          "kind": "book",
+          "book": "lumat-al-itiqad",
+          "page": "40–41",
+          "url": "https://shamela.ws/book/30855/36",
+          "quote": "ومن السنة: هجران أهل البدع ومباينتهم، وترك الجدال والخصومات في الدين، وترك النظر في كتب المبتدعة، والإصغاء إلى كلامهم، وكل محدثة في الدين بدعة، وكل متسم بغير الإسلام والسنة مبتدع، كالرافضة والجهمية والخوارج والقدرية والمرجئة والمعتزلة",
+          "quoteTranslation": "Part of the Sunna is shunning the people of innovation and keeping apart from them, leaving disputation and quarrels in religion, and leaving the study of the books of the innovators and listening to their words. Every newly invented thing in religion is an innovation, and everyone who goes by a name other than Islam and the Sunna is an innovator, such as the Rafida, the Jahmiyya, the Khawarij, the Qadariyya, the Murji'a and the Mu'tazila."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "اِخْتِيَار",
+        "transliteration": "ikhtiyār",
+        "translation": "choice (of the imam by the community)"
+      },
+      "terms": [
+        "ikhtiyar"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Is the leader of the community designated by God, or chosen?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver"
+            }
+          ],
+          "position": "Designated. The imam must be protected from sin, which only God knows, so he can only be known by designation from God, the Prophet or the imam before him, or by a miracle at his hand. People's choice has no place in it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-bab-al-hadi-ashar",
+              "page": "43",
+              "quote": "الثالث، الإمام يجب أن يكون منصوصا عليه، لأن العصمة من الأمور الباطنة التي لا يعلمها إلا الله تعالى، فلا بد من نص من يعلم عصمته عليه أو ظهور معجزة على يده تدل على صدقه",
+              "quoteTranslation": "Third: the imam must be designated (mansus 'alayhi), because protection from sin is one of the hidden, inward matters that only God knows. So there must be a designation of him by someone who knows that he is protected from sin, or a miracle appearing at his hand that shows he is truthful."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "1",
+              "page": "199–201",
+              "url": "https://thaqalayn.com/hadith/1/4/15/1",
+              "quote": "هل يعرفون قدر الإمامة ومحلها من الأمة فيجوز فيها اختيارهم، إن الإمامة أجل قدرا وأعظم شأنا وأعلا مكانا وأمنع جانبا وأبعد غورا من أن يبلغها الناس بعقولهم، أو ينالوها بآرائهم، أو يقيموا إماما باختيارهم ... فمن ذا الذي يبلغ معرفة الامام، أو يمكنه اختياره، هيهات هيهات ... راموا إقامة الامام بعقول حائرة بائرة ناقصة، وآراء مضلة، فلم يزدادوا منه إلا بعدا، [قاتلهم الله أنى يؤفكون ] ولقد راموا صعبا، وقالوا إفكا، وضلوا ضلالا بعيدا",
+              "quoteTranslation": "Do they know the worth of the imamate and its place in the community, so that their choice could be allowed in it? The imamate is greater in worth, mightier in standing, higher in place, more guarded and deeper than that people could reach it with their minds, attain it with their opinions, or set up an imam by their own choice ... So who can reach knowledge of the imam, or is able to choose him? How far, how far! ... They tried to set up the imam with minds that are confused, ruined and deficient, and with misleading opinions, and they only grew further from him. [May God fight them; how they are turned away!] They attempted something hard, spoke a falsehood, and went far astray."
+            },
+            {
+              "kind": "book",
+              "book": "kamal-al-din",
+              "volume": "1",
+              "page": "9",
+              "quote": "ووجه آخر وهو أن الملائكة في فضلهم وعصمتهم لم يصلحوا لاختيار الإمام حتى تولى الله ذلك بنفسه دونهم واحتج به على عامة خلقه أنه لا سبيل لهم إلى اختياره لما لم يكن للملائكة سبيل إليه مع صفائهم ووفائهم وعصمتهم ومدح الله إياهم في آيات كثيرة مثل قوله سبحانه بل عباد مكرمون لا يسبقونه بالقول وهم بأمره يعملون وكقوله عز وجل لا يعصون الله ما أمرهم ويفعلون ما يؤمرون. ثم إن الإنسان بما فيه من السفه والجهل كيف وأنى يستتب له ذلك",
+              "quoteTranslation": "Another aspect: the angels, for all their excellence and their protection from sin, were not fit to choose the imam, so God took that on himself without them. He used it as an argument against all his creatures that they have no way to choose him, since the angels had no way to it despite their purity, their faithfulness, their protection from sin and God's praise of them in many verses, such as his words \"No, they are honoured servants; they do not speak before he does, and they act by his command\" and \"They do not disobey God in what he commands them, and they do what they are commanded.\" Then how could man, with the folly and ignorance in him, ever manage that?"
+            }
+          ],
+          "reasoning": "Al-Hilli argues from protection from sin. The report in al-Kafi, a speech of the eighth imam, Ali al-Rida, at Merv, says the imamate is beyond what people's minds and choice can reach. Al-Saduq argues that even the angels were not fit to choose God's deputy on earth. Al-Majlisi grades the al-Rida report marfu' (its chain has a gap, Mir'at al-'Uqul 2/376), and al-Behbudi leaves it out of his Sahih al-Kafi."
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari"
+            }
+          ],
+          "position": "Chosen. The Prophet designated no one, so the imamate rests on the community's choice. The imam must be of Quraysh, learned enough to give legal opinions, capable, free and upright.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "luma-al-adilla",
+              "page": "128–130",
+              "url": "https://shamela.ws/book/6398/44",
+              "quote": "وما نص النبي عليه السلام على إمامة أحد بعده وتوليته إذا لو نص على ذلك لظهر وانتشر كما اشتهرت تولية رسول الله صلى الله عليه وسلم سائر ولاته وكما اشتهر كل أمر خطير ... وإذا ثبت أن الإمامة لم تثبت نصا لأحد دل أنها ثبت أختيارا ... لا يصلح للإمامة إلا من تجتمع فيه شرائط أحدها أن يكون قرشيا فإن رسول الله عليه السلام قال الأئمة من قريش والآخر أن يكون مجتهدا من أهل الفتوى وأن يكون ذا نجدة وكفاية وتهد لسياسة الأمور وإيالتها وأن يكون حرا ورعا في دينه",
+              "quoteTranslation": "The Prophet did not designate anyone for the imamate after him, nor appoint him to it. Had he designated anyone for that, it would have become known and spread, just as the Messenger of God's appointment of all his governors became known, and as every weighty matter became known ... Once it is established that the imamate was not established by designation for anyone, this shows that it is established by choice (ikhtiyar) ... No one is fit for the imamate except one in whom certain conditions come together. One is that he be of Quraysh, for the Messenger of God said: \"The imams are from Quraysh.\" Another is that he be a mujtahid, one qualified to give legal opinions, and that he have courage and competence and be well guided in managing and governing affairs; and that he be free, and scrupulous in his religion."
+            }
+          ],
+          "reasoning": "Al-Juwayni argues that a designation of such weight would have become widely known, as the Prophet's appointments of governors did."
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari"
+            }
+          ],
+          "position": "Each of the four caliphs held office on a basis of his own. Abu Bakr held it by his merit and precedence, the Prophet's putting him forward to lead the prayer, and the Companions' agreement; Umar by Abu Bakr's appointment; Uthman by the council; Ali by his merit and the agreement of his time. Whoever holds the caliphate, whether the people accepted him or he took power by the sword, must be obeyed except in sin.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "36",
+              "url": "https://shamela.ws/book/30855/32",
+              "quote": "وهو أحق خلق الله بالخلافة بعد النبي صلى الله عليه وسلم لفضله وسابقته، وتقديم النبي صلى الله عليه وسلم له في الصلاة على جميع الصحابة رضي الله عنهم، وإجماع الصحابة على تقديمه ومبايعته، ولم يكن الله ليجمعهم على ضلالة ثم من بعده عمر رضي الله عنه لفضله وعهد أبي بكر إليه، ثم عثمان رضي الله عنه، لتقديم أهل الشورى له، ثم علي رضي الله عنه، لفضله وإجماع أهل عصره عليه",
+              "quoteTranslation": "He [Abu Bakr] is the most deserving of God's creatures of the caliphate after the Prophet, because of his excellence and his precedence, because the Prophet put him forward to lead the prayer ahead of all the Companions, and because the Companions agreed to put him forward and pledge allegiance to him, and God would not have united them on error. Then after him Umar, because of his excellence and because Abu Bakr appointed him; then Uthman, because the people of the council (shura) put him forward; then Ali, because of his excellence and the agreement of the people of his time on him."
+            },
+            {
+              "kind": "book",
+              "book": "lumat-al-itiqad",
+              "page": "40",
+              "url": "https://shamela.ws/book/30855/36",
+              "quote": "السمع والطاعة لأئمة المسلمين وأمراء المؤمنين - برهم وفاجرهم - ما لم يأمروا بمعصية الله، فإنه لا طاعة لأحد في معصية الله، ومن ولي الخلافة واجتمع عليه الناس ورضوا به، أو غلبهم بسيفه حتى صار الخليفة، وسمي أمير المؤمنين، وجبت طاعته وحرمت مخالفته والخروج عليه وشق عصا المسلمين",
+              "quoteTranslation": "[Part of the Sunna is] hearing and obeying the imams of the Muslims and the commanders of the believers, the good and the wicked among them, as long as they do not command disobedience to God, for no one is to be obeyed in disobedience to God. Whoever takes charge of the caliphate and the people gather around him and accept him, or who overcomes them with his sword until he becomes caliph and is called Commander of the Faithful, must be obeyed, and it is forbidden to oppose him, to rise up against him, or to split the staff of the Muslims."
+            }
+          ],
+          "reasoning": "Ibn Qudama counts the Prophet's putting Abu Bakr forward to lead the prayer among the reasons for Abu Bakr's right, without calling it a designation."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Not all Shia agree on the line of imams. The Zaydi imam al-Hadi (d. 298 AH) holds that Ali was the most entitled of people to the Prophet's place, that al-Hasan and al-Husayn were just imams whom it is obligatory to obey, and that after them the imam is any descendant of either who meets his conditions and rises up openly under his own banner (the first three passages). The Isma'ili judge al-Qadi al-Nu'man (d. 363 AH) traces the designation from Ali to Ja'far al-Sadiq and then \"imam after imam\" to the imams he himself saw (the fourth passage). Which son of Ja'far the line went through, and where the Isma'ilis and the Twelvers part, is told in **Twelvers, Zaydis and Ismailis** in Sects; see also **Zaydi theology** and **Ismaili doctrine** in Aqeedah. For how Twelver law works while the imam is hidden, see **Taqlid and the marja' in Twelver Shia law**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-kutub-al-hadi",
+          "volume": "1",
+          "page": "66",
+          "quote": "ثم يجب عليه أن يعلم أن علي بن أبي طالب بن عبد المطلب أمير المؤمنين، وسيد المسلمين، ووصي رسول رب العالمين، ووزيره وقاضي دينه، وأحق الناس بمقام رسول الله صلى الله عليه وآله وسلم، وأفضل الخلق بعده، وأعلمهم بما جاء به محمد، وأقومهم بأمر الله في خلقه",
+          "quoteTranslation": "Then he must know that Ali ibn Abi Talib ibn 'Abd al-Muttalib is the Commander of the Faithful, the lord of the Muslims, the executor (wasi) of the Messenger of the Lord of the worlds, his minister and the one who settles his debts, the most entitled of people to the place of the Messenger of God, the best of creation after him, the most knowing of them in what Muhammad brought, and the most upright of them in God's command among his creatures."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-kutub-al-hadi",
+          "volume": "1",
+          "page": "68",
+          "quote": "ثم يجب عليه أن يعلم أن الحسن والحسين ابنا رسول الله صلى الله عليه وآله وسلم وحبيباه، وأنهما إماما عدل، واجبة طاعتهما، مفترضة ولايتهما",
+          "quoteTranslation": "Then he must know that al-Hasan and al-Husayn are the two sons of the Messenger of God and his two beloved ones, and that they are two just imams, obedience to whom is obligatory and allegiance to whom (wilaya) is required."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-kutub-al-hadi",
+          "volume": "1",
+          "page": "71–72",
+          "quote": "وأن الإمام من بعد الحسن والحسين من ذريتهما من سار بسيرتهما، وكان مثلهما، واحتذى بحذوهما، فكان ورعا تقيا، صحيحا نقيا، وفي أمر الله سبحانه مجاهدا، وفي حطام الدنيا زاهدا، وكان فهما لما يحتاج إليه، عالما بتفسير ما يرد عليه، شجاعا كميا، بذولا سخيا ... قائما شاهرا لنفسه، رافعا لرايته ... فمن كان كذلك من ذرية الحسن والحسين فهو الإمام المفترضة طاعته، الواجبة على الأمة نصرته ... فمن كان كذلك من ذرية الحسن والحسين فهو إمام لجميع المسلمين، لا يسعهم عصيانه، ولا يحل لهم خذلانه، بل يجب عليهم موالاته وطاعته، ويعذب الله من خذله، ويثيب من نصره، ويتولى من يتولاه، ويعادي من عاداه",
+          "quoteTranslation": "And that the imam after al-Hasan and al-Husayn is whoever of their descendants follows their way, is like them and walks in their footsteps, and so is scrupulous and God-fearing, sound and pure, striving in God's cause and renouncing the trash of this world, understanding what is needed, knowing the interpretation of what comes before him, brave and bold, open-handed and generous ... rising up and showing himself openly, raising his banner ... Whoever of the descendants of al-Hasan and al-Husayn is like this is the imam whom it is obligatory to obey and whom the community must support ... Whoever of the descendants of al-Hasan and al-Husayn is like this is imam for all the Muslims. They may not disobey him, and it is not lawful for them to abandon him; rather they must ally themselves with him and obey him. God punishes whoever abandons him, rewards whoever supports him, befriends whoever befriends him, and is the enemy of whoever is his enemy."
+        },
+        {
+          "kind": "book",
+          "book": "daaim-al-islam",
+          "volume": "1",
+          "page": "43",
+          "quote": "إنها بالنص والتوقيف الذي لا تدخل على القائل به حجة، ولا تلزمه معه لخصمه علة. وقد ذكرنا توقيف رسول الله (صلع) الناس على إمامة على صلوات الله عليه ونصبه إياه، وكذلك فعل على بالحسن، والحسن بالحسين، والحسين بعلى بن الحسين، وعلي بن الحسين بمحمد بن علي، ومحمد بن علي بجعفر بن محمد، وكذلك من بعدهم من الأئمة إماما إماما بعده، فيما رويناه عمن قبلنا، ورأينا فيمن شاهدناه من أئمتنا، وهذا من أقطع الحجج وأبين البراهين، وما ليس لقائل فيه مقال ولا لمعتل عليه اعتلال",
+          "quoteTranslation": "[If they asked us how the imamate is contracted, we would say:] it is by designation (nass) and appointment (tawqif), against which no argument can come to the one who holds it, and with which no pretext of his opponent binds him. We have mentioned how the Messenger of God made the imamate of Ali known to the people and set him up, and likewise Ali did with al-Hasan, al-Hasan with al-Husayn, al-Husayn with Ali ibn al-Husayn, Ali ibn al-Husayn with Muhammad ibn Ali, and Muhammad ibn Ali with Ja'far ibn Muhammad, and likewise the imams after them, imam after imam, in what we have reported from those before us and have seen among those of our imams whom we have witnessed. This is among the most decisive of arguments and the clearest of proofs, against which no speaker has anything to say and no objector any objection."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Twelver theologians derive the imamate from God's justice: in their argument, a wise God must give people a leader protected from sin, and since only God can know who that is, the leader must be named, and the earth is never without one. Al-Saduq and al-Hilli hold that the twelfth imam is alive and hidden. Al-Saduq's creed holds that love of the imams is faith, obedience to them is obedience to God, and acknowledgment is not complete without dissociation from their enemies; al-Mufid reports that the Imamiyya agree that whoever denies one of the imams and rejects the duty to obey him is an unbeliever. Al-Mufid disagrees with al-Saduq on how far protection reaches before prophethood and imamate, and on how certain it is that most of the imams were killed. Of the Sunni creeds quoted here, al-Tahawi and Ibn Qudama affirm the first four caliphs in order; al-Juwayni holds that the Prophet named no successor and that the imam is chosen, and Ibn Qudama gives each caliph his own basis and requires obedience to whoever holds power."
     }
   ],
+  "terms": [
+    "imama",
+    "lutf",
+    "hujja",
+    "isma",
+    "masum",
+    "nass",
+    "ghayba",
+    "mahdi",
+    "baraa",
+    "ikhtiyar",
+    "imam"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "Al-Saduq's al-I'tiqadat was checked in the OpenITI copy (Shia001135) only; the links follow the lib.eshia.ir pattern used in other lessons and were not opened.",
+      "Kamal al-Din (pages of the al-Ghaffari edition as in the OpenITI copy Masaha002494), al-Nukat al-I'tiqadiyya and al-Bab al-Hadi 'Ashar were checked in OpenITI copies only and have no page links. Pages for al-Bab al-Hadi 'Ashar are those of Mahdi Muhaqqiq's edition, where it is printed with al-Suyuri's commentary.",
+      "The Arabic of the al-Kafi reports was cut from the OpenITI copy (Shia001122); thaqalayn.com was used for the chapter numbers and the gradings.",
+      "The reports quoted from Kamal al-Din (the letters to Ishaq ibn Ya'qub and to al-Samari) are given without a grading of their chains.",
+      "Al-Nukat al-I'tiqadiyya is printed as al-Mufid's; who wrote it has not been checked for this lesson, and no named source on its attribution is quoted. Its definition of protection (p. 37) is close in wording to the one in al-Hilli's al-Bab al-Hadi 'Ashar. On p. 37 it holds the Prophet protected from the first of his life to the last from inadvertence and forgetting (sahw, nisyan) as well as from all sins. Al-Mufid's Awa'il al-Maqalat pp. 62-63 likewise denies every sin and forgetting of the Prophet Muhammad for his whole life.",
+      "Al-Mufid's Tashih I'tiqadat al-Imamiyya was checked in the OpenITI copy (Shia001310) only and has no page links; its pages are those of the Dargahi edition as marked in that copy.",
+      "Who \"the four idols and the four rivals\" in al-I'tiqadat are is not said in the text; the edition's footnote was not checked.",
+      "How Twelver jurists apply the distinction between Islam and faith to Muslims who do not accept the imamate is not quoted here.",
+      "The descriptions of al-Kafi as one of the four main Twelver hadith collections, of al-Mufid as an early Twelver theologian and of al-Tahawi's creed as taught across Sunni schools, and the death dates, follow earlier lessons and the book records; they have no quote here.",
+      "The go-betweens of the shorter occultation (al-Samari and those before him) are not yet named from a source.",
+      "In al-I'tiqadat p. 96 the edition has a footnote at «فقد جهلهم»; the OpenITI copy has no footnotes, so it was not seen.",
+      "Al-Mufid's Awa'il al-Maqalat (pp. 44, 67) and al-Jamal (pp. 29-30) were checked in OpenITI copies only (Shia001292, Shia003687); the Awa'il links follow the lib.eshia.ir pattern and were not opened, and the edition of the al-Jamal copy is not identified. In al-Jamal the phrase kufr milla is left untranslated, and the copy prints «والخلود والنار» where «والخلود [في] النار» is meant.",
+      "Al-Hadi's Kitab al-'Adl wa-l-Tawhid (pp. 66, 68, 71-72) and Da'a'im al-Islam (vol. 1 p. 43) were checked in OpenITI copies only (Zaydiyya0000076BK2, Shia001131) and have no page links. The Da'a'im passage does not name the imams after Ja'far al-Sadiq."
+    ]
   }
 }

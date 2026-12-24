@@ -1,5 +1,4 @@
 ### Lessons
-### Lessons
 - Six deeper lessons: Muhammad's letters to rulers, the early conquests and the conquered, the Crusades as Muslims told
   them, the Mongols and the end of Baghdad, the Zaydis, and the Ibadis. Twelve quiz questions each.
 

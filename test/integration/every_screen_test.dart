@@ -46,10 +46,15 @@ import 'package:teaching_islam/screens/section_screen.dart';
 import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/screens/word_screen.dart';
 import 'package:teaching_islam/state/choices.dart';
+import 'package:teaching_islam/theme/app_look.dart';
 import 'package:teaching_islam/widgets/blocks.dart' show ArabicText;
 
 import '../support/app_driver.dart';
 import '../support/readable.dart';
+
+/// Another look than the usual one, for a run by hand after changing a look:
+/// `flutter test --dart-define=LOOK=desert test/integration/every_screen_test.dart`.
+final _look = AppLook.byId(const String.fromEnvironment('LOOK'));
 
 /// Opens every lesson, section, word and other screen once on a small phone with the
 /// largest text, in light and both dark modes. Fails on any layout error (text that does not
@@ -83,6 +88,7 @@ void main() {
           ..textScale = 1.5
           ..spacing = 2
           ..arabicScale = 1.6
+          ..look = _look
           ..themeMode = mode
           ..oledScreen = black,
       );
