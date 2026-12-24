@@ -73,6 +73,9 @@ void main() {
       passed++;
     }
     expect(passed, cards.length + 1);
+    expect(app.game.wasAwarded('cards'), isTrue, reason: 'a day of study');
+    expect(app.game.rhythm.daysThisWeek, 1);
+    expect(app.game.xp, 0);
 
     await tapAndWait(tester, find.text('Mark as done'));
     expect(app.track.done, {id});

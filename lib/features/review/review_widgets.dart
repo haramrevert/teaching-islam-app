@@ -160,7 +160,16 @@ class ReviewEntryCard extends StatelessWidget {
   }
 }
 
-/// Shown at the end of a lesson that has questions: a short check that can be passed.
+/// Whether a lesson has questions to check yourself with.
+bool hasCheck(BuildContext context, String lessonId) {
+  final bank = BankScope.maybeOf(context);
+  return bank != null &&
+      CheckBuilder(ContentScope.of(context), bank).hasQuestions(lessonId);
+}
+
+/// Shown at the end of a lesson that has questions: a short check that can be passed. Until
+/// then it is the strongest button there, because answering from memory makes a lesson stay
+/// far better than reading it again.
 class CheckYourselfCard extends StatelessWidget {
   const CheckYourselfCard({
     super.key,
@@ -182,13 +191,17 @@ class CheckYourselfCard extends StatelessWidget {
     if (count == 0) return const SizedBox.shrink();
     final passed =
         GameScope.maybeOf(context)?.passed.contains(lessonId) ?? false;
+    final c = AppColors.of(context);
+    final ink = passed ? c.readable(color) : Colors.white;
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Material(
-        color: AppColors.of(context).card,
+        color: passed ? c.card : color,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(14),
-          side: BorderSide(color: color.withValues(alpha: 0.4)),
+          side: passed
+              ? BorderSide(color: color.withValues(alpha: 0.4))
+              : BorderSide.none,
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(14),
@@ -199,7 +212,7 @@ class CheckYourselfCard extends StatelessWidget {
               children: [
                 Icon(
                   passed ? Icons.verified_outlined : Icons.quiz_outlined,
-                  color: AppColors.of(context).readable(color),
+                  color: ink,
                 ),
                 const SizedBox(width: 12),
                 Expanded(
@@ -211,7 +224,7 @@ class CheckYourselfCard extends StatelessWidget {
                         style: TextStyle(
                           fontWeight: FontWeight.w700,
                           fontSize: 15,
-                          color: AppColors.of(context).readable(color),
+                          color: ink,
                         ),
                       ),
                       Text(
@@ -222,16 +235,13 @@ class CheckYourselfCard extends StatelessWidget {
                                   '${neededToPass(count)} right to pass.',
                         style: TextStyle(
                           fontSize: 13,
-                          color: AppColors.of(context).muted,
+                          color: passed ? c.muted : Colors.white,
                         ),
                       ),
                     ],
                   ),
                 ),
-                Icon(
-                  Icons.arrow_forward,
-                  color: AppColors.of(context).readable(color),
-                ),
+                Icon(Icons.arrow_forward, color: ink),
               ],
             ),
           ),

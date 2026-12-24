@@ -97,6 +97,9 @@ class GameStore extends ChangeNotifier {
   int get xp => _xp;
   int get level => levelFor(_xp);
 
+  /// Whether the learner has done anything that counts yet.
+  bool get started => _xp > 0 || _days.isNotEmpty;
+
   /// XP earned in the current level, and how much the level needs.
   int get xpInLevel => _xp - xpForLevel(level);
   int get xpOfLevel => xpForLevel(level + 1) - xpForLevel(level);

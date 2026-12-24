@@ -91,14 +91,15 @@ class WeekDots extends StatelessWidget {
 }
 
 /// One row at the top of My path: level, progress to the next one, and this week.
-/// Nothing is shown when the learner has switched the game layer off.
+/// Nothing is shown when the learner has switched the game layer off, or before the first
+/// lesson: a new learner first needs to see where to begin, not numbers at zero.
 class GameRow extends StatelessWidget {
   const GameRow({super.key});
 
   @override
   Widget build(BuildContext context) {
     final game = GameScope.shownOf(context);
-    if (game == null) return const SizedBox.shrink();
+    if (game == null || !game.started) return const SizedBox.shrink();
     final c = AppColors.of(context);
     final week = game.rhythm;
     return Padding(

@@ -298,7 +298,8 @@ class _FadesOnScroll extends StatelessWidget {
   }
 }
 
-/// Marks a lesson as done, or as not done again.
+/// Marks a lesson as done, or as not done again. Where the lesson has a check, this is the
+/// quieter of the two buttons.
 class LessonDoneButton extends StatelessWidget {
   const LessonDoneButton({
     super.key,
@@ -313,6 +314,19 @@ class LessonDoneButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final track = TrackScope.of(context);
     final done = track.done.contains(lessonId);
+    Future<void> markDone() async {
+      final game = GameScope.maybeOf(context);
+      final before = (xp: game?.xp ?? 0, level: game?.level ?? 0);
+      await track.toggleDone(lessonId);
+      if (!context.mounted) return;
+      if (game != null) {
+        showXpEarned(context, game, game.xp - before.xp, before.level);
+        game.takeMoment();
+      }
+      // Tells the cards, if it was tapped there, to close the lesson as well.
+      await Navigator.of(context).maybePop(true);
+    }
+
     return done
         ? OutlinedButton.icon(
             onPressed: () => track.toggleDone(lessonId),
@@ -322,23 +336,21 @@ class LessonDoneButton extends StatelessWidget {
             ),
             label: const Text('Done. Tap to mark as not done'),
           )
+        : hasCheck(context, lessonId)
+        ? OutlinedButton.icon(
+            onPressed: markDone,
+            icon: Icon(
+              Icons.check,
+              color: AppColors.of(context).readable(color),
+            ),
+            label: const Text('Mark as done'),
+          )
         : FilledButton.icon(
             style: FilledButton.styleFrom(
               backgroundColor: color,
               foregroundColor: Colors.white,
             ),
-            onPressed: () async {
-              final game = GameScope.maybeOf(context);
-              final before = (xp: game?.xp ?? 0, level: game?.level ?? 0);
-              await track.toggleDone(lessonId);
-              if (!context.mounted) return;
-              if (game != null) {
-                showXpEarned(context, game, game.xp - before.xp, before.level);
-                game.takeMoment();
-              }
-              // Tells the cards, if it was tapped there, to close the lesson as well.
-              await Navigator.of(context).maybePop(true);
-            },
+            onPressed: markDone,
             icon: const Icon(Icons.check),
             label: const Text('Mark as done'),
           );

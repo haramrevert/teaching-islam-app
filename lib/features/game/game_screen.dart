@@ -6,6 +6,7 @@ import '../../main.dart';
 import '../../models/content.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
+import '../tajweed/tajweed_xp.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'game_widgets.dart';
@@ -350,6 +351,8 @@ class _XpTable extends StatelessWidget {
       ('Remember a topic on a later day', '${Xp.rooted}'),
       ('Pass a chapter test', '${Xp.branchTest}'),
       ('Try a due question and miss it', '${Xp.tried}'),
+      ('Tajweed: the first round of a day', '$roundXp'),
+      ('Tajweed: know a rule for the first time', '${Xp.passed}'),
     ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -379,8 +382,9 @@ class _XpTable extends StatelessWidget {
         const SizedBox(height: 4),
         Text(
           'Most XP comes from remembering things days later, in your daily review. '
-          'Answering the same question twice on one day earns nothing extra. The school '
-          'or tradition you choose makes no difference.',
+          'Answering the same question twice on one day earns nothing extra. Flash cards '
+          'and quizzes about people count as a study day, without XP. The school or '
+          'tradition you choose makes no difference.',
           style: TextStyle(fontSize: 13, height: 1.45, color: c.muted),
         ),
       ],

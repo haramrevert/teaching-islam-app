@@ -32,6 +32,8 @@ class TreeProgress {
       _game.passed.contains(id) ||
       _track.done.contains(id) && !_checks.hasQuestions(id);
 
+  bool read(String id) => _track.done.contains(id);
+
   bool rooted(String id) => _game.rooted.contains(id);
 
   TopicState stateOf(TreeTopic t) => rooted(t.id)
@@ -248,6 +250,7 @@ class TreeScreen extends StatelessWidget {
                         id: t.id,
                         title: t.title,
                         state: p.stateOf(t),
+                        read: p.read(t.id),
                         buildsOn: tree.before(t.id).toList(),
                         links: [
                           for (final id in t.links)
