@@ -290,7 +290,10 @@ void main() {
     tester,
   ) async {
     final (_, context) = await start(tester);
-    final checks = CheckBuilder(ContentScope.of(context), BankScope.of(context));
+    final checks = CheckBuilder(
+      ContentScope.of(context),
+      BankScope.of(context),
+    );
     for (var lesson = 1; lesson <= 7; lesson++) {
       for (var i = 0; i < 20; i++) {
         final asked = checks.forTopic('arabic.script.$lesson');
