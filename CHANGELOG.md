@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Eight deeper lessons: the Prophet's marriages (two), his raids and battles (two), hadith that seem to conflict,
+  tracing a hadith yourself step by step, Muslim Spain in its own words, and how knowledge was organised (circles,
+  colleges, hospitals, the quarrel over philosophy). Twelve quiz questions each.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote

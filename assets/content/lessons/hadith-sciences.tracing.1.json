@@ -1,0 +1,533 @@
+{
+  "kind": "lesson",
+  "id": "hadith-sciences.tracing.1",
+  "section": "hadith-sciences",
+  "module": "tracing",
+  "order": 1,
+  "stage": "specialist",
+  "title": "Trace a hadith yourself",
+  "summary": "Six steps for tracing a report to its books, chains, narrators and verdicts, done page by page on a hadith in Sahih Muslim, a popular saying about divorce, and a Twelver report.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Someone sends you a saying of the Prophet with no source. Is it a hadith? Who handed it down, and what have the critics said about it? You can find out a great deal yourself, if you go step by step and write down only what you found.\n\nThis lesson does the work with you. You trace one hadith that stands in Sahih Muslim, then a very popular saying about divorce, and then a Twelver report. Each time you see the pages themselves."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَخْرِيج",
+        "transliteration": "takhrīj",
+        "translation": "tracing a hadith to the books that hand it down"
+      },
+      "terms": [
+        "takhrij"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The six steps.**\n\n1. **Find the words.** Search for a few rare words of the Arabic text, not for the English.\n2. **Note the books.** Which collections have it, under which number, in which edition?\n3. **Write the chains side by side.** Where do they meet, and where do they part?\n4. **Look up the narrators,** in more than one book.\n5. **Look for a hidden flaw.** Ask the books that collect such flaws.\n6. **Read the verdicts and write your finding,** with the name of the critic next to every grade."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Where can you search? The links under the quotes in this app mostly lead to Shamela, a free digital library of Arabic books. It has a search box. A digital copy can contain slips, so note the edition and page, and compare a second book when a word looks odd."
+    },
+    {
+      "type": "text",
+      "markdown": "**First trace: \"Religion is sincere good will.\"** The rare word is *nasiha*, good will or honest advice. The search leads to several collections. Here are two, copied with their full chains. (Sufyan, in the first, is Sufyan ibn 'Uyayna. Suhayl is the son of Abu Salih.)",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "55",
+          "url": "https://shamela.ws/book/1727/160",
+          "quote": "حدثنا محمد بن عباد المكي. حدثنا سفيان. قال: قلت لسهيل: إن عمرا حدثنا عن القعقاع، عن أبيك. قال: ورجوت أن يسقط عني رجلا. قال فقال: سمعته من الذي سمعه منه أبي. كان صديقا له بالشام. ثم حدثنا سفيان عن سهيل، عن عطاء بن يزيد، عن تميم الداري؛ أن النبي صلى الله عليه وسلم قال: الدين النصيحة قلنا: لمن؟ قال لله ولكتابه ولرسوله ولأئمة المسلمين وعامتهم",
+          "quoteTranslation": "Muhammad ibn 'Abbad al-Makki narrated to us. Sufyan narrated to us. He said: I said to Suhayl: \"'Amr narrated to us from al-Qa'qa', from your father.\" He said: And I hoped that he would drop one man for me. He [Suhayl] said: \"I heard it from the one from whom my father heard it. He was a friend of his in Syria.\" Then Sufyan narrated to us, from Suhayl, from 'Ata' ibn Yazid, from Tamim al-Dari, that the Prophet said: \"Religion is sincere good will.\" We said: \"To whom?\" He said: \"To God, to His Book, to His Messenger, to the leaders of the Muslims and to their common people.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "jami-al-tirmidhi",
+          "number": "1926",
+          "url": "https://shamela.ws/book/7895/3364",
+          "quote": "حدثنا محمد بن بشار، قال: حدثنا صفوان بن عيسى، عن محمد بن عجلان، عن القعقاع بن حكيم، عن أبي صالح، عن أبي هريرة قال: قال رسول الله صلى الله عليه وسلم: «الدين النصيحة» ثلاث مرار، قالوا: يا رسول الله لمن؟ قال: لله ولكتابه ولأئمة المسلمين وعامتهم",
+          "quoteTranslation": "Muhammad ibn Bashshar narrated to us: Safwan ibn 'Isa narrated to us, from Muhammad ibn 'Ajlan, from al-Qa'qa' ibn Hakim, from Abu Salih, from Abu Hurayra, who said: The Messenger of God said: \"Religion is sincere good will\", three times. They said: \"Messenger of God, to whom?\" He said: \"To God, to His Book, to the leaders of the Muslims and to their common people.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Now write the chains side by side,** from the Companion down to the author. (Here only the names from the two quotes.)\n\n- **Muslim:** Tamim al-Dari, then 'Ata' ibn Yazid, then Suhayl, then Sufyan, then Muhammad ibn 'Abbad, then Muslim.\n- **Al-Tirmidhi:** Abu Hurayra, then Abu Salih, then al-Qa'qa', then Ibn 'Ajlan, then Safwan, then Muhammad ibn Bashshar, then al-Tirmidhi.\n\nThe words are nearly the same. Al-Tirmidhi's version lacks \"to His Messenger\". The Companion is a different one. One chain goes back to Tamim, the other to Abu Hurayra. That is the first thing to write down."
+    },
+    {
+      "type": "text",
+      "markdown": "**Read the small scene in Muslim again.** Sufyan had heard the hadith through a longer way: from 'Amr, from al-Qa'qa', from Abu Salih, who was Suhayl's father. He asked Suhayl for it because he hoped for one man fewer in his chain. Suhayl's answer did that and more. He had it not from his father, but from the man in Syria who had told his father: 'Ata' ibn Yazid, whom Sufyan names next. So Sufyan's question shows us where Abu Salih had this hadith from, according to his son."
+    },
+    {
+      "type": "text",
+      "markdown": "**Why collect more than one chain?** Because a mistake in one of them only shows when it lies next to the others. 'Ali ibn al-Madini (d. 234 AH), a teacher of al-Bukhari, put it in one sentence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "91",
+          "url": "https://shamela.ws/book/22870/88",
+          "quote": "الباب إذا لم تجمع طرقه لم يتبين خطؤه",
+          "quoteTranslation": "\"If the paths of a topic are not collected, its mistake does not become clear.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Look up a narrator.** Both chains lead to Suhayl's family, so take Suhayl. Start with the shortest book, Ibn Hajar's *Taqrib*, which gives one or two lines per person. The entries are in alphabetical order and numbered: Suhayl is 2675. Look up 'Ata' as well (4604):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "259",
+          "url": "https://shamela.ws/book/8609/185",
+          "quote": "سهيل ابن أبي صالح ذكوان السمان أبو يزيد المدني صدوق تغير حفظه بأخرة روى له البخاري مقرونا وتعليقا من السادسة مات في خلافة المنصور",
+          "quoteTranslation": "Suhayl ibn Abi Salih Dhakwan al-Samman, Abu Yazid, of Medina: truthful, his memory changed at the end. Al-Bukhari narrated from him joined with another and without a full chain. Of the sixth layer. He died in the caliphate of al-Mansur."
+        },
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "392",
+          "url": "https://shamela.ws/book/8609/318",
+          "quote": "عطاء ابن يزيد الليثي المدني نزيل الشام ثقة من الثالثة مات سنة خمس أو سبع ومائة وقد جاز الثمانين",
+          "quoteTranslation": "'Ata' ibn Yazid al-Laythi, of Medina, who settled in Syria: trustworthy. Of the third layer. He died in the year 105 or 107, when he had passed eighty."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Then a longer book.** Al-Dhahabi (d. 748 AH) wrote *Mizan al-I'tidal* about narrators who have been criticised. For Suhayl he gathers voices that do not agree with one another:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "2",
+          "page": "243–244",
+          "url": "https://shamela.ws/book/1692/910",
+          "quote": "سهيل بن أبى صالح [م، عو] ذكوان السمان، أحد العلماء الثقات، وغيره أقوى منه ... وقال عباس، عن يحيى: ليس بالقوي في الحديث. وقال أيضا: حديثه ليس بالحجة. وقال - في موضع آخر: ثقة هو وأخوه عباد وصالح. وقال أحمد: هو أثبت من محمد بن عمرو، ما أصلح حديثه! وقال أبو حاتم: يكتب حديثه، ولا يحتج به، وهو أحب إلى من عمرو بن أبي عمرو، ومن العلاء بن عبد الرحمن. قلت: قد روى عنه شعبة ومالك، وقد كان اعتل بعلة فنسى بعض حديثه. وقال ابن عيينة: كنا نعد سهيلا ثبتا في الحديث ... وقال أحمد العجلي: سهيل ثقة. وقال ابن عدي: هو عندي ثبت لا بأس به، له نسخ. روى عن أبيه وعن جماعة عن أبيه. وهذا يدل على ثقته كونه ميز ما سمع من أبيه وما سمع من أصحاب أبيه عن أبيه. وقال السلمي: سألت الدارقطني: لم ترك البخاري سهيلا في الصحيح؟ فقال: لا أعرف له فيه عذرا، فقد كان النسائي إذا تحدث بحديث لسهيل، قال: سهيل والله خير من أبي اليمان، ويحيى بن بكير، وغيرهما",
+          "quoteTranslation": "Suhayl ibn Abi Salih [Muslim and the four] Dhakwan al-Samman: one of the trustworthy scholars, though others are stronger than he ... 'Abbas said, from Yahya [ibn Ma'in]: \"He is not strong in hadith.\" He also said: \"His hadith is not a proof.\" And in another place he said: \"He is trustworthy, he and his brothers 'Abbad and Salih.\" Ahmad said: \"He is firmer than Muhammad ibn 'Amr. How good his hadith is!\" Abu Hatim said: \"His hadith is written down, but not used as proof. I like him better than 'Amr ibn Abi 'Amr and al-'Ala' ibn 'Abd al-Rahman.\" I [al-Dhahabi] say: Shu'ba and Malik narrated from him. He had fallen ill and forgot some of his hadith. Ibn 'Uyayna said: \"We used to count Suhayl as firm in hadith.\" ... Ahmad al-'Ijli said: \"Suhayl is trustworthy.\" Ibn 'Adi said: \"For me he is firm, there is no harm in him, he has written collections. He narrated from his father, and from a group of people from his father. This shows that he is trustworthy, since he kept apart what he heard from his father and what he heard from his father's companions from his father.\" Al-Sulami said: I asked al-Daraqutni: \"Why did al-Bukhari leave Suhayl out of the Sahih?\" He said: \"I know no excuse for him in that. When al-Nasa'i told a hadith of Suhayl's, he used to say: 'By God, Suhayl is better than Abu al-Yaman, Yahya ibn Bukayr and others.'\""
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "2",
+          "page": "244",
+          "url": "https://shamela.ws/book/1692/911",
+          "quote": "وقال ابن المديني: مات أخ لسهيل فوجد عليه فنسى كثيرا من الحديث. وقال ابن أبي خيثمة: سمعت ابن معين يقول: لم يزل أصحاب الحديث يتقون حديثه. وقال - مرة: ضعيف ... وقال غيره: إنما أخذ عنه مالك قبل التغير. وقال الحاكم: روى له مسلم الكثير، وأكثرها في الشواهد",
+          "quoteTranslation": "Ibn al-Madini said: \"A brother of Suhayl died, he grieved for him, and forgot much of his hadith.\" Ibn Abi Khaythama said: I heard Ibn Ma'in say: \"The people of hadith always kept clear of his hadith.\" And once he said: \"Weak\" ... Someone else said: \"Malik only took from him before the change.\" Al-Hakim said: \"Muslim narrated much from him, most of it as supporting reports.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "What do you write in your notes? Not \"Suhayl is weak\" and not \"Suhayl is fine\". Write who said what. Even one critic, Ibn Ma'in, is quoted with different verdicts. The useful clue is that several entries speak of his memory. That is a good reason to go on to the next step."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِلَّة",
+        "transliteration": "ʿilla",
+        "translation": "a hidden flaw in a report that looks sound"
+      },
+      "terms": [
+        "illa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Look for the hidden flaw.** Some critics wrote whole books on this, called *al-'Ilal*, \"the flaws\". Al-Daraqutni (d. 385 AH) was asked about exactly our hadith, in the version from Abu Hurayra. He lists who narrated what from Suhayl. Malik, after whom the Maliki school is named, is on the side of Abu Hurayra. Six others are on the side of Tamim. He also lists Ibn 'Ajlan's version, which is al-Tirmidhi's chain and does not pass through Suhayl. He then decides:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilal-al-daraqutni",
+          "volume": "10",
+          "page": "115",
+          "url": "https://shamela.ws/book/9082/3376",
+          "quote": "وسئل عن حديث أبي صالح، عن أبي هريرة، قال رسول الله صلى الله عليه وسلم: الدين النصيحة، قالوا: لمن يا رسول الله؟ قال: لله ولكتابه ولرسوله ولأئمة المسلمين ولعامتهم. فقال: يرويه سهيل بن أبي صالح، واختلف عنه؛ فرواه مالك بن أنس، عن سهيل، عن أبيه، عن أبي هريرة",
+          "quoteTranslation": "He was asked about the hadith of Abu Salih, from Abu Hurayra: The Messenger of God said: \"Religion is sincere good will.\" They said: \"To whom, Messenger of God?\" He said: \"To God, to His Book, to His Messenger, to the leaders of the Muslims and to their common people.\" He said: Suhayl ibn Abi Salih narrates it, and there is disagreement about what he said. Malik ibn Anas narrated it from Suhayl, from his father, from Abu Hurayra."
+        },
+        {
+          "kind": "book",
+          "book": "ilal-al-daraqutni",
+          "volume": "10",
+          "page": "116",
+          "url": "https://shamela.ws/book/9082/3377",
+          "quote": "وتابعه الثوري من رواية بشر بن منصور، عنه، رواه، عن سهيل، عن أبيه، عن أبي هريرة. وكذلك رواه عبد الله بن جعفر بن نجيح المديني، عن سهيل. وخالفه سليمان التيمي، وجرير بن عبد الحميد، وخالد بن عبد الله، وابن عيينة، وزهير بن معاوية، ومحمد بن جعفر بن أبي كثير، رووه عن سهيل، عن عطاء بن يزيد، عن تميم الداري",
+          "quoteTranslation": "He was followed by al-Thawri, in the narration of Bishr ibn Mansur from him: from Suhayl, from his father, from Abu Hurayra. And so 'Abd Allah ibn Ja'far ibn Najih al-Madini narrated it from Suhayl. He was contradicted by Sulayman al-Taymi, Jarir ibn 'Abd al-Hamid, Khalid ibn 'Abd Allah, Ibn 'Uyayna, Zuhayr ibn Mu'awiya and Muhammad ibn Ja'far ibn Abi Kathir. They narrated it from Suhayl, from 'Ata' ibn Yazid, from Tamim al-Dari."
+        },
+        {
+          "kind": "book",
+          "book": "ilal-al-daraqutni",
+          "volume": "10",
+          "page": "117",
+          "url": "https://shamela.ws/book/9082/3378",
+          "quote": "ورواه صفوان بن عيسى، عن ابن عجلان، عن القعقاع، عن أبي صالح، عن أبي هريرة ... والصواب حديث تميم",
+          "quoteTranslation": "Safwan ibn 'Isa narrated it from Ibn 'Ajlan, from al-Qa'qa', from Abu Salih, from Abu Hurayra ... And the correct one is the hadith of Tamim."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How could two Companions get mixed up?** The next page has a clue. Someone tells al-Daraqutni that two of Suhayl's pupils told two hadith in one go. The first was ours, from Tamim. The second, also about good will towards rulers, came from Suhayl's father and Abu Hurayra. Al-Daraqutni confirms that this second one is from Abu Hurayra. Ibn Hajar (d. 852 AH), in his commentary on al-Bukhari, has the scene itself: Abu Salih told the one hadith, and 'Ata' then told the other. So the two stood side by side, and a pupil could join the chain of the one to the words of the other. That last step is our reading of these pages:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ilal-al-daraqutni",
+          "volume": "10",
+          "page": "118",
+          "url": "https://shamela.ws/book/9082/3379",
+          "quote": "قد اتفق جرير وسليمان التيمي جميعا في روايتهما عن سهيل، عن عطاء بن يزيد، عن تميم أن النبي صلى الله عليه وسلم، قال: الدين النصيحة: ثم قالا: جميعا عن آخر حديثهما، عن سهيل، عن أبيه، عن أبي هريرة، عن النبي صلى الله عليه وسلم، قال: إن الله عز وجل يرضى لكم ثلاثا ويكره لكم ثلاثا. فذكر من ذلك: وأن تناصحوا من ولاه الله أمركم، وهذا لفظ غير الأول. قال: هذا عن أبي هريرة",
+          "quoteTranslation": "[Al-Daraqutni was told:] Jarir and Sulayman al-Taymi both agree in their narration from Suhayl, from 'Ata' ibn Yazid, from Tamim, that the Prophet said: \"Religion is sincere good will.\" Then both said, at the end of their hadith, from Suhayl, from his father, from Abu Hurayra, from the Prophet, that he said: \"God is pleased with three things for you and dislikes three things for you.\" He mentioned among them: \"and that you have good will towards those whom God has put in charge of you.\" This is a wording other than the first. He [al-Daraqutni] said: \"This one is from Abu Hurayra.\""
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "1",
+          "page": "138",
+          "url": "https://shamela.ws/book/1673/624",
+          "quote": "ورواه ابن خزيمة من حديث جرير، عن سهيل أن أباه حدث عن أبي هريرة بحديث: إن الله يرضى لكم ثلاثا الحديث. قال: فقال عطاء بن يزيد: سمعت تميما الداري يقول... فذكر حديث النصيحة",
+          "quoteTranslation": "Ibn Khuzayma narrated it from the hadith of Jarir, from Suhayl, that his father told from Abu Hurayra the hadith: \"God is pleased with three things for you\", to its end. He said: Then 'Ata' ibn Yazid said: \"I heard Tamim al-Dari say ...\", and he mentioned the hadith of good will."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Read the verdicts.** Ibn Hajar comments on our hadith, because al-Bukhari uses the sentence as a chapter title but gives no chain for it. Al-Tirmidhi, on the other hand, gave the version from Abu Hurayra a good grade:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "1",
+          "page": "137",
+          "url": "https://shamela.ws/book/1673/623",
+          "quote": "هذا الحديث أورده المصنف هنا ترجمة باب، ولم يخرجه مسندا في هذا الكتاب لكونه على غير شرطه، ونبه بإيراده على صلاحيته في الجملة",
+          "quoteTranslation": "The author brought this hadith here as a chapter title, and did not give it with a chain in this book, because it does not meet his condition. By bringing it he pointed out that it is usable on the whole."
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "1",
+          "page": "138",
+          "url": "https://shamela.ws/book/1673/624",
+          "quote": "وقد روى حديث النصيحة عن سهيل، عن أبيه عن أبي هريرة، وهو وهم من سهيل أو ممن روى عنه لما بيناه، قال البخاري في تاريخه: لا يصح إلا عن تميم. ولهذا الاختلاف على سهيل لم يخرجه في صحيحه، بل لم يحتج فيه بسهيل أصلا",
+          "quoteTranslation": "The hadith of good will has also been narrated from Suhayl, from his father, from Abu Hurayra. This is a mistake by Suhayl or by someone who narrated from him, for the reason we have explained. Al-Bukhari said in his *Tarikh*: \"It is not sound except from Tamim.\" Because of this disagreement over Suhayl he did not include it in his Sahih. Indeed he did not rely on Suhayl in it [his Sahih] at all."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-tirmidhi",
+          "volume": "3",
+          "page": "485",
+          "url": "https://shamela.ws/book/7895/3364",
+          "quote": "هذا حديث حسن",
+          "quoteTranslation": "This is a good (hasan) hadith."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**Your first finding, written out.** \"Religion is sincere good will\": Muslim no. 55, from Tamim al-Dari, through Suhayl. Al-Bukhari, as Ibn Hajar quotes him: sound only from Tamim. Al-Daraqutni: the version from Tamim is the correct one. The version from Abu Hurayra is in al-Tirmidhi, no. 1926, who grades it hasan. That chain goes through Ibn 'Ajlan. Where the Abu Hurayra version goes through Suhayl, Ibn Hajar calls it a mistake.\n\nEverything in it has a name and a place. Someone else can check it."
+    },
+    {
+      "type": "text",
+      "markdown": "**Second trace: \"The most hated lawful thing to God is divorce.\"** Old books list this one among the sayings that are on everyone's lips. The rare words are *abghad al-halal*. We follow it in four places. Abu Dawud (d. 275 AH) has two of them, one after the other:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "2177",
+          "url": "https://shamela.ws/book/1726/2906",
+          "quote": "حدثنا أحمد بن يونس، حدثنا معرف، عن محارب قال: قال رسول الله صلى الله عليه وسلم: «ما أحل الله شيئا أبغض إليه من الطلاق",
+          "quoteTranslation": "Ahmad ibn Yunus narrated to us, Mu'arrif narrated to us, from Muharib, who said: The Messenger of God said: \"God has made nothing lawful that is more hated to Him than divorce.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "2178",
+          "url": "https://shamela.ws/book/1726/2907",
+          "quote": "حدثنا كثير بن عبيد، حدثنا محمد بن خالد، عن معرف بن واصل، عن محارب بن دثار، عن ابن عمر، عن النبي صلى الله عليه وسلم قال: «أبغض الحلال إلى الله تعالى الطلاق",
+          "quoteTranslation": "Kathir ibn 'Ubayd narrated to us, Muhammad ibn Khalid narrated to us, from Mu'arrif ibn Wasil, from Muharib ibn Dithar, from Ibn 'Umar, from the Prophet, who said: \"The most hated of lawful things to God, exalted is He, is divorce.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "2018",
+          "url": "https://shamela.ws/book/1198/2685",
+          "quote": "حدثنا كثير بن عبيد الحمصي قال: حدثنا محمد بن خالد، عن عبيد الله بن الوليد الوصافي، عن محارب بن دثار، عن عبد الله بن عمر، قال: قال رسول الله صلى الله عليه وسلم: «أبغض الحلال إلى الله الطلاق",
+          "quoteTranslation": "Kathir ibn 'Ubayd al-Himsi narrated to us: Muhammad ibn Khalid narrated to us, from 'Ubayd Allah ibn al-Walid al-Wassafi, from Muharib ibn Dithar, from 'Abd Allah ibn 'Umar, who said: The Messenger of God said: \"The most hated of lawful things to God is divorce.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "al-mustadrak",
+          "number": "2794",
+          "url": "https://shamela.ws/book/2266/2899",
+          "quote": "حدثنا أبو بكر محمد بن أحمد بن بالويه، ثنا محمد بن عثمان بن أبي شيبة، ثنا أحمد بن يونس، ثنا معروف بن واصل، عن محارب بن دثار، عن عبد الله بن عمر رضي الله عنهما، قال: قال رسول الله صلى الله عليه وسلم: «ما أحل الله شيئا أبغض إليه من الطلاق» هذا حديث صحيح الإسناد، ولم يخرجاه",
+          "quoteTranslation": "Abu Bakr Muhammad ibn Ahmad ibn Balawayh narrated to us, Muhammad ibn 'Uthman ibn Abi Shayba narrated to us, Ahmad ibn Yunus narrated to us, Ma'ruf ibn Wasil narrated to us, from Muharib ibn Dithar, from 'Abd Allah ibn 'Umar, who said: The Messenger of God said: \"God has made nothing lawful that is more hated to Him than divorce.\" This is a hadith with a sound chain, and the two [al-Bukhari and Muslim] did not include it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The four chains side by side,** from the top down:\n\n- **Abu Dawud 2177:** the Prophet, *nobody named*, Muharib, Mu'arrif, Ahmad ibn Yunus.\n- **Abu Dawud 2178:** the Prophet, Ibn 'Umar, Muharib, Mu'arrif, Muhammad ibn Khalid, Kathir.\n- **Ibn Majah 2018:** the Prophet, Ibn 'Umar, Muharib, al-Wassafi, Muhammad ibn Khalid, Kathir.\n- **Al-Hakim 2794:** the Prophet, Ibn 'Umar, Muharib, Mu'arrif (printed there as Ma'ruf), Ahmad ibn Yunus, Muhammad ibn 'Uthman.\n\nTake a minute with this list before you read on. Three things stand out."
+    },
+    {
+      "type": "text",
+      "markdown": "**What the list shows.**\n\n- All four chains pass through one man, **Muharib**. Four chains in three books are not four independent witnesses here.\n- **Ahmad ibn Yunus** appears twice. In Abu Dawud's book he names no Companion. In al-Hakim's he names Ibn 'Umar.\n- **Kathir and Muhammad ibn Khalid** appear twice too. Once the man before them is Mu'arrif, once it is al-Wassafi.\n\nSo the question for the critics is clear: did Muharib name Ibn 'Umar or not?"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُرْسَل",
+        "transliteration": "mursal",
+        "translation": "a report handed down from the Prophet without naming the Companion"
+      },
+      "terms": [
+        "mursal"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Look up the narrators.** Ibn Hajar's short entries again, for the three men who differ (6789, 5848 and 4350). Al-Dhahabi says more about al-Wassafi:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "540",
+          "url": "https://shamela.ws/book/8609/466",
+          "quote": "معرف بضم أوله وفتح المهملة وتشديد الراء المكسورة ابن واصل السعدي الكوفي ثقة من السادسة",
+          "quoteTranslation": "Mu'arrif, with u on the first letter, a on the second and a doubled r with i, ibn Wasil al-Sa'di, of Kufa: trustworthy. Of the sixth layer."
+        },
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "476",
+          "url": "https://shamela.ws/book/8609/402",
+          "quote": "محمد ابن خالد ابن محمد [يقال: ابن موسى] الوهبي الحمصي أخو أحمد صدوق من التاسعة",
+          "quoteTranslation": "Muhammad ibn Khalid ibn Muhammad, also called ibn Musa, al-Wahbi, of Hims, the brother of Ahmad: truthful. Of the ninth layer."
+        },
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "375",
+          "url": "https://shamela.ws/book/8609/301",
+          "quote": "عبيد الله ابن الوليد الوصافي بفتح الواو وتشديد المهملة أبو إسماعيل الكوفي العجلي ضعيف من السادسة",
+          "quoteTranslation": "'Ubayd Allah ibn al-Walid al-Wassafi, with a on the w and a doubled s, Abu Isma'il, of Kufa, al-'Ijli: weak. Of the sixth layer."
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "3",
+          "page": "17",
+          "url": "https://shamela.ws/book/1692/1368",
+          "quote": "روى عثمان بن سعيد، عن يحيى: ليس بشئ. وقال أحمد: ليس يحكم الحديث، يكتب حديثه للمعرفة. وقال أبو زرعة، والدارقطني وغيرهما: ضعيف. وقال ابن حبان: يروى عن الثقات مالا يشبه حديث الاثبات حتى يسبق إلى القلب أنه المتعمد له، فاستحق الترك. وقال النسائي والفلاس: متروك",
+          "quoteTranslation": "'Uthman ibn Sa'id narrated from Yahya: \"He is nothing.\" Ahmad said: \"He does not master hadith. His hadith is written down for the sake of knowing it.\" Abu Zur'a, al-Daraqutni and others said: \"Weak.\" Ibn Hibban said: \"He narrates from trustworthy people what is not like the hadith of reliable men, until one's heart is led to think that he does it on purpose, so he deserves to be abandoned.\" Al-Nasa'i and al-Fallas said: \"Abandoned.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "The *Taqrib* spells out the vowels of a name, as in \"with u on the first letter\". That helps here: al-Hakim's print has Ma'ruf, but the entry is Mu'arrif ibn Wasil, with the same father's name. If a name in your chain seems not to exist, look for a neighbour with a similar spelling."
+    },
+    {
+      "type": "positions",
+      "question": "Does the chain of the divorce saying reach the Prophet through a named Companion?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Hakim"
+            }
+          ],
+          "position": "Yes, through Ibn 'Umar. He calls the chain sound, and remarks that al-Bukhari and Muslim left it out.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "al-mustadrak",
+              "number": "2794",
+              "url": "https://shamela.ws/book/2266/2899",
+              "quote": "هذا حديث صحيح الإسناد، ولم يخرجاه، ومن حكم هذا الحديث أن يبدأ به في كتاب الطلاق",
+              "quoteTranslation": "This is a hadith with a sound chain, and the two did not include it. It is fitting for this hadith that one begins the Book of Divorce with it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Abu Hatim al-Razi"
+            }
+          ],
+          "position": "No. His son Ibn Abi Hatim (d. 327 AH) put both versions with Ibn 'Umar before him, and he answered that Muharib named no Companion.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ilal-ibn-abi-hatim",
+              "volume": "4",
+              "page": "117–118",
+              "url": "https://shamela.ws/book/1350/2073",
+              "quote": "وسألت أبي عن حديث رواه محمد بن خالد الوهبي، عن الوصافي، عن محارب بن دثار، عن عبد الله بن عمر، عن النبي (ص) قال: أبغض الحلال إلى الله الطلاق؟ ورواه أيضا محمد بن خالد الوهبي، عن معرف بن واصل، عن محارب بن دثار، عن عبد الله بن عمر، عن النبي (ص)، مثله. قال أبي: إنما هو: محارب، عن النبي (ص)، مرسل",
+              "quoteTranslation": "I asked my father about a hadith that Muhammad ibn Khalid al-Wahbi narrated from al-Wassafi, from Muharib ibn Dithar, from 'Abd Allah ibn 'Umar, from the Prophet, who said: \"The most hated of lawful things to God is divorce.\" Muhammad ibn Khalid al-Wahbi also narrated it from Mu'arrif ibn Wasil, from Muharib ibn Dithar, from 'Abd Allah ibn 'Umar, from the Prophet, the same. My father said: \"It is only: Muharib, from the Prophet, mursal.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Daraqutni"
+            }
+          ],
+          "position": "The version without a Companion is the more likely one. He names one more pupil of Mu'arrif, Abu Nu'aym, who also has no Companion in it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ilal-al-daraqutni",
+              "volume": "13",
+              "page": "225",
+              "url": "https://shamela.ws/book/9082/5089",
+              "quote": "ورواه معرف بن واصل، واختلف عنه؛ فرواه محمد بن خالد الوهبي، عن معرف، عن محارب، عن ابن عمر، عن النبي صلى الله عليه وسلم. ورواه أبو نعيم، عن معرف، عن محارب مرسلا، عن النبي صلى الله عليه وسلم. والمرسل أشبه",
+              "quoteTranslation": "Mu'arrif ibn Wasil narrated it, and there is disagreement about what he said. Muhammad ibn Khalid al-Wahbi narrated it from Mu'arrif, from Muharib, from Ibn 'Umar, from the Prophet. Abu Nu'aym narrated it from Mu'arrif, from Muharib, mursal, from the Prophet. And the mursal is more likely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A shortcut, for the end.** Scholars also wrote books on sayings that everybody quotes. Al-Sakhawi (d. 902 AH), a pupil of Ibn Hajar, did all these steps for this saying long before us. Use such a book to check your work, and to see what you missed. He noticed the same difference between al-Hakim and Abu Dawud. He knows one more pupil of Mu'arrif, Ibn al-Mubarak, and al-Bayhaqi's judgement. He also found a report with similar words through another Companion, Mu'adh, and calls it weak:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-maqasid-al-hasana",
+          "page": "48–49",
+          "url": "https://shamela.ws/book/23177/26",
+          "quote": "وهذا مرسل، وهو وإن أخرجه الحاكم في مستدركه من جهة محمد بن عثمان ابن أبي شيبة عن أحمد بن يونس هذا فوصله بإثبات ابن عمر فيه، ولفظه: ما أحل الله شيئا أبغض إليه من الطلاق، فقد رواه ابن المبارك في البر والصلة له، وكذا أبو نعيم - الفضل بن دكين - كلاهما عن معرف كالأول، ولذا قال الدارقطني في علله: المرسل فيه أشبه، وكذلك صحح البيهقي إرساله، وقال: إن المتصل ليس محفوظا، ورجح أبو حاتم الرازي أيضا المرسل، وصنيع أبي داود مشعر به، فإنه قدم الرواية المرسلة ... وله شاهد عند الدارقطني في سننه من حديث إسماعيل بن عياش عن حميد بن مالك اللخمي عن مكحول عن معاذ رضي الله عنه مرفوعا، بلفظ: يا معاذ! ما خلق الله شيئا أحب إليه من العتاق، ولا خلق الله شيئا على وجه الأرض أبغض إليه من الطلاق ... ولكنه ضعيف بالانقطاع، فمكحول لم يسمع من معاذ، بل وحميد مجهول",
+          "quoteTranslation": "[Of Abu Dawud's version from Ahmad ibn Yunus:] This is mursal. Al-Hakim did bring it in his *Mustadrak* by way of Muhammad ibn 'Uthman ibn Abi Shayba, from this same Ahmad ibn Yunus, and connected it by putting Ibn 'Umar in it, with the words: \"God has made nothing lawful that is more hated to Him than divorce.\" But Ibn al-Mubarak narrated it in his *al-Birr wa-l-Sila*, and so did Abu Nu'aym al-Fadl ibn Dukayn, both from Mu'arrif like the first [without Ibn 'Umar]. That is why al-Daraqutni said in his *'Ilal*: \"In it the mursal is more likely.\" Likewise al-Bayhaqi judged its mursal form to be sound, and said: \"The connected one is not preserved.\" Abu Hatim al-Razi also preferred the mursal, and what Abu Dawud did suggests the same, for he put the mursal narration first ... It has a supporting report in al-Daraqutni's *Sunan*, from the hadith of Isma'il ibn 'Ayyash, from Humayd ibn Malik al-Lakhmi, from Makhul, from Mu'adh, from the Prophet, with the words: \"Mu'adh! God has created nothing dearer to Him than freeing slaves, and God has created nothing on the face of the earth more hated to Him than divorce\" ... But it is weak because of a gap: Makhul did not hear from Mu'adh. And Humayd is unknown too."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**Your second finding, written out.** \"The most hated lawful thing to God is divorce\": Abu Dawud 2178 and Ibn Majah 2018, from Ibn 'Umar. Graded sound by al-Hakim (2794). Abu Hatim, al-Daraqutni and al-Bayhaqi (as al-Sakhawi quotes him) prefer the mursal version: Muharib from the Prophet, with no Companion named, as in Abu Dawud 2177. Ibn Majah's chain has al-Wassafi, whom Ibn Hajar calls weak. Al-Sakhawi also calls the version through Mu'adh weak.\n\nDo not write \"fabricated\": none of the critics quoted here said so. Do not write \"sound\" without adding who said it. This finding is about the chain. What the law of divorce is stands in other lessons."
+    },
+    {
+      "type": "text",
+      "markdown": "**Third trace: a Twelver report.** The steps stay the same, but the books change. The Twelvers hand down a similar saying from Ja'far al-Sadiq, the sixth imam. In their view the word of an imam is itself an authority, so the chain only has to reach him. The search leads to al-Kafi by al-Kulayni (d. 329 AH). The linked page also prints two verdicts: the grading by al-Majlisi (d. 1110 AH), and the note that al-Behbudi, who made a selection of al-Kafi called Sahih al-Kafi, left this report out:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "6",
+          "page": "54",
+          "url": "https://thaqalayn.com/hadith/6/2/1/2",
+          "quote": "علي بن إبراهيم، عن أبيه، عن ابن أبي عمير، عن غير واحد، عن أبي عبد الله عليه السلام قال: ما من شئ مما أحله الله عز وجل أبغض إليه من الطلاق وإن الله يبغض المطلاق الذواق",
+          "quoteTranslation": "'Ali ibn Ibrahim, from his father, from Ibn Abi 'Umayr, from more than one person, from Abu 'Abd Allah [Ja'far al-Sadiq], who said: \"Among the things that God, mighty and exalted, has made lawful there is nothing more hated to Him than divorce. And God hates the man who divorces often and goes from taste to taste.\""
+        },
+        {
+          "kind": "web",
+          "url": "https://thaqalayn.com/hadith/6/2/1/2",
+          "quote": "حسن",
+          "quoteTranslation": "[Al-Majlisi's grading, as the page prints it:] Good (hasan)."
+        },
+        {
+          "kind": "web",
+          "url": "https://thaqalayn.com/hadith/6/2/1/2",
+          "quote": "لم يخرجه",
+          "quoteTranslation": "[Al-Behbudi, as the page prints it:] He did not include it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Look the narrators up in al-Najashi** (d. 450 AH), the Twelver counterpart to the books above. He has numbered entries on the first three men: 680, 18 and 887. (His book and the next two are quoted here without a link. Use a printed copy and look for the number.) Compare what he says about the son with what he says about the father:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "260",
+          "quote": "علي بن إبراهيم بن هاشم أبو الحسن القمي، ثقة في الحديث، ثبت، معتمد، صحيح المذهب، سمع فأكثر (وأكثر)، وصنف كتبا وأضر في وسط عمره",
+          "quoteTranslation": "'Ali ibn Ibrahim ibn Hashim, Abu al-Hasan, of Qum: trustworthy in hadith, firm, relied upon, of sound school. He heard hadith, and much of it, and composed books. He lost his sight in the middle of his life."
+        },
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "16",
+          "quote": "إبراهيم بن هاشم أبو إسحاق القمي أصله كوفي، انتقل إلى قم، قال أبو عمرو الكشي: تلميذ يونس بن عبد الرحمن من أصحاب الرضا [عليه السلام]، هذا قول الكشي، وفيه نظر، وأصحابنا يقولون: أول من نشر حديث الكوفيين بقم هو",
+          "quoteTranslation": "Ibrahim ibn Hashim, Abu Ishaq, of Qum. He came from Kufa and moved to Qum. Abu 'Amr al-Kashshi said: \"A pupil of Yunus ibn 'Abd al-Rahman, one of the companions of al-Rida.\" This is what al-Kashshi says, and it is open to question. Our companions say: he was the first to spread the hadith of the Kufans in Qum."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The son is called trustworthy. In the entry on the father that word is missing. Write that down as it is: \"In this entry al-Najashi does not call him trustworthy, and does not call him weak.\"\n\n**The gap.** Ibn Abi 'Umayr has the report \"from more than one person\" and names nobody. The Twelvers call that mursal too. In the divorce saying above, a missing name was the flaw that Abu Hatim and al-Daraqutni pointed to. Al-Najashi tells why his companions treat this man differently, and al-Tusi (d. 460 AH) makes a rule of it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "326",
+          "quote": "وقيل: إن أخته دفنت كتبه في حال استتارها و كونه في الحبس أربع سنين فهلكت الكتب، وقيل: بل تركتها في غرفة فسال عليها المطر فهلكت، فحدث من حفظه. ومما كان سلف له في أيدي الناس، فلهذا أصحابنا يسكنون إلى مراسيله",
+          "quoteTranslation": "It is said that his sister buried his books while she was in hiding and he was in prison for four years, and the books perished. It is also said that she left them in a room, rain ran over them and they perished. So he narrated from memory, and from what he had earlier passed on into people's hands. For this reason our companions rest content with his mursal reports."
+        },
+        {
+          "kind": "book",
+          "book": "al-udda",
+          "volume": "1",
+          "page": "154",
+          "quote": "ولأجل ذلك سوت الطائفة بين ما يرويه محمد بن أبي عمير وصفوان بن يحيى، وأحمد بن محمد ابن أبي نصر وغيرهم من الثقات الذين عرفوا بأنهم لا يروون ولا يرسلون الا عمن يوثق به وبين ما أسنده غيرهم، ولذلك عملوا بمراسيلهم إذا انفردوا عن رواية غيرهم",
+          "quoteTranslation": "For this reason the community has put on one level what is narrated by Muhammad ibn Abi 'Umayr, Safwan ibn Yahya, Ahmad ibn Muhammad ibn Abi Nasr, and other trustworthy men, who are known to narrate and to send [without naming the source] only from someone who is trusted, and what others narrate with a full chain. And therefore they acted on their mursal reports when these stood alone, without a narration by others."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Not every Twelver agreed.** Al-Shahid al-Thani (d. 965 AH) looked at the same rule five centuries later. How can anyone know that Ibn Abi 'Umayr left out only trustworthy men? If they checked the missing names one by one, the names were not really missing. If they only thought well of him, that is not enough:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-riaya-fi-ilm-al-diraya",
+          "page": "137–138",
+          "quote": "والمرسل، ليس بحجة مطلقا: سواء أرسله الصحابي أم غيره، وسواء أسقط منه واحد أم أكثر، وسواء كان المرسل جليلا أم لا، في الأصح من الأقوال للأصوليين و المحدثين ... إلا، أن يعلم تحرز مرسله، عن الرواية عن غير الثقة، كابن أبي عمير من أصحابنا، على ما ذكره كثير منهم ... وفي تحقق هذا المعنى - وهو: العلم بكون المرسل، لا يروي إلا عن الثقة -: نظر، لان مستند العلم: إن كان هو الاستقراء لمراسيله، بحيث يجدون المحذوف ثقة، فهذا، في معنى الاسناد، ولا بحث فيه. وإن كان لحسن الظن به، في أنه لا يرسل إلا عن ثقة، فهو، غير كاف شرعا ... وظاهر كلام الأصحاب، في قبول مراسيل ابن أبي عمير، هو: المعنى الأول، ودون إثباته، خرط القتاد، وقد نازعهم صاحب (البشرى) في ذلك، ومنع تلك الدعوى",
+          "quoteTranslation": "The mursal is not a proof at all, whether a Companion or someone else sent it, whether one or more fell out of it, and whether the one who sent it is eminent or not. This is the soundest of the views of the scholars of legal theory and of hadith ... Unless it is known that the one who sent it is careful not to narrate from an untrustworthy person, like Ibn Abi 'Umayr among our companions, as many of them have mentioned ... But whether this can really be known, that the sender narrates only from the trustworthy, is open to question. For if the knowledge rests on going through his mursal reports, so that they find the omitted man trustworthy, this amounts to a full chain, and there is nothing to discuss. And if it rests on a good opinion of him, that he sends only from the trustworthy, this is not enough by the religious law ... What the companions say about accepting the mursal reports of Ibn Abi 'Umayr seems to mean the first. But to prove it is harder than stripping a thorn-bush with bare hands. The author of *al-Bushra* disputed this with them and rejected that claim."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**Your third finding, written out.** \"Nothing lawful is more hated to God than divorce\", from Ja'far al-Sadiq: al-Kafi, vol. 6, p. 54. Graded hasan by al-Majlisi. The persons between Ibn Abi 'Umayr and the imam are not named. Al-Tusi says that the Twelver community accepts such reports from him. Al-Shahid al-Thani doubts the reason for it. Al-Behbudi left the report out of his selection.\n\nThis is a different report in a different tradition. It does not repair the Sunni chain, and the Sunni verdicts do not decide about it."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Find the words, note the books, put the chains side by side, look up the men, ask the books on hidden flaws, and read the verdicts. The mistake usually shows in step three, when a name is there in one chain and missing in the next. And a finding is only as good as its label: \"graded sound by al-Hakim\" can be checked, and \"it is sound\" cannot."
+    }
+  ],
+  "terms": [
+    "takhrij",
+    "illa",
+    "mursal",
+    "sahih",
+    "hasan",
+    "daif"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "That al-Hakim's Ma'ruf ibn Wasil is the Mu'arrif ibn Wasil of the other chains is the lesson's reading, from the shared father's name, teacher and pupil. No other edition of al-Mustadrak was compared. The print also carries a note from al-Dhahabi's summary that is hard to read in the digital copy, so it is not used.",
+      "That a pupil joined the chain of one hadith to the words of the other is the lesson's own reading and is marked as such. Ibn Hajar tells the scene and says that the version from Abu Hurayra is a mistake for the reason he explained, but he does not spell out this step.",
+      "The observations drawn from the lists of chains (the shared Muharib, the two versions from Ahmad ibn Yunus and from Kathir) are the lesson's own, read off the four quoted chains.",
+      "In the digital copy of Sahih Muslim the last word of the hadith is misprinted (wa-'amahum for wa-'ammatihim). The lesson prints the corrected word. Compare with a printed copy.",
+      "Al-Majlisi's grading is quoted from thaqalayn.com, read in a stored copy, not from Mir'at al-'Uqul itself. The same holds for the note on al-Behbudi.",
+      "The volume and number of al-Tirmidhi's grading follow the linked print. Other prints were not compared.",
+      "The Twelver books were cut from OpenITI texts and not compared with a scan. In al-Najashi the entry numbers are 680, 18 and 887."
+    ]
+  }
+}
