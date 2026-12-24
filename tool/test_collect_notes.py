@@ -2,6 +2,10 @@
 """Tests for collect_notes.py, and for the notes waiting now: python3 tool/test_collect_notes.py"""
 import glob
 import os
+import shutil
+import subprocess
+import sys
+import tempfile
 import unittest
 
 import collect_notes as c
@@ -42,6 +46,19 @@ class CollectNotes(unittest.TestCase):
         self.assertEqual(twice.count('## 2026-12-24'), 1)
         self.assertLess(twice.index('### B'), twice.index('### A'))
         self.assertLess(twice.index('### A'), twice.index('## 2026-12-23'))
+
+    def test_an_option_changes_nothing(self):
+        script = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'collect_notes.py')
+        with tempfile.TemporaryDirectory() as root:
+            for folder in ('tool', 'notes', 'docs'):
+                os.mkdir(os.path.join(root, folder))
+            shutil.copy(script, os.path.join(root, 'tool'))
+            note = os.path.join(root, 'notes', 'a.md')
+            for path in (note, os.path.join(root, 'CHANGELOG.md'), os.path.join(root, 'docs', 'INITIATIVE-LOG.md')):
+                with open(path, 'w', encoding='utf-8') as f:
+                    f.write('### App\n- A change.\n' if path == note else LOG)
+            subprocess.run([sys.executable, 'tool/collect_notes.py', '--help'], cwd=root, capture_output=True)
+            self.assertTrue(os.path.exists(note))
 
 
 if __name__ == '__main__':
