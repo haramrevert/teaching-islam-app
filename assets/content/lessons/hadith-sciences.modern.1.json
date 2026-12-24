@@ -1,0 +1,652 @@
+{
+  "kind": "lesson",
+  "id": "hadith-sciences.modern.1",
+  "section": "hadith-sciences",
+  "module": "modern",
+  "order": 1,
+  "stage": "specialist",
+  "title": "Hadith criticism today",
+  "summary": "Can a scholar of our time still grade hadith? One hadith followed through al-Albani, al-Arna'ut and their critics, al-Ghazali's doubts about texts, and al-Khoei on al-Kafi.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "\"Graded sound by al-Albani.\" Notes like this stand under hadith in printed books and on websites. The man who gave that grade died in 1420 AH. The scholars who collected the hadith died more than a thousand years before him. May someone so late still judge them? And what do you do when two modern graders do not agree?\n\nThis lesson shows the argument over that right, follows one hadith through the hands of two graders and their critics, and ends with the same argument among the Twelver Shia.\n\nThree people are worth remembering. **Ibn al-Salah** (d. 643 AH) wrote the handbook on hadith study that later handbooks build on. **Al-Albani** (d. 1420 AH) was a hadith critic from Damascus. **Al-Khoei** (d. 1413 AH) was a Twelver scholar who wrote a large dictionary of hadith transmitters."
+    },
+    {
+      "type": "text",
+      "markdown": "**A door is closed.** Ibn al-Salah imagines a reader who finds a hadith in some small collection. Its chain looks sound. But the hadith is not in al-Bukhari or Muslim, and no famous scholar has called it sound. May the reader say \"this is sound\"? Ibn al-Salah says no. In late chains, he argues, there is always someone who only leaned on his written copy and lacked the exactness that a sound hadith needs."
+    },
+    {
+      "type": "positions",
+      "question": "Can later scholars still declare a hadith sound?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn al-Salah"
+            }
+          ],
+          "position": "No. In these late times one relies on what the great scholars of hadith wrote.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "16–17",
+              "url": "https://shamela.ws/book/22870/13",
+              "quote": "إذا وجدنا فيما يروى من أجزاء الحديث وغيرها حديثا صحيح الإسناد، ولم نجده في أحد الصحيحين، ولا منصوصا على صحته في شيء من مصنفات أئمة الحديث المعتمدة المشهورة، فإنا لا نتجاسر ... على جزم الحكم بصحته، فقد تعذر في هذه الأعصار الاستقلال بإدراك الصحيح بمجرد اعتبار الأسانيد ... فآل الأمر إذا - في معرفة الصحيح والحسن - إلى الاعتماد على ما نص عليه أئمة الحديث في تصانيفهم المعتمدة المشهورة",
+              "quoteTranslation": "If we find, in what is transmitted in hadith booklets and elsewhere, a hadith with a sound chain, and we do not find it in one of the two *Sahihs*, nor a statement that it is sound in any of the relied-on, well-known works of the leading hadith scholars, we do not dare ... to judge firmly that it is sound. For in these ages it has become impossible to find out alone what is sound merely by looking at chains ... So in knowing the sound and the fair, the matter has come down to relying on what the leading hadith scholars have stated in their relied-on, well-known works."
+            }
+          ],
+          "reasoning": "The two Sahihs are the collections of al-Bukhari and Muslim."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Nawawi and al-'Iraqi"
+            }
+          ],
+          "position": "Yes, if a scholar has the skill and strong knowledge.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "157",
+              "url": "https://shamela.ws/book/9329/135",
+              "quote": "والأظهر عندي جوازه لمن تمكن وقويت معرفته",
+              "quoteTranslation": "[Al-Nawawi:] What seems clearer to me is that it is permitted for one who has the ability and whose knowledge is strong."
+            },
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "158–159",
+              "url": "https://shamela.ws/book/9329/136",
+              "quote": "قال العراقي: وهو الذي عليه عمل أهل الحديث، فقد صحح جماعة من المتأخرين أحاديث لم نجد لمن تقدمهم فيها تصحيحا ... ولم يزل ذلك دأب من بلغ أهلية ذلك منهم، إلا أن منهم من لا يقبل ذلك ... منهم، وكذا كان المتقدمون ربما صحح بعضهم شيئا فأنكر عليه تصحيحه",
+              "quoteTranslation": "Al-'Iraqi said: \"This is the practice of the people of hadith. A number of later scholars have declared hadith sound for which we find no such verdict by those before them ... This has always been the habit of those among them who reached the level for it, except that from some of them it is not accepted. It was the same with the early scholars: sometimes one of them declared something sound and was criticised for it.\""
+            }
+          ],
+          "reasoning": "Al-Nawawi (d. 676 AH) shortened Ibn al-Salah's handbook. Al-'Iraqi was a teacher of Ibn Hajar. He names men who did it, beginning with some who lived in Ibn al-Salah's own time."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Al-Suyuti"
+            }
+          ],
+          "position": "Be careful: say \"its chain is sound\", not \"the hadith is sound\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tadrib-al-rawi",
+              "volume": "1",
+              "page": "161",
+              "url": "https://shamela.ws/book/9329/139",
+              "quote": "والأحوط في مثل ذلك أن يعبر عنه بصحيح الإسناد، ولا يطلق التصحيح لاحتمال علة للحديث خفيت عليه، وقد رأيت من يعبر خشية من ذلك بقوله صحيح إن شاء الله تعالى",
+              "quoteTranslation": "The more careful way in such a case is to say \"sound in its chain\" and not to declare it sound without limit, because the hadith may have a hidden fault that he did not see. I have seen someone who, fearing this, says: \"Sound, if God Most High wills.\""
+            }
+          ],
+          "reasoning": "Al-Suyuti (d. 911 AH) adds that a weak or worthless text often has a sound chain attached to it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"What stands in the way?\"** Ibn Hajar (d. 852 AH), a leading hadith scholar of Cairo, does not think that practice alone refutes Ibn al-Salah. He wants arguments. One is that the early scholars also made mistakes: some hadith that they called sound have faults that others found later. Another concerns famous books. Nobody doubts who wrote them, so a weak link between us and the author does no harm. One point, he says, could speak for Ibn al-Salah: later scholars have a weaker eye than the early ones. His question remains:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-nukat-ibn-hajar",
+          "volume": "1",
+          "page": "272",
+          "url": "https://shamela.ws/book/8316/247",
+          "quote": "فإذا روى حديثا ولم يعلله وجمع إسناده شروط الصحة ولم يطلع المحدث المطلع فيه على علة، ما المانع من الحكم بصحته ولو لم ينص على صحته أحد من المتقدمين",
+          "quoteTranslation": "If [such an author] transmits a hadith and does not point out a fault in it, and its chain brings together the conditions of soundness, and the hadith scholar who has studied it finds no fault in it, what stands in the way of judging it sound, even if none of the early scholars has stated that it is?"
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "اِجْتِهَاد",
+        "transliteration": "ijtihād",
+        "translation": "Working out a judgement by one's own effort"
+      },
+      "terms": [
+        "ijtihad"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A modern guess at the reason.** Ahmad Shakir (d. 1377 AH), an Egyptian who edited old hadith collections, says that al-'Iraqi and the others are right. He also thinks he knows what lay behind the closed door. In law, some had forbidden new independent judgement after the great founders of the schools:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-baith-al-hathith-shakir",
+          "page": "90",
+          "url": "https://shamela.ws/book/150481/83",
+          "quote": "والذي أراه: أن ابن الصلاح ذهب إلى ما ذهب إليه؛ بناءا على القول بمنع الاجتهاد بعد الأئمة، فكما حظروا الاجتهاد في الفقه أراد ابن الصلاح أن يمنع الاجتهاد في الحديث. وهيهات! فالقول بمنع الاجتهاد قول باطل، لا برهان عليه من كتاب ولاسنة، ولا تجد له شبه دليل",
+          "quoteTranslation": "What I see is that Ibn al-Salah came to this view on the basis of the opinion that independent judgement is forbidden after the great imams. As they barred independent judgement in law, so Ibn al-Salah wanted to forbid independent judgement in hadith. Far from it! The opinion that independent judgement is forbidden is false. There is no proof for it from Book or Sunna, and you will not find even the semblance of an argument for it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Now one hadith, step by step.** It concerns the animal that Muslims slaughter at the Feast of Sacrifice. A *musinna* is a full-grown animal. By al-Albani's note, a sheep or cow counts as one when it enters its third year. A *jadha'a* of sheep is younger, one full year old by the better-known view. Muslim (d. 261 AH) has the hadith in his *Sahih*. His teacher had it from Zuhayr, Zuhayr from Abu al-Zubayr, a transmitter of Mecca, and Abu al-Zubayr from the Companion Jabir:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "1963",
+          "url": "https://shamela.ws/book/1727/5017",
+          "quote": "لا تذبحوا إلا مسنة. إلا أن يعسر عليكم، فتذبحوا جذعة من الضأن",
+          "quoteTranslation": "Slaughter only a full-grown animal, unless it is hard for you. Then slaughter a *jadha'a* of sheep."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Step one: al-Albani accepts it.** He studied it while writing about sacrifices, in his series on weak hadith. He noted that Muslim has it and that Ibn Hajar called it sound. He then read other hadith in its light, so that a young sheep needed a reason:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "160",
+          "url": "https://shamela.ws/book/12762/171",
+          "quote": "أن الجذعة من الضأن إنما تجوز عند غلاء سعر المسان وتعسرها ... ويؤيده حديث أبي الزبير عن جابر مرفوعا: لا تذبحوا إلا مسنة، إلا أن يعسر عليكم ... وقال الحافظ في الفتح: إنه حديث صحيح",
+          "quoteTranslation": "[This hadith shows] that the *jadha'a* of sheep is only allowed when full-grown animals are dear and hard to get. It is supported by the hadith of Abu al-Zubayr from Jabir, from the Prophet: \"Slaughter only a full-grown animal, unless it is hard for you ...\" And Ibn Hajar said in *al-Fath*: It is a sound hadith."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عَنْعَنَة",
+        "transliteration": "ʿanʿana",
+        "translation": "Passing on a report with \"from\", without saying \"I heard\""
+      },
+      "terms": [
+        "ananah"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Step two: he changes his mind.** About five years later he looked again at one small word. Abu al-Zubayr says \"from Jabir\". He does not say \"I heard Jabir\". Critics had said of Abu al-Zubayr that he sometimes left out the person in between. This is called *tadlis*, and it has its own lesson:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "161",
+          "url": "https://shamela.ws/book/12762/172",
+          "quote": "ثم بدا لي أني كنت واهما في ذلك، تبعا للحافظ، وأن هذا الحديث الذي صححه هو وأخرجه مسلم كان الأحرى به أن يحشر في زمرة الأحاديث الضعيفة، لا أن تتأول به الأحاديث الصحيحة ذلك لأن أبا الزبير هذا مدلس، وقد عنعنه، ومن المقرر في علم المصطلح أن المدلس لا يحتج بحديثه إذا لم يصرح بالتحديث، وهذا هو الذي صنعه أبو الزبير هنا، فعنعن، ولم يصرح",
+          "quoteTranslation": "Then it appeared to me that I had been mistaken in that, following Ibn Hajar, and that this hadith, which he declared sound and Muslim recorded, deserved rather to be herded into the crowd of the weak hadiths, and not that sound hadiths should be reinterpreted because of it. That is because this Abu al-Zubayr is a man of *tadlis*, and he transmitted it with \"from\". It is settled in the science of hadith terms that the hadith of such a man is no proof if he does not say clearly that it was told to him. This is what Abu al-Zubayr did here. He said \"from\" and was not explicit."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Step three: older voices.** Al-Albani does not claim to be the first to doubt such chains. He quotes a story of al-Layth ibn Sa'd, a scholar of Egypt, who had received two books from Abu al-Zubayr. And he quotes al-Dhahabi (d. 748 AH):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "161",
+          "url": "https://shamela.ws/book/12762/172",
+          "quote": "لو أننى عاودته فسألته أسمع هذا من جابر؟ فسألته، فقال: منه ما سمعت، ومنه ما حدثت به، فقلت: أعلم لي على ما سمعت منه، فأعلم لي على هذا الذي عندي",
+          "quoteTranslation": "[Al-Layth:] \"If I went back to him and asked him: Did you hear this from Jabir?\" So I asked him. He said: \"Some of it I heard, and some of it was told to me.\" I said: \"Mark for me what you heard from him.\" So he marked for me this that I have with me."
+        },
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "161",
+          "url": "https://shamela.ws/book/12762/172",
+          "quote": "عدة أحاديث مما لم يوضح فيها أبو الزبير السماع من جابر، ولا هي من طريق الليث عنه، ففي القلب منها شيء",
+          "quoteTranslation": "[Al-Dhahabi: In *Sahih Muslim* there are] several hadiths in which Abu al-Zubayr did not make clear that he heard them from Jabir, and which do not come from him by way of al-Layth either. So there is something in the heart about them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Step four: a rule, and a ruling.** From this one case he draws a rule for a whole group of reports. Then he goes back to the sacrifice. With the hadith out of the way, he now allows the young sheep without the condition. Ibn Hajar had reached the same practice while keeping the hadith. He read it as advice, because he saw a consensus that a young sheep is allowed. Al-Albani calls that reading far-fetched and doubts the consensus:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "162–163",
+          "url": "https://shamela.ws/book/12762/173",
+          "quote": "وجملة القول: أن كل حديث يرويه أبو الزبير عن جابر أو غيره بصيغة عن ونحوها وليس من رواية الليث بن سعد عنه، فينبغي التوقف عن الاحتجاج به، حتى يتبين سماعه، أو ما يشهد له، ويعتضد به. هذه حقيقة يجب أن يعرفها كل محب للحق، فطالما غفل عنها عامة الناس ... وقد كنت واحدا منهم، حتى تفضل الله علي فعرفني بها",
+          "quoteTranslation": "To sum up: with every hadith that Abu al-Zubayr transmits from Jabir or another with the word \"from\" or the like, and that is not from al-Layth ibn Sa'd's transmission from him, one should hold back from using it as proof, until it becomes clear that he heard it, or there is something that bears witness for it and supports it. This is a truth that every lover of what is right must know. People in general have long been heedless of it ... and I was one of them, until God favoured me and made it known to me."
+        },
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "163",
+          "url": "https://shamela.ws/book/12762/174",
+          "quote": "فإذ قد تبين ضعفه، وأنه غير صالح للاحتجاج به، ولتأويل ما صح من أجله، فقد رجعت عن ذلك، إلى دلالة الحديثين الظاهرة في جواز التضحية بالجذع من الضأن خاصة",
+          "quoteTranslation": "Now that its weakness has become clear, and that it is not fit to serve as proof, nor for reinterpreting what is sound because of it, I have gone back from that to the clear meaning of the two hadiths: that sacrificing the *jadha'* is allowed, of sheep only."
+        },
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "164",
+          "url": "https://shamela.ws/book/12762/175",
+          "quote": "ظاهر الحديث يقتضي أن الجذع من الضأن لا يجزئ إلا إذا عجز عن المسنة، والإجماع على خلافه، فيجب تأويله، بأن يحمل على الأفضل وتقديره: المستحب أن لا تذبحوا إلا مسنة",
+          "quoteTranslation": "[Ibn Hajar:] The plain sense of the hadith requires that the *jadha'* of sheep is not enough unless one is unable to get the full-grown animal. But the consensus is against this, so it must be interpreted, by taking it to speak of what is better. Its sense is: it is recommended that you slaughter only a full-grown animal."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مُعَلَّق",
+        "transliteration": "muʿallaq",
+        "translation": "\"Hanging\": the author leaves out the start of his chain"
+      },
+      "terms": [
+        "muallaq"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A second grader looks.** Shu'ayb al-Arna'ut and his team edited Ahmad ibn Hanbal's *Musnad*, a very large collection. The same hadith is in it, also through Zuhayr. Their note starts in another place. It measures the chain by Muslim's own standard. Then it names the same problem, and one trace of a solution in the book of Abu 'Awana (d. 316 AH), who collected other chains for Muslim's hadiths:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "musnad-ahmad",
+          "volume": "22",
+          "page": "251",
+          "url": "https://shamela.ws/book/25794/10902",
+          "quote": "إسناده على شرط مسلم، رجاله ثقات رجال الشيخين غير أبي الزبير فمن رجال مسلم، وهو مدلس وقد عنعنه، ولم نقع على تصريح له بالسماع في هذا الحديث غير ما ذكره أبو عوانة 5/228 معلقا عن محمد بن بكر، عن ابن جريج، حدثني أبو الزبير أنه سمع جابرا يقول، فذكره. ولا نعلم لأبي الزبير متابعا في هذا الحديث",
+          "quoteTranslation": "Its chain meets Muslim's condition. Its men are trustworthy men of the two Shaykhs, except Abu al-Zubayr, who is one of Muslim's men. He is a man of *tadlis* and transmitted it with \"from\". We have not come upon a clear statement that he heard this hadith, except what Abu 'Awana mentioned (5/228), hanging, from Muhammad ibn Bakr, from Ibn Jurayj: \"Abu al-Zubayr told me that he heard Jabir say\", and he mentioned it. We know of no one who supports Abu al-Zubayr in this hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Compare the two.** Both graders saw \"from\", and both knew about *tadlis*. Al-Albani wrote \"weak\". Al-Arna'ut wrote \"meets Muslim's condition\" and left the doubt standing beside it. \"The two Shaykhs\" are al-Bukhari and Muslim. If a website shows only one word for each of them, the reader misses what they have in common."
+    },
+    {
+      "type": "text",
+      "markdown": "**A critic: \"Look at the other books!\"** Mahmud Sa'id Mamduh wrote a whole book against al-Albani's treatment of *Sahih Muslim*. He counts thirty-five chains that al-Albani called weak because of Abu al-Zubayr's \"from\". On our hadith he answers like a lawyer, with one line of defence behind the other. The last one is Abu 'Awana's note, where Abu al-Zubayr says that he heard Jabir:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tanbih-al-muslim-mamduh",
+          "page": "89",
+          "url": "https://archive.org/details/TanbihAlMuslim",
+          "quote": "وقد تقدم أن من اتهم أبا الزبير بالتدليس فقد أقام دعوى بدون دليل. وإن سلمنا بأن أبا الزبير كان مدلسا، فليصعد به إلى المرتبة الثانية من المدلسين فتقبل عنعنته. وإن سلمنا أنه لا يصعد به إلى الثانية، فحديثه عن جابر بن عبد الله رضي الله عنهما مقبول. وإن سلمنا أنه لا تقبل عنعنته مطلقا فإن عنعنته في مسلم مقبولة. ولئن سلمنا أن عنعنته مردودة حتى في مسلم، فينبغي للمعترض أن ينظر في المستخرجات على الصحيح التي من فوائدها ذكر تصريح المدلس بالسماع",
+          "quoteTranslation": "It was said above that whoever accuses Abu al-Zubayr of *tadlis* has made a claim without proof. If we grant that Abu al-Zubayr did it, let him be raised to the second class of such men, and his \"from\" is accepted. If we grant that he is not raised to the second, then his hadith from Jabir ibn 'Abd Allah, may God be pleased with them both, is accepted. If we grant that his \"from\" is not accepted in general, then his \"from\" in Muslim is accepted. And if we grant that his \"from\" is rejected even in Muslim, the objector should look into the books of parallel chains for the *Sahih*, one use of which is that they mention where such a man clearly says that he heard."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Too late to judge?** In his preface Mamduh gives a deeper reason. He says that the Muslim community agreed on the hadith of al-Bukhari and Muslim, apart from a few known words. For him that work is finished. Compare Ibn al-Salah's closed door:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tanbih-al-muslim-mamduh",
+          "page": "7",
+          "url": "https://archive.org/details/TanbihAlMuslim",
+          "quote": "فأنى لرجل في القرن الخامس عشر أن يتطاول على ما صححه أهل القرون الفاضلة، وقد جفت الصحف، ورفعت الأقلام عن أحاديث الصحيحين، وإلا كانت الأمة باتفاقها على صحة الصحيح قد ضلت عن سواء السبيل",
+          "quoteTranslation": "How could a man in the fifteenth century presume to stand above what the people of the excellent generations declared sound? The sheets have dried and the pens have been lifted from the hadiths of the two *Sahihs*. Otherwise the community, by agreeing that the *Sahih* is sound, would have strayed from the right way."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A defender answers.** Tariq ibn 'Awad Allah wrote a reply for al-Albani's side. The witness from Abu 'Awana hangs without a chain, he says. He also quotes critics who found the man in it, Muhammad ibn Bakr al-Bursani, \"not strong\", or said that he makes mistakes. And al-Bursani, he says, stands alone against Zuhayr:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rad-al-jani",
+          "url": "https://archive.org/details/23922Pdf",
+          "quote": "أنه مع تفرده بذكر السماع، قد خالفه زهير بن معاوية، كما عند مسلم، وزهير أوثق منه بلا شك، فروايته مقدمة على رواية البرساني الشاذة. من أجل هذا؛ لم يسند أبو عوانة رواية البرساني، بل علقها. هذا؛ والمعترض يحتج بهذه الرواية في إثبات السماع، مع علمه بأنها معلقة",
+          "quoteTranslation": "Besides being alone in mentioning the hearing, he is contradicted by Zuhayr ibn Mu'awiya, as in Muslim. Zuhayr is more reliable than he is without doubt, so his transmission is put before the odd transmission of al-Bursani. For this reason Abu 'Awana did not give al-Bursani's transmission with a chain, but left it hanging. And the objector uses this transmission to prove the hearing, although he knows that it is hanging!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"More than two hundred and fifty contradictions.\"** Hasan al-Saqqaf of Jordan, a sharp opponent of al-Albani, went through his books and compared the grades. In the lesson on modern authors you met him through his critics. Here is his own aim:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tanaqudat-al-albani",
+          "page": "4–7",
+          "url": "https://archive.org/details/naser_2_20150223",
+          "quote": "ما يزيد على خمسين ومئتين من تناقضات وقعت له ... وستثبت أنه لا يجوز التعويل على تحقيقاته، ولا الاغترار بتصحيحاته أو تضعيفاته، وهو يعيب على العلماء أشياء ثم يقع فيها",
+          "quoteTranslation": "[We have listed in it] more than two hundred and fifty contradictions that happened to him ... [This series] will prove that it is not permitted to rely on his research, nor to be deceived by his declaring hadith sound or weak. He blames scholars for things and then falls into them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Checking one of them.** His opening example is a hadith from Abu Hurayra: \"Spread greetings, give food, keep the ties of kinship, and stand at night while people sleep. Then enter Paradise in peace.\" Everything turns on Abu Maymuna, who passed it on from Abu Hurayra. Al-Albani's own books read as follows:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "3",
+          "page": "492",
+          "url": "https://shamela.ws/book/12762/1956",
+          "quote": "قلت: وهذا إسناد ضعيف، قال الدارقطني: أبو ميمونة عن أبي هريرة، وعنه قتادة؛ مجهول يترك. لكن قوله: أفش السلام... إلخ قد صح من حديث عبد الله بن سلام مرفوعا وهو مخرج في الصحيحة",
+          "quoteTranslation": "[In *Weak Hadiths*:] I say: This is a weak chain. Al-Daraqutni said: \"Abu Maymuna from Abu Hurayra, and from him Qatada: unknown, to be left.\" But his words \"Spread greetings ...\" to the end are sound from the hadith of 'Abd Allah ibn Salam from the Prophet. It is traced in *Sound Hadiths* (569)."
+        },
+        {
+          "kind": "book",
+          "book": "irwa-al-ghalil",
+          "volume": "3",
+          "page": "238",
+          "url": "https://shamela.ws/book/22592/906",
+          "quote": "قلت: وإسناده صحيح رجاله رجال الشيخين غير أبى ميمونة وهو ثقة كما فى التقريب وقال الحاكم: صحيح الإسناد. ووافقه الذهبى",
+          "quoteTranslation": "[In *Irwa' al-Ghalil*:] I say: Its chain is sound. Its men are the men of the two Shaykhs except Abu Maymuna, and he is trustworthy, as in *al-Taqrib*. Al-Hakim said: \"Sound in its chain\", and al-Dhahabi agreed with him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The two verdicts on this one chain differ: once weak, once sound. In *Weak Hadiths* al-Albani explains that there were probably two men called Abu Maymuna, one trusted and one unknown. He also says there that the words themselves are sound by another road, and al-Saqqaf's quotation leaves that line out."
+    },
+    {
+      "type": "text",
+      "markdown": "**His answer to critics.** Al-Albani says openly that he corrects himself, and he thanks those who show him a mistake. A few lines later he turns to his opponents. Al-Ghumari was a Moroccan hadith scholar:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "6",
+          "url": "https://shamela.ws/book/12762/5",
+          "quote": "فرحم الله عبدا دلني على خطئي، وأهدى إلي عيوبي. فإن من السهل على- بإذنه تعالى وتوفيقه- أن أتراجع عن خطأ تبين لي وجهه ... كالأعظمي، والغماري، ومن نحا نحوهم من المتعصبة الجهلة",
+          "quoteTranslation": "May God have mercy on a servant who points out my mistake to me and presents me with my faults. For it is easy for me, with the permission and help of God Most High, to go back on a mistake that has become clear to me ... [Out of hatred and envy, he says, many have written against him,] such as al-A'zami and al-Ghumari, and the ignorant fanatics who went their way!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When a grade becomes a ban.** Al-Albani built rulings directly on hadith that he graded sound. One of them is about gold jewellery for women. He writes himself that many scholars did not follow these hadith and that some claimed a consensus that gold is allowed to women. He rejects that claim. Isma'il al-Ansari of the Saudi fatwa office was one of those who wrote against him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "adab-al-zifaf-albani",
+          "page": "222",
+          "url": "https://shamela.ws/book/7494/158",
+          "quote": "واعلم أن النساء يشتركن مع الرجال في تحريم خاتم الذهب عليهن ومثله السوار والطوق من الذهب",
+          "quoteTranslation": "Know that women share with men in the prohibition of the gold ring for them, and likewise the bracelet and the necklace of gold."
+        },
+        {
+          "kind": "book",
+          "book": "adab-al-zifaf-albani",
+          "page": "247",
+          "url": "https://shamela.ws/book/7494/183",
+          "quote": "بالذهب الذي هو طوق أو سوار أو حلقة فهذا هو المحرم عليهن وما سوى ذلك من الذهب المقطع فهو المباح لهن",
+          "quoteTranslation": "[The hadiths of prohibition are limited to] gold that is a necklace, a bracelet or a ring. This is what is forbidden to them. Other gold, gold in pieces, is permitted to them."
+        },
+        {
+          "kind": "book",
+          "book": "silsilat-al-daifa",
+          "volume": "1",
+          "page": "7",
+          "url": "https://shamela.ws/book/12762/6",
+          "quote": "فقد سبق لهذا الرجل أن كتب ضدي في مسألة الذهب المحلق، وركعات التراويح، ولم يلتزم في ذلك المنهج العلمي، بل إنه بث في أثنائه كثيرا من إفكه وجدله بالباطل",
+          "quoteTranslation": "This man [al-Ansari] has already written against me on the question of ring-shaped gold and the number of units in the *tarawih* prayer. He did not keep to the scholarly method in it. Rather he spread in it much of his lying and his arguing with falsehood."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَتْن",
+        "transliteration": "matn",
+        "translation": "The text of a hadith, without its chain"
+      },
+      "terms": [
+        "matn"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A sound chain, a sick text?** Another quarrel is about who may judge. Muhammad al-Ghazali was a modern Egyptian preacher and writer, not the famous Abu Hamid al-Ghazali of the fifth century. He wrote a book on the Sunna \"between the jurists and the hadith scholars\". He accepts the classical conditions, but says that jurists may find a fault in a text whose chain is sound. His example is a hadith that al-Albani had graded, which says that beef is an illness. Al-Albani's own page follows below. There he adds a second version as strong support, and quotes older scholars who had seen the same difficulty:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-sunna-al-nabawiyya-ghazali",
+          "page": "19–20",
+          "url": "https://archive.org/details/1110-pdf_202105",
+          "quote": "وقد يصح الحديث سندا ويضعف متنا بعد اكتشاف الفقهاء لعلة كامنة فيه ... وفي هذه الأيام صدر تصحيح من الشيخ الألباني لحديث «لحم البقر داء». وكل متدبر للقرآن الكريم يدرك أن الحديث لا قيمة له؛ مهما كان سنده! إن الله تعالى في موضعين من كتابه أباح لحم البقر وامتن به على الناس فكيف يكون داء",
+          "quoteTranslation": "A hadith may be sound in its chain and weak in its text, once the jurists have discovered a fault hidden in it ... These days a verdict of \"sound\" has come out from Shaykh al-Albani for the hadith \"The meat of cattle is an illness\". Everyone who reflects on the noble Quran grasps that the hadith has no value, whatever its chain may be! In two places of His Book, God Most High has permitted the meat of cattle and named it as His favour to people. So how can it be an illness?"
+        },
+        {
+          "kind": "quran",
+          "surah": 6,
+          "ayah": "142-144"
+        },
+        {
+          "kind": "book",
+          "book": "silsilat-al-sahiha",
+          "volume": "4",
+          "page": "46",
+          "url": "https://shamela.ws/book/9442/2240",
+          "quote": "ألبانها شفاء وسمنها دواء ولحومها داء. يعني البقر ... وهذا إسناد حسن إن شاء الله تعالى",
+          "quoteTranslation": "[The hadith in al-Albani's *Sound Hadiths*, no. 1533:] \"Its milk is a cure, its fat is a medicine and its meat is an illness\", meaning cattle ... This is a fair chain, if God Most High wills."
+        },
+        {
+          "kind": "book",
+          "book": "silsilat-al-sahiha",
+          "volume": "4",
+          "page": "47",
+          "url": "https://shamela.ws/book/9442/2241",
+          "quote": "وقد ضحى النبي صلى الله عليه وسلم عن نسائه بالبقر، وكأنه لبيان الجواز، أو لعدم تيسر غيره، وإلا فهو لا يتقرب إلى الله تعالى بالداء، على أن الحليمي قال كما أسلفته في عليكم: إنه صلى الله عليه وسلم قال في البقر كذلك ليبس الحجاز ويبوسة لحم البقر منه ورطوبة ألبانها وسمنها واستحسن هذا التأويل",
+          "quoteTranslation": "[Al-Albani quotes al-Sakhawi there:] The Prophet, God bless him and grant him peace, sacrificed cattle for his wives. It seems that this was to show that it is permitted, or because nothing else was at hand. Otherwise he would not draw near to God Most High with an illness. But al-Halimi said ... that he said this about cattle because of the dryness of the Hijaz, the dryness of the meat of cattle and the moistness of their milk and fat. This interpretation was found good."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Moses and the Angel of Death.** Al-Bukhari and Muslim have a hadith in which the angel comes to take Moses' soul, and Moses strikes out his eye. A student in Algeria asked al-Ghazali whether it is sound. He first told the student to busy himself with something more useful. Later he wrote:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-sunna-al-nabawiyya-ghazali",
+          "page": "34–36",
+          "url": "https://archive.org/details/1110-pdf_202105",
+          "quote": "إن الحديث صحيح السند، لكن متنه يثير الريبة، إذ يفيد أن موسى يكره الموت، ولا يحب لقاء الله بعدما انتهى أجله، وهذا المعنى مرفوض بالنسبة إلى الصالحين من عباد الله ... نقول نحن: هذا الدفاع كله خفيف الوزن، وهو دفاع تافه لا يساغ!! ومن وصم منكر الحديث بالإلحاد فهو يستطيل في أعراض المسلمين. والحق: أن في متنه علة قادحة تنزل به عن مرتبة الصحة. ورفضه أو قبوله خلاف فكري، وليس خلافا عقائديا، والعلة في المتن يبصرها المحققون، وتخفى على أصحاب الفكر السطحي",
+          "quoteTranslation": "The chain of the hadith is sound, but its text raises doubt. For it tells us that Moses hated death and did not love to meet God after his term had ended. This meaning is rejected for the righteous servants of God ... We say: this whole defence [by the older commentators] is light in weight, and it is a trivial defence that cannot be swallowed! And whoever brands one who denies the hadith as a godless man attacks the honour of Muslims. The truth is that there is a damaging fault in its text, which brings it down from the rank of soundness. To reject or accept it is a difference of thought, not a difference of creed. The fault in the text is seen by those who examine closely, and is hidden from the people of superficial thinking."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A calm reply.** The Saudi scholar Salman al-'Awda answered with a book called *A Calm Conversation*. He defends the hadith point by point. He asks whether al-Bukhari and Muslim are supposed to be \"people of superficial thinking\". On one thing he agrees with al-Ghazali:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "hiwar-hadi-al-awda",
+          "page": "95–96",
+          "url": "https://archive.org/details/1120-pdf_202101",
+          "quote": "كون موسى وغيره يكره الموت، ليس أمرا مستغربا فكراهية الموت جبلة في كل إنسان ... وقد ثبت أن الملك يتصور للنبي وغيره بصور شتى فلا مانع أن يعرض هذه الصورة عارض لأنها صورة بشرية وليست صورة الملك التي خلقه الله تعالى عليها ... وحين يقول قائل إنني لا أستطيع أن أؤمن بهذا الحديث ولا أقبله نقول له: قد آمن به وقبله من هو خير منك، وأغزر منك علما، وأوسع منك عقلا، وأعلى منك شأنا ولكن ليس ردك لهذا الحديث موجبا لوصفك بالكفر والضلال والإلحاد والزندقة",
+          "quoteTranslation": "That Moses and others hate death is nothing strange. The dislike of death is born into every human being ... It is established that the angel takes on various forms before the Prophet and others. So nothing prevents something from happening to this form, because it is a human form and not the form in which God Most High created the angel ... When someone says: \"I cannot believe in this hadith and do not accept it\", we say to him: \"Those who believed in it and accepted it were better than you, had more knowledge than you, a wider mind than you and a higher rank than you. But your rejecting this hadith does not make it necessary to call you an unbeliever, astray, godless or a heretic.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Accused of fighting the Sunna.** Al-Ghazali reports that his book had five printings in five months, and that he was insulted for it. One charge hurt him more than the others:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-sunna-al-nabawiyya-ghazali",
+          "url": "https://archive.org/details/1110-pdf_202105",
+          "quote": "لكن الشتم الذي أوجعني اتهام البعض لي: بأني أخاصم السنة النبوية!! وأنا أعلن أن الله ورسوله أحب إلي مما سواهما، وأن إخلاصي للإسلام يتجدد ولا يتبدد، وأنه أولى بأولئك المتحدثين أن يلزموا الفقه والأدب. فغايتي تنقية السنة مما قد يشوبها",
+          "quoteTranslation": "But the insult that pained me was that some accused me of fighting the Sunna of the Prophet! I declare that God and His Messenger are dearer to me than anything else, that my devotion to Islam renews itself and does not fade away, and that those speakers would do better to keep to understanding and good manners. My aim is to cleanse the Sunna of what may be mixed into it!"
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Twelver Shia: are all reports in the great collections sound?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Hurr al-'Amili (d. 1104 AH), an Akhbari"
+            }
+          ],
+          "position": "The relied-on books are sound as they are. Sorting reports into four grades is a weak novelty.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "wasail-al-shia",
+              "volume": "30",
+              "page": "251",
+              "quote": "في ذكر الاستدلال على صحة أحاديث الكتب التي نقلنا منها هذا الكتاب وأمثالها تفصيلا، ووجوب العمل بها فقد عرفت الدليل على ذلك إجمالا. ويظهر من ذلك ضعف الاصطلاح الجديد على تقسيم الحديث إلى صحيح، وحسن، وموثق، وضعيف، الذي تجدد في زمن العلامة، وشيخه أحمد ابن طاووس",
+              "quoteTranslation": "[Chapter:] The detailed proof that the hadiths of the books from which we have drawn this book, and of others like them, are sound, and that one must act on them. You already know the proof for this in general. From it appears the weakness of the new terminology of dividing hadith into sound, fair, reliable and weak, which came up in the time of al-'Allama and his teacher Ahmad ibn Tawus."
+            }
+          ],
+          "reasoning": "The Akhbaris are Twelvers who rely on the reports of the imams and hold the well-known collections to be reliable."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Majlisi (d. 1111 AH)"
+            }
+          ],
+          "position": "One may act on a report because it stands in such a book. The chains still count when two reports clash.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mirat-al-uqul",
+              "url": "https://archive.org/details/1_20220909_20220909_0831",
+              "quote": "وخلاصة القول في ذلك والحق عندي فيه: أن وجود الخبر في أمثال تلك الأصول المعتبرة مما يورث جواز العمل به؛ لكن لا بد من الرجوع إلى الأسانيد لترجيح بعضها على بعض عند التعارض، فإن كون جميعها معتبرا لا ينافي كون بعضها أقوى",
+              "quoteTranslation": "To sum up, and what is right in my view: that a report is found in relied-on source books like these makes it permissible to act on it. But one must go back to the chains to prefer some over others when they clash. That all of them are relied on does not rule out that some are stronger."
+            }
+          ],
+          "reasoning": "In his commentary on al-Kafi, the main Twelver collection, he gives the chain of each report a grade. One of them reads: \"Weak by the well-known view, relied on in my view.\""
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Na'ini, as his pupil al-Khoei heard him say"
+            }
+          ],
+          "position": "Leave the chains of al-Kafi alone.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mujam-rijal-al-hadith",
+              "volume": "1",
+              "page": "81",
+              "quote": "وسمعت شيخنا الأستاذ الشيخ محمد حسين النائيني - قدس سره - في مجلس بحثه يقول: (إن المناقشة في إسناد روايات الكافي حرفة العاجز",
+              "quoteTranslation": "I heard our teacher, Shaykh Muhammad Husayn al-Na'ini, may his soul be sanctified, say in his class: \"To dispute the chains of the reports of al-Kafi is the trade of the incapable.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "Al-Khoei"
+            }
+          ],
+          "position": "No. Every single chain has to be examined.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mujam-rijal-al-hadith",
+              "volume": "1",
+              "page": "86",
+              "quote": "والمتحصل أنه لم تثبت صحة جميع روايات الكافي، بل لا شك في أن بعضها ضعيفة، بل إن بعضها يطمأن بعدم صدورها من المعصوم",
+              "quoteTranslation": "The result is that it is not established that all reports of al-Kafi are sound. Rather there is no doubt that some of them are weak. Of some of them one is even confident that they did not come from the infallible one."
+            },
+            {
+              "kind": "book",
+              "book": "mujam-rijal-al-hadith",
+              "volume": "1",
+              "page": "91",
+              "quote": "وقد تحصل من جميع ما ذكرناه أنه لم تثبت صحة جميع روايات الكتب الأربعة، فلا بد من النظر في سند كل رواية منها، فإن توفرت فيها شروط الحجية أخذ بها، وإلا فلا",
+              "quoteTranslation": "From all that we have mentioned it results that the soundness of all reports of the four books is not established. So one must look at the chain of every report in them. If it meets the conditions of proof, it is taken, and if not, then not."
+            }
+          ],
+          "reasoning": "Al-Kulayni wrote in his preface that the man who asked for the book wanted sound reports. Al-Khoei answers that this is no promise that nothing else is in it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A shorter al-Kafi.** The Iranian scholar Muhammad Baqir al-Bahbudi went further and printed a *Sahih al-Kafi*, the sound part only. In his introduction he tells of Ibn Abi al-'Awja', a man of the second Islamic century who was put to death in Kufa as a heretic. Before he died he is said to have claimed that he had put four thousand invented hadith into circulation, and that some of them made people fast on the wrong days. Then he writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-al-kafi-bahbudi",
+          "url": "https://archive.org/details/sahihkafi",
+          "quote": "ومن الأسف أننا نجد النموذج من هذه الأحاديث التي يفطرنا يوم صومنا ويصومنا يوم فطرنا، في روايات الشيعة أكثر منها في روايات أهل السنة. روى شطرا منها أبو جعفر محمد بن يعقوب الكليني في كتابه الكافي ... أن الصحيح إنما يكون من حيث السند والمتن معا: بأن يكون سند الحديث عاريا عن الرجال المتروكين. ومتن الحديث خاليا عن الوهم والاضطراب والتخليط",
+          "quoteTranslation": "It is sad that we find specimens of these hadiths, which make us break the fast on the day we should fast and make us fast on the day we should break it, in the reports of the Shia more than in the reports of the Sunnis. Abu Ja'far Muhammad ibn Ya'qub al-Kulayni transmitted a part of them in his book al-Kafi ... A hadith is sound only by its chain and its text together: the chain must be free of men who are abandoned, and the text free of error, confusion and muddle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How it was received.** Murtada al-'Askari, a Twelver scholar who also held that no hadith book is sound throughout, reports the result. He gives 3328 reports accepted out of 16121. In a note he says why the seminaries, the schools for Shia scholars, did not take to the book. It leans on a book of criticism ascribed to Ibn al-Ghada'iri, an early Twelver critic. Al-Khoei, too, finds that this book is not established as his, though he grants that the earlier Twelver scholar al-'Allama al-Hilli relied on it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maalim-al-madrasatayn",
+          "volume": "3",
+          "page": "282",
+          "quote": "وقد ألف أحد الباحثين في عصرنا صحيح الكافي 1 اعتبر من مجموع 16121 حديثا من أحاديث الكافي 3328 حديثا صحيحا وترك 11693 حديثا منها لم يراها حسب اجتهاده صحيحة",
+          "quoteTranslation": "A researcher of our time has written *Sahih al-Kafi*. Of all the 16121 hadiths of al-Kafi he regarded 3328 as sound, and he left out 11693 of them that he did not see as sound by his own judgement."
+        },
+        {
+          "kind": "book",
+          "book": "maalim-al-madrasatayn",
+          "quote": "ولما كان المؤلف قد اعتمد في عمله على الأقوال المنقولة عن كتاب الرجال المنسوب إلى ابن الغضائري أبو الحسين أحمد بن الحسين (كان معاصرا للنجاشي والطوسي) وعلماء الدراية والرجال ينكرون وجود كتاب كهذا لابن الغضائري، لهذا لم يلق عمله المذكور القبول في الحوزات العلمية",
+          "quoteTranslation": "The author relied in his work on the sayings quoted from the book on transmitters ascribed to Ibn al-Ghada'iri, Abu al-Husayn Ahmad ibn al-Husayn (he was a contemporary of al-Najashi and al-Tusi). The scholars of hadith study and of transmitters deny that Ibn al-Ghada'iri had such a book. For this reason his work did not find acceptance in the seminaries."
+        },
+        {
+          "kind": "book",
+          "book": "mujam-rijal-al-hadith",
+          "volume": "1",
+          "page": "96",
+          "quote": "أن الكتاب المنسوب إلى ابن الغضائري لم يثبت بل جزم بعضهم بأنه موضوع، وضعه بعض المخالفين ونسبه إلى ابن الغضائري",
+          "quoteTranslation": "[Al-Khoei:] The book ascribed to Ibn al-Ghada'iri is not established. Some even stated firmly that it is forged, that one of the opponents invented it and ascribed it to Ibn al-Ghada'iri."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Ibn al-Salah closed the door on new verdicts, and others opened it again. Modern graders read the same chain and may end with different words, so look for the reason behind a grade and not only for the grade. Some critics judge the chain, some also the text, and among the Twelvers the question is how far a great collection vouches for its own reports."
+    }
+  ],
+  "terms": [
+    "ijtihad",
+    "ananah",
+    "tadlis",
+    "muallaq",
+    "matn",
+    "akhbari"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The books of Mamduh, al-Saqqaf, Muhammad al-Ghazali, al-'Awda, Tariq ibn 'Awad Allah, al-Bahbudi and al-Majlisi (Mir'at al-'Uqul) were read in machine-made text of scans on archive.org. Misread letters were corrected by hand and the page images were not seen. Compare each quote and page number with the printed book. For the preface of al-Ghazali, for Tariq ibn 'Awad Allah, al-Majlisi and al-Bahbudi no page number is given.",
+      "The books of al-Khoei, al-Hurr al-'Amili and al-'Askari were read in digital copies (OpenITI). Al-'Askari's two numbers, 3328 accepted and 11693 left out, do not add up to his total of 16121. The gap is in his text.",
+      "Not quoted here: that Shakir edited old hadith collections, that al-'Iraqi taught Ibn Hajar, that al-Ghumari was Moroccan, the year of Abu 'Awana's death, and the short descriptions of Muhammad al-Ghazali, al-'Awda and al-Bahbudi.",
+      "Al-Kawthari (d. 1371 AH) and al-Ghumari are not quoted from their own books. The lesson on modern authors gives part of al-Ghumari's exchange with al-Albani."
+    ]
+  }
+}
