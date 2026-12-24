@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:flutter/services.dart' show AssetBundle, rootBundle;
 
+import '../features/people/people.dart';
 import '../models/content.dart';
 
 /// Loads the bundled content. Everything ships inside the app, so it works offline.
@@ -21,6 +22,9 @@ class ContentRepository {
   /// Direct prerequisites of each lesson (assets/content/prerequisites.json).
   /// They advise only: no lesson is ever locked.
   Map<String, List<String>> prerequisites = const {};
+
+  /// Short cards on the people the lessons name (people.json, lesson_people.json).
+  PeopleIndex people = PeopleIndex.empty;
 
   Future<void> load() async {
     final raw = jsonDecode(
@@ -65,6 +69,18 @@ class ContentRepository {
     } catch (e) {
       // Without the graph the app still works; lessons just show no "Builds on" links.
       debugPrint('Could not load prerequisites: $e');
+    }
+    try {
+      Future<Map<String, dynamic>> read(String name) async =>
+          jsonDecode(await _bundle.loadString('assets/content/$name'))
+              as Map<String, dynamic>;
+      people = PeopleIndex.fromJson(
+        await read('people.json'),
+        await read('lesson_people.json'),
+      );
+    } catch (e) {
+      // Without the cards the lessons still read as before; names are plain text.
+      debugPrint('Could not load people: $e');
     }
     await Future.wait([
       for (final s in sections)

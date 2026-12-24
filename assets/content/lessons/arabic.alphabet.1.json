@@ -4,16 +4,330 @@
   "section": "arabic",
   "module": "alphabet",
   "order": 1,
-  "stage": "sources",
+  "stage": "foundations",
   "title": "The Arabic alphabet",
-  "summary": "Part of “Alphabet and transliteration” in Arabic for learners.",
+  "summary": "The 28 letters, how they join into words, and what the small marks around them do.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Arabic is written from **right to left**. It has 28 letters (29 if the hamza, taught later, is counted on its own). They write the consonants, and three of them also write the long vowels. There are no capital letters.\n\nThis lesson gives you the whole picture. You don't have to learn all the letters today: the lessons in \"Read the script\" teach them a few at a time."
+    },
+    {
+      "type": "text",
+      "markdown": "## The 28 letters\n\nThis is the order used in Arabic dictionaries, starting at the top right. Tap a letter to see its sound and its shapes."
+    },
+    {
+      "type": "letters",
+      "grid": true,
+      "letters": [
+        {
+          "letter": "ا",
+          "name": "alif",
+          "transliteration": "ā",
+          "sound": "A long ā. At the start of a word it carries another vowel.",
+          "joins": false
+        },
+        {
+          "letter": "ب",
+          "name": "bāʾ",
+          "transliteration": "b",
+          "sound": "As in \"book\"."
+        },
+        {
+          "letter": "ت",
+          "name": "tāʾ",
+          "transliteration": "t",
+          "sound": "As in \"ten\", with the tongue on the back of the upper teeth."
+        },
+        {
+          "letter": "ث",
+          "name": "thāʾ",
+          "transliteration": "th",
+          "sound": "As in \"think\", never as in \"this\"."
+        },
+        {
+          "letter": "ج",
+          "name": "jīm",
+          "transliteration": "j",
+          "sound": "As in \"jam\"."
+        },
+        {
+          "letter": "ح",
+          "name": "ḥāʾ",
+          "transliteration": "ḥ",
+          "sound": "A strong, breathy h from the middle of the throat. English has no such sound."
+        },
+        {
+          "letter": "خ",
+          "name": "khāʾ",
+          "transliteration": "kh",
+          "sound": "As in Scottish \"loch\" or German \"Bach\"."
+        },
+        {
+          "letter": "د",
+          "name": "dāl",
+          "transliteration": "d",
+          "sound": "As in \"day\", with the tongue on the back of the upper teeth.",
+          "joins": false
+        },
+        {
+          "letter": "ذ",
+          "name": "dhāl",
+          "transliteration": "dh",
+          "sound": "As the th in \"this\".",
+          "joins": false
+        },
+        {
+          "letter": "ر",
+          "name": "rāʾ",
+          "transliteration": "r",
+          "sound": "A tapped or rolled r, as in Spanish or Italian.",
+          "joins": false
+        },
+        {
+          "letter": "ز",
+          "name": "zāy",
+          "transliteration": "z",
+          "sound": "As in \"zoo\".",
+          "joins": false
+        },
+        {
+          "letter": "س",
+          "name": "sīn",
+          "transliteration": "s",
+          "sound": "As in \"sun\"."
+        },
+        {
+          "letter": "ش",
+          "name": "shīn",
+          "transliteration": "sh",
+          "sound": "As in \"ship\"."
+        },
+        {
+          "letter": "ص",
+          "name": "ṣād",
+          "transliteration": "ṣ",
+          "sound": "A heavy s: say s with the back of the tongue raised."
+        },
+        {
+          "letter": "ض",
+          "name": "ḍād",
+          "transliteration": "ḍ",
+          "sound": "A heavy d: say d with the back of the tongue raised."
+        },
+        {
+          "letter": "ط",
+          "name": "ṭāʾ",
+          "transliteration": "ṭ",
+          "sound": "A heavy t: say t with the back of the tongue raised."
+        },
+        {
+          "letter": "ظ",
+          "name": "ẓāʾ",
+          "transliteration": "ẓ",
+          "sound": "A heavy dh: say the th of \"this\" with the back of the tongue raised."
+        },
+        {
+          "letter": "ع",
+          "name": "ʿayn",
+          "transliteration": "ʿ",
+          "sound": "A voiced sound squeezed out in the middle of the throat. English has no such sound."
+        },
+        {
+          "letter": "غ",
+          "name": "ghayn",
+          "transliteration": "gh",
+          "sound": "Close to the r of Parisian French: a voiced gargle."
+        },
+        {
+          "letter": "ف",
+          "name": "fāʾ",
+          "transliteration": "f",
+          "sound": "As in \"fun\"."
+        },
+        {
+          "letter": "ق",
+          "name": "qāf",
+          "transliteration": "q",
+          "sound": "A k made as far back as the tongue can reach."
+        },
+        {
+          "letter": "ك",
+          "name": "kāf",
+          "transliteration": "k",
+          "sound": "As in \"king\"."
+        },
+        {
+          "letter": "ل",
+          "name": "lām",
+          "transliteration": "l",
+          "sound": "As in \"leaf\"."
+        },
+        {
+          "letter": "م",
+          "name": "mīm",
+          "transliteration": "m",
+          "sound": "As in \"moon\"."
+        },
+        {
+          "letter": "ن",
+          "name": "nūn",
+          "transliteration": "n",
+          "sound": "As in \"noon\"."
+        },
+        {
+          "letter": "ه",
+          "name": "hāʾ",
+          "transliteration": "h",
+          "sound": "As in \"house\", also at the end of a word."
+        },
+        {
+          "letter": "و",
+          "name": "wāw",
+          "transliteration": "w or ū",
+          "sound": "As in \"wet\", or a long ū as in \"moon\".",
+          "joins": false
+        },
+        {
+          "letter": "ي",
+          "name": "yāʾ",
+          "transliteration": "y or ī",
+          "sound": "As in \"yes\", or a long ī as in \"machine\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Letters join\n\nInside a word, letters are joined like handwriting, also in print. A letter keeps its body and its dots, but loses its tail when another letter follows. Here is one letter, bāʾ, alone and in its three places:"
+    },
+    {
+      "type": "letters",
+      "letters": [
+        {
+          "letter": "ب",
+          "name": "bāʾ",
+          "transliteration": "b",
+          "sound": "As in \"book\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Six letters never join the letter **after** them, so a small gap follows them even in the middle of a word."
+    },
+    {
+      "type": "letters",
+      "grid": true,
+      "letters": [
+        {
+          "letter": "ا",
+          "name": "alif",
+          "transliteration": "ā",
+          "sound": "A long ā. At the start of a word it carries another vowel.",
+          "joins": false
+        },
+        {
+          "letter": "د",
+          "name": "dāl",
+          "transliteration": "d",
+          "sound": "As in \"day\", with the tongue on the back of the upper teeth.",
+          "joins": false
+        },
+        {
+          "letter": "ذ",
+          "name": "dhāl",
+          "transliteration": "dh",
+          "sound": "As the th in \"this\".",
+          "joins": false
+        },
+        {
+          "letter": "ر",
+          "name": "rāʾ",
+          "transliteration": "r",
+          "sound": "A tapped or rolled r, as in Spanish or Italian.",
+          "joins": false
+        },
+        {
+          "letter": "ز",
+          "name": "zāy",
+          "transliteration": "z",
+          "sound": "As in \"zoo\".",
+          "joins": false
+        },
+        {
+          "letter": "و",
+          "name": "wāw",
+          "transliteration": "w or ū",
+          "sound": "As in \"wet\", or a long ū as in \"moon\".",
+          "joins": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Dots matter\n\nMany letters share one body and differ only in their dots. These three are different letters with different sounds:"
+    },
+    {
+      "type": "letters",
+      "grid": true,
+      "letters": [
+        {
+          "letter": "ب",
+          "name": "bāʾ",
+          "transliteration": "b",
+          "sound": "As in \"book\"."
+        },
+        {
+          "letter": "ت",
+          "name": "tāʾ",
+          "transliteration": "t",
+          "sound": "As in \"ten\", with the tongue on the back of the upper teeth."
+        },
+        {
+          "letter": "ث",
+          "name": "thāʾ",
+          "transliteration": "th",
+          "sound": "As in \"think\", never as in \"this\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Short vowels are marks\n\nArabic writes its three short vowels as small marks above or below a letter. The letter comes first, then its vowel."
+    },
+    {
+      "type": "words",
+      "title": "One letter, three vowels",
+      "words": [
+        {
+          "label": "a stroke above: a",
+          "arabic": "بَ",
+          "transliteration": "ba"
+        },
+        {
+          "label": "a stroke below: i",
+          "arabic": "بِ",
+          "transliteration": "bi"
+        },
+        {
+          "label": "a small wāw above: u",
+          "arabic": "بُ",
+          "transliteration": "bu"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Quran and books for learners print these marks. Most other Arabic books leave them out, and the reader supplies them from knowing the language. That is why learning Arabic means learning words and grammar, not only letters."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "In this app Arabic always stands on a line of its own, with its transliteration (the sounds in Latin letters) and its meaning on the lines below."
     }
   ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23"
   }
 }
