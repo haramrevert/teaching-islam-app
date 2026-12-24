@@ -100,6 +100,17 @@ void main() {
     expect(find.textContaining('verse'), findsNothing);
   });
 
+  testWidgets('a screen reader hears the steps done as plain words', (
+    tester,
+  ) async {
+    final semantics = tester.ensureSemantics();
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    final node = tester.getSemantics(find.textContaining('steps done'));
+    expect(node.label, matches(r'^0 of \d+ steps done$'));
+    expect(node.value, isEmpty);
+    semantics.dispose();
+  });
+
   testWidgets('closing a part ends the sitting and keeps the rest due', (
     tester,
   ) async {

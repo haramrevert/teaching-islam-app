@@ -250,16 +250,6 @@ void main() {
     expect(find.text('Opens after you pass:'), findsNothing);
   });
 
-  testWidgets('a screen reader hears the steps done without a stray number', (
-    tester,
-  ) async {
-    final semantics = tester.ensureSemantics();
-    await startApp(tester, profile: (t) => t.muslim = 'no');
-    final node = tester.getSemantics(find.textContaining('steps done'));
-    expect(node.value, isEmpty);
-    semantics.dispose();
-  });
-
   testWidgets('the map shows that a lesson was read but not checked', (
     tester,
   ) async {
