@@ -1,0 +1,560 @@
+{
+  "kind": "lesson",
+  "id": "hadith-sciences.fabrication.1",
+  "section": "hadith-sciences",
+  "module": "fabrication",
+  "order": 1,
+  "stage": "sources",
+  "title": "Who invented hadith, and why?",
+  "summary": "Hidden unbelievers, party men, pious preachers and courtiers: whom the hadith critics accused of inventing sayings of the Prophet, how some were caught, and why the critics' own lists were disputed.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "For Muslims, a sentence that begins with \"The Prophet said\" can settle an argument, comfort the dying or bring down a rival. That made it worth faking. Muslim scholars never hid this. They wrote thick books about the invented reports and about the people who made them. This lesson asks who those people were and what they wanted, in the words of the critics."
+    },
+    {
+      "type": "text",
+      "markdown": "**A stern warning.** This saying of Muhammad stands at the opening of Muslim's *Sahih*, one of the two most trusted Sunni hadith books:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "3",
+          "url": "https://shamela.ws/book/1727/13",
+          "quote": "من كذب علي متعمدا فليتبوأ مقعده من النار",
+          "quoteTranslation": "Whoever lies about me on purpose, let him take his seat in the Fire."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَوْضُوع",
+        "transliteration": "mawḍūʿ",
+        "translation": "fabricated: an invented report credited to the Prophet"
+      },
+      "terms": [
+        "mawdu"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When did people start to check?** Ibn Sirin (d. 110 AH), a scholar of Basra, belonged to the generation after the Companions. He points to \"the trial\", a time of war among Muslims. From then on, people asked who had passed a report on:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-muslim",
+          "volume": "1",
+          "page": "14",
+          "url": "https://shamela.ws/book/1727/26",
+          "quote": "لم يكونوا يسألون عن الإسناد. فلما وقعت الفتنة، قالوا: سموا لنا رجالكم. فينظر إلى أهل السنة فيؤخذ حديثهم وينظر إلى أهل البدع فلا يؤخذ حديثهم",
+          "quoteTranslation": "They did not use to ask about the chain. When the trial came, they said: \"Name your men to us.\" Then they looked at the people of the Sunna, and their hadith was accepted, and they looked at the people of innovation, and their hadith was not accepted."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The guide for this lesson.** Ibn al-Jawzi (d. 597 AH), a Hanbali preacher and hadith critic in Baghdad, wrote the best-known collection of invented reports. In its introduction he sorts the inventors into seven kinds. This lesson follows him through the most important ones and lets others answer or add to him."
+    },
+    {
+      "type": "text",
+      "markdown": "**Kind one: enemies from within.** A *zindiq* is someone who hides unbelief behind an outward Islam. Ibn al-Jawzi puts them first. His example is Ibn Abi al-'Awja', who was put to death as one of them. Ibn al-Jawzi gives no chain for the man's last words:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "37",
+          "url": "https://shamela.ws/book/882/34",
+          "quote": "الزنادقة الذين قصدوا إفساد الشريعة وإيقاع الشك فيها في قلوب العوام والتلاعب بالدين ... فلما أخذ بن أبي العرجاء أتى به محمد بن سليمان ابن علي فأمر بضرب عنقه، فلما أيقن بالقتل، قال: والله لقد وضعت فيكم أربعة آلاف حديث أحرم فيها الحلال وأحل فيها الحرام، ولقد فطرتكم في يوم صومكم وصومتكم في يوم فطركم",
+          "quoteTranslation": "The zindiqs, who set out to corrupt the revealed law, to throw doubt about it into the hearts of the common people, and to play with the religion ... When Ibn Abi al-'Awja' was seized, he was brought to Muhammad ibn Sulayman ibn 'Ali, who ordered that his neck be struck. When he was certain that he would be killed, he said: \"By God, I have placed among you four thousand hadith, in which I forbid what is lawful and allow what is forbidden. I made you break the fast on the day you should fast, and made you fast on the day you should break it.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "38",
+          "url": "https://shamela.ws/book/882/35",
+          "quote": "سمعت المهدى يقول: أقر عندي رجل من الزنادقة أنه وضع أربع مائة حديث فهي تحول في أيدي الناس ... سمعت حماد بن زيد يقول: وضعت الزنادقة على رسول الله صلى الله عليه وسلم أربعة عشر ألف حديث",
+          "quoteTranslation": "[Ja'far ibn Sulayman:] I heard [the caliph] al-Mahdi say: \"One of the zindiqs confessed before me that he had made up four hundred hadith, and they are going round in people's hands.\" ... [Al-Hakam ibn al-Mubarak:] I heard Hammad ibn Zayd say: \"The zindiqs placed fourteen thousand hadith on the Messenger of God.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Can such a confession be trusted? Ibn Daqiq al-'Id (d. 702 AH) saw a gap here: a man who lies may also lie when he confesses. His pupil al-Dhahabi (d. 748 AH) found that this goes too far.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muqiza",
+          "page": "37",
+          "url": "https://shamela.ws/book/8195/16",
+          "quote": "إقرار الراوي بالوضع في رده، ليس بقاطع في كونه موضوعا، لجواز أن يكذب في الإقرار. قلت: هذا فيه بعض ما فيه، ونحن لو فتحنا باب التجويز والاحتمال البعيد، لوقعنا في الوسوسة والسفسطة",
+          "quoteTranslation": "[Ibn Daqiq al-'Id:] \"When a narrator confesses to having invented a report, this is ground for rejecting it, but it does not settle that it is invented, since he may be lying in the confession.\" [Al-Dhahabi:] I say: There is something questionable in this. If we opened the door to supposing remote possibilities, we would fall into obsessive doubt and sophistry!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kind two: party men.** The second kind invented hadith to support their own side. Ibn al-Jawzi quotes people who had left such a group, or who spoke about it openly. The first belonged to the *Khawarij*, who broke with 'Ali and fought him. The second is described as a teacher of the *Rafida*, a hostile Sunni name for Shia who reject the first caliphs:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "39",
+          "url": "https://shamela.ws/book/882/36",
+          "quote": "إن هذه الأحاديث دين فانظروا عمن تأخذون دينكم فإنا كنا إذا هوينا أمرا صيرناه حديثا ... حدثني شيخ لهم يعنى الرافضة قال: كنا إذا اجتمعنا استحسنا شيئا جعلناه حديثا ... محمد بن القاسم الطالكاني وكان من رؤساء المرجئة ممن يضع الحديث على مذهبهم",
+          "quoteTranslation": "[A shaykh of the Khawarij who had repented:] \"These hadith are religion, so look from whom you take your religion. Whenever we fancied a thing, we turned it into a hadith.\" ... [Hammad ibn Salama:] A shaykh of theirs, he means the Rafida, told me: \"When we met and found something good, we made it a hadith.\" ... [Al-Hakim:] Muhammad ibn al-Qasim al-Talakani was one of the leaders of the Murji'a, and one of those who invent hadith in support of their teaching."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Murji'a, in the last sentence, held that deeds are not part of faith. So the charge goes in several directions. All these witnesses reach us through Sunni critics, who stood on the other side."
+    },
+    {
+      "type": "text",
+      "markdown": "**A price list.** Al-Mukhtar led a revolt in Kufa in the first century AH, in the name of 'Ali's family. In this story he tries to buy a prophecy. The scholar he asks refuses to forge in the Prophet's name, yet he offers him another forgery at a discount. The story itself comes through Abu al-'Ayna', a teller of anecdotes. Of him it is reported that he and the writer al-Jahiz once made up a hadith and passed it on to the scholars of Baghdad. He told this, the report adds, after he had repented:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "39",
+          "url": "https://shamela.ws/book/882/36",
+          "quote": "قال المختار لرجل من أصحاب الحديث ضع لي حديثا عن النبي صلى الله عليه وسلم أني كائن بعده خليفة وطالب له بترة ولده وهذه عشرة آلاف درهم وخلعة ومركوب وخادم، فقال الرجل: أما عن النبي صلى الله عليه وسلم فلا، ولكن اختر من شئت من الصحابة وأحطك من الثمن ما شئت قال عنى النبي صلى الله عليه وسلم أوكد، قال والعذات أشد",
+          "quoteTranslation": "Al-Mukhtar said to a man of the people of hadith: \"Make up a hadith for me from the Prophet, that I shall be a caliph after him and shall seek revenge for his child. Here are ten thousand dirhams, a robe of honour, a mount and a servant.\" The man said: \"From the Prophet, no. But choose any of the Companions you like, and I will lower the price for you as much as you like.\" He said: \"From the Prophet it is firmer.\" He said: \"And the punishment is harsher.\""
+        },
+        {
+          "kind": "book",
+          "book": "lisan-al-mizan",
+          "volume": "6",
+          "page": "191",
+          "url": "https://shamela.ws/book/36357/3184",
+          "quote": "سمعت أبا العيناء يقول: أنا والجاحظ وضعنا حديث فدك، وأدخلناه على الشيوخ ببغداد فقبلوه إلا ابن شيبة العلوي فإنه أباه وقال: هذا كذب ... قلت: ما علمت ما أراد بحديث فدك",
+          "quoteTranslation": "[Isma'il ibn Muhammad al-Saffar:] I heard Abu al-'Ayna' say: \"Al-Jahiz and I made up the hadith of Fadak and slipped it to the shaykhs in Baghdad. They accepted it, except Ibn Shayba al-'Alawi, who refused it and said: This is a lie.\" ... [Ibn Hajar:] I say: I do not know what he meant by the hadith of Fadak."
+        },
+        {
+          "kind": "book",
+          "book": "lisan-al-mizan",
+          "volume": "7",
+          "page": "449",
+          "url": "https://shamela.ws/book/36357/4027",
+          "quote": "أنا والجاحظ وضعنا حديث فدك. قال إسماعيل: وكان أبو العيناء يحدث بذلك بعدما تاب",
+          "quoteTranslation": "[Abu al-'Ayna':] \"Al-Jahiz and I made up the hadith of Fadak.\" Isma'il said: Abu al-'Ayna' used to tell this after he had repented."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Ali against Abu Bakr.** Ibn Abi al-Hadid (d. 656 AH) belonged to the Mu'tazila, a school of theology that is neither Twelver nor one of the main Sunni schools. He revered 'Ali, but accepted Abu Bakr as caliph. He says that the Shia began, and that the *Bakriyya*, the partisans of Abu Bakr, answered in kind:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-nahj-al-balagha-ibn-abi-al-hadid",
+          "volume": "11",
+          "page": "48–50",
+          "quote": "واعلم أن أصل الأكاذيب في أحاديث الفضائل كان من جهة الشيعة فإنهم وضعوا في مبدأ الامر أحاديث مختلفه في صاحبهم حملهم على وضعها عداوة خصومهم ... فلما رأت البكرية ما صنعت الشيعة وضعت لصاحبها أحاديث في مقابلة هذه الأحاديث نحو (لو كنت متخذا خليلا) فإنهم وضعوه في مقابله حديث الإخاء ... فلما رأت الشيعة ما قد وضعت البكرية أو سعوا في وضع الأحاديث ... وأحاديث مكذوبة كثيرة تقتضي نفاق قوم من أكابر الصحابة والتابعين الأولين وكفرهم وعلى أدون الطبقات فيهم فقابلتهم البكرية بمطاعن كثيرة في علي وفي ولديه ونسبوه تارة إلى ضعف العقل وتارة إلى ضعف السياسة وتارة إلى حب الدنيا والحرص عليها ولقد كان الفريقان في غنية عما اكتسباه واجترحاه ولقد كان في فضائل علي عليه السلام الثابتة الصحيحة وفضائل أبى بكر المحققة المعلومة ما يغنى عن تكلف العصبية لهما فان العصبية لهما أخرجت الفريقين من ذكر الفضائل إلى ذكر الرذائل ومن تعديد المحاسن إلى تعديد المساوئ والمقابح",
+          "quoteTranslation": "Know that the root of the lies in the hadith on virtues came from the side of the Shia. For at the beginning they made up various hadith about their man. What drove them to it was the enmity with their opponents ... When the Bakriyya saw what the Shia had done, they made up hadith for their man to match these, such as \"If I were to take a close friend\". They made it up to match the hadith of the brotherhood ... When the Shia saw what the Bakriyya had made up, they went further in making up hadith ... and many lying hadith, which imply that a number of the greatest Companions and first Successors were hypocrites and unbelievers, or, at the lowest level, [sinners]. The Bakriyya matched them with many attacks on 'Ali and on his two sons. They ascribed to him now weakness of mind, now weakness in politics, now love of this world and greed for it. Both sides could have done without what they earned and committed. The established, sound virtues of 'Ali and the confirmed, known virtues of Abu Bakr were enough to make it needless to force party zeal for the two of them. For party zeal for the two of them took both sides away from telling virtues to telling vices, and from listing good points to listing bad and ugly ones."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**One of his examples is in al-Bukhari.** The words about the close friend, which Ibn Abi al-Hadid calls a Bakri invention, stand in the most trusted Sunni hadith book. There Muhammad speaks them shortly before his death:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "466",
+          "url": "https://shamela.ws/book/1681/789",
+          "quote": "إن أمن الناس علي في صحبته وماله أبو بكر، ولو كنت متخذا خليلا من أمتي، لاتخذت أبا بكر، ولكن أخوة الإسلام ومودته، لا يبقين في المسجد باب إلا سد، إلا باب أبي بكر",
+          "quoteTranslation": "The one who has been most generous to me with his company and his wealth is Abu Bakr. If I were to take a close friend from my community, I would take Abu Bakr. But there is the brotherhood of Islam and its affection. Let no door remain in the mosque that is not closed, except the door of Abu Bakr."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Abi al-Hadid also says that the story of the closed doors was first told of 'Ali and was then turned round. So his list of forgeries and al-Bukhari's book of sound hadith do not fit together here. People from different camps do not always agree on which report is the forged one."
+    },
+    {
+      "type": "text",
+      "markdown": "**Mu'awiya: for and against.** Mu'awiya fought 'Ali and founded the Umayyad dynasty. Ibn al-Jawzi collects forgeries on both sides. He also quotes two famous Sunni teachers, Ishaq ibn Rahawayh and Ahmad ibn Hanbal. The son who asks is Ahmad's:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "15",
+          "url": "https://shamela.ws/book/882/436",
+          "quote": "قد تعصب قوم ممن يدعي السنة فوضعوا في فضله أحاديث ليغضبوا الرافضة وتعصب قوم من الرافضة فوضعوا في ذمه أحاديث، وكلا الفريقين على الخطأ القبيح",
+          "quoteTranslation": "Some people who lay claim to the Sunna were carried away by party zeal and made up hadith on his merit, to anger the Rafida. And some of the Rafida were carried away by party zeal and made up hadith to blame him. Both sides are in ugly error."
+        },
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "24",
+          "url": "https://shamela.ws/book/882/445",
+          "quote": "سمعت إسحاق بن إبراهيم الحنظلي يقول: لا يصح عن النبي صلى الله عليه وسلم في فضل معاوية بن أبى سفيان شئ ... سألت أبي فقلت ما تقول في علي ومعاوية؟ فأطرق ثم قال إيش أقول فيهما إن عليا عليه السلام كان كثير الأعداء ففتش أعداؤه له عيبا فلم يجدوا، فجاءوا إلى رجل قد حاربه وقاتله فأطروه كيادا منهم له",
+          "quoteTranslation": "I heard Ishaq ibn Ibrahim al-Hanzali [Ibn Rahawayh] say: \"Nothing sound comes from the Prophet on the merit of Mu'awiya ibn Abi Sufyan.\" ... ['Abd Allah ibn Ahmad ibn Hanbal:] I asked my father: \"What do you say about 'Ali and Mu'awiya?\" He looked down, then said: \"What shall I say about the two of them? 'Ali had many enemies. His enemies searched for a fault in him and found none. So they came to a man who had made war on him and fought him, and praised him to the skies, as a plot of theirs against him.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Did a ruler order forgeries?** Ibn Abi al-Hadid quotes a heavier charge from al-Mada'ini, an early writer of history. According to him Mu'awiya, as caliph, sent letters to his governors. Between the two letters, the account says, 'Ali was cursed from the pulpits, and his followers in Kufa were killed, maimed and driven out. Those who told of the merits of the caliph 'Uthman were paid. Abu Turab is a nickname of 'Ali:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-nahj-al-balagha-ibn-abi-al-hadid",
+          "volume": "11",
+          "page": "44–45",
+          "quote": "وروى أبو الحسن علي بن محمد بن أبي سيف المدايني في كتاب (الاحداث) قال: كتب معاوية نسخة واحدة إلى عماله بعد عام الجماعة أن برئت الذمة ممن روى شيئا من فضل أبى تراب وأهل بيته ... فإذا جاءكم كتابي هذا فادعوا الناس إلى الرواية في فضائل الصحابة والخلفاء الأولين ولا تتركوا خبرا يرويه أحد من المسلمين في أبى تراب الا وتأتوني بمناقض له في الصحابة ... فقرئت كتبه على الناس فرويت اخبار كثيرة في مناقب الصحابة مفتعلة لا حقيقة لها",
+          "quoteTranslation": "Abu al-Hasan 'Ali ibn Muhammad ibn Abi Sayf al-Mada'ini transmitted in the *Book of Events*: Mu'awiya wrote one and the same letter to his governors after the year of unity: \"No protection for anyone who transmits anything about the merit of Abu Turab and the people of his house.\" ... [A later letter:] \"When this letter of mine reaches you, call the people to transmit about the merits of the Companions and the first caliphs. Leave no report that any Muslim transmits about Abu Turab without bringing me one that contradicts it, about the Companions.\" ... His letters were read out to the people, and many reports on the virtues of the Companions were transmitted, made up, with no truth in them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Abi al-Hadid names al-Mada'ini's book, but no chain that leads back to the letters. The hadith critics in this lesson ask for one. He finds support in another historian, Niftawayh. He adds that this does not mean that 'Ali disliked it when the Companions and the caliphs before him were praised:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-nahj-al-balagha-ibn-abi-al-hadid",
+          "volume": "11",
+          "page": "46–47",
+          "quote": "وقد روى ابن عرفة المعروف بنفطويه وهو من أكابر المحدثين واعلامهم - في تاريخه ما يناسب هذا الخبر وقال إن أكثر الأحاديث الموضوعة في فضائل الصحابة افتعلت في أيام بنى أمية تقربا إليهم بما يظنون أنهم يرغمون به أنوف بني هاشم. قلت ولا يلزم من هذا أن يكون علي عليه السلام يسوءه أن يذكر الصحابة والمتقدمون عليه بالخير والفضل الا أن معاوية وبنى أمية كانوا يبنون الامر من هذا على ما يظنونه في علي عليه السلام من أنه عدو من تقدم عليه ولم يكن الامر في الحقيقة كما يظنونه ولكنه كان يرى أنه أفضل منهم وانهم استأثروا عليه بالخلافة من غير تفسيق منه لهم ولا براءة منهم",
+          "quoteTranslation": "Ibn 'Arafa, known as Niftawayh, one of the great and eminent hadith scholars, transmitted in his history what fits this report. He said: \"Most of the invented hadith on the virtues of the Companions were made up in the days of the Umayyads, to win their favour with what people thought would rub the noses of the Banu Hashim ['Ali's clan] in the dust.\" [Ibn Abi al-Hadid:] I say: It does not follow from this that it troubled 'Ali, peace be upon him, when the Companions and those who came before him were spoken of with praise and merit. But Mu'awiya and the Umayyads built the matter on what they supposed about 'Ali, peace be upon him: that he was an enemy of those who came before him. In truth it was not as they supposed. Rather, he held that he was better than they were and that they had kept the caliphate for themselves to his exclusion, without calling them sinners and without disowning them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**School against school.** The founders of the law schools were drawn in as well. Muhammad ibn Idris is the full name of al-Shafi'i, and the lamp is Abu Hanifa. Two men are suspected, Ma'mun ibn Ahmad from Herat and al-Juwaybari, from whom he says he heard it. In the end Ibn al-Jawzi settles on Ma'mun, who was asked about al-Shafi'i's followers in his region, and answered with this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "48",
+          "url": "https://shamela.ws/book/882/469",
+          "quote": "يكون في أمتي رجل يقال له محمد بن إدريس أضر على أمتي من إبليس، ويكون في أمتي رجل يقال له أبو حنيفة هو سراج أمتي هو سراج أمتي. هذا حديث موضوع لعن الله واضعه، وهذه اللعنة لا تفوت أحد الرجلين وهما مأمون والجويباري وكلاهما لا دين له ولا خير فيه كانا يضعان الحديث ... فقال قيل لمأمون بن أحمد: ألا ترى إلى الشافعي وإلى من تبع له بخراسان فقال حدثنا أحمد بن عبد الله فذكر الحديث، فبان بهذا أن الواضع له مأمون الذي ليس بمأمون",
+          "quoteTranslation": "\"There will be in my community a man called Muhammad ibn Idris, more harmful to my community than Satan. And there will be in my community a man called Abu Hanifa. He is the lamp of my community, he is the lamp of my community.\" [Ibn al-Jawzi:] This is an invented hadith. May God curse the one who made it up. This curse does not miss one of the two men, Ma'mun and al-Juwaybari. Both have no religion and there is no good in them. The two used to make up hadith ... [Al-Hakim] said: Ma'mun ibn Ahmad was asked: \"Do you not see al-Shafi'i and those who follow him in Khurasan?\" He said: \"Ahmad ibn 'Abd Allah [al-Juwaybari] narrated to us\", and he mentioned the hadith. So it became clear that the one who made it up was Ma'mun [\"the trusted one\"], who is not to be trusted."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**For the home town.** Other reports praise cities. One promises a golden pillar in paradise, with seventy thousand gates, for forty days of guard duty in Qazwin, a town in Persia. It stands in the *Sunan* of Ibn Majah, one of the six main Sunni collections. Ibn Majah came from Qazwin. Ibn al-Jawzi blames a narrator for the invention, and the collector for his silence:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "2",
+          "page": "56",
+          "url": "https://shamela.ws/book/882/477",
+          "quote": "والعجب من ابن ماجة مع علمه كيف استحل أن يذكر هذا من كتاب السنن ولا نتكلم عليه، أتراه ما سمع في الصحيحين عن رسول الله صلى الله عليه وسلم أنه قال: من روى عنى حديثا يرى أنه كذبا فهو أحد الكذابين، أما علم أن العوام يقولون لولا أن هذا صحيح ما ذكره مثل ذلك العالم فيعملون بمقتضاه، ولكن غلب الهواء بالعصبية للبلد والوطن",
+          "quoteTranslation": "I am amazed at Ibn Majah. How could he, with his knowledge, think it lawful to mention this in the book of the *Sunan* and say nothing about it? Had he not heard what is in the two *Sahihs* from the Messenger of God, who said: \"Whoever narrates a hadith from me which he sees to be a lie is one of the liars\"? Did he not know that the common people say, \"If this were not sound, a scholar like that would not have mentioned it\", and act by it? But passion won, through partisanship for the town and the homeland."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kind three: the pious.** Some inventors meant well. They wanted people to pray more and sin less. The lesson on sura Ya-Sin tells of such men and their long lists of rewards. Ibn al-Jawzi says what he thinks of the idea. Ibn al-Salah (d. 643 AH), whose handbook shaped Sunni hadith study, calls such people the most harmful of all inventors:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "39",
+          "url": "https://shamela.ws/book/882/36",
+          "quote": "قوم وضعوا الاحاديث في الترغيب والترهيب ليحئوا الناس بزعمهم على الخير ويزجروهم عن الشرو هذا تعاط على الشريعة ومضمون فعلهم أن الشريعة ناقصة تحتاج إلى تتمة فقد أتممناها",
+          "quoteTranslation": "People who made up hadith to encourage and to frighten, in order to urge people to good, as they claimed, and hold them back from evil. This is a trespass against the revealed law. What their deed implies is: \"The law is incomplete and needs something to complete it, and now we have completed it.\""
+        },
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "99",
+          "url": "https://shamela.ws/book/22870/96",
+          "quote": "والواضعون للحديث أصناف، وأعظمهم ضررا قوم من المنسوبين إلى الزهد، وضعوا الحديث احتسابا فيما زعموا، فتقبل الناس موضوعاتهم ثقة منهم بهم وركونا إليهم",
+          "quoteTranslation": "Those who invent hadith are of several kinds. The most harmful of them are some who are counted among the ascetics. They invented hadith hoping for God's reward, as they claimed. People then accepted their inventions, because they trusted and relied on them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A word about good people.** Yahya ibn Sa'id al-Qattan (d. 198 AH) was a leading critic in Basra. His son heard this sentence from him. Muslim, who quotes it, adds his own explanation:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sahih-muslim",
+          "volume": "1",
+          "page": "17",
+          "url": "https://shamela.ws/book/1727/31",
+          "quote": "لم تر أهل الخير في شئ، أكذب منهم في الحديث. قال مسلم: يقول: يجري الكذب على لسانهم ولا يتعمدون الكذب",
+          "quoteTranslation": "\"You will not see the people of goodness lie about anything more than about hadith.\" Muslim said: He says that the lie runs on their tongue, and they do not lie on purpose."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Storytellers.** Popular preachers told stories in the mosques and collected money. Ibn al-Jawzi, a preacher himself, says that most of the trouble comes from them. This case is from his own days. *'Ashura'* is the tenth day of the first month:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "44",
+          "url": "https://shamela.ws/book/882/41",
+          "quote": "أحدهما القصاص ومعظم البلاء منهم يجرى، لأنهم يزيدون أحاديث تثقف وترقق والصحاح يقل فيها هذا ... ولقد حكى لي فقيهان ثقتان عن بعض قصاص زماننا وكلن يظهر النسك والتخشع أنه حكى لهما قال: قلت يوم عاشوراء قال رسول الله صلى الله عليه وسلم: من فعل اليوم كذا فله كذا، ومن فعل كذا فله كذا إلى آخر المجلس فقالا له: ومن أين حفظت هذه الأحاديث، فقال: والله ما حفظتها، ولا أعرفها بل في وقتي قلتها",
+          "quoteTranslation": "One of the two [groups of the seventh kind] is the storytellers. Most of the affliction comes from them, because they add hadith that polish and soften, and in the sound ones there is little of this ... Two trustworthy jurists told me about a storyteller of our time, who made a show of devotion and humility. He told them: \"On the day of 'Ashura' I said: The Messenger of God said: 'Whoever does such and such today gets such and such, and whoever does such and such gets such and such', to the end of the session.\" They said to him: \"And from where did you learn these hadith?\" He said: \"By God, I did not learn them and I do not know them. I said them on the spot.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**A favourite story, and a doubt.** A preacher in Baghdad is said to have quoted a made-up hadith from Ahmad ibn Hanbal and Yahya ibn Ma'in, two famous critics, while both were sitting in front of him. When they confront him, he answers that he knows seventeen other men with their names. Ibn al-Jawzi tells the story without any objection. But the chain runs through one Ibrahim ibn 'Abd al-Wahid al-Bakri. Al-Dhahabi does not know this man and fears that he made the story up. If he is right, a favourite tale about forgers is itself forged.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "11",
+          "page": "86",
+          "url": "https://shamela.ws/book/10906/7025",
+          "quote": "هذه حكاية عجيبة، وراويها البكري لا أعرفه، فأخاف أن يكون وضعها",
+          "quoteTranslation": "[Al-Dhahabi, after telling the story:] This is a strange story. Its narrator al-Bakri I do not know, so I fear that he made it up."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kind five: for gain or revenge.** Some wanted favour from a ruler, others wanted to hit an enemy. The caliph al-Mahdi loved pigeons. The hadith that Ghiyath begins with allows prizes for shooting, camel races and horse races. He adds a wing:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "42",
+          "url": "https://shamela.ws/book/882/39",
+          "quote": "كغياث بن إبراهيم فإنه حين أدخل على المهدى وكان المهدى يحب الحمام إذا قدامه حمام فقيل له حدث أمير المؤمنين فقال حدثنا فلان عن فلان أن النبي صلى الله عليه وسلم قال: لاسبق إلا في نصل أو خف أو حافر أو جناح ... فأمر له المهدى ببدرة، فلما قام قال ... كذاب على رسول الله صلى الله عليه وسلم قال المهدى أنا حملته على ذلك. ثم أمر بذبح الحمام ورفض ما كان فيه ... عن سعد بن طريف أنه رأى ابنه يبكى، فقال: مالك، فقال: ضربني المعلم، فقال: أنا والله لأخزينهم، حدثني عكرمة عن ابن عباس عن رسول الله صلى الله عليه وسلم قال: معلمو صبيانكم شراركم",
+          "quoteTranslation": "Such as Ghiyath ibn Ibrahim. When he was brought in to al-Mahdi, who loved pigeons, there were pigeons in front of him. He was told: \"Narrate a hadith to the Commander of the Faithful.\" He said: \"So-and-so narrated to us from so-and-so that the Prophet said: 'No prize except for an arrow, a camel, a horse or a wing.'\" ... Al-Mahdi ordered a purse of money for him. When he stood up, [al-Mahdi] said: ... \"a liar about the Messenger of God.\" Al-Mahdi said: \"I drove him to it.\" Then he ordered the pigeons to be slaughtered and gave up what he had been doing ... [Another case:] From Sa'd ibn Tarif: he saw his son crying and said: \"What is the matter?\" He said: \"The teacher beat me.\" He said: \"By God, I will put them to shame! 'Ikrima narrated to me from Ibn 'Abbas, from the Messenger of God, who said: 'The teachers of your boys are the worst of you.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Twelvers on forgers in their own ranks.** Twelver Shia follow the reports of the Prophet and of twelve imams from his family. Their early book on transmitters, by al-Kashshi, which survives in a selection by al-Tusi (d. 460 AH), tells how false reports got into the notebooks of the imams' pupils. The first speaker is Ja'far al-Sadiq, the sixth imam. His father is Muhammad al-Baqir, the fifth. In the second report a pupil named Yunus has collected such notebooks in Iraq:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ikhtiyar-marifat-al-rijal",
+          "volume": "2",
+          "page": "491",
+          "quote": "كان المغيرة بن سعيد يتعمد الكذب على أبي، ويأخذ كتب أصحابه وكان أصحابه المستترون بأصحاب أبي يأخذون الكتب من أصحاب أبي فيدفعونها إلى المغيرة، فكان يدس فيها الكفر والزندقة، ويسندها إلى أبي ثم يدفعها إلى أصحابه ويامرهم ان يبثوها في الشيعة، فكلما كان في كتب أصحاب أبي من الغلو فذاك ما دسه المغيرة ابن سعيد في كتبهم",
+          "quoteTranslation": "[Ja'far al-Sadiq:] Al-Mughira ibn Sa'id used to lie about my father on purpose. He took the books of his companions. For his own companions were hidden among my father's companions. They would take the books from my father's companions and hand them to al-Mughira. He would slip unbelief and heresy into them and trace it back to my father. Then he would give them to his companions and order them to spread them among the Shia. So whatever extremism there is in the books of my father's companions is what al-Mughira ibn Sa'id slipped into their books."
+        },
+        {
+          "kind": "book",
+          "book": "ikhtiyar-marifat-al-rijal",
+          "volume": "2",
+          "page": "489–490",
+          "quote": "فعرضتها من بعد على أبي الحسن الرضا عليه السلام فأنكر منها أحاديث كثيرة أن يكون من أحاديث أبي عبد الله عليه السلام. وقال لي: ان أبا الخطاب كذب على أبي عبد الله عليه السلام لعن الله أبا الخطاب، وكذلك أصحاب أبي الخطاب يدسون هذه الا حديث إلى يومنا هذا في كتب أصحاب أبي عبد الله عليه السلام، فلا تقبلوا علينا خلاف القرآن فانا ان تحدثنا حدثنا بموافقة القرآن وموافقة السنة",
+          "quoteTranslation": "[Yunus ibn 'Abd al-Rahman:] Later I laid them before Abu al-Hasan al-Rida [the eighth imam]. He denied that many hadith in them were hadith of Abu 'Abd Allah. He said to me: Abu al-Khattab lied about Abu 'Abd Allah [Ja'far al-Sadiq]. May God curse Abu al-Khattab! And in the same way the companions of Abu al-Khattab slip these hadith, to this day, into the books of the companions of Abu 'Abd Allah. So do not accept about us what goes against the Quran. For when we speak, we speak in agreement with the Quran and in agreement with the Sunna."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "*Extremism* means here that someone gives the imams divine powers. Sunni critics knew the same man: Ibn al-Jawzi, too, names al-Mughira ibn Sa'id among the great liars.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mawduat",
+          "volume": "1",
+          "page": "47",
+          "url": "https://shamela.ws/book/882/44",
+          "quote": "وكان من كبار الكذابين وهب بن وهب القاضي ... والمغيرة بن سعيد الكوفي",
+          "quoteTranslation": "Among the great liars were Wahb ibn Wahb the judge ... and al-Mughira ibn Sa'id of Kufa ..."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How were they caught?** The lessons on grading and on the text of hadith show the signs, such as clumsy wording or impossible content. Dates were another tool. Sufyan al-Thawri (d. 161 AH) was a famous scholar of Kufa. The first story shows how it worked in practice, when a man named 'Umar ibn Musa came to teach in Homs:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kifaya-khatib",
+          "page": "119",
+          "url": "https://shamela.ws/book/13055/371",
+          "quote": "قلت له: في أي سنة لقيته؟ قال: لقيته سنة ثمان ومائة , قلت: فأين لقيته؟ قال: لقيته في غزاة أرمينية , قال: فقلت له: اتق الله يا شيخ، ولا تكذب، مات خالد بن معدان في سنة أربع ومائة، وأنت تزعم أنك لقيته بعد موته بأربع سنين، وأزيدك أخرى إنه لم يغز أرمينية قط، كان يغزو الروم",
+          "quoteTranslation": "['Ufayr ibn Ma'dan:] I said to him: \"In what year did you meet him [Khalid ibn Ma'dan]?\" He said: \"I met him in the year 108.\" I said: \"And where did you meet him?\" He said: \"I met him on the campaign in Armenia.\" I said to him: \"Fear God, shaykh, and do not lie! Khalid ibn Ma'dan died in the year 104, and you claim that you met him four years after his death. And I will tell you one thing more: he never went on campaign to Armenia. He used to fight the Byzantines.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-kifaya-khatib",
+          "page": "119",
+          "url": "https://shamela.ws/book/13055/372",
+          "quote": "لما استعمل الرواة الكذب استعملنا لهم التاريخ",
+          "quoteTranslation": "[Sufyan al-Thawri:] When the narrators used lies, we used dates against them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Famous, but without a chain: \"Love of the homeland is part of faith.\"** This one hangs on walls and appears in speeches. Al-Sakhawi (d. 902 AH), a pupil of Ibn Hajar, looked for a source. Later al-'Ajluni (d. 1162 AH) collected the verdicts, including one from the critic al-Saghani. The objection that he credits to al-Qari comes, in al-Qari's own book, from a scholar called al-Manufi. Al-Qari then weighs both sides:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-asrar-al-marfua",
+          "page": "180",
+          "url": "https://shamela.ws/book/6056/180",
+          "quote": "وقال المنوفي ما ادعاه من صحة معناه عجيب إذ لا ملازمة بين حب الوطن وبين الإيمان",
+          "quoteTranslation": "Al-Manufi said: What he [al-Sakhawi] claimed, that its meaning is sound, is strange, for love of the homeland and faith do not go necessarily together."
+        },
+        {
+          "kind": "book",
+          "book": "al-maqasid-al-hasana",
+          "page": "297",
+          "url": "https://shamela.ws/book/23177/270",
+          "quote": "حب الوطن من الإيمان، لم أقف عليه، ومعناه صحيح",
+          "quoteTranslation": "\"Love of the homeland is part of faith\": I have not come upon it, and its meaning is sound."
+        },
+        {
+          "kind": "book",
+          "book": "kashf-al-khafa",
+          "volume": "1",
+          "page": "398–399",
+          "url": "https://shamela.ws/book/9576/415",
+          "quote": "حب الوطن من الإيمان. قال الصغاني: موضوع، وقال في المقاصد: لم أقف عليه، ومعناه صحيح، ورد القاري قوله ومعناه صحيح بأنه عجيب، قال: إذ لا تلازم بين حب الوطن وبين الإيمان، قال: ورد أيضا بقوله تعالى: {ولو أنا كتبنا عليهم} الآية2, فإنها دلت على حبهم وطنهم، مع عدم تلبسهم بالإيمان؛ إذ ضمير عليهم للمنافقين، لكن انتصر له بعضهم بأنه ليس ... في كلامه أنه لا يحب الوطن إلا مؤمن، وإنما فيه أن حب الوطن لا ينافي الإيمان ... الأظهر في معنى الحديث إن صح مبناه أن يحمل على أن المراد بالوطن الجنة ... ثم التحقيق أنه لا يلزم من كون الشيء علامة له اختصاصه به مطلقا، بل يكفي غالبا",
+          "quoteTranslation": "\"Love of the homeland is part of faith.\" Al-Saghani said: \"Invented.\" In the *Maqasid* he [al-Sakhawi] said: \"I have not come upon it, and its meaning is sound.\" Al-Qari rejected his words \"its meaning is sound\" as strange. He said: \"For love of the homeland and faith do not go necessarily together.\" He said: \"It is also refuted by the word of God Most High: 'Had We prescribed for them' [4:66]. For it shows that they loved their homeland although they had not taken on faith, since 'them' refers to the hypocrites.\" But someone came to his defence: his words do not say that only a believer loves the homeland. They only say that love of the homeland does not contradict faith ... [Al-Qari:] The most apparent meaning of the hadith, if its wording is sound, is that the homeland means Paradise ... And the exact truth is that when a thing is a sign of [faith], it need not belong to it alone in every case. It is enough that it mostly does."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The defenders speak for the meaning. None of the scholars in this passage offers a chain."
+    },
+    {
+      "type": "text",
+      "markdown": "**\"Seek knowledge, even in China.\"** This saying does have chains. Ibn Hibban (d. 354 AH) and Ibn al-Jawzi rejected it completely, others called it weak. The lesson on checking a chain works through the case. Al-'Ajluni adds two milder voices:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "kashf-al-khafa",
+          "volume": "1",
+          "page": "156",
+          "url": "https://shamela.ws/book/9576/164",
+          "quote": "وهو ضعيف، بل قال ابن حبان: باطل، وذكره ابن الجوزي في الموضوعات، ونوزع بقول الحافظ المزي: له طرق ربما يصل بمجموعها إلى الحسن، ويقول الذهبي في تلخيص الواهيات: روي من عدة طرق واهية وبعضها صالح",
+          "quoteTranslation": "It is weak. Ibn Hibban even said: \"False.\" Ibn al-Jawzi mentioned it among the invented reports. This was disputed with the words of the hadith master al-Mizzi: \"It has several ways, which together may reach the level of 'fair'\", and with the words of al-Dhahabi in his *Summary of the Feeble Reports*: \"It is narrated by several feeble ways, and some of them are acceptable.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Did Ibn al-Jawzi call too many hadith invented?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn al-Salah (d. 643 AH)"
+            }
+          ],
+          "position": "Yes. Many of the reports in his two volumes should only have been called weak.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddimat-ibn-al-salah",
+              "page": "99",
+              "url": "https://shamela.ws/book/22870/96",
+              "quote": "ولقد أكثر الذي جمع في هذا العصر (الموضوعات) في نحو مجلدين، فأودع فيها كثيرا مما لا دليل على وضعه، إنما حقه أن يذكر في مطلق الأحاديث الضعيفة",
+              "quoteTranslation": "The man who in this age collected the *Invented Reports*, in about two volumes, went too far. He put into them much for which there is no proof that it was invented. It should only have been mentioned among the weak hadith in general."
+            }
+          ],
+          "reasoning": "He finds no proof that these reports were made up."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Hajar al-'Asqalani (d. 852 AH)"
+            }
+          ],
+          "position": "In part. Most of the book is indeed invented, but many weak reports and a very few fair or sound ones have slipped in.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-nukat-ibn-hajar",
+              "volume": "2",
+              "page": "848–850",
+              "url": "https://shamela.ws/book/8316/822",
+              "quote": "فذكر في كتابه الحديث المنكر والضعيف ... يحتمل في الترغيب والترهيب وقليل من الأحاديث الحسان ... وكحديث قراءة أية الكرسي دبر الصلاة، فإنه صحيح ... وليس في كتاب ابن الجوزي من هذا الضرب سوى أحاديث قليلة جدا ... وأما من مطلق الضعف فيفه كثير من الأحاديث. نعم أكثر الكتاب موضوع",
+              "quoteTranslation": "So he mentioned in his book rejected and weak hadith ... which can be tolerated for encouraging and frightening, and a few fair hadith ... And such as the hadith on reciting the Throne Verse after the prayer, for it is sound ... Of this sort there are only very few hadith in Ibn al-Jawzi's book ... As for the weak in general, there are many hadith of it in the book. Yes, most of the book is invented."
+            }
+          ],
+          "reasoning": "Ibn al-Jawzi sometimes relied on earlier critics whose verdict was meant for one route only. He did not know, or did not recall, that the text had also come by another route."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Suyuti (d. 911 AH)"
+            }
+          ],
+          "position": "Yes. So he wrote a book of his own that goes through the reports again and answers where he disagrees.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-laali-al-masnua",
+              "volume": "1",
+              "page": "9",
+              "url": "https://shamela.ws/book/6062/1",
+              "quote": "وقد جمع في ذلك الحافظ أبو الفرج ابن الجوزي كتابا فأكثر فيه من إخراج الضعيف الذي لم ينحط إلى رتبة الوضع بل ومن الحسن ومن الصحيح",
+              "quoteTranslation": "The hadith master Abu al-Faraj ibn al-Jawzi collected a book on this. In it he included much that is weak but has not sunk to the rank of the invented, and even some that is fair and some that is sound."
+            }
+          ],
+          "reasoning": "He appeals to earlier masters, among them Ibn al-Salah, who had already pointed this out."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Dhahabi sums up the difficulty in general terms, without naming Ibn al-Jawzi here:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muqiza",
+          "page": "38",
+          "url": "https://shamela.ws/book/8195/17",
+          "quote": "كثير من الأحاديث التي وسمت بالوضع لا دليل على وضعها، كما أن كثيرا من الموضوعات لا نرتاب في كونها موضوعة",
+          "quoteTranslation": "Many of the hadith that have been branded as invented have no proof of being invented, just as there are many invented ones of which we have no doubt that they are invented."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** According to the critics, people invented hadith to harm the religion, to help a party, a school or a town, to make others pious, or for money and revenge. Sunnis, Twelvers and a Mu'tazili all describe forgers, sometimes in their own ranks. They do not always agree on which reports were forged. And weak is not the same as invented, as Ibn al-Salah and al-Suyuti insist."
+    }
+  ],
+  "terms": [
+    "mawdu",
+    "zindiq",
+    "khawarij"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "That Ibn al-Jawzi tells the story of the Baghdad preacher without any objection was read in al-Mawdu'at 1:46 and is given without its own quote.",
+      "The short descriptions of persons and groups (al-Mukhtar, the Murji'a, the Khawarij, Mu'awiya, Ibn Majah's origin in Qazwin), their death dates, and the meaning given for extremism, that Ibn Abi al-Hadid revered 'Ali and accepted Abu Bakr as caliph, that Ibn al-Jawzi's collection is the best known, and the remark that the homeland saying is popular on walls and in speeches are general statements without their own quote.",
+      "Ibn Abi al-Hadid and al-Kashshi were read in the OpenITI copies only.",
+      "The print of al-Mawdu'at is faulty in places. The words of al-Mahdi about the neck of Ghiyath are garbled there and were left out with an ellipsis; the names Ibn Abi al-'Awja' and al-Talakani are given in their usual form.",
+      "In the passage of Ibn Abi al-Hadid on the Shia and the Bakriyya a word is missing in the copy read, after \"at the lowest level\". The lesson fills the gap with \"sinners\" in square brackets. This has not been compared with another edition."
+    ]
+  }
+}
