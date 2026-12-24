@@ -25,7 +25,6 @@
              forgetOpeningIcon). -->
         <activity
             android:name=".AppActivity"
-            android:relinquishTaskIdentity="true"
             android:exported="true"
             android:launchMode="singleTop"
             android:taskAffinity=""
