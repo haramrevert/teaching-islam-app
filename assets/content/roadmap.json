@@ -26,10 +26,15 @@
       "summary": "Muhammad in Mecca and Medina, the first caliphs and the first civil war: the events that every later split goes back to.",
       "optionalFor": ["basics", "advanced"],
       "steps": [
+        { "lesson": "history.arabia.1" },
         { "lesson": "sira.mecca.1" },
+        { "lesson": "sira.mecca.2" },
         { "lesson": "sira.medina.1" },
+        { "lesson": "sira.medina.2" },
+        { "lesson": "sira.medina.3" },
         { "lesson": "history.rashidun.1" },
-        { "lesson": "history.fitna.1" }
+        { "lesson": "history.fitna.1" },
+        { "lesson": "history.fitna.2" }
       ]
     },
     {
@@ -74,6 +79,7 @@
         { "lesson": "quran.structure.2" },
         { "lesson": "arabic.roots.1" },
         { "lesson": "quran.themes.1" },
+        { "lesson": "quran.prophets.1" },
         { "lesson": "quran.translations.1" },
         { "lesson": "hadith-collections.basics.1" },
         { "lesson": "hadith-collections.sunni.1", "when": { "family": "sunni" } },
@@ -143,12 +149,18 @@
       "summary": "Purity, prayer, fasting, zakat and hajj, as your school rules on them.",
       "steps": [
         { "lesson": "fiqh.purity.1" },
+        { "lesson": "fiqh.purity.2" },
+        { "lesson": "fiqh.purity.3" },
         { "lesson": "fiqh.prayer.1" },
         { "lesson": "fiqh.prayer.3" },
         { "lesson": "fiqh.prayer.2" },
+        { "lesson": "fiqh.prayer.4" },
         { "lesson": "fiqh.dress.1" },
         { "lesson": "fiqh.fasting.1" },
+        { "lesson": "fiqh.fasting.2" },
+        { "lesson": "fiqh.fasting.3" },
         { "lesson": "fiqh.zakat.1" },
+        { "lesson": "fiqh.zakat.2" },
         { "lesson": "fiqh.hajj.1" }
       ]
     },
@@ -165,7 +177,8 @@
         { "lesson": "aqeedah.prophethood.1" },
         { "lesson": "aqeedah.imamate.1", "when": { "family": "shia" } },
         { "lesson": "aqeedah.religions.1" },
-        { "lesson": "sects.heresiography.1" }
+        { "lesson": "sects.heresiography.1" },
+        { "lesson": "library.creed-books.1" }
       ]
     },
     {
@@ -176,10 +189,14 @@
         { "lesson": "hadith-sciences.isnad.1" },
         { "lesson": "hadith-sciences.transmission.1" },
         { "lesson": "hadith-sciences.grading.1" },
+        { "lesson": "hadith-sciences.grading.2" },
+        { "lesson": "hadith-sciences.grading.3" },
         { "lesson": "hadith-sciences.rijal.1" },
         { "lesson": "hadith-sciences.criteria.1" },
         { "lesson": "hadith-sciences.conflict.1" },
         { "lesson": "hadith-sciences.tracing.1" },
+        { "lesson": "library.hadith-scholars.1" },
+        { "lesson": "hadith-sciences.quran-only.1" },
         { "lesson": "hadith-collections.genres.1", "when": { "family": "sunni" } },
         { "lesson": "sira.sources.1" },
         { "lesson": "library.historians.1" },
@@ -196,6 +213,9 @@
         { "lesson": "quranic-sciences.naskh.1" },
         { "lesson": "tafsir.types.1" },
         { "lesson": "tafsir.types.2" },
+        { "lesson": "library.commentators.1" },
+        { "lesson": "library.commentators.2" },
+        { "lesson": "quranic-sciences.ijaz.1" },
         { "lesson": "arabic.reading.1" },
         { "lesson": "tafsir.comparing.1" },
         { "lesson": "tafsir.comparing.2" }
@@ -207,10 +227,13 @@
       "summary": "Trade, food, family, crime, war, non-Muslims, apostasy and government, in the order the classical manuals use, then the methods behind them.",
       "steps": [
         { "lesson": "usul-al-fiqh.sources.2" },
+        { "lesson": "library.law-books.1" },
         { "lesson": "fiqh.trade.1" },
         { "lesson": "fiqh.food.1" },
         { "lesson": "fiqh.family.1" },
+        { "lesson": "tafsir.comparing.3" },
         { "lesson": "fiqh.crime.1" },
+        { "lesson": "fiqh.crime.2" },
         { "lesson": "fiqh.jihad.1" },
         { "lesson": "fiqh.non-muslims.1" },
         { "lesson": "fiqh.apostasy.1" },
@@ -243,6 +266,7 @@
         { "lesson": "history.women.1" },
         { "lesson": "history.women.2" },
         { "lesson": "history.empires.2" },
+        { "lesson": "history.empires.3" },
         { "lesson": "aqeedah.quran-created.1" },
         { "lesson": "history.modern.1" },
         { "lesson": "sects.modern.1" }

@@ -1,0 +1,239 @@
+{
+  "lesson": "hadith-collections.genres.1",
+  "questions": [
+    {
+      "id": "two-plans",
+      "prompt": "Which two basic plans for a hadith book does al-Khatib al-Baghdadi name?",
+      "options": [
+        "By rulings, in the manner of law",
+        "By the length of the chain",
+        "By Companion",
+        "By the city where the author lived"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "The first gives the sunan, the second the musnad.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "تخريجها على الأحكام"
+      }
+    },
+    {
+      "id": "intentions-place",
+      "prompt": "Under which subject does Abu Dawud place the hadith \"actions are by intentions\"?",
+      "options": [
+        "Pilgrimage",
+        "Fasting",
+        "Divorce",
+        "Trade"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "It stands in a chapter on what is meant as divorce, and intentions. In Ahmad's Musnad its neighbour is a hadith on the pilgrimage, because that book is arranged by Companion.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "فيما عني به الطلاق"
+      }
+    },
+    {
+      "id": "musnad-order",
+      "prompt": "How is a musnad such as Ahmad's arranged?",
+      "options": [
+        "By the Companion who passed each hadith on",
+        "By the length of the hadith, shortest first",
+        "By legal topic",
+        "By how sound the hadith are, best first"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Kattani: a musnad sets the hadith of each Companion apart, whether they are sound, fair or weak.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "حديث كل صحابي على حدة"
+      }
+    },
+    {
+      "id": "why-lower",
+      "prompt": "Why does Ibn al-Salah rank the musnads below the five books?",
+      "options": [
+        "They were written after the five books",
+        "Their authors were little known among hadith scholars",
+        "They give the sayings of Companions without any chain at all",
+        "Their authors included a Companion's hadith whether usable as proof or not"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says that the custom in a musnad is to present whatever the author narrated from each Companion, without limiting it to hadith that can be used as proof. He calls the authors great.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "غير متقيدين"
+      }
+    },
+    {
+      "id": "iraqi-musnad",
+      "prompt": "What does al-'Iraqi say about the Musnad of Ahmad?",
+      "options": [
+        "It is arranged by chapters of law",
+        "It contains weak hadith and some fabricated ones",
+        "Everything in it is a proof",
+        "It contains weak hadith but no fabricated ones"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that weak hadith in it are an established fact, and that he gathered the fabricated ones in a booklet.",
+      "ref": {
+        "block": 10,
+        "position": 0,
+        "source": 0,
+        "find": "أحاديث موضوعة"
+      }
+    },
+    {
+      "id": "jami",
+      "prompt": "Which kind covers belief, law, manners, history and more?",
+      "options": [
+        "Mu'jam",
+        "Juz'",
+        "Jami'",
+        "Sunan"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "A jami' holds hadith of all the needed kinds. A sunan follows the chapters of law, a mu'jam a list of names, and a juz' one narrator or one subject.",
+      "ref": {
+        "block": 13,
+        "source": 0,
+        "find": "والجامع عندهم"
+      }
+    },
+    {
+      "id": "hakim",
+      "prompt": "What was al-Hakim trying to collect in his Mustadrak?",
+      "options": [
+        "Hadith with narrators like those al-Bukhari and Muslim relied on",
+        "Forty hadith for beginners",
+        "Fabricated hadith, gathered as a warning to students",
+        "Only sayings of the Companions"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that neither of them claimed to have every sound hadith, and asks God's help in presenting hadith whose narrators are of the kind they used as proof.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "قد احتج بمثلها الشيخان"
+      }
+    },
+    {
+      "id": "mustadrak-half",
+      "prompt": "Al-Dhahabi estimated how much of al-Hakim's Mustadrak meets the standard of al-Bukhari and Muslim, or of one of them. How much?",
+      "options": [
+        "About a tenth",
+        "None of it",
+        "Nearly all of it",
+        "About half"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He put about half in that group. About a quarter has a sound chain but a flaw, and about a quarter is rejected and worthless.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "نحو نصف الكتاب"
+      }
+    },
+    {
+      "id": "muwatta-mix",
+      "prompt": "What does Malik's Muwatta' contain, according to Ibn Hajar?",
+      "options": [
+        "Legal opinions of the Successors",
+        "Sayings of Companions",
+        "Strong hadith of the Hijaz",
+        "The hadith of all lands in alphabetical order"
+      ],
+      "answers": [
+        2,
+        1,
+        0
+      ],
+      "multiple": true,
+      "explain": "Malik aimed at the strong hadith of the Hijaz and mixed it with the sayings of the Companions and the opinions of the Successors and those after them.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "ومزجه بأقوال الصحابة"
+      }
+    },
+    {
+      "id": "saghir",
+      "prompt": "What does al-Tabarani's small mu'jam list?",
+      "options": [
+        "Legal topics",
+        "His own teachers, with one hadith from each",
+        "The Companions, grouped by their tribes",
+        "Weak narrators"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He presents one hadith from each teacher he wrote from, with their names in alphabetical order.",
+      "ref": {
+        "block": 23,
+        "source": 1,
+        "find": "فوائد مشايخي"
+      }
+    },
+    {
+      "id": "nawawi-chains",
+      "prompt": "Why does al-Nawawi leave the chains out of his forty hadith?",
+      "options": [
+        "Because he did not know the chains",
+        "Because the hadith in it are weak",
+        "So that the hadith are easy to learn by heart",
+        "Because no book before his had given chains"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He says he leaves them out to make memorising easy and the benefit general. He also says that he holds himself to sound hadith.",
+      "ref": {
+        "block": 26,
+        "source": 0,
+        "find": "ليسهل حفظها"
+      }
+    },
+    {
+      "id": "darimi-name",
+      "prompt": "Al-Darimi's book is arranged by chapters. Why was it still called a Musnad, according to al-'Iraqi?",
+      "options": [
+        "Its hadith are given with their chains",
+        "It lists the Companions in alphabetical order",
+        "It contains one hadith from each of his teachers",
+        "It was copied from Ahmad's Musnad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The word musnad has a second sense here: given with a chain.",
+      "ref": {
+        "block": 28,
+        "source": 0,
+        "find": "لكون أحاديثه مسندة"
+      }
+    }
+  ]
+}
