@@ -324,7 +324,6 @@ class LessonDoneButton extends StatelessWidget {
       if (!context.mounted) return;
       if (game != null) {
         showXpEarned(context, game, game.xp - before.xp, before.level);
-        game.takeMoment();
       }
       // Tells the cards, if it was tapped there, to close the lesson as well.
       await Navigator.of(context).maybePop(true);

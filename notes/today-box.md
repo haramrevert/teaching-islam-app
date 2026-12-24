@@ -4,6 +4,8 @@
   sources. It replaces four separate cards.
 - What a lesson brings comes back from the next day on, not minutes after reading it.
 - Answering a question from an earlier lesson for the first time in the review now gives XP, as the XP table says.
+- Reaching the weekly goal by finishing a lesson is now said, with the sound the learner chose. Before, only the XP
+  was shown.
 
 ## Initiative
 ### A sitting that can be finished

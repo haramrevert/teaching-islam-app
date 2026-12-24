@@ -73,6 +73,23 @@ void main() {
     expect(find.text('10 XP'), findsOne);
   });
 
+  testWidgets('reaching the goal of the week by reading is mentioned', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tester.runAsync(() => app.game.setGoal(1));
+    await tapAndWait(tester, find.text('Continue with'));
+    await tester.scrollUntilVisible(
+      find.text('Mark as done'),
+      400,
+      scrollable: find.byType(Scrollable).first,
+      maxScrolls: 200,
+    );
+    await tapAndWait(tester, find.text('Mark as done'));
+    expect(find.text('+10 XP · You reached your goal for this week'), findsOne);
+    expect(app.game.takeMoment(), isNull);
+  });
+
   testWidgets('lessons done before the game layer existed count', (
     tester,
   ) async {
