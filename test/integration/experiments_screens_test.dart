@@ -44,6 +44,15 @@ void main() {
     await tapAndWait(tester, button);
   }
 
+  /// Taps [text] on the page, wherever it is in the list.
+  Future<void> tapInList(WidgetTester tester, String text) async {
+    final list = find.byType(Scrollable).first;
+    tester.state<ScrollableState>(list).position.jumpTo(0);
+    await tester.pump();
+    await tester.scrollUntilVisible(find.text(text), 200, scrollable: list);
+    await tapAndWait(tester, find.text(text));
+  }
+
   testWidgets('a tester tries a sound, rates it, and finds the answer again', (
     tester,
   ) async {
@@ -79,7 +88,7 @@ void main() {
     expect(find.text('Copy my answers'), findsNothing);
 
     const question = 'Which sound feels like a reward?';
-    await tapAndWait(tester, find.text(question));
+    await tapInList(tester, question);
     // Trying works although sounds are off in Settings.
     await tapAndWait(tester, find.text('Topic passed').first);
     expect(calls.single['sound'], startsWith('assets/sounds/pen/topic_passed'));
@@ -92,10 +101,10 @@ void main() {
     expect(arrived.single['system'], 'Android 16');
     expect(find.textContaining('Answered.'), findsOneWidget);
 
-    await tapAndWait(tester, find.text('Copy my answers'));
+    await tapInList(tester, 'Copy my answers');
     expect(copied, contains('- Pen and paper: 4'));
 
-    await tapAndWait(tester, find.text(question));
+    await tapInList(tester, question);
     final chip = tester.widget<ChoiceChip>(find.byKey(const ValueKey('pen-4')));
     expect(chip.selected, isTrue);
 
@@ -108,7 +117,7 @@ void main() {
 
     // Without internet the change is kept, and goes out later under the same number.
     online = false;
-    await tapAndWait(tester, find.text(question));
+    await tapInList(tester, question);
     await tapAndWait(tester, find.byKey(const ValueKey('pen-2')));
     await send(tester);
     expect(find.textContaining('Saved. It goes out'), findsOneWidget);
@@ -147,7 +156,7 @@ void main() {
     final entry = find.text('Feedback on new options');
     await tester.scrollUntilVisible(entry, 200);
     await tapAndWait(tester, entry);
-    await tapAndWait(tester, find.text('How do you like to learn a lesson?'));
+    await tapInList(tester, 'How do you like to learn a lesson?');
 
     await tapAndWait(tester, find.text('Try it').first);
     final page = tester.widget<LessonScreen>(find.byType(LessonScreen));
