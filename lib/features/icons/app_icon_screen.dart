@@ -80,9 +80,12 @@ class _AppIconScreenState extends State<AppIconScreen> {
     _busy = true;
     String message;
     try {
-      await AppIconService.choose(icon);
+      final staysOpen = await AppIconService.choose(icon);
       if (mounted) setState(() => _current = icon);
-      message = 'Icon changed. Your home screen may need a few seconds.';
+      message = staysOpen
+          ? 'Icon changed. Your home screen may need a few seconds.'
+          : 'Icon changed. This version of Android now closes the app. '
+                'Open it again with its new icon; your progress is kept.';
     } on Object {
       message = 'The icon could not be changed on this phone.';
     }
