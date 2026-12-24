@@ -5,13 +5,13 @@
       "id": "real-clash",
       "prompt": "One proof says a woman is lawful to a man. Another says that her mother is forbidden to him. Why does al-Sarakhsi see no clash here?",
       "options": [
-        "The two rulings are about two different women",
         "The second ruling must be the later one",
+        "The two rulings are about two different women",
         "The first ruling is only a recommendation",
         "Marriage has nothing to do with proofs"
       ],
       "answers": [
-        0
+        1
       ],
       "explain": "For a real clash, two equal proofs must demand opposite things of the same subject at the same time.",
       "ref": {
@@ -43,13 +43,13 @@
       "id": "toilet",
       "prompt": "How does al-Shafi'i reconcile the ban on facing Mecca in the toilet with what Ibn 'Umar saw from the roof?",
       "options": [
-        "The ban is for open country, the permission for houses",
         "The ban is for men, the permission for women",
         "The ban is for the day, the permission for the night",
-        "The ban is for travellers, the permission for the sick"
+        "The ban is for travellers, the permission for the sick",
+        "The ban is for open country, the permission for houses"
       ],
       "answers": [
-        0
+        3
       ],
       "explain": "Ibn Hazm objects that neither hadith mentions this difference.",
       "ref": {
@@ -62,13 +62,13 @@
       "id": "ibn-hazm-ban",
       "prompt": "Two sound texts: one bans a thing completely, the other leaves it free. Before both, it was free. Nobody knows which text is later. What does Ibn Hazm follow?",
       "options": [
-        "The ban, since it certainly changed the earlier state",
         "The permission, since it is the easier one",
         "The text with more narrators",
+        "The ban, since it certainly changed the earlier state",
         "Neither, since the two cancel each other"
       ],
       "answers": [
-        0
+        2
       ],
       "explain": "He does not prefer it for being a ban. He holds on to what certainly changed the old state, and will not leave it for a guess.",
       "ref": {
@@ -82,13 +82,13 @@
       "id": "cupping",
       "prompt": "One hadith on cupping while fasting dates from 8 AH, the other from 10 AH. What follows for al-Shafi'i if both are genuine?",
       "options": [
-        "The later one repeals the earlier one",
         "The earlier one wins because it is older",
+        "The later one repeals the earlier one",
         "Both are dropped",
         "The one with the longer text wins"
       ],
       "answers": [
-        0
+        1
       ],
       "explain": "He keeps the \"if\": he finds both chains doubtful, and the later one better.",
       "ref": {
@@ -102,12 +102,14 @@
       "prompt": "One hadith comes from one careful narrator, a clashing one from three. Who says that the number three does not count at all?",
       "options": [
         "Al-Sarakhsi",
-        "Ibn Qudama"
+        "Ibn Qudama",
+        "Al-Ghazali",
+        "Al-Tusi"
       ],
       "answers": [
         0
       ],
-      "explain": "He sides with Abu Hanifa and Abu Yusuf against Muhammad al-Shaybani, who did count numbers. Ibn Qudama counts them too.",
+      "explain": "He sides with Abu Hanifa and Abu Yusuf against Muhammad al-Shaybani, who did count numbers. Ibn Qudama, al-Ghazali and al-Tusi count them too, each in his own measure.",
       "ref": {
         "block": 14,
         "position": 0,
@@ -119,13 +121,13 @@
       "id": "eyewitness",
       "prompt": "A buyer and a neighbour report opposite things about a sale. Which rule of al-Ghazali speaks for the buyer?",
       "options": [
-        "The one it happened to knows it better than an outsider",
         "The one who speaks first is right",
         "The older of the two is right",
-        "The one who affirms always beats the one who denies"
+        "The one who affirms always beats the one who denies",
+        "The one it happened to knows it better than an outsider"
       ],
       "answers": [
-        0
+        3
       ],
       "explain": "By this rule he prefers Maymuna's report about her own wedding.",
       "ref": {
@@ -139,13 +141,13 @@
       "id": "ibn-hazm-charge",
       "prompt": "What does Ibn Hazm accuse those of who prefer Maymuna's report as the bride's own?",
       "options": [
-        "They drop their own rules when these do not suit them",
         "They have invented the report themselves",
         "They do not know that Maymuna was the bride",
+        "They drop their own rules when these do not suit them",
         "They follow the Quran and leave the hadith"
       ],
       "answers": [
-        0
+        2
       ],
       "explain": "He accepts the rule about the person who was there. But the same people, he says, leave it when Anas reports what he heard himself.",
       "ref": {
@@ -158,13 +160,13 @@
       "id": "husband",
       "prompt": "Why does al-Sarakhsi prefer the report that Barira's husband was already free?",
       "options": [
-        "Whoever says \"slave\" only assumes that nothing had changed",
         "Whoever says \"slave\" was a slave himself",
+        "Whoever says \"slave\" only assumes that nothing had changed",
         "Reports about slaves are never accepted",
         "A free man is a better narrator"
       ],
       "answers": [
-        0
+        1
       ],
       "explain": "A \"no\" that rests on something seen would be as good as a \"yes\". This one, he says, does not.",
       "ref": {
@@ -197,13 +199,13 @@
       "id": "imams",
       "prompt": "Two reports clash, their dates are unknown and nothing makes one stronger. Al-Muhaqqiq al-Hilli suspends judgement if they come from the Prophet. What if they come from the imams?",
       "options": [
-        "The jurist chooses one of them",
         "The later one repeals the earlier one",
         "Both are certainly false",
-        "The one that agrees with the rulers wins"
+        "The one that agrees with the rulers wins",
+        "The jurist chooses one of them"
       ],
       "answers": [
-        0
+        3
       ],
       "explain": "With the Prophet's words, one text may have repealed the other. After him, says al-Muhaqqiq, nothing is repealed.",
       "ref": {
@@ -217,13 +219,13 @@
       "id": "amma",
       "prompt": "In the report of 'Umar ibn Hanzala, two well-known reports both seem to fit the Quran. One agrees with the Sunnis, one does not. Which one is taken?",
       "options": [
-        "The one that differs from the Sunnis",
         "The one that agrees with the Sunnis",
         "The one that is shorter",
+        "The one that differs from the Sunnis",
         "The one the government's judges prefer"
       ],
       "answers": [
-        0
+        2
       ],
       "explain": "The imam says that right guidance lies in what differs from them. Al-Muhaqqiq al-Hilli does not accept this as a rule of method.",
       "ref": {
