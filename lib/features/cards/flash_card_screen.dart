@@ -225,7 +225,7 @@ class FlashCardsEntry extends StatelessWidget {
                       Text(
                         due.isEmpty
                             ? 'Cards come back here when they are due.'
-                            : 'Words and views from the lessons you finished',
+                            : 'Words and views from your lessons',
                         style: TextStyle(fontSize: 13, color: c.muted),
                       ),
                     ],

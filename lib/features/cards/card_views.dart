@@ -72,9 +72,12 @@ class StudyCardView extends StatelessWidget {
             phrase['transliteration'] as String,
           ),
           if (turned) ...[
-            const _Fold(),
-            _Meaning(phrase['translation'] as String),
-            SourcesFold(sources: sources, section: section),
+            _Answer(
+              children: [
+                _Meaning(phrase['translation'] as String),
+                SourcesFold(sources: sources, section: section),
+              ],
+            ),
           ],
         ],
       ),
@@ -94,14 +97,17 @@ class StudyCardView extends StatelessWidget {
             ),
           ),
           if (turned) ...[
-            const _Fold(),
-            const _Label('What the sources say'),
-            const SizedBox(height: 6),
-            _Reading(b['markdown'] as String),
-            SourcesFold(
-              sources: ((b['sources'] as List?) ?? const [])
-                  .cast<Map<String, dynamic>>(),
-              section: section,
+            _Answer(
+              children: [
+                const _Label('What the sources say'),
+                const SizedBox(height: 6),
+                _Reading(b['markdown'] as String),
+                SourcesFold(
+                  sources: ((b['sources'] as List?) ?? const [])
+                      .cast<Map<String, dynamic>>(),
+                  section: section,
+                ),
+              ],
             ),
           ],
         ],
@@ -180,7 +186,7 @@ class FlashFace extends StatelessWidget {
       turns: true,
       children: [
         ...reversed ? meaning : arabic,
-        if (turned) ...[const _Fold(), ...reversed ? arabic : meaning],
+        if (turned) _Answer(children: reversed ? arabic : meaning),
       ],
     );
   }
@@ -213,18 +219,21 @@ class FlashFace extends StatelessWidget {
             style: TextStyle(fontSize: 14, height: 1.45, color: c.muted),
           ),
         ] else ...[
-          const _Fold(),
-          Semantics(
-            liveRegion: true,
-            child: Text(
-              f.view['position'] as String,
-              style: TextStyle(fontSize: 16, height: 1.5, color: c.ink),
-            ),
-          ),
-          SourcesFold(
-            sources: ((f.view['evidence'] as List?) ?? const [])
-                .cast<Map<String, dynamic>>(),
-            section: section,
+          _Answer(
+            children: [
+              Semantics(
+                liveRegion: true,
+                child: Text(
+                  f.view['position'] as String,
+                  style: TextStyle(fontSize: 16, height: 1.5, color: c.ink),
+                ),
+              ),
+              SourcesFold(
+                sources: ((f.view['evidence'] as List?) ?? const [])
+                    .cast<Map<String, dynamic>>(),
+                section: section,
+              ),
+            ],
           ),
         ],
       ],
@@ -287,14 +296,42 @@ class _Label extends StatelessWidget {
   );
 }
 
-/// Where a card is turned: the answer stands under this line.
-class _Fold extends StatelessWidget {
-  const _Fold();
+/// The other side of a card, under a line. On a small screen it may open below the edge, so
+/// it brings itself into view: as much of it as fits, and always its beginning.
+class _Answer extends StatefulWidget {
+  const _Answer({required this.children});
+
+  final List<Widget> children;
 
   @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.symmetric(vertical: 12),
-    child: Divider(height: 1, color: AppColors.of(context).line),
+  State<_Answer> createState() => _AnswerState();
+}
+
+class _AnswerState extends State<_Answer> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      for (final policy in [
+        ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
+        ScrollPositionAlignmentPolicy.keepVisibleAtStart,
+      ]) {
+        if (!mounted) return;
+        await Scrollable.ensureVisible(context, alignmentPolicy: policy);
+      }
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Padding(
+        padding: const EdgeInsets.symmetric(vertical: 12),
+        child: Divider(height: 1, color: AppColors.of(context).line),
+      ),
+      ...widget.children,
+    ],
   );
 }
 

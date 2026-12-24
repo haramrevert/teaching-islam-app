@@ -59,8 +59,9 @@ Future<void> openDeck(
   );
   final saved = await DeckPlace.read(lesson.id);
   if (!context.mounted) return;
-  await Navigator.of(context).push(
-    MaterialPageRoute<void>(
+  final navigator = Navigator.of(context);
+  final done = await navigator.push(
+    MaterialPageRoute<bool>(
       builder: (_) => DeckScreen(
         section: section,
         lesson: lesson,
@@ -69,6 +70,8 @@ Future<void> openDeck(
       ),
     ),
   );
+  // Done from the last card: go back to where the lesson was opened, as its own button does.
+  if (done == true && navigator.mounted) await navigator.maybePop();
 }
 
 /// A lesson as cards: one short thing at a time, a question after every few, and what was
@@ -159,9 +162,19 @@ class _DeckScreenState extends State<DeckScreen> {
         backgroundColor: section.color,
         foregroundColor: Colors.white,
         leading: const CloseButton(),
-        title: OneLine(
-          widget.lesson.title,
-          style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 17),
+        // Two lines at a steady size: one line would shrink a long title too far.
+        title: MediaQuery.withClampedTextScaling(
+          maxScaleFactor: 1.15,
+          child: Text(
+            widget.lesson.title,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(
+              fontWeight: FontWeight.w700,
+              fontSize: 16,
+              height: 1.2,
+            ),
+          ),
         ),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(6),
