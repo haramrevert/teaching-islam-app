@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/one_line.dart';
 import 'emblem.dart';
 import 'game_store.dart';
 import 'rewards.dart';
@@ -84,20 +85,26 @@ class _ProfileScreenState extends State<ProfileScreen> {
         children: [
           Center(child: Emblem.own(context, game, size: 120)),
           const SizedBox(height: 12),
-          if (look.name != null)
-            Text(
-              look.name!,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 22,
-                fontWeight: FontWeight.w700,
-                color: c.ink,
+          // One item of the list, with or without a name: the field below would lose the
+          // keyboard if items came and went above it.
+          Column(
+            children: [
+              if (look.name != null)
+                OneLine(
+                  look.name!,
+                  alignment: Alignment.center,
+                  style: TextStyle(
+                    fontSize: 22,
+                    fontWeight: FontWeight.w700,
+                    color: c.ink,
+                  ),
+                ),
+              Text(
+                look.title.name,
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16, color: c.muted),
               ),
-            ),
-          Text(
-            look.title.name,
-            textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 16, color: c.muted),
+            ],
           ),
           const _Heading('Name'),
           TextField(
@@ -107,6 +114,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             decoration: const InputDecoration(
               hintText: 'Any name you like',
               helperText: 'Optional. It stays on this phone.',
+              helperMaxLines: 3,
               border: OutlineInputBorder(),
             ),
             onChanged: (v) => unawaited(game.setLook('name', v)),
@@ -168,6 +176,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
           ),
           const _Heading('Colour'),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Text(
+              'Each colour is a subject. Yours: ${content.section(look.color).title}.',
+              style: TextStyle(fontSize: 14, height: 1.4, color: c.muted),
+            ),
+          ),
           emblems(
             'color',
             colorsOf(content),
