@@ -8,6 +8,7 @@ import '../game/game_store.dart';
 import '../game/game_sync.dart';
 import '../practice/practice_screen.dart';
 import '../practice/question.dart';
+import '../skills/skill_store.dart';
 import 'review_store.dart';
 import '../../theme/app_colors.dart';
 
@@ -31,6 +32,29 @@ class ReviewSync {
   ]);
 
   void dispose() => track.removeListener(sync);
+}
+
+/// Keeps tests that the learner put off or switched off out of the daily review.
+class SkillReviewLink {
+  SkillReviewLink({
+    required this.skills,
+    required this.bank,
+    required this.store,
+  }) {
+    skills.addListener(_apply);
+    _apply();
+  }
+
+  final SkillStore skills;
+  final QuestionBank bank;
+  final ReviewStore store;
+
+  void _apply() => store.skipWhere((id) {
+    final q = bank.byId(id);
+    return q != null && skills.hides(q);
+  });
+
+  void dispose() => skills.removeListener(_apply);
 }
 
 /// Opens a review session with every question due now, or only the first [atMost].
@@ -168,6 +192,7 @@ class CheckYourselfCard extends StatelessWidget {
     final count = CheckBuilder(
       ContentScope.of(context),
       bank,
+      skip: SkillScope.maybeOf(context)?.leavesOut,
     ).lengthFor(lessonId);
     if (count == 0) return const SizedBox.shrink();
     final passed =

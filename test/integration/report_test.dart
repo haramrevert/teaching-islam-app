@@ -158,7 +158,14 @@ void main() {
   ) async {
     final content = ContentRepository();
     await tester.runAsync(content.load);
-    for (final (id, count) in [('fiqh.purity.1', 1), ('arabic.reading.1', 0)]) {
+    // Whichever lesson is not written yet: the list gets shorter over time.
+    final unwritten = [
+      for (final s in content.sections)
+        for (final m in s.modules)
+          for (final id in m.lessonIds)
+            if (content.lessonNow(id).isPlaceholder) id,
+    ];
+    for (final (id, count) in [('fiqh.purity.1', 1), (unwritten.first, 0)]) {
       final lesson = content.lessonNow(id);
       expect(lesson.isPlaceholder, count == 0);
       await open(

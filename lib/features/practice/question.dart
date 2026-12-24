@@ -6,6 +6,10 @@ import 'package:flutter/services.dart'
 
 import '../../data/content_repository.dart';
 import '../../models/content.dart';
+import '../skills/skill_store.dart';
+
+/// The section whose questions count toward the language skills.
+const arabicSection = 'arabic';
 
 /// Where in a lesson a question's answer is quoted: a block, and for a positions
 /// block the position, then the index of the source or evidence item.
@@ -51,11 +55,17 @@ enum QuestionKind {
 
   /// Pair each Arabic item with its meaning or sound.
   match,
+
+  /// Type a letter, a word or a sentence in Arabic.
+  type,
+
+  /// Read [Question.arabic] aloud, compare with [Question.reveal] and rate yourself.
+  say,
 }
 
 /// A question about one lesson. Questions ask what a school, book or scholar holds,
-/// never which view is correct. The Arabic lessons also use the kinds `build` and `match`,
-/// which have no [options].
+/// never which view is correct. The Arabic lessons also use the kinds `build`, `match`,
+/// `type` and `say`, which have no [options].
 class Question {
   Question({
     required this.id,
@@ -75,11 +85,19 @@ class Question {
     this.joiner = '',
     this.pairs = const [],
     this.reveal,
+    this.vowels = false,
+    this.keys,
   });
 
   /// The files list the right answer first more often than not, so the options are
   /// put in another order here: always the same one for the same question.
-  factory Question.fromJson(String lessonId, Map<String, dynamic> json) {
+  ///
+  /// [keyboard] holds the letters the lesson's typing questions offer, or null for all.
+  factory Question.fromJson(
+    String lessonId,
+    Map<String, dynamic> json, {
+    String? keyboard,
+  }) {
     final id = 'q:$lessonId:${json['id']}';
     final kind = QuestionKind.values.byName(
       json['kind'] as String? ?? QuestionKind.choose.name,
@@ -103,6 +121,37 @@ class Question {
         tiles: _shuffled([...parts, ...extra], parts, id),
         target: parts.join(json['joiner'] as String? ?? ''),
         joiner: json['joiner'] as String? ?? '',
+        reveal: reveal,
+      );
+    }
+    if (kind == QuestionKind.type) {
+      return Question(
+        id: id,
+        lessonId: lessonId,
+        prompt: json['prompt'] as String,
+        options: const [],
+        answers: const {},
+        explain: json['explain'] as String?,
+        ref: ref,
+        kind: kind,
+        arabic: json['arabic'] as String?,
+        target: json['answer'] as String,
+        vowels: json['vowels'] as bool? ?? false,
+        keys: keyboard,
+        reveal: reveal,
+      );
+    }
+    if (kind == QuestionKind.say) {
+      return Question(
+        id: id,
+        lessonId: lessonId,
+        prompt: json['prompt'] as String,
+        options: const [],
+        answers: const {},
+        explain: json['explain'] as String?,
+        ref: ref,
+        kind: kind,
+        arabic: reveal!['arabic'] as String,
         reveal: reveal,
       );
     }
@@ -185,6 +234,7 @@ class Question {
   final bool arabicOptions;
 
   /// For `build`: the tiles to tap, the text they must form, and what goes between them.
+  /// For `type`: [target] is the text to type.
   final List<String> tiles;
   final String? target;
   final String joiner;
@@ -194,6 +244,23 @@ class Question {
 
   /// Arabic, transliteration and English shown once the question is answered.
   final Map<String, dynamic>? reveal;
+
+  /// For `type`: whether the vowel signs must be typed too.
+  final bool vowels;
+
+  /// For `type`: the letters the app's keyboard shows, or null for all of them.
+  final String? keys;
+
+  /// The language skill this question trains, if it belongs to an Arabic lesson.
+  Skill get skill => switch (kind) {
+    QuestionKind.choose || QuestionKind.match => Skill.reading,
+    QuestionKind.build || QuestionKind.type => Skill.writing,
+    QuestionKind.say => Skill.speaking,
+  };
+
+  /// Whether the learner may put this question off: it asks for something that not
+  /// everyone can do at every moment.
+  bool get canWait => kind == QuestionKind.type || kind == QuestionKind.say;
 
   /// The seed for anything about this question that is put in a random but fixed order.
   int get seed => _seed(id);
@@ -238,7 +305,7 @@ class QuestionBank {
     final lessonId = json['lesson'] as String;
     _written[lessonId] = [
       for (final q in (json['questions'] as List).cast<Map<String, dynamic>>())
-        Question.fromJson(lessonId, q),
+        Question.fromJson(lessonId, q, keyboard: json['keyboard'] as String?),
     ];
   }
 

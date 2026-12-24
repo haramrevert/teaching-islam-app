@@ -10,6 +10,7 @@ import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 import '../theme/app_colors.dart';
+import 'whole_words.dart';
 
 /// Display names for tradition, madhab and aqeedah ids.
 const groupNames = {
@@ -82,7 +83,7 @@ class LessonBlock extends StatelessWidget {
         color: content.section('library').color,
         content: content,
       ),
-      'letters' => LettersBlock(block: block),
+      'letters' => LettersBlock(block: block, color: section.color),
       'words' => _withSources(WordsBlock(block: block), block, content),
       'table' => _withSources(TableBlock(block: block), block, content),
       'reading' => ReadingBlock(
@@ -583,7 +584,11 @@ class ArabicTriad extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ArabicText(phrase['arabic'] as String, fontSize: 26, height: 1.8),
+        WholeWords.arabic(
+          phrase['arabic'] as String,
+          fontSize: 26,
+          height: 1.8,
+        ),
         const SizedBox(height: 8),
         Text(
           phrase['transliteration'] as String,

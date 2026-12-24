@@ -1,5 +1,6 @@
 {
   "lesson": "arabic.script.4",
+  "keyboard": "ابتثنيجحخدذرزوسشصضطظعغفقكلمه",
   "questions": [
     {
       "id": "sounds1",
@@ -233,6 +234,53 @@
         "arabic": "بَعْدِ",
         "transliteration": "baʿdi",
         "translation": "after"
+      }
+    },
+    {
+      "id": "type-qala",
+      "kind": "type",
+      "prompt": "Type qāla, \"he said\".",
+      "answer": "قال",
+      "explain": "q, alif, l.",
+      "reveal": {
+        "arabic": "قَالَ",
+        "transliteration": "qāla",
+        "translation": "he said"
+      }
+    },
+    {
+      "id": "type-yalamu",
+      "kind": "type",
+      "prompt": "Type yaʿlamu, \"he knows\".",
+      "answer": "يعلم",
+      "explain": "The ʿ is a full letter, the ʿayn.",
+      "reveal": {
+        "arabic": "يَعْلَمُ",
+        "transliteration": "yaʿlamu",
+        "translation": "he knows"
+      }
+    },
+    {
+      "id": "type-huwa",
+      "kind": "type",
+      "prompt": "Type huwa, \"he\".",
+      "answer": "هو",
+      "explain": "h and w: two letters for one of the most common words of the Quran.",
+      "reveal": {
+        "arabic": "هُوَ",
+        "transliteration": "huwa",
+        "translation": "he"
+      }
+    },
+    {
+      "id": "say-yalamu",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "The ʿayn has no vowel of its own: tighten the throat, then go on to l.",
+      "reveal": {
+        "arabic": "يَعْلَمُ",
+        "transliteration": "yaʿlamu",
+        "translation": "he knows"
       }
     }
   ]

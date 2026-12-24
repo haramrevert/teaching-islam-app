@@ -85,6 +85,23 @@ void main() {
     expect(arabic('بِنَا'), findsOneWidget);
   });
 
+  testWidgets('the right word is not shown twice', (tester) async {
+    await show(tester, {
+      ...build,
+      'reveal': {
+        'arabic': 'بِنَا',
+        'transliteration': 'binā',
+        'translation': 'for us; with us',
+      },
+    });
+    await tester.tap(arabic('تَ'));
+    await tester.pump();
+    await tester.tap(find.text('Check'));
+    await tester.pump();
+    expect(arabic('بِنَا'), findsOneWidget);
+    expect(find.text('for us; with us'), findsOneWidget);
+  });
+
   group('matching', () {
     const match = {
       'kind': 'match',
@@ -212,7 +229,7 @@ void main() {
         home: Scaffold(
           body: ListView(
             padding: const EdgeInsets.all(16),
-            children: [LettersBlock(block: grid)],
+            children: [LettersBlock(block: grid, color: Colors.indigo)],
           ),
         ),
       ),
@@ -257,7 +274,7 @@ void main() {
             body: SingleChildScrollView(
               key: UniqueKey(),
               child: switch (b['type']) {
-                'letters' => LettersBlock(block: b),
+                'letters' => LettersBlock(block: b, color: Colors.indigo),
                 'words' => WordsBlock(block: b),
                 'table' => TableBlock(block: b),
                 _ => ReadingBlock(

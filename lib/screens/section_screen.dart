@@ -2,6 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/library/library.dart';
 import '../features/library/timeline.dart';
+import '../features/practice/question.dart';
+import '../features/skills/skills_screen.dart';
 import '../main.dart';
 import '../models/content.dart';
 import 'lesson_screen.dart';
@@ -30,6 +32,7 @@ class SectionScreen extends StatelessWidget {
             section.description,
             style: const TextStyle(fontSize: 14, height: 1.5),
           ),
+          if (section.id == arabicSection) SkillsCard(color: section.color),
           if (section.id == 'library') ...[
             const SizedBox(height: 16),
             Card(

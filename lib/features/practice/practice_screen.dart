@@ -1,8 +1,11 @@
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../screens/lesson_screen.dart';
 import '../game/game_store.dart';
+import '../game/game_sync.dart';
 import '../game/game_widgets.dart';
 import '../review/review_store.dart';
 import 'question.dart';
@@ -112,12 +115,31 @@ class _PracticeScreenState extends State<PracticeScreen> {
     }
   }
 
+  /// Right answers needed to pass, fewer when tests were put off for later.
+  int get _needed => math.min(widget.goal!.needed, neededToPass(_queue.length));
+
+  /// A check keeps at least this many questions, so that it still shows something.
+  static const _fewest = 5;
+
+  bool get _canPostpone => widget.goal == null || _queue.length > _fewest;
+
+  /// Takes the question off this round. It stays in the learner's list for later.
+  Future<void> _postponed() async {
+    _queue.removeAt(_index);
+    if (_queue.isEmpty) return Navigator.of(context).pop();
+    if (_index == _queue.length) {
+      _index--;
+      return _next();
+    }
+    setState(() {});
+  }
+
   bool _finishing = false;
 
   Future<void> _next() async {
     if (_finishing) return;
     final goal = widget.goal;
-    if (goal != null && _index + 1 == _queue.length && _right >= goal.needed) {
+    if (goal != null && _index + 1 == _queue.length && _right >= _needed) {
       // Saved before the summary opens, so that it can show the XP.
       _finishing = true;
       await goal.onPassed();
@@ -160,7 +182,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
             OneLine(
               done
                   ? widget.subtitle
-                  : '${widget.goal == null ? widget.subtitle : 'Pass with ${widget.goal!.needed} right'}'
+                  : '${widget.goal == null ? widget.subtitle : 'Pass with $_needed right'}'
                         ' · ${_index + 1} of $total',
               style: const TextStyle(fontSize: 12.5),
             ),
@@ -184,6 +206,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
               color: widget.color,
               before: _before!,
               goal: widget.goal,
+              needed: widget.goal == null ? 0 : _needed,
               onRetry: _retry,
             )
           : ListView(
@@ -197,6 +220,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                   content: content,
                   color: questionColor(content, _queue[_index]),
                   onAnswered: (r) => _onAnswered(_queue[_index], r),
+                  onPostponed: _canPostpone ? _postponed : null,
                 ),
                 if (_answered) ...[
                   const SizedBox(height: 16),
@@ -266,6 +290,7 @@ class _Summary extends StatelessWidget {
     required this.color,
     required this.before,
     required this.goal,
+    required this.needed,
     required this.onRetry,
   });
 
@@ -275,13 +300,14 @@ class _Summary extends StatelessWidget {
   final Color color;
   final int before;
   final CheckGoal? goal;
+  final int needed;
   final VoidCallback onRetry;
 
   @override
   Widget build(BuildContext context) {
     final review = ReviewScope.maybeOf(context);
     final tomorrow = review?.dueCount ?? 0;
-    final failed = goal != null && right < goal!.needed;
+    final failed = goal != null && right < needed;
     return ListView(
       padding: const EdgeInsets.all(24),
       children: [
@@ -307,7 +333,7 @@ class _Summary extends StatelessWidget {
         const SizedBox(height: 8),
         Text(
           failed
-              ? 'You need ${goal!.needed} to pass. You lose nothing, and you can try '
+              ? 'You need $needed to pass. You lose nothing, and you can try '
                     'again whenever you like.'
               : goal != null
               ? goal!.passedText

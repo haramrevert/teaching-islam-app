@@ -8,6 +8,7 @@ import '../../state/track.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
 import '../practice/practice_screen.dart';
+import '../skills/skill_store.dart';
 import 'check_flow.dart';
 import 'checks.dart';
 import 'game_store.dart';
@@ -20,7 +21,11 @@ class TreeProgress {
   TreeProgress(BuildContext context, this.tree)
     : _game = GameScope.maybeOf(context)!,
       _track = TrackScope.of(context),
-      _checks = CheckBuilder(ContentScope.of(context), BankScope.of(context));
+      _checks = CheckBuilder(
+        ContentScope.of(context),
+        BankScope.of(context),
+        skip: SkillScope.maybeOf(context)?.leavesOut,
+      );
 
   final TreeDef tree;
   final GameStore _game;

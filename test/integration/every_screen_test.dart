@@ -28,6 +28,9 @@ import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
+import 'package:teaching_islam/features/skills/skills_screen.dart';
+import 'package:teaching_islam/features/tracing/trace_screen.dart';
+import 'package:teaching_islam/features/typing/phone_keyboard.dart';
 import 'package:teaching_islam/features/saved/saved_screen.dart';
 import 'package:teaching_islam/features/saved/saved_store.dart';
 import 'package:teaching_islam/features/report/report_screen.dart';
@@ -175,6 +178,17 @@ void main() {
       await open('About', const AboutScreen());
       await open('Report a problem', const ReportScreen());
       await open('Your reading', const ProgressScreen());
+      await open('Your Arabic', const SkillsScreen(color: Colors.indigo));
+      await open('Phone keyboard', const PhoneKeyboardScreen());
+      await open(
+        'Trace a letter',
+        const TraceScreen(
+          letters: [
+            {'letter': 'ص', 'name': 'ṣād'},
+          ],
+          color: Colors.indigo,
+        ),
+      );
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
       await open('Sounds and pictures', const PresentationScreen());
@@ -258,6 +272,13 @@ void main() {
                   await tap(find.byKey(ValueKey('arabic-$i')));
                   await tap(find.byKey(ValueKey('other-$i')));
                 }
+              case QuestionKind.type:
+                await tap(find.byKey(ValueKey('key-${question.target![0]}')));
+              case QuestionKind.say:
+                await tap(find.text('Show how it is read'));
+                await tap(find.text('Read aloud without recording'));
+                await tap(find.text('Nearly'));
+                return;
               default:
                 await tap(find.text(question.options.first).last);
             }

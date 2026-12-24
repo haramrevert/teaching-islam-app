@@ -16,11 +16,14 @@ const _olderInBranchTest = 4;
 
 /// Builds the sets of questions that decide whether a step is passed.
 class CheckBuilder {
-  CheckBuilder(this.content, this.bank, {Random? random})
+  CheckBuilder(this.content, this.bank, {this.skip, Random? random})
     : _random = random ?? Random();
 
   final ContentRepository content;
   final QuestionBank bank;
+
+  /// Questions to leave out, such as speaking tests that the learner switched off.
+  final bool Function(Question q)? skip;
   final Random _random;
 
   /// Questions of the last check on each topic, so that a retry can use others.
@@ -76,7 +79,18 @@ class CheckBuilder {
     return [...mine, ...old]..shuffle(_random);
   }
 
-  bool _isLesson(String id) => bank.questionsIfAny(id).isNotEmpty;
+  bool _isLesson(String id) => _written(id).isNotEmpty;
+
+  List<Question> _written(String lessonId) {
+    final all = bank.questionsIfAny(lessonId);
+    final skip = this.skip;
+    return skip == null
+        ? all
+        : [
+            for (final q in all)
+              if (!skip(q)) q,
+          ];
+  }
 
   /// [count] questions taken in turn from each lesson, as far as they go. A word that is
   /// already asked about in [seen], from another lesson, is not asked again.
@@ -114,7 +128,7 @@ class CheckBuilder {
   /// Everything a lesson can be asked about, each word once. The words also give a second
   /// try something new when a lesson has few more questions than one check needs.
   List<Question> _pool(String lessonId) {
-    final own = bank.questionsIfAny(lessonId);
+    final own = _written(lessonId);
     final pool = own.where((q) => q.id.startsWith('q:')).toList();
     for (final q in [
       ...own.where((q) => !q.id.startsWith('q:')),
