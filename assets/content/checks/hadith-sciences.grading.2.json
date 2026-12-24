@@ -1,0 +1,237 @@
+{
+  "lesson": "hadith-sciences.grading.2",
+  "questions": [
+    {
+      "id": "zaylai-finding",
+      "prompt": "What does al-Zayla'i say about the sentence \"We have returned from the lesser jihad to the greater jihad\"?",
+      "options": [
+        "That it is in al-Bukhari",
+        "That its chain is sound",
+        "That it is mentioned without a chain",
+        "That Layth invented it"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He calls it very strange and says that al-Tha'labi mentions it like this, without a chain.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "من غير سند"
+      }
+    },
+    {
+      "id": "ghazali-speaker",
+      "prompt": "To whom does al-Ghazali credit the sentence about the greater jihad?",
+      "options": [
+        "To some of the Companions",
+        "To the Prophet, at Tabuk",
+        "To Ibrahim ibn Abi 'Abla",
+        "To Ja'far al-Sadiq"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ghazali writes \"as some of the Companions said\". The speaker already differs from book to book.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "بعض الصحابة"
+      }
+    },
+    {
+      "id": "bayhaqi-verdict",
+      "prompt": "Al-Bayhaqi gives a similar saying with a chain. What does he write under it?",
+      "options": [
+        "This is a sound chain",
+        "This is fabricated",
+        "It has no chain",
+        "This is a weak chain"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He has a chain through Layth, 'Ata' and Jabir, and he himself calls it weak.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "هذا إسناد ضعيف"
+      }
+    },
+    {
+      "id": "layth-problem",
+      "prompt": "Which problem do the critics report about Layth ibn Abi Sulaym?",
+      "options": [
+        "He was a known forger",
+        "His hadith became muddled",
+        "He never met any scholar",
+        "He did not pray"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn Hibban says that he became muddled at the end of his life. The same entry praises his prayer and fasting, and nobody in it calls him a liar.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "اختلط في آخر عمره"
+      }
+    },
+    {
+      "id": "ibn-hajar-layth",
+      "prompt": "Ibn Hajar calls Layth \"truthful\". Why was he abandoned as a narrator?",
+      "options": [
+        "He lied about his teachers",
+        "He was not a Muslim",
+        "His hadith could not be sorted out after he became muddled",
+        "He narrated only one hadith"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn Hajar calls him truthful in the same line. The fault he names is that Layth became muddled, not that he lied.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "ولم يتميز حديثه"
+      }
+    },
+    {
+      "id": "mended-weakness",
+      "prompt": "Which weakness can be removed when a report comes by another way, according to Ibn al-Salah?",
+      "options": [
+        "A narrator suspected of lying",
+        "The poor memory of a truthful narrator",
+        "An anomalous text",
+        "Every weakness"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that weakness from poor memory can be mended, while suspicion of lying and anomaly cannot.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "ضعف حفظ راويه"
+      }
+    },
+    {
+      "id": "ibn-abi-abla",
+      "prompt": "Who says \"The jihad of the heart\" to people coming back from a raid in al-Mizzi's book?",
+      "options": [
+        "Ibrahim ibn Abi 'Abla",
+        "Jabir",
+        "Al-Bayhaqi",
+        "Umm Jamil"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "His pupil heard him say it. He died in 152 AH, so here it is the saying of a later man.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "جهاد القلب"
+      }
+    },
+    {
+      "id": "ibn-taymiyya-jihad",
+      "prompt": "What is Ibn Taymiyya's verdict on \"We have returned from the lesser jihad\"?",
+      "options": [
+        "It is sound",
+        "It is weak but usable",
+        "It is a saying of al-Ghazali",
+        "It has no origin"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He says that nobody who knows the words and deeds of the Prophet has narrated it.",
+      "ref": {
+        "block": 17,
+        "position": 1,
+        "source": 0,
+        "find": "فلا أصل له"
+      }
+    },
+    {
+      "id": "china-uqayli",
+      "prompt": "Which part of the China report does al-'Uqayli know only from Abu 'Atika?",
+      "options": [
+        "The words \"a duty on every Muslim\"",
+        "The words \"even in China\"",
+        "The name of Anas",
+        "The whole chain of al-Zuhri"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that these words are known only from Abu 'Atika, whose hadith is abandoned.",
+      "ref": {
+        "block": 21,
+        "position": 1,
+        "source": 0,
+        "find": "ولو بالصين، إلا عن أبي عاتكة"
+      }
+    },
+    {
+      "id": "subki-mercy",
+      "prompt": "What did al-Subki find when he looked for a chain for \"The disagreement of my community is a mercy\"?",
+      "options": [
+        "One sound chain",
+        "Only a weak chain",
+        "No chain at all",
+        "Only a forged chain"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He came upon no chain for it, neither sound nor weak nor fabricated. That is a different finding from \"weak\".",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "ولم أقف له على سند"
+      }
+    },
+    {
+      "id": "neighbour-islamweb",
+      "prompt": "What did the fatwa service Islamweb answer about the neighbour who threw rubbish?",
+      "options": [
+        "It found the story in al-Bukhari",
+        "It graded its chain as fair",
+        "It found it in the Quran",
+        "It could not find the story in the books available to it"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "It adds that the story may therefore be fabricated.",
+      "ref": {
+        "block": 24,
+        "source": 0,
+        "find": "we could not find this story"
+      }
+    },
+    {
+      "id": "two-neighbours",
+      "prompt": "Whom does Ibn Sa'd's report name as the Prophet's two evil neighbours?",
+      "options": [
+        "A Jewish woman",
+        "Abu Lahab",
+        "Abu 'Atika",
+        "'Uqba ibn Abi Mu'ayt"
+      ],
+      "answers": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "explain": "The report names these two men, who threw filth at his door. Its chain begins with al-Waqidi, whom Ibn Hajar calls abandoned.",
+      "ref": {
+        "block": 25,
+        "source": 0,
+        "find": "بين أبي لهب وعقبة"
+      }
+    }
+  ]
+}
