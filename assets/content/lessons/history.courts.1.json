@@ -1,0 +1,580 @@
+{
+  "kind": "lesson",
+  "id": "history.courts.1",
+  "section": "history",
+  "module": "courts",
+  "order": 1,
+  "stage": "foundations",
+  "title": "Judges, markets and complaints",
+  "summary": "How justice worked in practice: why pious men fled the judge's office, who appointed and dismissed him, the ruler's court of complaints, the market inspector and his felt cap, police, bribes and witnesses, with real cases.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Law books say how a case should be decided. They seldom say who sat on the judge's mat, who paid him, or what happened when the accused was the caliph's son. For that there are other books: lives of judges, handbooks for officials and collections of stories told in Baghdad and Cairo.\n\nThis lesson follows four offices that people could turn to, or be dragged before: the judge, the ruler's court of complaints, the market inspector and the police. What the law books fix as punishments has its own lessons.\n\nThree names to keep: **Abu Hanifa**, who refused to be a judge, **Ghawth ibn Sulayman**, a judge of Egypt, and **al-Mawardi** (d. 450 AH), a judge who described all these offices in one book."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "قَاضٍ",
+        "transliteration": "qāḍin (al-qāḍī)",
+        "translation": "a judge"
+      },
+      "terms": [
+        "qadi"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who made the judge, and who removed him?** The ruler did, or his governor. Abu 'Umar al-Kindi (d. after 353 AH) wrote the history of Egypt's judges. Again and again he writes that a judge was appointed \"by the governor\". In 155 AH that changed. The new judge, Ibn Lahi'a, was given thirty dinars (gold coins) a month:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "266",
+          "url": "https://shamela.ws/book/12831/259",
+          "quote": "ثم ولي القضاء بها عبد الله بن لهيعة مستهل سنة خمس وخمسين ومائة من قبل أمير المؤمنين أبي جعفر وهو أول قاض ولي مصر من قبل الخليفة",
+          "quoteTranslation": "Then 'Abd Allah ibn Lahi'a became judge there at the beginning of the year 155, appointed by the Commander of the Faithful Abu Ja'far [the caliph al-Mansur]. He was the first judge to hold office in Egypt by appointment of the caliph."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Dismissed for his school.** The next judge, Isma'il ibn al-Yasa', came from Kufa in Iraq and was the first in Egypt to follow the views of Abu Hanifa. By them he cancelled endowments, property given away for good for a pious purpose. Al-Layth ibn Sa'd, the best-known scholar of Egypt, told him to his face that Muhammad and the first caliphs had made such gifts. Then he wrote to the caliph. Other reports in the same book give other reasons for the dismissal. In one, two officials had wanted a favour from the judge and he had refused:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "268",
+          "url": "https://shamela.ws/book/12831/261",
+          "quote": "قدم علينا إسماعيل بن اليسع الكندي قاضيا بعزل ابن لهيعة، وكان من خير قضاتنا، غير أنه كان يذهب إلى مذهب أبي حنيفة، ولم يكن أهل مصر يعرفونه، وشنئوه وكان مذهبه إبطال الأحباس، فثقل على أهل مصر وشنئوه",
+          "quoteTranslation": "[Sa'id ibn Abi Maryam:] Isma'il ibn al-Yasa' al-Kindi came to us as judge when Ibn Lahi'a was dismissed. He was one of our best judges, except that he followed the school of Abu Hanifa. The people of Egypt did not know it, and they hated him. His school held that endowments are void. That weighed heavily on the people of Egypt, and they hated him."
+        },
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "269",
+          "url": "https://shamela.ws/book/12831/262",
+          "quote": "كتب فيه الليث إلى أمير المؤمنين: «أنك وليتنا رجلا يكيد سنة رسول الله صلى الله عليه وسلم بين أظهرنا مع أنا ما علمناه في الدينار والدرهم إلا خيرا، فكتب بعزله",
+          "quoteTranslation": "[Ibn 'Abd al-Hakam, from his father:] Al-Layth wrote about him to the Commander of the Faithful: \"You have put over us a man who works against the example of the Messenger of God, may God bless him and give him peace, in our midst, although in money matters we know nothing but good of him.\" So he wrote to dismiss him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Slaughtered without a knife.** Waki' the Judge (d. 306 AH) collected reports about judges from the first caliphs to his own time. He was a judge himself, and he opens his book with warnings against the office. He gives several chains for each of these two sayings of Muhammad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "akhbar-al-qudat",
+          "volume": "1",
+          "page": "7",
+          "url": "https://shamela.ws/book/150/7",
+          "quote": "من جعل قاضيا فقد ذبح بغير سكين",
+          "quoteTranslation": "\"Whoever is made a judge has been slaughtered without a knife.\""
+        },
+        {
+          "kind": "book",
+          "book": "akhbar-al-qudat",
+          "volume": "1",
+          "page": "14",
+          "url": "https://shamela.ws/book/150/14",
+          "quote": "القضاة ثلاثة فقاضيان في النار، وقاض في الجنة فأما الذي في الجنة فرجل عرف الحق فقضى به، وأما اللذان في النار فرجل عرف الحق فجار في الحكم، ورجل قضى على جهل؛ فهما في النار",
+          "quoteTranslation": "\"Judges are three. Two are in the Fire and one is in the Garden. The one in the Garden is a man who knew the truth and judged by it. The two in the Fire are a man who knew the truth and was unjust in his ruling, and a man who judged in ignorance. These two are in the Fire.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Men who refused.** **Abu Hanifa** (d. 150 AH), after whom the Hanafi school is named, would not serve the Umayyad governor of Iraq, Ibn Hubayra. His own pupil Abu Yusuf, who later became a judge himself, is the source of this report. The compromise at its end sounds like a joke, but it let the governor keep his oath:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "akhbar-al-qudat",
+          "volume": "1",
+          "page": "26",
+          "url": "https://shamela.ws/book/150/26",
+          "quote": "أن ابن هبيرة ضرب أبا حنيفة نحوا من مائة سوط مفرقة على أن يلي قضاء الكوفة فأبى؛ فخلف ابن هبيرة ألا يتركه حتى يلي، فكلمه رجال أهل الكوفة؛ فلم يزالوا به حتى قال: أبوحنيفة: أنا ألى له عدد ما يدخل الكوفة من أحمال التين والعنب؛ ففعل وخلي عنه",
+          "quoteTranslation": "Ibn Hubayra beat Abu Hanifa with about a hundred lashes, spread over time, to make him take the judgeship of Kufa, and he refused. Ibn Hubayra swore that he would not let him go until he took an office. Men of Kufa spoke to him and kept at him until Abu Hanifa said: \"I will take charge of counting for him the loads of figs and grapes that enter Kufa.\" He did so, and was let go."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Others played sick. Three scholars were brought before the caliph Harun al-Rashid (ruled from 170 AH). One acted as if he were paralysed. The second said that he had not seen with it for a year, with a finger on his eye, and meant the finger. Hafs ibn Ghiyath accepted, and gave a plain reason. Waki' also reports a man of Medina who was given eighty-five lashes for saying no:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "akhbar-al-qudat",
+          "volume": "1",
+          "page": "27",
+          "url": "https://shamela.ws/book/150/27",
+          "quote": "وأما حفص فقال: لولا غلبة الدين والعيال ما وليت",
+          "quoteTranslation": "As for Hafs, he said: \"If it were not for the weight of debt and family, I would not have taken office.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May a man be a judge for an unjust ruler?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Some Sunni jurists, in al-Mawardi",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "Yes, if he acts by what is right in his office.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ahkam-sultaniyya-mawardi",
+              "page": "127",
+              "url": "https://shamela.ws/book/22881/122",
+              "quote": "فذهب قوم إلى جوازها إذا عمل بالحق فيما يتولاه؛ لأن يوسف -عليه السلام- تولى من قبل فرعون ليكون بعدله دافعا لجوره",
+              "quoteTranslation": "One group held that it is allowed, if he acts by what is right in the office he takes. For Joseph, peace be upon him, took office from Pharaoh, so that by his own justice he might ward off Pharaoh's injustice."
+            }
+          ],
+          "reasoning": "Joseph served the king of Egypt."
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Other Sunni jurists, in al-Mawardi",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "No.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ahkam-sultaniyya-mawardi",
+              "page": "127",
+              "url": "https://shamela.ws/book/22881/122",
+              "quote": "وذهبت طائفة أخرى إلى حظرها والمنع من التعرض لها لما فيها من تولي الظالمين والمعونة لهم وتزكيتهم بالتقليد أو أمرهم. وأجابوا عن ولاية يوسف -عليه السلام- من قبل فرعون بجوابين: أحدهما: أن فرعون يوسف كان صالحا، وإنما الطاغي فرعون موسى. والثاني: أنه نظر في أملاكه دون أعماله",
+              "quoteTranslation": "Another group held that it is forbidden and that one must not go near it, because it means siding with wrongdoers, helping them and making them look good by accepting their appointment or their orders. They answered the point about Joseph's office under Pharaoh in two ways. One is that Joseph's Pharaoh was a good man, and the tyrant was the Pharaoh of Moses. The second is that he looked after his property and not his government."
+            }
+          ],
+          "reasoning": "It helps wrongdoers and makes them look good."
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Ja'far al-Sadiq, sixth imam of the Twelvers, in al-Kafi",
+              "tradition": "twelver"
+            }
+          ],
+          "position": "The Shia must not take their disputes to the ruler and his judges at all, even when their claim is just. They should accept one of their own scholars as judge.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "1",
+              "page": "67",
+              "url": "https://thaqalayn.com/hadith/1/2/21/10",
+              "quote": "من تحاكم إليهم في حق أو باطل فإنما تحاكم إلى الطاغوت، وما يحكم له فإنما يأخذ سحتا، وإن كان حقا ثابتا له، لأنه أخذه بحكم الطاغوت، وقد أمر الله أن يكفر به ... ينظران [إلى] من كان منكم ممن قد روى حديثنا ونظر في حلالنا وحرامنا وعرف أحكامنا فليرضوا به حكما فإني قد جعلته عليكم حاكما فإذا حكم بحكمنا فلم يقبله منه فإنما استخف بحكم الله وعلينا رد والراد علينا الراد على الله وهو على حد الشرك بالله",
+              "quoteTranslation": "\"Whoever goes to them for judgement, in a just or an unjust claim, has gone to the taghut [a false power beside God] for judgement. What is awarded to him he takes as unlawful gain, even if it is his established right, because he took it by the judgement of the taghut, and God has commanded that it be rejected ... Let the two look for one among you who has passed on our hadith, has studied what we allow and forbid, and knows our rulings. Let them accept him as judge, for I have made him a judge over you. If he judges by our judgement and it is not accepted from him, then it is God's judgement that has been made light of, and we who have been rejected. Whoever rejects us rejects God, and that is on the border of giving God a partner.\""
+            }
+          ],
+          "reasoning": "The right to judge belongs to the imams, who passed it to those who know their teaching."
+        },
+        {
+          "heldBy": [
+            {
+              "label": "al-Shaykh al-Mufid",
+              "tradition": "twelver"
+            }
+          ],
+          "position": "Yes, on conditions. He must do all he can to help the believers. He may bend to the ruler's law only when forced by fear, and never to shed a believer's blood.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muqnia",
+              "volume": "0",
+              "page": "811–812",
+              "quote": "وليس لأحد من فقهاء الحق، ولا من نصبه سلطان الجور منهم للحكم، أن يقضي في الناس بخلاف الحكم الثابت عن آل محمد عليهم السلام، إلا أن يضطر إلى ذلك، للتقية، والخوف على الدين والنفس. ومهما اضطر إليه في التقية فجائز له إلا سفك دماء أهل الإيمان، فإنه لا يجوز له على حال اضطرار، ولا اختيار، ولا على وجه من الوجوه، ولا سبب من الأسباب ... ولا يجوز لأحد أن يختار النظر من قبل الفاسقين في شئ من تدبير العباد والبلاد إلا بشرط بذل الجهد منه في معونة أهل الإيمان، والصيانة لهم من الأسواء، وإخراج الخمس من جميع ما يستفيده بالولاية من الأموال وغيرها من سائر الأعراض",
+              "quoteTranslation": "None of the jurists of the truth, and none of them whom an unjust ruler has appointed to judge, may judge among people against the ruling established from the family of Muhammad, peace be upon them, unless he is forced to it by taqiyya [hiding one's belief out of fear] and by fear for religion and life. Whatever he is forced to in taqiyya is allowed to him, except shedding the blood of the people of faith. That is not allowed to him in any case, under force or by choice, in any way or for any cause ... No one may choose to take on, for the wicked, any part of the running of people and lands, except on condition that he does his utmost to help the people of faith and to guard them from harm, and pays the fifth on all the property and other goods that he gains through the office."
+            },
+            {
+              "kind": "book",
+              "book": "al-muqnia",
+              "volume": "0",
+              "page": "812",
+              "quote": "ومن تأمر على الناس من أهل الحق بتمكين ظالم له، وكان أميرا من قبله في ظاهر الحال، فإنما هو أمير في الحقيقة من قبل صاحب الأمر - الذي سوغه ذلك، وأذن له فيه - دون المتغلب من أهل الضلال ... وإذا تمكن الناظر من قبل أهل الضلال على ظاهر الحال من إقامة الحدود على الفجار، وإيقاع الضرر المستحق على أهل الخلاف، فليجتهد في إنفاذ ذلك فيهم، فإنه من أعظم الجهاد",
+              "quoteTranslation": "If one of the people of the truth is given command over people by a wrongdoer, and is outwardly a commander appointed by him, he is in reality a commander appointed by the Master of the Affair [the hidden imam], who permitted him that, and not by the usurper from the people of error ... If someone who outwardly serves the people of error is able to carry out the fixed punishments on evildoers and to inflict deserved harm on the opponents, let him do his best to carry that out on them, for it is one of the greatest forms of jihad."
+            }
+          ],
+          "reasoning": "Such a man really holds his post from the hidden imam, not from the ruler."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A day in court.** Khayr ibn Nu'aym was judge of Egypt from 120 AH and again from 133. He held court in the mosque, where Muslims came to him. The Christians had their turn outside:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "254",
+          "url": "https://shamela.ws/book/12831/247",
+          "quote": "كان يقبل شهادة النصارى على النصارى، واليهود على اليهود، ويسأل عن عدالتهم في أهل دينهم",
+          "quoteTranslation": "He used to accept the testimony of Christians against Christians and of Jews against Jews, and he asked about their honesty among the people of their own religion."
+        },
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "254",
+          "url": "https://shamela.ws/book/12831/247",
+          "quote": "كان «يقضي في المسجد بين المسلمين، ثم يجلس على باب المسجد بعد العصر على المعارج، فيقضي بين النصارى",
+          "quoteTranslation": "He used to judge between the Muslims in the mosque. Then after the afternoon prayer he sat at the door of the mosque, on the steps, and judged between the Christians."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Jew wins his case.** Waki' has a report about the caliph 'Umar, the second to rule after Muhammad. It comes from Sa'id ibn al-Musayyab of Medina. A second version on the same page has no blow in it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "akhbar-al-qudat",
+          "volume": "1",
+          "page": "45",
+          "url": "https://shamela.ws/book/150/45",
+          "quote": "اختصم إلى عمر يهودي ومسلم؛ فرأى الحق لليهودي، فقضى له عليه؛ فقال: اليهودي: والله إن الملكين؛ جبريل، وميكائيل لمعك؛ أحدهما عن يمينك، والآخر عن شمالك، وإنهما ليتكلمان بلسانك، فعلاه بالدرة؛ قال: ما يدريك ? لا أم لك! قال: لأنهما مع كل قاض يقضي بالحق، فإذا ترك الحق عرجا، ووكلاه إلى شيطان الإنس والجن؛ فقال عمر: أني لأحسبه كما قال",
+          "quoteTranslation": "A Jew and a Muslim brought a dispute to 'Umar. He saw that the Jew was in the right and gave judgement for him against the other. The Jew said: \"By God, the two angels, Gabriel and Michael, are with you, one on your right and the other on your left, and they are speaking with your tongue.\" At that ['Umar] struck him with the whip and said: \"How would you know, you son of no mother?\" He said: \"Because they are with every judge who judges by what is right. When he leaves what is right, they go up and hand him over to the devil of men and jinn.\" 'Umar said: \"I think it is as he said.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who may be believed?** A case stood on witnesses, so the judge had to know if they were honest. **Ghawth ibn Sulayman**, who had been Khayr's clerk, found a way to ask:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "261",
+          "url": "https://shamela.ws/book/12831/254",
+          "quote": "كان أول من سأل عن الشهود بمصر غوث بن سليمان في خلافة المنصور، وكان الناس قبل ذلك يشهدون، فمن عرف منه خيرا قبل، ومن عرف منه غير ذلك لم يقبل على ظاهر الأمر، حتى كثرت شهادة الزور وفشت في زمن غوث، فسأل عن الشهود في السر، فكان الأمر على ذلك",
+          "quoteTranslation": "The first who inquired about the witnesses in Egypt was Ghawth ibn Sulayman, in the caliphate of al-Mansur. Before that people simply testified. Whoever was known for good was accepted, and whoever was known for something else was not, going by what could be seen. In the end false testimony became common and spread in the time of Ghawth. So he inquired about the witnesses in secret, and that became the practice."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Women before the judge.** Whether a woman may be a judge is told in the second lesson on women. As parties they came like anyone else. Shurayh, the famous early judge of Kufa, did not trust tears. Al-Sha'bi, a scholar who sat beside him, tells it. The answer points to the sons of Jacob in the Quran, who wept after they had thrown Joseph into the well:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "akhbar-al-qudat",
+          "volume": "2",
+          "page": "221",
+          "url": "https://shamela.ws/book/150/593",
+          "quote": "شهدت شريحا وجاءته امرأة تخاصم رجلا فأرسلت عينيها فبكت فقلت: يا أبا أمية ما أظن هذه البائسة إلا مظلومة؛ فقال: يا شعبي: إن إخوة يوسف: {جاؤوا أباهم عشاء يبكون",
+          "quoteTranslation": "I was with Shurayh when a woman came to him in a dispute with a man. She let her eyes run and wept. I said: \"Abu Umayya, I think this poor woman can only have been wronged.\" He said: \"Sha'bi, the brothers of Joseph 'came to their father in the evening, weeping.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The caliph's wife goes to law.** The caliph al-Mansur (ruled from 136 AH) had promised his wife, a woman of the Yemeni tribe of Himyar, certain terms in the marriage contract. The report does not say what they were. When they quarrelled, she would accept only Ghawth as judge, and he was brought from Egypt to Iraq. Ghawth tells it himself. She sent an agent, and the judge asked the caliph to sit down beside him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "271",
+          "url": "https://shamela.ws/book/12831/264",
+          "quote": "فانحط عن فرشه وجلس مع الخصم، ودفع إلي الوكيل كتاب الصداق، فقرأته عليه، فقلت: يقر أمير المؤمنين بما فيه قال: نعم. قلت: أرى في الكتاب شروطا موكدة بها تم النكاح بينكما، أرأيت يا أمير المؤمنين لو خطبت إليهم ولم تشترط لهم هذا الشرط أكانوا يزوجونك؟ قال: لا. قال: قلت فبهذا الشرط تم النكاح وأنت أحق من وفى لها بشرطها. قال: علمت إذ أجلستني هذه المجلس أنك ستحكم علي. قال: قلت له: أعظم جائزتي، وأطلق سبيلي. قال: بل جائزتك على من قضيت له. ثم أمر لي بخلعة وجائزة",
+          "quoteTranslation": "He came down from his cushions and sat with the other party. The agent handed me the marriage contract, and I read it to him. I said: \"Does the Commander of the Faithful acknowledge what is in it?\" He said: \"Yes.\" I said: \"I see firm conditions in the contract, by which the marriage between you was concluded. Tell me, Commander of the Faithful, if you had asked them for her hand and not granted them this condition, would they have married her to you?\" He said: \"No.\" I said: \"Then by this condition the marriage was concluded, and you are the first who should keep her condition.\" He said: \"I knew when you made me sit in this place that you would judge against me.\" I said: \"Make my reward large and let me go.\" He said: \"No, your reward is owed by the one for whom you gave judgement.\" Then he ordered a robe of honour and a reward for me."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The judge who went home.** A soldier in Egypt had accused a man of unchastity. That is slander, a crime with a fixed punishment, if it cannot be proved. The judge was Khayr again, and the governor who overruled him was the man who had appointed him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "258",
+          "url": "https://shamela.ws/book/12831/251",
+          "quote": "أن رجلا من الجند قذف رجلا، فخاصمه إلى خير وثبت عليه شاهدا واحدا، وأمر بحبس الجندي إلى أن يثبت الرجل شاهدا آخر، فأرسل أبو عون، فأخرج الجندي من الحبس، فاعتزل خير، وجلس في بيته وترك الحكم، فأرسل إليه أبو عون، فقال: لا، حتى ترد الجندي إلى مكانه. فلم يرد وتم على عزمه",
+          "quoteTranslation": "A man of the army slandered a man, who took him to court before Khayr. He produced one witness against him, and Khayr ordered the soldier to be held until the man could produce another. Then Abu 'Awn [the governor] sent and took the soldier out of prison. Khayr withdrew, sat down in his house and stopped judging. Abu 'Awn sent to him, and he said: \"No, not until you put the soldier back in his place.\" He was not put back, and Khayr kept to his resolve."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The caliph pays his rent.** The judge Abu Khazim had charge of endowments in Baghdad. The caliph al-Mu'tadid (ruled from 279 AH) had taken some of their land into his palace and paid nothing for it. The man who had to go and ask for the money was Waki', whose book you met above. Al-Tanukhi (d. 384 AH), a judge who collected such stories, had it from Waki' through two others:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nishwar-al-muhadara",
+          "volume": "8",
+          "page": "21",
+          "url": "https://shamela.ws/book/10275/2516",
+          "quote": "فقال لي: فهل جبيت ما على أمير المؤمنين؟ فقلت: ومن يجسر على مطالبة الخليفة؟ فقال: والله، لا قسمت الارتفاع، أو تأخذ ما عليه، وو الله، لئن لم يزح العلة، لا وليت له عملا",
+          "quoteTranslation": "[Abu Khazim] said to me: \"And have you collected what the Commander of the Faithful owes?\" I said: \"Who would dare to demand money from the caliph?\" He said: \"By God, you will not share out the income until you take what he owes. By God, if he does not settle it, I will hold no office for him.\""
+        },
+        {
+          "kind": "book",
+          "book": "nishwar-al-muhadara",
+          "volume": "8",
+          "page": "22",
+          "url": "https://shamela.ws/book/10275/2517",
+          "quote": "فسكت ساعة متفكرا، ثم قال: أصاب عبد الحميد، يا صافي، هات الصندوق. قال: فأحضر صندوقا لطيفا. فقال: كم يجب لك؟ فقلت: الذي جبيت عام أول من ارتفاع هذه العقارات، أربعمائة دينار. قال: فكيف حذقك بالنقد والوزن؟ فقلت: أعرفهما. قال: هاتوا ميزانا، فجاءوا بميزان حراني حسن، عليه حلية ذهب، فأخرج من الصندوق دنانير عينا، فوزن منها أربعمائة دينار",
+          "quoteTranslation": "[Before the caliph:] He was silent for a while, thinking. Then he said: \"'Abd al-Hamid [Abu Khazim] is right. Safi, bring the chest.\" He had a small chest brought and said: \"How much is due to you?\" I said: \"What I collected last year from the income of these properties was four hundred dinars.\" He said: \"How good are you with coins and weights?\" I said: \"I know them.\" He said: \"Bring scales.\" They brought a fine pair of scales from Harran with gold ornament on it. He took gold coins out of the chest and weighed out four hundred dinars."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Bribes.** Waki' has a chapter on them. It opens with a report from Umm Salama, a wife of Muhammad: he cursed the one who gives a bribe for a judgement and the one who takes it. A long story in al-Kindi is about al-'Umari, judge of Egypt from 185 to 194 AH and a descendant of the caliph 'Umar. Egyptians of Coptic, that is native Egyptian, descent wanted a paper saying that they were Arabs, because others insulted their family line. The tellers side with the Arab families who opposed this, and their verses mock the Copts:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "akhbar-al-qudat",
+          "volume": "1",
+          "page": "45",
+          "url": "https://shamela.ws/book/150/45",
+          "quote": "لعن رسول الله صلى الله عليه وسلم الراشي والمرتشي في الحكم",
+          "quoteTranslation": "The Messenger of God, may God bless him and give him peace, cursed the one who gives a bribe for a judgement and the one who takes it."
+        },
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "287",
+          "url": "https://shamela.ws/book/12831/280",
+          "quote": "فجمعوا له ستة آلاف دينار ... فلما صار المال إلى العمري لم يجسر على أن يسجل لهم، وقال: ارفعوا إلى الرشيد في ذلك",
+          "quoteTranslation": "They collected six thousand dinars for him ... When the money had reached al-'Umari, he did not dare to give them the document, and said: \"Take this up to [the caliph] al-Rashid.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "They spent more money in Iraq and came back with a letter from al-Amin, the caliph's son. Al-'Umari then heard witnesses from the countryside and from the Syrian desert, and wrote the document. Under the next judge, al-Bakri, al-'Umari was jailed and fled. A delegation from Egypt had complained, and al-Amin, now caliph himself, ordered the opposite. After the scene below, respected men of Egypt testified that the family line was Coptic, and the judgement was formally undone:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-wulat-wa-al-qudat",
+          "page": "297",
+          "url": "https://shamela.ws/book/12831/290",
+          "quote": "فأخرج البكري مقراضا من تحت مصلاه، فقطع قضية العمري، وقال لهم: العرب لا تحتاج إلى كتاب من قاض إن كنتم عربا فليس ينازعكم",
+          "quoteTranslation": "Al-Bakri took a pair of scissors from under his prayer mat, cut up al-'Umari's judgement and said to them: \"Arabs do not need a paper from a judge. If you are Arabs, no one disputes it with you.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An office for sale.** In Baghdad in 350 AH, when the Buyid commander Mu'izz al-Dawla held the power beside the caliph, the post of chief judge was bought. Ibn al-Jawzi (d. 597 AH), a Hanbali historian, writes that the caliph refused to receive the man. Two years later another judge took over, without pay. The yearly payment was dropped, and he was told not to carry out any of the first man's rulings:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "14",
+          "page": "133",
+          "url": "https://shamela.ws/book/12406/4767",
+          "quote": "وفي يوم الأحد لثمان بقين من شعبان: تقلد أبو العباس عبد الله بن الحسن بن أبي الشوارب القضاء بالحضرة من جانبي بغداد والمدينة، وقضاء القضاة، وخلع عليه من دار السلطان، لأن الخليفة امتنع من أن يصل إليه وضرب بين يديه الدبادب على أن يحمل إلى خزانة معز الدولة كل سنة مائتي ألف درهم",
+          "quoteTranslation": "On Sunday, with eight nights left of Sha'ban, Abu al-'Abbas 'Abd Allah ibn al-Hasan ibn Abi al-Shawarib was made judge in the capital, on both sides of Baghdad and in the City [of al-Mansur], and chief judge. He received the robe of honour from the ruler's palace, because the caliph refused to let him come to him. Drums were beaten before him. It was on condition that he deliver two hundred thousand dirhams [silver coins] to the treasury of Mu'izz al-Dawla every year."
+        },
+        {
+          "kind": "book",
+          "book": "al-muntazam",
+          "volume": "14",
+          "page": "150",
+          "url": "https://shamela.ws/book/12406/4784",
+          "quote": "قلد أبو بشر عمر بن أكثم القضاء بمدينة السلام بأسرها، على أن يتولى ذلك بلا رزق، وخلع عليه، ورفع عنه ما كان يحمله أبو العباس بن أبي الشوارب، وأمر أن لا يمضي شيئا من أحكام أبي العباس",
+          "quoteTranslation": "[352 AH:] Abu Bishr 'Umar ibn Aktham was made judge over the whole of Baghdad, on condition that he hold it without pay. He received the robe of honour and was freed from what Abu al-'Abbas ibn Abi al-Shawarib used to deliver. He was ordered not to carry out any of the rulings of Abu al-'Abbas."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَظَالِم",
+        "transliteration": "maẓālim",
+        "translation": "wrongs; also the court where the ruler heard complaints about them"
+      },
+      "terms": [
+        "mazalim"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The ruler's own court.** Against a governor or a rich landowner a judge could be too weak. So caliphs sat in person to hear complaints. **Al-Mawardi** lists ten ways in which this court differed from the judge's. It had more fear on its side. It could threaten, use circumstantial signs, send for witnesses itself, make them swear and put off a decision. His example has no chain of narrators, only \"it is told\". A poor widow complained in verse to the caliph al-Ma'mun (ruled from 198 AH). He told her to bring her opponent on Sunday:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "140",
+          "url": "https://shamela.ws/book/22881/135",
+          "quote": "فانصرفت وحضرت يوم الأحد في أول الناس، فقال لها المأمون: من خصمك؟ فقالت: القائم على رأسك العباس بن أمير المؤمنين، فقال المأمون لقاضيه يحيى بن أكثم، وقيل: لوزيره أحمد بن أبي خالد: أجلسها معه وانظر بينهما، فأجلسها معه ونظر بينهما بحضرة المأمون، وجعل كلامها يعلو، فزجرها بعض حجابه، فقال له المأمون: دعها، فإن الحق أنطقها، والباطل أخرسه، وأمر برد ضياعها عليها",
+          "quoteTranslation": "She left, and on Sunday she was among the first to come. Al-Ma'mun said to her: \"Who is your opponent?\" She said: \"The man standing behind you, al-'Abbas, the son of the Commander of the Faithful.\" Al-Ma'mun said to his judge Yahya ibn Aktham, and some say to his vizier Ahmad ibn Abi Khalid: \"Seat her with him and look into their case.\" He seated her with him and looked into their case in al-Ma'mun's presence. Her voice grew loud, and one of the chamberlains rebuked her. Al-Ma'mun said to him: \"Leave her. The truth has made her speak and falsehood has struck him dumb.\" And he ordered that her estates be given back to her."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حِسْبَة",
+        "transliteration": "ḥisba",
+        "translation": "the public office of commanding right and forbidding wrong, above all in the markets"
+      },
+      "terms": [
+        "hisba"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The market inspector.** He was called the **muhtasib**. He needed no plaintiff, and he walked through the markets himself. Al-Shayzari, who wrote in Syria in the sixth century AH, put together a handbook for him, trade by trade. It lists the tricks of bakers, butchers, druggists and money changers. Some sellers glued wax into the pan of the scales. Others blew on it. A first offender should be warned and not punished. The tools were hung up where all could see them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nihayat-al-rutba-hisba",
+          "page": "18–19",
+          "url": "https://shamela.ws/book/21584/30",
+          "quote": "ومن البخس الخفي في ميزان أن يرفعه بيده تلقاء وجهه، ثم ينفخ على الكفة التي فيها المتاع نفخا خفيفا، فيرجح بما فيه. وذلك أن المشتري تكون عينه إلى الميزان، لا إلى فم صاحبه",
+          "quoteTranslation": "One of the hidden ways of giving short weight with the scales is that he lifts them with his hand in front of his face and then blows softly on the pan with the goods in it, so that it sinks with what it holds. For the buyer's eye is on the scales and not on the mouth of their owner."
+        },
+        {
+          "kind": "book",
+          "book": "nihayat-al-rutba-hisba",
+          "page": "108",
+          "url": "https://shamela.ws/book/21584/120",
+          "quote": "وأما الدرة فتكون من جلد البقر أو الجمل محشوة بنوى التمر؛ وأما الطرطور فيكون من اللبد، منقوشا بالخرق الملونة، مكللا بالجزع والودع والأجراس، وأذناب الثعالب والسنانير. وتكون هذه الآلة جميعها معلقة على دكة [المحتسب] يشاهدها الناس، فترعد منها قلوب المفسدين، وينزجر بها أهل التدليس",
+          "quoteTranslation": "The whip is made of ox or camel hide and stuffed with date stones. The cap (turtur) is made of felt, decorated with coloured rags and set all round with beads, shells and bells and with the tails of foxes and cats. All these tools are hung on the inspector's bench, where people see them, so that the hearts of the wicked tremble at them and the cheats are held back by them."
+        },
+        {
+          "kind": "book",
+          "book": "nihayat-al-rutba-hisba",
+          "page": "109",
+          "url": "https://shamela.ws/book/21584/121",
+          "quote": "فمن الناس من يكون تعزيره بالقول والتوبيخ، ومنهم من يضرب بالسوط ولا يبلغ به أدنى الحدود، ومنهم من يضرب بالدرة ويلبس الطرطور ويركب على جمل أو حمار",
+          "quoteTranslation": "With some people the punishment is by words and rebuke. Some are beaten with the lash, but it must not reach the lowest of the fixed punishments. And some are beaten with the whip, dressed in the cap and set on a camel or a donkey."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**More than weights and measures.** The same book has him lash the drinker of wine, break lutes and stop young men from talking to women at the river. Stoning and throwing a man from a height for sex with a boy are also his work, once the case is proved before the ruler. From Jews and Christians he collects the poll tax, and he slaps each one on the neck as he does it. The lesson on Jews and Christians has a jurist who calls that scene baseless. The handbook adds that he must take no gifts from tradesmen:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "nihayat-al-rutba-hisba",
+          "page": "10",
+          "url": "https://shamela.ws/book/21584/22",
+          "quote": "فإن أكثر ما تتطرق التهمة إلى المحتسب من غلمانه، وأعوانه، فإن علم أن أحدا منهم أخذ رشوة أو قبل هدية صرفه عنه، لتنتفي عنه الظنون، وتنجلي عنه الشبهات",
+          "quoteTranslation": "For it is mostly through his servants and helpers that suspicion reaches the inspector. If he learns that one of them has taken a bribe or accepted a gift, he sends him away, so that suspicions are taken from him and doubts about him are cleared."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "شُرْطَة",
+        "transliteration": "shurṭa",
+        "translation": "the police"
+      },
+      "terms": [
+        "shurta"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The police.** A judge might not hold or beat a man on suspicion. An emir (a governor or commander) might, says al-Mawardi, and he goes through nine points on which the two differ. A repeat offender who harms people may even be kept in prison until he dies, fed and clothed by the treasury. The emir may threaten death to make a man repent, but may not carry the threat out. On beating he writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "322",
+          "url": "https://shamela.ws/book/22881/318",
+          "quote": "فإن كان حاكما رفع إليه رجل قد اتهم بسرقة أو زنا، لم يكن لتهمة بها تأثير عنده؛ ولم يجز أن يحبسه لكشف ولا استبراء، ولا أن يأخذه بأسباب الإقرار إجبارا",
+          "quoteTranslation": "If it is a judge before whom a man is brought who has been accused of theft or zina [unlawful sex], the accusation has no effect with him. He may not imprison him to investigate or to clear the matter, nor use means to force a confession from him."
+        },
+        {
+          "kind": "book",
+          "book": "ahkam-sultaniyya-mawardi",
+          "page": "323",
+          "url": "https://shamela.ws/book/22881/319",
+          "quote": "والرابع: أن يجوز للأمير مع قوة التهمة أن يضرب المتهوم ضرب التعزيز لا ضرب الحد؛ ليأخذه بالصدق عن حاله فيما قرف به واتهم، فإن أقر وهو مضروب، اعتبرت حالة فيما ضرب عليه، فإن ضرب لم يكن لإقراءه تحت الضرب حكم، وإن ضرب ليصدق عن حالة وأقر تحت الضرب قطع ضربه واستعيد إقراره، فإذا أعاده كان مأخوذا بالإقرار الثاني دون الأول، فإن اقتصر على الإقرار ولم يستعده لم يضيق عليه أن يعمل بالإقرار الأول، وإن كرهناه",
+          "quoteTranslation": "The fourth: when the suspicion is strong, the emir may beat the accused, with the beating of discretionary punishment and not of a fixed one, to make him tell the truth about what he is accused of. If he confesses while he is being beaten, it depends on what he was beaten for. If he was beaten [to make him confess], his confession under the beating has no legal force. If he was beaten to make him tell the truth about himself, and he confessed under the beating, the beating is stopped and he is asked to repeat his confession. If he repeats it, he is held to the second confession and not the first. If one stops at the first confession and does not ask him to repeat it, the emir is not barred from acting on the first, though we dislike it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An innocent man.** Al-Tanukhi passes on what a court agent of Baghdad saw in the Matbaq, the city prison, under the caliph al-Muqtadir (ruled from 295 AH). A prisoner lay in chains with sixty pounds of iron on his back. He told how he had hidden from the night watch in a shop, where a murdered man lay on the floor. Rioters broke the prison open that same day, and he walked free:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-faraj-bada-al-shidda",
+          "volume": "2",
+          "page": "151",
+          "url": "https://shamela.ws/book/12828/468",
+          "quote": "فأخذني صاحب الشرطة فحبسني، ثم عرضت فضربت ضربا شديدا، وعوقبت أصنافا من العقوبات، وأنا أنكر، وعندهم أني أتجلد، وهم يزيدونني ... فبعد شدائد ألوان، أعفيت من القتل، ونقلت إلى المطبق وثقلت بهذا الحديد، وتركت على هذه الصورة منذ ست عشرة سنة",
+          "quoteTranslation": "The chief of police took me and locked me up. Then I was brought out and beaten hard, and punished with all kinds of torments. I kept denying it, and they thought that I was only being tough, and gave me more ... After all sorts of suffering I was spared from being killed. I was moved to the Matbaq and weighed down with this iron, and I have been left in this state for sixteen years."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two laws side by side.** Ibn Khaldun (d. 808 AH), a historian and Maliki judge, says that the police of the Abbasids, of al-Andalus and of the Fatimids had still been an office of religion, though one that punished on suspicion. In his own day that was over. A judge kept the punishments proved by the law, and an officer handled the rest. His contemporary al-Maqrizi (d. 845 AH) of Cairo has harsh words for this. Officers now took even debt cases and married couples from the judges, he says, and lived on the fees. He held that there is a just *siyasa* (government policy), which is part of the religious law, but that the word used in Cairo came from the *yasa*, the law of the Mongol ruler Genghis Khan:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "277",
+          "url": "https://shamela.ws/book/12320/275",
+          "quote": "ونصب لذلك في هذه الدول حاكم يحكم فيها بموجب السياسة دون مراجعة الأحكام الشرعية ويسمى تارة باسم الوالي وتارة باسم الشرطة",
+          "quoteTranslation": "[Ibn Khaldun:] For this [accusations of crime, amputation and retaliation] an officer was appointed in these states who judges by what policy demands, without consulting the rulings of the law. He is sometimes called governor and sometimes police."
+        },
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "3",
+          "page": "383",
+          "url": "https://shamela.ws/book/11566/1290",
+          "quote": "اعلم أن الناس في زمنا، بل ومنذ عهد الدولة التركية بديار مصر والشام، يرون أن الأحكام على قسمين: حكم الشرع، وحكم السياسة",
+          "quoteTranslation": "[Al-Maqrizi:] Know that the people of our time, and indeed since the days of the Turkish state in the lands of Egypt and Syria, see judgements as being of two kinds: the judgement of the law and the judgement of policy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What a judge saw.** In 786 AH the sultan in Cairo made Ibn Khaldun judge of the Malikis, against his wish, as he says. In the story of his own life he describes the professional witnesses who hung about the court. He punished some and barred others. The complaints against him grew. He writes that his own fairness was the cause, and we have only his side here:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rihlat-ibn-khaldun",
+          "page": "205",
+          "url": "https://shamela.ws/book/37022/179",
+          "quote": "فقد كان البر منهم مختلطا بالفاجر، والطيب ملتبسا بالخبيث، والحكام ممسكون عن انتقادهم متجاوزون عما يظهرون عليه من هناتهم، لما يموهون به من الاعتصام بأهل الشوكة، فإن غالبهم مختلطون بالأمراء، معلمين للقرآن، وأئمة في الصلوات، يلبسون عليهم بالعدالة، فيظنون بهم الخير، ويقسمون لهم الحظ من الجاه في تزكيتهم عند القضاة، والتوسل لهم، فأعضل داؤهم، وفشت المفاسد بالتزوير والتدليس بين الناس منهم، ووقفت على بعضها فعاقبت فيه بموجع العقاب، ومؤلم النكال",
+          "quoteTranslation": "The honest among them were mixed with the wicked and the good with the bad. The judges held back from examining them and overlooked the faults that they noticed, because these people dressed themselves up with the protection of the powerful. Most of them mixed with the emirs as teachers of the Quran and leaders of prayer. They deceived them with a show of honesty. So the emirs thought well of them and gave them a share of their standing, vouching for them with the judges and pleading for them. Their disease became incurable, and corruption spread among the people through their forgery and fraud. I came upon some of it and punished it with painful punishment and hurtful chastisement."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The judge was the ruler's man, and the books remember best the ones who acted as if they were not. They also remember bribes, bought posts and false witnesses. Beside the judge stood the ruler's court of complaints, the market inspector and the police, and the police could do what a judge could not, such as beating a suspect. When someone says \"this is how justice worked under Islam\", ask which of these offices is meant."
+    }
+  ],
+  "terms": [
+    "qadi",
+    "mazalim",
+    "hisba",
+    "shurta",
+    "waqf",
+    "taqiyya"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Given without their own quote: that Abu Hanifa's school bears his name and that Abu Yusuf later became a judge, that Shurayh was judge of Kufa, the years in which the caliphs began to rule, that al-Bakri followed al-'Umari as judge, and that al-Shayzari wrote in Syria in the sixth century AH.",
+      "Summarised from the pages next to the quotes, not quoted: the judge's pay, the other reasons given for the dismissal of Isma'il ibn al-Yasa', the scholars who played sick and the man of Medina who was lashed, the ten differences and nine points in al-Mawardi, the duties of the market inspector, al-Maqrizi on the word siyasa, and the later part of the story about the Copts.",
+      "Abu 'Umar al-Kindi calls Ibn Lahi'a the first judge of Egypt appointed by a caliph. The editor of another edition notes that the same book has an Umayyad caliph appoint an earlier one. The two statements were not reconciled here.",
+      "The two warnings about judges stand in other hadith collections too. How hadith critics graded them was not checked, nor were the chains of the stories about judges.",
+      "The text from al-Mufid was read in the OpenITI copy, not on a page that can be linked. What Twelver scholars said about the chain of the hadith from Ja'far al-Sadiq is told in the lesson on hadith that conflict."
+    ]
+  }
+}

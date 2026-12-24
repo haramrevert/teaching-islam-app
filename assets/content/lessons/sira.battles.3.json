@@ -1,0 +1,964 @@
+{
+  "kind": "lesson",
+  "id": "sira.battles.3",
+  "section": "sira",
+  "module": "battles",
+  "order": 3,
+  "stage": "sources",
+  "title": "The Trench and Khaybar",
+  "summary": "The siege of Medina and how it broke, then the taking of Khaybar: 'Ali's banner, the hidden treasure and the reports of torture, Safiyya, the poisoned meat, and what became of the people of the oasis.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Two campaigns belong together. In the year 5 AH a large army came to Medina to finish Muhammad, and failed at a ditch. Two years later he marched on Khaybar, the oasis where some of the men behind that army lived. Schoolbooks tell of the ditch and of 'Ali's banner. They rarely tell how a chief of Khaybar was questioned about hidden money, or what the woman Muhammad married there is reported to have felt.\n\nIbn Ishaq (d. about 150 AH) is read in the edition of Ibn Hisham. Al-Waqidi (d. 207 AH) wrote a book on the campaigns. Al-Mufid (d. 413 AH) gives the Twelver Shia account. What critics thought of the first two is in the lesson on the sources. Three names are worth keeping: **Nu'aym**, who spread a false story, **Kinana**, a chief of Khaybar, and **Safiyya**, his wife."
+    },
+    {
+      "type": "text",
+      "markdown": "**Who brought the armies together?** The Banu al-Nadir, a Jewish tribe, had been driven out of Medina, and some of their leaders had settled in Khaybar. Ibn Ishaq names five men, Kinana among them. They went to Mecca and offered an alliance. The chiefs of Quraysh, Muhammad's own tribe, asked them a question, and Ibn Ishaq ties verses of the Quran to the answer. Then they went to Ghatafan, a group of tribes to the east. Al-Bayhaqi, a Sunni hadith collector (d. 458 AH), has an older account by Musa ibn 'Uqba. In it Kinana promises Ghatafan half the date harvest of Khaybar:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "214–215",
+          "url": "https://shamela.ws/book/23833/951",
+          "quote": "فدعوهم إلى حرب رسول الله صلى الله عليه وسلم، وقالوا: إنا سنكون معكم عليه، حتى نستأصله، فقالت لهم قريش: يا معشر يهود، إنكم أهل الكتاب الأول والعلم بما أصبحنا نختلف فيه نحن ومحمد، أفديننا خير أم دينه؟ قالوا: بل دينكم خير من دينه، وأنتم أولى بالحق منه",
+          "quoteTranslation": "They called them to war against the Messenger of God and said: \"We will be with you against him until we root him out.\" Quraysh said to them: \"People of the Jews, you are the people of the first scripture, and you know about what we and Muhammad have come to disagree on. Is our religion better or his?\" They said: \"No, your religion is better than his, and you are nearer to the truth than he is.\""
+        },
+        {
+          "kind": "book",
+          "book": "dalail-al-nubuwwa-bayhaqi",
+          "volume": "3",
+          "page": "398–399",
+          "url": "https://shamela.ws/book/7478/1495",
+          "quote": "وبنو أبي الحقيق كنانة بن الربيع بن أبي الحقيق سعى في غطفان وحضهم على القتال على أن لهم نصف ثمر خيبر",
+          "quoteTranslation": "[Musa ibn 'Uqba:] And the Banu Abi al-Huqayq: Kinana ibn al-Rabi' ibn Abi al-Huqayq went round among Ghatafan and urged them to fight, on condition that they would have half the harvest of Khaybar."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "51",
+      "comment": "Ibn Ishaq says that this verse came down about these men."
+    },
+    {
+      "type": "text",
+      "markdown": "**The ditch.** Muhammad had a trench dug to protect the town, and worked on it himself. When the horsemen of Quraysh saw it, they called it a trick that Arabs did not know. Who thought of it? Many readers know the answer: Salman the Persian. Al-Mufid states it as a fact. Ibn Hisham has it only as something people say. Ibn Ishaq gives the attackers as ten thousand and the Muslims as three thousand:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "219–220",
+          "url": "https://shamela.ws/book/23833/956",
+          "quote": "أقبلت قريش حتى نزلت بمجتمع الأسيال من رومة، بين الجرف وزغابة في عشرة آلاف من أحابيشهم، ومن تبعهم من بني كنانة وأهل تهامة، وأقبلت غطفان ومن تبعهم من أهل نجد، حتى نزلوا بذنب نقمى، إلى جانب أحد",
+          "quoteTranslation": "Quraysh came and camped where the streams meet, at Ruma, between al-Juruf and Zaghaba, ten thousand of them with their hired troops and those of the Banu Kinana and the people of the Tihama who followed them. Ghatafan came with those of the people of Najd who followed them, and camped at the end of Naqma, beside Uhud."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "220",
+          "url": "https://shamela.ws/book/23833/957",
+          "quote": "في ثلاثة آلاف من المسلمين، فضرب لك عسكره، والخندق بينه وبين القوم",
+          "quoteTranslation": "... with three thousand of the Muslims. There he pitched his camp, with the trench between him and the enemy."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "224",
+          "url": "https://shamela.ws/book/23833/961",
+          "quote": "والله إن هذه لمكيدة ما كانت العرب تكيدها. (سلمان وإشارته بحفر الخندق): قال ابن هشام: يقال: إن سلمان الفارسي أشار به على رسول الله صلى الله عليه وسلم",
+          "quoteTranslation": "\"By God, this is a trick that the Arabs have not used before!\" Ibn Hisham said: It is said that Salman the Persian advised the Messenger of God to do it."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "1",
+          "page": "96",
+          "quote": "وأشار سلمان الفارسي - رحمه الله - على رسول الله صلى الله عليه وآله بالخندق، فأمر بحفره وعمل فيه بنفسه، وعمل فيه المسلمون",
+          "quoteTranslation": "Salman the Persian, God have mercy on him, advised the Messenger of God to dig the trench. He ordered it dug and worked on it himself, and the Muslims worked on it."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خَنْدَق",
+        "transliteration": "khandaq",
+        "translation": "a ditch; the battle is called the Trench"
+      },
+      "terms": [
+        "khandaq"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Wonders told of the digging.** Ibn Ishaq says that reports had reached him in which the Muslims saw proof of Muhammad's prophethood. Al-Bukhari has two of them from Jabir, a young man of Medina who was there. In the first, hard ground that no one could break turns to loose sand under Muhammad's pickaxe, while he has a stone tied to his belly from hunger. In the second, Jabir's wife cooks a small animal and some barley, and a thousand people eat:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4101",
+          "url": "https://shamela.ws/book/1681/6124",
+          "quote": "ثم قام وبطنه معصوب بحجر، ولبثنا ثلاثة أيام لا نذوق ذواقا، فأخذ النبي صلى الله عليه وسلم المعول فضرب، فعاد كثيبا أهيل، أو أهيم",
+          "quoteTranslation": "Then he stood up, with a stone tied to his belly. We had spent three days without tasting any food. The Prophet took the pickaxe and struck, and it became a heap of running sand."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4102",
+          "url": "https://shamela.ws/book/1681/6125",
+          "quote": "وهم ألف، فأقسم بالله لقد أكلوا حتى تركوه وانحرفوا، وإن برمتنا لتغط كما هي، وإن عجيننا ليخبز كما هو",
+          "quoteTranslation": "They were a thousand, and I swear by God that they ate until they left it and went away, and our pot was still bubbling as it had been, and our dough was still being baked as it was."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The rock and the palaces.** The best-known wonder is about a rock, and it grew several forms. Ibn Ishaq has it \"told from\" Salman, without saying by whom: three sparks, and Muhammad says that God has opened Yemen, Syria with the west, and the east to him. In the collection of Ahmad ibn Hanbal (d. 241 AH) al-Bara', another man who was there, tells it with palaces that he sees from the ditch. Ibn Hajar (d. 852 AH), who wrote the best-known commentary on al-Bukhari, calls the chain of al-Bara's report good:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "219",
+          "url": "https://shamela.ws/book/23833/956",
+          "quote": "وحدثت عن سلمان الفارسي، أنه قال: ضربت في ناحية من الخندق، فغلظت علي صخرة، ورسول الله صلى الله عليه وسلم قريب مني",
+          "quoteTranslation": "I was told from Salman the Persian that he said: \"I was striking in one part of the trench and a rock was too hard for me, and the Messenger of God was near me.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "219",
+          "url": "https://shamela.ws/book/23833/956",
+          "quote": "أما الأولى فإن الله فتح علي بها اليمن، وأما الثانية فإن الله فتح علي بها الشام والمغرب، وأما الثالثة فإن الله فتح علي بها المشرق",
+          "quoteTranslation": "\"As for the first, by it God has opened Yemen to me. As for the second, by it God has opened Syria and the west to me. As for the third, by it God has opened the east to me.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "musnad-ahmad",
+          "number": "18694",
+          "url": "https://shamela.ws/book/25794/15201",
+          "quote": "فضرب ضربة فكسر ثلث الحجر، وقال: الله أكبر أعطيت مفاتيح الشام، والله إني لأبصر قصورها الحمر من مكاني هذا. ثم قال: بسم الله وضرب أخرى فكسر ثلث الحجر فقال: الله أكبر، أعطيت مفاتيح فارس، والله إني لأبصر المدائن، وأبصر قصرها الأبيض من مكاني هذا ثم قال: بسم الله وضرب ضربة أخرى فقلع بقية الحجر فقال: الله أكبر أعطيت مفاتيح اليمن، والله إني لأبصر أبواب صنعاء من مكاني هذا",
+          "quoteTranslation": "He struck a blow and broke a third of the stone, and said: \"God is greatest! I have been given the keys of Syria. By God, I see its red palaces from this place of mine.\" Then he said: \"In the name of God\", struck another and broke a third of the stone, and said: \"God is greatest! I have been given the keys of Persia. By God, I see al-Mada'in and its white palace from this place of mine.\" Then he said: \"In the name of God\", struck another blow and tore out the rest of the stone, and said: \"God is greatest! I have been given the keys of Yemen. By God, I see the gates of San'a' from this place of mine.\""
+        },
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "7",
+          "page": "397",
+          "url": "https://shamela.ws/book/1673/4225",
+          "quote": "ووقع عند أحمد، والنسائي في هذه القصة زيادة بإسناد حسن من حديث البراء بن عازب",
+          "quoteTranslation": "In Ahmad and al-Nasa'i there is an addition to this story, with a good (hasan) chain, in the hadith of al-Bara' ibn 'Azib."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Fear and complaint.** Inside the town people were afraid, all the more when the Jewish tribe of Qurayza, on the south side, broke with Muhammad. Ibn Ishaq names a man who mocked the promise of palaces, and counts him among the hypocrites, people who were Muslims in name only. Ibn Hisham objects that this man had fought at Badr, the first great battle, and was no hypocrite:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "222",
+          "url": "https://shamela.ws/book/23833/959",
+          "quote": "كان محمد يعدنا أن نأكل كنوز كسرى وقيصر، وأحدنا اليوم لا يأمن على نفسه أن يذهب إلى الغائط. (رأي ابن هشام في نفاق معتب): قال ابن هشام: وأخبرني من أثق به من أهل العلم: أن معتب بن قشير لم يكن من المنافقين، واحتج بأنه كان من أهل بدر",
+          "quoteTranslation": "\"Muhammad used to promise us that we would eat up the treasures of Khosrow and Caesar, and today not one of us feels safe going out to relieve himself.\" Ibn Hisham said: A man of knowledge whom I trust told me that Mu'attib ibn Qushayr was not one of the hypocrites. His proof was that he had been at Badr."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 33,
+      "ayah": "10-12",
+      "comment": "The surah is named after this siege: al-Ahzab, \"the parties\"."
+    },
+    {
+      "type": "text",
+      "markdown": "**An offer to buy off half the army.** Muhammad started talks with the two leaders of Ghatafan. They would get a third of Medina's dates and go home. The text was written but not yet sealed. Then he asked the two chiefs of the town, and one of them, Sa'd ibn Mu'adh, wiped it out:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "223",
+          "url": "https://shamela.ws/book/23833/960",
+          "quote": "يا رسول الله، أمرا نحبه فنصنعه، أم شيئا أمرك الله به، لا بد لنا من العمل به، أم شيئا تصنعه لنا؟ قال: بل شيء أصنعه لكم، والله ما أصنع ذلك إلا لأنني رأيت العرب قد رمتكم عن قوس واحدة، وكالبوكم من كل جانب، فأردت أن أكسر عنكم من شوكتهم إلى أمر ما",
+          "quoteTranslation": "\"Messenger of God, is it something you would like and we should do, or something God has commanded you that we must carry out, or something you are doing for us?\" He said: \"It is something I am doing for you. By God, I do it only because I have seen the Arabs shoot at you from one bow and press on you from every side. I wanted to break some of their strength against you for a time.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "223",
+          "url": "https://shamela.ws/book/23833/960",
+          "quote": "وهم لا يطمعون أن يأكلوا منها تمرة إلا قرى أو بيعا، أفحين أكرمنا الله بالإسلام وهدانا له وأعزنا بك وبه، نعطيهم أموالنا! (والله) ما لنا بهذا من حاجة، والله لا نعطيهم إلا السيف حتى يحكم الله بيننا وبينهم، قال رسول الله صلى الله عليه وسلم: فأنت وذاك. فتناول سعد بن معاذ الصحيفة، فمحا ما فيها من الكتاب، ثم قال: ليجهدوا علينا",
+          "quoteTranslation": "\"[When we were idolaters] they had no hope of eating a single date from it unless as guests or by buying it. Now that God has honoured us with Islam, guided us to it and made us strong through you and through it, shall we give them our property? By God, we have no need of this. By God, we will give them nothing but the sword until God judges between us and them.\" The Messenger of God said: \"As you wish.\" Sa'd ibn Mu'adh took the sheet and wiped out the writing on it. Then he said: \"Let them do their worst to us!\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Ali and 'Amr ibn 'Abd Wudd.** For more than twenty nights there was little but arrows. Then a few horsemen of Quraysh found a narrow place and jumped the ditch. One of them, 'Amr, called for a duel. 'Ali, Muhammad's cousin, came out and first offered him Islam:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "225",
+          "url": "https://shamela.ws/book/23833/962",
+          "quote": "فإني أدعوك إلى الله وإلى رسوله، وإلى الإسلام، قال: لا حاجة لي بذلك، قال: فإني أدعوك إلى النزال، فقال له: لم يا بن أخى؟ فو الله ما أحب أن أقتلك، قال له علي: لكني والله أحب أن أقتلك، فحمى عمرو عند ذلك، فاقتحم عن فرسه، فعقره، وضرب وجهه، ثم أقبل على علي، فتنازلا وتجاولا، فقتله علي رضي الله عنه",
+          "quoteTranslation": "\"I call you to God and His Messenger and to Islam.\" He said: \"I have no need of that.\" He said: \"Then I call you to dismount and fight.\" He said to him: \"Why, son of my brother? By God, I do not want to kill you.\" 'Ali said to him: \"But by God, I want to kill you.\" At this 'Amr grew hot with anger. He jumped from his horse, cut its legs and struck its face. Then he came at 'Ali. They fought and circled each other, and 'Ali, may God be pleased with him, killed him."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "225",
+          "url": "https://shamela.ws/book/23833/962",
+          "quote": "قال ابن هشام: وأكثر أهل العلم بالشعر يشك فيها لعلي بن أبي طالب",
+          "quoteTranslation": "[Ibn Hisham, on the verses 'Ali is said to have spoken then:] Most of those who know poetry doubt that they are by 'Ali ibn Abi Talib."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How much was this duel worth?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid"
+            }
+          ],
+          "position": "More than the deeds of all the Companions. Al-Mufid reports this from Hudhayfa, one of Muhammad's companions, and adds that no one else dared to go out. In his view the deaths of 'Amr and of a second man, whom 'Ali also killed, are the reason why the attackers fled.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "103",
+              "quote": "وأين كان أبو بكر وعمر وحذيفة وجميع أصحاب محمد يوم عمرو بن عبد ود وقد دعا إلى المبارزة!؟ فأحجم الناس كلهم ما خلا عليا عليه السلام فإنه برز إليه فقتله الله على يديه، والذي نفس حذيفة بيده، تعمله ذلك اليوم أعظم أجرا من أعمال أصحاب محمد إلى يوم القيامة",
+              "quoteTranslation": "[Hudhayfa said:] \"Where were Abu Bakr, 'Umar, Hudhayfa and all the companions of Muhammad on the day of 'Amr ibn 'Abd Wudd, when he called for a duel? All the people held back except 'Ali, peace be upon him. He went out to him, and God killed him by his hand. By Him in whose hand is Hudhayfa's soul, what he did that day has a greater reward than the deeds of the companions of Muhammad until the Day of Resurrection.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "105",
+              "quote": "إذ كان الفتح له وعلى يديه، وكان قتله عمرا ونوفل بن عبد الله سبب هزيمة المشركين",
+              "quoteTranslation": "For the victory was his and came by his hands, and his killing of 'Amr and Nawfal ibn 'Abd Allah was the cause of the idolaters' defeat."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Hakim"
+            }
+          ],
+          "position": "More than the deeds of the whole community. Al-Hakim (d. 405 AH), a Sunni hadith collector, gives this as a saying of Muhammad himself.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mustadrak",
+              "volume": "3",
+              "page": "34",
+              "url": "https://shamela.ws/book/2266/4596",
+              "quote": "لمبارزة علي بن أبي طالب لعمرو بن عبد ود يوم الخندق أفضل من أعمال أمتي إلى يوم القيامة",
+              "quoteTranslation": "\"The duel of 'Ali ibn Abi Talib with 'Amr ibn 'Abd Wudd on the day of the Trench is better than the deeds of my community until the Day of Resurrection.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Dhahabi"
+            }
+          ],
+          "position": "The saying is made up. Al-Dhahabi (d. 748 AH) went through al-Hakim's book hadith by hadith and wrote short verdicts. That 'Ali killed 'Amr he does not dispute here. \"Rafidi\" is a hostile word for a Shia.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mustadrak",
+              "volume": "3",
+              "page": "34",
+              "url": "https://shamela.ws/book/2266/4596",
+              "quote": "قبح الله رافضيا افتراه",
+              "quoteTranslation": "God disfigure the Rafidi who invented it!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Nu'aym's false story.** Nu'aym was a man of Ghatafan. In Ibn Ishaq's account he came to Muhammad and said that he had become a Muslim and that his people did not know. Muhammad told him to break up the alliance if he could, \"for war is deception\". So Nu'aym went first to the Qurayza, as an old friend, and advised them to ask Quraysh for hostages. Then he went to Quraysh and to Ghatafan, and told them why the hostages would be asked for. The request came, and each side now thought that the other was about to betray it. Al-Waqidi adds that Nu'aym first asked Muhammad's leave to lie:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "229",
+          "url": "https://shamela.ws/book/23833/966",
+          "quote": "إنما أنت فينا رجل واحد، فخذل عنا إن استطعت، فإن الحرب خدعة",
+          "quoteTranslation": "\"You are only one man among us. Make them desert one another, away from us, if you can, for war is deception.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "230",
+          "url": "https://shamela.ws/book/23833/967",
+          "quote": "تعلموا أن معشر يهود قد ندموا على ما صنعوا فيما بينهم وبين محمد، وقد أرسلوا إليه: إنا قد ندمنا على ما فعلنا، فهل يرضيك أن نأخذ لك من القبيلتين، من قريش وغطفان رجالا من أشرافهم فنعطيكهم، فتضرب أعناقهم ثم نكون معك على من بقي منهم حتى نستأصلهم؟ فأرسل إليهم: أن نعم. فإن بعثت إليكم يهود يلتمسون منكم رهنا من رجالكم فلا تدفعوا إليهم منكم رجلا واحدا",
+          "quoteTranslation": "\"You should know that the Jews regret what they have done between them and Muhammad. They have sent to him: 'We regret what we did. Would it please you if we take for you men from the nobles of the two tribes, Quraysh and Ghatafan, and give them to you, and you strike off their heads? Then we will be with you against those of them who are left until we root them out.' He sent them word: 'Yes.' So if the Jews send to you and ask for hostages from your men, do not hand over a single man.\""
+        },
+        {
+          "kind": "book",
+          "book": "maghazi-al-waqidi",
+          "volume": "2",
+          "page": "481",
+          "url": "https://shamela.ws/book/23680/521",
+          "quote": "يا رسول الله أقول فأذن لي. قال: قل ما بدا لك فأنت في حل",
+          "quoteTranslation": "\"Messenger of God, I will [have to] say things, so give me leave.\" He said: \"Say what seems good to you, for you are free to do so.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الْحَرْبُ خُدْعَة",
+        "transliteration": "al-ḥarbu khudʿa",
+        "translation": "war is deception"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "**Another version.** Musa ibn 'Uqba (d. 141 AH), a scholar of Medina, tells it differently. Nothing is said of Nu'aym being a Muslim. He is a man who spreads news, and the Qurayza had asked for hostages before he came. Muhammad tells him a secret and asks him to keep it. As Nu'aym leaves, Muhammad says the words about deception. Nu'aym then carries the \"secret\" straight to the other side:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "dalail-al-nubuwwa-bayhaqi",
+          "volume": "3",
+          "page": "404",
+          "url": "https://shamela.ws/book/7478/1501",
+          "quote": "وأقبل رجل من أشجع يقال له نعيم بن مسعود يذيع الأحاديث",
+          "quoteTranslation": "A man of Ashja' came, called Nu'aym ibn Mas'ud, who spread stories."
+        },
+        {
+          "kind": "book",
+          "book": "dalail-al-nubuwwa-bayhaqi",
+          "volume": "3",
+          "page": "404–405",
+          "url": "https://shamela.ws/book/7478/1501",
+          "quote": "إني مسر إليك شيئا فلا تذكره، قال: نعم، قال: إنهم قد أرسلوا إلي يدعونني إلى الصلح وأرد بني النضير إلى دورهم وأموالهم. فخرج نعيم من عند رسول الله صلى الله عليه وسلم إلى غطفان، فقال رسول الله صلى الله عليه وسلم: إن الحرب خدعة، وعسى الله أن يصنع لنا",
+          "quoteTranslation": "The Messenger of God said to him: \"I will tell you something in secret, so do not mention it.\" He said: \"Yes.\" He said: \"They [the Qurayza] have sent to me, calling me to peace, if I bring the Banu al-Nadir back to their homes and their property.\" Then Nu'aym went out from the Messenger of God to Ghatafan, and the Messenger of God said: \"War is deception, and perhaps God will do something for us.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The wind.** Nights of cold wind overturned the pots and tents of the attackers. Hudhayfa was sent to look, and heard the Meccan leader Abu Sufyan order the retreat. What Muhammad did next, against the Qurayza, is told in the second Medina lesson, **The Jewish tribes of Medina**: the siege, the killing of the men, and the enslaving of the women and children. Al-Bukhari has a short saying for the end of the Trench:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "232",
+          "url": "https://shamela.ws/book/23833/969",
+          "quote": "يا معشر قريش، إنكم والله ما أصبحتم بدار مقام، لقد هلك الكراع والخف، وأخلفتنا بنو قريظة، وبلغنا عنهم الذي نكره، ولقينا من شدة الريح ما ترون، ما تطمئن لنا قدر، ولا تقوم لنا نار، ولا يستمسك لنا بناء، فارتحلوا فإني مرتحل",
+          "quoteTranslation": "\"Quraysh, by God, this is no place for you to stay. The horses and camels are dying, the Banu Qurayza have failed us and we have heard from them what we dislike, and you see what we suffer from this strong wind. No pot stands still, no fire stays lit and no tent holds. So leave, for I am leaving.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4109",
+          "url": "https://shamela.ws/book/1681/6132",
+          "quote": "نغزوهم ولا يغزوننا",
+          "quoteTranslation": "\"We will attack them, and they will not attack us.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 33,
+      "ayah": "25"
+    },
+    {
+      "type": "text",
+      "markdown": "**Why Khaybar?** In the year 6 AH Muhammad made a truce with Mecca at Hudaybiyya. Within months he marched north to Khaybar. The books give several reasons. Its leaders had brought the parties together, as told above. Ibn Ishaq calls Ghatafan their helpers against Muhammad. Al-Bayhaqi has a report from Ibn Ishaq, through the scholar al-Zuhri, that God had given him Khaybar on the way home from Hudaybiyya, in verse 48:20. Al-Waqidi says that people wanted to come along for the booty, and that Muhammad refused them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "dalail-al-nubuwwa-bayhaqi",
+          "volume": "4",
+          "page": "197",
+          "url": "https://shamela.ws/book/7478/1758",
+          "quote": "انصرف رسول الله صلى الله عليه وسلم عام الحديبية فنزلت عليه سورة الفتح فيما بين مكة والمدينة، فأعطاه الله عز وجل فيها خيبر وعدكم الله مغانم كثيرة تأخذونها فعجل لكم هذه خيبر فقدم رسول الله صلى الله عليه وسلم المدينة في ذي الحجة فأقام بها حتى سار إلى خيبر في المحرم",
+          "quoteTranslation": "The Messenger of God turned back in the year of Hudaybiyya, and the surah of Victory came down to him between Mecca and Medina. In it God gave him Khaybar: \"God has promised you much booty that you will take, and has hastened this for you\", that is Khaybar. The Messenger of God came to Medina in Dhu al-Hijja and stayed there until he marched to Khaybar in al-Muharram."
+        },
+        {
+          "kind": "book",
+          "book": "maghazi-al-waqidi",
+          "volume": "2",
+          "page": "634",
+          "url": "https://shamela.ws/book/23680/674",
+          "quote": "وجاءه المخلفون يريدون أن يخرجوا معه رجاء الغنيمة، فقالوا: نخرج معك! وقد كانوا تخلفوا عنه في غزوة الحديبية، وأرجفوا بالنبي صلى الله عليه وسلم وبالمسلمين، فقالوا: نخرج معك إلى خيبر، إنها ريف الحجاز طعاما وودكا وأموالا. فقال رسول الله صلى الله عليه وسلم: لا تخرجوا معي إلا راغبين في الجهاد، فأما الغنيمة فلا",
+          "quoteTranslation": "Those who had stayed behind [from Hudaybiyya] came to him and wanted to go out with him, hoping for booty ... The Messenger of God said: \"Do not come out with me unless you want to strive in God's cause. As for booty, no.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The attack and the forts.** They came by night. In the morning the people of Khaybar walked out to their fields with spades and baskets and saw the army. Khaybar was a group of forts and palm gardens, and Muhammad took them one after another. The last two held out for more than ten nights. Captives were taken along the way:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "329",
+          "url": "https://shamela.ws/book/23833/1066",
+          "quote": "واستقبلنا عمال خيبر غادين، قد خرجوا بمساحيهم ومكاتلهم",
+          "quoteTranslation": "[Anas said:] We met the workers of Khaybar going out in the morning. They had come out with their spades and their baskets."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "330",
+          "url": "https://shamela.ws/book/23833/1067",
+          "quote": "قالوا: محمد والخميس معه! فأدبروا هرابا، فقال رسول الله صلى الله عليه وسلم: الله أكبر، خربت خيبر، إنا إذا نزلنا بساحة قوم فساء صباح المنذرين",
+          "quoteTranslation": "They said: \"Muhammad, and the army with him!\" and turned and fled. The Messenger of God said: \"God is greatest! Khaybar is destroyed. When we come down upon a people's land, it is an evil morning for those who have been warned.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "331",
+          "url": "https://shamela.ws/book/23833/1068",
+          "quote": "وفشت السبايا من خيبر في المسلمين",
+          "quoteTranslation": "The captive women of Khaybar were spread among the Muslims."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A rule for the captive women.** The men were allowed to sleep with captives they owned, as the law of slavery at that time had it. Ibn Ishaq passes on limits that Muhammad set that day. A woman who was pregnant was not to be touched, and with the others the men had to wait. One of the companions, Ruwayfi', repeated the words years later:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "331–332",
+          "url": "https://shamela.ws/book/23833/1068",
+          "quote": "لا يحل لامرئ يؤمن بالله واليوم الآخر أن يسقي ماؤه زرع غيره، يعني إتيان الحبالى من السبايا، ولا يحل لامرئ يؤمن بالله واليوم الآخر أن يصيب امرأة من السبي حتى يستبرئها",
+          "quoteTranslation": "\"It is not lawful for a man who believes in God and the Last Day to let his water irrigate another man's crop\", he means having intercourse with pregnant women among the captives, \"and it is not lawful for a man who believes in God and the Last Day to take a woman of the captives until he has made sure that she is not pregnant.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Ali and the banner.** One fort would not fall. Al-Bukhari and Muslim both have what Muhammad said the evening before it did. Muslim adds a confession by 'Umar. Ibn Ishaq has a report from Salama, a companion who was there, on what had come first: Abu Bakr had carried the banner one day and 'Umar the next. Al-Mufid tells the same two days in harsher words:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4210",
+          "url": "https://shamela.ws/book/1681/6232",
+          "quote": "لأعطين هذه الراية غدا رجلا يفتح الله على يديه، يحب الله ورسوله ويحبه الله ورسوله. قال: فبات الناس يدوكون ليلتهم أيهم يعطاها، فلما أصبح الناس غدوا على رسول الله صلى الله عليه وسلم كلهم يرجو أن يعطاها ... فبصق رسول الله صلى الله عليه وسلم في عينيه ودعا له، فبرأ حتى كأن لم يكن به وجع، فأعطاه الراية، فقال علي: يا رسول الله، أقاتلهم حتى يكونوا مثلنا؟ فقال: انفذ على رسلك حتى تنزل بساحتهم، ثم ادعهم إلى الإسلام، وأخبرهم بما يجب عليهم من حق الله فيه، فوالله لأن يهدي الله بك رجلا واحدا، خير لك من أن يكون لك حمر النعم",
+          "quoteTranslation": "\"Tomorrow I will give this banner to a man by whose hands God will give victory, who loves God and His Messenger, and whom God and His Messenger love.\" The people spent the night talking about which of them would be given it. In the morning they went to the Messenger of God, each of them hoping to be given it ... The Messenger of God spat in ['Ali's sore] eyes and prayed for him, and he was healed as if he had had no pain, and he gave him the banner. 'Ali said: \"Messenger of God, shall I fight them until they are like us?\" He said: \"Go on calmly until you come down in their open ground. Then call them to Islam and tell them what they owe to God in it. By God, that God should guide one man through you is better for you than owning red camels.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2405",
+          "url": "https://shamela.ws/book/1727/6156",
+          "quote": "ما أحببت الإمارة إلا يومئذ. قال فتساورت لها رجاء أن أدعى لها",
+          "quoteTranslation": "['Umar said:] \"I never loved command except on that day. I stretched myself up to it, hoping to be called for it.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "334",
+          "url": "https://shamela.ws/book/23833/1071",
+          "quote": "بعث رسول الله صلى الله عليه وسلم أبا بكر الصديق رضي الله عنه برايته، وكانت بيضاء، فيما قال ابن هشام، إلى بعض حصون خيبر، فقاتل، فرجع ولم يك فتح، وقد جهد، ثم بعث الغد عمر بن الخطاب، فقاتل، ثم رجع ولم يك فتح، وقد جهد، فقال رسول الله صلى الله عليه وسلم: لأعطين الراية غدا رجلا يحب الله ورسوله، يفتح الله على يديه، ليس بفرار",
+          "quoteTranslation": "The Messenger of God sent Abu Bakr al-Siddiq with his banner, and it was white, as Ibn Hisham says, to one of the forts of Khaybar. He fought and came back without a victory, though he had done his utmost. The next day he sent 'Umar ibn al-Khattab. He fought and came back without a victory, though he had done his utmost. The Messenger of God said: \"Tomorrow I will give the banner to a man who loves God and His Messenger. God will give victory by his hands. He is not one to run away.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "1",
+          "page": "126",
+          "quote": "فاجتهد ولم يغن شيئا، فعاد يؤنب القوم الذين اتبعوه ويؤنبونه. فلما كان من الغد تعرض لها عمر، فسار بها غير بعيد، ثم رجع يجبن أصحابه ويجبنونه. فقال النبي صلى الله عليه وآله. ليست هذه الراية لمن حملها، جيئوني بعلي بن أبي طالب فقيل له: إنه أرمد، فقال. أرونيه تروني رجلا يحب الله ورسوله ويحبه الله ورسوله، يأخذها بحقها ليس بفرار",
+          "quoteTranslation": "[Abu Bakr] tried hard and achieved nothing. He came back blaming the men who had followed him, and they blamed him. The next day 'Umar took it on. He went a short way with it and came back, calling his men cowards, and they called him a coward. The Prophet said: \"This banner is not for those who have carried it. Bring me 'Ali ibn Abi Talib.\" He was told: \"His eyes are sore.\" He said: \"Show him to me, and you will show me a man who loves God and His Messenger, and whom God and His Messenger love. He will take it as it should be taken, and he is not one to run away.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Who killed Marhab, the champion of Khaybar?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Muslim"
+            },
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid"
+            }
+          ],
+          "position": "'Ali. In both he answers Marhab's verse with his own: he is the one whose mother named him the lion. The Sunni scholar Ibn 'Abd al-Barr (d. 463 AH) knows two other answers and calls this one correct.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sahih-muslim",
+              "number": "1807",
+              "url": "https://shamela.ws/book/1727/4618",
+              "quote": "فضرب رأس مرحب فقتله. ثم كان الفتح على يديه",
+              "quoteTranslation": "He struck Marhab's head and killed him. Then the victory came by his hands."
+            },
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "127",
+              "quote": "فاختلفنا ضربتين، فبدرته فضربته فقددت الحجر والمغفر ورأسه حتى وقع السيف في أضراسه وخر صريعا",
+              "quoteTranslation": "['Ali said:] \"We exchanged two blows. I was quicker and struck him, and cut through the stone [on his head], the helmet and his head, until the sword reached his back teeth, and he fell down dead.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-istiab",
+              "volume": "3",
+              "page": "1377",
+              "url": "https://shamela.ws/book/12288/1370",
+              "quote": "وقد قيل: إنه الذي قتل مرحبا اليهودي بخيبر. وقيل: قتله الزبير. والصحيح الذي عليه أكثر أهل السير وأهل الحديث: أن عليا هو الذي قتل مرحبا اليهودي بخيبر",
+              "quoteTranslation": "It has been said that he [Muhammad ibn Maslama] is the one who killed Marhab the Jew at Khaybar, and it has been said that al-Zubayr killed him. What is correct, and what most writers of the Prophet's life and most hadith scholars hold, is that 'Ali is the one who killed Marhab the Jew at Khaybar."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Ishaq and al-Waqidi"
+            }
+          ],
+          "position": "Muhammad ibn Maslama, a man of Medina whose brother had just been killed there by a millstone thrown on him. Ibn Ishaq has it from Jabir. Al-Waqidi adds that he cut off Marhab's legs and refused to finish him, so that he would taste death slowly as his brother had. 'Ali passed by and beheaded him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sirat-ibn-hisham",
+              "volume": "2",
+              "page": "334",
+              "url": "https://shamela.ws/book/23833/1071",
+              "quote": "ثم حمل مرحب على محمد بن مسلمة، فضربه، فاتقاه بالدرقة، فوقع سيفه فيها، فعضت به فأمسكته، وضربه محمد بن مسلمة حتى قتله",
+              "quoteTranslation": "Then Marhab attacked Muhammad ibn Maslama and struck at him. He guarded himself with his shield, and the sword went into it and stuck fast. Muhammad ibn Maslama struck him until he had killed him."
+            },
+            {
+              "kind": "book",
+              "book": "maghazi-al-waqidi",
+              "volume": "2",
+              "page": "656",
+              "url": "https://shamela.ws/book/23680/696",
+              "quote": "فقال مرحب: أجهز يا محمد! قال محمد: ذق الموت كما ذاقه أخي محمود! وجاوزه ومر به علي فضرب عنقه وأخذ سلبه",
+              "quoteTranslation": "Marhab said: \"Finish me, Muhammad!\" Muhammad [ibn Maslama] said: \"Taste death as my brother Mahmud tasted it!\" He left him. 'Ali passed by him, struck off his head and took his gear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The door.** 'Ali is said to have used a gate as a shield. In Ibn Ishaq's report eight men could not turn it over afterwards. In al-Mufid's book it took twenty men to close it, and seventy to carry it. Ibn Kathir (d. 774 AH), a Sunni historian, looked at the chains:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "335",
+          "url": "https://shamela.ws/book/23833/1072",
+          "quote": "فلقد رأيتني في نفر سبعة معي، أنا ثامنهم، نجهد على أن نقلب ذلك الباب، فما نقلبه",
+          "quoteTranslation": "[Abu Rafi' said:] \"I saw myself with seven others, I being the eighth, trying hard to turn that door over, and we could not turn it.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "1",
+          "page": "128–129",
+          "quote": "أن المسلمين لما انصرفوا من خيبر راموا حمل الباب فلم يقله منهم إلا سبعون رجلا",
+          "quoteTranslation": "When the Muslims left Khaybar they tried to carry the door, and it took no fewer than seventy of them to lift it."
+        },
+        {
+          "kind": "book",
+          "book": "al-bidaya-wa-al-nihaya",
+          "volume": "6",
+          "page": "273–274",
+          "url": "https://shamela.ws/book/4445/3149",
+          "quote": "وفي هذا الخبر جهالة وانقطاع ظاهر. ولكن روى الحافظ البيهقي، والحاكم من طريق مطلب بن زياد، عن ليث بن أبي سليم، عن أبي جعفر الباقر، عن جابر، أن عليا حمل الباب يوم خيبر حتى صعد المسلمون عليه فافتتحوها وأنه جرب بعد ذلك، فلم يحمله أربعون رجلا. وفيه ضعف أيضا. وفي رواية ضعيفة، عن جابر: ثم اجتمع عليه سبعون رجلا، وكان جهدهم أن أعادوا الباب",
+          "quoteTranslation": "[On Ibn Ishaq's report:] In this report there is an unknown person and an obvious gap. But the hafiz al-Bayhaqi, and al-Hakim, have reported through Muttalib ibn Ziyad, from Layth ibn Abi Sulaym, from Abu Ja'far al-Baqir, from Jabir, that 'Ali carried the door on the day of Khaybar until the Muslims climbed up on it and took it, and that it was tried afterwards and forty men could not carry it. In it there is weakness too. In a weak report from Jabir: then seventy men gathered at it, and it was all they could do to put the door back."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kinana and the treasure.** The people of the last forts gave up. They were to leave with their lives, and leave their gold, silver and weapons behind. Kinana was asked about a store of jewellery that the Banu al-Nadir had brought with them, and denied knowing where it was. The second Medina lesson quotes Ibn Ishaq's account of what followed in full. The other books do not agree with it on who was tortured:"
+    },
+    {
+      "type": "positions",
+      "question": "Who was tortured for the treasure?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Ishaq"
+            }
+          ],
+          "position": "Kinana. Part of the treasure had been found, and he would not say where the rest was. Muhammad gave the order, and his companion al-Zubayr carried it out. Then Kinana was killed by Muhammad ibn Maslama, for his brother. Ibn Ishaq names no source.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sirat-ibn-hisham",
+              "volume": "2",
+              "page": "337",
+              "url": "https://shamela.ws/book/23833/1074",
+              "quote": "ثم سأله عما بقي، فأبى أن يؤديه، فأمر به رسول الله صلى الله عليه وسلم الزبير بن العوام، فقال: عذبه حتى تستأصل ما عنده، فكان الزبير يقدح بزند في صدره، حتى أشرف على نفسه، ثم دفعه رسول الله صلى الله عليه وسلم إلى محمد بن مسلمة، فضرب عنقه بأخيه محمود بن مسلمة",
+              "quoteTranslation": "Then he asked him about what was left, and he refused to hand it over. So the Messenger of God gave orders about him to al-Zubayr ibn al-'Awwam and said: \"Torture him until you have got out of him what he has.\" Al-Zubayr struck sparks with a fire-stick on his chest until he was near death. Then the Messenger of God handed him to Muhammad ibn Maslama, who struck off his head for his brother Mahmud ibn Maslama."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Waqidi"
+            }
+          ],
+          "position": "Kinana, and his brother too. First the two swore that nothing was left. They agreed that their lives and property would be forfeit if it was found with them. Al-Waqidi tells this from his teachers as a group (\"they said\").",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "maghazi-al-waqidi",
+              "volume": "2",
+              "page": "672",
+              "url": "https://shamela.ws/book/23680/712",
+              "quote": "وكل ما أخذت من أموالكما وأصبت من دمائكما فهو حل لي ولا ذمة لكما! قالا: نعم",
+              "quoteTranslation": "\"And whatever I take of your property and whatever I shed of your blood is lawful for me, and you have no protection!\" The two said: \"Yes.\""
+            },
+            {
+              "kind": "book",
+              "book": "maghazi-al-waqidi",
+              "volume": "2",
+              "page": "672–673",
+              "url": "https://shamela.ws/book/23680/712",
+              "quote": "فلما أخرج الكنز أمر رسول الله صلى الله عليه وسلم الزبير أن يعذب كنانة بن أبي الحقيق حتى يستخرج كل ما عنده. فعذبه الزبير حتى جاءه بزند يقدحه في صدره، ثم أمره رسول الله صلى الله عليه وسلم أن يدفعه إلى محمد بن مسلمة يقتله بأخيه، فقتله محمد بن مسلمة. وأمر بابن أبي الحقيق الآخر، فعذب ثم دفع إلى ولاة بشر بن البراء فقتل به، ويقال: ضرب عنقه. واستحل رسول الله صلى الله عليه وسلم بذلك أموالهما وسبى ذراريهما",
+              "quoteTranslation": "When the treasure had been brought out, the Messenger of God ordered al-Zubayr to torture Kinana ibn Abi al-Huqayq until he had got out everything he had. Al-Zubayr tortured him, until he came to him with a fire-stick and struck sparks with it on his chest. Then the Messenger of God ordered him to hand him to Muhammad ibn Maslama to kill him for his brother, and Muhammad ibn Maslama killed him. He gave orders about the other son of Abu al-Huqayq. He was tortured, then handed to the next of kin of Bishr ibn al-Bara' and killed for him. It is also said: his head was struck off. By this the Messenger of God held their property to be lawful, and took their families captive."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn 'Umar's report, in al-Bayhaqi"
+            }
+          ],
+          "position": "Another man, the uncle of the dead chief Huyayy. Ibn 'Umar was 'Umar's son. Kinana and his brother are killed in this report because they had broken the terms, and it does not say that they were tortured. This version has a full chain to a companion.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "dalail-al-nubuwwa-bayhaqi",
+              "volume": "4",
+              "page": "230",
+              "url": "https://shamela.ws/book/7478/1791",
+              "quote": "فقال رسول الله صلى الله عليه وسلم لعم حيي: ما فعل مسك حيي الذي جاء به من النضير، فقال: أذهبته النفقات والحروب، فقال العهد قريب والمال أكثر من ذلك، فدفعه رسول الله صلى الله عليه وسلم إلى الزبير فمسه بعذاب، وقد كان حيي قبل ذلك دخل خربة فقال قد رأيت حسا يطوف في خربة هاهنا، فذهبوا فطافوا فوجدوا المسك في الخربة، فقتل رسول الله صلى الله عليه وسلم ابني أبي حقيق وأحدهما زوج صفية بنت حيي بن أخطب، وسبى رسول الله صلى الله عليه وسلم نساءهم وذراريهم، وقسم أموالهم بالنكث الذي نكثوا",
+              "quoteTranslation": "The Messenger of God said to Huyayy's uncle: \"What has become of Huyayy's skin bag that he brought from the al-Nadir?\" He said: \"The expenses and the wars used it up.\" He said: \"The time is short, and the property was more than that.\" The Messenger of God handed him to al-Zubayr, and he put him to torture. Before that Huyayy had gone into a ruin, and he said: \"I saw Huyayy going round in a ruin here.\" They went, searched, and found the bag in the ruin. The Messenger of God killed the two sons of Abu Huqayq, one of whom was the husband of Safiyya bint Huyayy ibn Akhtab. The Messenger of God took their women and children captive and divided their property, because of the breach they had committed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "The same report, in Abu Dawud"
+            }
+          ],
+          "position": "No one, as far as this version goes. Abu Dawud's collection has Ibn 'Umar's report in a shorter form, through the same transmitter, Hammad ibn Salama. The question, the answer and the killing are there. The torture is not.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sunan-abi-dawud",
+              "number": "3006",
+              "url": "https://shamela.ws/book/1726/4138",
+              "quote": "أين مسك حيي بن أخطب؟، قال: أذهبته الحروب والنفقات، فوجدوا المسك، فقتل ابن أبي الحقيق وسبى نساءهم وذراريهم",
+              "quoteTranslation": "\"Where is the skin bag of Huyayy ibn Akhtab?\" He said: \"The wars and the expenses used it up.\" Then they found the bag. So he killed Ibn Abi al-Huqayq and took their women and children captive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "disputed",
+      "markdown": "**What later scholars did with it.** Ibn Hajar says that the men in al-Bayhaqi's chain are trustworthy. He retells the report as the reason why Kinana was killed, and his summary leaves out the line about al-Zubayr. Hammad himself had said that he only thought he had it from Nafi', Ibn 'Umar's pupil. The Hanbali jurist Ibn Taymiyya (d. 728 AH) took the torture as a proof in law: a suspect who is known to be hiding something may be beaten. He cites the report from the \"Sahih\". In al-Bukhari's book the scene itself was not found, only a mention of the chain. His pupil Ibn al-Qayyim (d. 751 AH) explains why Muhammad did not kill the other men of Khaybar, as he had killed the Qurayza:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fath-al-bari",
+          "volume": "7",
+          "page": "479",
+          "url": "https://shamela.ws/book/1673/4307",
+          "quote": "وكان سبب قتله ما أخرجه البيهقي بإسناد رجاله ثقات من حديث ابن عمر أن النبي صلى الله عليه وسلم لما ترك من ترك من أهل خيبر على أن لا يكتموه شيئا من أموالهم فإن فعلوا فلا ذمة لهم ولا عهد، قال: فغيبوا مسكا فيه مال وحلي لحيي بن أخطب كان احتمله معه إلى خيبر، فسألهم عنه فقالوا: أذهبته النفقات. فقال: العهد قريب، والمال أكثر من ذلك. قال: فوجد بعد ذلك في خربة، فقتل النبي صلى الله عليه وسلم ابني أبي الحقيق وأحدهما زوج صفية",
+          "quoteTranslation": "The reason he was killed is what al-Bayhaqi has reported with a chain whose men are trustworthy, from the hadith of Ibn 'Umar: that the Prophet, when he left those of the people of Khaybar whom he left, did so on condition that they hid nothing of their property from him. If they did, they would have no protection and no treaty. He said: They hid a skin bag with property and jewellery of Huyayy ibn Akhtab, which he had carried with him to Khaybar. He asked them about it, and they said: \"The expenses used it up.\" He said: \"The time is short, and the property was more than that.\" He said: After that it was found in a ruin. So the Prophet killed the two sons of Abu al-Huqayq, one of whom was the husband of Safiyya."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "35",
+          "page": "406–407",
+          "url": "https://shamela.ws/book/7289/16849",
+          "quote": "فأما ضرب المتهم إذا عرف أن المال عنده وقد كتمه وأنكره ليقر بمكانه فهذا لا ريب فيه ... فقال للزبير: دونك هذا فمسه الزبير بشيء من العذاب فدلهم عليه في خربة؛ وكان حليا في مسك ثور. فهذا أصل في ضرب المتهم الذي علم أنه ترك واجبا أو فعل محرما",
+          "quoteTranslation": "As for beating a suspect, when it is known that the property is with him and he has hidden and denied it, so that he admits where it is, there is no doubt about this ... He said to al-Zubayr: \"Take this man.\" Al-Zubayr put him to some torture, and he showed them where it was, in a ruin. It was jewellery in an ox skin. This is a foundation for beating the suspect of whom it is known that he left a duty or did something forbidden."
+        },
+        {
+          "kind": "book",
+          "book": "zad-al-maad",
+          "volume": "3",
+          "page": "130",
+          "url": "https://shamela.ws/book/21713/1036",
+          "quote": "ولم يعمهم بالقتل كما عم قريظة لاشتراك أولئك في نقض العهد، وأما هؤلاء فالذين علموا بالمسك وغيبوه وشرطوا له إن ظهر، فلا ذمة لهم ولا عهد، فإنه قتلهم بشرطهم على أنفسهم، ولم يتعد ذلك إلى سائر أهل خيبر، فإنه معلوم قطعا أن جميعهم لم يعلموا بمسك حيي",
+          "quoteTranslation": "He did not include them all in the killing, as he had included all the Qurayza, because those had shared in breaking the treaty. As for these, the ones who knew of the bag and hid it had set him the condition that, if it came to light, they would have no protection and no treaty. So he killed them by the condition they had set on themselves, and he did not extend it to the rest of the people of Khaybar, for it is known for certain that not all of them knew of Huyayy's bag."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Safiyya.** How she was taken, and how Muhammad chose her, freed her and married her, is told in the second Medina lesson. The reports also keep words of her own. In Ibn 'Umar's report she speaks of hatred. Ibn Sa'd (d. 230 AH), who collected the lives of the companions, passes on from his teacher al-Waqidi that she put Muhammad off at the first stop, and that he was offended. Later she said why. Al-Waqidi's own book has a longer story from her, in which he leaves her free to keep her religion. One of his men, Abu Ayyub, did not trust her. He walked around the tent all night with his sword:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "dalail-al-nubuwwa-bayhaqi",
+          "volume": "4",
+          "page": "230",
+          "url": "https://shamela.ws/book/7478/1791",
+          "quote": "وكان رسول الله صلى الله عليه وسلم من أبغض الناس إلي قتل زوجي وأبي فما زال يعتذر إلي ويقول: إن أباك ألب علي العرب، وفعل وفعل حتى ذهب ذلك من نفسي",
+          "quoteTranslation": "[Safiyya said:] \"The Messenger of God was one of the people I hated most. He had killed my husband and my father. He kept excusing himself to me and saying: 'Your father stirred up the Arabs against me, and did this and did that', until that left my soul.\""
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad",
+          "volume": "8",
+          "page": "96",
+          "url": "https://shamela.ws/book/1686/2763",
+          "quote": "مال يريد أن يعرس بها فأبت عليه فوجد النبي -صلى الله عليه وسلم- في نفسه من ذلك ... ما حملك على الذي صنعت حين أردت أن أنزل المنزل الأول فأدخل بك؟، فقالت: خشيت عليك قرب يهود. فزادها ذلك عند رسول الله",
+          "quoteTranslation": "[Six miles from Khaybar] he turned aside and wanted to consummate the marriage with her. She refused him, and the Prophet was hurt by it ... [Later he asked her:] \"What made you do what you did, when I wanted to stop at the first place and go in to you?\" She said: \"I feared for you because the Jews were near.\" That raised her in the eyes of the Messenger of God."
+        },
+        {
+          "kind": "book",
+          "book": "maghazi-al-waqidi",
+          "volume": "2",
+          "page": "675",
+          "url": "https://shamela.ws/book/23680/715",
+          "quote": "إن أقمت على دينك لم أكرهك، وإن اخترت الله ورسوله فهو خير لك. قالت: أختار الله ورسوله والإسلام. فأعتقني رسول الله صلى الله عليه وسلم وتزوجني وجعل عتقي مهري",
+          "quoteTranslation": "\"'If you keep to your religion I will not force you. And if you choose God and His Messenger, that is better for you.' She said: 'I choose God and His Messenger and Islam.' So the Messenger of God freed me and married me, and made my freedom my bride gift.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "340",
+          "url": "https://shamela.ws/book/23833/1077",
+          "quote": "يا رسول الله، خفت عليك من هذه المرأة، وكانت امرأة قد قتلت أباها وزوجها وقومها، وكانت حديثة عهد بكفر، فخفتها عليك. فزعموا أن رسول الله صلى الله عليه وسلم، قال: اللهم احفظ أبا أيوب كما بات يحفظني",
+          "quoteTranslation": "\"Messenger of God, I was afraid for you because of this woman. She is a woman whose father, husband and people you have killed, and until lately she was an unbeliever, so I was afraid of her for you.\" They claim that the Messenger of God said: \"God, guard Abu Ayyub, as he spent the night guarding me.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The poisoned meat.** After the surrender Zaynab, a woman of Khaybar, served Muhammad a roast sheep that she had poisoned. The second Medina lesson quotes one form of her answer. Al-Waqidi has a harder one. A man who ate with him, Bishr, died:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maghazi-al-waqidi",
+          "volume": "2",
+          "page": "678",
+          "url": "https://shamela.ws/book/23680/718",
+          "quote": "قتلت أبي وعمي وزوجي، ونلت من قومي ما نلت، فقلت: إن كان نبيا فستخبره الشاة ما صنعت، وإن كان ملكا استرحنا منه",
+          "quoteTranslation": "\"You killed my father, my uncle and my husband, and you did to my people what you did. I said: if he is a prophet, the sheep will tell him what I have done, and if he is a king, we will be rid of him.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What happened to her?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Bukhari and Ibn Ishaq"
+            },
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi"
+            }
+          ],
+          "position": "She was let go. In al-Bukhari this is from Anas, Muhammad's servant. Al-Kafi, the main Twelver hadith collection, has it from the fifth imam, Muhammad al-Baqir.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sahih-bukhari",
+              "number": "2617",
+              "url": "https://shamela.ws/book/1681/4148",
+              "quote": "ألا نقتلها؟ قال: لا",
+              "quoteTranslation": "They said: \"Shall we not kill her?\" He said: \"No.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "2",
+              "page": "108",
+              "quote": "إن كان نبيا لم يضره وإن كان ملكا أرحت الناس منه، قال: فعفا رسول الله (صلى الله عليه وآله) عنها",
+              "quoteTranslation": "She said: \"I said: if he is a prophet it will not harm him, and if he is a king I will rid the people of him.\" He said: So the Messenger of God pardoned her."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Abu Dawud and Ibn Sa'd"
+            }
+          ],
+          "position": "She was put to death. Abu Dawud has it in a report that stops at a man of the next generation, with no companion named. Al-Bayhaqi knew a form that names one, Abu Hurayra. In Ibn Sa'd it is introduced with \"it is said\", and he then calls it the firm version.",
+          "evidence": [
+            {
+              "kind": "hadith",
+              "collection": "sunan-abi-dawud",
+              "number": "4512",
+              "url": "https://shamela.ws/book/1726/6201",
+              "quote": "فمات بشر بن البراء بن معرور الأنصاري فأرسل إلى اليهودية «ما حملك على الذي صنعت؟» قالت: إن كنت نبيا لم يضرك الذي صنعت، وإن كنت ملكا أرحت الناس منك، فأمر بها رسول الله صلى الله عليه وسلم فقتلت",
+              "quoteTranslation": "Bishr ibn al-Bara' ibn Ma'rur, the Helper, died. He sent to the Jewish woman: \"What made you do what you did?\" She said: \"If you were a prophet, what I did would not harm you, and if you were a king, I would rid the people of you.\" So the Messenger of God gave orders about her and she was killed."
+            },
+            {
+              "kind": "book",
+              "book": "tabaqat-ibn-sad",
+              "volume": "2",
+              "page": "82",
+              "url": "https://shamela.ws/book/1686/471",
+              "quote": "فيقال إن رسول الله -صلى الله عليه وسلم- قتلها وهو الثبت عندنا",
+              "quoteTranslation": "It is said that the Messenger of God had her killed, and this is the firm version in our view."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Bayhaqi, as Ibn Hajar quotes him"
+            }
+          ],
+          "position": "Perhaps both. He first let her go, and had her killed when Bishr died of the meal. Ibn Hajar adds a report from al-Zuhri that she became a Muslim, and suggests that this may be why she was let go at first.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "fath-al-bari",
+              "volume": "7",
+              "page": "497",
+              "url": "https://shamela.ws/book/1673/4325",
+              "quote": "قال البيهقي: وصله حماد بن سلمة، عن محمد بن عمرو، عن أبي سلمة، عن أبي هريرة. قال البيهقي: يحتمل أن يكون تركها أولا ثم لما مات بشر بن البراء من الأكلة قتلها، وبذلك أجاب السهيلي وزاد: إنه كان تركها لأنه كان لا ينتقم لنفسه، ثم قتلها ببشر قصاصا. قلت: ويحتمل أن يكون تركها لكونها أسلمت، وإنما أخر قتلها حتى مات بشر لأن بموته تحقق وجوب القصاص بشرطه",
+              "quoteTranslation": "Al-Bayhaqi said: Hammad ibn Salama gave it a complete chain, from Muhammad ibn 'Amr, from Abu Salama, from Abu Hurayra. Al-Bayhaqi said: It is possible that he left her alone at first, and then, when Bishr ibn al-Bara' died of the meal, had her killed. Al-Suhayli gave this answer too, and added that he had left her alone because he did not take revenge for himself, and then had her killed for Bishr in retaliation. I [Ibn Hajar] say: It is possible that he left her alone because she became a Muslim, and that he delayed killing her until Bishr died only because by his death the duty of retaliation, with its condition, was established."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The land.** The people asked to stay and farm for half the harvest, and Muhammad agreed for as long as he wished. The terms are quoted in the second Medina lesson. Every year a man came from Medina to estimate the crop. In Ibn 'Umar's report they tried to bribe him, and he answered:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "dalail-al-nubuwwa-bayhaqi",
+          "volume": "4",
+          "page": "230",
+          "url": "https://shamela.ws/book/7478/1791",
+          "quote": "يا أعداء الله تطعموني السحت، والله لقد جئتكم من عند أحب الناس إلي، ولأنتم أبغض إلي من عدتكم من القردة والخنازير، ولا يحملني بغضي إياكم وحبي إياه على أن لا أعدل عليكم، فقالوا: بهذا قامت السموات والأرض",
+          "quoteTranslation": "\"Enemies of God, would you feed me forbidden gain? By God, I have come to you from the one I love most of all people, and you are more hateful to me than your number in apes and pigs. But my hatred of you and my love of him will not lead me to be unjust to you.\" They said: \"By this the heavens and the earth stand.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**'Umar sends them away.** The Jews of Khaybar stayed under Muhammad and Abu Bakr and for part of 'Umar's rule. Two reasons are given for the end. Ibn Ishaq heard from al-Zuhri that 'Umar had learned of words that Muhammad spoke in his last illness. He let those stay who could show a treaty. Al-Bukhari has Ibn 'Umar's own account. He had been attacked at night on his land there, and his father suspected the Jews. One of them protested. In al-Bayhaqi's form of Ibn 'Umar's report they had also cheated the Muslims:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "356",
+          "url": "https://shamela.ws/book/23833/1093",
+          "quote": "ثم بلغ عمر أن رسول الله صلى الله عليه وسلم قال في وجعه الذي قبضه الله فيه: لا يجتمعن بجزيرة العرب دينان، ففحص عمر ذلك، حتى بلغه الثبت، فأرسل إلى يهود، فقال: إن الله عز وجل قد أذن في جلائكم",
+          "quoteTranslation": "Then it reached 'Umar that the Messenger of God had said in the illness in which God took him: \"Two religions shall not be together in the peninsula of the Arabs.\" 'Umar looked into it until he had firm word of it. Then he sent to the Jews and said: \"God, mighty and exalted, has given leave for your expulsion.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "356–357",
+          "url": "https://shamela.ws/book/23833/1093",
+          "quote": "فمن كان عنده عهد من رسول الله صلى الله عليه وسلم من اليهود فليأتني به، أنفذه له، ومن لم يكن عنده عهد من رسول الله صلى الله عليه وسلم من اليهود، فليتجهز الجلاء، فأجلى عمر من لم يكن عنده عهد من رسول الله صلى الله عليه وسلم منهم",
+          "quoteTranslation": "\"Whoever of the Jews has a treaty from the Messenger of God, let him bring it to me and I will carry it out for him. Whoever of the Jews has no treaty from the Messenger of God, let him get ready to leave.\" So 'Umar expelled those of them who had no treaty from the Messenger of God."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "2730",
+          "url": "https://shamela.ws/book/1681/4323",
+          "quote": "وإن عبد الله بن عمر خرج إلى ماله هناك، فعدي عليه من الليل، ففدعت يداه ورجلاه، وليس لنا هناك عدو غيرهم، هم عدونا وتهمتنا، وقد رأيت إجلاءهم. فلما أجمع عمر على ذلك أتاه أحد بني أبي الحقيق، فقال: يا أمير المؤمنين، أتخرجنا وقد أقرنا محمد صلى الله عليه وسلم، وعاملنا على الأموال، وشرط ذلك لنا. فقال عمر: أظننت أني نسيت قول رسول الله صلى الله عليه وسلم: كيف بك إذا أخرجت من خيبر تعدو بك قلوصك ليلة بعد ليلة، فقال: كانت هذه هزيلة من أبي القاسم، قال: كذبت يا عدو الله، فأجلاهم عمر، وأعطاهم قيمة ما كان لهم من الثمر، مالا وإبلا وعروضا من أقتاب وحبال وغير ذلك",
+          "quoteTranslation": "['Umar said:] \"'Abd Allah ibn 'Umar went out to his property there and was attacked at night, and his hands and feet were wrenched out of joint. We have no enemy there but them. They are our enemy and the ones we suspect, and I have decided to expel them.\" When 'Umar had made up his mind, one of the Banu Abi al-Huqayq came to him and said: \"Commander of the Faithful, will you drive us out when Muhammad let us stay, made an agreement with us over the property and set that as a term for us?\" 'Umar said: \"Do you think that I have forgotten the words of the Messenger of God: 'How will you be when you are driven out of Khaybar, your camel running with you night after night?'\" He said: \"That was a little joke of Abu al-Qasim's [Muhammad's].\" He said: \"You lie, enemy of God.\" So 'Umar expelled them, and gave them the value of the fruit that was theirs, in money, camels and goods such as saddles, ropes and other things."
+        },
+        {
+          "kind": "book",
+          "book": "dalail-al-nubuwwa-bayhaqi",
+          "volume": "4",
+          "page": "231",
+          "url": "https://shamela.ws/book/7478/1792",
+          "quote": "فلما كان زمان عمر بن الخطاب غشوا المسلمين وألقوا ابن عمر من فوق بيت ففدغوا يديه",
+          "quoteTranslation": "When it was the time of 'Umar ibn al-Khattab, they cheated the Muslims and threw Ibn 'Umar from the top of a house, and injured his hands."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The siege ended without a great battle: a ditch, a false story and a cold wind. At Khaybar the books agree that the forts fell, that hidden treasure was found, that Kinana was put to death and that the farmers stayed on for half the harvest. They do not agree on who was tortured, who killed Marhab, or what became of the woman with the poison."
+    }
+  ],
+  "terms": [
+    "khandaq"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The lines from al-Irshad and al-Kafi were checked in the OpenITI copies only.",
+      "Told from the books named, without their own quote: that the Qurayza lived on the south side of the town, that Hudhayfa was sent out at night (Ibn Hisham 2:231-232), that Hammad ibn Salama only thought he had his report from Nafi' (Dala'il 4:229), the length of the siege (2:223), the ten nights and more before the last forts (2:332), the millstone that killed Mahmud (2:330-331), 'Ali's verse about the lion (Muslim 1807, al-Irshad 1:127), and that a yearly estimate of the crop was made (2:354).",
+      "Musa ibn 'Uqba's death date (141 AH) is given without a quote.",
+      "The strength of the chain in al-Bayhaqi's report from Ibn 'Umar is shown with Ibn Hajar's words only. Critics who judge it, or Ibn Ishaq's story of Kinana, differently were not found in the books searched.",
+      "That the scene with al-Zubayr is not in al-Bukhari was checked by searching a digital copy (OpenITI) for its key words.",
+      "In the printed Dala'il (4:230) one word of the uncle's answer is garbled; it was read as the name Huyayy, as the sentence before it requires.",
+      "No Twelver account of the treasure of Khaybar was found in al-Irshad, so the lesson gives Sunni books only on this point."
+    ]
+  }
+}
