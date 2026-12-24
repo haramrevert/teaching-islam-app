@@ -59,6 +59,17 @@ void main() {
     }
   });
 
+  test('two printings of one book are never offered side by side', () {
+    for (var seed = 0; seed < 600; seed++) {
+      for (final q in after(
+        everyLesson,
+        seed,
+      ).round(SourceSkill.readReference)) {
+        expect(q.options.toSet().length, q.options.length, reason: q.id);
+      }
+    }
+  });
+
   test('schools: the answers are what the table says', () {
     for (final q in many(SourceSkill.compareSchools)) {
       final [_, _, lesson, label, asked] = q.id.split(':');

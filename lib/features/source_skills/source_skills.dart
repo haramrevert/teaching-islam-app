@@ -185,9 +185,12 @@ class SourceSkills {
     String name(Book b) => '${b.title}, by ${b.author}';
     for (final MapEntry(key: book, value: lesson) in _books.entries) {
       final school = lawSchool(book);
+      // Two printings of one book are two records with the same name: offered once.
       final others = [
-        for (final b in books)
-          if (lawSchool(b) != null && lawSchool(b) != school) b,
+        ...{
+          for (final b in books)
+            if (lawSchool(b) != null && lawSchool(b) != school) name(b): b,
+        }.values,
       ]..shuffle(_random);
       if (school != null && !_names(book, school) && others.length >= 3) {
         out.add(
