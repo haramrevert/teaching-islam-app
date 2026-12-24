@@ -3,17 +3,15 @@ import 'package:material_ui/material_ui.dart';
 
 import '../features/memorize/memorize_progress.dart';
 import '../features/backup/backup_screen.dart';
-import '../features/presentation/presentation_prefs.dart';
-import '../features/presentation/presentation_screen.dart';
-import '../state/choices.dart';
-import '../state/track.dart';
-import '../features/experiments/experiments_screen.dart';
-import '../features/feedback/feedback_screen.dart';
 import '../features/cards/deck_screen.dart';
 import '../features/cards/flash_pile.dart';
+import '../features/experiments/experiments_screen.dart';
+import '../features/feedback/feedback_screen.dart';
 import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
 import '../features/people/people_store.dart';
+import '../features/presentation/presentation_prefs.dart';
+import '../features/presentation/presentation_screen.dart';
 import '../features/reading/lesson_steps.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/report/report_screen.dart';
@@ -23,11 +21,21 @@ import '../features/skills/skill_store.dart';
 import '../features/update/update_service.dart' show currentBuild;
 import '../features/tajweed/tajweed_store.dart';
 import '../features/update/update_widgets.dart';
+import '../state/choices.dart';
+import '../state/track.dart';
 import 'about_screen.dart';
 import 'choice_screen.dart';
 
-class SettingsScreen extends StatelessWidget {
+class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
+
+  @override
+  State<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends State<SettingsScreen> {
+  /// Whether this phone gets test versions. [UpdateSettings] reads it and says so.
+  bool _testVersions = false;
 
   @override
   Widget build(BuildContext context) {
@@ -36,20 +44,15 @@ class SettingsScreen extends StatelessWidget {
       'family',
       if (t.family == 'shia') 'branch',
       if (t.family == 'sunni') ...['aqeedah', 'madhab', 'sufism'],
-      'rulingsView',
+      // Without a school there is no "my school" to show rulings by.
+      if (t.madhab != null || t.rulingsView != null) 'rulingsView',
     ];
     return Scaffold(
       appBar: AppBar(title: const Text('Settings')),
       body: ListView(
         padding: const EdgeInsets.symmetric(vertical: 8),
         children: [
-          const Padding(
-            padding: EdgeInsets.fromLTRB(16, 8, 16, 4),
-            child: Text(
-              'Your choices',
-              style: TextStyle(fontWeight: FontWeight.w700),
-            ),
-          ),
+          const _Heading('Your choices'),
           for (final k in keys)
             ListTile(
               title: Text(choices[k]!.title),
@@ -62,10 +65,11 @@ class SettingsScreen extends StatelessWidget {
               ),
             ),
           const Divider(),
+          const _Heading('Look and sound'),
           ListTile(
             leading: const Icon(Icons.text_fields),
             title: const Text('Reading'),
-            subtitle: const Text('Arabic size and text size'),
+            subtitle: const Text('Text size, dark mode, spacing and movement'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(builder: (_) => const ReadingScreen()),
@@ -80,6 +84,23 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const FeedbackScreen()),
             ),
           ),
+          if (PresentationPrefs.anyInUse)
+            ListTile(
+              leading: const Icon(Icons.music_off_outlined),
+              title: const Text('Stricter choices'),
+              subtitle: Text(
+                'About ${PresentationPrefs.topics}, for those who avoid them',
+              ),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => const PresentationScreen(),
+                ),
+              ),
+            ),
+          AppIconSetting(branchTests: GameScope.shownOf(context)?.branchTests),
+          const Divider(),
+          const _Heading('Your progress'),
           if (GameScope.maybeOf(context) case final game?)
             SwitchListTile(
               secondary: const Icon(Icons.emoji_events_outlined),
@@ -90,7 +111,6 @@ class SettingsScreen extends StatelessWidget {
               value: game.on,
               onChanged: game.setOn,
             ),
-          AppIconSetting(branchTests: GameScope.shownOf(context)?.branchTests),
           ListTile(
             leading: const Icon(Icons.import_export),
             title: const Text('Progress file'),
@@ -102,19 +122,6 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const BackupScreen()),
             ),
           ),
-          if (PresentationPrefs.anyInUse)
-            ListTile(
-              leading: const Icon(Icons.music_off_outlined),
-              title: const Text('Sounds and pictures'),
-              subtitle: Text('Choices about ${PresentationPrefs.topics}'),
-              trailing: const Icon(Icons.chevron_right),
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => const PresentationScreen(),
-                ),
-              ),
-            ),
-          const Divider(),
           ListTile(
             title: const Text('Start over'),
             subtitle: const Text(
@@ -127,9 +134,11 @@ class SettingsScreen extends StatelessWidget {
                 context: context,
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
+                  scrollable: true,
                   content: const Text(
-                    'Your choices, the lessons you marked as done, your reviews, your XP, your profile and '
-                    'your Arabic levels will be cleared. '
+                    'Your choices, the lessons you marked as done, your reviews and flash cards, your XP, '
+                    'weekly goal and profile, your Arabic levels, and what you practised in tajweed, with '
+                    'sources and in Who\'s who will be cleared. '
                     'Your notes, your saved lessons and words, and the verses you memorized stay.',
                   ),
                   actions: [
@@ -173,6 +182,7 @@ class SettingsScreen extends StatelessWidget {
             },
           ),
           const Divider(),
+          const _Heading('Help and feedback'),
           if (reportService.enabled)
             ListTile(
               leading: const Icon(Icons.flag_outlined),
@@ -181,6 +191,8 @@ class SettingsScreen extends StatelessWidget {
               trailing: const Icon(Icons.chevron_right),
               onTap: () => openReport(context),
             ),
+          // Builds made for development are test versions too.
+          if (currentBuild == 0 || _testVersions) const ExperimentsTile(),
           ListTile(
             leading: const Icon(Icons.menu_book_outlined),
             title: const Text('About this app'),
@@ -192,6 +204,8 @@ class SettingsScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
             ),
           ),
+          const Divider(),
+          const _Heading('This app on your phone'),
           // What android/app/src/main/res/xml/data_extraction_rules.xml allows.
           if (defaultTargetPlatform == TargetPlatform.android)
             const ListTile(
@@ -206,9 +220,9 @@ class SettingsScreen extends StatelessWidget {
                 'off in your phone\'s settings.',
               ),
             ),
-          const UpdateSettings(),
-          // Builds made for development are test versions too.
-          if (currentBuild == 0) const ExperimentsTile(),
+          UpdateSettings(
+            onTestVersions: (on) => setState(() => _testVersions = on),
+          ),
           const ListTile(
             leading: Icon(Icons.info_outline),
             title: Text('App version'),
@@ -218,6 +232,21 @@ class SettingsScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+class _Heading extends StatelessWidget {
+  const _Heading(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+    child: Semantics(
+      header: true,
+      child: Text(text, style: const TextStyle(fontWeight: FontWeight.w700)),
+    ),
+  );
 }
 
 /// Set by the build (see .github/workflows/build.yml): the version from pubspec.yaml,

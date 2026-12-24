@@ -53,11 +53,11 @@ void main() {
     // Every part can be changed, and the change is kept.
     await tapAndWait(tester, find.byTooltip('Settings'));
     await tester.scrollUntilVisible(
-      find.text('Sounds and pictures'),
+      find.text('Stricter choices'),
       200,
       scrollable: find.byType(Scrollable).first,
     );
-    await tapAndWait(tester, find.text('Sounds and pictures'));
+    await tapAndWait(tester, find.text('Stricter choices'));
     await tapAndWait(tester, find.text('Quiet celebrations'));
     expect(prefs.quietCelebrations, isFalse);
     final reloaded = PresentationPrefs();
@@ -128,6 +128,6 @@ void main() {
     expect(find.text(muslimPresetNotice()), findsNothing);
     expect(prefsOf(tester).noMusic, isTrue, reason: 'still kept for later');
     await tapAndWait(tester, find.byTooltip('Settings'));
-    expect(find.text('Sounds and pictures'), findsNothing);
+    expect(find.text('Stricter choices'), findsNothing);
   });
 }

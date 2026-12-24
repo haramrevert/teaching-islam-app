@@ -116,7 +116,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
       }
       // Word questions only fill up a check, and exercises with sources are made anew each
       // time; neither is kept for the daily review.
-      if (!q.id.startsWith('t:') && !q.id.startsWith('s:')) {
+      if (!q.id.startsWith('t:') && !q.aboutSources) {
         await ReviewScope.maybeOf(context)?.record(q.id, remembered: right);
       }
     }

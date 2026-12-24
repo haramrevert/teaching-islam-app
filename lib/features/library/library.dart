@@ -6,6 +6,8 @@ import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
 import '../../widgets/blocks.dart';
 import '../../theme/app_colors.dart';
+import '../web/web_index.dart';
+import '../web/web_screen.dart';
 import '../../widgets/one_line.dart';
 import '../../widgets/whole_words.dart';
 
@@ -313,6 +315,8 @@ class BookScreen extends StatelessWidget {
             icon: const Icon(Icons.compare_arrows),
             label: const Text('Compare with another book'),
           ),
+          const SizedBox(height: 4),
+          ConnectionsButton(kind: WebKind.book, id: bookId),
           const SizedBox(height: 20),
           Text(
             uses.isEmpty
@@ -432,7 +436,7 @@ class _LessonUseTile extends StatelessWidget {
           ),
         ),
         minLeadingWidth: 10,
-        title: Text(lesson.title),
+        title: WholeWords(lesson.title, style: const TextStyle()),
         subtitle: Text(
           note ??
               '${section.short} · ${use.quotes} ${use.quotes == 1 ? 'quote' : 'quotes'}',
