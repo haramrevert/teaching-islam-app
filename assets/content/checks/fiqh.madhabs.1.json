@@ -60,6 +60,124 @@
         "source": 0,
         "find": "الهند"
       }
+    },
+    {
+      "id": "imam-of-iraq",
+      "prompt": "According to Ibn Khaldun, in which imam did the teachings of the people of Iraq settle?",
+      "options": [
+        "Abu Hanifa",
+        "Malik ibn Anas",
+        "al-Kasani",
+        "al-Sarakhsi"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun calls Abu Hanifa al-Nu'man ibn Thabit the imam of the people of Iraq. Al-Kasani and al-Sarakhsi are authors of later Hanafi books.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "in whom their teachings settled"
+      }
+    },
+    {
+      "id": "students",
+      "prompt": "Hanafi books report Abu Hanifa's views next to those of two of his students. Which two?",
+      "options": [
+        "Abu Yusuf",
+        "Muhammad al-Shaybani",
+        "al-Marghinani",
+        "Ibn Khaldun"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Abu Yusuf and Muhammad al-Shaybani often disagree with their teacher. Al-Marghinani wrote a later Hanafi teaching text, and Ibn Khaldun was a Maliki judge."
+    },
+    {
+      "id": "istihsan",
+      "prompt": "What does the Hanafi term istihsan mean?",
+      "options": [
+        "Juristic preference",
+        "Reasoning by analogy",
+        "The practice of Medina",
+        "Agreement of all scholars"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the \"intimate contact\" example, al-Kasani sets istihsan (juristic preference) against qiyas (analogy). There the two lead to opposite answers.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "by juristic preference (istihsan)"
+      }
+    },
+    {
+      "id": "hijaz-method",
+      "prompt": "Ibn Khaldun sets the Iraqi method against that of the Hijaz. What does he call the Hijazi one?",
+      "options": [
+        "The method of the people of hadith",
+        "The method of the people of opinion",
+        "The method of the people of analogy",
+        "The method of juristic preference"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In Ibn Khaldun's account, opinion and analogy mark the people of Iraq. The people of the Hijaz are the people of hadith.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "the method of the people of hadith"
+      }
+    },
+    {
+      "id": "which-followed",
+      "prompt": "When Abu Hanifa and his two students disagree, who says which view the Hanafi school follows?",
+      "options": [
+        "The school's later scholars",
+        "The ruler of the time",
+        "The people of Medina",
+        "No one, as they never disagree"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The students often disagree with Abu Hanifa. The books report the views of all three, and later Hanafi scholars then say which one is followed."
+    },
+    {
+      "id": "books",
+      "prompt": "Which of these are the Hanafi books that this lesson says the app quotes?",
+      "options": [
+        "al-Hidaya",
+        "al-Mabsut",
+        "Bada'i' al-Sana'i'",
+        "The Muqaddima"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya is a standard teaching text, al-Mabsut a long commentary and Bada'i' al-Sana'i' a systematic work. The Muqaddima is the first volume of Ibn Khaldun's history."
+    },
+    {
+      "id": "historian",
+      "prompt": "Ibn Khaldun reports where the Hanafi school had spread. Which school did he himself belong to?",
+      "options": [
+        "The Maliki school",
+        "The Hanafi school",
+        "The Shafi'i school",
+        "The Hanbali school"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun was a Maliki judge and historian. He describes the schools as they stood in his own time, the late 1300s."
     }
   ]
 }
