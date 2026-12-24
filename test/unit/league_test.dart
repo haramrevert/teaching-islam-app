@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/leagues/league.dart';
+import 'package:teaching_islam/features/leagues/league_panel.dart';
 import 'package:teaching_islam/features/leagues/league_store.dart';
 
 import '../support/fake_league_server.dart';
@@ -49,6 +50,23 @@ void main() {
       expect(top.points(), weekCap);
       expect(top.nextWeek, League.diamond);
       expect(top.toNext, isNull);
+    });
+
+    test('says what is needed to stay after quiet weeks', () async {
+      String text(LeagueWeeks w) => nextLeagueText(w, w.league);
+      final quiet = LeagueWeeks(await gameWith({0: 20, 4: 130}), wednesday);
+      expect(quiet.league, League.gold);
+      expect(quiet.nextWeek, League.bronze);
+      expect(
+        text(quiet),
+        '20 points this week. With 100 more you are in the Gold league next week too.',
+      );
+      // Enough for next week already: the way up is what is ahead.
+      final safe = LeagueWeeks(await gameWith({0: 130, 4: 130}), wednesday);
+      expect(safe.toStay, 0);
+      expect(text(safe), contains('With 90 more you are in the Platinum'));
+      // The server remembers a better week than this phone.
+      expect(nextLeagueText(safe, League.diamond), '130 points this week.');
     });
 
     test('counts only what was remembered later, not reading', () async {
@@ -132,7 +150,7 @@ void main() {
       final game = await gameWith({0: 30});
       server.down = true;
       final leagues = store();
-      expect(await leagues.joinLeague(game), LeagueResult.noConnection);
+      expect(await leagues.joinLeague(game), LeagueResult.later);
       expect(leagues.offline, isTrue);
       server.down = false;
       await leagues.sync(game);
@@ -154,10 +172,10 @@ void main() {
       server.groups.add('MNPQRSTV');
       expect(await leagues.joinGroup('mnpq rstv', game), LeagueResult.done);
       expect(leagues.groups, ['BCDFGHJK', 'MNPQRSTV']);
-      expect(await leagues.leaveGroup('BCDFGHJK', game), isTrue);
+      expect(await leagues.leaveGroup('BCDFGHJK', game), LeagueResult.done);
       expect(leagues.groups, ['MNPQRSTV']);
       // Leaving the last one leaves nothing behind.
-      expect(await leagues.leaveGroup('MNPQRSTV', game), isTrue);
+      expect(await leagues.leaveGroup('MNPQRSTV', game), LeagueResult.done);
       expect(leagues.joined, isFalse);
       expect(server.requests.last, ('DELETE', '/me', null));
     });
@@ -168,7 +186,7 @@ void main() {
       await leagues.joinLeague(game);
       final secret = server.secrets.single;
       server.down = true;
-      await leagues.leaveAll();
+      expect(await leagues.leaveAll(), LeagueResult.later);
       expect(leagues.joined, isFalse);
       expect(leagues.standings, isNull);
       server
