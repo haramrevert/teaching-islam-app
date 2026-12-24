@@ -92,7 +92,7 @@ class _TrainerPageState extends State<TrainerPage> {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      backgroundColor: tajweedColor,
+      backgroundColor: AppColors.of(context).bar(tajweedColor),
       foregroundColor: Colors.white,
       title: OneLine(
         widget.title,

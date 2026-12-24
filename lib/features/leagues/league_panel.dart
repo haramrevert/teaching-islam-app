@@ -115,7 +115,7 @@ class LeagueSteps extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
-    final color = c.readable(gameAccent, gameTint);
+    final color = c.gameInk;
     return MergeSemantics(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

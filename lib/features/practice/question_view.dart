@@ -6,6 +6,7 @@ import '../../widgets/blocks.dart';
 import 'exercises.dart';
 import 'question.dart';
 import '../../theme/app_colors.dart';
+import '../../widgets/whole_words.dart';
 
 const _rightBase = Color(0xFF047857);
 const _rightTintBase = Color(0xFFE6F4EF);
@@ -199,11 +200,14 @@ class _QuestionViewState extends State<QuestionView> {
                   if (!right && q.arabicOptions)
                     for (final i in q.answers.toList()..sort())
                       ArabicText(q.options[i], fontSize: 24, height: 1.8),
-                  if (!right && q.kind == QuestionKind.build)
+                  // The reveal below shows the whole word again, if there is one.
+                  if (!right &&
+                      q.kind == QuestionKind.build &&
+                      q.reveal?['arabic'] != q.target)
                     ArabicText(q.target!, fontSize: 24, height: 1.8),
                   if (q.explain != null) ...[
                     const SizedBox(height: 6),
-                    Text(
+                    WholeWords(
                       q.explain!,
                       style: TextStyle(
                         fontSize: 14,
@@ -359,7 +363,7 @@ class _Option extends StatelessWidget {
                   Expanded(
                     child: arabic
                         ? ArabicText(text, fontSize: 24, height: 1.7)
-                        : Text(
+                        : WholeWords(
                             text,
                             style: TextStyle(
                               fontSize: 15,

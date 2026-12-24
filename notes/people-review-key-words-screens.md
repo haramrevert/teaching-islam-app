@@ -9,6 +9,10 @@
   end, no longer make one very long part.
 - The subject labels in Search and in the daily questions are a little darker where they were hard to read.
 
+### Build
+- The emulator check waits until Android has closed the old app before it opens it again, and prints Android's own notes
+  when an app does not open.
+
 ## Initiative
 ### People in the review, and six key words first
 - One "Who is this?" card per person, from the day after the lesson, so that the learner has to recall the name instead

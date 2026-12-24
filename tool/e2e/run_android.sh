@@ -38,10 +38,40 @@ screen() {
     adb shell cat /sdcard/screen.xml
 }
 
+# Clears the app's data, and waits until Android has closed the old app and shows the home
+# screen. Android does that part a moment later: an app opened too early was closed with it
+# ("LaunchState: UNKNOWN", with the home screen on top).
+clear_app() {
+  adb shell pm clear "$APP" > /dev/null
+  local top
+  for ((c = 0; c < 20; c++)); do
+    top=$(adb shell dumpsys activity activities 2> /dev/null | grep topResumedActivity)
+    [ -z "$(adb shell pidof "$APP")" ] && [[ $top == *auncher* ]] && break
+    sleep 0.5
+  done
+  sleep 1
+}
+
+# Opens the app from nothing. Now and then the emulator's Android itself stops answering
+# for a while, and "am start" says nothing at all, not even an error. Then this waits until
+# Android answers and opens the app once more. If Android did answer, nothing is repeated,
+# so an app that starts badly still fails.
+open_from_nothing() {
+  clear_app
+  STARTED=$(adb shell am start -W -n "$APP/.MainActivity" 2>&1)
+  [ -n "${STARTED//[[:space:]]/}" ] && return
+  echo "::warning::Android did not answer when the app was opened; waiting for it and opening once more"
+  for ((w = 0; w < 30; w++)); do
+    adb shell dumpsys activity activities 2> /dev/null | grep -q ResumedActivity && break
+    sleep 2
+  done
+  clear_app
+  STARTED=$(adb shell am start -W -n "$APP/.MainActivity" 2>&1)
+}
+
 # The app must open from nothing every time, within 20 seconds.
 for start in 1 2 3 4 5; do
-  adb shell pm clear "$APP" > /dev/null
-  STARTED=$(adb shell am start -W -n "$APP/.MainActivity" 2>&1)
+  open_from_nothing
   grep TotalTime <<< "$STARTED"
   for ((t = 0; t < 10; t++)); do
     screen | grep -q 'Are you Muslim' && continue 2
@@ -50,6 +80,8 @@ for start in 1 2 3 4 5; do
   echo "::error::The app did not show its first question (start $start of 5)"
   echo "$STARTED"
   adb shell dumpsys activity activities | grep -i ResumedActivity
+  # Who closed it: Android's own notes about the app.
+  adb logcat -d | grep -E "ActivityManager|ActivityTaskManager|AndroidRuntime" | grep "$APP" | tail -n 25
   adb exec-out screencap -p > "$OUT/start-$start-failed.png"
   STATUS=1
 done

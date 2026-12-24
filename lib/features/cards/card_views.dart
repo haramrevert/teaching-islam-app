@@ -65,7 +65,9 @@ class StudyCardView extends StatelessWidget {
         label: 'What does it mean?',
         turns: true,
         children: [
-          if (lead != null) _Lead(lead),
+          // A text that tells the meaning waits until the card is turned.
+          if (lead != null && !givesAway(lead, phrase['translation'] as String))
+            _Lead(lead),
           ..._arabicSide(
             context,
             phrase['arabic'] as String,
@@ -75,6 +77,11 @@ class StudyCardView extends StatelessWidget {
             _Answer(
               children: [
                 _Meaning(phrase['translation'] as String),
+                if (lead != null &&
+                    givesAway(lead, phrase['translation'] as String)) ...[
+                  const SizedBox(height: 10),
+                  _Lead(lead),
+                ],
                 SourcesFold(sources: sources, section: section),
               ],
             ),
@@ -497,7 +504,7 @@ class SideBySideButton extends StatelessWidget {
       onPressed: () => Navigator.of(context).push(
         MaterialPageRoute<void>(
           builder: (context) => Scaffold(
-            backgroundColor: section.tintIn(context),
+            backgroundColor: section.pageIn(context),
             appBar: AppBar(title: const Text('All views')),
             body: ListView(
               padding: const EdgeInsets.all(16),

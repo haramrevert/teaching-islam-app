@@ -22,6 +22,9 @@ every experimental thing, and every matter of taste, to go through it.
    tells it which one to show. It may return null to leave a variant out on this phone.
 3. Run `flutter test test/unit/experiments_test.dart`: it checks the whole file.
 
+A look for the whole app (question `app-looks`) is a new `AppLook` in `lib/theme/app_look.dart` plus a
+variant with the same id; `test/unit/app_look_test.dart` checks its contrast.
+
 Ask one thing per question, about what the tester felt or saw. Never ask about their belief,
 practice or school. An experiment must work without an answer, and must not change a lesson.
 

@@ -359,9 +359,7 @@ class _OwnWeeks extends StatelessWidget {
                       child: LinearProgressIndicator(
                         value: most == 0 ? 0 : p / most,
                         minHeight: 6,
-                        color: i == 0
-                            ? c.readable(gameAccent, gameTint)
-                            : c.muted,
+                        color: i == 0 ? c.gameInk : c.muted,
                         backgroundColor: c.subtle,
                       ),
                     ),
@@ -431,7 +429,7 @@ class _Row extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
-    final color = row.you ? c.readable(gameAccent, gameTint) : c.ink;
+    final color = row.you ? c.gameInk : c.ink;
     final weight = row.you ? FontWeight.w700 : FontWeight.w400;
     final league = showLeague ? row.league : null;
     return MergeSemantics(
@@ -439,7 +437,7 @@ class _Row extends StatelessWidget {
         margin: const EdgeInsets.only(bottom: 4),
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
         decoration: BoxDecoration(
-          color: row.you ? c.tint(gameAccent, gameTint) : null,
+          color: row.you ? c.gamePanel : null,
           borderRadius: BorderRadius.circular(10),
         ),
         child: Row(
