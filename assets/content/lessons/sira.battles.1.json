@@ -1,0 +1,562 @@
+{
+  "kind": "lesson",
+  "id": "sira.battles.1",
+  "section": "sira",
+  "module": "battles",
+  "order": 1,
+  "stage": "foundations",
+  "title": "Raids and battles: Nakhla, Badr and Uhud",
+  "summary": "How Ibn Ishaq, Ibn Hisham and the hadith collections tell of a raid in a sacred month, two great battles, the prisoners and the dead.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Much of the oldest writing about Muhammad is about war. The early books tell of battles, raids, ambushes and prisoners, and jurists later drew the Islamic law of war from them. This lesson follows a raid and the two great battles of Badr and Uhud, and counts the dead. The next one takes up the killing of single opponents and the rules of war. We follow two of the oldest storytellers. Ibn Ishaq's book survives in the edition of Ibn Hisham (d. 218 AH). Al-Waqidi (d. 207 AH) wrote a whole book on the campaigns. The lesson on the sources explains what hadith critics thought of both."
+    },
+    {
+      "type": "text",
+      "markdown": "**Two words and some numbers.** Many writers on Muhammad's life use **ghazwa** for a campaign that he led himself and **sariyya** for one he sent out under someone else. The oldest books are looser: Ibn Ishaq also calls some of the second kind ghazwa. He gives totals for both, and says in how many he fought. Zayd ibn Arqam, a companion who took part, gives a lower number for the first kind:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "608",
+          "url": "https://shamela.ws/book/23833/1345",
+          "quote": "وكان جميع ما غزا رسول الله صلى الله عليه وسلم بنفسه سبعا وعشرين غزوة",
+          "quoteTranslation": "The campaigns that the Messenger of God led himself were twenty-seven in all ..."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "609",
+          "url": "https://shamela.ws/book/23833/1346",
+          "quote": "قاتل منها في تسع غزوات: بدر، وأحد، والخندق، وقريظة، والمصطلق، وخيبر، والفتح، وحنين، والطائف ... وكانت بعوثه صلى الله عليه وسلم وسراياه ثمانيا وثلاثين، من بين بعث وسرية: غزوة عبيدة بن الحارث",
+          "quoteTranslation": "He fought in nine of them: Badr, Uhud, the Trench, Qurayza, al-Mustaliq, Khaybar, the Conquest [of Mecca], Hunayn and al-Ta'if ... His missions and expeditions were thirty-eight, some missions and some expeditions: the *ghazwa* of 'Ubayda ibn al-Harith ..."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3949",
+          "url": "https://shamela.ws/book/1681/5949",
+          "quote": "كم غزا النبي صلى الله عليه وسلم من غزوة؟ قال: تسع عشرة، قيل: كم غزوت أنت معه؟ قال: سبع عشرة",
+          "quoteTranslation": "[Zayd was asked:] \"How many campaigns did the Prophet lead?\" He said: \"Nineteen.\" He was asked: \"In how many were you with him?\" He said: \"Seventeen.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "غَزْوَة",
+        "transliteration": "ghazwa",
+        "translation": "a campaign that Muhammad led himself"
+      },
+      "terms": [
+        "ghazwa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Nakhla: a killing in a sacred month.** Among the Arabs four months of the year were sacred, and fighting in them was forbidden. In the early years in Medina Muhammad sent 'Abd Allah ibn Jahsh south with a few men and a sealed letter. He was to open it after two days on the road. It told him to watch a Meccan trade route:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "602",
+          "url": "https://shamela.ws/book/23833/625",
+          "quote": "إذا نظرت في كتابي هذا فامض حتى تنزل نخلة، بين مكة والطائف، فترصد بها قريشا وتعلم لنا من أخبارهم",
+          "quoteTranslation": "\"When you have looked at this letter of mine, go on until you camp at Nakhla, between Mecca and al-Ta'if. Lie in wait there for Quraysh and find out news of them for us.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A caravan came by. The guards relaxed, because one of the Muslims had shaved his head like a pilgrim. It was the last day of Rajab, one of the sacred months. The men talked it over. If they waited, the caravan would reach the sacred ground around Mecca, where fighting was forbidden too:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "603",
+          "url": "https://shamela.ws/book/23833/626",
+          "quote": "والله لئن تركتم القوم هذه الليلة ليدخلن الحرم، فليمتنعن منكم به ولئن قتلتموهم لتقتلنهم في الشهر الحرام، فتردد القوم، وهابوا الإقدام عليهم، ثم شجعوا أنفسهم عليهم، وأجمعوا على قتل من قدروا عليه منهم، وأخذ ما معهم",
+          "quoteTranslation": "\"By God, if you leave these people tonight they will enter the sacred ground and be protected from you there. But if you kill them, you kill them in the sacred month.\" So they hesitated and were afraid to go at them. Then they gave themselves courage and agreed to kill whomever of them they could and take what they had."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "603",
+          "url": "https://shamela.ws/book/23833/626",
+          "quote": "فرمى واقد بن عبد الله التميمي عمرو بن الحضرمي بسهم فقتله، واستأسر عثمان بن عبد الله، والحكم ابن كيسان",
+          "quoteTranslation": "Waqid ibn 'Abd Allah al-Tamimi shot 'Amr ibn al-Hadrami with an arrow and killed him, and 'Uthman ibn 'Abd Allah and al-Hakam ibn Kaysan surrendered."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Muhammad told them he had not ordered this, and he left the caravan and the two prisoners untouched. Quraysh said that he had broken the sacred month. Muslims still in Mecca answered that it had already been the next month, Sha'ban. Then a verse came. After it, Ibn Ishaq says, he accepted the caravan and the prisoners, and later let the prisoners go for ransom. But first he waited until two of his own men, who had stayed behind to look for a lost camel, were safely back:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "603",
+          "url": "https://shamela.ws/book/23833/626",
+          "quote": "ما أمرتكم بقتال في الشهر الحرام. فوقف العير والأسيرين. وأبى أن يأخذ من ذلك شيئا",
+          "quoteTranslation": "\"I did not order you to fight in the sacred month.\" He left the caravan and the two prisoners standing, and refused to take any of it."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "604",
+          "url": "https://shamela.ws/book/23833/627",
+          "quote": "قد استحل محمد وأصحابه الشهر الحرام، وسفكوا فيه الدم، وأخذوا فيه الأموال، وأسروا فيه الرجال، فقال من يرد عليهم من المسلمين، ممن كان بمكة: إنما أصابوا ما أصابوا في شعبان",
+          "quoteTranslation": "[Quraysh said:] \"Muhammad and his companions have broken the sacred month. They have shed blood in it, seized property in it and taken men captive in it.\" The Muslims in Mecca who answered them said: \"They did what they did only in Sha'ban.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "602",
+          "url": "https://shamela.ws/book/23833/625",
+          "quote": "أضل سعد بن أبي وقاص، وعتبة بن غزوان بعيرا لهما، كانا يعتقبانه. فتخلفا عليه في طلبه",
+          "quoteTranslation": "Sa'd ibn Abi Waqqas and 'Utba ibn Ghazwan lost a camel of theirs that they rode by turns, and they stayed behind to look for it."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "604",
+          "url": "https://shamela.ws/book/23833/627",
+          "quote": "فلما نزل القرآن بهذا من الأمر، وفرج الله تعالى عن المسلمين ما كانوا فيه من الشفق قبض رسول الله صلى الله عليه وسلم العير والأسيرين",
+          "quoteTranslation": "When the Quran came down with this, and God Most High freed the Muslims from the fear they had been in, the Messenger of God took the caravan and the two prisoners."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "604",
+          "url": "https://shamela.ws/book/23833/627",
+          "quote": "لا نفديكموها حتى يقدم صاحبانا- يعني سعد بن أبي وقاص، وعتبة بن غزوان- فإنا نخشاكم عليهما، فإن تقتلوهما، نقتل صاحبيكم. فقدم سعد وعتبة، فأفداهما رسول الله صلى الله عليه وسلم منهم",
+          "quoteTranslation": "\"We will not let you ransom them until our two companions come back\" (he meant Sa'd ibn Abi Waqqas and 'Utba ibn Ghazwan), \"for we fear for them because of you. If you kill them, we will kill your two.\" Then Sa'd and 'Utba came back, and the Messenger of God let Quraysh ransom the two."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "217"
+    },
+    {
+      "type": "positions",
+      "question": "Is fighting in the sacred months still forbidden?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "'Ata', in al-Tabari"
+            }
+          ],
+          "position": "Yes. The verse calls it a grave matter, and that still stands. 'Ata' was an early scholar of Mecca, and he swore to it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "jami-al-bayan",
+              "volume": "4",
+              "page": "314",
+              "url": "https://shamela.ws/book/43/2040",
+              "quote": "فحلف لي عطاء بالله: ما يحل للناس أن يغزوا في الشهر الحرام، ولا أن يقاتلوا فيه",
+              "quoteTranslation": "'Ata' swore to me by God: \"It is not lawful for people to go on campaign in the sacred month, nor to fight in it.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Tabari"
+            }
+          ],
+          "position": "No. A later verse (9:36), \"fight the idolaters all together\", replaced the ban. Al-Tabari (d. 310 AH) argues that Muhammad himself went on campaign in a sacred month after Mecca fell.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "jami-al-bayan",
+              "volume": "4",
+              "page": "314",
+              "url": "https://shamela.ws/book/43/2040",
+              "quote": "أن النهي عن قتال المشركين في الأشهر الحرم منسوخ",
+              "quoteTranslation": "... that the ban on fighting the idolaters in the sacred months has been abrogated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Badr: advice and deception.** The first Medina lesson tells the story of Badr, the first great battle. The early books also show how it was planned. When Muhammad stopped at a well, one of his men asked if the place came from God or was a matter of strategy, and had him move to another. Before that he had questioned an old man on the road without saying who he was. Al-Bukhari has a saying of his on deception, which he does not tie to Badr:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "620",
+          "url": "https://shamela.ws/book/23833/643",
+          "quote": "أمنزلا أنزلكه الله ليس لنا أن نتقدمه، ولا نتأخر عنه، أم هو الرأي والحرب والمكيدة؟ قال: بل هو الرأي والحرب والمكيدة؟ فقال: يا رسول الله، فإن هذا ليس بمنزل، فانهض بالناس حتى نأتي أدنى ماء من القوم",
+          "quoteTranslation": "[Al-Hubab said:] \"Is this a place where God has made you camp, so that we may not go forward from it or back? Or is it a matter of opinion, war and strategy?\" He said: \"It is a matter of opinion, war and strategy.\" He said: \"Messenger of God, this is not the place to camp. Take the people on until we reach the water nearest to the enemy.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "616",
+          "url": "https://shamela.ws/book/23833/639",
+          "quote": "ممن أنتما؟ فقال رسول الله صلى الله عليه وسلم: نحن من ماء، ثم انصرف عنه. قال يقول الشيخ: ما من ماء، أمن ماء العراق",
+          "quoteTranslation": "[The old man said:] \"Where are you two from?\" The Messenger of God said: \"We are from water.\" Then he left him. The old man kept saying: \"What is 'from water'? From the water of Iraq?\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "3030",
+          "url": "https://shamela.ws/book/1681/4799",
+          "quote": "الحرب خدعة",
+          "quoteTranslation": "\"War is deception.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Whom to spare at Badr.** Muhammad told his men not to kill anyone of his own clan, the Banu Hashim. They had been forced to come, he said. He also named his uncle al-'Abbas, and a man of another clan, Abu al-Bakhtari. Ibn Ishaq says that Abu al-Bakhtari had been the one who most kept from harming Muhammad in Mecca, and had helped to end the boycott of his clan. A Muslim, Abu Hudhayfa, whose own father stood on the other side, objected. 'Umar, who became the second caliph, offered to kill him for it, and Abu Hudhayfa later lived in fear because of what he had said. Abu al-Bakhtari was killed after all, because he would not abandon the man who rode with him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "629",
+          "url": "https://shamela.ws/book/23833/652",
+          "quote": "إني قد عرفت أن رجالا من بني هاشم وغيرهم قد أخرجوا كرها، لا حاجة لهم بقتالنا، فمن لقي منكم أحدا من بني هاشم فلا يقتله، ومن لقي أبا البختري بن هشام بن الحارث ابن أسد فلا يقتله، ومن لقي العباس بن عبد المطلب، عم رسول الله صلى الله عليه وسلم فلا يقتله، فإنه إنما أخرج مستكرها",
+          "quoteTranslation": "\"I know that some men of the Banu Hashim and others were brought out against their will and have no wish to fight us. If any of you meets one of the Banu Hashim, let him not kill him. If anyone meets Abu al-Bakhtari ibn Hisham ibn al-Harith ibn Asad, let him not kill him. If anyone meets al-'Abbas ibn 'Abd al-Muttalib, the uncle of the Messenger of God, let him not kill him, for he was only brought out by force.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "629",
+          "url": "https://shamela.ws/book/23833/652",
+          "quote": "فقال أبو حذيفة: أنقتل آباءنا وأبناءنا وإخوتنا وعشيرتنا. ونترك العباس، والله لئن لقيته لألحمنه السيف",
+          "quoteTranslation": "Abu Hudhayfa said: \"Are we to kill our fathers, our sons, our brothers and our clansmen, and leave al-'Abbas alone? By God, if I meet him I will put the sword into him.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "630",
+          "url": "https://shamela.ws/book/23833/653",
+          "quote": "لا والله، ما نحن بتاركي زميلك، ما أمرنا رسول الله صلى الله عليه وسلم إلا بك وحدك، فقال: لا والله، إذن لأموتن أنا وهو جميعا، لا تتحدث عني نساء مكة أني تركت زميلي حرصا على الحياة",
+          "quoteTranslation": "[Al-Mujadhdhar, one of the Muslims, said:] \"No, by God, we will not leave your companion. The Messenger of God gave us the order for you alone.\" [Abu al-Bakhtari] said: \"No, by God, then he and I will die together. The women of Mecca shall not say of me that I left my companion because I clung to life.\""
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "629",
+          "url": "https://shamela.ws/book/23833/652",
+          "quote": "وإنما نهى رسول الله صلى الله عليه وسلم عن قتل أبي البختري لأنه كان أكف القوم عن رسول الله صلى الله عليه وسلم وهو بمكة، وكان لا يؤذيه، ولا يبلغه عنه شيء يكرهه، وكان ممن قام في نقض الصحيفة التي كتبت قريش على بني هاشم وبني المطلب",
+          "quoteTranslation": "The Messenger of God only forbade killing Abu al-Bakhtari because he was the one of the people who most kept back from the Messenger of God while he was in Mecca. He did not hurt him, and nothing came from him that he disliked. He was one of those who stood up to cancel the document that Quraysh had written against the Banu Hashim and the Banu al-Muttalib."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The prisoners.** Most were ransomed. The first Medina lesson quotes the sums and the verse that criticised taking them (8:67). Two were put to death on the way home. One was al-Nadr ibn al-Harith, a man of Quraysh. Al-Waqidi says that Muhammad gave the order. In his account al-Nadr asks a Muslim, Mus'ab, to speak for him, and Mus'ab answers that he had spoken against the Quran and tortured Muhammad's companions. The other, 'Uqba, appears in that lesson. A report in the *Musnad* of Ahmad ibn Hanbal (d. 241 AH) says that some prisoners who had no money paid by teaching. It adds a scene from the lessons:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "644",
+          "url": "https://shamela.ws/book/23833/667",
+          "quote": "حتى إذا كان رسول الله صلى الله عليه وسلم بالصفراء قتل النضر بن الحارث، قتله علي بن أبي طالب",
+          "quoteTranslation": "When the Messenger of God was at al-Safra', al-Nadr ibn al-Harith was killed. 'Ali ibn Abi Talib killed him."
+        },
+        {
+          "kind": "hadith",
+          "collection": "musnad-ahmad",
+          "number": "2216",
+          "url": "https://shamela.ws/book/25794/1602",
+          "quote": "كان ناس من الأسرى يوم بدر لم يكن لهم فداء، فجعل رسول الله صلى الله عليه وسلم، فداءهم أن يعلموا أولاد الأنصار الكتابة قال: فجاء غلام يوما يبكي إلى أبيه، فقال: ما شأنك؟ قال: ضربني معلمي قال: الخبيث، يطلب بذحل بدر والله لا تأتيه أبدا",
+          "quoteTranslation": "[Ibn 'Abbas said:] Some of the prisoners on the day of Badr had no ransom, so the Messenger of God made it their ransom to teach the children of the Helpers to write. One day a boy came to his father crying. He said: \"What is the matter?\" He said: \"My teacher hit me.\" He said: \"The wicked man! He wants revenge for Badr. By God, you will never go to him again.\""
+        },
+        {
+          "kind": "book",
+          "book": "maghazi-al-waqidi",
+          "volume": "1",
+          "page": "106–107",
+          "url": "https://shamela.ws/book/23680/147",
+          "quote": "إنك كنت تقول في كتاب الله كذا وكذا ... إنك كنت تعذب أصحابه ... قال النبي صلى الله عليه وسلم: اضرب عنقه، اللهم أغن المقداد من فضلك! فقتله علي بن أبي طالب عليه السلام صبرا بالسيف بالأثيل",
+          "quoteTranslation": "[Mus'ab said:] \"You used to say such and such about the Book of God\" ... \"You used to torture his companions\" ... The Prophet said: \"Strike off his head. God, make al-Miqdad rich by Your bounty!\" [Al-Miqdad had captured him and hoped for the ransom.] 'Ali ibn Abi Talib put him to death as a prisoner, with the sword, at al-Uthayl."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Uhud: stay or march out?** A year later a Meccan army camped near Medina. Muhammad preferred to stay inside the town and let them attack. So did 'Abd Allah ibn Ubayy, a chief whom the books call the leader of the \"hypocrites\", people who were Muslim in name only. Men who had missed Badr wanted to march, and Muhammad put on his armour. Then they were sorry they had pushed him, but he would not turn back. On the way Ibn Ubayy went home with a third of the men:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "63",
+          "url": "https://shamela.ws/book/23833/800",
+          "quote": "ما ينبغي لنبي إذا لبس لأمته أن يضعها حتى يقاتل، فخرج رسول الله صلى الله عليه وسلم في ألف من أصحابه",
+          "quoteTranslation": "\"It is not fitting for a prophet, once he has put on his armour, to take it off before he fights.\" So the Messenger of God went out with a thousand of his companions."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "64",
+          "url": "https://shamela.ws/book/23833/801",
+          "quote": "انخزل عنه عبد الله بن أبي بن سلول بثلث الناس، وقال: أطاعهم وعصاني، ما ندري علام نقتل أنفسنا هاهنا أيها الناس",
+          "quoteTranslation": "'Abd Allah ibn Ubayy ibn Salul broke away from him with a third of the men and said: \"He listened to them and went against me. We do not know, people, why we should get ourselves killed here.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The archers left their post, the Muslims broke, and a cry went up that Muhammad was dead. The first Medina lesson tells that part. He was in fact wounded in the face, and a tooth was broken. In this report from Anas, one of his companions, the wound is the setting of a verse:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "80",
+          "url": "https://shamela.ws/book/23833/817",
+          "quote": "كسرت رباعية النبي صلى الله عليه وسلم يوم أحد، وشج في وجهه، فجعل الدم يسيل على وجهه، وجعل يمسح الدم وهو يقول: كيف يفلح قوم خضبوا وجه نبيهم، وهو يدعوهم إلى ربهم",
+          "quoteTranslation": "The Prophet's tooth was broken on the day of Uhud and his face was wounded. The blood ran down his face, and he wiped it away, saying: \"How can a people prosper who have dyed the face of their prophet with blood, while he calls them to their Lord?\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 3,
+      "ayah": "128"
+    },
+    {
+      "type": "positions",
+      "question": "Who stood by Muhammad at Uhud when the others ran?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Ishaq and Ibn Hisham"
+            }
+          ],
+          "position": "Several people. Abu Dujana shielded him with his own back and Sa'd ibn Abi Waqqas shot arrows. Ibn Hisham adds that a woman, Umm 'Umara, fought with a sword and was wounded.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sirat-ibn-hisham",
+              "volume": "2",
+              "page": "82",
+              "url": "https://shamela.ws/book/23833/819",
+              "quote": "وترس دون رسول الله صلى الله عليه وسلم أبو دجانة بنفسه، يقع النبل في ظهره، وهو منحن عليه، حتى كثر فيه النبل. ورمى سعد بن أبي وقاص دون رسول الله صلى الله عليه وسلم",
+              "quoteTranslation": "Abu Dujana made himself a shield for the Messenger of God. The arrows struck his back as he bent over him, until there were many of them in it. And Sa'd ibn Abi Waqqas shot in defence of the Messenger of God."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Mufid"
+            }
+          ],
+          "position": "'Ali. Al-Mufid (d. 413 AH), a leading Twelver scholar, reports from Ibn 'Abbas that this is one of four things that belong to 'Ali and to no one else. In another report there, from the companion Ibn Mas'ud, 'Ali alone stood firm at first. Then a few came back, among them Abu Dujana. The same report says that Abu Bakr and 'Umar were among those who had drawn away, that 'Uthman came back three days later, and that Ibn Mas'ud himself had drawn away too. He had the story from two of the men who came back.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "79–80",
+              "quote": "وهو الذي ثبت معه يوم المهراس - يعني يوم أحد - وفر الناس",
+              "quoteTranslation": "\"He is the one who stood firm with him on the day of al-Mihras (he means the day of Uhud) when the people fled.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "1",
+              "page": "83–84",
+              "quote": "انهزم الناس إلا علي بن أبي طالب وحده وثاب إلى رسول الله صلى الله عليه وآله نفر، وكان أولهم عاصم بن ثابت وأبو دجانة وسهل ابن حنيف ولحقهم طلحة بن عبيد الله ... فقلت له: فأين كان أبو بكر وعمر؟! قال: كانا ممن تنحى ... فأين كان عثمان؟! قال: جاء بعد ثلاثة من الوقعة ... فأين كنت أنت؟. قال: كنت فيمن تنحى. قال فقلت له: فمن حدثك بهذا؟. قال: عاصم وسهل بن حنيف",
+              "quoteTranslation": "[Ibn Mas'ud said:] \"The people fled, except 'Ali ibn Abi Talib alone. Then some came back to the Messenger of God. The first of them were 'Asim ibn Thabit, Abu Dujana and Sahl ibn Hunayf, and Talha ibn 'Ubayd Allah joined them.\" ... I [Zayd ibn Wahb] said to him: \"Where were Abu Bakr and 'Umar?\" He said: \"They were among those who drew away.\" ... \"Where was 'Uthman?\" He said: \"He came three days after the battle\" ... \"Where were you?\" He said: \"I was among those who drew away.\" I said to him: \"Who told you this?\" He said: \"'Asim and Sahl ibn Hunayf.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**No second pardon.** Abu 'Azza, a poet of Mecca, had been taken prisoner at Badr. He was poor and had daughters, and he was set free without ransom. He promised in return not to help anyone against Muhammad. Before Uhud, Ibn Ishaq says, a chief of Quraysh talked him into breaking it with an offer of money, and he went round the tribes calling them to join the war. After Uhud he was caught again and asked for mercy. Ibn Hisham reports the answer. In another report Muhammad says that a believer is not stung twice from the same hole, and a different man, 'Asim ibn Thabit, does the killing. He also passes on (\"it is said\") the end of another man of Mecca, Mu'awiya ibn al-Mughira, who stayed longer than he had been allowed:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "660",
+          "url": "https://shamela.ws/book/23833/683",
+          "quote": "كان محتاجا ذا بنات، فكلم رسول الله صلى الله عليه وسلم، فقال: يا رسول الله، لقد عرفت مالي من مال، وإني لذو حاجة، وذو عيال، فامنن علي، فمن عليه رسول الله صلى الله عليه وسلم، وأخذ عليه ألا يظاهر عليه أحدا",
+          "quoteTranslation": "[Abu 'Azza] was in need and had daughters. He spoke to the Messenger of God and said: \"Messenger of God, you know that I have no money. I am in need and have a family, so be generous to me.\" The Messenger of God was generous to him, and made him promise not to help anyone against him."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "104",
+          "url": "https://shamela.ws/book/23833/841",
+          "quote": "والله لا تمسح عارضيك بمكة بعدها وتقول: خدعت محمدا مرتين، اضرب عنقه يا زبير. فضرب عنقه. قال ابن هشام: وبلغني عن سعيد بن المسيب أنه قال: قال له رسول الله صلى الله عليه وسلم: إن المؤمن لا يلدغ من جحر مرتين، اضرب عنقه يا عاصم ابن ثابت، فضرب عنقه",
+          "quoteTranslation": "\"By God, you will not stroke your cheeks in Mecca after this and say: 'I fooled Muhammad twice.' Strike off his head, Zubayr.\" And he struck off his head. Ibn Hisham said: It has reached me from Sa'id ibn al-Musayyab that the Messenger of God said to him: \"The believer is not stung twice from the same hole. Strike off his head, 'Asim ibn Thabit.\" And he struck off his head."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "104–105",
+          "url": "https://shamela.ws/book/23833/841",
+          "quote": "إن زيد بن حارثة وعمار بن ياسر قتلا معاوية ابن المغيرة بعد حمراء الأسد، كان لجأ إلى عثمان بن عفان فاستأمن له رسول الله صلى الله عليه وسلم فأمنه، على أنه إن وجد بعد ثلاث قتل، فأقام بعد ثلاث وتوارى فبعثهما النبي صلى الله عليه وسلم، وقال: إنكما ستجدانه بموضع كذا وكذا، فوجداه فقتلاه",
+          "quoteTranslation": "Zayd ibn Haritha and 'Ammar ibn Yasir killed Mu'awiya ibn al-Mughira after Hamra' al-Asad [the march after Uhud]. He had taken refuge with 'Uthman ibn 'Affan, who asked the Messenger of God for safety for him. He granted it, on condition that he would be killed if he was found after three days. He stayed longer than three days and hid. The Prophet sent the two of them and said: \"You will find him in such and such a place.\" They found him and killed him."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "61",
+          "url": "https://shamela.ws/book/23833/798",
+          "quote": "إن محمدا قد من علي فلا أريد أن أظاهر عليه، قال: (بلى) فأعنا بنفسك، فلك الله علي إن رجعت أن أغنيك ... فخرج أبو عزة في تهامة، ويدعو بني كنانة",
+          "quoteTranslation": "[Abu 'Azza said:] \"Muhammad was generous to me, and I do not want to help anyone against him.\" [Safwan ibn Umayya] said: \"Yes, help us with your own person. I promise you by God that if you come back I will make you rich\" ... So Abu 'Azza went out through the Tihama, calling on the Banu Kinana."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Counting the dead.** The lists are not the same everywhere. For the pagan dead at Badr, Ibn Hisham counts fifty names, then reports seventy from others. Of the Muslims killed there, Ibn Ishaq names fourteen: six Emigrants and eight Helpers. For Uhud, Ibn Ishaq lists sixty-five Muslims and twenty-two of the enemy. One of the twenty-two is Abu 'Azza, put to death afterwards. Ibn Hisham adds five Muslims he had left out and speaks of seventy, the number that al-Bukhari also has (quoted in the first Medina lesson). At the siege of Medina known as the Trench, six Muslims and three of the enemy were killed. Ibn Hisham passes on a report of a fourth. That count leaves out the men of the Jewish tribe of Qurayza, who were put to death soon after it. The second Medina lesson gives their numbers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "714",
+          "url": "https://shamela.ws/book/23833/737",
+          "quote": "فجميع من أحصي لنا من قتلى قريش يوم بدر. خمسون رجلا ... أن قتلى بدر من المشركين كانوا سبعين رجلا، والأسرى كذلك",
+          "quoteTranslation": "All the dead of Quraysh on the day of Badr that have been counted for us are fifty men ... [Abu 'Amr said] that the idolaters killed at Badr were seventy men, and the prisoners the same."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "126",
+          "url": "https://shamela.ws/book/23833/863",
+          "quote": "فجميع من استشهد من المسلمين مع رسول الله صلى الله عليه وسلم من المهاجرين والأنصار. خمسة وستون رجلا",
+          "quoteTranslation": "All the Muslims, Emigrants and Helpers, who were killed as martyrs with the Messenger of God [at Uhud] were sixty-five men."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "127",
+          "url": "https://shamela.ws/book/23833/864",
+          "quote": "وممن لم يذكر ابن إسحاق من السبعين الشهداء الذين ذكرنا",
+          "quoteTranslation": "[Ibn Hisham:] Among those whom Ibn Ishaq did not mention, of the seventy martyrs we have spoken of ..."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "129",
+          "url": "https://shamela.ws/book/23833/866",
+          "quote": "فجميع من قتل الله تبارك وتعالى يوم أحد من المشركين، اثنان وعشرون رجلا",
+          "quoteTranslation": "All the idolaters whom God killed on the day of Uhud were twenty-two men."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "252",
+          "url": "https://shamela.ws/book/23833/989",
+          "quote": "ولم يستشهد من المسلمين يوم الخندق إلا ستة نفر",
+          "quoteTranslation": "Only six of the Muslims were killed on the day of the Trench."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "253",
+          "url": "https://shamela.ws/book/23833/990",
+          "quote": "وقتل من المشركين ثلاثة نفر",
+          "quoteTranslation": "Three of the idolaters were killed."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "707",
+          "url": "https://shamela.ws/book/23833/730",
+          "quote": "ومن بني الحارث بن فهر: صفوان بن بيضاء رجل. ستة نفر",
+          "quoteTranslation": "[Ibn Ishaq, the end of the list of Emigrants killed at Badr:] And of the Banu al-Harith ibn Fihr: Safwan ibn Bayda', one man. Six persons."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "1",
+          "page": "708",
+          "url": "https://shamela.ws/book/23833/731",
+          "quote": "عوف ومعوذ، ابنا الحارث بن رفاعة ابن سواد، وهما ابنا عفراء. رجلان. ثمانية نفر",
+          "quoteTranslation": "[The end of the list of Helpers killed at Badr:] 'Awf and Mu'awwidh, the two sons of al-Harith ibn Rifa'a ibn Sawad, who are the sons of 'Afra'. Two men. Eight persons."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "128",
+          "url": "https://shamela.ws/book/23833/865",
+          "quote": "وهو أبو عزة، قتله رسول الله صلى الله عليه وسلم صبرا",
+          "quoteTranslation": "[In the list of the enemy dead of Uhud:] ... and he is Abu 'Azza. The Messenger of God had him put to death as a prisoner."
+        },
+        {
+          "kind": "book",
+          "book": "sirat-ibn-hisham",
+          "volume": "2",
+          "page": "253",
+          "url": "https://shamela.ws/book/23833/990",
+          "quote": "وحدثني الثقة أنه حدث عن ابن شهاب الزهري أنه قال: قتل علي بن أبي طالب يومئذ عمرو بن عبد ود وابنه حسل بن عمرو",
+          "quoteTranslation": "[Ibn Hisham:] A man I trust told me that he was told from Ibn Shihab al-Zuhri: \"On that day 'Ali ibn Abi Talib killed 'Amr ibn 'Abd Wudd and his son Hisl ibn 'Amr.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three people to remember.**\n\n- **'Abd Allah ibn Jahsh:** led the raid at Nakhla in a sacred month.\n- **'Abd Allah ibn Ubayy:** the chief of Medina who turned back on the way to Uhud.\n- **Abu 'Azza:** the poet who was set free after Badr and put to death after Uhud."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The early books show campaigns that were planned, argued about and sometimes regretted. They also disagree on plain facts: how many campaigns there were, how many died, and who stood firm at Uhud. When you meet a number or a hero in a battle story, ask which book gives it and whether another book gives a different one."
+    }
+  ],
+  "terms": [
+    "ghazwa",
+    "sariyya"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The lines from al-Irshad were checked in the OpenITI copy only.",
+      "Unquoted statements that still need a source link: that many writers use ghazwa only for campaigns Muhammad led himself, and sariyya for the others; the four sacred months among the Arabs; that Uhud came a year after Badr; that 'Ata' belongs to the generation after the companions; that Abu 'Azza was a poet (al-Waqidi 1:111, seen, not quoted).",
+      "The Twelver view on fighting in the sacred months was not found in a text of their own, so the lesson gives Sunni views only."
+    ]
+  }
+}
