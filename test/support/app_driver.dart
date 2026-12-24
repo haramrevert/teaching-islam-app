@@ -4,10 +4,12 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
 import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
+import 'package:teaching_islam/features/memorize/memorize_store.dart';
 import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
@@ -18,11 +20,12 @@ import 'package:teaching_islam/state/track.dart';
 
 /// The whole app with its real lessons, wired together as in `main()`.
 class RunningApp {
-  RunningApp(this.track, this.review, this.game);
+  RunningApp(this.track, this.review, this.game, this.memorize);
 
   final Track track;
   final ReviewStore review;
   final GameStore game;
+  final MemorizeStore memorize;
 }
 
 /// Starts the whole app for an integration test. [profile] answers the starting
@@ -32,12 +35,14 @@ class RunningApp {
 Future<RunningApp> startApp(
   WidgetTester tester, {
   void Function(Track track)? profile,
+  MemorizeStore? memorize,
   void Function(ReadingPrefs reading)? reading,
 }) async {
   SharedPreferences.setMockInitialValues({});
   final content = ContentRepository();
   final track = Track();
   final review = ReviewStore();
+  memorize ??= MemorizeStore();
   final game = GameStore();
   final prefs = ReadingPrefs();
   reading?.call(prefs);
@@ -47,6 +52,7 @@ Future<RunningApp> startApp(
   late final ReviewSync sync;
   late final GameSync gameSync;
   late final SkillTrees trees;
+  late final FlashPile flashes;
   await tester.runAsync(() async {
     await content.load();
     await Future.wait([bank.load(), grids.load(), search.load()]);
@@ -57,24 +63,29 @@ Future<RunningApp> startApp(
     await sync.sync();
     gameSync = GameSync(track: track, bank: bank, review: review, game: game);
     await gameSync.sync();
+    flashes = FlashPile(track: track, content: content);
+    await flashes.sync();
   });
   addTearDown(sync.dispose);
   addTearDown(gameSync.dispose);
+  addTearDown(flashes.dispose);
   await tester.pumpWidget(
     TeachingIslamApp(
       content: content,
       track: track,
       reading: prefs,
       review: review,
+      memorize: memorize,
       game: game,
       trees: trees,
       bank: bank,
       grids: grids,
       search: search,
+      flashes: flashes,
     ),
   );
   await tester.pumpAndSettle();
-  return RunningApp(track, review, game);
+  return RunningApp(track, review, game, memorize);
 }
 
 /// Taps [finder] after scrolling it into view, then waits for saving and animations.
@@ -103,4 +114,7 @@ Future<void> loadRealFonts() async {
   await (FontLoader(
     'NotoNaskhArabic',
   )..addFont(read('assets/fonts/NotoNaskhArabic.ttf'))).load();
+  await (FontLoader(
+    'AmiriQuran',
+  )..addFont(read('assets/fonts/AmiriQuran.ttf'))).load();
 }

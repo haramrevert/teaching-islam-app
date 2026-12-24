@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
-import 'checks.dart';
 import 'game_store.dart';
 import 'game_sync.dart';
 import 'skill_tree.dart';
@@ -252,9 +251,9 @@ class _TestRow extends StatelessWidget {
       subtitle: Text(switch (state) {
         BranchTestState.passed => 'Passed. Take it again any time.',
         BranchTestState.ready =>
-          'Optional and harder: $branchTestLength questions from this chapter '
-              'and older topics, ${neededToPass(branchTestLength)} right to '
-              'pass. +${Xp.branchTest} XP',
+          'Optional and harder: this chapter, mixed with any older topics '
+              'you passed. ${(passShare * 100).round()}% right to pass. '
+              '+${Xp.branchTest} XP',
         BranchTestState.locked =>
           'Optional. Opens when every topic here is passed: $left to go.',
       }, style: TextStyle(fontSize: 13, color: c.muted)),

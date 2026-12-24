@@ -1,7 +1,10 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
+import 'package:teaching_islam/features/feedback/feedback_store.dart';
+import 'package:teaching_islam/features/feedback/moments.dart';
 import 'package:teaching_islam/features/game/celebration.dart';
 import 'package:teaching_islam/features/game/checks.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
@@ -9,6 +12,7 @@ import 'package:teaching_islam/features/game/game_sync.dart';
 import 'package:teaching_islam/features/game/game_widgets.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
+import 'package:teaching_islam/features/presentation/presentation_prefs.dart';
 import 'package:teaching_islam/features/practice/question_view.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
 import 'package:teaching_islam/data/content_repository.dart';
@@ -194,7 +198,11 @@ void main() {
     await tapAndWait(tester, find.text('The five pillars'));
     expect(find.text('Opens after you pass:'), findsOne);
     await tapAndWait(tester, find.text('Just read it'));
-    expect(find.text('Builds on'), findsOne);
+    await tester.scrollUntilVisible(
+      find.text('Builds on'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tester.pageBack();
     await tester.pumpAndSettle();
 
@@ -247,6 +255,20 @@ void main() {
       }
     });
     await tester.pumpAndSettle();
+    final played = <String>[];
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('org.teachingislam/feedback'),
+      (call) async {
+        final args = call.arguments as Map;
+        played.add('${args['sound']} after ${args['delay']}');
+        return null;
+      },
+    );
+    await tester.runAsync(
+      () =>
+          FeedbackScope.read(tester.element(find.byType(Scaffold).first))!
+              .setSoundOn(true),
+    );
     final before = app.game.xp;
     await tapAndWait(tester, find.text('Map'));
     await tester.scrollUntilVisible(
@@ -266,6 +288,7 @@ void main() {
     await answerAll(tester, right: true);
     expect(find.textContaining('Tested in Fiqh'), findsOne);
     expect(find.byType(CelebratedEmblem), findsOne);
+    expect(played, [contains('level_gained')], reason: 'only the biggest');
     await scrollAndTap(tester, find.text('Done'));
     expect(app.game.branchTests, 1);
     expect(app.game.passedBranch('fiqh/schools'), isTrue);
@@ -333,6 +356,28 @@ void main() {
     await show(still: true);
     expect(opacity(), 1);
     expect(tester.hasRunningAnimations, isFalse);
+
+    SharedPreferences.setMockInitialValues({});
+    final prefs = PresentationPrefs();
+    await tester.runAsync(() => prefs.set(quiet: true));
+    await tester.pumpWidget(
+      PresentationScope(
+        prefs: prefs,
+        child: MaterialApp(
+          theme: appTheme(AppColors.light),
+          home: const CelebratedEmblem(child: Text('emblem')),
+        ),
+      ),
+    );
+    expect(opacity(), 1, reason: 'quiet celebrations');
+    expect(tester.hasRunningAnimations, isFalse);
+  });
+
+  test('every moment of the game layer has a sound', () {
+    expect(
+      {for (final k in MomentKind.values) k.name},
+      {for (final m in Moment.values) m.name},
+    );
   });
 
   testWidgets('without the game layer there is no Knowledge map', (

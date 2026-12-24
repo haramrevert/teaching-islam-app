@@ -37,29 +37,36 @@ class ProgressScreen extends StatelessWidget {
       }
     }
     final known = review?.knownCount() ?? 0;
+    final large = MediaQuery.textScalerOf(context).scale(10) > 12;
 
     return Scaffold(
       appBar: AppBar(title: const Text('Your reading')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
-          Row(
+          Flex(
+            // One above the other with large text, so that no word is split.
+            direction: large ? Axis.vertical : Axis.horizontal,
+            mainAxisSize: MainAxisSize.min,
             children: [
-              Expanded(
-                child: _Stat(
+              for (final (i, stat) in [
+                _Stat(
                   value: '$read',
                   label: 'lessons read',
                   of: 'of $written written',
                 ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: _Stat(
+                _Stat(
                   value: '$known',
                   label: 'questions you know',
                   of: 'answered right at least twice in review',
                 ),
-              ),
+              ].indexed) ...[
+                if (i > 0) const SizedBox(width: 12, height: 12),
+                if (large)
+                  SizedBox(width: double.infinity, child: stat)
+                else
+                  Expanded(child: stat),
+              ],
             ],
           ),
           const SizedBox(height: 16),
@@ -209,6 +216,12 @@ class _SectionMap extends StatelessWidget {
         review?.knownCount(where: (q) => idSet.contains(lessonOfQuestion(q))) ??
         0;
 
+    final large = MediaQuery.textScalerOf(context).scale(10) > 12;
+    final count = Text(
+      '$read of ${ids.length} read',
+      style: TextStyle(fontSize: 13, color: AppColors.of(context).muted),
+    );
+
     return Container(
       margin: const EdgeInsets.only(top: 10),
       padding: const EdgeInsets.all(14),
@@ -241,15 +254,10 @@ class _SectionMap extends StatelessWidget {
                   ),
                 ),
               ),
-              Text(
-                '$read of ${ids.length} read',
-                style: TextStyle(
-                  fontSize: 13,
-                  color: AppColors.of(context).muted,
-                ),
-              ),
+              if (!large) count,
             ],
           ),
+          if (large) count,
           const SizedBox(height: 10),
           Wrap(
             spacing: 5,

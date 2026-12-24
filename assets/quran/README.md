@@ -35,3 +35,104 @@ Download `MASAQ.tsv` from the page above (its SHA-256 is
 `python3 tool/build_quran.py MASAQ.tsv`. To add a root, add its stems to
 `tool/quran_roots_reviewed.json` after checking each one against MASAQ's gloss, add its meaning
 and any terms to `tool/build_quran.py`, and rebuild. The build fails if a rule matches nothing.
+
+# The Quran for memorizing: `mushaf/`
+
+One line for each verse, `sura|verse|text`. `python3 tool/check_quran.py` checks these files on
+every pull request.
+
+| File | What it is | Source and licence |
+|---|---|---|
+| `tanzil-uthmani.txt` | The Arabic in the spelling of printed copies (Uthmani), with pause signs. The reading of Hafs from Asim. | Tanzil Project, Uthmani text 1.1, https://tanzil.net. CC BY 3.0; the text may be copied but **not changed**. Its notice is at the top of the file. |
+| `transliteration.txt` | How each word sounds | Made by `tool/quran_translit.py` for this app |
+| `pickthall.txt` | English | Marmaduke Pickthall (1875-1936), *The Meaning of the Glorious Koran*, first published 1930. Public domain. Digital text from Tanzil. |
+
+**Never edit the Arabic.** The licence forbids it and the check fails on a single changed vowel. To
+take over a newer Tanzil version, replace the whole file, compare it again (below), and update its
+checksum in `tool/check_quran.py`.
+
+## How the text was checked (23 December 2026)
+
+tanzil.net could not be reached from the machine that did this, so the text was taken from a copy
+(npm package `quran-validator` 1.3.0) and compared, verse by verse, with:
+
+1. Tanzil's own Uthmani 1.1 file, with its notice, in the Python package `quran-transcript` 0.11.0.
+   That copy was downloaded without pause signs and with extra marks for the shape of the tanwin.
+   Apart from those signs: no difference in 6,236 verses.
+2. The older Tanzil text in the LaTeX package `quran` (TeX Live 2026). The only differences are the
+   quarter marks and the spelling of "ʾā" after a lam, which is what Tanzil changed in version 1.1.
+3. The text the King Fahd Complex publishes for its Medina printing (UthmanicHafs 3.0, 2026), in the
+   npm package `@quran.ws/text` 0.1.0. The two use different characters for the same marks. After
+   bringing them to one form, two words differ in how a sound is written, not in the sound:
+   2:72 *faddāraʾtum* and 17:7 *liyasūʾū*. The lengthening sign (madda) is not compared.
+
+The transliteration was compared word by word with Tanzil's English transliteration (in the same
+LaTeX package). Every kind of difference was looked at: what remains is the other system's way of
+writing and typing mistakes in it. It writes words as they join in one breath, and the last word as
+it sounds when one stops there. It does not write the finer rules of recitation (tajwid).
+
+Pickthall's text was compared with a scan of the 1930 London printing
+(https://archive.org/details/dli.csl.3756). It has small revisions made after 1930, for example
+"Master of the Day of Judgment" for "Owner". Six typing mistakes of the digital copy were
+corrected: 2:102, 3:1, 12:1, 22:76, 47:36, 74:6.
+
+The font `assets/fonts/AmiriQuran.ttf` is Amiri Quran (SIL Open Font License 1.1).
+
+# The rules of recitation: `tajweed.txt`
+
+One line for each verse, `sura|verse|marks`. A mark is the letter of a rule (listed in `tool/build_tajweed.py`), where
+it starts in the verse of `mushaf/tanzil-uthmani.txt` and, after a dot, how many characters it covers if not 2.
+`python3 tool/build_tajweed.py` writes the file; `--check` fails when the file and the text disagree.
+
+The marks are worked out from the letters and vowels, for the reading of Hafs from Asim in the line of al-Shatibi, with each verse read in one
+breath and a stop at its end. The small mim and the long-vowel sign of printed copies are not used to find a rule, but
+the script stops if they disagree with what it found.
+
+## How the marks were checked (23 December 2026)
+
+They were compared, letter by letter, with the tajweed marks of Quran.com (`text_uthmani_tajweed`, as copied in the npm
+package `react-native-quran-tajweed` 0.1.3, whose authors added heavy and light r). Every rule that both mark agrees in
+all verses, apart from these places. Each was looked at:
+
+| Place | Difference | Kept here |
+|---|---|---|
+| 75:27 | Quran.com merges the n into the r | Not merged: the text itself has the sign of a short silence between them |
+| 5:27, 34:16, 47:31 | Quran.com marks a long vowel before a hamza | None: the letter there is not a long vowel (ay, or a w with its own vowel) |
+| 7 verses, for example 10:15 and 17:7 | Only here: a long vowel before a hamza in one word | Kept; the text has the long-vowel sign there too |
+| 23 places, for example 2:18 and 2:282 | Only here: a doubled n or m that also ends in -un, -an or -in | Kept: Quran.com shows one mark for each letter, this file can hold two |
+| 8 places, for example 18:82 and 21:88 | Only here: n before a letter of ikhfa | Kept |
+| 46 places, for example 2:85 | Quran.com marks the *ha* of *ha'ula'i* as a joined madd | Separate: al-Dani lists the word among the hamzas that begin a new word (*al-Taysir*, p. 30, https://shamela.ws/book/5527/29) |
+| 6:143, 6:144, 10:59, 27:59, 93:7 | Only here: the longest long vowel | Kept; the text has the long-vowel sign there too |
+| 148 places | Only here: merging of two like letters | Kept; Quran.com marks only letters that differ |
+| 6:119, 11:41 | Only here: a light r | Kept |
+
+Quran.com has no marks for a clear n or m, the l in "Allah", or a softened r at a stop. Those were checked in other
+ways:
+
+- **Clear n and m.** The copied text writes the sign for "no vowel" on an n or m only where it is said clearly. All
+  7,869 such letters agree, except 75:27, where a short silence stands in place of a rule. The script now stops on any
+  disagreement.
+- **The l in "Allah".** A second, separate search for the name found 33 places the script had missed: every *wa-lillah*
+  and *fa-lillah*. They are now marked light. The two agree on all 2,704 places.
+- **r at a stop.** All 450 verses that end in r were read through as a list, against al-Dani, *al-Taysir*, p. 57
+  (https://shamela.ws/book/5527/56).
+
+Points the books themselves discuss:
+
+- **75:27 and 83:14, a short silence.** Ibn al-Jazari reports both the silence and plain joining from Hafs and accepts
+  both (*al-Nashr* 1/425-426, https://shamela.ws/book/22642/433). The text has the silence, so nothing is marked there.
+- **26:63, *firq*.** Both a heavy and a light r are passed down (*al-Muqaddima al-Jazariyya*, line 43,
+  https://shamela.ws/book/581/66), so it is not marked.
+- **r at a stop in *yasr* (89:4) and *wa-nudhur* (six times in sura 54).** Both words lost a final y, so the r had an i.
+  Ibn al-Jazari allows both sounds for *yasr* and prefers the light one (*al-Nashr* 2/110-111,
+  https://shamela.ws/book/22642/609). *Wa-nudhur* was not found by name; it is left out because its case is the same.
+  *Bi-n-nudhur* in the same sura lost no y and is marked heavy, by al-Dani's rule (*al-Taysir*, p. 57).
+- **Letters that merge inside one word.** *Yudrikkum* (4:78), *yuwajjihhu* (16:76) and *yukrihhunna* (24:33) are marked;
+  Ibn al-Jazari names the first two (*al-Nashr* 2/19, https://shamela.ws/book/22642/517).
+- **Partly merged letters.** The heavy t of *basatta* and *ahattu* stays heavy. For the q of 77:20 he accepts a full and
+  a partial merge and prefers the full one (*al-Nashr* 1/221, https://shamela.ws/book/22642/229).
+- **The letter 'ayn in 19:1 and 42:2** has three lengths (*al-Nashr* 1/348-349, https://shamela.ws/book/22642/356).
+- **Rules inside the letters that open suras** are not marked, apart from the longest madd.
+
+A second Claude session then read all marks again, on 23 December 2026. It found the places in the last list that were
+wrong before: *ha'ula'i*, *bi-n-nudhur* and the merges inside one word.

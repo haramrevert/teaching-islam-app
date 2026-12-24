@@ -1,0 +1,186 @@
+{
+  "kind": "lesson",
+  "id": "arabic.script.2",
+  "section": "arabic",
+  "module": "script",
+  "order": 2,
+  "stage": "sources",
+  "title": "Hooks and curves: j, ḥ, kh, d, dh, r, z, w",
+  "summary": "Eight more letters, the long ū, and longer words.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Three of these letters share a hook: a dot inside is j, no dot is ḥ, a dot above is kh. The other five never join the letter after them."
+    },
+    {
+      "type": "letters",
+      "letters": [
+        {
+          "letter": "ج",
+          "name": "jīm",
+          "transliteration": "j",
+          "sound": "As in \"jam\"."
+        },
+        {
+          "letter": "ح",
+          "name": "ḥāʾ",
+          "transliteration": "ḥ",
+          "sound": "A strong, breathy h from the middle of the throat. English has no such sound."
+        },
+        {
+          "letter": "خ",
+          "name": "khāʾ",
+          "transliteration": "kh",
+          "sound": "As in Scottish \"loch\" or German \"Bach\"."
+        },
+        {
+          "letter": "د",
+          "name": "dāl",
+          "transliteration": "d",
+          "sound": "As in \"day\", with the tongue on the back of the upper teeth.",
+          "joins": false
+        },
+        {
+          "letter": "ذ",
+          "name": "dhāl",
+          "transliteration": "dh",
+          "sound": "As the th in \"this\".",
+          "joins": false
+        },
+        {
+          "letter": "ر",
+          "name": "rāʾ",
+          "transliteration": "r",
+          "sound": "A tapped or rolled r, as in Spanish or Italian.",
+          "joins": false
+        },
+        {
+          "letter": "ز",
+          "name": "zāy",
+          "transliteration": "z",
+          "sound": "As in \"zoo\".",
+          "joins": false
+        },
+        {
+          "letter": "و",
+          "name": "wāw",
+          "transliteration": "w or ū",
+          "sound": "As in \"wet\", or a long ū as in \"moon\".",
+          "joins": false
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Two easy mistakes\n\n**d** and **r** can look alike at first. The dāl has a corner and sits on the line; the rāʾ is a plain curve that drops below it. A dot turns them into **dh** and **z**."
+    },
+    {
+      "type": "text",
+      "markdown": "## Long ū\n\n**u** followed by wāw is a long **ū**. A wāw or yāʾ after an **a** is different: the two sounds glide together as **aw** or **ay**."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "label": "u + wāw: ū",
+          "arabic": "بُيُوتِ",
+          "transliteration": "buyūti",
+          "translation": "houses",
+          "ref": "24:61"
+        },
+        {
+          "label": "a + yāʾ: ay",
+          "arabic": "رَيْبَ",
+          "transliteration": "rayba",
+          "translation": "doubt",
+          "ref": "2:2"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Verbs that mean \"they did\" end in ū, written with a wāw and then an alif that is **not said**."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "تَابُوا",
+          "transliteration": "tābū",
+          "translation": "they repented",
+          "ref": "2:160"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "Words from the Quran",
+      "words": [
+        {
+          "arabic": "نَحْنُ",
+          "transliteration": "naḥnu",
+          "translation": "we",
+          "ref": "2:11"
+        },
+        {
+          "arabic": "حَيْثُ",
+          "transliteration": "ḥaythu",
+          "translation": "where",
+          "ref": "2:35"
+        },
+        {
+          "arabic": "دُونِ",
+          "transliteration": "dūni",
+          "translation": "other than",
+          "ref": "2:23"
+        },
+        {
+          "arabic": "ذُو",
+          "transliteration": "dhū",
+          "translation": "possessor of",
+          "ref": "2:105"
+        },
+        {
+          "arabic": "حِينَ",
+          "transliteration": "ḥīna",
+          "translation": "when",
+          "ref": "5:101"
+        },
+        {
+          "arabic": "خَيْرُ",
+          "transliteration": "khayru",
+          "translation": "best",
+          "ref": "3:54"
+        },
+        {
+          "arabic": "وَجَدْنَا",
+          "transliteration": "wajadnā",
+          "translation": "we found",
+          "ref": "5:104"
+        },
+        {
+          "arabic": "يَجِدُونَ",
+          "transliteration": "yajidūna",
+          "translation": "they find",
+          "ref": "4:121"
+        },
+        {
+          "arabic": "يَخْرُجُ",
+          "transliteration": "yakhruju",
+          "translation": "it comes out",
+          "ref": "7:58"
+        },
+        {
+          "arabic": "تَجْرِي",
+          "transliteration": "tajrī",
+          "translation": "it flows",
+          "ref": "2:25"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

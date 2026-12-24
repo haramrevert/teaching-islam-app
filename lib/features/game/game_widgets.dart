@@ -2,6 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../theme/app_colors.dart';
+import '../feedback/feedback_store.dart';
+import '../feedback/moments.dart';
 import 'celebration.dart';
 import 'emblem.dart';
 import 'game_screen.dart';
@@ -219,6 +221,25 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
     _moment = game.takeMoment();
     final content = ContentScope.of(context);
     _rewards = takeNewRewards(game, content);
+    if (game.on && widget.xp > 0) _play();
+  }
+
+  /// The biggest moments take as long as their sound, which builds up to one last beat.
+  bool get _big =>
+      _moment?.kind == MomentKind.levelGained ||
+      _moment?.kind == MomentKind.treeFinished;
+
+  /// The sound or vibration of the moment, if the learner switched one on. Its beat falls
+  /// where the ring around the emblem closes.
+  void _play() {
+    final kind = _moment?.kind;
+    if (kind == null) return;
+    final moves =
+        kind != MomentKind.topicPassed && !CelebratedEmblem.isStill(context);
+    FeedbackScope.read(context)?.play(
+      Moment.values.byName(kind.name),
+      hitAt: moves && !_big ? const Duration(milliseconds: 750) : null,
+    );
   }
 
   /// What just happened, in words, or null when the XP line says enough.
@@ -258,6 +279,9 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
               if (moment != null) ...[
                 CelebratedEmblem(
                   key: const ValueKey('celebration'),
+                  duration: _big
+                      ? Duration(milliseconds: Moment.levelGained.hitMs)
+                      : CelebratedEmblem.usual,
                   child: Emblem.own(context, game, size: 56),
                 ),
                 const SizedBox(width: 14),

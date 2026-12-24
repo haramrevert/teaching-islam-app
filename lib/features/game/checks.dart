@@ -2,6 +2,7 @@ import 'dart:math';
 
 import '../../data/content_repository.dart';
 import '../practice/question.dart';
+import '../search/search_index.dart' show fold;
 import 'game_sync.dart';
 import 'skill_tree.dart';
 
@@ -9,7 +10,8 @@ import 'skill_tree.dart';
 const checkLength = 8;
 const branchTestLength = 12;
 
-/// In a branch test, this many questions come from topics passed in other branches.
+/// In a branch test, at least this many questions come from topics passed in other
+/// branches, when there are any; more when the branch itself has too few.
 const _olderInBranchTest = 4;
 
 /// Builds the sets of questions that decide whether a step is passed.
@@ -56,23 +58,46 @@ class CheckBuilder {
       for (final id in passed)
         if (!own.contains(id) && _isLesson(id)) id,
     ]..shuffle(_random);
-    final old = _spread(older, _olderInBranchTest);
-    return [..._spread(own, branchTestLength - old.length), ...old]
-      ..shuffle(_random);
+    final seen = <Question>[];
+    final mine = _spread(
+      own,
+      branchTestLength - (older.isEmpty ? 0 : _olderInBranchTest),
+      seen: seen,
+    );
+    // A few of the older topics are enough, and quicker when hundreds are passed.
+    final old = _spread(
+      older.take(branchTestLength).toList(),
+      branchTestLength - mine.length,
+      seen: seen,
+    );
+    return [...mine, ...old]..shuffle(_random);
   }
 
   bool _isLesson(String id) => bank.questionsIfAny(id).isNotEmpty;
 
-  /// [count] questions taken in turn from each lesson, as far as they go.
-  List<Question> _spread(List<String> lessonIds, int count) {
-    final piles = [for (final id in lessonIds) _pick(id, count)]
-        .where((p) => p.isNotEmpty)
-        .toList();
+  /// [count] questions taken in turn from each lesson, as far as they go. A word that is
+  /// already asked about in [seen], from another lesson, is not asked again.
+  List<Question> _spread(
+    List<String> lessonIds,
+    int count, {
+    List<Question>? seen,
+  }) {
+    final asked = seen ?? <Question>[];
+    final piles = [
+      for (final id in lessonIds) _pick(id, _pool(id).length).reversed.toList(),
+    ];
     final out = <Question>[];
-    for (var i = 0; out.length < count; i++) {
-      final left = piles.where((p) => p.length > i).toList();
-      if (left.isEmpty) break;
-      out.addAll(left.map((p) => p[i]).take(count - out.length));
+    while (out.length < count && piles.any((p) => p.isNotEmpty)) {
+      for (final pile in piles) {
+        if (out.length == count) break;
+        while (pile.isNotEmpty) {
+          final q = pile.removeLast();
+          if (asked.any((a) => sameWord(a, q))) continue;
+          asked.add(q);
+          out.add(q);
+          break;
+        }
+      }
     }
     for (final id in lessonIds) {
       _lastAsked[id] = {
@@ -83,11 +108,18 @@ class CheckBuilder {
     return out..shuffle(_random);
   }
 
+  /// Everything a lesson can be asked about, each word once. The words also give a second
+  /// try something new when a lesson has few more questions than one check needs.
   List<Question> _pool(String lessonId) {
     final own = bank.questionsIfAny(lessonId);
-    return own.length >= checkLength
-        ? own
-        : [...own, ...wordQuestions(content, lessonId)];
+    final pool = own.where((q) => q.id.startsWith('q:')).toList();
+    for (final q in [
+      ...own.where((q) => !q.id.startsWith('q:')),
+      ...wordQuestions(content, lessonId),
+    ]) {
+      if (!pool.any((p) => sameWord(p, q))) pool.add(q);
+    }
+    return pool;
   }
 
   /// Up to [count] questions of a lesson. Questions not asked last time come first, then
@@ -111,6 +143,43 @@ class CheckBuilder {
     return [...picked, ...held].take(count).toList();
   }
 }
+
+/// Whether two questions ask about the same word, so that one would give the other away:
+/// two that ask what it means, with or without "al-", or one of those and a written
+/// question that names the word in its prompt or its right answer.
+bool sameWord(Question a, Question b) {
+  final wordA = _wordOf(a), wordB = _wordOf(b);
+  if (wordA != null && wordB != null) return wordA == wordB;
+  if (wordA != null) return _names(b, a);
+  if (wordB != null) return _names(a, b);
+  return false;
+}
+
+/// The word that a generated question asks the meaning of, or null for a written one.
+String? _wordOf(Question q) {
+  if (q.id.startsWith('q:')) return null;
+  final arabic = q.phrase!['arabic'] as String;
+  return _folded[arabic] ??= fold(arabic)
+      .replaceFirst(RegExp('^\u0627\u0644'), '');
+}
+
+bool _names(Question written, Question word) {
+  final name = _latin(word.phrase!['transliteration'] as String);
+  final text = _latin(
+    [
+      written.prompt,
+      for (final i in written.answers) written.options[i],
+    ].join(' . '),
+  );
+  return name.isNotEmpty && ' $text '.contains(' $name ');
+}
+
+/// A text in plain letters, without the article: "al-Walāya" becomes "walaya".
+String _latin(String text) =>
+    _folded[text] ??= ' ${fold(text)} '.replaceAll(' al ', ' ').trim();
+
+/// Texts already put in plain letters: a chapter test compares the same ones many times.
+final Map<String, String> _folded = {};
 
 /// "What does this word mean?" for the words a lesson lists. They fill up a check when a
 /// lesson has few questions of its own, and are not kept for the daily review.

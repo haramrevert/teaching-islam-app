@@ -135,6 +135,93 @@ void main() {
       expect(first.intersection(second), isEmpty);
     });
 
+    test('a second try has new questions where a lesson has ten', () {
+      final checks = CheckBuilder(content, bank, random: Random(2));
+      for (final t in trees.all) {
+        for (final x in t.written) {
+          if (bank.questionsIfAny(x.id).length < checkLength + 2) continue;
+          final first = {for (final q in checks.forTopic(x.id)) q.id};
+          final again = {for (final q in checks.forTopic(x.id)) q.id};
+          expect(
+            again.difference(first).length,
+            greaterThanOrEqualTo(2),
+            reason: x.id,
+          );
+        }
+      }
+    });
+
+    void expectNoWordTwice(List<Question> questions) {
+      for (final (i, a) in questions.indexed) {
+        for (final b in questions.skip(i + 1)) {
+          expect(sameWord(a, b), isFalse, reason: '${a.id} and ${b.id}');
+        }
+      }
+    }
+
+    test('one question about a word does not give another away', () {
+      Question word(String arabic, String latin) => Question(
+        id: 't:x:$latin',
+        lessonId: 'x',
+        prompt: 'What does this word mean?',
+        options: const ['a', 'b'],
+        answers: const {0},
+        phrase: {'arabic': arabic, 'transliteration': latin},
+      );
+      Question written(String prompt, [String answer = 'a']) => Question(
+        id: 'q:x:$prompt',
+        lessonId: 'x',
+        prompt: prompt,
+        options: [answer, 'other'],
+        answers: const {0},
+      );
+      final walaya = word('ٱلْوَلَايَة', 'al-walāya');
+      expect(sameWord(walaya, word('وَلاية', 'walāya')), isTrue);
+      expect(
+        sameWord(written('What does the term walaya mean?'), walaya),
+        isTrue,
+      );
+      expect(sameWord(walaya, written('Which pillar?', 'Walaya')), isTrue);
+      expect(sameWord(walaya, written('Who leads the prayer?')), isFalse);
+      expect(
+        sameWord(written('What is walaya?'), written('Who holds walaya?')),
+        isFalse,
+      );
+    });
+
+    test('no check asks about the same word twice', () {
+      final checks = CheckBuilder(content, bank, random: Random(4));
+      for (final t in trees.all) {
+        for (final x in t.written) {
+          for (var i = 0; i < 3; i++) {
+            final questions = checks.forTopic(x.id);
+            expect(questions.length, checks.lengthFor(x.id));
+            expectNoWordTwice(questions);
+          }
+        }
+      }
+    });
+
+    test('no chapter test asks about the same word twice', () {
+      final checks = CheckBuilder(content, bank, random: Random(3));
+      final everything = {
+        for (final t in trees.all)
+          for (final x in t.written) x.id,
+      };
+      for (final t in trees.all) {
+        for (final b in t.branches) {
+          for (final passed in [<String>{}, everything]) {
+            final questions = checks.forBranch(b, passed: passed);
+            expect(questions.length, lessThanOrEqualTo(branchTestLength));
+            if (passed.isNotEmpty) {
+              expect(questions.length, branchTestLength, reason: b.title);
+            }
+            expectNoWordTwice(questions);
+          }
+        }
+      }
+    });
+
     test('word questions never offer two meanings that say the same', () {
       for (final t in trees.all) {
         for (final x in t.written) {
