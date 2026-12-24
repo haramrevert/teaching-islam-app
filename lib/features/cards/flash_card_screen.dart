@@ -68,9 +68,9 @@ class _FlashCardScreenState extends State<FlashCardScreen> {
       minimumSize: const Size(0, 52),
     );
     return Scaffold(
-      backgroundColor: c.tint(_accent, _tint),
+      backgroundColor: c.page(_accent, _tint),
       appBar: AppBar(
-        backgroundColor: _accent,
+        backgroundColor: c.bar(_accent),
         foregroundColor: Colors.white,
         leading: const CloseButton(),
         title: OneLine(

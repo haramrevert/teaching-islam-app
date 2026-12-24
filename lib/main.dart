@@ -4,10 +4,14 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/content_repository.dart';
 import 'features/cards/flash_pile.dart';
+import 'features/feedback/feedback_store.dart';
 import 'features/game/game_store.dart';
 import 'features/game/game_sync.dart';
 import 'features/grid/rulings_grid.dart';
+import 'features/people/people_store.dart';
 import 'features/practice/practice_screen.dart';
+import 'features/memorize/memorize_store.dart';
+import 'features/memorize/mushaf.dart';
 import 'features/quran/quran_data.dart';
 import 'features/quran/root_screen.dart';
 import 'features/practice/question.dart';
@@ -15,6 +19,7 @@ import 'features/presentation/presentation_prefs.dart';
 import 'features/reading/reading_prefs.dart';
 import 'features/saved/saved_screen.dart';
 import 'features/saved/saved_store.dart';
+import 'features/report/report_screen.dart';
 import 'features/search/search_index.dart';
 import 'features/search/search_screen.dart';
 import 'theme/app_colors.dart';
@@ -35,8 +40,11 @@ Future<void> main() async {
   final presentation = PresentationPrefs();
   final review = ReviewStore();
   final saved = SavedStore();
+  final memorize = MemorizeStore();
+  final feedback = FeedbackStore();
   final game = GameStore();
   final flashes = FlashPile(track: track, content: content);
+  final people = PeopleStore();
   await Future.wait([
     content.load(),
     track.load(),
@@ -44,8 +52,11 @@ Future<void> main() async {
     presentation.load(),
     review.load(),
     saved.load(),
+    memorize.load(),
+    feedback.load(),
     game.load(),
     flashes.load(),
+    people.load(),
   ]);
   await flashes.sync();
   final bank = QuestionBank(content);
@@ -63,11 +74,14 @@ Future<void> main() async {
       presentation: presentation,
       review: review,
       saved: saved,
+      memorize: memorize,
       game: game,
       bank: bank,
       grids: grids,
       search: search,
       flashes: flashes,
+      feedback: feedback,
+      people: people,
     ),
   );
 }
@@ -81,11 +95,14 @@ class TeachingIslamApp extends StatefulWidget {
     this.presentation,
     this.review,
     this.saved,
+    this.memorize,
     this.game,
     this.bank,
     this.grids,
     this.search,
     this.flashes,
+    this.feedback,
+    this.people,
   });
 
   final ContentRepository content;
@@ -97,11 +114,14 @@ class TeachingIslamApp extends StatefulWidget {
   final PresentationPrefs? presentation;
   final ReviewStore? review;
   final SavedStore? saved;
+  final MemorizeStore? memorize;
   final GameStore? game;
   final QuestionBank? bank;
   final GridBank? grids;
   final SearchIndex? search;
   final FlashPile? flashes;
+  final FeedbackStore? feedback;
+  final PeopleStore? people;
 
   @override
   State<TeachingIslamApp> createState() => _TeachingIslamAppState();
@@ -115,7 +135,11 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
   late final SavedStore _saved = widget.saved ?? SavedStore();
   late final GameStore _game = widget.game ?? GameStore();
   late final QuestionBank _bank = widget.bank ?? QuestionBank(widget.content);
+  late final FeedbackStore _feedback = widget.feedback ?? FeedbackStore();
   late final GridBank _grids = widget.grids ?? GridBank();
+  late final MemorizeStore _memorize = widget.memorize ?? MemorizeStore();
+  final Mushaf _mushaf = Mushaf();
+  late final PeopleStore _people = widget.people ?? PeopleStore();
   final QuranData _quran = QuranData();
   late final FlashPile _flashes =
       widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
@@ -145,7 +169,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           calmMotion: _reading.calmMotion,
         ),
         darkTheme: appTheme(
-          AppColors.dark,
+          _reading.darkColors,
           spacing: _reading.spacing,
           calmMotion: _reading.calmMotion,
         ),
@@ -153,40 +177,26 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
         home: const AppShell(),
       ),
     );
-    return ContentScope(
-      content: widget.content,
-      child: TrackScope(
-        track: widget.track,
-        child: ReadingScope(
-          prefs: _reading,
-          child: PresentationScope(
-            prefs: _presentation,
-            child: ReviewScope(
-              store: _review,
-              child: GameScope(
-                store: _game,
-                child: BankScope(
-                  bank: _bank,
-                  child: GridScope(
-                    bank: _grids,
-                    child: QuranScope(
-                      data: _quran,
-                      child: SearchScope(
-                        index: _search,
-                        child: SavedScope(
-                          store: _saved,
-                          child: FlashPileScope(pile: _flashes, child: app),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
+    // What every screen can reach, one line each so that new ones are easy to add.
+    final scopes = <Widget Function(Widget child)>[
+      (child) => ContentScope(content: widget.content, child: child),
+      (child) => TrackScope(track: widget.track, child: child),
+      (child) => ReadingScope(prefs: _reading, child: child),
+      (child) => PresentationScope(prefs: _presentation, child: child),
+      (child) => ReviewScope(store: _review, child: child),
+      (child) => GameScope(store: _game, child: child),
+      (child) => BankScope(bank: _bank, child: child),
+      (child) => GridScope(bank: _grids, child: child),
+      (child) => QuranScope(data: _quran, child: child),
+      (child) => MushafScope(mushaf: _mushaf, child: child),
+      (child) => MemorizeScope(store: _memorize, child: child),
+      (child) => SearchScope(index: _search, child: child),
+      (child) => SavedScope(store: _saved, child: child),
+      (child) => FeedbackScope(store: _feedback, child: child),
+      (child) => PeopleScope(store: _people, child: child),
+      (child) => FlashPileScope(pile: _flashes, child: child),
+    ];
+    return scopes.reversed.fold<Widget>(app, (child, scope) => scope(child));
   }
 }
 
@@ -195,8 +205,11 @@ class ContentScope extends InheritedWidget {
 
   final ContentRepository content;
 
-  static ContentRepository of(BuildContext context) =>
-      context.dependOnInheritedWidgetOfExactType<ContentScope>()!.content;
+  static ContentRepository of(BuildContext context) => maybeOf(context)!;
+
+  /// The content, or null in a widget test that builds one block on its own.
+  static ContentRepository? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<ContentScope>()?.content;
 
   @override
   bool updateShouldNotify(ContentScope oldWidget) =>
@@ -220,6 +233,7 @@ class _AppShellState extends State<AppShell> {
     // Looks for a newer version at launch, at most every 4 hours (Settings > Check for updates).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) unawaited(offerUpdateIfAny(context));
+      if (mounted) unawaited(syncReports(context));
     });
   }
 
@@ -285,7 +299,7 @@ class _AppShellState extends State<AppShell> {
 }
 
 /// The app theme for light or dark mode, with the app's own colours attached.
-/// The app's theme. [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
+/// [spacing] widens Latin text (see [ReadingPrefs.spacingFor]);
 /// [calmMotion] makes screens change without sliding or zooming.
 ThemeData appTheme(AppColors c, {int spacing = 0, bool calmMotion = false}) {
   final base = ThemeData(
@@ -293,6 +307,11 @@ ThemeData appTheme(AppColors c, {int spacing = 0, bool calmMotion = false}) {
       seedColor: const Color(0xFF475569),
       brightness: c.isDark ? Brightness.dark : Brightness.light,
       surface: c.canvas,
+      // The tab bar, menus and dialogs. Null keeps the shades Flutter derives.
+      surfaceContainer: c.isBlack ? c.canvas : null,
+      surfaceContainerLow: c.isBlack ? c.card : null,
+      surfaceContainerHigh: c.isBlack ? c.subtle : null,
+      surfaceContainerHighest: c.isBlack ? c.subtle : null,
     ),
     scaffoldBackgroundColor: c.canvas,
     cardColor: c.card,

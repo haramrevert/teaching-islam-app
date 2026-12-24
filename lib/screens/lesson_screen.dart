@@ -8,6 +8,9 @@ import '../features/game/game_widgets.dart';
 import '../features/notes/lesson_note.dart';
 import '../features/grid/rulings_grid.dart';
 import '../features/reading/lesson_steps.dart';
+import '../features/report/report_screen.dart';
+import '../features/report/report_service.dart';
+import '../features/people/people_to_know.dart';
 import '../features/review/review_widgets.dart';
 import '../features/saved/saved_screen.dart';
 import '../features/saved/saved_store.dart';
@@ -86,14 +89,14 @@ class LessonScreen extends StatelessWidget {
     );
 
     return Scaffold(
-      backgroundColor: section.tintIn(context),
+      backgroundColor: section.pageIn(context),
       body: CustomScrollView(
         slivers: [
           SliverAppBar(
             pinned: true,
             collapsedHeight: closedHeight,
             expandedHeight: openHeight,
-            backgroundColor: section.color,
+            backgroundColor: section.barIn(context),
             foregroundColor: Colors.white,
             actions: [SaveButton(kind: SavedKind.lesson, id: lesson.id)],
             flexibleSpace: FlexibleSpaceBar(
@@ -163,6 +166,11 @@ class LessonScreen extends StatelessWidget {
                     lessonIds: before,
                     color: section.color,
                   ),
+                  const SizedBox(height: 16),
+                ],
+                if (content.people.toKnowIn(lesson.id) case final people
+                    when people.isNotEmpty && !lesson.isPlaceholder) ...[
+                  PeopleToKnow(people: people, color: section.color),
                   const SizedBox(height: 16),
                 ],
               ],
@@ -254,6 +262,21 @@ class LessonScreen extends StatelessWidget {
                 // A lesson that is not written yet cannot be marked as done.
                 if (!lesson.isPlaceholder && lesson.status != 'broken')
                   LessonDoneButton(lessonId: lesson.id, color: section.color),
+                if (reportService.enabled && !lesson.isPlaceholder) ...[
+                  const SizedBox(height: 8),
+                  TextButton.icon(
+                    style: TextButton.styleFrom(
+                      foregroundColor: AppColors.of(context).muted,
+                    ),
+                    onPressed: () => openReport(
+                      context,
+                      lessonId: lesson.id,
+                      lessonTitle: lesson.title,
+                    ),
+                    icon: const Icon(Icons.flag_outlined, size: 18),
+                    label: const Text('Report a problem with this lesson'),
+                  ),
+                ],
               ],
             ),
           ),

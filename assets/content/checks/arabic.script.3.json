@@ -1,0 +1,229 @@
+{
+  "lesson": "arabic.script.3",
+  "questions": [
+    {
+      "id": "light-heavy",
+      "kind": "match",
+      "prompt": "Match each letter with its sound.",
+      "pairs": [
+        [
+          "س",
+          "s"
+        ],
+        [
+          "ش",
+          "sh"
+        ],
+        [
+          "ص",
+          "ṣ"
+        ],
+        [
+          "ض",
+          "ḍ"
+        ],
+        [
+          "ط",
+          "ṭ"
+        ],
+        [
+          "ظ",
+          "ẓ"
+        ]
+      ],
+      "explain": "Three dots turn s into sh; one dot turns ṣ into ḍ and ṭ into ẓ."
+    },
+    {
+      "id": "heavy",
+      "prompt": "Which letters are heavy?",
+      "arabicOptions": true,
+      "options": [
+        "ص",
+        "ط",
+        "س",
+        "ش"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The heavy letters are ṣād, ḍād, ṭāʾ and ẓāʾ."
+    },
+    {
+      "id": "shadda",
+      "prompt": "What does the shadda do?",
+      "arabic": "بّ",
+      "options": [
+        "It doubles the letter",
+        "It makes the vowel long",
+        "It removes the vowel",
+        "It makes the letter heavy"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Hold the consonant, then say its vowel."
+    },
+    {
+      "id": "read-rabbi",
+      "prompt": "How is this word read?",
+      "arabic": "رَبِّ",
+      "options": [
+        "rabbi",
+        "rabi",
+        "rabbu",
+        "rābi"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The shadda doubles the b; the vowel below is i.",
+      "reveal": {
+        "arabic": "رَبِّ",
+        "transliteration": "rabbi",
+        "translation": "lord"
+      }
+    },
+    {
+      "id": "read-daraba",
+      "prompt": "How is this word read?",
+      "arabic": "ضَرَبَ",
+      "options": [
+        "ḍaraba",
+        "ṣaraba",
+        "daraba",
+        "ṭaraba"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ṣād with a dot is ḍād, the heavy d.",
+      "reveal": {
+        "arabic": "ضَرَبَ",
+        "transliteration": "ḍaraba",
+        "translation": "he struck; he set out (an example)"
+      }
+    },
+    {
+      "id": "read-sabaru",
+      "prompt": "How is this word read?",
+      "arabic": "صَبَرُوا",
+      "options": [
+        "ṣabarū",
+        "sabarū",
+        "ḍabarū",
+        "ṣabara"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The last wāw makes a long ū, and the alif after it is not said.",
+      "reveal": {
+        "arabic": "صَبَرُوا",
+        "transliteration": "ṣabarū",
+        "translation": "they were patient"
+      }
+    },
+    {
+      "id": "find-yanzuruna",
+      "prompt": "Which word reads yanẓurūna?",
+      "arabicOptions": true,
+      "options": [
+        "يَنْظُرُونَ",
+        "يُبْصِرُونَ",
+        "يُحِبُّ",
+        "يُسَبِّحُ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Look for ẓāʾ: the ṭāʾ shape with a dot.",
+      "reveal": {
+        "arabic": "يَنْظُرُونَ",
+        "transliteration": "yanẓurūna",
+        "translation": "they look, they wait"
+      }
+    },
+    {
+      "id": "double",
+      "prompt": "In which word is a letter doubled?",
+      "arabicOptions": true,
+      "options": [
+        "جَنَّاتِ",
+        "نَسُوا",
+        "ضَرَبَ",
+        "سُبْحَانَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The n carries a shadda: jan-nāti.",
+      "reveal": {
+        "arabic": "جَنَّاتِ",
+        "transliteration": "jannāti",
+        "translation": "gardens"
+      }
+    },
+    {
+      "id": "build-subhana",
+      "kind": "build",
+      "prompt": "Build the word subḥāna, \"glory be to\".",
+      "tiles": [
+        "سُ",
+        "بْ",
+        "حَ",
+        "ا",
+        "نَ"
+      ],
+      "extra": [
+        "شُ"
+      ],
+      "explain": "After the alif the line breaks before the last n.",
+      "reveal": {
+        "arabic": "سُبْحَانَ",
+        "transliteration": "subḥāna",
+        "translation": "glory be to"
+      }
+    },
+    {
+      "id": "build-yuhibbu",
+      "kind": "build",
+      "prompt": "Build the word yuḥibbu, \"he loves\".",
+      "tiles": [
+        "يُ",
+        "حِ",
+        "بُّ"
+      ],
+      "extra": [
+        "بُ"
+      ],
+      "explain": "The b carries both the shadda and the u.",
+      "reveal": {
+        "arabic": "يُحِبُّ",
+        "transliteration": "yuḥibbu",
+        "translation": "he loves"
+      }
+    },
+    {
+      "id": "yusabbihu",
+      "prompt": "How is this word read?",
+      "arabic": "يُسَبِّحُ",
+      "options": [
+        "yusabbiḥu",
+        "yusabiḥu",
+        "yushabbiḥu",
+        "yusabbikhu"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The b is doubled and the last letter is the hook without a dot.",
+      "reveal": {
+        "arabic": "يُسَبِّحُ",
+        "transliteration": "yusabbiḥu",
+        "translation": "he glorifies"
+      }
+    }
+  ]
+}
