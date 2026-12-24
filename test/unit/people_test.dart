@@ -68,6 +68,41 @@ void main() {
     expect(marked("while Abu Bakr, al-Khallal and al-Qadi Abu Ya'la"), isEmpty);
   });
 
+  test('namesakes in the lessons do not open the wrong card', () {
+    // The lesson, and the people whose name another man carries there.
+    const namesakes = {
+      // Malik ibn Nuwayra, a tribal chief.
+      'history.rashidun.1': ['malik'],
+      // 'Umar ibn 'Abd al-'Aziz, a later caliph.
+      'history.empires.1': ['umar'],
+      // Two Almohad and Almoravid rulers, and the chronicler al-Razi.
+      'history.andalus.1': ['abu-yusuf', 'ali', 'al-razi'],
+      // The translator Abdullah Yusuf Ali.
+      'quran.translations.1': ['ali'],
+      // Muhammad Husayn al-Dhahabi, of the twentieth century.
+      'quranic-sciences.ijaz.1': ['al-dhahabi'],
+      // Ibn Abi Hatim al-Razi and Abu Zur'a al-Razi, hadith critics.
+      'hadith-sciences.rijal.1': ['al-razi'],
+    };
+    for (final MapEntry(key: lesson, value: ids) in namesakes.entries) {
+      final blocks = _read('lessons/$lesson.json')['blocks'] as List;
+      for (final b in blocks.cast<Map<String, dynamic>>()) {
+        final texts = [
+          b['markdown'],
+          for (final p in (b['positions'] as List?) ?? const []) ...[
+            (p as Map)['position'],
+            p['reasoning'],
+          ],
+        ];
+        for (final text in texts.whereType<String>()) {
+          for (final id in ids) {
+            expect(marked(text), isNot(contains(id)), reason: '$lesson: $text');
+          }
+        }
+      }
+    }
+  });
+
   test('splitting never changes the words, and marks each person once', () {
     const text = 'Malik taught al-Shafi\'i. Malik lived in Medina.';
     final runs = index.split(text, {});
