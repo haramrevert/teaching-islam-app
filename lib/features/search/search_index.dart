@@ -92,7 +92,7 @@ class SearchHit {
 
 class _Doc {
   _Doc(this.kind, this.id, this.title, this.extra, this.passages)
-    : body = [for (final p in passages) fold(p.join(' '))];
+    : body = fold(passages.expand((p) => p).join(' '));
 
   final HitKind kind;
   final String id;
@@ -102,9 +102,7 @@ class _Doc {
   /// The text of a lesson, passage by passage. A phrase is one passage of up to three
   /// lines: Arabic, transliteration and English.
   final List<List<String>> passages;
-
-  /// The same passages, folded.
-  final List<String> body;
+  final String body;
 }
 
 /// A small search index over lessons and glossary terms, built on the phone at start-up.
@@ -198,14 +196,14 @@ class SearchIndex {
         .where((w) => w.length > 1 || _isArabic(w))
         .toList();
     if (words.isEmpty) return const [];
-    final found = <(int, int, _Doc)>[];
-    for (final (i, d) in _docs.indexed) {
+    final found = <(_Doc, int)>[];
+    for (final d in _docs) {
       var score = 0;
       var all = true;
       for (final w in words) {
         final inTitle = _hasWord(d.title, w);
         final inExtra = _hasWord(d.extra, w);
-        final inBody = d.body.any((p) => p.contains(w));
+        final inBody = d.body.contains(w);
         if (!inTitle && !inExtra && !inBody) {
           all = false;
           break;
@@ -217,18 +215,17 @@ class SearchIndex {
           d.title.split(' ').contains(words.join(' '))) {
         score += 20;
       }
-      found.add((score, i, d));
+      found.add((d, score));
     }
-    // Equal ones keep the order of the sections.
-    found.sort((a, b) => a.$1 == b.$1 ? a.$2 - b.$2 : b.$1 - a.$1);
-    // Only what is shown needs its few words of text, which take longest to find.
+    found.sort((a, b) => b.$2.compareTo(a.$2));
+    // Finding the passage is the slow part, so only for the hits that are shown.
     return [
-      for (final (score, _, d) in found.take(limit))
+      for (final (d, score) in found.take(limit))
         SearchHit(
           kind: d.kind,
           id: d.id,
           score: score,
-          snippet: _snippet(d, query),
+          snippet: _snippet(d.passages, query),
         ),
     ];
   }
@@ -241,10 +238,9 @@ class SearchIndex {
 
   /// The first passage with the first word of the query: about a dozen words around it,
   /// and as many from the start of the other lines of a phrase.
-  static List<String> _snippet(_Doc doc, String query) {
+  static List<String> _snippet(List<List<String>> passages, String query) {
     final first = fold(query).split(' ').first;
-    for (final (i, passage) in doc.passages.indexed) {
-      if (!doc.body[i].contains(first)) continue;
+    for (final passage in passages) {
       final lines = [for (final line in passage) line.split(RegExp(r'\s+'))];
       final places = [
         for (final words in lines)
@@ -252,7 +248,7 @@ class SearchIndex {
       ];
       if (places.every((place) => place < 0)) continue;
       return [
-        for (final (j, words) in lines.indexed) _around(words, places[j]),
+        for (final (i, words) in lines.indexed) _around(words, places[i]),
       ];
     }
     return const [];

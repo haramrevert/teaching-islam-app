@@ -1,7 +1,10 @@
 ### App
-- On the knowledge map the topics of a subject fan out from the middle, and the map grows when they would come too
-  close, so that topics of different subjects never lie on each other however many lessons are added.
+- Knowledge map: the topics of a subject fan out from the middle, so that many more lessons fit without lying on
+  each other. Only when it gets too tight does the map grow.
 - "Work with sources": a book the app knows in two editions is no longer offered twice in one question.
+
+### Build
+- Several merges in a row no longer cancel each other's build of `main`, so test versions come out again.
 
 ## Initiative
 ### The map grows with the lessons

@@ -264,7 +264,7 @@ void main() {
       },
     );
 
-    test('"Who is this?" offers the right name among four', () async {
+    test('"Who is this?" offers the right name among the group', () async {
       final content = ContentRepository();
       await content.load();
       final lessons = content.people.lessonPeople;
@@ -274,7 +274,15 @@ void main() {
         for (final q in questions) {
           final name = content.people.byId[q.personId]!.name;
           expect(q.options[q.answers.single], name);
-          expect(q.options.toSet(), hasLength(4), reason: q.id);
+          // Four names, or everyone in a group of three.
+          final group = content.people.circles.firstWhere(
+            (c) => c.people.contains(q.personId),
+          );
+          expect(
+            q.options.toSet(),
+            hasLength(group.people.length < 4 ? group.people.length : 4),
+            reason: q.id,
+          );
           // A saved card is found again after a restart, before its lesson is opened.
           expect(QuestionBank(content).byId(q.id)?.options, q.options);
         }
@@ -543,13 +551,15 @@ void main() {
       final arabic = RegExp(r'\p{Script=Arabic}', unicode: true);
       final latin = RegExp(r'\p{Script=Latin}', unicode: true);
       var phrases = 0;
-      // Each word once: "the" and "of" stand in hundreds of translations.
+      // The search folds spelling itself, so each folded query is asked once.
       final queries = {
-        for (final t in content.terms.values) ...[
-          t.arabic,
-          t.transliteration,
-          ...t.translation.split(' '),
-        ],
+        for (final t in content.terms.values)
+          for (final q in [
+            t.arabic,
+            t.transliteration,
+            ...t.translation.split(' '),
+          ])
+            fold(q),
       };
       for (final query in queries) {
         for (final hit in index.search(query)) {

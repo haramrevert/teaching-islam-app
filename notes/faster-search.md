@@ -1,3 +1,2 @@
-### Fixed
-- Search answers faster. It used to pick a few words of text for every match, also for those it never showed.
-  Results that fit equally well now always stand in the order of the sections.
+### App
+- Search stays quick as lessons are added: it looks up the preview text only for the results it shows.
