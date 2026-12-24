@@ -868,3 +868,16 @@ Each entry names the audit item it closes.
   - CHANGELOG.md and this file keep both sides when branches are merged (`.gitattributes`).
   - The lesson title test dragged past the end of a short lesson, where Android stretches the whole
     screen for a moment. It now scrolls exactly to the end and checks the title at every step on the way.
+
+## Quran verses with a missing word (2026-12-23, improvements thread, owner's 48-hour hand-over)
+- **Why:** the audit compared the verse text on the word pages with Tanzil and found 40:38 without
+  yā qawmi and 37:102 without yā abati; checking every verse found 20:94 without lā as well.
+- **Judgment calls:**
+  - Fixed in tool/build_quran.py, not by editing the built file, so a rebuild keeps the fix: five
+    words are moved to their right number and four are given MASAQ's own spelling from other verses.
+  - The builder now stops if any shown word lacks a word MASAQ files under it, and a test checks
+    that each of the 12,627 coloured words on the word pages carries its root's letters.
+  - Where MASAQ writes two words as one (ḥaythumā) or one pair apart (mā dumta), the place of a
+    word now counts the words as shown, so the colour no longer slips by one.
+  - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
+    one word or two) and are left as MASAQ writes them.
