@@ -4,13 +4,6 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
-## 2026-12-24
-
-### History from the Umayyads to the modern states
-- The lesson on the later empires was too full and became two. Judgment calls: events are told from Muslim
-  chronicles. Where only one side's book could be opened (the Safavids, Akbar), the lesson says so. The attack on
-  al-Ta'if in 1217 AH is shown from three sides.
-
 ## 2026-12-23
 
 ### Classical Arabic path, stage 1
