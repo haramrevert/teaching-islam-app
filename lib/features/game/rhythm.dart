@@ -27,7 +27,15 @@ class Rhythm {
     var kept = 0;
     var spares = 1;
     var keptThisWeek = false;
+    // A goal chosen before the first study day still counts.
     var goal = defaultGoal;
+    final earlier = [
+      for (final k in goals.keys)
+        if (k.compareTo(dayKey(first)) < 0) k,
+    ];
+    if (earlier.isNotEmpty) {
+      goal = goals[earlier.reduce((a, b) => a.compareTo(b) > 0 ? a : b)]!;
+    }
     for (
       var monday = first;
       !monday.isAfter(thisMonday);
