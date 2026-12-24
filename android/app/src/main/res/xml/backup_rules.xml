@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 9 to 11: what Android's own backup may copy. See data_extraction_rules.xml for
+     the reasons and for Android 12 and later. The first line is the learner's Google
+     account, only when encrypted with the screen lock; the second a copy straight to a
+     new phone. Android 8.1 and older cannot encrypt a backup and make none. -->
+<full-backup-content>
+    <include domain="sharedpref" path="." requireFlags="clientSideEncryption"/>
+    <include domain="sharedpref" path="." requireFlags="deviceToDeviceTransfer"/>
+</full-backup-content>

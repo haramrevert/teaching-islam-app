@@ -62,12 +62,16 @@ class WholeWords extends StatelessWidget {
           textAlign: textAlign ?? TextAlign.right,
         );
       }
-      final size =
-          style.fontSize ?? DefaultTextStyle.of(context).style.fontSize ?? 14;
+      // The letter spacing a learner can widen shrinks along, or it would still split.
+      final drawn = DefaultTextStyle.of(context).style.merge(style);
       return Text(
         text,
         textAlign: textAlign,
-        style: style.copyWith(fontSize: size * factor),
+        style: style.copyWith(
+          fontSize: (drawn.fontSize ?? 14) * factor,
+          letterSpacing: (drawn.letterSpacing ?? 0) * factor,
+          wordSpacing: (drawn.wordSpacing ?? 0) * factor,
+        ),
       );
     },
   );

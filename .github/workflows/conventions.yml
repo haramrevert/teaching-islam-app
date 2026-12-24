@@ -1,7 +1,7 @@
 name: Conventions
 
 # Fast check (no Flutter) of a pull request against CONTRIBUTING.md: branch name,
-# title, description headings, CHANGELOG line, and files that must not be committed.
+# title, description headings, a note, and files that must not be committed.
 # Runs again when the title or description is edited, so fixing them clears the check.
 on:
   pull_request:
