@@ -130,8 +130,8 @@ class SettingsScreen extends StatelessWidget {
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
                   content: const Text(
-                    'Your choices, the lessons you marked as done, your reviews, your XP and your profile '
-                    'will be cleared. '
+                    'Your choices, the lessons you marked as done, your reviews, your XP, your profile and '
+                    'your Arabic levels will be cleared. '
                     'Your notes, your saved lessons and words, and the verses you memorized stay.',
                   ),
                   actions: [

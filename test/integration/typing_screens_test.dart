@@ -8,6 +8,7 @@ import 'package:teaching_islam/features/practice/question_view.dart';
 import 'package:teaching_islam/features/skills/skill_store.dart';
 import 'package:teaching_islam/features/skills/skills_screen.dart';
 import 'package:teaching_islam/main.dart';
+import 'package:teaching_islam/screens/settings_screen.dart';
 import 'package:teaching_islam/widgets/blocks.dart';
 
 import '../support/app_driver.dart';
@@ -283,6 +284,35 @@ void main() {
     );
     await tapAndWait(tester, find.text('Do this later'));
     expect(find.byType(PracticeScreen), findsNothing);
+  });
+
+  testWidgets('every typing and speaking test in a check can be put off', (
+    tester,
+  ) async {
+    final (_, context) = await start(tester);
+    final checks = CheckBuilder(
+      ContentScope.of(context),
+      BankScope.of(context),
+    );
+    for (var lesson = 1; lesson <= 7; lesson++) {
+      for (var i = 0; i < 20; i++) {
+        final asked = checks.forTopic('arabic.script.$lesson');
+        expect(asked.length, checkLength);
+        expect(
+          asked.where((q) => !q.canWait).length,
+          greaterThanOrEqualTo(fewestInCheck),
+        );
+      }
+    }
+  });
+
+  testWidgets('starting over says that the Arabic levels go too', (
+    tester,
+  ) async {
+    final (_, context) = await start(tester);
+    await open(tester, context, const SettingsScreen());
+    await tapAndWait(tester, find.text('Start over'));
+    expect(find.textContaining('your Arabic levels'), findsOneWidget);
   });
 
   testWidgets('switched-off tests are not in the check of a lesson', (

@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../screens/lesson_screen.dart';
+import '../game/checks.dart';
 import '../game/game_store.dart';
 import '../game/game_sync.dart';
 import '../game/game_widgets.dart';
@@ -128,10 +129,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
   /// Right answers needed to pass, fewer when tests were put off for later.
   int get _needed => math.min(widget.goal!.needed, neededToPass(_queue.length));
 
-  /// A check keeps at least this many questions, so that it still shows something.
-  static const _fewest = 5;
-
-  bool get _canPostpone => widget.goal == null || _queue.length > _fewest;
+  bool get _canPostpone => widget.goal == null || _queue.length > fewestInCheck;
 
   /// Takes the question off this round. It stays in the learner's list for later.
   Future<void> _postponed() async {
