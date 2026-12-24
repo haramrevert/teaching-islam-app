@@ -2,25 +2,6 @@
   "lesson": "fiqh.crime.1",
   "questions": [
     {
-      "id": "why-qisas-not-hadd",
-      "prompt": "Why does al-Hidaya not call retaliation (qisas) a hadd?",
-      "options": [
-        "Because it is a right of the human being",
-        "Because it has no fixed amount",
-        "Because it needs four witnesses",
-        "Because it applies only to theft"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "Al-Hidaya defines a hadd as a fixed punishment owed as a right of God. Retaliation is a right of the human being, so it falls outside that. Lacking a fixed amount is the reason it gives for leaving out ta'zir.",
-      "ref": {
-        "block": 1,
-        "source": 0,
-        "find": "it is a right of the human being"
-      }
-    },
-    {
       "id": "verse-24-2",
       "prompt": "Which penalty does the lesson report from Quran 24:2 for zina?",
       "options": [
@@ -34,7 +15,7 @@
       ],
       "explain": "The verse gives a hundred lashes. In the report in Bukhari, 'Umar feared that people would say they do not find stoning in the Book of God.",
       "ref": {
-        "block": 7,
+        "block": 6,
         "source": 0,
         "find": "We do not find stoning in the Book of God"
       }
@@ -53,30 +34,10 @@
       ],
       "explain": "The Hanafi manual keeps to the lashes and leaves banishment to the ruler's judgement. The Shafi'i and Hanbali manuals make a year of banishment part of the penalty.",
       "ref": {
-        "block": 9,
+        "block": 8,
         "position": 0,
         "source": 1,
         "find": "Lashes and banishment are not combined"
-      }
-    },
-    {
-      "id": "pregnancy",
-      "prompt": "Which school's manual accepts a visible pregnancy as proof of zina?",
-      "options": [
-        "Maliki",
-        "Hanafi",
-        "Hanbali",
-        "Ja'fari"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "Al-Risala lists confession, a pregnancy that shows, and four witnesses. The Hanbali and Ja'fari manuals say that pregnancy alone does not bring the hadd, and al-Hidaya names only evidence and confession.",
-      "ref": {
-        "block": 12,
-        "position": 1,
-        "source": 0,
-        "find": "by a pregnancy that shows"
       }
     },
     {
@@ -93,9 +54,29 @@
       ],
       "explain": "The three who completed their testimony are themselves punished.",
       "ref": {
-        "block": 11,
+        "block": 10,
         "source": 1,
         "find": "the three who completed it are given the hadd"
+      }
+    },
+    {
+      "id": "pregnancy",
+      "prompt": "Which school's manual accepts a visible pregnancy as proof of zina?",
+      "options": [
+        "Maliki",
+        "Hanafi",
+        "Hanbali",
+        "Ja'fari"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Risala lists confession, a pregnancy that shows, and four witnesses. The Hanbali and Ja'fari manuals say that pregnancy alone does not bring the hadd, and al-Hidaya names only evidence and confession.",
+      "ref": {
+        "block": 11,
+        "position": 1,
+        "source": 0,
+        "find": "by a pregnancy that shows"
       }
     },
     {
@@ -112,9 +93,28 @@
       ],
       "explain": "The ruler says \"Perhaps you touched, or kissed\", as the Prophet is reported to have said to Ma'iz.",
       "ref": {
-        "block": 13,
+        "block": 12,
         "source": 0,
         "find": "It is recommended that the ruler suggest"
+      }
+    },
+    {
+      "id": "slander-unbeliever",
+      "prompt": "Someone accuses a Christian of zina without witnesses. What does al-Risala say about the hadd for slander?",
+      "options": [
+        "There is no hadd for it",
+        "Eighty lashes",
+        "Forty lashes",
+        "Fifty lashes"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Risala says there is no hadd for slandering a slave or an unbeliever. In al-Hidaya, too, the accused must be free, sane, adult, Muslim and chaste.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "There is no hadd on one who slanders a slave or an unbeliever"
       }
     },
     {
@@ -131,7 +131,7 @@
       ],
       "explain": "The Minhaj sets forty and allows eighty in the sounder view. The Hanafi, Maliki and Ja'fari manuals say eighty.",
       "ref": {
-        "block": 17,
+        "block": 16,
         "position": 2,
         "source": 0,
         "find": "If the ruler sees fit to bring it to eighty"
@@ -151,7 +151,7 @@
       ],
       "explain": "The Hanafi threshold is ten dirhams. The other four manuals use a quarter dinar, and the Maliki and Hanbali ones also name three dirhams.",
       "ref": {
-        "block": 19,
+        "block": 18,
         "position": 0,
         "source": 0,
         "find": "ten dirhams"
@@ -171,10 +171,48 @@
       ],
       "explain": "The Ja'fari manual leaves the palm and the thumb. The four Sunni manuals cut off the right hand.",
       "ref": {
-        "block": 19,
+        "block": 18,
         "position": 4,
         "source": 1,
         "find": "the four fingers of the right hand"
+      }
+    },
+    {
+      "id": "theft-gift",
+      "prompt": "The owner gives the stolen thing to the thief before demanding it back. What follows, according to 'Umdat al-Fiqh?",
+      "options": [
+        "The hand is not cut",
+        "The hand is cut all the same",
+        "The ruler chooses",
+        "The thief pays blood money"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The cutting depends on the owner's demand. If he gives or sells the thing to the thief before that, the cutting falls away. After the demand it does not.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "the cutting falls away"
+      }
+    },
+    {
+      "id": "robber-pardon",
+      "prompt": "In al-Hidaya, robbers on the highway have killed people, and the families forgive them. What happens?",
+      "options": [
+        "They are killed all the same",
+        "They go free",
+        "They pay blood money instead",
+        "They are only banished"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya treats this killing as a hadd, a right of the law, so the family's pardon is ignored. Killing outside highway robbery is retaliation, which the family can forgive.",
+      "ref": {
+        "block": 22,
+        "source": 1,
+        "find": "their pardon is ignored"
       }
     },
     {
@@ -194,46 +232,6 @@
         "block": 26,
         "source": 0,
         "find": "nor to carry them out on doubt"
-      }
-    },
-    {
-      "id": "muslim-dhimmi",
-      "prompt": "Which school's manual executes a Muslim for the ordinary intentional killing of a dhimmi and sets the same blood money for both?",
-      "options": [
-        "Hanafi",
-        "Maliki",
-        "Shafi'i",
-        "Hanbali"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "Al-Hidaya argues that both are equally protected. The Maliki manual does it only for killing by treachery or in a robbery, and the Shafi'i and Hanbali manuals do not.",
-      "ref": {
-        "block": 31,
-        "position": 0,
-        "source": 1,
-        "find": "The blood money of the Muslim and of the dhimmi is the same"
-      }
-    },
-    {
-      "id": "tazir-limit",
-      "prompt": "What is the general limit on ta'zir lashes in the Hanbali manual 'Umdat al-Fiqh?",
-      "options": [
-        "Ten lashes",
-        "Thirty-nine lashes",
-        "Seventy-five lashes",
-        "No limit"
-      ],
-      "answers": [
-        0
-      ],
-      "explain": "It quotes a hadith against more than ten lashes outside the hudud, and names one exception. Al-Hidaya says thirty-nine, Abu Yusuf seventy-five, and the Maliki manual of Khalil lets the ruler go past the number of a hadd.",
-      "ref": {
-        "block": 33,
-        "position": 3,
-        "source": 0,
-        "find": "not given more than ten lashes"
       }
     }
   ]

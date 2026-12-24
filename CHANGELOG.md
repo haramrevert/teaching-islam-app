@@ -18,9 +18,9 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- Six law lessons that were still empty are written, with 12 "Check yourself" questions each: "Riba and contracts" (the
-  six goods, credit, the sale and buy-back), "Hudud, qisas and ta'zir" (the fixed punishments, their proof, retaliation
-  and blood money), "Apostasy and blasphemy in the fiqh books" (with the early reports that say otherwise), "Caliphate and
+- Six law topics that were still empty are written as seven lessons, with 12 "Check yourself" questions each: "Riba and
+  contracts" (the six goods, credit, the sale and buy-back), "Hudud: the fixed punishments", "Retaliation, blood money
+  and ta'zir", "Apostasy and blasphemy in the fiqh books" (with the early reports that say otherwise), "Caliphate and
   imamate as law" (Quraysh, seizing power, rebels, and how Twelver law differs), "The five major legal maxims" and
   "Maqasid al-sharia: the aims of the law". Each school is quoted from its own books.
 - Five new lessons on worship, with 12 "Check yourself" questions each: "The full bath (ghusl)", "Dry ablution
