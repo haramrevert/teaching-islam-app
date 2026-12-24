@@ -20,3 +20,9 @@
     Jew or Christian who hears of Muhammad and dies not believing is of the people of the Fire.
   - Texts known only in OpenITI copies (Sharh al-Usul al-Khamsa, Ibadi books, al-Ghayba) have no page link; the
     open issues say so.
+  - After both auditors (2 severe points, both fixed before merge; about 38 fixes): the Ibadi eternity in the
+    fire now carries al-Salimi's own limit to grave sins left unrepented; the Mu'tazili handbook's verdict of
+    unbelief on those who say God is seen facing us is quoted whole; Ibn al-Qayyim's own section on the fire's
+    end and the dispute over Ibn Taymiyya's view are quoted, matching tafsir.comparing.10; the groups among the
+    eleventh imam's own followers who denied he had a son are quoted from al-Nawbakhti; al-Hallaj's own denial and
+    his defenders are added beside the verdicts against him.
