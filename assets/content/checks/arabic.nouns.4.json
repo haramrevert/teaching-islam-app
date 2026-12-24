@@ -1,0 +1,255 @@
+{
+  "lesson": "arabic.nouns.4",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match the plural with its meaning.",
+      "pairs": [
+        [
+          "رِجَالٌ",
+          "men"
+        ],
+        [
+          "قُلُوبٌ",
+          "hearts"
+        ],
+        [
+          "بُيُوتٍ",
+          "houses"
+        ],
+        [
+          "رُسُلٌ",
+          "messengers"
+        ],
+        [
+          "مَسَاجِدَ",
+          "mosques"
+        ]
+      ],
+      "explain": "rijāl, qulūb, buyūt, rusul, masājid."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "Match one with many.",
+      "pairs": [
+        [
+          "كِتَابٌ",
+          "kutub"
+        ],
+        [
+          "نَفْسٌ",
+          "anfus"
+        ],
+        [
+          "عَبْدًا",
+          "ʿibād"
+        ],
+        [
+          "يَوْمٌ",
+          "ayyām"
+        ],
+        [
+          "قَلْبٌ",
+          "qulūb"
+        ]
+      ],
+      "explain": "The root letters stay the same."
+    },
+    {
+      "id": "what",
+      "prompt": "What does the broken plural change?",
+      "options": [
+        "The shape inside the word",
+        "Only the last letter",
+        "The root letters",
+        "The word order"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The root letters stay.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "changing the shape"
+      }
+    },
+    {
+      "id": "qulub",
+      "prompt": "You know qalb, \"heart\". What is this?",
+      "arabic": "قُلُوبٌ",
+      "options": [
+        "hearts",
+        "my heart",
+        "two hearts",
+        "a heart's"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "q-l-b on the pattern fuʿūl.",
+      "reveal": {
+        "arabic": "قُلُوبٌ",
+        "transliteration": "qulūbun",
+        "translation": "hearts"
+      }
+    },
+    {
+      "id": "masajid",
+      "prompt": "From which singular does this word come?",
+      "arabic": "مَسَاجِدَ",
+      "options": [
+        "masjid",
+        "sājid",
+        "sujūd",
+        "majd"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "mafāʿil is the plural of mafʿil.",
+      "reveal": {
+        "arabic": "مَسَاجِدَ",
+        "transliteration": "masājida",
+        "translation": "mosques"
+      }
+    },
+    {
+      "id": "learn",
+      "prompt": "What is the best way to learn these plurals?",
+      "options": [
+        "Each noun together with its plural",
+        "As a list of 27 patterns",
+        "Not at all",
+        "By adding -āt"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "As pairs, with the help of the root."
+    },
+    {
+      "id": "she",
+      "prompt": "How does Arabic usually treat the plural of things?",
+      "arabic": "وَتِلْكَ الْأَيَّامُ",
+      "options": [
+        "As one she-word",
+        "As a group of men",
+        "As two",
+        "It has no plural of things"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "tilka l-ayyām: those days.",
+      "reveal": {
+        "arabic": "وَتِلْكَ الْأَيَّامُ",
+        "transliteration": "wa-tilka l-ayyāmu",
+        "translation": "and those days"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "Which of these are plurals?",
+      "arabicOptions": true,
+      "options": [
+        "عِبَادًا",
+        "كُتُبٌ",
+        "بَيْتٍ",
+        "رَسُولٌ"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "ʿibād and kutub; bayt and rasūl are singular."
+    },
+    {
+      "id": "odd",
+      "prompt": "Which plural is not a broken one?",
+      "arabicOptions": true,
+      "options": [
+        "آيَاتٌ",
+        "رِجَالٌ",
+        "قُلُوبٌ",
+        "رُسُلٌ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "āyāt simply adds -āt to its singular."
+    },
+    {
+      "id": "b1",
+      "kind": "build",
+      "prompt": "Build qulūbun, \"hearts\".",
+      "tiles": [
+        "قُ",
+        "لُ",
+        "و",
+        "بٌ"
+      ],
+      "extra": [
+        "قَ"
+      ],
+      "explain": "fuʿūl: u, then a long ū.",
+      "reveal": {
+        "arabic": "قُلُوبٌ",
+        "transliteration": "qulūbun",
+        "translation": "hearts"
+      }
+    },
+    {
+      "id": "b2",
+      "kind": "build",
+      "prompt": "Build rijālun, \"men\".",
+      "tiles": [
+        "رِ",
+        "جَ",
+        "ا",
+        "لٌ"
+      ],
+      "extra": [
+        "و"
+      ],
+      "explain": "fiʿāl: i, then a long ā.",
+      "reveal": {
+        "arabic": "رِجَالٌ",
+        "transliteration": "rijālun",
+        "translation": "men"
+      }
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Build \"hearts, that day, pounding\".",
+      "tiles": [
+        "قُلُوبٌ",
+        "يَوْمَئِذٍ",
+        "وَاجِفَةٌ"
+      ],
+      "joiner": " ",
+      "explain": "hearts, that day, pounding",
+      "reveal": {
+        "arabic": "قُلُوبٌ يَوْمَئِذٍ وَاجِفَةٌ",
+        "transliteration": "qulūbun yawmaʾidhin wājifatun",
+        "translation": "hearts, that day, pounding"
+      }
+    },
+    {
+      "id": "type-qulub",
+      "kind": "type",
+      "prompt": "Type qulūbun, \"hearts\".",
+      "answer": "قلوب",
+      "explain": "fuʿūl: the long ū before the last root letter.",
+      "reveal": {
+        "arabic": "قُلُوبٌ",
+        "transliteration": "qulūbun",
+        "translation": "hearts"
+      }
+    }
+  ]
+}

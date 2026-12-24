@@ -1,0 +1,242 @@
+{
+  "lesson": "arabic.reading.3",
+  "questions": [
+    {
+      "id": "ask",
+      "prompt": "Who asks whom?",
+      "arabic": "أَنَّ رَجُلًا سَأَلَ النَّبِيَّ",
+      "options": [
+        "A man asks the Prophet",
+        "The Prophet asks a man",
+        "It cannot be known"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "al-nabiyya has -a: he is the one who is asked.",
+      "reveal": {
+        "arabic": "أَنَّ رَجُلًا سَأَلَ النَّبِيَّ",
+        "transliteration": "anna rajulan saʾala l-nabiyya",
+        "translation": "... that a man asked the Prophet ...:"
+      }
+    },
+    {
+      "id": "root",
+      "prompt": "Which root do both words of this phrase share?",
+      "arabic": "تُطْعِمُ الطَّعَامَ",
+      "options": [
+        "ṭ-ʿ-m, to eat",
+        "ʿ-l-m, to know",
+        "s-l-m, peace"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "tuṭʿimu, \"you give to eat\", and al-ṭaʿāma, \"food\".",
+      "reveal": {
+        "arabic": "تُطْعِمُ الطَّعَامَ",
+        "transliteration": "tuṭʿimu l-ṭaʿāma",
+        "translation": "you give food"
+      }
+    },
+    {
+      "id": "lam",
+      "prompt": "What does this mean?",
+      "arabic": "وَمَنْ لَمْ تَعْرِفْ",
+      "options": [
+        "and whomever you do not know",
+        "and he did not know whom",
+        "and who did not know you?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "man: whomever; lam: not.",
+      "reveal": {
+        "arabic": "وَمَنْ لَمْ تَعْرِفْ",
+        "transliteration": "wa-man lam taʿrif",
+        "translation": "and whomever you do not know"
+      }
+    },
+    {
+      "id": "cut",
+      "prompt": "Why does taʿrif have no -u?",
+      "arabic": "وَمَنْ لَمْ تَعْرِفْ",
+      "options": [
+        "lam cuts the vowel",
+        "It is a past tense",
+        "It is a noun"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "taʿrifu becomes taʿrif after lam.",
+      "reveal": {
+        "arabic": "وَمَنْ لَمْ تَعْرِفْ",
+        "transliteration": "wa-man lam taʿrif",
+        "translation": "and whomever you do not know"
+      }
+    },
+    {
+      "id": "hatta",
+      "prompt": "Why does yuḥibba end in -a here?",
+      "arabic": "حَتَّى يُحِبَّ",
+      "options": [
+        "It stands after ḥattā",
+        "It is a past tense",
+        "It is the object"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ḥattā, \"until\", gives the verb -a.",
+      "reveal": {
+        "arabic": "حَتَّى يُحِبَّ",
+        "transliteration": "ḥattā yuḥibba",
+        "translation": "until he loves"
+      }
+    },
+    {
+      "id": "akh",
+      "prompt": "Why is it akhī-, with a long ī?",
+      "arabic": "لِأَخِيهِ",
+      "options": [
+        "It follows li- and is one of the five nouns",
+        "It means \"my brother\"",
+        "It is a plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ab, akh and three more nouns show their job with a long vowel (last noun lesson): akhū, akhā, akhī. Here it follows li-.",
+      "reveal": {
+        "arabic": "لِأَخِيهِ",
+        "transliteration": "li-akhīhi",
+        "translation": "for his brother"
+      }
+    },
+    {
+      "id": "nafs",
+      "prompt": "What does nafs mean with an ending like this?",
+      "arabic": "لِنَفْسِهِ",
+      "options": [
+        "self",
+        "breath",
+        "house"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "li-nafsihi: for himself.",
+      "reveal": {
+        "arabic": "لِنَفْسِهِ",
+        "transliteration": "li-nafsihi",
+        "translation": "for himself"
+      }
+    },
+    {
+      "id": "ahad",
+      "prompt": "What does aḥadukum mean with \"not\" before it?",
+      "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ",
+      "options": [
+        "none of you",
+        "the first of you",
+        "all of you"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Not one of you.\"",
+      "reveal": {
+        "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ",
+        "transliteration": "lā yuʾminu aḥadukum",
+        "translation": "none of you believes"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "تُطْعِمُ الطَّعَامَ",
+          "you give food"
+        ],
+        [
+          "وَتَقْرَأُ السَّلَامَ",
+          "and you greet with peace"
+        ],
+        [
+          "مَنْ عَرَفْتَ",
+          "whomever you know"
+        ],
+        [
+          "لِأَخِيهِ",
+          "for his brother"
+        ],
+        [
+          "حَتَّى يُحِبَّ",
+          "until he loves"
+        ]
+      ],
+      "explain": "All from the two hadith."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put the question in order: \"Which Islam is best?\"",
+      "tiles": [
+        "أَيُّ",
+        "الْإِسْلَامِ",
+        "خَيْرٌ"
+      ],
+      "joiner": " ",
+      "explain": "\"Which (way of) Islam is best?\"",
+      "reveal": {
+        "arabic": "أَيُّ الْإِسْلَامِ خَيْرٌ",
+        "transliteration": "ayyu l-islāmi khayrun",
+        "translation": "\"Which (way of) Islam is best?\""
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"Not one of you believes\".",
+      "tiles": [
+        "لَا",
+        "يُؤْمِنُ",
+        "أَحَدُكُمْ"
+      ],
+      "joiner": " ",
+      "explain": "none of you believes",
+      "reveal": {
+        "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ",
+        "transliteration": "lā yuʾminu aḥadukum",
+        "translation": "none of you believes"
+      }
+    },
+    {
+      "id": "type-taam",
+      "kind": "type",
+      "prompt": "Type al-ṭaʿāma, \"the food\".",
+      "answer": "الطعام",
+      "explain": "ṭ, ʿ, a long ā, m.",
+      "reveal": {
+        "arabic": "الطَّعَامَ",
+        "transliteration": "al-ṭaʿāma",
+        "translation": "the food"
+      }
+    },
+    {
+      "id": "say-feed",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "ṭ is the heavy t, and the ʿayn is heard in both words.",
+      "reveal": {
+        "arabic": "تُطْعِمُ الطَّعَامَ",
+        "transliteration": "tuṭʿimu l-ṭaʿāma",
+        "translation": "you give food"
+      }
+    }
+  ]
+}

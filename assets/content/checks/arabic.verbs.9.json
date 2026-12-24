@@ -1,0 +1,232 @@
+{
+  "lesson": "arabic.verbs.9",
+  "questions": [
+    {
+      "id": "ista",
+      "prompt": "gh-f-r is \"to forgive\". What does istaghfara mean?",
+      "options": [
+        "to ask for forgiveness",
+        "to forgive one another",
+        "to be forgiven much",
+        "to refuse forgiveness"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ista-: to ask for it.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "I asked for His forgiveness"
+      }
+    },
+    {
+      "id": "kbr",
+      "prompt": "k-b-r is \"to be great\". What does this verb mean?",
+      "arabic": "اسْتَكْبَرَ",
+      "options": [
+        "he thought himself great",
+        "he became old",
+        "he made it bigger",
+        "he asked for more"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "istakbara: he was arrogant.",
+      "reveal": {
+        "arabic": "اسْتَكْبَرَ",
+        "transliteration": "istakbara",
+        "translation": "he thought himself great, was arrogant"
+      }
+    },
+    {
+      "id": "six",
+      "prompt": "What does tafāʿala add to the meaning?",
+      "arabic": "عَمَّ يَتَسَاءَلُونَ",
+      "options": [
+        "one another",
+        "by force",
+        "never",
+        "twice"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yatasāʾalūna: they ask one another.",
+      "reveal": {
+        "arabic": "عَمَّ يَتَسَاءَلُونَ",
+        "transliteration": "ʿamma yatasāʾalūna",
+        "translation": "about what are they asking one another?"
+      },
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "making two or more share"
+      }
+    },
+    {
+      "id": "in",
+      "prompt": "What does in- at the front show?",
+      "options": [
+        "That it happens to the thing itself",
+        "That someone asks for it",
+        "That it is a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Receiving the effect of another.\"",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "receiving the effect"
+      }
+    },
+    {
+      "id": "root8",
+      "prompt": "What is the root of ikhtalafū, \"they disagreed\"?",
+      "arabic": "اخْتَلَفُوا",
+      "options": [
+        "kh-l-f",
+        "kh-t-l",
+        "t-l-f",
+        "ʾ-kh-t"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The i- and the -t- are added.",
+      "reveal": {
+        "arabic": "اخْتَلَفُوا",
+        "transliteration": "ikhtalafū",
+        "translation": "they disagreed"
+      }
+    },
+    {
+      "id": "rootx",
+      "prompt": "What is the root of this word?",
+      "arabic": "يَسْتَغْفِرُونَ",
+      "options": [
+        "gh-f-r",
+        "s-t-gh",
+        "t-gh-f",
+        "s-gh-f"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Take off ya-, -st- and -ūna.",
+      "reveal": {
+        "arabic": "يَسْتَغْفِرُونَ",
+        "transliteration": "yastaghfirūna",
+        "translation": "they ask for forgiveness"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each verb with its meaning.",
+      "pairs": [
+        [
+          "اخْتَلَفُوا",
+          "they disagreed"
+        ],
+        [
+          "نَسْتَعِينُ",
+          "we ask for help"
+        ],
+        [
+          "اسْتَكْبَرَ",
+          "he was arrogant"
+        ],
+        [
+          "انْقَلَبَ",
+          "he turns back"
+        ],
+        [
+          "لِتَعَارَفُوا",
+          "so that you may know one another"
+        ]
+      ],
+      "explain": "VIII, X, X, VII, VI."
+    },
+    {
+      "id": "arrive",
+      "prompt": "Which word of legal language comes from pattern VIII?",
+      "options": [
+        "ikhtilāf, disagreement of the schools",
+        "qiyās, analogy",
+        "sunna, practice"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "i-kh-t-i-l-ā-f: with the added t."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"do they not ponder the Quran?\"",
+      "tiles": [
+        "أَفَلَا",
+        "يَتَدَبَّرُونَ",
+        "الْقُرْآنَ"
+      ],
+      "joiner": " ",
+      "explain": "do they not ponder the Quran?",
+      "reveal": {
+        "arabic": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ",
+        "transliteration": "a-fa-lā yatadabbarūna l-qurʾāna",
+        "translation": "do they not ponder the Quran?"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"about what are they asking one another?\"",
+      "tiles": [
+        "عَمَّ",
+        "يَتَسَاءَلُونَ"
+      ],
+      "joiner": " ",
+      "explain": "about what are they asking one another?",
+      "reveal": {
+        "arabic": "عَمَّ يَتَسَاءَلُونَ",
+        "transliteration": "ʿamma yatasāʾalūna",
+        "translation": "about what are they asking one another?"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "Which one asks for something?",
+      "arabicOptions": true,
+      "options": [
+        "اسْتَغْفِرُوا رَبَّكُمْ",
+        "اخْتَلَفُوا",
+        "انْقَلَبَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ista-: ask your lord for forgiveness.",
+      "reveal": {
+        "arabic": "اسْتَغْفِرُوا رَبَّكُمْ",
+        "transliteration": "istaghfirū rabbakum",
+        "translation": "ask your lord for forgiveness"
+      }
+    },
+    {
+      "id": "type-ikhtalafu",
+      "kind": "type",
+      "prompt": "Type ikhtalafū, \"they disagreed\".",
+      "answer": "اختلفوا",
+      "explain": "The joining alif, the root kh-l-f with a t inside, and -ū with its silent alif.",
+      "reveal": {
+        "arabic": "اخْتَلَفُوا",
+        "transliteration": "ikhtalafū",
+        "translation": "they disagreed"
+      }
+    }
+  ]
+}

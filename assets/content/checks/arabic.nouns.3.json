@@ -1,0 +1,229 @@
+{
+  "lesson": "arabic.nouns.3",
+  "questions": [
+    {
+      "id": "two",
+      "prompt": "How many men?",
+      "arabic": "رَجُلَانِ",
+      "options": [
+        "Exactly two",
+        "One",
+        "Three or more"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-āni is the sign of two.",
+      "reveal": {
+        "arabic": "رَجُلَانِ",
+        "transliteration": "rajulāni",
+        "translation": "two men"
+      }
+    },
+    {
+      "id": "seas",
+      "prompt": "What does this word mean?",
+      "arabic": "الْبَحْرَيْنِ",
+      "options": [
+        "the two seas",
+        "the sea",
+        "the seas"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ayni is the other form of the dual.",
+      "reveal": {
+        "arabic": "الْبَحْرَيْنِ",
+        "transliteration": "al-baḥrayni",
+        "translation": "the two seas"
+      }
+    },
+    {
+      "id": "muminun",
+      "prompt": "What does this word mean?",
+      "arabic": "مُؤْمِنُونَ",
+      "options": [
+        "believers",
+        "two believers",
+        "a believer",
+        "a believing woman"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-ūna: three or more.",
+      "reveal": {
+        "arabic": "مُؤْمِنُونَ",
+        "transliteration": "muʾminūna",
+        "translation": "believers"
+      }
+    },
+    {
+      "id": "muminat",
+      "prompt": "Who is meant?",
+      "arabic": "مُؤْمِنَاتٌ",
+      "options": [
+        "Several women",
+        "One woman",
+        "Two women",
+        "Two men"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-āt: the feminine plural.",
+      "reveal": {
+        "arabic": "مُؤْمِنَاتٌ",
+        "transliteration": "muʾminātun",
+        "translation": "believing women"
+      }
+    },
+    {
+      "id": "things",
+      "prompt": "Which ending do many things take in the plural?",
+      "options": [
+        "-āt",
+        "-ūna",
+        "-īna"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "āyāt, samāwāt. The plural in -ūna is mostly for people."
+    },
+    {
+      "id": "dual",
+      "prompt": "What has to be added for \"two\", according to al-Hamalawi?",
+      "options": [
+        "alif and nūn, or yāʾ and nūn",
+        "wāw and nūn",
+        "alif and tāʾ",
+        "Only the word \"two\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-āni or -ayni.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "The dual is what stands for two"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "One, two or many? Match.",
+      "pairs": [
+        [
+          "رَجُلٌ",
+          "one man"
+        ],
+        [
+          "رَجُلَانِ",
+          "two men"
+        ],
+        [
+          "مُؤْمِنَةٌ",
+          "believing (one woman)"
+        ],
+        [
+          "مُؤْمِنَاتٌ",
+          "believing women"
+        ],
+        [
+          "مُؤْمِنُونَ",
+          "believers"
+        ]
+      ],
+      "explain": "-un, -āni, -atun, -ātun, -ūna."
+    },
+    {
+      "id": "b1",
+      "kind": "build",
+      "prompt": "Build āyātun, \"signs\".",
+      "tiles": [
+        "آ",
+        "يَ",
+        "ا",
+        "تٌ"
+      ],
+      "extra": [
+        "ةٌ"
+      ],
+      "explain": "The tāʾ marbūṭa goes, -āt comes.",
+      "reveal": {
+        "arabic": "آيَاتٌ",
+        "transliteration": "āyātun",
+        "translation": "signs"
+      }
+    },
+    {
+      "id": "b2",
+      "kind": "build",
+      "prompt": "Build rajulāni, \"two men\".",
+      "tiles": [
+        "رَ",
+        "جُ",
+        "لَ",
+        "ا",
+        "نِ"
+      ],
+      "extra": [
+        "و"
+      ],
+      "explain": "rajul + -āni.",
+      "reveal": {
+        "arabic": "رَجُلَانِ",
+        "transliteration": "rajulāni",
+        "translation": "two men"
+      }
+    },
+    {
+      "id": "pair",
+      "prompt": "What is the difference in meaning between muʾminūna and muʾminīna?",
+      "options": [
+        "None; they are two forms of one word",
+        "Men and women",
+        "Many and few",
+        "Past and present"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The job in the sentence decides between them."
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Build \"the men who submit and the women who submit\".",
+      "tiles": [
+        "الْمُسْلِمِينَ",
+        "وَالْمُسْلِمَاتِ"
+      ],
+      "extra": [
+        "مُسْلِمُونَ"
+      ],
+      "joiner": " ",
+      "explain": "the men who submit and the women who submit",
+      "reveal": {
+        "arabic": "الْمُسْلِمِينَ وَالْمُسْلِمَاتِ",
+        "transliteration": "al-muslimīna wa-l-muslimāti",
+        "translation": "the men who submit and the women who submit"
+      }
+    },
+    {
+      "id": "type-muminun",
+      "kind": "type",
+      "prompt": "Type muʾminūna, \"believers\".",
+      "answer": "مؤمنون",
+      "explain": "The hamza sits on a wāw, which has its own key.",
+      "reveal": {
+        "arabic": "مُؤْمِنُونَ",
+        "transliteration": "muʾminūna",
+        "translation": "believers"
+      }
+    }
+  ]
+}

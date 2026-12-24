@@ -1,0 +1,246 @@
+{
+  "lesson": "arabic.words.6",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each question word with its meaning.",
+      "pairs": [
+        [
+          "مَنْ",
+          "who?"
+        ],
+        [
+          "مَا",
+          "what?"
+        ],
+        [
+          "كَيْفَ",
+          "how?"
+        ],
+        [
+          "أَيْنَ",
+          "where?"
+        ],
+        [
+          "مَتَى",
+          "when?"
+        ]
+      ],
+      "explain": "man, mā, kayfa, ayna, matā."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "Match each question word with its meaning.",
+      "pairs": [
+        [
+          "لِمَ",
+          "why?"
+        ],
+        [
+          "كَمْ",
+          "how many?"
+        ],
+        [
+          "أَيُّ",
+          "which?"
+        ],
+        [
+          "هَلْ",
+          "yes or no?"
+        ]
+      ],
+      "explain": "lima, kam, ayyu, hal."
+    },
+    {
+      "id": "hal",
+      "prompt": "What kind of answer does a question with hal expect?",
+      "arabic": "هَلْ",
+      "options": [
+        "Yes or no",
+        "A name",
+        "A number",
+        "A place"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "hal turns a statement into a yes-or-no question.",
+      "reveal": {
+        "arabic": "هَلْ",
+        "transliteration": "hal",
+        "translation": "is it so that ...?"
+      }
+    },
+    {
+      "id": "a",
+      "prompt": "What turns this word into a question?",
+      "arabic": "أَرَأَيْتَ",
+      "options": [
+        "The a- at the front",
+        "The -ta at the end",
+        "The hamza in the middle",
+        "Nothing; it is not a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "a- + raʾayta: have you seen?",
+      "reveal": {
+        "arabic": "أَرَأَيْتَ",
+        "transliteration": "a-raʾayta",
+        "translation": "have you seen?"
+      }
+    },
+    {
+      "id": "alam",
+      "prompt": "What does the speaker who says a-lam expect?",
+      "options": [
+        "Agreement: \"yes, of course\"",
+        "A number",
+        "An honest \"no\"",
+        "A name"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It reminds more than it asks."
+    },
+    {
+      "id": "marks",
+      "prompt": "How do you recognise a question in an old Arabic book?",
+      "options": [
+        "By a question word at the start",
+        "By a question mark",
+        "By red ink",
+        "By the last vowel"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There were no question marks."
+    },
+    {
+      "id": "lima",
+      "prompt": "What are the two parts of lima, \"why\"?",
+      "arabic": "لِمَ",
+      "options": [
+        "li-, for, and mā, what",
+        "la-, surely, and man, who",
+        "lā, not, and mā, what"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For what? The ā of mā is shortened.",
+      "reveal": {
+        "arabic": "لِمَ",
+        "transliteration": "lima",
+        "translation": "why?"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"Did We not open your chest for you?\"",
+      "tiles": [
+        "أَلَمْ",
+        "نَشْرَحْ",
+        "لَكَ",
+        "صَدْرَكَ"
+      ],
+      "extra": [
+        "هَلْ"
+      ],
+      "joiner": " ",
+      "explain": "Did We not open your chest for you?",
+      "reveal": {
+        "arabic": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+        "transliteration": "a-lam nashraḥ laka ṣadraka",
+        "translation": "Did We not open your chest for you?"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"how your lord dealt with the companions of the elephant\".",
+      "tiles": [
+        "كَيْفَ",
+        "فَعَلَ",
+        "رَبُّكَ",
+        "بِأَصْحَابِ",
+        "الْفِيلِ"
+      ],
+      "joiner": " ",
+      "explain": "how your lord dealt with the companions of the elephant",
+      "reveal": {
+        "arabic": "كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+        "transliteration": "kayfa faʿala rabbuka bi-aṣḥābi l-fīli",
+        "translation": "how your lord dealt with the companions of the elephant"
+      }
+    },
+    {
+      "id": "particle",
+      "prompt": "To which kind of word does hal belong?",
+      "options": [
+        "Particles",
+        "Nouns",
+        "Verbs"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It has no meaning by itself.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "cannot be understood by itself"
+      }
+    },
+    {
+      "id": "kam",
+      "prompt": "You see this word at the start of a question. What is asked?",
+      "arabic": "كَمْ",
+      "options": [
+        "A number",
+        "A place",
+        "A reason",
+        "A person"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kam: how many?",
+      "reveal": {
+        "arabic": "كَمْ",
+        "transliteration": "kam",
+        "translation": "how many?"
+      }
+    },
+    {
+      "id": "type-kayfa",
+      "kind": "type",
+      "prompt": "Type kayfa, \"how?\".",
+      "answer": "كيف",
+      "explain": "k, y, f.",
+      "reveal": {
+        "arabic": "كَيْفَ",
+        "transliteration": "kayfa",
+        "translation": "how?"
+      }
+    },
+    {
+      "id": "type-hal",
+      "kind": "type",
+      "prompt": "Type hal, the word that opens a yes-or-no question.",
+      "answer": "هل",
+      "explain": "h and l.",
+      "reveal": {
+        "arabic": "هَلْ",
+        "transliteration": "hal",
+        "translation": "is it so that ...?"
+      }
+    }
+  ]
+}
