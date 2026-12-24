@@ -112,6 +112,12 @@ MEANINGS = {
  'نسب':'kinship, lineage','لقب':'nickname, title',
  'نكح':'marry','جبر':'compel; set (a broken bone)','طلق':'release, let go; set out','قوم':'stand, rise; set upright',
  'وزن':'weigh; balance','شفع':'intercede; make a pair',
+ 'كسب':'earn, acquire','عجز':'be unable, fall short; get out of reach','صغر':'be small; be brought low',
+ 'سهو':'be heedless, overlook','صدق':'be truthful; hold true; give in charity',
+ 'قرر':'settle, stay; acknowledge; be cool (of the eye)','لطف':'be gentle, fine, subtle',
+ 'نصص':'raise up; state plainly','هدي':'guide, lead the right way; give as a gift or offering',
+ 'برأ':'be free of, innocent; recover; create','خير':'be good; choose','خلق':'create, shape; character',
+ 'محن':'test, try','لفظ':'utter; cast out',
 }
 # Glossary term -> root. Only roots in quran_roots_reviewed.json may appear here.
 TERM_ROOTS = {

@@ -989,3 +989,16 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
+
+## Roots for the belief terms of batches 13 and 14 (2026-12-24, improvements thread, owner's 48-hour hand-over)
+- **Why:** the Plan thread listed 26 new glossary terms; each needs a root card or a reason for none.
+- **Judgment calls:**
+  - Each proposed root was checked against the term's Arabic in terms.json; all were right. Ten
+    roots were already reviewed (q-ḍ-y, j-b-r, f-w-ḍ, w-l-y, ḥ-s-n, k-f-r, ḥ-j-j, ḥ-d-th, k-l-m, f-r-ḍ).
+  - Five terms are phrases and get no card, like the earlier phrases: farḍ kifāya, amr bayna
+    amrayn, tark al-awlā, khātam al-nabiyyīn, al-kalām al-nafsī.
+  - Left out as disputed: wa-qarna (33:33), which grammarians derive from q-r-r or w-q-r, and
+    al-bariyya (98:6-7), from b-r-ʾ or b-r-y. khattār (31:32, "traitor") is kh-t-r, not kh-y-r.
+  - n-ṣ-ṣ has no word in the Quran, so its card shows the meaning only.
+  - The terms are linked to their roots (TERM_ROOTS) once the lessons are on main, because a test
+    requires every linked term to exist.

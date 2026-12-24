@@ -92,6 +92,9 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### App
+- Word pages for 14 more roots, for the words of the belief lessons in batches 13 and 14: kasb, muʿjiza,
+  ṣaghīra, sahw, taṣdīq, iqrār, luṭf, naṣṣ, mahdī, barāʾa, ikhtiyār, makhlūq, miḥna and lafẓ. Every stem was matched
+  to its root by hand; the totals agree with the Quranic Arabic Corpus for kh-l-q, kh-y-r, ṣ-d-q, h-d-y, k-s-b and ʿ-j-z.
 - The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
 - Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
   Arabic script. Reading passages open word by word and can hide their vowels.
