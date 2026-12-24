@@ -1,0 +1,226 @@
+{
+  "lesson": "arabic.verbs.4",
+  "questions": [
+    {
+      "id": "three",
+      "prompt": "How many states does the end of a present-tense verb have?",
+      "options": [
+        "Three",
+        "One",
+        "Two",
+        "Five"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-u, -a, and no vowel."
+    },
+    {
+      "id": "lam",
+      "prompt": "What does lam do to the end of the verb?",
+      "arabic": "أَلَمْ يَعْلَمْ",
+      "options": [
+        "It cuts off the vowel",
+        "It gives -a",
+        "It gives -u",
+        "Nothing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lam yaʿlam.",
+      "reveal": {
+        "arabic": "أَلَمْ يَعْلَمْ",
+        "transliteration": "a-lam yaʿlam",
+        "translation": "did he not know"
+      }
+    },
+    {
+      "id": "an",
+      "prompt": "What does an do to the end of the verb?",
+      "arabic": "أَنْ يُخَفِّفَ",
+      "options": [
+        "It gives -a",
+        "It cuts off the vowel",
+        "It gives -u"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "an yukhaffifa: to make it lighter.",
+      "reveal": {
+        "arabic": "أَنْ يُخَفِّفَ",
+        "transliteration": "an yukhaffifa",
+        "translation": "to make (it) lighter"
+      }
+    },
+    {
+      "id": "plain",
+      "prompt": "What is the state of the verb if nothing stands in front of it?",
+      "options": [
+        "Raised: -u",
+        "-a",
+        "No vowel"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"It is always raised, until ...\"",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "always raised"
+      }
+    },
+    {
+      "id": "na",
+      "prompt": "What happens to -ūna after lam or lan?",
+      "arabic": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا",
+      "options": [
+        "The -na drops",
+        "Nothing",
+        "It becomes -īna",
+        "The verb disappears"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lam tafʿalū, lan tafʿalū.",
+      "reveal": {
+        "arabic": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا",
+        "transliteration": "fa-in lam tafʿalū wa-lan tafʿalū",
+        "translation": "and if you do not do it, and you will not do it"
+      }
+    },
+    {
+      "id": "seta",
+      "prompt": "Which words give the verb the ending -a?",
+      "options": [
+        "lan",
+        "kay",
+        "lam",
+        "in"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Ibn Ajurrum lists them.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "and idhan, and kay"
+      }
+    },
+    {
+      "id": "cut",
+      "prompt": "Which words cut the vowel?",
+      "options": [
+        "lam",
+        "the lā that forbids",
+        "an",
+        "lan"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "lam, lammā, li- of command, forbidding lā, in.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "lā in forbidding"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "lam ... Which form fits?",
+      "arabicOptions": true,
+      "options": [
+        "يَعْلَمْ",
+        "يَعْلَمُ",
+        "يَعْلَمَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After lam the verb has no vowel at the end.",
+      "reveal": {
+        "arabic": "يَعْلَمْ",
+        "transliteration": "yaʿlam",
+        "translation": "(did he not) know"
+      }
+    },
+    {
+      "id": "pick2",
+      "prompt": "lan ... Which form fits?",
+      "arabicOptions": true,
+      "options": [
+        "يَعْلَمَ",
+        "يَعْلَمُ",
+        "يَعْلَمْ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After lan: -a.",
+      "reveal": {
+        "arabic": "يَعْلَمَ",
+        "transliteration": "yaʿlama",
+        "translation": "(will not) know"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"and if you do not do it, and you will not do it\".",
+      "tiles": [
+        "فَإِنْ",
+        "لَمْ",
+        "تَفْعَلُوا",
+        "وَلَنْ",
+        "تَفْعَلُوا"
+      ],
+      "joiner": " ",
+      "explain": "and if you do not do it, and you will not do it",
+      "reveal": {
+        "arabic": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا",
+        "transliteration": "fa-in lam tafʿalū wa-lan tafʿalū",
+        "translation": "and if you do not do it, and you will not do it"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"God wants to make it lighter for you\".",
+      "tiles": [
+        "يُرِيدُ",
+        "اللَّهُ",
+        "أَنْ",
+        "يُخَفِّفَ",
+        "عَنْكُمْ"
+      ],
+      "joiner": " ",
+      "explain": "God wants to make it lighter for you",
+      "reveal": {
+        "arabic": "يُرِيدُ اللَّهُ أَنْ يُخَفِّفَ عَنْكُمْ",
+        "transliteration": "yurīdu llāhu an yukhaffifa ʿankum",
+        "translation": "God wants to make it lighter for you"
+      }
+    },
+    {
+      "id": "type-una",
+      "kind": "type",
+      "prompt": "Type yaʿlamūna, \"they know\".",
+      "answer": "يعلمون",
+      "explain": "y- in front, -ūna at the end.",
+      "reveal": {
+        "arabic": "يَعْلَمُونَ",
+        "transliteration": "yaʿlamūna",
+        "translation": "they know"
+      }
+    }
+  ]
+}

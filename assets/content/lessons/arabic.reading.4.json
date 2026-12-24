@@ -1,0 +1,203 @@
+{
+  "kind": "lesson",
+  "id": "arabic.reading.4",
+  "section": "arabic",
+  "module": "reading",
+  "order": 4,
+  "stage": "sources",
+  "title": "A line of grammar, without vowels",
+  "summary": "Most Arabic books print no vowels. How your knowledge of words and endings puts them back.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "The Quran is printed with every vowel. Hadith collections often are too. Nearly all other Arabic books are not. The reader adds the vowels from two kinds of knowledge: the **pattern** of the word gives the vowels inside it, and its **job** in the sentence gives the last one."
+    },
+    {
+      "type": "text",
+      "markdown": "Try it with the opening of the little book that has guided you through the endings. This is how it looks when no vowels are printed:"
+    },
+    {
+      "type": "table",
+      "title": "The same word twice",
+      "columns": [
+        "Without vowels",
+        "With vowels"
+      ],
+      "rows": [
+        {
+          "label": "speech",
+          "cells": [
+            {
+              "arabic": "الكلام",
+              "transliteration": "al-klām"
+            },
+            {
+              "arabic": "الْكَلَامُ",
+              "transliteration": "al-kalāmu"
+            }
+          ]
+        },
+        {
+          "label": "the utterance",
+          "cells": [
+            {
+              "arabic": "اللفظ",
+              "transliteration": "al-lfẓ"
+            },
+            {
+              "arabic": "اللَّفْظُ",
+              "transliteration": "al-lafẓu"
+            }
+          ]
+        },
+        {
+          "label": "gives sense",
+          "cells": [
+            {
+              "arabic": "المفيد",
+              "transliteration": "al-mfīd"
+            },
+            {
+              "arabic": "الْمُفِيدُ",
+              "transliteration": "al-mufīdu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Now the whole sentence. Switch \"Hide the vowels\" on first, try to read it, and then compare. (At a stop the last ending drops; -an becomes a long -ā.)"
+    },
+    {
+      "type": "reading",
+      "title": "The first sentence of al-Ajurrumiyya",
+      "source": {
+        "kind": "book",
+        "book": "al-ajurrumiyya",
+        "page": "5",
+        "url": "https://shamela.ws/book/11371/1"
+      },
+      "words": [
+        {
+          "arabic": "الْكَلَامُ",
+          "transliteration": "al-kalāmu",
+          "translation": "speech",
+          "note": "the topic: -u"
+        },
+        {
+          "arabic": "هُوَ",
+          "transliteration": "huwa",
+          "translation": "is",
+          "note": "literally \"it\""
+        },
+        {
+          "arabic": "اللَّفْظُ",
+          "transliteration": "al-lafẓu",
+          "translation": "the utterance",
+          "note": "the news: -u"
+        },
+        {
+          "arabic": "الْمُرَكَّبُ",
+          "transliteration": "al-murakkabu",
+          "translation": "put together",
+          "note": "the \"done to\" noun of pattern II"
+        },
+        {
+          "arabic": "الْمُفِيدُ",
+          "transliteration": "al-mufīdu",
+          "translation": "that gives a full sense",
+          "note": "the doer noun of pattern IV"
+        },
+        {
+          "arabic": "بِالْوَضْعِ",
+          "transliteration": "bi-l-waḍʿi",
+          "translation": "by convention",
+          "note": "the commentaries explain this word in more than one way"
+        }
+      ],
+      "transliteration": "al-kalāmu huwa l-lafẓu l-murakkabu l-mufīdu bi-l-waḍʿ",
+      "translation": "Speech is an utterance that is put together and gives a full sense, by convention."
+    },
+    {
+      "type": "text",
+      "markdown": "How would you know the vowels?\n\n- *al-murakkab*: mu- and a doubled middle letter is pattern II. \"Put together\" is something **done to** it, so -a- before the last letter.\n- *al-mufīd*: mu- and ī is the **doer** of pattern IV.\n- *al-lafẓu* is the news, and the two words that describe it copy its -u. *bi-l-waḍʿi* has -i after *bi-*."
+    },
+    {
+      "type": "reading",
+      "title": "The second sentence",
+      "source": {
+        "kind": "book",
+        "book": "al-ajurrumiyya",
+        "page": "5",
+        "url": "https://shamela.ws/book/11371/1"
+      },
+      "words": [
+        {
+          "arabic": "وَأَقْسَامُهُ",
+          "transliteration": "wa-aqsāmuhu",
+          "translation": "and its parts",
+          "note": "a broken plural of qism"
+        },
+        {
+          "arabic": "ثَلَاثَةٌ",
+          "transliteration": "thalāthatun",
+          "translation": "are three"
+        },
+        {
+          "arabic": "اسْمٌ",
+          "transliteration": "ismun",
+          "translation": "a noun",
+          "note": "literally \"a name\""
+        },
+        {
+          "arabic": "وَفِعْلٌ",
+          "transliteration": "wa-fiʿlun",
+          "translation": "and a verb",
+          "note": "literally \"a deed\""
+        },
+        {
+          "arabic": "وَحَرْفٌ",
+          "transliteration": "wa-ḥarfun",
+          "translation": "and a particle",
+          "note": "the small words"
+        },
+        {
+          "arabic": "جَاءَ",
+          "transliteration": "jāʾa",
+          "translation": "that comes",
+          "note": "Arabic needs no word for \"that\" after an indefinite noun"
+        },
+        {
+          "arabic": "لِمَعْنًى",
+          "transliteration": "li-maʿnan",
+          "translation": "for a meaning"
+        }
+      ],
+      "transliteration": "wa-aqsāmuhu thalāthatun, ismun wa-fiʿlun wa-ḥarfun jāʾa li-maʿnā",
+      "translation": "It has three parts: noun, verb, and particle that comes for a meaning."
+    },
+    {
+      "type": "text",
+      "markdown": "So the first page of the book tells you what you have been doing all along: every Arabic word is a noun, a verb or a particle. The author then says how to recognise a noun:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "5",
+          "url": "https://shamela.ws/book/11371/1",
+          "quote": "فالاسم يُعرَفُ: بالخَفضِ، والتنوينِ، ودخولِ الألف واللام",
+          "quoteTranslation": "The noun is known by the ending -i, by tanwīn, and by al- standing before it."
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The edition prints some vowels in these two sentences; the rest were added here from the rules of the lessons.",
+      "bi-l-waḍʿ is explained by commentators as \"by the convention of the Arabs\" or \"by intention\"; no commentary is quoted here."
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "lesson": "arabic.verbs.1",
+  "questions": [
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Who did it? Match.",
+      "pairs": [
+        [
+          "خَلَقَ",
+          "he created"
+        ],
+        [
+          "خَلَقْتُ",
+          "I created"
+        ],
+        [
+          "خَلَقْتَ",
+          "you created"
+        ],
+        [
+          "خَلَقْنَا",
+          "we created"
+        ],
+        [
+          "خَلَقُوا",
+          "they created"
+        ]
+      ],
+      "explain": "-a, -tu, -ta, -nā, -ū."
+    },
+    {
+      "id": "where",
+      "prompt": "Where does the past tense show the person?",
+      "options": [
+        "At the end of the verb",
+        "At the front",
+        "In a separate word",
+        "Not at all"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "khalaq-tu, khalaq-nā."
+    },
+    {
+      "id": "plain",
+      "prompt": "Whom does the form without an added ending stand for?",
+      "options": [
+        "he",
+        "I",
+        "you",
+        "they"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kataba: he wrote. Dictionaries list the verb in this form."
+    },
+    {
+      "id": "she",
+      "prompt": "Who did it?",
+      "arabic": "ظَلَمَتْ",
+      "options": [
+        "she",
+        "he",
+        "you",
+        "I"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-at: she.",
+      "reveal": {
+        "arabic": "ظَلَمَتْ",
+        "transliteration": "ẓalamat",
+        "translation": "she wronged"
+      }
+    },
+    {
+      "id": "tum",
+      "prompt": "Whom is this said to?",
+      "arabic": "ظَلَمْتُمْ",
+      "options": [
+        "A group",
+        "One man",
+        "One woman"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-tum, as in antum.",
+      "reveal": {
+        "arabic": "ظَلَمْتُمْ",
+        "transliteration": "ẓalamtum",
+        "translation": "you have wronged (to a group)"
+      }
+    },
+    {
+      "id": "ti",
+      "prompt": "What is the difference between -ta and -ti?",
+      "options": [
+        "-ta to a man, -ti to a woman",
+        "-ta is past, -ti is present",
+        "-ta is one, -ti is two"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "As in anta and anti.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "you struck (a woman)"
+      }
+    },
+    {
+      "id": "def",
+      "prompt": "What does the past tense express, according to al-Hamalawi?",
+      "options": [
+        "Something that happened before the time of speaking",
+        "Something that is happening now",
+        "A command"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The time before speaking.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "before the time of speaking"
+      }
+    },
+    {
+      "id": "v1",
+      "prompt": "Who speaks in this phrase, and about whom?",
+      "arabic": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا",
+      "options": [
+        "\"We\", about ourselves",
+        "\"They\", about us",
+        "\"I\", about you"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ẓalamnā anfusanā: we have wronged ourselves.",
+      "reveal": {
+        "arabic": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا",
+        "transliteration": "rabbanā ẓalamnā anfusanā",
+        "translation": "our lord, we have wronged ourselves"
+      }
+    },
+    {
+      "id": "b1",
+      "kind": "build",
+      "prompt": "Build khalaqnā, \"we created\".",
+      "tiles": [
+        "خَ",
+        "لَ",
+        "قْ",
+        "نَ",
+        "ا"
+      ],
+      "extra": [
+        "تُ"
+      ],
+      "explain": "khalaq + -nā.",
+      "reveal": {
+        "arabic": "خَلَقْنَا",
+        "transliteration": "khalaqnā",
+        "translation": "we created"
+      }
+    },
+    {
+      "id": "b2",
+      "kind": "build",
+      "prompt": "Build ẓalamū, \"they wronged\".",
+      "tiles": [
+        "ظَ",
+        "لَ",
+        "مُ",
+        "و",
+        "ا"
+      ],
+      "extra": [
+        "نَ"
+      ],
+      "explain": "ẓalam + -ū; the last alif is only written.",
+      "reveal": {
+        "arabic": "ظَلَمُوا",
+        "transliteration": "ẓalamū",
+        "translation": "they wronged"
+      }
+    },
+    {
+      "id": "new",
+      "prompt": "You know kataba, \"he wrote\". What is this?",
+      "arabic": "كَتَبْنَا",
+      "options": [
+        "we wrote",
+        "they wrote",
+        "I wrote",
+        "our book"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "katab + -nā.",
+      "reveal": {
+        "arabic": "كَتَبْنَا",
+        "transliteration": "katabnā",
+        "translation": "we wrote; we prescribed"
+      }
+    },
+    {
+      "id": "type-zalamna",
+      "kind": "type",
+      "prompt": "Type ẓalamnā, \"we have wronged\".",
+      "answer": "ظلمنا",
+      "explain": "ẓ, l, m and -nā.",
+      "reveal": {
+        "arabic": "ظَلَمْنَا",
+        "transliteration": "ẓalamnā",
+        "translation": "we have wronged"
+      }
+    }
+  ]
+}

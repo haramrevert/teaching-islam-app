@@ -1,0 +1,231 @@
+{
+  "lesson": "arabic.reading.5",
+  "questions": [
+    {
+      "id": "khlq",
+      "prompt": "How is the first word read in \"... water, purifying\"?",
+      "arabic": "خلق الماء",
+      "options": [
+        "khuliqa, was created",
+        "khalaqa, he created",
+        "khalqun, a creation"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "With khalaqa a doer would have to be understood, and none is named. So read khuliqa: done to.",
+      "reveal": {
+        "arabic": "خُلِقَ الْمَاءُ",
+        "transliteration": "khuliqa l-māʾu",
+        "translation": "water was created"
+      }
+    },
+    {
+      "id": "maa",
+      "prompt": "Which ending does \"water\" get after khuliqa?",
+      "arabic": "الْمَاءُ",
+      "options": [
+        "-u",
+        "-a",
+        "-i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It takes the place of the doer.",
+      "reveal": {
+        "arabic": "الْمَاءُ",
+        "transliteration": "al-māʾu",
+        "translation": "water"
+      }
+    },
+    {
+      "id": "hal",
+      "prompt": "Which question does ṭahūran answer?",
+      "arabic": "طَهُورًا",
+      "options": [
+        "In which state?",
+        "Why?",
+        "When?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Water was created in the state of being pure and purifying.",
+      "reveal": {
+        "arabic": "طَهُورًا",
+        "transliteration": "ṭahūran",
+        "translation": "pure and purifying"
+      }
+    },
+    {
+      "id": "yut",
+      "prompt": "What does water do, in this phrase?",
+      "arabic": "يُطَهِّرُ مِنَ الْأَحْدَاثِ",
+      "options": [
+        "It purifies",
+        "It is purified",
+        "It becomes pure"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yuṭahhiru, pattern II: to make pure.",
+      "reveal": {
+        "arabic": "يُطَهِّرُ مِنَ الْأَحْدَاثِ",
+        "transliteration": "yuṭahhiru mina l-aḥdāthi",
+        "translation": "it purifies from states of impurity"
+      }
+    },
+    {
+      "id": "t",
+      "prompt": "Why does taḥṣulu begin with t-?",
+      "arabic": "فَلَا تَحْصُلُ الطَّهَارَةُ",
+      "options": [
+        "al-ṭahāra is a she-word",
+        "It speaks to \"you\"",
+        "It is a past tense"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "t- can be \"you\" or \"she\"; the doer that follows decides.",
+      "reveal": {
+        "arabic": "فَلَا تَحْصُلُ الطَّهَارَةُ",
+        "transliteration": "fa-lā taḥṣulu l-ṭahāratu",
+        "translation": "so purity does not come about"
+      }
+    },
+    {
+      "id": "hi",
+      "prompt": "What does -hi in ghayrihi stand for?",
+      "arabic": "بِمَائِعٍ غَيْرِهِ",
+      "options": [
+        "water",
+        "purity",
+        "the liquid"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"A liquid other than it.\"",
+      "reveal": {
+        "arabic": "بِمَائِعٍ غَيْرِهِ",
+        "transliteration": "bi-māʾiʿin ghayrihi",
+        "translation": "by a liquid other than it"
+      }
+    },
+    {
+      "id": "fa",
+      "prompt": "What does fa- show at the start of the second sentence?",
+      "options": [
+        "A conclusion from the first",
+        "A new chapter",
+        "An oath"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "So ...",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "So purity does not come about"
+      }
+    },
+    {
+      "id": "root",
+      "prompt": "Which root do ṭahūr, yuṭahhiru and ṭahāra share?",
+      "options": [
+        "ṭ-h-r",
+        "ṭ-r-h",
+        "ẓ-h-r"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Purity in three patterns."
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "الْمَاءُ",
+          "water"
+        ],
+        [
+          "الطَّهَارَةُ",
+          "purity"
+        ],
+        [
+          "النَّجَاسَاتِ",
+          "the impure substances"
+        ],
+        [
+          "طَهُورًا",
+          "pure and purifying"
+        ]
+      ],
+      "explain": "The basic words of the chapter on purity."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"it purifies from states of impurity\".",
+      "tiles": [
+        "يُطَهِّرُ",
+        "مِنَ",
+        "الْأَحْدَاثِ"
+      ],
+      "joiner": " ",
+      "explain": "it purifies from states of impurity",
+      "reveal": {
+        "arabic": "يُطَهِّرُ مِنَ الْأَحْدَاثِ",
+        "transliteration": "yuṭahhiru mina l-aḥdāthi",
+        "translation": "it purifies from states of impurity"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"so purity does not come about\".",
+      "tiles": [
+        "فَلَا",
+        "تَحْصُلُ",
+        "الطَّهَارَةُ"
+      ],
+      "joiner": " ",
+      "explain": "so purity does not come about",
+      "reveal": {
+        "arabic": "فَلَا تَحْصُلُ الطَّهَارَةُ",
+        "transliteration": "fa-lā taḥṣulu l-ṭahāratu",
+        "translation": "so purity does not come about"
+      }
+    },
+    {
+      "id": "type-maa",
+      "kind": "type",
+      "prompt": "Type al-māʾu, \"water\".",
+      "answer": "الماء",
+      "explain": "The hamza stands alone at the end.",
+      "reveal": {
+        "arabic": "الْمَاءُ",
+        "transliteration": "al-māʾu",
+        "translation": "water"
+      }
+    },
+    {
+      "id": "say-other",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "gh, like a gargled r.",
+      "reveal": {
+        "arabic": "بِمَائِعٍ غَيْرِهِ",
+        "transliteration": "bi-māʾiʿin ghayrihi",
+        "translation": "by a liquid other than it"
+      }
+    }
+  ]
+}

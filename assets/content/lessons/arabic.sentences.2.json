@@ -1,0 +1,128 @@
+{
+  "kind": "lesson",
+  "id": "arabic.sentences.2",
+  "section": "arabic",
+  "module": "sentences",
+  "order": 2,
+  "stage": "sources",
+  "title": "Sentences that begin with a verb",
+  "summary": "Verb, doer, done-to: the usual order, and what it means when it changes.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "The usual order of a sentence with a verb is: **verb, doer, the one it is done to**."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ",
+          "transliteration": "khalaqa llāhu l-samāwāti wa-l-arḍa",
+          "translation": "God created the heavens and the earth",
+          "ref": "29:44"
+        },
+        {
+          "arabic": "وَقَتَلَ دَاوُودُ جَالُوتَ",
+          "transliteration": "wa-qatala dāwūdu jālūta",
+          "translation": "and David killed Goliath",
+          "ref": "2:251"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum defines the doer by this order:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "11",
+          "url": "https://shamela.ws/book/11371/9",
+          "quote": "الفاعل هو: الاسم المرفوعُ المذكورُ قبلَهُ فِعلَهُ",
+          "quoteTranslation": "The doer is the raised noun whose verb is mentioned before it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "And the one it is done to:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "17",
+          "url": "https://shamela.ws/book/11371/20",
+          "quote": "وهو الاسمُ المنصوب الذي يقَعُ بِهِ الفِعل",
+          "quoteTranslation": "It is the noun set up (-a) that the action falls on."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The verb stays singular\n\nWhen the verb comes first, it does not count its doers. It still shows he or she (*qāla* or *qālat*), but not how many. \"The believers have succeeded\" begins with \"he has succeeded\":"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "قَدْ أَفْلَحَ الْمُؤْمِنُونَ",
+          "transliteration": "qad aflaḥa l-muʾminūna",
+          "translation": "the believers have succeeded",
+          "note": "the verb is singular",
+          "ref": "23:1"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## When the order changes\n\nBecause the endings show the jobs, the object can move forward. It is then stressed, or a pronoun makes it necessary:"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ",
+          "transliteration": "wa-idhi btalā ibrāhīma rabbuhu bi-kalimātin",
+          "translation": "and when his lord tested Abraham with words",
+          "note": "the object, Abraham, comes before the doer",
+          "ref": "2:124"
+        },
+        {
+          "arabic": "إِيَّاكَ نَعْبُدُ",
+          "transliteration": "iyyāka naʿbudu",
+          "translation": "you alone we worship",
+          "note": "the object comes first",
+          "ref": "1:5"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The next verse is a famous test. A reader who trusts the word order understands \"God fears the scholars\". The endings say the opposite: *Allāha* has -a, *al-ʿulamāʾu* has -u."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ",
+          "transliteration": "innamā yakhshā llāha min ʿibādihi l-ʿulamāʾu",
+          "translation": "of his servants only those who know fear God",
+          "note": "the object, \"God\", comes before the doer",
+          "ref": "35:28"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Find the verb, then look for a noun in -u, then for one in -a. Only then translate."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Rare readings of 35:28 with other endings are mentioned in the books on the readings; the lesson follows the reading of Hafs."
+    ]
+  }
+}

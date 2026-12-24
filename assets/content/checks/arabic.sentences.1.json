@@ -1,0 +1,215 @@
+{
+  "lesson": "arabic.sentences.1",
+  "questions": [
+    {
+      "id": "halves",
+      "prompt": "What are the two halves of such a sentence?",
+      "options": [
+        "The topic and the news",
+        "The verb and the object",
+        "The question and the answer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "mubtadaʾ and khabar."
+    },
+    {
+      "id": "end",
+      "prompt": "Which ending do the topic and the news have, if they are nouns?",
+      "options": [
+        "-u",
+        "-a",
+        "-i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both are raised.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "free of any spoken word"
+      }
+    },
+    {
+      "id": "topic",
+      "prompt": "What is the topic here?",
+      "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+      "options": [
+        "Muhammad",
+        "the messenger",
+        "God"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The rest is the news about him.",
+      "reveal": {
+        "arabic": "مُحَمَّدٌ رَسُولُ اللَّهِ",
+        "transliteration": "muḥammadun rasūlu llāhi",
+        "translation": "Muhammad is the messenger of God"
+      }
+    },
+    {
+      "id": "news",
+      "prompt": "What is the news here?",
+      "arabic": "الْحَمْدُ لِلَّهِ",
+      "options": [
+        "for God",
+        "the praise",
+        "There is none"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A phrase with li- can be the news.",
+      "reveal": {
+        "arabic": "الْحَمْدُ لِلَّهِ",
+        "transliteration": "al-ḥamdu li-llāhi",
+        "translation": "the praise is for God"
+      },
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "The preposition with its noun"
+      }
+    },
+    {
+      "id": "first",
+      "prompt": "Why does the news come first here?",
+      "arabic": "فِي قُلُوبِهِمْ مَرَضٌ",
+      "options": [
+        "The topic, \"a sickness\", is indefinite",
+        "It is a question",
+        "It is a command"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"In their hearts is a sickness.\"",
+      "reveal": {
+        "arabic": "فِي قُلُوبِهِمْ مَرَضٌ",
+        "transliteration": "fī qulūbihim maraḍun",
+        "translation": "in their hearts is a sickness"
+      }
+    },
+    {
+      "id": "lahum",
+      "prompt": "What does this mean?",
+      "arabic": "وَلَهُمْ عَذَابٌ أَلِيمٌ",
+      "options": [
+        "they have a painful punishment coming",
+        "their punishment was painful",
+        "he punished them painfully"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"For them is ...\" is how Arabic says \"they have\".",
+      "reveal": {
+        "arabic": "وَلَهُمْ عَذَابٌ أَلِيمٌ",
+        "transliteration": "wa-lahum ʿadhābun alīmun",
+        "translation": "and for them is a painful punishment"
+      }
+    },
+    {
+      "id": "two",
+      "prompt": "How many pieces of news does this sentence give?",
+      "arabic": "وَاللَّهُ غَفُورٌ رَحِيمٌ",
+      "options": [
+        "Two",
+        "One",
+        "Three"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "forgiving, compassionate.",
+      "reveal": {
+        "arabic": "وَاللَّهُ غَفُورٌ رَحِيمٌ",
+        "transliteration": "wa-llāhu ghafūrun raḥīmun",
+        "translation": "and God is forgiving, compassionate"
+      }
+    },
+    {
+      "id": "kinds",
+      "prompt": "Can a whole verb with its doer be the news?",
+      "options": [
+        "Yes",
+        "No, only a noun",
+        "Only in questions"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It is one of the four kinds he lists.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "the verb with its doer"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"Praise is for God, the Lord of the worlds.\"",
+      "tiles": [
+        "الْحَمْدُ",
+        "لِلَّهِ",
+        "رَبِّ",
+        "الْعَالَمِينَ"
+      ],
+      "joiner": " ",
+      "explain": "Praise is for God, the Lord of the worlds.",
+      "reveal": {
+        "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "transliteration": "al-ḥamdu li-llāhi rabbi l-ʿālamīn",
+        "translation": "Praise is for God, the Lord of the worlds."
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"God is the light of the heavens and the earth.\"",
+      "tiles": [
+        "اللَّهُ",
+        "نُورُ",
+        "السَّمَاوَاتِ",
+        "وَالْأَرْضِ"
+      ],
+      "joiner": " ",
+      "explain": "God is the light of the heavens and the earth",
+      "reveal": {
+        "arabic": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ",
+        "transliteration": "Allāhu nūru l-samāwāti wa-l-arḍi",
+        "translation": "God is the light of the heavens and the earth"
+      }
+    },
+    {
+      "id": "def",
+      "prompt": "How can you often see where the topic ends and the news begins?",
+      "options": [
+        "The topic is definite, the news indefinite",
+        "By a comma",
+        "By a longer vowel"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "As in \"and God is forgiving\"."
+    },
+    {
+      "id": "type-nur",
+      "kind": "type",
+      "prompt": "Type allāhu nūru, \"God is the light of\".",
+      "answer": "الله نور",
+      "explain": "Two words with a space. The second has no al-, because it is joined to the next noun.",
+      "reveal": {
+        "arabic": "اللَّهُ نُورُ",
+        "transliteration": "Allāhu nūru",
+        "translation": "God is the light of"
+      }
+    }
+  ]
+}

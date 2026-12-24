@@ -1,0 +1,198 @@
+{
+  "kind": "lesson",
+  "id": "arabic.sentences.6",
+  "section": "arabic",
+  "module": "sentences",
+  "order": 6,
+  "stage": "sources",
+  "title": "If ... then",
+  "summary": "Conditions, the backbone of every legal rule.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "\"If someone does X, then Y\" is the form of most legal rules and of many verses. Arabic marks both halves."
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Hisham names the halves:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "qatr-al-nada",
+          "page": "8",
+          "url": "https://shamela.ws/book/11376/5",
+          "quote": "ويسمى الأول شرطاً، والثاني جواباًَ وجزاءً",
+          "quoteTranslation": "The first is called the condition, and the second the answer and the consequence."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## in, man, mā: if, whoever, whatever\n\nThese cut the vowel of the verb in **both** halves, when both are present-tense verbs and the answer has no *fa-*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "qatr-al-nada",
+          "page": "7",
+          "url": "https://shamela.ws/book/11376/4",
+          "quote": "ويَجْزِمُ فعليِن إنْ",
+          "quoteTranslation": "And two verbs are cut by *in* (\"if\")."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ",
+          "transliteration": "in tanṣurū llāha yanṣurkum",
+          "translation": "if you help God, He will help you",
+          "note": "both verbs are cut: no -na, no -u",
+          "ref": "47:7"
+        },
+        {
+          "arabic": "فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+          "transliteration": "fa-man yaʿmal mithqāla dharratin khayran yarahu",
+          "translation": "so whoever does an atom's weight of good will see it",
+          "ref": "99:7"
+        },
+        {
+          "arabic": "مَا نَنْسَخْ مِنْ آيَةٍ أَوْ نُنْسِهَا نَأْتِ بِخَيْرٍ مِنْهَا",
+          "transliteration": "mā nansakh min āyatin aw nunsihā naʾti bi-khayrin minhā",
+          "translation": "whatever āya (verse, or sign) We abrogate or cause to be forgotten, We bring a better one",
+          "ref": "2:106"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In *yarah*, \"he sees it\", the long ā of *yarā* has been cut. This tiny change is the \"then\" of the sentence. (The full form is *yarahu*; at the end of the verse the reader stops on *-h*.)"
+    },
+    {
+      "type": "text",
+      "markdown": "## fa-: then\n\nIf the answer is not a plain verb in the present, but a noun sentence, a command, or a \"not\" with *mā* or *lan*, it is introduced by *fa-* (or, rarely, by *idhā*, \"suddenly\"):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "qatr-al-nada",
+          "page": "8",
+          "url": "https://shamela.ws/book/11376/5",
+          "quote": "وإذا لم يَصْلُح لمباشرة الأداة قُرِنَ بالفاء",
+          "quoteTranslation": "And if it is not fit to stand directly after the particle, it is joined with *fa-*."
+        },
+        {
+          "kind": "book",
+          "book": "qatr-al-nada",
+          "page": "8",
+          "url": "https://shamela.ws/book/11376/5",
+          "quote": "أو بإذا الفُجَائِيةِ",
+          "quoteTranslation": "or with the *idhā* of surprise."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+          "transliteration": "wa-man yatawakkal ʿalā llāhi fa-huwa ḥasbuhu",
+          "translation": "and whoever relies on God, He is enough for him",
+          "note": "fa- opens the answer",
+          "ref": "65:3"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## law: if it were so (but it is not)\n\n*law* usually introduces something that is not the case. Its answer often has *la-*:"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا",
+          "transliteration": "law kāna fīhimā ālihatun illā llāhu la-fasadatā",
+          "translation": "if there were in them gods other than God, both would have been ruined",
+          "note": "illā here means \"other than\". It describes ālihatun, so the noun after it copies its -u, as the grammarians explain. It is not an exception (next lesson)",
+          "ref": "21:22"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## idhā: when\n\n*idhā* expects that it will happen. It is usually followed by a verb in the **past** tense that is usually translated as present or future:"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ",
+          "transliteration": "idhā jāʾa naṣru llāhi wa-l-fatḥu",
+          "translation": "when God's help comes, and the victory",
+          "ref": "110:1"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Read it"
+    },
+    {
+      "type": "reading",
+      "title": "Sura 99, verse 7",
+      "source": {
+        "kind": "quran",
+        "surah": 99,
+        "ayah": "7"
+      },
+      "words": [
+        {
+          "arabic": "فَمَنْ",
+          "transliteration": "fa-man",
+          "translation": "so whoever",
+          "note": "fa- + man",
+          "ref": "99:7"
+        },
+        {
+          "arabic": "يَعْمَلْ",
+          "transliteration": "yaʿmal",
+          "translation": "does",
+          "note": "yaʿmal: cut, no -u",
+          "ref": "99:7"
+        },
+        {
+          "arabic": "مِثْقَالَ",
+          "transliteration": "mithqāla",
+          "translation": "the weight of",
+          "ref": "99:7"
+        },
+        {
+          "arabic": "ذَرَّةٍ",
+          "transliteration": "dharratin",
+          "translation": "an atom, a speck",
+          "ref": "99:7"
+        },
+        {
+          "arabic": "خَيْرًا",
+          "transliteration": "khayran",
+          "translation": "of good",
+          "note": "khayran: -an, \"of what?\"",
+          "ref": "99:7"
+        },
+        {
+          "arabic": "يَرَهُ",
+          "transliteration": "yarahu",
+          "translation": "will see it",
+          "note": "yarā, cut to yara-, + -hu",
+          "ref": "99:7"
+        }
+      ],
+      "transliteration": "fa-man yaʿmal mithqāla dharratin khayran yarah",
+      "translation": "So whoever does an atom's weight of good will see it."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}
