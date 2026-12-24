@@ -10,19 +10,29 @@ import 'game_widgets.dart';
 /// while a ring closes around it, and then stands still. Without animations it is simply
 /// there, and so it is for a learner who chose quiet celebrations.
 class CelebratedEmblem extends StatelessWidget {
-  const CelebratedEmblem({super.key, required this.child});
+  const CelebratedEmblem({
+    super.key,
+    this.duration = usual,
+    required this.child,
+  });
 
+  static const usual = Duration(milliseconds: 1100);
+
+  final Duration duration;
   final Widget child;
+
+  /// Whether nothing should move: animations are off, or celebrations are quiet.
+  static bool isStill(BuildContext context) =>
+      MediaQuery.disableAnimationsOf(context) ||
+      (PresentationScope.maybeOf(context)?.quietCelebrations ?? false);
 
   @override
   Widget build(BuildContext context) {
-    final still =
-        MediaQuery.disableAnimationsOf(context) ||
-        (PresentationScope.maybeOf(context)?.quietCelebrations ?? false);
+    final still = isStill(context);
     final c = AppColors.of(context);
     return TweenAnimationBuilder<double>(
       tween: Tween(begin: still ? 1 : 0, end: 1),
-      duration: still ? Duration.zero : const Duration(milliseconds: 1100),
+      duration: still ? Duration.zero : duration,
       curve: Curves.easeOutCubic,
       builder: (context, t, emblem) => CustomPaint(
         foregroundPainter: _RingPainter(t, c.readable(gameAccent, gameTint)),

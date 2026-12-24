@@ -1,7 +1,10 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
+import 'package:teaching_islam/features/feedback/feedback_store.dart';
+import 'package:teaching_islam/features/feedback/moments.dart';
 import 'package:teaching_islam/features/game/celebration.dart';
 import 'package:teaching_islam/features/game/checks.dart';
 import 'package:teaching_islam/features/game/game_store.dart';
@@ -248,6 +251,20 @@ void main() {
       }
     });
     await tester.pumpAndSettle();
+    final played = <String>[];
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('org.teachingislam/feedback'),
+      (call) async {
+        final args = call.arguments as Map;
+        played.add('${args['sound']} after ${args['delay']}');
+        return null;
+      },
+    );
+    await tester.runAsync(
+      () =>
+          FeedbackScope.read(tester.element(find.byType(Scaffold).first))!
+              .setSoundOn(true),
+    );
     final before = app.game.xp;
     await tapAndWait(tester, find.text('Map'));
     await tester.scrollUntilVisible(
@@ -267,6 +284,7 @@ void main() {
     await answerAll(tester, right: true);
     expect(find.textContaining('Tested in Fiqh'), findsOne);
     expect(find.byType(CelebratedEmblem), findsOne);
+    expect(played, [contains('level_gained')], reason: 'only the biggest');
     await scrollAndTap(tester, find.text('Done'));
     expect(app.game.branchTests, 1);
     expect(app.game.passedBranch('fiqh/schools'), isTrue);
@@ -349,6 +367,13 @@ void main() {
     );
     expect(opacity(), 1, reason: 'quiet celebrations');
     expect(tester.hasRunningAnimations, isFalse);
+  });
+
+  test('every moment of the game layer has a sound', () {
+    expect(
+      {for (final k in MomentKind.values) k.name},
+      {for (final m in Moment.values) m.name},
+    );
   });
 
   testWidgets('without the game layer there is no Knowledge map', (
