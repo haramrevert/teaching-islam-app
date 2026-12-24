@@ -163,10 +163,7 @@ an APK on the GitHub Releases page.
 - The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
   how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
 - Test versions only: "Feedback on new options" in Settings, where you try things that are not decided yet and rate
-  them. The first two questions are about reward sounds and vibrations. Your answers are sent in the background when
-  you tap Send, without your name.
-- "No music" (Settings > Sounds and pictures) leaves out reward sounds that resemble a musical instrument. It is on at
-  first for people who say they are Muslim, and anyone can change it.
+  them. The first two questions are about reward sounds and vibrations.
 - Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you
   achieve something. Both are off until you switch them on, and both follow your phone's silent mode.
 

@@ -198,7 +198,9 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           calmMotion: _reading.calmMotion,
         ),
         themeMode: _reading.themeMode,
-        home: const AppShell(),
+        // Messages shown on the two tabs stay there, and never cover the buttons of a
+        // screen opened on top.
+        home: const ScaffoldMessenger(child: AppShell()),
       ),
     );
     // What every screen can reach, one line each so that new ones are easy to add.

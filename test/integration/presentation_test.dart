@@ -38,6 +38,10 @@ void main() {
     await tapAndWait(tester, find.text('Start my path'));
 
     expect(find.text(muslimPresetNotice), findsOne);
+    // It stays on My path: over another screen it would cover the buttons there.
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    expect(find.text(muslimPresetNotice), findsNothing);
+    await tapAndWait(tester, find.byTooltip('Back'));
     final prefs = prefsOf(tester);
     expect(
       prefs.noMusic && prefs.noLivingImages && prefs.quietCelebrations,

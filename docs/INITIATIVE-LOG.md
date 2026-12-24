@@ -998,16 +998,6 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
-
-## Feedback answers are sent, and "No music" works (2026-12-24, sounds thread, owner's request)
-- **Why:** the owner asked that answers from the test app reach Claude in the background, and that a stricter
-  setup avoids musical instruments.
-- **Judgment calls:**
-  - Answers go out only when the tester taps *Send*. Answers saved by an earlier test version are sent once, as the
-    page had announced.
-  - A sent answer can be changed but not emptied, because the receiver takes no empty answers.
-  - *Copy my answers* stays, so that the owner can say which answers are theirs.
-  - With *No music* on, the instrument-like sounds are also left out of the question about sounds.
 ## Lessons batch 12: the calendar (2026-12-24, night)
 
 - **What:** new lesson foundations.calendar.1 (new module "The Islamic calendar" in Foundations, on My
