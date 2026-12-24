@@ -1,0 +1,236 @@
+{
+  "lesson": "fiqh.zakat.4",
+  "questions": [
+    {
+      "id": "thirty-nine",
+      "prompt": "Amina owns 39 grazing sheep for a full year. What does Abu Bakr's letter ask of her?",
+      "options": [
+        "Nothing, unless she wants to give",
+        "One sheep",
+        "The value of a sheep in dirhams"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The ladder starts at forty. One sheep short of it, nothing is due.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "one sheep short of forty"
+      }
+    },
+    {
+      "id": "seventy-cattle",
+      "prompt": "A herd of 70 cattle grazes all year. What is due by the Hidaya?",
+      "options": [
+        "One one-year-old and one two-year-old",
+        "Two two-year-olds",
+        "Seven one-year-olds"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "70 is 30 and 40. Each part has its own payment.",
+      "ref": {
+        "block": 2,
+        "source": 2,
+        "find": "and on eighty two"
+      }
+    },
+    {
+      "id": "plough-ox",
+      "prompt": "In which schools does a working ox count for zakat?",
+      "options": [
+        "In the Maliki school",
+        "In the Hanafi school",
+        "In the Ja'fari school"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Malikis tax work animals and fed animals like the others. Al-Hidaya and the Shara'i' leave working animals out.",
+      "ref": {
+        "block": 5,
+        "position": 1,
+        "source": 0,
+        "find": "Our school is that zakat is due on both"
+      }
+    },
+    {
+      "id": "twenty-each",
+      "prompt": "Two free Muslims keep one herd all year. Each owns only 20 of the 40 sheep. Who says that one sheep is due?",
+      "options": [
+        "The Shafi'i Minhaj",
+        "The Hanafi Radd al-muhtar",
+        "The Maliki Risala",
+        "Ibn Hazm"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For the Shafi'is the herd counts as one man's. The Malikis also want each share to reach forty. The Hanafis and Ibn Hazm count each owner alone.",
+      "ref": {
+        "block": 7,
+        "position": 2,
+        "source": 0,
+        "find": "they pay zakat like one man"
+      }
+    },
+    {
+      "id": "two-waters",
+      "prompt": "Half of a wheat crop's life came from rain, half from a pump. What share is due by the Shafi'i Minhaj?",
+      "options": [
+        "Three quarters of a tenth",
+        "A full tenth",
+        "Half a tenth"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Rain alone means a tenth, hauled water half of it. Equal use lands in between.",
+      "ref": {
+        "block": 11,
+        "source": 2,
+        "find": "three quarters of it"
+      }
+    },
+    {
+      "id": "tomatoes",
+      "prompt": "Karim harvests a small crop of tomatoes. Who asks a tenth of it?",
+      "options": [
+        "Abu Hanifa",
+        "Abu Yusuf and Muhammad",
+        "The Risala (Maliki)",
+        "The Kashshaf (Hanbali)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Abu Hanifa asks no minimum and includes vegetables. The Kashshaf wants produce that can be measured by volume and stored.",
+      "ref": {
+        "block": 14,
+        "position": 0,
+        "source": 0,
+        "find": "on little and on much of what the earth brings forth"
+      }
+    },
+    {
+      "id": "honey-ahmad",
+      "prompt": "On what does Ahmad ibn Hanbal rest the tenth on honey?",
+      "options": [
+        "On what 'Umar took",
+        "On a verse of the Quran",
+        "On a consensus of the scholars"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Kashshaf itself passes on that there is neither a firm hadith nor a consensus on honey.",
+      "ref": {
+        "block": 16,
+        "position": 3,
+        "source": 0,
+        "find": "'Umar took the zakat from them"
+      }
+    },
+    {
+      "id": "land-for-sale",
+      "prompt": "A dealer buys carpets and waits three years for a good price. Then she sells. What does she owe by the Maliki Risala?",
+      "options": [
+        "Zakat for one year",
+        "Zakat for three years",
+        "Nothing at all"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Someone who trades all the time values the stock every year. Whoever waits pays once, at the sale.",
+      "ref": {
+        "block": 18,
+        "position": 1,
+        "source": 0,
+        "find": "zakat is due on their price for one year"
+      }
+    },
+    {
+      "id": "debt-sheep",
+      "prompt": "Bilal owns 100 grazing sheep and owes a debt worth 60 of them. On how many does he count zakat by the Hanbali Kashshaf?",
+      "options": [
+        "On 40",
+        "On 100",
+        "On none"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Debt is taken off first. The 40 left are still a full minimum. By the Shafi'i Minhaj debt would change nothing.",
+      "ref": {
+        "block": 19,
+        "position": 3,
+        "source": 0,
+        "find": "he owes the zakat of the remaining forty"
+      }
+    },
+    {
+      "id": "no-will",
+      "prompt": "A man dies owing zakat on his gold and leaves no will about it. Who takes the zakat from his estate anyway?",
+      "options": [
+        "The Hanbali Kashshaf",
+        "Ibn Hazm",
+        "The Hanafi Radd al-muhtar"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "For the Hanafis the payer's intention is missing, so it is not taken without a will.",
+      "ref": {
+        "block": 22,
+        "position": 3,
+        "source": 0,
+        "find": "whether he willed it or not, like the tenth"
+      }
+    },
+    {
+      "id": "coins-feast",
+      "prompt": "Leila wants to give coins instead of food at the feast. Who accepts that?",
+      "options": [
+        "The Hanafi Hidaya",
+        "The Ja'fari Shara'i'",
+        "The Hanbali Kashshaf",
+        "Ibn Hazm"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Hidaya allows the value in the alms of the feast, and the Shara'i' allows the market price. The Kashshaf and Ibn Hazm accept only food.",
+      "ref": {
+        "block": 23,
+        "position": 0,
+        "source": 0,
+        "find": "the alms of the feast, the tenth and vows"
+      }
+    },
+    {
+      "id": "abu-said",
+      "prompt": "What did Abu Sa'id al-Khudri do when Mu'awiya made half a sa' of Syrian wheat equal to a sa' of dates?",
+      "options": [
+        "He went on paying as he always had",
+        "He paid half a sa' of wheat like the others",
+        "He stopped paying"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He said that he would do so as long as he lived. Al-Hidaya asks half a sa' of wheat.",
+      "ref": {
+        "block": 28,
+        "source": 0,
+        "find": "I shall go on paying it as I used to pay it"
+      }
+    }
+  ]
+}
