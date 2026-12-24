@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../main.dart';
 import '../../state/track.dart';
 import '../../theme/app_colors.dart';
+import '../../theme/app_look.dart';
 import '../../widgets/one_line.dart';
 import '../game/game_store.dart';
 import '../game/rhythm.dart';
@@ -10,9 +11,6 @@ import '../grid/rulings_grid.dart';
 import '../practice/practice_screen.dart';
 import '../practice/question.dart';
 import 'source_skills.dart';
-
-const _accent = Color(0xFF0F766E);
-const _tint = Color(0xFFE6F4F1);
 
 /// The exercises for what this learner finished, or null outside the app.
 SourceSkills? _skillsOf(BuildContext context) {
@@ -41,12 +39,13 @@ class SourceSkillsScreen extends StatelessWidget {
     final game = GameScope.maybeOf(context);
     List<Question> another() => skills.round(skill);
     final questions = another();
+    final colors = AppColors.of(context);
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => PracticeScreen(
           title: skill.title,
           subtitle: 'Work with sources',
-          color: _accent,
+          color: colors.solid(colors.accent),
           questions: questions,
           goal: CheckGoal(
             needed: neededIn(questions.length),
@@ -70,9 +69,9 @@ class SourceSkillsScreen extends StatelessWidget {
     final c = AppColors.of(context);
     final skills = _skillsOf(context);
     return Scaffold(
-      backgroundColor: c.page(_accent, _tint),
+      backgroundColor: c.page(c.accent, c.accentPanel),
       appBar: AppBar(
-        backgroundColor: c.bar(_accent),
+        backgroundColor: c.bar(c.solid(c.accent)),
         foregroundColor: Colors.white,
         title: const OneLine('Work with sources'),
       ),
@@ -126,15 +125,15 @@ class _Tile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
-    final ink = onTap == null ? c.muted : c.readable(_accent, _tint);
+    final ink = onTap == null ? c.muted : c.accentInk;
     return Material(
       color: c.card,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: AppLook.of(context).round(16),
         side: BorderSide(color: c.line),
       ),
       child: InkWell(
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: AppLook.of(context).round(16),
         onTap: onTap,
         child: Padding(
           padding: const EdgeInsets.all(16),
