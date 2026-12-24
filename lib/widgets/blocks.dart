@@ -6,6 +6,7 @@ import '../features/arabic/arabic_blocks.dart';
 import '../features/library/library.dart';
 import '../features/people/name_text.dart';
 import '../features/people/person_sheet.dart';
+import '../features/quran/verse_text.dart';
 import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
@@ -117,6 +118,18 @@ Widget _withSources(
   );
 }
 
+/// The author with the year of death. Some records name a second man with his own year, such
+/// as "Ibn Hisham, from Ibn Ishaq (d. 151 AH)": the author's year then stands after his name.
+String datedAuthor(Book book) {
+  final author = book.author;
+  final died = '(d. ${book.died} AH)';
+  if (book.died == null || author.contains(died)) return author;
+  if (!author.contains('(d. ')) return '$author $died';
+  final end = author.indexOf(RegExp('[,;]'));
+  if (end < 0) return author;
+  return '${author.substring(0, end)} $died${author.substring(end)}';
+}
+
 /// One line naming where a claim comes from, e.g. "al-Nawawi (d. 676 AH), Minhaj al-Talibin, 1/10".
 String citationLabel(Map<String, dynamic> c, ContentRepository content) {
   String where() {
@@ -137,9 +150,7 @@ String citationLabel(Map<String, dynamic> c, ContentRepository content) {
     case 'book':
       final id = c['book'] as String? ?? '';
       final book = content.books[id];
-      final head = book == null
-          ? id
-          : '${book.author}${book.died == null ? '' : ' (d. ${book.died} AH)'}, ${book.title}';
+      final head = book == null ? id : '${datedAuthor(book)}, ${book.title}';
       final w = where();
       return w.isEmpty ? head : '$head, $w';
     default:
@@ -221,6 +232,13 @@ class CitationView extends StatelessWidget {
                   color: AppColors.of(context).ink,
                 ),
               ),
+          ],
+          if (quote == null && citation['kind'] == 'quran') ...[
+            const SizedBox(height: 8),
+            VerseText(
+              surah: citation['surah'] as int,
+              ayah: '${citation['ayah']}',
+            ),
           ],
           if (translit != null) ...[
             const SizedBox(height: 6),
@@ -625,13 +643,18 @@ class _QuranRef extends StatelessWidget {
     final comment = block['comment'] as String?;
     return _card(
       Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          _pill(
-            'Quran ${block['surah']}:${block['ayah']}',
-            quranColor,
-            const Color(0xFFE6F4EF),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: _pill(
+              'Quran ${block['surah']}:${block['ayah']}',
+              quranColor,
+              const Color(0xFFE6F4EF),
+            ),
           ),
+          const SizedBox(height: 12),
+          VerseText(surah: block['surah'] as int, ayah: '${block['ayah']}'),
           if (comment != null) ...[
             const SizedBox(height: 10),
             Text(
@@ -643,11 +666,6 @@ class _QuranRef extends StatelessWidget {
               ),
             ),
           ],
-          const SizedBox(height: 8),
-          Text(
-            'The verse text and word-by-word study will appear here once the Quran data is added.',
-            style: TextStyle(fontSize: 12, color: AppColors.of(context).muted),
-          ),
         ],
       ),
     );

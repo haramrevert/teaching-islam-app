@@ -215,6 +215,17 @@ void main() {
       final r = rhythm(['2026-12-14', '2026-12-16']);
       expect(r.weeksKept, 1);
       expect(r.spares, 0);
+      expect(r.filledIn, 1);
+    });
+
+    test('only what filled in last week is told, not older weeks', () {
+      expect(rhythm(['2026-12-07', '2026-12-08']).filledIn, 0);
+      expect(
+        rhythm(['2026-12-14', '2026-12-15', '2026-12-16']).filledIn,
+        0,
+        reason: 'the goal was reached without a spare day',
+      );
+      expect(rhythm(['2026-12-14']).filledIn, 0, reason: 'two days short');
     });
 
     test('empty weeks take nothing away', () {

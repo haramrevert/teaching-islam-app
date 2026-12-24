@@ -6,7 +6,7 @@
   "order": 3,
   "stage": "choosing-school",
   "title": "The Shafi'i madhab",
-  "summary": "The school of al-Shafi'i, who studied with both the Medinan and the Iraqi jurists and combined their methods.",
+  "summary": "The school of al-Shafi'i, who studied with both the Medinan and the Iraqi jurists and combined their methods. How his pupils built the school, and which of his answers counts.",
   "appliesTo": [
     {
       "tradition": "sunni"
@@ -15,7 +15,21 @@
   "blocks": [
     {
       "type": "text",
-      "markdown": "The **Shafi'i** school is named after **Muhammad ibn Idris al-Shafi'i**. Ibn Khaldun places him after Malik: he went to Iraq, learned from Abu Hanifa's students, and built a method that combined the Hijazi and Iraqi approaches.",
+      "markdown": "A man dies owing days of the Ramadan fast. He could have made them up and did not. May his daughter fast them for him?\n\nOpen the best-known Shafi'i manual and you find two answers, both from the same scholar. In his \"new\" view al-Shafi'i says no. Food is given from what the man left. In his \"old\" view a close relative may fast for him. Then al-Nawawi, the author of the manual, steps in and picks the old one.\n\nHow can one scholar give two answers? And who decides which of them speaks for the school? This lesson follows the Shafi'i school from its founder to the books that settle such questions.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "77–78",
+          "url": "https://shamela.ws/book/12096/90",
+          "quote": "من فاته شيء من رمضان فمات قبل إمكان القضاء فلا تدارك له ولا إثم وإن مات بعد التمكن لم يصم عنه وليه في الجديد بل يخرج من تركته لكل يوم مد طعام ... قلت: القديم هنا أظهر والولي كل قريب على المختار",
+          "quoteTranslation": "Whoever missed something of Ramadan and died before making it up was possible: it is not made good, and there is no sin. If he dies after being able to [make it up], his guardian does not fast for him in the new view; rather, for each day a mudd of food is taken from his estate ... I say: the old view is more evident here, and the guardian is any relative, on the preferred view."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The **Shafi'i** school is named after **Muhammad ibn Idris al-Shafi'i** (d. 204 AH). Ibn Khaldun places him after Malik: he went to Iraq, learned from Abu Hanifa's students, and built a method that combined the Hijazi and Iraqi approaches. He also disagreed with Malik on much of his school.",
       "sources": [
         {
           "kind": "book",
@@ -23,14 +37,478 @@
           "volume": "1",
           "page": "566",
           "url": "https://shamela.ws/book/12320/564",
-          "quote": "رحل إلى العراق من بعد مالك ولقي أصحاب الإمام أبي حنيفة وأخذ عنهم ومزج طريقة أهل الحجاز بطريقة أهل العراق واختص بمذهب",
-          "quoteTranslation": "[al-Shafi'i] travelled to Iraq after Malik, met the students of Abu Hanifa and learned from them. He blended the method of the people of the Hijaz with the method of the people of Iraq, and had a school of his own."
+          "quote": "رحل إلى العراق من بعد مالك ولقي أصحاب الإمام أبي حنيفة وأخذ عنهم ومزج طريقة أهل الحجاز بطريقة أهل العراق واختص بمذهب، وخالف مالكا رحمه الله تعالى في كثير من مذهبه",
+          "quoteTranslation": "[al-Shafi'i] travelled to Iraq after Malik, met the students of Abu Hanifa and learned from them. He blended the method of the people of the Hijaz with the method of the people of Iraq, and had a school of his own. He disagreed with Malik on much of his school."
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**Where it spread.** In Ibn Khaldun's day its heartland was Egypt; after the Ayyubids brought the school back to Egypt, he names al-Nawawi, whose manual this app quotes, among the scholars who made it known again, and places him among those raised in Syria.",
+      "markdown": "**A fatherless boy in Mecca.** Al-Shafi'i says he was born in Gaza in 150 AH and brought to Mecca at the age of two. Other reports have him say Ascalon or Yemen. His mother had no money for his teacher. So the boy watched over the other pupils when the teacher was away, and was taught in return.\n\nAs a young man he went to Medina and asked to read Malik's *Muwatta'* to Malik himself. Malik told him to find someone who reads for him. Al-Shafi'i asked for a page's trial. Malik liked his reading, and he read him the whole book.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "67",
+          "url": "https://shamela.ws/book/6733/59",
+          "quote": "ولدت بغزة سنة خمسين ومائة وحملت إلى مكة وأنا ابن سنتين",
+          "quoteTranslation": "\"I was born in Gaza in the year 150 and was carried to Mecca when I was two years old.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "10",
+          "url": "https://shamela.ws/book/10906/6259",
+          "quote": "ولدت باليمن -يعني: القبيلة، فإن أمه أزدية ... ولدت بعسقلان، فلما أتى علي سنتان، حملتني أمي إلى مكة",
+          "quoteTranslation": "\"I was born in Yemen\", meaning the tribe, for his mother was from Azd ... \"I was born in Ascalon, and when I was two years old my mother carried me to Mecca.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "11",
+          "url": "https://shamela.ws/book/10906/6260",
+          "quote": "كنت يتيما في حجر أمي، ولم يكن لها ما تعطيني للمعلم، وكان المعلم قد رضي مني أن أقوم على الصبيان إذا غاب، وأخفف عنه",
+          "quoteTranslation": "\"I was an orphan in my mother's care. She had nothing to give the teacher. The teacher was content with me watching over the boys when he was absent and lightening his load.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "68",
+          "url": "https://shamela.ws/book/6733/60",
+          "quote": "أتيت مالكا وقد حفظت الموطأ فقال لي اطلب من يقرأ لك فقلت لا عليك أن تسمع قراءتي فإن خفت عليك وإلا طلبت من يقرأ لي فقال لي اقرأ فقرأت فأعجبه ذلك",
+          "quoteTranslation": "\"I came to Malik when I had already memorised the Muwatta'. He said to me: 'Look for someone who will read for you.' I said: 'You lose nothing by listening to my reading. If it is easy on you [good], and if not, I will look for someone to read for me.' He said to me: 'Read.' I read, and he liked it.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**In chains before the caliph.** The Maliki scholar Ibn 'Abd al-Barr (d. 463 AH) tells how al-Shafi'i was arrested. The caliph Harun al-Rashid had been told that men of Quraysh in Mecca wanted to swear loyalty to a descendant of 'Ali. Al-Shafi'i was sent to Iraq with them, his hands chained to his neck.\n\nThere are two versions of what came next. In one, he spoke for the group and all were set free, with a gift of money. In the other, nine men stood before the caliph with him and all nine were beheaded. He said that he had been put among them unjustly, and the caliph's judge vouched for him. This judge was **Muhammad al-Shaybani**, a student of Abu Hanifa. The man who tells this version names no source, only \"a group of my teachers\".",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "96",
+          "url": "https://shamela.ws/book/6733/88",
+          "quote": "فاجتمع إليه من قريش فتية جماعة يريدون أن يبايعوه ويقوموا به فأمر الرشيد يحيى بن خالد بن برمك أن يكتب إلى عامله بمكة أن يبعث إليه من مكة ثلاثمائة رجل كلهم من قريش مغلولة أيديهم إلى أعناقهم قال الشافعي فأشخصت فيمن أشخص مغلولا",
+          "quoteTranslation": "Young men of Quraysh gathered around him, wanting to swear loyalty to him and rise with him. Al-Rashid ordered Yahya ibn Khalid ibn Barmak to write to his governor in Mecca to send him three hundred men from Mecca, all of them from Quraysh, their hands chained to their necks. Al-Shafi'i said: \"I was sent among those who were sent, in chains.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "97",
+          "url": "https://shamela.ws/book/6733/89",
+          "quote": "أطلقوا عنه وعن الذين معه من قريش قال الشافعي فحل وثاقي ووثاقهم وأمر لنا بخمسمائة دينار ... حمل الشافعي من الحجاز مع قوم من العلوية تسعة وهو العاشر إلى بغداد ... وأمر بضرب أعناقهم فضربت أعناقهم إلى أن بقي حدث علوي من اهل المدينة وأنا ... فأمر بقتله فقتل",
+          "quoteTranslation": "\"Release him and those of Quraysh who are with him.\" Al-Shafi'i said: \"My bonds and theirs were untied, and he ordered five hundred dinars for us\" ... [The other version:] Al-Shafi'i was brought from the Hijaz to Baghdad with a group of 'Alids, nine men, he being the tenth ... He ordered their heads to be cut off, and they were beheaded, until only a young 'Alid from the people of Medina and I were left ... He ordered him to be killed, and he was killed."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "98",
+          "url": "https://shamela.ws/book/6733/90",
+          "quote": "قال بلى وله من العلم محل كبير وليس الذي رفع عليه من شأنه قال فخذه إليك حتى أنظر في أمره فأخذني محمد وكان سبب خلاصي",
+          "quoteTranslation": "He [al-Shaybani] said: \"Yes, he has a great place in knowledge, and what was reported against him is not in his character.\" [The caliph] said: \"Take him with you until I look into his case.\" So Muhammad took me, and he was the cause of my rescue."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "97",
+          "url": "https://shamela.ws/book/6733/89",
+          "quote": "قال حدثني جماعة من شيوخي بمعنى ما أذكره",
+          "quoteTranslation": "['Ubayd Allah ibn 'Umar al-Shafi'i] said: \"A group of my teachers told me, in the sense of what I will mention.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Learning from an opponent.** Al-Shafi'i stayed close to al-Shaybani. He says he carried away a camel's load of books from him, all of it heard from al-Shaybani himself. That is how he came to know the Iraqi school from the inside.\n\nHe did not adopt it. He spent sixty gold dinars on al-Shaybani's books, he says, thought them through, and put a hadith beside each question. So it stands in the great biographical work of al-Dhahabi (d. 748 AH), with a note on what it means: he wrote against al-Shaybani.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "69",
+          "url": "https://shamela.ws/book/6733/61",
+          "quote": "حملت عن محمد بن الحسن حمل بخى ومرة قال وقر بعير ليس عليه الاسماعى منه",
+          "quoteTranslation": "\"I carried from Muhammad ibn al-Hasan [al-Shaybani] a Bactrian camel's load\", and once he said: \"a camel's burden, with nothing in it but what I heard from him.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "15",
+          "url": "https://shamela.ws/book/10906/6264",
+          "quote": "قد أنفقت على كتب محمد ستين دينارا، ثم تدبرتها، فوضعت إلى جنب كل مسألة حديثا -يعني: رد عليه",
+          "quoteTranslation": "\"I spent sixty dinars on Muhammad [al-Shaybani]'s books. Then I thought them through and put a hadith beside each question.\" He means: he refuted him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Two cities, two sets of books.** In 195 AH al-Shafi'i came to Baghdad and taught there for two years. His pupil al-Za'farani read his book to him, more than thirty parts, and wrote it down. After a time in Mecca and a few more months in Baghdad he moved to Egypt, where he died. There he put his law into books again, and on many questions he now answered differently.\n\nSo the school has two layers. The Baghdad book is called **the old**, the Egyptian one **the new**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "67",
+          "url": "https://shamela.ws/book/6733/59",
+          "quote": "قدم علينا الشافعي بغداد سنة خمس وتسعين ومائة فأقام عندنا سنتين ثم رجع إلى مكة ثم قدم علينا سنة ثمان وتسعين فأقام عندنا أشهرا ثم خرج إلى مصر وبها مات",
+          "quoteTranslation": "\"Al-Shafi'i came to us in Baghdad in the year 195 and stayed with us two years. Then he went back to Mecca. Then he came to us in 98 and stayed with us some months. Then he left for Egypt, and there he died.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "105",
+          "url": "https://shamela.ws/book/6733/97",
+          "quote": "قرأ على الشافعي الكتاب كله نيفا على ثلاثين جزءا وكتبه عنه وهو الكتاب المعروف بالبغدادي وبالقديم ويقال لكتابه المصري الذي كتبه بمصر الجديد",
+          "quoteTranslation": "He read the whole book to al-Shafi'i, some thirty parts and more, and wrote it down from him. It is the book known as the Baghdadi and the old; and his Egyptian book, which he wrote in Egypt, is called the new."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْقَدِيم وَٱلْجَدِيد",
+        "transliteration": "al-qadīm wa-l-jadīd",
+        "translation": "the old and the new: al-Shafi'i's earlier rulings from Baghdad and his later ones from Egypt"
+      },
+      "terms": [
+        "qadim-jadid"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Quarrels in Egypt.** Egypt was full of Malik's followers, and al-Shafi'i had been Malik's pupil. Al-Dhahabi reports that the leading Malikis came to greet him. When they saw that he disagreed with Malik and argued against him, they turned cold.\n\nOne of them was Ashhab, a student of Malik. A pupil of al-Shafi'i says he saw him in prayer, his forehead on the ground, asking God to let al-Shafi'i die. When al-Shafi'i heard of it, he smiled and recited verses.\n\nThere is another side. Ibn 'Abd al-Barr says that Ashhab and al-Shafi'i kept company and studied law together. They died within about eighteen days of each other. He also says that al-Shafi'i's host in Egypt, in whose house he died, was a Maliki.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "71",
+          "url": "https://shamela.ws/book/10906/6320",
+          "quote": "أن الشافعي لما دخل مصر أتاه جلة أصحاب مالك، وأقبلوا عليه، فلما أن رأوه يخالف مالكا، وينقض عليه، جفوه، وتنكروا له",
+          "quoteTranslation": "When al-Shafi'i entered Egypt, the leading followers of Malik came to him and welcomed him. When they saw that he disagreed with Malik and argued against him, they shunned him and turned cold to him."
+        },
+        {
+          "kind": "book",
+          "book": "manaqib-al-shafii-bayhaqi",
+          "volume": "2",
+          "page": "74",
+          "url": "https://shamela.ws/book/22797/665",
+          "quote": "رأيت أشهب بن عبد العزيز ساجدا وهو يقول في سجوده: للهم أمت الشافعي وإلا ذهب علم مالك بن أنس فبلغ الشافعي ذلك فتبسم وأنشأ يقول",
+          "quoteTranslation": "\"I saw Ashhab ibn 'Abd al-'Aziz in prostration, saying in his prostration: 'O God, let al-Shafi'i die, or else the knowledge of Malik ibn Anas will be gone.' Word of this reached al-Shafi'i. He smiled and began to recite.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "112",
+          "url": "https://shamela.ws/book/6733/104",
+          "quote": "وكانا يتصاحبان إذ قدم الشافعي مصر ويتذاكران الفقه",
+          "quoteTranslation": "The two of them kept company when al-Shafi'i came to Egypt, and studied law together."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "113",
+          "url": "https://shamela.ws/book/6733/105",
+          "quote": "وكان بين موتيهما ثمانية عشر يوما أو نحوها ... وكان متحققا بقول مالك وكان صديقا للشافعي وعليه نزل إذ جاء من بغداد إلى مصر وعنده مات الشافعي",
+          "quoteTranslation": "There were eighteen days or so between their deaths ... He [the host, 'Abd Allah ibn 'Abd al-Hakam] was firm in the opinions of Malik and was a friend of al-Shafi'i. With him he lodged when he came from Baghdad to Egypt, and with him al-Shafi'i died."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What was held against him.** Some suspected al-Shafi'i of Shi'ism, the party that puts 'Ali and his family first. Ahmad ibn Hanbal, later the founder of the Hanbali school, was told that two scholars, Yahya and Abu 'Ubayd, were not pleased with him for this reason. Ahmad answered that he did not know what they were talking about.\n\nAl-Shafi'i himself is quoted with a verse. *Rafd*, \"rejection\", was the hostile word for Shi'ism: if loving Muhammad's family is rafd, let the world witness that I am one of them. Al-Dhahabi quotes the verse, but calls everyone who takes him for a Shi'i a liar. His reason: al-Shafi'i counted five rightly guided caliphs and began with Abu Bakr. Elsewhere, on whether al-Shafi'i's hadith can be used as proof, al-Dhahabi writes that only the envious, or those who did not know him, ever spoke against him.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "58",
+          "url": "https://shamela.ws/book/10906/6307",
+          "quote": "فقيل له: يا أبا عبد الله، كان يحيى وأبو عبيد لا يرضيانه - يشير إلى التشيع، وأنهما نسباه إلى ذلك -. فقال أحمد بن حنبل: ما ندري ما يقولان، والله ما رأينا منه إلا خيرا ... من زعم أن الشافعي يتشيع، فهو مفتر، لا يدري ما يقول ... إن كان رفضا حب آل محمد... فليشهد الثقلان أني رافضي",
+          "quoteTranslation": "Someone said to him: \"Abu 'Abd Allah, Yahya and Abu 'Ubayd were not pleased with him\", pointing to Shi'ism, and that they ascribed it to him. Ahmad ibn Hanbal said: \"We do not know what they are saying. By God, we saw nothing but good from him.\" ... [Al-Dhahabi:] Whoever claims that al-Shafi'i inclined to Shi'ism is a slanderer who does not know what he is saying ... [Al-Shafi'i's verse:] \"If love of Muhammad's family is rafd, then let men and jinn bear witness that I am a rafidi.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "48",
+          "url": "https://shamela.ws/book/10906/6297",
+          "quote": "وقد صنف الحافظ أبو بكر الخطيب كتابا في ثبوت الاحتجاج بالإمام الشافعي، وما تكلم فيه إلا حاسد أو جاهل بحاله",
+          "quoteTranslation": "The hadith master Abu Bakr al-Khatib wrote a book to establish that Imam al-Shafi'i may be used as proof. No one has spoken against him but someone envious or someone who did not know his state."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "10",
+          "page": "59",
+          "url": "https://shamela.ws/book/10906/6308",
+          "quote": "لو كان شيعيا - وحاشاه من ذلك - لما قال: الخلفاء الراشدون خمسة، بدأ بالصديق، وختم بعمر بن عبد العزيز",
+          "quoteTranslation": "If he had been a Shi'i, and far be that from him, he would not have said: \"The rightly guided caliphs are five\", beginning with al-Siddiq [Abu Bakr] and ending with 'Umar ibn 'Abd al-'Aziz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three pupils in Egypt** carried the new books on.\n\n- **Al-Buwayti** took over his teaching circle. When the caliph's men forced scholars to say that the Quran is created, he refused and was brought to Baghdad. He died in prison in 231 AH.\n- **Al-Muzani** (d. 264 AH) wrote the short version of al-Shafi'i's law that spread east and west. His rivals said he believed the Quran to be created. Ibn 'Abd al-Barr calls that untrue, but many Egyptians avoided him over it, until he sat with about ten students at one pillar of the mosque. Later his circle filled most of it.\n- **Al-Rabi'** ibn Sulayman (d. 270 AH) served al-Shafi'i for a long time. People travelled to him to hear al-Shafi'i's books. Ibn 'Abd al-Barr adds bluntly that he was absent-minded and no great jurist.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "109",
+          "url": "https://shamela.ws/book/6733/101",
+          "quote": "وكان استخلفه في حلقته وكان عالما فقيها",
+          "quoteTranslation": "He [al-Shafi'i] had made him his successor in his circle, and he was a scholar and a jurist."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "110",
+          "url": "https://shamela.ws/book/6733/102",
+          "quote": "وحمل إلى بغداد وحبس فلم يجب الى مادعى إليه في القرآن وقال هو كلام الله غير مخلوق وحبس ومات في السجن يوم الجمعة قبل الصلاة في سنة إحدى وثلاثين ومائتين ... المختصر الصغير الذي عليه العمل نحو من ثلاثمائة ورقة ... انتشرت كتبه ومختصراته إلى أقطار الأرض شرقا وغربا وكان تقيا ورعا دينا صبورا على الإقلال والتقشف وكان من يعاديه وينافسه من أهل مصر يرمونه بأنه كان يقول القرآن مخلوق وهذا لا يصح عنه فهجره قوم كثير من أهل مصر",
+          "quoteTranslation": "He was carried to Baghdad and imprisoned, and did not agree to what he was called to about the Quran. He said: \"It is God's speech, not created.\" He was imprisoned and died in prison, on a Friday before the prayer, in the year 231 ... [Al-Muzani's] short abridgement, which is the one in use, about three hundred leaves ... His books and abridgements spread to the regions of the earth, east and west. He was God-fearing, scrupulous and devout, patient in poverty and hardship. Those in Egypt who were his enemies and rivals accused him of saying that the Quran is created. This is not sound about him. Many of the people of Egypt shunned him."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "112",
+          "url": "https://shamela.ws/book/6733/104",
+          "quote": "صحب الشافعي طويلا وأخذ عنه كثيرا وخدمه وكانت الرحلة إليه في كتب الشافعي وكانت فيه سلامة وغفلة ولم يكن متيقظا ولا قائما بالفقه",
+          "quoteTranslation": "He kept al-Shafi'i's company for a long time, took much from him and served him. People travelled to him for al-Shafi'i's books. There was simplicity and heedlessness in him. He was not alert, nor proficient in law."
+        },
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "110–111",
+          "url": "https://shamela.ws/book/6733/102",
+          "quote": "حتى كان يجلس مع نحو عشرة من أصحابه إلى عمود في المسجد ... وعظمت حلقته حتى أخذت أكثر الجامع",
+          "quoteTranslation": "... until he sat with some ten of his companions at a pillar in the mosque ... and his circle grew, until it took up most of the mosque."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A pupil who says \"this is a mistake\".** Al-Muzani opens his short version of al-Shafi'i's law with an unusual warning. He writes it to bring al-Shafi'i's knowledge closer to people, and at the same time tells them that al-Shafi'i forbade following him blindly.\n\nHe takes that seriously. Al-Shafi'i rules on a traveller who leads others in a shortened prayer. His nose bleeds, and he puts a resident in his place. Al-Shafi'i says that the first leader must now pray four rak'as (prayer units), not two. \"This is a mistake\", al-Muzani writes under it. The man never prayed behind a resident, so he still prays two.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mukhtasar-al-muzani",
+          "page": "93",
+          "url": "https://shamela.ws/book/1661/1",
+          "quote": "اختصرت هذا الكتاب من علم محمد بن إدريس الشافعي - رحمه الله - ومن معنى قوله لأقربه على من أراده مع إعلامه نهيه عن تقليده وتقليد غيره لينظر فيه لدينه ويحتاط فيه لنفسه",
+          "quoteTranslation": "I abridged this book from the knowledge of Muhammad ibn Idris al-Shafi'i and from the meaning of what he said, to bring it closer to whoever wants it, while telling him that he [al-Shafi'i] forbade following him or anyone else blindly, so that he looks into it for his religion and is careful in it for himself."
+        },
+        {
+          "kind": "book",
+          "book": "mukhtasar-al-muzani",
+          "page": "119",
+          "url": "https://shamela.ws/book/1661/27",
+          "quote": "فإن رعف وخلفه مسافرون ومقيمون فقدم مقيما كان على جميعهم وعلى الراعف أن يصلوا أربعا؛ لأنه لم يكمل واحد منهم الصلاة حتى كان فيها في صلاة مقيم (قال المزني) هذا غلط الراعف يبتدئ ولم يأتم بمقيم فليس عليه ولا على المسافر إتمام",
+          "quoteTranslation": "\"If his nose bleeds while travellers and residents are behind him, and he puts a resident forward, all of them and the one with the nosebleed must pray four, because none of them completed the prayer before being in the prayer of a resident.\" Al-Muzani said: \"This is a mistake. The one with the nosebleed starts anew, and he did not follow a resident, so neither he nor the traveller has to complete [four].\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A hadith needs nobody's permission.** Al-Shafi'i explains his method in *al-Risala*. One of his examples is the compensation for a finger that someone has cut off. The caliph 'Umar set fifteen camels for a thumb, ten for each of the next two fingers, nine for the ring finger and six for the little one. As al-Shafi'i understands it, he reasoned from the compensation for a whole hand, fifty.\n\nLater Muslims found a letter of the Prophet in the family of 'Amr ibn Hazm: ten camels for each finger. Once they were sure of it, they dropped 'Umar's scale. Al-Shafi'i draws the lesson. A report counts from the moment it is established, even if no leader has ever acted on it. He does not blame 'Umar: had this hadith reached him, he would have followed it, God willing, as he did with others.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "422",
+          "url": "https://shamela.ws/book/8180/508",
+          "quote": "أن عمر بن الخطاب قضى في الإبهام بخمس عشرة وفي التي تليها بعشر وفي الوسطى بعشر وفي التي تلي الخنصر بتسع وفي الخنصر بست ... أن النبي قضى في اليد بخمسين وكانت اليد خمسة أطراف مختلفة الجمال والمنافع ... فلما وجدنا كتاب آل عمرو بن حزم فيه أن رسول الله قال وفي كل إصبع مما هنالك عشر من الإبل صاروا إليه",
+          "quoteTranslation": "... that 'Umar ibn al-Khattab ruled fifteen for the thumb, ten for the one next to it, ten for the middle finger, nine for the one next to the little finger and six for the little finger ... that the Prophet had ruled fifty for the hand, and the hand is five ends, different in beauty and use ... When we found the letter of the family of 'Amr ibn Hazm, in which God's Messenger said: \"And for every finger there, ten camels\", they turned to it."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "423",
+          "url": "https://shamela.ws/book/8180/509",
+          "quote": "قبول الخبر والآخر أن يقبل الخبر في الوقت الذي يثبت فيه وإن لم يمضي عمل من الأئمة بمثل الخبر الذي قبلوا",
+          "quoteTranslation": "[It shows first] that the report is accepted, and second that the report is accepted at the time when it is established, even if no practice of the leaders has gone before in line with the report they accepted."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "424",
+          "url": "https://shamela.ws/book/8180/510",
+          "quote": "أن حديث رسول الله يثبت نفسه لا بعمل غيره بعده",
+          "quoteTranslation": "... that the hadith of God's Messenger is established by itself, not by what others did after him."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "424",
+          "url": "https://shamela.ws/book/8180/510",
+          "quote": "ولو بلغ عمر هذا صار إليه إن شاء الله كما صار إلى غيره فيما بلغه عن رسول الله",
+          "quoteTranslation": "Had this reached 'Umar, he would have turned to it, God willing, as he turned to other things that reached him from God's Messenger."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"We do not know what you mean by practice.\"** This is aimed at Malik's school, which takes the inherited practice of Medina as evidence. In *al-Umm*, his large law book, al-Shafi'i tests the word on a case. A runaway slave of Ibn 'Umar, a Companion of the Prophet, stole. The governor of Medina refused to have his hand cut off. Ibn 'Umar had it done anyway.\n\nWhich of the two was \"the practice\"? The Malikis agree with neither, he says. Against the governor, they hold that a runaway's hand is cut off. Against Ibn 'Umar, they hold that the owner may not do it himself when the ruler refuses. He then asks whether they have simply given their own opinions the names \"practice\" and \"consensus\". How Malikis defend the practice is told in the lesson **The Maliki madhab**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-umm",
+          "volume": "7",
+          "page": "274",
+          "url": "https://shamela.ws/book/1655/2033",
+          "quote": "أن عبدا له سرق وهو آبق فأبى سعيد بن العاص أن يقطعه فأمر به ابن عمر فقطعت يده ... وقد خالفتم رأي سعيد وهو الوالي وابن عمر وهو المفتي فأين العمل؟ إن كان العمل فيما عمل به الوالي فسعيد لم يكن يرى قطع الآبق وأنتم ترون قطعه وإن كان العمل في قول ابن عمر فقد قطعه وأنتم ترون أن ليس لنا أن نقطعه وما درينا ما معنى قولكم العمل ولا تدرون فيما خبرنا وما وجدنا لكم منه مخرجا إلا أن تكونوا سميتم أقاويلكم العمل والإجماع",
+          "quoteTranslation": "... that a slave of his stole while he was a runaway. Sa'id ibn al-'As refused to cut him, so Ibn 'Umar gave the order and his hand was cut off ... \"You have gone against the opinion of Sa'id, who was the governor, and of Ibn 'Umar, who was the mufti. So where is the practice? If the practice is what the governor did, Sa'id did not hold that a runaway is cut, and you hold that he is. If the practice lies in the word of Ibn 'Umar, he cut him, and you hold that we may not cut him. We do not know what you mean by 'the practice', and you do not know either, by what you have told us. We find no way out of it for you, unless you have named your own opinions 'practice' and 'consensus'.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**No ruling by preference.** The other target is *istihsan*, \"judging better\". The Hanafis use it when they leave the obvious analogy for a ruling they judge better. Al-Shafi'i has a chapter against it in *al-Umm*. A judge or mufti, a scholar who answers questions of law, may rule only from the Quran and Sunna, from what the scholars do not disagree on, or by analogy with one of these.\n\nThe Hanafis answered that he had misunderstood the word. The whole exchange is in the lesson **Istihsan and maslaha**.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-umm",
+          "volume": "7",
+          "page": "313",
+          "url": "https://shamela.ws/book/1655/2068",
+          "quote": "لا يجوز لمن استأهل أن يكون حاكما أو مفتيا أن يحكم ولا أن يفتي إلا من جهة خبر لازم وذلك الكتاب ثم السنة أو ما قاله أهل العلم لا يختلفون فيه أو قياس على بعض هذا لا يجوز له أن يحكم ولا يفتي بالاستحسان",
+          "quoteTranslation": "It is not permitted for one who is qualified to be a judge or mufti to judge or give a fatwa except from a binding report, that is the Book and then the Sunna, or what the people of knowledge say without disagreeing about it, or analogy with one of these. He may not judge or give a fatwa by istihsan."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Al-Shafi'i said: \"If the hadith is sound, it is my school.\" So whoever finds a sound hadith can call it the Shafi'i ruling.",
+      "markdown": "Al-Shafi'i did say something like it, and al-Nawawi reports it: leave my words if you find a sound hadith against them. But al-Nawawi goes on at once to say that this is not for just anyone. It is for a scholar who is able to derive rulings within the school, or nearly so. He must also think it likely that al-Shafi'i did not know the hadith, or did not know that it was sound. For that he has to read all of al-Shafi'i's books and those of his pupils. Few can do that, al-Nawawi says.\n\nHis reason: al-Shafi'i knew many hadiths and still did not act on their plain wording, because he had found a flaw, a later ruling, an exception or another reading.\n\nMust a Shafi'i then ignore the hadith? No. Al-Nawawi agrees with an earlier Shafi'i, Ibn al-Salah. If someone searches and finds no good answer to it, he may act on it, as long as another independent imam did so. Then he has an excuse for leaving his own school on this point.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "63",
+          "url": "https://shamela.ws/book/2186/62",
+          "quote": "إذا وجدتم في كتابي خلاف سنة رسول الله صلى الله عليه وسلم فقولوا بسنة رسول الله صلى الله عليه وسلم ودعوا قولي: وروي عنه إذا صح الحديث خلاف قولي فاعملوا بالحديث واتركوا قولي أو قال فهو مذهبي",
+          "quoteTranslation": "\"If you find in my book something against the Sunna of God's Messenger, God bless him and grant him peace, then say what the Sunna of God's Messenger says and leave what I said.\" It is also reported from him: \"If the hadith is sound against what I said, act on the hadith and leave what I said\", or he said: \"then it is my school.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "64",
+          "url": "https://shamela.ws/book/2186/63",
+          "quote": "وهذا الذي قاله الشافعي ليس معناه ان كل أحد رأى حديثا صحيحا قال هذا مذهب الشافعي وعمل بظاهره: وإنما هذا فيمن له رتبة الاجتهاد في المذهب على ما تقدم من صفته أو قريب منه: وشرطه أن يغلب على ظنه أن الشافعي رحمه الله لم يقف على هذا الحديث أو لم يعلم صحته: وهذا إنما يكون بعد مطالعة كتب الشافعي كلها ونحوها من كتب أصحابه الآخذين عنه وما أشبهها وهذا شرط صعب قل من ينصف به: وإنما اشترطوا ما ذكرنا لأن الشافعي رحمه الله ترك العمل بظاهر أحاديث كثيرة رآها وعلمها لكن قام الدليل عنده على طعن فيها أو نسخها أو تخصيصها أو تأويلها أو نحو ذلك",
+          "quoteTranslation": "What al-Shafi'i said does not mean that anyone who sees a sound hadith says \"this is the school of al-Shafi'i\" and acts on its plain wording. It is only for one who has the rank of ijtihad within the school, as described above, or comes near it. The condition is that he thinks it likely that al-Shafi'i did not come across this hadith or did not know it was sound. This is only after reading all the books of al-Shafi'i, and the like of them from the books of his followers who learned from him, and similar works. This is a hard condition, and few meet it. They set the condition we mentioned because al-Shafi'i did not act on the plain wording of many hadiths that he had seen and knew, as he had evidence that there was a fault in them, or that they were abrogated, restricted, to be understood differently, or the like."
+        },
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "64",
+          "url": "https://shamela.ws/book/2186/63",
+          "quote": "فمن وجد من الشافعية حديثا يخالف مذهبه نظران كملت آلات الاجتهاد فيه مطلقا: أو في ذلك الباب أو المسألة كان له الاستقلال بالعمل به وان لم يكن وشق عليه مخالفة الحديث بعد أن بحث فلم يجد لمخالفته عنه جوابا شافيا فله العمل به إن كان عمل به إمام مستقل غير الشافعي ويكون هذا عذرا له في ترك مذهب إمامه هنا وهذا الذي قاله حسن متعين",
+          "quoteTranslation": "[Ibn al-Salah:] \"If a Shafi'i finds a hadith that goes against his school, one looks: if the tools of ijtihad are complete in him, in general or in that chapter or question, he may act on it on his own. If they are not, and it weighs on him to go against the hadith after he has searched and found no satisfying answer for going against it, he may act on it if an independent imam other than al-Shafi'i acted on it. This is an excuse for him to leave the school of his imam here.\" What he said is good and must be followed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Someone tried it.** Al-Nawawi quotes an example from an earlier Shafi'i, Ibn al-Salah. Abu al-Walid had been a pupil of al-Shafi'i himself. He found a sound hadith that both the one who cups and the one who is cupped have broken their fast. (Cupping draws blood through the skin.) So he announced: this is what al-Shafi'i says.\n\nThe other Shafi'is rejected it. Al-Shafi'i had known this hadith and knew it was sound. He had left it on purpose, because he held that it had been abrogated, cancelled by a later ruling, and he had written down why.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "64",
+          "url": "https://shamela.ws/book/2186/63",
+          "quote": "كأبي الوليد موسى بن أبي الجارود ممن صحب الشافعي قال صح حديث أفطر الحاجم والمحجوم فأقول قال الشافعي افطر الحاجم والمحجوم فردوا ذلك على أبي الوليد لأن الشافعي تركه مع علمه بصحته لكونه منسوخا عنده وبين الشافعي نسخه واستدل عليه",
+          "quoteTranslation": "[Ibn al-Salah, quoted by al-Nawawi:] ... such as Abu al-Walid Musa ibn Abi al-Jarud, one of those who kept al-Shafi'i's company. He said: \"The hadith 'the one who cups and the one who is cupped have broken their fast' is sound. So I say: al-Shafi'i said the one who cups and the one who is cupped have broken their fast.\" They rejected this from Abu al-Walid, because al-Shafi'i had left it knowing that it was sound, since in his view it was abrogated. Al-Shafi'i explained its abrogation and gave the evidence for it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Old or new?** Back to the man who owed days of fasting. Al-Nawawi gives the rule in *al-Majmu'*, his long commentary. If al-Shafi'i has an old and a new view on a question, the new one counts, because he took the old one back. Some Shafi'is listed about twenty exceptions, and argued over many of them.\n\nFasting for the dead is one that al-Nawawi names himself. The scholars who checked it chose the old view, he says, because sound hadiths support it. What should a jurist do who cannot derive rulings himself? Follow the new view, al-Nawawi says, \"without exception\". But then he limits all this to old views that no sound hadith supports. If a clear and sound hadith backs the old view and nothing stands against it, the old view is the school of al-Shafi'i, under the conditions told above. And where the new books never contradict an old view, it still stands.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "66",
+          "url": "https://shamela.ws/book/2186/65",
+          "quote": "كل مسألة فيها قولان للشافعي رحمه الله قديم وجديد فالجديد هو الصحيح وعليه العمل لأن القديم مرجوع عنه واستثنى جماعة من أصحابنا نحو عشرين مسألة أو أكثر وقالوا يفتى فيها بالقديم وقد يختلفون في كثير منها",
+          "quoteTranslation": "Every question in which al-Shafi'i has two views, an old and a new: the new one is the correct one and is acted on, because the old one has been taken back. A group of our companions made an exception of about twenty questions or more and said that in these the fatwa follows the old view. They may disagree on many of them."
+        },
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "67",
+          "url": "https://shamela.ws/book/2186/66",
+          "quote": "من مات وعليه صوم القديم يصوم عنه وليه وهو الصحيح عند المحققين للأحاديث الصحيحة فيه",
+          "quoteTranslation": "... whoever dies owing a fast. The old view is that his guardian fasts for him, and that is the correct one according to those who have checked, because of the sound hadiths on it."
+        },
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "68",
+          "url": "https://shamela.ws/book/2186/67",
+          "quote": "فالحاصل أن من ليس أهلا للتخريج يتعين عليه العمل والإفتاء بالجديد من غير استثناء ... أما قديم لم يخالفه في الجديد أو لم يتعرض لتلك المسألة في الجديد فهو مذهب الشافعي واعتقاده ويعمل به ويفتى عليه فإنه قاله ولم يرجع عنه",
+          "quoteTranslation": "The upshot is that one who is not qualified to derive [rulings in the school] must act and give fatwas by the new view, without exception ... As for an old view that he did not contradict in the new, or a question he did not take up in the new, it is the school of al-Shafi'i and what he held. It is acted on and fatwas are given by it, for he said it and did not take it back."
+        },
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "68",
+          "url": "https://shamela.ws/book/2186/67",
+          "quote": "هذا كله في قديم لم يعضده حديث صحيح: أما قديم عضده نص حديث صحيح لا معارض له فهو مذهب الشافعي رحمه الله ومنسوب إليه إذا وجد الشرط الذي قدمناه فيما إذا صح الحديث على خلاف نصه",
+          "quoteTranslation": "All of this is about an old view that no sound hadith supports. As for an old view supported by the text of a sound hadith that nothing stands against, it is the school of al-Shafi'i and is ascribed to him, if the condition is met that we gave earlier for the case where the hadith is sound against what he said."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The books, in order.** Al-Nawawi names the two works that teachers and students of his day used most. They are *al-Muhadhdhab* by al-Shirazi (d. 476 AH) and *al-Wasit* by al-Ghazali (d. 505 AH).\n\nThen **al-Rafi'i** (d. 623 AH) wrote *al-Muharrar*. In it he promised to state what most scholars of the school held to be correct. Al-Nawawi admired it but found it too long to memorise. So he cut it to about half, corrected it in places, and called the result *Minhaj al-Talibin*.\n\nLater Shafi'is start from these two men, al-Rafi'i and al-Nawawi. How they choose between them, and what comes after them, is explained in **Law books: which one speaks for a school?**",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-majmu-nawawi",
+          "volume": "1",
+          "page": "3",
+          "url": "https://shamela.ws/book/2186/2",
+          "quote": "واشتهر منها لتدريس المدرسين وبحث المشتغلين المهذب والوسيط وهما كتابان عظيمان صنفهما إمامان جليلان: أبو إسحاق إبراهيم بن علي بن يوسف الشيرازي: وأبو حامد محمد بن محمد بن محمد الغزالي",
+          "quoteTranslation": "Of these [books] two became well known for teachers to teach and students to study: al-Muhadhdhab and al-Wasit. They are two great books by two eminent imams, Abu Ishaq Ibrahim ibn 'Ali ibn Yusuf al-Shirazi and Abu Hamid Muhammad ibn Muhammad ibn Muhammad al-Ghazali."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "7",
+          "url": "https://shamela.ws/book/12096/1",
+          "quote": "وأتقن مختصر المحرر للإمام أبي القاسم الرافعي رحمه الله تعالى ذي التحقيقات وهو كثير الفوائد عمدة في تحقيق المذهب معتمد للمفتي وغيره من أولى الرغبات وقد التزم مصنفه رحمه الله أن ينص على ما صححه معظم الأصحاب ووفى بما التزمه وهو من أهم أو أهم المطلوبات لكن في حجمه كبر يعجز عن حفظه أكثر أهل العصر إلا بعض أهل العنايات فرأيت اختصاره في نحو نصف حجمه ليسهل حفظه مع ما أضمه إليه إن شاء الله تعالى من النفائس المستجدات منها التنبيه على قيود في بعض المسائل هي من الأصل محذوفات ومنها مواضع يسيرة ذكرها في المحرر على خلاف المختار في المذهب",
+          "quoteTranslation": "The most exact short work is al-Muharrar by the imam Abu l-Qasim al-Rafi'i, a man of thorough research. It is rich in benefits, a support in establishing the school, relied on by the mufti and others who seek [knowledge]. Its author undertook to state what most of our companions held to be correct, and he kept his promise. This is one of the most important aims, or the most important. But its size is more than most people of this age can memorise, apart from some who take special care. So I decided to abridge it to about half its size, to make it easy to memorise, with the valuable new things that I add to it, God willing. Among them are notes on conditions in some questions that were left out of the original, and a few places where he stated in al-Muharrar the opposite of the preferred view in the school."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How to read the Minhaj.** Al-Nawawi gives each small word a fixed meaning, and the lessons in this app quote them often:\n\n- *al-azhar*, \"the more evident\", and *al-mashhur*, \"the well-known\": al-Shafi'i himself said more than one thing, and this one is chosen.\n- *al-asahh*, \"the more correct\", and *al-sahih*, \"the correct\": the difference is between his followers, the scholars of the school.\n- *al-jadid*, \"the new\": the old view is different. *Al-qadim*, \"the old\": the new one is different.\n\nSo one word tells you whether you are looking at a dispute of the founder with himself or of his followers with each other.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "8",
+          "url": "https://shamela.ws/book/12096/2",
+          "quote": "فحيث أقول في الأظهر أو المشهور فمن القولين أو الأقوال فإن قوى الخلاف قلت: الأظهر وإلا فالمشهور وحيث أقول الأصح أو الصحيح فمن الوجهين أو الأوجه فإن قوى الخلاف. قلت: الأصح، وإلا فالصحيح ... وحيث أقول الجديد فالقديم خلافه أو القديم أو في قول قديم فالجديد خلافه",
+          "quoteTranslation": "Where I say \"on the more evident\" or \"the well-known\", it is from the two views or several views [of al-Shafi'i]. If the disagreement is strong I say \"the more evident\", and if not, \"the well-known\". Where I say \"the more correct\" or \"the correct\", it is from the two opinions or several opinions [of his followers]. If the disagreement is strong I say \"the more correct\", and if not, \"the correct\" ... Where I say \"the new\", the old is different; or \"the old\", or \"in an old view\", the new is different."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Where it spread.** Ibn Khaldun says that the school had once been strong in Iraq, in Khurasan (eastern Iran and beyond) and in Central Asia. There it shared fatwas and teaching with the Hanafis, until the ruin of the East ended it. In his own day its heartland was Egypt.\n\nEven there it had been interrupted. Under the Fatimids, a Shi'i dynasty, Sunni law died out in Egypt, he writes. It came back when Saladin, the first of the Ayyubids, ended their rule. Among the Shafi'is who then became well known he names al-Nawawi, whose manual this app quotes, and places him among those raised in Syria.",
       "sources": [
         {
           "kind": "book",
@@ -38,8 +516,8 @@
           "volume": "1",
           "page": "567",
           "url": "https://shamela.ws/book/12320/565",
-          "quote": "وأما الشافعي فمقلدوه بمصر أكثر مما سواها",
-          "quoteTranslation": "As for al-Shafi'i, his followers are more numerous in Egypt than anywhere else."
+          "quote": "وأما الشافعي فمقلدوه بمصر أكثر مما سواها وقد كان انتشر مذهبه بالعراق وخراسان وما وراء النهر وقاسموا الحنفية في الفتوى والتدريس في جميع الأمصار ... ثم درس ذلك كله بدروس المشرق وأقطاره",
+          "quoteTranslation": "As for al-Shafi'i, his followers are more numerous in Egypt than anywhere else. His school had spread in Iraq, Khurasan and Transoxania, and they shared fatwas and teaching with the Hanafis in all the cities ... Then all of that disappeared with the ruin of the East and its regions."
         },
         {
           "kind": "book",
@@ -49,6 +527,118 @@
           "url": "https://shamela.ws/book/12320/565",
           "quote": "ورجع إليهم فقه الشافعي وأصحابه من أهل العراق والشام فعاد إلى أحسن ما كان ونفقت سوقه واشتهر منهم محيي الدين النووي من الحلبة التي ربيت في ظل الدولة الأيوبية بالشام",
           "quoteTranslation": "The fiqh of al-Shafi'i and his followers from Iraq and Syria returned to them [in Egypt], and it went back to the best it had ever been and was in demand. Among them Muhyi al-Din al-Nawawi became well known, one of the group raised under the Ayyubid state in Syria."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "567",
+          "url": "https://shamela.ws/book/12320/565",
+          "quote": "ثم انقرض فقه أهل السنة من مصر بظهور دولة الرافضة وتداول بها فقه أهل البيت وتلاشى من سواهم ... إلى أن ذهبت دولة العبيديين من الرافضة على يد صلاح الدين يوسف بن أيوب فذهب منها فقه أهل البيت وعاد فقه الجماعة إلى الظهور بينهم",
+          "quoteTranslation": "Then the law of the Sunnis died out in Egypt with the rise of the dynasty of the Rafida [the Shi'i Fatimids]. The law of the Prophet's family was in use there, and the others faded away ... until the dynasty of the 'Ubaydids, of the Rafida, came to an end at the hand of Salah al-Din Yusuf ibn Ayyub [Saladin]. The law of the Prophet's family went from it, and the law of the community appeared among them again."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Judges, gold and sultans.** The Shafi'i judge Taj al-Din al-Subki (d. 771 AH) tells how the school came to Damascus. Abu Zur'a, a judge there, is said to have brought it in. He gave a hundred gold dinars to anyone who memorised al-Muzani's short version. After him, al-Subki writes, almost only Shafi'is were judges in Egypt and Syria, for nearly four centuries. (Ibn Khaldun, above, tells it differently for Egypt under the Fatimids.)\n\nThen the Mamluk sultan Baybars wanted something from his Shafi'i chief judge, who refused. Soon three more chief judges sat beside him, one for each other school (see **Fatimids and Mamluks**).\n\nAl-Subki does not hide how his side felt. He passes on that these lands fall to ruin under anyone else, and adds that God seems to have given Malik's school the same secret in the Maghreb and Abu Hanifa's in Central Asia. He also passes on that al-Shafi'i appeared to Baybars in a dream and deposed him.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "3",
+          "page": "196",
+          "url": "https://shamela.ws/book/6739/870",
+          "quote": "وولى قضاء مصر سنة أربع وثمانين ومائتين ولم يل بعده قضاء مصر ولا قضاء الشام إلا شافعى المذهب غير ابن خديم قاضى الشام فإنه كان أوزاعى المذهب ثم لم يزل الأمر للشافعية مصرا وشاما إلى أن ضم الملك الظاهر بيبرس فى سنة أربع وستين وستمائة القضاة الثلاثة إلى الشافعية",
+          "quoteTranslation": "He became judge of Egypt in the year 284. After him no one held the judgeship of Egypt or of Syria who was not of the Shafi'i school, except Ibn Khudaym, the judge of Syria, who was of the school of al-Awza'i. Then the matter stayed with the Shafi'is in Egypt and Syria until al-Malik al-Zahir Baybars, in the year 664, added the three judges to the Shafi'is."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "3",
+          "page": "197",
+          "url": "https://shamela.ws/book/6739/871",
+          "quote": "يقال إنه الذى أدخل مذهب الشافعى إلى دمشق وإنه كان يهب لمن يحفظ مختصر المزنى مائة دينار",
+          "quoteTranslation": "It is said that he is the one who brought the school of al-Shafi'i into Damascus, and that he used to give a hundred dinars to whoever memorised the Mukhtasar of al-Muzani."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "8",
+          "page": "319",
+          "url": "https://shamela.ws/book/6739/2994",
+          "quote": "وفي أيامه جدد الملك الظاهر القضاة الثلاثة في القاهرة ثم في دمشق وكان سبب ذلك أنه سأل القاضي تاج الدين في أمر فامتنع من الدخول فيه فقيل له مر نائبك الحنفي وكان القاضي وهو الشافعي يستنيب من شاء من المذاهب الثلاثة فامتنع من ذلك أيضا فجرى ما جرى",
+          "quoteTranslation": "In his days al-Malik al-Zahir newly appointed the three judges in Cairo and then in Damascus. The reason was that he asked the judge Taj al-Din about a matter, and he refused to enter into it. He was told: \"Order your Hanafi deputy.\" For the judge, who was the Shafi'i, used to appoint whom he wished from the three schools as deputies. He refused that too, and then what happened happened."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "8",
+          "page": "320",
+          "url": "https://shamela.ws/book/6739/2995",
+          "quote": "وقال أهل التجربة إن هذه الأقاليم المصرية والشامية والحجازية متى كانت البلد فيها لغير الشافعية خربت ومتى قدم سلطانها غير أصحاب الشافعي زالت دولته سريعا وكأن هذا السر جعله الله في هذه البلاد كما جعل مثله لمالك في بلاد المغرب ولأبي حنيفة فيما وراء النهر ... وحكي أن الظاهر رأى الشافعي في النوم لما ضم إلى مذهبه بقية المذاهب وهو يقول تهين مذهبي البلاد لي أو لك أنا قد عزلتك وعزلت ذريتك إلى يوم الدين",
+          "quoteTranslation": "People of experience say that in these lands, Egypt, Syria and the Hijaz, whenever the town is in the hands of others than the Shafi'is it falls to ruin, and whenever its sultan puts others than the followers of al-Shafi'i first, his rule soon ends. It is as if God had placed this secret in these lands, as He placed the like of it for Malik in the lands of the Maghreb and for Abu Hanifa in Transoxania ... It is told that al-Zahir, when he added the other schools to his school, saw al-Shafi'i in a dream, saying: \"You humiliate my school! Do the lands belong to me or to you? I have deposed you and deposed your descendants until the Day of Judgement.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How to recognise a Shafi'i ruling.** Four rules from the *Minhaj*:\n\n- If a man's and a woman's bare skin touch, the wudu of both is broken, unless the two may never marry each other, like brother and sister (**Wudu: what breaks it**).\n- The Fatiha, the first sura, is said in every rak'a. Its opening line, \"In the name of God\", is part of it. A latecomer to the group prayer may miss the Fatiha in one rak'a (**How the prayer is performed, school by school**).\n- The hands are raised again before bowing.\n- In the dawn prayer a supplication called *qunut* is recommended, said while standing after the bow of the second rak'a.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "10",
+          "url": "https://shamela.ws/book/12096/5",
+          "quote": "الثالث: التقاء بشرتي الرجل والمرأة إلا محرما في الأظهر والملموس كلامس في الأظهر",
+          "quoteTranslation": "The third: the meeting of the skins of a man and a woman, except a close relative, on the more evident view. The one who is touched is like the one who touches, on the more evident view."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "26",
+          "url": "https://shamela.ws/book/12096/26",
+          "quote": "وتتعين الفاتحة كل ركعة لا ركعة مسبوق والبسملة منها",
+          "quoteTranslation": "The Fatiha is fixed for every rak'a, except the rak'a of a latecomer, and the basmala is part of it."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "27",
+          "url": "https://shamela.ws/book/12096/27",
+          "quote": "ويرفع يديه كإحرامه",
+          "quoteTranslation": "... and he raises his hands as for the opening."
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "27",
+          "url": "https://shamela.ws/book/12096/27",
+          "quote": "ويسن القنوت في اعتدال ثانية الصبح",
+          "quoteTranslation": "The qunut is recommended while standing upright in the second [rak'a] of the dawn prayer."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A reply to the founder.** Muhammad ibn 'Abd al-Hakam was the son of al-Shafi'i's Maliki host, and his pupil. When al-Shafi'i lay ill, he and al-Buwayti quarrelled over the teacher's seat. Told that al-Shafi'i had wanted al-Buwayti, he left the school in anger. Later he wrote a refutation. Al-Shafi'i had blamed Malik for leaving hadiths for the sake of practice. Now the pupil answered with cases where, as he saw it, al-Shafi'i had done so himself.\n\nThe title accuses al-Shafi'i of contradicting the Quran and the Sunna. The Shafi'i al-Subki calls it an ugly name.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-intiqa",
+          "page": "114",
+          "url": "https://shamela.ws/book/6733/106",
+          "quote": "ولمحمد بن عبد الله بن عبد الحكم رد على الشافعي فيما وقع له من خلاف للحديث المسند ينتصر بذلك لمالك رحمه الله في عيب الشافعي له فيما ترك من المسند للعمل عنده",
+          "quoteTranslation": "Muhammad ibn 'Abd Allah ibn 'Abd al-Hakam has a refutation of al-Shafi'i, on where he fell into going against connected hadith. With it he comes to the defence of Malik, against al-Shafi'i, who had found fault with him for the connected hadith that he left for the sake of the practice he went by."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "2",
+          "page": "68–69",
+          "url": "https://shamela.ws/book/6739/403",
+          "quote": "لما مرض الشافعي جاء ابن عبد الحكم ينازع البويطي في مجلس الشافعي فقال البويطي أنا أحق به منك ... ليس أحد أحق بمجلسي من البويطي وليس أحد من أصحابي أعلم منه فقال له ابن عبد الحكم كذبت فقال له الحميدي كذبت أنت وأبوك وأمك وغضب ابن عبد الحكم فترك مذهب الشافعي ... ثم انتهت حال ابن عبد الحكم إلى أن صنف كتابا سماه الرد على الشافعي فيما خالف فيه الكتاب والسنة وهو اسم قبيح",
+          "quoteTranslation": "When al-Shafi'i fell ill, Ibn 'Abd al-Hakam came to contend with al-Buwayti for al-Shafi'i's seat. Al-Buwayti said: \"I have more right to it than you.\" ... [Al-Humaydi reported from al-Shafi'i:] \"No one has more right to my seat than al-Buwayti, and none of my companions knows more than he does.\" Ibn 'Abd al-Hakam said to him: \"You lie.\" Al-Humaydi said to him: \"You lie, you and your father and your mother.\" Ibn 'Abd al-Hakam became angry and left the school of al-Shafi'i ... [Al-Subki:] In the end Ibn 'Abd al-Hakam came to write a book that he called \"The Refutation of al-Shafi'i, on where he contradicted the Book and the Sunna\", which is an ugly name."
         }
       ]
     },
@@ -59,22 +649,31 @@
     },
     {
       "type": "text",
-      "markdown": "**Books quoted in this app.** **Minhaj al-Talibin** by al-Nawawi (d. 676 AH), the standard manual of later Shafi'i law; **Tafsir al-Quran al-'Azim** by Ibn Kathir (d. 774 AH), a Shafi'i commentator."
+      "markdown": "**Books quoted in this app.** **Minhaj al-Talibin** by al-Nawawi (d. 676 AH), the standard manual of later Shafi'i law, and his long commentary **al-Majmu'**; **al-Risala** and **al-Umm** by al-Shafi'i himself; **Tafsir al-Quran al-'Azim** by Ibn Kathir (d. 774 AH), a Shafi'i commentator."
     },
     {
       "type": "note",
       "kind": "tip",
       "markdown": "To see this school next to the others on a concrete question, open **Wudu: what breaks it** in Fiqh."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Al-Shafi'i learned from the schools of Medina and Iraq and argued with both. He put an established hadith above any later practice. He left an old and a new set of answers, and his followers normally go by the new. The school as it is taught today reached its form through his pupils and, centuries later, through al-Rafi'i and al-Nawawi."
     }
   ],
   "terms": [
-    "madhab"
+    "madhab",
+    "qadim-jadid",
+    "istihsan",
+    "ijtihad",
+    "qiyas"
   ],
   "review": {
     "status": "sourced",
-    "updated": "2026-12-10",
+    "updated": "2026-12-24",
     "openIssues": [
-      "Add a quote from al-Shafi'i's own al-Risala on his method."
+      "The dates given for al-Shirazi (476), al-Ghazali (505) and al-Rafi'i (623) are the usual ones; no page is quoted for them here.",
+      "The Shamela text of al-Majmu' and of the printed Intiqa' has small misprints (for example the first letter of 'Allahumma' in al-Bayhaqi's report about Ashhab); the quotes keep the text as it stands there."
     ]
   }
 }

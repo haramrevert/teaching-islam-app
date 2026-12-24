@@ -1,7 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/practice/question_view.dart';
+import 'package:teaching_islam/features/skills/skill_store.dart';
 import 'package:teaching_islam/features/source_skills/source_skills.dart';
 import 'package:teaching_islam/features/source_skills/source_skills_screen.dart';
 
@@ -89,6 +93,45 @@ void main() {
     expect(app.review.recalls.keys.where((id) => id.startsWith('s:')), isEmpty);
   });
 
+  testWidgets('a source exercise does not raise the Arabic levels', (
+    tester,
+  ) async {
+    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
+    Future<void> play(String id) async {
+      final context = tester.element(find.byType(Scaffold).first);
+      unawaited(
+        Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder: (_) => PracticeScreen(
+              title: 'Test',
+              subtitle: '',
+              color: Colors.teal,
+              questions: [
+                Question(
+                  id: id,
+                  lessonId: 'arabic.alphabet.1',
+                  prompt: 'Who wrote it?',
+                  options: const ['One', 'Two'],
+                  answers: const {0},
+                  explain: '',
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await answer(tester, right: true);
+      await tapWhenSeen(tester, find.text('Done'));
+    }
+
+    await play('s:author:some-book');
+    expect(app.skills.levelOf(Skill.reading).right, 0);
+    // The same answer in a lesson's own question does count.
+    await play('q:arabic.alphabet.1:1');
+    expect(app.skills.levelOf(Skill.reading).right, 1);
+  });
+
   for (final mode in [ThemeMode.light, ThemeMode.dark]) {
     testWidgets('a round of each skill fits and is readable, ${mode.name}', (
       tester,
@@ -106,6 +149,7 @@ void main() {
             'fiqh.hajj.1',
             'fiqh.madhabs.1',
             'aqeedah.schools.1',
+            'hadith-sciences.grading.1',
           ]),
         reading: (r) => r
           ..textScale = 1.5

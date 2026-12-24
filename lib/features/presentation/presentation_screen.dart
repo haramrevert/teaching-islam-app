@@ -16,7 +16,7 @@ String muslimPresetNotice() {
       'Some Muslims avoid ${avoided.join(' and ')}, so the app leaves that out.',
     if (PresentationPrefs.celebrationsInUse)
       'Celebrations are quiet: nothing moves.',
-    'You can change this in Settings > Sounds and pictures.',
+    'You can change this in Settings > Stricter choices.',
   ].join(' ');
 }
 
@@ -29,7 +29,7 @@ class PresentationScreen extends StatelessWidget {
     final prefs = PresentationScope.maybeOf(context)!;
     final colors = AppColors.of(context);
     return Scaffold(
-      appBar: AppBar(title: const OneLine('Sounds and pictures')),
+      appBar: AppBar(title: const OneLine('Stricter choices')),
       body: ListenableBuilder(
         listenable: prefs,
         builder: (context, _) => ListView(
