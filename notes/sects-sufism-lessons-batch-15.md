@@ -7,7 +7,7 @@
   (master and disciple, the oath and the khirqa, the chain, dhikr; the Qadiri, Shadhili, Rifa'i and Naqshbandi
   orders from their own books); "Who supported and who criticised Sufism" (calling on the dead, saints' wonders,
   sama', Ibn 'Arabi and the mawlid, each side whole); and "Salafis, Deobandis, Barelvis, Ahmadis" (each movement
-  from its founders' texts, with the conditions each gives for takfir). 25 new glossary words.
+  from its founders' texts, with the conditions each gives for takfir). 22 new glossary words (shirk, tahkim and bida were already in the glossary).
 
 ## Initiative
 ### Lessons batch 15: sects and Sufism (2026-12-24, planning thread, owner's 48-hour hand-over)
@@ -23,3 +23,6 @@
     websites or an archive.org copy via WebFetch, short and exact; the open issues say so. The Barelvi side is
     given only through the Deobandi replies, and the lesson says this plainly.
   - Founders' dates of the Sufi orders come from al-Zirikli's al-A'lam, labelled as a modern reference.
+  - The Druze statement is cited as a page of the Mashyakhat al-'Aql's website (a Library record of its own), so
+    the source line names who wrote it rather than showing the bare web address, which was too long for a small
+    screen.
