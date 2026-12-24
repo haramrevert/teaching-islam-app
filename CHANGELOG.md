@@ -14,6 +14,10 @@ an APK on the GitHub Releases page.
   call to Islam and the jizya; who may not be killed and why the schools differ; night raids and human shields;
   fleeing; captives (killing, ransom, release and enslavement, including the Ja'fari ruling on men captured in
   battle); safe conduct; and truces. Six new glossary words: jihad, siyar, jizya, istirqaq, aman, hudna.
+  After the audit: the Ja'fari "not jihad" line is limited to defending one's own life or property (repelling an
+  attack on the Muslims stays jihad); cut rulings on shields, truces, captives and the jizya run on to each book's
+  conditions and reasons; "all five" claims match the manuals quoted; al-Thawri's view is quoted from al-Sarakhsi;
+  a quiz option is fixed; and the glossary gains fard kifaya.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
