@@ -1,0 +1,35 @@
+# Reading aloud in the tajweed trainer: Android asks for the microphone only after the tap,
+# a recording is made and played back, and rating it leads on.
+appId: org.teachingislam.teaching_islam
+name: Read aloud and record
+---
+- runFlow: ../common/start-as-newcomer.yaml
+# The test tool allows everything when it opens the app. Open it again as a phone would.
+- launchApp:
+    permissions:
+      all: unset
+- tapOn: 'Explore.*'
+- tapOn: '(?s)Tajweed trainer.*'
+- tapOn: '(?s)Doubled n and m.*'
+- scrollUntilVisible:
+    element: 'Read aloud'
+- tapOn: 'Read aloud'
+- scrollUntilVisible:
+    element: 'Record yourself'
+- tapOn: 'Record yourself'
+- tapOn: '(?i)(while using the app|only this time|allow)'
+- assertVisible: '(?s)Recording. Read aloud now.*'
+- takeScreenshot: recording
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn: 'Stop'
+- assertVisible: 'Record again'
+- tapOn: 'Listen'
+- extendedWaitUntil:
+    visible: 'Listen'
+    timeout: 15000
+- takeScreenshot: recorded
+- scrollUntilVisible:
+    element: 'Good'
+- tapOn: 'Good'
+- assertVisible: 'Passage 2 of 5'
