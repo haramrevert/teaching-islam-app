@@ -106,6 +106,7 @@ void main() {
             'fiqh.hajj.1',
             'fiqh.madhabs.1',
             'aqeedah.schools.1',
+            'hadith-sciences.grading.1',
           ]),
         reading: (r) => r
           ..textScale = 1.5

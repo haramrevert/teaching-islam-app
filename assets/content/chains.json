@@ -1,0 +1,265 @@
+{
+  "note": "Exercises in judging a chain. The narrators A, B and C are imagined; the rule that decides each one is quoted in the lesson. The right answer stands first here and is moved by the app. ref.find is checked by test/unit/source_skills_test.dart.",
+  "questions": [
+    {
+      "id": "gap",
+      "lesson": "hadith-sciences.grading.1",
+      "prompt": "Imagine a chain: A passes on a report from B, and B from C. All three are upright and fully accurate, but A never heard this report from B. Which condition of Ibn Hajar's definition of a sound report is missing?",
+      "options": [
+        "A connected chain",
+        "Upright narrators",
+        "Accurate narrators",
+        "No conflict with someone more reliable"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Hajar asks for a connected chain: each narrator heard the report from the one before him. The good name of the narrators does not fill the gap.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "with a connected chain"
+      }
+    },
+    {
+      "id": "lighter",
+      "lesson": "hadith-sciences.grading.1",
+      "prompt": "Imagine a chain that meets every condition of a sound report, except that the accuracy of one narrator is a little lighter. What is the report in itself, according to Ibn Hajar?",
+      "options": [
+        "Fair (hasan)",
+        "Sound (sahih)",
+        "Weak (da'if)",
+        "Fabricated (mawdu')"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Hajar loosens only this one condition for the fair report. All the others stay.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "If the accuracy is lighter"
+      }
+    },
+    {
+      "id": "outweighed",
+      "lesson": "hadith-sciences.grading.1",
+      "prompt": "Imagine a reliable narrator whose version goes against that of someone who outweighs him. What does Ibn Hajar call his report?",
+      "options": [
+        "Anomalous (shadhdh)",
+        "Fabricated (mawdu')",
+        "Fair in itself (hasan)",
+        "A report with a gap in its chain"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For Ibn Hajar this is what makes a report anomalous. It is one of the two faults that are hardest to see.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "goes against someone who outweighs him"
+      }
+    },
+    {
+      "id": "not-sound",
+      "lesson": "hadith-sciences.grading.1",
+      "prompt": "Someone reads that scholars call a hadith \"not sound\", and says: \"So it is proven that the Prophet never said it.\" What would Ibn al-Salah answer?",
+      "options": [
+        "No. Its chain does not meet the condition, but the words may still be true",
+        "Yes. A chain that is not sound proves a lie",
+        "Yes, unless the hadith is about virtues",
+        "No. A chain says nothing about a report"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn al-Salah says that the verdict is about the chain. It is not a certain ruling that the report is a lie.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "it may be true in reality"
+      }
+    },
+    {
+      "id": "passing-on",
+      "lesson": "hadith-sciences.grading.1",
+      "prompt": "You know that a report is fabricated, and you want to quote it. What does Ibn al-Salah require?",
+      "options": [
+        "That you say that it is fabricated",
+        "That you leave out the chain",
+        "That you use it for encouragement only",
+        "That you find a second chain for it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn al-Salah forbids passing on a report one knows to be fabricated, whatever it is about, unless one says so.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "except joined with a statement"
+      }
+    },
+    {
+      "id": "pious-careless",
+      "lesson": "hadith-sciences.rijal.1",
+      "prompt": "Imagine a narrator whom everyone calls pious. His versions often differ from those of accurate narrators. What follows, according to Ibn al-Salah?",
+      "options": [
+        "His accuracy is defective, and his hadith is not used as proof",
+        "His piety makes up for it",
+        "The others must be wrong",
+        "His hadith is fabricated"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn al-Salah asks for two things, uprightness and accuracy. Accuracy is tested by comparing versions.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "his accuracy is defective"
+      }
+    },
+    {
+      "id": "no-reason",
+      "lesson": "hadith-sciences.rijal.1",
+      "prompt": "Imagine a narrator whose uprightness is established. One critic calls him weak and gives no reason. What does this do to him, according to Ibn Hajar?",
+      "options": [
+        "It does not harm him, because it is not explained",
+        "It outweighs all praise",
+        "It makes him a liar",
+        "It counts only if the critic is his teacher"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For Ibn Hajar criticism comes before praise only if it is explained and comes from someone who knows its causes.",
+      "ref": {
+        "block": 25,
+        "source": 2,
+        "find": "If it is not explained, it does not harm"
+      }
+    },
+    {
+      "id": "weak-or-abandoned",
+      "lesson": "hadith-sciences.rijal.1",
+      "prompt": "Imagine two narrators. Critics call A \"weak in hadith\" and B \"abandoned\". Whose reports are still kept for comparison, on Ibn Abi Hatim's scale?",
+      "options": [
+        "Only those of A",
+        "Only those of B",
+        "Those of both",
+        "Those of neither"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "On this scale a weak narrator's hadith is not thrown away, but used for comparison. The hadith of an abandoned narrator falls away and is not written down.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "his hadith is not thrown away but used"
+      }
+    },
+    {
+      "id": "companion",
+      "lesson": "hadith-sciences.rijal.1",
+      "prompt": "Imagine a chain of three people: a Companion, the man who heard it from him, and that man's student. About whose uprightness does Ibn al-Salah say that nobody asks?",
+      "options": [
+        "The Companion's",
+        "The student's",
+        "Nobody's: all three are examined",
+        "That of all three"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn al-Salah says this of all the Companions. The other narrators in the chain are examined.",
+      "ref": {
+        "block": 26,
+        "source": 0,
+        "find": "the uprightness of none of them is asked about"
+      }
+    },
+    {
+      "id": "trusted-opponent",
+      "lesson": "hadith-sciences.criteria.1",
+      "prompt": "Imagine a chain that leads without a gap to Ja'far al-Sadiq. All its narrators are upright Twelvers, except for one Sunni whom Twelver scholars call reliable. Which Twelver grade is this?",
+      "options": [
+        "Muwaththaq",
+        "Sahih",
+        "Hasan",
+        "Da'if"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Twelver scheme this grade is for a report with a narrator who is declared reliable but is not a Twelver.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "declare the opponent reliable"
+      }
+    },
+    {
+      "id": "trusted-by-whom",
+      "lesson": "hadith-sciences.criteria.1",
+      "prompt": "Imagine a Twelver scholar who meets a Sunni narrator in a chain. Only Sunni critics call this man reliable. Is that enough for the grade muwaththaq, according to al-Shahid al-Thani?",
+      "options": [
+        "No. Twelver scholars themselves must call him reliable",
+        "Yes. Any critic's praise counts",
+        "Yes, if two Sunni critics agree",
+        "No. A Sunni narrator always makes a report da'if"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahid al-Thani says that what counts is that \"our own scholars\" declare the opponent reliable, not that others do.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "declare the opponent reliable"
+      }
+    },
+    {
+      "id": "weakest",
+      "lesson": "hadith-sciences.criteria.1",
+      "prompt": "Imagine a chain of five narrators. Four are excellent and one is weak. How is the chain ranked, according to al-Shahid al-Thani?",
+      "options": [
+        "By the weak one",
+        "By the four good ones",
+        "By the first narrator",
+        "By the average of all five"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He says that a route follows the lowest of its narrators.",
+      "ref": {
+        "block": 12,
+        "source": 0,
+        "find": "for it follows the lowest"
+      }
+    },
+    {
+      "id": "where-it-ends",
+      "lesson": "hadith-sciences.criteria.1",
+      "prompt": "A chain ends with Ja'far al-Sadiq, and the words are his own. In whose handbooks does such a chain already reach far enough for a hadith in the strict sense?",
+      "options": [
+        "In the Twelver ones",
+        "In the Sunni ones",
+        "In both",
+        "In neither"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For al-Shahid al-Thani the word ma'sum covers the Prophet and the imam. Ibn Hajar's strict sense asks for a chain that ends with the Prophet.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "include the Prophet and the imam"
+      }
+    }
+  ]
+}

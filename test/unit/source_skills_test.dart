@@ -1,3 +1,5 @@
+import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -11,11 +13,13 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final content = ContentRepository();
   final grids = GridBank();
+  final bank = QuestionBank(content);
   late final List<String> everyLesson;
 
   setUpAll(() async {
     await content.load();
     await grids.load();
+    await bank.load();
     everyLesson = [
       for (final s in content.sections)
         for (final m in s.modules)
@@ -27,6 +31,7 @@ void main() {
   SourceSkills after(Iterable<String> lessons, [int seed = 1]) => SourceSkills(
     content: content,
     grids: grids,
+    chains: bank.chains,
     finished: lessons,
     random: Random(seed),
   );
@@ -126,6 +131,25 @@ void main() {
         expect(right(q).startsWith('No'), gap >= 150, reason: q.id);
         expect(gap <= 30 || gap >= 150, isTrue, reason: q.id);
       }
+    }
+  });
+
+  test('chains: every answer rests on a quote that is still in the lesson', () {
+    final raw = jsonDecode(
+      File('assets/content/chains.json').readAsStringSync(),
+    ) as Map<String, dynamic>;
+    final written = (raw['questions'] as List).cast<Map<String, dynamic>>();
+    expect({for (final q in written) q['id']}.length, written.length);
+    for (final (i, q) in written.indexed) {
+      final loaded = bank.chains[i];
+      // The right answer is written first, and moved by the app.
+      expect(right(loaded), (q['options'] as List).first);
+      final quote = loaded.ref!.citationIn(content.lessonNow(loaded.lessonId))!;
+      expect(
+        quote['quoteTranslation'],
+        contains((q['ref'] as Map)['find']),
+        reason: loaded.id,
+      );
     }
   });
 
