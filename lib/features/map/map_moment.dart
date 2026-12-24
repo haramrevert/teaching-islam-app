@@ -80,7 +80,9 @@ class MapMoment {
       }
     }
     for (final e in plan.edges) {
-      if (opened.contains(e.to?.id)) run(e, _fillAt + 0.35, 0.8);
+      if (kind != MomentKind.ring && opened.contains(e.to?.id)) {
+        run(e, _fillAt + 0.35, 0.8);
+      }
     }
     final node = plan.nodes.where((n) => n.id == nodeId).firstOrNull;
     if (node == null) return;

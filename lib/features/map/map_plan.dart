@@ -37,10 +37,14 @@ class MapNode {
   bool get isFaded => state == TopicState.planned || state == TopicState.locked;
 }
 
-/// A line made of straight pieces. It leads from [from] (null: the subject itself) to [to]
-/// (null: it only carries the map on to the next chapter).
+/// A line made of straight pieces. It leads from [from] (null: the subject or the chapter
+/// itself) to [to] (null: it only carries the map on to the next chapter). A line between two
+/// topics always means that the second builds on the first, except when it is [plain].
 class MapEdge {
-  const MapEdge(this.points, {this.from, this.to});
+  const MapEdge(this.points, {this.from, this.to, this.plain = false});
+
+  /// Only holds a chapter's topics together, so it stays faint.
+  final bool plain;
 
   final List<Offset> points;
   final MapNode? from;
@@ -67,31 +71,115 @@ TopicState _testState(BranchTestState s) => switch (s) {
   BranchTestState.passed => TopicState.passed,
 };
 
-/// A chapter's topics in rows: a topic stands below the ones it builds on, at most three
-/// side by side, and the chapter test comes last.
-List<List<String>> chapterRows(BranchLook chapter) {
-  final byId = {for (final t in chapter.topics) t.id: t};
-  final rank = <String, int>{};
-  int rankOf(String id, Set<String> seen) {
-    if (rank[id] case final known?) return known;
-    if (!seen.add(id)) return 0;
-    var r = 0;
-    for (final p in byId[id]!.buildsOn) {
-      if (byId.containsKey(p)) r = math.max(r, 1 + rankOf(p, seen));
-    }
-    return rank[id] = r;
-  }
+/// A chapter's topics in rows of three places: left (-1), middle (0) and right (1). A topic
+/// stands below the ones it builds on, as straight below them as it can.
+List<Map<int, String>> chapterGrid(BranchLook chapter) {
+  final ids = [for (final t in chapter.topics) t.id];
+  final parents = {
+    for (final t in chapter.topics)
+      t.id: {
+        for (final p in t.buildsOn)
+          if (p != t.id && ids.contains(p)) p,
+      },
+  };
+  final place = <String, (int row, int column)>{};
+  final rows = <Map<int, String>>[];
+  final left = [...ids];
+  while (left.isNotEmpty) {
+    final ready = left.where((id) => parents[id]!.every(place.containsKey));
+    final row = ready.where((id) => parents[id]!.isNotEmpty).take(3).toList();
+    final free = ready.where((id) => parents[id]!.isEmpty).toList();
+    // Four are nicer as two and two than as three and one.
+    final room = row.isEmpty && free.length == 4 && left.length == 4
+        ? 2
+        : 3 - row.length;
+    row.addAll(free.take(room));
+    // Two lessons that build on each other are a mistake, but no reason to hang.
+    if (row.isEmpty) row.add(left.first);
+    left.removeWhere(row.contains);
+    row.sort((a, b) => ids.indexOf(a).compareTo(ids.indexOf(b)));
 
-  final rows = <int, List<String>>{};
-  for (final t in chapter.topics) {
-    (rows[rankOf(t.id, {})] ??= []).add(t.id);
+    double cost(List<int> columns) {
+      var sum = 0.0;
+      if (columns.length == 1 && columns.single != 0) sum += 0.3;
+      if (columns.length == 2 && columns.contains(0)) sum += 0.45;
+      final lines = <(String, String, int, int)>[];
+      for (final (i, id) in row.indexed) {
+        for (final p in parents[id]!) {
+          final from = place[p]?.$2;
+          if (from == null) continue;
+          sum += 0.4 * (from - columns[i]).abs();
+          lines.add((p, id, from, columns[i]));
+        }
+        for (var k = 0; k < i; k++) {
+          if (columns[k] > columns[i]) sum += 0.1;
+        }
+      }
+      // Lines of different topics must not run into each other.
+      for (final (i, a) in lines.indexed) {
+        for (final b in lines.skip(i + 1)) {
+          if (a.$1 == b.$1 || a.$2 == b.$2) continue;
+          if (math.max(math.min(a.$3, a.$4), math.min(b.$3, b.$4)) <=
+              math.min(math.max(a.$3, a.$4), math.max(b.$3, b.$4))) {
+            sum += 10;
+          }
+        }
+      }
+      return sum;
+    }
+
+    final best = [
+      for (final c in _columns)
+        if (c.length == row.length) c,
+    ].reduce((a, b) => cost(b) < cost(a) ? b : a);
+    for (final (i, id) in row.indexed) {
+      place[id] = (rows.length, best[i]);
+    }
+    rows.add({for (final (i, id) in row.indexed) best[i]: id});
   }
+  return rows;
+}
+
+const _columns = [
+  [0],
+  [-1],
+  [1],
+  [-1, 1],
+  [1, -1],
+  [-1, 0],
+  [0, -1],
+  [0, 1],
+  [1, 0],
+  [-1, 0, 1],
+  [-1, 1, 0],
+  [0, -1, 1],
+  [0, 1, -1],
+  [1, -1, 0],
+  [1, 0, -1],
+];
+
+/// The same way with its corners cut at 45 degrees.
+List<Offset> _cut(List<Offset> way) {
+  final p = [
+    for (final (i, a) in way.indexed)
+      if (i == 0 || (a - way[i - 1]).distance > 0.01) a,
+  ];
   return [
-    for (final r in rows.keys.toList()..sort())
-      // Four are nicer as two and two than as three and one.
-      for (final n in [rows[r]!.length == 4 ? 2 : 3])
-        for (var i = 0; i < rows[r]!.length; i += n)
-          rows[r]!.sublist(i, math.min(i + n, rows[r]!.length)),
+    for (final (i, a) in p.indexed)
+      if (i == 0 || i == p.length - 1)
+        a
+      else
+        for (final b in [p[i - 1], p[i + 1]])
+          a +
+              (b - a) /
+                  (b - a).distance *
+                  math.min(
+                    12,
+                    math.min(
+                      (p[i - 1] - a).distance / 2,
+                      (p[i + 1] - a).distance / 2,
+                    ),
+                  ),
   ];
 }
 
@@ -137,70 +225,129 @@ class SubjectPlan {
         )
         .fold(0, math.max);
 
-    /// Down, then at 45 degrees to the side, or the other way round.
-    List<Offset> bend(Offset a, Offset b) {
-      final side = (b.dx - a.dx).abs();
-      return side == 0
-          ? [a, b]
-          : a.dx == 0
-          ? [a, Offset(0, b.dy - side), b]
-          : [a, Offset(a.dx, b.dy - side), b];
-    }
+    // Where a topic's name ends. Its lines go on from there, so none crosses it.
+    Offset foot(MapNode n) => n.at + Offset(0, below([n]) + 5);
+
+    // Where the line in the middle may go on.
+    var trunk = hubRadius;
 
     void addChapter(int index, BranchLook b) {
       final box = chapterHeight(b.title);
-      final top = y;
-      y += clear + 12 + box / 2;
-      edges.add(MapEdge([Offset(0, top), Offset(0, y)]));
+      final from = trunk;
+      y += clear + 16 + box / 2;
+      edges.add(MapEdge([Offset(0, from), Offset(0, y)]));
       chapters.add(ChapterLabel(b.title, Offset(0, y)));
-      clear = box / 2 + 8;
+      final head = Offset(0, y + box / 2);
+      clear = box / 2;
+
       final byId = {for (final t in b.topics) t.id: t};
+      final grid = chapterGrid(b);
+      final rowOf = {
+        for (final (r, row) in grid.indexed)
+          for (final id in row.values) id: r,
+      };
+      Iterable<String> parentsOf(String id) =>
+          byId[id]!.buildsOn.where((p) => p != id && rowOf.containsKey(p));
+      // Without lines that pass a row, the names may be wide.
+      final roomy =
+          grid.every(
+            (r) => r.length == 1
+                ? r.containsKey(0)
+                : r.length == 2 && !r.containsKey(0),
+          ) &&
+          grid.indexed.every(
+            (r) => r.$2.values.every(
+              (id) => parentsOf(id).isEmpty
+                  ? r.$1 == 0
+                  : parentsOf(id).every((p) => rowOf[p] == r.$1 - 1),
+            ),
+          );
+      final side = roomy ? 94.0 : 124.0;
+      final placed = <String, MapNode>{};
+      final levels = <double>[]; // the free height above each row
       var last = <MapNode>[];
-      for (final row in chapterRows(b)) {
-        final xs = switch (row.length) {
-          1 => const [0.0],
-          2 => const [-92.0, 92.0],
-          _ => const [-122.0, 0.0, 122.0],
-        };
-        final w = switch (row.length) {
-          1 => 220.0,
-          2 => 168.0,
-          _ => 114.0,
-        };
-        final from = last.isEmpty
-            ? [Offset(0, y)]
-            : [for (final n in last) n.at];
-        // Room for the names above, and for lines at 45 degrees.
-        final slant =
-            last.length > 1 && row.length > 1 && last.length == row.length
-            ? 0.0
-            : math.max(xs.last, last.isEmpty ? 0 : last.last.at.dx);
-        y += math.max(clear + topicRadius + 14, slant + topicRadius);
+      for (final (r, row) in grid.indexed) {
+        final level = y + clear + (r == 0 ? 14 : 22);
+        levels.add(level);
+        y = level + 16 + topicRadius;
         final now = [
-          for (final (i, id) in row.indexed)
-            topic(index, byId[id]!, xs[i], y, w),
+          for (final MapEntry(key: column, value: id) in row.entries)
+            placed[id] = topic(
+              index,
+              byId[id]!,
+              column * side,
+              y,
+              roomy ? (column == 0 ? 220 : 168) : 110,
+            ),
         ];
         for (final n in now) {
-          if (last.isEmpty) {
-            edges.add(MapEdge(bend(from.single, n.at), to: n));
-          } else if (now.length > 1 && last.length > 1) {
-            final p = last.reduce(
-              (a, c) => (a.at.dx - n.at.dx).abs() <= (c.at.dx - n.at.dx).abs()
-                  ? a
-                  : c,
-            );
-            edges.add(MapEdge(bend(p.at, n.at), from: p, to: n));
-          } else {
-            for (final p in last) {
-              edges.add(MapEdge(bend(p.at, n.at), from: p, to: n));
+          final parents = parentsOf(n.id).where((p) => rowOf[p]! < r).toList();
+          final x = n.at.dx;
+          for (final p in parents) {
+            final a = placed[p]!,
+                first = levels.length > rowOf[p]! + 1
+                    ? levels[rowOf[p]! + 1]
+                    : level;
+            // A free column past the rows in between, or else the gap beside one.
+            var pass = x;
+            if (rowOf[p]! < r - 1) {
+              final free = [x, a.at.dx, 0.0, -side, side].where(
+                (c) => grid
+                    .sublist(rowOf[p]! + 1, r)
+                    .every((row) => !row.containsKey((c / side).round())),
+              );
+              pass = free.isNotEmpty
+                  ? free.first
+                  : (x != 0 ? x : a.at.dx) < 0
+                  ? -_lane
+                  : _lane;
             }
+            edges.add(
+              MapEdge(
+                _cut([
+                  foot(a),
+                  Offset(a.at.dx, first),
+                  Offset(pass, first),
+                  Offset(pass, level),
+                  Offset(x, level),
+                  n.at - const Offset(0, topicRadius),
+                ]),
+                from: a,
+                to: n,
+              ),
+            );
           }
+          if (parents.isNotEmpty) continue;
+          // It builds on nothing in this chapter, so it hangs from the chapter itself.
+          final rail = x > 0 ? _rail : -_rail;
+          edges.add(
+            MapEdge(
+              _cut(
+                r == 0
+                    ? [
+                        head,
+                        Offset(0, level),
+                        Offset(x, level),
+                        n.at - const Offset(0, topicRadius),
+                      ]
+                    : [
+                        head,
+                        Offset(0, levels.first),
+                        Offset(rail, levels.first),
+                        Offset(rail, y),
+                        Offset(x + (rail > x ? 1 : -1) * topicRadius, y),
+                      ],
+              ),
+              to: n,
+            ),
+          );
         }
-        clear = below(now);
+        clear = below(now) + 5;
         last = now;
       }
       if (b.test case final test?) {
-        y += math.max(clear + 32, last.last.at.dx + 22);
+        final level = y + clear + 14;
+        y = level + 14 + 18;
         final n = MapNode(
           id: testId(index),
           title: 'Chapter test',
@@ -213,18 +360,41 @@ class SubjectPlan {
         );
         nodes.add(n);
         for (final p in last) {
-          edges.add(MapEdge(bend(p.at, n.at), from: p, to: n));
+          edges.add(
+            MapEdge(
+              _cut([
+                foot(p),
+                Offset(p.at.dx, level),
+                Offset(0, level),
+                n.at - const Offset(0, 18),
+              ]),
+              from: p,
+              to: n,
+            ),
+          );
         }
-        clear = below([n]);
+        clear = below([n]) + 5;
         last = [n];
       }
-      // Rows of two or three come together again before the map goes on.
-      if (last.length > 1 && index < branches.length - 1) {
-        final join = y + math.max(clear + 10, last.last.at.dx);
+      trunk = y + clear;
+      // A row that ends beside the middle comes back to it before the map goes on.
+      if (last.any((n) => n.at.dx != 0) && index < branches.length - 1) {
+        final join = y + clear + 16;
         for (final p in last) {
-          edges.add(MapEdge(bend(p.at, Offset(0, join)), from: p));
+          edges.add(
+            MapEdge(
+              _cut([
+                foot(p),
+                Offset(p.at.dx, join),
+                Offset(0, join),
+                Offset(0, join + 10),
+              ]),
+              from: p,
+            ),
+          );
         }
-        y = join;
+        y = join + 10;
+        trunk = y;
         clear = 0;
       }
     }
@@ -235,7 +405,7 @@ class SubjectPlan {
         final pair = singles.sublist(i, math.min(i + 2, singles.length));
         const x = 96.0;
         final fork = y + clear + (y == 0 ? 6 : 14);
-        edges.add(MapEdge([Offset(0, y), Offset(0, fork)]));
+        edges.add(MapEdge([Offset(0, trunk), Offset(0, fork)]));
         y = fork + x;
         final now = [
           for (final (k, (index, b)) in pair.indexed)
@@ -247,6 +417,7 @@ class SubjectPlan {
         clear = math.max(0, below(now) - 30);
         final more = now.last.chapter < branches.length - 1;
         if (more) edges.add(MapEdge([Offset(0, fork), Offset(0, y)]));
+        trunk = y;
       }
     }
 
@@ -269,6 +440,10 @@ class SubjectPlan {
   static const topicRadius = 27.0;
   static const labelGap = 9.0;
   static const top = -hubRadius - 20;
+
+  // The gaps between the names, for lines that pass a row.
+  static const _rail = 59.0;
+  static const _lane = 65.0;
 
   final List<MapNode> nodes;
   final List<MapEdge> edges;
@@ -293,10 +468,14 @@ class MapSubject {
     required this.branches,
     required this.progress,
     this.term,
+    this.about = '',
   });
 
   final String id;
   final String title;
+
+  /// What the subject is, in a sentence.
+  final String about;
 
   /// The subject's Arabic name and its transliteration.
   final SubjectTerm? term;
@@ -367,47 +546,66 @@ class MainPlan {
         );
         final byId = {for (final t in b.topics) t.id: t};
         final rows = [
-          for (final r in chapterRows(b)) [for (final id in r) byId[id]],
-          if (b.test != null) [null],
+          for (final r in chapterGrid(b))
+            [for (final e in r.entries) (e.key, byId[e.value])],
+          if (b.test != null) [(0, null)],
         ];
         final step = math.min(
           52.0,
           (ring - 46 - 78) / math.max(1, rows.length - 1),
         );
-        var last = <(MapNode, double, double)>[];
-        for (final (k, r) in rows.indexed) {
+        final placed = <String, (MapNode, int, int)>{};
+        for (final (k, row) in rows.indexed) {
           final u = 78 + k * step;
-          final now = [
-            for (final (j, t) in r.indexed)
-              () {
-                final v = (j - (r.length - 1) / 2) * 46;
-                return (node(i, t, b.test, place(u, v)), u, v);
-              }(),
-          ];
-          for (final (n, u2, v2) in now) {
+          for (final (column, t) in row) {
+            final n = node(i, t, b.test, place(u, column * 46));
             out.add(n);
-            if (last.isEmpty) {
-              lines.add(
-                MapEdge([
-                  Offset.zero,
-                  place(math.max(24, u2 - v2.abs()), 0),
-                  n.at,
-                ], to: n),
-              );
-            }
-            for (final (p, u1, v1) in last) {
-              if (now.length > 1 && last.length > 1 && v1 != v2) continue;
-              final half = math.max(0, (u2 - u1 - (v2 - v1).abs()) / 2);
+            // The test comes after the last row; a topic after what it builds on.
+            final before = [
+              if (t == null)
+                ...placed.values.where((p) => p.$2 == k - 1)
+              else
+                for (final p in t.buildsOn) ?placed[p],
+            ];
+            for (final (p, k1, c1) in before) {
+              // Through the gap beside a topic that stands in between.
+              final u1 = 78 + k1 * step;
+              final gap = column != 0
+                  ? column * 23.0
+                  : c1 < 0
+                  ? -23.0
+                  : 23.0;
               lines.add(
                 MapEdge(
-                  [p.at, place(u1 + half, v1), place(u2 - half, v2), n.at],
+                  [
+                    p.at,
+                    if (k1 < k - 1) ...[
+                      place(u1 + step / 2, gap),
+                      place(u - step / 2, gap),
+                    ],
+                    n.at,
+                  ],
                   from: p,
                   to: n,
                 ),
               );
             }
+            if (before.isEmpty) {
+              final gap = column > 0 ? 23.0 : -23.0;
+              lines.add(
+                MapEdge(
+                  [
+                    Offset.zero,
+                    if (k > 0) ...[place(52, gap), place(u - 23, gap)],
+                    n.at,
+                  ],
+                  to: n,
+                  plain: k > 0,
+                ),
+              );
+            }
+            if (t != null) placed[t.id] = (n, k, column);
           }
-          last = now;
         }
       }
     }
@@ -455,6 +653,10 @@ class MainPlan {
         for (final (i, lane) in mine.indexed) {
           final v = (i - (mine.length - 1) / 2) * 50;
           MapNode? before;
+          final buildsOn = {
+            for (final b in s.branches)
+              for (final t in b.topics) t.id: t.buildsOn,
+          };
           for (final (j, make) in lane.indexed) {
             final u = 452.0 + j * 38;
             final n = make(place(u, v));
@@ -471,6 +673,13 @@ class MainPlan {
                       ],
                 from: before,
                 to: n,
+                // A chapter's topics stand in one line. Only where one builds on the other
+                // is it a line of the map.
+                plain:
+                    before != null &&
+                    !(n.isTest
+                        ? before.chapter == n.chapter
+                        : buildsOn[n.id]!.contains(before.id)),
               ),
             );
             before = n;

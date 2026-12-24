@@ -6,6 +6,7 @@ import '../../data/content_repository.dart';
 import '../../main.dart';
 import '../../models/content.dart';
 import '../../screens/lesson_screen.dart';
+import '../../state/roadmap_logic.dart';
 import '../../state/track.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
@@ -91,9 +92,21 @@ class TreeProgress {
       ),
   ];
 
-  /// The first topic that can be worked on now.
-  TreeTopic? get next =>
-      tree.written.where((t) => stateOf(t) == TopicState.open).firstOrNull;
+  /// The topic to work on now: the one that comes first on the learner's own path, so that
+  /// their school comes first here too, or else the first that is open.
+  late final TreeTopic? next = () {
+    final open = [
+      for (final t in tree.written)
+        if (stateOf(t) == TopicState.open) t,
+    ];
+    for (final stage in buildRoadmap(_content.roadmap, _track)) {
+      for (final step in stage.steps) {
+        final t = open.where((t) => t.id == step.lessonId).firstOrNull;
+        if (t != null) return t;
+      }
+    }
+    return open.firstOrNull;
+  }();
 
   int leftIn(TreeBranch b) => b.written.where((t) => !met(t.id)).length;
 
@@ -244,6 +257,7 @@ class _SubjectsMap extends StatelessWidget {
             title: shortName(context, p.tree),
             short: shortName(context, p.tree),
             term: _term(context, p.tree),
+            about: _section(context, p.tree)?.description ?? '',
             color: p.tree.color,
             branches: p.branches,
             progress: p.total == 0 ? 0 : p.passed / p.total,

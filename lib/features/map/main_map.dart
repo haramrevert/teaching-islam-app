@@ -34,14 +34,18 @@ class MainMap extends StatefulWidget {
 class _MainMapState extends State<MainMap> {
   String? _chosen;
 
+  /// The dot that was tapped, once the map is large enough to tell one from another.
+  String? _dot;
+
   void _tap(MainPlan plan, Offset at, double zoom) {
-    String? best;
+    String? best, dot;
     var nearest = 28 / zoom;
-    void near(String id, Offset p, double r) {
+    void near(String id, Offset p, double r, [String? title]) {
       final d = (p - at).distance - r;
       if (d < nearest) {
         nearest = d;
         best = id;
+        dot = zoom < 0.55 ? null : title;
       }
     }
 
@@ -51,10 +55,13 @@ class _MainMapState extends State<MainMap> {
     if (plan.core case final core?) near(core.id, Offset.zero, 24);
     for (final MapEntry(:key, :value) in plan.nodes.entries) {
       for (final n in value) {
-        near(key, n.at, n.radius);
+        near(key, n.at, n.radius, n.title);
       }
     }
-    setState(() => _chosen = best);
+    setState(() {
+      _chosen = best;
+      _dot = dot;
+    });
   }
 
   @override
@@ -69,7 +76,13 @@ class _MainMapState extends State<MainMap> {
         MapView(
           bounds: plan.bounds,
           maxZoom: 1.05,
-          start: (view) => (Offset.zero, 0.01),
+          // All of it, or nearer when large names would not fit.
+          start: (view) => (
+            Offset.zero,
+            view.shortestSide /
+                plan.bounds.width *
+                math.max(1, MediaQuery.textScalerOf(context).scale(1)),
+          ),
           onTap: (at, zoom) => _tap(plan, at, zoom),
           bottomLeft: chosen != null
               ? null
@@ -88,7 +101,10 @@ class _MainMapState extends State<MainMap> {
                 next: widget.next,
                 base: DefaultTextStyle.of(context).style,
                 scaler: MediaQuery.textScalerOf(context),
-                onChoose: (id) => setState(() => _chosen = id),
+                onChoose: (id) => setState(() {
+                  _chosen = id;
+                  _dot = null;
+                }),
               ),
               size: Size.infinite,
             ),
@@ -102,6 +118,7 @@ class _MainMapState extends State<MainMap> {
             child: _SubjectCard(
               subject: chosen,
               plan: plan,
+              dot: _dot,
               onOpen: () => widget.onOpen(chosen.id),
               onClose: () => setState(() => _chosen = null),
             ),
@@ -115,12 +132,16 @@ class _SubjectCard extends StatelessWidget {
   const _SubjectCard({
     required this.subject,
     required this.plan,
+    required this.dot,
     required this.onOpen,
     required this.onClose,
   });
 
   final MapSubject subject;
   final MainPlan plan;
+
+  /// The topic whose dot was tapped.
+  final String? dot;
   final VoidCallback onOpen;
   final VoidCallback onClose;
 
@@ -129,13 +150,28 @@ class _SubjectCard extends StatelessWidget {
     final c = AppColors.of(context);
     final look = AppLook.of(context);
     final byId = {for (final s in plan.subjects) s.id: s.title};
-    final from = [
+    final from = {
       for (final l in plan.links)
-        if (l.to == subject.id) ?byId[l.from],
-    ];
-    final to = [
+        if (l.to == subject.id) l.from,
+    };
+    final to = {
       for (final l in plan.links)
-        if (l.from == subject.id) ?byId[l.to],
+        if (l.from == subject.id) l.to,
+    };
+    final lines = [
+      if (dot case final dot?) 'Topic: $dot',
+      if (subject.about.isNotEmpty) subject.about,
+      if (subject.id == MainPlan.coreId)
+        'The other subjects build on it.'
+      else
+        for (final (words, ids) in [
+          ('Builds on', from.difference(to)),
+          ('Leads to', to.difference(from)),
+          // Some topics of each build on topics of the other.
+          ('Goes hand in hand with', from.intersection(to)),
+        ])
+          if (ids.isNotEmpty)
+            '$words: ${[for (final id in ids) ?byId[id]].join(', ')}',
     ];
     return Material(
       color: c.card,
@@ -176,18 +212,14 @@ class _SubjectCard extends StatelessWidget {
                 padding: const EdgeInsets.only(bottom: 8),
                 child: SubjectTermText(term, align: TextAlign.start),
               ),
-            for (final (words, names) in [
-              ('Builds on', from),
-              ('Leads to', to),
-            ])
-              if (names.isNotEmpty)
-                Padding(
-                  padding: const EdgeInsets.only(right: 10, bottom: 4),
-                  child: Text(
-                    '$words: ${names.join(', ')}',
-                    style: TextStyle(fontSize: 14, height: 1.4, color: c.muted),
-                  ),
+            for (final line in lines)
+              Padding(
+                padding: const EdgeInsets.only(right: 10, bottom: 4),
+                child: Text(
+                  line,
+                  style: TextStyle(fontSize: 14, height: 1.4, color: c.muted),
                 ),
+              ),
             const SizedBox(height: 6),
             FilledButton(onPressed: onOpen, child: const Text('Open its map')),
           ],
@@ -262,8 +294,8 @@ class _MainPainter extends CustomPainter {
     final quiet = Color.lerp(style.colors.muted, style.colors.ink, 0.3)!;
     for (final s in plan.subjects) {
       for (final e in plan.edges[s.id]!) {
-        final done = e.isDone;
-        final lit = e.to == null ? s.progress > 0 : e.isLit;
+        final done = e.isDone && !e.plain;
+        final lit = !e.plain && (e.to == null ? s.progress > 0 : e.isLit);
         pen.line(
           ps(e.points),
           done
@@ -301,7 +333,15 @@ class _MainPainter extends CustomPainter {
 
   /// The subjects' names, each at the first place where it covers no other name.
   void _names(Canvas canvas, Size size, double z) {
-    final taken = <Rect>[];
+    // The zoom buttons cover the corner.
+    final taken = <Rect>[
+      Rect.fromLTRB(
+        size.width - 62,
+        size.height - 158,
+        size.width,
+        size.height,
+      ),
+    ];
     void name(MapSubject s, List<Offset> places) {
       final color = Color.lerp(style.subject(s.color), style.colors.ink, 0.4)!;
       final text = TextPainter(
@@ -342,7 +382,8 @@ class _MainPainter extends CustomPainter {
         }
         if (covered == 0) break;
       }
-      if (best != null) {
+      // Rather no name than two on top of each other: a tap or zooming in still tells.
+      if (best != null && least < best.width * best.height * 0.08) {
         taken.add(best);
         text.paint(canvas, best.topLeft + const Offset(3, 0));
       }
