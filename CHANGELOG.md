@@ -25,6 +25,8 @@ an APK on the GitHub Releases page.
   al-Nawawi's own Rawda says about forgetting the Quran.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
+- Three page links now open the right Shamela page: al-Hidaya on music (p. 365), Lum'at al-I'tiqad on the
+  attributes (pp. 5-6), and al-Milal on the Shia branches (pp. 146-147).
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
 - New lesson "The Islamic calendar" (Foundations, on My path in "Starting out"): the lunar months and the four
