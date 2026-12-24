@@ -102,6 +102,15 @@ Newest first. The owner can reverse any of these.
   `.MainActivity`, so the app does not vanish from home screens with this update. Entries may never be removed.
 - Known limit: some home screens drop the shortcut when the icon changes; the screen says so beforehand.
 
+### Lessons on tajweed
+- Owner asked for a tajweed trainer. These six lessons give the rules behind it, in a new module of Quranic sciences.
+- Judgment calls: whether tajweed is a duty is shown as six attributed views (Ibn al-Jazari, two groups reported by
+  al-Shirazi, the editor of the poem, Ibn Taymiyya, al-Yazdi), none called right. Lengths are given as the range in al-Dabba's notes, plus
+  al-Marsafi's figure for Hafs. Hafs is compared with Warsh only, from al-Dani. Example words in Warsh's reading were
+  spelled from al-Dani's rules, which the lesson says. The halves of a poem's line are parted by a stroke, because
+  three dots would look like something left out.
+- The lessons are not on My path yet: the path thread decides where they fit. They are open in Explore.
+
 ### Textbook research and an earlier "first look" stage on My path
 - Owner asked for research into Islamic textbooks (school and university) and an idea for the learning path based on it,
   and then handed over control for 48 hours. Report: `docs/textbooks-report.md`.

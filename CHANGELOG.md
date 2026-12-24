@@ -42,6 +42,12 @@ an APK on the GitHub Releases page.
   vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
   schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
   four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
+- Six new lessons on reciting aloud (Quranic sciences, new module "Reciting aloud (tajweed)"): what tajweed is and
+  whether it is a duty (Ibn al-Jazari, the views al-Shirazi reports, a modern editor, Ibn Taymiyya, al-Yazdi); the rules for n; the
+  rules for m, doubled letters and letters that merge; bouncing, heavy and thin letters; long vowels and their
+  lengths; and Hafs and Warsh compared. Quotes from Tuhfat al-Atfal with al-Dabba's notes, al-Muqaddima
+  al-Jazariyya, al-Nashr, al-Dani's al-Taysir and Hidayat al-Qari, each rule shown in a real verse, with 69 check
+  questions.
 - New lesson "Marriage and divorce" (Law): the guardian, witnesses, a father marrying off a daughter
   without her consent (including minors), temporary marriage and the triple divorce, in five schools, with
   two "You may have heard..." boxes and 14 check questions.
