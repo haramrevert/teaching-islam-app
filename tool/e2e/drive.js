@@ -34,7 +34,8 @@
 //   read          print every text on the screen
 //
 // Known limit: after "Check yourself" shows a quote, texts below it are reported too low,
-// so "find Next question" can fail while the button is visible. Use shot, then click.
+// so "find Next question" can fail while the button is visible. Use shot, then click. Only the
+// browser version does this: the app itself reports the right places to screen readers.
 //
 // Prints one line per step and exits with 1 at the first failure (after a screenshot).
 // Needs Playwright with Chromium, which Claude's cloud container has.
