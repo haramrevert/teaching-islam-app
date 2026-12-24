@@ -101,6 +101,12 @@ Newest first. The owner can reverse any of these.
   can't speak right now", are always offered. Written for Android directly, without adding a package.
 - New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
 
+### Quran lessons, with the prophets' stories as a new one
+- "The prophets' stories in the Quran" is new (asked for in the forum and textbook reports). It sits right after
+  the themes lesson on My path.
+- Judgment calls: al-Tabari (Isaac) and Ibn Kathir (Ishmael) are both quoted on the son of the sacrifice; English
+  translations under copyright are quoted only by a phrase. The owner's upload "Hadiths.zip" holds English Quran
+  translations scraped from quran.com, most of them under copyright, so nothing from it was used.
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.
