@@ -86,6 +86,7 @@ class _LearnScreenState extends State<LearnScreen> {
     final range = first == last ? 'verse $first' : 'verses $first to $last';
     return Scaffold(
       appBar: sessionBar(
+        context,
         title: 'New portion',
         subtitle: '${suraNames[sura]}, $range',
         value: _at / _steps.length,

@@ -122,6 +122,17 @@ void main() {
         for (final text in [...paleTexts(tester), ...brokenTexts(tester)]) {
           problems.add('$name: $text');
         }
+        // A page left in the soft dark would glow on an OLED screen.
+        if (black) {
+          for (final page in tester.elementList(find.byType(Scaffold))) {
+            final colour =
+                (page.widget as Scaffold).backgroundColor ??
+                Theme.of(page).scaffoldBackgroundColor;
+            if (colour != const Color(0xFF000000)) {
+              problems.add('$name: the page is not black in true black mode');
+            }
+          }
+        }
         for (final arabic in tester.widgetList<ArabicText>(
           find.byType(ArabicText),
         )) {
