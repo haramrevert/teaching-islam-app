@@ -5,6 +5,7 @@ import '../../screens/lesson_screen.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
 import '../quran/quran_data.dart' show suraNames;
+import '../voice/voice.dart';
 import 'learn_screen.dart';
 import 'memorize_plan.dart';
 import 'memorize_store.dart';
@@ -522,6 +523,20 @@ class MemorizeSettings extends StatelessWidget {
             value: store.showEnglish,
             onChanged: (v) => store.choose(showEnglish: v),
           ),
+          if (Voice.supported) ...[
+            const SizedBox(height: 12),
+            const Text('Reciting from memory', style: heading),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('Offer to record me'),
+              subtitle: const Text(
+                'Listen to yourself while you compare. Recordings stay on this phone and '
+                'are deleted when you go on.',
+              ),
+              value: store.offerRecording,
+              onChanged: (v) => store.choose(offerRecording: v),
+            ),
+          ],
         ],
       ),
     );

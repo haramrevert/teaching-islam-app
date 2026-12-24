@@ -22,6 +22,7 @@ class LearnScreen extends StatefulWidget {
 
 class _LearnScreenState extends State<LearnScreen> {
   static const _readings = 3;
+  static const _recorder = ValueKey('recorder');
 
   late final List<LearnStep> _plan = stepsFor(widget.portion);
   late final List<LearnStep> _steps = [..._plan];
@@ -116,10 +117,15 @@ class _LearnScreenState extends State<LearnScreen> {
               xp: _xp,
               oldLevel: _oldLevel,
             )
-          : ListView(
+          : SingleChildScrollView(
+              // Not a lazy list: it would drop the recording of a long passage when the
+              // recorder scrolls out of view.
               key: ValueKey(_at),
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
-              children: _step(context, _steps[_at]),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: _step(context, _steps[_at]),
+              ),
             ),
     );
   }
@@ -147,6 +153,8 @@ class _LearnScreenState extends State<LearnScreen> {
           firstWord: _firstWord,
         ),
         const SizedBox(height: 14),
+        const RecitalRecorder(key: _recorder, hidden: true),
+        const SizedBox(height: 14),
         BigButton(
           step.passages.length > 1 ? 'Show the verses' : 'Show the verse',
           onPressed: _reveal,
@@ -160,6 +168,10 @@ class _LearnScreenState extends State<LearnScreen> {
           ),
         ],
       ] else ...[
+        if (step.fromMemory) ...[
+          const RecitalRecorder(key: _recorder, hidden: false),
+          const SizedBox(height: 10),
+        ],
         for (final p in step.passages) ...[
           VerseCard(
             child: PassageView(

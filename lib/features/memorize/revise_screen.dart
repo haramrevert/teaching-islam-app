@@ -34,6 +34,8 @@ class _ReviseScreenState extends State<ReviseScreen> {
     widget.refs,
     widget.mushaf,
   );
+  static const _recorder = ValueKey('recorder');
+
   int _at = 0;
   bool _revealed = false;
   bool _firstWord = false;
@@ -106,10 +108,15 @@ class _ReviseScreenState extends State<ReviseScreen> {
               xp: _xp,
               oldLevel: _oldLevel,
             )
-          : ListView(
+          : SingleChildScrollView(
+              // Not a lazy list: it would drop the recording of a long passage when the
+              // recorder scrolls out of view.
               key: ValueKey(_at),
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
-              children: _passage(context, _stretches[_at]),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: _passage(context, _stretches[_at]),
+              ),
             ),
     );
   }
@@ -141,6 +148,8 @@ class _ReviseScreenState extends State<ReviseScreen> {
       if (!_revealed) ...[
         RecitalCue(verse: first, mushaf: widget.mushaf, firstWord: _firstWord),
         const SizedBox(height: 14),
+        const RecitalRecorder(key: _recorder, hidden: true),
+        const SizedBox(height: 14),
         BigButton(
           many ? 'Show the verses' : 'Show the verse',
           onPressed: () => setState(() => _revealed = true),
@@ -154,6 +163,8 @@ class _ReviseScreenState extends State<ReviseScreen> {
           ),
         ],
       ] else ...[
+        const RecitalRecorder(key: _recorder, hidden: false),
+        const SizedBox(height: 10),
         for (final v in stretch) ...[
           VerseCard(
             child: Column(

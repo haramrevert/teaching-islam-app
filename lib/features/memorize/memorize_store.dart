@@ -71,6 +71,9 @@ class MemorizeStore extends ChangeNotifier {
   bool showTransliteration = true;
   bool showEnglish = true;
 
+  /// Whether a recital from memory can be recorded and played back.
+  bool offerRecording = true;
+
   /// The portion being learned and how many of its steps are done, with the day.
   ({String portion, int step, int day})? _unfinished;
 
@@ -123,6 +126,7 @@ class MemorizeStore extends ChangeNotifier {
     shortFirst = true;
     showTransliteration = true;
     showEnglish = true;
+    offerRecording = true;
     _lastNewDay = null;
     _unfinished = null;
   }
@@ -133,6 +137,7 @@ class MemorizeStore extends ChangeNotifier {
     shortFirst = json['shortFirst'] as bool? ?? true;
     showTransliteration = json['transliteration'] as bool? ?? true;
     showEnglish = json['english'] as bool? ?? true;
+    offerRecording = json['recording'] as bool? ?? true;
     _lastNewDay = json['lastNewDay'] as int?;
     for (final e in (json['verses'] as Map<String, dynamic>).entries) {
       final m = Map<String, dynamic>.from(e.value as Map);
@@ -160,6 +165,7 @@ class MemorizeStore extends ChangeNotifier {
         'shortFirst': shortFirst,
         'transliteration': showTransliteration,
         'english': showEnglish,
+        'recording': offerRecording,
         'lastNewDay': _lastNewDay,
         'verses': {
           for (final e in _verses.entries)
@@ -314,12 +320,14 @@ class MemorizeStore extends ChangeNotifier {
     bool? shortFirst,
     bool? showTransliteration,
     bool? showEnglish,
+    bool? offerRecording,
   }) async {
     this.sura = sura ?? this.sura;
     this.newPerDay = newPerDay ?? this.newPerDay;
     this.shortFirst = shortFirst ?? this.shortFirst;
     this.showTransliteration = showTransliteration ?? this.showTransliteration;
     this.showEnglish = showEnglish ?? this.showEnglish;
+    this.offerRecording = offerRecording ?? this.offerRecording;
     await _save();
   }
 

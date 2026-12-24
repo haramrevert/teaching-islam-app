@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/memorize/memorize_screen.dart';
@@ -8,6 +9,7 @@ import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/theme/app_colors.dart';
 
 import '../support/app_driver.dart';
+import '../support/fake_phone.dart';
 
 void main() {
   /// Opens memorizing from Explore, with the Quran text loaded.
@@ -162,6 +164,55 @@ void main() {
     expect(find.byType(LessonScreen), findsOne);
   });
 
+  testWidgets('a recital from memory is recorded, then compared', (
+    tester,
+  ) async {
+    final phone = FakePhone();
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('org.teachingislam/voice'),
+      phone.handle,
+    );
+    await openFromExplore(tester);
+    await press(tester, 'New portion');
+    while (find.text('From memory').evaluate().isEmpty) {
+      final read = find.textContaining('I read it aloud');
+      await tapAndWait(
+        tester,
+        read.evaluate().isNotEmpty ? read : find.text('I said it'),
+      );
+    }
+    await tapAndWait(tester, find.text('Record yourself'));
+    expect(find.text('Recording. Say it aloud now.'), findsOne);
+    await tapAndWait(tester, find.text('Stop'));
+    expect(find.text('Record again'), findsOne);
+    expect(
+      find.text('How did it go?'),
+      findsNothing,
+      reason: 'memorizing asks its own question after showing the verse',
+    );
+    phone.calls.clear();
+    await tapAndWait(tester, find.text('Show the verse'));
+    expect(phone.calls, isEmpty, reason: 'the recording is kept to compare');
+    expect(find.text('Record again'), findsNothing);
+    await tester.tap(find.text('Listen'));
+    await tester.pump();
+    expect(phone.calls, ['play']);
+    await tapAndWait(tester, find.text('Stop'));
+    await press(tester, 'Every word was right');
+    expect(phone.calls, contains('clear'));
+  });
+
+  testWidgets('recording can be switched off', (tester) async {
+    final app = await openFromExplore(tester);
+    await tester.tap(find.byTooltip('Memorizing settings'));
+    await tester.pumpAndSettle();
+    await press(tester, 'Offer to record me');
+    expect(app.memorize.offerRecording, isFalse);
+    final reloaded = MemorizeStore();
+    await tester.runAsync(reloaded.load);
+    expect(reloaded.offerRecording, isFalse);
+  });
+
   testWidgets('a sura already known goes to old revision', (tester) async {
     final app = await openFromExplore(tester);
     await press(tester, 'al-Nas');
@@ -226,7 +277,7 @@ void main() {
     await tester.tap(find.byTooltip('Memorizing settings'));
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('1 verse'));
-    await tapAndWait(tester, find.byType(Switch).last);
+    await tapAndWait(tester, find.widgetWithText(SwitchListTile, 'English'));
     expect(app.memorize.newPerDay, 1);
     expect(app.memorize.showEnglish, isFalse);
   });

@@ -116,6 +116,8 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Memorizing: record yourself while you say a verse from memory, then listen while you compare. The recording stays on
+  the phone and is deleted when you go on; Memorizing settings can hide it.
 - Memorizing earns XP: 5 for each new verse, and 4 to 12 for each passage recited on a later day, the longer ago the
   more. Marking a slip costs nothing. The tips for memorizing now lead to the two lessons about it.
 - Dark mode is darker and calmer: a subject's pages are nearly black with a hint of its colour, and the bar at the
