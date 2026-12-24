@@ -7,6 +7,8 @@
   "preview_urls": false,
   // Reports can be private, so Cloudflare keeps no log of them.
   "observability": { "enabled": false },
+  // Once a day it deletes reports that were solved more than 90 days ago.
+  "triggers": { "crons": ["17 3 * * *"] },
   "vars": {
     // The private repository whose issues are the report list.
     "REPORTS_REPO": "haramrevert/learn-islam-reports"
