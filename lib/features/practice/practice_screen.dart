@@ -1,8 +1,11 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../game/game_store.dart';
 import '../game/game_widgets.dart';
+import '../people/people_store.dart';
 import '../review/review_store.dart';
 import 'question.dart';
 import 'question_view.dart';
@@ -77,6 +80,9 @@ class _PracticeScreenState extends State<PracticeScreen> {
       _firstTries++;
       if (right) _right++;
       if (!right) _missed.add(q);
+      if (q.personId case final person? when right) {
+        unawaited(PeopleScope.maybeOf(context)?.setKnown(person, true));
+      }
       await ReviewScope.maybeOf(context)?.record(q.id, remembered: right);
     }
     if (!right && widget.retryWrong && firstTry) {
