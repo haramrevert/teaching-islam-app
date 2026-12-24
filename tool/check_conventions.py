@@ -12,7 +12,7 @@ Errors (the check fails):
     full stop, a lowercase first letter, or more than 100 characters;
   - pull request bodies without the template's three headings;
   - changes to the app, lessons or tests (lib/, assets/, test/, android/, pubspec.yaml)
-    without a line in CHANGELOG.md;
+    without a note in notes/ (a line in CHANGELOG.md, the older way, still counts);
   - committed build output, APKs, signing keys or local settings;
   - leftover merge-conflict markers, Windows (CRLF) line endings or a missing final
     newline in changed text files.
@@ -107,9 +107,10 @@ def check_body(body):
 def check_files(files):
     paths = [p for _, p in files]
     live = [p for s, p in files if s != 'D']
-    if any(p.startswith(APP_PATHS) for p in paths) and 'CHANGELOG.md' not in paths:
-        errors.append('App, lesson or test files changed but CHANGELOG.md did not: '
-                      'add a line under "## [Unreleased]".')
+    noted = any(p.startswith('notes/') and p.endswith('.md') and p != 'notes/README.md' for p in live)
+    if any(p.startswith(APP_PATHS) for p in paths) and 'CHANGELOG.md' not in paths and not noted:
+        errors.append('App, lesson or test files changed without a note: '
+                      'add notes/<topic>.md (see notes/README.md).')
     for p in live:
         for pattern, what in FORBIDDEN:
             if pattern.search(p):

@@ -30,16 +30,36 @@ an APK on the GitHub Releases page.
   questions built on them are out too.
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
+- "How Muslims memorize the Quran" and "Memorizing that lasts": more context for five passages: al-Suyuti's exception
+  for the Companions, what Ibn Khaldun adds about al-Andalus and the East and about the early critic, and what
+  al-Nawawi's own Rawda says about forgetting the Quran.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
+- Three page links now open the right Shamela page: al-Hidaya on music (p. 365), Lum'at al-I'tiqad on the
+  attributes (pp. 5-6), and al-Milal on the Shia branches (pp. 146-147).
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
+- New lesson "The Islamic calendar" (Foundations, on My path in "Starting out"): the lunar months and the four
+  sacred months, why Ramadan moves through the seasons, counting the years from the hijra, how a month begins,
+  the day of doubt and far-away sightings in the five schools, and 'Ashura, with 15 knowledge-check questions.
+- Eleven sentences from the audit now say only what their quotes say: wudu (the head is wiped, and the feet are
+  wiped in Ja'fari law), what breaks wudu (the Maliki rule on doubt after known purity), the Shafi'i school
+  (Ibn Khaldun's words on al-Nawawi now quoted), following no madhab ("a scholar he knows to be qualified"),
+  Zaydi and Ismaili fiqh (the Book only; the menstruation argument credited to al-Kafi), the Maturidi, Mu'tazili
+  and Ismaili creeds (no poet named, no unsourced claim on later theology, al-Musta'li marked as not yet
+  quoted), the Shia definition ("a designation", not "an explicit" one) and the Maliki commentary.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
   vegetables excepted), method (what "on the more evident view" qualifies, and al-Mabsut's own wording),
   schools and creeds (al-Subki's "riff-raff" and "the best of the Hanbalis" kept), the five rulings (al-Sarakhsi's
   four named), the early sects (a stale open issue removed) and the map (no unsupported claim about the Ibadis).
+- Six new lessons on reciting aloud (Quranic sciences, new module "Reciting aloud (tajweed)"): what tajweed is and
+  whether it is a duty (Ibn al-Jazari, the views al-Shirazi reports, a modern editor, Ibn Taymiyya, al-Yazdi); the rules for n; the
+  rules for m, doubled letters and letters that merge; bouncing, heavy and thin letters; long vowels and their
+  lengths; and Hafs and Warsh compared. Quotes from Tuhfat al-Atfal with al-Dabba's notes, al-Muqaddima
+  al-Jazariyya, al-Nashr, al-Dani's al-Taysir and Hidayat al-Qari, each rule shown in a real verse, with 69 check
+  questions.
 - New lesson "Marriage and divorce" (Law): the guardian, witnesses, a father marrying off a daughter
   without her consent (including minors), temporary marriage and the triple divorce, in five schools, with
   two "You may have heard..." boxes and 14 check questions.
