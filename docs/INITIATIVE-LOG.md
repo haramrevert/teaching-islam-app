@@ -6,13 +6,6 @@ Newest first. The owner can reverse any of these.
 
 ## 2026-12-23
 
-### Hadith lessons, and two that test famous stories
-- Owner suggested checking the chain of a well-known but false story about Muhammad. The lesson uses "the greater
-  jihad" as its main case, because its chain and its critics can be quoted. The story of the neighbour who threw
-  rubbish at him has no chain in the collections searched, and the lesson says exactly that.
-- Judgment call: a second lesson puts an unflattering report (the "satanic verses") through the same test, so the
-  method is seen to work in both directions. It names those who reject it, those who say it has a basis, and
-  whether each argues from the chain or from doctrine.
 ### Classical Arabic path, stage 1
 - Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
   short lessons, compared with Jones, Thackston, the Madinah books and al-Ajurrumiyya.

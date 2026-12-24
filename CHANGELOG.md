@@ -18,11 +18,6 @@ an APK on the GitHub Releases page.
   a name you do not know. Added to My path after the first words.
 
 ### Lessons
-- Nine hadith lessons: the Six Books, the Four Books, the kinds of collections, the grades from sahih to mawdu',
-  how narrators were judged, how Sunni and Shia criticism differ, and the first writers of the Prophet's life.
-  Two new lessons check chains step by step: "Checking the chain of a famous story" ("the greater jihad", "seek
-  knowledge even in China") and "The same test on an uncomfortable story" (the "satanic verses" report), with every
-  critic named, also those who disagree. Twelve quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
