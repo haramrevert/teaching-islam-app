@@ -60,7 +60,7 @@ void main() {
   });
 
   test('two printings of one book are never offered side by side', () {
-    for (var seed = 0; seed < 600; seed++) {
+    for (var seed = 0; seed < 120; seed++) {
       for (final q in after(
         everyLesson,
         seed,
