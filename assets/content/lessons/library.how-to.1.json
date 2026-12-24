@@ -6,14 +6,415 @@
   "order": 1,
   "stage": "sources",
   "title": "How scholars and books are rated here",
-  "summary": "Part of “Using the Library” in Library: scholars and books.",
+  "summary": "How Muslim scholars weighed each other and each other's books, why a rival's verdict was treated with care, and five questions to ask of any book.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Every lesson in this app says \"so-and-so writes\". Who is that person, and why should his word count? Muslim scholars asked the same question about each other. They wrote thousands of short lives of scholars, with praise and blame, and they argued about the verdicts.\n\nThis lesson shows how they weighed people and books. The app gives no marks of its own. It tells you **who says what about whom**."
+    },
+    {
+      "type": "text",
+      "markdown": "**What goes into a verdict.** Al-Khatib al-Baghdadi (d. 463 AH) wrote a huge history of the scholars of Baghdad. This is part of his entry on al-Daraqutni (d. 385 AH), an expert on hadith, the reports about what the Prophet said and did:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "12",
+          "page": "34",
+          "url": "https://shamela.ws/book/23764/5066",
+          "quote": "وكان فريد عصره، وقريع دهره، ونسيج وحده، وإمام وقته. انتهى إليه علم الأثر والمعرفة بعلل الحديث، وأسماء الرجال وأحوال الرواة، مع الصدق والأمانة، والفقه والعدالة، وقبول الشهادة، وصحة الاعتقاد، وسلامة المذهب، والاضطلاع بعلوم سوى علم الحديث، منها القراءات",
+          "quoteTranslation": "He was unique in his age, the chief of his time, without equal, the leading scholar of his day. In him culminated the knowledge of reports, the knowledge of the hidden defects of hadith, of the names of the men and the condition of the narrators, together with truthfulness and trustworthiness, knowledge of law, uprightness, acceptance as a witness, soundness of creed and soundness of school, and mastery of sciences other than hadith, among them the readings of the Quran."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Take the entry apart and you see what such a writer looked at:\n\n- **Knowledge:** in which fields?\n- **Honesty and conduct:** would a court accept him as a witness?\n- **Creed:** does the writer consider his beliefs sound?\n- **Teachers and students:** before the praise, al-Khatib lists the men he learned from and the men who learned from him.\n- **Books:** what did he leave behind?\n\nNotice the third point. \"Sound creed\" means sound **in the eyes of the writer**."
+    },
+    {
+      "type": "text",
+      "markdown": "**Books of layers.** Many of these works are arranged by generation. The Arabic word means \"layers\"."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "طَبَقَات",
+        "transliteration": "ṭabaqāt",
+        "translation": "layers, generations"
+      },
+      "terms": [
+        "tabaqat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Companions, the people who knew the Prophet, are the first layer. Those who learned from them are the second, and so on. Ibn al-Salah (d. 643 AH), who wrote the best-known handbook on hadith study, says what a researcher in this field needs:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddimat-ibn-al-salah",
+          "page": "399",
+          "url": "https://shamela.ws/book/22870/396",
+          "quote": "والباحث الناظر في هذا الفن يحتاج إلى معرفة المواليد والوفيات، ومن أخذوا عنه ومن أخذ عنهم، ونحو ذلك",
+          "quoteTranslation": "Whoever researches and studies this field needs to know the dates of birth and death, from whom people learned and who learned from them, and the like."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The use is simple. If a man was born after his supposed teacher had died, he did not learn from him."
+    },
+    {
+      "type": "text",
+      "markdown": "**Criticism and approval.** Hadith scholars went further. They judged, name by name, who may be relied on when he passes on a report. Blame has the name *jarh*, \"wounding\". Approval has the name *ta'dil*. The whole field has a name of its own:"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِلْمُ ٱلرِّجَال",
+        "transliteration": "ʿilm al-rijāl",
+        "translation": "knowledge of the men"
+      },
+      "terms": [
+        "ilm-al-rijal"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Strong in one field, weak in another.** Most printed Qurans today follow a reading that goes back to 'Asim of Kufa (d. 127 AH) through his student Hafs. Al-Dhahabi (d. 748 AH), a historian and hadith critic from Damascus, says this about the two:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "5",
+          "page": "260",
+          "url": "https://shamela.ws/book/10906/4032",
+          "quote": "كان عاصم ثبتا في القراءة، صدوقا في الحديث. وقد وثقه: أبو زرعة، وجماعة. وقال أبو حاتم: محله الصدق. وقال الدارقطني: في حفظه شيء -يعني: للحديث لا للحروف- وما زال في كل وقت يكون العالم إماما في فن مقصرا في فنون. وكذلك كان صاحبه حفص بن سليمان ثبتا في القراءة، واهيا في الحديث",
+          "quoteTranslation": "'Asim was firm in Quran reading and truthful in hadith. Abu Zur'a and a group declared him reliable. Abu Hatim said: his place is that of the truthful. Al-Daraqutni said: there is something about his memory, meaning for hadith, not for the letters [of the Quran]. And at every time there have been scholars who were leaders in one field and fell short in other fields. So too his companion Hafs ibn Sulayman was firm in Quran reading and feeble in hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Hajar (d. 852 AH), a hadith scholar of Cairo, puts it even more sharply:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "taqrib-al-tahdhib",
+          "page": "172",
+          "quote": "متروك الحديث مع إمامته في القراءة",
+          "quoteTranslation": "[Hafs is] abandoned in hadith, although he is a leading authority in Quran reading."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "\"Abandoned\" is a technical word: his hadith are not to be used. In another book al-Dhahabi explains it by a lack of care, not by lying. Yet on the same page he also lists what earlier critics had said, and they range from \"no harm in him\" to \"liar\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "1",
+          "page": "558",
+          "url": "https://shamela.ws/book/1692/558",
+          "quote": "وكان ثبتا في القراءة واهيا في الحديث، لانه كان لا يتقن الحديث ويتقن القرآن ويجوده، وإلا فهو في نفسه صادق",
+          "quoteTranslation": "He was firm in Quran reading and feeble in hadith, because he was not exact in hadith, while he was exact in the Quran and recited it well. Otherwise, he is in himself truthful."
+        },
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "1",
+          "page": "558",
+          "url": "https://shamela.ws/book/1692/558",
+          "quote": "قال حنبل بن إسحاق - عن أحمد: ما به بأس ... وقال عبد الله بن أحمد - عن أبيه: متروك الحديث ... وقال البخاري: تركوه. وقال أبو حاتم: متروك لا يصدق. وقال ابن خراش: كذاب يضع الحديث",
+          "quoteTranslation": "Hanbal ibn Ishaq reported from Ahmad [ibn Hanbal]: there is no harm in him ... 'Abd Allah ibn Ahmad reported from his father [the same Ahmad]: abandoned in hadith ... Al-Bukhari said: they abandoned him. Abu Hatim said: abandoned, he is not to be believed. Ibn Khirash said: a liar who forges hadith."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So \"Is he a good scholar?\" is only half a question. The other half is: **in what?**"
+    },
+    {
+      "type": "text",
+      "markdown": "**The most famous case.** Abu Hanifa (d. 150 AH) is the jurist after whom the Hanafi school of law is named. How strong was he in hadith? The answers depend on whom you ask."
+    },
+    {
+      "type": "positions",
+      "question": "How do these three scholars judge Abu Hanifa?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Sa'd (d. 230 AH), biographer"
+            }
+          ],
+          "position": "He was weak in hadith.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tabaqat-ibn-sad",
+              "volume": "7",
+              "page": "233",
+              "url": "https://shamela.ws/book/1686/2541",
+              "quote": "وهو ضعيف في الحديث. وكان صاحب رأى",
+              "quoteTranslation": "He is weak in hadith. And he was a man of legal opinion [ra'y]."
+            }
+          ],
+          "reasoning": "He gives no reason. In another entry on Abu Hanifa in the same book he repeats the judgement."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "al-Dhahabi (d. 748 AH), a Shafi'i"
+            }
+          ],
+          "position": "In law he is the leading authority.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "siyar-alam-al-nubala",
+              "volume": "6",
+              "page": "403",
+              "url": "https://shamela.ws/book/10906/4653",
+              "quote": "وقال الشافعي: الناس في الفقه عيال على أبي حنيفة ... الإمامة في الفقه ودقائقه مسلمة إلى هذا الإمام، وهذا أمر لا شك فيه",
+              "quoteTranslation": "Al-Shafi'i said: in law, people are dependants of Abu Hanifa ... Leadership in law and its fine points is granted to this imam. That is a matter in which there is no doubt."
+            }
+          ],
+          "reasoning": "He judges the jurist here. In this passage he does not speak of Abu Hanifa's rank in hadith."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi",
+              "label": "al-Sarakhsi (d. 483 AH), a Hanafi"
+            }
+          ],
+          "position": "He knew hadith better than anyone in his time.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "350",
+              "url": "https://shamela.ws/book/6301/342",
+              "quote": "قال بعض الطاعنين إنه كان لا يعرف الحديث ولم يكن على ما ظن بل كان أعلم أهل عصره بالحديث ولكن لمراعاة شرط كمال الضبط قلت روايته",
+              "quoteTranslation": "One of his attackers said that he did not know hadith. It is not as that man thought. Rather, he was the most knowledgeable of the people of his age in hadith. But because he held to the condition of complete exactness, he passed on few."
+            }
+          ],
+          "reasoning": "The small number of his hadith is a sign of strictness, in al-Sarakhsi's view, and no sign of ignorance."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Two things are worth noticing. The praise and the blame speak about **different fields**. And the claim that he knew hadith better than anyone comes from **his own school**."
+    },
+    {
+      "type": "text",
+      "markdown": "**Rivals make poor judges.** Scholars competed for students, posts and fame, and they fought over creed. Al-Dhahabi noticed what this does to a verdict. The occasion was two hadith scholars who had attacked each other. He refuses to accept the word of either about the other, and then he sets out a rule:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mizan-al-itidal",
+          "volume": "1",
+          "page": "111",
+          "url": "https://shamela.ws/book/1692/111",
+          "quote": "كلام الأقران بعضهم في بعض لا يعبأ به، لا سيما إذا لاح لك أنه لعداوة أو لمذهب أو لحسد، ما ينجو منه إلا من عصم الله، وما علمت أن عصرا من الأعصار سلم أهله من ذلك، سوى الأنبياء والصديقين",
+          "quoteTranslation": "What peers say about one another is not to be taken into account, especially when it becomes clear to you that it comes from enmity, or from [loyalty to] a school, or from envy. No one escapes this except the one whom God protects. I do not know of any age whose people were safe from it, apart from the prophets and the most truthful."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Taj al-Din al-Subki (d. 771 AH), a Shafi'i judge in Damascus, set out a similar rule. He limits it to people whose standing is well established:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "2",
+          "page": "9",
+          "url": "https://shamela.ws/book/6739/344",
+          "quote": "من ثبتت إمامته وعدالته وكثر مادحوه ومزكوه وندر جارحه وكانت هناك قرينة دالة على سبب جرحه من تعصب مذهبي أو غيره فإنا لا نلتفت إلى الجرح فيه ونعمل فيه بالعدالة وإلا فلو فتحنا هذا الباب أو أخذنا تقديم الجرح على إطلاقه لما سلم لنا أحد من الأئمة إذ ما من إمام إلا وقد طعن فيه طاعنون وهلك فيه هالكون",
+          "quoteTranslation": "When a man's leadership and uprightness are established, when those who praise and approve him are many and the one who criticises him is a rare exception, and when there is a sign that shows the cause of the criticism, such as partisanship for a school or something else, then we pay no attention to the criticism of him, and we treat him as upright. Otherwise, if we opened this door, or took the rule that criticism comes first without any limit, not one of the imams would be left safe to us. For there is no imam whom attackers have not attacked, and over whom people have not come to ruin."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "On the same page he passes on an old saying in the name of Ibn 'Abbas, a cousin of the Prophet. He does not want it applied to everyone, though, and says so a few lines later:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "2",
+          "page": "9",
+          "url": "https://shamela.ws/book/6739/344",
+          "quote": "استمعوا علم العلماء ولا تصدقوا بعضهم على بعض فوالذي نفسي بيده لهم أشد تغايرا من التيوس في زروبها",
+          "quoteTranslation": "Listen to the knowledge of the scholars, but do not believe them about one another. By the One in whose hand my soul is, they are more jealous of each other than billy goats in their pens."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "2",
+          "page": "9",
+          "url": "https://shamela.ws/book/6739/344",
+          "quote": "غير أنا لا نأخذ به على إطلاقه ولكن نرى أن الضابط ما نقوله من أن ثابت العدالة لا يلتفت فيه إلى قول من تشهد القرائن بأنه متحامل عليه إما لتعصب مذهبي أو غيره",
+          "quoteTranslation": "But we do not take it without restriction. In our view the rule is what we have said: when a man's uprightness is established, no attention is paid to the word of someone who, as the signs testify, is prejudiced against him, whether out of partisanship for a school or something else."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The rule turned on its author.** Al-Dhahabi was al-Subki's teacher. They disagreed about creed. Al-Dhahabi took the descriptions of God in the texts as they stand. Al-Subki was an Ash'ari, and Ash'aris often interpreted them. A few pages after his rule, al-Subki writes about his own teacher. He then quotes a letter by the hadith scholar al-'Ala'i, who did not doubt al-Dhahabi's piety but found him one-sided, and he goes further than the letter:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "2",
+          "page": "13",
+          "url": "https://shamela.ws/book/6739/348",
+          "quote": "وهذا شيخنا الذهبي رحمه الله من هذا القبيل له علم وديانة وعنده على أهل السنة تحمل مفرط فلا يجوز أن يعتمد عليه",
+          "quoteTranslation": "And this teacher of ours, al-Dhahabi, God have mercy on him, is of this kind. He has knowledge and religion, but he bears down excessively on the people of the Sunna. So it is not permitted to rely on him."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "2",
+          "page": "13",
+          "url": "https://shamela.ws/book/6739/348",
+          "quote": "والحال في حق شيخنا الذهبي أزيد مما وصف وهو شيخنا ومعلمنا غير أن الحق أحق أن يتبع وقد وصل من التعصب المفرط إلى حد يسخر منه",
+          "quoteTranslation": "The state of our teacher al-Dhahabi goes beyond what he [al-'Ala'i] described. He is our teacher and our instructor, but the truth has more right to be followed. He has reached a point of excessive partisanship that is laughed at."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In a later volume of the same book al-Subki praises the same man, and then repeats the complaint. Here you also see whom he means by \"the people of the Sunna\": his own side, led by al-Ash'ari, after whom the Ash'aris are named:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "9",
+          "page": "101",
+          "url": "https://shamela.ws/book/6739/3188",
+          "quote": "وأما أستاذنا أبو عبد الله فبصر لا نظير له ... وشيخ الجرح والتعديل ورجل الرجال في كل سبيل ... وهو الذي خرجنا في هذه الصناعة وأدخلنا في عداد الجماعة",
+          "quoteTranslation": "As for our teacher Abu 'Abd Allah [al-Dhahabi], he is an eye without equal ... the master of criticism and approval, and the man of men on every path ... It is he who trained us in this craft and brought us into the number of the company."
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-al-shafiiyya",
+          "volume": "9",
+          "page": "103",
+          "url": "https://shamela.ws/book/6739/3190",
+          "quote": "وكان شيخنا والحق أحق ما قيل والصدق أولى ما آثره ذو السبيل شديد الميل إلى آراء الحنابلة كثير الإزراء بأهل السنة الذين إذا حظروا كان أبو الحسن الأشعري فيهم مقدم القافلة فلذلك لا ينصفهم في التراجم ولا يصفهم بخير إلا وقد رغم منه أنف الراغم",
+          "quoteTranslation": "Our teacher, and the truth has the best right to be spoken, ... leaned strongly to the views of the Hanbalis and often belittled the people of the Sunna, those at the head of whose caravan, when they are present, is Abu al-Hasan al-Ash'ari. That is why he does not do them justice in his biographies, and does not say a good word about them except against his will."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "All of this is by one author about one man. He grants him an outstanding command of the craft, and he calls him unfair where creed comes into it. So ask of every harsh verdict, and of every glowing one: **what stands between these two people?**"
+    },
+    {
+      "type": "text",
+      "markdown": "**Each school has its own ladder.** Take al-Tusi (d. 460 AH), one of the most important scholars of Twelver Shiism. The Twelvers are the largest branch of the Shia, who follow twelve Imams from the family of the Prophet. His colleague al-Najashi, a Twelver biographer, writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "403",
+          "quote": "محمد بن الحسن بن علي الطوسي أبو جعفر جليل في أصحابنا، ثقة، عين، من تلامذة شيخنا أبي عبد الله",
+          "quoteTranslation": "Muhammad ibn al-Hasan ibn 'Ali al-Tusi, Abu Ja'far: eminent among our companions, reliable, a leading man, one of the students of our teacher Abu 'Abd Allah [al-Mufid]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Now the Sunni al-Dhahabi on the same man:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "18",
+          "page": "335",
+          "url": "https://shamela.ws/book/10906/11414",
+          "quote": "وأعرض عنه الحفاظ لبدعته، وقد أحرقت كتبه عدة نوب في رحبة جامع القصر، واستتر لما ظهر عنه من التنقص بالسلف ... وكان يعد من الأذكياء لا الأزكياء",
+          "quoteTranslation": "The hadith masters turned away from him because of his innovation. His books were burned several times in the square of the palace mosque, and he went into hiding because of the belittling of the early generations that had appeared from him ... He was counted among the clever, not among the pure."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "\"Innovation\" here means a belief that Sunnis hold to be a departure from the Prophet's way. One and the same man is \"reliable\" on one ladder and \"turned away from\" on the other. In this app each scholar is introduced by his own school, and opponents are named as opponents."
+    },
+    {
+      "type": "text",
+      "markdown": "**How Twelvers weigh their own.** Al-Tusi himself wrote a catalogue of Shia authors. In the preface he promises to give verdicts, and he says why they are needed:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "fihrist-al-tusi",
+          "page": "32",
+          "quote": "فإذا ذكرت كل واحد من المصنفين وأصحاب الأصول فلابد من أن أشير إلى ما قيل فيه من التعديل والتجريح، وهل يعول على روايته أو لا، وأبين عن اعتقاده وهل هو موافق للحق أو هو مخالف له، لان كثيرا من مصنفي أصحابنا وأصحاب الأصول ينتحلون المذاهب الفاسدة، وإن كانت كتبهم معتمدة",
+          "quoteTranslation": "When I mention any of the authors and holders of source books, I must point out what has been said about him by way of approval and criticism, and whether his transmission is relied on or not, and I must make clear what he believed, and whether it agrees with the truth or goes against it. For many of the authors among our companions and of the holders of source books adopt corrupt doctrines, even though their books are relied on."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So a man's creed can be wrong in al-Tusi's eyes while his book remains usable. Al-Najashi had a different motive for his catalogue. He was answering a taunt:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "rijal-al-najashi",
+          "page": "3",
+          "quote": "من تعيير قوم من مخالفينا أنه لا سلف لكم ولا مصنف. وهذا قول من لا علم له بالناس ولا وقف على أخبارهم، ولا عرف منازلهم وتاريخ أخبار أهل العلم، ولا لقي أحدا فيعرف منه، ولا حجة علينا لمن لم يعلم ولا عرف",
+          "quoteTranslation": "... the taunt of some of our opponents that \"you have no forebears and no author\". This is the word of someone who has no knowledge of people, has not studied reports about them, does not know their ranks or the dates of the history of the people of knowledge, and has met no one from whom he could learn. There is no argument against us from one who does not know and has not learned."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Books are weighed like people.** Ibn Taymiyya (d. 728 AH), a Hanbali, was once asked to compare several commentaries on the Quran. He praised some and criticised others, and then added:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "13",
+          "page": "387–388",
+          "url": "https://shamela.ws/book/7289/7026",
+          "quote": "وإن كان كل من هذه الكتب لا بد أن يشتمل على ما ينقد؛ لكن يجب العدل بينها وإعطاء كل ذي حق حقه",
+          "quoteTranslation": "... even though every one of these books is bound to contain things that are open to criticism. But one must be fair between them and give each one its due."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Five questions for any book.** You can now ask what these scholars asked:\n\n1. **Who wrote it, when, and from which school?**\n2. **What did he want to do?** The preface often says so.\n3. **What is his field?** Trust in one field does not carry over to another.\n4. **What do his own people say about it, the critical voices too?**\n5. **What do others say, and what stands between them and him:** creed, school, rivalry, friendship?"
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Muslim biographers weighed knowledge, honesty, creed, teachers and books. A verdict holds for a field, and it comes from a person with a school and with rivals. So a rank in the app always has a name in front of it: \"al-Dhahabi says\", \"al-Najashi says\"."
     }
   ],
+  "terms": [
+    "tabaqat",
+    "ilm-al-rijal",
+    "jarh",
+    "tadil"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Stated without a quote: that most printed Qurans today follow the reading of Hafs from 'Asim, that al-Subki was a judge in Damascus and an Ash'ari, that al-Dhahabi took the descriptions of God in the texts as they stand, that Twelvers are the largest branch of the Shia, and that thousands of biographies were written.",
+      "That hadith scholars competed for students, posts and fame is also stated without a quote. The passages from Taqrib al-Tahdhib, Rijal al-Najashi and al-Tusi's Fihrist were checked in the OpenITI copies of the printed editions, so they have no page link.",
+      "The letter of al-'Ala'i that al-Subki quotes is only summed up in the lesson."
+    ]
   }
 }

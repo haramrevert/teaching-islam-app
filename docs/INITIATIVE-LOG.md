@@ -4,6 +4,13 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
+## 2026-12-24
+
+### The Library: six lessons on scholars and books
+- Judgment calls: the app ranks nobody. Every strength and weakness is a named scholar's, and harsh verdicts between
+  rivals or from pupils (al-Subki on al-Dhahabi) stay in. Whether Twelver books say that the Quran was altered is
+  left for a lesson of its own.
+
 ## 2026-12-23
 
 ### Textbook research and an earlier "first look" stage on My path

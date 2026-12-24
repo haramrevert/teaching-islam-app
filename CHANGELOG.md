@@ -8,6 +8,10 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- The Library opens: six lessons on scholars and books. How the tradition weighs a scholar, al-Tabari, al-Qurtubi and
+  Ibn Kathir compared, al-Zamakhshari, al-Razi and al-Tabarsi, the men behind the hadith books, and the law and creed
+  books of each school with the order in which they are studied. Praise and criticism both name the scholar who said
+  it. Twelve quiz questions each.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
