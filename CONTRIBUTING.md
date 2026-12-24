@@ -50,9 +50,12 @@ ones marked ✓; run it locally before pushing.
   the right group (*Lessons*, *App*, *Build*), written for the learner.
 - **docs/INITIATIVE-LOG.md**: changes Claude made without the owner asking, and
   the judgment calls behind them, newest first.
-- **Conflicts** usually hit `CHANGELOG.md`, `docs/INITIATIVE-LOG.md` and
-  `assets/content/terms.json`. Keep both sides' lines; for `terms.json`, take
-  `main`'s file and append only your new ids (repeated ids fail the content check).
+- **Conflicts** in the shared lists (`CHANGELOG.md`, `docs/INITIATIVE-LOG.md`,
+  `books.json`, `terms.json`, `prerequisites.json`) are solved by a script. Commit,
+  then run `python3 tool/sync_main.py`: it merges `main` and keeps both sides'
+  records. It leaves other conflicts, and records that both sides changed, to you.
+  Merge `main` when GitHub reports a conflict, not after every merge: a pull
+  request that conflicts gets no checks at all.
 - ✓ **Never commit** build output, APKs, signing keys, `key.properties`,
   `local.properties`, `.env` files or `.claude/settings.local.json`.
 - ✓ Text files use LF line endings (`.gitattributes` enforces it, also on Windows),
@@ -154,6 +157,22 @@ lessons it directly builds on (not everything before it). The app shows them as
 "Builds on" and "Leads to" links; they never lock a lesson. The content check
 fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
 it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
+
+### Names of people
+
+Too many names lose the learner, so:
+
+- At most three people to remember per lesson, listed in
+  `assets/content/lesson_people.json`. The content check enforces the limit.
+- Say who someone is at the first mention, in a few words ("the Maliki jurist
+  al-Qarafi"), not only the name and a date.
+- One short name per person, spelled as in `people.json` and `books.json`.
+- If a name does no work in the sentence, leave it to the source line.
+- When a short name means another person than its card (an "Abu Bakr" who is
+  not the caliph), write the fuller name, or add the phrase to `notWhen` in
+  `people.json`. The app underlines every name it knows.
+- Someone who comes back in several lessons gets a card in `people.json`
+  (format: `schema/README.md`, *People*).
 
 ### What lessons never do
 

@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/people/people_store.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/state/track.dart';
@@ -167,17 +168,21 @@ void main() {
         ..done.add('fiqh.purity.1'),
     );
     expect(app.review.total, greaterThan(0));
+    final people = PeopleScope.maybeOf(tester.element(find.byType(AppShell)))!;
+    await people.setKnown('malik', true);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
     await tapAndWait(tester, find.text('Start over'));
     await tapAndWait(tester, find.text('Cancel'));
     expect(app.track.done, isNotEmpty);
+    expect(people.known, isNotEmpty);
 
     await tapAndWait(tester, find.text('Start over'));
     await tapAndWait(tester, find.widgetWithText(FilledButton, 'Start over'));
     expect(find.text('Are you Muslim?'), findsOne);
     expect(app.track.done, isEmpty);
     expect(app.review.total, 0);
+    expect(people.known, isEmpty);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getStringList('profile.v1'), contains('done='));
   });
@@ -284,10 +289,19 @@ void main() {
               reason: '$reason: the title covers the label at $y',
             );
           }
-          await tester.drag(
-            find.byType(CustomScrollView),
-            const Offset(0, -500),
-          );
+          // To the end, not past it: a drag beyond the end of a short lesson stretches
+          // the whole screen for a moment (Android's own effect) and moves the title.
+          final end = position.maxScrollExtent;
+          for (var y = 0.0; y < end && y <= 300; y += 2) {
+            position.jumpTo(y);
+            await tester.pump();
+            expect(
+              tester.getRect(title).top,
+              greaterThanOrEqualTo(0),
+              reason: '$reason: the title is cut off at $y',
+            );
+          }
+          position.jumpTo(end);
           await tester.pump();
           expect(
             tester.getRect(title).top,

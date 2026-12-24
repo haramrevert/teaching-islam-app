@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../features/quran/root_screen.dart';
+import '../features/saved/saved_screen.dart';
+import '../features/saved/saved_store.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../widgets/blocks.dart';
@@ -30,11 +32,14 @@ class WordScreen extends StatelessWidget {
     final term = ContentScope.of(context).terms[termId];
     return Scaffold(
       backgroundColor: AppColors.of(context)
-          .tint(indigo, const Color(0xFFE8EDFF)),
+          .page(indigo, const Color(0xFFE8EDFF)),
       appBar: AppBar(
-        backgroundColor: indigo,
+        backgroundColor: AppColors.of(context).bar(indigo),
         foregroundColor: Colors.white,
         title: OneLine(term?.transliteration ?? displayName(termId)),
+        actions: [
+          if (term != null) SaveButton(kind: SavedKind.word, id: termId),
+        ],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

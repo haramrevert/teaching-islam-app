@@ -1,6 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/data/content_repository.dart';
+import 'package:teaching_islam/features/glossary/glossary_screen.dart';
+import 'package:teaching_islam/features/experiments/experiment.dart';
+import 'package:teaching_islam/features/experiments/experiments_screen.dart';
+import 'package:teaching_islam/features/feedback/feedback_screen.dart';
+import 'package:teaching_islam/features/feedback/feedback_store.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
@@ -9,10 +14,19 @@ import 'package:teaching_islam/features/memorize/memorize_screen.dart';
 import 'package:teaching_islam/features/memorize/mushaf.dart';
 import 'package:teaching_islam/features/memorize/revise_screen.dart';
 import 'package:teaching_islam/features/memorize/sura_screen.dart';
+import 'package:teaching_islam/features/people/people_quiz.dart';
+import 'package:teaching_islam/features/people/people_screen.dart';
+import 'package:teaching_islam/features/people/person_sheet.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/presentation/presentation_screen.dart';
+import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
+import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
+import 'package:teaching_islam/features/saved/saved_screen.dart';
+import 'package:teaching_islam/features/saved/saved_store.dart';
+import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/search/search_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
@@ -28,15 +42,19 @@ import '../support/app_driver.dart';
 import '../support/readable.dart';
 
 /// Opens every lesson, section, word and other screen once on a small phone with the
-/// largest text, in light and dark mode. Fails on any layout error (text that does not
+/// largest text, in light and both dark modes. Fails on any layout error (text that does not
 /// fit shows up as one), on text that is too pale to read, on words split over two
 /// lines, on cut-off titles, on Arabic and English on one line, and on other languages
 /// shown as Arabic.
 void main() {
   setUpAll(loadRealFonts);
 
-  for (final mode in [ThemeMode.light, ThemeMode.dark]) {
-    testWidgets('every screen fits and is readable, ${mode.name} mode', (
+  for (final (name, mode, black) in [
+    ('light', ThemeMode.light, false),
+    ('soft dark', ThemeMode.dark, false),
+    ('true black', ThemeMode.dark, true),
+  ]) {
+    testWidgets('every screen fits and is readable, $name mode', (
       tester,
     ) async {
       addTearDown(tester.view.reset);
@@ -54,7 +72,8 @@ void main() {
         reading: (r) => r
           ..textScale = 1.5
           ..arabicScale = 1.6
-          ..themeMode = mode,
+          ..themeMode = mode
+          ..oledScreen = black,
       );
       final ContentRepository content = ContentScope.of(
         tester.element(find.byType(AppShell)),
@@ -125,11 +144,37 @@ void main() {
       check('Explore');
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
+      final feedback = FeedbackScope.read(navigator.context)!;
+      await feedback.setSoundOn(true);
+      await feedback.setVibrationOn(true);
+      await open('Sounds and vibrations', const FeedbackScreen());
+      await open('New options', const ExperimentsScreen());
+      for (final e in (await tester.runAsync(loadExperiments))!) {
+        await open('Experiment ${e.id}', ExperimentScreen(experiment: e));
+      }
       await open('App icon', const AppIconScreen(branchTests: 0));
       await open('About', const AboutScreen());
+      await open('Report a problem', const ReportScreen());
       await open('Your map', const ProgressScreen());
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
+      await open('Sounds and pictures', const PresentationScreen());
+      await open('Glossary', const GlossaryScreen());
+      await open('Nothing saved', const SavedScreen());
+      final saved = SavedScope.maybeOf(navigator.context)!;
+      await tester.runAsync(() async {
+        await saved.toggle(SavedKind.lesson, 'fiqh.purity.1');
+        await saved.toggle(SavedKind.word, content.terms.keys.first);
+      });
+      await open('Saved', const SavedScreen());
+      await open("Who's who", const PeopleScreen());
+      for (final circle in content.people.circles) {
+        await open('Group ${circle.id}', CircleScreen(circle: circle));
+        await open('Check ${circle.id}', PeopleQuizScreen(circle: circle));
+      }
+      for (final id in content.people.byId.keys) {
+        await open('Person $id', Scaffold(body: PersonCard(id: id)));
+      }
       for (final key in choices.keys) {
         await open('Choice $key', ChoiceScreen(choiceKey: key));
       }
@@ -170,9 +215,25 @@ void main() {
             questions: [question],
           ),
           then: () async {
-            await tester.tap(find.text(question.options.first).last);
-            await tester.pump();
-            await tester.tap(find.text('Check'));
+            Future<void> tap(Finder what) async {
+              await tester.ensureVisible(what);
+              await tester.pump();
+              await tester.tap(what);
+              await tester.pump();
+            }
+
+            switch (question.kind) {
+              case QuestionKind.build:
+                await tap(find.byKey(const ValueKey('tile-0')));
+              case QuestionKind.match:
+                for (var i = 0; i < question.pairs.length; i++) {
+                  await tap(find.byKey(ValueKey('arabic-$i')));
+                  await tap(find.byKey(ValueKey('other-$i')));
+                }
+              default:
+                await tap(find.text(question.options.first).last);
+            }
+            await tap(find.text('Check'));
           },
         );
       }
@@ -181,6 +242,17 @@ void main() {
       app.track.rulingsView = 'mine';
       await open(
         'Only my school',
+        LessonScreen(
+          section: content.section('fiqh'),
+          lesson: content.lessonNow('fiqh.purity.1'),
+        ),
+      );
+
+      // The first part of a lesson in steps.
+      final reading = ReadingScope.of(navigator.context);
+      await tester.runAsync(() => reading.setLessonSteps(true));
+      await open(
+        'Lesson in steps',
         LessonScreen(
           section: content.section('fiqh'),
           lesson: content.lessonNow('fiqh.purity.1'),
