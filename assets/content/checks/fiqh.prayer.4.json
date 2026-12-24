@@ -1,0 +1,245 @@
+{
+  "lesson": "fiqh.prayer.4",
+  "questions": [
+    {
+      "id": "replaces",
+      "prompt": "What does the Friday prayer replace, and how long is it?",
+      "options": [
+        "The noon prayer, with two rak'as",
+        "The dawn prayer, with four rak'as",
+        "The afternoon prayer, with two rak'as",
+        "Nothing: it is an extra prayer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hilli says that with these two rak'as the noon prayer falls away.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "with them the noon prayer falls away"
+      }
+    },
+    {
+      "id": "four-exceptions",
+      "prompt": "Whom does the hadith in Abu Dawud's collection let off the Friday prayer?",
+      "options": [
+        "A slave",
+        "A woman",
+        "A child",
+        "A merchant"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The fourth is a sick person. Abu Dawud adds that the transmitter did not hear anything from the Prophet himself.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "an owned slave, a woman, a child or a sick person"
+      }
+    },
+    {
+      "id": "hidaya-reasons",
+      "prompt": "What reason does al-Hidaya give for letting off slaves and women?",
+      "options": [
+        "They are busy serving the master and the husband",
+        "They may not enter mosques",
+        "They cannot understand the sermon",
+        "The Quran names them as exceptions"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If they do come and pray, it counts for them as the prayer of that time.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "the slave is busy serving the master"
+      }
+    },
+    {
+      "id": "young-woman",
+      "prompt": "What does Ibn Abi Zayd say about women at the Friday prayer?",
+      "options": [
+        "They stand behind the men, and the young woman does not go",
+        "They must all attend",
+        "They pray in front of the men",
+        "Their prayer there is not valid"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The duty does not fall on them. If a woman attends, she prays it with the others.",
+      "ref": {
+        "block": 6,
+        "source": 3,
+        "find": "the young woman does not go out to it"
+      }
+    },
+    {
+      "id": "forty",
+      "prompt": "For which schools do the manuals ask for forty people?",
+      "options": [
+        "Shafi'i",
+        "Hanbali",
+        "Hanafi",
+        "Ja'fari"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Al-Nawawi and Ibn Qudama ask for forty settled residents. Abu Hanifa asks for three besides the imam, al-Hilli for five.",
+      "ref": {
+        "block": 9,
+        "position": 2,
+        "source": 0,
+        "find": "forty who are accountable, free, male and settled"
+      }
+    },
+    {
+      "id": "village",
+      "prompt": "Which manual says that the Friday prayer may not be held in villages?",
+      "options": [
+        "The Hanafi al-Hidaya",
+        "The Hanbali 'Umdat al-Fiqh",
+        "The Maliki Mukhtasar of Khalil",
+        "The Ja'fari Shara'i' al-Islam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It asks for a town with a governor and a judge, or, by a second definition, one too big for its largest mosque. The other manuals accept settled villages.",
+      "ref": {
+        "block": 11,
+        "position": 0,
+        "source": 0,
+        "find": "it is not allowed in villages"
+      }
+    },
+    {
+      "id": "shortest-sermon",
+      "prompt": "A preacher says \"Praise be to God\", gets stuck and starts the prayer. Who accepts that as a sermon?",
+      "options": [
+        "Abu Hanifa",
+        "Al-Nawawi",
+        "Ibn Qudama",
+        "Al-Hilli"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For him any mention of God is enough, and al-Hidaya cites a story about 'Uthman. The others list several required parts.",
+      "ref": {
+        "block": 14,
+        "position": 0,
+        "source": 0,
+        "find": "then words failed him"
+      }
+    },
+    {
+      "id": "hush",
+      "prompt": "What does the Prophet say, in Bukhari's report, about telling a neighbour \"Be quiet\" during the sermon?",
+      "options": [
+        "It is idle talk",
+        "It is a duty",
+        "It earns a reward",
+        "It makes the prayer void"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Even hushing someone counts as talking. The manuals differ on whether talking is forbidden.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "you have engaged in idle talk"
+      }
+    },
+    {
+      "id": "added-call",
+      "prompt": "Who added a call to the Friday prayer, according to Bukhari's report, and why?",
+      "options": [
+        "'Uthman, because there were more people",
+        "Abu Bakr, because of a war",
+        "'Umar, because traders ignored it",
+        "The Prophet, in his last year"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the time of the Prophet, Abu Bakr and 'Umar the call was given when the imam sat on the pulpit.",
+      "ref": {
+        "block": 17,
+        "source": 0,
+        "find": "he added the third call at al-Zawra'"
+      }
+    },
+    {
+      "id": "void-sale",
+      "prompt": "Two men who must attend make a sale after the imam has climbed the pulpit and the call is given. For whom does that sale not stand?",
+      "options": [
+        "Khalil (Maliki)",
+        "Ibn Qudama (Hanbali)",
+        "Al-Nawawi (Shafi'i)",
+        "Al-Hilli (Ja'fari)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Khalil annuls it and Ibn Qudama calls it not valid. Al-Nawawi and al-Hilli forbid it, and the sale is still valid.",
+      "ref": {
+        "block": 18,
+        "position": 3,
+        "source": 0,
+        "find": "If he sells, it is not valid"
+      }
+    },
+    {
+      "id": "caravan",
+      "prompt": "What happened when a caravan arrived during the Friday sermon, in Jabir's report?",
+      "options": [
+        "All but twelve men left the Prophet standing",
+        "The Prophet ended the sermon",
+        "Nobody moved",
+        "The traders were sent away"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The last verse of the sura refers to it: \"they scatter to it and leave you standing.\"",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "only twelve men were left. Then this verse"
+      }
+    },
+    {
+      "id": "hidden-imam",
+      "prompt": "Neither the Imam nor anyone he appointed is present, but people can gather and hold the two sermons. Which view does al-Hilli prefer in Shara'i' al-Islam?",
+      "options": [
+        "Praying the Friday prayer is recommended",
+        "It is required as before",
+        "It is not allowed at all",
+        "Any ruler must be asked for permission"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He also reports the view that it is not allowed. Ibn Idris al-Hilli holds that view: people then pray the four rak'as of noon.",
+      "ref": {
+        "block": 22,
+        "position": 3,
+        "source": 1,
+        "find": "it is recommended to pray a Friday prayer"
+      }
+    }
+  ]
+}

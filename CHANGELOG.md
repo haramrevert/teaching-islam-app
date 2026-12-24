@@ -23,6 +23,9 @@ an APK on the GitHub Releases page.
   and blood money), "Apostasy and blasphemy in the fiqh books" (with the early reports that say otherwise), "Caliphate and
   imamate as law" (Quraysh, seizing power, rebels, and how Twelver law differs), "The five major legal maxims" and
   "Maqasid al-sharia: the aims of the law". Each school is quoted from its own books.
+- Five new lessons on worship, with 12 "Check yourself" questions each: "The full bath (ghusl)", "Dry ablution
+  (tayammum)", "The Friday prayer", "What breaks the fast, and who is excused" and "Who receives zakat". Each of the
+  four Sunni schools and the Ja'fari school is quoted from its own books. They stand on My path in the stage on worship.
 - Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
   sura"), with letter cards, real words from the Quran and 100 practice questions.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
