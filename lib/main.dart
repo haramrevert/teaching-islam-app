@@ -153,6 +153,9 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
+  final _messenger = GlobalKey<ScaffoldMessengerState>();
+  late final _clearMessages = _ClearMessages(_messenger);
+
   @override
   void initState() {
     super.initState();
@@ -185,6 +188,8 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           if (prefs.calmMotion) data = data.copyWith(disableAnimations: true);
           return MediaQuery(data: data, child: child!);
         },
+        scaffoldMessengerKey: _messenger,
+        navigatorObservers: [_clearMessages],
         title: 'Learn Islam',
         debugShowCheckedModeBanner: false,
         theme: appTheme(
@@ -198,9 +203,7 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           calmMotion: _reading.calmMotion,
         ),
         themeMode: _reading.themeMode,
-        // Messages shown on the two tabs stay there, and never cover the buttons of a
-        // screen opened on top.
-        home: const ScaffoldMessenger(child: AppShell()),
+        home: const AppShell(),
       ),
     );
     // What every screen can reach, one line each so that new ones are easy to add.
@@ -224,6 +227,20 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => FlashPileScope(pile: _flashes, child: child),
     ];
     return scopes.reversed.fold<Widget>(app, (child, scope) => scope(child));
+  }
+}
+
+/// Takes away the message at the bottom when another screen opens. It belongs to the screen
+/// it appeared on, and would cover the buttons of the new one.
+class _ClearMessages extends NavigatorObserver {
+  _ClearMessages(this.messenger);
+
+  final GlobalKey<ScaffoldMessengerState> messenger;
+
+  @override
+  void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) {
+    if (previousRoute == null || route is! PageRoute) return;
+    messenger.currentState?.clearSnackBars();
   }
 }
 
