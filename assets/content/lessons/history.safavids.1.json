@@ -6,7 +6,7 @@
   "order": 1,
   "stage": "specialist",
   "title": "How Iran became Twelver",
-  "summary": "A Sufi family from Ardabil, a shah of thirteen, a curse shouted in the streets and a council that tried to end it: how Iran turned from Sunni to Twelver, told by Sunni and Twelver books side by side, with the killings on both sides.",
+  "summary": "A Sufi family from Ardabil, a boy of thirteen who set out to avenge his father, a curse shouted in the streets and a council that tried to end it: how Iran turned from Sunni to Twelver, told by Sunni and Twelver books side by side, with the killings on both sides.",
   "blocks": [
     {
       "type": "text",
@@ -43,15 +43,23 @@
     },
     {
       "type": "text",
-      "markdown": "**The red caps.** Isma'il's father Haydar gave his fighters a cap with twelve folds. The Syrian Twelver Muhsin al-Amin (d. 1371 AH) explains the number by the twelve imams. The Turks called these men **Qizilbash**, \"red heads\". They followed the family as disciples follow a shaykh, and as soldiers follow a commander:",
+      "markdown": "**The red caps.** Al-Nahrawali writes that Isma'il's father Haydar put a red cap on his men, and that people called them **Qizilbash**, \"red heads\", for it. The Syrian Twelver Muhsin al-Amin (d. 1371 AH) tells it the other way round: the followers put on Haydar a crown of twelve pieces, as a sign of the Twelver school. The Qizilbash followed the family as disciples follow a shaykh, and as soldiers follow a commander:",
       "sources": [
+        {
+          "kind": "book",
+          "book": "al-ilam-nahrawali",
+          "volume": "1",
+          "page": "282",
+          "quote": "وألبسهم الشيخ حيدر تاجا أحمر من الجوخ، فسماهم الناس «قزلباش»، وهو أول من لبس التاج الأحمر لأتباعه",
+          "quoteTranslation": "[Al-Nahrawali:] Shaykh Haydar put on them a red crown of broadcloth, and people called them \"Qizilbash\". He was the first to wear the red crown for his followers."
+        },
         {
           "kind": "book",
           "book": "ayan-al-shia",
           "volume": "3",
           "page": "321",
           "quote": "وجلس حيدر على سجادة الخلافة بعد أبيه وكثر أتباعه حتى ألبسوه التاج المحتوي على اثنتي عشرة تركيبة إشارة إلى مذهب الاثني عشرية وخاطبوه بالسلطان كابائه",
-          "quoteTranslation": "Haydar sat on the prayer rug of succession after his father. His followers became many, until they dressed him in the crown made of twelve pieces, a sign of the school of the Twelvers, and addressed him as sultan like his fathers."
+          "quoteTranslation": "[Al-Amin:] Haydar sat on the prayer rug of succession after his father. His followers became many, until they dressed him in the crown made of twelve pieces, a sign of the school of the Twelvers, and addressed him as sultan like his fathers."
         }
       ]
     },
@@ -120,7 +128,7 @@
     },
     {
       "type": "text",
-      "markdown": "**Killings, in Sunni books.** Ibn al-'Imad (d. 1089 AH), a Hanbali of Damascus, copies from al-Ghazzi the story of a scholar who played the madman. The Yemeni al-Shawkani (d. 1250 AH) repeats what al-Nahrawali says about the dead scholars and burnt books. The claims are sweeping: not one scholar left, all the books burnt. The man in the first story reached Aleppo and Damascus. Ibn al-'Imad adds that people there later said he placed 'Ali first:",
+      "markdown": "**Killings, in Sunni books.** Ibn al-'Imad (d. 1089 AH), a Hanbali of Damascus, copies from al-Ghazzi the story of a scholar who played the madman. The Yemeni al-Shawkani (d. 1250 AH) repeats what al-Nahrawali says about the dead scholars and burnt books. Al-Nahrawali's own text adds a reason for the burning, and opened graves. The claims are sweeping: not one scholar left, all the books burnt. The man in the first story reached Aleppo and Damascus. Ibn al-'Imad adds that people there later said he placed 'Ali first:",
       "sources": [
         {
           "kind": "book",
@@ -139,6 +147,14 @@
           "url": "https://shamela.ws/book/6671/270",
           "quote": "قال قطب الدين الحنفي في الأعلام أنه قتل زيادة على ألف ألف نفس قال بحيث لا يعهد في الجاهلية ولا في الإسلام ولا في الأمم السابقة من قبل من قتل النفوس ما قتله شاه إسماعيل وقتل عدة من أعاظم العلماء بحيث لم يبق من أهل العلم أحد في بلاد العجم وأحرق جميع كتبهم ومصاحفهم",
           "quoteTranslation": "[Al-Shawkani:] Qutb al-Din the Hanafi [al-Nahrawali] said in al-I'lam that he killed more than a million people. He said: \"So that no one in the time of ignorance, in Islam or in the earlier nations before is known to have killed as many people as Shah Isma'il killed.\" He killed a number of the greatest scholars, so that not one of the people of learning was left in the lands of the Persians, and he burnt all their books and copies of the Quran."
+        },
+        {
+          "kind": "book",
+          "book": "al-ilam-nahrawali",
+          "volume": "1",
+          "page": "284",
+          "quote": "وأحرق جميع كتبهم، ومصاحفهم لأنها مصاحف أهل السنة، وكلما مر بقبور المشايخ ينبشها، ويخرج عظامهم، وأحرقها",
+          "quoteTranslation": "[Al-Nahrawali:] He burnt all their books and their copies of the Quran, because they were the copies of the people of the Sunna. Whenever he passed the graves of the shaykhs, he dug them up, took out their bones and burnt them."
         }
       ]
     },
@@ -180,7 +196,7 @@
           "volume": "8",
           "page": "209",
           "quote": "وقال له أنت أحق بالملك لأنك النائب عن الامام وانما أكون من عمالك أقوم بأوامرك ونواهيك ... وامر ان يقرر في كل بلد وقرية امام يصلي بالناس ويعلمهم شرائع الدين",
-          "quoteTranslation": "[The shah] said to him: \"You have more right to the kingship, because you are the deputy of the imam. I am only one of your officials, who carries out your orders and prohibitions.\" ... He ordered that in every town and village an imam be appointed to lead the people in prayer and teach them the laws of the religion."
+          "quoteTranslation": "[The shah] said to him: \"You have more right to the kingship, because you are the deputy of the imam. I am only one of your officials, who carries out your orders and prohibitions.\" ... [Of al-Karaki's letters to the shah's officials:] And he ordered that in every town and village an imam be appointed to lead the people in prayer and teach them the laws of the religion."
         },
         {
           "kind": "book",
@@ -202,7 +218,7 @@
           "volume": "2",
           "page": "416–417",
           "quote": "والامر لهم باخراج العلماء من المخالفين لئلا يضلوا الموافقين لهم والمخالفين، وأمر بأن يقرر في كل بلد وقرية إماما يصلي بالناس ويعلمهم شرائع الدين، والشاه يكتب إلى أولئك العمال بامتثال أوامر الشيخ، وأنه الأصل في تلك الأوامر والنواهي، وكان لا يركب ولا يمضي إلى موضع الا والشاب يمشون في ركابه مجاهرا بلعن الشيخين ومن على طريقتهما",
-          "quoteTranslation": "[Al-Karaki's letters also held] the order to them to expel the scholars of the opponents, so that they would not lead astray those who agreed with them and the opponents. He ordered that in every town and village an imam be appointed to lead the people in prayer and teach them the laws of the religion. The shah wrote to those officials to carry out the shaykh's orders, and that he was the one from whom those orders and prohibitions came. He did not ride or go to any place without young men walking at his stirrup, openly cursing the two shaykhs and whoever is on their way."
+          "quoteTranslation": "[Al-Karaki's letters also held] the order to them to expel the scholars of the opponents, so that they would not lead astray those who agreed with them and the opponents. [The shaykh] ordered that in every town and village an imam be appointed to lead the people in prayer and teach them the laws of the religion. The shah wrote to those officials to carry out the shaykh's orders, and that he was the one from whom those orders and prohibitions came. He did not ride or go to any place without young men walking at his stirrup, openly cursing the two shaykhs and whoever is on their way."
         },
         {
           "kind": "book",
@@ -216,7 +232,7 @@
     },
     {
       "type": "text",
-      "markdown": "**Twelvers argue about the curse.** An older scholar, whom al-Burujirdi does not name, disapproved. His ground is **taqiyya**, the rule that a Shia hides his belief where showing it brings danger. He leaves open whether the story is true. Al-Burujirdi answers him and takes al-Karaki's side. Neither of them defends the first two caliphs:",
+      "markdown": "**Twelvers argue about the curse.** An older scholar, whom al-Burujirdi does not name, disapproved. His ground is **taqiyya**, the rule that a Shia hides his belief where showing it brings danger. He leaves open whether the story is true. Al-Burujirdi answers him and takes al-Karaki's side, also against the letter from Mecca. Neither of them defends the first two caliphs:",
       "sources": [
         {
           "kind": "book",
@@ -231,14 +247,14 @@
           "book": "taraif-al-maqal",
           "volume": "2",
           "page": "417",
-          "quote": "إن فعل الشيخ من ترك التقية والمجاهرة بالسب لعله كان واجبا أو مندوبا في زمانه، والتقية لازمة مع الخوف، وهو غير منظور في حقه، مع كمال السلطنة والاستيلاء",
-          "quoteTranslation": "[Al-Burujirdi:] That the shaykh gave up taqiyya and reviled openly was perhaps a duty or recommended in his time. Taqiyya is binding where there is fear, and that does not come into view in his case, with his full power and control."
+          "quote": "إن فعل الشيخ من ترك التقية والمجاهرة بالسب لعله كان واجبا أو مندوبا في زمانه، والتقية لازمة مع الخوف، وهو غير منظور في حقه، مع كمال السلطنة والاستيلاء ... ووجود الضرر على الساكنين في الحرمين على فرض التسليم للزوم اخفاء المذهب في تلك البلاد وأمثالهما، لا يوجب التزام من كان في غيرها من بلاد الشيعة على التقية ... ومن الجائز عدم اطلاعه على الأذى بالنسبة إلى ساكنيها",
+          "quoteTranslation": "[Al-Burujirdi:] That the shaykh gave up taqiyya and reviled openly was perhaps a duty or recommended in his time. Taqiyya is binding where there is fear, and that does not come into view in his case, with his full power and control ... That harm comes to those who live in the two sanctuaries, supposing we grant that they must hide their school in those lands and others like them, does not bind those who are elsewhere, in the lands of the Shia, to taqiyya ... It is possible that he did not know of the harm to those who live there."
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**Those who refused.** A Sunni story from Baghdad shows what refusal could cost. Shah **'Abbas** took the city from the Ottomans in 1032 AH (1623 CE). Al-Muhibbi names the men who died, among them an old Hanafi scholar called Mulla 'Ali. A preacher who had cursed the shah was killed too, he writes, after the shah had cursed the four Sunni imams before him:",
+      "markdown": "**Those who refused.** A Sunni story from Baghdad shows what refusal could cost. Shah **'Abbas** took the city from the Ottomans in 1032 AH (1623 CE). Al-Muhibbi names the men who died, among them an old Hanafi scholar called Mulla 'Ali. A preacher who had cursed the shah was killed too, he writes, after the shah had cursed the four Sunni imams before him. In his entry on 'Abbas the same al-Muhibbi praises him, also for the way he treated Sunni merchants:",
       "sources": [
         {
           "kind": "book",
@@ -248,12 +264,21 @@
           "url": "https://shamela.ws/book/6678/380",
           "quote": "وأحضر المنلا علي وكان سنيا حنفيا شيخا كبيرا فأحضره إليه وقال له العن الشيخين فقال يا شاه أنا عشت هذا العمر ما بقي لي غرض في الحياة لعنة الله على من يلعن أصحاب رسول الله فأخذ الشاه السيف بيده وضربه ضربا متواليا حتى قتل شهيدا سعيدا",
           "quoteTranslation": "He had Mulla 'Ali brought, a Sunni, a Hanafi and a very old man, and said to him: \"Curse the two shaykhs!\" He said: \"Shah, I have lived this long. I have no more wish for life. God's curse on whoever curses the Companions of the Messenger of God!\" The shah took the sword in his own hand and struck him again and again, until he was killed as a happy martyr."
+        },
+        {
+          "kind": "book",
+          "book": "khulasat-al-athar",
+          "volume": "2",
+          "page": "269",
+          "url": "https://shamela.ws/book/6678/766",
+          "quote": "وللشاه عباس في سياسة الرعية والرعاية لجانبهم والذب عنهم وإكرام التجار الواردين إلى بلاده من أهل السنة أحوال مستفيضة شائعة وبالجملة فلم يجيء من سلسلتهم مثله",
+          "quoteTranslation": "[On 'Abbas:] Of Shah 'Abbas's rule of his subjects, his care for them and defence of them, and his honouring of the merchants of the people of the Sunna who came to his country, there are widely known stories. In short, no one like him came from their line."
         }
       ]
     },
     {
       "type": "text",
-      "markdown": "**The same city, the other way.** In 1048 AH the Ottoman sultan Murad IV took Baghdad back. Al-Muhibbi reports the dead in one line. By \"Persians\" he means the shah's side:",
+      "markdown": "**The same city, the other way.** In 1048 AH the Ottoman sultan Murad IV took Baghdad back. Al-Muhibbi writes that the people of the city sent the shah letters, wanting to surrender, and that an envoy of the shah came to ask for peace. The sultan and his ministers took this for a trick and refused. The dead he reports in one line. By \"Persians\" he means the shah's side:",
       "sources": [
         {
           "kind": "book",
@@ -286,9 +311,17 @@
               "page": "158",
               "quote": "الباب الثالث في أن الجمعة لا تشرع حال الغيبة إلا مع حضور الفقيه الجامع للشرائط، وكونه إماما. قد علم مما مضى أن إجماع الإمامية في كل عصر على اشتراط الجمعة بالإمام أو نائبه واقع",
               "quoteTranslation": "\"Third chapter: that the Friday prayer is not laid down during the absence unless the jurist who fulfils the conditions is present and leads it. From what went before it is known that the Imamis agree in every age that the Friday prayer has as its condition the imam or his deputy.\""
+            },
+            {
+              "kind": "book",
+              "book": "rasail-al-karaki",
+              "volume": "1",
+              "page": "159",
+              "quote": "ولا ريب أن مشروعية الجمعة حال الغيبة إنما هو بطريق الوجوب تخيرا",
+              "quoteTranslation": "\"There is no doubt that the Friday prayer is laid down during the absence only as a duty that leaves a choice.\""
             }
           ],
-          "reasoning": "For a new Twelver state this mattered. Where a jurist like him led it, the shah's towns could hold the public prayer that Sunni towns had always held."
+          "reasoning": "The choice is between the Friday prayer and the ordinary noon prayer. For a new Twelver state this mattered. Where a jurist like him led it, the shah's towns could hold the public prayer that Sunni towns had always held."
         },
         {
           "heldBy": [
@@ -304,11 +337,11 @@
               "book": "ayan-al-shia",
               "volume": "2",
               "page": "142",
-              "quote": "رسالة في عدم مشروعية الجمعة في زمان الغيبة مطلقا ردا على الشيخ علي في رسالته التي ألفها في وجوبها بشرط الفقيه الجامع للشرائط",
-              "quoteTranslation": "[As al-Bahrani describes his book, in al-Amin's quotation:] a treatise on the Friday prayer not being laid down in the time of the absence at all, in reply to the shaykh 'Ali [al-Karaki], in the treatise he had written on its being obligatory on condition of the jurist who fulfils the conditions."
+              "quote": "رسالة في عدم مشروعية الجمعة في زمان الغيبة مطلقا ردا على الشيخ علي في رسالته التي ألفها في وجوبها بشرط الفقيه الجامع للشرائط ... وفي الجميع ما أصاب ولا وفق للصواب",
+              "quoteTranslation": "[As al-Bahrani describes his book, in al-Amin's quotation:] a treatise on the Friday prayer not being laid down in the time of the absence at all, in reply to the shaykh 'Ali [al-Karaki], in the treatise he had written on its being obligatory on condition of the jurist who fulfils the conditions ... In all of them he did not hit the mark and was not guided to what is right."
             }
           ],
-          "reasoning": "The Twelver Yusuf al-Bahrani (d. 1186 AH), who describes the book, adds that in his replies to al-Karaki he \"did not hit the mark\"."
+          "reasoning": "The Twelver Yusuf al-Bahrani (d. 1186 AH), who describes the book, disagrees with him. His last words, \"in all of them\", are about al-Qatifi's several replies to al-Karaki."
         }
       ]
     },
@@ -321,8 +354,8 @@
           "book": "ayan-al-shia",
           "volume": "2",
           "page": "142",
-          "quote": "أخطأت في ردها وارتكبت اما حراما أو مكروها بتركك التأسي بالامام الحسن السبط في قبوله جوائز معاوية مع أنك لست أعلى مرتبة من الامام ولا السلطان أسوأ حالا من معاوية",
-          "quoteTranslation": "[Al-Karaki, as al-Majlisi reports it:] \"You were wrong to return it. You have done something forbidden or disliked, because you did not follow the example of the imam al-Hasan, who accepted the gifts of Mu'awiya. You are not higher in rank than the imam, and the sultan is not worse than Mu'awiya.\""
+          "quote": "أخطأت في ردها وارتكبت اما حراما أو مكروها بتركك التأسي بالامام الحسن السبط في قبوله جوائز معاوية مع أنك لست أعلى مرتبة من الامام ولا السلطان أسوأ حالا من معاوية فاجابه بجواب اقناعي",
+          "quoteTranslation": "[Al-Karaki, as al-Majlisi reports it:] \"You were wrong to return it. You have done something forbidden or disliked, because you did not follow the example of the imam al-Hasan, who accepted the gifts of Mu'awiya. You are not higher in rank than the imam, and the sultan is not worse than Mu'awiya.\" [Al-Qatifi] gave him a persuasive answer."
         },
         {
           "kind": "book",
@@ -371,7 +404,7 @@
     },
     {
       "type": "text",
-      "markdown": "**A fatwa to kill.** Ottoman jurists gave rulings that made this lawful. A **fatwa** is a jurist's answer to a question of law. The Hanafi mufti Nuh answered one about the shah's Shia. Among his grounds are that they have left the sultan's obedience, mock the sharia, deny the rule of the first two caliphs, revile them and speak ill of 'A'isha, Muhammad's wife. Then he rules:",
+      "markdown": "**A fatwa to kill.** Ottoman jurists gave rulings that made this lawful. A **fatwa** is a jurist's answer to a question of law. The Hanafi mufti Nuh answered one about the shah's Shia. Among his grounds are that they have left the sultan's obedience, mock the sharia, deny the rule of the first two caliphs, revile them and speak ill of 'A'isha, Muhammad's wife. Any one of the grounds of unbelief is enough for him. When the ruler calls Muslims to fight these people, they must help him. To revile the two shaykhs, he says, is like reviling Muhammad, and repentance does not save such a man from death. He rules:",
       "sources": [
         {
           "kind": "book",
@@ -395,7 +428,7 @@
     },
     {
       "type": "text",
-      "markdown": "**May they repent?** Ibn 'Abidin (d. 1252 AH), the Hanafi of Damascus who preserves this fatwa, says that many Ottoman muftis wrote in the same way. He names **Abu al-Su'ud** (d. 982 AH), the empire's highest mufti. Abu al-Su'ud, too, held that they must be killed, but he reports a dispute over those who repent. On that point Ibn 'Abidin sides with him against Nuh:",
+      "markdown": "**May they repent?** Ibn 'Abidin (d. 1252 AH), the Hanafi of Damascus who passes on this fatwa, says that many Ottoman muftis gave fatwas about these Shia. Among those who ruled in about the same way he names **Abu al-Su'ud** (d. 982 AH), the empire's highest mufti. Abu al-Su'ud, too, held that it is lawful to kill them, and that whoever doubts their unbelief is an unbeliever. But he reports a dispute over those who repent. On that point Ibn 'Abidin sides with him against Nuh:",
       "sources": [
         {
           "kind": "book",
@@ -419,7 +452,7 @@
     },
     {
       "type": "text",
-      "markdown": "**A Hanafi against the ruling.** In his main work Ibn 'Abidin goes further. Reviling the two shaykhs is not in itself unbelief, he writes, and to call it so goes against the agreement of the jurists. He adds that an earlier Hanafi, Mulla 'Ali al-Qari, had already written against that view. He keeps some exceptions: whoever accuses 'A'isha of adultery or denies that Abu Bakr was a Companion is an unbeliever, though his repentance is accepted:",
+      "markdown": "**A Hanafi against the ruling.** In his main work Ibn 'Abidin goes further. Reviling the two shaykhs is not in itself unbelief, he writes, and to call it so goes against the agreement of the jurists. He adds that an earlier Hanafi, Mulla 'Ali al-Qari, had already written against that view. He keeps some exceptions. They are in the second quote, and even there he accepts repentance:",
       "sources": [
         {
           "kind": "book",
@@ -436,8 +469,8 @@
           "volume": "4",
           "page": "237",
           "url": "https://shamela.ws/book/21613/2368",
-          "quote": "وقد مر أنه إذا كان في المسألة خلاف ولو رواية ضعيفة، فعلى المفتي أن يميل إلى عدم التكفير، فكيف يميل هنا إلى التكفير المخالف للإجماع فضلا عن ميله إلى قتله وإن تاب",
-          "quoteTranslation": "It was said above that if there is disagreement on a question, even a weak report, the mufti must lean towards not declaring someone an unbeliever. How then can he lean here towards declaring unbelief, which goes against the consensus, let alone lean towards killing him even if he repents?"
+          "quote": "وقد مر أنه إذا كان في المسألة خلاف ولو رواية ضعيفة، فعلى المفتي أن يميل إلى عدم التكفير، فكيف يميل هنا إلى التكفير المخالف للإجماع فضلا عن ميله إلى قتله وإن تاب ... نعم لا شك في تكفير من قذف السيدة عائشة - رضي الله تعالى عنها - أو أنكر صحبة الصديق، أو اعتقد الألوهية في علي أو أن جبريل غلط في الوحي، أو نحو ذلك من الكفر الصريح المخالف للقرآن، ولكن لو تاب تقبل توبته",
+          "quoteTranslation": "It was said above that if there is disagreement on a question, even a weak report, the mufti must lean towards not declaring someone an unbeliever. How then can he lean here towards declaring unbelief, which goes against the consensus, let alone lean towards killing him even if he repents? ... Yes, there is no doubt about declaring an unbeliever whoever accuses the lady 'A'isha, God Most High be pleased with her, of adultery, or denies that the Siddiq was a Companion, or believes that 'Ali is God or that Gabriel erred in the revelation, or the like of open unbelief that goes against the Quran. But if he repents, his repentance is accepted."
         }
       ]
     },
@@ -511,15 +544,15 @@
     },
     {
       "type": "text",
-      "markdown": "The Shia spoke through Nadir's chief cleric, the Mulla Bashi. He gave up the cursing, temporary marriage and the claim that 'Ali came first. A Sunni from Bukhara, called Bahr al-'Ilm, still held back. As al-Suwaydi explains, he thought that whoever has once cursed cannot repent. An Afghan mufti then asked if he had any proof that these men had cursed before. He had none:",
+      "markdown": "The Shia spoke through Nadir's chief cleric, the Mulla Bashi. He began by saying that they had never been unbelievers, and that later scholars on both sides had started the quarrel. Then he gave up the cursing, temporary marriage and the claim that 'Ali came first. A Sunni from Bukhara, called Bahr al-'Ilm, still held back. As al-Suwaydi explains, he thought that whoever has once cursed cannot repent. An Afghan mufti then asked if he had any proof that these men had cursed before. He had none:",
       "sources": [
         {
           "kind": "book",
           "book": "mutamar-al-najaf",
           "page": "35",
           "url": "https://shamela.ws/book/37757/41",
-          "quote": "أنتم تكفرون بسبكم الشيخين. فقال الملا باشي: رفعنا سب الشيخين. فقال: وتكفرون بتضليلكم الصحابة وتكفيركم إياهم. فقال الملا باشي: الصحابة كلهم عدول، رضي الله عنهم",
-          "quoteTranslation": "[The Bukharan:] \"You are unbelievers for reviling the two shaykhs.\" The Mulla Bashi said: \"We have given up reviling the two shaykhs.\" He said: \"And you are unbelievers for declaring the Companions astray and unbelievers.\" The Mulla Bashi said: \"The Companions are all upright, God be pleased with them.\""
+          "quote": "وأما في الحقيقة فلسنا بكفار عند أبي حنيفة ... لكن لما تعقب متأخروكم كفرونا. كما تعقب المتأخرون منا فكفروكم، وإلا فلا أنتم ولا نحن كفار ... أنتم تكفرون بسبكم الشيخين. فقال الملا باشي: رفعنا سب الشيخين. فقال: وتكفرون بتضليلكم الصحابة وتكفيركم إياهم. فقال الملا باشي: الصحابة كلهم عدول، رضي الله عنهم",
+          "quoteTranslation": "[The Mulla Bashi:] \"In truth we are not unbelievers according to Abu Hanifa ... But when your later scholars took the matter up again, they declared us unbelievers, as the later ones among us took it up again and declared you unbelievers. Otherwise neither you nor we are unbelievers.\" ... [The Bukharan:] \"You are unbelievers for reviling the two shaykhs.\" The Mulla Bashi said: \"We have given up reviling the two shaykhs.\" He said: \"And you are unbelievers for declaring the Companions astray and unbelievers.\" The Mulla Bashi said: \"The Companions are all upright, God be pleased with them.\""
         },
         {
           "kind": "book",
@@ -561,7 +594,7 @@
     },
     {
       "type": "text",
-      "markdown": "**What to take with you.** A Sufi family made Iran Twelver with soldiers, with money and with scholars from abroad. Sunni books tell of cursing, flight and killings. Twelver books dispute the numbers, and they tell of killings on the Ottoman side. Ottoman jurists declared such killing lawful, and a later Hanafi rejected their ground for it. Twelvers also argued among themselves about the curse, the shah's gifts and the Friday prayer. Nadir Shah's peace of 1156 AH shows how much hung on one act, the reviling of the first caliphs."
+      "markdown": "**What to take with you.** A Sufi family made Iran Twelver with soldiers, with money and with scholars from abroad. Sunni books tell of cursing, flight and killings. Twelver books dispute the numbers, and they tell of killings on the Ottoman side. Ottoman jurists declared such killing lawful. A later Hanafi rejected one of their grounds, the reviling of the first two caliphs, and held that those who repent are spared. Twelvers also argued among themselves about the curse, the shah's gifts and the Friday prayer. Nadir Shah's peace of 1156 AH shows how much hung on one act, the reviling of the first caliphs."
     }
   ],
   "terms": [
@@ -576,9 +609,10 @@
       "The introductions of persons and several link sentences have no quote of their own: that most Iranians were Sunnis around 1500, that Iran had few Twelver jurists, the years 1722 and 1743 CE, that Nadir drove out the Afghans, where al-Karaki came from, Isma'il's payments to him, and the note on the grammar of the name 'Umar.",
       "The report of the herald's curse, the letter from Mecca and the objection to it are quoted from al-Burujirdi's Tara'if al-Maqal (OpenITI copy). He does not name the scholar who objected. Two Shia websites give the same words from Yusuf al-Bahrani's Lu'lu'at al-Bahrayn, p. 148. That book itself was not opened.",
       "The dates given for Isma'il's rise differ between 905, 906 and 907 AH.",
-      "Safavid chronicles in Persian were not opened. Hasan Rumlu's is known here only through al-Amin. No text of the Qizilbash themselves was found.",
+      "Safavid chronicles in Persian were not opened. Hasan Rumlu's is known here only through al-Amin. No text of the Qizilbash themselves was found. No text was found either on how ordinary people came to change from Sunni to Twelver, by force or otherwise.",
+      "Al-Muhibbi names the shah of 1048 AH as 'Abbas, but in his own entry on 'Abbas he has him die in 1038 AH.",
       "Al-Suwaydi's is the only account of the council of Najaf used here. An Iranian account was not found.",
-      "The date and place in which the mufti Nuh wrote his fatwa were not checked. The question names \"the rafidis\", and Ibn 'Abidin relates it to the Shia whom the Ottoman scholars wrote about.",
+      "The date and place in which the mufti Nuh wrote his fatwa were not checked. It was written before 1146 AH, when the author whose fatwas Ibn 'Abidin edited saw it in a collection. The question names \"the rafidis\", and Ibn 'Abidin relates it to the Shia whom the Ottoman scholars wrote about.",
       "That Mulla 'Ali and the other men of Baghdad were killed in this way rests on al-Muhibbi alone.",
       "Mulla 'Ali al-Qari's treatise is known here only through Ibn 'Abidin.",
       "A'yan al-Shi'a, Tara'if al-Maqal, Bihar al-Anwar and Tatmim Amal al-Amil were read in digital copies. Page numbers follow those copies."
