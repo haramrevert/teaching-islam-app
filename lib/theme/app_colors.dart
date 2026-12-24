@@ -137,6 +137,10 @@ class AppColors extends ThemeExtension<AppColors> {
       ? Color.alphaBlend(accent.withValues(alpha: isBlack ? 0.45 : 0.6), canvas)
       : accent;
 
+  /// A thin layer of [accent] on a card, as behind the question above the schools' positions.
+  Color wash(Color accent) =>
+      Color.alphaBlend(accent.withValues(alpha: 0.14), card);
+
   /// [accent] adjusted so text in it stays readable (4.5:1) on cards and tints.
   Color readable(Color accent, [Color? lightTint]) => isDark
       ? _lightenOn([
@@ -144,8 +148,13 @@ class AppColors extends ThemeExtension<AppColors> {
           canvas,
           page(accent, lightTint ?? card),
           tint(accent, lightTint ?? card),
+          if (plainPages) wash(accent),
         ], accent)
-      : readableOn([card, ?lightTint, if (plainPages) canvas], accent);
+      : readableOn([
+          card,
+          ?lightTint,
+          if (plainPages) ...[canvas, wash(accent)],
+        ], accent);
 
   @override
   AppColors copyWith() => this;

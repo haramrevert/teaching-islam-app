@@ -1,5 +1,4 @@
 import 'package:flutter/rendering.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
@@ -10,22 +9,11 @@ import 'package:teaching_islam/screens/section_screen.dart';
 import 'package:teaching_islam/theme/app_look.dart';
 
 import '../support/app_driver.dart';
-
-/// The typefaces with their true widths, so that text that does not fit is noticed.
-Future<void> _loadFonts() async {
-  final pubspec = await rootBundle.loadString('FontManifest.json');
-  for (final m in RegExp(
-    r'"family":"([^"]+)","fonts":\[(.*?)\]',
-  ).allMatches(pubspec)) {
-    final loader = FontLoader(m[1]!);
-    for (final f in RegExp(r'"asset":"([^"]+)"').allMatches(m[2]!)) {
-      loader.addFont(rootBundle.load(f[1]!));
-    }
-    await loader.load();
-  }
-}
+import '../support/readable.dart';
 
 void main() {
+  setUpAll(loadRealFonts);
+
   testWidgets('a tester puts a look on the app and takes it off again', (
     tester,
   ) async {
@@ -80,7 +68,6 @@ void main() {
 
   for (final look in AppLook.all.skip(1)) {
     testWidgets('the main screens work in the look ${look.id}', (tester) async {
-      await tester.runAsync(_loadFonts);
       tester.view.physicalSize = const Size(360, 740);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
@@ -97,6 +84,7 @@ void main() {
         navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull);
+        expect([...paleTexts(tester), ...brokenTexts(tester)], isEmpty);
         if (screen is SectionScreen) {
           final title = tester.renderObject<RenderParagraph>(
             find.descendant(

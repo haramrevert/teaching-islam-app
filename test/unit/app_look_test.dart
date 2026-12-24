@@ -60,7 +60,12 @@ void main() {
           readable(c.muted, bg, reason);
         }
         if (c.isDark || c.plainPages) {
-          for (final bg in [page, tint, c.card]) {
+          for (final bg in [
+            page,
+            tint,
+            c.card,
+            if (c.plainPages) c.wash(s.color),
+          ]) {
             readable(c.readable(s.color, s.tint), bg, reason);
           }
         }

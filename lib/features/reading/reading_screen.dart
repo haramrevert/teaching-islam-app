@@ -276,7 +276,7 @@ class _LookCard extends StatelessWidget {
                 ),
                 const SizedBox(width: 8),
                 Flexible(
-                  child: Text(
+                  child: OneLine(
                     look.name,
                     style: look.title(
                       TextStyle(

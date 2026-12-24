@@ -231,21 +231,29 @@ class _SectionMap extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 8),
+              // The count moves below a long name instead of squeezing it.
               Expanded(
-                child: Text(
-                  section.title,
-                  style: TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.w600,
-                    color: AppColors.of(context).ink,
-                  ),
-                ),
-              ),
-              Text(
-                '$read of ${ids.length} read',
-                style: TextStyle(
-                  fontSize: 13,
-                  color: AppColors.of(context).muted,
+                child: Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: 8,
+                  children: [
+                    Text(
+                      section.title,
+                      style: TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w600,
+                        color: AppColors.of(context).ink,
+                      ),
+                    ),
+                    Text(
+                      '$read of ${ids.length} read',
+                      style: TextStyle(
+                        fontSize: 13,
+                        color: AppColors.of(context).muted,
+                      ),
+                    ),
+                  ],
                 ),
               ),
             ],

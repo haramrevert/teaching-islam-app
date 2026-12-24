@@ -359,7 +359,7 @@ class _RulingsGridViewState extends State<RulingsGridView> {
             columnWidths: {
               // More room for the row names with large text; the marks shrink a little.
               0: FlexColumnWidth(
-                MediaQuery.textScalerOf(context).scale(10) > 12 ? 3.2 : 2.4,
+                MediaQuery.textScalerOf(context).scale(10) > 12 ? 3.8 : 2.4,
               ),
               for (var i = 1; i <= columns.length; i++)
                 i: const FlexColumnWidth(1),
