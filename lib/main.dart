@@ -174,12 +174,26 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       widget.flashes ?? FlashPile(track: widget.track, content: widget.content);
   late final SearchIndex _search = widget.search ?? SearchIndex(widget.content);
 
+  final _messenger = GlobalKey<ScaffoldMessengerState>();
+  late final _clearMessages = _ClearMessages(_messenger);
+
   @override
   void initState() {
     super.initState();
     registerTree(memorizeTree());
     unawaited(_reading.refreshScreenList());
+    _presentation.addListener(_applyNoMusic);
+    _applyNoMusic();
   }
+
+  @override
+  void dispose() {
+    _presentation.removeListener(_applyNoMusic);
+    super.dispose();
+  }
+
+  /// "No music" leaves out the sounds that resemble an instrument.
+  void _applyNoMusic() => _feedback.naturalOnly = _presentation.noMusic;
 
   @override
   Widget build(BuildContext context) {
@@ -197,6 +211,8 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
           if (prefs.calmMotion) data = data.copyWith(disableAnimations: true);
           return MediaQuery(data: data, child: child!);
         },
+        scaffoldMessengerKey: _messenger,
+        navigatorObservers: [_clearMessages],
         title: 'Learn Islam',
         debugShowCheckedModeBanner: false,
         theme: appTheme(
@@ -237,6 +253,20 @@ class _TeachingIslamAppState extends State<TeachingIslamApp> {
       (child) => FlashPileScope(pile: _flashes, child: child),
     ];
     return scopes.reversed.fold<Widget>(app, (child, scope) => scope(child));
+  }
+}
+
+/// Takes away the message at the bottom when another screen opens. It belongs to the screen
+/// it appeared on, and would cover the buttons of the new one.
+class _ClearMessages extends NavigatorObserver {
+  _ClearMessages(this.messenger);
+
+  final GlobalKey<ScaffoldMessengerState> messenger;
+
+  @override
+  void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) {
+    if (previousRoute == null || route is! PageRoute) return;
+    messenger.currentState?.clearSnackBars();
   }
 }
 

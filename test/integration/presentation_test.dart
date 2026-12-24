@@ -14,7 +14,7 @@ void main() {
     PresentationPrefs.celebrationsInUse = true;
   });
   tearDown(() {
-    PresentationPrefs.musicInUse = false;
+    PresentationPrefs.musicInUse = true;
     PresentationPrefs.imagesInUse = false;
     PresentationPrefs.celebrationsInUse = false;
   });
@@ -38,6 +38,10 @@ void main() {
     await tapAndWait(tester, find.text('Start my path'));
 
     expect(find.text(muslimPresetNotice), findsOne);
+    // It goes when another screen opens, where it would cover the buttons.
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    expect(find.text(muslimPresetNotice), findsNothing);
+    await tapAndWait(tester, find.byTooltip('Back'));
     final prefs = prefsOf(tester);
     expect(
       prefs.noMusic && prefs.noLivingImages && prefs.quietCelebrations,

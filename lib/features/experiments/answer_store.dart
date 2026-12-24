@@ -2,72 +2,52 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// The longest comment.
-const maxCommentLength = 500;
+import '../report/feedback_answer.dart';
+import '../report/report_service.dart';
 
-/// What one tester thinks of one experiment.
-class ExperimentAnswer {
-  const ExperimentAnswer({
-    required this.experiment,
-    required this.version,
-    required this.ratings,
-    required this.comment,
-  });
+const _key = 'experiments.answers';
 
-  factory ExperimentAnswer.fromJson(Map<String, dynamic> j) => ExperimentAnswer(
-    experiment: j['experiment'] as String,
-    version: j['version'] as int,
-    ratings: (j['ratings'] as Map<String, dynamic>).cast<String, int>(),
-    comment: j['comment'] as String,
-  );
-
-  final String experiment;
-
-  /// The version of the question that was answered; see [Experiment.version].
-  final int version;
-
-  /// Variant id to a rating from 1 to 5. Variants that were not rated are left out.
-  final Map<String, int> ratings;
-  final String comment;
-
-  Map<String, dynamic> toJson() => {
-    'experiment': experiment,
-    'version': version,
-    'ratings': ratings,
-    'comment': comment,
-  };
+/// Before answers could be sent, a few test versions kept them on the phone under their
+/// own key. This sends those once, unless the same question was answered again since.
+/// Can go once no phone has such a version any more.
+Future<void> handOverOldAnswers() async {
+  final p = await SharedPreferences.getInstance();
+  final old = p.getString(_key);
+  if (old == null) return;
+  final newer = await reportService.savedFeedback();
+  for (final answer in _read(old)) {
+    if (!newer.containsKey(answer.question)) {
+      await reportService.sendFeedback(answer);
+    }
+  }
+  await p.remove(_key);
 }
 
-/// Keeps a tester's answers on the phone, one per experiment.
-abstract final class AnswerStore {
-  static const _key = 'experiments.answers';
-
-  static Future<Map<String, ExperimentAnswer>> load() async {
-    final p = await SharedPreferences.getInstance();
-    try {
-      final list = jsonDecode(p.getString(_key) ?? '[]') as List;
-      return {
-        for (final j in list.cast<Map<String, dynamic>>())
-          j['experiment'] as String: ExperimentAnswer.fromJson(j),
-      };
-    } on Object {
-      return {}; // Damaged: start again rather than fail.
+/// The answers in [saved]; one that can't be read is left out.
+List<FeedbackAnswer> _read(String saved) {
+  final result = <FeedbackAnswer>[];
+  try {
+    for (final j in jsonDecode(saved) as List) {
+      try {
+        final answer = j as Map<String, dynamic>;
+        result.add(
+          FeedbackAnswer(
+            question: answer['experiment'] as String,
+            version: answer['version'] as int,
+            answers: {
+              for (final MapEntry(:key, :value)
+                  in (answer['ratings'] as Map<String, dynamic>).entries)
+                key: '$value',
+            },
+            comment: answer['comment'] as String,
+          ),
+        );
+      } on Object {
+        continue;
+      }
     }
+  } on Object {
+    return result;
   }
-
-  /// Saves [answer] in place of an earlier one to the same experiment. An empty answer
-  /// removes it.
-  static Future<void> save(ExperimentAnswer answer) async {
-    final all = await load();
-    if (answer.ratings.isEmpty && answer.comment.isEmpty) {
-      all.remove(answer.experiment);
-    } else {
-      all[answer.experiment] = answer;
-    }
-    final p = await SharedPreferences.getInstance();
-    await p.setString(
-      _key,
-      jsonEncode([for (final a in all.values) a.toJson()]),
-    );
-  }
+  return result;
 }
