@@ -7,6 +7,7 @@ import 'package:teaching_islam/features/cards/flash_card_screen.dart';
 import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
+import 'package:teaching_islam/features/today/today_box.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
 import 'package:teaching_islam/state/track.dart';
@@ -47,8 +48,13 @@ void main() {
   testWidgets('a lesson as cards, from the first card to flash cards later', (
     tester,
   ) async {
-    final app = await startApp(tester, profile: (t) => t.muslim = 'no');
-    expect(find.textContaining('Flash cards'), findsNothing);
+    var now = DateTime(2027, 1, 1, 9);
+    final app = await startApp(
+      tester,
+      profile: (t) => t.muslim = 'no',
+      clock: () => now,
+    );
+    expect(find.byType(TodayBox), findsNothing);
     await tapAndWait(tester, find.textContaining('Continue with'));
     await tapAndWait(tester, find.text('Learn with cards'));
     final cards = deckOf(tester).cards;
@@ -73,16 +79,20 @@ void main() {
       passed++;
     }
     expect(passed, cards.length + 1);
+    expect(app.game.wasAwarded('cards'), isTrue, reason: 'a day of study');
+    expect(app.game.rhythm.daysThisWeek, 1);
+    expect(app.game.xp, 0);
 
     await tapAndWait(tester, find.text('Mark as done'));
     expect(app.track.done, {id});
     expect(find.byType(DeckScreen), findsNothing);
 
-    // Back on My path, where the lesson's other cards wait in the pile.
+    // Back on My path. The lesson's other cards wait in the pile until tomorrow.
     expect(find.byType(LessonScreen), findsNothing);
-    final entry = find.textContaining('Flash cards');
-    await tester.scrollUntilVisible(entry, 100);
-    expect(entry, findsOneWidget);
+    expect(find.byType(TodayBox), findsNothing);
+    now = now.add(const Duration(days: 1));
+    await leaveAndReturn(tester);
+    expect(find.textContaining(RegExp(r'\d+ card')), findsOne);
   });
 
   testWidgets('a wrong answer is asked once more, and the end counts it', (
@@ -231,9 +241,8 @@ void main() {
         ..muslim = 'no'
         ..done.add('fiqh.purity.1'),
     );
-    final entry = find.textContaining('Flash cards: 10');
-    await tester.scrollUntilVisible(entry, 100);
-    await tapAndWait(tester, entry);
+    await tapAndWait(tester, find.text('Only one part'));
+    await tapAndWait(tester, find.text('10 flash cards'));
     await pass(tester, knew: false);
     for (var i = 0; i < 10; i++) {
       await pass(tester);
@@ -241,7 +250,7 @@ void main() {
     expect(find.text('You knew 9 of 10'), findsOneWidget);
     expect(app.game.xp, lessThanOrEqualTo(10), reason: 'only the lesson');
     await tapAndWait(tester, find.text('Done'));
-    expect(find.text('Flash cards: all done for now'), findsOneWidget);
+    expect(find.textContaining('10 cards'), findsNothing);
   });
 
   for (final mode in [ThemeMode.light, ThemeMode.dark]) {
