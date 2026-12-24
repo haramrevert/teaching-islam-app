@@ -83,6 +83,125 @@
         "source": 1,
         "find": "the reading is other"
       }
+    },
+    {
+      "id": "who-agrees",
+      "prompt": "Al-Subki passes on a claim by 'Izz al-Din ibn 'Abd al-Salam. According to it, who has agreed on al-Ash'ari's creed?",
+      "options": [
+        "The Shafi'is, the Malikis, the Hanafis and the best of the Hanbalis",
+        "The Shafi'is and the Malikis, but not the Hanafis or the Hanbalis",
+        "The Shafi'is only, because al-Subki was a Shafi'i judge",
+        "All the law schools, both Sunni and Shia, without exception"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "This is how Ash'ari authors describe their own school: as the creed of most Sunni scholars. Al-Subki, who reports the claim, was an Ash'ari himself.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "وفضلاء الحنابلة"
+      }
+    },
+    {
+      "id": "attribute",
+      "prompt": "According to al-Baqillani's al-Insaf, what is God's speech?",
+      "options": [
+        "An eternal attribute of God's essence",
+        "A sound that God creates when he speaks",
+        "A reproduction of an eternal meaning",
+        "An act of God that begins in time"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Baqillani places God's speech beside his knowledge, his power and his will. He says it is not created, not made and not originated.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "صفة من صفات ذاته"
+      }
+    },
+    {
+      "id": "first-principle",
+      "prompt": "Al-Shahrastani sorts the schools' disagreements under four principles. Under which one does the question of the created Quran belong?",
+      "options": [
+        "God's attributes and his unity",
+        "Predestination and God's justice",
+        "The promise and the threat",
+        "Messengership and the imamate"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Quran is God's speech, so the question belongs with God's attributes. That is the first of al-Shahrastani's four principles.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "The first rule: the attributes"
+      }
+    },
+    {
+      "id": "expression",
+      "prompt": "The Mu'tazili commentary says al-Ash'ari called what we hear the \"expression\" of God's speech. What does al-Baqillani's al-Insaf say about this word?",
+      "options": [
+        "God's speech may not be called an \"expression\"",
+        "It is the most fitting word for God's speech",
+        "It may be used, but \"reproduction\" may not",
+        "Only scholars may use it of God's speech"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Insaf rules out both \"expression\" ('ibara) and \"reproduction\" (hikaya). So an opponent's account of al-Ash'ari and an Ash'ari manual do not match on this word.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "It is not permitted to say"
+      }
+    },
+    {
+      "id": "reproduction",
+      "prompt": "According to the Mu'tazili commentary, why did al-Ash'ari avoid calling the recited Quran a \"reproduction\" of God's speech?",
+      "options": [
+        "It would mean that God's speech is originated too",
+        "It would mean that people could change the Quran",
+        "The word is not found in any verse or report",
+        "The word was already used by the Hanbalis"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The commentary's reasoning is that a reproduction must be of the same kind as what it reproduces. If the recited sounds and letters are originated, God's speech would be as well. This is an opponent's account.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "a reproduction must be of the same kind"
+      }
+    },
+    {
+      "id": "originated",
+      "prompt": "Al-Baqillani says God's speech is not originated. Which of these books say that God originated the Quran?",
+      "options": [
+        "The Mu'tazili Sharh al-Usul al-Khamsa",
+        "The Twelver Awa'il al-Maqalat",
+        "The Zaydi al-Majmu'a al-Fakhira",
+        "The Athari Lum'at al-I'tiqad",
+        "The Ash'ari al-Ibana"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "The Mu'tazili, Twelver and Zaydi books all call the Quran originated. The Athari and Ash'ari books say that it is not created.",
+      "ref": {
+        "block": 5,
+        "position": 3,
+        "source": 0,
+        "find": "مخلوق محدث"
+      }
     }
   ]
 }
