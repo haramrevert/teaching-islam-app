@@ -6,6 +6,9 @@ import '../../main.dart';
 import '../../theme/app_colors.dart';
 import '../leagues/league_panel.dart';
 import '../../widgets/one_line.dart';
+import '../practice/question.dart' show arabicSection;
+import '../skills/skill_store.dart';
+import '../skills/skills_screen.dart';
 import '../tajweed/tajweed_xp.dart';
 import 'emblem.dart';
 import 'game_store.dart';
@@ -68,6 +71,7 @@ class GameScreen extends StatelessWidget {
                   ),
               ],
             ),
+          const _ArabicPanel(),
           const _Panel(title: 'How you earn XP', children: [_XpTable()]),
         ],
       ),
@@ -334,6 +338,39 @@ class _SubjectBar extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// The learner's level in reading, writing, listening and speaking Arabic, once they have
+/// begun with one of them.
+class _ArabicPanel extends StatelessWidget {
+  const _ArabicPanel();
+
+  @override
+  Widget build(BuildContext context) {
+    final skills = SkillScope.maybeOf(context);
+    if (skills == null || !Skill.values.any((s) => skills.levelOf(s).started)) {
+      return const SizedBox.shrink();
+    }
+    final color = ContentScope.of(context).section(arabicSection).color;
+    return _Panel(
+      title: 'Your Arabic',
+      children: [
+        SkillLevels(color: color),
+        const SizedBox(height: 8),
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: TextButton(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => SkillsScreen(color: color),
+              ),
+            ),
+            child: const Text('How these levels grow'),
+          ),
+        ),
+      ],
     );
   }
 }

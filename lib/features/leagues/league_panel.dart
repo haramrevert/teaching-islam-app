@@ -78,7 +78,7 @@ class _LeaguePanelState extends State<LeaguePanel> {
           LeagueSteps(league: weeks.league),
           const SizedBox(height: 10),
           Text(
-            nextLeagueText(weeks),
+            nextLeagueText(weeks, weeks.league),
             style: TextStyle(fontSize: 14, height: 1.45, color: c.muted),
           ),
           const SizedBox(height: 12),
@@ -94,9 +94,16 @@ class _LeaguePanelState extends State<LeaguePanel> {
   );
 }
 
-/// What this week leads to. Says what is ahead, never what is about to be lost.
-String nextLeagueText(LeagueWeeks weeks) {
+/// What this week leads to, below the name of the [shown] league. Says what is ahead, never
+/// what is about to be lost.
+String nextLeagueText(LeagueWeeks weeks, League shown) {
   final points = '${weeks.points()} points this week.';
+  // The server knows better weeks than this phone, so the phone cannot say what follows.
+  if (shown.index > weeks.league.index) return points;
+  if (weeks.toStay > 0) {
+    return '$points With ${weeks.toStay} more you are in the ${shown.title} league '
+        'next week too.';
+  }
   final next = weeks.nextWeek.next;
   if (weeks.nextWeek.index > weeks.league.index) {
     return '$points From Monday you are in the ${weeks.nextWeek.title} league.';
