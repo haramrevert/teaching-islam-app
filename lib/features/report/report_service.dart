@@ -116,7 +116,7 @@ class ReportService {
 
   /// Saves [answer] in place of any earlier answer to the same question, then tries to
   /// send it. Works before there is a receiver too: the answer waits on the phone.
-  Future<SendResult> sendFeedback(FeedbackAnswer answer) => _inTurn(() async {
+  Future<SendResult> sendFeedback(FeedbackAnswer answer) async {
     final prefs = await SharedPreferences.getInstance();
     final all = _feedback(prefs);
     all[answer.question] = {
@@ -125,11 +125,17 @@ class ReportService {
       'sent': false,
       'answer': answer.toJson(),
     };
+    // Saved at once, not after a send that is still running: the learner may leave.
     await prefs.setString(_feedbackKey, jsonEncode(all));
     if (!enabled) return SendResult.waiting;
-    final results = await _sendFeedback(prefs);
-    return results[answer.question] ?? SendResult.waiting;
-  });
+    return _inTurn(() async {
+      final results = await _sendFeedback(prefs);
+      // The run before this one may have taken it along.
+      final sent = _feedback(prefs)[answer.question]?['sent'] == true;
+      return results[answer.question] ??
+          (sent ? SendResult.sent : SendResult.waiting);
+    });
+  }
 
   /// The latest answer to each question answered on this phone, by question.
   Future<Map<String, FeedbackAnswer>> savedFeedback() async {
@@ -190,8 +196,13 @@ class ReportService {
       } else {
         break; // Too busy or broken for the moment: try again next time.
       }
-      all[question] = {...saved, 'sent': true};
-      await prefs.setString(_feedbackKey, jsonEncode(all));
+      // Read again: answers may have been given or changed while this one was sent.
+      final now = _feedback(prefs);
+      if (jsonEncode(now[question]?['answer']) != jsonEncode(saved['answer'])) {
+        continue;
+      }
+      now[question] = {...saved, 'sent': true};
+      await prefs.setString(_feedbackKey, jsonEncode(now));
     }
     return results;
   }

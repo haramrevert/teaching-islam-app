@@ -6,6 +6,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'mushaf.dart';
 
+/// How well a whole sura is known.
+enum SuraState { unfinished, known, settled }
+
 /// What the app remembers about one memorized verse.
 class _Memory {
   _Memory(this.card, {this.dailyUntil, this.lastDay});
@@ -71,6 +74,9 @@ class MemorizeStore extends ChangeNotifier {
   bool showTransliteration = true;
   bool showEnglish = true;
 
+  /// Whether a recital from memory can be recorded and played back.
+  bool offerRecording = true;
+
   /// The portion being learned and how many of its steps are done, with the day.
   ({String portion, int step, int day})? _unfinished;
 
@@ -123,6 +129,7 @@ class MemorizeStore extends ChangeNotifier {
     shortFirst = true;
     showTransliteration = true;
     showEnglish = true;
+    offerRecording = true;
     _lastNewDay = null;
     _unfinished = null;
   }
@@ -133,6 +140,7 @@ class MemorizeStore extends ChangeNotifier {
     shortFirst = json['shortFirst'] as bool? ?? true;
     showTransliteration = json['transliteration'] as bool? ?? true;
     showEnglish = json['english'] as bool? ?? true;
+    offerRecording = json['recording'] as bool? ?? true;
     _lastNewDay = json['lastNewDay'] as int?;
     for (final e in (json['verses'] as Map<String, dynamic>).entries) {
       final m = Map<String, dynamic>.from(e.value as Map);
@@ -160,6 +168,7 @@ class MemorizeStore extends ChangeNotifier {
         'shortFirst': shortFirst,
         'transliteration': showTransliteration,
         'english': showEnglish,
+        'recording': offerRecording,
         'lastNewDay': _lastNewDay,
         'verses': {
           for (final e in _verses.entries)
@@ -175,6 +184,9 @@ class MemorizeStore extends ChangeNotifier {
 
   bool knows(String ref) => _verses.containsKey(ref);
 
+  /// Days since this verse was last recited or learned.
+  int daysSince(String ref) => today - (_verses[ref]?.lastDay ?? today);
+
   int get total => _verses.length;
 
   bool get started => sura != null || _verses.isNotEmpty;
@@ -185,6 +197,24 @@ class MemorizeStore extends ChangeNotifier {
       if (knows('$sura:$a')) n++;
     }
     return n;
+  }
+
+  /// A sura counts as settled when none of its verses waits less than this.
+  static const settledDays = 7;
+
+  /// Known: every verse was said from memory, not only marked as known. Settled: every
+  /// verse is also past its daily days and comes back a week or more after the last time.
+  SuraState stateOf(int sura) {
+    var settled = true;
+    for (var a = 1; a <= suraLengths[sura]; a++) {
+      final m = _verses['$sura:$a'];
+      if (m == null || m.card.lastReview == null) return SuraState.unfinished;
+      settled =
+          settled &&
+          m.dailyUntil == null &&
+          _dueDay(m) - (m.lastDay ?? today) >= settledDays;
+    }
+    return settled ? SuraState.settled : SuraState.known;
   }
 
   /// Suras of which every verse is memorized.
@@ -311,12 +341,14 @@ class MemorizeStore extends ChangeNotifier {
     bool? shortFirst,
     bool? showTransliteration,
     bool? showEnglish,
+    bool? offerRecording,
   }) async {
     this.sura = sura ?? this.sura;
     this.newPerDay = newPerDay ?? this.newPerDay;
     this.shortFirst = shortFirst ?? this.shortFirst;
     this.showTransliteration = showTransliteration ?? this.showTransliteration;
     this.showEnglish = showEnglish ?? this.showEnglish;
+    this.offerRecording = offerRecording ?? this.offerRecording;
     await _save();
   }
 

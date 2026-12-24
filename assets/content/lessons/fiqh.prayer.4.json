@@ -1,0 +1,1000 @@
+{
+  "kind": "lesson",
+  "id": "fiqh.prayer.4",
+  "section": "fiqh",
+  "module": "prayer",
+  "order": 4,
+  "stage": "specialist",
+  "title": "The Friday prayer",
+  "summary": "Who must attend the Friday prayer and who is let off, how many people and what place it needs, what the sermon must contain, the call and the ban on trade, and whether it needs a ruler, from each school's own manual.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Once a week the noon prayer, *zuhr*, gives way to something shorter and more public. People gather, an imam (here simply the leader of the prayer) gives a sermon, and two rak'as are prayed instead of four. This is the Friday prayer. The Ja'fari manual *Shara'i' al-Islam*, by al-Muhaqqiq al-Hilli (d. 676 AH), begins with that exchange.\n\nThe other prayers can be prayed alone and in most places. This one comes with conditions. Who must come? How many people does it take? Must it be a town? And does it need a ruler?",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "153",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=152",
+          "quote": "الجمعة: ركعتان كالصبح يسقط معهما الظهر",
+          "quoteTranslation": "The Friday prayer is two rak'as like the dawn prayer, and with them the noon prayer falls away."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "جُمُعَة",
+        "transliteration": "jumuʿa",
+        "translation": "Friday, and the congregational prayer held on it"
+      },
+      "terms": [
+        "jumua"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The command.** One sura of the Quran carries the name of the day, *al-Jumu'a*. It has a passage on the call to this prayer and on trade:"
+    },
+    {
+      "type": "quran",
+      "surah": 62,
+      "ayah": "9",
+      "comment": "Note the two halves of the command: hurry to the remembrance of God, and leave trade. The jurists ask which call to prayer starts the ban on trade."
+    },
+    {
+      "type": "text",
+      "markdown": "The Companions Ibn 'Umar and Abu Hurayra pass on a threat that the Prophet spoke from his pulpit:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "865",
+          "url": "https://shamela.ws/book/1727/1930",
+          "quote": "لينتهين أقوام عن ودعهم الجمعات. أو ليختمن الله على قلوبهم. ثم ليكونن من الغافلين",
+          "quoteTranslation": "\"People must stop neglecting the Friday prayers, or God will surely put a seal on their hearts, and then they will surely be among the heedless.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who must come, and who is let off.** A hadith in Abu Dawud's Sunni collection names four exceptions. Abu Dawud himself adds that its transmitter saw the Prophet and never heard anything from him. The Shia collection *al-Kafi* has a longer list from the fifth Imam, Muhammad al-Baqir:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "1067",
+          "url": "https://shamela.ws/book/117359/916",
+          "quote": "الجمعة حق واجب على كل مسلم في جماعة إلا أربعة: عبد مملوك، أو امرأة، أو صبي، أو مريض ... طارق بن شهاب قد رأى النبي - صلى الله عليه وسلم -, ولم يسمع منه شيئا",
+          "quoteTranslation": "\"The Friday prayer is a binding duty on every Muslim, in congregation, except four: an owned slave, a woman, a child or a sick person.\" ... [Abu Dawud said:] Tariq ibn Shihab saw the Prophet, God bless him and grant him peace, and did not hear anything from him."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "3",
+          "page": "419",
+          "quote": "فرض الله على الناس من الجمعة إلى الجمعة خمسا وثلاثين صلاة منها صلاة واحدة فرضها الله في جماعة وهي الجمعة ووضعها عن تسعة: عن الصغير والكبير والمجنون والمسافر والعبد و المرأة والمريض والأعمى ومن كان على رأس فرسخين",
+          "quoteTranslation": "\"From one Friday to the next God has made thirty-five prayers an obligation on people. Among them is one prayer that God made an obligation in congregation, and it is the Friday prayer. He lifted it from nine: the young, the old, the insane, the traveller, the slave, the woman, the sick, the blind, and whoever is at a distance of two farsakhs.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The manuals turn this into conditions. The duty falls on a man who is free, adult, sane, healthy and resident. The Hanafi *al-Hidaya* gives its reasons for the others, and they show the society it was written for: the slave is busy serving his master, and the wife serving her husband. For the blind the manuals differ: al-Nawawi (d. 676 AH), in the Shafi'i *Minhaj*, makes a blind man come if he finds a guide.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "83",
+          "url": "https://shamela.ws/book/11820/109",
+          "quote": "ولا تجب الجمعة على مسافر ولا امرأة ولا مريض ولا عبد ولا أعمى لأن المسافر يحرج في الحضور وكذا المريض والأعمى والعبد مشغول بخدمة المولى والمرأة بخدمة الزوج فعذروا دفعا للحرج والضرر فإن حضروا وصلوا مع الناس أجزأهم عن فرض الوقت",
+          "quoteTranslation": "\"The Friday prayer is not required of a traveller, a woman, a sick person, a slave or a blind person\", because the traveller is put to hardship by attending, and so are the sick and the blind; the slave is busy serving the master, and the woman serving the husband. So they are excused, to ward off hardship and harm. \"If they attend and pray with the people, it counts for them as the obligation of that time.\""
+        },
+        {
+          "kind": "book",
+          "book": "minhaj-al-talibin",
+          "page": "46–47",
+          "url": "https://shamela.ws/book/12096/50",
+          "quote": "إنما تتعين على كل مكلف حر ذكر مقيم بلا مرض ونحوه ولا جمعة على معذورة بمرخص في ترك الجماعة والمكاتب وكذا من بعضه رقيق على الصحيح ... وتلزم الشيخ الهرم والزمن إن وجدا مركبا ولم يشق الركوب والأعمى يجد قائدا",
+          "quoteTranslation": "It is an individual duty only for everyone who is accountable, free, male and resident, without illness or the like. There is no Friday prayer for one excused by something that allows leaving the congregation, nor for a slave with a contract to buy his freedom, nor likewise for one who is partly a slave, on the correct view ... It binds the very old and the chronically ill if they find a mount and riding is not hard, and the blind person who finds a guide."
+        },
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "30–31",
+          "url": "https://shamela.ws/book/11315/36",
+          "quote": "كل من لزمته المكتوبة لزمته الجمعة إن كان مستوطنا ببناء وبينه وبين الجامع فرسخ فما دون ذلك إلا المرأة والعبد والمسافر والمعذور بمرض أو مطر أو خوف وإن حضروها أجزأتهم ولم تنعقد بهم إلا المعذور إذا حضرها وجبت عليه وانعقدت به",
+          "quoteTranslation": "Everyone who must pray the prescribed prayers must pray the Friday prayer, if he is settled in a built place and between him and the main mosque is a farsakh or less; except the woman, the slave, the traveller and one excused by illness, rain or fear. If they attend it, it counts for them, and it is not constituted by them; except the excused person: if he attends, it is required of him and is constituted by him."
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "47",
+          "url": "https://shamela.ws/book/11373/56",
+          "quote": "ويجب السعي إليها على من في المصر ومن على ثلاثة أميال منه فأقل ولا تجب على مسافر ولا على أهل منى ولا على عبد ولا امرأة ولا صبي وإن حضرها عبد أو امرأة فليصلها وتكون النساء خلف صفوف الرجال ولا تخرج إليها الشابة",
+          "quoteTranslation": "Hurrying to it is required of whoever is in the town and of whoever is three miles from it or less. It is not required of a traveller, nor of the people of Mina, nor of a slave, a woman or a child. If a slave or a woman attends it, let him pray it. The women are behind the rows of men, and the young woman does not go out to it."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "156",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=155",
+          "quote": "ويراعى فيه شروط سبعة: التكليف، والذكورة، والحرية، والحضر، والسلامة من العمى والمرض والعرج، وأن لا يكون هما، ولا بينه وبين الجمعة أزيد من فرسخين. وكل هؤلاء إذا تكلفوا الحضور وجبت عليهم الجمعة وانعقدت بهم، سوى من خرج عن التكليف [ والمرأة ]، وفي العبد تردد",
+          "quoteTranslation": "Seven conditions are observed in it: accountability, being male, freedom, being resident, being free from blindness, sickness and lameness, not being decrepit, and there being no more than two farsakhs between him and the Friday prayer. All of these, if they take the trouble to attend, must pray the Friday prayer and it is constituted by them, except those who are not accountable, and the woman; and about the slave there is hesitation."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Women.** So a woman who comes has prayed validly. She does not count towards the number needed. Whether she should come is another matter. Ibn Abi Zayd (d. 386 AH), quoted above from the Maliki *al-Risala*, says that the young woman does not go. Khalil, in the later Maliki *Mukhtasar*, lists the coming of a young woman among the disliked things. In Bukhari's collection, 'Umar's own wife went to the mosque against his known wishes. The report is about the dawn and night prayers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mukhtasar-khalil",
+          "page": "46",
+          "url": "https://shamela.ws/book/11355/64",
+          "quote": "وكره ترك طهر فيهما والعمل يومها وبيع: كعبد بسوق وقتها وتنفل إمام قبلها أو جالس عند الأذان وحضور شابة",
+          "quoteTranslation": "Disliked are: being without purity during both [sermons], [leaving off] work on its day, selling, by such as a slave, in the market at its time, the imam's praying voluntary prayers before it, or someone's who is sitting, at the call, and the presence of a young woman."
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "900",
+          "url": "https://shamela.ws/book/1681/1463",
+          "quote": "كانت امرأة لعمر تشهد صلاة الصبح والعشاء في الجماعة في المسجد، فقيل لها: لم تخرجين وقد تعلمين أن عمر يكره ذلك ويغار؟ قالت: وما يمنعه أن ينهاني؟ قال: يمنعه قول رسول الله صلى الله عليه وسلم: لا تمنعوا إماء الله مساجد الله",
+          "quoteTranslation": "[Ibn 'Umar said:] \"A wife of 'Umar used to attend the dawn and the night prayer with the congregation in the mosque. She was asked: 'Why do you go out, when you know that 'Umar dislikes it and is jealous?' She said: 'And what keeps him from forbidding me?' He said: 'What keeps him is the word of the Messenger of God, God bless him and grant him peace: Do not keep the female servants of God from the mosques of God.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How many people?** An early report describes a Friday prayer in Medina led by As'ad ibn Zurara, one of the first Muslims there. Ka'b ibn Malik, who had been present, blessed his memory at every Friday call. His son asked him why:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "1069",
+          "url": "https://shamela.ws/book/117359/917",
+          "quote": "أنه كان إذا سمع النداء يوم الجمعة ترحم لأسعد بن زرارة، فقلت له: إذا سمعت النداء ترحمت لأسعد بن زرارة، قال: لأنه أول من جمع بنا في هزم النبيت من حرة بني بياضة في نقيع يقال له: نقيع الخضمات، قلت: كم أنتم يومئذ؟ قال: أربعون",
+          "quoteTranslation": "Whenever he heard the call on Friday, he would ask God's mercy for As'ad ibn Zurara. I said to him: \"When you hear the call, you ask God's mercy for As'ad ibn Zurara?\" He said: \"Because he was the first to gather us for the Friday prayer, in the low ground of al-Nabit in the lava field of the Banu Bayada, in a pasture called Naqi' al-Khadamat.\" I said: \"How many were you that day?\" He said: \"Forty.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "How many must be present for a valid Friday prayer?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Three besides the imam for Abu Hanifa. Two besides him for his student Abu Yusuf. A \"gathering\" proper starts at three.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "82–83",
+              "url": "https://shamela.ws/book/11820/108",
+              "quote": "وأقلهم عند أبي حنيفة رحمه الله ثلاثا سوى الإمام وقالا اثنان سواه قال رضي الله عنه والأصح أن هذا قول أبي يوسف رحمه الله وحده له أن في المثنى معنى الاجتماع وهي منبئة عنه ولهما أن الجمع الصحيح إنما هو الثلاث لأنه جمع تسمية ومعنى والجماعة شرط على حدة وكذا الإمام فلا يعتبر منهم",
+              "quoteTranslation": "\"The least of them, for Abu Hanifa, may God have mercy on him, is three apart from the imam, and the other two said: two apart from him.\" He [the author], may God be pleased with him, said: the soundest is that this is the view of Abu Yusuf alone. His argument is that in two there is the sense of coming together, and [the word Friday] points to that. The argument of the other two is that the proper plural is only three, because it is a plural in name and in meaning; and the congregation is a condition on its own, and so is the imam, so he is not counted among them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "Khalil, Mukhtasar"
+            }
+          ],
+          "position": "A group large enough for a village to live by, with no fixed number, at the first founding. After that twelve are enough, if they stay until the end.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "45",
+              "url": "https://shamela.ws/book/11355/59",
+              "quote": "وبجماعة تتقرى بهم قرية بلا حد أولا وإلا فتجوز باثنى عشر باقين لسلامها بإمام مقيم",
+              "quoteTranslation": "... and with a group by which a village can stand, without a limit, at first; otherwise it is allowed with twelve who remain until its closing greeting, with a resident imam."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Forty free adult men who live there for good. The imam may be one of them.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "47",
+              "url": "https://shamela.ws/book/12096/51",
+              "quote": "وأن تقام بأربعين مكلفا حرا ذكرا مستوطنا لا يظعن شتاء ولا صيفا إلا لحاجة والصحيح انعقادها بأربعين وأن الإمام لا يشترط كونه فوق أربعين",
+              "quoteTranslation": "... and that it be held with forty who are accountable, free, male and settled, who do not move away in winter or summer except for a need. The correct view is that it is constituted by forty, and that it is not a condition that the imam be over and above forty."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Forty settled residents who are themselves obliged to attend.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "31",
+              "url": "https://shamela.ws/book/11315/37",
+              "quote": "وأن يحضرها من المستوطنين بها أربعون من أهل وجوبها",
+              "quoteTranslation": "... and that forty of those settled in it attend it, from among the people of whom it is required."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Five, the imam included. Others said seven. Al-Kafi has \"the imam and four\" from Muhammad al-Baqir.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "154",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=153",
+              "quote": "العدد. وهو خمسة، الإمام أحدهم، وقيل: سبعة، والأول أشبه",
+              "quoteTranslation": "The number: it is five, the imam being one of them. Some said: seven. The first is closer [to the principles]."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "3",
+              "page": "419",
+              "quote": "لا تكون الخطبة والجمعة وصلاة ركعتين على أقل من خمسة رهط الامام وأربعة",
+              "quoteTranslation": "\"There is no sermon and Friday prayer and praying two rak'as with less than a band of five: the imam and four.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Town, village or tents?** After the one in Medina, the first Friday prayer was held in a village in eastern Arabia, says Ibn 'Abbas, the Prophet's cousin:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "1068",
+          "url": "https://shamela.ws/book/117359/917",
+          "quote": "إن أول جمعة جمعت في الإسلام بعد جمعة جمعت في مسجد رسول الله - صلى الله عليه وسلم -بالمدينة لجمعة جمعت بجواثا قرية من قرى البحرين",
+          "quoteTranslation": "\"The first Friday prayer held in Islam, after a Friday prayer held in the mosque of the Messenger of God, God bless him and grant him peace, in Medina, was a Friday prayer held in Juwatha, one of the villages of al-Bahrayn.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Where may the Friday prayer be held?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "In a real town (misr), its prayer ground or its outskirts, not in villages. Abu Hanifa and Abu Yusuf also allow it at Mina, near Mecca, if the governor there is the governor of the Hijaz or if the caliph is there on a journey. A real town has a governor and a judge who carries out rulings and applies the fixed punishments, or, by a second definition, more people than its largest mosque can hold.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "82",
+              "url": "https://shamela.ws/book/11820/108",
+              "quote": "لا تصح الجمعة إلا في مصر جامع أو في مصلى المصر ولا تجوز في القرى لقوله عليه الصلاة والسلام لا جمعة ولا تشريق ولا فطر ولا أضحى إلا في مصر جامع والمصر الجامع كل موضع له أمير وقاض ينفذ الأحكام ويقيم الحدود وهذا عند أبي يوسف رحمه الله وعنه أنهم إذا اجتمعوا في أكبر مساجدهم لم يسعهم والأول اختيار الكرخي وهو الظاهر والثاني اختيار الثلجي والحكم غير مقصور على المصلي بل تجوز في جميع أفنية المصر لأنها بمنزلته في حوائج أهله وتجوز بمنى إن كان الأمير أمير الحجاز أو كان الخليفة مسافرا عند أبي حنيفة وأبي يوسف رحمهما الله وقال محمد رحمه الله لا جمعة بمنى",
+              "quoteTranslation": "\"The Friday prayer is valid only in a comprehensive town or in the town's prayer ground, and it is not allowed in villages\", because of his saying, peace and blessings be upon him: \"No Friday prayer, no tashriq, no feast of breaking the fast and no feast of sacrifice except in a comprehensive town.\" The comprehensive town is every place that has a governor and a judge who carries out rulings and applies the fixed punishments. This is according to Abu Yusuf, may God have mercy on him. Also from him: that when they gather in their largest mosque, it does not hold them. The first is al-Karkhi's choice, and it is the evident one; the second is al-Thalji's choice. The ruling is not restricted to the prayer ground: it is allowed in all the outskirts of the town, because they stand in its place for the needs of its people. \"It is allowed at Mina if the governor is the governor of the Hijaz, or if the caliph is travelling, for Abu Hanifa and Abu Yusuf, may God have mercy on them. Muhammad, may God have mercy on him, said: there is no Friday prayer at Mina.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "Khalil and Ibn Abi Zayd"
+            }
+          ],
+          "position": "Khalil: in any settled place, a village of houses or of huts, not tents, and in a built main mosque. The older al-Risala of Ibn Abi Zayd says that the prayer is required \"in the town (misr) and with the congregation\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "44",
+              "url": "https://shamela.ws/book/11355/58",
+              "quote": "باستيطان بلد أو أخصاص لا خيم وبجامع مبني متحد",
+              "quoteTranslation": "... with permanent settlement of a town or of huts, not tents, and in a built main mosque, a single one."
+            },
+            {
+              "kind": "book",
+              "book": "al-risala",
+              "page": "47",
+              "url": "https://shamela.ws/book/11373/56",
+              "quote": "والجمعة تجب بالمصر والجماعة",
+              "quoteTranslation": "The Friday prayer is required in the town and with the congregation."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Among the buildings of the place where the worshippers live. People who live in tents in the desert have no Friday prayer, even if they never leave it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "47",
+              "url": "https://shamela.ws/book/12096/51",
+              "quote": "أن تقام في خطة أبنية أوطان المجمعين ولو لازم أهل الخيام الصحراء أبدا فلا جمعة في الأظهر",
+              "quoteTranslation": "That it be held within the area of the buildings where those who gather for it live. If tent-dwellers keep to the desert for ever, there is no Friday prayer, on the more evident view."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "A village is enough.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "31",
+              "url": "https://shamela.ws/book/11315/37",
+              "quote": "ومن شرط صحتها فعلها في وقتها في قرية",
+              "quoteTranslation": "Among the conditions of its validity is performing it in its time, in a village."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "In towns, in the countryside, and among tent-dwellers who stay in one place, when the other conditions are met.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "156",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=155",
+              "quote": "وتجب الجمعة على أهل السواد، كما تجب على أهل المدن مع استكمال الشروط، وكذا على الساكن بالخيم كأهل البادية إذا كانوا قاطنين",
+              "quoteTranslation": "The Friday prayer is required of the people of the countryside as it is required of the people of the cities, when the conditions are complete; and likewise of one who lives in tents, like the people of the desert, if they are settled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "خُطْبَة",
+        "transliteration": "khuṭba",
+        "translation": "the sermon"
+      },
+      "terms": [
+        "khutba"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The sermon.** It comes before the prayer and is a condition for it. In the usual form the imam stands, gives a first sermon, sits briefly, and gives a second. How much must it contain? The answers run from one sentence to five fixed parts:"
+    },
+    {
+      "type": "positions",
+      "question": "What must the sermon contain?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "For Abu Hanifa any mention of God is enough. His two students ask for something long enough to be called a sermon. Al-Hidaya tells that 'Uthman, the third caliph, said \"Praise be to God\", got stuck, came down and prayed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "82",
+              "url": "https://shamela.ws/book/11820/108",
+              "quote": "فإن اقتصر على ذكر الله جاز عند أبي حنيفة رحمه الله وقالا لا بد من ذكر طويل يسمى خطبة لأن الخطبة هي الواجبة والتسبيحة أو التحميدة لا تسمى خطبة وقال الشافعي رحمه الله لا تجوز حتى يخطب خطبتين اعتبارا للمتعارف وله قوله تعالى: {فاسعوا إلى ذكر الله} من غير فصل وعن عثمان رضي الله عنه أنه قال الحمد لله فأرتج عليه فنزل وصلى",
+              "quoteTranslation": "\"If he limits himself to a mention of God, it is allowed for Abu Hanifa, may God have mercy on him, and the other two said: a long mention that is called a sermon is needed\", because the sermon is what is required, and saying \"Glory be to God\" or \"Praise be to God\" is not called a sermon. Al-Shafi'i, may God have mercy on him, said: it is not allowed until he gives two sermons, considering what is customary. His [Abu Hanifa's] argument is God's word: \"hurry to the remembrance of God\", without a distinction; and that it is reported of 'Uthman, may God be pleased with him, that he said \"Praise be to God\", then words failed him, and he came down and prayed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "Khalil, Mukhtasar"
+            }
+          ],
+          "position": "Two sermons, each something the Arabs would call a sermon, with the congregation present.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "45",
+              "url": "https://shamela.ws/book/11355/59",
+              "quote": "وبخطبتين قبل الصلاة مما تسميه العرب خطبة تحضرهما الجماعة",
+              "quoteTranslation": "... and with two sermons before the prayer, of what the Arabs call a sermon, which the congregation attends."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Five parts: praise of God, blessing on the Prophet, a call to fear God, a verse of the Quran, and a prayer for the believers. It must be in Arabic, and forty must be able to hear it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "48",
+              "url": "https://shamela.ws/book/12096/52",
+              "quote": "وأركانهما خمسة حمد الله تعالى والصلاة على رسول الله صلى الله عليه وسلم ولفظهما متعين والوصية بالتقوى ولا يتعين لفظها على الصحيح وهذه الثلاثة أركان في الخطبتين والرابع: قراءة آية في إحداهما وقيل: في الأولى وقيل: فيهما وقيل: لا تجب والخامس: ما يقع عليه اسم دعاء للمؤمنين في الثانية وقيل: لا يجب ويشترط كونها عربية مرتبة الأركان الثلاثة الأولى وبعد الزوال والقيام فيها إن قدر والجلوس بينهما وإسماع أربعين كاملين ... قلت: الأصح أن ترتيب الأركان ليس بشرط",
+              "quoteTranslation": "Their pillars are five: praise of God, exalted is He, and blessing on the Messenger of God, God bless him and grant him peace, the wording of both being fixed; and the counsel of fearing God, whose wording is not fixed, on the correct view. These three are pillars in both sermons. The fourth is reciting a verse in one of them; some said in the first, some said in both, some said it is not required. The fifth is what is called a prayer for the believers, in the second; some said it is not required. It is a condition that it be Arabic, with the first three pillars in order, after the sun has passed the meridian; standing in it, if he can; sitting between the two; and making forty complete people hear ... I [al-Nawawi] say: the soundest view is that the order of the pillars is not a condition."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "In each of the two sermons: praise of God, blessing on the Prophet, a verse and an admonition.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "31",
+              "url": "https://shamela.ws/book/11315/37",
+              "quote": "وأن تتقدمها خطبتان في كل خطبة حمد الله تعالى والصلاة على رسوله صلى الله عليه وسلم وقراءة آية والموعظة",
+              "quoteTranslation": "... and that two sermons precede it, in each sermon praise of God, exalted is He, blessing on His Messenger, God bless him and grant him peace, the recitation of a verse, and the admonition."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "In each: praise of God, blessing on the Prophet and his family, an admonition and a short sura. Some said that one verse is enough.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "154",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=153",
+              "quote": "الخطبتان. ويجب في كل واحدة منهما: الحمد لله، والصلاة على النبي وآله عليهم السلام، والوعظ، وقراءة سورة خفيفة، وقيل: يجزي ولو آية واحدة مما يتم بها فائدتها",
+              "quoteTranslation": "The two sermons. Required in each of them are: praise of God; blessing on the Prophet and his family, peace be upon them; admonition; and the recitation of a short sura. Some said: even one verse with which its benefit is complete is enough."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Silence, please.** In one saying of the Prophet, even hushing a neighbour is a fault:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "934",
+          "url": "https://shamela.ws/book/1681/1520",
+          "quote": "إذا قلت لصاحبك يوم الجمعة أنصت والإمام يخطب فقد لغوت",
+          "quoteTranslation": "\"If you say to your companion on Friday 'Be quiet' while the imam is preaching, you have engaged in idle talk.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "May the listeners talk during the sermon?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "No, and no praying either, from the moment the imam comes out. Abu Hanifa's two students allow talk before he starts and after he has come down.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "84",
+              "url": "https://shamela.ws/book/11820/110",
+              "quote": "وإذا خرج الإمام يوم الجمعة ترك الناس الصلاة والكلام حتى يفرغ من خطبته قال رضي الله عنه وهذا عند أبي حنيفة رحمه الله وقالا لا بأس بالكلام إذا خرج الإمام قبل أن يخطب وإذا نزل قبل أن يكبر",
+              "quoteTranslation": "\"When the imam comes out on Friday, the people stop praying and talking until he finishes his sermon.\" He [the author], may God be pleased with him, said: this is according to Abu Hanifa, may God have mercy on him. The other two said: there is no harm in talking when the imam has come out, before he preaches, and when he has come down, before he says the takbir."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "Forbidden during the two sermons and between them, even for someone who cannot hear. A greeting, returning a greeting and hushing others are forbidden too. If the preacher talks nonsense, the ban falls away. Allowed are a little quiet remembrance of God with a reason, such as saying amen or praising God after a sneeze, and answering the preacher when he tells someone to do or not to do something.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "46",
+              "url": "https://shamela.ws/book/11355/64",
+              "quote": "وحرم بالزوال ككلام في خطبتيه بقيامه وبينهما ولو لغير سامع إلا أن يلغو على المختار وكسلام ورده ونهي لاغ",
+              "quoteTranslation": "[Travel] is forbidden once the sun has passed the meridian; like talking during his two sermons, while he stands, and between them, even for one who does not hear, unless he [the preacher] talks nonsense, on the chosen view; and like a greeting and returning it, and forbidding one who talks idly."
+            },
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "46",
+              "url": "https://shamela.ws/book/11355/63",
+              "quote": "وكلام بعدها للصلاة وخروج: كمحدث بلا إذن وإقبال على ذكر قل سرا: كتأمين وتعوذ عند ذكر السبب: كحمد عاطس سرا ونهى خطيب أو أمره وإجابته",
+              "quoteTranslation": "[Allowed are] talking after it until the prayer; going out, like one who has lost his purity, without permission; turning to remembrance of God, if it is little and quiet, like saying amen and seeking protection when the cause is mentioned, like the praise of God by one who sneezes, quietly; and a preacher's forbidding or commanding, and answering him."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "Yes, in al-Shafi'i's newer view it is not forbidden. Listening quietly is sunna.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "48",
+              "url": "https://shamela.ws/book/12096/52",
+              "quote": "والجديد أنه لا يحرم عليهم الكلام ويسن لإنصات",
+              "quoteTranslation": "The new view is that talking is not forbidden to them, and listening quietly is sunna."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "No, except for the imam and whoever he speaks to.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "umdat-al-fiqh",
+              "page": "31",
+              "url": "https://shamela.ws/book/11315/37",
+              "quote": "ولا يجوز الكلام والإمام يخطب إلا الإمام أو من كلمه الإمام",
+              "quoteTranslation": "Talking is not allowed while the imam preaches, except for the imam or one to whom the imam speaks."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "Al-Hilli hesitates about whether listening is required and talking forbidden. Talk does not make the prayer void.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "160",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=159",
+              "quote": "الإصغاء إلى الخطبة هل هو واجب ؟ فيه تردد. وكذا تحريم الكلام في أثنائها. لكن ليس بمبطل للجمعة",
+              "quoteTranslation": "Listening to the sermon: is it required? There is hesitation about it, and likewise about forbidding talk during it. But it does not make the Friday prayer void."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "**A call the Prophet did not have.** In his time there was one call to the Friday prayer, when the imam sat down on the pulpit. (With the short call right before the prayer, the *iqama*, people counted two, so the addition is named \"the third\".) Bukhari reports that 'Uthman added a call at al-Zawra', a place in Medina, because there were more people.\n\nThe manuals judge the addition differently. Ibn Abi Zayd says that the Umayyads, 'Uthman's clan and the later ruling dynasty, introduced \"this second call\". *Al-Hidaya* builds its ban on trade on the added call. Al-Hilli calls \"the second call\" an innovation (*bid'a*).",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "912",
+          "url": "https://shamela.ws/book/1681/1483",
+          "quote": "كان النداء يوم الجمعة، أوله إذا جلس الإمام على المنبر، على عهد النبي صلى الله عليه وسلم وأبي بكر وعمر رضي الله عنهما، فلما كان عثمان رضي الله عنه، وكثر الناس، زاد النداء الثالث على الزوراء",
+          "quoteTranslation": "[Al-Sa'ib ibn Yazid said:] \"The call on Friday was, at its beginning, when the imam sat down on the pulpit, in the time of the Prophet, God bless him and grant him peace, and of Abu Bakr and 'Umar, may God be pleased with them both. When 'Uthman, may God be pleased with him, came and the people became many, he added the third call at al-Zawra'.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-risala",
+          "page": "46–47",
+          "url": "https://shamela.ws/book/11373/55",
+          "quote": "والسعي إلى الجمعة فريضة وذلك عند جلوس الإمام على المنبر وأخذ المؤذنون في الأذان والسنة المتقدمة أن يصعدوا حينئذ على المنار فيؤذنون ويحرم حينئذ البيع وكل ما يشغل عن السعي إليها وهذا الأذان الثاني أحدثه بنو أمية",
+          "quoteTranslation": "Hurrying to the Friday prayer is an obligation, and that is when the imam sits down on the pulpit and the muezzins begin the call. The early sunna is that they then climb the minaret and give the call. At that moment selling is forbidden, and everything that distracts from hurrying to it. This second call was introduced by the Umayyads."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "163",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=162",
+          "quote": "الأذان الثاني يوم الجمعة بدعة، وقيل: مكروه، والأول أشبه",
+          "quoteTranslation": "The second call on Friday is an innovation. Some said: it is disliked. The first is closer [to the principles]."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "From which call is trade forbidden, and is a sale made then void?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "From the first call, if it is given after the sun has passed the meridian. Such a sale is disliked, but not invalid.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "84",
+              "url": "https://shamela.ws/book/11820/110",
+              "quote": "وإذا أذن المؤذنون الأذان الأول ترك الناس البيع والشراء وتوجهوا إلى الجمعة لقوله تعالى: {فاسعوا إلى ذكر الله وذروا البيع} وإذا صعد الإمام المنبر جلس وأذن المؤذنون بين يدي المنبر بذلك جرى التوارث ولم يكن على عهد رسول الله صلى الله عليه وسلم إلا هذا الأذان ولهذا قيل هو المعتبر في وجوب السعي وحرمة البيع والأصح أن المعتبر هو الأول إذا كان بعد الزوال لحصول الإعلام به",
+              "quoteTranslation": "\"When the muezzins give the first call, the people leave selling and buying and set out for the Friday prayer\", because of God's word: \"hurry to the remembrance of God and leave trade.\" When the imam climbs the pulpit he sits down, and the muezzins give the call in front of the pulpit; this is the practice that has been handed down. In the time of the Messenger of God, God bless him and grant him peace, there was only this call. That is why some said that it is the one that counts for the duty to hurry and the ban on trade. The soundest is that the first one counts, if it is after the sun has passed the meridian, because the announcement is made by it."
+            },
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "3",
+              "page": "54",
+              "url": "https://shamela.ws/book/11820/627",
+              "quote": "والبيع عند أذان الجمعة قال الله تعالى: {وذروا البيع ... وكل ذلك يكره لما ذكرنا، ولا يفسد به البيع",
+              "quoteTranslation": "\"And selling at the call to the Friday prayer\"; God, exalted is He, said: \"and leave trade\" ... \"All of that is disliked\", because of what we mentioned, \"and the sale is not made invalid by it.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "From the call when the imam sits on the pulpit. The sale is annulled, and so are a hire and a partnership. A marriage, a gift and alms stand.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "46",
+              "url": "https://shamela.ws/book/11355/64",
+              "quote": "وفسخ بيع وإجارة وتولية وشركة وإقالة وشفعة بأذان ثان فإن مات فالقيمة حين القبض: كالبيع الفاسد لا نكاح وهبة وصدقة",
+              "quoteTranslation": "Annulled are a sale, a hire, a transfer at cost, a partnership, a revocation and a pre-emption, at the second call. If [the goods] are gone, the value [is due] as of the time they were received, as in an invalid sale. Not a marriage, a gift or alms."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "From the call in front of the preacher, for those who must attend. The sale is forbidden and still valid. Between midday and that call it is disliked.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "minhaj-al-talibin",
+              "page": "49",
+              "url": "https://shamela.ws/book/12096/53",
+              "quote": "ويحرم على ذي الجمعة التشاغل بالبيع وغيره بعد الشروع في الأذان بين يدي الخطيب فإن باع صح ويكره قبل الأذان بعد الزوال",
+              "quoteTranslation": "It is forbidden for one who must attend the Friday prayer to occupy himself with selling and other things after the call in front of the preacher has begun. If he sells, it is valid. It is disliked before the call, after the sun has passed the meridian."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali",
+              "label": "Ibn Qudama, al-Kafi"
+            }
+          ],
+          "position": "From the call right after the imam has climbed the pulpit, because that is the call the Prophet knew. The sale is not valid. About marriage and hire there are two views.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "2",
+              "page": "24",
+              "url": "https://shamela.ws/book/21731/566",
+              "quote": "ولا يحل البيع بعد النداء للجمعة قبل الصلاة لمن تجب عليه الجمعة، لقول الله تعالى: {يا أيها الذين آمنوا إذا نودي للصلاة من يوم الجمعة فاسعوا إلى ذكر الله وذروا البيع}. فإن باع لم يصح للنهي ويجوز ذلك لمن لا تجب عليه الجمعة، لأن الخطاب بالسعي لم يتناوله، فكذلك النهي",
+              "quoteTranslation": "Selling is not lawful after the call to the Friday prayer, before the prayer, for one who must attend it, because of God's word, exalted is He: \"You who believe, when the call is given for the prayer on Friday, hurry to the remembrance of God and leave trade.\" If he sells, it is not valid, because of the prohibition. It is allowed for one who does not have to attend, because the command to hurry does not include him, and so neither does the prohibition."
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi-fi-fiqh-ahmad",
+              "volume": "2",
+              "page": "24–25",
+              "url": "https://shamela.ws/book/21731/566",
+              "quote": "والنداء الذي تعلق به السعي والنهي هو الثاني الذي يكون عند صعود الإمام المنبر، لأنه الذي كان على عهد رسول الله - صلى الله عليه وسلم - فتعلق الحكم به، وإنما زاد الأول عثمان - رضي الله عنه -. وفي النكاح والإجارة وجهان: أحدهما: حكمهما حكم البيع، لأنهما عقدا معاوضة. والثاني: يصحان، لأنهما غير منصوص عليهما وليسا في معنى المنصوص عليه، لأنهما لا يكثران، فلا تؤدي إباحتهما إلى ترك الجمعة بخلاف البيع",
+              "quoteTranslation": "The call to which the command to hurry and the prohibition are tied is the second, which is given when the imam climbs the pulpit, because it is the one that existed in the time of the Messenger of God, God bless him and grant him peace, so the ruling is tied to it. The first was only added by 'Uthman, may God be pleased with him. About marriage and hire there are two views. One: their ruling is that of the sale, because they are contracts of exchange. The second: they are valid, because they are not named in the text and are not in the same sense as what is named, because they are not frequent, so permitting them does not lead to abandoning the Friday prayer, unlike the sale."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari"
+            }
+          ],
+          "position": "From the call. Whoever sells commits a sin, and the sale is valid, on the more evident view. If only one of the two must attend, only he does wrong.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "164",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=163",
+              "quote": "يحرم البيع يوم الجمعة بعد الأذان، فإن باع أثم، وكان البيع صحيحا على الأظهر. ولو كان أحد المتعاقدين ممن لا يجب عليه السعي، كان البيع سائغا بالنظر إليه، وحراما بالنظر إلى الآخر",
+              "quoteTranslation": "Selling on Friday after the call is forbidden. If he sells, he sins, and the sale is valid, on the more evident view. If one of the two parties is someone who does not have to hurry [to the prayer], the sale is lawful with regard to him and forbidden with regard to the other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The day the congregation walked out.** The sura ends with a rebuke. Jabir, a Companion, says what it was about. In the middle of the sermon a food caravan arrived, and all but twelve men left the Prophet standing. (In Bukhari's version they were already praying.)",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "863",
+          "url": "https://shamela.ws/book/1727/1925",
+          "quote": "يخطب قائما يوم الجمعة. فجاءت عير من الشام فانفتل الناس إليها. حتى لم يبق إلا اثنا عشر رجلا. فأنزلت هذه الآية التي في الجمعة: {وإذا رأوا تجارة أو لهوا انفضوا إليها وتركوك قائما",
+          "quoteTranslation": "[The Prophet, God bless him and grant him peace,] was preaching standing on Friday. A caravan came from Syria, and the people turned away to it, until only twelve men were left. Then this verse, the one in [the sura of] Friday, was sent down: \"When they see trade or amusement, they scatter to it and leave you standing.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "936",
+          "url": "https://shamela.ws/book/1681/1524",
+          "quote": "بينما نحن نصلي مع النبي صلى الله عليه وسلم، إذ أقبلت عير تحمل طعاما، فالتفتوا إليها حتى ما بقي مع النبي صلى الله عليه وسلم إلا اثنا عشر رجلا",
+          "quoteTranslation": "\"While we were praying with the Prophet, God bless him and grant him peace, a caravan carrying food approached. They turned to it, until only twelve men were left with the Prophet.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 62,
+      "ayah": "10-11",
+      "comment": "Trade is allowed again as soon as the prayer is over."
+    },
+    {
+      "type": "text",
+      "markdown": "**Does it need a ruler?** The Friday prayer brings the whole town together, so whoever leads it stands in a public place of power. The schools divide sharply here. For the Shia the question goes deeper. Al-Hilli's first condition is \"the just ruler, or someone he has appointed\", and he goes on to speak of the \"Imam\". The Twelver Shia hold that the rightful Imam, the twelfth, went into hiding. Can there be a Friday prayer without him?"
+    },
+    {
+      "type": "positions",
+      "question": "Is a ruler's permission a condition of the Friday prayer?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "Yes. Only the sultan or someone he has ordered may hold it. The reason is order: people could quarrel over who leads.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-hidaya",
+              "volume": "1",
+              "page": "82",
+              "url": "https://shamela.ws/book/11820/108",
+              "quote": "ولا يجوز إقامتها إلا للسلطان أو لمن أمره السلطان لأنها تقام بجمع عظيم وقد تقع المنازعة في التقدم والتقديم وقد تقع في غيره فلا بد منه تتميما لأمره",
+              "quoteTranslation": "\"It may be held only by the sultan or by one whom the sultan has ordered\", because it is held with a great gathering, and a quarrel may arise over who steps forward and who is put forward, and one may arise over other things. So he is necessary to complete the matter."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "Khalil, Mukhtasar"
+            }
+          ],
+          "position": "The ruler is asked. If he refuses, the prayer is still required, provided that the people are safe from him. If they are not, it is not allowed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "mukhtasar-khalil",
+              "page": "46",
+              "url": "https://shamela.ws/book/11355/61",
+              "quote": "واستؤذن إمام ووجبت إن منع وأمنوا وإلا لم تجز",
+              "quoteTranslation": "The ruler (imam) is asked for permission, and it is required if he refuses and they are safe; otherwise it is not allowed."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Nawawi, al-Majmu'"
+            }
+          ],
+          "position": "No. It is recommended to have the sultan's permission, but a Friday prayer held without it is valid. Al-Nawawi knows one old view that asks for it, and calls it isolated and weak.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-majmu-nawawi",
+              "volume": "4",
+              "page": "583",
+              "url": "https://shamela.ws/book/2186/2240",
+              "quote": "أما حكم المسألة فقال الشافعي والأصحاب يستحب أن لا تقام الجمعة إلا بإذن السلطان أو نائبه فإن أقيمت بغير إذنه ولا حضوره جاز وصحت هكذا جزم به المصنف والأصحاب ولا نعلم فيه خلافا عندنا إلا ما ذكره صاحب البيان فإنه حكى قولا قديما أنها لا تصح إلا خلف الإمام أو من أذن له الإمام وهذا شاذ ضعيف",
+              "quoteTranslation": "As for the ruling on the question, al-Shafi'i and the companions [the scholars of his school] said: it is recommended that the Friday prayer be held only with the permission of the sultan or his deputy. If it is held without his permission and without his presence, that is allowed and it is valid. So the author and the companions stated without reservation, and we know of no disagreement about it among us, except what the author of al-Bayan mentioned: he reported an old view that it is valid only behind the imam [the ruler] or one to whom he has given permission. This is isolated and weak."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali",
+              "label": "al-Hajjawi, Zad al-Mustaqni'"
+            }
+          ],
+          "position": "No. The ruler's permission is not among the conditions.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-mustaqni",
+              "page": "60",
+              "url": "https://shamela.ws/book/11230/51",
+              "quote": "يشترط لصحتها ليس منها إذن الإمام",
+              "quoteTranslation": "Its validity has conditions; the ruler's permission is not one of them."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari",
+              "label": "al-Muhaqqiq al-Hilli, Shara'i' al-Islam"
+            }
+          ],
+          "position": "For it to be required, yes: the just ruler or his appointee. When neither is there, but people can gather and hold the two sermons, al-Hilli prefers the view that praying it is recommended. Others said it is not allowed.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "154",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=153",
+              "quote": "ثم الجمعة لا تجب إلا بشروط ( 5 ) الأول: السلطان العادل، أو من نصبه",
+              "quoteTranslation": "The Friday prayer is required only with conditions. The first: the just ruler, or one whom he has appointed."
+            },
+            {
+              "kind": "book",
+              "book": "sharai-al-islam",
+              "volume": "1",
+              "page": "165",
+              "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=164",
+              "quote": "إذا لم يكن الإمام موجودا ولا من نصبه للصلاة، وأمكن الاجتماع والخطبتان، قيل: يستحب أن يصلى جمعة، وقيل: لا يجوز، والأول أظهر",
+              "quoteTranslation": "If the Imam is not present, nor one whom he has appointed for the prayer, and gathering and the two sermons are possible, some said: it is recommended to pray a Friday prayer; and some said: it is not allowed. The first is more evident."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "jafari",
+              "label": "Ibn Idris al-Hilli, al-Sara'ir"
+            }
+          ],
+          "position": "Yes, always. While the Imam is hidden there is no valid Friday prayer, and people pray the four rak'as of noon.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-sarair",
+              "volume": "2",
+              "page": "26",
+              "quote": "وقد قلنا ما عندنا في صلاة الجمعة جمعة، وإن ذلك لا يجوز في حال استتار الإمام، لأن الجمعة لا تنعقد، ولا تصح إلا بالإمام، أو بإذن من جهته، وتوليته لذلك، فإذا فقدنا ذلك، صليناها ظهرا أربع ركعات",
+              "quoteTranslation": "We have already said what we hold about the Friday prayer, and that it is not allowed while the Imam is concealed, because the Friday prayer is not constituted and not valid except with the Imam, or with permission from his side and his appointing someone to it. So when we lack that, we pray it as the noon prayer, four rak'as."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Coming late.** Whoever misses the prayer prays the four rak'as of noon. The Hanbali and Ja'fari manuals draw the line at one rak'a: whoever catches one with the imam completes the Friday prayer. For Abu Hanifa and Abu Yusuf it is enough to arrive while the imam is still sitting at the end.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "umdat-al-fiqh",
+          "page": "31",
+          "url": "https://shamela.ws/book/11315/37",
+          "quote": "فمن أدرك معه منها ركعة أتمها جمعة وإلا أتمها ظهرا",
+          "quoteTranslation": "Whoever catches one rak'a of it with him completes it as a Friday prayer; otherwise he completes it as a noon prayer."
+        },
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "153",
+          "url": "https://ketabonline.com/ar/books/11631/read?part=1&page=152",
+          "quote": "فأما لو لم يحضر الخطبة وأول الصلاة، وأدرك مع الإمام ركعة، صلى جمعة",
+          "quoteTranslation": "But if he was not present at the sermon and the beginning of the prayer, and caught one rak'a with the imam, he prays a Friday prayer."
+        },
+        {
+          "kind": "book",
+          "book": "al-hidaya",
+          "volume": "1",
+          "page": "84",
+          "url": "https://shamela.ws/book/11820/110",
+          "quote": "وإن كان أدركه في التشهد أو في سجود السهو بنى عليها الجمعة عندهما وقال محمد رحمه الله إن أدرك معه أكثر الركعة الثانية بنى عليها الجمعة وإن أدرك أقلها بنى عليها الظهر",
+          "quoteTranslation": "\"If he caught him in the final sitting (tashahhud) or in the prostration for forgetfulness, he builds the Friday prayer on it, according to the two. Muhammad, may God have mercy on him, said: if he catches most of the second rak'a with him, he builds the Friday prayer on it; if he catches less, he builds the noon prayer on it.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The Friday prayer replaces the noon prayer with two rak'as and a sermon. All five manuals place the duty on free resident men and let off women, slaves and travellers. They differ on the number (three besides the imam, five, twelve or forty), on whether a village will do, on talking during the sermon, and on whether a sale made during the call stands. For Hanafis it takes a ruler. For Ja'faris the question is what remains of it while the Imam is hidden."
+    }
+  ],
+  "terms": [
+    "jumua",
+    "khutba",
+    "imam"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "The explanation that \"the third call\" counts the iqama is an overview; it is not in the text quoted from Bukhari.",
+      "Al-Hilli does not say which of the two calls he means by \"the second call\", and Ibn Abi Zayd's \"this second call\" can be read in more than one way. The lesson gives their words and does not match them to one call.",
+      "The sentence that Twelver Shia hold the twelfth Imam to be hidden is taught, with sources, in the lesson on the imamate. That al-Hilli's \"just ruler\" is the infallible Imam is not stated in the words quoted; his passage passes from \"ruler\" to \"Imam\".",
+      "What later and present-day Ja'fari jurists hold about the Friday prayer while the Imam is hidden is not covered.",
+      "The Hidaya's hadiths (\"no Friday prayer except in a comprehensive town\") and its story about 'Uthman are quoted as the Hanafi manual cites them; their chains were not checked.",
+      "The report about forty men in Medina (Abu Dawud 1069) is given without a grading. The editors of that edition call its chain good (hasan). No other judgement was looked up.",
+      "In the Shafi'i list the words \"it is constituted by forty\" follow the digital text of that edition, which seems to repeat the number by mistake; the printed page was not seen.",
+      "Texts from al-Kafi and al-Sara'ir were checked in the OpenITI copies; the pages could not be opened online, so there is no link.",
+      "Not covered: the time of the prayer (Zad al-Mustaqni' lets it begin as early as the feast prayer), several Friday prayers in one town, a Friday that is also a feast day, travelling on Friday, and the exact recitation.",
+      "The Friday bath is treated in the lesson on ghusl. Zaydi, Isma'ili, Ibadi and Zahiri rulings are not covered."
+    ]
+  }
+}

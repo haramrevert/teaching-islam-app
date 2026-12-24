@@ -1,0 +1,237 @@
+{
+  "lesson": "library.sufi-books.1",
+  "questions": [
+    {
+      "id": "makki-memory",
+      "prompt": "How did al-Makki write down most of the hadiths in his Nourishment of Hearts?",
+      "options": [
+        "By copying them from al-Bukhari",
+        "From memory and by their sense",
+        "In the exact words, with full chains",
+        "As al-Ghazali dictated them"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He tells the reader so himself.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "from memory"
+      }
+    },
+    {
+      "id": "makki-weak",
+      "prompt": "Why does al-Makki keep weak reports? Choose two.",
+      "options": [
+        "He is not certain that they are false",
+        "The caliph ordered him to",
+        "Reports that do not go against the Quran and Sunna need not be rejected",
+        "He had already proved them all sound"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "These are the first and the third of his reasons.",
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "not certain that it is false"
+      }
+    },
+    {
+      "id": "khatib-makki",
+      "prompt": "What two things does al-Khatib al-Baghdadi's entry on al-Makki contain?",
+      "options": [
+        "Praise of his book, and a report that he never prayed",
+        "A list of his teachers, and a map of Mecca",
+        "Criticism of his book, and a report that he was a pious man",
+        "A poem for him, and a verdict of death"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The praise comes from al-'Atiqi, whom al-Khatib quotes.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "He was a pious man"
+      }
+    },
+    {
+      "id": "qushayri-why",
+      "prompt": "What did al-Qushayri fear when he wrote his letter to the Sufis?",
+      "options": [
+        "That his own books would be burned",
+        "That the Sufis would leave Nishapur",
+        "That nobody would learn grammar",
+        "That people would think the first Sufis had been like the bad ones of his day"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "So he described the lives and manners of the early shaykhs.",
+      "ref": {
+        "block": 5,
+        "source": 1,
+        "find": "I feared that hearts might think"
+      }
+    },
+    {
+      "id": "four-quarters",
+      "prompt": "Into which four quarters is the Ihya' divided?",
+      "options": [
+        "Worship, customs, what destroys, what saves",
+        "Quran, hadith, law, history",
+        "Spring, summer, autumn, winter",
+        "God, angels, prophets, books"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Ghazali lists them in his introduction.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "the quarter of what saves"
+      }
+    },
+    {
+      "id": "unveiling",
+      "prompt": "What does al-Ghazali say about the knowledge of unveiling?",
+      "options": [
+        "It is the main subject of the Ihya'",
+        "It may not be set down in books",
+        "It is worthless",
+        "Only judges need it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He says that the Ihya' is meant only for the knowledge that one acts on.",
+      "ref": {
+        "block": 10,
+        "source": 0,
+        "find": "no permission to set down in books"
+      }
+    },
+    {
+      "id": "iraqi-rajab",
+      "prompt": "What did al-'Iraqi write about the hadith on the special prayer in Rajab?",
+      "options": [
+        "That it is in al-Bukhari and Muslim",
+        "That al-Ghazali invented it",
+        "That it is forged",
+        "That the people of Jerusalem wrote it"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Ghazali had recommended the prayer and said that only single narrators passed it on.",
+      "ref": {
+        "block": 11,
+        "source": 2,
+        "find": "it is a forged hadith"
+      }
+    },
+    {
+      "id": "bathhouse",
+      "prompt": "What did Ibn al-Jawzi object to in the story of the bathhouse thief?",
+      "options": [
+        "The thief stole too little",
+        "The bathhouse was in another city",
+        "The story was already in the Quran",
+        "The law judges such an act ugly, so it should not be taught to seekers"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "He argues from the punishment for theft and from the sin it brings on others. Al-Ghazali forbade such an act for this purpose, but made room for the masters of inner states.",
+      "ref": {
+        "block": 14,
+        "source": 1,
+        "find": "the law judges it ugly"
+      }
+    },
+    {
+      "id": "taymiyya-ihya",
+      "prompt": "How does Ibn Taymiyya judge the Ihya'?",
+      "options": [
+        "It has more in it that agrees with the Quran and Sunna than has to be rejected",
+        "Everything in it is false",
+        "It contains no forged hadith",
+        "It should be read instead of the Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He also blames it for philosophy and forged reports.",
+      "ref": {
+        "block": 16,
+        "position": 1,
+        "source": 1,
+        "find": "more than what is to be rejected"
+      }
+    },
+    {
+      "id": "fusus-dream",
+      "prompt": "Where does Ibn 'Arabi say that he got the Fusus al-Hikam?",
+      "options": [
+        "From a library in Murcia",
+        "From the Prophet, in a dream in Damascus",
+        "From al-Ghazali, by letter",
+        "From an angel in a cave near Mecca"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He adds that he is not a prophet but an heir.",
+      "ref": {
+        "block": 18,
+        "source": 0,
+        "find": "This is the book of the Ringstones of Wisdom"
+      }
+    },
+    {
+      "id": "hurr-outward",
+      "prompt": "Al-Suyuti says that the Sufis' terms have a sense of their own. What does the Twelver al-Hurr al-'Amili say?",
+      "options": [
+        "Nobody can understand Arabic",
+        "Their words have the standing of an infallible imam's",
+        "The words of the Sufis must be taken in their outward sense",
+        "They should be read only in Persian"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He says that the speaker must be judged by what the plain words require.",
+      "ref": {
+        "block": 25,
+        "position": 4,
+        "source": 1,
+        "find": "outward sense"
+      }
+    },
+    {
+      "id": "pharaoh",
+      "prompt": "What does Ibn 'Arabi write in the Fusus about Pharaoh's end?",
+      "options": [
+        "He escaped to Damascus",
+        "He was turned into a pig",
+        "He never met Moses",
+        "God gave him faith as he drowned and took him pure"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The Futuhat has both views: in one chapter Pharaoh never leaves the Fire, in others his faith was accepted.",
+      "ref": {
+        "block": 22,
+        "source": 0,
+        "find": "pure and purified"
+      }
+    }
+  ]
+}

@@ -54,12 +54,152 @@
         2
       ],
       "multiple": true,
-      "explain": "Ibn Qudama says the Quran is suras, verses, letters and words, recited by tongues, kept in hearts, heard by ears and written in copies. A meaning-only view is the one the Mu'tazili commentary attributes to al-Ash'ari.",
+      "explain": "Ibn Qudama says the Quran is suras, verses, letters and words, recited by tongues, kept in hearts, heard by ears and written in copies. The Ash'ari view is different: letters and sounds belong to the recitation, not to God's eternal speech.",
       "ref": {
         "block": 7,
         "position": 0,
         "source": 1,
         "find": "حروف وكلمات"
+      }
+    },
+    {
+      "id": "imam",
+      "prompt": "Whom does al-Saffarini name as the imam of the Athari school?",
+      "options": [
+        "Ahmad ibn Hanbal",
+        "Abu al-Hasan al-Ash'ari",
+        "Abu Mansur al-Maturidi",
+        "Ibn Qudama"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Saffarini, himself an Athari Hanbali, names one imam for each Sunni creed school. Ibn Qudama is the later Hanbali jurist whose creed the lesson quotes.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "whose imam is Ahmad ibn Hanbal"
+      }
+    },
+    {
+      "id": "bila-kayf",
+      "prompt": "What does the phrase bi-la kayf mean?",
+      "options": [
+        "Without how",
+        "Without doubt",
+        "Without proof",
+        "Without letters"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ahmad ibn Hanbal, as Ibn Qudama quotes him, uses it for reports such as \"God descends to the lowest heaven\". He accepts them as true \"without how and without meaning\".",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "without \"how\""
+      }
+    },
+    {
+      "id": "return",
+      "prompt": "What does Lum'at al-I'tiqad say about where the Quran began and where it will return?",
+      "options": [
+        "It began from God and will return to God",
+        "It began from an angel and will return to God",
+        "It began in Muhammad's heart and will stay there",
+        "It began at creation and will end with the world"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Qudama writes this right after saying the Quran is \"sent down, not created\". The Trustworthy Spirit brought it down, but it began from God.",
+      "ref": {
+        "block": 7,
+        "position": 0,
+        "source": 0,
+        "find": "منه بدأ وإليه يعود"
+      }
+    },
+    {
+      "id": "sent-down",
+      "prompt": "Which description of the Quran does Ibn Qudama give in Lum'at al-I'tiqad?",
+      "options": [
+        "Sent down, not created",
+        "Sent down and created",
+        "Originated, but not to be called created",
+        "Created first and sent down later"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "For Ibn Qudama, being sent down does not make the Quran created. The Mu'tazili commentary says God sent it down and that it is created.",
+      "ref": {
+        "block": 7,
+        "position": 0,
+        "source": 0,
+        "find": "منزل غير مخلوق"
+      }
+    },
+    {
+      "id": "created-letters",
+      "prompt": "The Athari creed says the uncreated Quran includes its letters. Which book says instead that Moses heard God's speech through letters God created?",
+      "options": [
+        "The Maturidi Kitab al-Tawhid",
+        "The Ash'ari al-Insaf",
+        "The Ash'ari al-Ibana",
+        "The Twelver al-I'tiqadat"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Maturidi says God made Moses hear uncreated speech by means of created letters and a created sound. Both schools still say that God's speech is not created.",
+      "ref": {
+        "block": 7,
+        "position": 2,
+        "source": 2,
+        "find": "by letters he created"
+      }
+    },
+    {
+      "id": "reward",
+      "prompt": "What reward does Lum'at al-I'tiqad name for reciting the Quran with correct grammar?",
+      "options": [
+        "Ten good deeds for every letter",
+        "Ten good deeds for every verse",
+        "One good deed for every word",
+        "One good deed for every sura"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Qudama says this while describing the Quran as suras, verses, letters and words. In his creed the letters are part of the Quran itself.",
+      "ref": {
+        "block": 7,
+        "position": 0,
+        "source": 1,
+        "find": "ten good deeds for every letter"
+      }
+    },
+    {
+      "id": "plainly-created",
+      "prompt": "Ibn Qudama says the Quran is not created. Which groups' books, as quoted in this lesson, plainly say that it is created?",
+      "options": [
+        "The Mu'tazila",
+        "The Zaydis",
+        "The Ash'aris",
+        "The Twelvers"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The Mu'tazili commentary and the Zaydi text both say God created the Quran. The Twelver al-Mufid calls it originated but refuses the unqualified word \"created\". The Ash'ari books say it is not created.",
+      "ref": {
+        "block": 7,
+        "position": 3,
+        "source": 0,
+        "find": "it is created and originated in time"
       }
     }
   ]

@@ -5,15 +5,637 @@
   "module": "methods",
   "order": 2,
   "stage": "specialist",
-  "title": "Maqasid al-sharia",
-  "summary": "Part of “Methods” in Usul al-fiqh.",
+  "title": "Maqasid al-sharia: the aims of the law",
+  "summary": "What the law is for, according to al-Ghazali and al-Shatibi: five necessities, three levels of benefit, how the aims are known, and the limits these authors set on ruling by them.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Why is wine forbidden? One answer is: because a text says so. Another answer asks what the ban is for, and says: it protects the mind.\n\nThe previous lesson showed jurists arguing over whether a benefit can ground a ruling. This lesson looks at the larger idea behind that argument. Do all the rulings together serve a small number of aims? Which aims? And may a jurist rule by an aim when a text points the other way?\n\nTwo authors shape the lesson: the Shafi'i al-Ghazali (d. 505 AH) and the Maliki al-Shatibi (d. 790 AH)."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَقَاصِد ٱلشَّرِيعَة",
+        "transliteration": "maqāṣid ash-sharīʿa",
+        "translation": "the aims of the law: what its rulings are there to protect"
+      },
+      "terms": [
+        "maqasid"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Whose aims?** In *al-Mustasfa*, his book on legal theory, al-Ghazali first removes a misunderstanding. \"Benefit\" usually means getting what helps and avoiding what hurts. Those are the aims of people. He means the aims of the law, and he counts five:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "174",
+          "url": "https://shamela.ws/book/5459/172",
+          "quote": "أما المصلحة فهي عبارة في الأصل عن جلب منفعة أو دفع مضرة، ولسنا نعني به ذلك، فإن جلب المنفعة ودفع المضرة مقاصد الخلق وصلاح الخلق في تحصيل مقاصدهم، لكنا نعني بالمصلحة المحافظة على مقصود الشرع ومقصود الشرع من الخلق خمسة: وهو أن يحفظ عليهم دينهم ونفسهم وعقلهم ونسلهم ومالهم، فكل ما يتضمن حفظ هذه الأصول الخمسة فهو مصلحة، وكل ما يفوت هذه الأصول فهو مفسدة ودفعها مصلحة",
+          "quoteTranslation": "As for benefit (maslaha), it originally means bringing something useful or warding off something harmful. We do not mean that by it, for bringing the useful and warding off the harmful are the aims of people, and people's well-being lies in reaching their aims. What we mean by benefit is preserving the aim of the law. The aim of the law for people is five things: that it preserve for them their religion, their life, their mind, their offspring and their property. Everything that includes the preserving of these five foundations is a benefit, and everything that makes them be lost is a harm, and warding it off is a benefit."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الدِّينُ وَالنَّفْسُ وَالْعَقْلُ وَالنَّسْلُ وَالْمَال",
+        "transliteration": "ad-dīn wa-n-nafs wa-l-ʿaql wa-n-nasl wa-l-māl",
+        "translation": "religion, life, the mind, offspring and property: the five necessities in al-Ghazali's list"
+      }
+    },
+    {
+      "type": "text",
+      "markdown": "**What protects them.** Al-Ghazali ties each of the five to rules that the law already has. The examples he gives here are punishments and deterrents:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "174",
+          "url": "https://shamela.ws/book/5459/172",
+          "quote": "ومثاله: قضاء الشرع بقتل الكافر المضل وعقوبة المبتدع الداعي إلى بدعته، فإن هذا يفوت على الخلق دينهم، وقضاؤه بإيجاب القصاص أدبه حفظ النفوس، وإيجاب حد الشرب إذ به حفظ العقول التي هي ملاك التكليف وإيجاب حد الزنا إذ به حفظ النسل والأنساب، وإيجاب زجر الغصاب والسراق إذ به يحصل حفظ الأموال التي هي معاش الخلق وهم مضطرون إليها",
+          "quoteTranslation": "Examples: the law's ruling that the unbeliever who leads others astray is killed, and the punishment of the innovator who calls people to his innovation, since this makes people lose their religion; its ruling that retaliation (qisas) is obligatory, since by it lives are preserved; the obligation of the fixed punishment (hadd) for drinking, since by it minds are preserved, which are the basis of being held responsible; the obligation of the hadd for illicit sex (zina), since by it offspring and lineage are preserved; and the obligation of restraining usurpers and thieves, since by it property is preserved, which is people's livelihood and which they cannot do without."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The Twelver jurist al-Shahid al-Awwal (d. 786 AH) has nearly the same five aims in his book of legal maxims, with lineage in place of offspring. His protections go beyond punishments: they include self-defence, jihad and plain prohibitions:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-qawaid-wa-al-fawaid",
+          "volume": "1",
+          "page": "38",
+          "quote": "ما هو وصلة إلى حفظ المقاصد الخمسة، وهي: النفس، والدين، والعقل، والنسب، والمال، التي لم يأت تشريع إلا بحفظها، وهي (الضروريات الخمس). فحفظ النفس بالقصاص، أو الدية، أو الدفاع. وحفظ الدين بالجهاد، وقتل المرتد. وحفظ العقل بتحريم المسكرات والحد عليها. وحفظ النسب بتحريم الزنا، وإتيان الذكران، والبهائم، وتحريم القذف والحد على ذلك. وحفظ المال بتحريم الغصب، والسرقة، والخيانة، وقطع الطريق والحد والتعزير عليها",
+          "quoteTranslation": "... what leads to preserving the five aims, which are life, religion, the mind, lineage and property, and without the preserving of which no legislation came. These are the five necessities. Life is preserved by retaliation, blood money or defence. Religion is preserved by jihad and killing the apostate. The mind is preserved by forbidding intoxicants and the fixed punishment for them. Lineage is preserved by forbidding zina, sex with males and with animals, and by forbidding false accusation [of zina], with the fixed punishment for these. Property is preserved by forbidding usurpation, theft, betrayal of trust and highway robbery, with the fixed or discretionary punishment for them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A claim about every religion.** Al-Ghazali goes further. No religion that aims at people's well-being could leave the five unprotected, he says. On a small amount of wine the laws did differ, he adds, but none lacks a ban on drunkenness. Al-Shatibi also makes the claim, and says that the whole community and all other religions agree:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "174",
+          "url": "https://shamela.ws/book/5459/172",
+          "quote": "وتحريم تفويت هذه الأصول الخمسة والزجر عنها يستحيل أن لا تشتمل عليه ملة من الملل وشريعة من الشرائع التي أريد بها إصلاح الخلق، ولذلك لم تختلف الشرائع في تحريم الكفر والقتل والزنا والسرقة وشرب المسكر ... القليل من الخمر إنما حرم؛ لأنه يدعو إلى الكثير، فيقاس عليه النبيذ فهذا دون الأول، ولذلك اختلفت فيه الشرائع. أما تحريم السكر فلا تنفك عنه شريعة",
+          "quoteTranslation": "It is impossible that any religion or any law meant for the well-being of people should not include the forbidding of losing these five foundations, and deterring people from it. That is why the laws did not differ in forbidding unbelief, killing, zina, theft and drinking what intoxicates. ... A little wine was forbidden only because it invites to much, and date wine (nabidh) is judged by analogy to it. This is below the first [level], and that is why the laws differed on it. As for the forbidding of drunkenness, no law is without it."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "1",
+          "page": "31",
+          "url": "https://shamela.ws/book/11435/117",
+          "quote": "فقد اتفقت الأمة -بل سائر الملل- على أن الشريعة وضعت للمحافظة على الضروريات الخمس -وهي: الدين، والنفس, والنسل، والمال، والعقل- وعلمها عند الأمة كالضروري",
+          "quoteTranslation": "The community, and indeed the other religions, agree that the law was laid down to protect the five necessities, which are religion, life, offspring, property and the mind. For the community, knowing this is like knowing what cannot be denied."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The lists are not identical.** Not every author gives the same set. The Hanbali Ibn al-Najjar (d. 972 AH) speaks of five kinds, but adds honour as a sixth and gives it the same rank as property. His fellow Hanbali Ibn Taymiyya (d. 728 AH) objected to people who limit benefit to guarding five things from harm. That is only half of it, he said. The other half is the good that one gains, in worldly dealings and in religion. In the same passage he warns that many rulers, scholars and devout people acted on benefits they saw, some of which the law may forbid without their knowing it. A few lines later he gives his verdict. To rule by *unrestricted benefits* (benefits that no text confirms or rejects) \"mostly\" makes part of the religion what God has not permitted. Yet the law never neglects a benefit, he says: if something seems useful and the law has nothing on it, then either the law does point to it and the person did not know, or it is no benefit:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-al-kawkab-al-munir",
+          "volume": "4",
+          "page": "159–163",
+          "url": "https://shamela.ws/book/12019/1817",
+          "quote": "ويتنوع إلى خمسة أنواع، وهي التي روعيت في كل ملة، وهي حفظ الدين، فحفظ النفس، فحفظ العقل، فحفظ النسل، فحفظ المال، وحفظ العرض ... وجعله في جمع الجوامع ومنظومة البرماوي في رتبة المال ... وتابعناه",
+          "quoteTranslation": "It divides into five kinds, which are the ones attended to in every religion: the preserving of religion, then the preserving of life, then the preserving of the mind, then the preserving of offspring, then the preserving of property and the preserving of honour. ... In Jam' al-Jawami' and al-Birmawi's poem it [honour] is put at the rank of property ... and we have followed that."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "11",
+          "page": "343",
+          "url": "https://shamela.ws/book/7289/5688",
+          "quote": "لكن بعض الناس يخص المصالح المرسلة بحفظ النفوس والأموال والأعراض والعقول والأديان. وليس كذلك بل المصالح المرسلة في جلب المنافع وفي دفع المضار وما ذكروه من دفع المضار عن هذه الأمور الخمسة فهو أحد القسمين. وجلب المنفعة يكون في الدنيا وفي الدين ... وكثير من الأمراء والعلماء والعباد رأوا مصالح فاستعملوها بناء على هذا الأصل وقد يكون منها ما هو محظور في الشرع ولم يعلموه",
+          "quoteTranslation": "But some people restrict unrestricted benefits to preserving lives, property, honour, minds and religion. It is not so. Unrestricted benefits lie in bringing what is useful and in warding off what is harmful, and what they mentioned of warding off harm from these five things is one of the two halves. Bringing what is useful occurs in worldly life and in religion. ... Many rulers, scholars and devout people saw benefits and made use of them on the basis of this principle, and some of them may be forbidden in the law without their knowing it."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "11",
+          "page": "344–345",
+          "url": "https://shamela.ws/book/7289/5689",
+          "quote": "والقول بالمصالح المرسلة يشرع من الدين ما لم يأذن به الله غالبا ... والقول الجامع أن الشريعة لا تهمل مصلحة قط بل الله تعالى قد أكمل لنا الدين وأتم النعمة ... لكن ما اعتقده العقل مصلحة وإن كان الشرع لم يرد به فأحد الأمرين لازم له إما أن الشرع دل عليه من حيث لم يعلم هذا الناظر أو أنه ليس بمصلحة وإن اعتقده مصلحة",
+          "quoteTranslation": "The view that holds with unrestricted benefits mostly makes law, in the religion, of what God has not permitted ... The statement that covers it all is that the law never neglects a benefit. Rather, God the Exalted has perfected the religion for us and completed the blessing ... But where reason believes something to be a benefit although the law has not brought it, one of two things must be so: either the law has indicated it in a way that this observer did not know, or it is not a benefit, even if he believes it to be one."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Three levels.** Not everything the law does is equally urgent. Al-Ghazali sorts benefits into three ranks, and al-Shatibi uses the same three in his *Muwafaqat*. The highest rank is the **necessities**: without them life falls apart and salvation is lost."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ضَرُورِيَّات",
+        "transliteration": "ḍarūriyyāt",
+        "translation": "necessities: what life and religion cannot do without"
+      },
+      "terms": [
+        "daruriyyat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Shatibi describes the rank and adds that the law protects a necessity from two sides. It builds the thing up, as prayer builds up religion and food keeps life going. And it wards off what would destroy it, which is the work of the punishments:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "17–18",
+          "url": "https://shamela.ws/book/11435/675",
+          "quote": "فأما الضرورية، فمعناها أنها لا بد منها في قيام مصالح الدين والدنيا، بحيث إذا فقدت لم تجر مصالح الدنيا على استقامة، بل على فساد وتهارج وفوت حياة، وفي الأخرى فوت النجاة والنعيم، والرجوع بالخسران المبين والحفظ لها يكون بأمرين: أحدهما: ما يقيم أركانها ويثبت قواعدها، وذلك عبارة عن مراعاتها من جانب الوجود. والثاني: ما يدرأ عنها الاختلال الواقع أو المتوقع فيها، وذلك عبارة عن مراعاتها من جانب العدم",
+          "quoteTranslation": "As for the necessary, it means that it is indispensable for the benefits of religion and the world to stand, so that if it is lost, the benefits of the world do not run straight but go to ruin, disorder and loss of life, and in the next life there is loss of salvation and bliss, and a return with clear loss. It is preserved in two ways. One is what sets up its pillars and makes its foundations firm; that is attending to it from the side of existence. The second is what wards off a disturbance that is happening or expected in it; that is attending to it from the side of non-existence."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَاجِيَّات",
+        "transliteration": "ḥājiyyāt",
+        "translation": "needs: what spares people hardship"
+      },
+      "terms": [
+        "hajiyyat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The second rank is the **needs**. Without them life goes on, but it is hard. Al-Shatibi's examples are the concessions for the sick and the traveller, hunting, and contracts such as the advance sale. Al-Ghazali's example is marrying off children. He says that a child has no need of marriage for desire or for offspring. The purpose is ties between families:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "21",
+          "url": "https://shamela.ws/book/11435/679",
+          "quote": "فمعناها أنها مفتقر إليها من حيث التوسعة ورفع الضيق المؤدي في الغالب إلى الحرج والمشقة اللاحقة بفوت المطلوب ... ولكنه لا يبلغ مبلغ الفساد العادي المتوقع في المصالح العامة",
+          "quoteTranslation": "[Needs] means that they are required for giving room and lifting the tightness that mostly leads to difficulty and hardship when what is wanted is missed ... but it does not reach the degree of the ordinary ruin that is expected in the general benefits."
+        },
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "175",
+          "url": "https://shamela.ws/book/5459/173",
+          "quote": "كتسليط الولي على تزويج الصغيرة والصغير، فذلك لا ضرورة إليه لكنه محتاج إليه في اقتناء المصالح ... أما النكاح في حال الصغر فلا يرهق إليه توقان شهوة ولا حاجة تناسل، بل يحتاج إليه لصلاح المعيشة باشتباك العشائر والتظاهر بالأصهار وأمور من هذا الجنس لا ضرورة إليها",
+          "quoteTranslation": "... such as giving the guardian power to marry off the minor girl and the minor boy. That is not a necessity, but it is needed for acquiring benefits ... As for marriage in childhood, no longing of desire presses for it, nor any need of offspring. It is needed for the good of livelihood, through the interlocking of clans, support from in-laws and things of this kind, for which there is no necessity."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَحْسِينِيَّات",
+        "transliteration": "taḥsīniyyāt",
+        "translation": "embellishments: good manners and becoming conduct"
+      },
+      "terms": [
+        "tahsiniyyat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The third rank is the **embellishments**. They make life decent and pleasant. Al-Shatibi puts cleanliness, covering the body and table manners here, along with extra prayers and charity:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "22",
+          "url": "https://shamela.ws/book/11435/680",
+          "quote": "فمعناها الأخذ بما يليق من محاسن العادات، وتجنب المدنسات التي تأنفها العقول الراجحات، ويجمع ذلك قسم مكارم الأخلاق",
+          "quoteTranslation": "[Embellishments] means taking up the good customs that are fitting, and avoiding the dirty things that sound minds disdain. All this is gathered under noble character."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "**Rank, slaves and women.** Both authors file rules about status under this third rank. For al-Ghazali, a slave may not testify because of his low rank. He adds that this reason is weakened, because the same slave's fatwa and hadith transmission are accepted. A woman may not conclude her own marriage because modesty suits her better. Al-Shatibi's list has the same two rules, and adds that a free man is not killed for a slave. Next to that stands the rule against killing women, children and monks in jihad, also as an embellishment.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "175",
+          "url": "https://shamela.ws/book/5459/173",
+          "quote": "سلب العبد أهلية الشهادة مع قبول فتواه وروايته من حيث إن العبد نازل القدر والرتبة ضعيف الحال والمنزلة باستسخار المالك إياه فلا يليق بمنصبه التصدي للشهادة ... ولكن تنتفي مناسبته بالرواية والفتوى، بل ذلك ينقص عن المناسب إلى أن يعتذر عنه",
+          "quoteTranslation": "... depriving the slave of the capacity to testify, although his fatwa and his transmission [of hadith] are accepted, because the slave is low in worth and rank and weak in condition and standing, since his owner makes him serve; so it does not befit his position to take on testimony. ... But its fittingness is undone by [his] transmission and fatwa; indeed it falls short of what is fitting, to the point that an excuse has to be made for it."
+        },
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "175",
+          "url": "https://shamela.ws/book/5459/173",
+          "quote": "لأن الأليق بمحاسن العادات استحياء النساء عن مباشرة العقد؛ لأن ذلك يشعر بتوقان نفسها إلى الرجال، ولا يليق ذلك بالمروءة، ففوض الشرع ذلك إلى الولي حملا للخلق على أحسن المناهج",
+          "quoteTranslation": "... because what best suits good customs is that women are too shy to conclude the contract themselves, since that hints at her soul's longing for men, and this does not befit decency. So the law entrusted it to the guardian, to bring people to the best of ways."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "23",
+          "url": "https://shamela.ws/book/11435/681",
+          "quote": "وسلب العبد منصب، الشهادة والإمامة، وسلب المرأة منصب الإمامة، وإنكاح نفسها ... كمنع قتل الحر بالعبد، أو قتل النساء والصبيان والرهبان في الجهاد",
+          "quoteTranslation": "... and depriving the slave of the position of testifying and of leading (imama), and depriving the woman of the position of leading and of marrying herself off ... such as forbidding that a free man be killed for a slave, or that women, children and monks be killed in jihad."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Extras that serve the core.** Each rank has its complements, small rules that finish a larger one. Al-Shatibi counts the ban on riba and on a little of an intoxicant among them. A complement may never destroy what it completes. Sale is a necessity, for instance, and the ban on uncertainty (*gharar*) perfects it. Remove every trace of uncertainty, and nobody could trade:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "24",
+          "url": "https://shamela.ws/book/11435/682",
+          "quote": "فأما الأولى، فنحو التماثل في القصاص، فإنه لا تدعو إليه ضرورة، ولا تظهر فيه شدة حاجة، ولكنه تكميلي، وكذلك نفقة المثل، وأجرة المثل، وقراض المثل، والمنع من النظر إلى الأجنبية، وشرب قليل المسكر، ومنع الربا",
+          "quoteTranslation": "As for the first [rank, the necessities, its complements are] such as equality in retaliation, for no necessity calls for it and no strong need appears in it, but it is complementary; likewise maintenance at the usual rate, hire at the usual rate, a profit-sharing loan at the usual rate, forbidding to look at a woman who is not one's relative, [forbidding] drinking a little of an intoxicant, and forbidding riba."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "26",
+          "url": "https://shamela.ws/book/11435/684",
+          "quote": "كل تكملة فلها- من حيث هي تكملة- شرط، وهو: أن لا يعود اعتبارها على الأصل بالإبطال ... وكذلك أصل البيع ضروري، ومنع الغرر والجهالة مكمل، فلو اشترط نفي الغرر جملة لانحسم باب البيع",
+          "quoteTranslation": "Every complement has, as a complement, a condition: that taking it into account does not come back on its root to cancel it ... Likewise sale itself is necessary, and forbidding uncertainty and ignorance [of the goods] completes it. If the total absence of uncertainty were made a condition, the door of sale would be cut off."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When aims collide.** Life comes before property. Religion comes before life, says al-Shatibi, and he names what follows from that. The many come before the one:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "64",
+          "url": "https://shamela.ws/book/11435/722",
+          "quote": "إن النفوس محترمة محفوظة ومطلوبة الإحياء، بحيث إذا دار الأمر بين إحيائها وإتلاف المال عليها، أو إتلافها وإحياء المال، كان إحياؤها أولى، فإن عرض إحياؤها إماتة الدين، كان إحياء الدين أولى وإن أدى إلى إماتتها، كما جاء في جهاد الكفار، وقتل المرتد، وغير ذلك، وكما إذا عارض إحياء نفس واحدة إماتة نفوس كثيرة في المحارب مثلا، كان إحياء النفوس الكثيرة أولى",
+          "quoteTranslation": "Lives are inviolable, protected and to be kept alive, so that if the choice is between keeping them alive and losing property for them, or losing them and keeping the property, keeping them alive comes first. But if keeping them alive stands against the death of religion, keeping religion alive comes first, even if it leads to their death, as has come down on jihad against the unbelievers, killing the apostate and other things. Likewise, if keeping one life stands against the death of many lives, as with the highway robber, keeping the many lives comes first."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How does anyone know the aims?** No single text settles that these are the aims. Al-Shatibi says so himself and makes it his argument. The knowledge comes from many proofs across many topics, taken together. Among the ways to know an aim in a single case, he names a plain command or prohibition first:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "1",
+          "page": "31",
+          "url": "https://shamela.ws/book/11435/117",
+          "quote": "ولم يثبت لنا ذلك بدليل معين, ولا شهد لنا أصل معين يمتاز برجوعها إليه، بل علمت ملاءمتها للشريعة بمجموع أدلة لا تنحصر في باب واحد",
+          "quoteTranslation": "This was not established for us by one particular proof, nor did one particular source testify to it for us that stands out as the one it goes back to. Rather, its fitting the law is known from a total of proofs that are not confined to one topic."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "3",
+          "page": "134",
+          "url": "https://shamela.ws/book/11435/1351",
+          "quote": "إنه يعرف من جهات: إحداها: مجرد الأمر والنهي الابتدائي التصريحي، فإن الأمر معلوم أنه إنما كان أمرا لاقتضائه الفعل؛ فوقوع الفعل عند وجود الأمر به مقصود للشارع، وكذلك النهي معلوم أنه مقتض لنفي الفعل أو الكف عنه؛ فعدم وقوعه مقصود له",
+          "quoteTranslation": "It [the Lawgiver's aim] is known in several ways. One of them: the bare command and prohibition, when it comes first and is explicit. For a command is known to be a command only because it calls for the act, so that the act takes place when it is commanded is an aim of the Lawgiver. Likewise a prohibition is known to call for the act's absence or for holding back from it, so that it does not take place is his aim."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Limit 1: not whatever people like.** Al-Shatibi says that the law serves people's benefit, \"now and later together\". He notes that theologians dispute this: in his report, the theologian al-Razi claimed that God's rulings have no causes at all. Al-Razi knew that others disagreed: the Mu'tazila, a school of theology, and most of the later jurists. When he needed causes in legal theory himself, al-Shatibi adds, he took them only as signs that mark a ruling. Al-Shatibi rests his case on a survey of the law's texts. He then blocks an easy conclusion. What counts as a benefit is measured by the next life. People's wishes do not decide it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "9–11",
+          "url": "https://shamela.ws/book/11435/670",
+          "quote": "وضع الشرائع إنما هو لمصالح العباد في العاجل والآجل معا، وهذه دعوى لا بد من إقامة البرهان عليها صحة أو فسادا، وليس هذا موضع ذلك، وقد وقع الخلاف فيها في علم الكلام ... أحكام الله ليست معللة بعلة ألبتة، كما أن أفعاله كذلك",
+          "quoteTranslation": "Laws were laid down only for the benefits of [God's] servants, now and later together. This is a claim for whose truth or falsehood proof must be brought, and this is not the place for it. There has been disagreement about it in theology ... [Al-Razi claimed that] God's rulings are not explained by any cause at all, and neither are his acts."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "63",
+          "url": "https://shamela.ws/book/11435/721",
+          "quote": "المصالح المجتلبة شرعا والمفاسد المستدفعة إنما تعتبر من حيث تقام الحياة الدنيا للحياة الأخرى، لا من حيث أهواء النفوس في جلب مصالحها العادية، أو درء مفاسدها العادية",
+          "quoteTranslation": "The benefits that the law brings and the harms that it wards off are taken into account only as far as life in this world is set up for the next life, and not with respect to the whims of souls in bringing their ordinary benefits or warding off their ordinary harms."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "12",
+          "url": "https://shamela.ws/book/11435/673",
+          "quote": "والمعتمد إنما هو أنا استقرينا من الشريعة أنها وضعت لمصالح العباد استقراء لا ينازع فيه الرازي ولا غيره",
+          "quoteTranslation": "What we rely on is only that we have surveyed the law and found that it was laid down for the benefits of [God's] servants, by a survey that neither al-Razi nor anyone else disputes."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "11",
+          "url": "https://shamela.ws/book/11435/672",
+          "quote": "وأن المعتزلة اتفقت على أن أحكامه تعالى معللة برعاية مصالح العباد، وأنه اختيار أكثر الفقهاء المتأخرين، ولما اضطر في علم أصول الفقه إلى إثبات العلل للأحكام الشرعية، أثبت ذلك على أن العلل بمعنى العلامات المعرفة للأحكام خاصة",
+          "quoteTranslation": "[Al-Razi claimed] that the Mu'tazila agreed that the rulings of the Exalted are explained by attention to the benefits of [God's] servants, and that this is the choice of most of the later jurists. When he was forced, in the theory of law, to affirm causes for the law's rulings, he affirmed this on the basis that causes mean only the signs that make the rulings known."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Limit 2: worship is different.** In everyday dealings jurists may look for reasons. In worship the rule is to obey without looking for them. Al-Shatibi points to dry ablution, which uses earth. It cleans nothing, yet it stands in for washing with water:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "513",
+          "url": "https://shamela.ws/book/11435/1159",
+          "quote": "الأصل في العبادات بالنسبة إلى المكلف التعبد دون الالتفات إلى المعاني، وأصل العادات الالتفات إلى المعاني",
+          "quoteTranslation": "The basic rule in acts of worship, for the person obliged, is obedience without attention to the reasons, and the basic rule in customary dealings is attention to the reasons."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "2",
+          "page": "514",
+          "url": "https://shamela.ws/book/11435/1160",
+          "quote": "وأن التيمم -وليست فيه نظافة حسية- يقوم مقام الطهارة بالماء المطهر",
+          "quoteTranslation": "... and that dry ablution (tayammum), in which there is no physical cleanness, takes the place of purification with purifying water."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Limit 3: rank matters.** Al-Ghazali does not let a jurist rule from a need or an embellishment alone, unless it works like a necessity. A benefit of the first rank may carry a ruling without a specific source, if it is a necessity, certain and universal. A little later he accepts near certainty too. The previous lesson showed his example: shooting at an enemy who hides behind Muslim captives, when all Muslims would otherwise be killed. He argues for the shot, but calls the question open, and says that forbidding it would not be far-fetched either.\n\nHe also tests the conditions on a sinking boat. If one man is thrown out, the rest live. He forbids it, and he forbids starving people to eat one of their number:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "175",
+          "url": "https://shamela.ws/book/5459/173",
+          "quote": "الواقع في الرتبتين الأخيرتين لا يجوز الحكم بمجرده إن لم يعتضد بشهادة أصل إلا أنه يجري مجرى وضع الضرورات، فلا بعد في أن يؤدي إليه اجتهاد مجتهد",
+          "quoteTranslation": "What falls in the last two ranks may not be ruled on by itself if the testimony of a source does not support it, unless it takes the course of the necessities; then it is not far-fetched that a jurist's reasoning should lead to it."
+        },
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "176",
+          "url": "https://shamela.ws/book/5459/174",
+          "quote": "وانقدح اعتبارها باعتبار ثلاثة أوصاف أنها ضرورة قطعية كلية ... وليس في معناها جماعة في سفينة لو طرحوا واحدا منهم لنجوا، وإلا غرقوا بجملتهم؛ لأنها ليست كلية ... وكذلك جماعة في مخمصة لو أكلوا واحدا بالقرعة لنجوا فلا رخصة فيه؛ لأن المصلحة ليست كلية",
+          "quoteTranslation": "That it should be taken into account suggests itself because of three qualities: that it is a necessity, certain and universal ... Not in the same class is a group in a ship who would be saved if they threw out one of them, and would otherwise all drown; because it is not universal ... Likewise a group in starvation who would be saved if they ate one of them, chosen by lot: there is no licence for it, because the benefit is not universal."
+        },
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "177",
+          "url": "https://shamela.ws/book/5459/175",
+          "quote": "ونحن إنما نجوز ذلك عند القطع أو ظن قريب من القطع ... لهذا نرى المسألة في محل الاجتهاد، ولا يبعد المنع من ذلك ... فإن حفظ أهل الإسلام عن اصطلام الكفار أهم في مقصود الشرع من حفظ دم مسلم واحد",
+          "quoteTranslation": "We allow it only where there is certainty, or an opinion close to certainty ... For this reason we see the question [of the human shield] as one for independent reasoning, and to forbid it is not far-fetched ... For preserving the people of Islam from being wiped out by the unbelievers matters more in the aim of the law than preserving the blood of one Muslim."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**May a suspect be beaten?** Someone asks al-Ghazali about beating a man accused of theft until he talks. It would protect property, which is one of the five. He reports that Malik allowed it, and he refuses, because another benefit stands against it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mustasfa",
+          "page": "176",
+          "url": "https://shamela.ws/book/5459/174",
+          "quote": "فالضرب بالتهمة للاستنطاق بالسرقة مصلحة فهل تقولون بها؟ قلنا: قد قال بها مالك - رحمه الله - ولا نقول به لا لإبطال النظر إلى جنس المصلحة لكن؛ لأن هذه مصلحة تعارضها أخرى وهي مصلحة المضروب، فإنه ربما يكون بريئا من الذنب، وترك الضرب في مذنب أهون من ضرب بريء",
+          "quoteTranslation": "[If it is said:] beating on suspicion, to make someone talk about a theft, is a benefit; do you hold it? We say: Malik, God have mercy on him, held it. We do not hold it, not because we reject looking at the kind of benefit, but because this is a benefit opposed by another, namely the benefit of the one who is beaten. For he may be innocent of the offence, and leaving a guilty man unbeaten is lighter than beating an innocent one."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Limit 4: the general does not erase the particular.** An aim is a general truth, drawn from many single texts. Al-Shatibi says that whoever uses the general truth to push a single text aside has cut off the source it came from. The reverse is a mistake as well:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "3",
+          "page": "174",
+          "url": "https://shamela.ws/book/11435/1386",
+          "quote": "فمن أخذ بنص مثلا في جزئي معرضا عن كليه؛ فقد أخطأ. وكما أن من أخذ بالجزئي معرضا عن كليه؛ فهو مخطئ، كذلك من أخذ بالكلي معرضا عن جزئيه",
+          "quoteTranslation": "So whoever takes a text, for instance, on a particular while turning away from its general principle has erred. And just as whoever takes the particular while turning away from its general principle is mistaken, so is whoever takes the general principle while turning away from its particular."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Can a benefit or an aim be put before a text?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali",
+              "label": "al-Tufi (d. 716 AH)"
+            }
+          ],
+          "position": "Yes, in dealings between people. If a text or a consensus conflicts with benefit and the two cannot be reconciled, benefit comes first. He calls it stronger than consensus. He describes this as specifying the text, not cancelling it, and bases it on the hadith \"no harm and no harming\". Worship, quantities that the law has fixed, the fixed punishments, and harm that a specific proof requires stay with text and consensus. He says himself that this goes further than Malik's unrestricted benefits, and he answers the objection that nobody had held it before him.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-tayin",
+              "volume": "1",
+              "page": "238",
+              "url": "https://shamela.ws/book/18568/289",
+              "quote": "وإن خالفاها وجب تقديم رعاية المصلحة عليهما بطريق التخصيص والبيان لهما، لا بطريق الافتيات عليهما والتعطيل لهما، كما تقدم السنة على القرآن بطريق البيان",
+              "quoteTranslation": "If the two [text and consensus] go against it, attending to benefit must be put before them, by way of specifying and explaining them, not by way of overriding and suspending them, just as the sunna is put before the Quran by way of explaining it."
+            },
+            {
+              "kind": "book",
+              "book": "al-tayin",
+              "volume": "1",
+              "page": "238",
+              "url": "https://shamela.ws/book/18568/289",
+              "quote": "فإن كان مجموع مدلوليهما ضررا فلا بد أن يكون من قبيل ما استثني من قوله عليه الصلاة والسلام: لا ضرر ولا ضرار وذلك كالحدود والعقوبات على الجنايات ... وإن كان الضرر بعض مدلوليهما فإن اقتضاه دليل خاص اتبع الدليل فيه، وإن لم يقتضه دليل خاص وجب تخصيصهما بقوله عليه الصلاة والسلام: لا ضرر ولا ضرار جمعا بين الأدلة",
+              "quoteTranslation": "If the whole of what they indicate is harm, it must belong to what is excepted from his words, blessings and peace be upon him, \"no harm and no harming\", such as the fixed punishments and the penalties for crimes ... If the harm is part of what they indicate: if a specific proof requires it, the proof is followed in it; if no specific proof requires it, they must be specified by his words, blessings and peace be upon him, \"no harm and no harming\", to join the proofs together."
+            },
+            {
+              "kind": "book",
+              "book": "al-tayin",
+              "volume": "1",
+              "page": "279",
+              "url": "https://shamela.ws/book/18568/330",
+              "quote": "وإنما اعتبرنا المصلحة في المعاملات ونحوها دون العبادات وشبهها لأن العبادات حق الشرع خاص به، ولا يمكن معرفة حقه كما وكيفا وزمانا ومكانا إلا من جهته",
+              "quoteTranslation": "We took benefit into account in dealings and the like, and not in worship and what resembles it, only because worship is the right of the law, its own, and its right cannot be known, in quantity, manner, time and place, except from its side."
+            },
+            {
+              "kind": "book",
+              "book": "al-tayin",
+              "volume": "1",
+              "page": "277",
+              "url": "https://shamela.ws/book/18568/328",
+              "quote": "وإن اختلفا فإن أمكن الجمع بينهما بوجه ما جمع، مثل أن يحمل بعض الأدلة على بعض الأحكام أو الأحوال دون بعض، على وجه لا يخل بالمصلحة، ولا يفضي إلى التلاعب بالأدلة أو بعضها، فإن تعذر الجمع بينهما قدمت المصلحة على غيرها",
+              "quoteTranslation": "If they [benefit and the other proofs of the law] differ: if they can be reconciled in some way, they are reconciled, such as by applying some of the proofs to some rulings or situations and not to others, in a way that does not damage the benefit and does not lead to playing with the proofs or some of them. If reconciling them is impossible, benefit is put before the rest."
+            },
+            {
+              "kind": "book",
+              "book": "al-tayin",
+              "volume": "1",
+              "page": "239",
+              "url": "https://shamela.ws/book/18568/290",
+              "quote": "إن رعاية المصلحة أقوى من الإجماع، ويلزم من ذلك أنها أقوى أدلة الشرع",
+              "quoteTranslation": "Attending to benefit is stronger than consensus, and it follows from this that it is the strongest of the law's proofs."
+            },
+            {
+              "kind": "book",
+              "book": "al-tayin",
+              "volume": "1",
+              "page": "274",
+              "url": "https://shamela.ws/book/18568/325",
+              "quote": "ليست هي القول بالمصالح المرسلة على ما ذهب إليه مالك، بل هي أبلغ من ذلك، وهي التعويل على النصوص والإجماع في العبادات والمقدرات، وعلى اعتبار المصالح في المعاملات وباقي الأحكام",
+              "quoteTranslation": "[This method] is not the view on unrestricted benefits that Malik held. It goes further than that: it is to rely on the texts and consensus in worship and fixed quantities, and on taking benefits into account in dealings and the remaining rulings."
+            },
+            {
+              "kind": "book",
+              "book": "al-tayin",
+              "volume": "1",
+              "page": "273–274",
+              "url": "https://shamela.ws/book/18568/324",
+              "quote": "فإن انحصر لزم أن الأمة من أول الإسلام إلى حين ظهور هذه الطريقة على خطأ، إذ لم يقل بها أحد ... وما يلزم على هذا من خطأ الأمة فيما قبله لازم على رأي كل ذي قول أو طريقة انفرد بها غير مسبوق إليها",
+              "quoteTranslation": "[Objection:] If what is right is confined to it, it follows that the community was in error from the beginning of Islam until this method appeared, since nobody held it ... [Answer:] The error of the community before it that follows from this also follows for the opinion of everyone who has a view or method that he alone held, without a predecessor."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Ghazali"
+            }
+          ],
+          "position": "No. He says this about a scholar who set the Quran's order of penances aside for the sake of a benefit. The previous lesson told that story. But a benefit may narrow a general wording, and he says that nobody denies this. His case is a hidden unbeliever (zindiq) who repents. A hadith protects whoever says the confession of faith, and al-Ghazali thinks that killing him anyway is \"not far-fetched\".",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "page": "174",
+              "url": "https://shamela.ws/book/5459/172",
+              "quote": "فهذا قول باطل ومخالف لنص الكتاب بالمصلحة وفتح هذا الباب يؤدي إلى تغيير جميع حدود الشرائع ونصوصها بسبب تغير الأحوال",
+              "quoteTranslation": "This is a void view, which goes against the text of the Book for the sake of a benefit. Opening this door leads to changing all the limits of the laws and their texts because circumstances change."
+            },
+            {
+              "kind": "book",
+              "book": "al-mustasfa",
+              "page": "176",
+              "url": "https://shamela.ws/book/5459/174",
+              "quote": "هذه المسألة في محل الاجتهاد ولا يبعد قتله إذ وجب بالزندقة قتله ... فهذا لو قضينا به فحاصله استعمال مصلحة في تخصيص عموم وذلك لا ينكره أحد",
+              "quoteTranslation": "This question is open to independent reasoning, and it is not far-fetched to kill him, since his killing became due through his hidden unbelief (zandaqa) ... If we ruled this, it would amount to using a benefit to specify a general wording, and nobody denies that."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "al-Shatibi"
+            }
+          ],
+          "position": "No. Reason works inside the space that the transmitted texts leave it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muwafaqat",
+              "volume": "1",
+              "page": "125",
+              "url": "https://shamela.ws/book/11435/208",
+              "quote": "إذا تعاضد النقل والعقل على المسائل الشرعية؛ فعلى شرط أن يتقدم النقل فيكون متبوعا، ويتأخر العقل فيكون تابعا، فلا يسرح العقل في مجال النظر إلا بقدر ما يسرحه النقل ... لو جاز للعقل تخطي مأخذ النقل؛ لم يكن للحد الذي حده النقل فائدة",
+              "quoteTranslation": "When transmission and reason support each other in questions of law, it is on condition that transmission goes first and is followed, and that reason comes after and follows. Reason roams the field of inquiry only as far as transmission lets it roam. ... If reason were allowed to step past what transmission has taken as its place, the limit that transmission set would have no use."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi",
+              "label": "Ibn Nujaym (d. 970 AH), on hardship"
+            }
+          ],
+          "position": "Not when the benefit is relief from hardship. Hardship counts only where no text rules against it. He takes this from the older Hanafi jurist al-Zayla'i.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ashbah-ibn-nujaym",
+              "page": "72",
+              "url": "https://shamela.ws/book/1666/60",
+              "quote": "المشقة والحرج، إنما يعتبران في موضع لا نص فيه، وأما مع النص بخلافه فلا ... ذكره الزيلعي",
+              "quoteTranslation": "Hardship and difficulty are taken into account only where there is no text. Where there is a text against it, they are not. ... Al-Zayla'i mentions this."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Who may use the aims?** Al-Shatibi does not offer them to everyone as a shortcut. For him, knowing the aims completely is a requirement for being a jurist who derives rulings. The second requirement is being able to derive rulings on the basis of that understanding. Later he exempts one kind of ijtihad (independent reasoning): checking whether a rule's ground is present in a case. A doctor who judges an illness needs to know medicine for this, and neither Arabic nor the aims:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "5",
+          "page": "41–42",
+          "url": "https://shamela.ws/book/11435/2332",
+          "quote": "إنما تحصل درجة الاجتهاد لمن اتصف بوصفين: أحدهما: فهم مقاصد الشريعة على كمالها ... والثاني: الممكن من الاستنباط بناء على فهمه فيها",
+          "quoteTranslation": "The rank of ijtihad is reached only by one who has two qualities. One of them: understanding the aims of the law in their completeness. ... The second: being capable of deriving [rulings] on the basis of his understanding of them."
+        },
+        {
+          "kind": "book",
+          "book": "al-muwafaqat",
+          "volume": "5",
+          "page": "128–129",
+          "url": "https://shamela.ws/book/11435/2419",
+          "quote": "قد يتعلق الاجتهاد بتحقيق المناط، فلا يفتقر في ذلك إلى العلم بمقاصد الشارع، كما أنه لا يفتقر فيه إلى معرفة علم العربية ... والطبيب في العلم بالأدواء والعيوب ... كل هذا وما أشبهه مما يعرف به مناط الحكم الشرعي غير مضطر إلى العلم بالعربية، ولا العلم بمقاصد الشريعة",
+          "quoteTranslation": "Independent reasoning (ijtihad) may concern checking that a rule's ground is present (tahqiq al-manat). This does not need knowledge of the Lawgiver's aims, just as it does not need knowledge of the science of Arabic ... and the doctor in the knowledge of illnesses and defects ... All this and what is like it, by which the ground of the law's ruling is known, does not require knowledge of Arabic, nor knowledge of the aims of the law."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Al-Ghazali names five things that the law protects: religion, life, the mind, offspring and property. He and al-Shatibi sort benefits into necessities, needs and embellishments. The aims are gathered from the texts, and for both authors they stay tied to them. Al-Tufi went further, and only for dealings between people."
     }
   ],
+  "terms": [
+    "maqasid",
+    "daruriyyat",
+    "hajiyyat",
+    "tahsiniyyat",
+    "maslaha",
+    "ijtihad"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "The Shamela text of al-Mustasfa prints a wrong word in the sentence on retaliation (\"adabuhu\"); it is translated as \"idh bihi\" (since by it), as in the rest of the same sentence. To be checked against a printed copy.",
+      "Al-Muwafaqat, vol. 2 p. 21, has a small misprint in the definition of needs, which is left out with an ellipsis.",
+      "Al-Shatibi's examples of needs and embellishments that are not in the quotes (hunting, concessions, table manners, extra prayers) are summarised from al-Muwafaqat, vol. 2 pp. 21-23.",
+      "Ibn Nujaym speaks only about hardship. No Hanafi book on the aims as such was read for this lesson.",
+      "Al-Qawa'id wa-l-Fawa'id was read in the OpenITI digital copy, so there is no page link.",
+      "Earlier steps (al-Juwayni, Ibn 'Abd al-Salam) and Ibn Taymiyya's own fuller treatment are left for a later lesson. So are the five aims one by one with their rulings, and legal devices (hiyal) judged by the aims, on which al-Shatibi and Ibn al-Qayyim write at length.",
+      "Modern uses of the aims are not covered.",
+      "How other scholars received al-Tufi's view was not researched. That nobody held it before him is the objection he answers in his own book.",
+      "Al-Shatibi's report of al-Razi's view on causes was not checked in al-Razi's own books.",
+      "Al-Muwafaqat, vol. 5 p. 42, prints \"al-mumkin\" where the sense calls for \"al-tamakkun\" (being capable); it is translated by the sense."
+    ]
   }
 }

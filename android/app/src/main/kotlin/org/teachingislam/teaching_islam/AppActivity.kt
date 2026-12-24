@@ -1,5 +1,7 @@
 package org.teachingislam.teaching_islam
 
+import android.content.ActivityNotFoundException
+import android.content.Context
 import android.content.ComponentName
 import android.content.Intent
 import android.content.pm.ActivityInfo
@@ -8,6 +10,7 @@ import android.content.res.Resources
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
+import android.view.inputmethod.InputMethodManager
 import androidx.core.content.FileProvider
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -179,6 +182,23 @@ class AppActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+        // The phone's own keyboard (lib/features/typing/): whether Arabic is switched on,
+        // and opening the list of keyboards in the phone's settings.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/keyboard")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "hasArabic" -> result.success(hasArabicKeyboard())
+                    "openSettings" -> result.success(
+                        try {
+                            startActivity(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))
+                            true
+                        } catch (e: ActivityNotFoundException) {
+                            false
+                        }
+                    )
+                    else -> result.notImplemented()
+                }
+            }
         // The app icon (lib/features/icons/): which one is on, and switching to another.
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/icon")
             .setMethodCallHandler { call, result ->
@@ -214,6 +234,18 @@ class AppActivity : FlutterActivity() {
     ) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults)
         voice?.onPermissionAnswer(requestCode)
+    }
+
+    private fun hasArabicKeyboard(): Boolean {
+        val keyboards = getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
+        return keyboards.enabledInputMethodList.any { keyboard ->
+            keyboards.getEnabledInputMethodSubtypeList(keyboard, true).any { language ->
+                // Older keyboards fill only the locale ("ar_EG"), newer ones the tag ("ar-EG").
+                @Suppress("DEPRECATION")
+                val tag = language.languageTag.ifEmpty { language.locale }
+                tag.split('-', '_').first() == "ar"
+            }
+        }
     }
 
     /** Android's built-in setting for an always-on display; false when a phone lacks it. */

@@ -4,8 +4,42 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
+## 2026-12-24
+
+### The Library: six lessons on scholars and books
+- Judgment calls: the app ranks nobody. Every strength and weakness is a named scholar's, and harsh verdicts between
+  rivals or from pupils (al-Subki on al-Dhahabi) stay in. Whether Twelver books say that the Quran was altered is
+  left for a lesson of its own.
+### History from the Umayyads to the modern states
+- The lesson on the later empires was too full and became two. Judgment calls: events are told from Muslim
+  chronicles. Where only one side's book could be opened (the Safavids, Akbar), the lesson says so. The attack on
+  al-Ta'if in 1217 AH is shown from three sides.
+### Three debated questions
+- Judgment calls: the passages on striking in 4:34 are quoted whole, both the harshest and the most limiting. The
+  modern "scientific miracle" claims are described with their supporters and opponents, and the lesson takes no side.
+
 ## 2026-12-23
 
+### The story stage: nine lessons
+- Owner asked for as much as possible at high quality, and not to repeat what textbooks smooth over. So the four
+  lessons planned for "The story" became nine, in smaller steps, and episodes that school books shorten (the Banu
+  Qurayza, the end of the Jewish tribes, 'A'isha's age, those left out of the pardon at Mecca, the threat at
+  Fatima's door) are told with the quote and its book.
+- Judgment calls: conflicting early reports stand side by side and the lesson says whose account it follows;
+  Sunni and Twelver views each come from their own books; translations may leave out the blessing formulas that
+  the Arabic shows. The brown of the Sira section is a shade darker, because the section label in its quizzes
+  was just under the readable contrast. Twelver, Zaydi and Ibadi books without page links are named in each lesson's open issues.
+### Hadith lessons, and two that test famous stories
+- Owner suggested checking the chain of a well-known but false story about Muhammad. The lesson uses "the greater
+  jihad" as its main case, because its chain and its critics can be quoted. The story of the neighbour who threw
+  rubbish at him has no chain in the collections searched, and the lesson says exactly that.
+- Judgment call: a second lesson puts an unflattering report (the "satanic verses") through the same test, so the
+  method is seen to work in both directions. It names those who reject it, those who say it has a basis, and
+  whether each argues from the chain or from doctrine.
+### Quranic sciences and tafsir lessons
+- Judgment calls: the lesson on kinds of tafsir uses one verse (2:115) for all five commentators, so the difference
+  in method is what the learner sees. Hard content on abrogation (the sword verse, stoning) stays whole. Al-Majlisi's
+  gradings of two al-Kafi reports could not be checked and are left out.
 ### Classical Arabic path, stage 1
 - Owner asked for "a learning classical Arabic path". The plan is in `docs/arabic-path.md`: six stages, about 40
   short lessons, compared with Jones, Thackston, the Madinah books and al-Ajurrumiyya.
@@ -85,6 +119,12 @@ Newest first. The owner can reverse any of these.
   can't speak right now", are always offered. Written for Android directly, without adding a package.
 - New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
 
+### Quran lessons, with the prophets' stories as a new one
+- "The prophets' stories in the Quran" is new (asked for in the forum and textbook reports). It sits right after
+  the themes lesson on My path.
+- Judgment calls: al-Tabari (Isaac) and Ibn Kathir (Ishmael) are both quoted on the son of the sacrifice; English
+  translations under copyright are quoted only by a phrase. The owner's upload "Hadiths.zip" holds English Quran
+  translations scraped from quran.com, most of them under copyright, so nothing from it was used.
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.
@@ -903,6 +943,31 @@ Each entry names the audit item it closes.
   to land animals, Khalil's note that the Mudawwana requires being pressed to combine, and al-Hilli's
   report of the other view on shared prayer times. Its "consider" points were also applied.
 
+## Lessons batch 11: character and funerals (2026-12-23, night)
+
+- **What:** fiqh.akhlaq.1 written from its placeholder; new lesson fiqh.funerals.1 (new module
+  "Death and funerals" in Fiqh, on My path after fiqh.prayer.2, built on fiqh.prayer.3 and
+  aqeedah.eschatology.1). Both come from the textbook report's ranking.
+- **Judgment calls:**
+  - *Hard rulings kept whole (owner's no-sugarcoating rule):* al-Hidaya's washing of an unbelieving
+    relative "the way an impure garment is washed" and throwing the body into a hole; al-Hidaya's
+    reason for not greeting dhimmis first ("the dhimmi is humiliated"); Ahmad's refusal to attend a
+    Jahmi's or a Rafidi's funeral, with his "whoever wishes may attend them".
+  - *Both directions in the myth boxes:* answering a Jew's greeting ("not allowed" is a minority view
+    al-Nawawi reports from Malik) and greeting them first (the schools quoted say no); women at funerals
+    (disliked in the Hanbali manual, not forbidden) and the "24 hours" burial rule (no manual quoted sets
+    hours).
+  - *A dispute inside one collection:* 'Umar's "the dead are punished by their family's weeping" and
+    'A'isha's reply are both shown from Sahih al-Bukhari, without choosing.
+  - *Batch 10 still needs its people lines:* lesson_people.json is not on main yet (PR 86), so the
+    lines for batches 10 and 11 wait for it.
+  - *New terms:* khuluq, adab, riyada, salam, dhimmi, janaza, fard-kifaya, talqin, shahid, niyaha, taziya.
+- **Independent review:** a reviewer agent read every quote in context and found 15 points. Each was
+  checked in the Arabic and applied. The one severe point: the akhlaq myth box said every text
+  explains how to answer a Jew's greeting, but al-Nawawi reports a group, and a transmission from
+  Malik, who did not return it. Other fixes: "all manuals" claims narrowed to the manuals actually
+  quoted, Ahmad's words given whole, al-Ghazali's exception for justice, and the Risala's rule on the
+  reply quoted to its end.
 ## Saved lessons and words (2026-12-23, improvements thread, owner's 48-hour hand-over)
 - **What:** a bookmark button on lesson and word pages, and a Saved screen from the top bar.
 - **Judgment calls:**

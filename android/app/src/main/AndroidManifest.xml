@@ -209,5 +209,9 @@
             <action android:name="android.intent.action.VIEW"/>
             <data android:scheme="https"/>
         </intent>
+        <!-- Lets the app see whether a keyboard with Arabic is switched on. -->
+        <intent>
+            <action android:name="android.view.InputMethod"/>
+        </intent>
     </queries>
 </manifest>

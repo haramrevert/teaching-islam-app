@@ -19,6 +19,11 @@ class AppColors extends ThemeExtension<AppColors> {
     required this.link,
     required this.isDark,
     this.isBlack = false,
+    this.accent = const Color(0xFF7E22CE),
+    this.onAccent = Colors.white,
+    this.accentTint,
+    this.accentLine,
+    this.plainPages = false,
   });
 
   static const light = AppColors(
@@ -87,6 +92,27 @@ class AppColors extends ThemeExtension<AppColors> {
   /// True black instead of the soft dark. Only ever true together with [isDark].
   final bool isBlack;
 
+  /// The colour of the one thing to do next, and of progress. Text on it is [onAccent].
+  final Color accent;
+  final Color onAccent;
+
+  /// A panel and a border in the accent colour. Null derives them from [accent].
+  final Color? accentTint;
+  final Color? accentLine;
+
+  /// Subject pages use [canvas] instead of the subject's tint, so a look keeps its own ground.
+  final bool plainPages;
+
+  Color get accentPanel => accentTint ?? tint(accent, const Color(0xFFF3E8FD));
+  Color get accentBorder => accentLine ?? tint(accent, const Color(0xFFE9D5FF));
+
+  /// The accent for text and icons, readable on cards and on [accentPanel].
+  Color get accentInk =>
+      plainPages ? accent : readable(accent, const Color(0xFFF3E8FD));
+
+  /// [color] as a filled bar or button with white text on it.
+  Color solid(Color color) => readableOn([Colors.white], color);
+
   static AppColors of(BuildContext context) =>
       Theme.of(context).extension<AppColors>() ?? AppColors.light;
 
@@ -99,7 +125,7 @@ class AppColors extends ThemeExtension<AppColors> {
   /// The background of a whole page about a subject. In light mode its tint. In dark mode a
   /// hint of [accent], fainter than a [tint], so the page stays dark and cards stand out from
   /// it. In true black mode pure black, so that most of the screen is switched off.
-  Color page(Color accent, Color lightTint) => isBlack
+  Color page(Color accent, Color lightTint) => isBlack || plainPages
       ? canvas
       : isDark
       ? Color.alphaBlend(accent.withValues(alpha: 0.06), canvas)
@@ -111,6 +137,10 @@ class AppColors extends ThemeExtension<AppColors> {
       ? Color.alphaBlend(accent.withValues(alpha: isBlack ? 0.45 : 0.6), canvas)
       : accent;
 
+  /// A thin layer of [accent] on a card, as behind the question above the schools' positions.
+  Color wash(Color accent) =>
+      Color.alphaBlend(accent.withValues(alpha: 0.14), card);
+
   /// [accent] adjusted so text in it stays readable (4.5:1) on cards and tints.
   Color readable(Color accent, [Color? lightTint]) => isDark
       ? _lightenOn([
@@ -118,8 +148,13 @@ class AppColors extends ThemeExtension<AppColors> {
           canvas,
           page(accent, lightTint ?? card),
           tint(accent, lightTint ?? card),
+          if (plainPages) wash(accent),
         ], accent)
-      : readableOn([card, ?lightTint], accent);
+      : readableOn([
+          card,
+          ?lightTint,
+          if (plainPages) ...[canvas, wash(accent)],
+        ], accent);
 
   @override
   AppColors copyWith() => this;
@@ -159,6 +194,6 @@ extension SectionColors on Section {
   /// The subject colour for text and icons, readable on its tint and on cards.
   Color inkIn(BuildContext context) {
     final c = AppColors.of(context);
-    return c.isDark ? c.readable(color, tint) : ink;
+    return c.isDark || c.plainPages ? c.readable(color, tint) : ink;
   }
 }

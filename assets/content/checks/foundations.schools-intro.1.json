@@ -64,12 +64,121 @@
       "answers": [
         0
       ],
-      "explain": "Al-Shafi'i studied with Malik, then travelled to Iraq and learned from the students of Abu Hanifa.",
+      "explain": "Ibn Khaldun says al-Shafi'i came after Malik, travelled to Iraq and learned from the students of Abu Hanifa, and blended the two methods.",
       "ref": {
         "block": 5,
         "source": 2,
         "find": "ومزج طريقة"
       }
+    },
+    {
+      "id": "madhab",
+      "prompt": "What is a madhab?",
+      "options": [
+        "A body of rulings and methods built around a founding jurist",
+        "A collection of reports gathered by one hadith scholar",
+        "A list of beliefs about God that every Muslim must hold",
+        "A building where a judge hears cases and gives rulings"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The word literally means a way that is followed. The founder's students developed the school over centuries."
+    },
+    {
+      "id": "four-founders",
+      "prompt": "By Ibn Khaldun's time, following had settled on four schools. Who were their founders?",
+      "options": [
+        "Abu Hanifa",
+        "Malik",
+        "al-Shafi'i",
+        "Ahmad ibn Hanbal",
+        "Ibn Khaldun"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "explain": "Ibn Khaldun writes that following came to a halt at these four. He himself was a Maliki judge and historian, not a founder.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "came to a halt at these four"
+      }
+    },
+    {
+      "id": "iraq-imam",
+      "prompt": "Whom does Ibn Khaldun name as the imam of the people of Iraq?",
+      "options": [
+        "Abu Hanifa",
+        "Malik",
+        "Ahmad ibn Hanbal",
+        "al-Shafi'i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun says the teachings of the people of Iraq settled in Abu Hanifa. For the people of the Hijaz he names Malik.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "their imam, in whom their teachings settled"
+      }
+    },
+    {
+      "id": "ahmad-students",
+      "prompt": "How does Ibn Khaldun describe the students of Ahmad ibn Hanbal?",
+      "options": [
+        "They studied with Abu Hanifa's students and had many hadith of their own",
+        "They rejected analogy and declared that acting on it was invalid",
+        "They took the practice of the people of Medina as a source of rulings",
+        "They gave up hadith and relied on opinion and analogy alone"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun says this mix is why they had another school. He calls Ahmad himself one of the foremost hadith scholars.",
+      "ref": {
+        "block": 5,
+        "source": 3,
+        "find": "having a large stock of hadith of their own"
+      }
+    },
+    {
+      "id": "follower",
+      "prompt": "According to Ibn Khaldun, what did a follower of a school do in his day?",
+      "options": [
+        "Act on the school of the imam he follows",
+        "Pick rulings from all four schools as he likes",
+        "Work out each ruling from the Quran himself",
+        "Wait for the judge of his city to choose a school"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun adds a condition: the school's foundations must be verified and its chain of transmission connected. He says that fiqh in his day amounts to nothing other than this.",
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "Each follower acts on the school"
+      }
+    },
+    {
+      "id": "twelver-school",
+      "prompt": "Which school of law does this lesson name for the Twelver Shia?",
+      "options": [
+        "The Ja'fari school",
+        "The Zahiri school",
+        "The Maliki school",
+        "The Hanbali school"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson names the Ja'fari school for Twelvers, and Zaydi and Isma'ili law for the other Shia branches. The Zahiris are the group that rejected analogy in Ibn Khaldun's account."
     }
   ]
 }

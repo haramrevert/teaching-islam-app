@@ -54,12 +54,133 @@
       "answers": [
         0
       ],
-      "explain": "Before this step, the report asks which is better known and whose narrator is more reliable.",
+      "explain": "Before this step, the report prefers the more just, learned and truthful judge, and then the report agreed on among the imams' followers.",
       "ref": {
         "block": 7,
         "source": 0,
         "find": "وخالف العامة"
       }
+    },
+    {
+      "id": "sadiq",
+      "prompt": "The Ja'fari school is named after Ja'far al-Sadiq. Who was he?",
+      "options": [
+        "The sixth of the twelve imams",
+        "The last of the twelve imams",
+        "The author of al-Kafi",
+        "The author of Shara'i' al-Islam"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ja'far al-Sadiq was the sixth imam. Al-Kafi was compiled by al-Kulayni, and Shara'i' al-Islam was written by al-Muhaqqiq al-Hilli."
+    },
+    {
+      "id": "accepted-reports",
+      "prompt": "Which kinds of report lead to knowledge, according to al-Mufid?",
+      "options": [
+        "A mass-transmitted report",
+        "A single report backed by a supporting sign",
+        "A broken-chain report the Imamis agree to act on",
+        "A single report with nothing to support it"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Mufid names exactly three kinds. A single report needs some indication that testifies to its truth.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "of three kinds"
+      }
+    },
+    {
+      "id": "void",
+      "prompt": "What does al-Mufid say about analogy and personal opinion as sources of law?",
+      "options": [
+        "They are void in the Law",
+        "They are allowed if the Quran is silent",
+        "They are allowed for qualified jurists",
+        "They are a fourth root of the Law"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Mufid says they produce no knowledge and do not point to any truth. The lesson contrasts this with the four Sunni schools.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "they are void in the Law"
+      }
+    },
+    {
+      "id": "qiyas-term",
+      "prompt": "What does qiyas (analogy) mean?",
+      "options": [
+        "Extending a ruling to a new case with a shared cause",
+        "Preferring the report that is better known",
+        "Following the ruling of a living mujtahid",
+        "Accepting a report that many people passed on"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Mufid says analogy is void in the Law. In a report in al-Kafi, Ja'far al-Sadiq says the religion is wiped out if the Sunna is reasoned about in this way.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "reasoned about by analogy"
+      }
+    },
+    {
+      "id": "amma",
+      "prompt": "The report from 'Umar ibn Hanzala speaks of the 'amma. Who are they?",
+      "options": [
+        "The Sunni majority",
+        "The twelve imams",
+        "The Twelver jurists",
+        "The narrators of al-Kafi"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "When two reports from the imams conflict, this report prefers the one that agrees with the Book and the Sunna and differs from the 'amma, the Sunni majority.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "differs from the 'amma"
+      }
+    },
+    {
+      "id": "ibn-hanzala-grade",
+      "prompt": "How do al-Majlisi and al-Behbudi treat the report from 'Umar ibn Hanzala?",
+      "options": [
+        "Al-Majlisi calls it reliable; al-Behbudi leaves it out",
+        "Al-Majlisi rejects it; al-Behbudi calls it sound",
+        "Both of them call it reliable",
+        "Both of them reject it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Majlisi says the scholars received it with acceptance. Al-Behbudi does not include it in his Sahih al-Kafi."
+    },
+    {
+      "id": "khilaf",
+      "prompt": "What does al-Tusi do in his book al-Khilaf?",
+      "options": [
+        "He compares Shia rulings with the Sunni schools",
+        "He collects the sermons of the twelve imams",
+        "He grades the reports in al-Kafi one by one",
+        "He argues for analogy as a source of law"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Khilaf goes through Shia and Sunni rulings question by question. The other Ja'fari law book named in the lesson, Shara'i' al-Islam, is a standard manual."
     }
   ]
 }

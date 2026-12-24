@@ -6,14 +6,527 @@
   "order": 1,
   "stage": "specialist",
   "title": "Asbab al-nuzul",
-  "summary": "Part of “Occasions of revelation” in Quranic sciences.",
+  "summary": "The occasions of revelation: what they are, how they change the reading of a verse, whether a verse is limited to its occasion, and what scholars did when two reports disagree, with a Sunni and Twelver dispute over 5:55.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Many verses of the Quran answer something. Someone asked Muhammad a question, two people quarrelled, a group did something, and then a verse came. If you know what happened, the verse can be read as an answer. If you don't, it is easy to read it wrongly.\n\nMuslim scholars collected the reports about these events. This lesson explains what they are, shows three of them, and then follows two arguments: does a verse apply only to the event behind it, and what do you do when two reports name different events?"
+    },
+    {
+      "type": "text",
+      "markdown": "**The name.** An event of this kind is called the **occasion** (sabab, \"cause\") of a verse's coming down (nuzul)."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "سَبَب ٱلنُّزُول",
+        "transliteration": "sabab al-nuzūl",
+        "translation": "the occasion of revelation (plural: asbāb al-nuzūl)"
+      },
+      "terms": [
+        "sabab-al-nuzul"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Not every verse has one. Al-Suyuti (d. 911 AH) wrote *al-Itqan*, a large handbook on the sciences of the Quran. He passes on a division made by an earlier scholar:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "107",
+          "url": "https://shamela.ws/book/11728/100",
+          "quote": "نزول القرآن على قسمين: قسم نزل ابتداء وقسم نزل عقب واقعة أو سؤال",
+          "quoteTranslation": "The coming down of the Quran is of two kinds: one kind came down without any prompting, and one kind came down following an event or a question."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Suyuti then gives his own definition. It is about timing: the event has to happen in the days when the verse comes down. So the story of the army with the elephant, which happened before Muhammad was a prophet, is what Surah 105 tells about. It is not the occasion of that surah:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "116",
+          "url": "https://shamela.ws/book/11728/109",
+          "quote": "والذي يتحرر في سبب النزول أنه ما نزلت الآية أيام وقوعه ليخرج ما ذكره الواحدي في سورة الفيل من أن سببها قصة قدوم الحبشة به فإن ذلك ليس من أسباب النزول في شيء بل هو من باب الإخبار عن الوقائع الماضية",
+          "quoteTranslation": "What can be established about the occasion of revelation is that it is an event in the days of which the verse came down. This excludes what al-Wahidi mentioned on Surat al-Fil, that its occasion was the story of the coming of the Abyssinians. That is not among the occasions of revelation at all; it belongs to reporting about past events."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The best-known book.** Al-Wahidi (d. 468 AH), whom al-Suyuti corrects there, wrote the most famous collection of these reports. In his introduction he says why the subject matters so much. He then sets a strict condition. Nobody may work out an occasion by thinking about the verse. It must be reported from people who were there:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "asbab-nuzul-al-wahidi",
+          "page": "10",
+          "url": "https://shamela.ws/book/11456/9",
+          "quote": "إذ هي أوفى ما يجب الوقوف عليها، وأولى ما تصرف العناية إليها، لامتناع معرفة تفسير الآية وقصد سبيلها، دون الوقوف على قصتها وبيان نزولها",
+          "quoteTranslation": "... for they [the occasions] are the most complete of the things one must know, and the most deserving of attention, because it is impossible to know the explanation of a verse and what it is aiming at without knowing its story and how it came down."
+        },
+        {
+          "kind": "book",
+          "book": "asbab-nuzul-al-wahidi",
+          "page": "10",
+          "url": "https://shamela.ws/book/11456/9",
+          "quote": "ولا يحل القول في أسباب نزول الكتاب، إلا بالرواية والسماع ممن شاهدوا التنزيل ووقفوا على الأسباب، وبحثوا عن علمها وجدوا في الطلاب",
+          "quoteTranslation": "It is not lawful to speak about the occasions of the Book's revelation except by transmission and by hearing from those who witnessed the revelation, knew the occasions, inquired into the knowledge of them and were earnest in seeking it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Example 1: a verse that sounds like a mere permission.** On the pilgrimage to Mecca, pilgrims walk back and forth between two small hills, al-Safa and al-Marwa. The Quran says about this:"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "158"
+    },
+    {
+      "type": "text",
+      "markdown": "\"No blame on him\" is how one speaks of something allowed, not of something required. 'Urwa, a nephew of Muhammad's wife 'A'isha, therefore told her that a pilgrim could leave the walk out. She corrected him by telling him what the verse was answering:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1643",
+          "url": "https://shamela.ws/book/1681/2637",
+          "quote": "قالت: «بئس ما قلت يا ابن أختي، إن هذه لو كانت كما أولتها عليه، كانت: لا جناح عليه أن لا يتطوف بهما، ولكنها أنزلت في الأنصار، كانوا قبل أن يسلموا، يهلون لمناة الطاغية، التي كانوا يعبدونها عند المشلل، فكان من أهل يتحرج أن يطوف بالصفا والمروة، فلما أسلموا، سألوا رسول الله صلى الله عليه وسلم عن ذلك، قالوا: يا رسول الله، إنا كنا نتحرج أن نطوف بين الصفا والمروة، فأنزل الله تعالى {إن الصفا والمروة من شعائر الله} الآية. قالت عائشة رضي الله عنها: وقد سن رسول الله صلى الله عليه وسلم الطواف بينهما، فليس لأحد أن يترك الطواف بينهما",
+          "quoteTranslation": "She said: \"What you have said is wrong, son of my sister! If it were as you have interpreted it, it would have been: 'no blame on him if he does not walk between them'. But it came down about the Ansar [the Muslims of Medina]. Before they became Muslims they used to make the pilgrim call for the false god Manat, whom they worshipped at al-Mushallal, and whoever made that call felt it a sin to walk between al-Safa and al-Marwa. When they became Muslims, they asked the Messenger of God about that. They said: 'Messenger of God, we used to feel it a sin to walk between al-Safa and al-Marwa.' So God Most High sent down: 'Al-Safa and al-Marwa are among the symbols of God', the verse.\" 'A'isha said: \"The Messenger of God established the walk between them, so no one may leave out the walk between them.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In her account, the words \"no blame\" speak to people who feared that the walk was sinful. The duty itself she takes from Muhammad's practice.\n\nThe hadith does not end there. What 'A'isha said was then told to a man named Abu Bakr ibn 'Abd al-Rahman, who had heard a different occasion from scholars. Other people had always done the walk, and became unsure when the Quran at first spoke only of walking around the Kaaba. He took the verse to be about both groups:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1643",
+          "url": "https://shamela.ws/book/1681/2637",
+          "quote": "قال أبو بكر: فأسمع هذه الآية نزلت في الفريقين كليهما، في الذين كانوا يتحرجون أن يطوفوا بالجاهلية بالصفا والمروة، والذين يطوفون ثم تحرجوا أن يطوفوا بهما في الإسلام، من أجل أن الله تعالى أمر بالطواف بالبيت، ولم يذكر الصفا",
+          "quoteTranslation": "Abu Bakr [ibn 'Abd al-Rahman] said: So I hear that this verse came down about both groups: about those who in the time before Islam felt it a sin to walk between al-Safa and al-Marwa, and those who used to do the walk and then, in Islam, felt it a sin to walk between them, because God Most High had commanded walking around the House [the Kaaba] and had not mentioned al-Safa ..."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Example 2: a threat that seemed to hit everyone.** This verse threatens people who like to be praised for what they have not done:"
+    },
+    {
+      "type": "quran",
+      "surah": 3,
+      "ayah": "188"
+    },
+    {
+      "type": "text",
+      "markdown": "Marwan, a governor of Medina who later became caliph, was alarmed by it. He sent his doorkeeper to Ibn 'Abbas, Muhammad's cousin, who was known for his knowledge of the Quran:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2778",
+          "url": "https://shamela.ws/book/1727/6967",
+          "quote": "لئن كان كل امرئ منا فرح بما أتى، وأحب أن يحمد بما لم يفعل، معذبا، لنعذبن أجمعون. فقال ابن عباس: ما لكم ولهذه الآية؟ إنما أنزلت هذه الآية في أهل الكتاب ... سألهم النبي صلى الله عليه وسلم عن شيء فكتموه إياه. وأخبروه بغيره. فخرجوا قد أروه أن قد أخبروه بما سألهم عنه. واستحمدوا بذلك إليه. وفرحوا بما أتوا، من كتمانهم إياه، ما سألهم عنه",
+          "quoteTranslation": "\"If every one of us who is glad of what he has done, and loves to be praised for what he has not done, is to be punished, then we shall all be punished!\" Ibn 'Abbas said: \"What have you to do with this verse? This verse was sent down only about the People of the Book ... The Prophet asked them about something. They hid it from him and told him something else. Then they went out, having made him think that they had told him what he asked them about. They sought his praise for that, and they were glad of what they had done in hiding from him what he had asked them about.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A second report about the same verse.** In Muslim's collection the hadith just before this one names other people. Here the verse is about men in Medina who claimed to be Muslims without meaning it, whom the Quran calls hypocrites:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "2777",
+          "url": "https://shamela.ws/book/1727/6966",
+          "quote": "أن رجالا من المنافقين، في عهد رسول الله صلى الله عليه وسلم، كانوا إذا خرج النبي صلى الله عليه وسلم إلى الغزو تخلفوا عنه. وفرحوا بمقعدهم خلاف رسول الله صلى الله عليه وسلم. فإذا قدم النبي صلى الله عليه وسلم اعتذروا إليه. وحلفوا. وأحبوا أن يحمدوا بما لم يفعلوا. فنزلت: {لا تحسبن الذين فرحوا بما أتوا ويحبون أن يحمدوا بما لم يفعلوا فلا تحسبنهم بمفازة من العذاب",
+          "quoteTranslation": "[Abu Sa'id al-Khudri, a Companion, said:] In the time of the Messenger of God, when the Prophet went out on a campaign, some men of the hypocrites used to stay behind, and they were glad to be sitting at home behind the Messenger of God. When the Prophet came back they made excuses to him and swore oaths, and they loved to be praised for what they had not done. So there came down: \"Do not think that those who are glad of what they have done, and love to be praised for what they have not done, do not think that they are safe from the punishment.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Both reports stand in the same collection, so scholars needed a method for cases like this. It follows below.\n\n**Is a verse limited to its occasion?** Ibn 'Abbas told Marwan that the verse was about certain people. Does that mean verses speak only to the people who caused them? Legal theorists put the question like this: what counts, the general wording or the particular occasion?"
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْعِبْرَةُ بِعُمُومِ ٱللَّفْظِ لَا بِخُصُوصِ ٱلسَّبَبِ",
+        "transliteration": "al-ʿibra bi-ʿumūm al-lafẓ lā bi-khuṣūṣ al-sabab",
+        "translation": "what counts is the general wording, not the particular occasion"
+      }
+    },
+    {
+      "type": "positions",
+      "question": "A verse has general wording but came down about one case. What counts?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi",
+              "label": "al-Jassas"
+            }
+          ],
+          "position": "The wording. The ruling belongs to what was said, not to what prompted it, unless there is proof that it must stay with its occasion.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-fusul-fi-al-usul",
+              "volume": "1",
+              "page": "337–338",
+              "url": "https://shamela.ws/book/676/264",
+              "quote": "كل كلام خرج عن سبب فالحكم له لا للسبب فإذا كان أعم من السبب وجب اعتبار حكمه بنفسه دون سببه. ومن الناس من يعتبر السبب ويجعل حكم السبب مقصورا عليه وإن كان عموما في نفسه وهذا عندنا خطأ إذا لم تقم الدلالة على وجوب الاقتصار به على السبب",
+              "quoteTranslation": "In any statement that was prompted by an occasion, the ruling belongs to the statement and not to the occasion. If it is more general than the occasion, its ruling must be considered in itself, apart from its occasion. Some people go by the occasion and limit the ruling to it, even if [the statement] is general in itself. With us this is a mistake, as long as there is no proof that it must be limited to the occasion."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "al-Qarafi"
+            }
+          ],
+          "position": "The wording, if the sentence can stand on its own. Most Malikis say this, but two reports exist from Malik himself, the founder of the school.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "sharh-tanqih-al-fusul",
+              "page": "216",
+              "url": "https://shamela.ws/book/21813/214",
+              "quote": "وليس من مخصصات العموم سببه، بل يحمل عندنا على عمومه إذا كان مستقلا لعدم المنافاة خلافا للشافعي والمزني، وإن كان السبب يندرج في العموم أولى من غيره، وعلى ذلك أكثر أصحابنا، وعن مالك فيه روايتان",
+              "quoteTranslation": "The occasion of a general statement is not among the things that restrict it. Rather, with us it is taken in its generality if it stands on its own, since the two do not exclude each other. Al-Shafi'i and al-Muzani differ. The occasion does, however, have a stronger claim than anything else to be included in the general statement. Most of our companions hold this, and from Malik there are two reports on it."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "label": "al-Suyuti"
+            }
+          ],
+          "position": "The wording. He calls this the sounder view in his school, although al-Qarafi above names al-Shafi'i himself on the other side.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-itqan",
+              "volume": "1",
+              "page": "110",
+              "url": "https://shamela.ws/book/11728/103",
+              "quote": "هل العبرة بعموم اللفظ أو بخصوص السبب؟ والأصح عندنا الأول وقد نزلت آيات في أسباب واتفقوا على تعديتها إلى غير أسبابها",
+              "quoteTranslation": "Does the general wording count, or the particular occasion? The sounder view with us is the first. Verses have come down on certain occasions, and [scholars] agreed on extending them beyond their occasions."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Malik (in one report) and some Shafi'is, as the Hanbali Ibn Qudama describes them"
+            }
+          ],
+          "position": "The occasion. The wording loses its generality.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "rawdat-al-nazir",
+              "volume": "2",
+              "page": "36–37",
+              "url": "https://shamela.ws/book/12010/722",
+              "quote": "وقال مالك، وبعض الشافعية: يسقط عمومه: إذ لو لم يكن للسبب تأثير لجاز إخراج السبب بالتخصيص من العموم. ولما نقله الراوي، لعدم فائدته. ولما أخر بيان الحكم إلى وقوع الواقعة. ولأنه جواب، والجواب يكون مطابقا للسؤال",
+              "quoteTranslation": "Malik and some of the Shafi'is said: its generality falls away. For if the occasion had no effect, it would be possible to exclude the occasion itself from the general statement by restricting it; the narrator would not have transmitted it, since that would be of no use; and the explanation of the ruling would not have been put off until the event happened. Also, it is an answer, and an answer matches the question."
+            }
+          ],
+          "reasoning": "This is their case as told by an author who disagrees with them. In his own view the proof lies in the lawgiver's wording."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Tusi"
+            }
+          ],
+          "position": "The wording, whenever it is wider than the occasion and can be understood without it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-udda",
+              "volume": "1",
+              "page": "369",
+              "quote": "ومتى كان أعم منه وجب حمله على ظاهره ولا يقصر على سببه",
+              "quoteTranslation": "Whenever it is more general than [the occasion], it must be taken in its apparent sense, and is not limited to its occasion."
+            }
+          ],
+          "reasoning": "He is speaking of Muhammad's answers to questions, in a chapter on general wording as such."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How much hangs on it?** Less than it seems, according to the Hanbali scholar Ibn Taymiyya (d. 728 AH), whom al-Suyuti quotes. Even those who stress the occasion never meant that a verse is about one named person and nobody else:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "112",
+          "url": "https://shamela.ws/book/11728/105",
+          "quote": "فلم يقل أحد إن عمومات الكتاب والسنة تختص بالشخص المعين وإنما غاية ما يقال إنها تختص بنوع ذلك الشخص فتعم ما يشبهه",
+          "quoteTranslation": "No one has said that the general statements of the Book and the Sunna are peculiar to the specific person. The most that is said is that they are peculiar to that person's kind, and so they cover whatever is like him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Some verses do point to one person.** Al-Suyuti adds a limit. The rule is about general wording. If the wording itself is not general, the verse stays with the person it came down about. His example is 92:17, \"the most God-fearing\", which he applies to Abu Bakr, the first caliph, alone. Whoever takes that verse to be general is mistaken, he says:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "112–113",
+          "url": "https://shamela.ws/book/11728/105",
+          "quote": "أن فرض المسألة في لفظ له عموم أما آية نزلت في معين ولا عموم للفظها فإنها تقصر عليه قطعا ... فإنها نزلت في أبي بكر الصديق بالإجماع ... ووهم من ظن أن الآية عامة في كل من عمل عمله إجراء له على القاعدة وهذا غلط فإن هذه الآية ليس فيها صيغة عموم",
+          "quoteTranslation": "... that the question is posed about wording that has generality. As for a verse that came down about a specific person and whose wording has no generality, it is definitely limited to him ... for it came down about Abu Bakr al-Siddiq by consensus ... Whoever thought that the verse is general, about everyone who does what he did, applying the rule to it, was mistaken. This is an error, for this verse has no wording of generality in it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Not everyone agrees about this verse. The Twelver commentator al-Tabarsi (d. 548 AH) passes on a report from Ibn al-Zubayr, a younger Companion, that names Abu Bakr. He also passes on one that names another Companion, Abu al-Dahdah. He himself prefers to take the verses as general:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "10",
+          "page": "376",
+          "quote": "وسيجنبها الأتقى هو أبو الدحداح ... وعن ابن الزبير قال: إن الآية نزلت في أبي بكر، لأنه اشترى المماليك الذين أسلموا مثل بلال وعامر بن فهيرة، وغيرهما، وأعتقهم. والأولى أن تكون الآيات محمولة على عمومها، في كل من يعطي حق الله من ماله، وكل من يمنع حقه سبحانه",
+          "quoteTranslation": "\"The most God-fearing will be kept away from it\" is Abu al-Dahdah ... From Ibn al-Zubayr, who said: the verse came down about Abu Bakr, because he bought slaves who had become Muslims, such as Bilal, 'Amir ibn Fuhayra and others, and set them free. It is preferable that the verses be taken in their generality, about everyone who gives what is due to God from his wealth, and everyone who withholds what is due to Him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**When reports disagree.** Al-Suyuti gives a series of steps. First, look at how the report is worded. When a Companion (someone who knew Muhammad and believed in him) says \"this verse came down about such-and-such\", it may mean only that the verse covers that case. Al-Zarkashi (d. 794 AH), the author of an earlier handbook, had noted this habit:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "116",
+          "url": "https://shamela.ws/book/11728/109",
+          "quote": "قد عرف من عادة الصحابة والتابعين أن أحدهم إذا قال: نزلت هذه الآية في كذا فإنه يريد بذلك أنها تتضمن هذا الحكم لا أن هذا كان السبب في نزولها",
+          "quoteTranslation": "It is known to be a habit of the Companions and the Followers [the generation after them] that when one of them says \"this verse came down about such-and-such\", he means by it that the verse contains this ruling, not that this was the occasion of its coming down."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Second, compare the chains of narrators. If one is sound and the other is not, the sound one is relied on. If both are sound, one is preferred for another reason, for example because its narrator was present. The usual example is the verse about the spirit:"
+    },
+    {
+      "type": "quran",
+      "surah": 17,
+      "ayah": "85"
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Mas'ud, one of the earliest Companions, says he was walking with Muhammad in Medina when some Jews asked about the spirit. Ibn 'Abbas says it was Quraysh, the tribe that ruled Mecca, who asked. Al-Suyuti notes that al-Tirmidhi, who recorded this second report, called it sound. One verse, two cities. Al-Suyuti reports how it was decided:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "125",
+          "url": "https://shamela.ws/book/1681/224",
+          "quote": "بينا أنا أمشي مع النبي صلى الله عليه وسلم في خرب المدينة وهو يتوكأ على عسيب معه، فمر بنفر من اليهود فقال بعضهم لبعض: سلوه عن الروح، وقال بعضهم: لا تسألوه؛ لا يجيء فيه بشيء تكرهونه. فقال بعضهم: لنسألنه، فقام رجل منهم فقال: يا أبا القاسم، ما الروح؟ فسكت. فقلت: إنه يوحى إليه، فقمت، فلما انجلى عنه فقال: (ويسألونك عن الروح قل الروح من أمر ربي وما أوتوا من العلم إلا قليلا",
+          "quoteTranslation": "[Ibn Mas'ud said:] While I was walking with the Prophet in the ruins of Medina, and he was leaning on a palm branch he had with him, he passed a group of Jews. Some of them said to others: \"Ask him about the spirit.\" Some said: \"Do not ask him, lest he bring something about it that you dislike.\" Some said: \"We will ask him.\" So a man among them stood up and said: \"Abu al-Qasim [Muhammad], what is the spirit?\" He was silent. I said [to myself]: he is receiving revelation. So I stood up. When it had lifted from him, he said: \"They ask you about the spirit. Say: the spirit is from the command of my Lord, and they have been given only a little knowledge.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "120",
+          "url": "https://shamela.ws/book/11728/113",
+          "quote": "قالت قريش لليهود: أعطونا شيئا نسأل هذا الرجل فقالوا: اسألوه عن الروح فسألوه فأنزل الله: {ويسألونك عن الروح} الآية فهذا يقتضي أنها نزلت بمكة والأول خلافه وقد رجح بأن ما رواه البخاري أصح من غيره وبأن ابن مسعود كان حاضر القصة",
+          "quoteTranslation": "[Ibn 'Abbas said:] Quraysh said to the Jews: \"Give us something that we can ask this man.\" They said: \"Ask him about the spirit.\" So they asked him, and God sent down: \"They ask you about the spirit\", the verse. [Al-Suyuti:] This means that it came down in Mecca, and the first is contrary to it. [The first] has been preferred because what al-Bukhari transmitted is sounder than what others transmitted, and because Ibn Mas'ud was present at the event."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Third, if two sound reports can both be true, accept both. Two men, Hilal ibn Umayya and 'Uwaymir, are each named as the occasion of the verses for a husband who accuses his wife of adultery and has no witnesses (24:6-9):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "1",
+          "page": "121",
+          "url": "https://shamela.ws/book/11728/114",
+          "quote": "جمع بينهما بأن أول ما وقع له ذلك هلال وصادف مجيء عويمر أيضا فنزلت في شأنهما معا",
+          "quoteTranslation": "The two were reconciled by saying that the first to whom this happened was Hilal, and that 'Uwaymir's coming happened to coincide with it, so it came down about both of them together."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Fourth, if even that is impossible, al-Suyuti says that the same verse came down more than once. He mentions that the commentator Ibn Kathir (d. 774 AH) understood the verse about the spirit in this way, against the solution above."
+    },
+    {
+      "type": "text",
+      "markdown": "**When an occasion divides the traditions.** For Twelver Shia, the occasion of the next verse is one of the most important of all. The verse names the *wali* of the believers, a word that can mean ally, helper or the one in charge:"
+    },
+    {
+      "type": "quran",
+      "surah": 5,
+      "ayah": "55",
+      "comment": "The dispute turns on two things: the last words, \"while they are bowing\", and the meaning of wali."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tabarsi, the Twelver commentator quoted above, gives a report from Abu Dharr, a Companion of Muhammad. A beggar in the mosque had received nothing from anyone:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "3",
+          "page": "361–362",
+          "url": "https://ketabonline.com/ar/books/100263/read?part=3&page=1210",
+          "quote": "وكان علي راكعا، فأومأ بخنصره اليمنى إليه، وكان يتختم فيها، فأقبل السائل حتى أخذ الخاتم من خنصره ... فوالله ما استتم رسول الله الكلمة، حتى نزل عليه جبرائيل من عند الله، فقال: يا محمد إقرأ. قال: وما أقرأ؟ قال: إقرأ (إنما وليكم الله ورسوله والذين آمنوا",
+          "quoteTranslation": "'Ali was bowing [in prayer]. He signalled to him with the little finger of his right hand, on which he wore a ring, and the beggar came forward and took the ring from his little finger ... [Muhammad prays that God give him a helper from his family, 'Ali.] By God, the Messenger of God had not finished speaking when Gabriel came down to him from God and said: \"Muhammad, recite.\" He said: \"What shall I recite?\" He said: \"Recite: 'Your wali is only God, and His Messenger, and those who believe'\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "From the occasion he draws a doctrine:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majma-al-bayan",
+          "volume": "3",
+          "page": "363",
+          "url": "https://ketabonline.com/ar/books/100263/read?part=3&page=1212",
+          "quote": "وهذه الآية من أوضح الدلائل على صحة إمامة علي بعد النبي بلا فصل",
+          "quoteTranslation": "This verse is among the clearest proofs that the imamate of 'Ali directly after the Prophet is valid."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "About whom did 5:55 come down?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Tabarsi"
+            }
+          ],
+          "position": "About 'Ali, when he gave away his ring while bowing in prayer. He names authors outside his own school who transmit this too, and says all scholars of the Prophet's family hold it. Right after this he also passes on al-Kalbi's report that it came down about 'Abd Allah ibn Salam, and then versions that join the two: Ibn Salam had come to complain, and 'Ali had just given his ring away.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majma-al-bayan",
+              "volume": "3",
+              "page": "362",
+              "url": "https://ketabonline.com/ar/books/100263/read?part=3&page=1211",
+              "quote": "وروى أبو بكر الرازي في كتاب أحكام القرآن على ما حكاه المغربي عنه، والرماني، والطبري، أنها نزلت في علي حين تصدق بخاتمه، وهو راكع، وهو قول مجاهد، والسدي، والمروي عن أبي جعفر عليه السلام، وأبي عبد الله عليه السلام، وجميع علماء أهل البيت. وقال الكلبي نزلت في عبد الله بن سلام وأصحابه، لما أسلموا، فقطعت اليهود موالاتهم، فنزلت الآية. وفي رواية عطا: قال عبد الله بن سلام يا رسول الله! أنا رأيت عليا تصدق بخاتمه وهو راكع، فنحن نتولاه",
+              "quoteTranslation": "Abu Bakr al-Razi [al-Jassas] in the book Ahkam al-Quran, according to what al-Maghribi relates from him, al-Rummani and al-Tabari transmitted that it came down about 'Ali when he gave his ring in charity while bowing. This is the view of Mujahid and al-Suddi, and it is transmitted from Abu Ja'far [the fifth imam] and Abu 'Abd Allah [the sixth imam], and it is the view of all the scholars of the Prophet's family. Al-Kalbi said: it came down about 'Abd Allah ibn Salam and his companions, when they became Muslims and the Jews cut off their alliance with them. So the verse came down. In the version of 'Ata', 'Abd Allah ibn Salam said: Messenger of God, I saw 'Ali give his ring in charity while he was bowing, so we take him as our ally."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "al-Wahidi"
+            }
+          ],
+          "position": "About the Jewish convert 'Abd Allah ibn Salam, whose people had cut him off. He gives this report without a chain of narrators, and notes that al-Kalbi adds that the end of the verse is about 'Ali. Then he gives a longer version with a chain that runs through al-Kalbi back to Ibn 'Abbas. In it the story of 'Ali's ring follows.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "asbab-nuzul-al-wahidi",
+              "page": "201",
+              "url": "https://shamela.ws/book/11456/200",
+              "quote": "قال جابر بن عبد الله: جاء عبد الله بن سلام إلى النبي صلى الله عليه وسلم، فقال: يا رسول الله، إن قوما من قريظة والنضير قد هجرونا وفارقونا، وأقسموا أن لا يجالسونا، ولا نستطيع مجالسة أصحابك لبعد المنازل. وشكا ما يلقى من اليهود، فنزلت هذه الآية، فقرأها عليه رسول الله صلى الله عليه وسلم، فقال: رضينا بالله وبرسوله وبالمؤمنين أولياء ... قال الكلبي، وزاد: بأن آخر الآية [نزل] في علي بن أبي طالب، لأنه أعطى خاتمه سائلا وهو راكع في الصلاة",
+              "quoteTranslation": "Jabir ibn 'Abd Allah [a Companion] said: 'Abd Allah ibn Salam came to the Prophet and said: \"Messenger of God, people of Qurayza and al-Nadir have abandoned us and left us, and have sworn not to sit with us. We cannot sit with your companions because the houses are far away.\" He complained of what he met with from the Jews. So this verse came down, and the Messenger of God recited it to him, and he said: \"We are content with God, His Messenger and the believers as allies.\" ... Al-Kalbi said [much the same], and added that the end of the verse came down about 'Ali ibn Abi Talib, because he gave his ring to a beggar while he was bowing in prayer."
+            },
+            {
+              "kind": "book",
+              "book": "asbab-nuzul-al-wahidi",
+              "page": "202",
+              "url": "https://shamela.ws/book/11456/201",
+              "quote": "عن محمد [ابن] السائب، عن أبي صالح، عن ابن عباس. قال: أقبل عبد الله بن سلام ومعه نفر من قومه قد آمنوا ... ثم إن النبي صلى الله عليه وسلم خرج إلى المسجد والناس بين قائم وراكع، فنظر سائلا فقال: هل أعطاك أحد شيئا؟ قال: نعم خاتم من ذهب، قال من أعطاكه؟ قال: ذلك القائم، وأومأ بيده إلى علي بن أبي طالب. فقال: على أي حال أعطاك؟ قال: أعطاني وهو راكع",
+              "quoteTranslation": "... from Muhammad ibn al-Sa'ib [al-Kalbi], from Abu Salih, from Ibn 'Abbas, who said: 'Abd Allah ibn Salam came, and with him some of his people who had believed ... Then the Prophet went out to the mosque, where people were standing and bowing. He saw a beggar and said: \"Has anyone given you anything?\" He said: \"Yes, a gold ring.\" He said: \"Who gave it to you?\" He said: \"That man who is standing,\" and pointed to 'Ali ibn Abi Talib. He said: \"In what position did he give it to you?\" He said: \"He gave it to me while he was bowing.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "label": "Ibn Kathir"
+            }
+          ],
+          "position": "About the believers in general. The occasion he accepts is 'Ubada ibn al-Samit, a Muslim of Medina who gave up his alliance with the Jews. He goes through the reports about the ring and faults several chains. Those that go back to 'Ali, 'Ammar and Abu Rafi' he calls unsound. A few from early commentators he passes on without a verdict.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "3",
+              "page": "125–126",
+              "url": "https://shamela.ws/book/23604/1126",
+              "quote": "وأما قوله {وهم راكعون} فقد توهم بعض الناس أن هذه الجملة في موضع الحال من قوله {ويؤتون الزكاة} أي في حال ركوعهم، ولو كان هذا كذلك، لكان دفع الزكاة في حال الركوع أفضل من غيره، لأنه ممدوح، وليس الأمر كذلك عند أحد من العلماء ممن نعلمه من أئمة الفتوى",
+              "quoteTranslation": "As for His words \"while they are bowing\", some people have imagined that this clause stands as a description of the state in \"and give the zakat\", that is, while they are bowing. If that were so, giving the zakat while bowing would be better than otherwise, because it is praised. But that is not so according to any scholar we know of among the leading givers of legal opinions."
+            },
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "3",
+              "page": "126",
+              "url": "https://shamela.ws/book/23604/1127",
+              "quote": "وليس يصح شيء منها بالكلية لضعف أسانيدها وجهالة رجالها",
+              "quoteTranslation": "None of them is sound at all, because of the weakness of their chains and because their men are unknown."
+            },
+            {
+              "kind": "book",
+              "book": "tafsir-ibn-kathir",
+              "volume": "3",
+              "page": "127",
+              "url": "https://shamela.ws/book/23604/1128",
+              "quote": "وقد تقدم في الأحاديث التي أوردناها أن هذه الآيات كلها نزلت في عبادة بن الصامت رضي الله عنه حين تبرأ من حلف اليهود، ورضي بولاية الله ورسوله والمؤمنين",
+              "quoteTranslation": "It has come before, in the hadiths we have cited, that all these verses came down about 'Ubada ibn al-Samit, when he declared himself free of the alliance with the Jews and was content with the alliance of God, His Messenger and the believers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** An occasion of revelation is a report about what was happening when a verse came down. It can change how a verse is read, as 'A'isha showed 'Urwa. The legal theorists quoted here mostly let the wording of a verse reach further than the event behind it. And since occasions are known only through reports, they are weighed like other reports. When two groups accept different reports, as with 5:55, they can read the same verse very differently."
     }
   ],
+  "terms": [
+    "sabab-al-nuzul"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The division of verses into two kinds is al-Ja'bari's, quoted from al-Itqan and not from his own book. 'Uwaymir's role in 24:6-9, and Ibn Kathir's view that the verse of the spirit came down more than once are given as al-Itqan (vol. 1, pp. 121-123) reports them, without their own quote.",
+      "The short descriptions of the people named (Marwan, 'Urwa, Ibn 'Abbas, Ibn Mas'ud, 'Ubada) are given without a quote.",
+      "The page numbers for Majma' al-Bayan (vol. 3, pp. 361-363) follow the OpenITI copy of the printed edition. The links lead to the same passages on ketabonline.com, which shows other page numbers (vol. 3, pp. 323-325). The end of the first quote is on the page after the linked one.",
+      "The passages from al-'Udda and from Majma' al-Bayan, vol. 10, were checked in the OpenITI copies of the printed editions only, so they have no page links."
+    ]
   }
 }

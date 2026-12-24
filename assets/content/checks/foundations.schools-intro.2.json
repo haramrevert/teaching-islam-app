@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "three-schools",
-      "prompt": "Which aqeedah schools do Sunni authors usually count as Sunni?",
+      "prompt": "Which aqeedah schools does al-Saffarini count as Sunni?",
       "options": [
         "Athari",
         "Ash'ari",
@@ -73,6 +73,112 @@
         "block": 3,
         "source": 0,
         "find": "أربع قواعد"
+      }
+    },
+    {
+      "id": "aqeedah",
+      "prompt": "What does the word aqeedah mean?",
+      "options": [
+        "Creed, a firmly held belief",
+        "Law, a set of rulings",
+        "Report, a saying passed on",
+        "Prayer, an act of worship"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Aqeedah is what a Muslim believes about God, prophethood and the afterlife. A school of aqeedah is a tradition of answering those questions in a particular way."
+    },
+    {
+      "id": "shia-topic",
+      "prompt": "Which topic does this lesson add to aqeedah for the Shia in particular?",
+      "options": [
+        "The imamate",
+        "The afterlife",
+        "Prophethood",
+        "God's attributes"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson describes aqeedah as belief about God, prophethood, the afterlife and, for the Shia, the imamate."
+    },
+    {
+      "id": "first-principle",
+      "prompt": "Which questions fall under al-Shahrastani's first principle, God's attributes?",
+      "options": [
+        "How to read verses that speak of God's face or hands",
+        "Whether the Quran is created",
+        "Who may lead the community as imam",
+        "What a grave sin does to a person's faith"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The first rule covers the attributes and God's unity in them. The imamate falls under the fourth rule, and faith and sin under the third.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "the attributes, and God's unity in them"
+      }
+    },
+    {
+      "id": "justice",
+      "prompt": "In al-Shahrastani's four rules, which topic is grouped with God's justice?",
+      "options": [
+        "Predestination",
+        "The imamate",
+        "God's attributes",
+        "Faith and sin"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The second rule is predestination and God's justice in it. The other topics belong to the first, third and fourth rules.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "predestination, and God's justice in it"
+      }
+    },
+    {
+      "id": "imamate-rule",
+      "prompt": "In al-Shahrastani's four rules, which topics share a rule with the imamate?",
+      "options": [
+        "Reason and messengership",
+        "Predestination and justice",
+        "The attributes and God's unity",
+        "The promise and the threat"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The fourth rule joins revealed report and reason, messengership, and the imamate. Each of the other pairs belongs to one of the first three rules.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "messengership, and the imamate"
+      }
+    },
+    {
+      "id": "mufid-justice",
+      "prompt": "Al-Mufid distinguishes the Shia from the Mu'tazila. Which belief does he say some on both sides hold?",
+      "options": [
+        "God's justice",
+        "The twelve imams",
+        "The four caliphs",
+        "The created Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Mufid speaks of the Shia who hold God's justice and those of the Mu'tazila who hold it. The lesson notes that Twelver theology is close to the Mu'tazila on several questions.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "the Shia who hold God's justice"
       }
     }
   ]

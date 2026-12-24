@@ -97,9 +97,13 @@ translation, every id exists).
 Android. `startApp` in `test/support/app_driver.dart` starts the whole app;
 `journeys_test.dart` shows how to use it.
 
-`every_screen_test.dart` opens every lesson, word, book, question and screen on a small phone
-with the largest text and the widest spacing, in light and dark mode, and lists each text that does not fit, is cut off,
+`every_screen_test.dart` and `every_question_test.dart` open every lesson, word, book, screen and question on a small phone
+with the largest text and the widest spacing, in light and dark mode, and list each text that does not fit, is cut off,
 splits a word in two, is too pale or has Arabic and English on one line. New lessons are included by themselves; add a new kind of screen to it.
+Every question is opened in light mode. The dark modes change only colours, so there it opens one question for each
+subject, kind of question and answer marked right or wrong.
+It uses the look the app starts with. After changing `lib/theme/app_look.dart`, run it by hand for each look, with
+`--dart-define=LOOK=desert` and so on.
 
 ## End-to-end scripts: `e2e/flows/`
 

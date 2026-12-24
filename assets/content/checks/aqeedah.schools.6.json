@@ -13,7 +13,7 @@
       "answers": [
         0
       ],
-      "explain": "Al-Shahrastani, an outsider, says they restricted the imamate to the descendants of Fatima and allowed no one else.",
+      "explain": "Al-Shahrastani, an outsider, gives this as their general rule: they restricted the imamate to the descendants of Fatima. He also reports Zaydi groups who accepted Abu Bakr and 'Umar as imams.",
       "ref": {
         "block": 0,
         "source": 0,
@@ -38,6 +38,124 @@
         "position": 0,
         "source": 0,
         "find": "بغيره"
+      }
+    },
+    {
+      "id": "zayd",
+      "prompt": "The Zaydiyya are named after Zayd ibn 'Ali. Whose grandson was he?",
+      "options": [
+        "Al-Husayn's",
+        "Al-Hasan's",
+        "Ja'far al-Sadiq's",
+        "Al-Hadi ila al-Haqq's"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani gives his line as Zayd ibn 'Ali ibn al-Husayn ibn 'Ali ibn Abi Talib. Al-Hadi was a later Zaydi imam.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "زيد بن علي بن الحسين"
+      }
+    },
+    {
+      "id": "qualities",
+      "prompt": "According to al-Shahrastani, a Zaydi imam is a descendant of Fatima who rises up claiming the imamate. Which other qualities does he list?",
+      "options": [
+        "Learned",
+        "Brave",
+        "Generous",
+        "Free from all sin",
+        "Named by the imam before him"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "explain": "Al-Shahrastani, an outsider, lists learning, bravery and generosity, and then rising up to claim the imamate. Such a person must be obeyed.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "عالم شجاع سخي"
+      }
+    },
+    {
+      "id": "either-line",
+      "prompt": "According to al-Shahrastani, from which of Fatima's sons may a Zaydi imam descend?",
+      "options": [
+        "From al-Hasan or from al-Husayn",
+        "Only from al-Husayn",
+        "Only from al-Hasan",
+        "From al-Hasan, if al-Husayn's line has ended"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani says the Zaydis restrict the imamate to Fatima's descendants, but within that family either line will do.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "whether he descends from al-Hasan or from al-Husayn"
+      }
+    },
+    {
+      "id": "like-mutazila",
+      "prompt": "According to al-Shahrastani, whose view did the Zaydis hold in the principles of religion?",
+      "options": [
+        "The Mu'tazila's",
+        "The Ash'aris'",
+        "The Atharis'",
+        "The Maturidis'"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shahrastani, an Ash'ari outsider, says they follow the Mu'tazila \"feather for feather\". On the Quran, the Zaydi al-Hadi and the Mu'tazili commentary both say it is created.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "feather for feather"
+      }
+    },
+    {
+      "id": "two-headings",
+      "prompt": "Al-Hadi sums up what a person must know about God. Which two topics does he say this covers?",
+      "options": [
+        "God's unity and justice",
+        "God's speech and his face",
+        "The promise and the threat",
+        "Prophethood and the imamate"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hadi's summary says that nothing resembles God and that God does no wrong. The Mu'tazila put the same two headings first.",
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "the sum of God's unity and justice"
+      }
+    },
+    {
+      "id": "eternal",
+      "prompt": "In al-Hadi's summary of what a person must know about God, what is eternal?",
+      "options": [
+        "God alone",
+        "God and the Quran",
+        "God and the souls of the imams",
+        "God and the heavens"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hadi says God is eternal and everything else is originated. He also says that God created and originated the Quran.",
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "God is eternal and everything else is originated"
       }
     }
   ]

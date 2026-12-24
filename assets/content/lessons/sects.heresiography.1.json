@@ -5,15 +5,722 @@
   "module": "heresiography",
   "order": 1,
   "stage": "specialist",
-  "title": "How heresiographers classified groups",
-  "summary": "Part of “Books about sects” in Sects and groups.",
+  "title": "How Muslim authors classified the sects",
+  "summary": "The hadith of the seventy-three sects, its gradings and its critics, Twelver versions of it, and how al-Ash'ari, al-Baghdadi, al-Shahrastani, Ibn Hazm and the Shia al-Nawbakhti counted and sorted the groups, each from his own side.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "**Why these books matter.** Muslim scholars wrote a whole kind of book about the groups that call themselves Muslim: who they are, what they hold, and how they split. Such books are called *maqalat* (views) or *firaq* (sects). Each author belonged to one of the groups he described, and wrote about the others from outside, often as their opponent. This lesson looks at how some of these authors counted and sorted the groups, and at the hadith on which several of them built: the hadith of the seventy-three sects."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْفِرْقَةُ ٱلنَّاجِيَة",
+        "transliteration": "al-firqa al-nājiya",
+        "translation": "the saved sect"
+      },
+      "terms": [
+        "firqa",
+        "al-firqa-al-najiya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The hadith of the seventy-three sects.** A **firqa** is a sect or group. The Sunni hadith collections of Abu Dawud (d. 275 AH), al-Tirmidhi (d. 279 AH) and Ibn Majah (d. 273 AH) report, from the Companion Abu Hurayra, that the Prophet said his community would split into seventy-three sects. This version says nothing about which sects are saved. Al-Tirmidhi gives his own grade on the page: *hasan sahih* (good and sound).",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "4596",
+          "url": "https://shamela.ws/book/1726/6314",
+          "quote": "افترقت اليهود على إحدى أو ثنتين وسبعين فرقة، وتفرقت النصارى على إحدى أو ثنتين وسبعين فرقة، وتفترق أمتي على ثلاث وسبعين فرقة",
+          "quoteTranslation": "\"The Jews split into seventy-one or seventy-two sects, the Christians split into seventy-one or seventy-two sects, and my community will split into seventy-three sects.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-al-tirmidhi",
+          "number": "2640",
+          "url": "https://shamela.ws/book/1435/4527",
+          "quote": "تفرقت اليهود على إحدى وسبعين أو اثنتين وسبعين فرقة، والنصارى مثل ذلك، وتفترق أمتي على ثلاث وسبعين فرقة» وفي الباب عن سعد، وعبد الله بن عمرو، وعوف بن مالك: «حديث أبي هريرة حديث حسن صحيح",
+          "quoteTranslation": "\"The Jews split into seventy-one or seventy-two sects, and the Christians likewise, and my community will split into seventy-three sects.\" On this subject there are also reports from Sa'd, 'Abd Allah ibn 'Amr and 'Awf ibn Malik. \"The hadith of Abu Hurayra is a hasan sahih hadith.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "3991",
+          "url": "https://shamela.ws/book/1198/5505",
+          "quote": "تفرقت اليهود على إحدى وسبعين فرقة، وتفترق أمتي على ثلاث وسبعين فرقة",
+          "quoteTranslation": "\"The Jews split into seventy-one sects, and my community will split into seventy-three sects.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"All in the Fire but one\".** Other reports add who is saved. In Abu Dawud's version from Mu'awiya, seventy-two are in the Fire and one in Paradise, \"and it is the jama'a\" (the community). In al-Tirmidhi's version from 'Abd Allah ibn 'Amr, the one saved **milla** (creed, religious community) is \"what I and my Companions are upon\", and al-Tirmidhi calls the report *gharib*, known to him in this form through only one route. Ibn Majah's version from 'Awf ibn Malik also ends with \"the jama'a\":",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "4597",
+          "url": "https://shamela.ws/book/1726/6315",
+          "quote": "عن معاوية بن أبي سفيان، أنه قام فينا فقال: ألا إن رسول الله صلى الله عليه وسلم قام فينا فقال: ألا إن من قبلكم من أهل الكتاب افترقوا على ثنتين وسبعين ملة، وإن هذه الملة ستفترق على ثلاث وسبعين: ثنتان وسبعون في النار، وواحدة في الجنة، وهي الجماعة «زاد ابن يحيى، وعمرو في حديثيهما» وإنه سيخرج من أمتي أقوام تجارى بهم تلك الأهواء، كما يتجارى الكلب لصاحبه وقال عمرو: «الكلب بصاحبه لا يبقى منه عرق ولا مفصل إلا دخله",
+          "quoteTranslation": "From Mu'awiya ibn Abi Sufyan: he stood among us and said: \"Lo, the Messenger of God stood among us and said: 'Lo, those before you of the People of the Book split into seventy-two creeds (milla), and this community will split into seventy-three: seventy-two in the Fire and one in Paradise, and it is the jama'a (the community).'\" Ibn Yahya and 'Amr added in their reports: \"And from my community peoples will come out in whom these whims run as rabies runs through the one it strikes.\" 'Amr said: \"...rabies in the one it strikes: no vein and no joint is left that it does not enter.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-al-tirmidhi",
+          "number": "2641",
+          "url": "https://shamela.ws/book/1435/4528",
+          "quote": "ليأتين على أمتي ما أتى على بني إسرائيل حذو النعل بالنعل، حتى إن كان منهم من أتى أمه علانية لكان في أمتي من يصنع ذلك، وإن بني إسرائيل تفرقت على ثنتين وسبعين ملة، وتفترق أمتي على ثلاث وسبعين ملة، كلهم في النار إلا ملة واحدة»، قالوا: ومن هي يا رسول الله؟ قال: «ما أنا عليه وأصحابي»: «هذا حديث مفسر غريب لا نعرفه مثل هذا إلا من هذا الوجه",
+          "quoteTranslation": "\"There will come upon my community what came upon the Children of Israel, matching as one sandal matches the other, so that if one of them went openly to his mother, there would be in my community someone who does that. The Children of Israel split into seventy-two creeds (milla), and my community will split into seventy-three creeds, all of them in the Fire except one creed.\" They said: \"Which is it, Messenger of God?\" He said: \"What I and my Companions are upon.\" [Al-Tirmidhi:] \"This hadith is mufassar (detailed) and gharib (singular); we know it in this form only from this one route.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "3992",
+          "url": "https://shamela.ws/book/1198/5506",
+          "quote": "افترقت اليهود على إحدى وسبعين فرقة، فواحدة في الجنة، وسبعون في النار، وافترقت النصارى على ثنتين وسبعين فرقة، فإحدى وسبعون في النار، وواحدة في الجنة، والذي نفس محمد بيده لتفترقن أمتي على ثلاث وسبعين فرقة، واحدة في الجنة، وثنتان وسبعون في النار»، قيل: يا رسول الله من هم؟ قال: «الجماعة",
+          "quoteTranslation": "\"The Jews split into seventy-one sects: one in Paradise and seventy in the Fire. The Christians split into seventy-two sects: seventy-one in the Fire and one in Paradise. By the One in whose hand is Muhammad's soul, my community will split into seventy-three sects: one in Paradise and seventy-two in the Fire.\" It was said: \"Messenger of God, who are they?\" He said: \"The jama'a.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "**Who graded these reports.** Al-Tirmidhi's own grades are part of the quoted text. On the linked Shamela pages, the modern Salafi hadith scholar al-Albani grades Abu Dawud 4596 and al-Tirmidhi 2640 *hasan sahih*, Abu Dawud 4597 and al-Tirmidhi 2641 *hasan*, Ibn Majah 3991 *hasan sahih* and Ibn Majah 3992 *sahih*. Under Ibn Majah 3992 the editor Muhammad Fu'ad 'Abd al-Baqi adds a note from *al-Zawa'id* that the chain of 'Awf ibn Malik's report has some criticism (*maqal*) against it. The note goes on to the narrators. Abu Hatim called Rashid ibn Sa'd truthful (*saduq*). 'Abbad ibn Yusuf appears only in Ibn Majah, with this one hadith. Ibn 'Adi said he transmitted reports that no one else did, and Ibn Hibban listed him in his book of reliable narrators. The other men of the chain, the note says, are reliable. 'Abd al-Baqi's own explanations on the same pages read the hadith as al-Baghdadi does below: beside 3991 he says the splitting meant is in the fundamentals and beliefs, not the branches, and beside 3992 he explains \"the jama'a\" as those who agree with the community of the Companions.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "4596",
+          "url": "https://shamela.ws/book/1726/6314",
+          "quote": "افترقت اليهود على إحدى أو ثنتين وسبعين فرقة، وتفرقت النصارى على إحدى أو ثنتين وسبعين فرقة، وتفترق أمتي على ثلاث وسبعين فرقة",
+          "quoteTranslation": "\"The Jews split into seventy-one or seventy-two sects, the Christians split into seventy-one or seventy-two sects, and my community will split into seventy-three sects.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-abi-dawud",
+          "number": "4597",
+          "url": "https://shamela.ws/book/1726/6315",
+          "quote": "عن معاوية بن أبي سفيان، أنه قام فينا فقال: ألا إن رسول الله صلى الله عليه وسلم قام فينا فقال: ألا إن من قبلكم من أهل الكتاب افترقوا على ثنتين وسبعين ملة، وإن هذه الملة ستفترق على ثلاث وسبعين: ثنتان وسبعون في النار، وواحدة في الجنة، وهي الجماعة «زاد ابن يحيى، وعمرو في حديثيهما» وإنه سيخرج من أمتي أقوام تجارى بهم تلك الأهواء، كما يتجارى الكلب لصاحبه وقال عمرو: «الكلب بصاحبه لا يبقى منه عرق ولا مفصل إلا دخله",
+          "quoteTranslation": "From Mu'awiya ibn Abi Sufyan: he stood among us and said: \"Lo, the Messenger of God stood among us and said: 'Lo, those before you of the People of the Book split into seventy-two creeds (milla), and this community will split into seventy-three: seventy-two in the Fire and one in Paradise, and it is the jama'a (the community).'\" Ibn Yahya and 'Amr added in their reports: \"And from my community peoples will come out in whom these whims run as rabies runs through the one it strikes.\" 'Amr said: \"...rabies in the one it strikes: no vein and no joint is left that it does not enter.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-al-tirmidhi",
+          "number": "2640",
+          "url": "https://shamela.ws/book/1435/4527",
+          "quote": "تفرقت اليهود على إحدى وسبعين أو اثنتين وسبعين فرقة، والنصارى مثل ذلك، وتفترق أمتي على ثلاث وسبعين فرقة» وفي الباب عن سعد، وعبد الله بن عمرو، وعوف بن مالك: «حديث أبي هريرة حديث حسن صحيح",
+          "quoteTranslation": "\"The Jews split into seventy-one or seventy-two sects, and the Christians likewise, and my community will split into seventy-three sects.\" On this subject there are also reports from Sa'd, 'Abd Allah ibn 'Amr and 'Awf ibn Malik. \"The hadith of Abu Hurayra is a hasan sahih hadith.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-al-tirmidhi",
+          "number": "2641",
+          "url": "https://shamela.ws/book/1435/4528",
+          "quote": "ليأتين على أمتي ما أتى على بني إسرائيل حذو النعل بالنعل، حتى إن كان منهم من أتى أمه علانية لكان في أمتي من يصنع ذلك، وإن بني إسرائيل تفرقت على ثنتين وسبعين ملة، وتفترق أمتي على ثلاث وسبعين ملة، كلهم في النار إلا ملة واحدة»، قالوا: ومن هي يا رسول الله؟ قال: «ما أنا عليه وأصحابي»: «هذا حديث مفسر غريب لا نعرفه مثل هذا إلا من هذا الوجه",
+          "quoteTranslation": "\"There will come upon my community what came upon the Children of Israel, matching as one sandal matches the other, so that if one of them went openly to his mother, there would be in my community someone who does that. The Children of Israel split into seventy-two creeds (milla), and my community will split into seventy-three creeds, all of them in the Fire except one creed.\" They said: \"Which is it, Messenger of God?\" He said: \"What I and my Companions are upon.\" [Al-Tirmidhi:] \"This hadith is mufassar (detailed) and gharib (singular); we know it in this form only from this one route.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "3991",
+          "url": "https://shamela.ws/book/1198/5505",
+          "quote": "تفرقت اليهود على إحدى وسبعين فرقة، وتفترق أمتي على ثلاث وسبعين فرقة",
+          "quoteTranslation": "\"The Jews split into seventy-one sects, and my community will split into seventy-three sects.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sunan-ibn-majah",
+          "number": "3992",
+          "url": "https://shamela.ws/book/1198/5506",
+          "quote": "افترقت اليهود على إحدى وسبعين فرقة، فواحدة في الجنة، وسبعون في النار، وافترقت النصارى على ثنتين وسبعين فرقة، فإحدى وسبعون في النار، وواحدة في الجنة، والذي نفس محمد بيده لتفترقن أمتي على ثلاث وسبعين فرقة، واحدة في الجنة، وثنتان وسبعون في النار»، قيل: يا رسول الله من هم؟ قال: «الجماعة",
+          "quoteTranslation": "\"The Jews split into seventy-one sects: one in Paradise and seventy in the Fire. The Christians split into seventy-two sects: seventy-one in the Fire and one in Paradise. By the One in whose hand is Muhammad's soul, my community will split into seventy-three sects: one in Paradise and seventy-two in the Fire.\" It was said: \"Messenger of God, who are they?\" He said: \"The jama'a.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A critic: Ibn Hazm.** Ibn Hazm (d. 456 AH), the Andalusian jurist of the Zahiri school, wrote his own book on the religions and sects, *al-Fisal*. In its chapter on who may be called an unbeliever, he reports that some people used this hadith to declare others unbelievers over differences in belief. He answers that its chain is not sound, and states his own rule, with one exception:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-fisal",
+          "volume": "3",
+          "page": "138",
+          "url": "https://shamela.ws/book/6521/439",
+          "quote": "ذكروا حديثا عن رسول الله صلى الله عليه وسلم أن القدرية والمرجئية مجوس بهذه الأمة وحديثا آخر تفترق هذه الأمة على بضع وسبعين فرقة كلها في النار حاشى واحدة فهي في الجنة قال أبو محمد هذان حديثان لا يصحان أصلا من طريق الإسناد وما كان هكذا فليس حجة عند من يقول بخبر الواحد فكيف من لا يقول به ... والحق هو أن كل من ثبت له عقد الإسلام فإنه لا يزول عنه إلا بنص أو إجماع وأما بالدعوى والافتراء فلا فوجب أن لا يكفر أحد بقول قاله إلا بأن يخالف ما قد صح عنده أن الله تعالى قاله أو أن رسول الله صلى الله عليه وسلم قاله فيستجيز خلاف الله تعالى وخلاف رسوله عليه الصلاة والسلام وسواء كان ذلك في عقد دين أو في نحلة أو في فتيا وسواء كان ما صح من ذلك عن رسول الله صلى الله عليه وسلم منقولا نقل إجماع تواتروا أو نقل آحاد إلا أن من خالف الإجماع المتيقن المقطوع على صحته فهو أظهر في قطع حجته ووجوب تكفيره لاتفاق الجميع على معرفة الإجماع وعلى تكفير مخالفته",
+          "quoteTranslation": "They cited a hadith from the Messenger of God that the Qadariyya and the Murji'a are the Magians of this community, and another hadith: this community will split into some seventy sects, all of them in the Fire except one, which is in Paradise. Abu Muhammad [Ibn Hazm] said: These two hadiths are not sound at all by way of their chains, and what is like this is no proof even for those who accept reports from single narrators, so how could it be for one who does not? ... The truth is that whoever has the bond of Islam established for him does not lose it except by a text or by consensus, not by claims and slander. So no one may be declared an unbeliever for something he said, unless he goes against what he knows for sure that God said or that the Messenger of God said, and so allows himself to go against God and His Messenger. It is the same whether this is in a creed, a doctrine or a legal opinion, and whether what is sound from the Messenger of God was handed down by the transmission of the whole community or by single reports. Except that one who goes against a certain consensus, whose soundness is beyond doubt, is the clearer case for his argument being cut off and for the duty to declare him an unbeliever, because all agree on knowing the consensus and on declaring the one who goes against it an unbeliever."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He goes on to say who is excused. Until the proof has reached a person, he is not an unbeliever unless a text says so. Once it has reached him and he goes against it out of obstinacy, Ibn Hazm judges him an unbeliever, whose blood and property are lawful, under the ruling of an apostate. His examples include someone who says that his Lord is a body. He also rejects calling people unbelievers for what their views are said to lead to, and notes that every sect does this to the others:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-fisal",
+          "volume": "3",
+          "page": "139",
+          "url": "https://shamela.ws/book/6521/440",
+          "quote": "وأماما لم تقم الحجة على المخالف للحق في أي شيء كان فلا يكون كافرا إلا أن يأتي نص بتكفيره فيوقف عنده كمن بلغه وهو في أقاصي الزنج ذكر النبي صلى الله عليه وسلم فقط فيمسك عن البحث عن خبره فإنه كافر ... قيل له إن كان جاهلا لا علم عنده بشيء من الأخبار والسير لم يضره ذلك شيئا ووجب تعليمه فإذا علم وصح عنده الحق فإن عاند فهو كافر حلال دمه وماله محكوم عليه بحكم المرتد ... وكذلك من قال أن ربه جسم فإنه إن كان جاهلا أو متا ولا فهو معذور لا شيء عليه ويجب تعليمه فإذا قامت عليه الحجة من القرآن والسنن فخالف ما فيهما عنادا فهو كافر يحكم عليه بحكم المرتد وأما من قال أن الله عز وجل هو فلان لإنسان بعينه أو أن الله تعالى يحل في جسم من أجسام خلقه أو أن بعد محمد صلى الله عليه وسلم نبيا غير عيسى بن مريم فإنه لا يختلف اثنان في تكفيره لصحة قيام الحجة بكل هذا على كل أحد ولو أمكن أن يوجد أحد يدين بهذا لم يبلغه قط خلافه لما وجب تكفيره حتى تقوم الحجة عليه ... وأما من كفر الناس بما تؤول إليه أقوالهم فخطأ لأنه كذب على الخصم وتقويل له ما لم يقل به وإن لزمه فلم يحصل على غير التناقض فقط والتناقض ليس كفرا بل قد أحسن إذ فر من الكفر وأيضا فإنه ليس للناس قول إلا ومخالف ذلك القول يلزم خصمه الكفر في فساد قوله وطرده فالمعتزلة تنسب إلينا تجوير الله عز وجل وتشبيهه بخلقه ونحن ننسب إليهم مثل ذلك سواء بسواء ... وكل فرقة فهي تنتقي بما تسميها به الأخرى وتكفر من قال شيئا من ذلك فصح أنه لا يكفر أحد إلا بنفس قوله ونص معتقده ولا ينتفع أحد بأن يعبر عن معتقده بلفظ يحسن به قبحه لكن المحكوم به هو مقتضى قوله فقط",
+          "quoteTranslation": "As for whoever goes against the truth in anything at all, while the proof has not been established against him: he is not an unbeliever, unless a text comes declaring him one, and then one stops at it: like one who, in the farthest lands of the Zanj, hears only the mention of the Prophet and holds back from looking into his news; he is an unbeliever. ... [Asked about a man who testifies that Muhammad is the Messenger of God but does not know whether he was of Quraysh, where he lived, or whether he is alive or dead:] it is said to him: if he is ignorant, with no knowledge of the reports and the accounts of the Prophet's life, that does not harm him at all, and he must be taught. When he has learned and the truth is sound to him, if he is obstinate, he is an unbeliever, his blood and his property are lawful, and he is judged with the ruling of an apostate. ... Likewise one who says that his Lord is a body: if he is ignorant or interpreting [the printing reads mita wala, for muta'awwilan], he is excused and nothing is held against him, and he must be taught. When the proof from the Quran and the Sunna has been established against him and he goes against what is in them out of obstinacy, he is an unbeliever, judged with the ruling of an apostate. As for one who says that God is so-and-so, naming a particular human being, or that God dwells in one of the bodies of His creation, or that after Muhammad there is a prophet other than Jesus son of Mary, no two people differ on declaring him an unbeliever, because the proof of all this is established against everyone. And if someone could be found who held this and had never been reached by what goes against it, it would not be required to declare him an unbeliever until the proof was established against him. ... As for one who declares people unbelievers because of what their views lead to, that is a mistake, because it is lying about the opponent and making him say what he did not say. Even if it follows from his view, he has arrived at nothing but a contradiction, and contradiction is not unbelief; rather he did well in fleeing from unbelief. Also, people hold no view without its opponent claiming that it commits its holder to unbelief, once its error is drawn out. The Mu'tazila ascribe to us making God unjust and likening Him to His creation, and we ascribe the same to them exactly. ... Every sect disowns [the printing reads tantaqi, for tantafi] what the other calls it, and declares an unbeliever whoever says any of that. So it is established that no one is declared an unbeliever except by his own statement and the text of his belief. No one gains by expressing his belief in words that make its ugliness look fine; what is judged is only what his statement itself requires."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn al-Wazir: \"a corrupt addition\".** The Yemeni scholar Ibn al-Wazir (d. 840 AH) advises anyone who writes about the schools of the community, and then turns to the addition about the Fire. He reports from Ibn Hazm that it is fabricated. The words of *al-Fisal* quoted above say \"not sound\":",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-awasim-wa-al-qawasim",
+          "volume": "1",
+          "page": "186–187",
+          "url": "https://shamela.ws/book/29677/156",
+          "quote": "وإذا نقلت مذاهبهم، فاتق الله في الغلط عليهم، ونسبة ما لم يقولوه إليهم، واستحضر عند كتابتك ما يبقى بعدك: قوله عز وجل: {إنا نحن نحيي الموتى ونكتب ما قدموا وآثارهم} [يس: 12]. ولا تكتب بكفك غير شيء... يسرك في القيامة أن تراه واطرح قول من كفرهم بغير دليل شرعي متواتر قطعي، إن كنت ممن يسمع ويعي، وحقق النظر في شروط هذه الصورة، تعلم أنها لا تكون إلا في المعلوم من الدين بالضرورة، كما سيأتي تحقيق ذلك، عند سلوك هذه المسالك، وإياك والاغترار ب كلها هالكة، إلا واحدة فإنها زيادة فاسدة، غير صحيحة القاعدة لا يؤمن أن تكون من دسيس الملاحدة. وعن ابن حزم: أنها موضوعة، غير موقوفة ولا مرفوعة، وكذلك جميع ما ورد في ذم القدرية والمرجئة والأشعرية، فإنها أحاديث ضعيفة غير قوية. ذكر ذلك الحافظ زين الدين، أبو حفص، عمر بن بدر الموصلي في كتابه: المغني عن الحفظ من الكتاب، بقولهم: لم يصح شيء في هذا الباب",
+          "quoteTranslation": "When you report their schools, fear God, so that you make no mistakes about them and do not ascribe to them what they did not say. As you write, keep in mind what will remain after you: His words, \"We give life to the dead, and We record what they have sent ahead and what they left behind\" [36:12]. \"Write nothing with your hand except what will please you to see on the Day of Resurrection.\" Cast aside the view of whoever declares them unbelievers without a revealed proof that is mass-transmitted and certain, if you are one who hears and takes in. Look closely into the conditions of this case, and you will know that it happens only with what is known of the religion by necessity, as will be shown when we take these paths. And beware of being taken in by \"all of them perishing except one\", for it is a corrupt addition, not sound in its basis, and it cannot be ruled out that it was slipped in by the heretics (al-malahida). From Ibn Hazm [it is reported] that it is fabricated, neither stopping at a Companion nor raised to the Prophet. Likewise everything reported in blame of the Qadariyya, the Murji'a and the Ash'ariyya: these are weak hadiths, not strong. The hadith scholar (hafiz) Zayn al-Din Abu Hafs 'Umar ibn Badr al-Mawsili mentioned that in his book al-Mughni 'an al-Hifz min al-Kitab [so in the printing], with their words: \"Nothing in this chapter is sound.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn Taymiyya: \"sound and well known\".** The Hanbali scholar Ibn Taymiyya (d. 728 AH) accepted the addition. Asked about the hadith, he calls it sound and gives its wordings. He calls the other sects people of innovations and whims, whose mark is parting from the Book, the Sunna and the consensus. He then warns against naming the seventy-two sects without proof, and against people who make their own party the saved sect. Between these lines he says that only the Prophet must be believed and obeyed in everything, and that anyone else's word may be taken or left. He ends this part by saying who has the best claim to be the saved sect:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "3",
+          "page": "345–347",
+          "url": "https://shamela.ws/book/7289/1237",
+          "quote": "الحديث صحيح مشهور في السنن والمساند؛ كسنن أبي داود والترمذي والنسائي وغيرهم ولفظه {افترقت اليهود على إحدى وسبعين فرقة كلها في النار إلا واحدة وافترقت النصارى على اثنتين وسبعين فرقة كلها في النار إلا واحدة وستفترق هذه الأمة على ثلاث وسبعين فرقة كلها في النار إلا واحدة} وفي لفظ {على ثلاث وسبعين ملة} وفي رواية {قالوا: يا رسول الله من الفرقة الناجية؟ قال: من كان على مثل ما أنا عليه اليوم وأصحابي} وفي رواية قال {هي الجماعة يد الله على الجماعة}. ولهذا وصف الفرقة الناجية بأنها أهل السنة والجماعة وهم الجمهور الأكبر والسواد الأعظم. وأما الفرق الباقية فإنهم أهل الشذوذ والتفرق والبدع والأهواء ولا تبلغ الفرقة من هؤلاء قريبا من مبلغ الفرقة الناجية فضلا عن أن تكون بقدرها بل قد تكون الفرقة منها في غاية القلة. وشعار هذه الفرق مفارقة الكتاب والسنة والإجماع. فمن قال بالكتاب والسنة والإجماع كان من أهل السنة والجماعة. وأما تعيين هذه الفرق فقد صنف الناس فيهم مصنفات وذكروهم في كتب المقالات؛ لكن الجزم بأن هذه الفرقة الموصوفة... هي إحدى الثنتين والسبعين لا بد له من دليل فإن الله حرم القول بلا علم عموما؛ وحرم القول عليه بلا علم خصوصا ... وأيضا فكثير من الناس يخبر عن هذه الفرق بحكم الظن والهوى فيجعل طائفته والمنتسبة إلى متبوعه الموالية له هم أهل السنة والجماعة؛ ويجعل من خالفها أهل البدع وهذا ضلال مبين ... وبهذا يتبين أن أحق الناس بأن تكون هي الفرقة الناجية أهل الحديث والسنة؛ الذين ليس لهم متبوع يتعصبون له إلا رسول الله صلى الله عليه وسلم",
+          "quoteTranslation": "The hadith is sound (sahih) and well known in the Sunan and Musnad collections, such as the Sunan of Abu Dawud, al-Tirmidhi, al-Nasa'i and others. Its wording is: \"The Jews split into seventy-one sects, all of them in the Fire but one. The Christians split into seventy-two sects, all of them in the Fire but one. And this community will split into seventy-three sects, all of them in the Fire but one.\" In one wording: \"into seventy-three creeds\". In one report: \"They said: Messenger of God, who is the saved sect? He said: Whoever is on the like of what I and my Companions are on today.\" In another report he said: \"It is the jama'a. God's hand is over the jama'a.\" That is why the saved sect has been described as the people of the Sunna and the jama'a, and they are the great majority and the largest body (al-sawad al-a'zam). As for the remaining sects, they are the people of irregularity (shudhudh), splitting, innovations and whims. No sect of these comes near the size of the saved sect, let alone matching it; rather a sect of them may be very small indeed. The mark of these sects is parting from the Book, the Sunna and the consensus. Whoever holds to the Book, the Sunna and the consensus is of the people of the Sunna and the jama'a. As for naming these sects one by one, people have written works on them and listed them in the books of maqalat. But to state for certain that this described sect [a gap in the printing] is one of the seventy-two needs proof, for God has forbidden speaking without knowledge in general, and forbidden speaking about Him without knowledge in particular. ... Moreover, many people report about these sects by guess and by whim. They make their own party, those who claim their leader and are loyal to him, the people of the Sunna and the jama'a, and make whoever differs from it the people of innovations. This is plain error. ... By this it becomes clear that the people with the best claim to be the saved sect are the people of hadith and Sunna, who have no leader to be partisan for except the Messenger of God."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"In the Fire\" and unbelief.** Later in the same answer Ibn Taymiyya turns to whether the seventy-two sects are unbelievers. He reports that those who count the Jahmiyya outside the seventy-two do not declare the other sects unbelievers, and read \"they are in the Fire\" like the threat for other sins. Of those who count them in, some declare all the sects unbelievers, which he says only some later authors held, and others declare none of them unbelievers. The early scholars, he says, did not declare the Murji'a or the Shia who rank 'Ali first unbelievers, declared the \"pure Jahmiyya\" unbelievers, and on the Khawarij and the Rafida there is dispute. His own answer rests on two principles. First, an innovator who hides unbelief is an unbeliever, and he says many such are found among the Rafida and the Jahmiyya, while an innovator with faith who erred is not an unbeliever, though he may be a transgressor or a sinner. Second, a view can itself be unbelief while one whom the texts have not reached is not judged an unbeliever for it. He counts the views of the Jahmiyya as such unbelief, gives three reasons why they are grave, among them that what they hold in reality amounts to denying the Maker, and says that believers misled by them are not unbelievers. Further on he ranks the innovators. He calls the Rafida worse than the Khawarij and says that the Khawarij passed out of Islam while the Rafida cast it aside. The pure Qadariyya, he says, are far better than them. But the Mu'tazila and other Qadariyya, he adds, are Jahmiyya too, and may declare their opponents unbelievers and hold the blood of Muslims lawful, and so they come close to them. The Murji'a, he says, are not of these grave innovations, though their case grew grave through views they added:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "3",
+          "page": "350–355",
+          "url": "https://shamela.ws/book/7289/1242",
+          "quote": "وهذا الذي قاله اتبعه عليه طائفة من العلماء من أصحاب أحمد وغيرهم قالوا: إن الجهمية كفار فلا يدخلون في الاثنتين والسبعين فرقة كما لا يدخل فيهم - المنافقون الذين يبطنون الكفر ويظهرون الإسلام وهم الزنادقة. وقال آخرون من أصحاب أحمد وغيرهم: بل الجهمية داخلون في الاثنتين والسبعين فرقة وجعلوا أصول البدع خمسة فعلى قول هؤلاء: يكون كل طائفة من المبتدعة الخمسة اثنا عشر فرقة وعلى قول الأولين: يكون كل طائفة من المبتدعة الأربعة ثمانية عشر فرقة. وهذا يبنى على أصل آخر وهو تكفير أهل البدع فمن أخرج الجهمية منهم لم يكفرهم فإنه لا يكفر سائر أهل البدع بل يجعلهم من أهل الوعيد بمنزلة الفساق والعصاة، ويجعل قوله هم في النار مثل ما جاء في سائر الذنوب مثل أكل مال اليتيم وغيره كما قال تعالى: {إن الذين يأكلون أموال اليتامى ظلما إنما يأكلون في بطونهم نارا}. ومن أدخلهم فيهم فهم على قولين: منهم من يكفرهم كلهم وهذا إنما قاله بعض المستأخرين المنتسبين إلى الأئمة أو المتكلمين. وأما السلف والأئمة فلم يتنازعوا في عدم تكفير المرجئة و الشيعة المفضلة ونحو ذلك ولم تختلف نصوص أحمد في أنه لا يكفر هؤلاء وإن كان من أصحابه من حكى في تكفير جميع أهل البدع - من هؤلاء وغيرهم - خلافا عنه أو في مذهبه حتى أطلق بعضهم تخليد هؤلاء وغيرهم وهذا غلط على مذهبه وعلى الشريعة. ومنهم من لم يكفر أحدا من هؤلاء إلحاقا لأهل البدع بأهل المعاصي قالوا: فكما أن من أصول أهل السنة والجماعة أنهم لا يكفرون أحدا بذنب فكذلك لا يكفرون أحدا ببدعة. والمأثور عن السلف والأئمة إطلاق أقوال بتكفير الجهمية المحضة الذين ينكرون الصفات وحقيقة قولهم أن الله لا يتكلم ولا يرى؛ ولا يباين الخلق؛ ولا له علم ولا قدرة ولا سمع ولا بصر ولا حياة بل القرآن مخلوق وأهل الجنة لا يرونه كما لا يراه أهل النار وأمثال هذه المقالات. وأما الخوارج والروافض ففي تكفيرهم نزاع وتردد عن أحمد وغيره. وأما القدرية الذين ينفون الكتابة والعلم فكفروهم ولما يكفروا من أثبت العلم ولم يثبت خلق الأفعال. وفصل الخطاب في هذا الباب بذكر أصلين: أحدهما: أن يعلم أن الكافر في نفس الأمر من أهل الصلاة لا يكون إلا منافقا ... وإذا كان كذلك فأهل البدع فيهم المنافق الزنديق فهذا كافر ويكثر مثل هذا في الرافضة والجهمية فإن رؤساءهم كانوا منافقين زنادقة. وأول من ابتدع الرفض كان منافقا. وكذلك التجهم فإن أصله زندقة ونفاق. ولهذا كان الزنادقة المنافقون من القرامطة الباطنية المتفلسفة وأمثالهم يميلون إلى الرافضة والجهمية لقربهم منهم. ومن أهل البدع من يكون فيه إيمان باطنا وظاهرا لكن فيه جهل وظلم حتى أخطأ ما أخطأ من السنة؛ فهذا ليس بكافر ولا منافق ثم قد يكون منه عدوان وظلم يكون به فاسقا أو عاصيا؛ وقد يكون مخطئا متأولا مغفورا له خطؤه؛ وقد يكون مع ذلك معه من الإيمان والتقوى ما يكون معه من ولاية الله بقدر إيمانه وتقواه فهذا أحد الأصلين. والأصل الثاني: أن المقالة تكون كفرا: كجحد وجوب الصلاة والزكاة والصيام والحج وتحليل الزنا والخمر والميسر ونكاح ذوات المحارم ثم القائل بها قد يكون بحيث لم يبلغه الخطاب وكذا لا يكفر به جاحده كمن هو حديث عهد بالإسلام أو نشأ ببادية بعيدة لم تبلغه شرائع الإسلام فهذا لا يحكم بكفره بجحد شيء مما أنزل على الرسول إذا لم يعلم أنه أنزل على الرسول ومقالات الجهمية هي من هذا النوع فإنها جحد لما هو الرب تعالى عليه ولما أنزل الله على رسوله ... لكن مع هذا قد يخفى كثير من مقالاتهم على كثير من أهل الإيمان حتى يظن أن الحق معهم لما يوردونه من الشبهات. ويكون أولئك المؤمنون مؤمنين بالله ورسوله باطنا وظاهرا؛ وإنما التبس عليهم واشتبه هذا كما التبس على غيرهم من أصناف المبتدعة فهؤلاء ليسوا كفارا قطعا بل قد يكون منهم الفاسق والعاصي؛ وقد يكون منهم المخطئ المغفور له؛ وقد يكون معه من الإيمان والتقوى ما يكون معه به من ولاية الله بقدر إيمانه وتقواه",
+          "quoteTranslation": "[Ibn al-Mubarak had counted four roots of innovation and said that the Jahmiyya are not of Muhammad's community.] A group of scholars among the companions of Ahmad and others followed him in what he said. They said: the Jahmiyya are unbelievers, so they do not enter the seventy-two sects, just as the hypocrites, who hide unbelief and show Islam, do not enter among them; they are the zanadiqa. Others among the companions of Ahmad and others said: rather the Jahmiyya enter the seventy-two sects, and they made the roots of innovation five. On the view of these, each of the five innovating groups is twelve sects; on the view of the first, each of the four innovating groups is eighteen sects. This rests on another principle, which is declaring the people of innovations unbelievers. Whoever leaves the Jahmiyya out of them does not declare them unbelievers, for he does not declare the other people of innovations unbelievers. Rather he counts them among those under the threat of punishment (ahl al-wa'id), in the standing of transgressors and sinners, and takes his saying \"they are in the Fire\" like what has come on other sins, such as consuming the property of the orphan, as God said: \"Those who consume the property of orphans unjustly only consume fire in their bellies\" [4:10]. Whoever counts them in holds one of two views. Some of them declare them all unbelievers; this was said only by some later authors who claim to follow the imams, or by theologians. As for the early generations (salaf) and the imams, they did not dispute that the Murji'a and the Shia who rank 'Ali first (al-mufaddila), and the like, are not declared unbelievers. Ahmad's texts do not differ that he does not declare these unbelievers, even if some of his companions reported a disagreement from him, or in his school, on declaring all the people of innovations unbelievers, these and others, so that some of them stated without qualification that these and others stay in the Fire forever. That is a mistake about his school and about the law. Others of them declared none of these unbelievers, joining the people of innovations to the people of sins. They said: just as it is one of the principles of the people of the Sunna and the jama'a that they declare no one an unbeliever for a sin, so they declare no one an unbeliever for an innovation. What is handed down from the early generations and the imams is unqualified statements declaring the \"pure Jahmiyya\" unbelievers: those who deny the attributes, the reality of whose view is that God does not speak and is not seen, is not distinct from creation, and has no knowledge, power, hearing, sight or life; rather that the Quran is created and the people of Paradise do not see Him, as the people of the Fire do not see Him; and views like these. As for the Khawarij and the Rawafid, on declaring them unbelievers there is dispute and hesitation from Ahmad and others. As for the Qadariyya who deny the writing [of destiny] and [God's fore]knowledge, they declared them unbelievers, and they did not declare unbelievers those who affirm the knowledge but do not affirm the creation of acts. The decisive word in this chapter comes by stating two principles. One of them: it must be known that the unbeliever in reality among the people of prayer can only be a hypocrite. ... Since that is so, among the people of innovations is the hypocrite, the zindiq, and he is an unbeliever. Many like this are found among the Rafida and the Jahmiyya, for their heads were hypocrites and zanadiqa. The first to start the rafd was a hypocrite, and likewise Jahmism, whose root is zandaqa and hypocrisy. That is why the hypocrite zanadiqa among the Qaramita, the Batiniyya who philosophize, and their like, lean towards the Rafida and the Jahmiyya, being close to them. And among the people of innovations is one in whom there is faith inwardly and outwardly, but in whom there is ignorance and wrongdoing, so that he missed what he missed of the Sunna. He is not an unbeliever and not a hypocrite. Then there may be in him aggression and wrongdoing by which he is a transgressor (fasiq) or a sinner; he may be mistaken, interpreting, his mistake forgiven; and he may also have faith and piety, with which he has friendship with God (walaya) in the measure of his faith and piety. This is one of the two principles. The second principle: a view may be unbelief, such as denying that prayer, zakat, fasting and the pilgrimage are obligatory, or declaring fornication, wine, gambling and marriage within the forbidden degrees lawful. Yet the one who says it may be someone whom the address [of revelation] has not reached, so that its denier is not declared an unbeliever for it, like one new to Islam or one who grew up in a remote desert that the laws of Islam did not reach. He is not judged an unbeliever for denying anything sent down to the Messenger if he does not know that it was sent down to the Messenger. The views of the Jahmiyya are of this kind, for they are a denial of what the Lord is, and of what God sent down to His Messenger. ... Yet with all this, many of their views may be hidden from many of the people of faith, so that they think the truth is with them, because of the doubts they bring. Those believers are believers in God and His Messenger inwardly and outwardly; it has only become confused and unclear to them, as it became confused for others among the kinds of innovators. These are not unbelievers, for certain. Rather among them may be the transgressor and the sinner, among them may be the one who erred and is forgiven, and one may have with it faith and piety, through which he has friendship with God in the measure of his faith and piety."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "3",
+          "page": "356–357",
+          "url": "https://shamela.ws/book/7289/1248",
+          "quote": "ولا ريب أنهم شر من الخوارج: لكن الخوارج كان لهم في مبدأ الإسلام سيف على أهل الجماعة وموالاتهم الكفار أعظم من سيوف الخوارج فإن القرامطة والإسماعيلية ونحوهم من أهل المحاربة لأهل الجماعة وهم منتسبون إليهم وأما الخوارج فهم معروفون بالصدق؛ والروافض معروفون بالكذب. والخوارج مرقوا من الإسلام وهؤلاء نابذوا الإسلام ... وأما القدرية المحضة فهم خير من هؤلاء بكثير وأقرب إلى الكتاب والسنة لكن المعتزلة وغيرهم من القدرية هم جهمية أيضا وقد يكفرون من خالفهم ويستحلون دماء المسلمين فيقربون من أولئك. وأما المرجئة فليسوا من هذه البدع المغلظة بل قد دخل في قولهم طوائف من أهل الفقه والعبادة؛ وما كانوا يعدون إلا من أهل السنة؛ حتى تغلظ أمرهم بما زادوه من الأقوال المغلظة",
+          "quoteTranslation": "[On the Rafida:] There is no doubt that they are worse than the Khawarij. But the Khawarij had, at the start of Islam, a sword against the people of the jama'a, while their [the Rafida's] alliance with the unbelievers is greater than the swords of the Khawarij, for the Qaramita, the Isma'iliyya and their like are among those who make war on the people of the jama'a, and they trace themselves to them [the Rafida]. As for the Khawarij, they are known for truthfulness, and the Rawafid are known for lying. The Khawarij passed out of Islam, and these cast Islam aside. ... As for the pure Qadariyya, they are far better than these, and closer to the Book and the Sunna. But the Mu'tazila and others of the Qadariyya are Jahmiyya too, and they may declare those who differ from them unbelievers and hold the blood of Muslims lawful, and so they come close to those. As for the Murji'a, they are not of these grave innovations. Rather, groups of the people of law and worship entered into their view, and they were counted only among the people of the Sunna, until their case grew grave through the grave views they added."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Twelver versions.** Twelver books have the hadith too. Al-Saduq (d. 381 AH), a Twelver hadith scholar, gives two reports in *al-Khisal*, his collection of reports arranged by numbers. The first, with a chain to Anas ibn Malik, gives this community seventy-two sects, and al-Saduq explains its word \"jama'a\". The second, from al-Husayn ibn 'Ali, gives seventy-three. No grade is given with them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-khisal",
+          "page": "584–585",
+          "quote": "إن بني إسرائيل تفرقت على عيسى إحدى وسبعين فرقة فهلك سبعون فرقة وتخلص فرقة، وإن أمتي ستفترق على اثنتين وسبعين فرقة يهلك إحدى وسبعون ويتخلص فرقة، قالوا: يا رسول الله صلى الله عليه وآله من تلك الفرقة؟ قال: الجماعة الجماعة الجماعة. قال مصنف هذا الكتاب رضي الله عنه: الجماعة أهل الحق وإن قلوا، وقد روي عن النبي صلى الله عليه وآله أنه قال: المؤمن وحده حجة، والمؤمن وحده جماعة ... إن أمة موسى افترقت بعده على إحدى وسبعين فرقة، فرقة منها ناجية وسبعون في النار، وافترقت أمة عيسى عليه السلام بعده على اثنتين وسبعين فرقة، فرقة منها ناجية وإحدى وسبعون في النار، وإن أمتي ستفرق بعدي على ثلاث وسبعين فرقة، فرقة منها ناجية واثنتان وسبعون في النار",
+          "quoteTranslation": "[Report 10, with a chain to Anas ibn Malik:] The Messenger of God said: \"The Children of Israel split over Jesus into seventy-one sects: seventy sects perished and one sect was saved. My community will split into seventy-two sects: seventy-one will perish and one sect will be saved.\" They said: \"Messenger of God, which is that sect?\" He said: \"The jama'a, the jama'a, the jama'a.\" The author of this book [al-Saduq] says: The jama'a are the people of the truth, even if they are few. It has been reported from the Prophet that he said: \"The believer alone is a proof, and the believer alone is a jama'a.\" ... [Report 11, from Ja'far ibn Muhammad, from his forefathers, from al-Husayn ibn 'Ali:] I heard the Messenger of God say: \"The community of Moses split after him into seventy-one sects: one sect of them saved and seventy in the Fire. The community of Jesus split after him into seventy-two sects: one sect of them saved and seventy-one in the Fire. And my community will split after me into seventy-three sects: one sect of them saved and seventy-two in the Fire.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In *al-Kafi*, the hadith collection of al-Kulayni (d. 329 AH), Abu Ja'far, the fifth imam Muhammad al-Baqir, explains verse 39:29 and then the sects. The report does not name \"so-and-so the first\". The Twelver scholar al-Majlisi (d. 1110 AH) grades it *hasan* (good) in *Mir'at al-'Uqul* 16/153; al-Behbudi did not include it in his *Sahih al-Kafi*. Both are shown on the linked page. In his large hadith collection *Bihar al-Anwar*, al-Majlisi explains \"so-and-so the first\" as Abu Bakr and \"the first in truth\" as 'Ali:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "8",
+          "page": "224",
+          "url": "https://thaqalayn.com/hadith/8/1/283/1",
+          "quote": "ضرب الله مثلا رجلا فيه شركاء متشاكسون ورجلا سلما لرجل هل يستويان مثلا قال: أما الذي فيه شركاء متشاكسون فلان الأول يجمع المتفرقون ولايته وهم في ذلك يلعن بعضهم بعضا ويبرأ بعضهم من بعض فأما رجل سلم رجل فإنه الأول حقا وشيعته ثم قال: إن اليهود تفرقوا من بعد موسى (عليه السلام) على إحدى وسبعين فرقة منها فرقة في الجنة و وسبعون فرقة في النار وتفرقت النصارى بعد عيسى (عليه السلام) على اثنين وسبعين فرقة، فرقة منها في الجنة وإحدى وسبعون في النار وتفرقت هذه الأمة بعد نبيها (صلى الله عليه وآله) على ثلاث وسبعين فرقة اثنتان وسبعون فرقة في النار وفرقة في الجنة ومن الثلاث وسبعين فرقة ثلاث عشرة فرقة تنتحل ولايتنا ومودتنا اثنتا عشرة فرقة منها في النار وفرقة في الجنة وستون فرقة من سائر الناس في النار",
+          "quoteTranslation": "[Abu Ja'far recited:] \"God strikes a parable: a man owned by quarrelling partners, and a man belonging wholly to one man. Are the two alike?\" [39:29]. He said: \"As for the one with quarrelling partners, it is so-and-so the first, whose authority (walaya) the divided ones gather around, and in that they curse one another and disown one another. As for the man belonging wholly to one man, it is the first in truth, and his Shia.\" Then he said: \"The Jews split after Moses into seventy-one sects, one sect of them in Paradise and seventy sects in the Fire. The Christians split after Jesus into seventy-two sects, one sect of them in Paradise and seventy-one in the Fire. This community split after its prophet into seventy-three sects: seventy-two sects in the Fire and one sect in Paradise. Of the seventy-three sects, thirteen sects claim our walaya and our love: twelve sects of them are in the Fire and one sect in Paradise. And sixty sects of the rest of the people are in the Fire.\""
+        },
+        {
+          "kind": "book",
+          "book": "bihar-al-anwar",
+          "volume": "24",
+          "page": "161",
+          "quote": "قوله عليه السلام: فلان الأول، أي أبو بكر، فإنه لضلالته وعدم متابعته للنبي صلى الله عليه وآله اختلف المشتركون في ولايته على أهواء مختلفة يلعن بعضهم بعضا ومع ذلك تقول العامة: كلهم على الحق، وكلهم من أهل الجنة ... قوله عليه السلام: فإنه الأول حقا، يعني أمير المؤمنين عليه السلام",
+          "quoteTranslation": "[Al-Majlisi, explaining the al-Kafi report:] His words \"so-and-so the first\": that is, Abu Bakr. Because of his misguidance and his not following the Prophet, those who share in his walaya differed over it according to different whims, cursing one another. And yet the general body (al-'amma) [the Sunnis] say: all of them are on the truth, and all of them are of the people of Paradise. ... His words \"he is the first in truth\": he means the Commander of the Faithful ['Ali]."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَقَالَات",
+        "transliteration": "maqālāt",
+        "translation": "views, doctrines (also the name of the books that list them)"
+      },
+      "terms": [
+        "maqalat"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Ash'ari: a report of the views.** Abu al-Hasan al-Ash'ari (d. 324 AH), after whom the Ash'ari school of belief is named, wrote *Maqalat al-Islamiyyin* (The views of the Muslims). He opens with a complaint about earlier writers on the sects, and says that Islam still includes all the groups:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "1",
+          "page": "21",
+          "url": "https://shamela.ws/book/4137/2",
+          "quote": "فإنه لا بد لمن أراد معرفة الديانات والتمييز بينها من معرفة المذاهب والمقالات ورأيت الناس في حكاية ما يحكون من ذكر المقالات ويصنفون في النحل والديانات من بين مقصر فيما يحكيه وغالط فيما يذكره من قول مخالفيه ومن بين معتمد للكذب في الحكاية إرادة التشنيع على من يخالفه ومن بين تارك للتقصي في روايته لما يرويه من اختلاف المختلفين ومن بين من يضيف إلى قول مخالفيه ما يظن أن الحجة تلزمهم به وليس هذا سبيل الربانيين ولا سبيل الفطناء المميزين فحداني ما رأيت من ذلك على شرح ما التمست شرحه من أمر المقالات واختصار ذلك وترك الإطالة والإكثار وأنا مبتدئ شرح ذلك بعون الله وقوته. اختلف الناس بعد نبيهم صلى الله عليه وسلم في أشياء كثيرة ضلل فيها بعضهم بعضا وبرئ بعضهم من بعض فصاروا فرقا متباينين وأحزابا متشتتين إلا أن الإسلام يجمعهم ويشتمل عليهم",
+          "quoteTranslation": "Whoever wants to know the religions and tell them apart must know the schools and the views (maqalat). I saw people, in what they report when they tell of the views and write about sects and religions, divided between one who falls short in what he reports; one who errs in what he tells of his opponents' views; one who deliberately lies in the report, wishing to defame whoever differs from him; one who leaves out the full detail in his account of the disagreements of those who differ; and one who adds to his opponents' view what he thinks the argument commits them to. That is not the way of the godly scholars, nor the way of the perceptive who can tell things apart. What I saw of this moved me to explain what I set out to explain of the views, briefly, without going on at length, and I begin to explain it with God's help and strength. After their Prophet, people differed over many things, over which some of them called others astray and some disowned others, and they became separate sects and scattered parties. Yet Islam gathers them and includes them all."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then sorts the Muslims into ten kinds and reports their views sect by sect. He states his own position at the end of his account of the people of hadith, where he says that he holds their view; the lesson *Death, judgement, heaven and hell* quotes that line.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "1",
+          "page": "25",
+          "url": "https://shamela.ws/book/4137/5",
+          "quote": "اختلف المسلمون عشرة أصناف الشيع والخوارج والمرجئة والمعتزلة والجهمية والضرارية والحسينية والبكرية والعامة وأصحاب الحديث عبد الله بن كلاب القطان",
+          "quoteTranslation": "The Muslims differed as ten kinds: the Shia, the Khawarij, the Murji'a, the Mu'tazila, the Jahmiyya, the Dirariyya, the Husayniyya, the Bakriyya, the common people (al-'amma), and the people of hadith; 'Abd Allah ibn Kullab al-Qattan."
+        },
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "1",
+          "page": "229",
+          "url": "https://shamela.ws/book/4137/388"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Baghdadi: a book against the sects.** 'Abd al-Qahir al-Baghdadi (d. 429 AH), an Ash'ari theologian, wrote *al-Farq bayn al-Firaq* (The difference between the sects). He says what it is for: to set the saved sect apart from the sects of error. One of its five chapters is on the \"scandals\" of each sect:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-farq-bayn-al-firaq",
+          "page": "1–3",
+          "url": "https://shamela.ws/book/6520/1",
+          "quote": "سألتم أسعدكم الله مطلوبكم شرح معنى الخبر المأثور عن النبي صلى الله عليه وسلم في افتراق الامة ثلاثا وسبعين فرقة منها واحدة ناجية تصير الى جنة عاليه وبواقيها عادية تصير الى الهاوية والنار الحامية وطلبتم الفرق بين الفرقة الناجية التي لا يزل بها القدم ولا تزول عنها النعم وبين فرق الضلال الذين يرون ظلام الظلم نورا واعتقاد الحق ثبورا وسيصلون سعيرا ولا يجدون من الله نصيرا فرأيت إسعافكم بمطلوبكم من الواجب في إبانة الدين القويم والصراط المستقيم وتمييزها من الأهواء المنكوسة والآراء المعكوسة ليهلك من هلك عن بينة ويحيا من يحيا عن بينة فأودعت مطلوبكم مضمون هذا الكتاب وقسمت مضمونه خمسة ابواب هذه ترجمتها باب في بيان الحديث المأثور في افتراق الأمة ثلاثا وسبعين فرقة باب في بيان فرق الأمة على الجملة ومن ليس منها على الجملة باب في بيان فضائح كل فرقة من فرق الاهواء الضالة باب في بيان الفرق التي انتسبت الى الاسلام وليست منها باب في بيان الفرقة الناجية وتحقيق نجاتها وبيان محاسن دينه",
+          "quoteTranslation": "You asked, may God make you happy, for what you seek: an explanation of the meaning of the report handed down from the Prophet on the community splitting into seventy-three sects, one of them saved, going to a lofty Garden, and the rest straying, going to the abyss and the blazing Fire. And you asked for the difference between the saved sect, whose foot does not slip and from whom blessings do not depart, and the sects of error, who see the darkness of wrong as light and believing the truth as ruin, and who will burn in a blaze and find no helper against God. I saw that granting your request is a duty, to make plain the upright religion and the straight path and to set it apart from upturned whims and inverted opinions, \"so that whoever perished might perish by a clear proof, and whoever lived might live by a clear proof\" [8:42]. So I put what you asked for into this book and divided its contents into five chapters. These are their headings: a chapter explaining the hadith handed down on the community splitting into seventy-three sects; a chapter explaining the sects of the community in general, and who in general is not of it; a chapter explaining the scandals (fada'ih) of each of the misguided sects of whims; a chapter explaining the sects that claimed to belong to Islam but are not of it; and a chapter explaining the saved sect, establishing its salvation and showing the merits of its religion."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "أَهْلُ ٱلْأَهْوَاء",
+        "transliteration": "ahl al-ahwāʾ",
+        "translation": "the people of whims"
+      },
+      "terms": [
+        "ahl-al-ahwa"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Which disagreements count.** For al-Baghdadi the hadith is not about differences in law, where the jurists disagree on the branches. The condemned sects are the **ahl al-ahwa'**, the people of whims, who differ from the saved sect on the fundamentals of belief. Among them he names \"the Rawafid\". In his count this word covers twenty sects of the Shia, as they call themselves: three Zaydi, two Kaysani and fifteen Imami sects. He counts the Zaydi and Imami sects within the community, and puts their extremists (ghulat), who call the imams gods, outside Islam:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-farq-bayn-al-firaq",
+          "page": "6–7",
+          "url": "https://shamela.ws/book/6520/5",
+          "quote": "لم يرد بالفرق المذمومة التي أهل النار فرق الفقهاء الذين اختلفوا في فروع الفقه مع اتفاقهم على اصول الدين ... وإنما فصل النبي عليه السلام بذكر الفرق المذمومة فرق أصحاب الأهواء الضالة الذين خالفوا الفرقة الناجية في ابواب العدل والتوحيد أو في الوعد والوعيد أو في بابى القدر والاستطاعة ... ونحوها من الابواب التي اتفق عليها أهل السنة والجماعة من فريقى الرأى والحديث على أصل واحد خالفهم فيها أهل الأهواء الضالة من القدرية والخوارج والروافض والنجارية والجهمية والمجسمة والمشبهة ومن جرى من فرق الضلال ... فصح تأويل الحديث المروى في افتراق الأمة ثلاثا وسبعين فرقة الى هذا النوع من الاختلاف دون الانواع التي اختلفت فيها ائمة الفقه من فروع الاحكام في أبواب الحلال والحرام أو ليس فيما بينهم تكفير ولا تضليل فيما اختلفوا فيه من احكام الفروع",
+          "quoteTranslation": "[Every reasonable person among the authors of works on the views knows that the Prophet] did not mean by the condemned sects, the people of the Fire, the sects of the jurists who differed over the branches of law while agreeing on the fundamentals of religion. ... In mentioning the condemned sects the Prophet singled out only the sects of the people of misguided whims (ashab al-ahwa' al-dalla), who went against the saved sect in the chapters of justice and divine unity, or of the promise and the threat, or in the two chapters of qadar and the capacity to act ... and similar chapters, on which the people of the Sunna and the jama'a, of both parties, the people of opinion (ra'y) and the people of hadith, agree on one principle, and in which the people of misguided whims went against them: the Qadariyya, the Khawarij, the Rawafid, the Najjariyya, the Jahmiyya, the Mujassima, the Mushabbiha, and the sects of error that go their way. ... So the hadith reported on the community splitting into seventy-three sects is rightly interpreted as about this kind of disagreement, not about the kinds over which the imams of law differed in the branches of rulings, in the chapters of the lawful and the forbidden, for [the printing reads aw, 'or'] among them there is no declaring each other unbelievers or astray over what they differ on in the rulings of the branches."
+        },
+        {
+          "kind": "book",
+          "book": "al-farq-bayn-al-firaq",
+          "page": "15–17",
+          "url": "https://shamela.ws/book/6520/14",
+          "quote": "ثم افترقت الرافضة بعد زمان علي رضي الله عنه اربعة اصناف زيدية وإمامية وكيسانية وغلاة ... وجميع فرق الغلاة منهم خارجون عن فرق الإسلام فاما فرق الزيدية وفرق الامامية فمعدودون في فرق الامة ... فهذه عشرون فرقة من فرق الروافض منها ثلاث زيدية وفرقتان من الكيسانية وخمس عشرة فرقة من الإمامية ... فاما غلاتهم الذين قالوا بإلهية الائمة واباحوا محرمات الشريعة واسقطوا وجوب فرائض الشريعة كالبيانية والمغيرية والجناحية والمنصورية والخطابية والحلولية ومن جرى مجراهم فما هم من فرق الاسلام وان كانوا منتسبين اليه",
+          "quoteTranslation": "Then, after the time of 'Ali, the Rafida split into four kinds: Zaydiyya, Imamiyya, Kaysaniyya and extremists (ghulat). ... All the sects of the extremists among them are outside the sects of Islam. As for the sects of the Zaydiyya and the sects of the Imamiyya, they are counted among the sects of the community. ... These are twenty sects of the sects of the Rawafid: three of them Zaydi, two of the Kaysaniyya, and fifteen sects of the Imamiyya. As for their extremists, who held that the imams are gods, made lawful what the law forbids and dropped the duty of the law's obligations, such as the Bayaniyya, the Mughiriyya, the Janahiyya, the Mansuriyya, the Khattabiyya, the Hululiyya and those who go their way: they are not of the sects of Islam, even if they trace themselves to it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What follows for the sects.** Al-Baghdadi sorts innovations into two kinds. Some put a person outside the community of Islam. Others, among them those of the Mu'tazila, the Khawarij, the Imami Shia and the Zaydis, leave him inside it for some rulings and outside it for others:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-farq-bayn-al-firaq",
+          "page": "10–11",
+          "url": "https://shamela.ws/book/6520/9",
+          "quote": "فكل من أقر بذلك كله ولم يشبه ببدعة تؤدى الى الكفر فهو السنى الموحد وأن ضم الى الاقوال بما ذكرناه بدعة شنعاء نظر فإن كان على بدعة الباطنية أو البيانية أو المغيرة او الخطابية الذين يعتقدون إلهية الائمة او إلهية بعض الأئمة او كان على مذاهب الحلول أو على بعض مذاهب اهل التناسخ او على مذهب الميمونية من الخوارج الذين أباحوا نكاح بنات البنات وبنات البنين أو على مذهب اليزيدية من الاباضية في قولها بان شريعة الاسلام تنسخ في آخر الزمان أو أباح ما نص القرآن على تحريمه أو حرم ما أباحه القرآن نصا لا يحتمل التأويل فليس هو من أمة الاسلام ولا كرامة له وان كانت بدعته من جنس بدع المعتزلة أو الخوارج أو الرافضة الامامية أو الزيدية أو من بدع البخارية أو الجهمية أو الضرارية أو المجسمة فهو من الامة في بعض الاحكام وهو جواز دفنه في مقابر المسلمين وفى ألا يمنع حظه من الفىء والغنيمة ان غزا مع المسلمين وفي ألا يمنع من الصلاة في المساجد وليس من الامة في احكام سواها وذلك ألا تجوز الصلاة عليه ولا خلفه ولا تحل ذبيحته ولا نكاحه لامرأة سنية ولا يحل للسنى أن يتزوج المرأة منهم اذا كانت على اعتقادهم وقد قال علي بن أبي طالب رضي الله عنه للخوارج علينا ثلاث لا نبدؤكم بقتال ولا نمنعكم مساجد الله أن تذكروا فيها اسم الله ولا نمنعكم من الفىء ما دامت أيديكم مع أيدينا",
+          "quoteTranslation": "Whoever affirms all of that and does not mix it with an innovation that leads to unbelief is the Sunni who affirms God's oneness. If he adds an ugly innovation to the views we have mentioned, it is looked into. If he holds the innovation of the Batiniyya, the Bayaniyya, the Mughiriyya or the Khattabiyya, who believe that the imams, or some of the imams, are gods; or the teachings of indwelling (hulul), or one of the teachings of the believers in transmigration; or the teaching of the Maymuniyya among the Khawarij, who allowed marriage to daughters' daughters and sons' daughters; or the teaching of the Yazidiyya among the Ibadiyya, that the law of Islam will be abrogated at the end of time; or if he allows what the Quran forbids, or forbids what the Quran allows, by a text that admits no interpretation: then he is not of the community of Islam, and has no honour. If his innovation is of the kind of the innovations of the Mu'tazila, the Khawarij, the Imami Rafida, the Zaydiyya, the Bukhariyya [so in the printing], the Jahmiyya, the Dirariyya or the Mujassima, he is of the community in some rulings: he may be buried in the Muslims' cemeteries, he is not denied his share of the fay' and the booty if he fights alongside the Muslims, and he is not kept from praying in the mosques. He is not of the community in the other rulings: it is not allowed to pray over him or behind him, his slaughtered animal is not lawful, nor is his marriage to a Sunni woman, and a Sunni may not marry a woman of theirs if she holds their belief. 'Ali ibn Abi Talib said to the Khawarij: \"You have three things from us: we will not start fighting you, we will not keep you from God's mosques, that you mention God's name in them, and we will not keep you from the fay' as long as your hands are with ours.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "After counting seventy-two sects of error, he names the seventy-third:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-farq-bayn-al-firaq",
+          "page": "19–20",
+          "url": "https://shamela.ws/book/6520/18",
+          "quote": "فاما الفرقة الثالثة والسبعون فهي أهل السنة والجماعة من فريقى الرأي والحديث دون من يشترى لهو الحديث وفقهاء هذين الفريقين وقراؤهم ومحدثوهم ومتكلمو أهل الحديث منهم كلهم متفقون على مقالة واحدة في توحيد الصانع وصفاته وعدله وحكمته وفي اسمائه وصفاته وفى ابواب النبوة والإمامة وفى احكام العقبى وفى سائر اصول الدين وانما يختلفون في الحلال والحرام من فروع الاحكام وليس بينهم فيما اختلفوا فيه منها تضليل ولا تفسيق وهم الفرقة الناجية ... فمن قال بهذه الجهة التي ذكرناها ولم يخلط ايمانه بها بشيء من بدع الخوارج والروافض والقدرية وسائر اهل الاهواء فهو من جملة الفرقة الناجية ان ختم الله له بها وقد دخل في هذه الجملة جمهور الامة وسوادها الأعظم من اصحاب مالك والشافعي وأبى حنيفة والأوزاعى والثورى وأهل الظاهر",
+          "quoteTranslation": "As for the seventy-third sect, it is the people of the Sunna and the jama'a, of both parties, the people of opinion (ra'y) and the people of hadith, not those who buy idle talk. The jurists of these two parties, their Quran reciters, their hadith scholars and the theologians among the people of hadith all agree on one doctrine on the oneness of the Maker, His attributes, His justice and His wisdom, His names and attributes, the chapters of prophethood and the imamate, the rulings of the hereafter and the other fundamentals of religion. They differ only on the lawful and the forbidden in the branches of rulings, and over what they differ on there, they do not call each other astray or transgressors. They are the saved sect. ... Whoever holds this way that we have described, and does not mix his faith with any of the innovations of the Khawarij, the Rawafid, the Qadariyya and the other people of whims, is one of the saved sect, if God seals his life with it. The majority of the community and its great body (sawad) have entered this whole: the followers of Malik, al-Shafi'i, Abu Hanifa, al-Awza'i and al-Thawri, and the people of the Zahir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Shahrastani: a rule for counting.** Al-Shahrastani (d. 548 AH), an Ash'ari, wrote *al-Milal wa-l-Nihal* (Religions and sects). He found that earlier writers had no agreed way to count the sects, so he set a rule: a view makes a separate school only if it concerns one of four great questions, which the lesson *Ash'ari theology* quotes. From four major sects, combined and branched, he reaches seventy-three:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "12–13",
+          "url": "https://shamela.ws/book/11812/10",
+          "quote": "اعلم أن لأصحاب المقالات طرقا في تعديد الفرق الإسلامية، لا على قانون مستند إلى أصل ونص، ولا على قاعدة مخبرة عن الوجود. فما وجدت مصنفين منهم متفقين على منهاج واحد في تعديد الفرق ... فإذا وجدنا انفراد واحد من أئمة الأمة بمقالة من هذه القاعدة، عددنا مقالته مذهبا وجماعته فرقة. وإن وجدنا واحدا انفرد بمسالة فلا نجعل مقالته مذهبا، وجماعته فرقة. بل نجعله مندرجا تحت واحد ممن وافق سواها مقالته. ورددنا باقي مقالاته إلى الفروع التي لا تعد مذهبا مفردا؛ فلا تذهب المقالات إلى غير النهاية. فإذا تعينت المسائل التي هي قواعد الخلاف، تبينت أقسام الفرق الإسلامية، وانحصرت كبارها في أربع بعد أن تداخل بعضها في بعض. كبار الفرق الإسلامية أربع 1 القدرية. 2 الصفاتية. 3 الخوارج. 4 الشيعة. ثم يتركب بعضها مع بعض، ويتشعب عن كل فرقة أصناف، فتصل إلى ثلاث وسبعين فرقة",
+          "quoteTranslation": "Know that the authors of the views (ashab al-maqalat) have ways of counting the Islamic sects that rest neither on a rule grounded in a principle and a text, nor on a basis that reports what exists. I did not find two authors among them who agree on one method of counting the sects. ... If we find one of the leading figures of the community alone in a view on one of these rules, we count his view a school (madhhab) and his followers a sect. If we find someone alone on a single question, we do not make his view a school and his followers a sect. Rather we place him under one of those whose views agree with his on other points, and refer the rest of his views to the branches that are not counted a separate school, so that the views do not run on without end. Once the questions that are the rules of disagreement are fixed, the divisions of the Islamic sects become clear, and the major ones come down to four, after some of them have run into others. The major Islamic sects are four: (1) the Qadariyya, (2) the Sifatiyya, (3) the Khawarij, (4) the Shia. Then some combine with others, and from each sect kinds branch off, until they reach seventy-three sects."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**His condition.** He chose to order the book by groups and founders rather than by questions, and set himself a condition, which he follows with a remark of his own. His next introduction traces the first doubt to Iblis, and says that the doubts which branched from it became schools of innovation and error:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "14",
+          "url": "https://shamela.ws/book/11812/12",
+          "quote": "ولأصحاب كتب المقالات طريقان في الترتيب: أحدهما: أنهم وضعوا المسائل أصولا. ثم أوردوا في كل مسألة مذهب طائفة طائفة وفرقة فرقة. والثاني: أنهم وضعوا الرجال وأصحاب المقالات أصولا، ثم أوردوا مذاهبهم، في مسألة مسألة. وترتيب هذا المختصر على الطريقة الأخيرة، لأني وجدتها أضبط للأقسام، وأليق بباب الحساب. وشرطي على نفسي أن أورد مذهب كل فرقة على ما وجدته في كتبهم؛ من غير تعصب لهم، ولا كسر عليهم؛ دون أن أبين صحيحه من فاسده، وأعين حقه من باطله، وإن كان لا يخفى على الأفهام الذكية في مدارج الدلائل العقلية لمحات الحق ونفحات الباطل، وبالله التوفيق",
+          "quoteTranslation": "Those who wrote books on the views have two ways of ordering them. One: they made the questions the headings, then gave the school of each party and each sect on each question. The second: they made the men and the founders of views the headings, then gave their schools question by question. This summary is ordered in the second way, because I found it more exact in its divisions and better suited to counting. My condition for myself is to give each sect's school as I found it in their books, without partisanship for them and without running them down, and without showing what in it is sound and what is unsound, or pointing out its truth and its falsehood; even though, to sharp minds on the steps of rational proofs, the glimmers of truth and the whiffs of falsehood are not hidden. And success is from God."
+        },
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "14–17",
+          "url": "https://shamela.ws/book/11812/13",
+          "quote": "اعلم أن أول شبهة وقعت في الخليقة: شبهة إبليس لعنه الله، ومصدرها استبداده بالرأي في مقابلة النص، واختياره الهوى في معارضة الأمر، واستكباره بالمادة التي خلق منها وهي النار على مادة آدم عليه السلام وهي الطين. وانشعبت من هذه الشبهة سبع شبهات، وسارت في الخليقة، وسرت في أذهان الناس حتى صارت مذاهب بدعة وضلالة ... وكنت برهة من الزمان أتفكر وأقول: من المعلوم الذي لا مرية فيه أن كل شبهة وقعت لبني آدم؛ فإنما وقعت من إضلال الشيطان الرجيم ووساوسه، ونشأت من شبهاته. وإذا كانت الشبهات محصورة في سبع، عادت كبار البدع والضلالات إلى سبع. ولا يجوز أن تعدو شبهات فرق الزيغ والكفر والضلال هذه الشبهات وإن اختلفت العبارات، وتباينت الطرق، فإنها بالنسبة إلى أنواع الضلالات كالبذور، وترجع جملتها إلى إنكار الأمر بعد الاعتراف بالحق، وإلى الجنوح إلى الهوى في مقابلة النص",
+          "quoteTranslation": "Know that the first doubt that arose among created beings was the doubt of Iblis, may God curse him. Its source was his holding to his own opinion against the text, his choosing whim against the command, and his pride in the matter he was created from, fire, over the matter of Adam, clay. From this doubt seven doubts branched off. They spread among created beings and ran through people's minds until they became schools of innovation and error. ... For a time I used to reflect and say: it is known beyond doubt that every doubt that arose among the children of Adam arose only from the misleading of Satan the accursed and his whisperings, and grew out of his doubts. If the doubts are limited to seven, the major innovations and errors go back to seven. The doubts of the sects of deviation, unbelief and error cannot go beyond these doubts, even if the wordings differ and the ways part. To the kinds of error they are like seeds, and all of them come back to rejecting the command after acknowledging the truth, and to inclining to whim against the text."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Why only one sect is saved.** Al-Shahrastani argues that on a rational question of the fundamentals the truth can lie with only one side, and so with only one sect. This, he says, is known from revelation. He then cites the hadith in a wording that names the saved sect, without a chain:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-milal-wa-al-nihal",
+          "volume": "1",
+          "page": "11",
+          "url": "https://shamela.ws/book/11812/9",
+          "quote": "والناجية أبدا من الفرق واحدة، إذ الحق من القضيتين المتقابلتين في واحدة، ولا يجوز أن تكون قضيتان متناقضتان متقابلتان على شرائع التقابل، إلا وأن تقتسما الصدق والكذب. فيكون الحق في إحداهما دون الأخرى. ومن المحال الحكم على المتخاصمين المتضادين في أصول المعقولات بأنهما محقان صادقان. وإذا كان الحق في كل مسألة عقلية واحدا؛ فالحق في جميع المسائل يجب أن يكون مع فرقة واحدة وإنما عرفنا هذا بالسمع، وعنه أخبر التنزيل في قوله عز وجل: {وممن خلقنا أمة يهدون بالحق وبه يعدلون} وأخبر النبي عليه السلام: ستفترق أمتي على ثلاث وسبعين فرقة، الناجية منها واحدة، والباقون هلكى. قيل: ومن الناجية؟ قال: أهل السنة والجماعة. قيل: وما السنة والجماعة؟ قال: ما أنا عليه اليوم وأصحابي. وقال عليه السلام: لا تزال طائفة من أمتي ظاهرين على الحق إلى يوم القيامة وقال عليه السلام: لا تجتمع أمتي على ضلالة",
+          "quoteTranslation": "The saved one among the sects is always one, since of two opposed propositions the truth lies in one. Two contradictory, opposed propositions, under the conditions of opposition, must divide truth and falsehood between them, so that the truth is in one of them and not the other. It is impossible to judge two disputants who oppose each other on the fundamentals of rational matters both to be right and truthful. And since the truth in each rational question is one, the truth in all the questions must be with one sect. We knew this only from revelation, and the Revelation told of it in His words: \"And among those We created is a community who guide by the truth and by it act justly\" [7:181]. And the Prophet said: \"My community will split into seventy-three sects; the saved one among them is one and the rest are perishing.\" He was asked: \"And who is the saved one?\" He said: \"The people of the Sunna and the jama'a.\" He was asked: \"And what is the Sunna and the jama'a?\" He said: \"What I and my Companions are upon today.\" And he said: \"A group of my community will not cease to prevail upon the truth until the Day of Resurrection.\" And he said: \"My community will not agree on an error.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn Hazm: five sects.** Ibn Hazm opens *al-Fisal* by faulting earlier books on the sects, some for length and confusion, others for being unjust to the opponent:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-fisal",
+          "volume": "1",
+          "page": "9",
+          "url": "https://shamela.ws/book/6521/1",
+          "quote": "فإن كثيرا من الناس كتبوا في افتراق الناس في دياناتهم ومقالاتهم كتبا كثيرة جدا فبعض أطال وأسهب وأكثر وهجر واستعمل الأغاليط والشغب فكان ذلك شاغلا عن الفهم قاطعا دون العلم وبعض أحذف وقصر وقلل واختصر واضرب عن كثير من قوي معارضات أصحاب المقالات فكان في ذلك غير منصف لنفسه في أن يرضى لها بالغبن في الإبانة وظالما لخصمه في أن لم يوفه حق اعتراضه وباخسا حق من قرأ كتابه إذا لم يغنه عن غيره",
+          "quoteTranslation": "Many people have written very many books on how people split in their religions and views. Some went on at length, said too much, talked nonsense, and used fallacies and confusion, and that distracted from understanding and cut off the way to knowledge. Others cut short, abridged, said little and summarized, and passed over many of the strong objections of the holders of the views. In that, such a one was unfair to himself, in being content to lose out in making things clear; unjust to his opponent, in not giving him the full due of his objection; and he cheated the reader of his book of his right, since it did not spare him other books."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He counts five sects of Muslims and ranks the other four by how close they come to the people of the Sunna. He places al-Ash'ari, whose school al-Baghdadi and al-Shahrastani belong to, among the Murji'a, and describes al-Ash'ari's view of faith in his own words. That is Ibn Hazm's account of an opponent, not an Ash'ari text. He ends with groups he places outside Islam:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-fisal",
+          "volume": "2",
+          "page": "88–89",
+          "url": "https://shamela.ws/book/6521/245",
+          "quote": "فرق المقرين بملة الإسلام خمسة وهم أهل السنة والمعتزلة والمرجئة والشيعة والخوارج ثم افترقت كل فرقة من هذه على فرق وأكثر افتراق أهل السنة في الفتيا ونبذ يسيرة من الاعتقادات سننبه عليها إن شاء الله تعالى ثم سائر الفرق الأربعة التي ذكرنا ففيها ما يخالف أهل السنة الخلاف البعيد وفيهم ما يخالفهم الخلاف القريب فأقرب فرق المرجئة إلى أهل السنة من ذهب مذهب أبي حنيفة الفقيه إلى أن الإيمان هو التصديق باللسان والقلب معا وأن الأعمال إنما هي شرائع الإيمان وفرائضه فقط وأبعدهم أصحاب جهم بن صفوان والأشعري ومحمد بن كرام السجستاني فإن جهما والأشعري يقولون أن الإيمان عقد بالقلب فقط وإن أظهر الكفر والتثليث بلسانه وعبد الصليب في دار الإسلام بلا تقية ومحمد بن كرام يقول هو القول باللسان وإن اعتقد الكفر بقلبه وأقرب فرق المعتزلة إلى أهل السنة أصحاب الحسين بن محمد النجار وبشر ابن غياث المريسي ثم أصحاب ضرار بن عمرو وأبعدهم أصحاب أبي الهزيل وأقرب مذاهب الشيعة إلى أهل السنة المنتمون إلى أصحاب الحسن بن صالح بن حي الهمزاني الفقيه القائلون بأن الإمامة في ولد علي رضي الله عنه والثابت عن الحسن بن صالح رحمه الله هو قولنا أن الإمامة في جميع قريش وتولى جميع الصحابة رضي الله عنهم إلا أنه كان يفضل عليا على جميعهم وأبعدهم الإمامية وأقرب فرق الخوارج إلى أهل السنة أصحاب عبد الله بن يزيد الأباضي الفزازي الكوفي وأبعدهم الأزارقة وأما أصحاب أحمد بن حابط وأحمد بن مالوس والفضل الحراني والغالية من الروافض والمتصوفة والبيطحية أصحاب أبي إسماعيل البطيحي ومن فارق الإجماع من العجاردة وغيرهم فليسوا من أهل الإسلام بل كفار بإجماع الأمة",
+          "quoteTranslation": "The sects of those who affirm the religion (milla) of Islam are five: the people of the Sunna, the Mu'tazila, the Murji'a, the Shia and the Khawarij. Then each of these sects split into sects. Most of the splitting of the people of the Sunna is in legal opinions (fatwa) and a few points of belief, which we will point out. As for the other four sects we have named, among them are those who differ from the people of the Sunna widely and those who differ from them slightly. The closest sects of the Murji'a to the people of the Sunna are those who follow the school of Abu Hanifa the jurist, that faith is assent with the tongue and the heart together, and that deeds are only the laws and duties of faith. The farthest of them are the followers of Jahm ibn Safwan, al-Ash'ari and Muhammad ibn Karram al-Sijistani. For Jahm and al-Ash'ari say that faith is a bond in the heart only, even if one openly declares unbelief and the Trinity with his tongue and worships the cross in the land of Islam without taqiyya [concealment under threat]; and Muhammad ibn Karram says it is the saying with the tongue, even if one holds unbelief in his heart. The closest sects of the Mu'tazila to the people of the Sunna are the followers of al-Husayn ibn Muhammad al-Najjar and Bishr ibn Ghiyath al-Marisi, then the followers of Dirar ibn 'Amr, and the farthest are the followers of Abu al-Hudhayl. The closest schools of the Shia to the people of the Sunna are those who claim to follow al-Hasan ibn Salih ibn Hayy the jurist, who say that the imamate is among the descendants of 'Ali. What is established from al-Hasan ibn Salih is our view: that the imamate is in all of Quraysh, and loyalty to all the Companions, except that he held 'Ali more excellent than all of them. The farthest of them are the Imamiyya. The closest sects of the Khawarij to the people of the Sunna are the followers of 'Abd Allah ibn Yazid al-Ibadi al-Fazari al-Kufi, and the farthest are the Azariqa. As for the followers of Ahmad ibn Ha'it, Ahmad ibn Malus, al-Fadl al-Harrani, the extremists (ghaliya) among the Rawafid and the Sufis (mutasawwifa), the Batihiyya, followers of Abu Isma'il al-Batihi, and those of the 'Ajarida and others who left the consensus: they are not of the people of Islam, but unbelievers by the consensus of the community."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Shia book on the sects: al-Nawbakhti.** *Firaq al-Shi'a* (The sects of the Shia), attributed to al-Hasan ibn Musa al-Nawbakhti (d. 310 AH), counts the sects from the Shia side. For him the community has split over the imamate in every age. At the Prophet's death it split into three sects, and one of them was the Shia of 'Ali:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "firaq-al-shia",
+          "volume": "1",
+          "page": "2",
+          "quote": "فإن فرق الأمة كلها المتشيعة وغيرها اختلفت في الإمامة في كل عصر ووقت كل إمام بعد وفاته وفي عصر حياته منذ قبض الله محمد صلى الله عليه وسلم وقد ذكرنا في كتابنا هذا ما يتناهى إلينا من فرقها وآرائها واختلافها وما حفظنا مما رؤي لنا من العلل التي من أجلها تفرقوا واختلفوا وما عرفنا في ذلك من تاريخ الأوقات وبالله التوفيق ومنه العون ... فافترقت الأمة ثلاث فرق فرقة منها سميت الشيعة وهم شيعة علي بن أبي طالب عليه السلام ومنهم افترقت صنوف الشيعة كلها",
+          "quoteTranslation": "The sects of the whole community, the Shia and others, have differed over the imamate in every age, at the time of each imam, after his death and in his lifetime, ever since God took Muhammad. In this book of ours we have set down what has reached us of its sects, their opinions and their differences, what we have kept of the causes reported to us for which they split and differed, and what we know of the dates of that. Success is from God, and help comes from Him. ... [When the Prophet died] the community split into three sects. One sect of them was called the Shia, the partisans (shi'a) of 'Ali ibn Abi Talib, and from them all the kinds of Shia split off."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He files the majority that went over to Mu'awiya under the Murji'a. Among their kinds he names Abu Hanifa, and also Malik, al-Shafi'i and other people of hadith, who he says \"have been called the Hashwiyya\". Al-Baghdadi counted the followers of Malik, al-Shafi'i, Abu Hanifa and al-Thawri in the saved sect. Here the same names stand among the Murji'a:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "firaq-al-shia",
+          "volume": "1",
+          "page": "6–7",
+          "quote": "فلما قتل علي عليه السلام التقت الفرقة التي كانت معه والفرقة التي كانت مع طلحة والزبير وعائشة فصاروا فرقة واحدة مع معاوية بن أبي سفيان إلا القليل منهم من شيعته ومن قال بإمامته بعد النبي صلى الله عليه وسلم وهم السواد الأعظم وأهل الحشو وأتباع الملوك وأعوان كل من غلب أعني الذين التقوا مع معاوية فسموا جميعا المرجئة لأنهم توالوا المختلفين جميعا وزعموا أن أهل القبلة كلهم مؤمنون بإقرارهم الظاهر بالإيمان ورجوا لهم المغفرة وافترقت المرجئة بعد ذلك فصارت إلى أربع فرق: فرقة منهم غلوا في القول وهم الجهمية أصحاب جهم بن صفوان وهم مرجئة أهل خراسان وفرقة منهم الغيلانية وهم أصحاب غيلان بن مروان وهم مرجئة أهل الشام وفرقة منهم الماصرية أصحاب عمرو ابن قيس الماصر وهم مرجئة أهل العراق منهم أبو حنيفة ونظراؤه، وفرقة منهم يسمون الشكاك والبترية أصحاب الحديث منهم سفيان بن سعيد الثوري وشريك بن عبد الله وابن أبي ليلي و محمد بن إدريس الشافعي و مالك بن أنس ونظراؤهم من أهل الحشو والجمهور العظيم وقد سموا الحشوية",
+          "quoteTranslation": "When 'Ali was killed, the sect that had been with him and the sect that had been with Talha, al-Zubayr and 'A'isha met and became one sect with Mu'awiya ibn Abi Sufyan, except a few of his Shia and of those who held his imamate after the Prophet. They are the great body (al-sawad al-a'zam), the people of padding (ahl al-hashw), the followers of kings and the helpers of whoever prevails: I mean those who joined Mu'awiya. They were all called the Murji'a, because they took both of the parties that had differed as friends, claimed that all the people of the qibla are believers by their outward profession of faith, and hoped for forgiveness for them. The Murji'a then split into four sects. One sect went to extremes in doctrine: the Jahmiyya, followers of Jahm ibn Safwan, the Murji'a of Khurasan. One sect, the Ghaylaniyya, followers of Ghaylan ibn Marwan, the Murji'a of Syria. One sect, the Masiriyya, followers of 'Amr ibn Qays al-Masir, the Murji'a of Iraq, among them Abu Hanifa and his like. And one sect called the Doubters (al-Shukkak) and the Batriyya, the people of hadith among them, Sufyan ibn Sa'id al-Thawri, Sharik ibn 'Abd Allah, Ibn Abi Layla, Muhammad ibn Idris al-Shafi'i, Malik ibn Anas and their like among the people of padding and the great mass. They have been called the Hashwiyya."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "**Read these books as one side's report.** Each author in this lesson wrote from inside one group. Al-Ash'ari warns against writers who lie about opponents or add to an opponent's view what they think it commits him to. Ibn Hazm says that every sect charges the others with unbelief for what their views are said to lead to. Ibn al-Wazir warns against ascribing to the schools what they did not say. This is why the later lessons of this app quote each group from its own books, and use these surveys only as an opponent's account, labelled as such.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maqalat-al-islamiyyin",
+          "volume": "1",
+          "page": "21",
+          "url": "https://shamela.ws/book/4137/2",
+          "quote": "فإنه لا بد لمن أراد معرفة الديانات والتمييز بينها من معرفة المذاهب والمقالات ورأيت الناس في حكاية ما يحكون من ذكر المقالات ويصنفون في النحل والديانات من بين مقصر فيما يحكيه وغالط فيما يذكره من قول مخالفيه ومن بين معتمد للكذب في الحكاية إرادة التشنيع على من يخالفه ومن بين تارك للتقصي في روايته لما يرويه من اختلاف المختلفين ومن بين من يضيف إلى قول مخالفيه ما يظن أن الحجة تلزمهم به وليس هذا سبيل الربانيين ولا سبيل الفطناء المميزين فحداني ما رأيت من ذلك على شرح ما التمست شرحه من أمر المقالات واختصار ذلك وترك الإطالة والإكثار وأنا مبتدئ شرح ذلك بعون الله وقوته. اختلف الناس بعد نبيهم صلى الله عليه وسلم في أشياء كثيرة ضلل فيها بعضهم بعضا وبرئ بعضهم من بعض فصاروا فرقا متباينين وأحزابا متشتتين إلا أن الإسلام يجمعهم ويشتمل عليهم",
+          "quoteTranslation": "Whoever wants to know the religions and tell them apart must know the schools and the views (maqalat). I saw people, in what they report when they tell of the views and write about sects and religions, divided between one who falls short in what he reports; one who errs in what he tells of his opponents' views; one who deliberately lies in the report, wishing to defame whoever differs from him; one who leaves out the full detail in his account of the disagreements of those who differ; and one who adds to his opponents' view what he thinks the argument commits them to. That is not the way of the godly scholars, nor the way of the perceptive who can tell things apart. What I saw of this moved me to explain what I set out to explain of the views, briefly, without going on at length, and I begin to explain it with God's help and strength. After their Prophet, people differed over many things, over which some of them called others astray and some disowned others, and they became separate sects and scattered parties. Yet Islam gathers them and includes them all."
+        },
+        {
+          "kind": "book",
+          "book": "al-fisal",
+          "volume": "3",
+          "page": "139",
+          "url": "https://shamela.ws/book/6521/440",
+          "quote": "وأماما لم تقم الحجة على المخالف للحق في أي شيء كان فلا يكون كافرا إلا أن يأتي نص بتكفيره فيوقف عنده كمن بلغه وهو في أقاصي الزنج ذكر النبي صلى الله عليه وسلم فقط فيمسك عن البحث عن خبره فإنه كافر ... قيل له إن كان جاهلا لا علم عنده بشيء من الأخبار والسير لم يضره ذلك شيئا ووجب تعليمه فإذا علم وصح عنده الحق فإن عاند فهو كافر حلال دمه وماله محكوم عليه بحكم المرتد ... وكذلك من قال أن ربه جسم فإنه إن كان جاهلا أو متا ولا فهو معذور لا شيء عليه ويجب تعليمه فإذا قامت عليه الحجة من القرآن والسنن فخالف ما فيهما عنادا فهو كافر يحكم عليه بحكم المرتد وأما من قال أن الله عز وجل هو فلان لإنسان بعينه أو أن الله تعالى يحل في جسم من أجسام خلقه أو أن بعد محمد صلى الله عليه وسلم نبيا غير عيسى بن مريم فإنه لا يختلف اثنان في تكفيره لصحة قيام الحجة بكل هذا على كل أحد ولو أمكن أن يوجد أحد يدين بهذا لم يبلغه قط خلافه لما وجب تكفيره حتى تقوم الحجة عليه ... وأما من كفر الناس بما تؤول إليه أقوالهم فخطأ لأنه كذب على الخصم وتقويل له ما لم يقل به وإن لزمه فلم يحصل على غير التناقض فقط والتناقض ليس كفرا بل قد أحسن إذ فر من الكفر وأيضا فإنه ليس للناس قول إلا ومخالف ذلك القول يلزم خصمه الكفر في فساد قوله وطرده فالمعتزلة تنسب إلينا تجوير الله عز وجل وتشبيهه بخلقه ونحن ننسب إليهم مثل ذلك سواء بسواء ... وكل فرقة فهي تنتقي بما تسميها به الأخرى وتكفر من قال شيئا من ذلك فصح أنه لا يكفر أحد إلا بنفس قوله ونص معتقده ولا ينتفع أحد بأن يعبر عن معتقده بلفظ يحسن به قبحه لكن المحكوم به هو مقتضى قوله فقط",
+          "quoteTranslation": "As for whoever goes against the truth in anything at all, while the proof has not been established against him: he is not an unbeliever, unless a text comes declaring him one, and then one stops at it: like one who, in the farthest lands of the Zanj, hears only the mention of the Prophet and holds back from looking into his news; he is an unbeliever. ... [Asked about a man who testifies that Muhammad is the Messenger of God but does not know whether he was of Quraysh, where he lived, or whether he is alive or dead:] it is said to him: if he is ignorant, with no knowledge of the reports and the accounts of the Prophet's life, that does not harm him at all, and he must be taught. When he has learned and the truth is sound to him, if he is obstinate, he is an unbeliever, his blood and his property are lawful, and he is judged with the ruling of an apostate. ... Likewise one who says that his Lord is a body: if he is ignorant or interpreting [the printing reads mita wala, for muta'awwilan], he is excused and nothing is held against him, and he must be taught. When the proof from the Quran and the Sunna has been established against him and he goes against what is in them out of obstinacy, he is an unbeliever, judged with the ruling of an apostate. As for one who says that God is so-and-so, naming a particular human being, or that God dwells in one of the bodies of His creation, or that after Muhammad there is a prophet other than Jesus son of Mary, no two people differ on declaring him an unbeliever, because the proof of all this is established against everyone. And if someone could be found who held this and had never been reached by what goes against it, it would not be required to declare him an unbeliever until the proof was established against him. ... As for one who declares people unbelievers because of what their views lead to, that is a mistake, because it is lying about the opponent and making him say what he did not say. Even if it follows from his view, he has arrived at nothing but a contradiction, and contradiction is not unbelief; rather he did well in fleeing from unbelief. Also, people hold no view without its opponent claiming that it commits its holder to unbelief, once its error is drawn out. The Mu'tazila ascribe to us making God unjust and likening Him to His creation, and we ascribe the same to them exactly. ... Every sect disowns [the printing reads tantaqi, for tantafi] what the other calls it, and declares an unbeliever whoever says any of that. So it is established that no one is declared an unbeliever except by his own statement and the text of his belief. No one gains by expressing his belief in words that make its ugliness look fine; what is judged is only what his statement itself requires."
+        },
+        {
+          "kind": "book",
+          "book": "al-awasim-wa-al-qawasim",
+          "volume": "1",
+          "page": "186–187",
+          "url": "https://shamela.ws/book/29677/156",
+          "quote": "وإذا نقلت مذاهبهم، فاتق الله في الغلط عليهم، ونسبة ما لم يقولوه إليهم، واستحضر عند كتابتك ما يبقى بعدك: قوله عز وجل: {إنا نحن نحيي الموتى ونكتب ما قدموا وآثارهم} [يس: 12]. ولا تكتب بكفك غير شيء... يسرك في القيامة أن تراه واطرح قول من كفرهم بغير دليل شرعي متواتر قطعي، إن كنت ممن يسمع ويعي، وحقق النظر في شروط هذه الصورة، تعلم أنها لا تكون إلا في المعلوم من الدين بالضرورة، كما سيأتي تحقيق ذلك، عند سلوك هذه المسالك، وإياك والاغترار ب كلها هالكة، إلا واحدة فإنها زيادة فاسدة، غير صحيحة القاعدة لا يؤمن أن تكون من دسيس الملاحدة. وعن ابن حزم: أنها موضوعة، غير موقوفة ولا مرفوعة، وكذلك جميع ما ورد في ذم القدرية والمرجئة والأشعرية، فإنها أحاديث ضعيفة غير قوية. ذكر ذلك الحافظ زين الدين، أبو حفص، عمر بن بدر الموصلي في كتابه: المغني عن الحفظ من الكتاب، بقولهم: لم يصح شيء في هذا الباب",
+          "quoteTranslation": "When you report their schools, fear God, so that you make no mistakes about them and do not ascribe to them what they did not say. As you write, keep in mind what will remain after you: His words, \"We give life to the dead, and We record what they have sent ahead and what they left behind\" [36:12]. \"Write nothing with your hand except what will please you to see on the Day of Resurrection.\" Cast aside the view of whoever declares them unbelievers without a revealed proof that is mass-transmitted and certain, if you are one who hears and takes in. Look closely into the conditions of this case, and you will know that it happens only with what is known of the religion by necessity, as will be shown when we take these paths. And beware of being taken in by \"all of them perishing except one\", for it is a corrupt addition, not sound in its basis, and it cannot be ruled out that it was slipped in by the heretics (al-malahida). From Ibn Hazm [it is reported] that it is fabricated, neither stopping at a Companion nor raised to the Prophet. Likewise everything reported in blame of the Qadariyya, the Murji'a and the Ash'ariyya: these are weak hadiths, not strong. The hadith scholar (hafiz) Zayn al-Din Abu Hafs 'Umar ibn Badr al-Mawsili mentioned that in his book al-Mughni 'an al-Hifz min al-Kitab [so in the printing], with their words: \"Nothing in this chapter is sound.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Which group is the saved one (al-firqa al-najiya)?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "al-Baghdadi (Ash'ari)"
+            }
+          ],
+          "position": "The people of the Sunna and the jama'a, of both the people of opinion (ra'y) and the people of hadith, if they hold the agreed fundamentals and mix in no innovation. They include the followers of Malik, al-Shafi'i, Abu Hanifa, al-Awza'i and al-Thawri, and the Zahiris.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-farq-bayn-al-firaq",
+              "page": "19–20",
+              "url": "https://shamela.ws/book/6520/18",
+              "quote": "فاما الفرقة الثالثة والسبعون فهي أهل السنة والجماعة من فريقى الرأي والحديث دون من يشترى لهو الحديث وفقهاء هذين الفريقين وقراؤهم ومحدثوهم ومتكلمو أهل الحديث منهم كلهم متفقون على مقالة واحدة في توحيد الصانع وصفاته وعدله وحكمته وفي اسمائه وصفاته وفى ابواب النبوة والإمامة وفى احكام العقبى وفى سائر اصول الدين وانما يختلفون في الحلال والحرام من فروع الاحكام وليس بينهم فيما اختلفوا فيه منها تضليل ولا تفسيق وهم الفرقة الناجية ... فمن قال بهذه الجهة التي ذكرناها ولم يخلط ايمانه بها بشيء من بدع الخوارج والروافض والقدرية وسائر اهل الاهواء فهو من جملة الفرقة الناجية ان ختم الله له بها وقد دخل في هذه الجملة جمهور الامة وسوادها الأعظم من اصحاب مالك والشافعي وأبى حنيفة والأوزاعى والثورى وأهل الظاهر",
+              "quoteTranslation": "As for the seventy-third sect, it is the people of the Sunna and the jama'a, of both parties, the people of opinion (ra'y) and the people of hadith, not those who buy idle talk. The jurists of these two parties, their Quran reciters, their hadith scholars and the theologians among the people of hadith all agree on one doctrine on the oneness of the Maker, His attributes, His justice and His wisdom, His names and attributes, the chapters of prophethood and the imamate, the rulings of the hereafter and the other fundamentals of religion. They differ only on the lawful and the forbidden in the branches of rulings, and over what they differ on there, they do not call each other astray or transgressors. They are the saved sect. ... Whoever holds this way that we have described, and does not mix his faith with any of the innovations of the Khawarij, the Rawafid, the Qadariyya and the other people of whims, is one of the saved sect, if God seals his life with it. The majority of the community and its great body (sawad) have entered this whole: the followers of Malik, al-Shafi'i, Abu Hanifa, al-Awza'i and al-Thawri, and the people of the Zahir."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "ashari",
+              "label": "al-Shahrastani (Ash'ari)"
+            }
+          ],
+          "position": "Only one sect can be saved, since the truth on each rational question is one. The hadith as he cites it names the people of the Sunna and the jama'a: those on what the Prophet and his Companions were upon.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-milal-wa-al-nihal",
+              "volume": "1",
+              "page": "11",
+              "url": "https://shamela.ws/book/11812/9",
+              "quote": "والناجية أبدا من الفرق واحدة، إذ الحق من القضيتين المتقابلتين في واحدة، ولا يجوز أن تكون قضيتان متناقضتان متقابلتان على شرائع التقابل، إلا وأن تقتسما الصدق والكذب. فيكون الحق في إحداهما دون الأخرى. ومن المحال الحكم على المتخاصمين المتضادين في أصول المعقولات بأنهما محقان صادقان. وإذا كان الحق في كل مسألة عقلية واحدا؛ فالحق في جميع المسائل يجب أن يكون مع فرقة واحدة وإنما عرفنا هذا بالسمع، وعنه أخبر التنزيل في قوله عز وجل: {وممن خلقنا أمة يهدون بالحق وبه يعدلون} وأخبر النبي عليه السلام: ستفترق أمتي على ثلاث وسبعين فرقة، الناجية منها واحدة، والباقون هلكى. قيل: ومن الناجية؟ قال: أهل السنة والجماعة. قيل: وما السنة والجماعة؟ قال: ما أنا عليه اليوم وأصحابي. وقال عليه السلام: لا تزال طائفة من أمتي ظاهرين على الحق إلى يوم القيامة وقال عليه السلام: لا تجتمع أمتي على ضلالة",
+              "quoteTranslation": "The saved one among the sects is always one, since of two opposed propositions the truth lies in one. Two contradictory, opposed propositions, under the conditions of opposition, must divide truth and falsehood between them, so that the truth is in one of them and not the other. It is impossible to judge two disputants who oppose each other on the fundamentals of rational matters both to be right and truthful. And since the truth in each rational question is one, the truth in all the questions must be with one sect. We knew this only from revelation, and the Revelation told of it in His words: \"And among those We created is a community who guide by the truth and by it act justly\" [7:181]. And the Prophet said: \"My community will split into seventy-three sects; the saved one among them is one and the rest are perishing.\" He was asked: \"And who is the saved one?\" He said: \"The people of the Sunna and the jama'a.\" He was asked: \"And what is the Sunna and the jama'a?\" He said: \"What I and my Companions are upon today.\" And he said: \"A group of my community will not cease to prevail upon the truth until the Day of Resurrection.\" And he said: \"My community will not agree on an error.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "athari",
+              "label": "Ibn Taymiyya (Hanbali, Athari)"
+            }
+          ],
+          "position": "The people of hadith and Sunna have the best claim, since they follow no leader but the Prophet. To name a particular group as one of the seventy-two needs proof. Being among the seventy-two does not by itself make a person an unbeliever: an innovator who hides unbelief is one, while one with faith who erred is not, though he may be a transgressor or a sinner.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "3",
+              "page": "345–347",
+              "url": "https://shamela.ws/book/7289/1237",
+              "quote": "الحديث صحيح مشهور في السنن والمساند؛ كسنن أبي داود والترمذي والنسائي وغيرهم ولفظه {افترقت اليهود على إحدى وسبعين فرقة كلها في النار إلا واحدة وافترقت النصارى على اثنتين وسبعين فرقة كلها في النار إلا واحدة وستفترق هذه الأمة على ثلاث وسبعين فرقة كلها في النار إلا واحدة} وفي لفظ {على ثلاث وسبعين ملة} وفي رواية {قالوا: يا رسول الله من الفرقة الناجية؟ قال: من كان على مثل ما أنا عليه اليوم وأصحابي} وفي رواية قال {هي الجماعة يد الله على الجماعة}. ولهذا وصف الفرقة الناجية بأنها أهل السنة والجماعة وهم الجمهور الأكبر والسواد الأعظم. وأما الفرق الباقية فإنهم أهل الشذوذ والتفرق والبدع والأهواء ولا تبلغ الفرقة من هؤلاء قريبا من مبلغ الفرقة الناجية فضلا عن أن تكون بقدرها بل قد تكون الفرقة منها في غاية القلة. وشعار هذه الفرق مفارقة الكتاب والسنة والإجماع. فمن قال بالكتاب والسنة والإجماع كان من أهل السنة والجماعة. وأما تعيين هذه الفرق فقد صنف الناس فيهم مصنفات وذكروهم في كتب المقالات؛ لكن الجزم بأن هذه الفرقة الموصوفة... هي إحدى الثنتين والسبعين لا بد له من دليل فإن الله حرم القول بلا علم عموما؛ وحرم القول عليه بلا علم خصوصا ... وأيضا فكثير من الناس يخبر عن هذه الفرق بحكم الظن والهوى فيجعل طائفته والمنتسبة إلى متبوعه الموالية له هم أهل السنة والجماعة؛ ويجعل من خالفها أهل البدع وهذا ضلال مبين ... وبهذا يتبين أن أحق الناس بأن تكون هي الفرقة الناجية أهل الحديث والسنة؛ الذين ليس لهم متبوع يتعصبون له إلا رسول الله صلى الله عليه وسلم",
+              "quoteTranslation": "The hadith is sound (sahih) and well known in the Sunan and Musnad collections, such as the Sunan of Abu Dawud, al-Tirmidhi, al-Nasa'i and others. Its wording is: \"The Jews split into seventy-one sects, all of them in the Fire but one. The Christians split into seventy-two sects, all of them in the Fire but one. And this community will split into seventy-three sects, all of them in the Fire but one.\" In one wording: \"into seventy-three creeds\". In one report: \"They said: Messenger of God, who is the saved sect? He said: Whoever is on the like of what I and my Companions are on today.\" In another report he said: \"It is the jama'a. God's hand is over the jama'a.\" That is why the saved sect has been described as the people of the Sunna and the jama'a, and they are the great majority and the largest body (al-sawad al-a'zam). As for the remaining sects, they are the people of irregularity (shudhudh), splitting, innovations and whims. No sect of these comes near the size of the saved sect, let alone matching it; rather a sect of them may be very small indeed. The mark of these sects is parting from the Book, the Sunna and the consensus. Whoever holds to the Book, the Sunna and the consensus is of the people of the Sunna and the jama'a. As for naming these sects one by one, people have written works on them and listed them in the books of maqalat. But to state for certain that this described sect [a gap in the printing] is one of the seventy-two needs proof, for God has forbidden speaking without knowledge in general, and forbidden speaking about Him without knowledge in particular. ... Moreover, many people report about these sects by guess and by whim. They make their own party, those who claim their leader and are loyal to him, the people of the Sunna and the jama'a, and make whoever differs from it the people of innovations. This is plain error. ... By this it becomes clear that the people with the best claim to be the saved sect are the people of hadith and Sunna, who have no leader to be partisan for except the Messenger of God."
+            },
+            {
+              "kind": "book",
+              "book": "majmu-al-fatawa",
+              "volume": "3",
+              "page": "350–355",
+              "url": "https://shamela.ws/book/7289/1242",
+              "quote": "وهذا الذي قاله اتبعه عليه طائفة من العلماء من أصحاب أحمد وغيرهم قالوا: إن الجهمية كفار فلا يدخلون في الاثنتين والسبعين فرقة كما لا يدخل فيهم - المنافقون الذين يبطنون الكفر ويظهرون الإسلام وهم الزنادقة. وقال آخرون من أصحاب أحمد وغيرهم: بل الجهمية داخلون في الاثنتين والسبعين فرقة وجعلوا أصول البدع خمسة فعلى قول هؤلاء: يكون كل طائفة من المبتدعة الخمسة اثنا عشر فرقة وعلى قول الأولين: يكون كل طائفة من المبتدعة الأربعة ثمانية عشر فرقة. وهذا يبنى على أصل آخر وهو تكفير أهل البدع فمن أخرج الجهمية منهم لم يكفرهم فإنه لا يكفر سائر أهل البدع بل يجعلهم من أهل الوعيد بمنزلة الفساق والعصاة، ويجعل قوله هم في النار مثل ما جاء في سائر الذنوب مثل أكل مال اليتيم وغيره كما قال تعالى: {إن الذين يأكلون أموال اليتامى ظلما إنما يأكلون في بطونهم نارا}. ومن أدخلهم فيهم فهم على قولين: منهم من يكفرهم كلهم وهذا إنما قاله بعض المستأخرين المنتسبين إلى الأئمة أو المتكلمين. وأما السلف والأئمة فلم يتنازعوا في عدم تكفير المرجئة و الشيعة المفضلة ونحو ذلك ولم تختلف نصوص أحمد في أنه لا يكفر هؤلاء وإن كان من أصحابه من حكى في تكفير جميع أهل البدع - من هؤلاء وغيرهم - خلافا عنه أو في مذهبه حتى أطلق بعضهم تخليد هؤلاء وغيرهم وهذا غلط على مذهبه وعلى الشريعة. ومنهم من لم يكفر أحدا من هؤلاء إلحاقا لأهل البدع بأهل المعاصي قالوا: فكما أن من أصول أهل السنة والجماعة أنهم لا يكفرون أحدا بذنب فكذلك لا يكفرون أحدا ببدعة. والمأثور عن السلف والأئمة إطلاق أقوال بتكفير الجهمية المحضة الذين ينكرون الصفات وحقيقة قولهم أن الله لا يتكلم ولا يرى؛ ولا يباين الخلق؛ ولا له علم ولا قدرة ولا سمع ولا بصر ولا حياة بل القرآن مخلوق وأهل الجنة لا يرونه كما لا يراه أهل النار وأمثال هذه المقالات. وأما الخوارج والروافض ففي تكفيرهم نزاع وتردد عن أحمد وغيره. وأما القدرية الذين ينفون الكتابة والعلم فكفروهم ولما يكفروا من أثبت العلم ولم يثبت خلق الأفعال. وفصل الخطاب في هذا الباب بذكر أصلين: أحدهما: أن يعلم أن الكافر في نفس الأمر من أهل الصلاة لا يكون إلا منافقا ... وإذا كان كذلك فأهل البدع فيهم المنافق الزنديق فهذا كافر ويكثر مثل هذا في الرافضة والجهمية فإن رؤساءهم كانوا منافقين زنادقة. وأول من ابتدع الرفض كان منافقا. وكذلك التجهم فإن أصله زندقة ونفاق. ولهذا كان الزنادقة المنافقون من القرامطة الباطنية المتفلسفة وأمثالهم يميلون إلى الرافضة والجهمية لقربهم منهم. ومن أهل البدع من يكون فيه إيمان باطنا وظاهرا لكن فيه جهل وظلم حتى أخطأ ما أخطأ من السنة؛ فهذا ليس بكافر ولا منافق ثم قد يكون منه عدوان وظلم يكون به فاسقا أو عاصيا؛ وقد يكون مخطئا متأولا مغفورا له خطؤه؛ وقد يكون مع ذلك معه من الإيمان والتقوى ما يكون معه من ولاية الله بقدر إيمانه وتقواه فهذا أحد الأصلين. والأصل الثاني: أن المقالة تكون كفرا: كجحد وجوب الصلاة والزكاة والصيام والحج وتحليل الزنا والخمر والميسر ونكاح ذوات المحارم ثم القائل بها قد يكون بحيث لم يبلغه الخطاب وكذا لا يكفر به جاحده كمن هو حديث عهد بالإسلام أو نشأ ببادية بعيدة لم تبلغه شرائع الإسلام فهذا لا يحكم بكفره بجحد شيء مما أنزل على الرسول إذا لم يعلم أنه أنزل على الرسول ومقالات الجهمية هي من هذا النوع فإنها جحد لما هو الرب تعالى عليه ولما أنزل الله على رسوله ... لكن مع هذا قد يخفى كثير من مقالاتهم على كثير من أهل الإيمان حتى يظن أن الحق معهم لما يوردونه من الشبهات. ويكون أولئك المؤمنون مؤمنين بالله ورسوله باطنا وظاهرا؛ وإنما التبس عليهم واشتبه هذا كما التبس على غيرهم من أصناف المبتدعة فهؤلاء ليسوا كفارا قطعا بل قد يكون منهم الفاسق والعاصي؛ وقد يكون منهم المخطئ المغفور له؛ وقد يكون معه من الإيمان والتقوى ما يكون معه به من ولاية الله بقدر إيمانه وتقواه",
+              "quoteTranslation": "[Ibn al-Mubarak had counted four roots of innovation and said that the Jahmiyya are not of Muhammad's community.] A group of scholars among the companions of Ahmad and others followed him in what he said. They said: the Jahmiyya are unbelievers, so they do not enter the seventy-two sects, just as the hypocrites, who hide unbelief and show Islam, do not enter among them; they are the zanadiqa. Others among the companions of Ahmad and others said: rather the Jahmiyya enter the seventy-two sects, and they made the roots of innovation five. On the view of these, each of the five innovating groups is twelve sects; on the view of the first, each of the four innovating groups is eighteen sects. This rests on another principle, which is declaring the people of innovations unbelievers. Whoever leaves the Jahmiyya out of them does not declare them unbelievers, for he does not declare the other people of innovations unbelievers. Rather he counts them among those under the threat of punishment (ahl al-wa'id), in the standing of transgressors and sinners, and takes his saying \"they are in the Fire\" like what has come on other sins, such as consuming the property of the orphan, as God said: \"Those who consume the property of orphans unjustly only consume fire in their bellies\" [4:10]. Whoever counts them in holds one of two views. Some of them declare them all unbelievers; this was said only by some later authors who claim to follow the imams, or by theologians. As for the early generations (salaf) and the imams, they did not dispute that the Murji'a and the Shia who rank 'Ali first (al-mufaddila), and the like, are not declared unbelievers. Ahmad's texts do not differ that he does not declare these unbelievers, even if some of his companions reported a disagreement from him, or in his school, on declaring all the people of innovations unbelievers, these and others, so that some of them stated without qualification that these and others stay in the Fire forever. That is a mistake about his school and about the law. Others of them declared none of these unbelievers, joining the people of innovations to the people of sins. They said: just as it is one of the principles of the people of the Sunna and the jama'a that they declare no one an unbeliever for a sin, so they declare no one an unbeliever for an innovation. What is handed down from the early generations and the imams is unqualified statements declaring the \"pure Jahmiyya\" unbelievers: those who deny the attributes, the reality of whose view is that God does not speak and is not seen, is not distinct from creation, and has no knowledge, power, hearing, sight or life; rather that the Quran is created and the people of Paradise do not see Him, as the people of the Fire do not see Him; and views like these. As for the Khawarij and the Rawafid, on declaring them unbelievers there is dispute and hesitation from Ahmad and others. As for the Qadariyya who deny the writing [of destiny] and [God's fore]knowledge, they declared them unbelievers, and they did not declare unbelievers those who affirm the knowledge but do not affirm the creation of acts. The decisive word in this chapter comes by stating two principles. One of them: it must be known that the unbeliever in reality among the people of prayer can only be a hypocrite. ... Since that is so, among the people of innovations is the hypocrite, the zindiq, and he is an unbeliever. Many like this are found among the Rafida and the Jahmiyya, for their heads were hypocrites and zanadiqa. The first to start the rafd was a hypocrite, and likewise Jahmism, whose root is zandaqa and hypocrisy. That is why the hypocrite zanadiqa among the Qaramita, the Batiniyya who philosophize, and their like, lean towards the Rafida and the Jahmiyya, being close to them. And among the people of innovations is one in whom there is faith inwardly and outwardly, but in whom there is ignorance and wrongdoing, so that he missed what he missed of the Sunna. He is not an unbeliever and not a hypocrite. Then there may be in him aggression and wrongdoing by which he is a transgressor (fasiq) or a sinner; he may be mistaken, interpreting, his mistake forgiven; and he may also have faith and piety, with which he has friendship with God (walaya) in the measure of his faith and piety. This is one of the two principles. The second principle: a view may be unbelief, such as denying that prayer, zakat, fasting and the pilgrimage are obligatory, or declaring fornication, wine, gambling and marriage within the forbidden degrees lawful. Yet the one who says it may be someone whom the address [of revelation] has not reached, so that its denier is not declared an unbeliever for it, like one new to Islam or one who grew up in a remote desert that the laws of Islam did not reach. He is not judged an unbeliever for denying anything sent down to the Messenger if he does not know that it was sent down to the Messenger. The views of the Jahmiyya are of this kind, for they are a denial of what the Lord is, and of what God sent down to His Messenger. ... Yet with all this, many of their views may be hidden from many of the people of faith, so that they think the truth is with them, because of the doubts they bring. Those believers are believers in God and His Messenger inwardly and outwardly; it has only become confused and unclear to them, as it became confused for others among the kinds of innovators. These are not unbelievers, for certain. Rather among them may be the transgressor and the sinner, among them may be the one who erred and is forgiven, and one may have with it faith and piety, through which he has friendship with God in the measure of his faith and piety."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi and al-Saduq (Twelver)"
+            }
+          ],
+          "position": "Of the thirteen sects that claim the imams' walaya, one is in Paradise and twelve are in the Fire, and the sixty sects of the rest of the people are in the Fire. Al-Saduq: the jama'a are the people of the truth, even if they are few.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "8",
+              "page": "224",
+              "url": "https://thaqalayn.com/hadith/8/1/283/1",
+              "quote": "ضرب الله مثلا رجلا فيه شركاء متشاكسون ورجلا سلما لرجل هل يستويان مثلا قال: أما الذي فيه شركاء متشاكسون فلان الأول يجمع المتفرقون ولايته وهم في ذلك يلعن بعضهم بعضا ويبرأ بعضهم من بعض فأما رجل سلم رجل فإنه الأول حقا وشيعته ثم قال: إن اليهود تفرقوا من بعد موسى (عليه السلام) على إحدى وسبعين فرقة منها فرقة في الجنة و وسبعون فرقة في النار وتفرقت النصارى بعد عيسى (عليه السلام) على اثنين وسبعين فرقة، فرقة منها في الجنة وإحدى وسبعون في النار وتفرقت هذه الأمة بعد نبيها (صلى الله عليه وآله) على ثلاث وسبعين فرقة اثنتان وسبعون فرقة في النار وفرقة في الجنة ومن الثلاث وسبعين فرقة ثلاث عشرة فرقة تنتحل ولايتنا ومودتنا اثنتا عشرة فرقة منها في النار وفرقة في الجنة وستون فرقة من سائر الناس في النار",
+              "quoteTranslation": "[Abu Ja'far recited:] \"God strikes a parable: a man owned by quarrelling partners, and a man belonging wholly to one man. Are the two alike?\" [39:29]. He said: \"As for the one with quarrelling partners, it is so-and-so the first, whose authority (walaya) the divided ones gather around, and in that they curse one another and disown one another. As for the man belonging wholly to one man, it is the first in truth, and his Shia.\" Then he said: \"The Jews split after Moses into seventy-one sects, one sect of them in Paradise and seventy sects in the Fire. The Christians split after Jesus into seventy-two sects, one sect of them in Paradise and seventy-one in the Fire. This community split after its prophet into seventy-three sects: seventy-two sects in the Fire and one sect in Paradise. Of the seventy-three sects, thirteen sects claim our walaya and our love: twelve sects of them are in the Fire and one sect in Paradise. And sixty sects of the rest of the people are in the Fire.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-khisal",
+              "page": "584–585",
+              "quote": "إن بني إسرائيل تفرقت على عيسى إحدى وسبعين فرقة فهلك سبعون فرقة وتخلص فرقة، وإن أمتي ستفترق على اثنتين وسبعين فرقة يهلك إحدى وسبعون ويتخلص فرقة، قالوا: يا رسول الله صلى الله عليه وآله من تلك الفرقة؟ قال: الجماعة الجماعة الجماعة. قال مصنف هذا الكتاب رضي الله عنه: الجماعة أهل الحق وإن قلوا، وقد روي عن النبي صلى الله عليه وآله أنه قال: المؤمن وحده حجة، والمؤمن وحده جماعة ... إن أمة موسى افترقت بعده على إحدى وسبعين فرقة، فرقة منها ناجية وسبعون في النار، وافترقت أمة عيسى عليه السلام بعده على اثنتين وسبعين فرقة، فرقة منها ناجية وإحدى وسبعون في النار، وإن أمتي ستفرق بعدي على ثلاث وسبعين فرقة، فرقة منها ناجية واثنتان وسبعون في النار",
+              "quoteTranslation": "[Report 10, with a chain to Anas ibn Malik:] The Messenger of God said: \"The Children of Israel split over Jesus into seventy-one sects: seventy sects perished and one sect was saved. My community will split into seventy-two sects: seventy-one will perish and one sect will be saved.\" They said: \"Messenger of God, which is that sect?\" He said: \"The jama'a, the jama'a, the jama'a.\" The author of this book [al-Saduq] says: The jama'a are the people of the truth, even if they are few. It has been reported from the Prophet that he said: \"The believer alone is a proof, and the believer alone is a jama'a.\" ... [Report 11, from Ja'far ibn Muhammad, from his forefathers, from al-Husayn ibn 'Ali:] I heard the Messenger of God say: \"The community of Moses split after him into seventy-one sects: one sect of them saved and seventy in the Fire. The community of Jesus split after him into seventy-two sects: one sect of them saved and seventy-one in the Fire. And my community will split after me into seventy-three sects: one sect of them saved and seventy-two in the Fire.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "aqeedah": "mutazili",
+              "label": "The Mu'tazila, as Ibn al-Murtada reports their argument"
+            }
+          ],
+          "position": "A report through Sufyan al-Thawri says the most righteous and God-fearing sect is \"the group that withdrew\" (al-mu'tazila). After that, the report says, Sufyan transmitted \"one saved\" instead.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tabaqat-al-mutazila",
+              "volume": "1",
+              "page": "2",
+              "quote": "واحتجوا أيضا بالخبر الذي رواه سفيان الثوري عن ابن الزبير عن جابر بن عبد الله عن النبي صلى الله عليه وآله وسلم وهو قوله صلى الله عليه وآله وسلم: ستفترق أمتي على بضع وسبعين فرقة ابرها واتقاها الفئة المعتزلة، وهو تمام الخبر، ثم قال سفيان لاصحابه: تسموا بهذا الاسم لأنكم اعتزلتم الظلمة! فقالوا: سبقك بها عمرو بن عبيد وأصحابه، فكان سفيان بعد ذلك يروى: واحدة ناجية",
+              "quoteTranslation": "They [the Mu'tazila] also argued from the report that Sufyan al-Thawri transmitted from Ibn al-Zubayr [so in the printing], from Jabir ibn 'Abd Allah, from the Prophet: his saying \"My community will split into some seventy sects; the most righteous and God-fearing of them is the group that withdrew (al-fi'a al-mu'tazila).\" That is the whole report. Then Sufyan said to his companions: \"Call yourselves by this name, because you have withdrawn (i'tazaltum) from the wrongdoers.\" They said: \"'Amr ibn 'Ubayd and his companions beat you to it.\" So after that Sufyan used to transmit: \"one saved\"."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri",
+              "label": "Ibn Hazm (Zahiri)"
+            }
+          ],
+          "position": "The hadith that all sects but one are in the Fire is not sound by its chain, so it cannot be used to declare Muslims unbelievers.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-fisal",
+              "volume": "3",
+              "page": "138",
+              "url": "https://shamela.ws/book/6521/439",
+              "quote": "ذكروا حديثا عن رسول الله صلى الله عليه وسلم أن القدرية والمرجئية مجوس بهذه الأمة وحديثا آخر تفترق هذه الأمة على بضع وسبعين فرقة كلها في النار حاشى واحدة فهي في الجنة قال أبو محمد هذان حديثان لا يصحان أصلا من طريق الإسناد وما كان هكذا فليس حجة عند من يقول بخبر الواحد فكيف من لا يقول به ... والحق هو أن كل من ثبت له عقد الإسلام فإنه لا يزول عنه إلا بنص أو إجماع وأما بالدعوى والافتراء فلا فوجب أن لا يكفر أحد بقول قاله إلا بأن يخالف ما قد صح عنده أن الله تعالى قاله أو أن رسول الله صلى الله عليه وسلم قاله فيستجيز خلاف الله تعالى وخلاف رسوله عليه الصلاة والسلام وسواء كان ذلك في عقد دين أو في نحلة أو في فتيا وسواء كان ما صح من ذلك عن رسول الله صلى الله عليه وسلم منقولا نقل إجماع تواتروا أو نقل آحاد إلا أن من خالف الإجماع المتيقن المقطوع على صحته فهو أظهر في قطع حجته ووجوب تكفيره لاتفاق الجميع على معرفة الإجماع وعلى تكفير مخالفته",
+              "quoteTranslation": "They cited a hadith from the Messenger of God that the Qadariyya and the Murji'a are the Magians of this community, and another hadith: this community will split into some seventy sects, all of them in the Fire except one, which is in Paradise. Abu Muhammad [Ibn Hazm] said: These two hadiths are not sound at all by way of their chains, and what is like this is no proof even for those who accept reports from single narrators, so how could it be for one who does not? ... The truth is that whoever has the bond of Islam established for him does not lose it except by a text or by consensus, not by claims and slander. So no one may be declared an unbeliever for something he said, unless he goes against what he knows for sure that God said or that the Messenger of God said, and so allows himself to go against God and His Messenger. It is the same whether this is in a creed, a doctrine or a legal opinion, and whether what is sound from the Messenger of God was handed down by the transmission of the whole community or by single reports. Except that one who goes against a certain consensus, whose soundness is beyond doubt, is the clearer case for his argument being cut off and for the duty to declare him an unbeliever, because all agree on knowing the consensus and on declaring the one who goes against it an unbeliever."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Ibn al-Wazir"
+            }
+          ],
+          "position": "\"All of them perishing except one\" is a corrupt addition. No one is to be declared an unbeliever without a certain, mass-transmitted proof.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-awasim-wa-al-qawasim",
+              "volume": "1",
+              "page": "186–187",
+              "url": "https://shamela.ws/book/29677/156",
+              "quote": "وإذا نقلت مذاهبهم، فاتق الله في الغلط عليهم، ونسبة ما لم يقولوه إليهم، واستحضر عند كتابتك ما يبقى بعدك: قوله عز وجل: {إنا نحن نحيي الموتى ونكتب ما قدموا وآثارهم} [يس: 12]. ولا تكتب بكفك غير شيء... يسرك في القيامة أن تراه واطرح قول من كفرهم بغير دليل شرعي متواتر قطعي، إن كنت ممن يسمع ويعي، وحقق النظر في شروط هذه الصورة، تعلم أنها لا تكون إلا في المعلوم من الدين بالضرورة، كما سيأتي تحقيق ذلك، عند سلوك هذه المسالك، وإياك والاغترار ب كلها هالكة، إلا واحدة فإنها زيادة فاسدة، غير صحيحة القاعدة لا يؤمن أن تكون من دسيس الملاحدة. وعن ابن حزم: أنها موضوعة، غير موقوفة ولا مرفوعة، وكذلك جميع ما ورد في ذم القدرية والمرجئة والأشعرية، فإنها أحاديث ضعيفة غير قوية. ذكر ذلك الحافظ زين الدين، أبو حفص، عمر بن بدر الموصلي في كتابه: المغني عن الحفظ من الكتاب، بقولهم: لم يصح شيء في هذا الباب",
+              "quoteTranslation": "When you report their schools, fear God, so that you make no mistakes about them and do not ascribe to them what they did not say. As you write, keep in mind what will remain after you: His words, \"We give life to the dead, and We record what they have sent ahead and what they left behind\" [36:12]. \"Write nothing with your hand except what will please you to see on the Day of Resurrection.\" Cast aside the view of whoever declares them unbelievers without a revealed proof that is mass-transmitted and certain, if you are one who hears and takes in. Look closely into the conditions of this case, and you will know that it happens only with what is known of the religion by necessity, as will be shown when we take these paths. And beware of being taken in by \"all of them perishing except one\", for it is a corrupt addition, not sound in its basis, and it cannot be ruled out that it was slipped in by the heretics (al-malahida). From Ibn Hazm [it is reported] that it is fabricated, neither stopping at a Companion nor raised to the Prophet. Likewise everything reported in blame of the Qadariyya, the Murji'a and the Ash'ariyya: these are weak hadiths, not strong. The hadith scholar (hafiz) Zayn al-Din Abu Hafs 'Umar ibn Badr al-Mawsili mentioned that in his book al-Mughni 'an al-Hifz min al-Kitab [so in the printing], with their words: \"Nothing in this chapter is sound.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** The books on the sects were written by members of one group about the others, and each author counted and named the groups from his own side. Al-Baghdadi and al-Shahrastani built their counts on the hadith of the seventy-three sects. Al-Baghdadi, al-Shahrastani and Ibn Taymiyya cite its addition that all but one are in the Fire or perishing; Ibn Hazm and Ibn al-Wazir reject it. Ibn Taymiyya, who accepts it, does not count an innovator with faith who erred as an unbeliever. Where they name the saved sect, al-Baghdadi, al-Shahrastani, Ibn Taymiyya, the Twelver reports and the Mu'tazili report each name their own side. That is why the later lessons quote each group from its own books."
     }
   ],
+  "terms": [
+    "firqa",
+    "al-firqa-al-najiya",
+    "milla",
+    "maqalat",
+    "ahl-al-ahwa",
+    "jamaa",
+    "ahl-al-sunna"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-24",
+    "openIssues": [
+      "The opening paragraph and the closing note are overviews of the quoted texts; the statement that each author belonged to one of the groups he described rests on the book records and the quotes, not on a single source.",
+      "Al-Albani's gradings and the note from al-Zawa'id (Ibn Majah 3992) were read on the Shamela pages, where they appear beside the text; they are not cut as quotes.",
+      "Al-Khisal, Firaq al-Shi'a and Tabaqat al-Mu'tazila are cited from their OpenITI copies only (page numbers as marked there); no page link has been opened. The al-Kafi report was cut from the OpenITI copy; the thaqalayn.com page was used for the link and the gradings.",
+      "Firaq al-Shi'a is attributed to al-Nawbakhti as in the OpenITI record; the attribution and his Twelver affiliation are not checked against a source here.",
+      "Ibn al-Murtada's school (Zaydi) and the description of Ibn al-Wazir as Yemeni come from the book records, not from a quote. The Mu'tazili view is given only as Ibn al-Murtada reports it; no earlier Mu'tazili text on the saved sect has been found.",
+      "Al-Baghdadi is called an Ash'ari, and al-Shahrastani an Ash'ari, from the book records; neither quote states it.",
+      "Abu Ja'far is identified as the fifth imam Muhammad al-Baqir from the chain (Abu Khalid al-Kabuli); neither the report nor the thaqalayn page names him. Al-Majlisi's death date comes from the book record.",
+      "Bihar al-Anwar 24/161 is cited from the OpenITI copy only, with no page link. In that copy the words after \"he means the Commander of the Faithful\" read \"and by the second man the Messenger of God, for he is the first imam in truth\", which looks like a slip in the copy; the quote stops before it. Al-Majlisi then gives two readings of which man in the verse is meant; both make 'Ali \"the first in truth\". The gloss \"[the Sunnis]\" for al-'amma is the lesson's.",
+      "Ibn al-Wazir, al-'Awasim 1/186-187: the editor (al-Arna'ut) notes in footnote 2 on 1/186 that al-Maqbali criticised this passage in al-'Alam al-Shamikh, p. 414; that book has not been read. His note on 1/187 adds that al-Mawsili's al-Mughni is a summary of Ibn al-Jawzi's al-Mawdu'at, that scholars have criticised it and its source, and that Husam al-Din al-Qudsi answered it in Intiqad al-Mughni.",
+      "Majmu' al-Fatawa 3/356-357: before calling the Rafida worse than the Khawarij, Ibn Taymiyya sets out what he says is the root of their view (an explicit text naming 'Ali, and the Companions' unbelief except a few); this opponent's account is not quoted. The brackets \"[the Rafida's]\" and \"[the Rafida]\" in its translation are the lesson's reading of the pronouns.",
+      "Maqalat al-Islamiyyin 1/25: the printing says ten kinds and lists ten names followed by \"'Abd Allah ibn Kullab al-Qattan\"; whether he is an eleventh heading or part of the list is not settled here.",
+      "Printing readings followed in the translations: al-Fisal 3/139 mita wala (for muta'awwilan) and tantaqi (for tantafi); al-Farq p. 11 al-Bukhariyya; Ibn al-Wazir's title al-Mughni 'an al-Hifz min al-Kitab; Tabaqat al-Mu'tazila p. 2 Ibn al-Zubayr. These need checking in another edition.",
+      "Majmu' al-Fatawa 3/346 has a gap in the printing (marked with dots) inside the quoted sentence.",
+      "Majmu' al-Fatawa 3/354-355: the three reasons Ibn Taymiyya gives why the Jahmi views are grave are told in the prose of block 9 and left out of the quote (marked with dots); the bracketed glosses in its translation (\"[of destiny]\", \"[God's fore]knowledge\", \"[of revelation]\") are the lesson's.",
+      "Ibn Hazm's description of al-Ash'ari's view of faith is given as his account; an Ash'ari text on faith is not quoted in this lesson.",
+      "The tally by which al-Baghdadi reaches seventy-two sects (al-Farq pp. 19-20) is not quoted; his printed total of Murji'i sects needs checking against his own earlier count."
+    ]
   }
 }

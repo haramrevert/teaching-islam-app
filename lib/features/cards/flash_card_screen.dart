@@ -9,15 +9,19 @@ import 'deck_screen.dart';
 import 'flash.dart';
 import 'flash_pile.dart';
 
-const _accent = Color(0xFF7E22CE);
-const _tint = Color(0xFFF3E8FD);
-
 /// A sitting with the learner's flash cards: every card that is due, and those not known
 /// yet once more at the end.
 class FlashCardScreen extends StatefulWidget {
-  const FlashCardScreen({super.key, required this.cards});
+  const FlashCardScreen({
+    super.key,
+    required this.cards,
+    this.doneLabel = 'Done',
+  });
 
   final List<Flash> cards;
+
+  /// The button at the end. It closes the screen with `true`; leaving earlier does not.
+  final String doneLabel;
 
   @override
   State<FlashCardScreen> createState() => _FlashCardScreenState();
@@ -62,15 +66,16 @@ class _FlashCardScreenState extends State<FlashCardScreen> {
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
     final done = _at >= _queue.length;
+    final accent = c.solid(c.accent);
     final style = FilledButton.styleFrom(
-      backgroundColor: _accent,
+      backgroundColor: accent,
       foregroundColor: Colors.white,
       minimumSize: const Size(0, 52),
     );
     return Scaffold(
-      backgroundColor: c.tint(_accent, _tint),
+      backgroundColor: c.page(c.accent, c.accentPanel),
       appBar: AppBar(
-        backgroundColor: _accent,
+        backgroundColor: c.bar(accent),
         foregroundColor: Colors.white,
         leading: const CloseButton(),
         title: OneLine(
@@ -145,8 +150,8 @@ class _FlashCardScreenState extends State<FlashCardScreen> {
                       width: double.infinity,
                       child: FilledButton(
                         style: style,
-                        onPressed: () => Navigator.of(context).pop(),
-                        child: const Text('Done'),
+                        onPressed: () => Navigator.of(context).pop(true),
+                        child: Text(widget.doneLabel),
                       ),
                     )
                   : _turned
@@ -167,74 +172,6 @@ class _FlashCardScreenState extends State<FlashCardScreen> {
                     ),
             ),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-/// The flash cards on My path. Hidden until a finished lesson has brought words.
-class FlashCardsEntry extends StatelessWidget {
-  const FlashCardsEntry({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final pile = FlashPileScope.maybeOf(context);
-    if (pile == null || pile.store.total == 0) return const SizedBox.shrink();
-    final c = AppColors.of(context);
-    final due = pile.due();
-    final ink = c.readable(_accent, _tint);
-    return Padding(
-      padding: const EdgeInsets.only(top: 12),
-      child: Material(
-        color: due.isEmpty ? c.tint(_accent, _tint) : c.card,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-          side: BorderSide(color: c.tint(_accent, const Color(0xFFE9D5FF))),
-        ),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(16),
-          onTap: due.isEmpty
-              ? null
-              : () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => FlashCardScreen(cards: due),
-                  ),
-                ),
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Row(
-              children: [
-                Icon(Icons.style_outlined, color: ink),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        due.isEmpty
-                            ? 'Flash cards: all done for now'
-                            : 'Flash cards: ${due.length} '
-                                  '${due.length == 1 ? 'card' : 'cards'}',
-                        style: TextStyle(
-                          fontWeight: FontWeight.w700,
-                          fontSize: 15,
-                          color: c.ink,
-                        ),
-                      ),
-                      Text(
-                        due.isEmpty
-                            ? 'Cards come back here when they are due.'
-                            : 'Words and views from your lessons',
-                        style: TextStyle(fontSize: 13, color: c.muted),
-                      ),
-                    ],
-                  ),
-                ),
-                if (due.isNotEmpty) Icon(Icons.arrow_forward, color: ink),
-              ],
-            ),
-          ),
         ),
       ),
     );

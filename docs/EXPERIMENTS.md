@@ -22,14 +22,19 @@ every experimental thing, and every matter of taste, to go through it.
    tells it which one to show. It may return null to leave a variant out on this phone.
 3. Run `flutter test test/unit/experiments_test.dart`: it checks the whole file.
 
+A look for the whole app (question `app-looks`) is a new `AppLook` in `lib/theme/app_look.dart` plus a
+variant with the same id; `test/unit/app_look_test.dart` checks its contrast.
+
 Ask one thing per question, about what the tester felt or saw. Never ask about their belief,
 practice or school. An experiment must work without an answer, and must not change a lesson.
 
 ## What happens with the answers
 
-For now they are saved on the phone, and *Copy my answers* puts them on the clipboard for the
-owner to paste to Claude. When the receiver for problem reports is running (`docs/REPORTS.md`), they
-will go the same way, in the background.
+*Send* sends them in the background, and a changed answer replaces the earlier one. Without
+internet they wait on the phone and go out when the app next opens. `docs/REPORTS.md` (*Feedback
+on experiments*) says what is sent, how Claude counts the answers and how it may act on them. *Copy my
+answers* puts them on the clipboard, for the owner to paste to Claude when their own
+answer should count as theirs: what arrives carries no name.
 
 **What Claude may do with them**
 

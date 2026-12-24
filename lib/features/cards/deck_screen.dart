@@ -9,10 +9,13 @@ import '../../screens/lesson_screen.dart';
 import '../../state/track.dart';
 import '../../theme/app_colors.dart';
 import '../../widgets/one_line.dart';
+import '../game/game_store.dart';
 import '../grid/rulings_grid.dart';
 import '../practice/practice_screen.dart';
+import '../practice/question.dart';
 import '../practice/question_view.dart';
 import '../review/review_widgets.dart';
+import '../skills/skill_store.dart';
 import 'card_views.dart';
 import 'deck.dart';
 import 'flash.dart';
@@ -53,8 +56,12 @@ Future<void> openDeck(
     lesson: lesson,
     content: ContentScope.of(context),
     track: TrackScope.of(context),
-    questions:
-        BankScope.maybeOf(context)?.questionsIfAny(lesson.id) ?? const [],
+    questions: [
+      for (final q
+          in BankScope.maybeOf(context)?.questionsIfAny(lesson.id) ??
+              const <Question>[])
+        if (!(SkillScope.maybeOf(context)?.hides(q) ?? false)) q,
+    ],
     grids: GridScope.maybeOf(context),
   );
   final saved = await DeckPlace.read(lesson.id);
@@ -121,6 +128,10 @@ class _DeckScreenState extends State<DeckScreen> {
     unawaited(
       DeckPlace.write(widget.lesson.id, page < widget.cards.length ? page : 0),
     );
+    // Going through a whole lesson is a day of study. XP comes from marking it as done.
+    if (_atEnd) {
+      unawaited(GameScope.maybeOf(context)?.awardOnce('cards', xp: 0));
+    }
   }
 
   void _go(int page) {
@@ -157,9 +168,9 @@ class _DeckScreenState extends State<DeckScreen> {
   Widget build(BuildContext context) {
     final section = widget.section;
     return Scaffold(
-      backgroundColor: section.tintIn(context),
+      backgroundColor: section.pageIn(context),
       appBar: AppBar(
-        backgroundColor: section.color,
+        backgroundColor: section.barIn(context),
         foregroundColor: Colors.white,
         leading: const CloseButton(),
         // Two lines at a steady size: one line would shrink a long title too far.
@@ -240,6 +251,7 @@ class _DeckScreenState extends State<DeckScreen> {
                 content: ContentScope.of(context),
                 color: widget.section.color,
                 onAnswered: (right) => _record(i, right: right),
+                onPostponed: () => _go(_at + 1),
               ),
             ],
           ),
