@@ -14,6 +14,9 @@ Newest first. The owner can reverse any of these.
 - The lesson on the later empires was too full and became two. Judgment calls: events are told from Muslim
   chronicles. Where only one side's book could be opened (the Safavids, Akbar), the lesson says so. The attack on
   al-Ta'if in 1217 AH is shown from three sides.
+### Three debated questions
+- Judgment calls: the passages on striking in 4:34 are quoted whole, both the harshest and the most limiting. The
+  modern "scientific miracle" claims are described with their supporters and opponents, and the lesson takes no side.
 
 ## 2026-12-23
 

@@ -37,6 +37,9 @@ an APK on the GitHub Releases page.
   it. Twelve quiz questions each.
 - Four history lessons: the Umayyads and Abbasids, the Fatimids and Mamluks, the new "Ottomans, Safavids and Mughals",
   and the modern era from the French in Egypt to the end of the caliphate. Twelve quiz questions each.
+- Three new lessons on questions learners often ask: "Quran only?" (does hadith bind, then and now), the Quran's
+  inimitability with the modern "scientific miracle" claims and those who reject them, and verse 4:34 on husbands
+  and wives as six commentators read it. Twelve quiz questions each.
 - Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
   halfway through a list and so said something wrong. They show "This passage is being checked":
   al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
