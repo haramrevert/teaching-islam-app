@@ -16,7 +16,10 @@
     <application
         android:label="Learn Islam"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_star_book">
+        android:icon="@mipmap/ic_star_book"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules">
         <activity
             android:name=".AppActivity"
             android:exported="true"
