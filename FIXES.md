@@ -288,7 +288,7 @@ check still passes:
 4. `aqeedah.quran-created.1` (placeholder, the mihna) lists the Mu'tazili lesson but not
    `aqeedah.schools.3` (Athari), the side Ahmad ibn Hanbal stood for. Add it when the lesson is written.
 
-### F25. Ten small slips in lessons on main (writer, P2)
+### F25. Ten small slips in lessons on main (writer, P2) [items 1-10 fixed in #82 and #88, re-checked; item 11 with the second writer]
 Each was checked against the Arabic it cites. Block numbers count from 0.
 1. `fiqh.hajj.1` b12: "the duty is the standing there after dawn". The Hidaya quote gives no time. Write
    "For the Hanafis the standing there is a duty, and missing it without an excuse costs a sacrifice".
@@ -319,7 +319,66 @@ Each was checked against the Arabic it cites. Block numbers count from 0.
     Add al-Warjalani's two-groups quote from sects.early.1, or soften the sentence.
 11. `quranic-sciences.compilation.1` b9: "did only only" in a quoteTranslation (the second writer's area).
 
+### F26. The word pages' Quran text drops two words and marks a few wrong words (fixer, P3)
+`assets/quran/verses.tsv` comes from MASAQ. Compared with the Tanzil text, its consonants differ in 84
+verses. 82 of them are spelling differences, such as للذين for الذين. Two verses lose a word after
+the vocative يا:
+- 40:38 reads يَا اتَّبِعُونِ and is missing قَوْمِ.
+- 37:102 reads يَا افْعَلْ and is missing أَبَتِ.
+
+Root cards also mark the wrong word in a few verses where MASAQ's word numbers and the verse text
+fall out of step: 3:75 (word 21), 40:38 (word 5), 2:144, 2:148 and 5:13. Root counts are right; only
+the highlight moves. Fix in `tool/build_quran.py`: rebuild the verse text so it has one entry per
+MASAQ word number. Add a test that compares the word count of each verse with MASAQ's last word
+number. The root-cards thread is taking this.
+
 ## Open branches checked
+
+- Round of 23-24 Dec (reports in the project's audit folder). Every quote was opened on its Shamela page
+  or on thaqalayn/sunnah.com. Narrators were checked on the page where the chain is printed.
+  - PR #94 (tajweed trainer): 47 هؤلاء marks were labelled as a joined madd. The cause was the
+    "attached" test in build_tajweed.py. That was fixed, along with three rule texts. Passed at 5aaae40.
+  - PR #100 (batch 11): two suspected errors were myths that a myth box quotes so it can correct them,
+    not lesson claims. Small fixes. Passed at 1d6aa86.
+  - PRs #101, #102 and #105 (story, hadith, Quranic sciences): all 636 quotes are on their pages. Fixes
+    asked for before merge:
+    - #101: name Sayf ibn 'Umar where he narrates; the app made its own chain judgements; tell
+      al-Irshad's account beside al-Tabari's; drop value words; restore al-Mufid's wording.
+    - #102: «فيما بلغني» is Ibn Ishaq's, not Ibn Hisham's; the Layth and Yahya ibn al-'Ala' gradings;
+      al-'Awfi's chain.
+    - #105: the Twelver view of abrogation (al-Khu'i); al-Tusi's four-way division; al-Wahidi's verdict.
+    A second reader checks the Shia, Zaydi and Ibadi quotes.
+  - PR #103 (Quran themes, prophets, translations, muhkam): passed.
+  - PR #104 (six tajweed lessons): every quote matched by script, including al-Dabba's notes outside
+    the main text. Passed.
+  - PR #106 (179 quiz questions): no wrong key. Six small fixes were sent back. Nine of the ten lesson
+    sentences its writers flagged were confirmed and are fixed in #113 (passed).
+  - PR #110 (calendar): five fixes, then passed.
+  - PR #114 (root cards): w-z-n missed mawāzīn and zinū (14 of 23), and q-w-m missed 33:33 wa-aqimna.
+    Both were fixed (23 and 660). Older word-position problems: F26.
+  - Arabic stages 2 to 6 (classical Arabic path): 31 grammar errors were fixed and re-checked, among
+    them the dropped lā, 2:96, 2:17 mā and the Jalalayn reading of maliki. All quotes are word for
+    word, including al-Bugha's notes on Bukhari 12 and 13. Every quiz reference resolves.
+
+- PRs #82 and #88 (F25 items 1-10): every new sentence was checked against the quote in its block,
+  including core-beliefs.3 b20 "Al-Hilli adds". Passed.
+- PR #81 (batch 10: marriage and divorce, afterlife): nothing severe. Six wording fixes were applied and
+  re-checked: consensus establishes the abrogation of mut'a rather than causing it; "not valid at all";
+  "three count as three" was the lesson's own inference; the Mu'tazili view on the timing of the grave;
+  the closing summary claimed every creed agreed; and the Ash'ari "No". Passed.
+- PR #84 (memorizing the Quran 1-2): both al-Kafi reports and their gradings match thaqalayn; all Shamela,
+  ketabonline and study quotes are present. Fixed: "major sin" for كبيرة; the Twelver view now says the
+  reports differ, instead of leading with the one report graded majhul; the reason is credited to
+  al-Juwayni, whom al-Suyuti quotes. Passed.
+- PR #86 (people cards, 60 people): 22 Shamela pages opened. Fixed: Wasil was sent away by al-Hasan;
+  Hanbal is Ahmad's grandfather; claims resting on "it is said" now say so; "great" in the app's own
+  voice; Ibn Taymiyya's card is now sourced. Passed.
+- Arabic stages 2-4 (before their PRs): 16 + 41 Shamela quotes confirmed. Every word item occurs in its
+  cited verse. Found before the PRs open: twelve rules that said "always" where the lessons' own verses
+  break them, two cuts that dropped the "lā" of a prohibition, a verse cited for a word that means
+  something else there (2:96 law, 2:17 mā, 2:48 ʿan, 2:31 hāʾulāʾi), and two contested readings given as
+  the only meaning (lan "never", nazzala "step by step"). Full lists:
+  project files overnight/audit-reports/.
 
 - PR #76 (Arabic path stage 1, nine lessons and their questions): content check 0 errors. Letter
   sounds, joining, vowels, shadda, hamza, tanwin, sun and moon letters, the joining hamza and pausing are
