@@ -318,6 +318,16 @@ void main() {
         scrollable: find.byType(Scrollable).first,
       );
       expect(find.textContaining('GPL v3'), findsOneWidget);
+      final licences = find.text('Licences');
+      await tester.scrollUntilVisible(
+        licences,
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(find.textContaining('Commissioner'), findsOneWidget);
+      await tester.tap(licences);
+      await tester.pumpAndSettle();
+      expect(find.byType(LicensePage), findsOneWidget);
     },
   );
 

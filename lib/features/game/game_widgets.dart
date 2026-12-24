@@ -16,6 +16,12 @@ import 'skill_tree.dart';
 const gameAccent = Color(0xFF0F766E);
 const gameTint = Color(0xFFD5F5EF);
 
+/// The colours of XP and levels: teal in the standard look, the accent of any other look.
+extension GameColors on AppColors {
+  Color get gameInk => plainPages ? accentInk : readable(gameAccent, gameTint);
+  Color get gamePanel => plainPages ? accentPanel : tint(gameAccent, gameTint);
+}
+
 const _dayNames = [
   'Monday',
   'Tuesday',
@@ -39,8 +45,8 @@ class LevelBar extends StatelessWidget {
     child: LinearProgressIndicator(
       value: game.xpInLevel / game.xpOfLevel,
       minHeight: height,
-      color: AppColors.of(context).readable(gameAccent, gameTint),
-      backgroundColor: AppColors.of(context).tint(gameAccent, gameTint),
+      color: AppColors.of(context).gameInk,
+      backgroundColor: AppColors.of(context).gamePanel,
       semanticsLabel: 'Level ${game.level}',
     ),
   );
@@ -56,7 +62,7 @@ class WeekDots extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = AppColors.of(context);
-    final color = c.readable(gameAccent, gameTint);
+    final color = c.gameInk;
     final studied = [
       for (final (i, d) in rhythm.weekDays.indexed)
         if (d) _dayNames[i],
@@ -268,7 +274,7 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
       margin: const EdgeInsets.only(top: 20),
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: c.tint(gameAccent, gameTint),
+        color: c.gamePanel,
         borderRadius: BorderRadius.circular(14),
       ),
       child: Column(
@@ -295,7 +301,7 @@ class _XpEarnedCardState extends State<XpEarnedCard> {
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.w800,
-                        color: c.readable(gameAccent, gameTint),
+                        color: c.gameInk,
                       ),
                     ),
                     const SizedBox(height: 2),
