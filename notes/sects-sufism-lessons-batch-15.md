@@ -26,3 +26,8 @@
   - The Druze statement is cited as a page of the Mashyakhat al-'Aql's website (a Library record of its own), so
     the source line names who wrote it rather than showing the bare web address, which was too long for a small
     screen.
+  - After both auditors (32 points, none severe): cuts extended to their conditions (takfir conditions, al-Muhannad's
+    qualifications, Ibn 'Abd al-Wahhab's grounds beside his followers' account of his jihad), al-Baghdadi's twenty
+    Rafidi sects, and the missing side of each Sufism dispute added from that side's own book (al-Sulami on
+    al-Hallaj, al-Subki's counter-report, Ibn 'Arabi's own lines, the kinds of singing Ibn al-Jawzi allows). Where
+    no defender's text could be reached (Ibn 'Arabi), an open issue says so.
