@@ -98,8 +98,9 @@ class Question {
     String lessonId,
     Map<String, dynamic> json, {
     String? keyboard,
+    String idPrefix = 'q',
   }) {
-    final id = 'q:$lessonId:${json['id']}';
+    final id = '$idPrefix:$lessonId:${json['id']}';
     final kind = QuestionKind.values.byName(
       json['kind'] as String? ?? QuestionKind.choose.name,
     );
@@ -253,6 +254,10 @@ class Question {
   /// For `type`: the letters the app's keyboard shows, or null for all of them.
   final String? keys;
 
+  /// Whether this is an exercise from "Work with sources". It is about books and reports,
+  /// even when it was made from a lesson of the Arabic section.
+  bool get aboutSources => id.startsWith('s:');
+
   /// The language skill this question trains, if it belongs to an Arabic lesson.
   Skill get skill => switch (kind) {
     QuestionKind.choose || QuestionKind.match => Skill.reading,
@@ -301,7 +306,24 @@ class QuestionBank {
     final files = manifest.listAssets().where(
       (a) => a.startsWith(dir) && a.endsWith('.json'),
     );
-    await Future.wait(files.map(_loadWritten));
+    await Future.wait([...files.map(_loadWritten), _loadChains()]);
+  }
+
+  /// Exercises in judging a chain, for "Work with sources". They are not part of a
+  /// lesson's own questions.
+  final List<Question> chains = [];
+
+  Future<void> _loadChains() async {
+    final json = jsonDecode(
+      await _bundle.loadString('assets/content/chains.json'),
+    ) as Map<String, dynamic>;
+    chains
+      ..clear()
+      ..addAll([
+        for (final q
+            in (json['questions'] as List).cast<Map<String, dynamic>>())
+          Question.fromJson(q['lesson'] as String, q, idPrefix: 's:chain'),
+      ]);
   }
 
   Future<void> _loadWritten(String path) async {
