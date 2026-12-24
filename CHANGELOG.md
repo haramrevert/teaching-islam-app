@@ -155,9 +155,6 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### App
-- Word pages for 14 more roots, for the words of the belief lessons in batches 13 and 14: kasb, muʿjiza,
-  ṣaghīra, sahw, taṣdīq, iqrār, luṭf, naṣṣ, mahdī, barāʾa, ikhtiyār, makhlūq, miḥna and lafẓ. Every stem was matched
-  to its root by hand; the totals agree with the Quranic Arabic Corpus for kh-l-q, kh-y-r, ṣ-d-q, h-d-y, k-s-b and ʿ-j-z.
 - The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
 - Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
   Arabic script. Reading passages open word by word and can hide their vowels.
@@ -213,8 +210,6 @@ an APK on the GitHub Releases page.
   (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
   number; they are back in place. Word pages in about a dozen more verses coloured the word next to the
   right one (for example 2:148, 3:75, 57:4); every coloured word is now the word from the root.
-
-- Quran root cards for nikāḥ, ijbār, mutʿa, ṭalāq, qiyāma, mīzān and shafāʿa, checked by hand.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
