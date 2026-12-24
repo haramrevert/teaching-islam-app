@@ -1,0 +1,235 @@
+{
+  "lesson": "history.empires.1",
+  "questions": [
+    {
+      "id": "first-king",
+      "prompt": "What does Mu'awiya say about himself in al-Ya'qubi's history?",
+      "options": [
+        "I am the imam of the God-fearing",
+        "I am the first of the kings",
+        "I am the servant of the mawali",
+        "I am the last of the caliphs"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Ya'qubi reports two verdicts side by side: Sa'id ibn al-Musayyab blamed Mu'awiya for bringing back kingship, and Mu'awiya called himself the first of the kings.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "I am the first of the kings"
+      }
+    },
+    {
+      "id": "zubayr",
+      "prompt": "How did the rule of Ibn al-Zubayr in Mecca end?",
+      "options": [
+        "He handed Mecca over by treaty",
+        "He fled to al-Andalus",
+        "He was elected caliph in Damascus",
+        "Al-Hajjaj besieged the city and killed him"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Suyuti writes that al-Hajjaj had him besieged for months, shot at him with the catapult, killed him and crucified him.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "They besieged him in Mecca for months"
+      }
+    },
+    {
+      "id": "mawali-complaint",
+      "prompt": "What did the mawla from Khurasan complain about to 'Umar ibn 'Abd al-'Aziz?",
+      "options": [
+        "Mawali were forbidden to pray",
+        "Mawali fought without pay, and converts still had to pay the tax",
+        "The caliph had raised the soldiers' pay too much",
+        "Arabs refused to teach them the Quran"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He said that twenty thousand mawali went on campaign with no pay and no provisions, and that as many converts were still made to pay.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "with no pay and no provisions"
+      }
+    },
+    {
+      "id": "umar-circumcise",
+      "prompt": "A governor wanted to test whether converts were circumcised. What did 'Umar answer?",
+      "options": [
+        "The test should be done by a judge",
+        "Converts must pay for ten more years",
+        "Only circumcised men are free of the tax",
+        "God sent Muhammad to call people, not to circumcise"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "'Umar told him to take the jizya off whoever prayed towards the qibla.",
+      "ref": {
+        "block": 7,
+        "source": 1,
+        "find": "did not send him to circumcise"
+      }
+    },
+    {
+      "id": "ashras",
+      "prompt": "What did the governor Ashras do after people of Samarkand had become Muslim?",
+      "options": [
+        "He demanded the jizya from them after all",
+        "He paid them for converting",
+        "He freed all their slaves",
+        "He sent them to Mecca"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He had promised that the jizya would be lifted. When the income fell, he first set conditions, and then had it taken again from everyone who had paid before.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "he imposed the jizya on them"
+      }
+    },
+    {
+      "id": "cursing-ali",
+      "prompt": "Which Umayyad custom did 'Umar ibn 'Abd al-'Aziz abolish?",
+      "options": [
+        "Cursing 'Ali in the sermon",
+        "The Friday prayer in Damascus",
+        "Pay for the soldiers",
+        "Translating foreign books"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "According to al-Suyuti he put a Quran verse about justice in its place, which was still read in the sermon in al-Suyuti's time.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "used to curse 'Ali"
+      }
+    },
+    {
+      "id": "zayd-left",
+      "prompt": "Why did part of the Shia of Kufa leave Zayd, as al-Tabari tells it?",
+      "options": [
+        "He said that his family had no claim to rule",
+        "He wanted to abolish the pledge",
+        "He refused to fight the Umayyads",
+        "He would not disown Abu Bakr and 'Umar"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Zayd said that his family had the better right, but that the two had ruled justly by the Book and the Sunna. The questioners then broke their pledge.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "I have not heard anyone of my family disown them"
+      }
+    },
+    {
+      "id": "mufid-zayd",
+      "prompt": "What does the Twelver al-Mufid say about Zayd ibn 'Ali?",
+      "options": [
+        "He was the best of his brothers after al-Baqir, but people wrongly took him for the imam",
+        "He was a rightful imam because he rose in arms",
+        "He was an agent of the Abbasids",
+        "He should not have been buried"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Mufid praises Zayd's piety and courage and says that many Shia misunderstood whom he was calling for. The Zaydi al-Hadi calls him an imam.",
+      "ref": {
+        "block": 13,
+        "position": 1,
+        "source": 0,
+        "find": "the most eminent of his brothers"
+      }
+    },
+    {
+      "id": "approved-one",
+      "prompt": "For whom did the secret movement in Khurasan call people to fight?",
+      "options": [
+        "The Umayyad caliph Hisham",
+        "Ibn al-Zubayr of Mecca",
+        "A Turkish commander chosen by the army",
+        "The approved one from the family of Muhammad, without a name"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The open formula could be heard as a call for a descendant of 'Ali. In the end a descendant of al-'Abbas took power.",
+      "ref": {
+        "block": 14,
+        "source": 0,
+        "find": "the approved one from the family of Muhammad"
+      }
+    },
+    {
+      "id": "mihna",
+      "prompt": "What did al-Ma'mun say about someone who did not declare that the Quran is created?",
+      "options": [
+        "He is the best of scholars",
+        "He need not be asked again",
+        "He has no belief in one God",
+        "He must pay the jizya"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Al-Tabari gives the caliph's letter. Ahmad ibn Hanbal only answered that the Quran is the speech of God.",
+      "ref": {
+        "block": 20,
+        "source": 0,
+        "find": "has no belief in one God"
+      }
+    },
+    {
+      "id": "zanj-promise",
+      "prompt": "What did the leader of the Zanj promise his followers in al-Tabari's report?",
+      "options": [
+        "That they would own slaves, wealth and houses",
+        "That they would return to Africa by ship",
+        "That slavery would be ended everywhere",
+        "That the caliph would pay them wages"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He spoke of the misery they had been in and promised to make them owners themselves, so the revolt was not against slavery as such.",
+      "ref": {
+        "block": 23,
+        "source": 1,
+        "find": "make them owners of slaves, wealth and houses"
+      }
+    },
+    {
+      "id": "tiqtaqa",
+      "prompt": "How does Ibn al-Tiqtaqa defend the vizier Ibn al-'Alqami?",
+      "options": [
+        "He died before the Mongols came",
+        "He was not in Baghdad at the time",
+        "He had warned the caliph, and the Mongols would not have trusted a traitor",
+        "He had commanded the army against Hulagu"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "Ibn al-Tiqtaqa says the vizier's warnings were ignored. Ibn Kathir accuses the same man of having invited the Mongols.",
+      "ref": {
+        "block": 28,
+        "position": 1,
+        "source": 0,
+        "find": "He wrote to him to warn him"
+      }
+    }
+  ]
+}

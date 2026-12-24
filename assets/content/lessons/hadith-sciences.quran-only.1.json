@@ -1,0 +1,574 @@
+{
+  "kind": "lesson",
+  "id": "hadith-sciences.quran-only.1",
+  "section": "hadith-sciences",
+  "module": "quran-only",
+  "order": 1,
+  "stage": "sources",
+  "title": "Quran only? The debate over hadith",
+  "summary": "Does hadith bind at all? The debate al-Shafi'i wrote down, the same debate in a Cairo journal in 1906, the verses each side quotes, and the difference between rejecting all hadith and questioning one.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Most of the rules Muslims follow, down to how many units a prayer has, come from hadith and not from the Quran. So a question comes up again and again: if the Quran calls itself complete, why is anything else needed?\n\nThe question is old. Al-Shafi'i (d. 204 AH), the founder of the Shafi'i school, already wrote down a debate with a man who refused every report about the Prophet. This lesson follows that debate, then the same one printed in a Cairo journal in 1906 and 1907. On the way it keeps three things apart that are often mixed up:\n\n1. Rejecting **all** hadith as a source of religion.\n2. Accepting hadith, but not letting a report with a single chain settle certain questions.\n3. Accepting hadith, but criticising **one** particular report."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْقُرْآنِيُّون",
+        "transliteration": "al-qurʾāniyyūn",
+        "translation": "the Quran-only party"
+      },
+      "terms": [
+        "quraniyyun"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The first debate.** Al-Shafi'i's short book *Jima' al-'Ilm* opens a chapter on \"the group that rejected all reports\". He does not name his opponent, only calls him a man counted as a scholar among his own people. The man points to a verse and asks how anything could limit it. His main complaint is about certainty: hadith pass from person to person, and people make mistakes.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jima-al-ilm",
+          "page": "4",
+          "url": "https://shamela.ws/book/3197/2",
+          "quote": "وقد قال: الله عز وجل في القرآن {تبيانا لكل شيء} فكيف جاز عند نفسك أو لأحد في شيء فرض الله أن يقول مرة الفرض فيه عام ومرة الفرض فيه خاص ومرة الأمر فيه فرض ومرة الأمر فيه دلالة وإن شاء ذو إباحة",
+          "quoteTranslation": "And God, mighty and exalted, has said in the Quran: \"an explanation of all things\" [16:89]. So how can it be right, in your own eyes or for anyone, to say about something God has made a duty that one time the duty in it is general and another time the duty in it is particular, and one time the command in it is a duty and another time the command in it is a pointer, or, if one likes, a permission?"
+        },
+        {
+          "kind": "book",
+          "book": "jima-al-ilm",
+          "page": "5",
+          "url": "https://shamela.ws/book/3197/3",
+          "quote": "لا أقبل منها شيئا إذا كان يمكن فيه الوهم ولا أقبل إلا ما أشهد به على الله كما أشهد بكتابه الذي لا يسع أحدا الشك في حرف منه",
+          "quoteTranslation": "I accept nothing of them, since error is possible in them. I accept only what I can bear witness to before God as I bear witness to His Book, in which no one may doubt a single letter."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The verses on that side.** Two verses carry the argument, then and now. The first is the one he quoted. The second says that nothing was left out of \"the Book\"."
+    },
+    {
+      "type": "quran",
+      "surah": 16,
+      "ayah": "89"
+    },
+    {
+      "type": "quran",
+      "surah": 6,
+      "ayah": "38"
+    },
+    {
+      "type": "text",
+      "markdown": "What \"the Book\" means in 6:38 is itself disputed. Al-Tabari (d. 310 AH) passes on, from Muhammad's cousin Ibn 'Abbas, that it is the \"Mother of the Book\", the record kept with God. Al-Qurtubi (d. 671 AH) puts that explanation first and then gives the other, that it is the Quran:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "11",
+          "page": "345",
+          "url": "https://shamela.ws/book/43/6194",
+          "quote": "ما تركنا شيئا إلا قد كتبناه في أم الكتاب",
+          "quoteTranslation": "[Ibn 'Abbas:] We have left nothing without writing it in the Mother of the Book."
+        },
+        {
+          "kind": "book",
+          "book": "al-jami-li-ahkam-al-quran",
+          "volume": "6",
+          "page": "420",
+          "url": "https://shamela.ws/book/20855/2517",
+          "quote": "أي في اللوح المحفوظ فإنه أثبت فيه ما يقع من الحوادث. وقيل: أي في القرآن أي ما تركنا شيئا من أمر الدين إلا وقد دللنا عليه في القرآن، إما دلالة مبينة مشروحة، وإما مجملة يتلقى بيانها من الرسول عليه الصلاة والسلام، أو من الإجماع، أو من القياس الذي ثبت بنص الكتاب",
+          "quoteTranslation": "That is, in the Preserved Tablet, for the events that take place are set down in it. And it is said: that is, in the Quran, meaning: We have left nothing of the religion without pointing to it in the Quran, either by an indication that is clear and explained, or by one in outline whose explanation is received from the Messenger, upon him be blessing and peace, or from consensus, or from the analogy that is established by the text of the Book."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The verses on the other side.** Al-Shafi'i answers from the Quran too. He quotes 62:2, where the Messenger teaches \"the Book and the wisdom\", and is asked what the second word means:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jima-al-ilm",
+          "page": "6",
+          "url": "https://shamela.ws/book/3197/4",
+          "quote": "قال: فقد علمنا أن الكتاب كتاب الله فما الحكمة ... قلت: سنة رسول الله صلى الله عليه وسلم",
+          "quoteTranslation": "He said: \"We know that the Book is the Book of God. What then is the wisdom?\" ... I said: \"The Sunna of the Messenger of God, may God bless him and grant him peace.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حِكْمَة",
+        "transliteration": "ḥikma",
+        "translation": "wisdom; for al-Shafi'i, the Sunna"
+      },
+      "terms": [
+        "hikma"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He then adds verses that order obedience to the Messenger. This is the one quoted most often in the whole debate:"
+    },
+    {
+      "type": "quran",
+      "surah": 59,
+      "ayah": "7",
+      "comment": "The verse speaks of the division of property taken without fighting. Al-Shafi'i, and the hadith scholars after him, read the sentence \"whatever the Messenger gives you\" as a general rule."
+    },
+    {
+      "type": "quran",
+      "surah": 16,
+      "ayah": "44",
+      "comment": "Used to say that explaining the Quran was part of the Prophet's task."
+    },
+    {
+      "type": "text",
+      "markdown": "From there he draws the step on which his case rests. Obeying the Prophet is a duty for all later generations as well, and they never met him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jima-al-ilm",
+          "page": "8",
+          "url": "https://shamela.ws/book/3197/6",
+          "quote": "فهل تجد السبيل إلى تأدية فرض الله عز وجل في اتباع أوامر رسول الله صلى الله عليه وسلم أو أحد قبلك أو بعدك ممن لم يشاهد رسول الله صلى الله عليه وسلم إلا بالخبر عن رسول الله صلى الله عليه وسلم",
+          "quoteTranslation": "Do you find any way of carrying out the duty God has laid down, to follow the commands of the Messenger of God, may God bless him and grant him peace, for you, or anyone before you or after you who did not see the Messenger of God, may God bless him and grant him peace, except through a report about the Messenger of God, may God bless him and grant him peace?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What about prayer?** In al-Shafi'i's telling the opponent gives way, and says he now sees the error of those who hold such a view. He describes two groups. One accepts no report at all. The other accepts a report only where the Quran already speaks of the matter. Of the first he says, as a reproach:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jima-al-ilm",
+          "page": "11",
+          "url": "https://shamela.ws/book/3197/9",
+          "quote": "أفضى به عظيم إلى عظيم من الأمر فقال: من جاء بما يقع عليه اسم صلاة وأقل ما يقع عليه اسم زكاة فقد أدى ما عليه لا وقت في ذلك ولو صلى ركعتين في كل يوم أو قال: في كل أيام وقال: ما لم يكن فيه كتاب الله فليس على أحد فيه فرض ... والخطأ ومذهب الضلال في هذين المذهبين واضح لست أقول بواحد منهما",
+          "quoteTranslation": "One grave thing led him on to another, and he said: whoever does what can be called a prayer, and the least that can be called zakat, has done what he owes. There is no set time in it, even if he prays two units every day, or, he said, every so many days. And he said: wherever there is no Book of God, no one has any duty ... The error and the straying in these two positions is clear. I hold neither of them."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "This debate is known here from one side only. Al-Shafi'i wrote down both voices. The lesson has no book by the other man or his group to set beside it."
+    },
+    {
+      "type": "text",
+      "markdown": "**Hadith in the debate.** Both sides also used hadith. Defenders of the Sunna quote one in which the Prophet seems to describe the Quran-only argument in advance. Al-Tirmidhi (d. 279 AH) grades it *hasan*, good, and notes that some passed it on without naming the Companion:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-tirmidhi",
+          "volume": "4",
+          "page": "398",
+          "url": "https://shamela.ws/book/7895/4640",
+          "quote": "لا ألفين أحدكم متكئا على أريكته، يأتيه أمر مما أمرت به أو نهيت عنه، فيقول: لا أدري ما وجدنا في كتاب الله اتبعناه. هذا حديث حسن. وروى بعضهم هذا الحديث عن سفيان، عن ابن المنكدر، عن النبي صلى الله عليه وسلم مرسلا",
+          "quoteTranslation": "\"Let me not find one of you leaning back on his couch, when something I have commanded or forbidden comes to him, saying: I do not know; what we find in the Book of God we follow.\" This is a hasan hadith. Some of them related this hadith from Sufyan, from Ibn al-Munkadir, from the Prophet, may God bless him and grant him peace, without a Companion (mursal)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The other side quotes one that tells people to test every hadith against the Quran. Al-Shafi'i rejects its chain, and al-Bayhaqi (d. 458 AH), a later hadith scholar of his school, turns the test on the report itself:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-risala-al-shafii",
+          "page": "225",
+          "url": "https://shamela.ws/book/8180/315",
+          "quote": "رواية منقطعة عن رجل مجهول ونحن لا نقبل مثل هذه الرواية في شئ",
+          "quoteTranslation": "... a broken report from an unknown man, and we do not accept a report like this in anything."
+        },
+        {
+          "kind": "book",
+          "book": "miftah-al-janna",
+          "page": "10",
+          "url": "https://shamela.ws/book/4864/8",
+          "quote": "والحديث الذي روى في عرض الحديث على القرآن باطل لا يصح، وهو ينعكس على نفسه بالبطلان، فليس في القرآن دلالة على عرض الحديث على القرآن",
+          "quoteTranslation": "[Al-Bayhaqi:] The hadith reported about testing hadith against the Quran is false and not sound. It turns back on itself and shows itself false, for there is nothing in the Quran that points to testing hadith against the Quran."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Should a hadith be tested against the Quran?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "al-Shafi'i and al-Bayhaqi"
+            }
+          ],
+          "position": "No such rule is established, because the report that commands the test is not sound.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-risala-al-shafii",
+              "page": "225",
+              "url": "https://shamela.ws/book/8180/315",
+              "quote": "رواية منقطعة عن رجل مجهول ونحن لا نقبل مثل هذه الرواية في شئ",
+              "quoteTranslation": "... a broken report from an unknown man, and we do not accept a report like this in anything."
+            }
+          ],
+          "reasoning": "Al-Bayhaqi's words are quoted above."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "hanafi",
+              "label": "al-Sarakhsi (Hanafi, d. 483 AH)"
+            }
+          ],
+          "position": "Yes, for a report with a single chain. If it goes against the Quran it is not acted on. He quotes a version of the same report as a proof.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "1",
+              "page": "364–365",
+              "url": "https://shamela.ws/book/6301/356",
+              "quote": "ما إذا كان الحديث مخالفا لكتاب الله تعالى فإنه لا يكون مقبولا ولا حجة للعمل به ... تكثر الأحاديث لكم بعدي فإذا روي لكم عني حديث فاعرضوه على كتاب الله تعالى فما وافقه فاقبلوه واعلموا أنه مني وما خالفه فردوه واعلموا أني منه بريء",
+              "quoteTranslation": "... when the hadith goes against the Book of God Most High, it is not accepted and is no proof for acting on it ... [The Prophet:] \"Hadith will become many for you after me. When a hadith is reported to you from me, hold it up against the Book of God Most High. What agrees with it, accept, and know that it is from me. What goes against it, reject, and know that I have nothing to do with it.\""
+            },
+            {
+              "kind": "book",
+              "book": "usul-al-sarakhsi",
+              "volume": "2",
+              "page": "76",
+              "url": "https://shamela.ws/book/6301/447",
+              "quote": "فقد قيل هذا الحديث لا يكاد يصح لأن هذا الحديث بعينه مخالف لكتاب الله تعالى فإن في الكتاب فرضية اتباعه مطلقا وفي هذا الحديث فرضية اتباعه مقيدا بأن لا يكون مخالفا لما يتلى في الكتاب ظاهرا ثم ولئن ثبت فالمراد أخبار الآحاد لا المسموع منه بعينه أو الثابت عنه بالنقل المتواتر",
+              "quoteTranslation": "It has been said that this hadith is hardly sound, because this very hadith goes against the Book of God Most High. In the Book, following him is a duty without restriction, and in this hadith it is a duty restricted to what does not openly go against what is recited in the Book. Moreover, even if it is established, what is meant is solitary reports, not what was heard from him in person or is established from him by many chains."
+            }
+          ],
+          "reasoning": "Later in the book he passes on the objection that this report is hardly sound. If it is, he says, it means reports with a single chain, not what someone heard from the Prophet himself or what came down by many chains."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Kafi (Twelver)"
+            }
+          ],
+          "position": "Yes. Several reports in al-Kafi, in the chapter on holding to the Sunna and the evidence of the Book, order it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "1",
+              "page": "69",
+              "url": "https://thaqalayn.com/hadith/1/2/22/5",
+              "quote": "كل شئ مردود إلى الكتاب والسنة، وكل حديث لا يوافق كتاب الله فهو زخرف ... أيها الناس ما جاء كم عني يوافق كتاب الله فأنا قلته وما جاء كم يخالف كتاب الله فلم أقله",
+              "quoteTranslation": "[Ja'far al-Sadiq, the sixth imam:] Everything is referred back to the Book and the Sunna, and every hadith that does not agree with the Book of God is tinsel ... [The Prophet at Mina:] \"People, whatever reaches you from me and agrees with the Book of God, I said it; and whatever reaches you that goes against the Book of God, I did not say it.\""
+            }
+          ],
+          "reasoning": "This is a test for sorting hadith, not a call to drop them: the same line refers everything back to the Book and the Sunna."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "A third report is often cited because it is in Muslim's collection. In it the Prophet forbids writing down anything from him but the Quran, and in the same breath allows passing his words on by mouth. Al-Bukhari has a report in which he orders a speech of his to be written down for a man from Yemen:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-muslim",
+          "number": "3004",
+          "url": "https://shamela.ws/book/1727/7442",
+          "quote": "لا تكتبوا عني. ومن كتب عني غير القرآن فليمحه. وحدثوا عني، ولا حرج. ومن كذب علي - قال همام أحسبه قال - متعمدا فليتبوأ مقعده من النار",
+          "quoteTranslation": "\"Do not write from me. Whoever has written anything from me other than the Quran, let him erase it. And relate from me; there is no harm in that. And whoever lies about me (the narrator Hammam said: I think he said, on purpose), let him take his seat in the Fire.\""
+        },
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "112",
+          "url": "https://shamela.ws/book/1681/203",
+          "quote": "فجاء رجل من أهل اليمن فقال: اكتب لي يا رسول الله. فقال: اكتبوا لأبي فلان",
+          "quoteTranslation": "Then a man from Yemen came and said: \"Write for me, Messenger of God.\" He said: \"Write for the father of so-and-so.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What the jurists said of someone who rejects it all.** The classical verdicts are hard. Al-Suyuti (d. 911 AH), a Shafi'i scholar in Cairo, wrote a small book against a man of his own day who said that only the Quran counts, and whom he calls a Rafidi, a hostile word for a Shia, and a *zindiq*, a heretic who hides his unbelief. He writes:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "miftah-al-janna",
+          "page": "5",
+          "url": "https://shamela.ws/book/4864/3",
+          "quote": "فاعلموا رحمكم الله أن من أنكر كون حديث النبي صلى الله عليه وسلم قولا كان أو فعلا بشرطه المعروف في الأصول حجة، كفر وخرج عن دائرة الإسلام وحشر مع اليهود والنصارى، أو مع من شاء الله من فرق الكفرة",
+          "quoteTranslation": "Know, may God have mercy on you, that whoever denies that the hadith of the Prophet, may God bless him and grant him peace, whether word or deed, when it meets its known condition in legal theory, is a proof, has disbelieved and left the circle of Islam, and will be gathered with the Jews and the Christians, or with whichever of the groups of unbelievers God wills."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Hazm (d. 456 AH), a jurist of the Zahiri school in Spain, goes further and names the penalty. He also marks off a second, milder case:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ihkam-ibn-hazm",
+          "volume": "2",
+          "page": "80",
+          "url": "https://shamela.ws/book/10432/227",
+          "quote": "ولو أن امرأ قال لا نأخذ إلا ما وجدنا في القرآن لكان كافرا بإجماع الأمة ولكان لا يلزمه إلا ركعة ما بين دلوك الشمس إلى غسق الليل وأخرى عند الفجر لأن ذلك هو أقل ما يقع عليه اسم صلاة ولا حد للأكثر في ذلك وقائل هذا كافر مشرك حلال الدم والمال وإنما ذهب إلى هذا بعض غالية الرافضة ممن قد اجتمعت الأمة على كفرهم وبالله تعالى التوفيق ولو أن امرأ لا يأخذ إلا بما اجتمعت عليه الأمة فقط ويترك كل ما اختلفوا فيه مما قد جاءت فيه النصوص لكان فاسقا بإجماع الأمة",
+          "quoteTranslation": "If a man said, \"We take only what we find in the Quran\", he would be an unbeliever by the consensus of the community. He would owe only one unit of prayer between the sun's decline and the dark of night, and another at dawn, for that is the least that can be called a prayer, and there is no limit to the most. Whoever says this is an unbeliever and a polytheist, whose blood and property are lawful. Only some of the extreme Rafida went this way, people on whose unbelief the community has agreed. Success is from God Most High. And if a man took only what the community has agreed on, and left everything they differ over for which texts have come, he would be a sinner (fasiq) by the consensus of the community."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Not the same: a report with a single chain.** These verdicts are about denying hadith as a whole. The lesson **Mutawatir and ahad** explains the difference between a report carried by many chains (mutawatir) and a solitary one (ahad). For a rule that rests on a solitary report, the Hanafi al-Sarakhsi (d. 483 AH) says something else. Whoever denies it is not an unbeliever. He is misguided if he rejects solitary reports as such, but not if he accepts them in general and reads this one differently. Whoever simply leaves the duty undone, without such a reading, is disobedient and is punished:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "usul-al-sarakhsi",
+          "volume": "1",
+          "page": "112",
+          "url": "https://shamela.ws/book/6301/104",
+          "quote": "وهو أنه لا يكفر جاحده لأن دليله لا يوجب علم اليقين ويجب العمل به لأن دليله موجب للعمل ويضلل جاحده إذا لم يكن متأولا بل كان رادا لخبر الواحد فإن كان متأولا في ذلك مع القول بوجوب العمل بخبر الواحد فحينئذ لا يضلل ولوجوب العمل به يكون المؤدي مطيعا والتارك من غير تأويل عاصيا معاقبا",
+          "quoteTranslation": "... namely, that the one who denies it is not declared an unbeliever, because its evidence does not give certain knowledge. It must be acted on, because its evidence makes action a duty. And the one who denies it is called misguided if he is not interpreting it but rejecting the solitary report. If he is interpreting it, while saying that solitary reports must be acted on, then he is not called misguided. And because acting on it is a duty, whoever carries it out is obedient, and whoever leaves it without an interpretation is disobedient and to be punished."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Can a solitary report (ahad) settle a question of belief?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "tradition": "sunni",
+              "madhab": "shafii",
+              "label": "al-Khatib al-Baghdadi (Shafi'i)"
+            }
+          ],
+          "position": "No. It is accepted for rulings, such as punishments, divorce, prayer and trade, but not for matters a person must know for certain.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kifaya-khatib",
+              "page": "432",
+              "url": "https://shamela.ws/book/13055/1539",
+              "quote": "خبر الواحد لا يقبل في شيء من أبواب الدين المأخوذ على المكلفين العلم بها , والقطع عليها ... فأما ما عدا ذلك من الأحكام التي لم يوجب علينا العلم بأن النبي صلى الله عليه وسلم قررها , وأخبر عن الله تعالى بها , فإن خبر الواحد فيها مقبول , والعمل به واجب ... ولا يقبل خبر الواحد في منافاة حكم العقل وحكم القرآن الثابت المحكم , والسنة المعلومة , والفعل الجاري مجرى السنة , وكل دليل مقطوع به",
+              "quoteTranslation": "The report of a single narrator is not accepted in any of the areas of religion that people are obliged to know and be certain of ... As for the rulings outside that, where we are not obliged to know that the Prophet, may God bless him and grant him peace, laid them down and reported them from God Most High, the report of a single narrator is accepted in them and acting on it is a duty ... The report of a single narrator is not accepted when it conflicts with the ruling of reason, the firmly established ruling of the Quran, the known Sunna, practice that has the same standing as the Sunna, and every proof that is certain."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "zahiri",
+              "label": "Ibn Hazm (Zahiri)"
+            }
+          ],
+          "position": "Yes. A sound solitary report gives knowledge as well as a duty to act. He names earlier scholars who said the same.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-ihkam-ibn-hazm",
+              "volume": "1",
+              "page": "119",
+              "url": "https://shamela.ws/book/10432/117",
+              "quote": "أن خبر الواحد العدل عن مثله إلى رسول الله صلى الله عليه وسلم يوجب العلم والعمل معا وبهذا نقول",
+              "quoteTranslation": "... that the report of one upright narrator from another like him, back to the Messenger of God, may God bless him and grant him peace, obliges both knowledge and action together. And this is what we say."
+            }
+          ],
+          "reasoning": "He adds that the Hanafis, the Shafi'is, most Malikis, the Mu'tazila and the Kharijites hold that such a report does not give knowledge. The Mu'tazila and the Kharijites, he says, used this as an argument for not acting on such reports at all. The others say that acting on them is a duty."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Sharif al-Murtada (Twelver, d. 436 AH)"
+            }
+          ],
+          "position": "No, and it does not settle law either. Other Twelver scholars, such as al-Tusi, disagreed with him on law.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "rasail-al-murtada",
+              "volume": "1",
+              "page": "261",
+              "quote": "وأخبار الآحاد لا توجب علما ولا عملا، لأن العمل تابع للعلم",
+              "quoteTranslation": "Solitary reports oblige neither knowledge nor action, because action follows knowledge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Not the same: criticising one hadith.** The Prophet's wife Aisha heard that 'Umar and his son reported from the Prophet that a dead person is punished for the weeping of his family. She denied it, gave the wording she knew, and quoted the Quran:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1288",
+          "url": "https://shamela.ws/book/1681/2075",
+          "quote": "رحم الله عمر، والله ما حدث رسول الله صلى الله عليه وسلم إن الله ليعذب المؤمن ببكاء أهله عليه ... وقالت: حسبكم القرآن: {ولا تزر وازرة وزر أخرى}",
+          "quoteTranslation": "\"May God have mercy on 'Umar. By God, the Messenger of God, may God bless him and grant him peace, did not say that God punishes the believer for the weeping of his family over him ...\" And she said: \"The Quran is enough for you: 'No bearer of burdens bears the burden of another.'\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "Anyone who questions a hadith in al-Bukhari's collection rejects hadith.",
+      "markdown": "In al-Bukhari's own collection Aisha rejects what 'Umar reported and sets a verse against it, and in the same passage she corrects it with another saying of the Prophet. Al-Bukhari includes both versions, 'Umar's and hers. Questioning one report was a debate among people who all accepted hadith.",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "1288",
+          "url": "https://shamela.ws/book/1681/2075",
+          "quote": "ولكن رسول الله صلى الله عليه وسلم قال: إن الله ليزيد الكافر عذابا ببكاء أهله عليه",
+          "quoteTranslation": "\"But the Messenger of God, may God bless him and grant him peace, said: 'God increases the unbeliever in punishment for the weeping of his family over him.'\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Cairo, 1906.** In Rajab 1324 AH the journal *al-Manar* printed an article by Muhammad Tawfiq Sidqi, a prison doctor. Its title was its claim: \"Islam is the Quran alone\". His first argument was how the texts had reached us. He called himself and those who agreed with him \"we, the Quranists\", and put the disputed point in one question. What the Sunna adds to the Quran, he wrote, may be followed or left:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "515",
+          "url": "https://shamela.ws/book/6947/1798",
+          "quote": "فلو كان غير القرآن ضروريا في الدين لأمر النبي بتقييده كتابة ولتكفل الله تعالى بحفظه",
+          "quoteTranslation": "If anything other than the Quran were necessary in religion, the Prophet would have ordered it to be set down in writing, and God Most High would have guaranteed to preserve it."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "515",
+          "url": "https://shamela.ws/book/6947/1798",
+          "quote": "ولكننا نحن القرآنيين نقول: إن إطاعة الرسول لا نزاع فيها ولكن النزاع في مسألة أخرى وهي: هل يفرض علينا الرسول فرضا لم يفرضه كتاب الله",
+          "quoteTranslation": "But we, the Quranists, say: there is no dispute over obeying the Messenger. The dispute is over another question: does the Messenger lay on us a duty that the Book of God has not laid down?"
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "515",
+          "url": "https://shamela.ws/book/6947/1798",
+          "quote": "وخلاصة القول في هذا الموضوع: أننا يجب علينا الاقتصار على كتاب الله تعالى مع استعمال العقل والتصرف، أو بعبارة أخرى (الكتاب والقياس) وأما السنة فما زاد منها عن الكتاب إن شئنا عملنا به وإن شئنا تركناه، وما فيها من الحكم الكثيرة نقبلها على العين والرأس، وكذلك أي حكم من أي مصدر آخر",
+          "quoteTranslation": "The sum of the matter is that we must limit ourselves to the Book of God Most High, while using reason and freedom of action, or in other words: the Book and analogy. As for the Sunna, what goes beyond the Book in it we act on if we wish, and leave if we wish. The many wise sayings in it we accept most gladly, and likewise any wise saying from any other source."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "On prayer he came close to the view described in al-Shafi'i's book more than a thousand years earlier. From the verses on prayer in danger (4:101-102) he worked out a minimum for every prayer time and left the rest open:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "515",
+          "url": "https://shamela.ws/book/6947/1798",
+          "quote": "إن الإنسان يجب عليه أن يصلي ركعتين على الأقل، وله أن يزيد عن ذلك ما شاء أن يزيد بحيث لا يخرج عن الاعتدال والقصد",
+          "quoteTranslation": "A person must pray at least two units, and may add to that whatever he wishes to add, so long as he does not leave moderation and balance."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The replies.** Taha al-Bishri, a teacher at al-Azhar, answered in the same volume. On 6:38 he argued that the Quran gives the whole law by sending people to the Prophet for the details.\n\nThe editor, Muhammad Rashid Rida, had invited the scholars to answer, and called Sidqi \"sound in creed\". He also said at once that the oddest thing in the article was what it said on prayer. His own answer kept two things apart: what all Muslims have agreed on since the first generation, such as the five prayers, and everything else, where there is room for study.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "699",
+          "url": "https://shamela.ws/book/6947/1820",
+          "quote": "إن القرآن لم يفرط في شيء من كليات الشريعة وجزئياتها، فإن ما لم ينص عليه الكتاب منها أمر باتباع الرسول فيه",
+          "quoteTranslation": "The Quran has neglected nothing of the law, neither its general principles nor its details, for whatever of them the Book does not state, it has ordered people to follow the Messenger in."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "515",
+          "url": "https://shamela.ws/book/6947/1798",
+          "quote": "فإنني أعرفه سليم العقيدة مؤمنا بالألوهية والرسالة على وفق ما عليه جماعة المسلمين مؤديا للفريضة ... إن أظهر الشذوذ في كلامه ما قاله في مسألة الصلاة",
+          "quoteTranslation": "For I know him to be sound in creed, a believer in God and in the [Prophet's] mission as the body of Muslims holds it, one who performs the obligatory duties ... the clearest oddity in what he says is what he said on the question of prayer."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "906",
+          "url": "https://shamela.ws/book/6947/1848",
+          "quote": "كل ما علم من الدين بالضرورة وأجمع عليه أهل الصدر الأول فهو من الإسلام لا يعتد بإسلام من تركه ومنه القرآن برمته وهذه الصلوات الخمس وأن ماعدا ذلك محل اجتهاد، فمن بلغه عن الرسول صلى الله عليه وسلم شيء غير مجمع عليه معلوم من الدين بالضرورة وثبت عنده وجب عليه أن يعتده من الدين",
+          "quoteTranslation": "Everything that is known of the religion by necessity, and that the people of the first generation agreed on, is part of Islam. The Islam of one who abandons it does not count. To this belong the whole of the Quran and these five prayers. Whatever is outside that is a matter for reasoned study (ijtihad). So if something reaches a person from the Messenger, may God bless him and grant him peace, that is not agreed on and known of the religion by necessity, and he finds it established, he must count it as part of the religion."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A public retreat.** Sidqi first defended his view in a second long article, dated 20 January 1907. In it he gave ten reasons for holding that the Sunna was meant for the people of the Prophet's own time. Rida's answer above was printed under it. Then, in 1325 AH, Sidqi printed a short statement headed \"A word of fairness and confession\". He withdrew what he had written about practice that all Muslims had agreed on, above all the units of prayer. What Rida had written on this, he said, was enough to refute him. He kept his doubts about the rest. The replies on spoken hadith, he wrote, had brought nothing that satisfied him, and he said that Rida agreed with him there. He also wanted freedom to adapt some matters the Quran does not mention, such as some punishments and the amounts of zakat, where there is a need for it. Rida added a note praising God that Sidqi yields to what he sees to be true:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "9",
+          "page": "906",
+          "url": "https://shamela.ws/book/6947/1848",
+          "quote": "ولنجمع هنا أعظم الدلائل التي نعتمد عليها في إثبات دعوانا أن السنة كانت خاصة بمن كان في عصر الرسول صلى الله عليه وسلم",
+          "quoteTranslation": "[Sidqi, second article:] Let us gather here the greatest of the proofs on which we rely in establishing our claim that the Sunna was meant only for those who lived in the time of the Messenger, may God bless him and grant him peace."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "10",
+          "page": "140",
+          "url": "https://shamela.ws/book/6947/1873",
+          "quote": "وأرى أن ما كتبه صاحب المنار الفاضل في هذه المسألة كاف في الرد علي ... فأنا أعترف بخطأي هذا على رؤوس الأشهاد وأستغفر الله تعالى مما قلته أو كتبته في ذلك ... أن أصلي الإسلام اللذين عليهما بني هما الكتاب والسنة النبوية بمعناها عند السلف؛ أي طريقته صلى الله عليه وسلم التي جرى عليها العمل في الدين ... ولا يدخل في ذلك عندي السنن القولية غير المجمع على اتباعها، ولا ما كان ذا علاقة شديدة بالأحوال الدنيوية كبعض الحدود ومقادير زكاة المال والفطر والأصناف التي تؤخذ منها؛ وغير ذلك مما لم يذكر في الكتاب العزيز. فأبيح بعض التصرف في أمثال هذه المسائل إذا وجد عندنا مقتض",
+          "quoteTranslation": "I hold that what the esteemed editor of al-Manar wrote on this question is enough to refute me ... So I confess this error of mine before all witnesses, and I ask God Most High to forgive what I said or wrote about it ... the two foundations on which Islam is built are the Book and the Prophet's Sunna in the sense it had for the early Muslims, that is, his way, may God bless him and grant him peace, by which religion was practised ... In my view this does not include the spoken reports that there is no agreement to follow, nor what is closely tied to worldly conditions, such as some of the punishments and the amounts of zakat on wealth and at the end of the fast, and the kinds it is taken from, and other things not mentioned in the mighty Book. So I allow some freedom of action in questions like these when we have a reason that calls for it."
+        },
+        {
+          "kind": "book",
+          "book": "majallat-al-manar",
+          "volume": "10",
+          "page": "140",
+          "url": "https://shamela.ws/book/6947/1873",
+          "quote": "نحمد الله أن ظهر صدق قولنا في الرجل وأنه معتقد، ويذعن لما يظهر له أنه الحق",
+          "quoteTranslation": "[Rida:] We praise God that it has become clear that what we said about the man is true, and that he is a believer, and yields to what appears to him to be the truth."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** \"Quran only\" is the position that no hadith can create a duty. Its defenders point to 16:89 and 6:38, its critics to 59:7 and to the prayer, and al-Suyuti and Ibn Hazm declare it unbelief. Doubting whether a single chain can settle a point of belief, or disputing one report as Aisha did, is a different thing: that debate goes on among scholars who accept hadith."
+    }
+  ],
+  "terms": [
+    "quraniyyun",
+    "hikma",
+    "hadith",
+    "sunna",
+    "ahad",
+    "ijma"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "That most detailed rules come from hadith, and the paraphrase of what each side does with the verses, are given in our own words. Later Quran-only movements, such as those of the Indian subcontinent, are not covered, because we had no text of their own to quote.",
+      "Al-Sharif al-Murtada and al-Kafi were checked in the OpenITI digital copies. For the al-Kafi report about Mina, thaqalayn.com lists al-Majlisi's grading as \"unknown narrator, but treated like a sound report\"; we have not seen this in al-Majlisi's own book.",
+      "That al-Tusi disagreed with al-Murtada on solitary reports in law is stated without its own quote here."
+    ]
+  }
+}
