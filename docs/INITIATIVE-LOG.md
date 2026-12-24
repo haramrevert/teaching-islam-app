@@ -4,6 +4,12 @@ Changes Claude made on its own initiative (or at another Claude thread's
 suggestion) while the owner was away, and the judgment calls behind them.
 Newest first. The owner can reverse any of these.
 
+## 2026-12-24
+
+### Three debated questions
+- Judgment calls: the passages on striking in 4:34 are quoted whole, both the harshest and the most limiting. The
+  modern "scientific miracle" claims are described with their supporters and opponents, and the lesson takes no side.
+
 ## 2026-12-23
 
 ### Textbook research and an earlier "first look" stage on My path

@@ -8,6 +8,9 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Three new lessons on questions learners often ask: "Quran only?" (does hadith bind, then and now), the Quran's
+  inimitability with the modern "scientific miracle" claims and those who reject them, and verse 4:34 on husbands
+  and wives as six commentators read it. Twelve quiz questions each.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
