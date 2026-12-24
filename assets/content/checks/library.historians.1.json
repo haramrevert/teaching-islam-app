@@ -1,0 +1,236 @@
+{
+  "lesson": "library.historians.1",
+  "questions": [
+    {
+      "id": "tabari-warning",
+      "prompt": "What does al-Tabari tell a reader who finds a report in his history repulsive?",
+      "options": [
+        "That he saw it with his own eyes",
+        "That he only passed it on as it was passed on to him",
+        "That the reader must accept it",
+        "That the copyist added it"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "The report comes from the one who told it, and al-Tabari usually names him.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "passed it on in the way"
+      }
+    },
+    {
+      "id": "barmakid-cause",
+      "prompt": "What does al-Tabari say first about why Harun al-Rashid killed Ja'far?",
+      "options": [
+        "It was certainly because of 'Abbasa",
+        "Nobody ever asked about it",
+        "Ja'far had asked to die",
+        "There is disagreement about the cause"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "After that he tells several explanations from different people.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "there is disagreement"
+      }
+    },
+    {
+      "id": "khaldun-errors",
+      "prompt": "Where, according to Ibn Khaldun, must one above all expect lies and babble?",
+      "options": [
+        "In numbers of money and soldiers",
+        "In the names of cities",
+        "In reports about the weather",
+        "In lists of teachers"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He wants such figures brought back to principles and checked.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "counting sums of money and soldiers"
+      }
+    },
+    {
+      "id": "soldiers",
+      "prompt": "Which arguments does Ibn Khaldun bring against the 600,000 soldiers of Moses? Choose two.",
+      "options": [
+        "Such a number would not fit the land",
+        "Moses never lived in Egypt",
+        "An army that large could not fight as one",
+        "The number stands in no history book"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "He also points out that even the larger Persian kingdom never had such an army.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "wide enough for such a number"
+      }
+    },
+    {
+      "id": "khaldun-abbasa",
+      "prompt": "What does Ibn Khaldun rest his rejection of the 'Abbasa story on?",
+      "options": [
+        "A letter from 'Abbasa herself",
+        "The verdict of a court in Baghdad",
+        "The high rank of 'Abbasa and the low standing of a client",
+        "A weak narrator in the chain"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "He does not ask who told it. He names power and tax money as the real cause of the family's fall.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "soil her Arab nobility"
+      }
+    },
+    {
+      "id": "letters",
+      "prompt": "Why does al-Tabari leave out the letters between Muhammad ibn Abi Bakr and Mu'awiya?",
+      "options": [
+        "He had never heard of them",
+        "The common people could not bear to hear what is in them",
+        "They were written in Persian",
+        "The caliph had burned them"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Ibn al-Athir repeats the remark in his own history.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "cannot bear to hear"
+      }
+    },
+    {
+      "id": "masudi-letters",
+      "prompt": "In al-Mas'udi's version, how does Mu'awiya answer Muhammad ibn Abi Bakr?",
+      "options": [
+        "He asks him to become governor of Syria",
+        "He denies ever knowing 'Ali",
+        "He says that Abu Bakr was never caliph",
+        "Your father did it first, and we did the same"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Muhammad's father was Abu Bakr. Sunnis reject what the letter says of him.",
+      "ref": {
+        "block": 12,
+        "source": 1,
+        "find": "your father seized it first"
+      }
+    },
+    {
+      "id": "athir-exception",
+      "prompt": "Where did Ibn al-Athir stop adding material from other books to al-Tabari's account?",
+      "options": [
+        "In the events among the Companions",
+        "In the story of creation",
+        "In the wars with Byzantium",
+        "In the reign of Harun al-Rashid"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He made an exception if an addition cast no blame on any of them.",
+      "ref": {
+        "block": 15,
+        "source": 0,
+        "find": "events among the Companions"
+      }
+    },
+    {
+      "id": "sayf",
+      "prompt": "How does Ibn Hajar judge the teller Sayf ibn 'Umar?",
+      "options": [
+        "Trusted in everything",
+        "Unknown to all scholars",
+        "Weak in hadith, a pillar in history",
+        "Strong in hadith, useless in history"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The same man can be weighed differently in two fields.",
+      "ref": {
+        "block": 19,
+        "source": 0,
+        "find": "a pillar in history"
+      }
+    },
+    {
+      "id": "mufid-poison",
+      "prompt": "What does the Twelver al-Mufid say about the report that the ninth imam died of poison?",
+      "options": [
+        "It is proved beyond doubt",
+        "No report about it is established in his view",
+        "He heard it from the imam",
+        "It is a Sunni invention"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "He mentions the report and does not bear witness to it.",
+      "ref": {
+        "block": 21,
+        "source": 2,
+        "find": "no report about that is established"
+      }
+    },
+    {
+      "id": "masudi-side",
+      "prompt": "Which two authors list al-Mas'udi in their books on Shia authors and narrators?",
+      "options": [
+        "Al-Tabari and Ibn al-Athir",
+        "Harun al-Rashid and Ja'far",
+        "Ibn Khaldun and Ibn Kathir",
+        "Al-Najashi and al-'Allama al-Hilli"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "The Sunni al-Subki lists him among the Shafi'is, and Ibn Hajar calls him a Shia.",
+      "ref": {
+        "block": 22,
+        "position": 2,
+        "source": 1,
+        "find": "He has books on the imamate"
+      }
+    },
+    {
+      "id": "slander-truth",
+      "prompt": "How, according to al-Subki, can someone slander another using only transmitted reports?",
+      "options": [
+        "By passing on all the blame and dropping much of the praise",
+        "By writing in poor handwriting",
+        "By giving the full chain of each report",
+        "By quoting the Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He does the reverse with someone he loves.",
+      "ref": {
+        "block": 25,
+        "source": 1,
+        "find": "drops much of what he finds in praise"
+      }
+    }
+  ]
+}
