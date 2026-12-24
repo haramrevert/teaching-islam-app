@@ -1,0 +1,858 @@
+{
+  "kind": "lesson",
+  "id": "history.imams.1",
+  "section": "history",
+  "module": "imams",
+  "order": 1,
+  "stage": "foundations",
+  "title": "The twelve imams: 'Ali to al-Sadiq",
+  "summary": "The lives of the first six imams of the Twelvers, told from Twelver and Sunni books: al-Hasan's peace, his marriages and his death, Zayn al-'Abidin after Karbala, al-Baqir, and Ja'far al-Sadiq as a teacher of Sunnis and Shia.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Twelver Shia believe that God appointed twelve leaders after Muhammad, one after another. The lesson on the imamate explains that belief. This one asks a plainer question: who were these men, and what is told about their lives? Most of them never ruled. Yet they shaped Islam. Sunni scholars studied with some of them, and Shia groups divided over the question of which of them came next."
+    },
+    {
+      "type": "text",
+      "markdown": "This lesson covers the first six. The next one covers the other six. Many people appear in it. Three are worth remembering: **al-Hasan**, who gave up the rule, **Zayn al-'Abidin**, who survived Karbala, and **Ja'far al-Sadiq**, the teacher."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "إِمَام",
+        "transliteration": "imām",
+        "translation": "leader; for Twelvers, one of the twelve leaders whom God appointed"
+      },
+      "terms": [
+        "imam"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Whose books?** The Twelver side is told here from Twelver books. The main ones are *al-Irshad*, lives of the imams by al-Mufid (d. 413 AH), and *al-Kafi*, the hadith collection of al-Kulayni (d. 329 AH). The Sunni side comes mostly from *Siyar A'lam al-Nubala'* by al-Dhahabi (d. 748 AH), a collection of lives by a hadith critic. He respects these men and disagrees sharply with the Twelvers. Such books collect older reports. Where a report has a named teller, the name matters."
+    },
+    {
+      "type": "text",
+      "markdown": "**The first six at a glance.** This list is for looking things up. The dates and graves are the ones that Twelver books give. The names in Arabic are titles of honour. Al-Baqi' is the old cemetery of Medina.\n\n1. **'Ali ibn Abi Talib**, cousin and son-in-law of the Prophet, d. 40 AH, al-Ghari (Najaf in Iraq)\n2. **al-Hasan**, his elder son, d. 50 AH, al-Baqi'\n3. **al-Husayn**, his younger son, killed 61 AH, Karbala in Iraq\n4. **'Ali ibn al-Husayn**, called Zayn al-'Abidin (\"ornament of the worshippers\"), d. 95 AH, al-Baqi'\n5. **Muhammad ibn 'Ali**, called al-Baqir (\"the one who splits open\"), d. 114 AH, al-Baqi'\n6. **Ja'far ibn Muhammad**, called al-Sadiq (\"the truthful\"), d. 148 AH, al-Baqi'\n\nEach man from the fourth on is the son of the one before. Al-Dhahabi prefers the year 94 for the fourth. The earlier lessons on the first civil war and on Karbala told how 'Ali and al-Husayn were killed, so both are passed over here.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "1",
+          "page": "9–10",
+          "quote": "وكانت وفاة أمير المؤمنين عليه السلام قبيل الفجر من ليلة الجمعة ليلة إحدى وعشرين من شهر رمضان سنة أربعين من الهجرة ... وحملاه إلى الغري من نجف الكوفة، فدفناه هناك",
+          "quoteTranslation": "The death of the Commander of the Faithful ['Ali] was shortly before dawn on the night of Friday, the twenty-first of the month of Ramadan of the year forty of the Hijra ... They [his sons] carried him to al-Ghari, in the Najaf of Kufa, and buried him there."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "15",
+          "quote": "ومضى عليه السلام لسبيله في صفر سنة خمسين من الهجرة وله يومئذ ثمان وأربعون سنة، فكانت خلافته عشر سنين، وتولى أخوه ووصيه الحسين عليه السلام غسله وتكفينه ودفنه عند جدته فاطمة بنت أسد بن هاشم بن عبد مناف رحمة الله عليها بالبقيع",
+          "quoteTranslation": "He [al-Hasan] passed away in Safar of the year fifty of the Hijra, at the age of forty-eight. His caliphate had lasted ten years. His brother and heir al-Husayn washed him, wrapped him in his shroud and buried him beside his grandmother Fatima bint Asad ibn Hashim ibn 'Abd Manaf in al-Baqi'."
+        },
+        {
+          "kind": "book",
+          "book": "maani-al-akhbar",
+          "page": "65",
+          "quote": "وسمي الباقر عليه السلام باقرا لأنه بقر العلم بقرا أي شقه شقا وأظهره إظهارا ... وسمي الصادق صادقا ليتميز من المدعي للإمامة بغير حقها وهو جعفر بن علي إمام الفطحية الثانية",
+          "quoteTranslation": "Al-Baqir was called Baqir because he split knowledge open and brought it to light. Al-Sadiq was called truthful to tell him apart from the one who claimed the imamate without a right to it. That is Ja'far ibn 'Ali, the imam of the second Fathiyya [a later man of the same name, who comes up in the next lesson]."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "386",
+          "url": "https://shamela.ws/book/10906/3539",
+          "quote": "علي بن الحسين ابن الإمام علي بن أبي طالب الهاشمي * (ع) ابن عبد المطلب بن هاشم بن عبد مناف، السيد، الإمام، زين العابدين",
+          "quoteTranslation": "'Ali ibn al-Husayn, son of the imam 'Ali ibn Abi Talib, the Hashimi, ibn 'Abd al-Muttalib ibn Hashim ibn 'Abd Manaf, the lord, the imam, Zayn al-'Abidin."
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "98",
+          "quote": "والحسين بن علي - عليهما السلام - قتل بكربلاء",
+          "quoteTranslation": "Al-Husayn ibn 'Ali was killed at Karbala."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "133",
+          "quote": "ومضى الحسين عليه السلام في يوم السبت العاشر من المحرم سنة إحدى وستين من الهجرة",
+          "quoteTranslation": "Al-Husayn passed away on Saturday, the tenth of Muharram of the year sixty-one of the Hijra."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "137–138",
+          "quote": "وتوفي بالمدينة سنة خمس وتسعين للهجرة، وله يومئذ سبع وخمسون سنة. وكانت إمامته أربعا وثلاثين سنة، ودفن بالبقيع مع عمه الحسن ابن علي",
+          "quoteTranslation": "He ['Ali ibn al-Husayn] died in Medina in the year ninety-five of the Hijra, at the age of fifty-seven. His imamate lasted thirty-four years. He was buried in al-Baqi' with his uncle al-Hasan ibn 'Ali."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "158",
+          "quote": "وقبض فيها سنة أربع عشرة ومائة ... وقبره بالبقيع من مدينة الرسول",
+          "quoteTranslation": "He [al-Baqir] was taken there [in Medina] in the year one hundred and fourteen ... His grave is in al-Baqi', in the city of the Messenger."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "180",
+          "quote": "ومضى عليه السلام في شوال من سنة ثمان وأربعين ومائة، وله خمس وستون سنة، ودفن بالبقيع مع أبيه وجده وعمه الحسن",
+          "quoteTranslation": "He [Ja'far] passed away in Shawwal of the year one hundred and forty-eight, at the age of sixty-five. He was buried in al-Baqi' with his father, his grandfather and his uncle al-Hasan."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "399–400",
+          "url": "https://shamela.ws/book/10906/3552",
+          "quote": "قال الواقدي، وأبو عبيد، والبخاري، والفلاس: مات سنة أربع وتسعين",
+          "quoteTranslation": "Al-Waqidi, Abu 'Ubayd, al-Bukhari and al-Fallas said: He ['Ali ibn al-Husayn] died in the year ninety-four."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "400",
+          "url": "https://shamela.ws/book/10906/3553",
+          "quote": "وقال يحيى بن بكير: سنة خمس وتسعين. والأول الصحيح",
+          "quoteTranslation": "Yahya ibn Bukayr said: the year ninety-five. The first is the right one."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Hasan gives up the rule.** When 'Ali was killed in 40 AH, his followers in Iraq accepted al-Hasan as caliph. **Mu'awiya**, the governor of Syria, claimed the rule too, and marched on Iraq. Al-Hasan went out to meet him. Al-Mufid says that his army was mixed and unreliable. When he spoke of sparing the Muslims a split, some of his own men said that he had become an unbeliever. His cousin 'Ubayd Allah went over to Mu'awiya for a million dirhams:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "11–13",
+          "quote": "فقالوا: كفر - والله - الرجل، ثم شدوا على فسطاطه فانتهبوه، حتى أخذوا مصلاه من تحته، ثم شد عليه عبد الرحمن بن عبد الله بن جعال الأزدي فنزع مطرفه عن عاتقه، فبقي جالسا متقلدا السيف بغير رداء ... بدر إليه رجل من بني أسد يقال له: الجراح بن سنان، فأخذ بلجام بغلته وبيده مغول وقال: الله أكبر، أشركت - يا حسن - كما أشرك أبوك من قبل، ثم طعنه في فخذه فشقه حتى بلغ العظم ... وكتب جماعة من رؤساء القبائل إلى معاوية بالطاعة له في السر، واستحثوه على السير نحوهم، وضمنوا له تسليم الحسن عليه السلام إليه عند دنوهم من عسكره أو الفتك به ... وضمن له ألف ألف درهم، يعجل له منها النصف، ويعطيه النصف الآخر عند دخوله الكوفة، فانسل عبيد الله بن العباس في الليل إلى معسكر معاوية",
+          "quoteTranslation": "They said: \"By God, the man has become an unbeliever!\" Then they rushed at his tent and plundered it. They even took the prayer mat from under him. Then 'Abd al-Rahman ibn 'Abd Allah ibn Ju'al al-Azdi rushed at him and pulled his cloak from his shoulder. He was left sitting with his sword on and without a cloak ... A man of the Banu Asad called al-Jarrah ibn Sinan ran up to him, took hold of his mule's bridle, with a thin blade in his hand, and said: \"God is greatest! You have become an idolater, Hasan, as your father did before.\" Then he stabbed him in the thigh and cut it open to the bone ... A number of the tribal chiefs wrote to Mu'awiya in secret that they would obey him. They urged him to march toward them, and guaranteed that they would hand al-Hasan over to him when he came near their camp, or kill him by surprise ... He [Mu'awiya] guaranteed him ['Ubayd Allah] a million dirhams, half of it at once and the other half when he entered Kufa. So 'Ubayd Allah ibn al-'Abbas slipped away at night to Mu'awiya's camp."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The terms.** Both sides say that al-Hasan set conditions. They differ on what these were and on whether Mu'awiya kept them. In al-Mufid, Mu'awiya swears to them and later says in public that they are \"under my feet\", as the lesson on the first civil war showed. In al-Dhahabi's account he keeps the ones about money and about cursing in al-Hasan's hearing. A third report there says that Mu'awiya promised al-Hasan the rule after him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "14",
+          "quote": "واشترط عليه ترك سب أمير المؤمنين عليه السلام والعدول عن القنوت عليه في الصلوات، وأن يؤمن شيعته رضي الله عنهم ولا يتعرض لأحد منهم بسوء، ويوصل إلى كل ذي حق منهم حقه. فأجابه معاوية إلى ذلك كله، وعاهده عليه وحلف له بالوفاء به",
+          "quoteTranslation": "He made it a condition that he stop reviling the Commander of the Faithful ['Ali] and stop praying against him in the prayers, that he give safety to his Shia [followers] and harm none of them, and that he give everyone with a right his right. Mu'awiya agreed to all of this, gave him his pledge on it, and swore to him that he would keep it."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "3",
+          "page": "264",
+          "url": "https://shamela.ws/book/10906/2872",
+          "quote": "ثم كاتب معاوية في الصلح على أن يسلم له ثلاث خصال: يسلم له بيت المال فيقضي منه دينه ومواعيده ويتحمل منه هو وآله، ولا يسب علي وهو يسمع، وأن يحمل إليه خراج فسا ودرابجرد كل سنة إلى المدينة، فأجابه معاوية، وأعطاه ما سأل ... ووفى معاوية للحسن ببيت المال، وكان فيه يومئذ سبعة آلاف ألف درهم؛ فاحتملها الحسن، وتجهز هو وأهل بيته إلى المدينة، وكف معاوية عن سب علي والحسن يسمع. وأجرى معاوية على الحسن كل سنة ألف ألف درهم ... وأعطاه معاوية عهدا إن حدث به حدث والحسن حي ليسمينه، وليجعلن الأمر إليه",
+          "quoteTranslation": "Then he wrote to Mu'awiya about peace, on the terms that he grant him three things: that the treasury be left to him, so that he could pay his debts and promises from it, and that he and his family could draw on it; that 'Ali not be reviled within his hearing; and that the land tax of Fasa and Darabjird [districts in Persia] be brought to him in Medina every year. Mu'awiya agreed and gave him what he asked ... Mu'awiya kept his word to al-Hasan about the treasury, in which there were then seven million dirhams. Al-Hasan carried them off and set out with his family for Medina. Mu'awiya refrained from reviling 'Ali when al-Hasan could hear it. He paid al-Hasan a million dirhams every year ... [From 'Amr ibn Dinar, a scholar of Mecca:] Mu'awiya gave him a pledge that, if anything happened to himself while al-Hasan was alive, he would name him and hand the rule to him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Anger among his own men.** Twelver and Sunni books both tell that a follower greeted him as the one who humbled the believers. His answer differs. In a Twelver report al-Hasan cites a saying of the Prophet that a greedy man, Mu'awiya, would come to rule. In the Sunni one he says:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ikhtiyar-marifat-al-rijal",
+          "volume": "1",
+          "page": "327–328",
+          "quote": "فقال له السلام عليك يا مذل المؤمنين ... عمدت إلى أمر الأمة فخلعته من عنقك وقلدته هذه الطاغية يحكم بغير ما أنزل الله",
+          "quoteTranslation": "He said to him: \"Peace be upon you, you who humbled the believers\" ... [asked why, he said:] \"You took the rule of the community off your own neck and hung it on this tyrant, who judges by something other than what God sent down.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-islam-dhahabi",
+          "volume": "2",
+          "page": "402",
+          "url": "https://shamela.ws/book/35100/1576",
+          "quote": "السلام عليك يا مذل المؤمنين، فقال: لا تقل ذاك، إني كرهت أن أقتلكم في طلب الملك",
+          "quoteTranslation": "\"Peace be upon you, you who humbled the believers.\" He said: \"Do not say that. I did not want to have you killed for the sake of ruling.\""
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Why did al-Hasan make peace?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Twelver: al-Mufid, and a report in al-Saduq",
+              "tradition": "twelver"
+            }
+          ],
+          "position": "Al-Mufid: he did not trust Mu'awiya, but his men left him no way to go on fighting. Al-Saduq passes on, with its chain, an answer of al-Hasan himself: he was the imam either way, and his followers would otherwise have been wiped out.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-irshad-mufid",
+              "volume": "2",
+              "page": "14",
+              "quote": "فلم يثق به الحسن عليه السلام وعلم احتياله بذلك واغتياله، غير أنه لم يجد بدا من إجابته إلى ما التمس (من ترك) الحرب وإنفاذ الهدنة، لما كان عليه أصحابه مما وصفناه من ضعف البصائر في حقه والفساد عليه والخلف منهم له، وما انطوى كثير منهم عليه في استحلال دمه وتسليمه إلى خصمه",
+              "quoteTranslation": "Al-Hasan did not trust him. He knew that he meant to trick him by this and to kill him unawares. But he found no way around agreeing to what he asked, to give up the war and carry out the truce, because his companions were, as we have described, weak in their insight into his right, corrupt toward him and disobedient, and because many of them were ready to think it lawful to shed his blood and hand him over to his opponent."
+            },
+            {
+              "kind": "book",
+              "book": "ilal-al-sharai",
+              "volume": "1",
+              "page": "211",
+              "quote": "ألست الذي قال رسول الله صلى الله عليه وآله لي ولأخي الحسن والحسين إمامان قاما أو قعدا؟ قلت بلى قال فانا إذن إمام لو قمت وأنا إمام إذ لو قعدت، يا أبا سعيد علة مصالحتي لمعاوية علة مصالحة رسول الله صلى الله عليه وآله لبني ضمرة وبني أشجع ولأهل مكة حين انصرف من الحديبية أولئك كفار بالتنزيل ومعاوية وأصحابه كفار بالتأويل ... ألا ترى الخضر ع لما خرق السفينة وقتل الغلام وأقام الجدار سخط موسى ع فعله لاشتباه وجه الحكمة عليه حتى أخبره فرضى هكذا أنا، سخطتم علي بجهلكم بوجه الحكمة فيه ولولا ما أتيت لما ترك من شيعتنا على وجه الأرض أحد إلا قتل",
+              "quoteTranslation": "\"Am I not the one about whom the Messenger of God said, about me and my brother: 'Al-Hasan and al-Husayn are two imams, whether they stand up or sit still'?\" I said: \"Yes.\" He said: \"Then I am an imam if I stand up, and I am an imam if I sit still. Abu Sa'id [the questioner], the reason for my peace with Mu'awiya is the reason for the peace that the Messenger of God made with the Banu Damra and the Banu Ashja' and with the people of Mecca when he turned back from al-Hudaybiya. Those were unbelievers by the revealed text. Mu'awiya and his companions are unbelievers by its interpretation ... Do you not see how al-Khidr [a wise servant of God in the Quran] made a hole in the boat, killed the boy and set up the wall, and Moses was angry at what he did, because the wise reason was not clear to him, until he told him and he was content? So it is with me. You were angry with me because you did not know the wise reason for it. Had I not done what I did, not one of our Shia would have been left on the face of the earth without being killed.\""
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Sunni: a report in al-Dhahabi",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "He disliked civil strife and wanted to end it. The words are told by his cousin 'Abd Allah ibn Ja'far. Al-Husayn at first objected. Al-Bukhari passes on a saying of the Prophet that praises this peace. The lesson The first fitna and its legacy quotes it.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "siyar-alam-al-nubala",
+              "volume": "3",
+              "page": "265",
+              "url": "https://shamela.ws/book/10906/2873",
+              "quote": "قد رأيت أن أعمد إلى المدينة، فأنزلها، وأخلي بين معاوية وبين هذا الحديث، فقد طالت الفتنة، وسفكت الدماء، وقطعت الأرحام والسبل، وعطلت الفروج ... أعيذك بالله أن تكذب عليا، وتصدق معاوية. فقال الحسن: والله ما أردت أمرا قط إلا خالفتني، والله لقد هممت أن أقذفك في بيت، فأطينه عليك، حتى أقضي أمري. فلما رأى الحسين غضبه، قال: أنت أكبر ولد علي، وأنت خليفته، وأمرنا لأمرك تبع",
+              "quoteTranslation": "\"I have decided to go to Medina and settle there, and to leave this affair to Mu'awiya. The strife has gone on too long. Blood has been shed, family ties and roads have been cut, and marriages neglected\" ... [Al-Husayn said:] \"God forbid that you call 'Ali a liar and Mu'awiya truthful!\" Al-Hasan said: \"By God, I never wanted anything without you opposing me. By God, I have thought of throwing you into a room and walling you in with clay until I have finished my affair.\" When al-Husayn saw his anger, he said: \"You are the eldest of 'Ali's children, and you are his successor. What we do follows what you decide.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مِطْلَاق",
+        "transliteration": "miṭlāq",
+        "translation": "a man who divorces often"
+      },
+      "terms": [
+        "mitlaq"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**His marriages.** This word is used of al-Hasan in Sunni and Twelver books. In *al-Kafi* two reports from Ja'far al-Sadiq say that 'Ali himself warned people from the pulpit. Ibn Sa'd (d. 230 AH), a Sunni historian, has the same warning from his teacher al-Waqidi, also through Ja'far, and adds another memory. Al-Dhahabi says that all agree on al-Waqidi's weakness as a narrator, but that one cannot do without him on the campaigns and the Companions:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "6",
+          "page": "56",
+          "quote": "إن الحسن بن علي عليهما السلام طلق خمسين امرأة فقام علي عليه السلام بالكوفة فقال: يا معاشر أهل الكوفة لا تنكحوا الحسن فإنه رجل مطلاق فقام إليه رجل فقال: بلى والله لننكحنه فإنه ابن رسول الله صلى الله عليه وآله وابن فاطمة عليها السلام فإن أعجبته أمسك وإن كره طلق",
+          "quoteTranslation": "Al-Hasan ibn 'Ali divorced fifty women. So 'Ali stood up in Kufa and said: \"People of Kufa, do not marry your women to al-Hasan, for he is a man who divorces often.\" A man stood up and said: \"Yes, by God, we will give them to him in marriage. He is the son of the Messenger of God and the son of Fatima. If he likes her, he keeps her, and if he dislikes her, he divorces her.\""
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad-mutammim",
+          "volume": "1",
+          "page": "301",
+          "url": "https://shamela.ws/book/1689/288",
+          "quote": "ما زال الحسن يتزوج ويطلق حتى خشيت أن يورثنا عداوة في القبائل",
+          "quoteTranslation": "['Ali said:] \"Al-Hasan has gone on marrying and divorcing until I feared that he would leave us with enmity among the tribes.\""
+        },
+        {
+          "kind": "book",
+          "book": "tabaqat-ibn-sad-mutammim",
+          "volume": "1",
+          "page": "302",
+          "url": "https://shamela.ws/book/1689/289",
+          "quote": "كان الحسن بن علي مطلاقا للنساء وكان لا يفارق امرأة إلا وهي تحبه",
+          "quoteTranslation": "['Ali ibn al-Husayn said:] Al-Hasan ibn 'Ali often divorced women, and he never parted from a woman without her loving him."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "9",
+          "page": "454–455",
+          "url": "https://shamela.ws/book/10906/6120",
+          "quote": "أحد أوعية العلم على ضعفه، المتفق عليه ... فاطرحوه لذلك، ومع هذا، فلا يستغنى عنه في المغازي، وأيام الصحابة، وأخبارهم",
+          "quoteTranslation": "[Al-Waqidi was] one of the vessels of knowledge, for all his weakness, which is agreed on ... So they threw him out for that [for mixing poor reports with good ones]. Even so, one cannot do without him on the campaigns, the days of the Companions and the reports about them."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How many?** The numbers differ widely. *Al-Kafi* has fifty divorces. Al-Dhahabi writes of about seventy marriages. The Twelver Ibn Shahrashub (d. 588 AH) copies a far higher number from a Sufi book, *Qut al-Qulub*, and does not question it. Al-Mufid's chapter on al-Hasan's children does not discuss it. It counts fifteen children by several wives and slave women:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "3",
+          "page": "253",
+          "url": "https://shamela.ws/book/10906/2861",
+          "quote": "وكان منكاحا، مطلاقا، تزوج نحوا من سبعين امرأة، وقلما كان يفارقه أربع ضرائر",
+          "quoteTranslation": "He married often and divorced often. He married about seventy women, and was seldom without four wives at once."
+        },
+        {
+          "kind": "book",
+          "book": "manaqib-al-abi-talib",
+          "volume": "3",
+          "page": "192",
+          "quote": "أبو طالب المكي في قوت القلوب انه عليه السلام تزوج مائتين وخمسين امرأة، وقيل ثلاثمائة، وكان علي يضجر من ذلك فكان يقول في خطبته: ان الحسن مطلاق فلا تنكحوه",
+          "quoteTranslation": "Abu Talib al-Makki in *Qut al-Qulub*: He married two hundred and fifty women, and it is said three hundred. 'Ali was vexed by that, and used to say in his sermon: \"Al-Hasan is a man who divorces often, so do not give him your women in marriage.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "20",
+          "quote": "أولاد الحسن بن علي عليهما السلام خمسة عشر ولدا ذكرا وأنثى",
+          "quoteTranslation": "The children of al-Hasan ibn 'Ali were fifteen, male and female."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**His death.** Many reports say that he was poisoned, and that he refused to name the one he suspected. The dispute is about who was behind it. Al-Mufid says that it was Mu'awiya, who wanted the way clear for his son **Yazid**. Ja'da bint al-Ash'ath was al-Hasan's wife. Al-Dhahabi rejects the claim about Mu'awiya, and so does Ibn Kathir (d. 774 AH), another Sunni historian:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "3",
+          "page": "273",
+          "url": "https://shamela.ws/book/10906/2881",
+          "quote": "فقال: أي أخي! أنبئني من سقاك؟ قال: لم! لتقتله؟ قال: نعم. قال: ما أنا محدثك شيئا، إن يكن صاحبي الذي أظن، فالله أشد نقمة، وإلا - فوالله - لا يقتل بي بريء",
+          "quoteTranslation": "[Al-Husayn] said: \"Brother, tell me who gave it to you to drink.\" He said: \"Why? To kill him?\" He said: \"Yes.\" He said: \"I will tell you nothing. If it is the man I think, God's punishment is harsher. If not, then by God, no innocent person shall be killed for me.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "15",
+          "quote": "إلى أن تم لمعاوية عشر سنين من إمارته وعزم على البيعة لابنه يزيد، فدس إلى جعدة بنت الأشعث بن قيس - وكانت زوجة الحسن عليه السلام - من حملها على سمه، وضمن لها أن يزوجها بابنه يزيد، وأرسل إليها مائة ألف درهم، فسقته جعدة السم، فبقي عليه السلام مريضا أربعين يوما",
+          "quoteTranslation": "... until Mu'awiya had completed ten years of his rule and decided to have the pledge given to his son Yazid. Then he sent someone in secret to Ja'da bint al-Ash'ath ibn Qays, who was al-Hasan's wife, to get her to poison him. He guaranteed to marry her to his son Yazid, and sent her a hundred thousand dirhams. So Ja'da gave him the poison, and he lay ill for forty days."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-islam-dhahabi",
+          "volume": "2",
+          "page": "402",
+          "url": "https://shamela.ws/book/35100/1576",
+          "quote": "قال قتادة، وأبو بكر بن حفص: سم الحسن زوجته بنت الأشعث بن قيس. وقالت طائفة: كان ذلك بتدسيس معاوية إليها، وبذل لها على ذلك، وكان لها ضرائر",
+          "quoteTranslation": "[Through the scholar Ibn 'Abd al-Barr:] Qatada and Abu Bakr ibn Hafs [two early narrators] said: \"Al-Hasan was poisoned by his wife, the daughter of al-Ash'ath ibn Qays.\" One group said: \"That was because Mu'awiya had secretly put her up to it and paid her for it. She had fellow wives.\""
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-al-islam-dhahabi",
+          "volume": "2",
+          "page": "403",
+          "url": "https://shamela.ws/book/35100/1577",
+          "quote": "قلت: هذا شيء لا يصح، فمن الذي اطلع عليه",
+          "quoteTranslation": "I [al-Dhahabi] say: This is not sound. Who was there to find out about it?"
+        },
+        {
+          "kind": "book",
+          "book": "al-bidaya-wa-al-nihaya",
+          "volume": "11",
+          "page": "209",
+          "url": "https://shamela.ws/book/4445/6432",
+          "quote": "وعندي أن هذا ليس بصحيح، وعدم صحته عن أبيه معاوية بطريق الأولى والأحرى",
+          "quoteTranslation": "[On a report that Yazid put her up to it:] In my view this is not sound, and that it is not sound about his father Mu'awiya is all the more certain."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The burial.** Al-Hasan had asked to be laid beside, or at least carried to, the grave of the Prophet. The Umayyads, Mu'awiya's clan, under Marwan came in arms to prevent a burial there. The grave lay in the house of 'A'isha, the Prophet's widow. In al-Mufid's telling she joined them, and a cousin of the family, Ibn 'Abbas, answered that they only wanted to bring him there for a last visit. Al-Dhahabi has two reports: that she agreed to the burial and Marwan prevented it, and that she refused. He rejects the chain of the second. In both books al-Hasan had forbidden bloodshed, and he was buried in al-Baqi':",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "18",
+          "quote": "ولحقتهم عائشة على بغل وهي تقول: مالي ولكم تريدون أن تدخلوا بيتي من لا أحب. وجعل مروان يقول: يا رب هيجا هي خير من دعة أيدفن عثمان في أقصى المدينة، ويدفن الحسن مع النبي؟! لا يكون ذلك أبدا وأنا أحمل السيف ... وكادت الفتنة تقع بين بني هاشم وبني أمية، فبادر ابن عباس إلى مروان فقال له: ارجع يا مروان من حيث جئت، فإنا ما نريد (أن ندفن صاحبنا) عند رسول الله صلى الله عليه وآله لكنا نريد أن نجدد به عهدا بزيارته",
+          "quoteTranslation": "'A'isha came up with them on a mule, saying: \"What have I to do with you? You want to bring someone I do not love into my house.\" And Marwan began to recite: \"There are battles that are better than quiet! Is 'Uthman to be buried at the far edge of Medina, and al-Hasan with the Prophet? That will never be while I carry a sword.\" Fighting nearly broke out between the Banu Hashim [the Prophet's clan] and the Banu Umayya [the Umayyads]. Ibn 'Abbas hurried to Marwan and said to him: \"Go back where you came from, Marwan. We do not want to bury our companion beside the Messenger of God. We only want him to renew his bond with him by a visit.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "3",
+          "page": "276",
+          "url": "https://shamela.ws/book/10906/2884",
+          "quote": "ويروى أن عائشة قالت: لا يكون لهم رابع أبدا، وإنه لبيتي أعطانيه رسول الله -صلى الله عليه وسلم - في حياته. إسناده مظلم",
+          "quoteTranslation": "It is told that 'A'isha said: \"They shall never have a fourth [beside the Prophet, Abu Bakr and 'Umar]. It is my house. The Messenger of God gave it to me in his lifetime.\" Its chain is dark [he means that it cannot be trusted]."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "3",
+          "page": "277",
+          "url": "https://shamela.ws/book/10906/2885",
+          "quote": "أنهم لما التمسوا من عائشة أن يدفن الحسن في الحجرة، قالت: نعم وكرامة. فردهم مروان",
+          "quoteTranslation": "When they asked 'A'isha to let al-Hasan be buried in the room, she said: \"Yes, and gladly.\" But Marwan turned them back."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Zayn al-'Abidin after Karbala.** 'Ali ibn al-Husayn was about twenty-three when his father was killed at Karbala in 61 AH. He was ill and did not fight. Al-Mufid writes that **Ibn Ziyad**, the governor in Kufa, ordered him beheaded. His aunt Zaynab clung to him, and the governor let him go, since he looked close to death. He was sent on to the caliph Yazid with a shackle on his neck. Yazid blamed al-Husayn in front of him, but later cursed the governor and had the family escorted home. In al-Dhahabi's short account nobody harms him. Al-Dhahabi adds what the hadith scholar al-Zuhri said of his later relations with the Umayyad rulers:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "116–122",
+          "quote": "وبك جرأة لجوابي وفيك بقية للرد علي؟! اذهبوا به فاضربوا عنقه. فتعلقت به زينب عمته وقالت: يا ابن زياد، حسبك من دمائنا، واعتنقته وقالت: والله لا أفارقه فإن قتلته فاقتلني معه؟ فنظر ابن زياد إليها وإليه ساعة ثم قال: عجبا للرحم! والله إني لأظنها ودت أني قتلتها معه، دعوه فإني أراه لما به ... وأمر بعلي بن الحسين فغل بغل إلى عنقه ... أبوك قطع رحمي وجهل حقي ونازعني سلطاني، فصنع الله به ما قد رأيت ... لعن الله ابن مرجانة، أم والله لو أني صاحب أبيك ما سألني خصلة أبدا إلا أعطيته إياها، ولدفعت الحتف عنه بكل ما استطعت، ولكن الله قضى ما رأيت",
+          "quoteTranslation": "[Ibn Ziyad:] \"You still have the boldness to answer me, and there is enough left in you to talk back to me? Take him away and cut off his head!\" His aunt Zaynab clung to him and said: \"Ibn Ziyad, you have had enough of our blood.\" She put her arms round him and said: \"By God, I will not leave him. If you kill him, kill me with him.\" Ibn Ziyad looked at her and at him for a while. Then he said: \"How strange kinship is! By God, I believe she would like me to kill her with him. Leave him. I think that what he has will finish him.\" ... He gave orders about 'Ali ibn al-Husayn, and a shackle was put on his neck ... [Yazid to him:] \"Your father cut the tie of kinship with me, ignored my right and fought me over my rule, and God did to him what you have seen\" ... [Later, in private:] \"God curse Ibn Marjana [Ibn Ziyad]! By God, if I had been the one facing your father, he would never have asked me for anything without my giving it to him, and I would have kept death from him with all I could. But God decreed what you have seen.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "386",
+          "url": "https://shamela.ws/book/10906/3539",
+          "quote": "وكان معه يوم كائنة كربلاء، وله ثلاث وعشرون سنة، وكان يومئذ موعوكا، فلم يقاتل، ولا تعرضوا له، بل أحضروه",
+          "quoteTranslation": "He was with him on the day of Karbala, at the age of twenty-three. He was sick that day, so he did not fight, and they did not harm him. Instead they brought him ..."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "387",
+          "url": "https://shamela.ws/book/10906/3540",
+          "quote": "مع آله إلى دمشق، فأكرمه يزيد، ورده مع آله إلى المدينة",
+          "quoteTranslation": "... with his family to Damascus. Yazid treated him with honour and sent him back with his family to Medina."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "389",
+          "url": "https://shamela.ws/book/10906/3542",
+          "quote": "كان علي بن الحسين من أفضل أهل بيته، وأحسنهم طاعة، وأحبهم إلى مروان، وإلى عبد الملك",
+          "quoteTranslation": "'Ali ibn al-Husayn was one of the best of his family, the most obedient of them, and the dearest of them to Marwan and to 'Abd al-Malik [two Umayyad caliphs]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Was he the imam?** Some followers of the family turned to his uncle **Muhammad ibn al-Hanafiyya**, another son of 'Ali. *Al-Kafi* tells of a dispute between the two. It comes from al-Baqir, his son. The uncle says that al-Husayn left no will and that he is older. The nephew answers that al-Husayn appointed him. They go to the Black Stone of the Ka'ba and ask it to speak. It stays silent for the uncle and names the nephew. Al-Mufid does not argue from the wonder when he lists his proofs. He counts sayings of the Prophet, 'Ali and al-Husayn that name him as imam. Two other proofs are these:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "348",
+          "quote": "يا عم اتق الله ولا تدع ما ليس لك بحق إني أعظك أن تكون من الجاهلين، إن أبي يا عم صلوات الله عليه أوصى إلي قبل أن يتوجه إلى العراق وعهد إلي في ذلك قبل أن يستشهد بساعة ... فانصرف محمد بن علي وهو يتولى علي بن الحسين",
+          "quoteTranslation": "\"Uncle, fear God, and do not claim what you have no right to. I warn you not to be one of the ignorant. My father, uncle, left his will to me before he set out for Iraq, and gave me his charge about it an hour before he was martyred\" ... So Muhammad ibn 'Ali [Ibn al-Hanafiyya] left, holding to 'Ali ibn al-Husayn as his imam."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "138",
+          "quote": "أنه كان أفضل خلق الله بعد أبيه علما وعملا، والإمامة للأفضل دون المفضول بدلائل العقول ... وفساد قول من ادعاها لمحمد بن الحنفية - رضي الله عنه - بتعريه من النص عليه بها",
+          "quoteTranslation": "He was the best of God's creation after his father in knowledge and deeds, and by the proofs of reason the imamate belongs to the best, not to one who is surpassed ... The claim of those who gave it to Muhammad ibn al-Hanafiyya is false, because he lacked any designation to it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Bread at night.** Zayn al-'Abidin had a name for worship and for giving in secret. Al-Dhahabi collects several memories of it. The first is told by Abu Hamza al-Thumali, a follower of the family, and the second by Muhammad ibn Ishaq, a historian of Medina:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "393",
+          "url": "https://shamela.ws/book/10906/3546",
+          "quote": "أن علي بن الحسين كان يحمل الخبز بالليل على ظهره، يتبع به المساكين في الظلمة، ويقول: إن الصدقة في سواد الليل تطفئ غضب الرب ... كان ناس من أهل المدينة يعيشون لا يدرون من أين كان معاشهم، فلما مات علي بن الحسين، فقدوا ذلك الذي كانوا يؤتون بالليل",
+          "quoteTranslation": "'Ali ibn al-Husayn used to carry bread on his back at night, and follow the poor with it in the dark. He would say: \"Charity in the black of night puts out the anger of the Lord\" ... There were people in Medina who lived without knowing where their living came from. When 'Ali ibn al-Husayn died, they no longer had what used to be brought to them at night."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**\"Love us with the love of Islam.\"** Both sides pass on a saying of his about people who loved the family too loudly. Al-Dhahabi has it twice, the second time spoken to the people of Iraq. Al-Mufid has it through al-Zuhri:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "389",
+          "url": "https://shamela.ws/book/10906/3542",
+          "quote": "أحبونا حب الإسلام، فما برح بنا حبكم حتى صار علينا عارا",
+          "quoteTranslation": "\"Love us with the love of Islam. Your love for us has gone on until it became a disgrace for us.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "390",
+          "url": "https://shamela.ws/book/10906/3543",
+          "quote": "حب الإسلام، ولا تحبونا حب الأصنام، فما زال بنا حبكم حتى صار علينا شينا",
+          "quoteTranslation": "[\"People of Iraq, love us with] the love of Islam, and do not love us with the love of idols. Your love for us has gone on until it became a blemish on us.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "141",
+          "quote": "أحبونا حب الاسلام، فما زال حبكم لنا حتى صار شينا علينا",
+          "quoteTranslation": "\"Love us with the love of Islam. Your love for us has not ceased until it became a blemish on us.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Baqir: a greeting from the Prophet.** His name is short for *baqir al-'ilm*, the one who splits knowledge open. Al-Mufid tells, through al-Baqir's own son, how he met Jabir, an old Companion of the Prophet who had gone blind. Al-Dhahabi has a similar report from another narrator, Aban. He adds the remark of a critic, Ibn 'Adi (d. 365 AH):",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "158",
+          "quote": "فقال: يا بني ادن مني، فدنوت منه فقبل يدي ثم أهوى إلى رجلي يقبلها فتنحيت عنه، ثم قال لي: إن رسول الله صلى الله عليه وآله يقرئك السلام، فقلت: وعلى رسول الله السلام ورحمة الله وبركاته، وكيف ذلك يا جابر؟ فقال: كنت معه ذات يوم فقال لي: يا جابر، لعلك أن تبقى حتى تلقى رجلا من ولدي يقال له محمد بن علي بن الحسين، يهب الله له النور والحكمة فأقرئه مني السلام",
+          "quoteTranslation": "He said: \"My son, come close to me.\" I came close to him, and he kissed my hand. Then he bent down to my foot to kiss it, and I drew back from him. Then he said to me: \"The Messenger of God sends you greetings.\" I said: \"And peace be upon the Messenger of God, and God's mercy and blessings. How is that, Jabir?\" He said: \"I was with him one day, and he said to me: 'Jabir, you may live to meet a man of my descendants called Muhammad ibn 'Ali ibn al-Husayn, to whom God will give light and wisdom. Give him my greetings.'\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "404",
+          "url": "https://shamela.ws/book/10906/3557",
+          "quote": "قال ابن عدي: لا أعلم رواه عن أبان غير المفضل بن صالح أبي جميلة النخاس",
+          "quoteTranslation": "Ibn 'Adi said: I do not know anyone who told it from Aban except al-Mufaddal ibn Salih Abu Jamila al-Nakhkhas."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Al-Dhahabi weighs al-Baqir.** He calls him fit to be caliph, and then sets a limit. The Twelvers hold that the imams are protected from sin and error. Al-Dhahabi denies it, and compares al-Baqir with other scholars of his time. *Al-Irshad* has a witness, 'Abd Allah ibn 'Ata' of Mecca, who saw it differently:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "4",
+          "page": "402",
+          "url": "https://shamela.ws/book/10906/3555",
+          "quote": "وكان أهلا للخلافة، وهو أحد الأئمة الاثني عشر الذين تبجلهم الشيعة الإمامية، وتقول بعصمتهم وبمعرفتهم بجميع الدين. فلا عصمة إلا للملائكة والنبيين ... وشهر أبو جعفر: بالباقر، من: بقر العلم، أي: شقه، فعرف أصله وخفيه ... ولقد كان أبو جعفر إماما مجتهدا، تاليا لكتاب الله، كبير الشأن، ولكن لا يبلغ في القرآن درجة ابن كثير ونحوه، ولا في الفقه درجة أبي الزناد وربيعة، ولا في الحفظ ومعرفة السنن درجة قتادة وابن شهاب، فلا نحابيه ولا نحيف عليه، ونحبه في الله؛ لما تجمع فيه من صفات الكمال",
+          "quoteTranslation": "He was fit to be caliph. He is one of the twelve imams whom the Imami Shia revere, and of whom they say that they are protected from error and know the whole of the religion. But only angels and prophets are so protected ... Abu Ja'far became known as al-Baqir, from 'he split knowledge open', that is, he cleft it and came to know its root and its hidden part. Abu Ja'far was an imam who judged for himself, a reciter of God's Book, a man of great standing. But in the Quran he does not reach the rank of Ibn Kathir [the reciter of Mecca] and those like him, nor in law the rank of Abu al-Zinad and Rabi'a, nor in memory and knowledge of the Prophet's practices the rank of Qatada and Ibn Shihab. We do not favour him, and we do not wrong him. We love him for God's sake, for the qualities of perfection that came together in him."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "160",
+          "quote": "ما رأيت العلماء عند أحد قط أصغر منهم عند أبي جعفر محمد بن علي ابن الحسين عليهم السلام، ولقد رأيت الحكم بن عتيبة - مع جلالته في القوم - بين يديه كأنه صبي بين يدي معلمه",
+          "quoteTranslation": "I never saw scholars look smaller with anyone than they did with Abu Ja'far Muhammad ibn 'Ali ibn al-Husayn. I saw al-Hakam ibn 'Utayba, for all his standing among the people, before him like a boy before his teacher."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Zayd, the brother who rose.** Al-Baqir had a brother, **Zayd ibn 'Ali**. He rose with the sword in Kufa against the Umayyads and was killed. Al-Mufid says that many Shia held him to be the imam, but that he did not claim this for himself. He dates the death to 120 AH, while al-Tabari has 122. The **Zaydis**, who are named after him, see it otherwise. Their imam al-Hadi (d. 298 AH) counts him among the true imams who rose. **The Zaydis: from Zayd to Yemen** tells the story:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "172–174",
+          "quote": "واعتقد فيه كثير من الشيعة الإمامة، وكان سبب اعتقادهم ذلك فيه خروجه بالسيف يدعو إلى الرضا من آل محمد فظنوه يريد بذلك نفسه، ولم يكن يريدها به لمعرفته عليه السلام باستحقاق أخيه للإمامة من قبله، ووصيته عند وفاته إلى أبي عبد الله ... وكان مقتله يوم الاثنين لليلتين خلتا من صفر سنة عشرين ومائة",
+          "quoteTranslation": "Many of the Shia believed in his imamate. The reason for that belief was that he came out with the sword and called people to the one accepted of the family of Muhammad. They thought that he meant himself by it. He did not mean that, because he knew that his brother [al-Baqir] had the right to the imamate before him, and had left it by will at his death to Abu 'Abd Allah [Ja'far] ... He was killed on Monday, the second of Safar of the year one hundred and twenty."
+        },
+        {
+          "kind": "book",
+          "book": "al-ahkam-al-hadi",
+          "volume": "1",
+          "page": "42",
+          "quote": "مثل من قام من ذريتهما من الأئمة الطاهرين ... مثل زيد بن علي رضي الله عنه إمام المتقين، والقائم بحجة رب العالمين",
+          "quoteTranslation": "[Al-Hadi, on the descendants of al-Hasan and al-Husayn who must be obeyed:] ... like those of their descendants who rose, of the pure imams ... like Zayd ibn 'Ali, the imam of the God-fearing, who stood up with the proof of the Lord of the worlds."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ja'far al-Sadiq, the teacher.** Ja'far taught in Medina while the Umayyads fell and the Abbasids, a new dynasty, took over. On his mother's side he descended from Abu Bakr, the first caliph. Many Sunni scholars passed on hadith from him. Two founders of Sunni law schools are among them, **Abu Hanifa** and **Malik**. Al-Mufid counts far more:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "6",
+          "page": "255",
+          "url": "https://shamela.ws/book/10906/4505",
+          "quote": "ولهذا كان يقول: ولدني أبو بكر الصديق مرتين",
+          "quoteTranslation": "For this reason he used to say: \"Abu Bakr al-Siddiq is my forefather twice over.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "6",
+          "page": "256",
+          "url": "https://shamela.ws/book/10906/4506",
+          "quote": "وأبو حنيفة، وأبان بن تغلب، وابن جريج، ومعاوية بن عمار الدهني، وابن إسحاق - في طائفة من أقرانه - وسفيان، وشعبة، ومالك",
+          "quoteTranslation": "[Those who narrated from him include] Abu Hanifa, Aban ibn Taghlib, Ibn Jurayj, Mu'awiya ibn 'Ammar al-Duhni, Ibn Ishaq (among a group of men of his own age), Sufyan, Shu'ba and Malik."
+        },
+        {
+          "kind": "book",
+          "book": "al-irshad-mufid",
+          "volume": "2",
+          "page": "179",
+          "quote": "فإن أصحاب الحديث قد جمعوا أسماء الرواة عنه من الثقات، على اختلافهم في الآراء والمقالات، فكانوا أربعة آلاف رجل",
+          "quoteTranslation": "The hadith scholars have collected the names of the reliable people who narrated from him, with all their differences in opinions and teachings. They were four thousand men."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What Sunni critics said of him.** Critics such as al-Shafi'i and Ibn Ma'in called him reliable. One early critic, **Yahya al-Qattan**, had doubts, though he also said that Ja'far was no liar. Al-Dhahabi rejects the doubts. Mujalid was a narrator of lower standing. Al-Dhahabi's own verdict is praise with limits. A *mursal* report has a gap in its chain:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "6",
+          "page": "256",
+          "url": "https://shamela.ws/book/10906/4506",
+          "quote": "أملى علي جعفر بن محمد الحديث الطويل -يعني: في الحج - ثم قال: وفي نفسي منه شيء، مجالد أحب إلي منه ... قلت: هذه من زلقات يحيى القطان، بل أجمع أئمة هذا الشأن على أن جعفرا أوثق من مجالد، ولم يلتفتوا إلى قول يحيى. وقال إسحاق بن حكيم: قال يحيى القطان: جعفر ما كان كذوبا",
+          "quoteTranslation": "[Yahya al-Qattan said:] \"Ja'far ibn Muhammad dictated the long hadith to me,\" meaning the one on the hajj. Then he said: \"I have some doubt in me about him. I like Mujalid better than him.\" I [al-Dhahabi] say: This is one of the slips of Yahya al-Qattan. The leading scholars of this field agreed that Ja'far is more reliable than Mujalid, and they paid no attention to what Yahya said. Ishaq ibn Hakim said: Yahya al-Qattan said: \"Ja'far was no liar.\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "6",
+          "page": "257",
+          "url": "https://shamela.ws/book/10906/4507",
+          "quote": "قال: ثقة. وروى: عباس، عن يحيى بن معين: جعفر بن محمد: ثقة، مأمون ... قلت: جعفر: ثقة، صدوق، ما هو في الثبت كشعبة، وهو أوثق من سهيل، وابن إسحاق. وهو في وزن ابن أبي ذئب، ونحوه. وغالب رواياته عن أبيه مراسيل",
+          "quoteTranslation": "[Al-Shafi'i, asked about him,] said: \"Reliable.\" 'Abbas narrated from Yahya ibn Ma'in: \"Ja'far ibn Muhammad is reliable and trustworthy\" ... I [al-Dhahabi] say: Ja'far is reliable and truthful. He is not as firm [in accuracy] as Shu'ba. He is more reliable than Suhayl and Ibn Ishaq, and is on the level of Ibn Abi Dhi'b and those like him. Most of what he narrates from his father is *mursal*."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Forty questions.** Al-Dhahabi also passes on a story told in the name of Abu Hanifa. It came to him through Ibn 'Uqda, a hadith collector of Kufa. The Twelver al-Tusi counts this man among the Zaydis, and Sunni critics disagree on whether he can be trusted. The caliph **al-Mansur** wanted Ja'far to be tested in front of him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "6",
+          "page": "257",
+          "url": "https://shamela.ws/book/10906/4507",
+          "quote": "ما رأيت أحدا أفقه من جعفر بن محمد، لما",
+          "quoteTranslation": "\"I have seen no one more learned in law than Ja'far ibn Muhammad. When ..."
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "6",
+          "page": "258",
+          "url": "https://shamela.ws/book/10906/4508",
+          "quote": "يا أبا حنيفة! إن الناس قد فتنوا بجعفر بن محمد، فهيئ له من مسائلك الصعاب. فهيأت له أربعين مسألة ... فكان يقول في المسألة: أنتم تقولون فيها كذا وكذا، وأهل المدينة يقولون كذا وكذا، ونحن نقول كذا وكذا، فربما تابعنا، وربما تابع أهل المدينة، وربما خالفنا جميعا، حتى أتيت على أربعين مسألة، ما أخرم منها مسألة. ثم قال أبو حنيفة: أليس قد روينا أن أعلم الناس أعلمهم باختلاف الناس",
+          "quoteTranslation": "\"... Abu Hanifa! The people are captivated by Ja'far ibn Muhammad. Prepare some of your hard questions for him.\" So I prepared forty questions for him ... On each question he would say: \"You say this about it, the people of Medina say that, and we say this.\" Sometimes he agreed with us, sometimes he agreed with the people of Medina, and sometimes he differed from us all, until I had gone through forty questions. He did not leave out one of them. Then Abu Hanifa said: \"Have we not been told that the most learned of people is the one who knows best how people differ?\""
+        },
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "15",
+          "page": "352–354",
+          "url": "https://shamela.ws/book/10906/9623",
+          "quote": "كان ابن عقدة زيديا جاروديا، على ذلك مات ... كان رجل سوء ... وقيل: إن الدارقطني كذب من يتهمه بالوضع، وإنما بلاؤه من روايته بالوجادات، ومن التشيع",
+          "quoteTranslation": "[Al-Tusi:] Ibn 'Uqda was a Zaydi, of the Jarudiyya [a Zaydi party], and died as one ... [The Sunni critic al-Daraqutni, asked about him:] \"He was a bad man\" ... It is also said that al-Daraqutni called anyone a liar who accused him of forging hadith. His trouble came only from passing on what he had found in written copies, and from his Shia leanings."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What did al-Baqir and Ja'far al-Sadiq say about Abu Bakr and 'Umar?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Sunni: al-Dhahabi",
+              "tradition": "sunni"
+            }
+          ],
+          "position": "They were loyal to both and rejected anyone who disowned them. Al-Dhahabi calls Ja'far's words widely transmitted. He complains that the Shia of his day explain them as hiding one's belief out of fear. He curses the Rafida, a hostile name for the Twelvers.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "siyar-alam-al-nubala",
+              "volume": "4",
+              "page": "402",
+              "url": "https://shamela.ws/book/10906/3555",
+              "quote": "يا سالم، تولهما، وابرأ من عدوهما، فإنهما كانا إمامي هدى",
+              "quoteTranslation": "[Both said to Salim ibn Abi Hafsa, a narrator with Shia leanings:] \"Salim, be loyal to them and disown their enemy, for they were two imams of right guidance.\""
+            },
+            {
+              "kind": "book",
+              "book": "siyar-alam-al-nubala",
+              "volume": "4",
+              "page": "403",
+              "url": "https://shamela.ws/book/10906/3556",
+              "quote": "ويحملون هذا القول من الباقر والصادق على التقية",
+              "quoteTranslation": "[On the Shia of his day:] They explain this saying of al-Baqir and al-Sadiq as *taqiyya* [caution out of fear]."
+            },
+            {
+              "kind": "book",
+              "book": "siyar-alam-al-nubala",
+              "volume": "6",
+              "page": "259",
+              "url": "https://shamela.ws/book/10906/4509",
+              "quote": "من زعم أني إمام معصوم، مفترض الطاعة، فأنا منه بريء، ومن زعم أني أبرأ من أبي بكر وعمر، فأنا منه بريء",
+              "quoteTranslation": "[Ja'far, to men who were leaving Medina:] \"Whoever claims that I am an imam protected from error, whom people must obey, I have nothing to do with him. And whoever claims that I disown Abu Bakr and 'Umar, I have nothing to do with him.\""
+            },
+            {
+              "kind": "book",
+              "book": "siyar-alam-al-nubala",
+              "volume": "6",
+              "page": "260",
+              "url": "https://shamela.ws/book/10906/4510",
+              "quote": "برئ الله ممن تبرأ من أبي بكر وعمر. قلت: هذا القول متواتر عن جعفر الصادق، وأشهد بالله إنه لبار في قوله، غير منافق لأحد، فقبح الله الرافضة",
+              "quoteTranslation": "[Ja'far:] \"God disowns whoever disowns Abu Bakr and 'Umar.\" I [al-Dhahabi] say: This saying is transmitted from Ja'far al-Sadiq by many separate chains, and I testify by God that he was true in what he said and no hypocrite to anyone. May God disfigure the Rafida."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Twelver: al-Kafi, with al-Mazandarani's commentary",
+              "tradition": "twelver"
+            }
+          ],
+          "position": "Al-Baqir condemned them, and Ja'far spoke well of them only out of caution. The first report in al-Kafi says only \"the two\". The next page has a second report that curses \"the two shaykhs\", a common name for Abu Bakr and 'Umar. The commentator al-Mazandarani (d. 1081 AH) writes \"the first and the second\", that is, the first two caliphs. He thinks that the hidden things of the first report may be hypocrisy and an evil end.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "8",
+              "page": "245",
+              "quote": "ما تسألني عنهما فوالله ما مات منا ميت قط إلا ساخطا عليهما وما منا اليوم إلا ساخطا عليهما يوصي بذلك الكبير منا الصغير، إنهما ظلمانا حقنا ومنعانا فيئنا وكانا أول من ركب أعناقنا وبثقا علينا بثقا في الاسلام لا يسكر أبدا حتى يقوم قائمنا أو يتكلم متكلمنا. ثم قال: أما والله لو قد قام قائمنا [أ] وتكلم متكلمنا لأبدى من أمورهما ما كان يكتم ولكتم من أمورهما ما كان يظهر والله ما أسست من بلية ولا قضية تجري علينا أهل البيت إلا هما أسسا أولها فعليهما لعنة الله والملائكة والناس أجمعين",
+              "quoteTranslation": "[Al-Baqir:] \"Why do you ask me about the two? By God, no one of us ever died without being angry with them, and there is no one of us today who is not angry with them. The old among us leave this as a charge to the young. They wronged us of our right and kept our share of the public wealth from us. They were the first to ride on our necks, and they made a breach against us in Islam that will never be closed until our Riser rises or our speaker speaks.\" Then he said: \"By God, if our Riser had risen and our speaker had spoken, he would bring to light what is hidden of their affairs, and hide what is shown of them. By God, no misfortune and no act that befalls us, the people of the house, was founded without the two having laid its beginning. On them be the curse of God, of the angels and of all people.\""
+            },
+            {
+              "kind": "book",
+              "book": "al-kafi",
+              "volume": "8",
+              "page": "246",
+              "quote": "وإن الشيخين فارقا الدنيا ولم يتوبا ولم يتذكرا ما صنعا بأمير المؤمنين (عليه السلام) فعليهما لعنة الله والملائكة والناس أجمعين",
+              "quoteTranslation": "[Al-Baqir, after saying that the sons of Jacob repented before they died:] \"But the two shaykhs left this world without having repented, and without having remembered what they did to the Commander of the Faithful ['Ali]. On them be the curse of God, of the angels and of all people.\""
+            },
+            {
+              "kind": "book",
+              "book": "sharh-usul-al-kafi-mazandarani",
+              "volume": "12",
+              "page": "338",
+              "quote": "ولعل المراد بأمورهما المكتوبة التي يبديها الصاحب (عليه السلام) النفاق وسوء الخاتمه، وبأمورهما المظهرة أو الظاهرة عند أتباعهم أضدادها وبكتمانها بيان أنها كانت باطلة في نفس الأمر",
+              "quoteTranslation": "[On the first report:] What is meant by their hidden affairs, which the Master [the twelfth imam] will bring to light, is perhaps hypocrisy and an evil end. By their affairs that are shown, or that are plain in the eyes of their followers, are meant the opposites of these. That these will be hidden means that they were in truth false."
+            },
+            {
+              "kind": "book",
+              "book": "sharh-usul-al-kafi-mazandarani",
+              "volume": "12",
+              "page": "27",
+              "quote": "فسألته عنهما، فقال لها: توليهما! قالت: فأقول لربي إذا لقيته: إنك أمرتني بولايتهما؟ قال: نعم، قالت: فإن هذا الذي معك على الطنفسة يأمرني بالبراءة منهما وكثير النوا يأمرني بولايتهما فأيهما خير وأحب إليك؟ قال: هذا والله أحب إلي من كثير النوا وأصحابه، إن هذا يخاصم فيقول: (ومن لم يحكم بما أنزل الله فأولئك هم الكافرون) (ومن لم يحكم بما أنزل الله فأولئك هم الظالمون) (ومن لم يحكم بما أنزل الله فأولئك هم الفاسقون",
+              "quoteTranslation": "[A woman] asked him [Ja'far] about the two. He said to her: \"Be loyal to them.\" She said: \"Then shall I say to my Lord when I meet Him that you ordered me to be loyal to them?\" He said: \"Yes.\" She said: \"But this man with you on the carpet orders me to disown them, and Kathir al-Nawwa' orders me to be loyal to them. Which of the two is better, and dearer to you?\" He said: \"This one, by God, is dearer to me than Kathir al-Nawwa' and his companions. This one argues and says: 'Whoever does not judge by what God has sent down, those are the unbelievers', 'Whoever does not judge by what God has sent down, those are the wrongdoers', 'Whoever does not judge by what God has sent down, those are the sinners.'\""
+            },
+            {
+              "kind": "book",
+              "book": "sharh-usul-al-kafi-mazandarani",
+              "volume": "12",
+              "page": "27",
+              "quote": "عن الأول والثاني (فقال لهما توليهما) قال ذلك تقية منها لكونها فصيحة متكلمة مع أهل العلم من الخاصة والعامة",
+              "quoteTranslation": "[She asked] about the first and the second, and he said to her: \"Be loyal to them.\" He said that out of *taqiyya* toward her, because she was eloquent and talked with the scholars of the Shia and the Sunnis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَقِيَّة",
+        "transliteration": "taqiyya",
+        "translation": "hiding one's real belief or ruling out of fear of harm"
+      },
+      "terms": [
+        "taqiyya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Under a watchful caliph.** The caliph al-Mansur suspected Ja'far of working against him. Al-Dhahabi has this story from al-Rabi', the caliph's chamberlain. The caliph threatens Ja'far, and then receives him with honour. Ja'far died in 148 AH. Al-Mufid's life of him does not mention poison. Al-Saduq (d. 381 AH), an older Twelver scholar, says that al-Mansur poisoned him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "siyar-alam-al-nubala",
+          "volume": "6",
+          "page": "266",
+          "url": "https://shamela.ws/book/10906/4516",
+          "quote": "إن جعفر بن محمد يلحد في سلطاني، قتلني الله إن لم أقتله ... فلما نظر إليه مقبلا، قام من مجلسه، فتلقاه، وقال: مرحبا بالنقي الساحة، البريء من الدغل والخيانة، أخي وابن عمي. فأقعده معه على سريره",
+          "quoteTranslation": "[Al-Mansur:] \"Ja'far ibn Muhammad is undermining my rule. May God kill me if I do not kill him!\" ... When he saw him coming, he rose from his seat and went to meet him, and said: \"Welcome to the one whose courtyard is clean, who is free of malice and treachery, my brother and cousin!\" And he seated him beside him on his throne."
+        },
+        {
+          "kind": "book",
+          "book": "al-itiqadat",
+          "page": "98",
+          "quote": "والصادق - عليه السلام - سمه المنصور فقتله",
+          "quoteTranslation": "Al-Sadiq was poisoned by al-Mansur, who thus killed him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Six groups.** After Ja'far's death his followers split. Al-Nawbakhti, a Twelver writer who died about 310 AH, lists six groups. One said that Ja'far was not dead and would return. Two held to his son **Isma'il** or to Isma'il's son, and from these come the Isma'ilis, who have their own lesson. One followed a son named Muhammad. Most went at first to the eldest living son, **'Abd Allah**. The last held to another son, **Musa al-Kazim**, whom Twelvers count as the seventh imam:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "firaq-al-shia-nawbakhti",
+          "page": "66–78",
+          "quote": "فلما توفي أبو عبد الله جعفر بن محمد عليه السلام افترقت شيعته بعده ست فرق ... ففرقة منها قالت أن جعفر بن محمد حي لم يمت ولا يموت حتى يظهر ويلي أمر الناس ... واعتلوا بحديث يروونه عن أبي عبد الله جعفر بن محمد أنه قال الإمامة في الأكبر من ولد الإمام فمال إلى عبد الله والقول بإمامته جل من قال بإمامة أبيه جعفر بن محمد غير نفر يسير عرفوا الحق فامتحنوا عبد الله بمسائل في الحلال والحرام من الصلاة والزكاة وغير ذلك فلم يجدوا عنده علما ... ومال إلى هذه الفرقة جل مشايخ الشيعة وفقهائها ولم يشكوا في أن الإمامة في عبد الله بن جعفر وفي ولده من بعده فمات عبد الله ولم يخلف ذكرا فرجع عامة الفطحية عن القول بإمامته سوى قليل منهم إلى القول بإمامة موسى بن جعفر ... وعاش عبد الله بن جعفر بعد أبيه سبعين يوما أو نحوها",
+          "quoteTranslation": "When Abu 'Abd Allah Ja'far ibn Muhammad died, his Shia split after him into six groups ... One group of them said that Ja'far ibn Muhammad is alive. He has not died and will not die until he appears and takes charge of the people ... [Those who followed 'Abd Allah] argued from a hadith that they transmit from Abu 'Abd Allah Ja'far ibn Muhammad, that he said: \"The imamate is in the eldest of the imam's children.\" So most of those who had held the imamate of his father Ja'far ibn Muhammad turned to 'Abd Allah and held his imamate, except a small number who knew the truth. These tested 'Abd Allah with questions about the lawful and the unlawful, on prayer, alms and other things, and found no knowledge in him ... Most of the shaykhs and jurists of the Shia turned to this group. They did not doubt that the imamate was in 'Abd Allah ibn Ja'far and in his children after him. Then 'Abd Allah died and left no son. So nearly all the Fathiyya [his party], except a few of them, gave up his imamate for the imamate of Musa ibn Ja'far ... 'Abd Allah ibn Ja'far lived about seventy days after his father."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The question about alms.** *Al-Kafi* lets one of those who tested 'Abd Allah tell it. He is Hisham ibn Salim, a pupil of Ja'far. The alms tax on silver begins at two hundred dirhams, so there should be nothing due on one hundred. Hisham and a friend left in tears. A stranger then led Hisham to Musa. He came to believe that Musa was the imam. Musa warned him that talk would cost lives:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "1",
+          "page": "351–352",
+          "quote": "فسألناه عن الزكاة في كم تجب؟ فقال: في مائتين خمسة، فقلنا: ففي مائة؟ فقال: درهمان ونصف فقلنا: والله ما تقول المرجئة هذا، قال: فرفع يده إلى السماء فقال: والله ما أدري ما تقول المرجئة ... فقعدنا في بعض أزقة المدينة باكين حيارى لا ندري إلى أين نتوجه ولا من نقصد ... سل تخبر ولا تذع، فإن أذعت فهو الذبح، فسألته فإذا هو بحر لا ينزف",
+          "quoteTranslation": "We asked him: \"On how much is the alms tax due?\" He said: \"On two hundred, five.\" We said: \"And on one hundred?\" He said: \"Two and a half dirhams.\" We said: \"By God, not even the Murji'a [another party] say this!\" He raised his hand to the sky and said: \"By God, I do not know what the Murji'a say\" ... We sat down in one of the lanes of Medina, weeping and at a loss, not knowing where to turn or whom to seek ... [Musa:] \"Ask, and you will be told, and do not spread it. If you spread it, it means slaughter.\" So I asked him, and he was a sea that does not run dry."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Al-Hasan gave up the rule and died in Medina, and Twelvers and Sunnis tell his reasons and his death differently. Zayn al-'Abidin and al-Baqir lived as teachers and worshippers in Medina, and both sides honour them. Ja'far al-Sadiq taught Sunni scholars as well as Shia ones, yet each side has its own reports of what he thought of the first two caliphs. After his death his followers split, and the next lesson follows the line that the Twelvers accept."
+    }
+  ],
+  "terms": [
+    "imam",
+    "mitlaq",
+    "taqiyya"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Al-Mufid's silence on poison in his life of Ja'far al-Sadiq rests on reading that chapter of al-Irshad in the OpenITI copy (2/179 to 2/184).",
+      "The date 122 AH for Zayd's death is quoted in the lesson on the Zaydis, not here.",
+      "Later Twelver scholars who reject the reports about al-Hasan's many divorces could not be quoted, because none of their books was open to us.",
+      "The Twelver books al-Irshad, al-Kafi, Firaq al-Shi'a, al-I'tiqadat, 'Ilal al-shara'i', Ma'ani al-akhbar and Manaqib, and al-Mazandarani's commentary, were read in OpenITI copies, not on page images."
+    ]
+  }
+}
