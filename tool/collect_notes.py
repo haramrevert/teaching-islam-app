@@ -56,6 +56,9 @@ def add_initiative(log, entry, day):
 
 
 def main():
+    if len(sys.argv) > 1:
+        # Even "--help" would otherwise collect and delete the notes.
+        sys.exit(__doc__)
     os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     names = sorted(n for n in glob.glob('notes/*.md') if n != 'notes/README.md')
     files = {}
