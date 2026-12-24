@@ -6,6 +6,8 @@ import '../features/saved/saved_store.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../widgets/blocks.dart';
+import '../features/web/web_index.dart';
+import '../features/web/web_screen.dart';
 import '../theme/app_colors.dart';
 import '../widgets/one_line.dart';
 
@@ -60,6 +62,8 @@ class WordScreen extends StatelessWidget {
                 ),
               ),
             ),
+          ConnectionsButton(kind: WebKind.word, id: termId),
+          const SizedBox(height: 8),
           QuranRootSection(termId: termId),
           Text(
             'The rest of this word page is not filled in yet.',

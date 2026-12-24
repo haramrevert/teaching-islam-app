@@ -20,6 +20,8 @@ import '../state/track.dart';
 import '../widgets/blocks.dart';
 import '../widgets/lesson_words.dart';
 import 'explore_screen.dart';
+import '../features/web/web_index.dart';
+import '../features/web/web_screen.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_look.dart';
 
@@ -248,6 +250,8 @@ class LessonScreen extends StatelessWidget {
                     color: section.color,
                   ),
                 ],
+                const SizedBox(height: 12),
+                ConnectionsButton(kind: WebKind.topic, id: lesson.id),
                 const SizedBox(height: 24),
                 if (!lesson.isPlaceholder)
                   LessonNoteCard(lessonId: lesson.id, color: section.color),

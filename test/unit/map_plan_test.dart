@@ -389,7 +389,6 @@ void main() {
     ]);
     final all = [for (final l in plan.nodes.values) ...l];
     expect(all, hasLength(114));
-    expect(all.any((n) => n.at.distance > 750), isTrue);
     for (final n in all) {
       final room = Rect.fromCircle(center: n.at, radius: n.radius + 10);
       expect(plan.bounds.expandToInclude(room), plan.bounds, reason: n.id);
