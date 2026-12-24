@@ -154,10 +154,73 @@
           ]
         },
         {
+          "id": "words",
+          "title": "The most frequent words",
+          "lessons": [
+            "arabic.words.1",
+            "arabic.words.2",
+            "arabic.words.3",
+            "arabic.words.4",
+            "arabic.words.5",
+            "arabic.words.6",
+            "arabic.words.7",
+            "arabic.words.8"
+          ]
+        },
+        {
+          "id": "nouns",
+          "title": "The noun and its endings",
+          "lessons": [
+            "arabic.nouns.1",
+            "arabic.nouns.2",
+            "arabic.nouns.3",
+            "arabic.nouns.4",
+            "arabic.nouns.5",
+            "arabic.nouns.6",
+            "arabic.nouns.7",
+            "arabic.nouns.8",
+            "arabic.nouns.9"
+          ]
+        },
+        {
+          "id": "verbs",
+          "title": "The verb",
+          "lessons": [
+            "arabic.verbs.1",
+            "arabic.verbs.2",
+            "arabic.verbs.3",
+            "arabic.verbs.4",
+            "arabic.verbs.5",
+            "arabic.verbs.6",
+            "arabic.verbs.7",
+            "arabic.verbs.8",
+            "arabic.verbs.9",
+            "arabic.verbs.10"
+          ]
+        },
+        {
+          "id": "sentences",
+          "title": "Sentences",
+          "lessons": [
+            "arabic.sentences.1",
+            "arabic.sentences.2",
+            "arabic.sentences.3",
+            "arabic.sentences.4",
+            "arabic.sentences.5",
+            "arabic.sentences.6",
+            "arabic.sentences.7"
+          ]
+        },
+        {
           "id": "reading",
           "title": "Reading a verse word by word",
           "lessons": [
-            "arabic.reading.1"
+            "arabic.reading.1",
+            "arabic.reading.2",
+            "arabic.reading.3",
+            "arabic.reading.4",
+            "arabic.reading.5",
+            "arabic.reading.6"
           ]
         }
       ]
@@ -211,7 +274,8 @@
             "quran.surahs.1",
             "quran.surahs.2",
             "quran.surahs.3",
-            "quran.surahs.4"
+            "quran.surahs.4",
+            "quran.surahs.5"
           ]
         },
         {
@@ -223,7 +287,11 @@
             "quran.stories.3",
             "quran.stories.4",
             "quran.stories.5",
-            "quran.stories.6"
+            "quran.stories.6",
+            "quran.stories.7",
+            "quran.stories.8",
+            "quran.stories.9",
+            "quran.stories.10"
           ]
         },
         {
@@ -254,6 +322,13 @@
           "lessons": [
             "quranic-sciences.compilation.1",
             "quranic-sciences.compilation.2"
+          ]
+        },
+        {
+          "id": "mushaf",
+          "title": "The written Quran",
+          "lessons": [
+            "quranic-sciences.mushaf.1"
           ]
         },
         {
@@ -296,7 +371,8 @@
           "id": "letters",
           "title": "Mysterious letters and oaths",
           "lessons": [
-            "quranic-sciences.letters.1"
+            "quranic-sciences.letters.1",
+            "quranic-sciences.oaths.1"
           ]
         },
         {
@@ -316,6 +392,13 @@
           "title": "Inimitability",
           "lessons": [
             "quranic-sciences.ijaz.1"
+          ]
+        },
+        {
+          "id": "science",
+          "title": "Science in the Quran?",
+          "lessons": [
+            "quranic-sciences.science.1"
           ]
         },
         {
@@ -362,7 +445,9 @@
             "tafsir.comparing.8",
             "tafsir.comparing.9",
             "tafsir.comparing.10",
-            "tafsir.comparing.11"
+            "tafsir.comparing.11",
+            "tafsir.comparing.12",
+            "tafsir.comparing.13"
           ]
         }
       ]
@@ -391,7 +476,15 @@
           "title": "The Sunni Six Books",
           "lessons": [
             "hadith-collections.sunni.1",
-            "hadith-collections.sunni.2"
+            "hadith-collections.sunni.2",
+            "hadith-collections.sunni.3"
+          ]
+        },
+        {
+          "id": "early",
+          "title": "Before the Six Books",
+          "lessons": [
+            "hadith-collections.early.1"
           ]
         },
         {
@@ -414,6 +507,13 @@
           "lessons": [
             "hadith-collections.shia.1",
             "hadith-collections.shia.2"
+          ]
+        },
+        {
+          "id": "zaydi-ibadi",
+          "title": "Zaydi and Ibadi collections",
+          "lessons": [
+            "hadith-collections.zaydi-ibadi.1"
           ]
         },
         {
@@ -465,6 +565,13 @@
           "title": "Invented hadith",
           "lessons": [
             "hadith-sciences.fabrication.1"
+          ]
+        },
+        {
+          "id": "famous",
+          "title": "Sayings everyone knows",
+          "lessons": [
+            "hadith-sciences.famous.1"
           ]
         },
         {
@@ -582,7 +689,8 @@
           "id": "companions",
           "title": "People around him",
           "lessons": [
-            "sira.companions.1"
+            "sira.companions.1",
+            "sira.companions.2"
           ]
         },
         {
@@ -590,7 +698,8 @@
           "title": "Raids and battles",
           "lessons": [
             "sira.battles.1",
-            "sira.battles.2"
+            "sira.battles.2",
+            "sira.battles.3"
           ]
         },
         {
@@ -608,10 +717,24 @@
           ]
         },
         {
+          "id": "farewell",
+          "title": "The last months",
+          "lessons": [
+            "sira.farewell.1"
+          ]
+        },
+        {
           "id": "person",
           "title": "His person and daily life",
           "lessons": [
             "sira.person.1"
+          ]
+        },
+        {
+          "id": "daily",
+          "title": "Daily life in Medina",
+          "lessons": [
+            "sira.daily.1"
           ]
         },
         {
@@ -875,14 +998,16 @@
           "id": "qadar",
           "title": "Predestination",
           "lessons": [
-            "aqeedah.qadar.1"
+            "aqeedah.qadar.1",
+            "aqeedah.qadar.2"
           ]
         },
         {
           "id": "iman",
           "title": "Faith and works",
           "lessons": [
-            "aqeedah.iman.1"
+            "aqeedah.iman.1",
+            "aqeedah.iman.2"
           ]
         },
         {
@@ -896,14 +1021,16 @@
           "id": "prophethood",
           "title": "Prophethood",
           "lessons": [
-            "aqeedah.prophethood.1"
+            "aqeedah.prophethood.1",
+            "aqeedah.prophethood.2"
           ]
         },
         {
           "id": "unseen",
           "title": "Angels, jinn and the unseen",
           "lessons": [
-            "aqeedah.unseen.1"
+            "aqeedah.unseen.1",
+            "aqeedah.unseen.2"
           ]
         },
         {
@@ -944,7 +1071,8 @@
           "id": "early",
           "title": "Early splits",
           "lessons": [
-            "sects.early.1"
+            "sects.early.1",
+            "sects.early.2"
           ]
         },
         {
@@ -1143,10 +1271,24 @@
           ]
         },
         {
+          "id": "courts",
+          "title": "Judges, markets and complaints",
+          "lessons": [
+            "history.courts.1"
+          ]
+        },
+        {
           "id": "science",
           "title": "Science and medicine",
           "lessons": [
             "history.science.1"
+          ]
+        },
+        {
+          "id": "plague",
+          "title": "Plague and famine",
+          "lessons": [
+            "history.plague.1"
           ]
         },
         {
@@ -1217,6 +1359,20 @@
           "title": "Dictionaries and who-was-who books",
           "lessons": [
             "library.reference.1"
+          ]
+        },
+        {
+          "id": "travellers",
+          "title": "Travellers",
+          "lessons": [
+            "library.travellers.1"
+          ]
+        },
+        {
+          "id": "adab",
+          "title": "Literature",
+          "lessons": [
+            "library.adab.1"
           ]
         },
         {

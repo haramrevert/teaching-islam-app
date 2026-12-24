@@ -98,8 +98,9 @@ class Question {
     String lessonId,
     Map<String, dynamic> json, {
     String? keyboard,
+    String idPrefix = 'q',
   }) {
-    final id = 'q:$lessonId:${json['id']}';
+    final id = '$idPrefix:$lessonId:${json['id']}';
     final kind = QuestionKind.values.byName(
       json['kind'] as String? ?? QuestionKind.choose.name,
     );
@@ -253,6 +254,10 @@ class Question {
   /// For `type`: the letters the app's keyboard shows, or null for all of them.
   final String? keys;
 
+  /// Whether this is an exercise from "Work with sources". It is about books and reports,
+  /// even when it was made from a lesson of the Arabic section.
+  bool get aboutSources => id.startsWith('s:');
+
   /// The language skill this question trains, if it belongs to an Arabic lesson.
   Skill get skill => switch (kind) {
     QuestionKind.choose || QuestionKind.match => Skill.reading,
@@ -285,15 +290,17 @@ class QuestionBank {
   final Map<String, List<Question>> _written = {};
   final Map<String, Question> _byId = {};
 
-  /// Every Arabic phrase in the app, used as wrong options for phrase questions.
-  late final List<String> _allTranslations = [
+  /// The translations of the Arabic phrases in each lesson, used as wrong options.
+  late final Map<String, List<String>> _translations = {
     for (final s in content.sections)
       for (final m in s.modules)
         for (final id in m.lessonIds)
-          for (final b in content.lessonNow(id).blocks)
-            if (b['type'] == 'arabic')
-              (b['phrase'] as Map<String, dynamic>)['translation'] as String,
-  ];
+          id: [
+            for (final b in content.lessonNow(id).blocks)
+              if (b['type'] == 'arabic')
+                (b['phrase'] as Map<String, dynamic>)['translation'] as String,
+          ],
+  };
 
   Future<void> load() async {
     final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
@@ -301,7 +308,24 @@ class QuestionBank {
     final files = manifest.listAssets().where(
       (a) => a.startsWith(dir) && a.endsWith('.json'),
     );
-    await Future.wait(files.map(_loadWritten));
+    await Future.wait([...files.map(_loadWritten), _loadChains()]);
+  }
+
+  /// Exercises in judging a chain, for "Work with sources". They are not part of a
+  /// lesson's own questions.
+  final List<Question> chains = [];
+
+  Future<void> _loadChains() async {
+    final json = jsonDecode(
+      await _bundle.loadString('assets/content/chains.json'),
+    ) as Map<String, dynamic>;
+    chains
+      ..clear()
+      ..addAll([
+        for (final q
+            in (json['questions'] as List).cast<Map<String, dynamic>>())
+          Question.fromJson(q['lesson'] as String, q, idPrefix: 's:chain'),
+      ]);
   }
 
   Future<void> _loadWritten(String path) async {
@@ -384,7 +408,11 @@ class QuestionBank {
       if (b['type'] != 'arabic') continue;
       final phrase = b['phrase'] as Map<String, dynamic>;
       final right = phrase['translation'] as String;
-      final wrong = _distractors(right, seed: '${lesson.id}:$i'.hashCode);
+      final wrong = _distractors(
+        lesson.id,
+        right,
+        seed: '${lesson.id}:$i'.hashCode,
+      );
       if (wrong.length < 2) continue;
       final options = [right, ...wrong];
       // Shuffle the right answer into a stable place, so it isn't always first.
@@ -407,10 +435,71 @@ class QuestionBank {
   }
 
   /// Up to three other translations, picked the same way every time for the same phrase.
-  List<String> _distractors(String right, {required int seed}) {
-    final pool = _allTranslations.where((t) => t != right).toSet().toList()
-      ..sort();
-    pool.shuffle(Random(seed));
-    return pool.take(3).toList();
+  /// They come from what the learner has most likely read: the lesson itself and those it
+  /// builds on, then its module, its section, and only then the rest of the app.
+  List<String> _distractors(
+    String lessonId,
+    String right, {
+    required int seed,
+  }) {
+    final read = {lessonId};
+    for (var more = [lessonId]; more.isNotEmpty;) {
+      more = [
+        for (final id in more)
+          for (final p in content.prerequisitesOf(id))
+            if (read.add(p)) p,
+      ];
+    }
+    final section = content.sectionOfLesson(lessonId);
+    final module = section.modules.firstWhere(
+      (m) => m.lessonIds.contains(lessonId),
+    );
+    final random = Random(seed);
+    final out = <String>[];
+    final near = [
+      read,
+      module.lessonIds,
+      section.modules.expand((m) => m.lessonIds),
+    ];
+    // First those of a similar length: one sentence among three single words would give
+    // itself away.
+    for (final (tiers, anyLength) in [
+      (near, false),
+      ([...near, _translations.keys], true),
+    ]) {
+      for (final tier in tiers) {
+        final pool = {for (final id in tier) ...?_translations[id]}.toList()
+          ..sort()
+          ..shuffle(random);
+        for (final t in pool) {
+          if (out.length == 3) return out;
+          if (!anyLength && !similarLength(right, t)) continue;
+          // Two lessons may translate one phrase in two ways, and both would be right.
+          if (![right, ...out].any((o) => _alike(o, t))) out.add(t);
+        }
+      }
+    }
+    return out;
   }
+
+  /// Whether neither text stands out as much longer than the other.
+  static bool similarLength(String a, String b) =>
+      max(a.length, b.length) <= 2 * min(a.length, b.length) + 6;
+
+  static final _word = RegExp(r"[\p{L}']{4,}", unicode: true);
+
+  /// Whether two translations share a word that carries meaning.
+  static bool _alike(String a, String b) {
+    if (a == b) return true;
+    Set<String> words(String t) => {
+      for (final m in _word.allMatches(t.toLowerCase()))
+        if (!_small.contains(m[0])) m[0]!,
+    };
+    return words(a).intersection(words(b)).isNotEmpty;
+  }
+
+  static const _small = {
+    'that', 'this', 'with', 'from', 'what', 'which', 'there', 'their', //
+    'they', 'them', 'those', 'then', 'when', 'have', 'into', 'upon', 'your',
+  };
 }

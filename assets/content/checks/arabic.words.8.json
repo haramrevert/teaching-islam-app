@@ -1,0 +1,290 @@
+{
+  "lesson": "arabic.words.8",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "الْأَرْضِ",
+          "the earth"
+        ],
+        [
+          "السَّمَاءِ",
+          "the sky"
+        ],
+        [
+          "يَوْمِ",
+          "the day (of)"
+        ],
+        [
+          "النَّاسِ",
+          "people"
+        ],
+        [
+          "نَفْسٌ",
+          "a soul"
+        ]
+      ],
+      "explain": "arḍ, samāʾ, yawm, nās, nafs."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "الْحَقُّ",
+          "the truth"
+        ],
+        [
+          "سَبِيلِ",
+          "way"
+        ],
+        [
+          "شَيْءٍ",
+          "a thing"
+        ],
+        [
+          "نَارًا",
+          "a fire"
+        ],
+        [
+          "الْجَنَّةِ",
+          "the garden"
+        ]
+      ],
+      "explain": "ḥaqq, sabīl, shayʾ, nār, janna."
+    },
+    {
+      "id": "m3",
+      "kind": "match",
+      "prompt": "Match each verb with its meaning.",
+      "pairs": [
+        [
+          "قَالَ",
+          "he said"
+        ],
+        [
+          "كَانَ",
+          "he was"
+        ],
+        [
+          "جَاءَ",
+          "he came"
+        ],
+        [
+          "خَلَقَ",
+          "he created"
+        ],
+        [
+          "شَاءَ",
+          "he willed"
+        ]
+      ],
+      "explain": "qāla, kāna, jāʾa, khalaqa, shāʾa."
+    },
+    {
+      "id": "amanu",
+      "prompt": "What does this word mean?",
+      "arabic": "آمَنُوا",
+      "options": [
+        "they believed",
+        "they disbelieved",
+        "they came",
+        "he believed"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "āmanū. Its opposite is kafarū.",
+      "reveal": {
+        "arabic": "آمَنُوا",
+        "transliteration": "āmanū",
+        "translation": "they believed"
+      }
+    },
+    {
+      "id": "kafaru",
+      "prompt": "Which word is the opposite of \"they believed\"?",
+      "arabicOptions": true,
+      "options": [
+        "كَفَرُوا",
+        "قَالَ",
+        "جَعَلَ",
+        "كَانَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kafarū: they disbelieved.",
+      "reveal": {
+        "arabic": "كَفَرُوا",
+        "transliteration": "kafarū",
+        "translation": "they disbelieved"
+      }
+    },
+    {
+      "id": "ayat",
+      "prompt": "What can this word mean?",
+      "arabic": "آيَاتِ",
+      "options": [
+        "signs",
+        "verses",
+        "days",
+        "ways"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "āyāt: signs; also the verses of the Quran.",
+      "reveal": {
+        "arabic": "آيَاتِ",
+        "transliteration": "āyāti",
+        "translation": "signs; verses"
+      }
+    },
+    {
+      "id": "qawm",
+      "prompt": "What does this word mean?",
+      "arabic": "قَوْمٍ",
+      "options": [
+        "a people",
+        "a day",
+        "a messenger",
+        "a thing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "qawm; not to be confused with yawm, \"day\".",
+      "reveal": {
+        "arabic": "قَوْمٍ",
+        "transliteration": "qawmin",
+        "translation": "a people"
+      }
+    },
+    {
+      "id": "qul",
+      "prompt": "What does this word tell someone to do?",
+      "arabic": "قُلْ",
+      "options": [
+        "To speak",
+        "To come",
+        "To believe",
+        "To look"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "qul, \"say!\", opens sura 112.",
+      "reveal": {
+        "arabic": "قُلْ",
+        "transliteration": "qul",
+        "translation": "say!"
+      }
+    },
+    {
+      "id": "rasul",
+      "prompt": "What does this word mean?",
+      "arabic": "رَسُولٌ",
+      "options": [
+        "a messenger",
+        "a punishment",
+        "a way",
+        "the truth"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "rasūl, from the root r-s-l, sending.",
+      "reveal": {
+        "arabic": "رَسُولٌ",
+        "transliteration": "rasūlun",
+        "translation": "a messenger"
+      }
+    },
+    {
+      "id": "half",
+      "prompt": "How much of the Quran do the words you now know make up, roughly?",
+      "options": [
+        "Nearly half of its words",
+        "One word in a hundred",
+        "One word in ten",
+        "All of it"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The same words come back again and again."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Build \"It is He who created for you\".",
+      "tiles": [
+        "هُوَ",
+        "الَّذِي",
+        "خَلَقَ",
+        "لَكُمْ"
+      ],
+      "extra": [
+        "كَانَ"
+      ],
+      "joiner": " ",
+      "explain": "It is He who created for you",
+      "reveal": {
+        "arabic": "هُوَ الَّذِي خَلَقَ لَكُمْ",
+        "transliteration": "huwa lladhī khalaqa lakum",
+        "translation": "It is He who created for you"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Build \"what is in the earth\".",
+      "tiles": [
+        "مَا",
+        "فِي",
+        "الْأَرْضِ"
+      ],
+      "extra": [
+        "السَّمَاءِ"
+      ],
+      "joiner": " ",
+      "explain": "what is in the earth",
+      "reveal": {
+        "arabic": "مَا فِي الْأَرْضِ",
+        "transliteration": "mā fī l-arḍi",
+        "translation": "what is in the earth"
+      }
+    },
+    {
+      "id": "type-qala",
+      "kind": "type",
+      "prompt": "Type qāla, \"he said\".",
+      "answer": "قال",
+      "explain": "q, alif, l.",
+      "reveal": {
+        "arabic": "قَالَ",
+        "transliteration": "qāla",
+        "translation": "he said"
+      }
+    },
+    {
+      "id": "type-khayr",
+      "kind": "type",
+      "prompt": "Type khayrun, \"good; better\".",
+      "answer": "خير",
+      "explain": "kh, y, r.",
+      "reveal": {
+        "arabic": "خَيْرٌ",
+        "transliteration": "khayrun",
+        "translation": "good; better"
+      }
+    }
+  ]
+}

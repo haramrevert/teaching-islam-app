@@ -1,0 +1,248 @@
+{
+  "lesson": "arabic.nouns.1",
+  "questions": [
+    {
+      "id": "sign",
+      "prompt": "What is the usual sign of a she-word?",
+      "options": [
+        "tāʾ marbūṭa at the end",
+        "al- at the start",
+        "A shadda",
+        "A long ā in the middle"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The body of a hāʾ with two dots."
+    },
+    {
+      "id": "mumina",
+      "prompt": "Is this word \"he\" or \"she\"?",
+      "arabic": "مُؤْمِنَةٌ",
+      "options": [
+        "she",
+        "he",
+        "both"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It ends in tāʾ marbūṭa: a believing woman.",
+      "reveal": {
+        "arabic": "مُؤْمِنَةٌ",
+        "transliteration": "muʾminatun",
+        "translation": "believing (a woman)"
+      }
+    },
+    {
+      "id": "kitab",
+      "prompt": "Is this word \"he\" or \"she\"?",
+      "arabic": "كِتَابٌ",
+      "options": [
+        "he",
+        "she",
+        "both"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "No sign: a he-word.",
+      "reveal": {
+        "arabic": "كِتَابٌ",
+        "transliteration": "kitābun",
+        "translation": "a book"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "Which of these are she-words?",
+      "arabicOptions": true,
+      "options": [
+        "جَنَّةٍ",
+        "آيَةً",
+        "يَوْمٌ",
+        "رَجُلٌ"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "janna and āya have the tāʾ marbūṭa."
+    },
+    {
+      "id": "nosign",
+      "prompt": "Which of these is a she-word although nothing at its end shows it?",
+      "arabic": "نَارٌ حَامِيَةٌ",
+      "options": [
+        "nār, fire",
+        "yawm, day",
+        "kitāb, book",
+        "rajul, man"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "nārun ḥāmiyatun: the word next to it has the sign.",
+      "reveal": {
+        "arabic": "نَارٌ حَامِيَةٌ",
+        "transliteration": "nārun ḥāmiyatun",
+        "translation": "a blazing fire"
+      }
+    },
+    {
+      "id": "base",
+      "prompt": "Why does the masculine have no sign, according to al-Hamalawi?",
+      "options": [
+        "Because it is the base form",
+        "Because it is rarer",
+        "Because it is always written with al-",
+        "He gives no reason"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He calls it the base.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "needs no sign"
+      }
+    },
+    {
+      "id": "clue",
+      "prompt": "How can you find out that shams, \"sun\", is a she-word?",
+      "options": [
+        "From the words that go with it",
+        "From its first letter",
+        "From its number of letters",
+        "You cannot"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Pronoun, pointing word, verb or describing word.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "I saw her"
+      }
+    },
+    {
+      "id": "khalifa",
+      "prompt": "This word has the tāʾ marbūṭa. Can it stand for a man?",
+      "arabic": "خَلِيفَةً",
+      "options": [
+        "Yes, the meaning decides",
+        "No, never",
+        "Only in poetry"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "khalīfa: a successor.",
+      "reveal": {
+        "arabic": "خَلِيفَةً",
+        "transliteration": "khalīfatan",
+        "translation": "a successor, a deputy"
+      }
+    },
+    {
+      "id": "stop",
+      "prompt": "How do you say wa-raḥmatun when you stop on it?",
+      "arabic": "وَرَحْمَةٌ",
+      "options": [
+        "wa-raḥma",
+        "wa-raḥmatu",
+        "wa-raḥmat",
+        "wa-raḥmatun"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "At a stop the t is not said.",
+      "reveal": {
+        "arabic": "وَرَحْمَةٌ",
+        "transliteration": "wa-raḥmatun",
+        "translation": "and a mercy"
+      }
+    },
+    {
+      "id": "build",
+      "kind": "build",
+      "prompt": "Turn muʾminun, \"a believer\", into the word for a believing woman.",
+      "tiles": [
+        "مُ",
+        "ؤْ",
+        "مِ",
+        "نَ",
+        "ةٌ"
+      ],
+      "extra": [
+        "نٌ"
+      ],
+      "explain": "The tāʾ marbūṭa makes it \"she\".",
+      "reveal": {
+        "arabic": "مُؤْمِنَةٌ",
+        "transliteration": "muʾminatun",
+        "translation": "believing (a woman)"
+      }
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "لَيْلَةٍ",
+          "a night"
+        ],
+        [
+          "يَوْمٌ",
+          "a day"
+        ],
+        [
+          "جَنَّةٍ",
+          "a garden"
+        ],
+        [
+          "رَجُلٌ",
+          "a man"
+        ],
+        [
+          "كِتَابٌ",
+          "a book"
+        ]
+      ],
+      "explain": "layla, yawm, janna, rajul, kitāb."
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Build \"a blazing fire\".",
+      "tiles": [
+        "نَارٌ",
+        "حَامِيَةٌ"
+      ],
+      "joiner": " ",
+      "explain": "a blazing fire",
+      "reveal": {
+        "arabic": "نَارٌ حَامِيَةٌ",
+        "transliteration": "nārun ḥāmiyatun",
+        "translation": "a blazing fire"
+      }
+    },
+    {
+      "id": "type-janna",
+      "kind": "type",
+      "prompt": "Type jannatin, \"a garden\".",
+      "answer": "جنة",
+      "explain": "j, n and the round tāʾ marbūṭa, which has its own key.",
+      "reveal": {
+        "arabic": "جَنَّةٍ",
+        "transliteration": "jannatin",
+        "translation": "a garden"
+      }
+    }
+  ]
+}

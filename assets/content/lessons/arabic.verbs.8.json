@@ -1,0 +1,233 @@
+{
+  "kind": "lesson",
+  "id": "arabic.verbs.8",
+  "section": "arabic",
+  "module": "verbs",
+  "order": 8,
+  "stage": "sources",
+  "title": "Patterns that add a letter (1)",
+  "summary": "From \"know\" to \"teach\": doubling, stretching, and an extra a-.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "From one root Arabic makes new verbs by adding a letter or two. Each such pattern often pushes the meaning in a certain direction. Al-Hamalawi lists several meanings for each; here are the most useful. There are ten in common use. Western grammars number them I to X; Arabic grammars name them by their pattern on f-ʿ-l. The plain verb is I."
+    },
+    {
+      "type": "text",
+      "markdown": "## faʿʿala (II): double the middle\n\nOften: to make someone do it, to do it much, or to call someone something.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "31",
+          "url": "https://shamela.ws/book/11243/29",
+          "quote": "أولها: التكثير فى الفعل، كجُوَّل، وطوَّف: أكثر الجَوَلان والطَّوفان",
+          "quoteTranslation": "The first of them is doing the action much, like *jawwala* and *ṭawwafa*: he roamed much and went round much."
+        },
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "31",
+          "url": "https://shamela.ws/book/11243/29",
+          "quote": "وثالثهما: نسبة الشيء إلي أصل الفعل",
+          "quoteTranslation": "And the third is ascribing the root's meaning to something [as in calling someone a sinner]."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "plain",
+        "doubled"
+      ],
+      "rows": [
+        {
+          "label": "ʿ-l-m",
+          "cells": [
+            {
+              "arabic": "عَلِمَ",
+              "transliteration": "ʿalima",
+              "translation": "he knew",
+              "ref": "2:60"
+            },
+            {
+              "arabic": "عَلَّمَ",
+              "transliteration": "ʿallama",
+              "translation": "he taught",
+              "ref": "55:2"
+            }
+          ]
+        },
+        {
+          "label": "k-dh-b",
+          "cells": [
+            {
+              "arabic": "كَذَبَ",
+              "transliteration": "kadhaba",
+              "translation": "he lied",
+              "ref": "39:32"
+            },
+            {
+              "arabic": "كَذَّبَ",
+              "transliteration": "kadhdhaba",
+              "translation": "he called (someone) a liar, he denied",
+              "ref": "6:21"
+            }
+          ]
+        },
+        {
+          "label": "n-z-l",
+          "cells": [
+            {
+              "arabic": "نَزَلَ",
+              "transliteration": "nazala",
+              "translation": "he, it came down",
+              "ref": "17:105"
+            },
+            {
+              "arabic": "نَزَّلَ",
+              "transliteration": "nazzala",
+              "translation": "he sent down",
+              "note": "some exegetes read \"bit by bit\" into this form, others reject it (compare 25:32)",
+              "ref": "2:176"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## fāʿala (III): stretch the first vowel\n\nOften: to do it to someone who does it back.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "30",
+          "url": "https://shamela.ws/book/11243/28",
+          "quote": "التشارُك بين اثنين فأكثر",
+          "quoteTranslation": "A sharing between two or more."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "plain",
+        "stretched"
+      ],
+      "rows": [
+        {
+          "label": "q-t-l",
+          "cells": [
+            {
+              "arabic": "قَتَلَ",
+              "transliteration": "qatala",
+              "translation": "he killed",
+              "ref": "4:92"
+            },
+            {
+              "arabic": "وَقَاتَلَ",
+              "transliteration": "wa-qātala",
+              "translation": "and he fought (against someone)",
+              "ref": "57:10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So *qātala* is \"he fought\", not \"he killed\". The difference matters when a verse on war is translated."
+    },
+    {
+      "type": "text",
+      "markdown": "## afʿala (IV): a- in front\n\nMost often, to make it happen: *nazala*, it came down; *anzala*, he sent it down.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "29",
+          "url": "https://shamela.ws/book/11243/27",
+          "quote": "الأصل: قام زيد وقعد وقرأ، فلما دخلت عليه الهمزة صار زيد مُقاما",
+          "quoteTranslation": "Originally: Zayd stood, sat, read. When the hamza came upon it, Zayd became one who is made to stand."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "أَنْزَلَ",
+          "transliteration": "anzala",
+          "translation": "he sent down",
+          "ref": "2:90"
+        },
+        {
+          "arabic": "أَرْسَلَ",
+          "transliteration": "arsala",
+          "translation": "he sent",
+          "ref": "9:33"
+        },
+        {
+          "arabic": "أَسْلَمَ",
+          "transliteration": "aslama",
+          "translation": "he gave himself up, submitted",
+          "ref": "2:112"
+        },
+        {
+          "arabic": "آمَنَ",
+          "transliteration": "āmana",
+          "translation": "he believed",
+          "ref": "2:13"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "In the present these three patterns have *yu-* at the front: *yukadhdhibu, yuqātilu, yunzilu*. Do not mistake it for the passive: look at the vowel before the last letter, which is *i* here and *a* in the passive."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "يُقَاتِلُونَ",
+          "transliteration": "yuqātilūna",
+          "translation": "they fight",
+          "ref": "4:76"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "In verses",
+      "words": [
+        {
+          "arabic": "الَّذِي عَلَّمَ بِالْقَلَمِ",
+          "transliteration": "alladhī ʿallama bi-l-qalami",
+          "translation": "who taught by the pen",
+          "ref": "96:4"
+        },
+        {
+          "arabic": "عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ",
+          "transliteration": "ʿallama l-insāna mā lam yaʿlam",
+          "translation": "taught man what he did not know",
+          "note": "both patterns in one verse",
+          "ref": "96:5"
+        },
+        {
+          "arabic": "نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ",
+          "transliteration": "nazzala ʿalayka l-kitāba bi-l-ḥaqqi",
+          "translation": "he sent down to you the book in truth",
+          "ref": "3:3"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Each pattern has more meanings than the ones named; al-Hamalawi lists ten for afʿala alone."
+    ]
+  }
+}
