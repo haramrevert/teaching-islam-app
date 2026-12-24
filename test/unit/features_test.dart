@@ -35,6 +35,25 @@ void main() {
             in (json['questions'] as List).cast<Map<String, dynamic>>()) {
           final q = Question.fromJson(lessonId, raw);
           expect(ids.add(q.id), isTrue, reason: 'duplicate ${q.id}');
+          expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
+          if (q.kind == QuestionKind.build) {
+            expect(q.tiles.length, greaterThanOrEqualTo(2), reason: q.id);
+            expect(
+              q.tiles.join(q.joiner),
+              isNot(q.target),
+              reason: '${q.id} shows its answer',
+            );
+            continue;
+          }
+          if (q.kind == QuestionKind.match) {
+            expect(q.pairs.length, greaterThanOrEqualTo(3), reason: q.id);
+            expect(
+              {for (final p in q.pairs) p.$1}.length,
+              q.pairs.length,
+              reason: '${q.id} repeats an item',
+            );
+            continue;
+          }
           expect(q.options.length, greaterThanOrEqualTo(2), reason: q.id);
           expect(
             q.options.toSet().length,
@@ -52,7 +71,6 @@ void main() {
             q.answers.length > 1,
             reason: '${q.id}: "multiple" must match the answers',
           );
-          expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
           if (raw['ref'] != null) {
             final c = q.ref!.citationIn(lesson);
             expect(c, isNotNull, reason: '${q.id} points at nothing');
@@ -86,6 +104,7 @@ void main() {
         for (final id in s.modules.expand((m) => m.lessonIds)) {
           for (final q in bank.forLesson(id)) {
             if (!q.id.startsWith('q:') || q.multiple) continue;
+            if (q.kind != QuestionKind.choose) continue;
             places.update(q.answers.single, (n) => n + 1, ifAbsent: () => 1);
           }
         }
@@ -268,6 +287,59 @@ void main() {
       expect(lines.where((l) => l.isNotEmpty).length, 6236);
     });
 
+    test('no verse loses a word that MASAQ files under the next one', () async {
+      final data = QuranData(bundle: bundle);
+      // Checked against the Tanzil text: MASAQ puts these words under the wrong number.
+      // Each verse now has as many words as Tanzil gives it, and the lost one is back.
+      for (final (ref, n, word) in [
+        ('40:38', 8, 'يَاقَوْمِ'),
+        ('37:102', 26, 'يَاأَبَتِ'),
+        ('20:94', 18, 'لَا'),
+      ]) {
+        final words = (await data.verse(ref))!.split(' ');
+        expect(words.length, n, reason: ref);
+        expect(words, contains(word), reason: ref);
+      }
+    });
+
+    test('every occurrence points at a word with the root\'s letters', () {
+      // A word page colours the word at this place; one word off colours the wrong one.
+      final verses = {
+        for (final l in File('assets/quran/verses.tsv').readAsLinesSync())
+          if (l.split('\t') case [final s, final a, final text])
+            '$s:$a': text.split(' '),
+      };
+      final roots =
+          (jsonDecode(File('assets/quran/roots.json').readAsStringSync())
+                  as Map<String, dynamic>)['roots']
+              as Map<String, dynamic>;
+      const weak = 'اويءأإآؤئى';
+      final marks = RegExp('[\u064b-\u0652\u0670]');
+      var checked = 0;
+      for (final MapEntry(key: root, :value) in roots.entries) {
+        final letters = [
+          for (var i = 0; i < root.length; i++)
+            if (!weak.contains(root[i]) && (i == 0 || root[i] != root[i - 1]))
+              root[i],
+        ];
+        final occ = (value as Map)['occ'] as String;
+        for (final o in occ.isEmpty ? const <String>[] : occ.split(' ')) {
+          final [s, a, w] = o.split(':');
+          final words = verses['$s:$a']!;
+          expect(int.parse(w), inInclusiveRange(1, words.length), reason: o);
+          final word = words[int.parse(w) - 1].replaceAll(marks, '');
+          var at = 0;
+          for (final c in letters) {
+            at = word.indexOf(c, at);
+            expect(at, isNot(-1), reason: '$root at $o is $word');
+            at++;
+          }
+          checked++;
+        }
+      }
+      expect(checked, greaterThan(10000));
+    });
+
     test('hand-checked roots have the expected counts', () async {
       final data = QuranData(bundle: bundle);
       expect(data.source, isEmpty);
@@ -341,7 +413,8 @@ void main() {
         final ids = index.search(q).map((h) => h.id).toList();
         expect(ids, contains('fiqh.purity.1'), reason: q);
       }
-      expect(index.search('zzzqqq'), isEmpty);
+      // Doubled letters fold together, so this must not fold into part of a real word.
+      expect(index.search('vvvxxx'), isEmpty);
     });
 
     test('previews keep Arabic, transliteration and English apart', () async {
