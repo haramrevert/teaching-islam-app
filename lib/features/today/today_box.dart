@@ -158,19 +158,27 @@ class TodayBox extends StatelessWidget {
               const SizedBox(height: 14),
             if (memorizing != null) ...[
               Divider(height: 1, color: c.line),
-              ListTile(
-                leading: Icon(Icons.auto_stories_outlined, color: c.accentInk),
-                title: Text(
-                  'Memorize the Quran',
-                  style: TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.w600,
-                    color: c.ink,
+              // A line of its own for screen readers. Without it the whole box is one button
+              // when nothing is due.
+              Semantics(
+                container: true,
+                child: ListTile(
+                  leading: Icon(
+                    Icons.auto_stories_outlined,
+                    color: c.accentInk,
                   ),
+                  title: Text(
+                    'Memorize the Quran',
+                    style: TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w600,
+                      color: c.ink,
+                    ),
+                  ),
+                  subtitle: Text(memorizing!, style: small),
+                  trailing: Icon(Icons.chevron_right, color: c.muted),
+                  onTap: onMemorize,
                 ),
-                subtitle: Text(memorizing!, style: small),
-                trailing: Icon(Icons.chevron_right, color: c.muted),
-                onTap: onMemorize,
               ),
             ],
           ],

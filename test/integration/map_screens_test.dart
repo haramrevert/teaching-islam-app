@@ -170,13 +170,16 @@ void main() {
     tester.view.physicalSize = const Size(390, 800);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    await startApp(
+    final app = await startApp(
       tester,
       profile: (t) => t
         ..muslim = 'yes'
         ..family = 'shia'
         ..tradition = 'twelver',
     );
+    // Character comes before the schools on My path.
+    await tester.runAsync(() => app.game.passTopic('fiqh.akhlaq.1'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Map'));
     await tester.pumpAndSettle();
     final semantics = tester.ensureSemantics();
