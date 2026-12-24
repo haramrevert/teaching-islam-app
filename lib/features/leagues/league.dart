@@ -55,6 +55,9 @@ class LeagueWeeks {
   /// The league of next week if nothing more is earned this week.
   League get nextWeek => League.of(_best(0));
 
+  /// Points still needed this week to be in [league] next week too; 0 if that is certain.
+  int get toStay => nextWeek.index < league.index ? league.from - points() : 0;
+
   /// Points still needed this week to be in the league after [nextWeek]; null if there is
   /// none.
   int? get toNext {
