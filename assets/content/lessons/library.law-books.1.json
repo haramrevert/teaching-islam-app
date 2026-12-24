@@ -1,0 +1,435 @@
+{
+  "kind": "lesson",
+  "id": "library.law-books.1",
+  "section": "library",
+  "module": "law-books",
+  "order": 1,
+  "stage": "sources",
+  "title": "Law books: which one speaks for a school?",
+  "summary": "How law books are graded from short text to comparison of schools, and how each school says which books carry the view it relies on.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "You look something up in a famous law book and find a clear answer. Is that what the school teaches? Often it is, but not always. Law books were written for different readers, and each school has its own way of saying which book counts when two of them disagree. This lesson shows the levels, and then lets each school explain its own rule."
+    },
+    {
+      "type": "text",
+      "markdown": "**One author, four levels.** The Hanbali jurist **Ibn Qudama** (d. 620 AH) wrote four law books, each for a more advanced reader. A later Hanbali, Ibn Badran, explains the plan:\n\n1. *al-'Umda* is for beginners.\n2. *al-Muqni'* gives more than one report from Ahmad ibn Hanbal, but no evidence.\n3. *al-Kafi* adds much of the evidence.\n4. *al-Mughni* sets out the disagreement with other founders and argues it through.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-madkhal-ibn-badran",
+          "page": "434",
+          "url": "https://shamela.ws/book/6309/391",
+          "quote": "العمدة للمبتدئين ثم ألف المقنع لمن ارتقى عن درجتهم ولم يصل إلى درجة المتوسطين فلذلك جعله عريا عن الدليل والتعليل غير أنه يذكر الروايات عن الإمام ... ثم صنف المتوسطين الكافي وذكر فيه كثيرا من الأدلة ... ثم ألف المغني لمن ارتقى درجة عن المتوسطين وهناك يطلع قارئه على الروايات وعلى خلاف الأئمة وعلى كثير من أدلتهم",
+          "quoteTranslation": "[He wrote] al-'Umda for beginners. Then he composed al-Muqni' for those who had climbed above their level but had not reached the level of the intermediate. For that reason he left it bare of evidence and explanation, except that he mentions the reports from the imam [Ahmad] ... Then, for the intermediate, he composed al-Kafi, and in it he mentioned much of the evidence ... Then he composed al-Mughni for those who had climbed a level above the intermediate. There its reader learns of the reports, of the disagreement of the imams and of much of their evidence."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The kinds of book.** The names of the kinds will help you read a title. A **matn** is a short base text. A **sharh** explains it. A **hashiya** is a set of notes on such an explanation. Short texts mostly give bare rulings, and the longer books say where these come from."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "مَتْن",
+        "transliteration": "matn",
+        "translation": "a short base text"
+      },
+      "terms": [
+        "matn"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "شَرْح",
+        "transliteration": "sharḥ",
+        "translation": "a commentary on a base text"
+      },
+      "terms": [
+        "sharh"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "حَاشِيَة",
+        "transliteration": "ḥāshiya",
+        "translation": "notes on a commentary"
+      },
+      "terms": [
+        "hashiya"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What counts as the school's view.** Jurists of one school often disagreed with each other. A school therefore needs to say which opinion a mufti, a jurist who answers questions, should give out. Several schools call this the **mu'tamad**, the view that is relied on. The Shafi'i, Hanafi, Maliki and Hanbali quotes below each use their own words for it."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "ٱلْمُعْتَمَد",
+        "transliteration": "al-muʿtamad",
+        "translation": "the view that a school relies on"
+      },
+      "terms": [
+        "mutamad"
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "Where does each school look for the view it relies on?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanafi"
+            }
+          ],
+          "position": "First in the six books of Muhammad al-Shaybani, a student of Abu Hanifa. Among later books, the short base texts come before the commentaries, and the commentaries before the collections of fatwas.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "69",
+              "url": "https://shamela.ws/book/21613/64",
+              "quote": "وكتب ظاهر الرواية، كتب محمد الستة المبسوط والزيادات والجامع الصغير والسير الصغير والجامع الكبير، وإنما سميت بظاهر الرواية؛ لأنها رويت عن محمد بروايات الثقات",
+              "quoteTranslation": "The books of the manifest narration are the six books of Muhammad: al-Mabsut, al-Ziyadat, al-Jami' al-saghir, al-Siyar al-saghir and al-Jami' al-kabir [the sentence names five of the six]. They are called the manifest narration because they were narrated from Muhammad by reliable narrators."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "72",
+              "url": "https://shamela.ws/book/21613/67",
+              "quote": "ما في المتون مقدم على ما في الشروح، وما في الشروح مقدم على ما في الفتاوى، لكن هذا عند التصريح بتصحيح كل من القولين أو عدم التصريح أصلا",
+              "quoteTranslation": "What is in the base texts comes before what is in the commentaries, and what is in the commentaries comes before what is in the fatwa collections. But this holds when each of the two opinions is expressly declared correct, or when neither is at all."
+            },
+            {
+              "kind": "book",
+              "book": "radd-al-muhtar",
+              "volume": "1",
+              "page": "70",
+              "url": "https://shamela.ws/book/21613/65",
+              "quote": "ثم الفتوى على الإطلاق على قول أبي حنيفة، ثم قول أبي يوسف ثم قول محمد، ثم قول زفر والحسن بن زياد. وقيل إذا كان أبو حنيفة في جانب وصاحباه في جانب فالمفتي بالخيار، والأول أصح إذا لم يكن المفتي مجتهدا",
+              "quoteTranslation": "[Quoting al-Sirajiyya:] Then the fatwa follows the opinion of Abu Hanifa without restriction, then the opinion of Abu Yusuf, then the opinion of Muhammad, then the opinion of Zufar and al-Hasan ibn Ziyad. It has also been said that if Abu Hanifa is on one side and his two companions on the other, the mufti may choose. The first is sounder, if the mufti is not one who derives rulings himself."
+            }
+          ],
+          "reasoning": "Ibn 'Abidin (d. 1252 AH) writes this in a hashiya that Hanafis widely use. An opinion that is expressly declared correct outweighs one that a base text only includes. If the founders of the school disagree, he quotes the rule that Abu Hanifa comes first. On the next page he lists exceptions: on judging, for example, the fatwa follows Abu Yusuf, on the inheritance of more distant relatives Muhammad, and in seventeen questions Zufar."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki"
+            }
+          ],
+          "position": "In the Mudawwana, after Malik's own Muwatta'. A fatwa follows the well-known and preferred opinion of the school.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-muqaddimat-al-mumahhidat",
+              "volume": "1",
+              "page": "44",
+              "url": "https://shamela.ws/book/21735/37",
+              "quote": "ودونها فحصلت أصل علم المالكيين، وهي مقدمة على غيرها من الدواوين بعد موطأ مالك",
+              "quoteTranslation": "[Sahnun] wrote it [the Mudawwana] down, and so it became the root of the knowledge of the Malikis. It comes before the other collections, after the Muwatta' of Malik."
+            },
+            {
+              "kind": "book",
+              "book": "mawahib-al-jalil",
+              "volume": "1",
+              "page": "32",
+              "url": "https://shamela.ws/book/569/31",
+              "quote": "والذي يفتى به هو المشهور والراجح ولا تجوز الفتوى ولا الحكم بغير المشهور ولا بغير الراجح",
+              "quoteTranslation": "What fatwas are given by is the well-known and the preferred. It is not permitted to give a fatwa or a judgement by what is not well known, or by what is not preferred."
+            }
+          ],
+          "reasoning": "The first quote is from Ibn Rushd the grandfather (d. 520 AH). The second is from al-Hattab's commentary on the short text of Khalil."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii"
+            }
+          ],
+          "position": "In what al-Rafi'i and al-Nawawi agree on. If the two differ, al-Nawawi comes first.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tuhfat-al-muhtaj",
+              "volume": "1",
+              "page": "39",
+              "url": "https://shamela.ws/book/9059/40",
+              "quote": "فالذي أطبق عليه محققو المتأخرين ولم تزل مشايخنا يوصون به وينقلونه عن مشايخهم وهم عمن قبلهم. وهكذا أن المعتمد ما اتفقا عليه أي ما لم يجمع متعقبو كلامهما على أنه سهو وأنى به ... فإن اختلفا فالمصنف فإن وجد للرافعي ترجيح دونه فهو، وقد بينت سبب إيثارهما وإن خالفا الأكثرين",
+              "quoteTranslation": "What the exacting later scholars have agreed on, and what our teachers have always advised and passed on from their teachers, and they from those before them, and so on, is that the relied-upon view is what the two of them agreed on, as long as those who reviewed their words do not all agree that it is an oversight, and how unlikely that is! ... If the two differ, then it is the author [al-Nawawi]. If a preference is found from al-Rafi'i and not from him, then it is that. I have explained the reason for preferring the two of them, even where they go against the majority."
+            }
+          ],
+          "reasoning": "This is Ibn Hajar al-Haytami (d. 974 AH), in a commentary on al-Nawawi's *Minhaj al-Talibin*. He says that books older than these two men should not be relied on without careful checking, on rulings that the two did not address."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "In a chain of named books. If the leading authors differ, a book called *al-Furu'* comes first. If that leaves the question open, it is what Ibn Qudama and al-Majd Ibn Taymiyya agree on. The rule has exceptions.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-insaf-al-mardawi",
+              "volume": "1",
+              "page": "17",
+              "url": "https://shamela.ws/book/21609/15",
+              "quote": "فإن اختلفوا فالمذهب: ما قدمه صاحب الفروع فيه في معظم مسائله ... فالمذهب: ما اتفق عليه الشيخان أعني المصنف والمجد ... وهذا ليس على إطلاقه، وإنما هو في الغالب",
+              "quoteTranslation": "If they [the leading authors] differ, then the school's view is what the author of al-Furu' puts first in it, for most of its questions ... then the school's view is what the two shaykhs agreed on, I mean the author [Ibn Qudama] and al-Majd ... This does not hold without exception. It holds in most cases."
+            },
+            {
+              "kind": "book",
+              "book": "al-madkhal-ibn-badran",
+              "page": "435",
+              "url": "https://shamela.ws/book/6309/392",
+              "quote": "فصار معول المتأخرين على هذين الكتابين وعلى شرحيهما",
+              "quoteTranslation": "[Ibn Badran:] So the later ones came to rely on these two books and on their two commentaries."
+            }
+          ],
+          "reasoning": "Al-Mardawi (d. 885 AH) wrote *al-Insaf* on Ibn Qudama's *al-Muqni'* to mark the correct view of the school. His rule describes his own time. Ibn Badran (d. 1346 AH) says that later Hanbalis came to rely on two newer books, *Muntaha al-Iradat* and *al-Iqna'*. He says that they dropped the older books out of laziness."
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "madhab": "jafari"
+            }
+          ],
+          "position": "With a living jurist. You may stay with a jurist you followed before he died, but you may not begin to follow a dead one.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-urwa-al-wuthqa",
+              "volume": "1",
+              "page": "11–12",
+              "quote": "يجب على كل مكلف في عباداته ومعاملاته ... أن يكون مجتهدا، أو مقلدا، أو محتاطا",
+              "quoteTranslation": "Every person who is responsible for his acts must, in his acts of worship and his dealings ... be one who derives rulings himself, or one who follows such a person, or one who acts on caution."
+            },
+            {
+              "kind": "book",
+              "book": "al-urwa-al-wuthqa",
+              "volume": "1",
+              "page": "16–17",
+              "quote": "الأقوى جواز البقاء على تقليد الميت، ولا يجوز ... تقليد الميت ابتداء",
+              "quoteTranslation": "The stronger view is that it is permitted to stay with following one who has died, but it is not permitted ... to begin following one who has died."
+            }
+          ],
+          "reasoning": "Al-Sayyid al-Yazdi (d. 1337 AH) writes this in a handbook of rulings. In matters that every Muslim knows, such as the duty to pray, he says that no following is needed. The jurist a lay Twelver follows is called a marja'. Later jurists' notes on this passage differ from one another, as you will see below."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Hanafi: books a mufti should not use alone.** Ibn 'Abidin passes on a warning from the teacher of his own teacher. His teacher adds that the responsibility for it lies with the man he heard it from. Some books are too short, some have authors nobody knows enough about, and some repeat weak opinions. Among the short ones is *al-Durr al-Mukhtar*, the very book that he is writing his notes on:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "radd-al-muhtar",
+          "volume": "1",
+          "page": "70",
+          "url": "https://shamela.ws/book/21613/65",
+          "quote": "إنه لا يجوز الإفتاء من الكتب المختصرة كالنهر وشرح الكنز للعيني والدر المحتار شرح تنوير الأبصار ... أو لنقل الأقوال الضعيفة فيها كالقنية للزاهدي، فلا يجوز الإفتاء من هذه إلا إذا علم المنقول عنه وأخذه منه، هكذا سمعته منه وهو علامة في الفقه مشهور والعهدة عليه",
+          "quoteTranslation": "It is not permitted to give fatwas from the abridged books, such as al-Nahr, al-'Ayni's commentary on al-Kanz, and al-Durr al-mukhtar, the commentary on Tanwir al-absar ... or because weak opinions are transmitted in them, as in al-Qunya of al-Zahidi. So it is not permitted to give fatwas from these unless one knows the source that is quoted and has taken it from there. This is how I heard it from him. He is a very learned man, well known in law, and the responsibility for it is his."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "myth",
+      "claim": "If a ruling stands in a famous book of a school, it is that school's official view.",
+      "markdown": "By this Hanafi rule, a mufti may not give a fatwa from certain well-known handbooks unless he knows the source behind the passage. Al-Haytami says something similar about the older Shafi'i books: for rulings that al-Rafi'i and al-Nawawi did not address, they need further checking first.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tuhfat-al-muhtaj",
+          "volume": "1",
+          "page": "39",
+          "url": "https://shamela.ws/book/9059/40",
+          "quote": "أن الكتب المتقدمة على الشيخين لا يعتمد شيء منها إلا بعد مزيد الفحص والتحري حتى يغلب على الظن أنه المذهب ... هذا كله في حكم لم يتعرض له الشيخان أو أحدهما",
+          "quoteTranslation": "The books that came before the two shaykhs [al-Rafi'i and al-Nawawi] are not to be relied on in anything except after further examination and inquiry, until one thinks it most likely that this is the school's view ... All this concerns a ruling that the two shaykhs, or one of them, did not address."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Maliki: how the Mudawwana came about.** The book has a history that Ibn Rushd the grandfather tells openly. It began as a set of questions built on the school of Iraq. A student named Asad ibn al-Furat took the questions to Medina to ask Malik, but Malik had died. He went to Malik's student Ashhab, was offended by how Ashhab spoke of Malik's mistakes, and compared him to a man who urinates beside the sea and says: this is another sea. Then he put the questions to another student, Ibn al-Qasim, who at first refused:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muqaddimat-al-mumahhidat",
+          "volume": "1",
+          "page": "45",
+          "url": "https://shamela.ws/book/21735/38",
+          "quote": "وكانت مؤلفة على مذهب أهل العراق، فسلخ أسد بن الفرات منها الأسئلة وقدم بها المدينة ليسأل عنها مالكا - رحمه الله - ويردها على مذهبه، فألفاه قد توفي، فأتى أشهب ليسأله عنها فسمعه يقول أخطأ مالك في مسألة كذا وأخطأ في مسألة كذا، فتنقصه بذلك وعابه ولم يرض قوله فيه وقال ما أشبه هذا إلا كرجل بال إلى جانب البحر فقال هذا بحر آخر، فدل على ابن القاسم فأتاه فرغب إليه في ذلك فأبى عليه، فلم يزل به حتى شرح الله صدره لما سأله فجعل يسأله مسألة مسألة، فما كان عنده فيها سماع عن مالك قال سمعت مالكا يقول فيها كذا وكذا، وما لم يكن عنده من مالك فيه إلا بلاغ قال لم أسمع من مالك في ذلك شيئا وبلغني عنه أنه قال فيها كذا وكذا، وما لم يكن عنده سماع ولا بلاغ قال لم أسمع من مالك في ذلك شيئا ولا بلغني والذي أراه فيه كذا وكذا",
+          "quoteTranslation": "It had been composed on the school of the people of Iraq. Asad ibn al-Furat drew the questions out of it and brought them to Medina, to ask Malik about them, God have mercy on him, and to turn it to his school, but he found that he had died. So he came to Ashhab to ask him about them, and heard him say: \"Malik was wrong on such a question, and wrong on such a question.\" He belittled him by this and found fault with him, and [Asad] did not accept what he said of him. He said: \"This is like nothing but a man who urinated beside the sea and said: this is another sea.\" He was directed to Ibn al-Qasim. He came to him and asked him for this, and he refused him. He kept at him until God opened his heart to what he had asked, and he began to put question after question to him. Where [Ibn al-Qasim] had heard something on it from Malik, he said: \"I heard Malik say such and such about it.\" Where he had only a report from Malik, he said: \"I heard nothing from Malik on that, but it has reached me that he said such and such about it.\" Where he had neither heard anything nor had any report, he said: \"I heard nothing from Malik on that, and nothing has reached me. What I think about it is such and such.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So parts of the *Mudawwana* are what the student heard from Malik, parts are reports about Malik, and parts are the student's own judgement, marked as such. How the final version came about is a story of a quarrel. Sahnun, a student of Ibn al-Qasim, got hold of Asad's copy by a trick and had it corrected. Asad refused to change his own copy, and Sahnun's version is the one that spread:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-muqaddimat-al-mumahhidat",
+          "volume": "1",
+          "page": "45",
+          "url": "https://shamela.ws/book/21735/38",
+          "quote": "فطلبها منه سحنون فأبى عليه فتحيل سحنون حتى صارت الكتب عنده فانتسخها ثم رحل بها إلى ابن القاسم فقرأها عليه فرجع منها من مسائل وكتب إلى أسد بن فرات أن يصلح كتابه على ما في كتاب سحنون. فأنف أسد من ذلك وأباه، فبلغ ذلك ابن القاسم فدعا عليه أن لا يبارك له فيها، وكان مجاب الدعوة، فأجيبت دعوته ولم يشتغل بكتابه ومال الناس إلى قراءة المدونة ونفع الله بها",
+          "quoteTranslation": "Sahnun asked him for it, and he refused him. So Sahnun used a trick until the books were in his hands, and copied them. Then he travelled with it to Ibn al-Qasim and read it to him. Ibn al-Qasim took back some of its rulings, and wrote to Asad ibn al-Furat that he should correct his book by what was in Sahnun's book. Asad was too proud for that and refused. This reached Ibn al-Qasim, and he prayed against him, that he should have no blessing in it. His prayers used to be answered, and this one was answered. Nobody worked with [Asad's] book, and people turned to reading the Mudawwana, and God made it useful."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Shafi'i: two commentaries, two regions.** Al-Rafi'i and **al-Nawawi** (d. 676 AH) did not settle everything. For what remained, scholars turned to later commentaries, and it depended on where they lived. The late Shafi'i author al-Bakri al-Dimyati (d. 1310 AH) describes it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ianat-al-talibin",
+          "volume": "4",
+          "page": "268",
+          "url": "https://shamela.ws/book/963/1437",
+          "quote": "فقد ذهب علماء مصر إلى اعتماد ما قاله الشيخ محمد الرملي، خصوصا في نهايته ... وذهب علماء حضرموت وأكثر اليمن والحجاز إلى أن المعتمد ما قاله الشيخ أحمد بن حجر في كتبه، بل في تحفته",
+          "quoteTranslation": "The scholars of Egypt went for relying on what Shaykh Muhammad al-Ramli said, especially in his Nihaya ... The scholars of Hadramawt and most of Yemen and the Hijaz held that the relied-upon view is what Shaykh Ahmad ibn Hajar [al-Haytami] said in his books, and above all in his Tuhfa."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Hanbali: when the preference is disputed.** After listing which book outweighs which, al-Mardawi says what it means if Hanbali scholars still prefer different opinions:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-insaf-al-mardawi",
+          "volume": "1",
+          "page": "18",
+          "url": "https://shamela.ws/book/21609/16",
+          "quote": "أن الترجيح إذا اختلف بين الأصحاب إنما يكون ذلك لقوة الدليل من الجانبين. وكل واحد ممن قال بتلك المقالة إمام يقتدى به. فيجوز تقليده والعمل بقوله",
+          "quoteTranslation": "When the preference differs among the scholars of the school, that is only because the evidence on both sides is strong. Each of those who held that opinion is an imam who can be followed. So it is permitted to follow him and to act on what he says."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Twelver: a handbook in place of a mufti.** Older Twelver handbooks were also written to be acted on. Al-Muhaqqiq al-Hilli (d. 676 AH) says in the preface of *Shara'i' al-Islam* that a friend asked him for one:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharai-al-islam",
+          "volume": "1",
+          "page": "5",
+          "quote": "سألني أن أملي عليه مختصرا في الأحكام، متضمنا لرؤوس مسائل الحلال والحرام، يكون كالمفتي الذي يصدر عنه أو الكنز الذي ينفق منه",
+          "quoteTranslation": "He asked me to dictate to him an abridgement on the rulings, containing the main questions of what is lawful and unlawful, which would be like the mufti whose word one goes by, or the treasure one spends from."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Reading a page with many voices.** Al-Yazdi's handbook is often printed with the notes of later jurists beneath it. On the rule you read above, about staying with a jurist who has died, two of the notes go in different directions:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-urwa-al-wuthqa",
+          "volume": "1",
+          "page": "16",
+          "quote": "بل الأقوى عدم الجواز. (الجواهري",
+          "quoteTranslation": "[Note by al-Jawahiri:] No, the stronger view is that it is not permitted."
+        },
+        {
+          "kind": "book",
+          "book": "al-urwa-al-wuthqa",
+          "volume": "1",
+          "page": "16",
+          "quote": "بل الأقوى وجوبه فيما تعين تقليد الميت على تقدير حياته",
+          "quoteTranslation": "[Note by al-Khoei:] No, the stronger view is that it is obligatory, where following the dead one would have been required had he been alive."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "On such a page the main text is one jurist's ruling and each note is another jurist's. Before you quote it, check whose words you are reading. The same goes for a Sunni page with a base text at the top and a commentary below."
+    },
+    {
+      "type": "text",
+      "markdown": "**Books that compare schools.** Some books set several schools side by side. Ibn Qudama says in the preface of *al-Mughni* what he offers and where he keeps it short:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-mughni",
+          "volume": "1",
+          "page": "4",
+          "url": "https://shamela.ws/book/8463/2",
+          "quote": "وقد أحببت أن أشرح مذهبه واختياره، ليعلم ذلك من اقتفى آثاره، وأبين في كثير من المسائل ما اختلف فيه مما أجمع عليه، وأذكر لكل إمام ما ذهب إليه، تبركا بهم، وتعريفا لمذاهبهم، وأشير إلى دليل بعض أقوالهم على سبيل الاختصار، والاقتصار من ذلك على المختار",
+          "quoteTranslation": "I wished to explain his [Ahmad's] school and his choice, so that whoever follows in his footsteps may know it, and to make clear, in many of the questions, what is disagreed on and what is agreed on. I mention for each imam what he held, seeking blessing through them and making their schools known. And I point to the evidence for some of their opinions, by way of abridgement, and keeping in that to what is chosen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So he writes as a Hanbali who explains his own school, and he gives evidence for only some of the opinions of others. **Ibn Rushd** (d. 595 AH), the grandson of the Ibn Rushd above, has another aim in *Bidayat al-Mujtahid*. He collects the main questions, the evidence and the points on which jurists differ. They are to serve as principles for a jurist who meets a question on which the law is silent:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "bidayat-al-mujtahid",
+          "volume": "1",
+          "page": "9",
+          "url": "https://shamela.ws/book/21739/1",
+          "quote": "فإن غرضي في هذا الكتاب أن أثبت فيه لنفسي على جهة التذكرة من مسائل الأحكام المتفق عليها والمختلف فيها بأدلتها، والتنبيه على نكت الخلاف فيها، ما يجري مجرى الأصول والقواعد لما عسى أن يرد على المجتهد من المسائل المسكوت عنها في الشرع",
+          "quoteTranslation": "My aim in this book is to set down in it for myself, as a reminder, from the questions of rulings that are agreed on and those that are disagreed on, with their evidence and with attention drawn to the points on which the disagreement turns, what serves as principles and rules for the questions, passed over in silence by the law, that may come before a jurist who derives rulings."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Rushd was a Maliki. He says openly where he got the opinions of the schools from, and he allows readers to correct him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "bidayat-al-mujtahid",
+          "volume": "1",
+          "page": "95",
+          "url": "https://shamela.ws/book/21739/87",
+          "quote": "وأكثر ما عولت فيما نقلته من نسبة هذه المذاهب إلى أربابها هو كتاب الاستذكار، وأنا قد أبحت لمن وقع من ذلك على وهم لي أن يصلحه",
+          "quoteTranslation": "For most of what I have transmitted, in tracing these schools to those who hold them, I have relied on the book al-Istidhkar. I hereby permit anyone who comes upon an error of mine in that to correct it."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "A comparative book is a good map of a disagreement. For what a school teaches, look it up in that school's own books. Ibn Rushd's own remark is a reason to do so: he worked largely from one source."
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** A law book is written for a reader at a certain level, and short texts mostly leave the evidence out. Each school quoted here has its own rule for finding the view it relies on, and such a rule can change over time. For Sunni schools the rule points to certain books and authors, and for Twelvers to a living jurist. Comparative books show the disagreement, but they report other schools from the outside."
+    }
+  ],
+  "terms": [
+    "matn",
+    "sharh",
+    "hashiya",
+    "mutamad"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The titles and contents of Ibn Qudama's four books are described after Ibn Badran, who wrote seven centuries later. The statement that one author planned them as a ladder is his.",
+      "That Ibn 'Abidin's hashiya is widely used, and that al-Yazdi's handbook is often printed with notes, is stated without a quote. So are the word marja' and the general remarks on what a matn, a sharh and a hashiya contain.",
+      "The Twelver quotes were cut from the OpenITI digital copies. In al-Yazdi's text the notes of later jurists stand between the two halves of the quoted sentence, so it is given with an ellipsis.",
+      "In the Hanafi warning, the digital copy misspells the title al-Durr al-mukhtar by one dot. It is quoted as it stands.",
+      "Zahiri, Zaydi, Isma'ili and Ibadi law books are not covered in this lesson."
+    ]
+  }
+}
