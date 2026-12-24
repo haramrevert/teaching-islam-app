@@ -17,6 +17,7 @@
   "ashhur-hurum": "a phrase of several words; no single root",
   "ayat-al-ahkam": "a phrase of several words; no single root",
   "ayat-al-kursi": "a phrase of several words; no single root",
+  "baqt": "a loanword from Greek (pakton, \"agreement\")",
   "basmala": "a coined word (naht) from bismi llah",
   "bimaristan": "a loanword from Persian",
   "falsafa": "a loanword from Greek (philosophia)",
@@ -30,6 +31,7 @@
   "ibadi": "the name of a school, after a person",
   "iblis": "root disputed: Arabic b-l-s, or a loan word",
   "idgham": "a technical word of the reciters; the Quran does not use it in this sense",
+  "ifranj": "a people's name taken into Arabic from another language",
   "ikhfa": "a technical word of the reciters; the Quran does not use it in this sense",
   "ilm-al-bayan": "a phrase of several words; no single root",
   "ilm-al-maani": "a phrase of several words; no single root",
@@ -43,17 +45,21 @@
   "kalam-nafsi": "a phrase of several words; no single root",
   "khatam-al-nabiyyin": "a phrase of several words; no single root",
   "khulafa-rashidun": "a phrase of several words; no single root",
+  "kufr-nima": "a phrase of several words; no single root",
   "kunya": "the root k-n-y does not occur in the Quran",
   "kutub-arbaa": "a phrase of several words; no single root",
   "kutub-sitta": "a phrase of several words; no single root",
   "la-asla-lah": "a phrase of several words; no single root",
   "lahn": "a technical word of the reciters; the Quran does not use it in this sense",
+  "ma-malakat-aymanukum": "a phrase of several words; no single root",
   "madd": "a technical word of the reciters; the Quran does not use it in this sense",
   "maqasid": "a phrase of several words; no single root",
   "maturidi": "the name of a school, after a person",
   "muallafa": "a phrase of several words; no single root",
   "mukhtalif-al-hadith": "a phrase of several words; no single root",
   "muluk-al-tawaif": "a phrase of several words; no single root",
+  "mutarrifiyya": "the name of a school, after a person",
+  "qahramana": "a loanword from Persian",
   "qaida-fiqhiyya": "a phrase of several words; no single root",
   "qalqala": "a technical word of the reciters; the Quran does not use it in this sense",
   "qasr-recitation": "a technical word of the reciters; the Quran does not use it in this sense",
@@ -70,19 +76,23 @@
   "tahaddi": "root disputed: ḥ-d-w or ḥ-d-y",
   "tajwid": "a technical word of the reciters; the Quran does not use it in this sense",
   "tanwin": "a technical word of the reciters; the Quran does not use it in this sense",
+  "tarikh": "root disputed: Arabic ʾ-r-kh or a loanword; not checked",
   "tark-al-awla": "a phrase of several words; no single root",
   "tarqiq": "a technical word of the reciters; the Quran does not use it in this sense",
   "tartib-al-nuzul": "a phrase of several words; no single root",
   "tasmiya": "root of ism disputed: s-m-w (Basran grammarians) or w-s-m (Kufan); not checked",
+  "tatar": "a people's name taken into Arabic from another language",
   "ulum-al-hadith": "a phrase of several words; no single root",
   "umm-walad": "a phrase of several words; no single root",
   "usul-al-din": "a phrase of several words; no single root",
   "usul-al-fiqh": "a phrase of several words; no single root",
+  "wahdat-al-wujud": "a phrase of several words; no single root",
   "wali-al-nikah": "a phrase of several words; no single root",
   "wilayat-al-faqih": "a phrase of several words; no single root",
   "yawm-al-shakk": "a phrase of several words; no single root",
   "zaydi": "the name of a school, after a person",
-  "zindiq": "a loanword from Persian; no Arabic root"
+  "zindiq": "a loanword from Persian; no Arabic root",
+  "ziyadat-al-thiqa": "a phrase of several words; no single root"
  },
  "roots": {
   "أثر": [
@@ -3539,6 +3549,109 @@
      "IV"
     ]
    }
-  ]
+  ],
+  "كشف": [
+   {
+    "stem": "كشف"
+   },
+   {
+    "stem": "كاشف"
+   }
+  ],
+  "شمل": [
+   {
+    "stem": "شمال"
+   },
+   {
+    "stem": "اشتمل"
+   }
+  ],
+  "حسب": [
+   {
+    "stem": "حسب"
+   },
+   {
+    "stem": "حساب"
+   },
+   {
+    "stem": "حسيب"
+   },
+   {
+    "stem": "حتسب"
+   },
+   {
+    "stem": "حاسب"
+   },
+   {
+    "stem": "حسبان"
+   },
+   {
+    "stem": "تحسب"
+   }
+  ],
+  "ظلم": [
+   {
+    "stem": "ظالم"
+   },
+   {
+    "stem": "ظلم"
+   },
+   {
+    "stem": "أظلم"
+   },
+   {
+    "stem": "ظلام"
+   },
+   {
+    "stem": "مظلم"
+   },
+   {
+    "stem": "ظلوم"
+   },
+   {
+    "stem": "مظلوم"
+   }
+  ],
+  "دعو": [
+   {
+    "stem": "دع",
+    "gloss": "^(?!.*(disregard|thrust|repulses))"
+   },
+   {
+    "stem": "دعا",
+    "gloss": "^(?!.*thrust)"
+   },
+   {
+    "stem": "دعو"
+   },
+   {
+    "stem": "دعاء"
+   },
+   {
+    "stem": "دعوا"
+   },
+   {
+    "stem": "داع"
+   },
+   {
+    "stem": "دعائ"
+   },
+   {
+    "stem": "دعي"
+   },
+   {
+    "stem": "داعي"
+   },
+   {
+    "stem": "أدعياء"
+   },
+   {
+    "stem": "ادع"
+   },
+   {
+    "stem": "دعى"
+   }
+  ],
+  "رفض": []
  }
 }
