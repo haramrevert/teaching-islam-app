@@ -263,7 +263,8 @@ void main() {
         ]),
     );
     await tapAndWait(tester, find.text('Map'));
-    await tapAndWait(tester, find.text('Foundations'));
+    await tapAndWait(tester, find.byTooltip('Show as a list'));
+    await tapAndWait(tester, find.text('Basics'));
     expect(find.text('Read, not checked yet'), findsOne);
     expect(
       find.textContaining('Read, not checked yet. Opens later'),

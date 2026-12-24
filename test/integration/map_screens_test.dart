@@ -83,10 +83,7 @@ void main() {
   ) async {
     await _openMap(
       tester,
-      done: [
-        'foundations.core-beliefs.1',
-        'foundations.core-beliefs.2',
-      ],
+      done: ['foundations.core-beliefs.1', 'foundations.core-beliefs.2'],
     );
     await tester.tap(find.widgetWithText(ActionChip, 'Basics'));
     await tester.pumpAndSettle();

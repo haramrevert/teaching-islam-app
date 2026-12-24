@@ -112,7 +112,13 @@ void main() {
   });
 
   testWidgets('"Your progress" leads to the leagues', (tester) async {
-    await startApp(tester, profile: (t) => t.muslim = 'no');
+    // The level shows once a lesson is done.
+    await startApp(
+      tester,
+      profile: (t) => t
+        ..muslim = 'no'
+        ..done.add('foundations.core-beliefs.1'),
+    );
     await tapAndWait(tester, find.text('Level 1'));
     await tester.scrollUntilVisible(find.text('Open leagues'), 200);
     await tapAndWait(tester, find.text('Open leagues'));
