@@ -64,6 +64,12 @@ void main() {
     await tapAndWait(tester, find.text('Save note'));
     expect(find.text('Note removed.'), findsOne);
     expect(find.text('Add a note'), findsOne);
+
+    // Saving an empty note where there was none says nothing.
+    await tester.pumpAndSettle(const Duration(seconds: 5));
+    await tapAndWait(tester, find.text('Add a note'));
+    await tapAndWait(tester, find.text('Save note'));
+    expect(find.text('Note removed.'), findsNothing);
   });
 
   testWidgets('a note being written is kept when the learner leaves', (
