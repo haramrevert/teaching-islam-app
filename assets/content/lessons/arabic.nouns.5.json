@@ -1,0 +1,152 @@
+{
+  "kind": "lesson",
+  "id": "arabic.nouns.5",
+  "section": "arabic",
+  "module": "nouns",
+  "order": 5,
+  "stage": "sources",
+  "title": "Three endings, three jobs",
+  "summary": "The heart of Arabic grammar: the last vowel tells you what the noun does in its sentence.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "In English the order of the words tells you who does what: \"Pharaoh disobeyed the messenger\" is not \"the messenger disobeyed Pharaoh\". Arabic tells you with the **last vowel** of the noun. That is why the words can move around, and why the endings matter so much."
+    },
+    {
+      "type": "table",
+      "title": "One word, three endings",
+      "columns": [
+        "the",
+        "a"
+      ],
+      "rows": [
+        {
+          "label": "-u",
+          "cells": [
+            {
+              "arabic": "الرَّسُولُ",
+              "transliteration": "al-rasūlu",
+              "translation": "the messenger",
+              "note": "the one who does it: -u",
+              "ref": "2:143"
+            },
+            {
+              "arabic": "رَسُولٌ",
+              "transliteration": "rasūlun",
+              "translation": "a messenger",
+              "ref": "2:87"
+            }
+          ]
+        },
+        {
+          "label": "-a",
+          "cells": [
+            {
+              "arabic": "الرَّسُولَ",
+              "transliteration": "al-rasūla",
+              "translation": "the messenger",
+              "note": "the one it is done to: -a",
+              "ref": "2:143"
+            },
+            {
+              "arabic": "رَسُولًا",
+              "transliteration": "rasūlan",
+              "translation": "a messenger",
+              "ref": "2:129"
+            }
+          ]
+        },
+        {
+          "label": "-i",
+          "cells": [
+            {
+              "arabic": "الرَّسُولِ",
+              "transliteration": "al-rasūli",
+              "translation": "the messenger",
+              "note": "after a preposition or \"of\": -i",
+              "ref": "4:61"
+            },
+            {
+              "arabic": "رَسُولٍ",
+              "transliteration": "rasūlin",
+              "translation": "a messenger",
+              "ref": "4:64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## What each one says\n\n- **-u**: the noun the sentence is about, or the one who does it.\n- **-a**: the one it is done to, and other things that complete the verb.\n- **-i**: after a preposition, or in the place of English \"of\"."
+    },
+    {
+      "type": "text",
+      "markdown": "## See them at work\n\nThe same word, *rasūl*, in four verses:"
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "وَاسْتَغْفَرَ لَهُمُ الرَّسُولُ",
+          "transliteration": "wa-staghfara lahumu l-rasūlu",
+          "translation": "and the messenger asked forgiveness for them",
+          "note": "the messenger does it: al-rasūlu",
+          "ref": "4:64"
+        },
+        {
+          "arabic": "فَعَصَى فِرْعَوْنُ الرَّسُولَ",
+          "transliteration": "fa-ʿaṣā firʿawnu l-rasūla",
+          "translation": "but Pharaoh disobeyed the messenger",
+          "note": "Pharaoh does it: -u. The messenger is disobeyed: -a",
+          "ref": "73:16"
+        },
+        {
+          "arabic": "مَا عَلَى الرَّسُولِ",
+          "transliteration": "mā ʿalā l-rasūli",
+          "translation": "nothing is upon the messenger ...",
+          "note": "after ʿalā, \"upon\": -i",
+          "ref": "5:99"
+        },
+        {
+          "arabic": "إِنَّا أَرْسَلْنَا إِلَيْكُمْ رَسُولًا",
+          "transliteration": "innā arsalnā ilaykum rasūlan",
+          "translation": "We have sent to you a messenger",
+          "note": "the one who is sent: -an",
+          "ref": "73:15"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## The name for it\n\nThis change is called *iʿrāb*. Ibn Ajurrum defines it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "6",
+          "url": "https://shamela.ws/book/11371/2",
+          "quote": "الإعراب هو تغيير أواخرِ الكَلِم، لاختلافِ العوامل الداخلة عليها لفظا أو تقديرا",
+          "quoteTranslation": "*Iʿrāb* is the change of the ends of words because of the different things that act on them, whether it is heard or only assumed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He names the three cases of the noun *rafʿ* (raising: -u), *naṣb* (setting up: -a) and *khafḍ* (lowering: -i). In English grammar they are the nominative, the accusative and the genitive."
+    },
+    {
+      "type": "text",
+      "markdown": "\"Only assumed\" means that some words cannot show it on their last letter. A name that ends in a long ā, such as *Mūsā* (Moses), looks the same in all three jobs. Words like *hādhā*, \"this\", are another case: they never change at all."
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "When you read, ask of each noun: what is its last vowel, and why? This one habit is most of Arabic grammar."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23"
+  }
+}

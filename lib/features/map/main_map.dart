@@ -316,7 +316,7 @@ class _MainPainter extends CustomPainter {
       )
       ..circle(
         p(Offset.zero),
-        MainPlan.outer * z,
+        plan.outer * z,
         style.faintFill,
         math.max(1, 2 * z),
       );

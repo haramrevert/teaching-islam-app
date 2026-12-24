@@ -1,0 +1,240 @@
+{
+  "lesson": "arabic.verbs.10",
+  "questions": [
+    {
+      "id": "mu",
+      "prompt": "What do doers and done-to words of the longer verbs begin with?",
+      "options": [
+        "mu-",
+        "ma-",
+        "ta-",
+        "al-"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "muslim, muḥammad.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "replaced by a"
+      }
+    },
+    {
+      "id": "vowel",
+      "prompt": "What tells the doer from the done-to?",
+      "options": [
+        "The vowel before the last letter: i or a",
+        "The first letter",
+        "The ending -un"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "mukhliṣ, mukhlaṣ.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "but with an"
+      }
+    },
+    {
+      "id": "muslim",
+      "prompt": "What does this word literally mean?",
+      "arabic": "مُسْلِمًا",
+      "options": [
+        "one who submits",
+        "one who is praised",
+        "one who is submitted to",
+        "submission"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "mu- ... -i-: the doer of aslama.",
+      "reveal": {
+        "arabic": "مُسْلِمًا",
+        "transliteration": "musliman",
+        "translation": "one who submits, a Muslim"
+      }
+    },
+    {
+      "id": "muh",
+      "prompt": "What does this name literally say?",
+      "arabic": "مُحَمَّدٌ",
+      "options": [
+        "one who is praised much",
+        "one who praises",
+        "one who is sent",
+        "praise"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "mu- ... -a-, from ḥammada, with the doubled middle.",
+      "reveal": {
+        "arabic": "مُحَمَّدٌ",
+        "transliteration": "muḥammadun",
+        "translation": "Muhammad; literally \"much praised\""
+      }
+    },
+    {
+      "id": "islam",
+      "prompt": "What kind of word is islām?",
+      "arabic": "الْإِسْلَامُ",
+      "options": [
+        "The name of the deed: submitting",
+        "The one who does it",
+        "A plural",
+        "A place"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ifʿāl, from aslama.",
+      "reveal": {
+        "arabic": "الْإِسْلَامُ",
+        "transliteration": "al-islāmu",
+        "translation": "submission; Islam"
+      },
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "The deed-name of"
+      }
+    },
+    {
+      "id": "tafsir",
+      "prompt": "Which pattern do tafsīr and tanzīl have?",
+      "arabic": "تَنْزِيلُ",
+      "options": [
+        "tafʿīl, from the verb with the doubled middle",
+        "ifʿāl, from the verb with a-",
+        "fāʿil, the doer"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fassara, tafsīr; nazzala, tanzīl.",
+      "reveal": {
+        "arabic": "تَنْزِيلُ",
+        "transliteration": "tanzīlu",
+        "translation": "a sending down"
+      },
+      "ref": {
+        "block": 6,
+        "source": 1,
+        "find": "with the middle doubled"
+      }
+    },
+    {
+      "id": "istihsan",
+      "prompt": "istiḥsān has the root ḥ-s-n, \"good\". Which verb does it come from?",
+      "options": [
+        "istaḥsana, to think something good",
+        "aḥsana, to do good",
+        "ḥasuna, to be good"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "isti- shows pattern X."
+    },
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "مُؤْمِنٌ",
+          "one who believes"
+        ],
+        [
+          "الْإِيمَانُ",
+          "belief"
+        ],
+        [
+          "الْقِتَالُ",
+          "fighting"
+        ],
+        [
+          "اخْتِلَافًا",
+          "disagreement"
+        ],
+        [
+          "اسْتِغْفَارُ",
+          "asking for forgiveness"
+        ]
+      ],
+      "explain": "One doer and four deed-names."
+    },
+    {
+      "id": "pick",
+      "prompt": "Which of these are names of a deed?",
+      "arabicOptions": true,
+      "options": [
+        "الْإِسْلَامُ",
+        "تَنْزِيلُ",
+        "مُسْلِمًا",
+        "مُؤْمِنٌ"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "islām and tanzīl; the other two are doers."
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build Muḥammadun.",
+      "tiles": [
+        "مُ",
+        "حَ",
+        "مَّ",
+        "دٌ"
+      ],
+      "extra": [
+        "مِّ"
+      ],
+      "explain": "mu-, the doubled m, and a before the last letter.",
+      "reveal": {
+        "arabic": "مُحَمَّدٌ",
+        "transliteration": "muḥammadun",
+        "translation": "Muhammad; literally \"much praised\""
+      }
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Put in order: \"Indeed, the religion with God is Islam\".",
+      "tiles": [
+        "إِنَّ",
+        "الدِّينَ",
+        "عِنْدَ",
+        "اللَّهِ",
+        "الْإِسْلَامُ"
+      ],
+      "joiner": " ",
+      "explain": "Indeed, the religion with God is Islam (submission)",
+      "reveal": {
+        "arabic": "إِنَّ الدِّينَ عِنْدَ اللَّهِ الْإِسْلَامُ",
+        "transliteration": "inna l-dīna ʿinda llāhi l-islāmu",
+        "translation": "Indeed, the religion with God is Islam (submission)"
+      }
+    },
+    {
+      "id": "type-islam",
+      "kind": "type",
+      "prompt": "Type al-islāmu, \"submission; Islam\".",
+      "answer": "الإسلام",
+      "explain": "The hamza sits below its alif.",
+      "reveal": {
+        "arabic": "الْإِسْلَامُ",
+        "transliteration": "al-islāmu",
+        "translation": "submission; Islam"
+      }
+    }
+  ]
+}
