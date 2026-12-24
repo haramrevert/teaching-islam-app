@@ -38,6 +38,145 @@
         "source": 0,
         "find": "المحدثين"
       }
+    },
+    {
+      "id": "studied-with",
+      "prompt": "With whom did Ahmad ibn Hanbal's students study, according to Ibn Khaldun?",
+      "options": [
+        "The students of Abu Hanifa",
+        "The judges of al-Andalus",
+        "The students of Ibn Qudama",
+        "The students of al-Saffarini"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun says Ahmad's students studied with the students of Abu Hanifa. Even so, they had another school, because they had a large stock of hadith of their own.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "studied with the students of Abu Hanifa"
+      }
+    },
+    {
+      "id": "own-stock",
+      "prompt": "What did Ahmad ibn Hanbal's students have plenty of, according to Ibn Khaldun?",
+      "options": [
+        "Hadith",
+        "Rulings by analogy",
+        "Works of philosophy",
+        "Followers in every land"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun says they had a large stock of hadith of their own, \"and so they had another school\". He says the school's followers were few.",
+      "ref": {
+        "block": 0,
+        "source": 0,
+        "find": "a large stock of hadith"
+      }
+    },
+    {
+      "id": "where",
+      "prompt": "Where did most Hanbalis live, according to Ibn Khaldun?",
+      "options": [
+        "Syria",
+        "Iraq",
+        "Egypt",
+        "al-Andalus"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Ibn Khaldun says that Ahmad's followers were few in his day and that most of them were in Syria and Iraq.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "Most of them are in Syria and Iraq"
+      }
+    },
+    {
+      "id": "reports-analogy",
+      "prompt": "How does the lesson sum up the Hanbali approach to reports and analogy?",
+      "options": [
+        "It prefers reports wherever it can",
+        "It prefers analogy wherever it can",
+        "It gives both exactly equal weight",
+        "It uses reports only to back analogy"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Ibn Khaldun says the school stays far from independent reasoning and is rooted in supporting one report with another.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "rooted in supporting one report with another"
+      }
+    },
+    {
+      "id": "not-ranking",
+      "prompt": "Ibn Khaldun says the Hanbalis are few. How does the lesson say to take this remark?",
+      "options": [
+        "As a description of his time and region",
+        "As a ranking of the four schools",
+        "As a count of Hanbalis today",
+        "As a saying of Ahmad ibn Hanbal"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson says the remark describes Ibn Khaldun's own time and region. It is his description, not a ranking.",
+      "ref": {
+        "block": 0,
+        "source": 1,
+        "find": "his followers are few"
+      }
+    },
+    {
+      "id": "umda",
+      "prompt": "What is 'Umdat al-Fiqh by Ibn Qudama?",
+      "options": [
+        "A short Hanbali law manual",
+        "A large hadith collection",
+        "A history of the law schools",
+        "A commentary on the Quran"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The app quotes 'Umdat al-Fiqh for Hanbali law. For creed it quotes another author, al-Saffarini."
+    },
+    {
+      "id": "saffarini",
+      "prompt": "On which subject does the app quote al-Saffarini?",
+      "options": [
+        "Creed",
+        "Trade law",
+        "Arabic grammar",
+        "The history of Baghdad"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson lists al-Saffarini for creed. For law it lists Ibn Qudama's short manual, 'Umdat al-Fiqh."
+    },
+    {
+      "id": "city",
+      "prompt": "Which city does the lesson link Ahmad ibn Hanbal with?",
+      "options": [
+        "Baghdad",
+        "Medina",
+        "Cairo",
+        "Cordoba"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The lesson calls him Ahmad ibn Hanbal of Baghdad. Ibn Khaldun says most of his followers were in Syria and Iraq."
     }
   ]
 }

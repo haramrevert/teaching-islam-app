@@ -37,6 +37,7 @@ class _MainMapState extends State<MainMap> {
 
   /// The dot that was tapped, once the map is large enough to tell one from another.
   String? _dot;
+  Offset? _dotAt;
 
   @override
   void dispose() {
@@ -47,6 +48,7 @@ class _MainMapState extends State<MainMap> {
   /// The card stands above or below the subject it is about, and never covers it.
   (bool onTop, double height) _cardPlace(MainPlan plan) {
     final at =
+        _dotAt ??
         plan.hubs.where((h) => h.subject.id == _chosen).firstOrNull?.at ??
         Offset.zero;
     final all = _camera.view.height;
@@ -57,6 +59,7 @@ class _MainMapState extends State<MainMap> {
 
   void _tap(MainPlan plan, Offset at, double zoom) {
     String? best, dot;
+    Offset? dotAt;
     var nearest = 28 / zoom;
     void near(String id, Offset p, double r, [String? title]) {
       final d = (p - at).distance - r;
@@ -64,6 +67,7 @@ class _MainMapState extends State<MainMap> {
         nearest = d;
         best = id;
         dot = zoom < 0.55 ? null : title;
+        dotAt = dot == null ? null : p;
       }
     }
 
@@ -79,6 +83,7 @@ class _MainMapState extends State<MainMap> {
     setState(() {
       _chosen = best;
       _dot = dot;
+      _dotAt = dotAt;
     });
   }
 
@@ -123,6 +128,7 @@ class _MainMapState extends State<MainMap> {
                 onChoose: (id) => setState(() {
                   _chosen = id;
                   _dot = null;
+                  _dotAt = null;
                 }),
               ),
               size: Size.infinite,
@@ -237,7 +243,7 @@ class _SubjectCard extends StatelessWidget {
               ],
             ),
             Flexible(
-              child: SingleChildScrollView(
+              child: _ShowsMore(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -445,7 +451,7 @@ class _MainPainter extends CustomPainter {
       final at = camera.toScreen(h.at);
       if (!(Offset.zero & size).inflate(20).contains(at)) continue;
       name(h.subject, [
-        for (final aside in const [0.0, 10.0, -10.0, 20.0, -20.0])
+        for (final aside in const [0.0, 10.0, -10.0, 20.0, -20.0, 32.0, -32.0])
           for (final r
               in z > 0.6
                   ? const [312.0, 262.0]
@@ -494,4 +500,31 @@ class _MainPainter extends CustomPainter {
 
   @override
   bool shouldRebuildSemantics(_MainPainter old) => shouldRepaint(old);
+}
+
+/// Scrolls when there is more than fits, and shows that there is.
+class _ShowsMore extends StatefulWidget {
+  const _ShowsMore({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_ShowsMore> createState() => _ShowsMoreState();
+}
+
+class _ShowsMoreState extends State<_ShowsMore> {
+  final _scroll = ScrollController();
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Scrollbar(
+    controller: _scroll,
+    thumbVisibility: true,
+    child: SingleChildScrollView(controller: _scroll, child: widget.child),
+  );
 }

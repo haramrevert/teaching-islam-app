@@ -103,6 +103,11 @@ void main() {
           ),
         );
         expect(fitting, [right(q)], reason: q.prompt);
+        expect(
+          q.options.toSet().intersection({for (final b in written) b.author}),
+          {right(q)},
+          reason: q.prompt,
+        );
       }
     }
   });
@@ -132,5 +137,39 @@ void main() {
     expect(SourceSkills.lawSchool(book("Mu'tazili (Hanafi)")), isNull);
     expect(SourceSkills.lawSchool(book('Sunni')), isNull);
     expect(SourceSkills.lawSchool(book(null)), isNull);
+  });
+
+  test('books whose record says more than a name are left out', () {
+    bool plain(String author) =>
+        SourceSkills.plainAuthor(Book(id: 'x', title: 'X', author: author));
+    for (final id in [
+      'al-fiqh-al-akbar',
+      'ikhtiyar-marifat-al-rijal',
+      'sirat-ibn-hisham',
+      'al-nukat-al-itiqadiyya',
+      'al-mudawwana',
+      'nahj-al-balagha',
+    ]) {
+      expect(plain(content.books[id]!.author), isFalse, reason: id);
+    }
+    expect(plain('Ibn Rushd (the grandfather)'), isTrue);
+    expect(plain("al-Zayla'i, Jamal al-Din"), isTrue);
+    expect(plain('Ibn Qudama'), isTrue);
+  });
+
+  test('no question or answer uses a note about a writer as a name', () {
+    final notes = [
+      for (final b in content.books.values)
+        if (!SourceSkills.plainAuthor(b)) b.author,
+    ];
+    expect(notes, isNotEmpty);
+    for (final skill in [SourceSkill.readReference, SourceSkill.followDates]) {
+      for (final q in many(skill)) {
+        final shown = [q.prompt, ...q.options, q.explain ?? ''].join('\n');
+        for (final note in notes) {
+          expect(shown, isNot(contains(note)), reason: q.id);
+        }
+      }
+    }
   });
 }

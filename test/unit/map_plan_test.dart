@@ -296,6 +296,22 @@ void main() {
           );
         }
       }
+      // No line touches a topic that it does not lead to or come from.
+      for (final e in [for (final l in plan.edges.values) ...l]) {
+        for (final n in all) {
+          if (n == e.from || n == e.to) continue;
+          for (var i = 1; i < e.points.length; i++) {
+            for (var k = 0; k <= 60; k++) {
+              expect(
+                (Offset.lerp(e.points[i - 1], e.points[i], k / 60)! - n.at)
+                    .distance,
+                greaterThan(n.radius),
+                reason: '${e.from?.id} - ${e.to?.id} runs through ${n.id}',
+              );
+            }
+          }
+        }
+      }
       expect(plan.links, isNotEmpty);
       expect(plan.links.any((l) => l.from == l.to), isFalse);
     },

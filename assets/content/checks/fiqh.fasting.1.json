@@ -75,6 +75,122 @@
         "source": 1,
         "find": "طلوع الفجر الثاني"
       }
+    },
+    {
+      "id": "nawawi-a-lot",
+      "prompt": "What does al-Nawawi say about someone who forgets the fast and eats a lot?",
+      "options": [
+        "His fast is not broken, however much he ate",
+        "His fast is broken, because he ate a lot",
+        "His fast is broken, and he owes expiation",
+        "His fast is not broken, if it was voluntary"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The base text that al-Nawawi abridged made an exception for eating a lot. Al-Nawawi corrects it with the words \"I say\" and calls his own view the sounder one.",
+      "ref": {
+        "block": 4,
+        "position": 2,
+        "source": 0,
+        "find": "he does not break it [even then]"
+      }
+    },
+    {
+      "id": "kaffara",
+      "prompt": "What is kaffara in the rules of fasting?",
+      "options": [
+        "A heavier expiation owed for some acts",
+        "A make-up day for a missed fast",
+        "A meal eaten before the fast begins",
+        "An intention made before the fast"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The make-up day is called qada'. The Maliki manual of Khalil shows the difference: someone who forgot owes the make-up day but not the expiation.",
+      "ref": {
+        "block": 4,
+        "position": 1,
+        "source": 1,
+        "find": "not if he broke the fast forgetfully"
+      }
+    },
+    {
+      "id": "jafari-not-knowing",
+      "prompt": "In the Ja'fari manual, what if someone breaks the fast deliberately but did not know the rule?",
+      "options": [
+        "The fast is spoiled",
+        "The fast is still valid",
+        "The fast is spoiled only if it was voluntary",
+        "The fast is valid if he stops at once"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The manual Shara'i' al-Islam says a deliberate act spoils the fast whether or not the person knew the rule. Forgetting is treated differently: it does not spoil the fast.",
+      "ref": {
+        "block": 4,
+        "position": 4,
+        "source": 0,
+        "find": "whether the person knew"
+      }
+    },
+    {
+      "id": "hanbali-excused",
+      "prompt": "A fasting person eats or drinks something. In which cases does the Hanbali manual say the fast is not spoiled?",
+      "options": [
+        "He did it forgetfully",
+        "He was coerced into it",
+        "He did it on purpose, but only a little",
+        "He took it in through the nose on purpose"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "'Umdat al-Fiqh says that eating, drinking and the other acts on its list spoil the fast only when done deliberately and while remembering it. Taking something in through the nose is on the same list.",
+      "ref": {
+        "block": 4,
+        "position": 3,
+        "source": 0,
+        "find": "forgetfully or under coercion"
+      }
+    },
+    {
+      "id": "analogy-prayer",
+      "prompt": "Al-Hidaya says analogy would make forgetful eating break the fast. What does it compare it to?",
+      "options": [
+        "Speaking forgetfully in prayer",
+        "Sleeping through the time of prayer",
+        "Forgetting to pay zakat for a year",
+        "Losing one's way on the pilgrimage"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The analogy is that something contrary to the act of worship has happened in both cases. The Hanafis set this analogy aside because of the hadith \"Complete your fast\".",
+      "ref": {
+        "block": 4,
+        "position": 0,
+        "source": 0,
+        "find": "speaking forgetfully in prayer"
+      }
+    },
+    {
+      "id": "all-agree",
+      "prompt": "On which point do all five schools in this lesson agree?",
+      "options": [
+        "A deliberate act spoils the fast",
+        "A forgetful act spoils the fast",
+        "A forgetful act calls for a make-up day",
+        "A forgetful act calls for expiation"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The schools part over forgetting. Four of them hold that it does not break the fast. The Malikis hold that the day must be made up, but without expiation."
     }
   ]
 }
