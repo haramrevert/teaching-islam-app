@@ -155,7 +155,9 @@
         { "lesson": "fiqh.fasting.3" },
         { "lesson": "fiqh.zakat.1" },
         { "lesson": "fiqh.zakat.2" },
-        { "lesson": "fiqh.hajj.1" }
+        { "lesson": "fiqh.hajj.1" },
+        { "lesson": "fiqh.zaydi.1", "when": { "tradition": "zaydi" } },
+        { "lesson": "fiqh.ismaili.1", "when": { "tradition": "ismaili" } }
       ]
     },
     {
@@ -214,6 +216,8 @@
         { "lesson": "fiqh.family.5" },
         { "lesson": "fiqh.family.6" },
         { "lesson": "fiqh.inheritance.1" },
+        { "lesson": "fiqh.zaydi.2", "when": { "tradition": "zaydi" } },
+        { "lesson": "fiqh.ismaili.2", "when": { "tradition": "ismaili" } },
         { "lesson": "fiqh.crime.1" },
         { "lesson": "fiqh.crime.2" },
         { "lesson": "fiqh.crime.3" },
