@@ -8,6 +8,8 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- Four history lessons: the Umayyads and Abbasids, the Fatimids and Mamluks, the new "Ottomans, Safavids and Mughals",
+  and the modern era from the French in Egypt to the end of the caliphate. Twelve quiz questions each.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
   Hanafi Muzdalifa duty, the Ja'fari make-up rule only for forgetting), dress (no "at once"), music (where Ibn
   Hazm and Ibn al-Salah place the break in the chain, and "everything in it is fabricated"), zakat (green
