@@ -12,6 +12,7 @@ abstract final class Xp {
   static const read = 10;
   static const passed = 20;
   static const rooted = 25;
+  static const branchTest = 40;
 
   /// A Quran verse learned by heart.
   static const verse = 5;
@@ -25,6 +26,27 @@ abstract final class Xp {
       : days >= 7
       ? 8
       : 4;
+}
+
+/// Something worth a moment's attention, from small to big. When several happen together
+/// only the biggest is shown.
+enum MomentKind {
+  goalReached,
+  topicPassed,
+  topicRooted,
+  branchPassed,
+  levelGained,
+  treeFinished,
+}
+
+class GameMoment {
+  const GameMoment(this.kind, {this.tree, this.topic});
+
+  final MomentKind kind;
+
+  /// The tree it happened in, and the topic, or for a branch its `TreeDef.branchKey`.
+  final String? tree;
+  final String? topic;
 }
 
 /// XP, levels, passed topics and study days. Everything stays on the device.
@@ -49,6 +71,19 @@ class GameStore extends ChangeNotifier {
   final Set<String> _recalledLater = {};
   final Set<String> _days = {};
   final Map<String, int> _goals = {};
+  final List<GameMoment> _moments = [];
+
+  void signal(GameMoment moment) => _moments.add(moment);
+
+  /// The biggest thing that happened since this was last asked, or null.
+  GameMoment? takeMoment() {
+    if (_moments.isEmpty) return null;
+    final biggest = _moments.reduce(
+      (a, b) => b.kind.index > a.kind.index ? b : a,
+    );
+    _moments.clear();
+    return biggest;
+  }
 
   /// Whether the learner wants to see the game layer. Progress is kept either way.
   bool get on => _on;
@@ -65,6 +100,10 @@ class GameStore extends ChangeNotifier {
 
   /// Passed topics that were also recalled on a later day.
   Set<String> get rooted => Set.of(_rooted);
+
+  /// Branches whose mixed test was passed, by `TreeDef.branchKey`.
+  bool passedBranch(String key) => _awarded.contains('branch:$key');
+  int get branchTests => _awarded.where((k) => k.startsWith('branch:')).length;
   bool isRecalledLater(String questionId) =>
       _recalledLater.contains(questionId);
 
@@ -144,6 +183,7 @@ class GameStore extends ChangeNotifier {
     }
     _bySection.clear();
     _goals.clear();
+    _moments.clear();
   }
 
   Future<void> _save() async {
@@ -168,14 +208,27 @@ class GameStore extends ChangeNotifier {
     );
   }
 
-  void _add(int xp, String? section) {
+  void _add(int xp, String? section, {bool studied = true}) {
+    final before = level;
     _xp += xp;
+    if (studied && level > before) {
+      signal(GameMoment(MomentKind.levelGained, tree: section));
+    }
     if (section != null) {
       _bySection[section] = (_bySection[section] ?? 0) + xp;
     }
   }
 
-  bool _touchDay() => _days.add(dayKey(_clock()));
+  bool _touchDay() {
+    final today = dayKey(_clock());
+    if (_days.contains(today)) return false;
+    final kept = rhythm.keptThisWeek;
+    _days.add(today);
+    if (_goalChosen && !kept && rhythm.keptThisWeek) {
+      signal(const GameMoment(MomentKind.goalReached));
+    }
+    return true;
+  }
 
   /// Gives [xp] for [key], once: a second call with the same key gives nothing. Returns
   /// whether it was given. For work that can be repeated on later days, put the date in the
@@ -187,7 +240,7 @@ class GameStore extends ChangeNotifier {
     bool studied = true,
   }) async {
     final isNew = _awarded.add(key);
-    if (isNew) _add(xp, section);
+    if (isNew) _add(xp, section, studied: studied);
     final newDay = studied && _touchDay();
     if (isNew || newDay) await _save();
     return isNew;
@@ -207,11 +260,14 @@ class GameStore extends ChangeNotifier {
     String? section,
     bool studied = true,
   }) {
-    _passed.add(topicId);
+    final tree = section ?? _sectionOf(topicId);
+    if (_passed.add(topicId) && studied) {
+      signal(GameMoment(MomentKind.topicPassed, tree: tree, topic: topicId));
+    }
     return awardOnce(
       'pass:$topicId',
       xp: Xp.passed,
-      section: section ?? _sectionOf(topicId),
+      section: tree,
       studied: studied,
     );
   }
@@ -222,13 +278,24 @@ class GameStore extends ChangeNotifier {
     String? section,
     bool studied = true,
   }) {
-    _rooted.add(topicId);
+    final tree = section ?? _sectionOf(topicId);
+    if (_rooted.add(topicId) && studied) {
+      signal(GameMoment(MomentKind.topicRooted, tree: tree, topic: topicId));
+    }
     return awardOnce(
       'root:$topicId',
       xp: Xp.rooted,
-      section: section ?? _sectionOf(topicId),
+      section: tree,
       studied: studied,
     );
+  }
+
+  /// Marks a branch's mixed test as passed and gives its XP the first time.
+  Future<bool> passBranch(String key, {required String section}) {
+    if (!passedBranch(key)) {
+      signal(GameMoment(MomentKind.branchPassed, tree: section, topic: key));
+    }
+    return awardOnce('branch:$key', xp: Xp.branchTest, section: section);
   }
 
   /// Counts one answered question. Only a question that was due for review earns XP, so
@@ -259,6 +326,7 @@ class GameStore extends ChangeNotifier {
       _add(
         Xp.recalled(1) * (e.value - 1).clamp(0, 3),
         _sectionOf(lessonOfQuestionId(e.key) ?? ''),
+        studied: false,
       );
       if (e.value >= 2) _recalledLater.add(e.key);
     }
