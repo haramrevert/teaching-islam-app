@@ -1,0 +1,237 @@
+{
+  "lesson": "arabic.reading.2",
+  "questions": [
+    {
+      "id": "oath",
+      "prompt": "What does wa- mean at the start of sura 103?",
+      "arabic": "وَالْعَصْرِ",
+      "options": [
+        "by",
+        "and",
+        "with",
+        "but"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "An oath: wa- with a noun in -i.",
+      "reveal": {
+        "arabic": "وَالْعَصْرِ",
+        "transliteration": "wa-l-ʿaṣri",
+        "translation": "by the time"
+      }
+    },
+    {
+      "id": "insan",
+      "prompt": "Why does al-insāna end in -a?",
+      "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+      "options": [
+        "It stands after inna",
+        "It is the object of a verb",
+        "It follows a preposition"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "inna gives its noun -a.",
+      "reveal": {
+        "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+        "transliteration": "inna l-insāna la-fī khusrin",
+        "translation": "the human being is surely in loss"
+      }
+    },
+    {
+      "id": "vi",
+      "prompt": "What does the pattern of this verb add?",
+      "arabic": "وَتَوَاصَوْا بِالْحَقِّ",
+      "options": [
+        "one another",
+        "very much",
+        "to be made to"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Pattern VI: tawāṣaw, they urged one another.",
+      "reveal": {
+        "arabic": "وَتَوَاصَوْا بِالْحَقِّ",
+        "transliteration": "wa-tawāṣaw bi-l-ḥaqqi",
+        "translation": "and urged one another to the truth"
+      }
+    },
+    {
+      "id": "who",
+      "prompt": "Who are \"they\" in all four verbs of 103:3?",
+      "arabic": "الَّذِينَ آمَنُوا",
+      "options": [
+        "alladhīna, those who are excepted",
+        "All human beings",
+        "The listeners"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The verbs belong to \"those who\".",
+      "reveal": {
+        "arabic": "الَّذِينَ آمَنُوا",
+        "transliteration": "alladhīna āmanū",
+        "translation": "those who believed"
+      }
+    },
+    {
+      "id": "when",
+      "prompt": "Where does the answer to \"when\" begin in sura 110?",
+      "arabic": "فَسَبِّحْ",
+      "options": [
+        "At \"then glorify\", with fa-",
+        "At \"and the victory\"",
+        "At \"and you see\""
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "fa- opens the answer.",
+      "reveal": {
+        "arabic": "فَسَبِّحْ",
+        "transliteration": "fa-sabbiḥ",
+        "translation": "then glorify"
+      }
+    },
+    {
+      "id": "past",
+      "prompt": "jāʾa is a past tense. Why is it translated \"comes\"?",
+      "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ",
+      "options": [
+        "After idhā a past verb looks forward",
+        "It is a mistake",
+        "jāʾa is a command"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "idhā: when it comes.",
+      "reveal": {
+        "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ",
+        "transliteration": "idhā jāʾa naṣru llāhi",
+        "translation": "when God's help comes"
+      }
+    },
+    {
+      "id": "how",
+      "prompt": "Which question does this word answer?",
+      "arabic": "أَفْوَاجًا",
+      "options": [
+        "How do they enter?",
+        "Whom do they enter?",
+        "When do they enter?"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-an: the state, \"in crowds\".",
+      "reveal": {
+        "arabic": "أَفْوَاجًا",
+        "transliteration": "afwājan",
+        "translation": "in crowds"
+      }
+    },
+    {
+      "id": "x",
+      "prompt": "What does ista- say in this word?",
+      "arabic": "وَاسْتَغْفِرْهُ",
+      "options": [
+        "ask for it",
+        "do it to one another",
+        "do it often"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Pattern X: to ask for forgiveness.",
+      "reveal": {
+        "arabic": "وَاسْتَغْفِرْهُ",
+        "transliteration": "wa-staghfirhu",
+        "translation": "and ask Him for forgiveness"
+      }
+    },
+    {
+      "id": "nas",
+      "prompt": "Who enters, in this phrase?",
+      "arabic": "النَّاسَ يَدْخُلُونَ",
+      "options": [
+        "the people",
+        "you",
+        "God"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"You see the people, they enter.\"",
+      "reveal": {
+        "arabic": "النَّاسَ يَدْخُلُونَ",
+        "transliteration": "al-nāsa yadkhulūna",
+        "translation": "the people entering"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put sura 103, verse 2 in order.",
+      "tiles": [
+        "إِنَّ",
+        "الْإِنْسَانَ",
+        "لَفِي",
+        "خُسْرٍ"
+      ],
+      "joiner": " ",
+      "explain": "The human being is surely in loss",
+      "reveal": {
+        "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+        "transliteration": "inna l-insāna la-fī khusr",
+        "translation": "The human being is surely in loss"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"when God's help comes, and the victory\".",
+      "tiles": [
+        "إِذَا",
+        "جَاءَ",
+        "نَصْرُ",
+        "اللَّهِ",
+        "وَالْفَتْحُ"
+      ],
+      "joiner": " ",
+      "explain": "when God's help comes, and the victory",
+      "reveal": {
+        "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ",
+        "transliteration": "idhā jāʾa naṣru llāhi wa-l-fatḥ",
+        "translation": "when God's help comes, and the victory"
+      }
+    },
+    {
+      "id": "type-khusr",
+      "kind": "type",
+      "prompt": "Type la-fī khusrin, \"surely in loss\".",
+      "answer": "لفي خسر",
+      "explain": "la- is written onto fī.",
+      "reveal": {
+        "arabic": "لَفِي خُسْرٍ",
+        "transliteration": "la-fī khusrin",
+        "translation": "surely in loss"
+      }
+    },
+    {
+      "id": "say-103",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "inna and l-insāna run together.",
+      "reveal": {
+        "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+        "transliteration": "inna l-insāna la-fī khusr",
+        "translation": "The human being is surely in loss."
+      }
+    }
+  ]
+}

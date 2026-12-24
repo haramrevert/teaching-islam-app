@@ -1,0 +1,238 @@
+{
+  "lesson": "arabic.verbs.8",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each verb with its meaning.",
+      "pairs": [
+        [
+          "عَلِمَ",
+          "he knew"
+        ],
+        [
+          "عَلَّمَ",
+          "he taught"
+        ],
+        [
+          "كَذَبَ",
+          "he lied"
+        ],
+        [
+          "كَذَّبَ",
+          "he called a liar"
+        ],
+        [
+          "نَزَلَ",
+          "it came down"
+        ]
+      ],
+      "explain": "Doubling the middle letter changes the direction."
+    },
+    {
+      "id": "two",
+      "prompt": "What does doubling the middle letter often add?",
+      "options": [
+        "doing it much",
+        "calling someone something",
+        "the future",
+        "the passive"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "Two of the meanings al-Hamalawi lists.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "doing the action much"
+      }
+    },
+    {
+      "id": "three",
+      "prompt": "What does the pattern fāʿala express?",
+      "options": [
+        "Doing something to someone who does it back",
+        "Doing it alone",
+        "Doing it once"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"A sharing between two or more.\"",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "sharing between two"
+      }
+    },
+    {
+      "id": "war",
+      "prompt": "What is the difference between qatala and qātala?",
+      "arabic": "وَقَاتَلَ",
+      "options": [
+        "He killed; he fought",
+        "He fought; he killed",
+        "There is none",
+        "He killed; he was killed"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The long ā makes it mutual.",
+      "reveal": {
+        "arabic": "وَقَاتَلَ",
+        "transliteration": "wa-qātala",
+        "translation": "and he fought (against someone)"
+      }
+    },
+    {
+      "id": "four",
+      "prompt": "What does a- in front do in anzala, compared with nazala?",
+      "arabic": "أَنْزَلَ",
+      "options": [
+        "It makes it happen: he sent it down",
+        "It means \"I\"",
+        "It asks a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The hamza makes the verb act on something.",
+      "reveal": {
+        "arabic": "أَنْزَلَ",
+        "transliteration": "anzala",
+        "translation": "he sent down"
+      },
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "When the hamza came upon it"
+      }
+    },
+    {
+      "id": "yu",
+      "prompt": "yuqātilūna begins with yu-. Is it passive?",
+      "arabic": "يُقَاتِلُونَ",
+      "options": [
+        "No: the vowel before the last letter is i",
+        "Yes: yu- is always passive",
+        "Yes: it ends in -ūna"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Active yu-...-i-, passive yu-...-a-.",
+      "reveal": {
+        "arabic": "يُقَاتِلُونَ",
+        "transliteration": "yuqātilūna",
+        "translation": "they fight"
+      }
+    },
+    {
+      "id": "allama",
+      "prompt": "Which sign tells you that this is the second pattern?",
+      "arabic": "عَلَّمَ",
+      "options": [
+        "The shadda on the middle letter",
+        "The last vowel",
+        "The first letter"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ʿallama.",
+      "reveal": {
+        "arabic": "عَلَّمَ",
+        "transliteration": "ʿallama",
+        "translation": "he taught"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "Which verbs have the added a- of afʿala?",
+      "arabicOptions": true,
+      "options": [
+        "أَرْسَلَ",
+        "أَسْلَمَ",
+        "عَلِمَ",
+        "قَتَلَ"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "arsala, aslama."
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"taught man what he did not know\".",
+      "tiles": [
+        "عَلَّمَ",
+        "الْإِنْسَانَ",
+        "مَا",
+        "لَمْ",
+        "يَعْلَمْ"
+      ],
+      "joiner": " ",
+      "explain": "taught man what he did not know",
+      "reveal": {
+        "arabic": "عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ",
+        "transliteration": "ʿallama l-insāna mā lam yaʿlam",
+        "translation": "taught man what he did not know"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"who taught by the pen\".",
+      "tiles": [
+        "الَّذِي",
+        "عَلَّمَ",
+        "بِالْقَلَمِ"
+      ],
+      "joiner": " ",
+      "explain": "who taught by the pen",
+      "reveal": {
+        "arabic": "الَّذِي عَلَّمَ بِالْقَلَمِ",
+        "transliteration": "alladhī ʿallama bi-l-qalami",
+        "translation": "who taught by the pen"
+      }
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build kadhdhaba, \"he called a liar\".",
+      "tiles": [
+        "كَ",
+        "ذَّ",
+        "بَ"
+      ],
+      "extra": [
+        "ذَ"
+      ],
+      "explain": "The shadda on the middle letter.",
+      "reveal": {
+        "arabic": "كَذَّبَ",
+        "transliteration": "kadhdhaba",
+        "translation": "he called (someone) a liar, he denied"
+      }
+    },
+    {
+      "id": "type-allama",
+      "kind": "type",
+      "prompt": "Type ʿallama, \"he taught\".",
+      "answer": "علم",
+      "explain": "Without the shadda it looks the same as ʿalima, \"he knew\".",
+      "reveal": {
+        "arabic": "عَلَّمَ",
+        "transliteration": "ʿallama",
+        "translation": "he taught"
+      }
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "lesson": "arabic.nouns.5",
+  "questions": [
+    {
+      "id": "m",
+      "kind": "match",
+      "prompt": "Match each ending with its job.",
+      "pairs": [
+        [
+          "الرَّسُولُ",
+          "does it, or is spoken about"
+        ],
+        [
+          "الرَّسُولَ",
+          "it is done to him"
+        ],
+        [
+          "الرَّسُولِ",
+          "after a preposition or \"of\""
+        ]
+      ],
+      "explain": "-u, -a, -i."
+    },
+    {
+      "id": "order",
+      "prompt": "What tells you in Arabic who does what?",
+      "options": [
+        "The last vowel of the noun",
+        "Only the order of the words",
+        "The first letter",
+        "The number of words"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "That is why the words can change places."
+    },
+    {
+      "id": "pharaoh",
+      "prompt": "Who disobeyed whom?",
+      "arabic": "فَعَصَى فِرْعَوْنُ الرَّسُولَ",
+      "options": [
+        "Pharaoh disobeyed the messenger",
+        "The messenger disobeyed Pharaoh",
+        "They both obeyed"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "firʿawnu has -u, al-rasūla has -a.",
+      "reveal": {
+        "arabic": "فَعَصَى فِرْعَوْنُ الرَّسُولَ",
+        "transliteration": "fa-ʿaṣā firʿawnu l-rasūla",
+        "translation": "but Pharaoh disobeyed the messenger"
+      }
+    },
+    {
+      "id": "i",
+      "prompt": "Why does \"the messenger\" end in -i here?",
+      "arabic": "مَا عَلَى الرَّسُولِ",
+      "options": [
+        "It stands after ʿalā, \"upon\"",
+        "He does the action",
+        "The action is done to him",
+        "It is plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A noun after a preposition has -i.",
+      "reveal": {
+        "arabic": "مَا عَلَى الرَّسُولِ",
+        "transliteration": "mā ʿalā l-rasūli",
+        "translation": "nothing is upon the messenger ..."
+      }
+    },
+    {
+      "id": "an",
+      "prompt": "What is the job of the last word?",
+      "arabic": "إِنَّا أَرْسَلْنَا إِلَيْكُمْ رَسُولًا",
+      "options": [
+        "It is the one who is sent",
+        "It is the sender",
+        "It comes after a preposition"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-an: the action is done to him.",
+      "reveal": {
+        "arabic": "إِنَّا أَرْسَلْنَا إِلَيْكُمْ رَسُولًا",
+        "transliteration": "innā arsalnā ilaykum rasūlan",
+        "translation": "We have sent to you a messenger"
+      }
+    },
+    {
+      "id": "def",
+      "prompt": "What is iʿrāb?",
+      "options": [
+        "The change of the ends of words",
+        "The change of the first letter",
+        "The plural",
+        "The writing of the dots"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Because of the different things that act on them.",
+      "ref": {
+        "block": 5,
+        "source": 0,
+        "find": "change of the ends"
+      }
+    },
+    {
+      "id": "names",
+      "prompt": "Which case is called rafʿ, \"raising\"?",
+      "options": [
+        "The one with -u",
+        "The one with -a",
+        "The one with -i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "rafʿ -u, naṣb -a, khafḍ -i."
+    },
+    {
+      "id": "hadha",
+      "prompt": "What is the case ending of this word?",
+      "arabic": "هَذَا",
+      "options": [
+        "It shows none; it is always the same",
+        "-u",
+        "-a",
+        "-i"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Words like hādhā never change their ending.",
+      "reveal": {
+        "arabic": "هَذَا",
+        "transliteration": "hādhā",
+        "translation": "this"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "Which form do you need after min, \"from\"?",
+      "arabicOptions": true,
+      "options": [
+        "الرَّسُولِ",
+        "الرَّسُولُ",
+        "الرَّسُولَ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After a preposition: -i.",
+      "reveal": {
+        "arabic": "الرَّسُولِ",
+        "transliteration": "al-rasūli",
+        "translation": "the messenger"
+      }
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Put in order: \"but Pharaoh disobeyed the messenger\".",
+      "tiles": [
+        "فَعَصَى",
+        "فِرْعَوْنُ",
+        "الرَّسُولَ"
+      ],
+      "extra": [
+        "الرَّسُولُ"
+      ],
+      "joiner": " ",
+      "explain": "but Pharaoh disobeyed the messenger",
+      "reveal": {
+        "arabic": "فَعَصَى فِرْعَوْنُ الرَّسُولَ",
+        "transliteration": "fa-ʿaṣā firʿawnu l-rasūla",
+        "translation": "but Pharaoh disobeyed the messenger"
+      }
+    },
+    {
+      "id": "stop",
+      "prompt": "Why do you not hear these endings at the end of a verse?",
+      "options": [
+        "The last short vowel is dropped at a stop",
+        "Verses end only in verbs",
+        "They are never spoken"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "You learned this with sura 112."
+    },
+    {
+      "id": "type-an",
+      "kind": "type",
+      "prompt": "Type rasūlan, \"a messenger\", in the job of -a.",
+      "answer": "رسولا",
+      "explain": "With -an an alif is written at the end.",
+      "reveal": {
+        "arabic": "رَسُولًا",
+        "transliteration": "rasūlan",
+        "translation": "a messenger"
+      }
+    }
+  ]
+}
