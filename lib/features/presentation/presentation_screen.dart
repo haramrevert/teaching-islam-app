@@ -5,9 +5,13 @@ import 'presentation_prefs.dart';
 import '../../widgets/one_line.dart';
 
 /// The line shown once when the starting questions turn the stricter choices on.
-const muslimPresetNotice =
-    'Some Muslims avoid music and pictures of living beings, so these are off. '
-    'You can change this in Settings > Sounds and pictures.';
+String get muslimPresetNotice => [
+  if (PresentationPrefs.musicInUse || PresentationPrefs.imagesInUse)
+    'Some Muslims avoid music and pictures of living beings, so these are off.',
+  if (PresentationPrefs.celebrationsInUse)
+    'Celebrations are quiet: nothing moves.',
+  'You can change this in Settings > Sounds and pictures.',
+].join(' ');
 
 /// Settings for sounds, pictures and celebrations.
 class PresentationScreen extends StatelessWidget {
@@ -66,8 +70,8 @@ class PresentationScreen extends StatelessWidget {
                   style: TextStyle(fontWeight: FontWeight.w700),
                 ),
                 subtitle: const Text(
-                  'No confetti or bursts when you finish something; a plain line '
-                  'instead.',
+                  'Nothing moves when you reach a level or a goal; it is simply '
+                  'shown.',
                 ),
                 value: prefs.quietCelebrations,
                 onChanged: (v) => prefs.set(quiet: v),

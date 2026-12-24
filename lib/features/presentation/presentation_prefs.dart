@@ -24,7 +24,7 @@ class PresentationPrefs extends ChangeNotifier {
   /// [noLivingImages], celebrations read [quietCelebrations]).
   static bool musicInUse = false;
   static bool imagesInUse = false;
-  static bool celebrationsInUse = false;
+  static bool celebrationsInUse = true;
 
   /// True when at least one choice changes something in the app.
   static bool get anyInUse => musicInUse || imagesInUse || celebrationsInUse;
