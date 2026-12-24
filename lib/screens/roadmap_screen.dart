@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../features/game/game_widgets.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/start/map_window.dart';
+import '../features/start/path_picture.dart';
 import '../features/today/today_box.dart';
 import '../main.dart';
 import '../models/content.dart';
@@ -62,11 +63,17 @@ class RoadmapScreen extends StatelessWidget {
           )
         : const SizedBox.shrink();
     final nextLesson = (next ?? optionalNext)?.lessonId;
+    final picture = AppLook.of(context).startPicture;
+    final here = views.indexWhere(
+      (v) => v.steps.contains(next ?? optionalNext),
+    );
+    final current = here < 0 ? views.length - 1 : here;
+    final accent = AppColors.of(context).accent;
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
       children: [
-        if (AppLook.of(context).mapOnStart) ...[
+        if (picture == StartPicture.map) ...[
           if (nextLesson != null) MapWindow(lessonId: nextLesson),
           upNext,
           const SizedBox(height: 12),
@@ -74,6 +81,33 @@ class RoadmapScreen extends StatelessWidget {
           const TodayEntry(),
           const SizedBox(height: 12),
           progress,
+        ] else if (picture != StartPicture.none && views.isNotEmpty) ...[
+          PathPicture(
+            stages: [
+              for (final v in views)
+                [
+                  for (final s in v.steps)
+                    (
+                      done: stepDone(s, track),
+                      color: s.lessonId == null
+                          ? accent
+                          : content.sectionOfLesson(s.lessonId!).color,
+                    ),
+                ],
+            ],
+            current: current,
+            title: views[current].stage.title,
+          ),
+          const SizedBox(height: 16),
+          upNext,
+          const SizedBox(height: 12),
+          const GameRow(),
+          const TodayEntry(),
+          // The picture says how far the learner is.
+          const Align(
+            alignment: AlignmentDirectional.centerEnd,
+            child: ReadingButton(),
+          ),
         ] else ...[
           const GameRow(),
           progress,
@@ -110,15 +144,7 @@ class PathProgress extends StatelessWidget {
               ),
             ),
           ),
-          Flexible(
-            child: TextButton.icon(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
-              ),
-              icon: const Icon(Icons.grid_view_rounded, size: 18),
-              label: const Text('Your reading'),
-            ),
-          ),
+          const Flexible(child: ReadingButton()),
         ],
       ),
       const SizedBox(height: 6),
@@ -135,6 +161,19 @@ class PathProgress extends StatelessWidget {
         ),
       ),
     ],
+  );
+}
+
+/// The way to everything the learner has read.
+class ReadingButton extends StatelessWidget {
+  const ReadingButton({super.key});
+
+  @override
+  Widget build(BuildContext context) => TextButton.icon(
+    onPressed: () => Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => const ProgressScreen())),
+    icon: const Icon(Icons.grid_view_rounded, size: 18),
+    label: const Text('Your reading'),
   );
 }
 
