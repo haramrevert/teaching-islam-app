@@ -18,9 +18,17 @@ mkdir -p "$OUT"
 # there. A crash or hang of our own app is still caught, in the log at the end.
 adb shell settings put global hide_error_dialogs 1
 adb shell am force-stop com.google.android.apps.nexuslauncher
+# Android opens the home screen again by itself. Wait for it, or it can appear on top of
+# the app's first start.
+adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.HOME > /dev/null
 
 adb install -r "$APK" || exit 1
 adb logcat -c
+
+# When the emulator's own launcher hangs, Android puts "Pixel Launcher isn't responding"
+# over our app and every script fails. Hide such dialogs. A crash or hang of our own app
+# is still caught, in the log at the end.
+adb shell settings put global hide_error_dialogs 1
 
 STATUS=0
 
@@ -33,12 +41,15 @@ screen() {
 # The app must open from nothing every time, within 20 seconds.
 for start in 1 2 3 4 5; do
   adb shell pm clear "$APP" > /dev/null
-  adb shell am start -W -n "$APP/.MainActivity" | grep TotalTime
+  STARTED=$(adb shell am start -W -n "$APP/.MainActivity" 2>&1)
+  grep TotalTime <<< "$STARTED"
   for ((t = 0; t < 10; t++)); do
     screen | grep -q 'Are you Muslim' && continue 2
     sleep 2
   done
   echo "::error::The app did not show its first question (start $start of 5)"
+  echo "$STARTED"
+  adb shell dumpsys activity activities | grep -i ResumedActivity
   adb exec-out screencap -p > "$OUT/start-$start-failed.png"
   STATUS=1
 done
@@ -46,6 +57,10 @@ done
 for ((n = 1; n <= TIMES; n++)); do
   for flow in e2e/flows/*.yaml; do
     name=$(basename "$flow" .yaml)-run$n
+    # A progress file from an earlier run would be found instead of the new one.
+    adb shell content delete --uri content://media/external/file \
+      --where "\"_display_name LIKE 'learn-islam-progress%'\"" > /dev/null 2>&1
+    adb shell rm -f '/sdcard/Download/learn-islam-progress*'
     maestro test --test-output-dir "$OUT/$name" "$flow" && continue
     STATUS=1
     echo "::error::End-to-end script failed: $flow (run $n)"
@@ -94,4 +109,6 @@ if grep -E "FATAL EXCEPTION|ANR in $APP|E flutter *:" "$OUT/logcat.txt"; then
   echo "::error::The app crashed or logged an error during the end-to-end tests"
   STATUS=1
 fi
+
+bash "$(dirname "$0")/backup.sh" "$APK" || STATUS=1
 exit "$STATUS"

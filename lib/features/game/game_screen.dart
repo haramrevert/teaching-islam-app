@@ -284,9 +284,12 @@ class _XpTable extends StatelessWidget {
     final c = AppColors.of(context);
     final rows = [
       ('Read a lesson', '${Xp.read}'),
+      ('Pass a check', '${Xp.passed}'),
       ('Remember a question after 1 to 6 days', '${Xp.recalled(1)}'),
       ('After 7 to 29 days', '${Xp.recalled(7)}'),
       ('After 30 days or more', '${Xp.recalled(30)}'),
+      ('Still know a topic days later', '${Xp.rooted}'),
+      ('Pass a chapter test', '${Xp.branchTest}'),
       ('Try a due question and miss it', '${Xp.tried}'),
     ];
     return Column(

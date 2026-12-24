@@ -141,6 +141,24 @@ void main() {
     });
   });
 
+  test('of several moments only the biggest is shown, once', () async {
+    final g = GameStore();
+    await g.setGoal(1);
+    await g.passTopic('fiqh.a.1');
+    expect(g.takeMoment()!.kind, MomentKind.topicPassed);
+    expect(g.takeMoment(), isNull);
+    await g.passTopic('fiqh.a.1');
+    expect(g.takeMoment(), isNull, reason: 'passed before');
+    await g.rootTopic('fiqh.a.1');
+    await g.passBranch('fiqh/x', section: 'fiqh');
+    final moment = g.takeMoment()!;
+    expect(moment.kind, MomentKind.levelGained);
+    expect(moment.tree, 'fiqh');
+    final old = GameStore();
+    await old.migrate(recalls: {}, knownTopics: {'a', 'b', 'c', 'd'});
+    expect(old.takeMoment(), isNull, reason: 'credit for old work is quiet');
+  });
+
   test('credit for earlier recalls is given once', () async {
     final g = GameStore();
     const recalls = {'q:fiqh.a.1:x': 1, 'q:fiqh.a.1:y': 3, 'q:fiqh.a.1:z': 0};
@@ -225,6 +243,16 @@ void main() {
       expect(g.chosenGoal, 2);
       now = DateTime(2026, 12, 29, 9);
       expect(g.rhythm.goal, 2);
+    });
+
+    test('a goal chosen before ever studying still counts later', () async {
+      var now = DateTime(2026, 12, 21, 9);
+      final g = GameStore(clock: () => now);
+      await g.setGoal(5);
+      now = DateTime(2026, 12, 30, 9);
+      await g.awardOnce('a', xp: 1);
+      expect(g.rhythm.goal, 5);
+      expect(g.chosenGoal, 5);
     });
 
     test('clock changes do not skip or repeat a day', () {

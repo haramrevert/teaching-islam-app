@@ -1,0 +1,52 @@
+{
+  "note": "How the skill trees group a section's modules into branches. A module that is not listed becomes a branch of its own, so a new module needs no line here. Every branch ends in an optional mixed test.",
+  "trees": {
+    "foundations": [
+      { "id": "beliefs", "title": "Beliefs and first words", "modules": ["core-beliefs", "method", "vocabulary"] },
+      { "id": "map", "title": "The map of Islam", "modules": ["map", "authority"] },
+      { "id": "schools", "title": "Traditions and schools", "modules": ["choosing-tradition", "schools-intro"] }
+    ],
+    "quran": [
+      { "id": "book", "title": "The book and its themes", "modules": ["structure", "themes", "translations"] }
+    ],
+    "quranic-sciences": [
+      { "id": "text", "title": "The text and its readings", "modules": ["compilation", "qiraat"] },
+      { "id": "verses", "title": "Reading the verses", "modules": ["asbab", "naskh", "muhkam"] }
+    ],
+    "hadith-collections": [
+      { "id": "collections", "title": "Hadith and its books", "modules": ["basics", "sunni", "shia", "genres"] }
+    ],
+    "hadith-sciences": [
+      { "id": "chains", "title": "Chains and numbers", "modules": ["isnad", "transmission"] },
+      { "id": "judging", "title": "Judging a report", "modules": ["grading", "rijal", "criteria"] }
+    ],
+    "sira": [
+      { "id": "life", "title": "The life and its sources", "modules": ["mecca", "medina", "sources"] }
+    ],
+    "fiqh": [
+      { "id": "schools", "title": "The schools of law", "modules": ["madhabs"] },
+      { "id": "worship", "title": "Worship", "modules": ["purity", "prayer", "fasting", "zakat", "hajj"] },
+      { "id": "daily", "title": "Daily life", "modules": ["dress", "music", "food", "family", "trade", "akhlaq"] },
+      { "id": "public", "title": "Law and power", "modules": ["crime", "jihad", "non-muslims", "apostasy", "governance"] }
+    ],
+    "usul-al-fiqh": [
+      { "id": "sources", "title": "Sources and rulings", "modules": ["sources", "rulings"] },
+      { "id": "methods", "title": "Methods and maxims", "modules": ["methods", "maxims"] }
+    ],
+    "aqeedah": [
+      { "id": "schools", "title": "The schools of theology", "modules": ["schools"] },
+      { "id": "god", "title": "God, faith and the decree", "modules": ["attributes", "qadar", "iman", "quran-created"] },
+      { "id": "unseen", "title": "Prophets and the unseen", "modules": ["prophethood", "unseen", "eschatology", "imamate", "religions"] }
+    ],
+    "sects": [
+      { "id": "groups", "title": "Groups, early and modern", "modules": ["early", "shia-branches", "modern", "heresiography"] }
+    ],
+    "tasawwuf": [
+      { "id": "path", "title": "The inner path", "modules": ["concepts", "orders", "debate"] }
+    ],
+    "history": [
+      { "id": "early", "title": "The first caliphs", "modules": ["rashidun", "fitna"] },
+      { "id": "empires", "title": "Empires to today", "modules": ["empires", "modern"] }
+    ]
+  }
+}
