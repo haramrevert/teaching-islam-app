@@ -102,10 +102,26 @@ def git(*args, check=True):
     return done
 
 
+def tidy():
+    for path in [*LISTS, PREREQUISITES]:
+        with open(path, encoding='utf-8') as f:
+            text = f.read()
+        neat = merge_text(path, text, text, text)
+        if neat != text:
+            with open(path, 'w', encoding='utf-8', newline='\n') as f:
+                f.write(neat)
+            print(f'Layout corrected: {path}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--ref', help='what to merge (default: the newest origin/main)')
-    ref = parser.parse_args().ref
+    parser.add_argument('--tidy', action='store_true', help="only put the shared lists in their usual layout")
+    options = parser.parse_args()
+    if options.tidy:
+        tidy()
+        return
+    ref = options.ref
     if git('status', '--porcelain', '--untracked-files=no').stdout.strip():
         sys.exit('There are uncommitted changes. Commit them first.')
     if not ref:
