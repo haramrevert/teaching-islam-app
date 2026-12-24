@@ -123,6 +123,10 @@ const cardLength = 320;
 const _questionEvery = 3;
 const _partLength = 10;
 
+/// A long group, such as many views on one question, starts a part of its own rather than
+/// making the one before it longer than this.
+const _partLimit = 20;
+
 /// Flash cards at the end of a lesson. The rest joins the pile when the lesson is done.
 const wordsPerLesson = 6;
 const viewsPerLesson = 2;
@@ -281,6 +285,10 @@ List<StudyCard> _arrange(
   var sinceQuestion = 0;
   var inPart = 0;
   for (final (i, g) in groups.indexed) {
+    if (inPart >= _partLength / 2 && inPart + g.cards.length > _partLimit) {
+      parts.add([]);
+      inPart = 0;
+    }
     parts.last.addAll(g.cards);
     sinceQuestion += g.cards.length;
     inPart += g.cards.length;
@@ -295,7 +303,9 @@ List<StudyCard> _arrange(
       sinceQuestion = 0;
     }
     if (!straightAway) waiting.addAll(g.asks);
-    final left = groups.skip(i + 1).fold(0, (n, g) => n + g.cards.length);
+    final left = groups
+        .skip(i + 1)
+        .fold(recall.length, (n, g) => n + g.cards.length);
     if (inPart >= _partLength && left >= _partLength / 2) {
       parts.add([]);
       inPart = 0;

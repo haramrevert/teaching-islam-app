@@ -231,7 +231,7 @@ void main() {
         home: Scaffold(
           body: ListView(
             padding: const EdgeInsets.all(16),
-            children: [LettersBlock(block: grid)],
+            children: [LettersBlock(block: grid, color: Colors.indigo)],
           ),
         ),
       ),
@@ -276,7 +276,7 @@ void main() {
             body: SingleChildScrollView(
               key: UniqueKey(),
               child: switch (b['type']) {
-                'letters' => LettersBlock(block: b),
+                'letters' => LettersBlock(block: b, color: Colors.indigo),
                 'words' => WordsBlock(block: b),
                 'table' => TableBlock(block: b),
                 _ => ReadingBlock(

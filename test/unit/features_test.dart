@@ -7,13 +7,17 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 
+import 'package:teaching_islam/features/cards/flash_pile.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/features/grid/rulings_grid.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/quran/quran_data.dart';
 import 'package:teaching_islam/features/review/review_store.dart';
+import 'package:teaching_islam/features/review/review_widgets.dart';
 import 'package:teaching_islam/features/search/search_index.dart';
+import 'package:teaching_islam/features/typing/arabic_keyboard.dart';
+import 'package:teaching_islam/state/track.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -33,7 +37,11 @@ void main() {
         final ids = <String>{};
         for (final raw
             in (json['questions'] as List).cast<Map<String, dynamic>>()) {
-          final q = Question.fromJson(lessonId, raw);
+          final q = Question.fromJson(
+            lessonId,
+            raw,
+            keyboard: json['keyboard'] as String?,
+          );
           expect(ids.add(q.id), isTrue, reason: 'duplicate ${q.id}');
           expect(q.explain, isNotNull, reason: '${q.id} needs an explanation');
           if (q.kind == QuestionKind.build) {
@@ -43,6 +51,25 @@ void main() {
               isNot(q.target),
               reason: '${q.id} shows its answer',
             );
+            continue;
+          }
+          if (q.kind == QuestionKind.type) {
+            final signs = q.vowels ? arabicMarkKeys : '';
+            final keys =
+                ' $signs${q.keys ?? '${arabicKeyRows.join()}$arabicHeldKeys'}';
+            for (final letter in q.target!.split('')) {
+              expect(
+                keys.contains(letter),
+                isTrue,
+                reason: '${q.id}: no key for "$letter"',
+              );
+            }
+            continue;
+          }
+          if (q.kind == QuestionKind.say) {
+            for (final line in ['arabic', 'transliteration', 'translation']) {
+              expect(q.reveal![line], isNotEmpty, reason: '${q.id}: $line');
+            }
             continue;
           }
           if (q.kind == QuestionKind.match) {
@@ -165,6 +192,94 @@ void main() {
         expect(again.due().toSet(), {'a', 'b'});
       },
     );
+
+    test(
+      'people of a finished lesson come back from the next day, once each',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        final content = ContentRepository();
+        await content.load();
+        final bank = QuestionBank(content);
+        await bank.load();
+        var now = DateTime(2027, 1, 1, 9).toUtc();
+        final store = ReviewStore(clock: () => now);
+        final track = Track();
+        final sync = ReviewSync(track: track, bank: bank, store: store);
+        addTearDown(sync.dispose);
+
+        // Two lessons that share a person.
+        final lessons = content.people.lessonPeople;
+        final (a, b) = [
+          for (final x in lessons.keys)
+            for (final y in lessons.keys)
+              if (x != y && lessons[x]!.any(lessons[y]!.contains)) (x, y),
+        ].first;
+        List<String> names() => [
+          for (final id in store.ids)
+            if (id.startsWith('w:') && !store.nextDue(id)!.isAfter(now)) id,
+        ];
+
+        track.done.add(a);
+        await sync.sync();
+        expect(names(), isEmpty, reason: 'not on the day of the lesson');
+        track.done.add(b);
+        await sync.sync();
+        now = DateTime(2027, 1, 2, 7).toUtc();
+        final people = [for (final id in names()) bank.byId(id)!.personId!];
+        expect(people, hasLength(people.toSet().length));
+        expect(people.toSet(), {...lessons[a]!, ...lessons[b]!});
+      },
+    );
+
+    test(
+      'questions and flash cards of a lesson wait until the next day',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        final content = ContentRepository();
+        await content.load();
+        final bank = QuestionBank(content);
+        await bank.load();
+        var now = DateTime(2027, 1, 1, 9);
+        final questions = ReviewStore(clock: () => now.toUtc());
+        final track = Track();
+        final sync = ReviewSync(track: track, bank: bank, store: questions);
+        addTearDown(sync.dispose);
+        final pile = FlashPile(
+          track: track,
+          content: content,
+          store: ReviewStore(clock: () => now.toUtc(), key: 'flashcards.v1'),
+          clock: () => now,
+        );
+        addTearDown(pile.dispose);
+
+        await track.toggleDone('fiqh.purity.1');
+        await pumpEventQueue();
+        expect(questions.total, greaterThan(0));
+        expect(pile.store.total, greaterThan(0));
+        expect(questions.due(), isEmpty);
+        expect(pile.due(), isEmpty);
+        now = DateTime(2027, 1, 2, 7);
+        expect(questions.due(), isNotEmpty);
+        expect(pile.due(), isNotEmpty);
+      },
+    );
+
+    test('"Who is this?" offers the right name among four', () async {
+      final content = ContentRepository();
+      await content.load();
+      final lessons = content.people.lessonPeople;
+      for (final lesson in lessons.keys) {
+        final questions = QuestionBank(content).peopleOf(lesson);
+        expect(questions, hasLength(lessons[lesson]!.length), reason: lesson);
+        for (final q in questions) {
+          final name = content.people.byId[q.personId]!.name;
+          expect(q.options[q.answers.single], name);
+          expect(q.options.toSet(), hasLength(4), reason: q.id);
+          // A saved card is found again after a restart, before its lesson is opened.
+          expect(QuestionBank(content).byId(q.id)?.options, q.options);
+        }
+      }
+    });
 
     test('new cards are capped per session', () async {
       SharedPreferences.setMockInitialValues({});

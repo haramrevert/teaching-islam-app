@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -215,6 +216,39 @@ void main() {
       expect(sent, isEmpty);
     },
   );
+
+  test('answers given during a slow send are saved at once and all sent', () async {
+    final slow = Completer<void>();
+    final got = <String>[];
+    final service = ReportService(
+      url: 'https://reports.example/',
+      send: (_, r) async {
+        got.add('${r['question']} ${r['answers']}');
+        if (got.length == 1) await slow.future;
+        return (status: 201, number: 1);
+      },
+    );
+    FeedbackAnswer answer(String question, String rating) =>
+        FeedbackAnswer(question: question, answers: {'pen': rating});
+    final first = service.sendFeedback(answer('one', '1'));
+    while (got.isEmpty) {
+      await Future<void>.delayed(Duration.zero);
+    }
+    // The same question again, and another one, while the first is on its way.
+    final changed = service.sendFeedback(answer('one', '5'));
+    final second = service.sendFeedback(answer('two', '3'));
+    await Future<void>.delayed(Duration.zero);
+    final saved = await service.savedFeedback();
+    expect(saved['one']!.answers, {'pen': '5'});
+    expect(saved['two']!.answers, {'pen': '3'});
+    slow.complete();
+    expect(await Future.wait([first, changed, second]), [
+      SendResult.sent,
+      SendResult.sent,
+      SendResult.sent,
+    ]);
+    expect(got, ['one {pen: 1}', 'one {pen: 5}', 'two {pen: 3}']);
+  });
 
   test('damaged saved feedback does not stop anything', () async {
     SharedPreferences.setMockInitialValues({

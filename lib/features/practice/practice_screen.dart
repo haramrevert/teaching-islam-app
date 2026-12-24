@@ -1,9 +1,15 @@
+import 'dart:async';
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../main.dart';
 import '../../screens/lesson_screen.dart';
+import '../game/checks.dart';
 import '../game/game_store.dart';
+import '../game/game_sync.dart';
 import '../game/game_widgets.dart';
+import '../people/people_store.dart';
 import '../review/review_store.dart';
 import 'question.dart';
 import 'question_view.dart';
@@ -59,6 +65,7 @@ class PracticeScreen extends StatefulWidget {
     required this.questions,
     this.retryWrong = false,
     this.goal,
+    this.doneLabel = 'Done',
   });
 
   final String title;
@@ -71,6 +78,9 @@ class PracticeScreen extends StatefulWidget {
 
   /// Set for a check or test that can be passed; null for review.
   final CheckGoal? goal;
+
+  /// The button on the summary. It closes the screen with `true`; leaving earlier does not.
+  final String doneLabel;
 
   @override
   State<PracticeScreen> createState() => _PracticeScreenState();
@@ -101,8 +111,12 @@ class _PracticeScreenState extends State<PracticeScreen> {
       _firstTries++;
       if (right) _right++;
       if (!right) _missed.add(q);
-      // Word questions only fill up a check; they are not kept for the daily review.
-      if (!q.id.startsWith('t:')) {
+      if (q.personId case final person? when right) {
+        unawaited(PeopleScope.maybeOf(context)?.setKnown(person, true));
+      }
+      // Word questions only fill up a check, and exercises with sources are made anew each
+      // time; neither is kept for the daily review.
+      if (!q.id.startsWith('t:') && !q.id.startsWith('s:')) {
         await ReviewScope.maybeOf(context)?.record(q.id, remembered: right);
       }
     }
@@ -112,12 +126,28 @@ class _PracticeScreenState extends State<PracticeScreen> {
     }
   }
 
+  /// Right answers needed to pass, fewer when tests were put off for later.
+  int get _needed => math.min(widget.goal!.needed, neededToPass(_queue.length));
+
+  bool get _canPostpone => widget.goal == null || _queue.length > fewestInCheck;
+
+  /// Takes the question off this round. It stays in the learner's list for later.
+  Future<void> _postponed() async {
+    _queue.removeAt(_index);
+    if (_queue.isEmpty) return Navigator.of(context).pop(true);
+    if (_index == _queue.length) {
+      _index--;
+      return _next();
+    }
+    setState(() {});
+  }
+
   bool _finishing = false;
 
   Future<void> _next() async {
     if (_finishing) return;
     final goal = widget.goal;
-    if (goal != null && _index + 1 == _queue.length && _right >= goal.needed) {
+    if (goal != null && _index + 1 == _queue.length && _right >= _needed) {
       // Saved before the summary opens, so that it can show the XP.
       _finishing = true;
       await goal.onPassed();
@@ -160,7 +190,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
             OneLine(
               done
                   ? widget.subtitle
-                  : '${widget.goal == null ? widget.subtitle : 'Pass with ${widget.goal!.needed} right'}'
+                  : '${widget.goal == null ? widget.subtitle : 'Pass with $_needed right'}'
                         ' · ${_index + 1} of $total',
               style: const TextStyle(fontSize: 12.5),
             ),
@@ -184,7 +214,9 @@ class _PracticeScreenState extends State<PracticeScreen> {
               color: widget.color,
               before: _before!,
               goal: widget.goal,
+              needed: widget.goal == null ? 0 : _needed,
               onRetry: _retry,
+              doneLabel: widget.doneLabel,
             )
           : ListView(
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
@@ -197,6 +229,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                   content: content,
                   color: questionColor(content, _queue[_index]),
                   onAnswered: (r) => _onAnswered(_queue[_index], r),
+                  onPostponed: _canPostpone ? _postponed : null,
                 ),
                 if (_answered) ...[
                   const SizedBox(height: 16),
@@ -245,7 +278,7 @@ class _SubjectLine extends StatelessWidget {
             style: TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w700,
-              color: AppColors.of(context).readable(section.color),
+              color: section.inkIn(context),
             ),
           ),
         ),
@@ -266,7 +299,9 @@ class _Summary extends StatelessWidget {
     required this.color,
     required this.before,
     required this.goal,
+    required this.needed,
     required this.onRetry,
+    required this.doneLabel,
   });
 
   final int right;
@@ -275,13 +310,15 @@ class _Summary extends StatelessWidget {
   final Color color;
   final int before;
   final CheckGoal? goal;
+  final int needed;
   final VoidCallback onRetry;
+  final String doneLabel;
 
   @override
   Widget build(BuildContext context) {
     final review = ReviewScope.maybeOf(context);
     final tomorrow = review?.dueCount ?? 0;
-    final failed = goal != null && right < goal!.needed;
+    final failed = goal != null && right < needed;
     return ListView(
       padding: const EdgeInsets.all(24),
       children: [
@@ -307,7 +344,7 @@ class _Summary extends StatelessWidget {
         const SizedBox(height: 8),
         Text(
           failed
-              ? 'You need ${goal!.needed} to pass. You lose nothing, and you can try '
+              ? 'You need $needed to pass. You lose nothing, and you can try '
                     'again whenever you like.'
               : goal != null
               ? goal!.passedText
@@ -359,8 +396,8 @@ class _Summary extends StatelessWidget {
               foregroundColor: Colors.white,
               minimumSize: const Size.fromHeight(48),
             ),
-            onPressed: () => Navigator.of(context).pop(),
-            child: const Text('Done'),
+            onPressed: () => Navigator.of(context).pop(true),
+            child: Text(doneLabel),
           ),
       ],
     );

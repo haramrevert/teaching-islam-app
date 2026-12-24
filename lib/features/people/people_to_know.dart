@@ -53,7 +53,9 @@ class PeopleToKnow extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 4, right: 8),
               child: Text(
-                'You need not remember any other name in this lesson. '
+                '${people.length == 1 ? 'This name comes' : 'These names come'} '
+                'back in your review once you mark the lesson as done. You need '
+                'not remember any other name in it. '
                 'Tap an underlined name to see who it is.',
                 style: TextStyle(
                   fontSize: 12.5,
