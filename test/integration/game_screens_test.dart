@@ -191,7 +191,11 @@ void main() {
     await tapAndWait(tester, find.text('The five pillars'));
     expect(find.text('Opens after you pass:'), findsOne);
     await tapAndWait(tester, find.text('Just read it'));
-    expect(find.text('Builds on'), findsOne);
+    await tester.scrollUntilVisible(
+      find.text('Builds on'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tester.pageBack();
     await tester.pumpAndSettle();
 

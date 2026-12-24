@@ -253,7 +253,7 @@ void main() {
           child: const MaterialApp(home: SettingsScreen()),
         ),
       );
-      await tester.ensureVisible(find.text('About this app'));
+      await tester.scrollUntilVisible(find.text('About this app'), 200);
       await tester.pumpAndSettle();
       await tester.tap(find.text('About this app'));
       await tester.pumpAndSettle();

@@ -175,6 +175,12 @@ void main() {
     await TajweedStore.shared.answer(TajweedRule.izhar, right: true);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
+    // Settings is longer than the screen, and only what is near is built.
+    await tester.scrollUntilVisible(
+      find.text('Start over'),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
     await tapAndWait(tester, find.text('Start over'));
     await tapAndWait(tester, find.text('Cancel'));
     expect(app.track.done, isNotEmpty);
