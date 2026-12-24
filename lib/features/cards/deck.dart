@@ -131,6 +131,25 @@ const _partLimit = 20;
 const wordsPerLesson = 6;
 const viewsPerLesson = 2;
 
+/// Whether [lead], the text above a word card, already says what the word means.
+bool givesAway(String lead, String translation) {
+  Set<String> words(String text) =>
+      {
+        for (final m in RegExp(r"[\p{L}']+", unicode: true).allMatches(text))
+          if (m[0]!.length > 2) m[0]!.toLowerCase(),
+      }..removeAll(const {
+        'the',
+        'and',
+        'for',
+        'with',
+        'from',
+        'that',
+        'who',
+        'not',
+      });
+  return words(lead).intersection(words(translation)).isNotEmpty;
+}
+
 /// Makes the cards of [lesson] for this learner.
 List<StudyCard> buildDeck({
   required Lesson lesson,

@@ -826,7 +826,7 @@ class _PositionsState extends State<_Positions> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Container(
-            color: section.color.withValues(alpha: 0.14),
+            color: AppColors.of(context).wash(section.color),
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
             child: Text(
               widget.block['question'] as String,

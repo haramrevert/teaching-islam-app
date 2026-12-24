@@ -282,7 +282,7 @@ class _RootScreenState extends State<RootScreen> {
                     ),
                     child: Column(
                       children: [
-                        Text(
+                        OneLine(
                           '$n',
                           style: TextStyle(
                             fontSize: 22,
