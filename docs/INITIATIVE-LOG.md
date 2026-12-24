@@ -85,6 +85,13 @@ Newest first. The owner can reverse any of these.
   can't speak right now", are always offered. Written for Android directly, without adding a package.
 - New Android permission: the microphone. Android shows its question only when the learner taps "Record yourself".
 
+### Update downloads reused, not repeated
+- Owner asked to check the download location before downloading, to avoid double downloads, and to give every
+  version a unique name. Updates were already named `learn-islam-buildN.apk` on GitHub and on the phone; now a
+  complete download of the same build (size and GitHub's SHA-256) is installed without downloading again, a
+  cut-off `.part` file is continued with an HTTP range request, and files of other builds go.
+- Judgment calls: the app looks only in its own update folder, not the phone's Downloads folder, which would need a
+  broad storage permission. The checksum is computed on the Android side (`MessageDigest`), so no new package.
 ### Game layer, part 1: XP, levels and a weekly goal
 - Owner asked to gamify the app after proper research, with commitment first. Sources, effect sizes and the reasons
   for each choice are in docs/gamification-research.md.

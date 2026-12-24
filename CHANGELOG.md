@@ -143,6 +143,9 @@ an APK on the GitHub Releases page.
 - Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
   recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
   "Record yourself", and never judges the voice. The exercises that use it follow.
+- Updates are never downloaded twice: a finished download of the same version is installed as it is (after
+  checking its size and checksum), a cut-off one carries on where it stopped, and each version's file has its own
+  name with the build number. Downloads of older versions are deleted once a newer one is installed.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
