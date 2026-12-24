@@ -8,6 +8,10 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- "al-Tabari, Ibn Kathir and al-Qurtubi compared": Malik's view now keeps its condition, that touching breaks
+  wudu only when there is pleasure in it, and the kiss report is no longer described as resting on one chain.
+- "Wash or wipe the feet?": al-Qurtubi's final explanation of the second reading is added, with the third
+  explanation on the washing side, al-Tabarsi's answers to it, and al-Tusi's report that the Prophet himself wiped.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
