@@ -1,0 +1,615 @@
+{
+  "kind": "lesson",
+  "id": "history.science.1",
+  "section": "history",
+  "module": "science",
+  "order": 1,
+  "stage": "specialist",
+  "title": "Science and medicine in Muslim lands",
+  "summary": "Algebra for heirs, a doctor who refused to make poison, a test on patients, doubt and the study of light, a sultan's hospital and how it was built, stars allowed and forbidden, and a dispute over prophetic medicine, all from the authors' own books.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "Muslim scholars wrote about numbers, stars, light and the human body for centuries. Today some people boast about it and others wave it away. Both often skip the books themselves.\n\nHere the authors speak: why they did this work, how they checked it, and what jurists allowed, praised or banned. How Greek books came into Arabic, and the quarrel over logic and philosophy, are told in the lesson *How knowledge was organised*.\n\nThree names to keep: **Abu Bakr al-Razi**, a physician (not to be confused with the theologian Fakhr al-Din al-Razi), **Ibn al-Haytham**, who studied light and sight, and **al-Ghazali**, the jurist who asked what these sciences do to a believer."
+    },
+    {
+      "type": "text",
+      "markdown": "**Why write about numbers?** Al-Khwarizmi (d. about 232 AH) worked in Baghdad under the caliph al-Ma'mun. In the preface to his book on *al-jabr* he says who encouraged him and whom the book is for:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jabr-khwarizmi",
+          "volume": "1",
+          "page": "15–16",
+          "quote": "وقد شجعنى ما فضل الله به الامام المأمون أمير المؤمنين ... من الرغبة فى الأدب وتقريب أهله وادنائهم ... ألفت من كتاب الجبر والمقابلة كتابا مختصرا حاصرا للطيف الحساب وجليله لما يلزم الناس من الحاجة إليه فى مواريثهم ووصاياهم وفى مقاسمتهم وأحكامهم وتجاراتهم، وفى جميع ما يتعاملون به بينهم من مساحة الأرضين وكرى الأنهار والهندسة وغير ذلك من وجوهه وفنونه",
+          "quoteTranslation": "What God gave the imam al-Ma'mun, the Commander of the Believers, has encouraged me ... a love of learning, and drawing its people near and bringing them close ... to compose, from the book of al-jabr and al-muqabala, a short book that takes in the fine and the weighty parts of reckoning, because people need it in their inheritances and their wills, in their sharing out, their judgements and their trade, and in all their dealings with each other: measuring land, digging canals, geometry, and its other kinds and branches."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "الجَبْر وَالمُقَابَلَة",
+        "transliteration": "al-jabr wa-l-muqābala",
+        "translation": "restoring and balancing: the two steps that gave algebra its name"
+      },
+      "terms": [
+        "al-jabr-algebra"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**One of his sums.** He writes no signs, only words. A \"mal\" is a number multiplied by itself, and its \"root\" is that number. Today we would write the sum below as x² + 10x = 39.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-jabr-khwarizmi",
+          "volume": "1",
+          "page": "18–19",
+          "quote": "مال وعشرة اجذاره يعدل تسعة وثلاثين درهما ومعناه أى مال اذا زدت عليه مثل عشرة اجذاره بلغ ذلك كله تسعة وثلاثين. فبابه أن تنصف الاجذار وهى فى هذه المسئلة خمسة فتضربها فى مثلها فتكون خمسة وعشرين فتزيدها على التسعة والثلاثين فتكون اربعة وستين فتأخذ جذرها وهو ثمانية فتنقص منه نصف الاجذار وهو خمسة فيبقى ثلاثة وهو جذر المال الذى تريد والمال تسعة",
+          "quoteTranslation": "A mal and ten of its roots equal thirty-nine dirhams. It means: which mal, when you add to it the like of ten of its roots, comes in all to thirty-nine? The way to do it is to halve the roots, which are five in this question. You multiply that by itself, and it is twenty-five. You add it to the thirty-nine, and it is sixty-four. You take its root, which is eight, and take away from it half the roots, which is five. Three is left. That is the root of the mal you want, and the mal is nine."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A doctor who would not make poison.** Hunayn ibn Ishaq was a Christian physician and translator at the caliph's court. The physician 'Ubayd Allah ibn Jibra'il tells that a caliph, whom he does not name, offered him riches and asked for something.\n\nAfter a year in prison Hunayn was threatened with the sword and still refused. The caliph then smiled and said that it had been a test, since he feared the tricks of kings. He asked what had held Hunayn back. The second passage is the answer.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "261",
+          "url": "https://shamela.ws/book/6687/247",
+          "quote": "أريد أن تصف لي دواء يقتل عدوا نريد قتله ولم يمكن إشهاره ونريده سرا ... إني لم أتعلم إلا الأدوية النافعة وما علمت أن أمير المؤمنين يطلب مني غيرها فإن أحب أن أمضي وأتعلم فعلت ذلك ... فمكث سنة في حبسه دأبه النقل والتفسير والتصنيف",
+          "quoteTranslation": "[The caliph:] \"I want you to prescribe for me a medicine that kills an enemy whom we want to kill. It cannot be done openly, and we want it in secret.\" ... [Hunayn:] \"I have learned only useful medicines, and I did not know that the Commander of the Believers would ask me for others. If he wishes me to go and learn, I will do so.\" ... He stayed a year in his prison, busy with translating, explaining and writing."
+        },
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "261",
+          "url": "https://shamela.ws/book/6687/247",
+          "quote": "الدين يأمرنا بفعل الخير والجميل مع أعدائنا فكيف أصحابنا وأصدقائنا ... والصناعة تمنعنا من الإضرار بأبناء الجنس لأنها موضوعة لنفعهم ومقصورة على مصالحهم ومع هذا فقد جعل الله في رقاب الأطباء عهدا مؤكدا بأيمان مغلظة أن لا يعطوا دواء قتالا ولا ما يؤذي",
+          "quoteTranslation": "\"Religion commands us to do what is good and kind to our enemies, so how much more to our companions and friends ... And the craft keeps us from harming our fellow humans, for it was set up for their benefit ... Besides, God has laid on the necks of physicians a covenant, confirmed by weighty oaths, that they give no deadly medicine and nothing that harms.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A duty that someone must do.** Al-Ghazali (d. 505 AH), a Shafi'i jurist, counts medicine and arithmetic among the sciences that do not come from the prophets. Even so he calls them a *fard kifaya*: a duty of the community, which is met when enough people do it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "1",
+          "page": "16",
+          "url": "https://shamela.ws/book/9472/16",
+          "quote": "أما فرض الكفاية فهو علم لا يستغني عنه في قوام أمور الدنيا كالطب إذ هو ضروري في حاجة بقاء الأبدان وكالحساب فإنه ضروري في المعاملات وقسمة الوصايا والمواريث وغيرهما وهذه هي العلوم التي لو خلا البلد عمن يقوم بها حرج أهل البلد وإذا قام بها واحد كفى وسقط الفرض عن الآخرين ... وأما ما يعد فضيلة لا فريضة فالتعمق في دقائق الحساب وحقائق الطب وغير ذلك مما يستغنى عنه ولكنه يفيد زيادة قوة في القدر المحتاج إليه ... وأما المذموم فعلم السحر والطلسمات وعلم الشعبذة والتلبيسات",
+          "quoteTranslation": "As for the communal duty, it is a knowledge that cannot be done without in keeping up the affairs of this world, like medicine, since it is necessary for keeping bodies alive, and like arithmetic, for it is necessary in dealings, in dividing bequests and inheritances, and other things. These are the sciences for which the people of a town are at fault if the town has no one who takes care of them. If one person does, it is enough, and the duty falls away from the others ... What counts as a merit and not a duty is going deep into the fine points of arithmetic, the inner truths of medicine and other things that can be done without, though it adds strength in the amount that is needed ... The blamed kind is the knowledge of sorcery and talismans, and the knowledge of conjuring and deceptions."
+        },
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "1",
+          "page": "21",
+          "url": "https://shamela.ws/book/9472/21",
+          "quote": "فكم من بلدة ليس فيها طبيب إلا من أهل الذمة ولا يجوز قبول شهادتهم فيما يتعلق بالأطباء من أحكام الفقه ثم لا نرى أحدا يشتغل به ويتهاترون على علم الفقه لا سيما الخلافيات والجدليات والبلد مشحون من الفقهاء بمن يشتغل بالفتوى والجواب عن الوقائع فليت شعري كيف يرخص فقهاء الدين في الاشتغال بفرض كفاية قد قام به جماعة وإهمال ما لا قائم به هل لهذا سبب إلا أن الطب ليس يتيسر الوصول به إلى تولي الأوقاف والوصايا وحيازة مال الأيتام وتقلد القضاء والحكومة والتقدم به على الأفران والتسلط به على الأعداء هيهات هيهات قد اندرس علم الدين بتلبيس العلماء السوء",
+          "quoteTranslation": "How many a town has no physician except from the protected non-Muslims, whose testimony may not be accepted in the rulings of law that concern physicians! Yet we see no one take it up. They fight over the knowledge of law, above all its disputed points and debates, while the town is packed with jurists who busy themselves with fatwas and with answers to cases that have come up. I wish I knew how the jurists of the religion can allow people to busy themselves with a communal duty that a group has already taken care of, and to neglect one that nobody takes care of. Is there any reason for this, except that medicine does not make it easy to get charge of endowments and wills, to get hold of the property of orphans, to be given the office of judge or a post in government, to get ahead of one's peers and to have power over one's enemies? Alas, alas! The knowledge of religion has been wiped out by the deceit of the bad scholars."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Treating some and not others.** Abu Bakr al-Razi (d. 313 AH) headed a hospital in Baghdad. In his notebooks he gives the signs of a coming brain inflammation, called *sirsam*: a lasting pain and heaviness of the head and neck, and eyes that turn from the light. The common treatment was to let blood. He tried whether it helped. His note does not say how many people he treated, or if those whom he left out knew it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-hawi-fi-al-tibb",
+          "volume": "4",
+          "page": "391–392",
+          "url": "https://shamela.ws/book/10704/2004",
+          "quote": "وعلى ما رأيت بالتجربة وما رأيت في هذا الكتاب في الحميات الدائمة: إذا دام الثقل والوجع في الرأس والعنق يومين وثلاثة وأربعة وخمسة واكثر ... ينتقل العليل بعد ذلك إلى السرسام ... فمتى رأيت هذه العلامات فافصد فإني قد خلصت جماعة به وتركت متعمدا جماعة أستبرئ بذلك رأيي فسرسموا كلهم",
+          "quoteTranslation": "According to what I have seen by experience, and what I have seen in this book on the constant fevers: when heaviness and pain in the head and neck last for two days, three, four, five or more ... the sick person passes after that into sirsam ... So when you see these signs, let blood. I have saved a group of people by it, and I left out a group on purpose, to clear up my opinion by that, and all of them fell into sirsam."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What it cost him.** Some people said that Abu Bakr al-Razi did not live as a philosopher should. He wrote an answer about his own life:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-sira-al-falsafiyya",
+          "page": "110",
+          "url": "https://shamela.ws/book/12834/94",
+          "quote": "حتى إني متى اتفق لي كتاب لم أقرأه أو رجل لم ألقه لم ألتفت إلى شغل بتة - ولو كان في ذلك على عظيم ضرر - دون أن آتي على الكتاب وأعرف ما عند الرجل ... وبقيت في عمل الجامع الكبير خمس عشرة سنة أعمله الليل والنهار حتى ضعف بصري وحدث علي فسخ في عضل يدي يمنعاني في وقتي هذا عن القراءة والكتابة، وأنا على حالي لا أدعهما بمقدار جهدي وأستعين دائما بمن يقرأ ويكتب لي",
+          "quoteTranslation": "Whenever I came upon a book that I had not read, or a man that I had not met, I turned to no other business at all, even if it brought me great harm, until I had gone through the book and learned what the man knew ... I spent fifteen years on the work of the great Compendium. I worked on it night and day, until my sight grew weak and a tear came about in the muscle of my hand. Both keep me from reading and writing at this time. In spite of my state I do not give them up, as far as I am able, and I always get help from someone who reads and writes for me."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "historical",
+      "markdown": "**A book known through others.** Abu Bakr al-Razi was also said to have written against the prophets. Ibn Abi Usaybi'a (d. 668 AH), a physician who wrote the lives of the doctors, lists the title and does not believe it. The passage also shows that some Muslim writers called al-Razi the physician an unbeliever. This lesson has no such book in his own words, only what others say about it.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "426",
+          "url": "https://shamela.ws/book/6687/412",
+          "quote": "كتاب فيما يرومه من إظهار ما يدعي من عيوب الأولياء أقول وهذا الكتاب إن كان قد ألف والله أعلم فربما أن بعض الأشرار المعادين للرازي قد ألفه ونسبه إليه ليسيء من يرى ذلك الكتاب أو يسمع به الظن بالرازي وإلا فالرازي أجل من أن يحاول هذا الأمر وأن يصنف في هذا المعنى وحتى إن بعض من يذم الرازي بل يكفره كعلي بن رضوان المصري وغيره يسمون ذلك الكتاب كتاب الرازي في مخاريق الأنبياء",
+          "quoteTranslation": "\"A book on his aim of showing what is claimed about the faults of the friends of God.\" I say: if this book was written at all, and God knows best, then perhaps some wicked people who were hostile to al-Razi wrote it and ascribed it to him, so that whoever saw that book or heard of it would think badly of al-Razi. Otherwise, al-Razi is too great to try such a thing and to write on such a subject. Even some who blame al-Razi, and indeed call him an unbeliever, such as 'Ali ibn Ridwan the Egyptian and others, call that book \"al-Razi's book on the tricks of the prophets\"."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A doctor at sixteen.** Ibn Sina (d. 428 AH), from Bukhara in Central Asia, told the story of his own youth. The word *sharab* below means a drink, and often wine.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "438",
+          "url": "https://shamela.ws/book/6687/424",
+          "quote": "ثم رغبت في علم الطب وصرت اقرأ الكتب المصنفة فيه وعلم الطب ليس من العلوم الصعبة فلا جرم أني برزت فيه في أقل مدة حتى بدأ فضلاء الطب يقرأون علي علم الطب وتعهدت المرضى فانفتح علي من أبواب المعالجات المقتبسة من التجربة ما لا يوصف وأنا مع ذلك اختلف إلى الفقه وأناظر فيه وأنا في هذا الوقت من أبناء ست عشرة سنة",
+          "quoteTranslation": "Then I took a liking to the science of medicine and began to read the books written on it. Medicine is not one of the difficult sciences, so of course I excelled in it in a very short time, until the best men of medicine began to read the science of medicine with me. I looked after the sick, and ways of treatment learned from experience opened up to me that cannot be described. Along with that I kept going to lessons in law and debated in it. At that time I was sixteen years old."
+        },
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "438",
+          "url": "https://shamela.ws/book/6687/424",
+          "quote": "وكلما كنت أتحير في مسألة ... ترددت إلى الجامع وصليت وابتهلت إلى مبدع الكل حتى فتح لي المنغلق وتيسر المتعسر ... فمهما غلبني النوم أو شعرت بضعف عدلت إلى شرب قدح من الشراب ريثما تعود إلي قوتي ثم أرجع إلى القراءة",
+          "quoteTranslation": "Whenever I was at a loss over a question ... I went back and forth to the mosque, prayed and begged the Maker of all, until what was closed was opened to me and what was hard became easy ... And whenever sleep got the better of me or I felt weak, I turned to drinking a cup of sharab until my strength came back to me. Then I went back to reading."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Canon, cut up for notepaper.** Ibn Sina's large book of medicine is called *al-Qanun*, the Canon. Ibn Jumay', a physician of Egypt, tells how it was received by a famous doctor of al-Andalus, Abu al-'Ala' ibn Zuhr:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "518",
+          "url": "https://shamela.ws/book/6687/504",
+          "quote": "أن رجلا من التجار جلب من العراق إلى الأندلس نسخة من هذا الكتاب قد بولغ في تحسينها فأتحف بها لأبي العلاء بن زهر تقربا إليه ولم يكن هذا الكتاب وقع إليه قبل ذلك فلما تأمله ذمه وأطرحه ولم يدخله خزانة كتبه وجعل يقطع من طرره ما يكتب فيه نسخ الأدوية لمن يستفتيه من المرضى",
+          "quoteTranslation": "... that a merchant brought a copy of this book from Iraq to al-Andalus, on whose beauty great care had been spent. He gave it as a present to Abu al-'Ala' ibn Zuhr, to win his favour. This book had not come to him before. When he had looked at it closely he condemned it and threw it aside, and did not let it into his library. He began to cut strips from its margins, to write on them the prescriptions for the patients who asked his advice."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The man who promised to tame the Nile.** Ibn al-Haytham (d. about 430 AH) came from Basra in Iraq. The historian al-Qifti says that al-Hakim, the Fatimid caliph of Egypt, heard of a remark of his and sent for him. He travelled up the river to the rapids south of Aswan. The second passage tells what he did when his plan had failed and al-Hakim had made him an official.\n\nAl-Qifti was a Sunni writer, and al-Hakim was an Ismaili ruler. Ibn Abi Usaybi'a also heard another version, in which Ibn al-Haytham feigned madness in Iraq, to be free of a government post.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "551",
+          "url": "https://shamela.ws/book/6687/537",
+          "quote": "لو كنت بمصر لعملت في نيلها عملا يحصل به النفع في كل حالة من حالاته من زيادة ونقص ... فعاينه وباشره واختبره من جانبيه فوجد أمره لا يمشي على موافقة مراده",
+          "quoteTranslation": "\"If I were in Egypt I would do a work on its Nile that would bring benefit in every one of its states, when it rises and when it falls.\" ... He looked at it, went to work on it and tested it from both sides, and found that it would not go the way he wanted."
+        },
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "551",
+          "url": "https://shamela.ws/book/6687/537",
+          "quote": "فإن الحاكم كان كثير الاستحالة مريقا للدماء بغير سبب أو بأضعف سبب من خيال يتخيله فأجال فكرته في أمر يتخلص به فلم يجد طريقا إلى ذلك إلا إظهار الجنون والخبال فاعتمد ذلك وشاع فأحيط على موجوده له بيد الحاكم ونوابه وجعل برسمه من يخدمه ويقوم بمصالحه وقيد وترك في موضع من منزله ولم يزل على ذلك إلى أن تحقق وفاة الحاكم وبعد ذلك بيسير أظهر العقل وعاد إلى ما كان عليه",
+          "quoteTranslation": "For al-Hakim changed his mind often and shed blood without a cause, or with the weakest of causes, from some fancy that he had. So he turned over in his mind how he could get free, and found no way to it except to feign madness and loss of reason. He kept to that and it became known. What he owned was put under guard in the hands of al-Hakim and his deputies, and someone was appointed to serve him and see to his needs. He was tied up and left in a place in his house. He stayed like that until he was sure that al-Hakim was dead. A little after that he showed that he was sane and went back to what he had been before."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Doubt as a beginning.** At about sixty-three Ibn al-Haytham looked back. Ibn Abi Usaybi'a copied these lines from his own handwriting:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "uyun-al-anba",
+          "page": "552",
+          "url": "https://shamela.ws/book/6687/538",
+          "quote": "إني لم أزل منذ عهد الصبا مرتابا في اعتقادات هذه الناس المختلفة وتمسك كل فرقة منهم بما تعتقده من الرأي فكنت متشككا في جميعه موقنا بأن الحق واحد وأن الاختلاف فيه إنما هو من جهة السلوك إليه ... وبعثت عزيمتي إلى تحصيل الرأي المقرب إلى الله جل ثناؤه المؤدي إلى رضاه الهادي لطاعته وتقواه ... فخضت لذلك في ضروب الآراء والاعتقادات وأنواع علوم الديانات فلم أحظ من شيء منها بطائل ولا عرفت منه للحق منهجا ولا إلى الرأي اليقيني مسلكا مجددا ... فرأيت أنني لا أصل إلى الحق إلا من أراء يكون عنصرها الأمور الحسية وصورتها الأمور العقلية ... فلم أجد ذلك إلا فيما قرره أرسطوطاليس من علوم المنطق والطبيعيات والإلهيات",
+          "quoteTranslation": "Ever since childhood I have been in doubt about the beliefs of these different people, and how each group of them holds to the opinion that it believes. I doubted all of it, and was sure that the truth is one, and that the difference over it comes only from the way that is taken to it ... I set my will on gaining the opinion that brings one near to God, great is His praise, that leads to His pleasure and guides to obeying and fearing Him ... So I plunged into the kinds of opinions and beliefs and the different sciences of the religions, but I got nothing useful from any of it. I did not learn from it a way to the truth, nor a freshly made road to a certain opinion ... Then I saw that I would reach the truth only by opinions whose matter is things perceived by the senses, and whose form is things grasped by reason ... I found that only in what Aristotle set down on logic, physics and theology."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Starting again from what can be seen.** Scholars before him did not agree on how the eye sees. In his *Book of Optics* he explains what he will do about it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-manazir-ibn-al-haytham",
+          "volume": "1",
+          "page": "62",
+          "quote": "ونستأنف النظر في مبادئه ومقدماته، ونبتدئ في البحث باستقراء الموجودات، وتصفح أحوال المبصرات ... مع انتقاد المقدمات والتحفظ في النتائج، ونجعل غرضنا في جميع ما نستقرئه ونتصفحه استعمال العدل لا اتباع الهوى، ونتحرى في سائر ما نميزه وننتقده طلب الحق لا الميل مع الآراء ... ولكنا نجتهد بقدر ما هو لنا من القوة الإنسانية، ومن الله نستمد المعونة في جميع الأمور",
+          "quoteTranslation": "We start the inquiry again from its beginnings and its premises. We begin the search by going through the things that exist and looking closely at the states of the things that are seen ... while we criticise the premises and are careful with the conclusions. In all that we go through and look at closely, we make it our aim to be just and not to follow desire. In all that we sort and criticise, we take care to seek the truth and not to lean with opinions ... But we strive, as far as the human strength we have allows. And from God we ask for help in all things."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Reporting what others believe.** Al-Biruni (d. 440 AH), an astronomer from Khwarazm in Central Asia, put two Indian books into Arabic and then wrote his own book on the religion and science of India. He says that most of what the books told of the religions of India was copied from one to the next. Of all who wrote on religions he found only one, al-Iranshahri, who meant to report without taking sides, and he too missed the mark on India (last passage). Al-Biruni's own book would be different. Yet the second passage, from the same book, judges the Indians as a people. He says himself that to mention such things is like an attack on them.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tahqiq-ma-li-l-hind",
+          "page": "15–16",
+          "url": "https://shamela.ws/book/11655/12",
+          "quote": "حرص على تحرير ما عرفته من جهتهم ليكون نصرة لمن أراد مناقضتهم وذخيرة لمن رام مخالطتهم، وسأل ذلك ففعلته غير باهت على الخصم ولا متحرج عن حكاية كلامه وإن باين الحق واستفظع سماعه عند أهله فهو اعتقاده وهو أبصر به ... وليس الكتاب كتاب حجاج وجدل حتى استعمل فيه بإيراد حجج الخصوم ومناقضة الزائغ منهم عن الحق، وإنما هو كتاب حكاية فأورد كلام الهند على وجهه",
+          "quoteTranslation": "[His teacher Abu Sahl] was keen that I should write down what I had learned from them, to be a help for whoever wants to refute them and a store for whoever seeks to mix with them. He asked me for that, and I did it, without slandering the opponent and without shrinking from telling what he says, even if it departs from the truth and its people find it horrible to hear. It is his belief, and he knows it best ... This is not a book of argument and dispute, so that I would bring in the arguments of the opponents and refute those of them who turn from the truth. It is a book of report. I give the words of the Indians as they are."
+        },
+        {
+          "kind": "book",
+          "book": "tahqiq-ma-li-l-hind",
+          "page": "20",
+          "url": "https://shamela.ws/book/11655/17",
+          "quote": "والحمق دآء لا دوآء له؛ وذلك أنهم يعتقدون في الأرض أنها أرضهم وفي الناس أنهم جنسهم وفي الملوك أنهم رؤساؤهم وفي الدين أنه نحلتهم وفي العلم أنه ما معهم فيترفعون ويتبظرمون ويعجبون بأنفسهم فيجهلون ... ولو أنهم سافروا وخالطوا غيرهم لرجعوا عن رأيهم؛ على أن أوائلهم لم يكونوا بهذه المثابة من الغفلة",
+          "quoteTranslation": "Foolishness is an illness that has no cure. That is, they believe of the earth that it is their land, of mankind that they are their own kind, of kings that they are their own chiefs, of religion that it is their creed, and of knowledge that it is what they have. So they hold themselves high, are haughty and are pleased with themselves, and stay ignorant ... If they had travelled and mixed with others, they would have gone back on their opinion. Yet their forefathers were not as heedless as this."
+        },
+        {
+          "kind": "book",
+          "book": "tahqiq-ma-li-l-hind",
+          "page": "15",
+          "url": "https://shamela.ws/book/11655/12",
+          "quote": "فأشرت إلى أن أكثرها هو مسطور في الكتب هو منحول وبعضها عن بعض منقول وملقوط مخلوط غير مهذب على رأيهم ولا مشذب ... فما وجدت من أصحاب كتب المقالات أحدا قصد الحكاية المجردة من غير ميل ولا مداهنة سوى أبي العباس الإيرانشهري، إن لم يكن من جميع الأديان في شيء بل منفردا بمخترع له يدعو إليه ولقد أحسن في حكاية ما عليه اليهود والنصارى ... وحين بلغ فرقة الهند والشمنية صاف سهمه عن الهدف وطاش في آخره إلى كتاب زرقان ونقل ما فيه إلى كتابه",
+          "quoteTranslation": "I pointed out that most of what is set down in the books is falsely ascribed, and copied by one from another, gathered up and mixed, not put in order according to their own view and not cleaned up ... Of the authors of books on doctrines I found no one who aimed at plain report, without leaning and without flattery, except Abu al-'Abbas al-Iranshahri. He belonged to none of the religions at all, but stood alone with one of his own invention, to which he called people. He did well in reporting what the Jews and the Christians hold ... When he came to the sect of the Indians and the Buddhists, his arrow missed the target. In the end it went astray to the book of Zurqan, and he copied what is in it into his own book."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Kept from the knife.** Ibn al-Nafis (d. 687 AH) was a physician and a Shafi'i jurist. He explained the anatomy in Ibn Sina's Canon. In the preface he says what he could not do and what he trusts. He follows Galen, the Greek physician, on the form of the organs, except in a few points:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-tashrih-al-qanun",
+          "page": "1",
+          "url": "https://shamela.ws/book/802/1",
+          "quote": "وقد صدنا عن مباشرة التشريح وازع الشريعة، وما في أخلاقنا من الرحمة فلذلك رأينا أن نعتمد في تعرف صور الأعضاء الباطنة على كلام ما تقدمنا من المباشرين لهذا الأمر، خاصة الفاضل جالينوس ... وأما منافع كل واحد من الأعضاء، فإنا نعتمد في تعرفها على ما يقتضيه النظر المحقق، والبحث المستقيم، ولا علينا وافق ذلك رأى من تقدمنا أو خالفه",
+          "quoteTranslation": "What held us back from doing dissection ourselves was the restraint of the Law and the mercy in our character. So we thought it right, in learning the forms of the inner organs, to rely on the words of those before us who did this work themselves, above all the excellent Galen ... As for the uses of each organ, there we rely on what careful inquiry and straight investigation demand. It does not matter to us if that agrees with the opinion of those before us or goes against it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Against Galen on the heart.** Galen had taught that blood passes from the right side of the heart to the left through holes too small to see. Ibn al-Nafis reasons that the wall between them is too thick and tight for that. The blood must go another way:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "sharh-tashrih-al-qanun",
+          "page": "97",
+          "url": "https://shamela.ws/book/802/97",
+          "quote": "ولكن ليس بينهما منفذ، فإن جرم القلب هناك مصمت ليس فيه منفذ ظاهر كما ظنه جماعة، ولا منفذ غير ظاهر يصلح لنفوذ هذا الدم كما ظنه جالينوس ... فلا بد وأن يكون هذا الدم إذا لطف نفذ في الوريد الشرياني إلى الرئة لينبث في جرمها ويخالط الهواء ويتصفى ألطف ما فيه، وينفذ إلى الشريان الوريدي ليوصله إلى التجويف الأيسر من تجويفي القلب",
+          "quoteTranslation": "But there is no passage between the two of them. The body of the heart is solid there. There is no visible passage in it, as some have thought, and no invisible passage that would let this blood through, as Galen thought ... So when this blood has become thin it must pass through the artery-like vein to the lung, to spread in its body and mix with the air. The finest of it is cleared, and it passes to the vein-like artery, which brings it to the left one of the two hollows of the heart."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "بِيمَارِسْتَان",
+        "transliteration": "bīmāristān",
+        "translation": "hospital, from Persian; in Cairo often maristan"
+      },
+      "terms": [
+        "bimaristan"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A sultan's vow.** Qalawun was an amir when he fell ill with colic in Damascus. Medicine from the hospital there cured him, and he vowed to build one if God made him king. The historian al-Maqrizi (d. 845 AH) tells what he founded in Cairo in 683 AH:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "4",
+          "page": "269",
+          "url": "https://shamela.ws/book/11566/1600",
+          "quote": "قد وقفت هذا على مثلي فمن دوني، وجعلته وقفا على الملك والمملوك والجندي والأمير والكبير والصغير والحر والعبد الذكور والإناث",
+          "quoteTranslation": "[Qalawun, after drinking a cup of the hospital's drink:] \"I have made this an endowment for my equals and those below me.\" He made it an endowment for the king and the slave, the soldier and the amir, the great and the small, the free person and the slave, males and females."
+        },
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "4",
+          "page": "269",
+          "url": "https://shamela.ws/book/11566/1600",
+          "quote": "وأفرد لكل طائفة من المرضى موضعا، فجعل أواوين المارستان الأربعة للمرضى بالحميات ونحوها، وأفرد قاعة للرمدى، وقاعة للجرحى، وقاعة لمن به إسهال، وقاعة للنساء ... ومكانا يجلس فيه رئيس اطباء لإلقاء درس طب ... ولم يحص عدة المرضى بل جعله سبيلا لكل من يرد عليه من غني وفقير، ولا حدد مدة لإقامة المريض به، بل يرتب منه لمن هو مريض بداره سائر ما يحتاج إليه",
+          "quoteTranslation": "He set apart a place for each group of the sick. He gave the four large halls of the hospital to those with fevers and the like, and set apart a hall for sore eyes, a hall for the wounded, a hall for those with diarrhoea and a hall for women ... and a place where the chief physician sat to give a lesson in medicine ... He did not limit the number of the sick, but made it open to everyone who came to it, rich or poor. And he set no limit to the time that a sick person could stay in it. From it he even supplied whoever was ill at home with all that he needed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**How it was built.** Some religious men found fault with the hospital because of the force used in the work, and would not pray in the college beside it. The palace on the site had been bought: its owner, the lady Mu'nisa, was given another palace and money for it. Then the amir al-Shuja'i ran the building work.\n\nWhen he called the judges and scholars together over the fatwa below, only one of them, Shaykh Muhammad al-Marjani, stood by it to his face. The jurist Ibn Daqiq al-'Id was milder. Yet he first reminded al-Shuja'i of an earlier sultan, Nur al-Din, who had built his hospital in Damascus with a captive king's ransom. Al-Maqrizi adds his own: the kings before Qalawun had done the same.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "4",
+          "page": "270",
+          "url": "https://shamela.ws/book/11566/1601",
+          "quote": "فأخرج النساء من القطبية من غير مهلة، وأخذ ثلاثمائة أسير وجمع صناع القاهرة ومصر وتقدم إليهم بأن يعملوا بأجمعهم في الدار القطبية، ومنعهم أن يعملوا لأحد في المدينتين شغلا، وشدد عليهم في ذلك ... فكان إذا مر أحد ولو جل ألزموه أن يرفع حجرا ويلقيه في موضع العمارة ... ما يقول أئمة الدين في موضع أخرج أهله منه كرها، وعمر بمستحثين يعسفون الصناع، وأخرب ما عمره الغير ونقل إليه ما كان فيه فعمر به، هل تجوز الصلاة فيه أم لا، فكتب جماعة من الفقهاء لا تجوز فيه الصلاة",
+          "quoteTranslation": "He turned the women out of the Qutbiyya [palace] without any delay. He took three hundred captives, gathered the craftsmen of Cairo and Old Cairo and ordered them all to work in the Qutbiyya palace. He forbade them to do any work for anyone in the two cities, and was hard on them in that ... When anyone passed by, however important, they made him lift a stone and drop it at the building site ... [The question put to the jurists:] \"What do the leaders of the religion say about a place whose people were turned out of it by force, that was built with overseers who bullied the craftsmen, and for which the buildings of others were torn down and what was in them was carried to it to build it with? Is prayer in it allowed or not?\" A group of jurists wrote: \"Prayer in it is not allowed.\""
+        },
+        {
+          "kind": "book",
+          "book": "al-khitat-maqrizi",
+          "volume": "4",
+          "page": "271",
+          "url": "https://shamela.ws/book/11566/1602",
+          "quote": "وعمر نور الدين بذلك المال مارستانه بدمشق من غير مستحث، فمن أين يا علم الدين تجد مالا مثل هذا المال وسلطانا مثل نور الدين، غير أن السلطان له نيته، وأرجو له الخير بعمارة هذا الموضع، وأنت إن كان وقوفك في عمله بنية نفع الناس فلك الأجر، وإن كان لأجل أن يعلم أستاذك علو همتك فما حصلت على شيء ... وأنت إن أمعنت النظر وعرفت ما جرى تبين لك أن ما القوم إلا سارق من سارق، وغاصب من غاصب ... فإني غير عارف من منهم لم يسلك في أعماله هذا السبيل، غير أن بعضهم أظلم من بعض",
+          "quoteTranslation": "[Ibn Daqiq al-'Id to al-Shuja'i:] \"With that money Nur al-Din built his hospital in Damascus, without any overseer to drive the work. So where, 'Alam al-Din [al-Shuja'i], will you find money like that money, and a sultan like Nur al-Din? Still, the sultan has his intention, and I hope for good for him from the building of this place. As for you, if you stood over the work with the intention of benefiting people, you have a reward. But if it was to let your master know how high your ambition is, you have gained nothing.\" ... [Al-Maqrizi:] \"If you look closely and know what went on, it becomes clear to you that these people are nothing but a thief taking from a thief and a usurper taking from a usurper ... I do not know which of them did not go this way in his works, though some of them are more unjust than others.\""
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "عِلْم النُّجُوم",
+        "transliteration": "ʿilm al-nujūm",
+        "translation": "knowledge of the stars"
+      },
+      "terms": [
+        "ilm-al-nujum"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**One word, two arts.** That word covered both the reckoning of the sky and foretelling by the stars. Rulers could turn to the second. Al-Khatib al-Baghdadi (d. 463 AH) had been told how the caliph al-Mansur founded Baghdad:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-baghdad",
+          "volume": "1",
+          "page": "88",
+          "url": "https://shamela.ws/book/23764/82",
+          "quote": "ثم اختطها وجعلها مدورة ... ووضع أساسها في وقت اختاره له نوبخت المنجم",
+          "quoteTranslation": "Then he marked it out and made it round ... He laid its foundation at a time that Nawbakht the astrologer chose for him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What the hadith forbids.** Al-Khattabi (d. 388 AH), a Shafi'i hadith scholar, comments on a saying of the Prophet from Ibn 'Abbas: \"Whoever takes some knowledge from the stars takes a branch of sorcery.\" He draws a line.\n\nAl-Ghazali, in the last passage, parts the two arts as well. Neither is blamed for what it is, he says. The reckoning is confirmed by the Quran. Judging events by the stars is blamed by the Law, and he gives three reasons for that:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "maalim-al-sunan",
+          "volume": "4",
+          "page": "229",
+          "url": "https://shamela.ws/book/1442/1224",
+          "quote": "من اقتبس علما من النجوم اقتبس شعبة من السحر",
+          "quoteTranslation": "Whoever takes some knowledge from the stars takes a branch of sorcery."
+        },
+        {
+          "kind": "book",
+          "book": "maalim-al-sunan",
+          "volume": "4",
+          "page": "229–230",
+          "url": "https://shamela.ws/book/1442/1224",
+          "quote": "علم النجوم المنهى عنه هو ما يدعيه أهل التنجيم من علم الكوائن والحوادث التي لم تقع وستقع في مستقبل الزمان كأخبارهم بأوقات هبوب الرياح، ومجيء المطر، وظهور الحر والبرد وتغير الأسعار وما كان في معانيها من الأمور، يزعمون أنهم يدركون معرفتها بسير الكواكب في مجاريها وباجتماعها واقترانها ويدعون لها تأثيرا في السفليات وأنها تتصرف على أحكامها وتجري على قضايا موجباتها، وهذا منهم تحكم على الغيب وتعاط لعلم استأثر الله سبحانه به لا يعلم الغيب أحد سواه. فأما علم النجوم الذي يدرك من طريق المشاهدة والحس الذي يعرف به الزوال ويعلم به جهة القبلة فإنه غير داخل فيما نهي عنه",
+          "quoteTranslation": "The knowledge of the stars that is forbidden is what the astrologers claim: knowing the events that have not happened and will happen in time to come. They tell, for example, of the times at which the winds will blow, of the coming of rain, of heat and cold setting in, of changing prices and other things of that kind. They claim to know these by the course of the stars in their paths and by their meeting and standing together. They claim that the stars have an effect on the world below, which turns on their judgements and runs as they dictate. This is a verdict on the unseen by them, and a grasping at a knowledge that God, glory be to Him, has kept for Himself. No one but Him knows the unseen. But the knowledge of the stars that is reached by looking and by the senses, by which the time of noon is known and the direction of prayer is learned, does not come under what was forbidden."
+        },
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "1",
+          "page": "29–30",
+          "url": "https://shamela.ws/book/9472/29",
+          "quote": "كعلم النجوم فإنه في نفسه غير مذموم لذاته إذ هو قسمان قسم حسابي وقد نطق القرآن بأن مسير الشمس والقمر محسوب ... والثاني الأحكام وحاصله يرجع إلى الاستدلال على الحوادث بالأسباب وهو يضاهي استدلال الطبيب بالنبض على ما سيحدث من المرض وهو معرفة لمجاري سنة الله تعالى وعادته في خلقه ولكن قد ذمه الشرع ... وإنما زجر عنه من ثلاثة أوجه أحدها أنه مضر بأكثر الخلق ... وثانيها أن أحكام النجوم تخمين محض ليس يدرك في حق آحاد الأشخاص لا يقينا ولا ظنا فالحكم به حكم يجهل فيكون ذمه على هذا من حيث أنه جهل لا من حيث إنه علم ... وثالثها أنه لا فائدة فيه فأقل أحواله أنه خوض في فضول لا يغني وتضييع العمر الذي هو أنفس بضاعة الإنسان في غير فائدة",
+          "quoteTranslation": "... such as the knowledge of the stars. In itself it is not blamed for what it is, for it has two parts. One part is reckoning, and the Quran has declared that the course of the sun and the moon is reckoned ... The second is the judgements. What it comes to is inferring events from causes. It is like the physician's inferring from the pulse what illness will come. It is knowing the courses of the way of God, the Exalted, and His custom among His creatures. But the Law has blamed it ... People were only held back from it for three reasons. One is that it harms most people ... The second is that the judgements of the stars are pure guesswork. For single persons they are not grasped, either with certainty or as a likely opinion. To judge by them is to judge in ignorance. So it is blamed because it is ignorance, and not because it is knowledge ... The third is that there is no use in it. The least that can be said of it is that it is plunging into something superfluous that brings no gain, and wasting one's life, the most precious goods that a person has, on something useless."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Can an eclipse be calculated?** Someone asked Ibn Taymiyya (d. 728 AH), a Hanbali, if the makers of calendars may be believed when they announce one. His answer has several parts. One calculator whom nobody knows is neither to be believed nor called a liar, he says.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "24",
+          "page": "254",
+          "url": "https://shamela.ws/book/7289/12323",
+          "quote": "الخسوف والكسوف لهما أوقات مقدرة كما لطلوع الهلال وقت مقدر",
+          "quoteTranslation": "Lunar and solar eclipses have set times, just as the rising of the new moon has a set time."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "24",
+          "page": "256",
+          "url": "https://shamela.ws/book/7289/12325",
+          "quote": "وليس خبر الحاسب بذلك من باب علم الغيب ولا من باب ما يخبر به من الأحكام التي يكون كذبه فيها أعظم من صدقه",
+          "quoteTranslation": "When the one who calculates tells of it, that is not knowledge of the unseen. Nor is it like the [star] judgements that he tells of, in which his lies are greater than his truth."
+        },
+        {
+          "kind": "book",
+          "book": "majmu-al-fatawa",
+          "volume": "24",
+          "page": "258",
+          "url": "https://shamela.ws/book/7289/12327",
+          "quote": "ولكن إذا تواطأ خبر أهل الحساب على ذلك فلا يكادون يخطئون ومع هذا فلا يترتب على خبرهم علم شرعي فإن صلاة الكسوف والخسوف لا تصلى إلا إذا شاهدنا ذلك وإذا جوز الإنسان صدق المخبر بذلك أو غلب على ظنه فنوى أن يصلي الكسوف والخسوف عند ذلك واستعد ذلك الوقت لرؤية ذلك كان هذا حثا من باب المسارعة إلى طاعة الله تعالى وعبادته",
+          "quoteTranslation": "But if the people of calculation agree in reporting it, they are hardly ever wrong. Even so, no knowledge that counts in the Law follows from their report, for the prayer of the solar and lunar eclipse is only prayed when we have seen it. If a person thinks that the one who tells of it may be right, or finds it likely, and so intends to pray at the eclipse and makes ready at that time to watch for it, this is an urging to hasten to obey God and worship Him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A call for a ban.** Ibn Khaldun (d. 808 AH), a historian and Maliki judge, argues at length that foretelling by the stars fails by reason and by the Law. First he reports the case for it, from the Greek astronomer Ptolemy and his followers: the sun and the moon plainly act on things on earth, and the other stars can be judged by comparing them with the sun. Even they, he says, called the result a supposition and not a certainty, and put God's decree before everything. The astrologers are heard here only through him, their opponent.\n\nHe had also watched what it did to states: enemies and rebels took courage when the stars were said to announce the end of a dynasty.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "716–717",
+          "url": "https://shamela.ws/book/12320/714",
+          "quote": "فقد بان لك بطلان هذه الصناعة من طريق الشرع وضعف مداركها مع ذلك من طريق العقل مع ما لها من المضار في العمران الإنساني ... وقد شاهدنا من ذلك كثيرا فينبغي أن تحظر هذه الصناعة على جميع أهل العمران لما ينشأ عنها من المضار في الدين والدول",
+          "quoteTranslation": "So it has become clear to you that this art is false by way of the Law, and that its grounds are weak by way of reason as well, besides the harm that it does to human society ... We have seen much of that. So this art should be forbidden to all the people of settled life, because of the harm to religion and to states that comes from it."
+        },
+        {
+          "kind": "book",
+          "book": "tarikh-ibn-khaldun",
+          "volume": "1",
+          "page": "714–715",
+          "url": "https://shamela.ws/book/12320/712",
+          "quote": "لأن فعل النيرين وأثرهما في العنصريات ظاهر لا يسع أحدا حجده مثل فعل الشمس في تبدل الفصول وأمزجتها ونضج الثمار والزرع وغير ذلك ... وهو مع ذلك ظني وليس من اليقين في شيء وليس هو أيضا من القضاء الإلهي يعني القدر إنما هو من جملة الأسباب الطبيعية للكائن والقضاء الإلهي سابق على كل شيء",
+          "quoteTranslation": "[Ibn Khaldun, reporting Ptolemy:] For the action of the two great lights [the sun and the moon] and their effect on things made of the elements is plain, and no one can deny it. An example is the action of the sun in the change of the seasons and their temperaments, in the ripening of fruit and crops, and in other things ... Even so it is a supposition and in no way a certainty. Nor is it part of the divine decree. It is only one of the natural causes of what comes to be, and the divine decree goes before everything."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The first danger of mathematics.** Al-Ghazali says that arithmetic, geometry and astronomy say nothing for or against religion, and that nobody can deny their proofs. He still fears two harms. The first comes to the admirer. Al-Ghazali answers him that a man who is skilled in one craft need not be skilled in every other.\n\nIn his *Ihya'* he is milder: geometry and arithmetic are permitted, and only someone who may slip from them into blamed sciences is kept away. The last passage gives that rule.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-munqidh-min-al-dalal",
+          "page": "138–140",
+          "url": "https://shamela.ws/book/9246/27",
+          "quote": "وليس يتعلق منه شيء بالأمور الدينية نفيا وإثباتا، بل هي أمور برهانية لا سبيل إلى مجاحدتهم بعد فهمها ومعرفتها. وقد تولدت منها آفتان: الأولى: من ينظر فيها يتعجب من دقائقها ومن ظهور براهينها، فيحسن بسبب ذلك اعتقاده في الفلاسفة، فيحسب أن جميع علومهم في الوضوح وفي وثاقة البرهان كهذا العلم ... فيكفر بالتقليد المحض ويقول: لو كان الدين حقا لما اختفى على هؤلاء مع تدقيقهم في هذا العلم ... وكم رأيت من يضل عن الحق بهذا العذر ولا مستند له سواه ... فكلام الأوائل في الرياضيات برهاني وفي الإلهيات تخميني ... فهذه آفة عظيمة لأجلها يجب زجر كل من يخوض في تلك العلوم، فإنها وإن لم تتعلق بأمر الدين، ولكن لما كانت من مبادئ علومهم سرى إليه شرهم وشؤمهم، فقل من يخوض فيها إلا وينخلع من الدين وينحل عن رأسه لجام التقوى",
+          "quoteTranslation": "Nothing in it is connected with matters of religion, to deny or to affirm them. They are matters of proof, which cannot be denied once they have been understood and known. Two harms have come out of them. The first: whoever looks into them wonders at their fine points and at how clear their proofs are. Because of that he comes to think well of the philosophers, and supposes that all their sciences are as clear and as firmly proved as this one ... So he falls into unbelief by mere imitation and says: \"If religion were true it would not have been hidden from these people, who are so exact in this science!\" ... How many have I seen who go astray from the truth with this excuse and have no other ground for it! ... What the ancients say on mathematics is proof, and what they say on divine things is guesswork ... This is a great harm. Because of it, everyone who goes into those sciences must be held back. They are not connected with religion, but since they are among the first steps of their sciences, their evil and their bad luck pass on to him. Few go into them without casting off religion and having the bridle of piety loosed from their heads."
+        },
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "1",
+          "page": "22",
+          "url": "https://shamela.ws/book/9472/22",
+          "quote": "الهندسة والحساب وهما مباحان كما سبق ولا يمنع عنهما إلا من يخاف عليه أن يتجاوز بهما إلى علوم مذمومة فإن أكثر الممارسين لهما قد خرجوا منهما إلى البدع فيصان الضعيف عنهما لا لعينهما ... وكما يصان حديث العهد بالإسلام عن مخالطة الكفار خوفا عليه مع أن القوي لا يندب إلى مخالطتهم",
+          "quoteTranslation": "Geometry and arithmetic, and both are permitted, as said before. No one is kept from them except someone for whom it is feared that he will pass through them to blamed sciences, for most of those who practise them have gone from them into innovations. So the weak person is guarded from them, but not because of what they are in themselves ... just as someone new to Islam is guarded from mixing with unbelievers, out of fear for him, though the strong person is not urged to mix with them either."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The second danger.** The other harm comes from someone who means well:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-munqidh-min-al-dalal",
+          "page": "140–141",
+          "url": "https://shamela.ws/book/9246/29",
+          "quote": "نشأت من صديق للإسلام جاهل، ظن أن الدين ينبغي أن ينصر بإنكار كل علم منسوب إليهم. فأنكر جميع علومهم وادعى جهلهم فيها حتى أنكر قولهم في الكسوف والخسوف، وزعم أن ما قالوه على خلاف الشرع فلما قرع ذلك سمع من عرف ذلك بالبرهان القاطع، لم يشك في برهانه ولكن اعتقد أن الإسلام مبني على الجهل وإنكار البرهان القاطع، فازداد للفلسفة حبا وللإسلام بغضا، ولقد عظم على الدين جناية من ظن أن الإسلام ينصر بإنكار هذه العلوم، وليس في الشرع تعرض لهذه العلوم بالنفي والإثبات، ولا في هذه العلوم تعرض للأمور الدينية ... وليس في هذا ما يوجب إنكار علم الحساب المعروف بمسير الشمس والقمر، واجتماعهما أو مقابلهما على وجه مخصوص",
+          "quoteTranslation": "It arises from an ignorant friend of Islam, who thinks that religion should be helped by denying every science that is ascribed to them. So he denies all their sciences and claims that they are ignorant in them. He even denies what they say about solar and lunar eclipses, and claims that what they say is against the Law. When that strikes the ears of someone who knows these things by decisive proof, he does not doubt his proof. He comes to believe that Islam is built on ignorance and on denying decisive proof, and so he grows in love for philosophy and in hatred for Islam. Great is the crime against religion of whoever thinks that Islam is helped by denying these sciences. The Law does not touch on these sciences, to deny or to affirm them, and these sciences do not touch on matters of religion ... [On the saying of the Prophet that the sun and the moon are not eclipsed for anyone's death or life:] Nothing in this calls for denying the science of calculation by which the course of the sun and the moon is known, and their meeting or standing opposite each other in a certain way."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Ibn al-Haytham in the fire.** In Baghdad enemies accused a scholar named 'Abd al-Salam of holding the philosophers' beliefs. By order of the caliph al-Nasir his books were burned in a public square. A preacher, Ibn al-Maristaniyya, held up each book, cursed it and had it thrown in. A Jewish physician who was there told al-Qifti (d. 646 AH) what he saw:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ikhbar-al-ulama-al-qifti",
+          "page": "176",
+          "url": "https://shamela.ws/book/26336/171",
+          "quote": "وشاهدت في يده كتاب الهيئة لابن الهيثم وهو يشير إلى الدائرة التي مثل بها الفلك وهو يقول وهذه الداهية والداهية والنازلة الصماء والمصيبة العمياء وبعد تمام كلامه خرقها وألقاها إلى النار قال فاستدللت على جهله وتعصبه إذ لم يكن في الهيئة كفر وإنما هي طريق إلى الإيمان ومعرفة قدرة الله",
+          "quoteTranslation": "I saw in his hand the Astronomy of Ibn al-Haytham. He was pointing to the circle by which [the author] had pictured the sphere of the sky, and was saying: \"This is the disaster, the deaf calamity, the blind misfortune!\" When he had finished speaking he tore it and threw it into the fire. I took this as a sign of his ignorance and his fanaticism, for there was no unbelief in the Astronomy. It is only a road to faith and to knowing the power of God."
+        },
+        {
+          "kind": "book",
+          "book": "ikhbar-al-ulama-al-qifti",
+          "page": "177",
+          "url": "https://shamela.ws/book/26336/172",
+          "quote": "واستمر الركن عبد السلام في السجن معاقبة على ذلك إلى أن أفرج عنه في يوم السبت رابع عشر شهر ربيع الأول سنة تسع وثمانين وخمسمائة وأعيد عليه ما كان له بعد الذي ذهب وعاش بعد ذلك عمرا طويلا",
+          "quoteTranslation": "Al-Rukn 'Abd al-Salam stayed in prison as a punishment for that, until he was released on Saturday, the fourteenth of the month of Rabi' al-Awwal, in the year 589. What had been his was given back to him, apart from what was gone, and he lived a long life after that."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "The hadith books have chapters on cures: honey, cupping, black seed. Jurists and doctors called this al-tibb al-nabawi, prophetic medicine. Is it revelation?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "label": "Ibn Khaldun",
+              "tradition": "sunni",
+              "madhab": "maliki"
+            }
+          ],
+          "position": "No. It was the ordinary medicine of the Arabs of that time, and the Prophet was not sent to teach medicine. Used for blessing and with sincere faith it can still help greatly, but that is an effect of faith and not of medicine.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "tarikh-ibn-khaldun",
+              "volume": "1",
+              "page": "651",
+              "url": "https://shamela.ws/book/12320/649",
+              "quote": "والطب المنقول في الشرعيات من هذا القبيل وليس من الوحي في شيء وإنما هو أمر كان عاديا للعرب ... إنما بعث ليعلمنا الشرائع ولم يبعث لتعريف الطب ولا غيره من العاديات. وقد وقع له في شأن تلقيح النخل ما وقع فقال: «أنتم أعلم بأمور دنياكم» ... فلا ينبغي أن يحمل شيء من الطب الذي وقع في الأحاديث الصحيحة المنقولة على أنه مشروع فليس هناك ما يدل عليه اللهم إلا إذا استعمل على جهة التبرك وصدق العقد الإيماني فيكون له أثر عظيم في النفع. وليس ذلك في الطب المزاجي وإنما هو من آثار الكلمة الإيمانية كما وقع في مداواة المبطون بالعسل ونحوه",
+              "quoteTranslation": "The medicine passed on in the religious texts is of this kind. It is in no way part of the revelation. It was only something that was customary among the Arabs ... He was sent only to teach us the laws. He was not sent to teach medicine or any other customary matter. In the matter of pollinating the palm trees there happened to him what happened, and he said: \"You know best the affairs of your world\" ... So nothing of the medicine that occurs in the sound hadiths that have been passed on should be taken as laid down by the Law. There is nothing there that points to it, unless it is used for the sake of blessing and with sincere faith. Then it has a great effect in bringing benefit. That does not belong to the medicine of the body's temperaments. It is one of the effects of the word of faith, as happened when the man with the bowel illness was treated with honey, and the like."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "label": "Ibn al-Qayyim",
+              "tradition": "sunni",
+              "madhab": "hanbali"
+            }
+          ],
+          "position": "Yes. It is certain and comes from revelation. It completes the Law, though the Prophet's first aim was the healing of hearts. If it does not help someone, the fault lies with the person and not with the cure. Still, some of the sayings were meant for one region only.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "zad-al-maad",
+              "volume": "4",
+              "page": "33",
+              "url": "https://shamela.ws/book/21713/1544",
+              "quote": "وليس طبه صلى الله عليه وسلم كطب الأطباء، فإن طب النبي صلى الله عليه وسلم متيقن قطعي إلهي، صادر عن الوحي ومشكاة النبوة وكمال العقل. وطب غيره أكثره حدس وظنون وتجارب ... ولا ينكر عدم انتفاع كثير من المرضى بطب النبوة فإنه إنما ينتفع به من تلقاه بالقبول واعتقاد الشفاء به، وكمال التلقي له بالإيمان والإذعان ... فطب النبوة لا يناسب إلا الأبدان الطيبة، كما أن شفاء القرآن لا يناسب إلا الأرواح الطيبة والقلوب الحية ... وليس ذلك لقصور في الدواء، ولكن لخبث الطبيعة، وفساد المحل وعدم قبوله",
+              "quoteTranslation": "His medicine, may God bless him and give him peace, is not like the medicine of the physicians. The medicine of the Prophet, may God bless him and give him peace, is certain, definite and divine. It comes from revelation, the niche of prophethood and perfect reason. The medicine of others is mostly guessing, supposing and trying out. It is not denied that many of the sick get no benefit from the medicine of prophethood. Only those benefit from it who receive it with acceptance, with the belief that it will heal, and who take it in fully with faith and submission ... The medicine of prophethood suits only good bodies, just as the healing of the Quran suits only good spirits and living hearts ... That is not because of a lack in the cure, but because of a bad nature, a spoiled place and its not being accepted."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-maad",
+              "volume": "4",
+              "page": "23–24",
+              "url": "https://shamela.ws/book/21713/1534",
+              "quote": "خطاب النبي صلى الله عليه وسلم نوعان: عام لأهل الأرض، وخاص ببعضهم ... فخطابه في هذا الحديث خاص بأهل الحجاز، ما والاهم إذ كان أكثر الحميات التي تعرض لهم من نوع الحمى اليومية العرضية الحادثة عن شدة حرارة الشمس، وهذه ينفعها الماء البارد شربا واغتسالا",
+              "quoteTranslation": "[On the hadith that fever should be cooled with water:] The Prophet's words, may God bless him and give him peace, are of two kinds: general, for the people of the earth, and special, for some of them ... His words in this hadith are special to the people of the Hijaz and those near them, since most of the fevers that befall them are of the kind of one-day fever that arises from the strong heat of the sun. Cold water helps against these, by drinking and by washing."
+            },
+            {
+              "kind": "book",
+              "book": "zad-al-maad",
+              "volume": "4",
+              "page": "22",
+              "url": "https://shamela.ws/book/21713/1533",
+              "quote": "وأما طب الأبدان: فجاء من تكميل شريعته ومقصودا لغيره بحيث إنما يستعمل عند الحاجة إليه فإذا قدر على الاستغناء عنه، كان صرف الهمم والقوى إلى علاج القلوب والأرواح، وحفظ صحتها، ودفع أسقامها، وحميتها مما يفسدها هو المقصود بالقصد الأول، وإصلاح البدن بدون إصلاح القلب لا ينفع، وفساد البدن مع إصلاح القلب مضرته يسيرة جدا، وهي مضرة زائلة تعقبها المنفعة الدائمة التامة",
+              "quoteTranslation": "As for the medicine of bodies, it came as part of the completeness of his Law, and was aimed at for the sake of something else, so that it is used only when it is needed. When one can do without it, then turning one's concern and strength to treating hearts and spirits, keeping them healthy, driving off their illnesses and guarding them from what spoils them is the first aim. Putting the body right without putting the heart right is of no use. When the heart is right, harm to the body does very little damage. It is a passing damage, and a lasting and complete benefit follows it."
+            }
+          ],
+          "reasoning": "He says the first of these while explaining a hadith in which a man is told to go on giving his brother honey. Ibn Khaldun names the same case for his own view."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** These authors gave reasons for their work that were practical, religious and personal, and several of them set out to test what older masters had said. Jurists did not treat the sciences as one thing. Medicine and arithmetic could be a duty. Al-Khattabi and Ibn Taymiyya accepted the reckoning of the sky within limits and rejected foretelling by the stars, as Ibn Khaldun did. Al-Ghazali found nothing against religion in mathematics. Still, he wanted to hold people back from it: in one book everyone who goes into it, in another only the weak. The same history holds a hospital open to rich and poor, the forced labour that built it, and an astronomy book thrown into a fire."
+    }
+  ],
+  "terms": [
+    "al-jabr-algebra",
+    "fard-kifaya",
+    "bimaristan",
+    "ilm-al-nujum",
+    "tibb-nabawi"
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The introductions and link sentences have no quote of their own. Among them: that Hunayn was a Christian, that Abu Bakr al-Razi headed a hospital in Baghdad, that letting blood was a common treatment, what Galen taught about the heart, that al-Hakim was an Ismaili ruler and al-Qifti a Sunni writer, that sharab often means wine, which cures the hadith chapters name, and that the English word algebra comes from al-jabr.",
+      "Al-Khwarizmi and Ibn al-Haytham's Optics are quoted from the digital texts of the Arabic and Latin Corpus in Wurzburg, taken over by OpenITI. The printed pages were not seen. Small typing errors were corrected. In the Optics one sentence on human weakness was left out, because the digital text seems to have lost a word there.",
+      "Abu Bakr al-Razi's treatise on smallpox and his Doubts about Galen could not be read for this lesson. Longer reports of what he is said to have written on prophets come from his Ismaili opponent Abu Hatim al-Razi. They were not available either.",
+      "Ibn al-Nafis is quoted from a digital copy whose page numbers do not follow a printed edition. In the preface \"the excellent Galen\" stands for a misprint, as does \"the stars\" in al-Khattabi's first lines on what the astrologers claim.",
+      "The story of Hunayn, Qalawun's vow and the story of the Nile were each read in one book only and were not graded. The founding of Baghdad is told by al-Khatib as something he had heard, without a chain.",
+      "The hadith on taking knowledge from the stars is quoted from al-Khattabi's commentary. Its grading was not looked up for this lesson, nor was that of the saying about the palm trees.",
+      "No book by a Muslim astrologer was read. The case for the art is given only as its opponent Ibn Khaldun reports it.",
+      "Only Sunni jurists are quoted on the stars and on prophetic medicine. Twelver views were not looked up."
+    ]
+  }
+}
