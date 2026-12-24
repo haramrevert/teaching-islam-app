@@ -20,8 +20,12 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules">
+        <!-- relinquishTaskIdentity lets the running app forget the icon entry it was opened with,
+             so Android does not close it when that entry is switched off (AppActivity.kt,
+             forgetOpeningIcon). -->
         <activity
             android:name=".AppActivity"
+            android:relinquishTaskIdentity="true"
             android:exported="true"
             android:launchMode="singleTop"
             android:taskAffinity=""
