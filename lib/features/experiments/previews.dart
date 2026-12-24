@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../feedback/feedback_screen.dart';
 import '../feedback/feedback_store.dart';
 import '../feedback/moments.dart';
+import '../reading/reading_prefs.dart';
+import '../../theme/app_look.dart';
 import 'experiment.dart';
 
 /// Builds what a tester presses or looks at to try a variant. Returns null when this phone
@@ -23,7 +25,34 @@ final Map<String, VariantPreview> previews = {
   },
   'vibration': (context, v) =>
       _TryMoments(name: v.title, vibration: VibrationStyle.values.byName(v.id)),
+  'look': (context, v) => _TryLook(name: v.title, look: AppLook.byId(v.id)),
 };
+
+/// Changes the look of the whole app, and back again.
+class _TryLook extends StatelessWidget {
+  const _TryLook({required this.name, required this.look});
+
+  final String name;
+  final AppLook look;
+
+  @override
+  Widget build(BuildContext context) {
+    final prefs = ReadingScope.maybeOf(context);
+    final inUse = prefs?.look == look;
+    return OutlinedButton.icon(
+      onPressed: prefs == null
+          ? null
+          : () => prefs.setLook(inUse ? AppLook.standard : look),
+      icon: Icon(inUse ? Icons.undo : Icons.palette_outlined),
+      label: Text(
+        inUse ? 'Back to Classic' : 'Use in the app',
+        semanticsLabel: inUse
+            ? '$name is in use. Back to Classic'
+            : 'Use $name in the app',
+      ),
+    );
+  }
+}
 
 /// Two buttons: the moment that comes most often, and a big one.
 class _TryMoments extends StatelessWidget {

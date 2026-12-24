@@ -1,0 +1,231 @@
+{
+  "lesson": "hadith-sciences.tracing.1",
+  "questions": [
+    {
+      "id": "search-words",
+      "prompt": "You want to find the source of a saying. What do you search for first?",
+      "options": [
+        "The English translation",
+        "A few rare words of the Arabic text",
+        "The word \"hadith\"",
+        "The name of the person who sent it to you"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Translations differ from book to book. The Arabic words lead to the collections."
+    },
+    {
+      "id": "nasiha-companions",
+      "prompt": "Compare the chains of \"Religion is sincere good will\" in Muslim and al-Tirmidhi. What differs?",
+      "options": [
+        "The Companion at the top: Tamim in one, Abu Hurayra in the other",
+        "Nothing, they are the same chain",
+        "Al-Tirmidhi names no Companion",
+        "Muslim's chain ends with a pupil of a Companion"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The words are nearly the same, and the Companion is not. That is why the critics looked closer.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "from Tamim al-Dari"
+      }
+    },
+    {
+      "id": "sufyan",
+      "prompt": "What did Sufyan hope for when he asked Suhayl about this hadith?",
+      "options": [
+        "That Suhayl would withdraw it",
+        "That Suhayl would name a second Companion",
+        "That his own chain would become shorter by one man",
+        "That Suhayl would write it down for him"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "\"I hoped that he would drop one man for me.\" Suhayl then pointed to the man in Syria from whom his father had heard it.",
+      "ref": {
+        "block": 4,
+        "source": 0,
+        "find": "drop one man for me"
+      }
+    },
+    {
+      "id": "madini",
+      "prompt": "What did 'Ali ibn al-Madini say about collecting the paths of a report?",
+      "options": [
+        "One good chain is enough",
+        "Without it, a mistake does not become clear",
+        "It is only needed for weak reports",
+        "It makes every report sound"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "A slip in one chain shows when the other chains lie next to it.",
+      "ref": {
+        "block": 7,
+        "source": 0,
+        "find": "its mistake does not become clear"
+      }
+    },
+    {
+      "id": "suhayl-notes",
+      "prompt": "The critics disagree about Suhayl. Which note is an honest one?",
+      "options": [
+        "\"Suhayl is weak.\"",
+        "\"Suhayl is trustworthy, so the hadith is sound.\"",
+        "\"The critics know nothing about Suhayl.\"",
+        "\"Ibn Hajar: truthful, his memory changed at the end.\""
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "It names the critic and keeps both halves of what he said.",
+      "ref": {
+        "block": 8,
+        "source": 0,
+        "find": "his memory changed at the end"
+      }
+    },
+    {
+      "id": "ilal-book",
+      "prompt": "In which kind of book did you find the decision \"the correct one is the hadith of Tamim\"?",
+      "options": [
+        "In a collection of hidden flaws",
+        "In a dictionary",
+        "In a commentary on the Quran",
+        "In a book of law"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Daraqutni's al-'Ilal compares what each pupil narrated and then decides.",
+      "ref": {
+        "block": 12,
+        "source": 2,
+        "find": "the correct one is the hadith of Tamim"
+      }
+    },
+    {
+      "id": "missing-name",
+      "prompt": "Here is a chain: the Prophet, Muharib, Mu'arrif, Ahmad ibn Yunus, Abu Dawud. Which link do all three other chains have between the Prophet and Muharib, and this one lacks?",
+      "options": [
+        "Al-Wassafi",
+        "Ibn 'Umar",
+        "Kathir",
+        "Al-Hakim"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Muharib says \"the Messenger of God said\" and names no Companion. A report like this is called mursal.",
+      "ref": {
+        "block": 16,
+        "source": 0,
+        "find": "from Muharib, who said: The Messenger of God said"
+      }
+    },
+    {
+      "id": "shared-man",
+      "prompt": "Through which man do all four chains of the divorce saying pass?",
+      "options": [
+        "Mu'arrif",
+        "Al-Wassafi",
+        "Ahmad ibn Yunus",
+        "Muharib"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Mu'arrif is in three of the four, and al-Wassafi takes his place in Ibn Majah's. Only Muharib is in all of them.",
+      "ref": {
+        "block": 16,
+        "source": 2,
+        "find": "from Muharib ibn Dithar, from 'Abd Allah ibn 'Umar"
+      }
+    },
+    {
+      "id": "wassafi",
+      "prompt": "You look up al-Wassafi. What does Ibn Hajar's Taqrib say about him?",
+      "options": [
+        "Trustworthy",
+        "Weak",
+        "Truthful",
+        "He was a Companion"
+      ],
+      "answers": [
+        1
+      ],
+      "explain": "Al-Dhahabi's Mizan adds harsher words from others, such as \"abandoned\" from al-Nasa'i and al-Fallas.",
+      "ref": {
+        "block": 20,
+        "source": 2,
+        "find": "weak. Of the sixth layer"
+      }
+    },
+    {
+      "id": "verdict-divorce",
+      "prompt": "Which of these findings on the divorce saying is written honestly? Choose every one that is.",
+      "options": [
+        "\"Al-Hakim called its chain sound.\"",
+        "\"Everyone agrees that it is sound.\"",
+        "\"Abu Hatim said that it is mursal.\"",
+        "\"Al-Daraqutni called it fabricated.\""
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "explain": "Both name a critic and say what he said. Al-Daraqutni said only that the mursal version is more likely, and the critics did not agree.",
+      "ref": {
+        "block": 22,
+        "position": 1,
+        "source": 0,
+        "find": "mursal"
+      }
+    },
+    {
+      "id": "najashi-father",
+      "prompt": "What does al-Najashi's entry on Ibrahim ibn Hashim, the father, contain?",
+      "options": [
+        "The word \"trustworthy\", as for his son",
+        "The word \"weak\"",
+        "That he was the first to spread Kufan hadith in Qum, with no word on whether he is trustworthy",
+        "That he never lived in Qum"
+      ],
+      "answers": [
+        2
+      ],
+      "explain": "The son is called \"trustworthy in hadith\". For the father you write down that the word is missing.",
+      "ref": {
+        "block": 26,
+        "source": 1,
+        "find": "the first to spread the hadith of the Kufans"
+      }
+    },
+    {
+      "id": "ibn-abi-umayr",
+      "prompt": "The Twelver report has an unnamed gap after Ibn Abi 'Umayr. Why does the Twelver community accept such reports from him, according to al-Tusi?",
+      "options": [
+        "Because he was one of the imams",
+        "Because a gap never matters to Twelvers",
+        "Because Sunni critics had approved them",
+        "Because he is known to narrate only from people who are trusted"
+      ],
+      "answers": [
+        3
+      ],
+      "explain": "Al-Tusi names him with Safwan ibn Yahya and Ahmad ibn Muhammad ibn Abi Nasr.",
+      "ref": {
+        "block": 27,
+        "source": 1,
+        "find": "only from someone who is trusted"
+      }
+    }
+  ]
+}

@@ -504,7 +504,7 @@ class SideBySideButton extends StatelessWidget {
       onPressed: () => Navigator.of(context).push(
         MaterialPageRoute<void>(
           builder: (context) => Scaffold(
-            backgroundColor: section.tintIn(context),
+            backgroundColor: section.pageIn(context),
             appBar: AppBar(title: const Text('All views')),
             body: ListView(
               padding: const EdgeInsets.all(16),
