@@ -24,23 +24,37 @@ adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.H
 
 # TEMPORARY MEASUREMENT, not for merging: how often does a start end on the home screen?
 adb logcat -G 8M
-screen() { adb shell uiautomator dump /sdcard/screen.xml > /dev/null 2>&1 && adb shell cat /sdcard/screen.xml; }
+# adb hung for 17 minutes in the last run: give up on a call after a minute.
+adb() { timeout 60 "$(type -P adb)" "$@"; }
+wait_until_closed() {
+  local top
+  for ((c = 0; c < 20; c++)); do
+    top=$(adb shell dumpsys activity activities 2> /dev/null | grep topResumedActivity)
+    [ -z "$(adb shell pidof "$APP")" ] && [[ $top == *auncher* ]] && break
+    sleep 0.5
+  done
+  sleep 1
+}
 try() { # $1 label
   adb logcat -c
-  adb shell pm clear "$APP" > /dev/null
-  STARTED=$(adb shell am start -W -n "$APP/.MainActivity" 2>&1)
-  sleep 3
+  case $1 in
+    cleared-at-once) adb shell pm clear "$APP" > /dev/null ;;
+    cleared-and-waited) adb shell pm clear "$APP" > /dev/null; wait_until_closed ;;
+    stopped) adb shell am force-stop "$APP" ;;
+    from-home) adb shell input keyevent KEYCODE_HOME; sleep 1 ;;
+  esac
+  STARTED=$(adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n "$APP/.MainActivity" 2>&1)
+  sleep 2.5
   TOP=$(adb shell dumpsys activity activities | grep -m1 topResumedActivity)
   if grep -q "$APP" <<< "$TOP"; then echo "START $1 ok"; return; fi
+  if [ -z "$TOP" ]; then echo "START $1 NOANSWER"; return; fi
   echo "START $1 LOST"
   echo "$STARTED"; echo "$TOP"
-  adb logcat -d -v time -b system,main,events,crash | grep -E "teachingislam|ActivityTaskManager|ActivityManager|wm_|am_|NexusLauncher" | tail -60 | cut -c1-260
+  adb logcat -d -v time -b system,main,events,crash | grep -E "teachingislam" | tail -40 | cut -c1-260
 }
-END=$((SECONDS + 1000))
-for ((i = 1; i <= 25; i++)); do
-  adb uninstall "$APP" > /dev/null 2>&1; adb install "$APK" > /dev/null || exit 1
-  try "fresh-install"
-  for k in 1 2 3; do try "again"; done
-  ((SECONDS > END)) && break
+END=$((SECONDS + 1080))
+adb install "$APK" > /dev/null || exit 1
+while ((SECONDS < END)); do
+  for l in cleared-at-once from-home cleared-and-waited stopped; do try "$l"; done
 done
 exit 0

@@ -75,6 +75,7 @@ void main() {
         .allMatches(manifest)
         .map((m) => m[1]!)
         .singleWhere((a) => a.contains('android:name=".AppActivity"'));
+    expect(activity, contains('android:relinquishTaskIdentity="true"'));
     expect(activity, contains('android:launchMode="singleTop"'));
   });
 
