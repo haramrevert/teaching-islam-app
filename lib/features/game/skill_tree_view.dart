@@ -251,8 +251,8 @@ class _TestRow extends StatelessWidget {
       subtitle: Text(switch (state) {
         BranchTestState.passed => 'Passed. Take it again any time.',
         BranchTestState.ready =>
-          'Optional and harder: it mixes this chapter with older topics you '
-              'passed. ${(passShare * 100).round()}% right to pass. '
+          'Optional and harder: this chapter, mixed with any older topics '
+              'you passed. ${(passShare * 100).round()}% right to pass. '
               '+${Xp.branchTest} XP',
         BranchTestState.locked =>
           'Optional. Opens when every topic here is passed: $left to go.',
