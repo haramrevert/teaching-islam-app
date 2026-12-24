@@ -13,6 +13,8 @@ an APK on the GitHub Releases page.
   Two new lessons check chains step by step: "Checking the chain of a famous story" ("the greater jihad", "seek
   knowledge even in China") and "The same test on an uncomfortable story" (the "satanic verses" report), with every
   critic named, also those who disagree. Twelve quiz questions each.
+- The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
+  Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
   that proves the answer. They also come back in the daily review.
 - Nine small corrections from the audit, each checked against the quoted Arabic: hajj (no time given for the
@@ -103,6 +105,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
+  (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
+  number; they are back in place. Word pages in about a dozen more verses coloured the word next to the
+  right one (for example 2:148, 3:75, 57:4); every coloured word is now the word from the root.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
@@ -291,6 +297,8 @@ an APK on the GitHub Releases page.
   comment on the adhan in Man la yahduruhu al-faqih).
 
 ### Docs
+- FIXES.md records the audit round of 23-24 Dec and a new item, F26: the word pages' Quran text is missing a
+  word in 40:38 and 37:102, and a few verses highlight the wrong word.
 - FIXES.md records the audits of PRs 81, 82, 84, 86 and 88 and of Arabic stages 2 to 4.
 
 ## [0.1.0] - 2026-12-10
