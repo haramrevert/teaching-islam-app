@@ -436,7 +436,7 @@ class _LessonUseTile extends StatelessWidget {
           ),
         ),
         minLeadingWidth: 10,
-        title: Text(lesson.title),
+        title: WholeWords(lesson.title, style: const TextStyle()),
         subtitle: Text(
           note ??
               '${section.short} · ${use.quotes} ${use.quotes == 1 ? 'quote' : 'quotes'}',

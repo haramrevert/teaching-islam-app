@@ -28,6 +28,7 @@ class SubjectMap extends StatefulWidget {
     this.moment = MomentKind.usual,
     this.bottomLeft,
     this.buttons = true,
+    this.excerpt = false,
   });
 
   final Color color;
@@ -43,6 +44,9 @@ class SubjectMap extends StatefulWidget {
   final MomentKind moment;
   final Widget? bottomLeft;
   final bool buttons;
+
+  /// True for a small window on the map that shows the part around [nextId].
+  final bool excerpt;
 
   @override
   State<SubjectMap> createState() => _SubjectMapState();
@@ -181,6 +185,15 @@ class _SubjectMapState extends State<SubjectMap>
         : (next, zoom);
   }
 
+  /// The part around [topic]. It stands above the middle, as far as its name below it
+  /// needs: five lines at most in normal text.
+  MapSpot _excerpt(Size view, Offset topic) {
+    final zoom = (view.width / SubjectPlan.width).clamp(0.3, 1.15);
+    final name = MediaQuery.textScalerOf(context).scale(145);
+    final y = (view.height - name).clamp(view.height * 0.28, view.height * 0.5);
+    return (topic + Offset(0, (view.height / 2 - y) / zoom), zoom);
+  }
+
   @override
   Widget build(BuildContext context) {
     final style = MapStyle.of(context);
@@ -222,7 +235,9 @@ class _SubjectMapState extends State<SubjectMap>
           bottomLeft: widget.bottomLeft,
           buttons: widget.buttons,
           // A map that is only looked at shows all of itself.
-          start: (view) => widget.buttons
+          start: (view) => widget.excerpt && next != null
+              ? _excerpt(view, next.at)
+              : widget.buttons
               ? _start(view, bounds, next?.at)
               : (bounds.center, 0.01),
           builder: (context, camera) => ListenableBuilder(
