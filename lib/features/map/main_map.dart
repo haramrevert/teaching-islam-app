@@ -102,7 +102,7 @@ class _MainMapState extends State<MainMap> {
           camera: _camera,
           // All of it, or nearer when large names would not fit.
           start: (view) => (
-            Offset.zero,
+            plan.bounds.center,
             view.shortestSide /
                 plan.bounds.width *
                 math.max(1, MediaQuery.textScalerOf(context).scale(1)),

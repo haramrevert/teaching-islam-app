@@ -19,7 +19,7 @@ A lesson has a title, a one-line summary, the step of the learning path it belon
 | --- | --- |
 | text | A paragraph, with sources |
 | arabic | Arabic script on its own line, then the transliteration on a new line, then the English on a new line (never run together); each word links to the glossary |
-| quran | A verse or range, pulled from the app's Quran data in the learner's chosen translation; every word is tappable for meaning, root and occurrences |
+| quran | A verse (`"ayah": "30"`) or range (`"30-39"`), shown from `assets/quran/mushaf` in Arabic, transliteration and Pickthall's English. A range of more than four verses starts folded |
 | hadith | Arabic, transliteration and translation, each on its own line, then the reference, who graded it and how, and which traditions accept the collection |
 | positions | A side-by-side table of views on one question: who holds each, their evidence and reasoning. The learner's own track is listed first |
 | consistencyNote | The consistency flag box: the standard, who it was applied to, where it was not applied, and the sources for each. If the scholar gave a reason for the difference, that is shown instead of a flag |

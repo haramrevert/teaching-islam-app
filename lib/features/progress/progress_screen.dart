@@ -52,7 +52,7 @@ class ProgressScreen extends StatelessWidget {
               for (final (i, stat) in [
                 _Stat(
                   value: '$read',
-                  label: 'lessons read',
+                  label: read == 1 ? 'lesson read' : 'lessons read',
                   of: 'of $written written',
                 ),
                 _Stat(

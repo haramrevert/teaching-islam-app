@@ -1,7 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../features/game/game_store.dart';
 import '../features/game/game_widgets.dart';
 import '../features/progress/progress_screen.dart';
+import '../features/start/map_window.dart';
+import '../features/start/path_picture.dart';
 import '../features/today/today_box.dart';
 import '../main.dart';
 import '../models/content.dart';
@@ -46,26 +49,81 @@ class RoadmapScreen extends StatelessWidget {
       (n, v) => n + v.steps.where((s) => stepDone(s, track)).length,
     );
 
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
-      children: [
-        const GameRow(),
-        PathProgress(done: doneCount, total: total),
-        const SizedBox(height: 16),
-        if (next != null)
-          NextCard(step: next)
-        else if (optionalNext != null)
-          NextCard(
+    final progress = PathProgress(done: doneCount, total: total);
+    final upNext = next != null
+        ? NextCard(step: next)
+        : optionalNext != null
+        ? NextCard(
             step: optionalNext,
             label: 'Only optional stages are left. Next:',
           )
-        else if (views.isNotEmpty &&
-            views.every((v) => v.status == StageStatus.done))
-          Text(
+        : views.isNotEmpty && views.every((v) => v.status == StageStatus.done)
+        ? Text(
             'You have finished every stage on your path. Explore has the rest of the app.',
             style: TextStyle(fontSize: 14, color: AppColors.of(context).ink),
+          )
+        : const SizedBox.shrink();
+    final nextLesson = (next ?? optionalNext)?.lessonId;
+    final picture = AppLook.of(context).startPicture;
+    final drawn = picture != StartPicture.none && picture != StartPicture.map;
+    // Before a choice, and at the end of the path, there is no lesson to show on the map.
+    final hasMap =
+        picture == StartPicture.map &&
+        nextLesson != null &&
+        MapWindow.treeOf(context, nextLesson) != null;
+    final here = views.indexWhere(
+      (v) => v.steps.contains(next ?? optionalNext),
+    );
+    final current = here < 0 ? views.length - 1 : here;
+    final accent = AppColors.of(context).accent;
+
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+      children: [
+        if (hasMap) ...[
+          MapWindow(lessonId: nextLesson),
+          upNext,
+          const SizedBox(height: 12),
+          const GameRow(),
+          const TodayEntry(),
+          const SizedBox(height: 12),
+          progress,
+        ] else if (drawn && views.isNotEmpty) ...[
+          PathPicture(
+            stages: [
+              for (final v in views)
+                [
+                  for (final s in v.steps)
+                    (
+                      done: stepDone(s, track),
+                      color: s.lessonId == null
+                          ? accent
+                          : content.sectionOfLesson(s.lessonId!).color,
+                    ),
+                ],
+            ],
+            current: current,
+            title: views[current].stage.title,
           ),
-        const TodayEntry(),
+          const SizedBox(height: 16),
+          upNext,
+          const SizedBox(height: 12),
+          const GameRow(),
+          const TodayEntry(),
+          // The picture says how far the learner is. With XP on, the reading is behind
+          // the level card.
+          if (GameScope.shownOf(context) == null)
+            const Align(
+              alignment: AlignmentDirectional.centerEnd,
+              child: ReadingButton(),
+            ),
+        ] else ...[
+          const GameRow(),
+          progress,
+          const SizedBox(height: 16),
+          upNext,
+          const TodayEntry(),
+        ],
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],
@@ -95,15 +153,9 @@ class PathProgress extends StatelessWidget {
               ),
             ),
           ),
-          Flexible(
-            child: TextButton.icon(
-              onPressed: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
-              ),
-              icon: const Icon(Icons.grid_view_rounded, size: 18),
-              label: const Text('Your reading'),
-            ),
-          ),
+          // With XP on, it is on the progress page behind the level card.
+          if (GameScope.shownOf(context) == null)
+            const Flexible(child: ReadingButton()),
         ],
       ),
       const SizedBox(height: 6),
@@ -120,6 +172,19 @@ class PathProgress extends StatelessWidget {
         ),
       ),
     ],
+  );
+}
+
+/// The way to everything the learner has read.
+class ReadingButton extends StatelessWidget {
+  const ReadingButton({super.key});
+
+  @override
+  Widget build(BuildContext context) => TextButton.icon(
+    onPressed: () => Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => const ProgressScreen())),
+    icon: const Icon(Icons.grid_view_rounded, size: 18),
+    label: const Text('Your reading'),
   );
 }
 
