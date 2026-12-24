@@ -337,6 +337,28 @@ number. The root-cards thread is taking this.
 
 ## Open branches checked
 
+- Second reader, 24 Dec. A reader who had not seen the first reader's report opened every quote on its
+  page and read on past each cut. Corrections were then read again, in as many rounds as it took.
+  - Passed first: #101, #102, #105, #124, #128, #130 to #132, #134, #135, #144, #145, #147, #150,
+    #151, #156, #161, #164, #165, #168, #170, #171, #173 to #176, #178 to #180 and #183.
+  - Then: #185, #186, #190 to #193, #195, #196, #201, #202, #211, #212, #215, #219 to #221, #226,
+    #230 to #233 and #235 to #238. Some went into `main` inside a combined pull request.
+  - #129 and #146 put twelve hidden passages back with their full quotes. Their content passes. They
+    wait for the owner's yes.
+  - What was found, most often first. Read for these before anything else:
+    1. A cut that stops just before an exception, the author's own answer or a harsher sentence. Nearly
+       every severe point was one of these.
+    2. "Every", "always", "only" or "not at all" in the lesson, where the page has a condition.
+    3. A handbook's bare text given as the school's view, where its commentary calls that view weak
+       («ضعيف») and another one relied on («المعتمد»).
+    4. A sentence credited to a commentator who only copies it, or "he" and "it" that point to the wrong
+       man after a sentence was put in between.
+    5. An Arabic quote made longer without its English, or the other way round.
+    6. A correction proposed by a reader that was itself too short or too wide. Proposed wording is
+       checked on the page like any other text, and re-read after it is in.
+  - Not checked: printed editions behind the digital copies, and most Shia books outside those copies.
+    Each lesson's `review.openIssues` names its own gaps.
+
 - Round of 23-24 Dec (reports in the project's audit folder). Every quote was opened on its Shamela page
   or on thaqalayn/sunnah.com. Narrators were checked on the page where the chain is printed.
   - PR #94 (tajweed trainer): 47 هؤلاء marks were labelled as a joined madd. The cause was the
