@@ -4,16 +4,348 @@
   "section": "quran",
   "module": "themes",
   "order": 1,
-  "stage": "specialist",
+  "stage": "sources",
   "title": "God, prophets and the last day in the Quran",
-  "summary": "Part of “Key themes” in Quran.",
+  "summary": "What the Quran keeps coming back to: one God, the prophets He sent and the day of judgement, shown through its own verses, with al-Razi, al-Ghazali and al-Kafi on what the whole book is about.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Someone who opens the Quran expecting one long story, or a list of laws, will be surprised. A passage about prayer can turn into a scene from the Day of Judgement, and then into a story about Moses. What holds it together? Muslim scholars asked this too. Their answer was that a few great subjects keep returning.\n\nThis lesson first lets three sources name those subjects, and then shows each subject through the Quran's own verses."
+    },
+    {
+      "type": "text",
+      "markdown": "**Three subjects.** Fakhr al-Din al-Razi (d. 606 AH), author of a Sunni commentary that fills 32 volumes in the edition used here, stops near the end of surah 46 to say what the whole book is for. His three aims are God's oneness, prophethood and the resurrection, and they give this lesson its outline. Elsewhere he counts four, adding that everything happens by God's decree:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "mafatih-al-ghayb",
+          "volume": "28",
+          "page": "30",
+          "url": "https://shamela.ws/book/23635/5110",
+          "quote": "المقصود من كل القرآن تقرير التوحيد والنبوة والمعاد، وأما القصص فالمراد من ذكرها ما يجري مجرى ضرب الأمثال في تقرير هذه الأصول",
+          "quoteTranslation": "The aim of the whole Quran is to establish God's oneness (tawhid), prophethood and the return [the resurrection]. As for the stories, the point of telling them is that they serve as examples given to establish these roots."
+        },
+        {
+          "kind": "book",
+          "book": "mafatih-al-ghayb",
+          "volume": "1",
+          "page": "156",
+          "url": "https://shamela.ws/book/23635/136",
+          "quote": "والمقصود من كل القرآن تقرير أمور أربعة: الإلهيات، والمعاد، والنبوات، وإثبات القضاء والقدر لله تعالى",
+          "quoteTranslation": "The aim of the whole Quran is to establish four matters: what concerns God, the return, the prophecies, and affirming that the decree belongs to God Most High."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Six kinds of verse.** Al-Ghazali (d. 505 AH), a Sunni scholar of law, belief and Sufism, wrote a short book on this question, *The Jewels of the Quran*. He pictures the Quran as a call to God, and sorts its verses by the part each plays in that call. Three kinds are the core, given in the quote. The other three follow from them: what became of those who answered the call and those who refused it, what the deniers say and how they are answered, and how to provide for the journey.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jawahir-al-quran",
+          "page": "23",
+          "url": "https://shamela.ws/book/9883/19",
+          "quote": "انحصرت سور القرآن وآياته في ستة أنواع: - ثلاثة منها: هي السوابق والأصول المهمة. - وثلاثة: هي الروادف والتوابع المغنية المتمة. أما الثلاثة المهمة فهي: تعريف المدعو إليه. وتعريف الصراط المستقيم الذي تجب ملازمته في السلوك إليه. وتعريف الحال عند الوصول إليه",
+          "quoteTranslation": "The surahs and verses of the Quran come down to six kinds. Three of them are the leading ones and the important roots, and three are those that follow, enrich and complete them. The three important ones are: (1) making known the One to whom people are called, (2) making known the straight path that must be kept to in travelling to Him, and (3) making known the state on arriving at Him."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Twelver Shia report.** The main hadith collection of the Twelvers, *al-Kafi*, passes on other ways of dividing the Quran. Twelvers follow twelve imams, leaders from Muhammad's family. In this report the fifth imam speaks, and \"us\" means that family. Another report, printed just before it, divides the quarters without mentioning the family:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "628",
+          "url": "https://thaqalayn.com/hadith/2/3/14/4",
+          "quote": "نزل القرآن أربعة أرباع: ربع فينا وربع في عدونا وربع سنن وأمثال وربع فرائض وأحكام",
+          "quoteTranslation": "The Quran came down in four quarters: a quarter about us, a quarter about our enemy, a quarter of practices and parables, and a quarter of obligations and rulings."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Al-Razi and al-Ghazali are not counting verses. Each says what he thinks the book is about, and their lists overlap. In the report from *al-Kafi*, the Prophet's family is itself a main subject. It is not in the other two lists."
+    },
+    {
+      "type": "text",
+      "markdown": "**First subject: God.** The oneness of God is called **tawhid**. The shortest statement of it is surah 112, al-Ikhlas."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَوْحِيد",
+        "transliteration": "tawḥīd",
+        "translation": "the oneness of God"
+      },
+      "terms": [
+        "tawhid"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 112,
+      "ayah": "1-4",
+      "comment": "God is one. He is al-Samad, a name often explained as the One to whom all turn in need. He has no child and no parent, and nothing is equal to Him."
+    },
+    {
+      "type": "text",
+      "markdown": "In al-Bukhari's hadith collection, Muhammad says of these four short verses:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "5013",
+          "url": "https://shamela.ws/book/1681/7469",
+          "quote": "والذي نفسي بيده، إنها لتعدل ثلث القرآن",
+          "quoteTranslation": "By the One in whose hand my soul is, it equals a third of the Quran."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "How can four lines equal a third of a book of thousands of verses? Al-Ghazali answers with his list of three important kinds. This surah holds one of them. Twelver tradition has the saying as well: in *al-Kafi* the sixth imam says that his father used to say it, and that another surah is a quarter:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jawahir-al-quran",
+          "page": "78",
+          "url": "https://shamela.ws/book/9883/74",
+          "quote": "فاعلم أن [سورة] الإخلاص تعدل ثلث القرآن قطعا، وارجع إلى الأقسام الثلاثة التي ذكرناها في مهمات القرآن، إذ هي: معرفة الله تعالى، ومعرفة الآخرة، ومعرفة الصراط المستقيم، فهذه المعارف الثلاثة هي المهمة والباقي توابع ... وسورة الإخلاص تشتمل على واحد من الثلاث، وهو معرفة الله وتوحيده وتقديسه عن مشارك في الجنس والنوع",
+          "quoteTranslation": "Know that [surat] al-Ikhlas certainly equals a third of the Quran. Go back to the three divisions we mentioned as the important matters of the Quran: knowledge of God Most High, knowledge of the hereafter, and knowledge of the straight path. These three kinds of knowledge are the important ones, and the rest follow ... Surat al-Ikhlas contains one of the three: knowing God, His oneness, and that He is far above having any partner in kind or species."
+        },
+        {
+          "kind": "book",
+          "book": "al-kafi",
+          "volume": "2",
+          "page": "621",
+          "url": "https://thaqalayn.com/hadith/2/3/13/7",
+          "quote": "قل هو الله أحد ثلث القرآن وقل يا أيها الكافرون ربع القرآن",
+          "quoteTranslation": "\"Say: He is God, One\" [surah 112] is a third of the Quran, and \"Say: O you who disbelieve\" [surah 109] is a quarter of the Quran."
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "164",
+      "comment": "The Quran often argues for God by pointing at the world. It calls the things it points at signs (ayat), the same word it uses for its own verses. This list runs through the heavens and the earth, night and day, ships at sea, rain that revives dead land, animals, winds and clouds. In these are \"signs for people who use their reason\"."
+    },
+    {
+      "type": "quran",
+      "surah": 21,
+      "ayah": "22",
+      "comment": "An argument in one sentence: if there were gods in heaven and earth besides God, both would fall into ruin."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Tabari (d. 310 AH), whose commentary gathers the views of the early generations, explains that verse:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "18",
+          "page": "425",
+          "url": "https://shamela.ws/book/43/10440",
+          "quote": "لو كان في السماوات والأرض آلهة تصلح لهم العبادة سوى الله الذي هو خالق الأشياء، وله العبادة والألوهية التي لا تصلح إلا له ... لفسد أهل السماوات والأرض",
+          "quoteTranslation": "If there were in the heavens and the earth gods whom it would be right for them to worship, other than God, who is the creator of things, and to whom belong the worship and the divinity that are fitting only for Him ... the people of the heavens and the earth would be ruined."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The opposite of tawhid** is **shirk**. The verse below calls it the wrong that God does not forgive. Al-Tabari, explaining that verse, puts disbelief beside it. Ibn Kathir (d. 774 AH), author of a widely read Sunni commentary, says whom the verse means: someone who meets God while still doing this:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "8",
+          "page": "448",
+          "url": "https://shamela.ws/book/43/4531",
+          "quote": "فإن الله لا يغفر الشرك به والكفر، ويغفر ما دون ذلك الشرك لمن يشاء من أهل الذنوب والآثام",
+          "quoteTranslation": "For God does not forgive associating others with Him, nor disbelief; and He forgives what is less than that shirk for whom He wills among the people of sins and wrongdoing."
+        },
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "2",
+          "page": "286",
+          "url": "https://shamela.ws/book/23604/855",
+          "quote": "أي لا يغفر لعبد لقيه وهو مشرك به",
+          "quoteTranslation": "That is: He does not forgive a servant who meets Him while associating others with Him."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "شِرْك",
+        "transliteration": "shirk",
+        "translation": "associating others with God"
+      },
+      "terms": [
+        "shirk"
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": "48",
+      "comment": "God does not forgive that partners be associated with Him. He forgives what is less than that for whom He wills."
+    },
+    {
+      "type": "text",
+      "markdown": "**Second subject: the prophets.** A prophet (**nabi**) is a person to whom God reveals. According to the Quran every prophet was sent with one and the same message:"
+    },
+    {
+      "type": "quran",
+      "surah": 21,
+      "ayah": "25",
+      "comment": "Every messenger before Muhammad received this revelation: there is no god but I, so worship Me."
+    },
+    {
+      "type": "text",
+      "markdown": "If the message was the same, why do Jews, Christians and Muslims have different laws? Al-Tabari quotes an early scholar, Qatada, on the verse above:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "18",
+          "page": "427",
+          "url": "https://shamela.ws/book/43/10443",
+          "quote": "أرسلت الرسل بالإخلاص والتوحيد، لا يقبل منهم ... عمل حتى يقولوه ويقروا به ... والشرائع مختلفة، في التوراة شريعة، وفي الإنجيل شريعة، وفي القرآن شريعة، حلال وحرام، وهذا كله في الإخلاص لله والتوحيد له",
+          "quoteTranslation": "The messengers were sent with sincere devotion and tawhid. There is not accepted from them ... [any] deed until they say it and affirm it ... and the laws differ: in the Torah a law, in the Gospel a law, and in the Quran a law, with things lawful and forbidden. All of this is within sincere devotion to God and declaring Him one."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The stories of earlier prophets also had a listener close at hand. The Quran tells Muhammad that they are told \"to make your heart firm\" (11:120). Ibn Kathir explains:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "4",
+          "page": "311",
+          "url": "https://shamela.ws/book/23604/1798",
+          "quote": "وكل أخبار نقصها عليك من أنباء الرسل المتقدمين من قبلك مع أممهم وكيف جرى لهم من المحاجات والخصومات وما احتمله الأنبياء من التكذيب والأذى وكيف نصر الله حزبه المؤمنين وخذل أعداءه الكافرين ... كل هذا مما نثبت به فؤادك أي قلبك يا محمد ليكون لك بمن مضى من إخوانك من المرسلين أسوة",
+          "quoteTranslation": "And all the accounts We tell you of the messengers who came before you with their communities, how disputes and quarrels befell them, how the prophets bore being called liars and being harmed, and how God helped His party, the believers, and abandoned His enemies, the disbelievers ... all this is part of what We make your heart firm with, O Muhammad, so that you may have an example in your brothers among the messengers who have passed."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Third subject: the last day.** The Quran says that the dead will be raised, judged, and sent to the Garden or the Fire. One passage answers a man who asked who could give life to bones that have crumbled:"
+    },
+    {
+      "type": "quran",
+      "surah": 36,
+      "ayah": "78-79",
+      "comment": "The answer: the One who made them the first time will give them life."
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Kathir passes on reports about who that man was. In this one it is Ubayy ibn Khalaf. Another names a different man. Whoever it was, he adds, the verses are about everyone who denies the resurrection:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "6",
+          "page": "529",
+          "url": "https://shamela.ws/book/23604/2977",
+          "quote": "جاء أبي بن خلف لعنه الله إلى رسول الله صلى الله عليه وسلم وفي يده عظم رميم، وهو يفته ويذروه في الهواء، وهو يقول: يا محمد أتزعم أن الله يبعث هذا ... نعم يميتك الله تعالى، ثم يبعثك، ثم يحشرك إلى النار",
+          "quoteTranslation": "Ubayy ibn Khalaf, God curse him, came to the Messenger of God with a decayed bone in his hand. He was crumbling it and scattering it in the air, saying: \"Muhammad, do you claim that God will raise this?\" ... [He answered:] \"Yes. God Most High will make you die, then raise you, then gather you to the Fire.\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 99,
+      "ayah": "7-8",
+      "comment": "Judgement is by deeds, down to the smallest: whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it."
+    },
+    {
+      "type": "quran",
+      "surah": 47,
+      "ayah": "15",
+      "comment": "The Garden has rivers of water, milk, wine and honey, and forgiveness. The verse sets it beside those who stay in the Fire and are given scalding water to drink that cuts up their bowels."
+    },
+    {
+      "type": "text",
+      "markdown": "The descriptions of the Fire are physical and severe. One verse says that whenever the skins of those who denied God's signs are burned through, God gives them new skins \"so that they may taste the punishment\" (4:56). Al-Tabari explains the words one by one. He also passes on what al-Hasan, a scholar of the early generations, said about how often this happens. Then he reports that people differed over the new skins: are they really other skins, or the same ones made whole again, or does the verse mean garments of tar?",
+      "sources": [
+        {
+          "kind": "quran",
+          "surah": 4,
+          "ayah": "56"
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "8",
+          "page": "484",
+          "url": "https://shamela.ws/book/43/4568",
+          "quote": "كلما انشوت بها جلودهم فاحترقت ... غير الجلود التي قد نضجت فانشوت",
+          "quoteTranslation": "Whenever their skins are roasted by it and burn ... [God gives them skins] other than the skins that were cooked and roasted."
+        },
+        {
+          "kind": "book",
+          "book": "jami-al-bayan",
+          "volume": "8",
+          "page": "485",
+          "url": "https://shamela.ws/book/43/4569",
+          "quote": "ننضجهم في اليوم سبعين ألف مرة",
+          "quoteTranslation": "[Al-Hasan:] We cook them seventy thousand times a day."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Belief and life together.** The Quran does not keep these three subjects apart from daily conduct. One long verse defines goodness (birr), and moves from belief to money, prayer and keeping one's word without a break:"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": "177",
+      "comment": "Belief in God, the last day, the angels, the Book and the prophets; giving wealth one loves to relatives, orphans, the needy, travellers, those who ask and to free slaves; prayer and zakat (the alms that are a duty); keeping promises; patience in hardship and in battle."
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Kathir quotes an early scholar on this verse and agrees with him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "tafsir-ibn-kathir",
+          "volume": "1",
+          "page": "354",
+          "url": "https://shamela.ws/book/23604/351",
+          "quote": "هذه أنواع البر كلها، وصدق رحمه الله، فإن من اتصف بهذه الآية، فقد دخل في عرى الإسلام كلها، وأخذ بمجامع الخير كله",
+          "quoteTranslation": "[Al-Thawri said:] \"These are all the kinds of goodness.\" [Ibn Kathir:] He spoke the truth, God have mercy on him: whoever has the qualities in this verse has entered into all the handholds of Islam and taken hold of the whole of goodness."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Al-Razi names three aims of the Quran: God's oneness, prophethood and the resurrection. Al-Ghazali describes a journey: to whom people are called, by what path, and what they find on arrival. The next lesson follows the stories of some of the prophets. When a passage seems to jump from one topic to another, ask which of these it is speaking about."
     }
   ],
+  "terms": [
+    "tawhid",
+    "shirk",
+    "aya",
+    "nabi",
+    "al-yawm-al-akhir"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "Al-Ghazali's second three kinds of verse are summarised from the same pages of Jawahir al-Quran (23-24), not quoted. The second report about the man with the bone, naming al-'As ibn Wa'il, is summarised from the same page of Ibn Kathir.",
+      "The usual explanation of the name al-Samad is given without its own quote.",
+      "The al-Kafi reports were cut from the OpenITI copy of the Ghaffari edition; their pages on thaqalayn.com were opened and match."
+    ]
   }
 }

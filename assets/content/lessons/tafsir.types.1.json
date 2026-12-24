@@ -6,14 +6,452 @@
   "order": 1,
   "stage": "sources",
   "title": "Tafsir by transmission and by opinion",
-  "summary": "Part of “Types of tafsir” in Tafsir.",
+  "summary": "How do commentators know what a verse means? Explaining the Quran by the Quran, by Muhammad and by his Companions, the hadith against speaking by opinion, and how Ibn Taymiyya, al-Ghazali, al-Qurtubi and al-Tusi understood it.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "Someone tells you what a verse means. How do they know? Perhaps they heard it from a teacher, who heard it from a teacher, back to Muhammad or one of his Companions. Perhaps they worked it out themselves from the words.\n\nMuslim scholars have a name for each way, and they argued for centuries about how much of the second is allowed. One hadith threatens with hell those who speak about the Quran without knowledge. Another says that whoever speaks about it by his own opinion is mistaken even when he is right. Yet every large commentary contains reasoning. This lesson shows how scholars dealt with that."
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَفْسِير بِالمَأْثُور",
+        "transliteration": "tafsīr bi-l-maʾthūr",
+        "translation": "commentary by transmission"
+      },
+      "terms": [
+        "tafsir-bil-mathur"
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَفْسِير بِالرَّأْي",
+        "transliteration": "tafsīr bi-l-raʾy",
+        "translation": "commentary by opinion or reasoning"
+      },
+      "terms": [
+        "tafsir-bil-ray"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**An example of transmission.** Al-Bukhari reports how a verse upset Muhammad's Companions, because of one word, *zulm*, \"wrongdoing\":"
+    },
+    {
+      "type": "quran",
+      "surah": 6,
+      "ayah": "82"
+    },
+    {
+      "type": "text",
+      "markdown": "Muhammad explained it with another verse, in which Luqman, a wise man of the Quran, speaks to his son:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4776",
+          "url": "https://shamela.ws/book/1681/7055",
+          "quote": "لما نزلت هذه الآية: {الذين آمنوا ولم يلبسوا إيمانهم بظلم} شق ذلك على أصحاب رسول الله صلى الله عليه وسلم وقالوا: أينا لم يلبس إيمانه بظلم؟ فقال رسول الله صلى الله عليه وسلم: إنه ليس بذاك، ألا تسمع إلى قول لقمان لابنه: {إن الشرك لظلم عظيم",
+          "quoteTranslation": "['Abd Allah ibn Mas'ud, a Companion, said:] When this verse came down, \"Those who believe and do not mix their faith with wrongdoing\", it weighed heavily on the Companions of the Messenger of God. They said: \"Which of us does not mix his faith with wrongdoing?\" The Messenger of God said: \"It is not that. Do you not hear what Luqman said to his son: 'Associating others with God is a great wrongdoing'?\""
+        }
+      ]
+    },
+    {
+      "type": "quran",
+      "surah": 31,
+      "ayah": "13"
+    },
+    {
+      "type": "text",
+      "markdown": "Here the Quran explains the Quran, and it is Muhammad who points to the link."
+    },
+    {
+      "type": "text",
+      "markdown": "**A ladder of sources.** Ibn Taymiyya (d. 728 AH), a Hanbali scholar of Damascus, wrote a short guide to the principles of commentary. He puts the sources in order. First comes the Quran itself, then the sunna, Muhammad's own words and practice:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "39",
+          "url": "https://shamela.ws/book/12081/37",
+          "quote": "إن أصح الطرق في ذلك أن يفسر القرآن بالقرآن، فما أجمل في مكان فإنه قد فسر في موضع آخر، وما اختصر من مكان فقد بسط في موضع آخر، فإن أعياك ذلك فعليك بالسنة، فإنها شارحة للقرآن وموضحة له",
+          "quoteTranslation": "The soundest way in this is that the Quran is explained by the Quran. What is stated in general terms in one place has been explained in another place, and what is shortened in one place has been spelled out in another place. If that is beyond you, then hold to the sunna, for it explains the Quran and makes it clear."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "If neither helps, he turns to the Companions:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "40",
+          "url": "https://shamela.ws/book/12081/39",
+          "quote": "إذا لم نجد التفسير في القرآن ولا في السنة رجعنا في ذلك إلى أقوال الصحابة، فإنهم أدرى بذلك لما شاهدوه من القرآن، والأحوال التي اختصوا بها",
+          "quoteTranslation": "If we do not find the explanation in the Quran or in the sunna, we go back in this to the statements of the Companions. They know it better, because of what they witnessed of the Quran and the circumstances that were theirs alone."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Next come the **Followers**, the generation taught by the Companions. Here Ibn Taymiyya only says that many leading scholars went back to them. Where the Followers agree, he counts their word as proof. Where they differ, the word of one does not bind anyone else.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "44",
+          "url": "https://shamela.ws/book/12081/44",
+          "quote": "إذا لم تجد التفسير في القرآن ولا في السنة، ولا وجدته عن الصحابة، فقد رجع كثير من الأئمة في ذلك إلى أقوال التابعين، كمجاهد بن جبر",
+          "quoteTranslation": "If you do not find the explanation in the Quran or in the sunna, and have not found it from the Companions, many of the leading scholars have gone back in this to the statements of the Followers, such as Mujahid ibn Jabr."
+        },
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "46",
+          "url": "https://shamela.ws/book/12081/46",
+          "quote": "أما إذا أجمعوا على الشيء فلا يرتاب في كونه حجة؛ فإن اختلفوا فلا يكون قول بعضهم حجة على بعض ولا على من بعدهم",
+          "quoteTranslation": "But if they agree on a thing, there is no doubt that it is a proof. If they differ, the statement of some of them is not a proof against others, nor against those who come after them."
+        }
+      ]
+    },
+    {
+      "type": "arabic",
+      "phrase": {
+        "arabic": "تَابِعُون",
+        "transliteration": "tābiʿūn",
+        "translation": "the Followers, the generation after the Companions"
+      },
+      "terms": [
+        "tabiun"
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**The Companions as commentators.** Al-Suyuti (d. 911 AH) names those who were known for it:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-itqan",
+          "volume": "4",
+          "page": "233",
+          "url": "https://shamela.ws/book/11728/1391",
+          "quote": "اشتهر بالتفسير من الصحابة عشرة: الخلفاء الأربعة، وابن مسعود وابن عباس وأبي بن كعب وزيد بن ثابت وأبو موسى الأشعري وعبد الله بن الزبير",
+          "quoteTranslation": "Ten of the Companions became known for commentary: the four caliphs, Ibn Mas'ud, Ibn 'Abbas, Ubayy ibn Ka'b, Zayd ibn Thabit, Abu Musa al-Ash'ari and 'Abd Allah ibn al-Zubayr."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The most famous is Muhammad's cousin **Ibn 'Abbas**. Ibn Taymiyya passes on what Ibn Mas'ud, himself on the list, said of him:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "41",
+          "url": "https://shamela.ws/book/12081/40",
+          "quote": "نعم الترجمان للقرآن ابن عباس",
+          "quoteTranslation": "What a good interpreter of the Quran Ibn 'Abbas is!"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**A Companion who thinks for himself.** Did the Companions only repeat what they had heard? 'Umar, the second caliph, once asked the older men what this surah means:"
+    },
+    {
+      "type": "quran",
+      "surah": 110,
+      "ayah": "1-3"
+    },
+    {
+      "type": "text",
+      "markdown": "Some said it is a command to praise God after a victory. Others kept silent. Then he asked the young Ibn 'Abbas:",
+      "sources": [
+        {
+          "kind": "hadith",
+          "collection": "sahih-bukhari",
+          "number": "4970",
+          "url": "https://shamela.ws/book/1681/7407",
+          "quote": "فقال لي: أكذاك تقول يا ابن عباس؟ فقلت: لا، قال: فما نقول؟ قلت: هو أجل رسول الله صلى الله عليه وسلم أعلمه له، قال: {إذا جاء نصر الله والفتح}. وذلك علامة أجلك، {فسبح بحمد ربك واستغفره إنه كان توابا} فقال عمر: ما أعلم منها إلا ما تقول",
+          "quoteTranslation": "He said to me: \"Do you say the same, Ibn 'Abbas?\" I said: \"No.\" He said: \"Then what do you say?\" I said: \"It is the end of the life of the Messenger of God, which God made known to him. He said: 'When God's help comes and the victory', and that is the sign of the end of your life, 'then glorify the praise of your Lord and ask Him for forgiveness. He is ever turning in forgiveness.'\" 'Umar said: \"I know of it only what you say.\""
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The words do not say that Muhammad is about to die. Ibn 'Abbas does not name anyone he heard it from either. Later scholars used this side of the Companions as an argument, as you will see below."
+    },
+    {
+      "type": "text",
+      "markdown": "**The warning.** Two hadiths speak against explaining the Quran by opinion. Ibn Taymiyya quotes both, with the reservation that the hadith collector al-Tirmidhi made about the second:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "46",
+          "url": "https://shamela.ws/book/12081/47",
+          "quote": "من قال في القرآن بغير علم، فليتبوأ مقعده من النار ... من قال في القرآن برأيه فأصاب فقد أخطأ، قال الترمذي: هذا حديث غريب، وقد تكلم بعض أهل الحديث في سهيل ابن أبي حزم",
+          "quoteTranslation": "\"Whoever speaks about the Quran without knowledge, let him take his seat in the Fire.\" ... \"Whoever speaks about the Quran by his opinion and is right has still made a mistake.\" Al-Tirmidhi said: this is a *gharib* hadith [known through a single line], and some of the people of hadith have spoken against Suhayl ibn Abi Hazm [one of its transmitters]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "The first two caliphs are also said to have held back. The Quran mentions a plant called *abb*:"
+    },
+    {
+      "type": "quran",
+      "surah": 80,
+      "ayah": "31"
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Taymiyya reports both answers. A note in the edition marks the chain of the first as broken. He adds how he understands them: the two men only wanted to know exactly what kind of plant it is. That it is a plant is clear, he says, from the verses just before it.\n\nWhat, then, does the hadith forbid? Four scholars answer below: Ibn Taymiyya, al-Ghazali (d. 505 AH), a Shafi'i jurist and Sufi, al-Qurtubi (d. 671 AH), the author of a large commentary, and the Twelver al-Tusi (d. 460 AH).",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "47",
+          "url": "https://shamela.ws/book/12081/48",
+          "quote": "أن أبا بكر الصديق سئل عن قوله: {وفاكهة وأبا} [عبس: 31] فقال: أي سماء تظلني، وأي أرض تقلني، إن أنا قلت في كتاب الله ما لا أعلم",
+          "quoteTranslation": "Abu Bakr al-Siddiq was asked about His words \"and fruit and abb\". He said: \"What sky would shade me and what earth would carry me, if I said about the Book of God what I do not know?\""
+        },
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "47",
+          "url": "https://shamela.ws/book/12081/48",
+          "quote": "أن عمر بن الخطاب قرأ على المنبر: {وفاكهة وأبا} فقال: هذه الفاكهة قد عرفناها فما الأب؟ ثم رجع إلى نفسه فقال: إن هذا لهو التكلف يا عمر",
+          "quoteTranslation": "'Umar ibn al-Khattab recited on the pulpit \"and fruit and abb\". He said: \"This fruit we know, but what is abb?\" Then he came back to himself and said: \"This is overreaching, 'Umar.\""
+        },
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "48",
+          "url": "https://shamela.ws/book/12081/49",
+          "quote": "وهذا كله محمول على أنهما رضي الله عنهما إنما أرادا استكشاف علم كيفية الأب، وإلا فكونه نبتا من الأرض ظاهر لا يجهل",
+          "quoteTranslation": "All of this is to be understood to mean that the two only wanted to find out the exact nature of abb. Otherwise, that it is a plant from the earth is evident and not unknown."
+        }
+      ]
+    },
+    {
+      "type": "positions",
+      "question": "What does the hadith forbid?",
+      "positions": [
+        {
+          "heldBy": [
+            {
+              "madhab": "hanbali",
+              "aqeedah": "athari",
+              "label": "Ibn Taymiyya"
+            }
+          ],
+          "position": "Speaking from opinion alone, without knowledge. Whoever speaks from knowledge of the language and the law does nothing wrong.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "muqaddima-usul-al-tafsir",
+              "page": "46",
+              "url": "https://shamela.ws/book/12081/47",
+              "quote": "فأما تفسير القرآن بمجرد الرأي فحرام",
+              "quoteTranslation": "As for explaining the Quran by mere opinion, it is forbidden."
+            },
+            {
+              "kind": "book",
+              "book": "muqaddima-usul-al-tafsir",
+              "page": "50",
+              "url": "https://shamela.ws/book/12081/51",
+              "quote": "فأما من تكلم بما يعلم من ذلك لغة وشرعا فلا حرج عليه؛ ولهذا روى عن هؤلاء وغيرهم أقوال في التفسير، ولا منافاة؛ لأنهم تكلموا فيما علموه وسكتوا عما جهلوه",
+              "quoteTranslation": "As for one who speaks of what he knows of it, by language and by law, there is no blame on him. For this reason statements of commentary are transmitted from these men and others, and there is no contradiction, because they spoke about what they knew and were silent about what they did not know."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "shafii",
+              "aqeedah": "ashari",
+              "label": "al-Ghazali"
+            }
+          ],
+          "position": "Not all reasoning. It forbids two things: bending a verse to fit what one already wants, and jumping to a meaning from the bare Arabic without first learning what was transmitted.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "ihya-ulum-al-din",
+              "volume": "1",
+              "page": "290",
+              "url": "https://shamela.ws/book/9472/290",
+              "quote": "وباطل قطعا أن يكون المراد به أن لا يتكلم أحد في القرآن إلا بما يسمعه",
+              "quoteTranslation": "It is definitely false that what is meant is that no one may speak about the Quran except with what he has heard."
+            },
+            {
+              "kind": "book",
+              "book": "ihya-ulum-al-din",
+              "volume": "1",
+              "page": "290",
+              "url": "https://shamela.ws/book/9472/290",
+              "quote": "أحدهما أن يكون له في الشيء رأي وإليه ميل من طبعه وهواه فيتأول القرآن على وفق رأيه وهواه وليحتج على تصحيح غرضه ولو لم يكن له ذلك الرأي والهوى لكان لا يلوح له من القرآن ذلك المعنى",
+              "quoteTranslation": "One of the two is that he has an opinion on something, and his nature and desire lean to it, and he interprets the Quran according to his opinion and desire, so as to prove that his aim is right. If he did not have that opinion and desire, that meaning from the Quran would not occur to him."
+            },
+            {
+              "kind": "book",
+              "book": "ihya-ulum-al-din",
+              "volume": "1",
+              "page": "291",
+              "url": "https://shamela.ws/book/9472/291",
+              "quote": "والوجه الثاني أن يتسارع إلى تفسير القرآن بظاهر العربية من غير استظهار بالسماع والنقل فيما يتعلق بغرائب القرآن",
+              "quoteTranslation": "The second way is that he rushes to explain the Quran by the outward Arabic, without seeking the support of what was heard and transmitted on the unusual words of the Quran ..."
+            }
+          ],
+          "reasoning": "He argues that the Companions and later commentators gave explanations that cannot all be true together, so they cannot all have heard them from Muhammad."
+        },
+        {
+          "heldBy": [
+            {
+              "madhab": "maliki",
+              "label": "al-Qurtubi"
+            }
+          ],
+          "position": "Whatever comes to mind without any support in the principles. Drawing out a meaning on the basis of agreed principles is praiseworthy.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-jami-li-ahkam-al-quran",
+              "volume": "1",
+              "page": "33",
+              "url": "https://shamela.ws/book/20855/39",
+              "quote": "فإن من قال فيه بما سنح في وهمه وخطر على باله من غير استدلال عليه بالأصول فهو مخطئ، وإن من استنبط معناه بحمله على الأصول المحكمة المتفق على معناها فهو ممدوح",
+              "quoteTranslation": "Whoever speaks about it with what crosses his imagination and occurs to his mind, without seeking proof for it in the principles, is mistaken. Whoever draws out its meaning by basing it on the firm principles whose meaning is agreed upon is to be praised."
+            }
+          ]
+        },
+        {
+          "heldBy": [
+            {
+              "tradition": "twelver",
+              "label": "al-Tusi"
+            }
+          ],
+          "position": "By their wording, Twelver reports allow commentary only through a sound transmission from Muhammad or the Imams. Al-Tusi does not take that wording literally. He says it may concern verses whose details only Muhammad and revelation can give, such as how many prayers there are.",
+          "evidence": [
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "1",
+              "page": "4",
+              "quote": "واعلم أن الرواية ظاهرة في اخبار أصحابنا بأن تفسير القرآن لا يجوز إلا بالأثر الصحيح عن النبي صلى الله عليه وآله، وعن الأئمة عليهم السلام، الذين قولهم حجة كقول النبي صلى الله عليه وآله، وان القول فيه بالرأي لا يجوز",
+              "quoteTranslation": "Know that the transmission is manifest in the reports of our companions that explaining the Quran is not permitted except by a sound report from the Prophet and from the Imams, whose statement is a proof like the statement of the Prophet, and that speaking about it by opinion is not permitted."
+            },
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "1",
+              "page": "4",
+              "quote": "فكيف يجوز ان يصفه بأنه عربي مبين، وانه بلسان قومه، وانه بيان للناس ولا يفهم بظاهره شئ",
+              "quoteTranslation": "How could He describe it as clear Arabic, as being in the language of his people, and as an explanation for mankind, if nothing were understood from its outward sense?"
+            },
+            {
+              "kind": "book",
+              "book": "al-tibyan",
+              "volume": "1",
+              "page": "6",
+              "quote": "فان تفصيل اعداد الصلاة وعدد ركعاتها، وتفصيل مناسك الحج وشروطه، ومقادير النصاب في الزكاة لا يمكن استخراجه إلا ببيان النبي صلى الله عليه وآله ووحي من جهة الله تعالى. فتكلف القول في ذلك خطأ ممنوع منه، يمكن أن تكون الاخبار متناولة له",
+              "quoteTranslation": "For the details of how many prayers there are and how many units they have, the details of the rites and conditions of the pilgrimage, and the amounts from which zakat is due cannot be worked out except by the explanation of the Prophet and by revelation from God Most High. To force a statement on that is a mistake and forbidden. It is possible that the reports refer to this."
+            }
+          ],
+          "reasoning": "He argues from the Quran itself, which calls itself clear Arabic and blames those who do not reflect on it."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What bending a verse looks like.** Al-Ghazali gives a preacher's example. Even a good purpose, he says, does not make it right:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "ihya-ulum-al-din",
+          "volume": "1",
+          "page": "291",
+          "url": "https://shamela.ws/book/9472/291",
+          "quote": "وكالذي يدعو إلى مجاهدة القلب القاسي فيقول قال الله عز وجل اذهب إلى فرعون إنه طغى ويشير إلى قلبه ويومئ إلى أنه المراد بفرعون وهذا الجنس قد يستعمله بعض الوعاظ في المقاصد الصحيحة تحسينا للكلام وترغيبا للمستمع وهو ممنوع",
+          "quoteTranslation": "... like someone who calls people to struggle against the hard heart and says: God said, \"Go to Pharaoh, he has transgressed\", and points to his own heart and hints that it is what is meant by Pharaoh. Some preachers may use this kind for sound aims, to make their speech beautiful and to encourage the listener, and it is forbidden."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**Four kinds of verses.** Al-Tusi goes on to sort the meanings of the Quran by who can know them. God alone knows some, such as when the last hour will come. Some are clear to everyone who knows Arabic. Some verses give only a general command, such as \"perform the prayer\", and need an explanation. In the last kind, a word has several possible meanings:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "5–6",
+          "quote": "أحدها - ما اختص الله تعالى بالعلم به، فلا يجوز لاحد تكلف القول فيه، ولا تعاطي معرفته ... وثانيها - ما كان ظاهره مطابقا لمعناه، فكل من عرف اللغة التي خوطب بها، عرف معناها ... وثالثها - ما هو مجمل لا ينبئ ظاهره عن المراد به مفصلا ... ورابعها - ما كان اللفظ مشتركا بين معنيين فما زاد عنهما، ويمكن أن يكون كل واحد منهما مرادا. فإنه لا ينبغي أن يقدم أحد به فيقول: ان مراد الله فيه بعض ما يحتمل - إلا بقول نبي أو امام معصوم",
+          "quoteTranslation": "The first is what God Most High has kept for His own knowledge. No one may force a statement on it or take it upon himself to know it ... The second is that whose outward sense matches its meaning. Everyone who knows the language in which it is addressed knows its meaning ... The third is what is general, whose outward sense does not tell in detail what is meant ... The fourth is where the wording is shared between two meanings or more, and each of them may be what is meant. Here no one should come forward and say, \"What God means by it is one of the things it can mean\", except by the word of a prophet or an infallible Imam."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He adds that where proof shows that only one of the possible meanings can be intended, one may say so. Ibn Taymiyya passes on a similar division under the name of Ibn 'Abbas:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-tibyan",
+          "volume": "1",
+          "page": "6",
+          "quote": "ودل الدليل على أنه لا يجوز ان يريد إلا وجها واحدا، جاز ان يقال: إنه هو المراد",
+          "quoteTranslation": "... and when the proof shows that He can mean only one of them, it is permitted to say that this is what is meant."
+        },
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "50",
+          "url": "https://shamela.ws/book/12081/51",
+          "quote": "التفسير على أربعة أوجه: وجه تعرفه العرب من كلامها. وتفسير لا يعذر أحد بجهالته. وتفسير يعلمه العلماء. وتفسير لا يعلمه إلا الله",
+          "quoteTranslation": "Commentary is of four kinds: a kind that the Arabs know from their language, a commentary that no one is excused for not knowing, a commentary that the scholars know, and a commentary that no one knows but God."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "\"Transmitted\" does not mean \"proven\". Ibn Taymiyya himself points out that much of the older commentary came down without a complete chain, and quotes Ahmad ibn Hanbal, the founder of his school, on it. A report about a verse has to be checked like any other hadith.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "muqaddima-usul-al-tafsir",
+          "page": "22",
+          "url": "https://shamela.ws/book/12081/18",
+          "quote": "ثلاثة أمور ليس لها إسناد: التفسير، والملاحم، والمغازي. ويروي: ليس لها أصل، أي إسناد؛ لأن الغالب عليها المراسيل",
+          "quoteTranslation": "\"Three things have no chain: commentary, reports of the last battles, and reports of the early campaigns.\" It is also transmitted as \"have no basis\", meaning no chain, because most of them are *mursal* reports [in which the link to Muhammad is missing]."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "**What to take with you.** Commentary by transmission passes on what was said about a verse. Commentary by opinion works a meaning out. The scholars quoted here all reject opinion without knowledge, and none of them limits commentary to repeating reports. When you read a commentary, ask of each sentence: is this handed down, and from whom, or is it the author's own reasoning?"
     }
   ],
+  "terms": [
+    "tafsir-bil-mathur",
+    "tafsir-bil-ray",
+    "tabiun",
+    "ray",
+    "sahaba"
+  ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "That scholars argued for centuries, and that every large commentary contains reasoning, are stated without a quote.",
+      "Al-Tirmidhi's reservation and the hadiths on opinion are quoted from Ibn Taymiyya's Muqaddima and not from al-Tirmidhi's Sunan (nos. 2950 to 2952), which was not opened.",
+      "The Shamela text of the Muqaddima contains short remarks by an editor (such as \"broken\" after the Abu Bakr report). They were left out of the quotes.",
+      "Al-Tusi's passages were checked in the OpenITI copy of the printed edition only, so they have no page links."
+    ]
   }
 }
