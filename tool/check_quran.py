@@ -11,6 +11,8 @@
    Complex publishes for its Medina printing. That text is not bundled (its own font is needed to
    draw it); tool/medina_fingerprints.json holds one fingerprint per sura made from it.
 4. The transliteration is what tool/quran_translit.py makes of the Arabic, word for word.
+5. The verses on the word pages (assets/quran/verses.tsv, built from MASAQ by
+   tool/build_quran.py) have the same letters as Tanzil, so no word is lost on the way.
 """
 import argparse
 import hashlib
@@ -63,6 +65,39 @@ def read(name):
             s, a, text = line.rstrip('\n').split('|')
             out[int(s), int(a)] = text
     return out
+
+
+# The two texts spell some words differently: only the consonants are compared, without
+# vowels, long-vowel letters, hamza seats or doubled letters (al-layl is written with one lam).
+WEAK = set('اٱأإآءؤئىيوۥۦیـ')
+# Spellings the rule above can't join. Each was compared by eye: same word, other spelling.
+SPELLED_APART = {
+    (2, 245): 'yabsuṭu: Tanzil writes the ṣād with a small sīn above it, MASAQ writes sīn',
+    (7, 69): 'basṭatan: the same ṣād with a small sīn',
+    (72, 16): "wa-allawi: MASAQ keeps the nūn of an-law, Tanzil writes it as assimilated",
+}
+
+
+def consonants(text):
+    text = unicodedata.normalize('NFD', text)
+    text = ''.join(c for c in text if unicodedata.category(c) not in ('Mn', 'Zs', 'Lm')
+                   and c not in WEAK and not '\u06d6' <= c <= '\u06ed')
+    return re.sub(r'(.)\1+', r'\1', text.replace('ة', 'ت'))
+
+
+def check_word_pages(arabic):
+    """Every verse on the word pages against Tanzil."""
+    errors = []
+    path = os.path.join(DIR, '..', 'verses.tsv')
+    with open(path, encoding='utf-8') as f:
+        rows = [line.rstrip('\n').split('\t') for line in f if line.strip()]
+    if [(int(s), int(a)) for s, a, _ in rows] != list(arabic):
+        errors.append('verses.tsv: verses are missing, repeated or out of order')
+    for s, a, text in rows:
+        k = (int(s), int(a))
+        if k in arabic and k not in SPELLED_APART and consonants(text) != consonants(arabic[k]):
+            errors.append(f'{s}:{a}: the word pages show {text}, Tanzil has {arabic[k]}')
+    return errors
 
 
 def plain(word):
@@ -147,6 +182,8 @@ def main():
     for s, n in enumerate(VERSES, 1):
         if fingerprint(s, [words_of(arabic[s, a]) for a in range(1, n + 1)]) != prints[s - 1]:
             errors.append(f'sura {s} differs from the Medina printing')
+
+    errors += check_word_pages(arabic)
 
     lines = ['# Made by tool/quran_translit.py from tanzil-uthmani.txt. Do not edit by hand.']
     for (s, a), text in arabic.items():
