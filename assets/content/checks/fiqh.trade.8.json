@@ -1,0 +1,234 @@
+{
+  "lesson": "fiqh.trade.8",
+  "questions": [
+    {
+      "id": "fence-only",
+      "prompt": "Yusuf puts a fence around empty land and does nothing else. His people do not see a fence as reviving, and no ruler granted him the land. Has he brought it to life, by al-Dardir (Maliki)?",
+      "options": [
+        "No, he has only marked it off",
+        "Yes, a fence always counts",
+        "Yes, if he lets his goats graze there too"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Digging a well for crops, building, planting, ploughing and the like bring land to life. A fence counts only by local custom, or when the ruler grants the land and he fences it.",
+      "ref": {
+        "block": 2,
+        "source": 2,
+        "find": "Fencing is what is called marking off"
+      }
+    },
+    {
+      "id": "left-field",
+      "prompt": "Hamid revived a field and left it. After many years it is a ruin, and Zayd farms it. Who says the field is Zayd's?",
+      "options": [
+        "Ibn al-Qasim (Maliki)",
+        "Sahnun (Maliki)",
+        "Ibn Hazm"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Khalil's manual follows Ibn al-Qasim, if the time of ruin is long. For Sahnun and Ibn Hazm the first owner keeps the land.",
+      "ref": {
+        "block": 3,
+        "position": 1,
+        "source": 0,
+        "find": "This is Ibn al-Qasim's view"
+      }
+    },
+    {
+      "id": "hunayy",
+      "prompt": "Whom does 'Umar tell his guard Hunayy to let into the reserved pasture?",
+      "options": [
+        "People with only a few camels or sheep",
+        "Ibn 'Awf and Ibn 'Affan with their herds",
+        "Nobody at all"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "If the animals of the poor die, their children come to 'Umar for help. The two rich men still have palm trees and fields.",
+      "ref": {
+        "block": 6,
+        "source": 0,
+        "find": "Let in the owner of the small herd of camels"
+      }
+    },
+    {
+      "id": "after-prophet",
+      "prompt": "Who holds that no ruler after the Prophet may keep land from being brought to life?",
+      "options": [
+        "Ibn Hazm",
+        "Al-Nawawi, in the more evident view of the Minhaj",
+        "The Hanbali Kashshaf"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The Minhaj and the Kashshaf let a ruler reserve pasture for public animals and for weak herders.",
+      "ref": {
+        "block": 7,
+        "position": 4,
+        "source": 0,
+        "find": "the ruler may not reserve any land from being brought to life"
+      }
+    },
+    {
+      "id": "crop-water",
+      "prompt": "Layla has water left in her own well. Her neighbour's wheat is drying out and he asks for some. His own well has not collapsed. By the Shafi'i Minhaj, must she give it?",
+      "options": [
+        "No, the duty covers animals and not crops",
+        "Yes, for crops as well as for animals",
+        "Yes, but only if he pays double"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Shirbini gives the reason: a living creature is protected. The Hanbali Kashshaf and Ibn Hazm would have her give it.",
+      "ref": {
+        "block": 9,
+        "position": 2,
+        "source": 0,
+        "find": "he need not give what is left beyond his need for crops"
+      }
+    },
+    {
+      "id": "salt",
+      "prompt": "Why did the Prophet take back the salt of Ma'rib from Abyad?",
+      "options": [
+        "It was like water that never runs out",
+        "Abyad had not paid for it",
+        "Abyad had sold it to others"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A man in the gathering pointed this out. The jurists later separated open mines from hidden ones.",
+      "ref": {
+        "block": 11,
+        "source": 0,
+        "find": "You have granted him nothing but water that never fails"
+      }
+    },
+    {
+      "id": "balcony",
+      "prompt": "Nadia's balcony is high and harms nobody, but she never asked the ruler. Which book forbids it over a public through street?",
+      "options": [
+        "The Hanbali Kashshaf",
+        "Al-Hilli's Shara'i'",
+        "The Shafi'i Minhaj"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "There the street belongs to all Muslims, so only the ruler or his deputy can give leave for them. The other two ask for height and no harm.",
+      "ref": {
+        "block": 14,
+        "position": 3,
+        "source": 0,
+        "find": "except with the leave of a ruler or his deputy"
+      }
+    },
+    {
+      "id": "beam",
+      "prompt": "Idris can roof his room only by resting a beam on Karim's strong wall, which will not suffer. Karim refuses. Who would have a judge force Karim?",
+      "options": [
+        "The Hanbali Kashshaf",
+        "Ibn Hazm",
+        "Al-Risala (Maliki)",
+        "Al-Hilli (Ja'fari)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "The Risala and al-Hilli recommend that he agrees, and force nobody.",
+      "ref": {
+        "block": 17,
+        "position": 3,
+        "source": 0,
+        "find": "a judge forces him to it"
+      }
+    },
+    {
+      "id": "ninety",
+      "prompt": "An agent is told to sell a carpet for 100 and sells it for 90. What does the Hanbali Zad say?",
+      "options": [
+        "The sale is valid, and the agent pays the missing 10",
+        "The sale is void",
+        "The sale is valid, and nobody pays the missing 10"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "In the Shafi'i Minhaj the sale is void. By al-Dardir (Maliki) the owner chooses, unless the agent or the buyer makes up the missing 10.",
+      "ref": {
+        "block": 22,
+        "position": 3,
+        "source": 0,
+        "find": "he is liable for the shortfall and the excess"
+      }
+    },
+    {
+      "id": "late-letter",
+      "prompt": "On Monday Hana dismisses her agent by letter. He sells her cow on Tuesday and reads the letter on Wednesday. In which books does the sale stand?",
+      "options": [
+        "Al-Hidaya (Hanafi)",
+        "Al-Hilli's Shara'i' (Ja'fari)",
+        "The Kashshaf (Hanbali)"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "In both he stays the agent until he has been told. In the Kashshaf the dismissal works at once, and he answers for the loss.",
+      "ref": {
+        "block": 23,
+        "position": 0,
+        "source": 0,
+        "find": "he keeps his agency and his acts are allowed until he knows"
+      }
+    },
+    {
+      "id": "denied",
+      "prompt": "Omar denies a debt but pays something to end the quarrel. Who calls this settlement void?",
+      "options": [
+        "The Shafi'i Minhaj and Ibn Hazm",
+        "The Hanafi Hidaya and the Maliki Risala",
+        "Al-Hilli (Ja'fari)"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Both say that one side then takes what is not his. The other books allow it. The Maliki and Hanbali ones add that whoever lies may not keep his gain.",
+      "ref": {
+        "block": 28,
+        "position": 2,
+        "source": 0,
+        "find": "settlement after a denial. It is void"
+      }
+    },
+    {
+      "id": "sheep-back",
+      "prompt": "A father gave a hundred sheep and a slave girl to buy his son free from a fixed punishment. What did the Prophet rule about them?",
+      "options": [
+        "They go back to the father",
+        "The husband keeps them",
+        "They go to the poor"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Al-Hidaya says that a fixed punishment is God's right, so nobody can take payment for dropping it.",
+      "ref": {
+        "block": 30,
+        "source": 0,
+        "find": "The slave girl and the sheep go back"
+      }
+    }
+  ]
+}
