@@ -103,7 +103,8 @@ class _MainMapState extends State<MainMap> {
           // All of it, or nearer when large names would not fit.
           start: (view) => (
             plan.bounds.center,
-            view.shortestSide /
+            // On a phone lying on its side all of it would be tiny: start with the middle.
+            math.max(view.shortestSide, 320) /
                 plan.bounds.width *
                 math.max(1, MediaQuery.textScalerOf(context).scale(1)),
           ),

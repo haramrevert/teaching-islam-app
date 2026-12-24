@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import '../../data/content_repository.dart';
 import '../../models/content.dart';
 
@@ -91,8 +93,14 @@ class SearchHit {
 }
 
 class _Doc {
-  _Doc(this.kind, this.id, this.title, this.extra, this.passages)
-    : body = fold(passages.expand((p) => p).join(' '));
+  _Doc(
+    this.kind,
+    this.id,
+    this.title,
+    this.extra, [
+    this.passages = const [],
+    this.folded = const [],
+  ]);
 
   final HitKind kind;
   final String id;
@@ -102,10 +110,12 @@ class _Doc {
   /// The text of a lesson, passage by passage. A phrase is one passage of up to three
   /// lines: Arabic, transliteration and English.
   final List<List<String>> passages;
-  final String body;
+
+  /// [passages] as [fold] leaves them, each on one line, to find a word quickly.
+  final List<String> folded;
 }
 
-/// A small search index over lessons and glossary terms, built on the phone at start-up.
+/// A small search index over lessons and glossary terms, built on the phone.
 class SearchIndex {
   SearchIndex(this.content);
 
@@ -115,7 +125,23 @@ class SearchIndex {
   /// The glossary (assets/content/terms.json), shared with the rest of the app.
   Map<String, Term> get terms => content.terms;
 
-  Future<void> load() async {
+  /// Whether everything can be found yet.
+  bool get ready => _ready;
+  bool _ready = false;
+  Future<void>? _loading;
+
+  /// Prepares the search. It reads every lesson, which takes a moment on a phone, so it is
+  /// done in small pieces after the first screen is there, and never twice.
+  Future<void> load() => _loading ??= _load();
+
+  Future<void> _load() async {
+    final busy = Stopwatch()..start();
+    Future<void> breathe() async {
+      if (busy.elapsedMilliseconds < 6) return;
+      await Future<void>.delayed(Duration.zero);
+      busy.reset();
+    }
+
     for (final s in content.sections) {
       for (final m in s.modules) {
         for (final id in m.lessonIds) {
@@ -124,6 +150,16 @@ class SearchIndex {
           final passages = lesson.isPlaceholder
               ? const <List<String>>[]
               : _passages(lesson);
+          final folded = <String>[];
+          for (final p in passages) {
+            final text = fold(p.join(' '));
+            folded.add(text);
+            for (final w in text.split(' ')) {
+              final counts = _vocabulary[w] ??= {};
+              counts[_docs.length] = (counts[_docs.length] ?? 0) + 1;
+            }
+            await breathe();
+          }
           _docs.add(
             _Doc(
               HitKind.lesson,
@@ -131,6 +167,7 @@ class SearchIndex {
               fold(lesson.title),
               fold('${lesson.summary} ${s.title} ${m.title}'),
               passages,
+              folded,
             ),
           );
         }
@@ -147,10 +184,11 @@ class SearchIndex {
           id,
           fold('${t.transliteration} ${id.replaceAll('-', ' ')}'),
           fold('${t.arabic} ${t.translation}'),
-          const [],
         ),
       );
+      await breathe();
     }
+    _ready = true;
   }
 
   /// Every term id used by a lesson.
@@ -191,24 +229,24 @@ class SearchIndex {
   }
 
   List<SearchHit> search(String query, {int limit = 40}) {
-    final words = fold(query)
-        .split(' ')
-        .where((w) => w.length > 1 || _isArabic(w))
-        .toList();
-    if (words.isEmpty) return const [];
+    final words = _wordsOf(query);
+    if (words.isEmpty || !_ready) return const [];
+    final naming = [for (final w in words) _naming(w)];
     final found = <(_Doc, int, int)>[];
     for (final (place, d) in _docs.indexed) {
       var score = 0;
       var all = true;
-      for (final w in words) {
+      for (final (i, w) in words.indexed) {
         final inTitle = _hasWord(d.title, w);
         final inExtra = _hasWord(d.extra, w);
-        final inBody = d.body.contains(w);
-        if (!inTitle && !inExtra && !inBody) {
+        final named = naming[i][place] ?? 0;
+        if (!inTitle && !inExtra && named == 0) {
           all = false;
           break;
         }
-        score += inTitle ? 10 : (inExtra ? 4 : 1);
+        // A lesson that keeps coming back to a word is more about it than one that names
+        // it once.
+        score += inTitle ? 10 : (inExtra ? 4 : 0) + math.min(3, named);
       }
       if (!all) continue;
       if (d.kind == HitKind.word &&
@@ -226,22 +264,48 @@ class SearchIndex {
           kind: d.kind,
           id: d.id,
           score: score,
-          snippet: _snippet(d.passages, query),
+          snippet: _snippet(d, words.first),
         ),
     ];
   }
 
+  /// The words to look for. The article in names such as al-Kafi is left out, because
+  /// nearly every lesson has it, unless it is all there is.
+  static List<String> _wordsOf(String query) {
+    final words = [
+      for (final w in fold(query).split(' '))
+        if (w.length > 1 || _isArabic(w)) w,
+    ];
+    final telling = words.where((w) => w != 'al').toList();
+    return telling.isEmpty ? words : telling;
+  }
+
   static bool _isArabic(String w) => RegExp('[ء-ي]').hasMatch(w);
+
+  /// Every different word of the lessons, with how often each lesson (by its place in
+  /// [_docs]) has it. Reading this
+  /// list is much quicker than reading every lesson for every letter typed.
+  final Map<String, Map<int, int>> _vocabulary = {};
+
+  /// How often each lesson has a word with [w] in it.
+  Map<int, int> _naming(String w) {
+    final found = <int, int>{};
+    for (final MapEntry(:key, :value) in _vocabulary.entries) {
+      if (!key.contains(w)) continue;
+      value.forEach((place, n) => found[place] = (found[place] ?? 0) + n);
+    }
+    return found;
+  }
 
   /// Whether a word of [text] starts with [w].
   static bool _hasWord(String text, String w) =>
       text.startsWith(w) || text.contains(' $w');
 
-  /// The first passage with the first word of the query: about a dozen words around it,
+  /// The first passage with [first], the first word looked for: about a dozen words around it,
   /// and as many from the start of the other lines of a phrase.
-  static List<String> _snippet(List<List<String>> passages, String query) {
-    final first = fold(query).split(' ').first;
-    for (final passage in passages) {
+  static List<String> _snippet(_Doc doc, String first) {
+    for (final (i, passage) in doc.passages.indexed) {
+      if (!doc.folded[i].contains(first)) continue;
       final lines = [for (final line in passage) line.split(RegExp(r'\s+'))];
       final places = [
         for (final words in lines)

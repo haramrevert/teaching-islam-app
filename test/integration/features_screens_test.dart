@@ -155,7 +155,7 @@ void main() {
           () => Future<void>.delayed(const Duration(milliseconds: 20)),
         );
         await tester.pump();
-        expect(find.text('Not quite: Hanafi'), findsOneWidget);
+        expect(find.text('Not quite. Right answer: Hanafi'), findsOneWidget);
         expect(review.has('q:fiqh.purity.1:laughter'), isTrue);
         await tester.scrollUntilVisible(find.text('Finish'), 200);
         await tester.tap(find.text('Finish'));
