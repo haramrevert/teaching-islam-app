@@ -92,11 +92,6 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### App
-- With the widest letter spacing, words in the Arabic lessons and questions no longer split over two lines. The titles
-  of "Report a problem" and the tajweed trainer shrink instead of being cut off, and a long lesson title stays whole
-  while its bar closes.
-- A progress file leaves out reports this phone still has to send, so they are not sent twice, and names flash cards,
-  memorized verses, reciting practice and known people in its list.
 - The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
 - Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
   Arabic script. Reading passages open word by word and can hide their vowels.
@@ -147,26 +142,7 @@ an APK on the GitHub Releases page.
 
 - Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
   recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
-  "Record yourself", and never judges the voice.
-- Tajweed trainer: "Read aloud" on every group of rules. Read five passages with the rule marked, record yourself if
-  you like, listen, and rate yourself. Passages rated "Not yet" come back once at the end.
-- Tajweed trainer: the first round of questions and the first round aloud each day, and every rule you come to know earn XP and count towards your
-  weekly goal. "Start over" now clears the trainer's results too.
   "Record yourself", and never judges the voice. The exercises that use it follow.
-- Updates are never downloaded twice: a finished download of the same version is installed as it is (after
-  checking its size and checksum), a cut-off one carries on where it stopped, and each version's file has its own
-  name with the build number. Downloads of older versions are deleted once a newer one is installed.
-- Backup: Android's own backup now copies your choices and progress to your Google account only when they are
-  encrypted with your phone's screen lock. Settings > Backup says what is saved, where, and how to turn it off.
-- Learn with cards: every written lesson can be studied as cards, one short thing at a time, with a question after every
-  few and what you missed once more at the end. Nothing is shortened, sources stay one tap away, and the deck opens
-  where you left it. The lesson page itself has not changed.
-- Flash cards on My path: the words of the lessons you finished, and how each school answers a question. They come back
-  on later days, sooner when you did not know them, with at most ten new ones a day.
-- "Start over" also forgets where you stopped in lessons, and says that your notes and saved lessons stay.
-- Whoever has already used the "Lessons in steps" switch is not asked about it again.
-- With large text and the widest letter spacing, words no longer split in two in the rulings grid, on Your map and in
-  long lesson titles.
 - Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
   (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
   number; they are back in place. Word pages in about a dozen more verses coloured the word next to the
@@ -175,23 +151,11 @@ an APK on the GitHub Releases page.
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
   number of weeks you kept never goes down.
-- A new "Map" tab, the knowledge map: every subject with its chapters and topics, what you have passed, what you still
-  remember days later, and which other subjects a topic links to. A topic opens on the map when the ones before it are
-  passed; every lesson can still be read at any time.
-- "Check yourself" after a lesson now has a pass mark of 80%. If it does not work out, try again at once, with other
-  questions as far as the lesson has them. If you already know a topic, a test lets you skip ahead.
-- Each chapter ends with an optional, harder test that mixes in older topics and earns extra XP.
-- A long daily review can be done in a short piece: "Just 5".
-- "Your map" is now called "Your reading", so it is not mixed up with the knowledge map.
-- Settings > "XP, levels and knowledge map" hides all of this.
+- Settings > "XP and levels" hides all of this.
 - New app icon in place of the Flutter logo: an eight-pointed star of coloured tiles around an open book, also
   as a single-colour icon for Android's themed home screens.
-- Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are earned by
-  passing chapter tests.
 - Settings > App icon: choose between nine icons, traditional, study-style and mixed. Three more are drawn and
   appear once the app has chapter tests to earn them with.
-- Progress file (Settings): save all progress and settings to a file you choose, and load it on a new
-  phone. The screen lists what the file holds; a file is checked before anything changes.
 - Lessons: the title no longer slides over the labels above it while you scroll.
 - Dark mode: "Scholars through time" in the Library was white on white, and your own school's name in the rulings
   grid was too dark to read. The grid's key now fits on small phones with large text.
@@ -199,16 +163,10 @@ an APK on the GitHub Releases page.
 - Arabic, transliteration and English are now on separate lines in search previews and in the answers under "Check
   yourself", and a root's page no longer has both scripts in its title.
 - Quotes from English web pages are no longer set like Arabic, right to left in large letters.
-- Tajweed trainer (Explore): 20 rules for reciting the Quran in 7 groups, each explained in plain words and marked in
-  real verses. Practise by naming the rule at a marked letter, saying what the reciter does there, or finding it in a
-  verse. The rules you miss come back more often. Any sura can be read with the rules marked; tap a word to see why.
 - Quran root cards for ʿazīma (ʿ-z-m), dhakāt (dh-k-w) and mayta (m-w-t), checked by hand; ahl al-kitāb,
   rukhṣa and tasmiya have none, with the reason recorded.
 - Root cards for 72 more roots, so 77 more glossary words (hajj, zakat, iman, islam, fiqh, sharia, jinn,
   ruku, sujud...) now show their root and its Quran verses. Each root's word forms were checked by hand.
-- The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
-  how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
-  The mode that uses it follows.
 - My path has a new early stage, "Beliefs and ethics, a first look", after "The story": angels and jinn, death and the
   afterlife, and akhlaq and adab, moved up from later stages. Every textbook series compared teaches each article of
   faith and ethics this early (docs/textbooks-report.md). Your progress is kept.

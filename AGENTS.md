@@ -61,7 +61,7 @@ zero: Quran, hadith, law, belief, sects, Sufism, history, and the scholars and b
   questions they should have asked. Tell them the ones that matter, in a few lines at the end
   of the reply. If there are none, say so in one line.
 - **Decide what can be undone; ask about what can't.** Make small, reversible choices yourself
-  and record them in `docs/INITIATIVE-LOG.md`.
+  and record them in a note (`notes/README.md`).
 - **Ask first** before: changing the app's stance or scope, deleting lessons or learner
   progress, publishing a named release, adding anything that costs money, collects data or
   uses the network, or adding a new package to the app.
