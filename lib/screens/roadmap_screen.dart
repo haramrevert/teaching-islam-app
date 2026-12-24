@@ -1,10 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../features/memorize/memorize_screen.dart';
 import '../features/game/game_widgets.dart';
-import '../features/cards/flash_card_screen.dart';
 import '../features/progress/progress_screen.dart';
-import '../features/review/review_widgets.dart';
+import '../features/today/today_box.dart';
 import '../main.dart';
 import '../models/content.dart';
 import '../state/choices.dart';
@@ -52,45 +50,12 @@ class RoadmapScreen extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
       children: [
         const GameRow(),
-        Row(
-          children: [
-            Expanded(
-              child: Text(
-                '$doneCount of $total steps done',
-                style: TextStyle(
-                  fontSize: 13,
-                  color: AppColors.of(context).muted,
-                ),
-              ),
-            ),
-            Flexible(
-              child: TextButton.icon(
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => const ProgressScreen(),
-                  ),
-                ),
-                icon: const Icon(Icons.grid_view_rounded, size: 18),
-                label: const Text('Your reading'),
-              ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 6),
-        ClipRRect(
-          borderRadius: BorderRadius.circular(999),
-          child: LinearProgressIndicator(
-            value: total == 0 ? 0 : doneCount / total,
-            minHeight: 8,
-            color: AppColors.of(context).accent,
-            backgroundColor: AppColors.of(context).accentBorder,
-          ),
-        ),
+        PathProgress(done: doneCount, total: total),
         const SizedBox(height: 16),
         if (next != null)
-          _NextCard(step: next)
+          NextCard(step: next)
         else if (optionalNext != null)
-          _NextCard(
+          NextCard(
             step: optionalNext,
             label: 'Only optional stages are left. Next:',
           )
@@ -100,14 +65,62 @@ class RoadmapScreen extends StatelessWidget {
             'You have finished every stage on your path. Explore has the rest of the app.',
             style: TextStyle(fontSize: 14, color: AppColors.of(context).ink),
           ),
-        const ReviewEntryCard(),
-        const MemorizeEntryCard(onlyWhenStarted: true),
-        const FlashCardsEntry(),
+        const TodayEntry(),
         const SizedBox(height: 8),
         for (final (i, v) in views.indexed) _StageCard(view: v, number: i + 1),
       ],
     );
   }
+}
+
+/// How far along the path the learner is, and the way to everything they read.
+class PathProgress extends StatelessWidget {
+  const PathProgress({super.key, required this.done, required this.total});
+
+  final int done;
+  final int total;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Row(
+        children: [
+          Expanded(
+            child: Text(
+              '$done of $total steps done',
+              style: TextStyle(
+                fontSize: 13,
+                color: AppColors.of(context).muted,
+              ),
+            ),
+          ),
+          Flexible(
+            child: TextButton.icon(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+              ),
+              icon: const Icon(Icons.grid_view_rounded, size: 18),
+              label: const Text('Your reading'),
+            ),
+          ),
+        ],
+      ),
+      const SizedBox(height: 6),
+      // The line above says it in words; a screen reader would add a bare "3" to it.
+      ExcludeSemantics(
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(999),
+          child: LinearProgressIndicator(
+            value: total == 0 ? 0 : done / total,
+            minHeight: 8,
+            color: AppColors.of(context).accent,
+            backgroundColor: AppColors.of(context).accentBorder,
+          ),
+        ),
+      ),
+    ],
+  );
 }
 
 void openStep(BuildContext context, RoadmapStep step) {
@@ -129,8 +142,9 @@ String stepTitle(BuildContext context, RoadmapStep step) => step.choice != null
     ? 'Choose: ${choices[step.choice]!.title}'
     : ContentScope.of(context).lessonNow(step.lessonId!).title;
 
-class _NextCard extends StatelessWidget {
-  const _NextCard({required this.step, this.label});
+/// The one thing to do next.
+class NextCard extends StatelessWidget {
+  const NextCard({super.key, required this.step, this.label});
 
   final RoadmapStep step;
   final String? label;

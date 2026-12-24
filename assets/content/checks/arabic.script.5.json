@@ -222,6 +222,54 @@
         "transliteration": "baytin",
         "translation": "a house"
       }
+    },
+    {
+      "id": "type-shay",
+      "kind": "type",
+      "prompt": "Type shayʾin, \"a thing\".",
+      "answer": "شيء",
+      "explain": "The hamza stands alone on the line here. It has its own key.",
+      "reveal": {
+        "arabic": "شَيْءٍ",
+        "transliteration": "shayʾin",
+        "translation": "thing"
+      }
+    },
+    {
+      "id": "type-ala",
+      "kind": "type",
+      "prompt": "Type ʿalā, \"on, upon\".",
+      "answer": "على",
+      "explain": "The long ā at the end has the shape of yāʾ without dots, and its own key.",
+      "reveal": {
+        "arabic": "عَلَى",
+        "transliteration": "ʿalā",
+        "translation": "on, upon"
+      }
+    },
+    {
+      "id": "type-khayrun",
+      "kind": "type",
+      "prompt": "Type khayrun, \"better\", with all its vowel signs.",
+      "answer": "خَيْرٌ",
+      "vowels": true,
+      "explain": "Type each sign after its letter. This is the only kind of question where the signs count.",
+      "reveal": {
+        "arabic": "خَيْرٌ",
+        "transliteration": "khayrun",
+        "translation": "better"
+      }
+    },
+    {
+      "id": "say-yuminuna",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "The hamza is a small stop after yu-. The ū is long.",
+      "reveal": {
+        "arabic": "يُؤْمِنُونَ",
+        "transliteration": "yuʾminūna",
+        "translation": "they believe"
+      }
     }
   ]
 }

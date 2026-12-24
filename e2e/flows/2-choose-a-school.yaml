@@ -33,5 +33,7 @@ name: Choose a school and change it
 - scrollUntilVisible:
     element: 'Save my choice'
 - assertVisible: 'Not historically paired.*'
+# The note above pushes the button down: wait until it stands still.
+- waitForAnimationToEnd
 - tapOn: 'Save my choice'
 - assertVisible: '(?s).*\(madhab\).*Hanbali.*'

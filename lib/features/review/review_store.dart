@@ -10,6 +10,7 @@ class ReviewAnswer {
     required this.id,
     required this.remembered,
     required this.wasDue,
+    this.waited = false,
     this.daysSinceLast,
   });
 
@@ -18,6 +19,9 @@ class ReviewAnswer {
 
   /// Whether the question was due for review.
   final bool wasDue;
+
+  /// Whether it was waiting in the review, rather than met in a check for the first time.
+  final bool waited;
 
   /// Whole days since it was last answered, or null the first time.
   final int? daysSinceLast;
@@ -57,6 +61,17 @@ class ReviewStore extends ChangeNotifier {
   static const maxNewPerDay = 20;
 
   int _nextCardId = 1;
+
+  /// Cards that stay out of [due] for now: tests the learner put off or switched off.
+  bool Function(String id)? _skip;
+
+  /// Whether a card stays out of the daily review for now.
+  bool skips(String id) => _skip?.call(id) ?? false;
+
+  void skipWhere(bool Function(String id) test) {
+    _skip = test;
+    notifyListeners();
+  }
 
   /// Told about every recorded answer. The game layer uses it to give XP.
   Future<void> Function(ReviewAnswer answer)? onAnswer;
@@ -104,6 +119,8 @@ class ReviewStore extends ChangeNotifier {
     );
   }
 
+  Iterable<String> get ids => _cards.keys;
+
   bool has(String id) => _cards.containsKey(id);
 
   int get total => _cards.length;
@@ -113,13 +130,18 @@ class ReviewStore extends ChangeNotifier {
       .where((e) => e.value >= 2 && (where == null || where(e.key)))
       .length;
 
-  /// Adds cards the learner has met (for example by finishing a lesson). They are due now.
-  Future<void> enroll(Iterable<String> ids) async {
+  /// Adds cards the learner has met (for example by finishing a lesson). They are due
+  /// now, or with [tomorrow] from the next day on.
+  Future<void> enroll(Iterable<String> ids, {bool tomorrow = false}) async {
     var added = false;
     final now = _clock();
+    final day = now.toLocal();
+    final due = tomorrow
+        ? DateTime(day.year, day.month, day.day + 1).toUtc()
+        : now;
     for (final id in ids) {
       if (_cards.containsKey(id)) continue;
-      _cards[id] = fsrs.Card(cardId: _nextCardId++, due: now);
+      _cards[id] = fsrs.Card(cardId: _nextCardId++, due: due);
       added = true;
     }
     if (added) {
@@ -138,7 +160,7 @@ class ReviewStore extends ChangeNotifier {
     final seen = <String>[];
     final fresh = <String>[];
     for (final e in _cards.entries) {
-      if (e.value.due.isAfter(now)) continue;
+      if (e.value.due.isAfter(now) || skips(e.key)) continue;
       (e.value.lastReview == null ? fresh : seen).add(e.key);
     }
     seen.sort((a, b) => _cards[a]!.due.compareTo(_cards[b]!.due));
@@ -160,6 +182,7 @@ class ReviewStore extends ChangeNotifier {
 
   /// Records one answer. A card not yet in the store is added first.
   Future<void> record(String id, {required bool remembered}) async {
+    final waited = has(id);
     final card = _cards[id] ?? fsrs.Card(cardId: _nextCardId++, due: _clock());
     final now = _clock();
     final last = card.lastReview;
@@ -167,6 +190,7 @@ class ReviewStore extends ChangeNotifier {
       id: id,
       remembered: remembered,
       wasDue: !card.due.isAfter(now),
+      waited: waited,
       daysSinceLast: last == null ? null : now.difference(last).inDays,
     );
     final result = _scheduler.reviewCard(

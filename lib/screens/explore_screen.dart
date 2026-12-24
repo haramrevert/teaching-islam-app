@@ -139,19 +139,25 @@ class _SectionTile extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Row(
-                          children: [
-                            Expanded(
-                              child: Text(
+                        // The label moves below a long name instead of squeezing it.
+                        SizedBox(
+                          width: double.infinity,
+                          child: Wrap(
+                            alignment: WrapAlignment.spaceBetween,
+                            crossAxisAlignment: WrapCrossAlignment.center,
+                            spacing: 8,
+                            runSpacing: 4,
+                            children: [
+                              Text(
                                 section.title,
                                 style: const TextStyle(
                                   fontSize: 16,
                                   fontWeight: FontWeight.w600,
                                 ),
                               ),
-                            ),
-                            SubjectChip(section: section),
-                          ],
+                              SubjectChip(section: section),
+                            ],
+                          ),
                         ),
                         const SizedBox(height: 4),
                         Text(

@@ -156,6 +156,45 @@ void main() {
     }
   });
 
+  test('long disagreements and the flash cards at the end do not pile up', () {
+    final text = {'type': 'text', 'markdown': 'word ' * 60};
+    final views = {
+      'type': 'positions',
+      'question': 'Which?',
+      'positions': [
+        for (var i = 0; i < 12; i++)
+          {'position': 'View $i', 'heldBy': <Object>[], 'evidence': <Object>[]},
+      ],
+    };
+    final model = content.lessonNow('fiqh.purity.1');
+    final cards = buildDeck(
+      content: content,
+      track: Track(),
+      questions: const [],
+      lesson: Lesson(
+        id: 'test.long.1',
+        section: model.section,
+        module: model.module,
+        order: 1,
+        stage: model.stage,
+        title: 'Long',
+        summary: '',
+        status: model.status,
+        terms: model.terms,
+        blocks: [
+          for (var i = 0; i < 9; i++) text,
+          views,
+          for (var i = 0; i < 4; i++) text,
+        ],
+      ),
+    );
+    final parts = [0];
+    for (final c in cards) {
+      c is PauseCard ? parts.add(0) : parts.last++;
+    }
+    expect(parts, everyElement(lessThanOrEqualTo(20)));
+  });
+
   test('only my school: other views are left out, and not asked about', () {
     final track = Track()
       ..muslim = 'yes'

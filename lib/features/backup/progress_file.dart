@@ -12,14 +12,18 @@ class ProgressFile {
   static const format = 'learn-islam-progress';
   static const version = 1;
 
-  /// Values that belong to this phone and are never copied: when it last looked
-  /// for an update or an answer, and reports it still has to send (this phone sends
-  /// them, so a copy would send them twice). A new store that keeps such a value adds
-  /// its key here.
+  /// Values that belong to this phone and are never copied: when it last looked for an
+  /// update or an answer, the list of phone screens, and reports it still has to send
+  /// (this phone sends them, so a copy would send them twice). A new store that keeps
+  /// such a value adds its key here.
   static const deviceOnly = {
     'updates.lastCheck',
     'reports.waiting',
     'reports.lastAsk',
+    'screens.lastFetch',
+    'screens.list',
+    // Whoever has its secret is that learner in the leagues.
+    'leagues.v1',
   };
 
   final DateTime savedAt;
@@ -198,6 +202,7 @@ class ProgressFile {
     if (count('icons.') > 0) lines.add('App icons you earned');
     if (count('memorize.') > 0) lines.add('The verses you memorized');
     if (count('tajweed.') > 0) lines.add('Your tajweed practice');
+    if (count('skills.') > 0) lines.add('Your Arabic levels');
     if (count('people.') > 0) lines.add('The scholars and people you know');
     if (count('reports.') + count('experiments.') + count('feedback.answers') >
         0) {
@@ -224,6 +229,7 @@ class ProgressFile {
       'memorize.',
       'tajweed.',
       'people.',
+      'skills.',
       'reports.',
       'experiments.',
       'feedback.',
