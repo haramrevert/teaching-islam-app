@@ -1,0 +1,169 @@
+{
+  "kind": "lesson",
+  "id": "arabic.words.1",
+  "section": "arabic",
+  "module": "words",
+  "order": 1,
+  "stage": "sources",
+  "title": "From, to, in, on",
+  "summary": "The small words that open almost every phrase, and the ones so short that they are written onto the next word.",
+  "blocks": [
+    {
+      "type": "text",
+      "markdown": "A few small words do an enormous amount of work. *min* (\"from\") and *fī* (\"in\") are among the most frequent words in the whole Quran. Learn these first and every page starts to break into pieces you know."
+    },
+    {
+      "type": "words",
+      "title": "Written as separate words",
+      "words": [
+        {
+          "arabic": "مِنْ",
+          "transliteration": "min",
+          "translation": "from, of",
+          "ref": "2:4"
+        },
+        {
+          "arabic": "إِلَى",
+          "transliteration": "ilā",
+          "translation": "to, towards",
+          "ref": "2:14"
+        },
+        {
+          "arabic": "عَنْ",
+          "transliteration": "ʿan",
+          "translation": "away from, about",
+          "ref": "2:217"
+        },
+        {
+          "arabic": "عَلَى",
+          "transliteration": "ʿalā",
+          "translation": "on, upon, against",
+          "ref": "2:5"
+        },
+        {
+          "arabic": "فِي",
+          "transliteration": "fī",
+          "translation": "in",
+          "ref": "2:10"
+        },
+        {
+          "arabic": "مَعَ",
+          "transliteration": "maʿa",
+          "translation": "with, together with",
+          "ref": "2:43"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## Three that stick to the next word\n\nParticles with a single letter are never written alone. They are joined to the word they belong to."
+    },
+    {
+      "type": "words",
+      "title": "bi-, li-, ka-",
+      "words": [
+        {
+          "arabic": "بِالْحَقِّ",
+          "transliteration": "bi-l-ḥaqqi",
+          "translation": "with the truth",
+          "note": "bi-: with, by, in",
+          "ref": "2:71"
+        },
+        {
+          "arabic": "لِلَّهِ",
+          "transliteration": "li-llāhi",
+          "translation": "for God, belonging to God",
+          "note": "li-: for, to; the alif of al- drops out after it",
+          "ref": "1:2"
+        },
+        {
+          "arabic": "كَمِشْكَاةٍ",
+          "transliteration": "ka-mishkātin",
+          "translation": "like a niche",
+          "note": "ka-: like, as",
+          "ref": "24:35"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## \"And\" and \"so\"\n\n*wa-* and *fa-* also stick to the next word. *wa-* simply adds; *fa-* says that the second thing follows from or after the first."
+    },
+    {
+      "type": "words",
+      "title": "wa-, fa-",
+      "words": [
+        {
+          "arabic": "وَالْأَرْضِ",
+          "transliteration": "wa-l-arḍi",
+          "translation": "and the earth",
+          "note": "wa-: and",
+          "ref": "2:33"
+        },
+        {
+          "arabic": "فَصَبْرٌ",
+          "transliteration": "fa-ṣabrun",
+          "translation": "so: (fitting) patience",
+          "note": "fa-: so, and then",
+          "ref": "12:18"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "Ibn Ajurrum (d. 723 AH) gives such a list in the opening lines of his grammar, as a sign by which you know that a noun is coming. He adds *rubba* (\"many a\") and the three that stick to the next word, and he leaves out *maʿa*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "al-ajurrumiyya",
+          "page": "5",
+          "url": "https://shamela.ws/book/11371/1",
+          "quote": "وحروفِ الخَفضِ, وهي: مِن، وإلى، وعَن، وعلى، وفِي, ورُبَّ، والباءُ، والكافُ، واللامُ",
+          "quoteTranslation": "And the particles of lowering, which are: min, ilā, ʿan, ʿalā, fī, rubba, the bāʾ, the kāf and the lām."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "He calls them \"particles of lowering\" because the noun after them usually ends in *-i* or *-in*. You will meet this again in the lessons on the noun; for now, just notice it."
+    },
+    {
+      "type": "words",
+      "title": "Look at the endings",
+      "words": [
+        {
+          "arabic": "مِنَ الظُّلُمَاتِ",
+          "transliteration": "mina l-ẓulumāti",
+          "translation": "out of the darknesses",
+          "note": "said mina ẓ-ẓulumāti",
+          "ref": "14:5"
+        },
+        {
+          "arabic": "إِلَى النُّورِ",
+          "transliteration": "ilā l-nūri",
+          "translation": "to the light",
+          "note": "said ilā n-nūri",
+          "ref": "14:5"
+        },
+        {
+          "arabic": "فِي الْأَرْضِ",
+          "transliteration": "fī l-arḍi",
+          "translation": "in the earth, on earth",
+          "ref": "2:11"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "One preposition often has several English meanings: *ʿalā* can be \"on\", \"over\", \"against\" or \"incumbent on\". The sentence decides."
+    }
+  ],
+  "review": {
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The list of meanings gives the most common English matches only.",
+      "The statement that min and fī are among the most frequent words was counted by script in the word-by-word dataset the app uses (MASAQ)."
+    ]
+  }
+}

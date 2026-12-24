@@ -6,14 +6,344 @@
   "order": 2,
   "stage": "specialist",
   "title": "Common word patterns",
-  "summary": "Part of “Roots and patterns” in Arabic for learners.",
+  "summary": "The root gives the idea; the pattern gives the kind of word. Six patterns that unlock hundreds of words.",
   "blocks": [
     {
       "type": "text",
-      "markdown": "This lesson has not been written yet."
+      "markdown": "If you know that a word is on the pattern of \"one who does\", and you know its root, you can often work out a word you have never seen.\n\nGrammarians describe a pattern with three stand-in letters: **f** for the first root letter, **ʿ** for the second, **l** for the third."
+    },
+    {
+      "type": "text",
+      "markdown": "Al-Hamalawi names them:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "14",
+          "url": "https://shamela.ws/book/11243/11",
+          "quote": "ويُسمُّون الحرف الأوَّل فاء الكلمة، والثانى عين الكلمة، والثالث لام الكلمة",
+          "quoteTranslation": "They call the first letter the fāʾ of the word, the second the ʿayn of the word and the third the lām of the word."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "So kātib has the pattern *fāʿil*: put k, t, b in place of f, ʿ, l."
+    },
+    {
+      "type": "text",
+      "markdown": "## 1. The doer: fāʿil",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "62",
+          "url": "https://shamela.ws/book/11243/63",
+          "quote": "الثلاثى على وزن فاعِل غالبًا، نحو نَاصِر، وضَارِب",
+          "quoteTranslation": "[From verbs of] three letters it is mostly on the pattern fāʿil, such as nāṣir (helper) and ḍārib (one who strikes)."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "كَاتِبٌ",
+          "transliteration": "kātibun",
+          "translation": "a scribe, one who writes",
+          "ref": "2:282"
+        },
+        {
+          "arabic": "خَالِقُ",
+          "transliteration": "khāliqu",
+          "translation": "creator, one who creates",
+          "ref": "6:102"
+        },
+        {
+          "arabic": "صَابِرًا",
+          "transliteration": "ṣābiran",
+          "translation": "patient, one who bears",
+          "ref": "18:69"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## 2. The one it is done to: mafʿūl",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "63",
+          "url": "https://shamela.ws/book/11243/65",
+          "quote": "وهو من الثلاثى على زنة مَفْعُول كمَنْصور",
+          "quoteTranslation": "From three letters it is on the pattern mafʿūl, such as manṣūr (helped)."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "مَكْتُوبًا",
+          "transliteration": "maktūban",
+          "translation": "written",
+          "ref": "7:157"
+        },
+        {
+          "arabic": "مَظْلُومًا",
+          "transliteration": "maẓlūman",
+          "translation": "wronged",
+          "ref": "17:33"
+        },
+        {
+          "arabic": "مَنْصُورًا",
+          "transliteration": "manṣūran",
+          "translation": "helped, given victory",
+          "ref": "17:33"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## 3. A lasting quality: faʿīl\n\nMany words for what someone or something is like have this pattern."
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "كَبِيرٌ",
+          "transliteration": "kabīrun",
+          "translation": "great, big",
+          "ref": "2:217"
+        },
+        {
+          "arabic": "كَرِيمٌ",
+          "transliteration": "karīmun",
+          "translation": "noble, generous",
+          "ref": "8:4"
+        },
+        {
+          "arabic": "رَحِيمٌ",
+          "transliteration": "raḥīmun",
+          "translation": "compassionate",
+          "ref": "2:143"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## 4. Doing it much: faʿūl and faʿʿāl\n\nThese strengthen the doer: not only someone who forgives, but someone who forgives much. Many of the names of God in the Quran have pattern 3 or 4.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "62",
+          "url": "https://shamela.ws/book/11243/63",
+          "quote": "وقد تُحوَّل صيغة فاعل للدلالة على الكثرة والمبالغة فى الحَدَث",
+          "quoteTranslation": "The form fāʿil may be changed to show that the action happens much and strongly."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "غَفُورٌ",
+          "transliteration": "ghafūrun",
+          "translation": "very forgiving",
+          "ref": "2:173"
+        },
+        {
+          "arabic": "شَكُورٌ",
+          "transliteration": "shakūrun",
+          "translation": "very thankful",
+          "ref": "35:30"
+        },
+        {
+          "arabic": "لَغَفَّارٌ",
+          "transliteration": "la-ghaffārun",
+          "translation": "surely forgiving again and again",
+          "note": "with la-, \"surely\", in front",
+          "ref": "20:82"
+        },
+        {
+          "arabic": "صَبَّارٍ",
+          "transliteration": "ṣabbārin",
+          "translation": "very patient",
+          "ref": "14:5"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## 5. The place: mafʿil or mafʿal\n\nThe place (or time) where the action happens.",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "71",
+          "url": "https://shamela.ws/book/11243/74",
+          "quote": "هما اسمان مَصُوْغَان لزمان وقوع الفعل أو مكانِه",
+          "quoteTranslation": "They are two nouns formed for the time at which the action happens, or its place."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "مَسْجِدًا",
+          "transliteration": "masjidan",
+          "translation": "a mosque; literally a place of bowing to the ground",
+          "ref": "9:107"
+        },
+        {
+          "arabic": "الْمَشْرِقُ",
+          "transliteration": "al-mashriqu",
+          "translation": "the east; literally the place of sunrise",
+          "ref": "2:115"
+        },
+        {
+          "arabic": "مَغْرِبَ",
+          "transliteration": "maghriba",
+          "translation": "the place of sunset; the west",
+          "ref": "18:86"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "By the rule for this pattern *masjid*, *mashriq* and *maghrib* should have an a in the middle. They are among the words that were simply heard with i. Al-Hamalawi lists all three on one page; his list begins with *masjid*:",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "71",
+          "url": "https://shamela.ws/book/11243/74",
+          "quote": "ألفاظ بالكسر وقياسها الفتح، كالمسجِد",
+          "quoteTranslation": "[There are] words with i whose rule is a, such as *masjid* ..."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## 6. More, or most: afʿal",
+      "sources": [
+        {
+          "kind": "book",
+          "book": "shadha-al-arf",
+          "page": "66",
+          "url": "https://shamela.ws/book/11243/69",
+          "quote": "للدلالة على أن شيئين اشتركا فى صفة، وزاد أحدهما على الآخر فى تلك الصفة",
+          "quoteTranslation": "[It is formed] to show that two things share a quality and that one of them has more of it than the other."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "words": [
+        {
+          "arabic": "أَكْبَرُ",
+          "transliteration": "akbaru",
+          "translation": "greater, greatest",
+          "ref": "2:217"
+        },
+        {
+          "arabic": "أَعْلَمُ",
+          "transliteration": "aʿlamu",
+          "translation": "knowing more, knowing best",
+          "ref": "2:140"
+        },
+        {
+          "arabic": "أَحْسَنُ",
+          "transliteration": "aḥsanu",
+          "translation": "better, best",
+          "ref": "2:138"
+        },
+        {
+          "arabic": "أَصْغَرُ",
+          "transliteration": "aṣgharu",
+          "translation": "smaller, smallest",
+          "ref": "34:3"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "markdown": "## One root through the patterns"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "ʿ-l-m: knowing",
+        "n-ṣ-r: helping"
+      ],
+      "rows": [
+        {
+          "label": "doer",
+          "cells": [
+            {
+              "arabic": "عَالِمُ",
+              "transliteration": "ʿālimu",
+              "translation": "one who knows",
+              "ref": "6:73"
+            },
+            {
+              "arabic": "نَاصِرًا",
+              "transliteration": "nāṣiran",
+              "translation": "helper",
+              "ref": "72:24"
+            }
+          ]
+        },
+        {
+          "label": "done to",
+          "cells": [
+            {
+              "arabic": "مَعْلُومٌ",
+              "transliteration": "maʿlūmun",
+              "translation": "known",
+              "ref": "15:4"
+            },
+            {
+              "arabic": "مَنْصُورًا",
+              "transliteration": "manṣūran",
+              "translation": "helped, given victory",
+              "ref": "17:33"
+            }
+          ]
+        },
+        {
+          "label": "quality",
+          "cells": [
+            {
+              "arabic": "عَلِيمٌ",
+              "transliteration": "ʿalīmun",
+              "translation": "knowing",
+              "ref": "2:29"
+            },
+            {
+              "arabic": "نَصِيرٍ",
+              "transliteration": "naṣīrin",
+              "translation": "helper, one who is always helping",
+              "ref": "2:107"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "kind": "tip",
+      "markdown": "Patterns are strong habits, not laws. Some words have the shape without the usual meaning, so check a dictionary before you build an argument on a pattern."
     }
   ],
   "review": {
-    "status": "placeholder"
+    "status": "sourced",
+    "updated": "2026-12-23",
+    "openIssues": [
+      "The remark that many of the names of God have the patterns faʿīl, faʿūl and faʿʿāl is a plain observation from the Quran text, not a quote."
+    ]
   }
 }

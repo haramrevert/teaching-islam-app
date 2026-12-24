@@ -1,0 +1,241 @@
+{
+  "lesson": "arabic.verbs.6",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each form of \"to say\" with its meaning.",
+      "pairs": [
+        [
+          "قَالَ",
+          "he said"
+        ],
+        [
+          "قَالُوا",
+          "they said"
+        ],
+        [
+          "قُلْنَا",
+          "we said"
+        ],
+        [
+          "يَقُولُونَ",
+          "they say"
+        ],
+        [
+          "قُلْ",
+          "say!"
+        ]
+      ],
+      "explain": "All from q-w-l."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "Match each form of \"to be\" with its meaning.",
+      "pairs": [
+        [
+          "كَانَ",
+          "he was"
+        ],
+        [
+          "كَانَتْ",
+          "she was"
+        ],
+        [
+          "كَانُوا",
+          "they were"
+        ],
+        [
+          "كُنْتُ",
+          "I was"
+        ],
+        [
+          "كُنَّا",
+          "we were"
+        ]
+      ],
+      "explain": "All from k-w-n."
+    },
+    {
+      "id": "root",
+      "prompt": "What is the root of qāla?",
+      "arabic": "قَالَ",
+      "options": [
+        "q-w-l",
+        "q-ʾ-l",
+        "q-l-l",
+        "q-l-y"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The w shows in the present: yaqūlu.",
+      "reveal": {
+        "arabic": "قَالَ",
+        "transliteration": "qāla",
+        "translation": "he said"
+      }
+    },
+    {
+      "id": "hollow",
+      "prompt": "Why are these verbs called hollow?",
+      "options": [
+        "Their middle has no sound letter",
+        "They have no meaning",
+        "They have no past"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The middle letter is weak.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "empty of a sound letter"
+      }
+    },
+    {
+      "id": "short",
+      "prompt": "When does the middle vowel become short?",
+      "options": [
+        "When the next letter has no vowel",
+        "Always in the past",
+        "Always in the present"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "qultu, kuntum, lam yakun."
+    },
+    {
+      "id": "used",
+      "prompt": "What does kānū before a present-tense verb mean?",
+      "arabic": "كَانُوا يَعْمَلُونَ",
+      "options": [
+        "they used to",
+        "they will",
+        "they must",
+        "they have never"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kānū yaʿmalūna: they used to do.",
+      "reveal": {
+        "arabic": "كَانُوا يَعْمَلُونَ",
+        "transliteration": "kānū yaʿmalūna",
+        "translation": "they used to do"
+      }
+    },
+    {
+      "id": "yakun",
+      "prompt": "Why is it yakun and not yakūnu?",
+      "arabic": "وَلَمْ يَكُنْ",
+      "options": [
+        "lam cuts off the last vowel, and the long ū is shortened",
+        "It is a different verb",
+        "It is plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "lam yakun: there was not.",
+      "reveal": {
+        "arabic": "وَلَمْ يَكُنْ",
+        "transliteration": "wa-lam yakun",
+        "translation": "and there was not"
+      }
+    },
+    {
+      "id": "tum",
+      "prompt": "What does this word mean?",
+      "arabic": "كُنْتُمْ",
+      "options": [
+        "you were (a group)",
+        "they were",
+        "I was",
+        "you are two"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kun + -tum.",
+      "reveal": {
+        "arabic": "كُنْتُمْ",
+        "transliteration": "kuntum",
+        "translation": "you were (a group)"
+      }
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build qulnā, \"we said\".",
+      "tiles": [
+        "قُ",
+        "لْ",
+        "نَ",
+        "ا"
+      ],
+      "extra": [
+        "و"
+      ],
+      "explain": "Short u, because the l has no vowel.",
+      "reveal": {
+        "arabic": "قُلْنَا",
+        "transliteration": "qulnā",
+        "translation": "we said"
+      }
+    },
+    {
+      "id": "o",
+      "kind": "build",
+      "prompt": "Put in order: \"and when your lord said to the angels\".",
+      "tiles": [
+        "وَإِذْ",
+        "قَالَ",
+        "رَبُّكَ",
+        "لِلْمَلَائِكَةِ"
+      ],
+      "joiner": " ",
+      "explain": "and when your lord said to the angels",
+      "reveal": {
+        "arabic": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ",
+        "transliteration": "wa-idh qāla rabbuka li-l-malāʾikati",
+        "translation": "and when your lord said to the angels"
+      }
+    },
+    {
+      "id": "pick",
+      "prompt": "Which one is \"he says\"?",
+      "arabicOptions": true,
+      "options": [
+        "يَقُولُ",
+        "قَالَ",
+        "قُلْتَ",
+        "قَالَتْ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yaqūlu: y- and a long ū.",
+      "reveal": {
+        "arabic": "يَقُولُ",
+        "transliteration": "yaqūlu",
+        "translation": "he says"
+      }
+    },
+    {
+      "id": "type-yaqulu",
+      "kind": "type",
+      "prompt": "Type yaqūlu, \"he says\".",
+      "answer": "يقول",
+      "explain": "The w of the root shows as a long ū.",
+      "reveal": {
+        "arabic": "يَقُولُ",
+        "transliteration": "yaqūlu",
+        "translation": "he says"
+      }
+    }
+  ]
+}

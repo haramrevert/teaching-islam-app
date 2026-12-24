@@ -1,0 +1,237 @@
+{
+  "lesson": "arabic.verbs.7",
+  "questions": [
+    {
+      "id": "hada",
+      "prompt": "What is the root of this verb?",
+      "arabic": "هَدَى",
+      "options": [
+        "h-d-y",
+        "h-d-d",
+        "h-w-d",
+        "ʾ-h-d"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The y shows in the present: yahdī.",
+      "reveal": {
+        "arabic": "هَدَى",
+        "transliteration": "hadā",
+        "translation": "he guided"
+      }
+    },
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each verb with its meaning.",
+      "pairs": [
+        [
+          "هَدَى",
+          "he guided"
+        ],
+        [
+          "يَهْدِي",
+          "he guides"
+        ],
+        [
+          "دَعَا",
+          "he called"
+        ],
+        [
+          "يَدْعُو",
+          "he calls"
+        ],
+        [
+          "وَجَدَ",
+          "he found"
+        ]
+      ],
+      "explain": "hadā, yahdī, daʿā, yadʿū, wajada."
+    },
+    {
+      "id": "front",
+      "prompt": "What happens to the w of waʿada in the present?",
+      "arabic": "يَعِدُ",
+      "options": [
+        "It disappears: yaʿidu",
+        "It becomes ū",
+        "It doubles",
+        "It moves to the end"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The front w is gone in the present.",
+      "reveal": {
+        "arabic": "يَعِدُ",
+        "transliteration": "yaʿidu",
+        "translation": "he promises"
+      }
+    },
+    {
+      "id": "ihdi",
+      "prompt": "What was cut off in \"guide us!\"?",
+      "arabic": "اهْدِنَا",
+      "options": [
+        "The long ī of yahdī",
+        "The h",
+        "The -nā",
+        "Nothing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ihdi + -nā.",
+      "reveal": {
+        "arabic": "اهْدِنَا",
+        "transliteration": "ihdinā",
+        "translation": "guide us!"
+      }
+    },
+    {
+      "id": "sign",
+      "prompt": "How does a verb with a weak end show that it is \"cut\"?",
+      "options": [
+        "It drops its long vowel",
+        "It takes -u",
+        "It takes -na",
+        "It cannot"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"Dropping\" is the sign.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "As for dropping"
+      }
+    },
+    {
+      "id": "name",
+      "prompt": "Why is such a verb called defective?",
+      "options": [
+        "Its end is dropped in some forms",
+        "It has no meaning",
+        "It is a mistake"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It falls short by one letter.",
+      "ref": {
+        "block": 1,
+        "source": 0,
+        "find": "falls short"
+      }
+    },
+    {
+      "id": "find",
+      "prompt": "You see y-j-d. Under which root do you look?",
+      "arabic": "أَلَمْ يَجِدْكَ",
+      "options": [
+        "w-j-d",
+        "y-j-d",
+        "j-d-d",
+        "j-d-y"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The w at the front is missing in the present.",
+      "reveal": {
+        "arabic": "أَلَمْ يَجِدْكَ",
+        "transliteration": "a-lam yajidka",
+        "translation": "did he not find you"
+      }
+    },
+    {
+      "id": "v1",
+      "prompt": "What does this verse say?",
+      "arabic": "وَوَجَدَكَ ضَالًّا فَهَدَى",
+      "options": [
+        "He found you astray, so He guided",
+        "You found him and guided him",
+        "He will find you and guide you"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "wa-wajadaka: and he found you.",
+      "reveal": {
+        "arabic": "وَوَجَدَكَ ضَالًّا فَهَدَى",
+        "transliteration": "wa-wajadaka ḍāllan fa-hadā",
+        "translation": "and he found you astray, so he guided"
+      }
+    },
+    {
+      "id": "v2",
+      "prompt": "What does this say?",
+      "arabic": "وَاللَّهُ يَدْعُو إِلَى دَارِ السَّلَامِ",
+      "options": [
+        "and God calls to the house of peace",
+        "and God built the house of peace",
+        "call to the house of peace!"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "yadʿū: he calls.",
+      "reveal": {
+        "arabic": "وَاللَّهُ يَدْعُو إِلَى دَارِ السَّلَامِ",
+        "transliteration": "wa-llāhu yadʿū ilā dāri l-salāmi",
+        "translation": "and God calls to the house of peace"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"and He found you astray, so He guided\".",
+      "tiles": [
+        "وَوَجَدَكَ",
+        "ضَالًّا",
+        "فَهَدَى"
+      ],
+      "joiner": " ",
+      "explain": "and He found you astray, so He guided",
+      "reveal": {
+        "arabic": "وَوَجَدَكَ ضَالًّا فَهَدَى",
+        "transliteration": "wa-wajadaka ḍāllan fa-hadā",
+        "translation": "and He found you astray, so He guided"
+      }
+    },
+    {
+      "id": "b",
+      "kind": "build",
+      "prompt": "Build yahdī, \"he guides\".",
+      "tiles": [
+        "يَ",
+        "هْ",
+        "دِ",
+        "ي"
+      ],
+      "extra": [
+        "ا"
+      ],
+      "explain": "y- in front, a long ī at the end.",
+      "reveal": {
+        "arabic": "يَهْدِي",
+        "transliteration": "yahdī",
+        "translation": "he guides"
+      }
+    },
+    {
+      "id": "type-hada",
+      "kind": "type",
+      "prompt": "Type hadā, \"he guided\".",
+      "answer": "هدى",
+      "explain": "The long ā at the end has the shape of yāʾ without dots.",
+      "reveal": {
+        "arabic": "هَدَى",
+        "transliteration": "hadā",
+        "translation": "he guided"
+      }
+    }
+  ]
+}

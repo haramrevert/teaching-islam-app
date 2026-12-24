@@ -1,0 +1,270 @@
+{
+  "lesson": "arabic.roots.1",
+  "questions": [
+    {
+      "id": "what",
+      "prompt": "What is a root?",
+      "options": [
+        "The consonants that a family of words shares",
+        "The first letter of a word",
+        "The short vowels of a word",
+        "The ending of a word"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The root is usually three consonants, always in the same order."
+    },
+    {
+      "id": "three",
+      "prompt": "How many letters do most roots have?",
+      "options": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "A smaller number of words have four root letters.",
+      "ref": {
+        "block": 2,
+        "source": 0,
+        "find": "the roots of words are three letters"
+      }
+    },
+    {
+      "id": "ktb",
+      "prompt": "What do the words with the root k-t-b have to do with?",
+      "options": [
+        "Writing",
+        "Knowing",
+        "Bowing",
+        "Doing wrong"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kitāb, kātib, maktūb: book, scribe, written."
+    },
+    {
+      "id": "odd",
+      "prompt": "Which word does not belong to the family ʿ-l-m?",
+      "arabicOptions": true,
+      "options": [
+        "مَكْتُوبًا",
+        "عَلِمَ",
+        "عِلْمٍ",
+        "مَعْلُومٌ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "maktūban has the root k-t-b."
+    },
+    {
+      "id": "masjid",
+      "prompt": "What is the root of this word?",
+      "arabic": "مَسْجِدًا",
+      "options": [
+        "s-j-d",
+        "m-s-j",
+        "m-j-d",
+        "m-s-d"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The m- is an added letter; it makes \"the place of\".",
+      "reveal": {
+        "arabic": "مَسْجِدًا",
+        "transliteration": "masjidan",
+        "translation": "a mosque; literally a place of bowing to the ground"
+      }
+    },
+    {
+      "id": "mazlum",
+      "prompt": "What is the root of this word?",
+      "arabic": "مَظْلُومًا",
+      "options": [
+        "ẓ-l-m",
+        "m-ẓ-l",
+        "m-ẓ-m",
+        "ẓ-w-m"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Take off the m- in front, the long ū and the ending.",
+      "reveal": {
+        "arabic": "مَظْلُومًا",
+        "transliteration": "maẓlūman",
+        "translation": "wronged"
+      }
+    },
+    {
+      "id": "zalimin",
+      "prompt": "What is the root of this word?",
+      "arabic": "الظَّالِمِينَ",
+      "options": [
+        "ẓ-l-m",
+        "l-ẓ-l",
+        "ẓ-m-n",
+        "l-m-n"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Take off al-, the long ā and the plural ending -īna.",
+      "reveal": {
+        "arabic": "الظَّالِمِينَ",
+        "transliteration": "al-ẓālimīna",
+        "translation": "the wrongdoers"
+      }
+    },
+    {
+      "id": "new",
+      "prompt": "You have not met this word yet. Which family does it belong to?",
+      "arabic": "كِتَابَهُمْ",
+      "options": [
+        "k-t-b, writing",
+        "ʿ-l-m, knowing",
+        "s-j-d, bowing to the ground",
+        "h-m, them"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "Take off -hum, \"their\", and the long ā: k, t, b remain.",
+      "reveal": {
+        "arabic": "كِتَابَهُمْ",
+        "transliteration": "kitābahum",
+        "translation": "their book"
+      }
+    },
+    {
+      "id": "new2",
+      "prompt": "Another new word. What is its root?",
+      "arabic": "خَلَقَكُمْ",
+      "options": [
+        "kh-l-q",
+        "kh-q-k",
+        "l-q-k",
+        "q-k-m"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "-kum means \"you\". What is left is kh-l-q, creating.",
+      "reveal": {
+        "arabic": "خَلَقَكُمْ",
+        "transliteration": "khalaqakum",
+        "translation": "he created you"
+      }
+    },
+    {
+      "id": "ten",
+      "prompt": "How many letters can serve as added letters?",
+      "options": [
+        "Ten",
+        "Three",
+        "Fourteen",
+        "All 28"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "They are packed into the phrase saʾaltumūnīhā.",
+      "ref": {
+        "block": 9,
+        "source": 0,
+        "find": "the ten letters"
+      }
+    },
+    {
+      "id": "added",
+      "prompt": "Which of these letters can be an added letter?",
+      "options": [
+        "m",
+        "t",
+        "b",
+        "q"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "b and q are not among the ten, so in a word they belong to the root."
+    },
+    {
+      "id": "match",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "كَاتِبٌ",
+          "one who writes"
+        ],
+        [
+          "عِلْمٍ",
+          "knowledge"
+        ],
+        [
+          "ظُلْمًا",
+          "injustice"
+        ],
+        [
+          "السُّجُودِ",
+          "the bowing to the ground"
+        ]
+      ],
+      "explain": "Roots k-t-b, ʿ-l-m, ẓ-l-m and s-j-d."
+    },
+    {
+      "id": "build",
+      "kind": "build",
+      "prompt": "Build the word kitābun, \"a book\".",
+      "tiles": [
+        "كِ",
+        "تَ",
+        "ا",
+        "بٌ"
+      ],
+      "extra": [
+        "مَ"
+      ],
+      "explain": "The root letters k, t, b, with a long ā before the last one.",
+      "reveal": {
+        "arabic": "كِتَابٌ",
+        "transliteration": "kitābun",
+        "translation": "a book"
+      }
+    },
+    {
+      "id": "type-kitab",
+      "kind": "type",
+      "prompt": "Type kitābun, \"a book\".",
+      "answer": "كتاب",
+      "explain": "k, t, alif, b. The root letters are all there, with one long vowel between them.",
+      "reveal": {
+        "arabic": "كِتَابٌ",
+        "transliteration": "kitābun",
+        "translation": "a book"
+      }
+    },
+    {
+      "id": "type-yalamu",
+      "kind": "type",
+      "prompt": "Type yaʿlamu, \"he knows\".",
+      "answer": "يعلم",
+      "explain": "y- in front, then the root ʿ-l-m.",
+      "reveal": {
+        "arabic": "يَعْلَمُ",
+        "transliteration": "yaʿlamu",
+        "translation": "he knows"
+      }
+    }
+  ]
+}

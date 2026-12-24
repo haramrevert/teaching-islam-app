@@ -1,0 +1,253 @@
+{
+  "lesson": "arabic.words.7",
+  "questions": [
+    {
+      "id": "m1",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "إِنَّ",
+          "indeed"
+        ],
+        [
+          "إِلَّا",
+          "except"
+        ],
+        [
+          "أَوْ",
+          "or"
+        ],
+        [
+          "ثُمَّ",
+          "then"
+        ],
+        [
+          "قَدْ",
+          "already, certainly"
+        ]
+      ],
+      "explain": "inna, illā, aw, thumma, qad."
+    },
+    {
+      "id": "m2",
+      "kind": "match",
+      "prompt": "Match each word with its meaning.",
+      "pairs": [
+        [
+          "إِنْ",
+          "if"
+        ],
+        [
+          "إِذَا",
+          "when, whenever"
+        ],
+        [
+          "بَلْ",
+          "no, rather"
+        ],
+        [
+          "وَلَكِنَّ",
+          "but"
+        ],
+        [
+          "لَعَلَّ",
+          "perhaps"
+        ]
+      ],
+      "explain": "in, idhā, bal, lākinna, laʿalla."
+    },
+    {
+      "id": "inin",
+      "prompt": "What is the difference between inna and in?",
+      "options": [
+        "inna stresses, in means \"if\"",
+        "inna is for women, in for men",
+        "inna is past, in future",
+        "There is none"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "The shadda and the last vowel tell them apart. (in can also mean \"not\"; that comes later.)"
+    },
+    {
+      "id": "pickif",
+      "prompt": "Which word means \"if\"?",
+      "arabicOptions": true,
+      "options": [
+        "إِنْ",
+        "إِنَّ",
+        "أَنْ",
+        "أَنَّ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "in: i- and no shadda.",
+      "reveal": {
+        "arabic": "إِنْ",
+        "transliteration": "in",
+        "translation": "if"
+      }
+    },
+    {
+      "id": "stress",
+      "prompt": "What does Ibn Ajurrum say that inna is for?",
+      "options": [
+        "Stress",
+        "A wish",
+        "A question",
+        "Likening"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "He gives one word for each of the six.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "is stress"
+      }
+    },
+    {
+      "id": "hope",
+      "prompt": "Which word expresses hope or expectation?",
+      "arabicOptions": true,
+      "options": [
+        "لَعَلَّ",
+        "إِنَّ",
+        "بَلْ",
+        "لَوْ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "laʿalla: perhaps, so that.",
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "hope and expectation"
+      }
+    },
+    {
+      "id": "law",
+      "prompt": "What does law tell you about the condition?",
+      "arabic": "لَوْ",
+      "options": [
+        "It is not, or was not, so",
+        "It is certain",
+        "It will happen soon",
+        "It is a command"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"If it were so ...\"",
+      "reveal": {
+        "arabic": "لَوْ",
+        "transliteration": "law",
+        "translation": "if (but it is not so)"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put the verse in order: \"The human being is surely in loss.\"",
+      "tiles": [
+        "إِنَّ",
+        "الْإِنْسَانَ",
+        "لَفِي",
+        "خُسْرٍ"
+      ],
+      "extra": [
+        "إِلَّا"
+      ],
+      "joiner": " ",
+      "explain": "The human being is surely in loss.",
+      "reveal": {
+        "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+        "transliteration": "inna l-insāna la-fī khusrin",
+        "translation": "The human being is surely in loss."
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Build \"except those who believed\".",
+      "tiles": [
+        "إِلَّا",
+        "الَّذِينَ",
+        "آمَنُوا"
+      ],
+      "extra": [
+        "إِنَّ"
+      ],
+      "joiner": " ",
+      "explain": "except those who believed",
+      "reveal": {
+        "arabic": "إِلَّا الَّذِينَ آمَنُوا",
+        "transliteration": "illā lladhīna āmanū",
+        "translation": "except those who believed"
+      }
+    },
+    {
+      "id": "sura103",
+      "prompt": "In sura 103, who is excepted from the loss?",
+      "options": [
+        "Those who believe, do good and urge one another to truth and patience",
+        "Those who fast and give alms",
+        "Those who go on pilgrimage",
+        "No one"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "illā, \"except\", opens the list."
+    },
+    {
+      "id": "bal",
+      "prompt": "What does bal do?",
+      "arabic": "بَلْ",
+      "options": [
+        "It sets aside what was just said",
+        "It adds one more thing",
+        "It gives the reason",
+        "It asks a question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "\"No, rather ...\"",
+      "reveal": {
+        "arabic": "بَلْ",
+        "transliteration": "bal",
+        "translation": "no, rather"
+      }
+    },
+    {
+      "id": "type-inna",
+      "kind": "type",
+      "prompt": "Type inna, \"indeed\".",
+      "answer": "إن",
+      "explain": "Alif with a hamza below, and one n: the doubling is a sign, not a letter.",
+      "reveal": {
+        "arabic": "إِنَّ",
+        "transliteration": "inna",
+        "translation": "indeed, truly"
+      }
+    },
+    {
+      "id": "type-thumma",
+      "kind": "type",
+      "prompt": "Type thumma, \"then\".",
+      "answer": "ثم",
+      "explain": "th and m; the doubled m is typed once.",
+      "reveal": {
+        "arabic": "ثُمَّ",
+        "transliteration": "thumma",
+        "translation": "then, after that"
+      }
+    }
+  ]
+}

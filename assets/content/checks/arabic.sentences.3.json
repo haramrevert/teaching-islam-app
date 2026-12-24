@@ -1,0 +1,221 @@
+{
+  "lesson": "arabic.sentences.3",
+  "questions": [
+    {
+      "id": "kana",
+      "prompt": "What does kāna do to the news?",
+      "arabic": "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
+      "options": [
+        "It gives it -a",
+        "It gives it -i",
+        "It gives it -u",
+        "Nothing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "kāna llāhu ghafūran.",
+      "reveal": {
+        "arabic": "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
+        "transliteration": "wa-kāna llāhu ghafūran raḥīman",
+        "translation": "and God is forgiving, compassionate"
+      },
+      "ref": {
+        "block": 3,
+        "source": 0,
+        "find": "set up the news"
+      }
+    },
+    {
+      "id": "inna",
+      "prompt": "What does inna do to the topic?",
+      "arabic": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+      "options": [
+        "It gives it -a",
+        "It gives it -i",
+        "It gives it -u",
+        "Nothing"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "inna llāha ghafūrun.",
+      "reveal": {
+        "arabic": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+        "transliteration": "inna llāha ghafūrun raḥīmun",
+        "translation": "indeed, God is forgiving, compassionate"
+      },
+      "ref": {
+        "block": 3,
+        "source": 1,
+        "find": "set up the noun"
+      }
+    },
+    {
+      "id": "mirror",
+      "prompt": "Which one keeps -u after kāna?",
+      "options": [
+        "The topic",
+        "The news",
+        "Neither"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After inna it is the other way round."
+    },
+    {
+      "id": "fill",
+      "prompt": "inna ... ghafūrun: which form of the name fits?",
+      "arabicOptions": true,
+      "options": [
+        "اللَّهَ",
+        "اللَّهُ",
+        "اللَّهِ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After inna the topic has -a.",
+      "reveal": {
+        "arabic": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+        "transliteration": "inna llāha ghafūrun raḥīmun",
+        "translation": "indeed, God is forgiving, compassionate"
+      }
+    },
+    {
+      "id": "fill2",
+      "prompt": "wa-kāna llāhu ... : which form of \"forgiving\" fits?",
+      "arabicOptions": true,
+      "options": [
+        "غَفُورًا",
+        "غَفُورٌ",
+        "غَفُورٍ"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "After kāna the news has -a.",
+      "reveal": {
+        "arabic": "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
+        "transliteration": "wa-kāna llāhu ghafūran raḥīman",
+        "translation": "and God is forgiving, compassionate"
+      }
+    },
+    {
+      "id": "sis",
+      "prompt": "Which of these work like inna?",
+      "options": [
+        "lākinna",
+        "laʿalla",
+        "laysa",
+        "aṣbaḥa"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "explain": "They set up the noun and raise the news."
+    },
+    {
+      "id": "laysa",
+      "prompt": "Which word works like kāna?",
+      "options": [
+        "laysa, is not",
+        "anna, that",
+        "layta, if only"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "It raises the noun and sets up the news."
+    },
+    {
+      "id": "aba",
+      "prompt": "Why is it abānā, with -ā, and not abūnā?",
+      "arabic": "إِنَّ أَبَانَا لَفِي ضَلَالٍ مُبِينٍ",
+      "options": [
+        "It stands after inna",
+        "The father is the object of a verb",
+        "It is plural"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "ab is one of the \"five nouns\" of the last noun lesson: -ū, -ā, -ī.",
+      "reveal": {
+        "arabic": "إِنَّ أَبَانَا لَفِي ضَلَالٍ مُبِينٍ",
+        "transliteration": "inna abānā la-fī ḍalālin mubīnin",
+        "translation": "indeed, our father is in clear error"
+      }
+    },
+    {
+      "id": "la",
+      "prompt": "What does la- on the news after inna add?",
+      "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+      "options": [
+        "More stress",
+        "A negation",
+        "A question"
+      ],
+      "answers": [
+        0
+      ],
+      "explain": "inna ... la-: truly.",
+      "reveal": {
+        "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+        "transliteration": "inna l-insāna la-fī khusrin",
+        "translation": "the human being is surely in loss"
+      }
+    },
+    {
+      "id": "o1",
+      "kind": "build",
+      "prompt": "Put in order: \"indeed, God is forgiving, compassionate\".",
+      "tiles": [
+        "إِنَّ",
+        "اللَّهَ",
+        "غَفُورٌ",
+        "رَحِيمٌ"
+      ],
+      "joiner": " ",
+      "explain": "indeed, God is forgiving, compassionate",
+      "reveal": {
+        "arabic": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+        "transliteration": "inna llāha ghafūrun raḥīmun",
+        "translation": "indeed, God is forgiving, compassionate"
+      }
+    },
+    {
+      "id": "o2",
+      "kind": "build",
+      "prompt": "Put in order: \"and God is forgiving, compassionate\" (with kāna).",
+      "tiles": [
+        "وَكَانَ",
+        "اللَّهُ",
+        "غَفُورًا",
+        "رَحِيمًا"
+      ],
+      "joiner": " ",
+      "explain": "and God is forgiving, compassionate",
+      "reveal": {
+        "arabic": "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا",
+        "transliteration": "wa-kāna llāhu ghafūran raḥīman",
+        "translation": "and God is forgiving, compassionate"
+      }
+    },
+    {
+      "id": "type-inna",
+      "kind": "type",
+      "prompt": "Type inna llāha, \"indeed, God\".",
+      "answer": "إن الله",
+      "explain": "inna begins with an alif that carries its hamza below.",
+      "reveal": {
+        "arabic": "إِنَّ اللَّهَ",
+        "transliteration": "inna llāha",
+        "translation": "indeed, God"
+      }
+    }
+  ]
+}
