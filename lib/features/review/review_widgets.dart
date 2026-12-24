@@ -70,7 +70,7 @@ PracticeScreen reviewScreen(
   subtitle: questions.length < (due ?? 0)
       ? '${questions.length} of $due due today'
       : '${questions.length} due today',
-  color: AppColors.of(context).accent,
+  color: AppColors.of(context).solid(AppColors.of(context).accent),
   questions: questions,
   retryWrong: true,
   doneLabel: doneLabel,
