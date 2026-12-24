@@ -225,6 +225,41 @@
         "transliteration": "al-nāsi",
         "translation": "people, mankind"
       }
+    },
+    {
+      "id": "type-kitab",
+      "kind": "type",
+      "prompt": "Type al-kitābu, \"the book\".",
+      "answer": "الكتاب",
+      "explain": "al- is typed onto its word, without a space.",
+      "reveal": {
+        "arabic": "الْكِتَابُ",
+        "transliteration": "al-kitābu",
+        "translation": "the book"
+      }
+    },
+    {
+      "id": "type-shams",
+      "kind": "type",
+      "prompt": "Type the word that is said ash-shamsu, \"the sun\".",
+      "answer": "الشمس",
+      "explain": "The l is not heard, but it is always written.",
+      "reveal": {
+        "arabic": "الشَّمْسُ",
+        "transliteration": "al-shamsu",
+        "translation": "the sun"
+      }
+    },
+    {
+      "id": "say-washams",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "The l of \"the\" is not heard: wa-sh-shamsi.",
+      "reveal": {
+        "arabic": "وَالشَّمْسِ",
+        "transliteration": "wa-l-shamsi",
+        "translation": "by the sun"
+      }
     }
   ]
 }

@@ -160,6 +160,9 @@ lessons it directly builds on (not everything before it). The app shows them as
 fails if the links loop or if My path (`roadmap.json`) puts a lesson before one
 it builds on; `python3 tool/curriculum_order.py` prints each lesson's level.
 
+If the lesson lists more than six words, name the six to learn first in
+`assets/content/key_words.json`; the others stay one tap away.
+
 ### Names of people
 
 Too many names lose the learner, so:

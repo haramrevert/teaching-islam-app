@@ -1,5 +1,6 @@
 {
   "lesson": "arabic.script.1",
+  "keyboard": "ابتثني",
   "questions": [
     {
       "id": "names",
@@ -90,7 +91,7 @@
       "reveal": {
         "arabic": "بِنَا",
         "transliteration": "binā",
-        "translation": "for us"
+        "translation": "for us; with us"
       }
     },
     {
@@ -221,6 +222,41 @@
         0
       ],
       "explain": "Alif joins only the letter before it."
+    },
+    {
+      "id": "type-bayna",
+      "kind": "type",
+      "prompt": "Type bayna, \"between\".",
+      "answer": "بين",
+      "explain": "You type only the letters: b, y, n. The short vowels are left out, as in most Arabic writing.",
+      "reveal": {
+        "arabic": "بَيْنَ",
+        "transliteration": "bayna",
+        "translation": "between"
+      }
+    },
+    {
+      "id": "type-bina",
+      "kind": "type",
+      "prompt": "Type binā, \"for us\".",
+      "answer": "بنا",
+      "explain": "The long ā is a letter of its own, alif. The short i is not.",
+      "reveal": {
+        "arabic": "بِنَا",
+        "transliteration": "binā",
+        "translation": "for us; with us"
+      }
+    },
+    {
+      "id": "say-tubtu",
+      "kind": "say",
+      "prompt": "Read this aloud.",
+      "explain": "Two short u-sounds, and a b without a vowel between them.",
+      "reveal": {
+        "arabic": "تُبْتُ",
+        "transliteration": "tubtu",
+        "translation": "I have repented"
+      }
     }
   ]
 }

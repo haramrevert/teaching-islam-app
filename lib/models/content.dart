@@ -37,6 +37,8 @@ class Section {
     required this.order,
     required this.title,
     required this.short,
+    this.arabic,
+    this.transliteration,
     required this.family,
     required this.color,
     required this.tint,
@@ -49,6 +51,8 @@ class Section {
     order: json['order'] as int,
     title: json['title'] as String,
     short: json['short'] as String,
+    arabic: json['arabic'] as String?,
+    transliteration: json['transliteration'] as String?,
     family: json['family'] as String,
     color: parseHex(json['color'] as String),
     tint: parseHex(json['tint'] as String),
@@ -68,7 +72,13 @@ class Section {
   final String id;
   final int order;
   final String title;
+
+  /// A plain English name of one to three words, for labels and the knowledge map.
   final String short;
+
+  /// The tradition's own word for the subject, where there is one to learn.
+  final String? arabic;
+  final String? transliteration;
   final String family;
   final Color color;
   final Color tint;
