@@ -53,6 +53,7 @@ void main() {
           ..done.add('fiqh.purity.1'),
         reading: (r) => r
           ..textScale = 1.5
+          ..spacing = 2
           ..arabicScale = 1.6
           ..themeMode = mode,
       );

@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:teaching_islam/features/reading/lesson_steps.dart';
 import 'package:teaching_islam/data/content_repository.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/lesson_screen.dart';
@@ -166,6 +167,7 @@ void main() {
         ..muslim = 'no'
         ..done.add('fiqh.purity.1'),
     );
+    await tester.runAsync(() => LessonPlace.write('fiqh.purity.1', 2));
     expect(app.review.total, greaterThan(0));
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
@@ -179,6 +181,7 @@ void main() {
     expect(app.track.done, isEmpty);
     expect(app.review.total, 0);
     final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getKeys().where((k) => k.startsWith('lesson.step.')), isEmpty);
     expect(prefs.getStringList('profile.v1'), contains('done='));
   });
 

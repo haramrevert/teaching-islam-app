@@ -486,7 +486,7 @@ class CompareBooksScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: color,
         foregroundColor: Colors.white,
-        title: const Text('Compare books'),
+        title: const OneLine('Compare books'),
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

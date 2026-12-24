@@ -81,12 +81,14 @@ class _LessonNoteCardState extends State<LessonNoteCard> {
 
   Future<void> _save() async {
     final text = _controller.text.trim();
+    final nothing = text.isEmpty && _note.isEmpty;
     await LessonNotes.write(widget.lessonId, text);
     if (!mounted) return;
     setState(() {
       _note = text;
       _editing = false;
     });
+    if (nothing) return;
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(

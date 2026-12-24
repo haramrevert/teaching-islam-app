@@ -6,6 +6,7 @@ import '../state/choices.dart';
 import '../state/track.dart';
 import '../features/game/game_store.dart';
 import '../features/icons/app_icon_screen.dart';
+import '../features/reading/lesson_steps.dart';
 import '../features/reading/reading_screen.dart';
 import '../features/review/review_store.dart';
 import '../features/update/update_widgets.dart';
@@ -95,7 +96,8 @@ class SettingsScreen extends StatelessWidget {
                 builder: (c) => AlertDialog(
                   title: const Text('Start over?'),
                   content: const Text(
-                    'Your choices, the lessons you marked as done, your reviews and your XP will be cleared.',
+                    'Your choices, the lessons you marked as done, your reviews and your XP will be cleared. '
+                    'Your notes and your saved lessons and words stay.',
                   ),
                   actions: [
                     TextButton(
@@ -111,6 +113,7 @@ class SettingsScreen extends StatelessWidget {
               );
               if (ok == true && context.mounted) {
                 await t.reset();
+                await LessonPlace.reset();
                 if (context.mounted) {
                   await ReviewScope.maybeOf(context)?.reset();
                 }

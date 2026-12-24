@@ -47,6 +47,15 @@ class LessonPlace {
   static Future<int> read(String lessonId) async =>
       (await SharedPreferences.getInstance()).getInt(_key(lessonId)) ?? 0;
 
+  /// Forgets the place in every lesson.
+  static Future<void> reset() async {
+    final p = await SharedPreferences.getInstance();
+    for (final key
+        in p.getKeys().where((k) => k.startsWith(_key(''))).toList()) {
+      await p.remove(key);
+    }
+  }
+
   static Future<void> write(String lessonId, int step) async {
     final p = await SharedPreferences.getInstance();
     if (step <= 0) {

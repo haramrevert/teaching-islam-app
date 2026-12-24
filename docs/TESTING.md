@@ -98,7 +98,7 @@ Android. `startApp` in `test/support/app_driver.dart` starts the whole app;
 `journeys_test.dart` shows how to use it.
 
 `every_screen_test.dart` opens every lesson, word, book, question and screen on a small phone
-with the largest text, in light and dark mode, and lists each text that does not fit, is cut off,
+with the largest text and the widest spacing, in light and dark mode, and lists each text that does not fit, is cut off,
 splits a word in two, is too pale or has Arabic and English on one line. New lessons are included by themselves; add a new kind of screen to it.
 
 ## End-to-end scripts: `e2e/flows/`

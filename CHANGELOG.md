@@ -98,6 +98,10 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- "Start over" also forgets where you stopped in lessons, and says that your notes and saved lessons stay.
+- Whoever has already used the "Lessons in steps" switch is not asked about it again.
+- With large text and the widest letter spacing, words no longer split in two in the rulings grid, on Your map and in
+  long lesson titles.
 - XP and levels: reading a lesson earns XP, and remembering a question in a later review earns more, the longer ago it
   was. Lessons and reviews from before count too. "Your progress", at the top of My path, shows your level and XP by subject.
 - A weekly goal you choose yourself, with spare days for busy weeks and a place to write down when you study. The
