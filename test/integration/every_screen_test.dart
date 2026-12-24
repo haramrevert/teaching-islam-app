@@ -5,17 +5,31 @@ import 'package:teaching_islam/features/game/game_screen.dart';
 import 'package:teaching_islam/features/game/skill_tree.dart';
 import 'package:teaching_islam/features/game/trees_screen.dart';
 import 'package:teaching_islam/features/glossary/glossary_screen.dart';
+import 'package:teaching_islam/features/experiments/experiment.dart';
+import 'package:teaching_islam/features/experiments/experiments_screen.dart';
+import 'package:teaching_islam/features/feedback/feedback_screen.dart';
+import 'package:teaching_islam/features/feedback/feedback_store.dart';
 import 'package:teaching_islam/features/icons/app_icon_screen.dart';
 import 'package:teaching_islam/features/library/library.dart';
 import 'package:teaching_islam/features/library/timeline.dart';
+import 'package:teaching_islam/features/memorize/learn_screen.dart';
+import 'package:teaching_islam/features/memorize/memorize_screen.dart';
+import 'package:teaching_islam/features/memorize/mushaf.dart';
+import 'package:teaching_islam/features/memorize/revise_screen.dart';
+import 'package:teaching_islam/features/memorize/sura_screen.dart';
+import 'package:teaching_islam/features/people/people_quiz.dart';
+import 'package:teaching_islam/features/people/people_screen.dart';
+import 'package:teaching_islam/features/people/person_sheet.dart';
 import 'package:teaching_islam/features/practice/practice_screen.dart';
 import 'package:teaching_islam/features/presentation/presentation_screen.dart';
+import 'package:teaching_islam/features/practice/question.dart';
 import 'package:teaching_islam/features/progress/progress_screen.dart';
 import 'package:teaching_islam/features/quran/root_screen.dart';
 import 'package:teaching_islam/features/reading/reading_prefs.dart';
 import 'package:teaching_islam/features/reading/reading_screen.dart';
 import 'package:teaching_islam/features/saved/saved_screen.dart';
 import 'package:teaching_islam/features/saved/saved_store.dart';
+import 'package:teaching_islam/features/report/report_screen.dart';
 import 'package:teaching_islam/features/search/search_screen.dart';
 import 'package:teaching_islam/main.dart';
 import 'package:teaching_islam/screens/about_screen.dart';
@@ -31,15 +45,19 @@ import '../support/app_driver.dart';
 import '../support/readable.dart';
 
 /// Opens every lesson, section, word and other screen once on a small phone with the
-/// largest text, in light and dark mode. Fails on any layout error (text that does not
+/// largest text, in light and both dark modes. Fails on any layout error (text that does not
 /// fit shows up as one), on text that is too pale to read, on words split over two
 /// lines, on cut-off titles, on Arabic and English on one line, and on other languages
 /// shown as Arabic.
 void main() {
   setUpAll(loadRealFonts);
 
-  for (final mode in [ThemeMode.light, ThemeMode.dark]) {
-    testWidgets('every screen fits and is readable, ${mode.name} mode', (
+  for (final (name, mode, black) in [
+    ('light', ThemeMode.light, false),
+    ('soft dark', ThemeMode.dark, false),
+    ('true black', ThemeMode.dark, true),
+  ]) {
+    testWidgets('every screen fits and is readable, $name mode', (
       tester,
     ) async {
       addTearDown(tester.view.reset);
@@ -57,7 +75,8 @@ void main() {
         reading: (r) => r
           ..textScale = 1.5
           ..arabicScale = 1.6
-          ..themeMode = mode,
+          ..themeMode = mode
+          ..oledScreen = black,
       );
       final ContentRepository content = ContentScope.of(
         tester.element(find.byType(AppShell)),
@@ -135,9 +154,18 @@ void main() {
       await open('Your progress', const GameScreen());
       await open('Settings', const SettingsScreen());
       await open('Reading', const ReadingScreen());
+      final feedback = FeedbackScope.read(navigator.context)!;
+      await feedback.setSoundOn(true);
+      await feedback.setVibrationOn(true);
+      await open('Sounds and vibrations', const FeedbackScreen());
+      await open('New options', const ExperimentsScreen());
+      for (final e in (await tester.runAsync(loadExperiments))!) {
+        await open('Experiment ${e.id}', ExperimentScreen(experiment: e));
+      }
       await open('App icon', const AppIconScreen(branchTests: 0));
       await open('About', const AboutScreen());
       await open('Your reading', const ProgressScreen());
+      await open('Report a problem', const ReportScreen());
       await open('Library', const LibraryScreen());
       await open('Timeline', const TimelineScreen());
       await open('Sounds and pictures', const PresentationScreen());
@@ -149,6 +177,14 @@ void main() {
         await saved.toggle(SavedKind.word, content.terms.keys.first);
       });
       await open('Saved', const SavedScreen());
+      await open("Who's who", const PeopleScreen());
+      for (final circle in content.people.circles) {
+        await open('Group ${circle.id}', CircleScreen(circle: circle));
+        await open('Check ${circle.id}', PeopleQuizScreen(circle: circle));
+      }
+      for (final id in content.people.byId.keys) {
+        await open('Person $id', Scaffold(body: PersonCard(id: id)));
+      }
       for (final key in choices.keys) {
         await open('Choice $key', ChoiceScreen(choiceKey: key));
       }
@@ -189,9 +225,25 @@ void main() {
             questions: [question],
           ),
           then: () async {
-            await tester.tap(find.text(question.options.first).last);
-            await tester.pump();
-            await tester.tap(find.text('Check'));
+            Future<void> tap(Finder what) async {
+              await tester.ensureVisible(what);
+              await tester.pump();
+              await tester.tap(what);
+              await tester.pump();
+            }
+
+            switch (question.kind) {
+              case QuestionKind.build:
+                await tap(find.byKey(const ValueKey('tile-0')));
+              case QuestionKind.match:
+                for (var i = 0; i < question.pairs.length; i++) {
+                  await tap(find.byKey(ValueKey('arabic-$i')));
+                  await tap(find.byKey(ValueKey('other-$i')));
+                }
+              default:
+                await tap(find.text(question.options.first).last);
+            }
+            await tap(find.text('Check'));
           },
         );
       }
@@ -216,6 +268,56 @@ void main() {
           lesson: content.lessonNow('fiqh.purity.1'),
         ),
       );
+      // Memorizing: a short and a long verse, through every kind of step.
+      final mushaf = MushafScope.of(navigator.context);
+      await tester.runAsync(mushaf.load);
+      await tester.runAsync(
+        () => app.memorize.alreadyKnown(['112:1', '112:2', '2:14']),
+      );
+      await open('Memorize', const MemorizeScreen());
+      await open('Memorizing settings', const MemorizeSettings());
+      for (final sura in [9, 112]) {
+        await open('Sura $sura', MemorizeSura(sura: sura));
+      }
+      Future<void> press(String label) async {
+        await tester.tap(find.textContaining(RegExp('^$label')));
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 5)),
+        );
+        await tester.pumpAndSettle();
+        check('Memorizing, after "$label"');
+      }
+
+      for (final ref in ['112:3', '2:14']) {
+        final learn = LearnScreen(portion: [mushaf.verse(ref)], mushaf: mushaf);
+        navigator.push(MaterialPageRoute<void>(builder: (_) => learn));
+        await tester.pumpAndSettle();
+        for (var i = 0; i < 3; i++) {
+          await press('I read it aloud');
+        }
+        await press('I said it');
+        await press('I said it');
+        await press('Show only the first word');
+        await press('Show the verse');
+        navigator.pop();
+        await tester.pumpAndSettle();
+      }
+      navigator.push(
+        MaterialPageRoute<void>(
+          builder: (_) => ReviseScreen(
+            title: 'Recent revision',
+            refs: const ['112:1', '112:2'],
+            mushaf: mushaf,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await press('Show only the first word');
+      await press('Show the verses');
+      await press('Slip in verse 2');
+      await press('1 with a slip');
+      navigator.pop();
+      await tester.pumpAndSettle();
       expect(problems, isEmpty, reason: problems.join('\n'));
     });
   }

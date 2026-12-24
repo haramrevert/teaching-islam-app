@@ -17,9 +17,9 @@ class SectionScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final content = ContentScope.of(context);
     return Scaffold(
-      backgroundColor: section.tintIn(context),
+      backgroundColor: section.pageIn(context),
       appBar: AppBar(
-        backgroundColor: section.color,
+        backgroundColor: section.barIn(context),
         foregroundColor: Colors.white,
         title: OneLine(section.title),
       ),

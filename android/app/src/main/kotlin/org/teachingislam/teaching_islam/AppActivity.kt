@@ -4,6 +4,7 @@ import android.content.ComponentName
 import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
+import android.content.res.Resources
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
@@ -15,8 +16,30 @@ import java.io.File
 
 /** The app's one screen. Home screens open it through the icon entries in AndroidManifest.xml. */
 class AppActivity : FlutterActivity() {
+    private var feedback: FeedbackPlayer? = null
+    private var voice: VoiceRecorder? = null
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        // What kind of screen this phone has (lib/features/reading/phone_screen.dart).
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/device")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "screen" -> result.success(
+                        mapOf(
+                            "manufacturer" to Build.MANUFACTURER,
+                            "model" to Build.MODEL,
+                            "alwaysOn" to hasAlwaysOnDisplay()
+                        )
+                    )
+                    else -> result.notImplemented()
+                }
+            }
+        // Sounds and vibrations (lib/features/feedback/).
+        feedback = FeedbackPlayer(applicationContext).also {
+            MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/feedback")
+                .setMethodCallHandler(it)
+        }
         // In-app updates (lib/features/update/): where to save the APK, whether this
         // app may install it, and handing it to the Android installer.
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "org.teachingislam/updates")
@@ -64,6 +87,8 @@ class AppActivity : FlutterActivity() {
                             }
                         }
                     }
+                    // For problem reports (lib/features/report/).
+                    "androidVersion" -> result.success(Build.VERSION.RELEASE)
                     else -> result.notImplemented()
                 }
             }
@@ -93,6 +118,31 @@ class AppActivity : FlutterActivity() {
                     else -> result.notImplemented()
                 }
             }
+        voice = VoiceRecorder(this, flutterEngine.dartExecutor.binaryMessenger)
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int, permissions: Array<String>, grantResults: IntArray
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        voice?.onPermissionAnswer(requestCode)
+    }
+
+    /** Android's built-in setting for an always-on display; false when a phone lacks it. */
+    private fun hasAlwaysOnDisplay(): Boolean = try {
+        val system = Resources.getSystem()
+        val id = system.getIdentifier("config_dozeAlwaysOnDisplayAvailable", "bool", "android")
+        id != 0 && system.getBoolean(id)
+    } catch (e: Resources.NotFoundException) {
+        false
+    }
+
+    override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        feedback?.release()
+        feedback = null
+        voice?.close()
+        voice = null
+        super.cleanUpFlutterEngine(flutterEngine)
     }
 
     /** The icon entries of AndroidManifest.xml, also those switched off. */
