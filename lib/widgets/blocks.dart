@@ -10,6 +10,7 @@ import '../features/reading/reading_prefs.dart';
 import '../models/content.dart';
 import '../state/track.dart';
 import '../theme/app_colors.dart';
+import 'one_line.dart';
 
 /// Display names for tradition, madhab and aqeedah ids.
 const groupNames = {
@@ -292,9 +293,19 @@ class OpenPageLink extends StatelessWidget {
             }
           },
           icon: const Icon(Icons.open_in_new, size: 16),
-          label: Text(
-            showHost ? '$label · ${uri.host.replaceFirst('www.', '')}' : label,
-            style: const TextStyle(fontSize: 13),
+          // A long address moves to a line of its own, so that it is never split.
+          label: Wrap(
+            children: [
+              Text(
+                showHost ? '$label · ' : label,
+                style: const TextStyle(fontSize: 13),
+              ),
+              if (showHost)
+                OneLine(
+                  uri.host.replaceFirst('www.', ''),
+                  style: const TextStyle(fontSize: 13),
+                ),
+            ],
           ),
         ),
       ),

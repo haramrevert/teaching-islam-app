@@ -307,7 +307,7 @@ void main() {
         ),
       ),
     );
-    expect(find.textContaining('Open page · shamela.ws'), findsOneWidget);
+    expect(find.textContaining('shamela.ws'), findsOneWidget);
   });
 
   testWidgets('a myth box shows the claim, the correction and sources', (
@@ -334,7 +334,7 @@ void main() {
     expect(find.text('You may have heard…'), findsOneWidget);
     expect(find.text('What the sources say'), findsOneWidget);
     expect(find.textContaining(block['claim'] as String), findsOneWidget);
-    expect(find.textContaining('Open page · shamela.ws'), findsWidgets);
+    expect(find.textContaining('shamela.ws'), findsWidgets);
   });
 
   testWidgets('a hadith block links to its page', (tester) async {
@@ -358,7 +358,7 @@ void main() {
         ),
       ),
     );
-    expect(find.textContaining('Open page · sunnah.com'), findsOneWidget);
+    expect(find.textContaining('sunnah.com'), findsOneWidget);
     expect(
       find.textContaining('Collection accepted by').evaluate().length,
       lessThanOrEqualTo(1),
