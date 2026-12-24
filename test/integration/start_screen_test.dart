@@ -139,6 +139,7 @@ void main() {
   for (final (size, scale) in [
     (const Size(412, 915), 1.0),
     (const Size(320, 640), 1.0),
+    (const Size(915, 412), 1.0),
     (const Size(320, 640), 1.5),
   ]) {
     testWidgets('the map window shows the whole name of every lesson, '

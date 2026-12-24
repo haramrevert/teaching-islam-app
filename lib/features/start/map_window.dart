@@ -36,8 +36,13 @@ class MapWindow extends StatelessWidget {
     final c = AppColors.of(context);
     // Low enough that the next lesson's button is on the first screen of a small phone.
     // Larger text needs more room below the topic for its name.
+    // A phone held sideways is low, but draws the map larger.
+    final screen = MediaQuery.sizeOf(context);
     final height =
-        (MediaQuery.sizeOf(context).height * 0.28).clamp(160.0, 240.0) *
+        (screen.width > screen.height ? 210.0 : screen.height * 0.28).clamp(
+          160.0,
+          240.0,
+        ) *
         (MediaQuery.textScalerOf(context).scale(10) / 10).clamp(1.0, 1.5);
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),

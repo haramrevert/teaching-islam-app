@@ -58,7 +58,7 @@ class ProgressScreen extends StatelessWidget {
                 _Stat(
                   value: '$known',
                   label: 'questions you know',
-                  of: 'answered right at least twice in review',
+                  of: 'answered right on at least two days',
                 ),
               ].indexed) ...[
                 if (i > 0) const SizedBox(width: 12, height: 12),

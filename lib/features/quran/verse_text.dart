@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../theme/app_colors.dart';
+import '../../widgets/whole_words.dart';
 import '../memorize/mushaf.dart';
 import '../memorize/verse_view.dart';
 
@@ -25,7 +26,23 @@ class VerseText extends StatefulWidget {
 }
 
 class _VerseTextState extends State<VerseText> {
-  bool _all = false;
+  late bool _all;
+
+  /// Under this name the page remembers that the passage was opened. Without it the passage
+  /// folds again when the learner scrolls far away and comes back.
+  String get _name => 'verses ${widget.surah}:${widget.ayah}';
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final kept = PageStorage.maybeOf(context);
+    _all = kept?.readState(context, identifier: _name) == true;
+  }
+
+  void _showAll() {
+    PageStorage.maybeOf(context)?.writeState(context, true, identifier: _name);
+    setState(() => _all = true);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -65,7 +82,7 @@ class _VerseTextState extends State<VerseText> {
           if (verses.length > 1) _small(context, 'Verse ${v.number}'),
           QuranText(v.arabic, fontSize: 24),
           const SizedBox(height: 6),
-          Text(v.transliteration, style: spokenStyle(context)),
+          WholeWords(v.transliteration, style: spokenStyle(context)),
           const SizedBox(height: 6),
           Text(v.english, style: englishStyle(context)),
           const SizedBox(height: 14),
@@ -78,7 +95,7 @@ class _VerseTextState extends State<VerseText> {
                 minimumSize: const Size(48, 48),
                 foregroundColor: AppColors.of(context).link,
               ),
-              onPressed: () => setState(() => _all = true),
+              onPressed: _showAll,
               child: Text('Show all ${verses.length} verses'),
             ),
           ),
