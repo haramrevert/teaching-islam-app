@@ -7,10 +7,29 @@ an APK on the GitHub Releases page.
 
 ## [Unreleased]
 
+### People
+- Names in lesson text can be tapped: a short card says who the person is, why they matter and whom they are
+  connected to. The name's parts, the books and the quoted sources stay behind one more tap. 60 people have a card.
+- Each written lesson opens with the one to three people worth knowing, and says that no other name needs remembering.
+- "Start over" in Settings also clears the names you ticked. Book titles in translated quotes show in italics, without stray asterisks.
+- New "Who's who" on Explore: the same people in 13 groups of at most five, each with a short story, the ties between
+  them, and a "Who is this?" check that asks again for the names you missed.
+- New lesson "How Arabic names work" (Foundations): ibn, bint, Abu, Umm, place names and titles, and what to do with
+  a name you do not know. Added to My path after the first words.
+
 ### Lessons
 - Three new lessons on questions learners often ask: "Quran only?" (does hadith bind, then and now), the Quran's
   inimitability with the modern "scientific miracle" claims and those who reject them, and verse 4:34 on husbands
   and wives as six commentators read it. Twelve quiz questions each.
+- Passages in nine lessons are hidden while they are checked, because their quotes stopped before an exception or
+  halfway through a list and so said something wrong. They show "This passage is being checked":
+  al-Sistani on following a scholar (the lessons on taqlid, on fatwas and on scholarly training), the Maliki rule on
+  touching and kissing and al-Mabsut on touching (wudu, and how this app works), how far the feet are wiped in the
+  Ja'fari manual (Sunni and Shia side by side), al-Hadi's list of what makes an imam (Zaydi theology), al-Warjalani on
+  grave sinners and the Fire (the early sects), and how al-Saffarini links creed with the schools of law. Three quiz
+  questions built on them are out too.
+- Classical Arabic, stage 1: nine lessons that teach reading from zero ("The Arabic alphabet" to "Read your first
+  sura"), with letter cards, real words from the Quran and 100 practice questions.
 - The glossary had "mut'a" twice. It is now one word, and the marriage lesson uses the same one as the
   Sunni and Shia lesson.
 - 299 new "Check yourself" questions for the 30 written lessons that had none, about ten each, most with the quote
@@ -82,7 +101,13 @@ an APK on the GitHub Releases page.
   al-Qarafi, and the Twelver al-Tusi and Ibn Idris; three new book records.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
+### App
+- The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
+- Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
+  Arabic script. Reading passages open word by word and can hide their vowels.
+
 ### Build
+- `python3 tool/sync_main.py` merges `main` into a branch and joins the shared lists by itself.
 - A test now opens every lesson, word, book, question and screen on a small phone with the largest text, in light and
   dark mode, and fails if something does not fit, is cut off, splits a word in two or is too pale to read.
 - A wrong or missing signing key no longer stops the build: the APK is then made with a temporary key, is not
@@ -103,6 +128,31 @@ an APK on the GitHub Releases page.
 - The build check caches Gradle downloads, so builds no longer fail when Maven Central rate-limits.
 
 ### App
+- Dark mode is darker and calmer: a subject's pages are nearly black with a hint of its colour, and the bar at the
+  top is a deeper shade. New switch in Settings > Reading, "True black in dark mode", for OLED and AMOLED screens.
+  It is on from the start when the app recognises such a screen from the phone's model. That check stays on the phone.
+- Problem reports are deleted for good 90 days after they were solved.
+- Groundwork for giving feedback on experimental options in test versions: answers wait on the phone and are sent in the
+  background, separate from problem reports (docs/REPORTS.md).
+- "Report a problem" in Settings, on the About page and at the end of every written lesson: the whole form is in the app, shows
+  exactly what is sent, and keeps the report on the phone when there is no internet.
+- When a problem you reported is solved, the app tells you the next time it opens, without an account or email address.
+- The About page offers the source code of your version as a direct download, and screens no longer name the site the
+  app is built on.
+- New: "Memorize the Quran" in Explore, and on My path once you start. Each day has three parts: recent revision, old
+  revision and a new portion. A new verse is read aloud, said with some words covered, then from memory, and joined to
+  the verses before. You mark your own slips, and those verses come back sooner. Includes tips, all 114 suras to read,
+  "I already know this sura", and settings for the size of a portion, the order, and the lines under the Arabic.
+- The complete Quran for memorizing is now inside the app: the Arabic in the spelling of printed copies (Tanzil),
+  how every word sounds, and Pickthall's English. Every build checks that not one letter or vowel has changed.
+- Test versions only: "Feedback on new options" in Settings, where you try things that are not decided yet and rate
+  them. The first two questions are about reward sounds and vibrations.
+- Sounds and vibrations (Settings): six sounds and four vibrations to choose from and try, for moments when you
+  achieve something. Both are off until you switch them on, and both follow your phone's silent mode.
+
+- Groundwork for reading aloud: learners can record themselves, listen, record again and rate themselves. The
+  recording stays on the phone and is deleted when they go on; the app asks for the microphone only when they tap
+  "Record yourself", and never judges the voice. The exercises that use it follow.
 - Three Quran verses on the word pages were shown with a word missing: 40:38 (yā qawmi), 37:102
   (yā abati) and 20:94 (lā). The data the app is built from files those words under the wrong
   number; they are back in place. Word pages in about a dozen more verses coloured the word next to the

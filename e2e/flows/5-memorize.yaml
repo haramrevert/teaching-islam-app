@@ -1,0 +1,45 @@
+# The Quran text loads on a real phone, and memorized verses survive a restart.
+appId: org.teachingislam.teaching_islam
+name: Memorize the Quran
+---
+- runFlow: ../common/start-as-newcomer.yaml
+- tapOn: 'Explore.*'
+- scrollUntilVisible:
+    element: '.*Memorize the Quran.*'
+    direction: DOWN
+    timeout: 60000
+- waitForAnimationToEnd
+- tapOn: '.*Memorize the Quran.*'
+- extendedWaitUntil:
+    visible: '.*New portion.*'
+    timeout: 30000
+- takeScreenshot: memorize-home
+- tapOn: '.*New portion.*'
+- assertVisible: '.*bismi llāhi r-raḥmāni r-raḥīm.*'
+- takeScreenshot: memorize-new-portion
+- back
+- scrollUntilVisible:
+    element: '.*al-Fatiha\s+7 verses.*'
+    direction: DOWN
+    timeout: 60000
+- waitForAnimationToEnd
+- tapOn: '.*al-Fatiha\s+7 verses.*'
+- tapOn: 'I already know this sura'
+- tapOn: 'Add it'
+- extendedWaitUntil:
+    visible: '.*7 of 7 verses memorized.*'
+    timeout: 10000
+# Tried again for the reason given in ../common/open-new.yaml.
+- retry:
+    maxRetries: 2
+    commands:
+      - stopApp
+      - launchApp
+      - extendedWaitUntil:
+          visible: '.*Memorize the Quran.*'
+          timeout: 30000
+- tapOn: '.*Memorize the Quran.*'
+- extendedWaitUntil:
+    visible: '.*7 verses memorized.*'
+    timeout: 30000
+- takeScreenshot: memorize-after-restart
