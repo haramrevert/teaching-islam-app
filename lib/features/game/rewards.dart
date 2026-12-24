@@ -53,7 +53,7 @@ Reward _weeks(String id, String name, int n) => Reward(
 Reward _remembered(String id, String name, int n) => Reward(
   id,
   name,
-  need: 'Still know $n topics days later',
+  need: 'Remember $n topics on a later day',
   has: (a) => a.remembered >= n,
 );
 
@@ -93,7 +93,7 @@ List<Reward> colorsOf(ContentRepository content) => [
         Reward(
           s.id,
           s.title,
-          need: 'Still know a topic of ${s.title} days later',
+          need: 'Remember a topic of ${s.title} on a later day',
           has: (a) => a.rememberedIn(s.id) >= 1,
         ),
 ];
@@ -119,7 +119,7 @@ List<Reward> titlesOf(ContentRepository content, [SkillTrees? trees]) => [
     if (trees?.byId(s.id)?.branches.any((b) => b.written.length > 1) ?? true)
       Reward(
         'in-${s.id}',
-        'Tested in ${s.title.split(RegExp(' and |:')).first}',
+        'Tested in ${s.title.split(':').first}',
         need: 'Pass a chapter test in ${s.title}',
         has: (a) => a.testsIn(s.id) >= 1,
       ),
