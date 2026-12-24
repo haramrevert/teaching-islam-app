@@ -118,7 +118,8 @@ void main() {
     expect(_zoom(tester), greaterThan(start));
     await tester.tap(find.byTooltip('Show all of it'));
     await tester.pumpAndSettle();
-    expect(_zoom(tester), start);
+    // Back to the same zoom, give or take rounding in the last digit.
+    expect(_zoom(tester), closeTo(start, 1e-9));
 
     final middle = tester.getCenter(find.byType(MainMap));
     final a = await tester.startGesture(middle - const Offset(20, 0));
