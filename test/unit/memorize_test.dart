@@ -219,6 +219,19 @@ void main() {
       expect(game.xp, xp, reason: 'counted once');
     });
 
+    test('starting over keeps the suras on the map, without XP', () async {
+      await store.learned(kawthar);
+      await syncSuras(game, store);
+      await game.passTopic('fiqh.purity.1');
+      await game.reset(keep: '$memorizeTreeId:');
+      expect(game.passed, {'hafiz:108'});
+      await syncSuras(game, store);
+      expect(game.xp, 0, reason: 'not earned twice');
+      final reloaded = GameStore(clock: () => now);
+      await reloaded.load();
+      expect(reloaded.passed, {'hafiz:108'});
+    });
+
     test('a sura only marked as known counts once it is recited', () async {
       await store.alreadyKnown(kawthar);
       await syncSuras(game, store);

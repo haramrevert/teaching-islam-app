@@ -157,6 +157,27 @@ void main() {
     expect(find.textContaining('+'), findsNothing);
   });
 
+  testWidgets(
+    'a sura memorized before is on the map, also after starting over',
+    (tester) async {
+      final store = MemorizeStore();
+      await tester.runAsync(() => store.learned(['108:1', '108:2', '108:3']));
+      final app = await startApp(
+        tester,
+        profile: (t) => t.muslim = 'no',
+        memorize: store,
+      );
+      expect(app.game.passed, contains('hafiz:108'));
+      await tester.tap(find.byTooltip('Settings'));
+      await tester.pumpAndSettle();
+      await press(tester, 'Start over');
+      await tapAndWait(tester, find.widgetWithText(FilledButton, 'Start over'));
+      expect(app.memorize.total, 3);
+      expect(app.game.passed, {'hafiz:108'});
+      expect(app.game.xp, 0);
+    },
+  );
+
   testWidgets('the tips lead to the lessons on memorizing', (tester) async {
     await openFromExplore(tester);
     await press(tester, 'Tips for memorizing');

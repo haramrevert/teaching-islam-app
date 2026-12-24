@@ -82,6 +82,7 @@ Future<void> main() async {
   final sync = ReviewSync(track: track, bank: bank, store: review);
   await sync.sync();
   await GameSync(track: track, bank: bank, review: review, game: game).sync();
+  await syncSuras(game, memorize, studied: false);
   runApp(
     TeachingIslamApp(
       content: content,

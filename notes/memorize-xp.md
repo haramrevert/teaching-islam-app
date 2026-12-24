@@ -2,7 +2,7 @@
 - Memorizing earns XP: 5 for each new verse, and 4 to 12 for each passage recited on a later day, the longer ago the
   more. Marking a slip costs nothing. A day of memorizing counts as a study day for the weekly goal.
 - The knowledge map has every sura: passed when you have said all of it from memory, and remembered when all of it
-  still sits after a week or more.
+  still sits after a week or more. "Start over" keeps the suras on the map, like the verses themselves.
 - Memorizing: record yourself while you say a verse from memory, then listen while you compare. The recording stays on
   the phone and is deleted when you go on; Memorizing settings can hide it.
 - The tips for memorizing lead to the two lessons about it.

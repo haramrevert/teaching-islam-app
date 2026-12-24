@@ -449,9 +449,25 @@ class GameStore extends ChangeNotifier {
   }
 
   /// Clears all progress. The choice to see the game layer or not is kept.
-  Future<void> reset() {
+  /// Clears everything but the switch. Topics whose id starts with [keep] stay on the map,
+  /// without XP, and do not earn it again: what they stand for is kept as well.
+  Future<void> reset({String? keep}) {
     final keepOn = _on;
+    Set<String> kept(Set<String> ids) => {
+      for (final id in ids)
+        if (keep != null &&
+            id.replaceFirst(RegExp('^(pass|root):'), '').startsWith(keep))
+          id,
+    };
+    final (awarded, passed, rooted) = (
+      kept(_awarded),
+      kept(_passed),
+      kept(_rooted),
+    );
     _clear();
+    _awarded.addAll(awarded);
+    _passed.addAll(passed);
+    _rooted.addAll(rooted);
     _on = keepOn;
     _migrated = true;
     return _save();
