@@ -8,6 +8,10 @@ an APK on the GitHub Releases page.
 ## [Unreleased]
 
 ### Lessons
+- The two hidden passages are back with their full quotes. "Taqlid and the marja'": acts done without following a
+  mujtahid may not be counted as done, unless the person learns that they match the actual ruling or the fatwa of
+  the mujtahid he must follow. "Wudu: what breaks it": for the Malikis touching counts if pleasure is sought or
+  felt, and a kiss on the mouth counts except for farewell or compassion.
 - Two passages are hidden while they are checked, because their quotes stopped before an exception and so gave a
   wrong ruling: al-Sistani on acts done without following a scholar, in
   "Taqlid and the marja' in Twelver Shia law", and the Maliki rule on touching and kissing in "Wudu: what breaks it".
