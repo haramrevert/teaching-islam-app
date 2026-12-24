@@ -99,6 +99,8 @@ an APK on the GitHub Releases page.
 - Word chips for the new foundation lessons show Arabic and transliteration (31 new word records).
 
 ### App
+- Feedback on new options asks testers whether lessons are easier to follow whole or in short steps, with a
+  button that switches lessons to the way being rated.
 - The "My note" card no longer pushes "Mark as done" down a moment after the end of a lesson appears.
 - Practice has two new kinds of question, building a word or sentence from tiles and matching pairs, and answers in
   Arabic script. Reading passages open word by word and can hide their vowels.

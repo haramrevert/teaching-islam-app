@@ -989,3 +989,12 @@ Each entry names the audit item it closes.
     word now counts the words as shown, so the colour no longer slips by one.
   - The remaining 16 differences in word count from Tanzil are spelling only (baʿdamā written as
     one word or two) and are left as MASAQ writes them.
+
+## Testers rate whole lessons against steps (2026-12-24, improvements thread, owner's 48-hour hand-over)
+- **Why:** lessons in steps are off by default and offered once to beginners, as the coordinator
+  decided; the feedback page now asks testers which is easier to follow, so the default can follow
+  their answers.
+- **Judgment calls:**
+  - Each variant has a button that switches the Reading setting, so a tester reads a real lesson
+    that way before rating it; the current way says "This is how lessons are shown now".
+  - The default stays as it is until enough testers answer (docs/EXPERIMENTS.md: two are not a trend).

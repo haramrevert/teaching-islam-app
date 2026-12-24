@@ -1,6 +1,7 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:teaching_islam/features/experiments/answer_store.dart';
 
 import '../support/app_driver.dart';
@@ -80,5 +81,30 @@ void main() {
     );
     expect(await AnswerStore.load(), isEmpty);
     expect(find.textContaining('Answered.'), findsNothing);
+  });
+
+  testWidgets('a tester switches lessons to steps from the question', (
+    tester,
+  ) async {
+    await startApp(tester, profile: (t) => t.muslim = 'no');
+    await tapAndWait(tester, find.byTooltip('Settings'));
+    final entry = find.text('Feedback on new options');
+    await tester.scrollUntilVisible(entry, 200);
+    await tapAndWait(tester, entry);
+    final question = find.text('Whole lesson or in short steps?');
+    await tester.scrollUntilVisible(question, 200);
+    await tapAndWait(tester, question);
+    // Lessons start whole, so only the other variant offers a switch.
+    expect(find.text('This is how lessons are shown now.'), findsOneWidget);
+    await tapAndWait(
+      tester,
+      find.bySemanticsLabel('Use this for lessons, In short steps'),
+    );
+    final p = await SharedPreferences.getInstance();
+    expect(p.getBool('reading.lessonSteps'), isTrue);
+    expect(
+      find.textContaining('Lessons are now shown: In short steps'),
+      findsOneWidget,
+    );
   });
 }
